@@ -1,0 +1,12 @@
+# caches (SEC search responses, downloaded filings): regenerable, large
+.cache/
+node_modules/
+__pycache__/
+*.pyc
+# raw and intermediate pipeline outputs: regenerable
+sectors/*/data/*.log
+sectors/*/data/echo_raw.json
+sectors/*/data/docs.json.gz
+# never commit credentials or contact details
+.env
+*.key

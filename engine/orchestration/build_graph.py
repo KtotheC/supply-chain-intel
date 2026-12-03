@@ -1,0 +1,92 @@
+"""Merge co-mention counts, text-classified relations and discovered companies
+into site/chain.json for the page.
+
+Link direction is always supplier -> customer:
+  A says B is its supplier  -> B -> A   (verified)
+  A says B is its customer  -> A -> B   (verified)
+  anything else             -> by tier  (unverified lead), same-tier pairs dropped
+Usage: python3 build_chain.py data/sec_edges.json data/relations.json data/discovered.json site/chain.json
+"""
+import json, sys
+from engine import config
+
+def money(f): return f and f.get("val")
+
+def main(sector, edges_f, rel_f, disc_f, out_f):
+    TIERS = config.load_sector(sector).TIERS
+    E = json.load(open(edges_f)); R = json.load(open(rel_f)); Dc = json.load(open(disc_f))
+    nodes = {}
+    for n in E["nodes"]:
+        nodes[n["id"]] = dict(id=n["id"], name=n["name"], ticker=n.get("ticker"), cik=n.get("cik"), tier=n["tier"],
+                              level=TIERS[n["tier"]][1], tierName=TIERS[n["tier"]][0])
+    for c in Dc["companies"]:
+        nodes["cik:" + c["cik"]] = dict(id="cik:" + c["cik"], name=(c["name"] or "").title() if (c["name"] or "").isupper() else c["name"],
+            ticker=(c["tickers"] or [None])[0], cik=c["cik"], tier="disc", level=None, tierName="Discovered: " + (c.get("sicDesc") or "").capitalize(),
+            disc=True, rev=money(c["revenue"]), revEnd=(c["revenue"] or {}).get("end"), ni=money(c["netIncome"]),
+            flt=money(c["float"]), fltEnd=(c["float"] or {}).get("end"), exch=(c.get("exchanges") or [None])[0])
+        m = c.get("metrics") or {}
+        # market cap, EV and liquidity need a price; they stay null rather than borrowing the float
+        nodes["cik:" + c["cik"]].update(mcap=m.get("market_cap"), ev=m.get("enterprise_value"), adv=m.get("adv_usd_30d"),
+            pxDate=m.get("price_date"), shares=m.get("shares"), cash=m.get("cash"), debt=m.get("debt"), bsDate=m.get("balance_sheet_date"))
+    links = {}
+    def link(s, c):
+        return links.setdefault((s, c), dict(s=s, c=c, docs=0, verified=False, kinds=set(), pct=None, quotes=[]))
+    # co-mention weights (universe only)
+    for e in E["edges"]:
+        a, b = nodes.get(e["source"]), nodes.get(e["target"])
+        if not a or not b or a["level"] == b["level"]: continue
+        s, c = (a, b) if a["level"] < b["level"] else (b, a)
+        L = link(s["id"], c["id"]); L["docs"] += e["docs"]
+        if not L.get("ev"): L["ev"] = e["evidence"][:1]
+    # classified relationships (engine.verification.relationships)
+    SUP = {"supplies": True, "licenses_to": True, "purchases_from": False, "licenses_from": False}
+    for r in R["relationships"]:
+        a, b = nodes.get(r["subject"]), nodes.get(r["object"])
+        if not a or not b or r["type"] == "competes_with": continue
+        t = r["type"]
+        if t in SUP:
+            s_, c_ = (a, b) if SUP[t] else (b, a)
+            ver = r["confidence"] in ("high", "medium")
+        else:  # contract, partner, mention: direction by tier, never confirmed
+            if a["level"] is None or b["level"] is None or a["level"] == b["level"]: continue
+            s_, c_ = (a, b) if a["level"] < b["level"] else (b, a); ver = False
+        L = link(s_["id"], c_["id"])
+        L["verified"] |= ver; L["kinds"].add(t)
+        L["corroborated"] = L.get("corroborated", False) or r["corroborated"]
+        rank = {"high": 3, "medium": 2, "low": 1}
+        if ver and rank[r["confidence"]] > rank.get(L.get("conf"), 0): L["conf"] = r["confidence"]
+        if r.get("exposure_pct") is not None and t == "supplies":  # supplier disclosed customer share of its revenue
+            L["pct"] = max(L["pct"] or 0, r["exposure_pct"])
+        if r.get("contract_value_usd"): L["value"] = max(L.get("value") or 0, r["contract_value_usd"])
+        for q in r["evidence"][:3]:
+            L["quotes"].append(dict(t=q["passage"], by=a["name"], cls=t, conf=q["confidence"], form=q["form"], date=q["filing_date"],
+                                    acc=q["accession"], url=q["url"], pct=q.get("exposure_pct"), llm=bool(q.get("llm"))))
+    out_links = []
+    for L in links.values():
+        L["kinds"] = sorted(L["kinds"])
+        rank = {"high": 0, "medium": 1, "low": 2}
+        L["quotes"] = sorted(L["quotes"], key=lambda q: (q["pct"] is None, rank.get(q["conf"], 3), q["cls"] not in SUP, -int(q["date"][:4]), len(q["t"])))[:4]
+        if not L["docs"] and not L["quotes"]: continue
+        out_links.append(L)
+    used = {x for L in out_links for x in (L["s"], L["c"])}
+    disc_nodes = [n for n in nodes.values() if n.get("disc") and n["id"] in used]
+    for n in disc_nodes:  # place a discovered company one step upstream of the most upstream tracked company it supplies
+        lv = [nodes[L["c"]]["level"] for L in out_links if L["s"] == n["id"] and nodes[L["c"]]["level"] is not None]
+        lv2 = [nodes[L["s"]]["level"] for L in out_links if L["c"] == n["id"] and nodes[L["s"]]["level"] is not None]
+        n["level"] = max(0, min(lv) - 1) if lv else min(6, max(lv2) + 1) if lv2 else 1
+    keep = [n for n in nodes.values() if not n.get("disc") or n["id"] in used]
+    json.dump(dict(generated=E["generated"], window=E["window"], tiers=TIERS, nodes=keep, links=out_links,
+                   candidates=[dict(name=c["name"], n=c["n"], filers=c["filers"], quote=dict(text=c["example"]["passage"], url=c["example"]["url"])) for c in R.get("candidates", []) if c.get("example")], excluded=E.get("excluded", [])), open(out_f, "w"), separators=(",", ":"))
+    print(f"{len(keep)} nodes ({len(disc_nodes)} discovered), {len(out_links)} links, "
+          f"{sum(L['verified'] for L in out_links)} verified, {sum(1 for L in out_links if L['pct'])} with % of revenue", file=sys.stderr)
+
+def cli():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--sector", required=True)
+    a = ap.parse_args()
+    d = config.data_dir(a.sector)
+    main(a.sector, f"{d}/sec_edges.json", f"{d}/relationships.json", f"{d}/discovered.json", f"{config.sector_dir(a.sector)}/site/chain.json")
+
+if __name__ == "__main__":
+    cli()

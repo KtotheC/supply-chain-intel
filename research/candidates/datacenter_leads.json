@@ -1,0 +1,12 @@
+{
+  "note": "Discovery leads from engine.discovery.sec_search (942 filers). Not confirmed beneficiaries. Status changes only on relationship evidence.",
+  "leads": [
+    {"ticker": "AXTI", "name": "AXT", "angle": "compound semiconductor substrates", "status": "lead"},
+    {"ticker": "BCHT", "name": "Birchtech", "angle": "power generation and environmental treatment", "status": "lead"},
+    {"ticker": "GSIT", "name": "GSI Technology", "angle": "specialized memory and compute", "status": "lead"},
+    {"ticker": "MEI", "name": "Methode Electronics", "angle": "electrical and electronic components", "status": "lead"},
+    {"ticker": "NLST", "name": "Netlist", "angle": "memory modules and memory IP (licensing)", "status": "lead"},
+    {"ticker": "AOSL", "name": "Alpha and Omega Semiconductor", "angle": "power semiconductors", "status": "lead"},
+    {"ticker": "AIRJ", "name": "AirJoule Technologies", "angle": "water harvesting and thermal technology", "status": "lead"}
+  ]
+}

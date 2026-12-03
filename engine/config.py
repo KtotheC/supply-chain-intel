@@ -1,0 +1,24 @@
+"""Shared paths and sector loading. The engine is industry-agnostic: everything
+sector-specific (companies, tiers, search phrases, exclusions) lives in
+sectors/<name>/universe.py and is loaded by name."""
+import importlib, os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(ROOT, ".cache")
+
+def sector_dir(name):
+    d = os.path.join(ROOT, "sectors", name)
+    if not os.path.isdir(d):
+        raise SystemExit(f"unknown sector {name!r}: no folder {d}")
+    return d
+
+def data_dir(name):
+    d = os.path.join(sector_dir(name), "data"); os.makedirs(d, exist_ok=True)
+    return d
+
+def load_sector(name):
+    """Return the sector's universe module: TIERS, COMPANIES, EXCLUDE (optional), ANCHOR_TIERS (optional)."""
+    sector_dir(name)
+    m = importlib.import_module(f"sectors.{name}.universe")
+    if not hasattr(m, "EXCLUDE"): m.EXCLUDE = {}
+    return m

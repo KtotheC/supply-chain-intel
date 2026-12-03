@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Center Supply Chain Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a research desk's evidence map: every line traceable to a quoted filing sentence or a permit.
+   IDEA: a transit map: the supply chain runs like metro lines, from raw copper to the hyperscaler.
+   PICTURE: the seven-station chain diagram with a supply tree beside it; the permit map below.
+   COLOUR/TYPE: metro palette by station, ink for buyers; Figtree throughout.
+   LAYOUT: finding + figures, chain | tree, overlooked-supplier screen, permit map, evidence tables. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5d6570,#9aa3ad);--rule:light-dark(#e3e6ea,#262c35);--soft:light-dark(#f4f6f8,#161b22);
+--l0:#8a5a2b;--l1:#c2185b;--l2:#e6261f;--l3:#0a5cff;--l4:#ffb400;--l5:#00a05a;--l6:var(--ink);--off:light-dark(#b9c0c8,#4a525c);--hl:light-dark(#fff4c2,#3a3212)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(4vw,16px)}.wrap{max-width:1320px;margin:0 auto}.top0{padding-top:0}
+h1{font-weight:800;font-size:clamp(30px,4.2vw,46px);line-height:1.05;margin:0 0 12px;text-wrap:balance;max-width:24ch}
+h2{font-weight:800;font-size:24px;line-height:1.15;margin:0 0 6px;text-wrap:balance}
+p.lede{font-size:17px;max-width:72ch;margin:0;color:var(--mute)}
+.line{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--l0) 0 14.3%,var(--l1) 0 28.6%,var(--l2) 0 42.9%,var(--l3) 0 57.1%,var(--l4) 0 71.4%,var(--l5) 0 85.7%,var(--l6) 0);margin:22px 0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 28px}
+.figs b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.figs span{font-size:14px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}.sub{margin:0 0 12px;max-width:84ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+button{font:600 14px Figtree,system-ui,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--l3);outline-offset:2px}
+input[type=search]{font:16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);width:min(300px,100%)}
+label.rng{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px;align-items:start}
+@media(max-width:1100px){.split{grid-template-columns:minmax(0,1fr)}}
+.chainbox{overflow:auto;max-height:860px;border:1.5px solid var(--rule);border-radius:14px}
+#chain{display:block}
+#chain text{font:12px Figtree,system-ui,sans-serif;fill:var(--ink);cursor:pointer;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+#chain text.hd{font-weight:800;font-size:13px;cursor:default}#chain text.grp{fill:var(--mute);font-size:11px;cursor:default}
+#chain path{fill:none;stroke-linecap:round}
+.panel{border:1.5px solid var(--rule);border-radius:14px;padding:18px 18px 10px;max-height:860px;overflow:auto}
+.panel h3{font-size:20px;font-weight:800;margin:0 0 2px;line-height:1.2}
+.panel .tag{font-size:13px;color:var(--mute);margin-bottom:10px}
+.panel h4{font-size:14px;margin:16px 0 6px}
+ul.rows{list-style:none;margin:0;padding:0}ul.rows>li{padding:7px 0;border-top:1px solid var(--rule);font-size:14px}
+.rowhd{display:flex;gap:8px;justify-content:space-between;align-items:baseline}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--mute);font-size:13px}
+a{color:var(--l3)}
+.lk{background:none;border:0;padding:0;min-height:0;font:600 14px Figtree,sans-serif;color:var(--ink);text-align:left;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;border-radius:0}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;flex:none}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:9px;background:var(--soft);color:var(--mute);margin-left:6px;white-space:nowrap}
+.badge.v{background:light-dark(#dff5e9,#11301f);color:light-dark(#0b6b3b,#7ee0a8)}.badge.p{background:var(--hl);color:var(--ink)}
+blockquote{margin:6px 0 2px;padding:6px 10px;border-left:3px solid var(--rule);font-size:13px;line-height:1.45;color:var(--ink);background:var(--soft);border-radius:0 6px 6px 0}
+mark{background:var(--hl);color:inherit;padding:0 2px}
+details.tree{margin:0}details.tree>summary{list-style:none;cursor:pointer;min-height:32px;display:flex;align-items:baseline;gap:6px}
+details.tree>summary::-webkit-details-marker{display:none}details.tree>summary::before{content:"▸";color:var(--mute);width:12px;flex:none}details.tree[open]>summary::before{content:"▾"}
+.kids{margin-left:14px;border-left:1.5px solid var(--rule);padding-left:10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td .q{font-size:13px;color:var(--mute);margin-top:4px;max-width:60ch}
+#map{width:100%;height:auto;display:block;background:var(--soft);border-radius:14px}
+#map .land{fill:var(--bg)}#map .bd{fill:none;stroke:var(--rule)}
+#map circle{cursor:pointer;stroke:var(--bg)}#map circle.pipe{fill:var(--bg)!important}#map circle.dim{opacity:.12}#map circle.hit{stroke:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+details.m{border-top:1.5px solid var(--rule);padding-top:14px}details.m>summary{font-weight:800;cursor:pointer;min-height:44px}
+details.m li{margin:4px 0;max-width:84ch}
+#load{color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack td.r{text-align:start}}
+@media(prefers-reduced-motion:no-preference){#map circle{transition:opacity .25s}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header class="band"><div class="wrap">
+  <h1 id="hl">Data center supply chain map</h1>
+  <p class="lede" id="deck">Who supplies the parts, and who supplies the parts of the parts, traced through SEC filings and EPA permits.</p>
+  <div class="line" aria-hidden="true"></div>
+  <div class="figs" id="figs"><div id="load">Loading filings and permits…</div></div>
+</div></header>
+
+<section class="band top0" id="chain-sec"><div class="wrap">
+  <h2>The chain, seven stations deep</h2>
+  <p class="note sub">Solid lines are confirmed by a sentence in a filing ("we rely on…", "accounted for 18% of revenue"). Dashed lines are leads where one company names the other but the wording doesn't settle who supplies whom. Select a company to see its supply tree.</p>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Find a company" aria-label="Find a company" list="names"><datalist id="names"></datalist>
+    <button id="tVer" aria-pressed="true">Confirmed links only</button>
+    <button id="tDisc" aria-pressed="false">Show discovered companies</button>
+    <label class="rng">Leads with at least <input type="range" id="min" min="1" max="20" value="4" aria-label="Minimum filings for a lead"> <b id="minv">4</b> filings</label>
+  </div>
+  <div class="split">
+    <div class="chainbox"><svg id="chain" aria-label="Supply chain diagram"></svg></div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+</div></section>
+
+<section class="band top0" id="screen-sec"><div class="wrap">
+  <h2>Overlooked suppliers</h2>
+  <p class="note sub">Public companies outside the tracked list whose own 10-K or 10-Q names a tracked company in the chain. Size comes from SEC XBRL: public float (market value of shares held by non-insiders, as of the filer's last reported date) and the latest fiscal-year revenue. A research list, not a recommendation.</p>
+  <div class="bar" role="group" aria-label="Public float">
+    <button data-f="0-20" aria-pressed="false">Float under $20M</button><button data-f="20-500" aria-pressed="true">$20M–$500M</button><button data-f="500-2000" aria-pressed="false">$500M–$2B</button><button data-f="all" aria-pressed="false">Any size</button>
+  </div>
+  <div class="bar">
+    <button id="sVer" aria-pressed="true">Confirmed supplier or customer</button><button id="sPct" aria-pressed="false">Discloses % of revenue</button>
+    <input type="search" id="sq" placeholder="Filter by name, customer or industry" aria-label="Filter overlooked suppliers">
+  </div>
+  <p class="note" id="scrN"></p>
+  <div class="scroll"><table class="stack" id="scr"><thead><tr><th>Company</th><th>Named in its filings</th><th class="r">Revenue (FY)</th><th class="r">Net income</th><th class="r">Public float</th><th>Evidence</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band top0"><div class="wrap">
+  <h2>Where the sites are: permitted data centers</h2>
+  <p class="note sub">Each dot is a site holding a Clean Air Act permit, almost always for diesel backup generators. Hollow dots are planned or under construction. Select a dot to see its operator's chain.</p>
+  <div class="bar" role="group" aria-label="Map region"><button data-z="us" aria-pressed="true">United States</button><button data-z="nova">Northern Virginia</button><button data-z="chi">Chicago</button><button data-z="atl">Atlanta</button><button data-z="phx">Phoenix</button></div>
+  <div class="bar" role="group" aria-label="Permit status"><button data-s="op" aria-pressed="true">Operating</button><button data-s="pipe" aria-pressed="true">Planned / building</button><button data-s="closed" aria-pressed="false">Closed</button></div>
+  <svg id="map" viewBox="0 0 975 610" role="img" aria-label="Map of permitted data centers"></svg>
+  <div class="legend"><span><i style="background:var(--l6)"></i>Hyperscaler-operated</span><span><i style="background:var(--l5)"></i>Colocation / developer</span><span><i style="background:var(--off)"></i>Enterprise or unattributed</span></div>
+</div></section>
+
+<section class="band top0"><div class="wrap">
+  <h2>Confirmed links with the largest disclosed exposure</h2>
+  <p class="note sub">Supplier–customer pairs where the supplier's filing gives the customer's share of its revenue.</p>
+  <div class="scroll"><table class="stack" id="tbl"><thead><tr><th>Supplier</th><th>Customer</th><th class="r">Share of supplier revenue</th><th>Sentence</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band top0"><div class="wrap">
+  <h2>Supplier names not tracked yet</h2>
+  <p class="note sub">Companies named in supplier sentences by at least two filers, or four times by one. These are the next places to dig.</p>
+  <div class="scroll"><table class="stack" id="cand"><thead><tr><th>Name in filings</th><th class="r">Mentions</th><th>Named by</th><th>Example</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band top0"><div class="wrap">
+<details class="m"><summary>Method and caveats</summary><ul>
+<li><b>Universe.</b> 157 companies in seven stations. Non-US suppliers that don't file with the SEC (Samsung, SK hynix, Foxconn, Hitachi Energy and others) appear only when a US filer names them.</li>
+<li><b>Confirmed links.</b> Each sentence naming another company is classified by its wording: supplier ("rely on", "foundry", "sole source"), customer ("customer", "% of revenue", "lease", "power purchase agreement"), competitor or partner. A link is confirmed when the dominant wording says who supplies whom. Rules make mistakes, so read the quoted sentence before relying on a link.</li>
+<li><b>Exposure.</b> The percentage in a customer sentence ("accounted for 21% of net sales"). It is the most recent figure found, not necessarily the latest fiscal year.</li>
+<li><b>Overlooked suppliers.</b> EDGAR full-text search for filings containing a tracked company's name and "customer" or "supplier", excluding financial filers (SIC 6000–6799). Public float is self-reported annually and can be up to a year old; it is not live market cap.</li>
+<li><b>Permits.</b> EPA ECHO air-program facilities (NAICS 518210 plus name searches), unrelated industries removed. Shell LLCs are attributed only where the alias is widely reported.</li>
+<li id="gen"></li>
+</ul></details>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LV=['var(--l0)','var(--l1)','var(--l2)','var(--l3)','var(--l4)','var(--l5)','var(--l6)'];
+const COLS=['Raw materials','Components & fab inputs','Chips & optics','Systems & equipment','Power generation','Operators','Buyers'];
+const ST={'Operating':'op','Planned Facility':'pipe','Under Construction':'pipe','Permanently Closed':'closed','Temporarily Closed':'closed'};
+const fmt=v=>v==null?'–':(v<0?'−':'')+'$'+(Math.abs(v)>=1e9?(Math.abs(v)/1e9).toFixed(1)+'B':Math.abs(v)>=1e6?(Math.abs(v)/1e6).toFixed(Math.abs(v)<1e7?1:0)+'M':Math.round(Math.abs(v)/1e3)+'K');
+let M,C,N={},links=[],facBy={},sel=null,selFac=null,minDocs=4,verOnly=true,showDisc=false,zoom='us',show={op:true,pipe:true,closed:false};
+let fBand='20-500',sVer=true,sPct=false,sq='';
+
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('chain.json').then(r=>r.json())]).then(([m,c])=>init(m,c)).catch(e=>{$('#load').textContent='Could not load data: '+e.message});
+
+function init(m,c){
+  M=m;C=c;
+  for(const n of c.nodes){N[n.id]=n;n.up=[];n.down=[]}
+  links=c.links.filter(L=>N[L.s]&&N[L.c]);
+  for(const L of links){N[L.c].up.push(L);N[L.s].down.push(L)}
+  for(const p of m.permits){if(!p.operator)continue;(facBy[p.operator]=facBy[p.operator]||[]).push(p);
+    if(!N[p.operator])N[p.operator]={id:p.operator,name:p.operator,level:5,tierName:'Data center operators (private)',up:[],down:[]}}
+  $('#names').innerHTML=Object.values(N).map(n=>`<option value="${esc(n.name)}">`).join('');
+  $('#gen').innerHTML=`<b>Data.</b> Built ${esc(c.generated)} from efts.sec.gov, data.sec.gov, www.sec.gov and echodata.epa.gov. Filing window ${esc(c.window.join(' to '))}.`;
+  headline();drawChain();panel();screen();expTable();candTable();drawMap();
+}
+const visible=L=>(L.verified||(!verOnly&&L.docs>=minDocs))&&(showDisc||(!N[L.s].disc&&!N[L.c].disc));
+const isSmall=n=>n.flt!=null&&n.flt>=20e6&&n.flt<=500e6;
+
+function headline(){
+  const ver=links.filter(L=>L.verified),disc=Object.values(N).filter(n=>n.disc),small=disc.filter(n=>isSmall(n)&&n.down.some(L=>L.verified));
+  const pctSmall=small.filter(n=>n.down.some(L=>L.pct));
+  $('#hl').textContent=`${small.length} small public companies say in their own filings that they supply the data center chain${pctSmall.length?`; ${pctSmall.length} put a number on it`:''}`;
+  $('#deck').textContent=`Seven stations from copper and wafers to the hyperscalers, built from ${ver.length} supplier–customer links confirmed by filing sentences. Small means a public float of $20M–$500M.`;
+  const live=M.permits.filter(p=>ST[p.status]!=='closed');
+  $('#figs').innerHTML=[[Object.values(N).filter(n=>!n.disc&&n.cik).length,'tracked public companies'],[ver.length,'links confirmed in filing text'],[links.filter(L=>L.pct).length,'links with a % of revenue'],[disc.length,'companies discovered outside the list'],[live.length,'permitted data center sites']]
+    .map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+}
+
+function drawChain(){
+  const svg=$('#chain'),box=svg.parentNode,W=Math.max(box.clientWidth-4,1240),rowH=19,top=40;
+  const live=links.filter(visible);
+  const used=new Set(live.flatMap(L=>[L.s,L.c]));if(sel&&N[sel]&&N[sel].level!=null)used.add(sel);
+  const cols=[[],[],[],[],[],[],[]];
+  for(const n of Object.values(N))if(used.has(n.id)&&n.level!=null)cols[n.level].push(n);
+  let H=0;
+  cols.forEach(c=>{c.sort((a,b)=>(a.disc?1:0)-(b.disc?1:0)||(a.tierName>b.tierName?1:a.tierName<b.tierName?-1:0)||(b.up.length+b.down.length)-(a.up.length+a.down.length));
+    let y=top,last=null;for(const n of c){const g=n.disc?'Discovered':n.tierName;if(g!==last){y+=last?12:0;n.grp=g;last=g;y+=15}else n.grp=null;n.y=y;y+=rowH}H=Math.max(H,y)});
+  const x=i=>14+i*(W-150)/6;cols.forEach((c,i)=>c.forEach(n=>n.x=x(i)));
+  const rel=new Set(sel?live.filter(L=>L.s===sel||L.c===sel).flatMap(L=>[L.s,L.c]):[]);
+  const edges=live.sort((a,b)=>(a.verified?1:0)-(b.verified?1:0)).map(L=>{const a=N[L.s],b=N[L.c];if(a.x==null||b.x==null||!used.has(a.id)||!used.has(b.id))return'';const on=sel&&(L.s===sel||L.c===sel);
+    const back=a.x>=b.x,x1=a.x+5,x2=b.x-5,mx=(x1+x2)/2;
+    const d=back?`M${a.x},${a.y}C${a.x+60},${a.y} ${b.x+60},${b.y} ${b.x},${b.y}`:`M${x1},${a.y}C${mx},${a.y} ${mx},${b.y} ${x2},${b.y}`;
+    const op=sel?(on?.9:.04):(L.verified?.32:.12),w=L.verified?(L.pct?2.6:1.6):1;
+    return `<path d="${d}" stroke="${LV[a.level]}" stroke-width="${w}" ${L.verified?'':'stroke-dasharray="3 3"'} opacity="${op}"><title>${esc(a.name)} → ${esc(b.name)}${L.verified?' (confirmed)':' (lead)'}${L.pct?' · '+L.pct+'% of revenue':''}</title></path>`}).join('');
+  const nodes=cols.flat().map(n=>{const dim=sel&&n.id!==sel&&!rel.has(n.id);
+    return (n.grp?`<text class="grp" x="${n.x}" y="${n.y-14}">${esc(n.grp.length>34?n.grp.slice(0,33)+'…':n.grp)}</text>`:'')+
+    `<g data-n="${esc(n.id)}" opacity="${dim?.22:1}"><circle cx="${n.x}" cy="${n.y}" r="${n.id===sel?7:n.disc?3.5:5}" fill="${n.disc?'var(--bg)':LV[n.level]}" stroke="${n.disc?LV[n.level]:'var(--bg)'}" stroke-width="2"/><text x="${n.x+10}" y="${n.y+4}" style="font-weight:${n.id===sel?800:400}">${esc(n.name.length>26?n.name.slice(0,25)+'…':n.name)}</text></g>`}).join('');
+  svg.setAttribute('width',W);svg.setAttribute('height',H+12);
+  svg.innerHTML=COLS.map((c,i)=>`<text class="hd" x="${x(i)}" y="18" fill="${LV[i]}">${esc(c)}</text>`).join('')+edges+nodes;
+}
+
+function hiName(t,names){let s=esc(t);for(const nm of names){if(!nm||nm.length<3)continue;const e=esc(nm).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');s=s.replace(new RegExp(e,'g'),m=>`<mark>${m}</mark>`)}return s}
+const short=n=>n.name.split(' /')[0];
+function quote(L){const q=L.quotes&&L.quotes[0];if(!q)return L.ev&&L.ev[0]?`<div class="note"><a href="${esc(L.ev[0].url)}" target="_blank" rel="noopener">${esc(L.ev[0].form)} ${esc(L.ev[0].date)}</a> (named; no sentence extracted)</div>`:'';
+  return `<blockquote>${hiName(q.t,[short(N[L.s]),short(N[L.c])])}</blockquote><div class="note">${esc(q.by)} · <a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.form)} ${esc(q.date)}</a></div>`}
+function badges(L){return (L.verified?'<span class="badge v">confirmed</span>':'<span class="badge">lead</span>')+(L.pct?`<span class="badge p">${L.pct}% of revenue</span>`:'')}
+function ord(a,b){return (b.verified-a.verified)||((b.pct||0)-(a.pct||0))||((b.quotes?.length||0)-(a.quotes?.length||0))||(b.docs-a.docs)}
+const ok=L=>L.verified||(!verOnly&&L.docs>=minDocs);
+
+function tree(id,depth,seen){
+  const ups=N[id].up.filter(ok).filter(L=>showDisc||depth===0||!N[L.s].disc).sort(ord).slice(0,depth===0?24:10);
+  if(!ups.length)return depth?'':'<p class="note">No suppliers found at this setting.</p>';
+  return '<div class="'+(depth?'kids':'')+'">'+ups.map(L=>{const s=N[L.s],deeper=depth<2&&!seen.has(L.s)&&s.up.some(ok);
+    return `<details class="tree"><summary><span class="dot" style="background:${LV[s.level??1]}"></span><span><button class="lk" data-n="${esc(s.id)}">${esc(s.name)}</button>${badges(L)}</span></summary>${quote(L)}${deeper?`<div class="note" style="margin-top:6px">Who supplies ${esc(s.name)}:</div>`+tree(L.s,depth+1,new Set([...seen,L.s])):''}</details>`}).join('')+'</div>';
+}
+function custList(id){
+  const ds=N[id].down.filter(ok).sort(ord).slice(0,20);
+  if(!ds.length)return '<p class="note">None at this setting.</p>';
+  return '<ul class="rows">'+ds.map(L=>{const c=N[L.c];return `<li><details class="tree"><summary><span class="dot" style="background:${LV[c.level??6]}"></span><span><button class="lk" data-n="${esc(c.id)}">${esc(c.name)}</button>${badges(L)}</span></summary>${quote(L)}</details></li>`}).join('')+'</ul>';
+}
+function panel(){
+  const el=$('#panel');
+  if(selFac){const p=M.permits.find(x=>x.id===selFac),n=N[p.operator];
+    el.innerHTML=`<h3>${esc(p.name)}</h3><div class="tag">${esc(p.city)}, ${esc(p.state)} · ${esc(p.status)}</div><ul class="rows"><li class="rowhd"><span>Air programs</span><span class="n">${esc(p.programs||'–')}</span></li><li class="rowhd"><span>Operator</span><span class="n">${n?`<button class="lk" data-n="${esc(n.id)}">${esc(n.name)}</button>${p.basis==='alias'?' (reported alias)':''}`:'Not attributed'}</span></li></ul><p><a href="${esc(p.url)}" target="_blank" rel="noopener">EPA facility report</a></p>`;return}
+  if(!sel){const top=Object.values(N).filter(n=>!n.disc).map(n=>[n,n.up.filter(L=>L.verified).length]).sort((a,b)=>b[1]-a[1]).slice(0,16);
+    el.innerHTML=`<h3>Start with a company</h3><div class="tag">Most confirmed suppliers. Select one to open its supply tree, three levels deep.</div><ul class="rows">`+top.map(([n,k])=>`<li class="rowhd"><span><span class="dot" style="background:${LV[n.level]}"></span><button class="lk" data-n="${esc(n.id)}">${esc(n.name)}</button></span><span class="n">${k} suppliers</span></li>`).join('')+'</ul>';return}
+  const n=N[sel],fs=facBy[sel]||[];
+  const fin=n.disc?`<ul class="rows"><li class="rowhd"><span>Revenue (FY ${esc((n.revEnd||'').slice(0,4))})</span><span class="n">${fmt(n.rev)}</span></li><li class="rowhd"><span>Net income</span><span class="n">${fmt(n.ni)}</span></li><li class="rowhd"><span>Public float (${esc(n.fltEnd||'–')})</span><span class="n">${fmt(n.flt)}</span></li></ul>`:'';
+  el.innerHTML=`<h3>${esc(n.name)}</h3><div class="tag">${esc(n.tierName)}${n.ticker?' · '+esc(n.ticker):''}${n.cik?` · <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${esc(n.cik)}" target="_blank" rel="noopener">EDGAR</a>`:' · private'}</div>${fin}
+  <h4>Supply tree: who supplies ${esc(n.name)}, and who supplies them</h4>${tree(sel,0,new Set([sel]))}
+  <h4>Customers</h4>${custList(sel)}
+  ${fs.length?`<h4>Permitted sites (${fs.length})</h4><p class="note">Highlighted on the map below.</p>`:''}`;
+}
+
+function screen(){
+  const [lo,hi]=fBand==='all'?[-Infinity,Infinity]:fBand.split('-').map(v=>+v*1e6);
+  const q=sq.toLowerCase();
+  const rows=Object.values(N).filter(n=>n.disc).map(n=>{const ds=n.down.filter(L=>!sVer||L.verified),us=n.up.filter(L=>!sVer||L.verified);return{n,ls:[...ds,...us].sort(ord),pct:Math.max(0,...ds.map(L=>L.pct||0))}})
+    .filter(r=>r.ls.length&&(fBand==='all'||(r.n.flt!=null&&r.n.flt>=lo&&r.n.flt<hi))&&(!sPct||r.pct>0))
+    .filter(r=>!q||(r.n.name+' '+(r.n.ticker||'')+' '+r.n.tierName+' '+r.ls.map(L=>N[L.c].name+' '+N[L.s].name).join(' ')).toLowerCase().includes(q))
+    .sort((a,b)=>(b.pct-a.pct)||(b.ls.filter(L=>L.verified).length-a.ls.filter(L=>L.verified).length)||((a.n.flt??9e15)-(b.n.flt??9e15)));
+  $('#scrN').textContent=`${rows.length} companies. Sorted by disclosed share of revenue, then by number of confirmed links.`;
+  $('#scr tbody').innerHTML=rows.slice(0,150).map(({n,ls})=>{const L=ls[0],q=L.quotes&&L.quotes[0];
+    return `<tr><td><button class="lk" data-n="${esc(n.id)}">${esc(n.name)}</button><div class="note">${esc(n.ticker||'')}${n.exch?' · '+esc(n.exch):''} · ${esc(n.tierName.replace('Discovered: ',''))}</div></td>
+    <td>${ls.slice(0,4).map(L=>{const other=L.s===n.id?N[L.c]:N[L.s];return `<div>${L.s===n.id?'Sells to':'Buys from'} <button class="lk" data-n="${esc(other.id)}">${esc(other.name)}</button>${L.pct?`<span class="badge p">${L.pct}%</span>`:''}${L.verified?'':'<span class="badge">lead</span>'}</div>`}).join('')}</td>
+    <td class="r">${fmt(n.rev)}</td><td class="r">${fmt(n.ni)}</td><td class="r">${fmt(n.flt)}</td>
+    <td>${q?`<div class="q">“${hiName(q.t.length>260?q.t.slice(0,258)+'…':q.t,[short(N[L.s]),short(N[L.c])])}”</div><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.form)} ${esc(q.date)}</a>`:'<span class="note">Search hit only</span>'}</td></tr>`}).join('')||'<tr><td colspan="6" class="note">No companies match these filters.</td></tr>';
+}
+function expTable(){
+  const top=links.filter(L=>L.pct&&L.verified).sort((a,b)=>b.pct-a.pct).slice(0,40);
+  $('#tbl tbody').innerHTML=top.map(L=>{const q=L.quotes.find(q=>q.pct)||L.quotes[0];return `<tr><td><button class="lk" data-n="${esc(L.s)}">${esc(N[L.s].name)}</button>${N[L.s].disc?'<div class="note">discovered</div>':''}</td><td><button class="lk" data-n="${esc(L.c)}">${esc(N[L.c].name)}</button></td><td class="r">${L.pct}%</td><td><div class="q">“${hiName(q.t.length>280?q.t.slice(0,278)+'…':q.t,[short(N[L.c])])}”</div><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.by)} ${esc(q.form)} ${esc(q.date)}</a></td></tr>`}).join('')||'<tr><td colspan="4" class="note">No percentage disclosures found.</td></tr>';
+}
+function candTable(){
+  $('#cand tbody').innerHTML=(C.candidates||[]).slice(0,40).map(c=>`<tr><td><b>${esc(c.name)}</b></td><td class="r">${c.n}</td><td>${c.filers.slice(0,6).map(f=>N[f]?esc(N[f].name):esc(f)).join(', ')}</td><td><div class="q">${esc((c.quote?.text||'').slice(0,240))}</div>${c.quote?`<a href="${esc(c.quote.url)}" target="_blank" rel="noopener">source</a>`:''}</td></tr>`).join('')||'<tr><td colspan="4" class="note">None found.</td></tr>';
+}
+
+function facColor(p){const n=N[p.operator];return !n?'var(--off)':n.level===6?'var(--l6)':'var(--l5)'}
+function views(){
+  const box=f=>{const a=M.permits.filter(f);if(!a.length)return[0,0,975,610];
+    const x0=Math.min(...a.map(p=>p.x)),x1=Math.max(...a.map(p=>p.x)),y0=Math.min(...a.map(p=>p.y)),y1=Math.max(...a.map(p=>p.y));
+    const cx=(x0+x1)/2,cy=(y0+y1)/2,w=Math.max(x1-x0,(y1-y0)*1.6,40)*1.3;return[cx-w/2,cy-w/3.2,w,w/1.6]};
+  const inC=(st,cs)=>p=>p.state===st&&cs.includes((p.county||'').toUpperCase());
+  return{us:[0,0,975,610],nova:box(inC('VA',['LOUDOUN','PRINCE WILLIAM','FAIRFAX'])),chi:box(inC('IL',['COOK','DU PAGE','DUPAGE','KANE'])),atl:box(inC('GA',['FULTON','DOUGLAS','COBB','DEKALB'])),phx:box(inC('AZ',['MARICOPA']))};
+}
+function drawMap(){
+  const svg=$('#map'),vb=views()[zoom],k=vb[2]/975,r=4.4*Math.pow(k,.8);
+  const dots=M.permits.filter(p=>show[ST[p.status]||'op']).sort((a,b)=>(a.operator?1:0)-(b.operator?1:0));
+  svg.setAttribute('viewBox',vb.join(' '));
+  svg.innerHTML=`<path class="land" d="${M.map.land}"/><path class="bd" d="${M.map.borders}" style="stroke-width:${k}"/>`+dots.map(p=>{const on=!sel||p.operator===sel,hit=selFac===p.id,pipe=ST[p.status]==='pipe';
+    return `<circle data-id="${esc(p.id)}" cx="${p.x}" cy="${p.y}" r="${hit?r*1.8:r}" class="${pipe?'pipe':''}${on?'':' dim'}${hit?' hit':''}" style="fill:${facColor(p)};stroke:${pipe?facColor(p):''};stroke-width:${(pipe?1.6:.6)*k}"><title>${esc(p.name)} · ${esc(p.city)}, ${esc(p.state)} · ${esc(p.status)}</title></circle>`}).join('');
+}
+
+function select(id){sel=id;selFac=null;drawChain();panel();drawMap();if(id)$('#chain-sec').scrollIntoView({behavior:'smooth',block:'start'})}
+document.addEventListener('click',e=>{
+  const n=e.target.closest('[data-n]'),c=e.target.closest('#map circle');
+  if(n){e.preventDefault();select(n.dataset.n===sel?null:n.dataset.n);return}
+  if(c){const p=M.permits.find(x=>x.id===c.dataset.id);sel=p.operator||null;selFac=p.id;drawChain();panel();drawMap();return}
+  const z=e.target.closest('[data-z]');if(z){zoom=z.dataset.z;document.querySelectorAll('[data-z]').forEach(b=>b.setAttribute('aria-pressed',b===z));drawMap();return}
+  const s=e.target.closest('[data-s]');if(s){show[s.dataset.s]=!show[s.dataset.s];s.setAttribute('aria-pressed',show[s.dataset.s]);drawMap();return}
+  const f=e.target.closest('[data-f]');if(f){fBand=f.dataset.f;document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b===f));screen()}
+});
+$('#tVer').onclick=e=>{verOnly=!verOnly;e.target.setAttribute('aria-pressed',verOnly);drawChain();panel()};
+$('#tDisc').onclick=e=>{showDisc=!showDisc;e.target.setAttribute('aria-pressed',showDisc);drawChain();panel()};
+$('#sVer').onclick=e=>{sVer=!sVer;e.target.setAttribute('aria-pressed',sVer);screen()};
+$('#sPct').onclick=e=>{sPct=!sPct;e.target.setAttribute('aria-pressed',sPct);screen()};
+$('#sq').oninput=e=>{sq=e.target.value.trim();screen()};
+$('#min').oninput=e=>{minDocs=+e.target.value;$('#minv').textContent=minDocs;drawChain();panel()};
+$('#q').onchange=e=>{const q=e.target.value.trim().toLowerCase();if(!q)return;const n=Object.values(N).find(n=>n.name.toLowerCase()===q)||Object.values(N).find(n=>n.name.toLowerCase().includes(q)||(n.ticker||'').toLowerCase()===q);if(n)select(n.id)};
+const chainRO=new ResizeObserver(()=>{if(C)drawChain()});chainRO.observe($('.chainbox'));
+}
+</script>
+</body>
+</html>
