@@ -17,11 +17,14 @@ def _contact():
 CONTACT = _contact()
 GENERIC = {"User-Agent": "DCSupplyChainMap/0.1", "Accept-Encoding": "gzip"}
 
+SETUP = ("www.sec.gov refused the request: it needs a declared contact in the User-Agent. Either add a network "
+         "secret for *.sec.gov with header User-Agent = '<tool name> <your email>' (cloud sessions: the proxy adds it), "
+         "set SEC_CONTACT, or write your email to ~/.config/dc-supply-chain/sec_contact")
+
 def headers(url):
-    """www.sec.gov needs a declared contact; efts and data.sec.gov accept a generic client name."""
-    if "://www.sec.gov/" in url:
-        if not CONTACT:
-            raise SystemExit("www.sec.gov needs a contact: write your email to ~/.config/dc-supply-chain/sec_contact")
+    """www.sec.gov needs a declared contact. With none configured here we send the generic
+    name, and a network proxy that holds the contact replaces it (cloud sessions)."""
+    if CONTACT and "://www.sec.gov/" in url:
         return {"User-Agent": "DCSupplyChainMap " + CONTACT, "Accept-Encoding": "gzip"}
     return GENERIC
 CACHE = os.path.join(config.CACHE, "docs")
@@ -43,7 +46,7 @@ def fetch(url, min_interval=0.13):
                 b = r.read()
                 if r.headers.get("Content-Encoding") == "gzip":
                     b = gzip.decompress(b)
-            if b"Request Rate Threshold Exceeded" in b[:3000]:
+            if b"Request Rate Threshold Exceeded" in b[:3000] or b"Undeclared Automated Tool" in b[:3000]:
                 raise IOError("SEC rate limit page")
             with gzip.open(fn, "wb") as f: f.write(b)
             return b
@@ -52,4 +55,20 @@ def fetch(url, min_interval=0.13):
             time.sleep(3 * (i + 1))
         except Exception:
             time.sleep(3 * (i + 1))
-    raise RuntimeError("failed " + url)
+    raise RuntimeError(("failed " + url) + ("\n" + SETUP if "://www.sec.gov/" in url else ""))
+
+def check():
+    """One uncached request to www.sec.gov; True if it serves content, not the block page."""
+    req = urllib.request.Request("https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=10&output=atom", headers=headers("https://www.sec.gov/"))
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            b = r.read()
+            if r.headers.get("Content-Encoding") == "gzip": b = gzip.decompress(b)
+    except urllib.error.HTTPError as e:
+        b = e.read()
+    ok = b"<feed" in b[:2000]
+    print("www.sec.gov:", "ok" if ok else "blocked\n" + SETUP)
+    return ok
+
+if __name__ == "__main__":
+    check()
