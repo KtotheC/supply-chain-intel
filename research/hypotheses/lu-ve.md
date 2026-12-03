@@ -11,12 +11,12 @@ expected:
 # LU-VE Group (Italy, Borsa Italiana)
 
 **Thesis.** Data center cooling demand could lift LU-VE's earnings faster than its price reflects.
-We first dismissed it after a reported ~60% share-price rise, then reconsidered because earnings
+We first dismissed it after a reported [withheld] share-price rise, then reconsidered because earnings
 growth might justify more.
 
-**Reported figures (unverified):** share price €63.50; 2027 forward P/E 21.1x; backlog +69%;
-quarterly earnings +45%; a €100M hyperscaler contract; market cap about €1.4B.
-Illustrative 2029 scenarios from that discussion: bear €52.50, base €99, bull €150. Hypothetical, not targets.
+**Reported figures (unverified):** share price [withheld]; 2027 forward P/E [withheld]; backlog [withheld];
+quarterly earnings [withheld]; a [withheld] hyperscaler contract; market cap about [withheld].
+Illustrative 2029 scenarios from that discussion: bear [withheld], base [withheld], bull [withheld]. Hypothetical, not targets.
 
 **Upstream we looked at:** copper and heat-exchanger tube makers (KME Group, ElvalHalcor,
 Mueller Industries, Zhejiang Hailiang). No direct LU-VE supplier relationship was established, and
