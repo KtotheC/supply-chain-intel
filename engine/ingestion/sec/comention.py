@@ -20,10 +20,14 @@ os.makedirs(CACHE, exist_ok=True)
 
 def get(url):
     fn = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".json")
-    if os.path.exists(fn):
-        return json.load(open(fn))
+    try:
+        with open(fn) as f: return json.load(f)
+    except (OSError, ValueError):
+        pass        # missing, or a partial file from an interrupted run: fetch again
     d = _fetch(url)
-    json.dump(d, open(fn, "w"))
+    tmp = f"{fn}.{os.getpid()}.{threading.get_ident()}.tmp"   # atomic, as in engine.ingestion.sec.http.fetch
+    with open(tmp, "w") as f: json.dump(d, f)
+    os.replace(tmp, fn)
     return d
 
 def _fetch(url):

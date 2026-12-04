@@ -413,3 +413,57 @@ Withheld from the public copy: this section works from a market cap that is not 
 7. MCM audited financials and pro forma (8-K/A due per the MCM 8-K): D&A, intangibles amortization and contingent-consideration terms.
 8. Sanford, NC expansion: new square footage and any added IS capacity or headcount for gas turbine kitting.
 9. Is the Q3'26 IS margin dip (13.1% vs ~19% in Q1–Q2) mix-driven or a pricing issue?
+
+## Chain research, 2026-12-04: which components, and where the profit is
+
+From the gas-turbine chain research (`research/chains/gas-turbines.md`, raw output in
+`research/chains/raw/gas-turbines.json`, hypothesis `gt-h8-broadwind-kitting-gearing`), checked against
+the 10-K FY25 and 10-Q Q3'26.
+
+**What Broadwind supplies to a gas turbine.**
+
+- *Industrial Solutions* (the former Red Wolf, Sanford NC): "supply chain solutions, light fabrication,
+  inventory management, kitting and assembly services, primarily serving the combined cycle natural gas
+  turbine market". It "leverages a global supply chain to provide instrumentation & controls, valve
+  assemblies, sensor devices, fuel system components, electrical junction boxes & wiring, and
+  electromechanical devices" (10-K FY25). That is bought-in balance-of-package content, one kit per
+  turbine package. It makes no hot-section, rotor or casing parts.
+- *Gearing* (Brad Foote): precision-machined gearing for midsize natural gas turbines for one unnamed
+  "leading OEM", under a two-year agreement with a minimum first-year commitment above $6M (July 2025
+  release copy) and a $6.0M follow-on (March 2026). One load gearbox per midsize or aeroderivative genset
+  where shaft speeds differ (estimate).
+- Customers and models: GE Vernova was the only customer above 10% in 2025 ($100.6M of $158.1M), across
+  the former towers business and Industrial Solutions. The split is not disclosed, and no filing names
+  turbine models or sites.
+
+**Where demand comes from.** GE Vernova sold 86 gas turbine units in 9M 2026 vs 60 and ordered 262 vs
+114 (GE Vernova 10-Q Q3'26). Broadwind's Industrial Solutions orders were a record $19.6M in Q3'26
+(+42%) with backlog of $56.7M (+58%) on "new gas turbine projects". Gearing orders fell 38.3%, so the
+combined Q3 orders were -1.1%.
+
+**Where the profit is captured in this chain.** Not in kitting. The chain research finds the
+constraint and the margin in:
+
+| Node | Evidence of a constraint | Who earns it |
+|---|---|---|
+| Hot-section cast airfoils (DS/SX/EQ) | About 5-7 merchant foundries (estimate); Howmet says it has more than 50% of IGT blades; Howmet gas turbine revenue +45% in Q3'26 | Howmet, PCC, DPC/Doncasters (minimum 10-year OEM contract from 2026-09-01, ~80% customer-funded capex, $98.0M capacity reservation fees in 9M 2026, "value-based pricing") |
+| Large superalloy wheel and disc forgings | About 4-6 forge houses; 2-3 year wheel lead times (MD&A via POWER) | PCC Wyman-Gordon, ATI, Aubert & Duval, Saarschmiede |
+| Thermal barrier coatings and yttria | China yttrium oxide exports to the US at 0 t in May-Jun 2026; two North American coaters paused (Reuters) | YSZ powder makers; no listed ex-China pure play found |
+
+Broadwind's own numbers fit that picture: Industrial Solutions segment EBITDA was 13.1% in Q3'26, but
+company adjusted EBITDA was 2.0% of revenue and continuing operations lost money in every 2026 quarter.
+Corporate cost absorbs the segment profit. Its competitors in kitting are electrical distributors (Gexpro
+and small independents, per the 10-K), and it reports spare capacity "subject to labor availability".
+The turbine boom raises its revenue without evidence that it raises its margin.
+
+**Score change.** Business judgments lowered further (bottleneck 4/25, substitution 3/20, pricing power
+2/15); capacity raised to 9/15 because the 10-K reports available capacity. Broadwind stays on the review
+shortlist as a volume beneficiary. What would change the view: a multi-year, take-or-pay or
+customer-funded agreement with a turbine OEM; Industrial Solutions margins structurally above ~20% while
+volumes grow; or filings showing a qualified, sole-sourced fuel-system or I&C assembly rather than
+bought-in kits.
+
+**Better-placed names in the same chain** (not recommendations; see the chain file for evidence and the
+skeptic reviews): DPC Holdings (castings, survived review with medium confidence; market cap not verified),
+ATI (forgings, large cap), CECO (exhaust and SCR, demand confirmed but refuted as a bottleneck: the
+market is fragmented per its own 10-K).
