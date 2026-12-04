@@ -1255,7 +1255,9 @@
    "judged_by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
    "theme": "AI server power semiconductors",
    "user_rank": 5,
-   "chains": []
+   "chains": [
+    "gas-turbines"
+   ]
   },
   {
    "ticker": "NLST",
@@ -4393,6 +4395,7 @@
    "theme": null,
    "user_rank": null,
    "chains": [
+    "gas-turbines",
     "optical"
    ]
   },
@@ -4920,6 +4923,177 @@
    "chains": []
   },
   {
+   "ticker": "LFUS",
+   "cik": "0000889331",
+   "name": "LITTELFUSE INC /DE",
+   "scores": {
+    "business": {
+     "earned": 10,
+     "assessed": 20,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": 10,
+     "high": 90,
+     "pct": 50
+    },
+    "investment": {
+     "earned": 41,
+     "assessed": 55,
+     "unknown": [
+      "valuation",
+      "capacity"
+     ],
+     "low": 41,
+     "high": 86,
+     "pct": 75
+    },
+    "evidence": {
+     "earned": 35,
+     "assessed": 100,
+     "unknown": [],
+     "low": 35,
+     "high": 35,
+     "pct": 35
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": 25,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": 20,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": 10,
+     "max": 20,
+     "why": "revenue +22% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": 20,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": 15,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": 30,
+     "why": "no current market cap (market data not refreshed)",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": 14,
+     "max": 25,
+     "why": "TTM gross margin 40% (proxy for the margin on new revenue)",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": 20,
+     "max": 20,
+     "why": "free cash flow positive; cash $827M vs debt $630M",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": 15,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": 7,
+     "max": 10,
+     "why": "shares +2% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": 0,
+     "max": 30,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": 0,
+     "max": 25,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": 17,
+     "max": 20,
+     "why": "8 of 9 key fields; missing market_cap",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": 8,
+     "max": 15,
+     "why": "probable maker of High-current IGBT and SiC MOSFET power modules (1200V and above) (gas-turbines chain), not yet confirmed",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": 10,
+     "max": 10,
+     "why": "oldest reported figure used 2026-09-26 (69 days)",
+     "group": "evidence"
+    }
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": 5591411587,
+   "public_float_date": "2025-06-28",
+   "fundamentals": {
+    "revenue_ttm": 2756413000,
+    "revenue_ttm_end": "2026-09-26",
+    "revenue_ttm_prior": 2321865000,
+    "revenue_growth_ttm": 0.1871547226044581,
+    "revenue_ytd": 2162479000,
+    "revenue_ytd_end": "2026-09-26",
+    "revenue_ytd_yoy": 0.2064981365350711,
+    "revenue_restated": false,
+    "revenue_q": 766729000,
+    "revenue_q_end": "2026-09-26",
+    "revenue_q_yoy": 0.22747342469262288,
+    "gross_margin_ttm": 0.4007070058079105,
+    "net_income_ttm": 37794000,
+    "ocf_ttm": 595298000,
+    "capex_ttm": 66414000,
+    "fcf_ttm": 528884000,
+    "runway_years": null,
+    "shares": 25403547,
+    "shares_date": "2026-10-23",
+    "shares_yoy": 0.020153654649984087,
+    "pretax_income_ttm": 134739000,
+    "pretax_income_ttm_end": "2026-09-26",
+    "operating_income_ttm": 151429000,
+    "operating_income_ttm_end": "2026-09-26",
+    "one_off_gains_ttm": 0,
+    "one_off_items": []
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "gas-turbines"
+   ]
+  },
+  {
    "ticker": "MNR",
    "cik": "0001980088",
    "name": "MACH NATURAL RESOURCES LP",
@@ -5082,6 +5256,177 @@
    "theme": "natural gas demand (indirect)",
    "user_rank": null,
    "chains": []
+  },
+  {
+   "ticker": "KMT",
+   "cik": "0000055242",
+   "name": "KENNAMETAL INC",
+   "scores": {
+    "business": {
+     "earned": 20,
+     "assessed": 20,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": 20,
+     "high": 100,
+     "pct": 100
+    },
+    "investment": {
+     "earned": 30,
+     "assessed": 55,
+     "unknown": [
+      "valuation",
+      "capacity"
+     ],
+     "low": 30,
+     "high": 75,
+     "pct": 55
+    },
+    "evidence": {
+     "earned": 35,
+     "assessed": 100,
+     "unknown": [],
+     "low": 35,
+     "high": 35,
+     "pct": 35
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": 25,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": 20,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": 20,
+     "max": 20,
+     "why": "revenue +54% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": 20,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": 15,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": 30,
+     "why": "no current market cap (market data not refreshed)",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": 20,
+     "max": 25,
+     "why": "TTM gross margin 51% (proxy for the margin on new revenue)",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": 0,
+     "max": 20,
+     "why": "burning cash, runway 0.9 years; cash $273M vs debt $1094M",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": 15,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": 10,
+     "max": 10,
+     "why": "shares +1% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": 0,
+     "max": 30,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": 0,
+     "max": 25,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": 17,
+     "max": 20,
+     "why": "8 of 9 key fields; missing market_cap",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": 8,
+     "max": 15,
+     "why": "probable maker of Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant (optical chain), not yet confirmed",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": 10,
+     "max": 10,
+     "why": "oldest reported figure used 2026-09-30 (65 days)",
+     "group": "evidence"
+    }
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": 1173200000,
+   "public_float_date": "2025-12-31",
+   "fundamentals": {
+    "revenue_ttm": 2626917000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_ttm_prior": 1982871000,
+    "revenue_growth_ttm": 0.324804790629345,
+    "revenue_ytd": 768193000,
+    "revenue_ytd_end": "2026-09-30",
+    "revenue_ytd_yoy": 0.5426367641684104,
+    "revenue_restated": false,
+    "revenue_q": 768193000,
+    "revenue_q_end": "2026-09-30",
+    "revenue_q_yoy": 0.5426367641684104,
+    "gross_margin_ttm": 0.5059074953643378,
+    "net_income_ttm": 598687000,
+    "ocf_ttm": -222754000,
+    "capex_ttm": 64727000,
+    "fcf_ttm": -287481000,
+    "runway_years": 0.9487861806519388,
+    "shares": 77036573,
+    "shares_date": "2026-10-30",
+    "shares_yoy": 0.012398450761708757,
+    "pretax_income_ttm": 784350000,
+    "pretax_income_ttm_end": "2026-09-30",
+    "operating_income_ttm": 814224000,
+    "operating_income_ttm_end": "2026-09-30",
+    "one_off_gains_ttm": 0,
+    "one_off_items": []
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "optical"
+   ]
   },
   {
    "ticker": "ATI",
@@ -11152,7 +11497,9 @@
    "judged_by": "theme from the Dec 2026 review",
    "theme": "industrial manufacturing",
    "user_rank": null,
-   "chains": []
+   "chains": [
+    "gas-turbines"
+   ]
   },
   {
    "ticker": "SELXF",
@@ -15709,6 +16056,178 @@
    "chains": []
   },
   {
+   "ticker": "ACLS",
+   "cik": "0001113232",
+   "name": "AXCELIS TECHNOLOGIES INC",
+   "scores": {
+    "business": {
+     "earned": 5,
+     "assessed": 20,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": 5,
+     "high": 85,
+     "pct": 25
+    },
+    "investment": {
+     "earned": 24,
+     "assessed": 35,
+     "unknown": [
+      "valuation",
+      "balance_sheet",
+      "capacity"
+     ],
+     "low": 24,
+     "high": 89,
+     "pct": 69
+    },
+    "evidence": {
+     "earned": 25,
+     "assessed": 100,
+     "unknown": [],
+     "low": 25,
+     "high": 25,
+     "pct": 25
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": 25,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": 20,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": 5,
+     "max": 20,
+     "why": "revenue +10% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": 20,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": 15,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": 30,
+     "why": "no current market cap (market data not refreshed)",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": 14,
+     "max": 25,
+     "why": "TTM gross margin 43% (proxy for the margin on new revenue)",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": null,
+     "max": 20,
+     "why": "free cash flow positive; cash $483.0M vs debt unknown; debt $14.5M is dated 2014-12-31, more than 300 days before the latest reported period, so not used (only one of the two inputs; not scored)",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": 15,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": 10,
+     "max": 10,
+     "why": "shares -0% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": 0,
+     "max": 30,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": 0,
+     "max": 25,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": 15,
+     "max": 20,
+     "why": "7 of 9 key fields; missing debt (stale), market_cap",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": 0,
+     "max": 15,
+     "why": "no product or chain position recorded",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": 10,
+     "max": 10,
+     "why": "oldest reported figure used 2026-09-30 (65 days); not used: debt dated 2014-12-31",
+     "group": "evidence"
+    }
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": 2179725003,
+   "public_float_date": "2025-06-30",
+   "fundamentals": {
+    "revenue_ttm": 890242000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_ttm_prior": 853135000,
+    "revenue_growth_ttm": 0.043494874785350524,
+    "revenue_ytd": 651912000,
+    "revenue_ytd_end": "2026-09-30",
+    "revenue_ytd_yoy": 0.085221351782367,
+    "revenue_restated": false,
+    "revenue_q": 237781000,
+    "revenue_q_end": "2026-09-30",
+    "revenue_q_yoy": 0.1131496037189097,
+    "gross_margin_ttm": 0.4281161751523743,
+    "net_income_ttm": 104561000,
+    "ocf_ttm": 70166000,
+    "capex_ttm": 10232000,
+    "fcf_ttm": 59934000,
+    "runway_years": null,
+    "shares": 30883715,
+    "shares_date": "2026-11-02",
+    "shares_yoy": -0.0037232654216490246,
+    "pretax_income_ttm": 111999000,
+    "pretax_income_ttm_end": "2026-09-30",
+    "operating_income_ttm": 91747000,
+    "operating_income_ttm_end": "2026-09-30",
+    "one_off_gains_ttm": 0,
+    "one_off_items": []
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "optical"
+   ]
+  },
+  {
    "ticker": "SFWL",
    "cik": "0001863218",
    "name": "SHENGFENG DEVELOPMENT Ltd",
@@ -17272,6 +17791,187 @@
    "chains": []
   },
   {
+   "ticker": "CVV",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "scores": {
+    "business": {
+     "earned": 0,
+     "assessed": 20,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": 0,
+     "high": 80,
+     "pct": 0
+    },
+    "investment": {
+     "earned": 26,
+     "assessed": 30,
+     "unknown": [
+      "valuation",
+      "incremental_profitability",
+      "capacity"
+     ],
+     "low": 26,
+     "high": 96,
+     "pct": 87
+    },
+    "evidence": {
+     "earned": 24,
+     "assessed": 100,
+     "unknown": [],
+     "low": 24,
+     "high": 24,
+     "pct": 24
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": 25,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": 20,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": 0,
+     "max": 20,
+     "why": "revenue -69% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": 20,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": 15,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": 30,
+     "why": "no current market cap (market data not refreshed)",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": null,
+     "max": 25,
+     "why": "gross margin unknown",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": 16,
+     "max": 20,
+     "why": "burning cash, runway 27.6 years; cash $23M vs debt $0M",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": 15,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": 10,
+     "max": 10,
+     "why": "shares +0% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": 0,
+     "max": 30,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": 0,
+     "max": 25,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": 13,
+     "max": 20,
+     "why": "6 of 9 key fields; missing revenue_ttm, gross_margin_ttm, market_cap",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": 8,
+     "max": 15,
+     "why": "probable maker of MOCVD reactors for InP/GaAs photonics (As/P-capable) (optical chain), not yet confirmed",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": 3,
+     "max": 10,
+     "why": "oldest reported figure used 2025-12-31 (338 days)",
+     "group": "evidence"
+    }
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": 14612028,
+   "public_float_date": "2025-06-30",
+   "fundamentals": {
+    "revenue_ttm": null,
+    "revenue_ttm_end": null,
+    "revenue_ttm_prior": 22832000,
+    "revenue_growth_ttm": null,
+    "revenue_ytd": 5381000,
+    "revenue_ytd_end": "2026-09-30",
+    "revenue_ytd_yoy": -0.6509923466078609,
+    "revenue_restated": true,
+    "revenue_q": 1583000,
+    "revenue_q_end": "2026-09-30",
+    "revenue_q_yoy": -0.7213518746699525,
+    "gross_margin_ttm": null,
+    "net_income_ttm": 8143000,
+    "ocf_ttm": -837000,
+    "capex_ttm": 12000,
+    "fcf_ttm": -849000,
+    "runway_years": 27.62190812720848,
+    "shares": 6952453,
+    "shares_date": "2026-11-05",
+    "shares_yoy": 0.0021787896164204845,
+    "rpo": 2200000,
+    "rpo_date": "2026-09-30",
+    "rpo_to_revenue": null,
+    "pretax_income_ttm": -5398000,
+    "pretax_income_ttm_end": "2026-09-30",
+    "operating_income_ttm": -5984000,
+    "operating_income_ttm_end": "2026-09-30",
+    "one_off_gains_ttm": 46000,
+    "one_off_items": [
+     {
+      "what": "disposal of assets or a business",
+      "tag": "GainLossOnSaleOfPropertyPlantEquipment",
+      "val": 46000
+     }
+    ]
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "optical"
+   ]
+  },
+  {
    "ticker": "CUE",
    "cik": "0001645460",
    "name": "Cue Biopharma, Inc.",
@@ -18499,6 +19199,356 @@
    "theme": null,
    "user_rank": null,
    "chains": []
+  },
+  {
+   "ticker": "MMM",
+   "cik": "0000066740",
+   "name": "3M CO",
+   "scores": {
+    "business": {
+     "earned": 5,
+     "assessed": 20,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": 5,
+     "high": 85,
+     "pct": 25
+    },
+    "investment": {
+     "earned": 20,
+     "assessed": 30,
+     "unknown": [
+      "valuation",
+      "incremental_profitability",
+      "capacity"
+     ],
+     "low": 20,
+     "high": 90,
+     "pct": 67
+    },
+    "evidence": {
+     "earned": 33,
+     "assessed": 100,
+     "unknown": [],
+     "low": 33,
+     "high": 33,
+     "pct": 33
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": 25,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": 20,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": 5,
+     "max": 20,
+     "why": "revenue +1% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": 20,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": 15,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": 30,
+     "why": "no current market cap (market data not refreshed)",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": null,
+     "max": 25,
+     "why": "gross margin unknown",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": 10,
+     "max": 20,
+     "why": "free cash flow positive; cash $4835M vs debt $14994M",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": 15,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": 10,
+     "max": 10,
+     "why": "shares -3% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": 0,
+     "max": 30,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": 0,
+     "max": 25,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": 15,
+     "max": 20,
+     "why": "7 of 9 key fields; missing gross_margin_ttm, market_cap",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": 8,
+     "max": 15,
+     "why": "probable maker of Zircon sand/flour and fused silica flour (gas-turbines chain), not yet confirmed",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": 10,
+     "max": 10,
+     "why": "oldest reported figure used 2026-09-30 (65 days)",
+     "group": "evidence"
+    }
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": 81100000000,
+   "public_float_date": "2025-06-30",
+   "fundamentals": {
+    "revenue_ttm": 25247000000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_ttm_prior": 24825000000,
+    "revenue_growth_ttm": 0.016998992950654657,
+    "revenue_ytd": 19114000000,
+    "revenue_ytd_end": "2026-09-30",
+    "revenue_ytd_yoy": 0.0158915758703162,
+    "revenue_restated": false,
+    "revenue_q": 6584000000,
+    "revenue_q_end": "2026-09-30",
+    "revenue_q_yoy": 0.01028080405094367,
+    "gross_margin_ttm": null,
+    "net_income_ttm": 3536000000,
+    "ocf_ttm": 3629000000,
+    "capex_ttm": 952000000,
+    "fcf_ttm": 2677000000,
+    "runway_years": null,
+    "shares": 516729574,
+    "shares_date": "2026-09-30",
+    "shares_yoy": -0.02728687974065558,
+    "pretax_income_ttm": 4426000000,
+    "pretax_income_ttm_end": "2026-09-30",
+    "operating_income_ttm": 4735000000,
+    "operating_income_ttm_end": "2026-09-30",
+    "one_off_gains_ttm": 0,
+    "one_off_items": []
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "gas-turbines"
+   ]
+  },
+  {
+   "ticker": "KOP",
+   "cik": "0001315257",
+   "name": "Koppers Holdings Inc.",
+   "scores": {
+    "business": {
+     "earned": 5,
+     "assessed": 20,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": 5,
+     "high": 85,
+     "pct": 25
+    },
+    "investment": {
+     "earned": 20,
+     "assessed": 30,
+     "unknown": [
+      "valuation",
+      "incremental_profitability",
+      "capacity"
+     ],
+     "low": 20,
+     "high": 90,
+     "pct": 67
+    },
+    "evidence": {
+     "earned": 33,
+     "assessed": 100,
+     "unknown": [],
+     "low": 33,
+     "high": 33,
+     "pct": 33
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": 25,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": 20,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": 5,
+     "max": 20,
+     "why": "revenue +2% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": 20,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": 15,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": 30,
+     "why": "no current market cap (market data not refreshed)",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": null,
+     "max": 25,
+     "why": "gross margin unknown",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": 10,
+     "max": 20,
+     "why": "free cash flow positive; cash $43M vs debt $896M",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": 15,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": 10,
+     "max": 10,
+     "why": "shares -4% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": 0,
+     "max": 30,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": 0,
+     "max": 25,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": 15,
+     "max": 20,
+     "why": "7 of 9 key fields; missing gross_margin_ttm, market_cap",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": 8,
+     "max": 15,
+     "why": "probable maker of Premium petroleum/coal-tar coke and binder pitch for isostatic graphite (gas-turbines chain), not yet confirmed",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": 10,
+     "max": 10,
+     "why": "oldest reported figure used 2026-09-30 (65 days)",
+     "group": "evidence"
+    }
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": 602300000,
+   "public_float_date": "2025-06-30",
+   "fundamentals": {
+    "revenue_ttm": 1907200000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_ttm_prior": 1923600000,
+    "revenue_growth_ttm": -0.00852568101476403,
+    "revenue_ytd": 1474500000,
+    "revenue_ytd_end": "2026-09-30",
+    "revenue_ytd_yoy": 0.019286603069265773,
+    "revenue_restated": false,
+    "revenue_q": 499100000,
+    "revenue_q_end": "2026-09-30",
+    "revenue_q_yoy": 0.028436018957346043,
+    "gross_margin_ttm": null,
+    "net_income_ttm": -96000000,
+    "ocf_ttm": 172000000,
+    "capex_ttm": 51500000,
+    "fcf_ttm": 120500000,
+    "runway_years": null,
+    "shares": 18796413,
+    "shares_date": "2026-10-30",
+    "shares_yoy": -0.04168023270812793,
+    "pretax_income_ttm": -116900000,
+    "pretax_income_ttm_end": "2026-09-30",
+    "operating_income_ttm": -63700000,
+    "operating_income_ttm_end": "2026-09-30",
+    "one_off_gains_ttm": 4900000,
+    "one_off_items": [
+     {
+      "what": "disposal of assets or a business",
+      "tag": "GainLossOnSaleOfOtherAssets",
+      "val": 4900000
+     }
+    ]
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "gas-turbines"
+   ]
   },
   {
    "ticker": "GSIT",
@@ -27076,12 +28126,12 @@
      "pct": 100
     },
     "evidence": {
-     "earned": 14,
+     "earned": 22,
      "assessed": 100,
      "unknown": [],
-     "low": 14,
-     "high": 14,
-     "pct": 14
+     "low": 22,
+     "high": 22,
+     "pct": 22
     }
    },
    "situation": "insufficient data",
@@ -27165,9 +28215,9 @@
      "group": "evidence"
     },
     "specificity": {
-     "points": 0,
+     "points": 8,
      "max": 15,
-     "why": "no product or chain position recorded",
+     "why": "probable maker of Zircon sand/flour and fused silica flour (gas-turbines chain), not yet confirmed",
      "group": "evidence"
     },
     "freshness": {
@@ -27214,6 +28264,7 @@
    "theme": null,
    "user_rank": null,
    "chains": [
+    "gas-turbines",
     "optical"
    ]
   },
@@ -33305,6 +34356,180 @@
    "theme": null,
    "user_rank": null,
    "chains": []
+  },
+  {
+   "ticker": "IPX",
+   "cik": "0001898601",
+   "name": "IPERIONX Ltd",
+   "scores": {
+    "business": {
+     "earned": 0,
+     "assessed": 0,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "demand_growth",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": 0,
+     "high": 100,
+     "pct": null
+    },
+    "investment": {
+     "earned": 4,
+     "assessed": 10,
+     "unknown": [
+      "valuation",
+      "incremental_profitability",
+      "balance_sheet",
+      "capacity"
+     ],
+     "low": 4,
+     "high": 94,
+     "pct": 40
+    },
+    "evidence": {
+     "earned": 11,
+     "assessed": 100,
+     "unknown": [],
+     "low": 11,
+     "high": 11,
+     "pct": 11
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": 25,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": 20,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": null,
+     "max": 20,
+     "why": "no comparable revenue periods",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": 20,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": 15,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": 30,
+     "why": "no current market cap (market data not refreshed)",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": null,
+     "max": 25,
+     "why": "gross margin unknown",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": null,
+     "max": 20,
+     "why": "cash $66M vs debt $4M (only one of the two inputs; not scored)",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": 15,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": 4,
+     "max": 10,
+     "why": "shares +6% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": 0,
+     "max": 30,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": 0,
+     "max": 25,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": 8,
+     "max": 20,
+     "why": "4 of 9 key fields; missing revenue_ttm, gross_margin_ttm, ocf_ttm, capex_ttm, market_cap",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": 0,
+     "max": 15,
+     "why": "no product or chain position recorded",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": 3,
+     "max": 10,
+     "why": "oldest reported figure used 2025-12-31 (338 days)",
+     "group": "evidence"
+    }
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": null,
+   "public_float_date": null,
+   "fundamentals": {
+    "revenue_ttm": null,
+    "revenue_ttm_end": null,
+    "revenue_ttm_prior": null,
+    "revenue_growth_ttm": null,
+    "revenue_ytd": null,
+    "revenue_ytd_end": null,
+    "revenue_ytd_yoy": null,
+    "revenue_restated": false,
+    "revenue_q": null,
+    "revenue_q_end": null,
+    "revenue_q_yoy": null,
+    "gross_margin_ttm": null,
+    "net_income_ttm": -53879920,
+    "ocf_ttm": null,
+    "capex_ttm": null,
+    "fcf_ttm": null,
+    "runway_years": null,
+    "shares": 339384066,
+    "shares_date": "2026-06-30",
+    "shares_yoy": 0.060814373480591044,
+    "pretax_income_ttm": -53879920,
+    "pretax_income_ttm_end": "2025-12-31",
+    "operating_income_ttm": null,
+    "operating_income_ttm_end": null,
+    "one_off_gains_ttm": 0,
+    "one_off_items": []
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "gas-turbines"
+   ]
   },
   {
    "ticker": "NUAI",

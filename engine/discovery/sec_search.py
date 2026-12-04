@@ -120,6 +120,11 @@ def refresh(out_f, quotes_provider="csv"):
     with ThreadPoolExecutor(4) as ex:
         profs = list(ex.map(lambda c: profile(c["cik"]), D["companies"]))
     q = market_data.get(quotes_provider).quotes([t for p in profs for t in p.get("tickers", [])])
+    # discovered.json is tracked in a public repo: prices from a licensed provider never go into it
+    lic = [t for t, x in q.items() if x.get("licensed")]
+    if lic:
+        print(f"{len(lic)} quotes from a licensed provider not used here (tracked file); use the valuation commands with --private", file=sys.stderr)
+        q = {t: x for t, x in q.items() if not x.get("licensed")}
     for c, p in zip(D["companies"], profs):
         c.update(p)
         c["metrics"] = metrics(c, next((q[t.upper()] for t in c.get("tickers", []) if t.upper() in q), None))

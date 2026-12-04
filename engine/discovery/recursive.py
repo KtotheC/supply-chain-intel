@@ -381,12 +381,36 @@ def _merge_children(c, rec, W):
             if ch.get("level") is not None and p.get("level") is not None and ch["level"] <= p["level"]:
                 W.append(f"{kid} is at level {ch['level']}, not below {pid} (level {p['level']}); parent link not added"); continue
             if pid not in ch["parents"]: ch["parents"].append(pid)
+            stub = not ch.get("researched")      # an unresearched stub follows the newest child card; a researched node keeps its own values
             for f, v in (("kind", k.get("kind")), ("what", k.get("why")), ("constraint", k.get("constraint_basis")), ("constrained", k.get("constrained"))):
-                if v and not ch.get(f): ch[f] = v
-            if not ch.get("known_makers") and k.get("known_makers"): ch["known_makers"] = list(k["known_makers"])
-        if k.get("terminal") and not ch.get("researched"):
-            ch["terminal"] = {"is_terminal": True, "reason": k.get("terminal_reason") or ""}
+                if v and (stub or not ch.get(f)): ch[f] = v
+            if k.get("known_makers") and (stub or not ch.get("known_makers")): ch["known_makers"] = list(k["known_makers"])
+        if not ch.get("researched"):
+            if k.get("terminal"): ch["terminal"] = {"is_terminal": True, "reason": k.get("terminal_reason") or ""}
+            elif k.get("terminal") is False: ch.pop("terminal", None)
         if k.get("recurse") is not None and not ch.get("researched"): ch["recurse"] = bool(k["recurse"])
+
+CLASS_WORDS = (("capacity", "capacity"), ("expansion", "expansions"), ("qualif", "qualification"), ("substitut", "substitutes"),
+               ("shortage", "shortage_evidence"), ("pric", "pricing_power"), ("demand", "demand_growth_2030"), ("growth", "demand_growth_2030"))
+
+def _apply_class_corrections(c, m, nid, texts, W, where):
+    """A verifier class correction (free text) says a class claimed was too high. It names a claim by a keyword: capacity,
+    expansion, qualification, substitute, shortage, pricing, demand or product. That claim on the node (or the maker's
+    product evidence) goes from verified / calculated / management_projection to hypothesis, the old class kept as
+    class_before. A correction that names no claim is warned about and stays text only. Idempotent."""
+    n = node(c, nid)
+    for t in texts:
+        low = str(t).lower()
+        hit = [k for w, k in CLASS_WORDS if w in low and n is not None and n.get(k)]
+        rows = []
+        for k in dict.fromkeys(hit):
+            v = n[k]; rows += [x for x in (v if isinstance(v, list) else [v]) if isinstance(x, dict)]
+        if "product" in low: rows += [x for x in ([m.get("product_evidence")] + list(m.get("evidence") or [])) if isinstance(x, dict)]
+        if not rows and not hit and "product" not in low: W.append(f"{where}: class correction {str(t)[:60]!r} names no claim; kept as text only"); continue
+        for x in rows:
+            if x.get("class") in ("verified", "calculated", "management_projection"):
+                x.setdefault("class_before", x["class"]); x["class"] = "hypothesis"
+    if n is not None: n["class_counts"] = count_classes(n)
 
 def _find_maker(c, nid, name):
     n = norm(name)
@@ -416,6 +440,7 @@ def apply_checks(c, checks, W):
         if ck.get("corrections"): m["corrections"] = ck["corrections"]
         if ck.get("class_corrections"):
             m["class_corrections"] = sorted(set(_as_list(m.get("class_corrections")) + list(ck["class_corrections"])))
+            _apply_class_corrections(c, m, nid, ck["class_corrections"], W, f"{nid}.{name}")
         if ck.get("agreements"):
             have = {norm(a.get("counterparty")): a for a in m.get("agreement_checks") or []}
             for a in ck["agreements"]: have[norm(a.get("counterparty"))] = a
@@ -430,7 +455,7 @@ def apply_checks(c, checks, W):
         if v == "drop":
             d = dict(m, verdict="drop")
             for i, x in enumerate(c["dropped"]):
-                if x.get("node_id") == nid and norm(x.get("name")) == norm(name): c["dropped"][i] = d; break
+                if x.get("node_id") == nid and norm(x.get("name")) in (norm(name), norm(m.get("name"))): c["dropped"][i] = d; break
             else: c["dropped"].append(d)
             m["verdict"] = "drop"
         elif v in ("keep", "keep_flagged") and m.get("verdict") != "drop":

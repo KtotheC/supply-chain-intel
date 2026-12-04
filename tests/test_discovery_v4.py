@@ -451,5 +451,132 @@ class TestCandidates(Temp):
         self.assertEqual(CD.site_rows()[0]["name"], x)      # escaping is the page's job (see tests/page); the data is not altered
 
 
+def _rec(**kw):
+    d = dict(name="Zed Corp", exchange="NASDAQ", ticker="ZED")
+    d.update(kw); return d
+
+def _mc(v, date=None, src="https://example.com/mc"):
+    d = dict(value=v, source=src, **{"class": "verified"})
+    if date: d["date"] = date
+    return dict(market_cap_usd=d)
+
+
+class TestReviewFixes(Temp):
+    def stored(self, t="ZED"): return next(r for r in CD.load() if r["ticker"] == t)
+
+    def test_undated_newer_market_cap_does_not_inherit_old_date(self):
+        CD.import_file(self.write("a.json", [_rec(market=dict(**_mc(1e9, "2026-01-05"), shares_outstanding=dict(value=1e6, date="2026-01-05", source="x"), fx=dict(rate=1.0, date="2026-01-05")))]))
+        CD.import_file(self.write("b.json", [_rec(market=dict(**_mc(5e9, None, "news"), shares_outstanding=dict(value=2e6, source="y"), fx=dict(rate=1.1)))]))
+        m = self.stored()["market"]
+        self.assertEqual(m["market_cap_usd"]["value"], 5e9); self.assertIsNone(m["market_cap_usd"].get("date"))
+        self.assertIsNone(m["shares_outstanding"].get("date")); self.assertIsNone(m["fx"].get("date")); self.assertEqual(m["fx"]["rate"], 1.1)
+
+    def test_scenario_update_replaces_alternative_inputs_together(self):
+        CD.import_file(self.write("a.json", [_rec(market=_mc(1e9, "2026-12-01"), scenarios=dict(base=dict(revenue_2030_usd=1e9, net_income_2030_usd=100e6, shares_2030=1e8)))]))
+        CD.import_file(self.write("b.json", [_rec(scenarios=dict(base=dict(revenue_2030_usd=1e9, net_margin_2030=0.02)))]))
+        b = self.stored()["scenarios"]["base"]
+        self.assertNotIn("net_income_2030_usd", b); self.assertEqual(b["shares_2030"], 1e8)
+        self.assertAlmostEqual(self.stored()["computed"]["base_net_income_2030_usd"], 20e6)
+
+    def test_dates_are_iso_and_not_in_the_future(self):
+        r, W, E = CD.validate(_rec(market=_mc(1e9, "Dec 1, 2026")))
+        self.assertIsNone(r["market"]["market_cap_usd"]["date"]); self.assertTrue(any("not YYYY-MM-DD" in w for w in W))
+        r, W, E = CD.validate(_rec(market=_mc(1e9, "2027-06-01")))
+        self.assertIsNone(r["market"]["market_cap_usd"]["date"]); self.assertTrue(any("future" in w for w in W))
+        CD.import_file(self.write("a.json", [_rec(market=_mc(1e9, "2027-06-01"))]))
+        CD.import_file(self.write("b.json", [_rec(market=_mc(3e9, "2026-12-03"))]))
+        mc = self.stored()["market"]["market_cap_usd"]
+        self.assertEqual((mc["value"], mc["date"]), (3e9, "2026-12-03"))
+
+    def test_licensed_values_never_reach_the_files(self):
+        rec = _rec(market=dict(market_cap_usd=dict(value=3e9, date="2026-12-01", source="Tiingo", **{"class": "verified"}), enterprise_value_usd=dict(value=4e9, class_="x")),
+                   licensed=["market"])
+        r, W, E = CD.validate(rec)
+        self.assertTrue(any("licensed" in w for w in W)); self.assertNotIn("value", r["market"]["market_cap_usd"])
+        CD.import_file(self.write("a.json", [_rec(market=dict(market_cap_usd=dict(value=3e9, date="2026-12-01", source="Tiingo fundamentals", **{"class": "verified"}), cash_usd=5e6))]))
+        txt = open(CD.store_path()).read() + open(CD.report()).read()
+        self.assertNotIn("3000000000", txt); self.assertNotIn("Tiingo", txt)
+        self.assertEqual(self.stored()["market"]["cash_usd"], 5e6)
+
+    def test_null_and_non_dict_sections_do_not_crash(self):
+        recs = [_rec(name="A", ticker="A", market=None), _rec(name="B", ticker="B", evidence=None), _rec(name="F", ticker="F", incremental="x", review=None, scenarios="y", commitments="z"),
+                _rec(name="OK", ticker="OK", market=_mc(1e9, "2026-12-01")), "not an object"]
+        o = CD.import_file(self.write("a.json", recs))
+        self.assertEqual(sorted(o["added"]), ["A", "B", "F", "OK"]); self.assertEqual(len(o["rejected"]), 1)
+        self.assertTrue(any("incremental" in w for w in o["warnings"]["F"]))
+        CD.report(); CD.site_rows()
+        # a bad block already in the store must not break report or later imports
+        st = CD.load(); st[0]["incremental"] = "x"; st[0]["market"] = None; st[0]["review"] = 5
+        CD.save(st); CD.report(); CD.import_file(self.write("b.json", [_rec(name="C", ticker="C")]))
+
+    def test_reverse_rejects_percent_margin(self):
+        r = SC.reverse(1e9, net_margin=12)
+        self.assertIsNone(r["needs"][1]["by_pe"][0]["revenue_needed_usd"]); self.assertIn("fraction", r["needs"][1]["by_pe"][0]["revenue_reason"])
+        self.assertIsNotNone(SC.reverse(1e9, net_margin=0.12)["needs"][1]["by_pe"][0]["revenue_needed_usd"])
+
+    def test_case_without_share_count_gets_no_borrowed_dilution(self):
+        r = SC.reverse(1e9, 100e6, 200e6, scenarios=dict(bear=dict(net_income_2030_usd=100e6), base=dict(net_income_2030_usd=100e6, shares_2030=200e6)), pe=(20,))
+        self.assertEqual(r["scenarios"]["bear"]["shares_scale"], 1.0); self.assertIn("no dilution stated", r["scenarios"]["bear"]["basis"])
+        self.assertEqual(r["scenarios"]["base"]["shares_scale"], 2.0)
+
+    def test_different_listings_with_similar_names_stay_apart_and_commitments_dedupe(self):
+        o = CD.import_file(self.write("a.json", [dict(name="Nova Ltd", exchange="NASDAQ", ticker="NVMI", country="IL"), dict(name="Nova Corp", exchange="TSX", ticker="NVA", country="CA")]))
+        self.assertEqual(len(o["added"]), 2); self.assertEqual(self.stored("NVMI")["country"], "IL")
+        cm = dict(counterparty="Big Co", kind="supply", value_usd=1e8)
+        CD.import_file(self.write("b.json", [_rec(commitments=[dict(cm)])]))
+        CD.import_file(self.write("c.json", [_rec(commitments=[dict(cm, date="2026-06-01")])]))
+        c = self.stored()["commitments"]
+        self.assertEqual(len(c), 1); self.assertEqual(c[0]["date"], "2026-06-01")
+
+
+class TestStubRefreshAndClassCorrections(Temp):
+    def test_stub_child_flags_follow_the_newest_run(self):
+        d = self.research()
+        kids = [k for n in d["node_research"] for k in n.get("children") or []]
+        stubs = [k for k in kids if k.get("terminal") or k.get("constrained") == "unknown"]
+        self.assertTrue(stubs, "fixture needs a terminal or unknown-constrained stub child")
+        p1 = self.write("r1.json", d)
+        R.import_discovery("t", "fixture-chain", p1)
+        d2 = copy.deepcopy(d)
+        for n in d2["node_research"]:
+            for k in n.get("children") or []:
+                if k.get("terminal"): k["terminal"] = False
+                if k.get("constrained") == "unknown": k["constrained"] = "yes"
+        R.import_discovery("t", "fixture-chain", self.write("r2.json", d2))
+        c = json.load(open(os.path.join(config.sector_dir("t"), "chains", "fixture-chain.json")))
+        ids = {k["id"]: k for k in stubs}
+        for n in c["nodes"]:
+            if n["id"] in ids and not n.get("researched"):
+                if ids[n["id"]].get("terminal"): self.assertFalse((n.get("terminal") or {}).get("is_terminal"))
+                if ids[n["id"]].get("constrained") == "unknown": self.assertEqual(n["constrained"], "yes")
+
+    def test_class_correction_downgrades_the_named_claim(self):
+        R.import_discovery("t", "fixture-chain", RESEARCH)
+        c = json.load(open(os.path.join(config.sector_dir("t"), "chains", "fixture-chain.json")))
+        n = next(x for x in c["nodes"] if x["id"] == "laser-chips")
+        cap = n["capacity"]; rows = cap if isinstance(cap, list) else [cap]
+        self.assertTrue(all(x["class"] == "hypothesis" for x in rows if isinstance(x, dict)))
+        self.assertGreaterEqual(n["class_counts"]["hypothesis"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestDroppedIdempotent(Temp):
+    def test_drop_check_with_a_different_spelling_is_not_duplicated(self):
+        # A verifier often spells a company differently from the maker record it matched (prefix match);
+        # re-importing the same file must not append the same drop again.
+        d = self.research()
+        nr = next(n for n in d["node_research"] if n.get("makers"))
+        m = nr["makers"][0]
+        m["name"] = "Longname Photonics Materials Co., Ltd. (in-house line)"
+        d["verify"] = [dict(target=nr.get("target") or nr["node"]["id"],
+                            checks=[dict(node_id=nr["node"]["id"], name="Longname Photonics Materials", verdict="drop", product="refuted")])]
+        p = self.write("drop.json", d)
+        R.import_discovery("t", "fx", p)
+        n1 = len(R.load("t", "fx")["dropped"])
+        R.import_discovery("t", "fx", p)
+        c = R.load("t", "fx")
+        self.assertEqual(len(c["dropped"]), n1)
+        self.assertGreaterEqual(n1, 1)
