@@ -14,21 +14,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1111928/000111192826000040/ipgp-20251231.htm"
   }
  ],
- "cik:0001643303": [
-  {
-   "kind": "contract",
-   "value_usd": 3800000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The definite-lived intangible assets acquired for Markforged were as follows: \n Definite-Lived Intangible Assets \n April 25, 2025 \n Weighted Average Amortization Life (in years) \n Developed technology \n $ \n 13,636 \n 6 \n Mutual licensing under settlement agreement \n 5,320 \n 23 \n Trademark \n 1,811 \n 1 \n Customer relationships \n 1,660 \n 10 \n Total definite-lived intangible assets \n $ \n 22,427 \n The Company incurred acquisition-related costs of $ 3.8 million, of which $ 2.2 million was incurred in 2025 and $ 1.6 million in 2024.",
-   "form": "10-K",
-   "date": "2026-03-31",
-   "accession": "0001193125-26-134641",
-   "url": "https://www.sec.gov/Archives/edgar/data/1643303/000119312526134641/nndm-20251231.htm"
-  }
- ],
  "cik:0002007825": [
   {
    "kind": "award",
@@ -57,19 +42,6 @@
    "date": "2026-03-02",
    "accession": "0001628280-26-013313",
    "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/oust-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 16200000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "As a result, the Company received an additional $ 16.2 million in payments from this customer, which was recorded in other contract liabilities during the year ended December 31, 2024.",
-   "form": "10-K",
-   "date": "2026-03-02",
-   "accession": "0001628280-26-013313",
-   "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/oust-20251231.htm"
   }
  ],
  "cik:0001825079": [
@@ -87,7 +59,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526121871/velo-ex99_1.htm"
   },
   {
-   "kind": "backlog",
+   "kind": "contract",
    "value_usd": 5000000.0,
    "counterparty": "a customer (SpaceX)",
    "named": [],
@@ -98,21 +70,6 @@
    "date": "2026-03-31",
    "accession": "0001193125-26-134997",
    "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526134997/velo-20251231.htm"
-  }
- ],
- "cik:0001487952": [
-  {
-   "kind": "contract",
-   "value_usd": 6000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The outstanding contract assets and liability accounts were as follows (in thousands) :\n Contract Asset \n Contract Liability \n Unbilled Revenue \n Accrued Customer Advances \nDecember 31, 2024\n$\n 3,330 \n$\n 8,272 \n December 31, 2025 \n$\n 3,593 \n$\n 7,059 \nIncrease (Decrease)\n$\n 263 \n$\n( 1,213 \n)\nThe amount of revenue recognized during the year ended December 31, 2025 that was included in the contract liability balance at December 31, 2024 was $ 6.0 million.",
-   "form": "10-K",
-   "date": "2026-02-27",
-   "accession": "0001437749-26-005982",
-   "url": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926005982/vpg20251231_10k.htm"
   }
  ],
  "cik:0001062579": [
@@ -184,21 +141,6 @@
    "date": "2026-04-30",
    "accession": "0001193125-26-193757",
    "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm"
-  }
- ],
- "cik:0001709048": [
-  {
-   "kind": "contract",
-   "value_usd": 15000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "(2) Includes $ 15 million and $ 18 million primarily due to the unbilled accounts receivable balance applied against the related contract liabilities for a certain customer's non-recurring engineering arrangement as of December 31, 2025 and 2024, respectively. \n 13.",
-   "form": "20-F",
-   "date": "2026-02-27",
-   "accession": "0001709048-26-000022",
-   "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm"
   }
  ],
  "cik:0001828805": [
@@ -294,7 +236,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1828805/000121390026055893/ea028994301ex99-1.htm"
   },
   {
-   "kind": "contract",
+   "kind": "ceiling",
    "value_usd": 1300000.0,
    "counterparty": "not named",
    "named": [],
@@ -305,21 +247,6 @@
    "date": "2025-09-09",
    "accession": "0001213900-25-086227",
    "url": "https://www.sec.gov/Archives/edgar/data/1828805/000121390025086227/ea0256331-10k_aelumainc.htm"
-  }
- ],
- "cik:0001616533": [
-  {
-   "kind": "contract",
-   "value_usd": 1730000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Revenue Recognition \u2014 Refer to the Significant Accounting Policies and Revenue and Customer Contract Balances notes to the financial statements \n Critical Audit Matter Description \n The Company had $1.73 billion of revenue for the year ended August 28, 2026, of which $558.8 million related to the Advanced Computing segment.",
-   "form": "10-K",
-   "date": "2026-10-20",
-   "accession": "0001616533-26-000050",
-   "url": "https://www.sec.gov/Archives/edgar/data/1616533/000161653326000050/peng-20260828.htm"
   }
  ],
  "cik:0001329394": [
@@ -391,19 +318,6 @@
    "date": "2026-02-12",
    "accession": "0001628280-26-007726",
    "url": "https://www.sec.gov/Archives/edgar/data/1667011/000162828026007726/aip-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 1100000.0,
-   "counterparty": "a Customer \n Total capitalized direct commission c",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Costs of Obtaining a Contract with a Customer \n Total capitalized direct commission costs were as follows (in thousands): \n As of \n March 31,\n2026 \n December 31,\n2025 \n Short-term commission capitalized in prepaid expenses and other current assets \n $ \n 3,196 \n $ \n 3,124 \n Long-term commission capitalized in other assets \n 2,319 \n 2,417 \n Total \n $ \n 5,515 \n $ \n 5,541 \n Amortization of capitalized sales commissions was $ 1.1 million and $ 0.8 million for the three months ended March 31, 2026 and 2025, respectively, and are included in sales and marketing expense in the unaudited condensed consolidated statements of operations. \n 4.",
-   "form": "10-Q 10-Q",
-   "date": "2026-05-12",
-   "accession": "0001628280-26-034186",
-   "url": "https://www.sec.gov/Archives/edgar/data/1667011/000162828026034186/aip-20260331.htm"
   }
  ],
  "cik:0001768267": [
@@ -419,21 +333,6 @@
    "date": "2026-12-01",
    "accession": "0001628280-26-076514",
    "url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076514/crnc-20260930.htm"
-  }
- ],
- "cik:0001288469": [
-  {
-   "kind": "contract",
-   "value_usd": 4200000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Contract Liabilities \n As of December 31, 2025 and 2024, customer contract liabilities were approximately $ 4.2 million and $ 0.1 million, respectively, and consisted primarily of advanced payments received for which performance obligations have not been completed.",
-   "form": "10-K",
-   "date": "2026-01-29",
-   "accession": "0001288469-26-000011",
-   "url": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
   }
  ],
  "cik:0001871638": [
@@ -462,21 +361,6 @@
    "date": "2026-03-24",
    "accession": "0001871638-26-000011",
    "url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000011/blz-20251231.htm"
-  }
- ],
- "cik:0000882508": [
-  {
-   "kind": "contract",
-   "value_usd": 1400000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "In the fourth quarter of 2025, the Company signed an agreement that cancelled the Current Note and extinguished the note receivable balance and all accrued interest as of November 10, 2025 in the amount of $ 1.4 million, which included $ 240 thousand in accrued interest, in exchange for an irrevocable license to utilize software components owned by the customer into future releases of the Company's Aurora FPGA User Tools.",
-   "form": "10-K",
-   "date": "2026-03-27",
-   "accession": "0001437749-26-010089",
-   "url": "https://www.sec.gov/Archives/edgar/data/882508/000143774926010089/quicklo20251208_10k.htm"
   }
  ],
  "cik:0000836690": [
@@ -545,26 +429,26 @@
    "named": [],
    "term_years": null,
    "mw": null,
-   "passage": "In February 2023, we entered into a license agreement with a customer to license our proprietary SiC technology and to provide 24-months of engineering and development services for a total fee of $45 million, consisting of fees of $18.0 million, $6.8 million and $9.0 million paid to us in the March 2023, July 2023 and February 2024, respectively, with the remaining amount to be paid upon the achievement of specified engineering services and product milestones.",
+   "passage": "In February 2023, we entered into a license agreement with a customer to license our proprietary SiC technology and provided 24-months of engineering and development services for a total fee of $45.0 million.",
    "form": "10-K 10-K",
-   "date": "2024-08-23",
-   "accession": "0001387467-24-000073",
-   "url": "https://www.sec.gov/Archives/edgar/data/1387467/000138746724000073/aosl-20240630.htm"
+   "date": "2025-08-28",
+   "accession": "0001628280-25-041297",
+   "url": "https://www.sec.gov/Archives/edgar/data/1387467/000162828025041297/aosl-20250630.htm"
   }
  ],
  "cik:0001126741": [
   {
    "kind": "contract",
-   "value_usd": 11900000.0,
+   "value_usd": 2000000.0,
    "counterparty": "not named",
    "named": [],
    "term_years": null,
    "mw": null,
-   "passage": "On April 2, 2024, the Company entered into a purchase and sale agreement with an unrelated party, as purchaser, to sell the Company\u2019s 1213 Elko Drive property in Sunnyvale, California (the \u201cSunnyvale Property\u201d) for $ 11.9 million in cash.",
-   "form": "10-K 10-K",
-   "date": "2025-06-18",
-   "accession": "0001558370-25-008723",
-   "url": "https://www.sec.gov/Archives/edgar/data/1126741/000155837025008723/gsit-20250331x10k.htm"
+   "passage": "Army SBIR Phase II contract valued at approximately $2 million to develop a ruggedized Gemini-II edge AI platform for defense applications.\u201d\nMr.",
+   "form": "8-K EX-99.1",
+   "date": "2026-05-07",
+   "accession": "0001171843-26-003155",
+   "url": "https://www.sec.gov/Archives/edgar/data/1126741/000117184326003155/exh_991.htm"
   },
   {
    "kind": "contract",
@@ -591,6 +475,19 @@
    "date": "2025-06-18",
    "accession": "0001558370-25-008723",
    "url": "https://www.sec.gov/Archives/edgar/data/1126741/000155837025008723/gsit-20250331x10k.htm"
+  },
+  {
+   "kind": "award",
+   "value_usd": 1000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Research and development expenses offset in fiscal 2026 and fiscal 2025 were $1.0 million and $1.2 million, respectively, reflecting government funding received under the various SBIR programs GSI has been awarded.",
+   "form": "8-K EX-99.1",
+   "date": "2026-05-07",
+   "accession": "0001171843-26-003155",
+   "url": "https://www.sec.gov/Archives/edgar/data/1126741/000117184326003155/exh_991.htm"
   },
   {
    "kind": "contract",
@@ -662,21 +559,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1060955/000162828026038487/iclr-20251231.htm"
   }
  ],
- "cik:0001093691": [
-  {
-   "kind": "contract",
-   "value_usd": 132500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "As part of this initiative, in February 2026, we entered into a definitive agreement with Stream US Data Centers, LLC for the sale of land and associated substation infrastructure in the Town of Alabama, Genesee County for gross proceeds expected to be at least $132.5 million, with potential proceeds of up to $142.0 million depending on timing of closing and the removal status of certain hydrogen storage spheres located on the property.",
-   "form": "10-K",
-   "date": "2026-03-02",
-   "accession": "0001104659-26-022286",
-   "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/plug-20251231x10k.htm"
-  }
- ],
  "cik:0000886128": [
   {
    "kind": "backlog",
@@ -692,7 +574,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/886128/000155837024016497/fcel-20241031x10k.htm"
   },
   {
-   "kind": "order",
+   "kind": "backlog",
    "value_usd": 19500000.0,
    "counterparty": "not named",
    "named": [],
@@ -759,21 +641,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm"
   }
  ],
- "cik:0001820875": [
-  {
-   "kind": "contract",
-   "value_usd": 1465000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Changes\nin contract balances were as follows: \nSchedule of contract balance\n(in thousands)\nAccounts\nReceivable, net\nDeferred Revenue\nBalance at January 1, 2024\n$\n 1,956 \n$\n 2,878 \nBalance at December 31, 2024\n$\n 1,686 \n$\n 2,683 \nBalance at December 31, 2025\n$\n 789 \n$\n 1,465 \nF- 15 \n The\nCompany had deferred revenue of approximately $ 1,465 thousand and $ 2,683 thousand as of December 31, 2025 and December 31, 2024, respectively,\nrelated to customer invoices rendered in advance for software licenses and professional services provided by the Company's technical\nstaff.",
-   "form": "10-K",
-   "date": "2026-03-30",
-   "accession": "0001829126-26-002840",
-   "url": "https://www.sec.gov/Archives/edgar/data/1820875/000182912626002840/cxappinc_10k.htm"
-  }
- ],
  "cik:0000315374": [
   {
    "kind": "order",
@@ -804,20 +671,7 @@
  ],
  "cik:0001899287": [
   {
-   "kind": "order",
-   "value_usd": 49500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The increase was primarily due to a $49.5 million increase in sales of batteries, including a $48.1 million increase in sales of our SiCore batteries, resulting from an increase in new customers and the overall increase in volume of orders from new and existing customers; and a $0.5 million increase in government grants.",
-   "form": "10-K",
-   "date": "2026-03-06",
-   "accession": "0001899287-26-000015",
-   "url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm"
-  },
-  {
-   "kind": "backlog",
+   "kind": "contract",
    "value_usd": 44500000.0,
    "counterparty": "not named",
    "named": [],
@@ -843,91 +697,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm"
   }
  ],
- "cik:0001022652": [
-  {
-   "kind": "contract",
-   "value_usd": 52000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Inseego\u2019s common stock trades on The NASDAQ Global Select Market under the symbol \u201cINSG.\u201d \n Recent Developments \n Divestiture of Telematics Business \n On September 16, 2024, the Company and its subsidiary Inseego SA (Pty) Ltd (\u201cSeller\u201d) entered into a Share Purchase Agreement (the \u201cPurchase Agreement\u201d) with Light Sabre SPV Limited (which subsequently novated its benefits and obligations under the Purchase Agreement to Ctrack Holdings (the \u201cPurchaser\u201d)), pursuant to which Inseego agreed to sell to the Purchaser the entire issued share capital of the Company\u2019s Inseego International Holdings Limited subsidiary in exchange for approximately $52 million in cash, subject to certain adjustments.",
-   "form": "10-K 10-K",
-   "date": "2025-02-20",
-   "accession": "0001022652-25-000005",
-   "url": "https://www.sec.gov/Archives/edgar/data/1022652/000102265225000005/insg-20241231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 20000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "These efforts are expected to support and drive customer continuity, future revenue growth, and technology\nleadership at the wireless edge.\n 1 \nUnder the agreement, at the closing of the\ntransaction, Nokia will receive approximately a 7% equity stake in Inseego in the form of common stock and warrants, representing a\nvalue of US$20 million.",
-   "form": "8-K EX-99.01",
-   "date": "2026-04-30",
-   "accession": "0001683168-26-003379",
-   "url": "https://www.sec.gov/Archives/edgar/data/1022652/000168316826003379/inseego_ex9901.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 15000000.0,
-   "counterparty": "a customer in connection with a two-year service c",
-   "named": [],
-   "term_years": 2,
-   "mw": null,
-   "passage": "In April 2024, the Company received a $15.0 million upfront payment from a customer in connection with a two-year service contract.",
-   "form": "10-K 10-K",
-   "date": "2025-02-20",
-   "accession": "0001022652-25-000005",
-   "url": "https://www.sec.gov/Archives/edgar/data/1022652/000102265225000005/insg-20241231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 12800000.0,
-   "counterparty": "a major customer that commenced in April 2024",
-   "named": [],
-   "term_years": 2,
-   "mw": null,
-   "passage": "The $12.8 million increase in Services and other revenues is primarily due to increased Inseego Subscribe revenues related to the terms of a two-year service contract renewal with a major customer that commenced in April 2024.",
-   "form": "10-K 10-K",
-   "date": "2025-02-20",
-   "accession": "0001022652-25-000005",
-   "url": "https://www.sec.gov/Archives/edgar/data/1022652/000102265225000005/insg-20241231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 3800000.0,
-   "counterparty": "a major customer that was executed in April 2024 and sub",
-   "named": [],
-   "term_years": 2,
-   "mw": null,
-   "passage": "The $3.8 million increase in software services and other revenues is primarily due to increased Inseego Subscribe revenues related to the terms of a two-year service contract with a major customer that was executed in April 2024 and subsequently extended through July 2026.",
-   "form": "10-K",
-   "date": "2026-02-20",
-   "accession": "0001022652-26-000005",
-   "url": "https://www.sec.gov/Archives/edgar/data/1022652/000102265226000005/insg-20251231.htm"
-  }
- ],
- "cik:0001838413": [
-  {
-   "kind": "order",
-   "value_usd": 35600000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Payroll and related expenses for employees increased by 19.6% from RMB208.0 million in 2024 to RMB248.8 million (US$35.6 million) in 2025, primarily attributable to an increase in salary and benefits expenses as a result of an increase in the customer service and operation headcount in order to improve our customers\u2019 experience.",
-   "form": "20-F",
-   "date": "2026-04-14",
-   "accession": "0001193125-26-153778",
-   "url": "https://www.sec.gov/Archives/edgar/data/1838413/000119312526153778/d20504d20f.htm"
-  }
- ],
  "cik:0001898601": [
   {
-   "kind": "order",
+   "kind": "ceiling",
    "value_usd": 99000000.0,
    "counterparty": "not named",
    "named": [],
@@ -940,7 +712,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm"
   },
   {
-   "kind": "order",
+   "kind": "ceiling",
    "value_usd": 79200000.0,
    "counterparty": "not named",
    "named": [],
@@ -953,7 +725,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm"
   },
   {
-   "kind": "award",
+   "kind": "ceiling",
    "value_usd": 47100000.0,
    "counterparty": "not named",
    "named": [],
@@ -966,7 +738,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm"
   },
   {
-   "kind": "order",
+   "kind": "ceiling",
    "value_usd": 18500000.0,
    "counterparty": "not named",
    "named": [],
@@ -979,7 +751,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm"
   },
   {
-   "kind": "award",
+   "kind": "ceiling",
    "value_usd": 12700000.0,
    "counterparty": "not named",
    "named": [],
@@ -992,7 +764,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm"
   },
   {
-   "kind": "order",
+   "kind": "award",
    "value_usd": 12700000.0,
    "counterparty": "not named",
    "named": [],
@@ -1018,7 +790,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm"
   },
   {
-   "kind": "order",
+   "kind": "ceiling",
    "value_usd": 1300000.0,
    "counterparty": "not named",
    "named": [],
@@ -1087,7 +859,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1833498/000121390025026157/ea0235039-10k_spectral.htm"
   },
   {
-   "kind": "award",
+   "kind": "ceiling",
    "value_usd": 150000000.0,
    "counterparty": "not named",
    "named": [],
@@ -1145,7 +917,7 @@
  ],
  "cik:0001759631": [
   {
-   "kind": "award",
+   "kind": "ceiling",
    "value_usd": 16000000.0,
    "counterparty": "not named",
    "named": [],
@@ -1158,7 +930,20 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm"
   },
   {
-   "kind": "contract",
+   "kind": "award",
+   "value_usd": 16000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "In September 2024, the Company was awarded a best effort cost-plus-fixed fee contract up to $ 16.0 million by the United States Department of the Navy\u2019s Office of Naval Research (\u201cONR\u201d) to research the suitability of its KARNO generator for Navy ships and stationary power applications.",
+   "form": "10-K 10-K",
+   "date": "2025-02-25",
+   "accession": "0001759631-25-000051",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm"
+  },
+  {
+   "kind": "ceiling",
    "value_usd": 2400000.0,
    "counterparty": "not named",
    "named": [],
@@ -1171,7 +956,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm"
   },
   {
-   "kind": "award",
+   "kind": "ceiling",
    "value_usd": 1500000.0,
    "counterparty": "not named",
    "named": [],
@@ -1228,19 +1013,6 @@
   }
  ],
  "cik:0000932470": [
-  {
-   "kind": "order",
-   "value_usd": 66500000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "By August of that year, the Argentine government restructured approximately US$66.5 billion of its U.S. dollar-denominated global bonds.\n \u200b \n \u200b \nPART I - ITEM 3 KEY INFORMATION \nTELECOM ARGENTINA S.A.\n22\n Table of Contents \nDuring the first quarter of 2022, the Argentine government reached a new agreement with the IMF in order to renegotiate the principal maturities of the US$44.1 billion disbursed between 2018 and 2019 under an SBA, originally planned for the years 2021, 2022 and 2023.",
-   "form": "20-F",
-   "date": "2026-03-11",
-   "accession": "0001104659-26-026480",
-   "url": "https://www.sec.gov/Archives/edgar/data/932470/000110465926026480/teo-20251231x20f.htm"
-  },
   {
    "kind": "contract",
    "value_usd": 20000000000.0,
@@ -1370,32 +1142,6 @@
  "cik:0000887028": [
   {
    "kind": "contract",
-   "value_usd": 944000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "For the 10 months post-acquisition, Arcadium Lithium contributed US$ 944 million of revenue and US$ 94 million (loss) to profit before tax, \n inclusive of a US$ 147 million amortisation charge for favourably priced customer contracts.",
-   "form": "20-F",
-   "date": "2026-02-19",
-   "accession": "0001628280-26-009531",
-   "url": "https://www.sec.gov/Archives/edgar/data/887028/000162828026009531/rio-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 84000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "At 31 December 2025, the balance of carbon units and RECs was US$ 84 million (2024: US$ 73 million ) \n (b) \n Newly consolidated operations principally relate to undeveloped projects acquired through Arcadium Lithium plc and classified as exploration and evaluation, together with other \n identifiable intangible assets including favourably priced customer contracts.",
-   "form": "20-F",
-   "date": "2026-02-19",
-   "accession": "0001628280-26-009531",
-   "url": "https://www.sec.gov/Archives/edgar/data/887028/000162828026009531/rio-20251231.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 4000000.0,
    "counterparty": "not named",
    "named": [],
@@ -1409,32 +1155,6 @@
   }
  ],
  "cik:0000863064": [
-  {
-   "kind": "contract",
-   "value_usd": 944000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "For the 10 months post-acquisition, Arcadium Lithium contributed US$ 944 million of revenue and US$ 94 million (loss) to profit before tax, \n inclusive of a US$ 147 million amortisation charge for favourably priced customer contracts.",
-   "form": "20-F",
-   "date": "2026-02-19",
-   "accession": "0001628280-26-009531",
-   "url": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 84000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "At 31 December 2025, the balance of carbon units and RECs was US$ 84 million (2024: US$ 73 million ) \n (b) \n Newly consolidated operations principally relate to undeveloped projects acquired through Arcadium Lithium plc and classified as exploration and evaluation, together with other \n identifiable intangible assets including favourably priced customer contracts.",
-   "form": "20-F",
-   "date": "2026-02-19",
-   "accession": "0001628280-26-009531",
-   "url": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
-  },
   {
    "kind": "contract",
    "value_usd": 4000000.0,
@@ -1451,7 +1171,7 @@
  ],
  "cik:0001488139": [
   {
-   "kind": "award",
+   "kind": "backlog",
    "value_usd": 2500000000.0,
    "counterparty": "not named",
    "named": [],
@@ -1464,24 +1184,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026013574/amrc_20251231x10-k.htm"
   }
  ],
- "cik:0001863218": [
-  {
-   "kind": "order",
-   "value_usd": 572500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Contract logistics companies outsource resource management tasks to third-party\ncompanies and handle activities such as planning and designing supply chains, designing facilities, processing orders, collecting payments,\nmanaging inventories, and providing client services.\n 61 \nWe are a contract logistics company with consolidated\nrevenue of approximately $572.5 million, $504.2 million, and $404.1 million for the fiscal years ended December 31, 2025, 2024 and 2023,\nrespectively.",
-   "form": "20-F",
-   "date": "2026-03-27",
-   "accession": "0001213900-26-035301",
-   "url": "https://www.sec.gov/Archives/edgar/data/1863218/000121390026035301/ea0282579-20f_shengfeng.htm"
-  }
- ],
  "cik:0001861123": [
   {
-   "kind": "colocation / lease",
+   "kind": "ceiling",
    "value_usd": 57000000.0,
    "counterparty": "not named",
    "named": [],
@@ -1512,19 +1217,6 @@
  "cik:0001819438": [
   {
    "kind": "contract",
-   "value_usd": 2800000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Revenue decreased by $2.8 million, from $3.0 million for the six months ended June 30, 2025 to $0.2 million for the six months ended June 30, 2026 as a result of lower sales and production volumes expected through 2026 based on the planned timing of delivery on current customer contracts.",
-   "form": "10-Q 10-Q",
-   "date": "2026-08-11",
-   "accession": "0001819438-26-000074",
-   "url": "https://www.sec.gov/Archives/edgar/data/1819438/000181943826000074/ghw-20260630.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 1000000.0,
    "counterparty": "not named",
    "named": [],
@@ -1535,21 +1227,6 @@
    "date": "2026-03-05",
    "accession": "0001819438-26-000012",
    "url": "https://www.sec.gov/Archives/edgar/data/1819438/000181943826000012/ghw-20251231.htm"
-  }
- ],
- "cik:0000844965": [
-  {
-   "kind": "contract",
-   "value_usd": 24400000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "NOTE 3 \u2014 REVENUE \n Our contract asset balances, primarily associated with customer documentation requirements, were $ 24.4 million, $ 30.4 million, and $ 30.6 million as of December 31, 2025, 2024, and 2023, respectively.",
-   "form": "10-K",
-   "date": "2026-02-25",
-   "accession": "0000844965-26-000015",
-   "url": "https://www.sec.gov/Archives/edgar/data/844965/000084496526000015/tti-20251231.htm"
   }
  ],
  "cik:0001828318": [
@@ -1565,21 +1242,6 @@
    "date": "2026-02-25",
    "accession": "0001828318-26-000006",
    "url": "https://www.sec.gov/Archives/edgar/data/1828318/000182831826000006/envx-20251228.htm"
-  }
- ],
- "cik:0001603145": [
-  {
-   "kind": "contract",
-   "value_usd": 41000000.0,
-   "counterparty": "a customer's settlement payment on the early termi",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The decrease primarily reflects lower revenues of approximately $41 million due to absence of a customer's settlement payment on the early termination of a PPA in 2024, $27 million due to unfavorable wind resource (97% of long-term average wind speeds in 2025 compared to 98% in 2024) and $12 million relating to the absence of prior year impacts from an amendment to a derivative contract, partly offset by $33 million due to higher prices for wind and higher revenues from storage and solar resource.",
-   "form": "10-K",
-   "date": "2026-02-17",
-   "accession": "0001603145-26-000007",
-   "url": "https://www.sec.gov/Archives/edgar/data/1603145/000160314526000007/xplr-20251231.htm"
   }
  ],
  "cik:0002015691": [
@@ -1610,34 +1272,6 @@
    "date": "2026-03-16",
    "accession": "0001628280-26-018264",
    "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026018264/mvst-20251231.htm"
-  }
- ],
- "cik:0001821159": [
-  {
-   "kind": "contract",
-   "value_usd": 51400000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Gross Profit and Gross Margin \n Gross profit for the year ended December 31, 2025 increased $51.4 million, or 175%, to $80.8 million compared to $29.4 million for the year ended December 31, 2024 primarily due to the $25.9 million of revenue resulting from the close-out of a contract with a dedicated fleet customer in 2025 combined with a $27.2 million improvement in charging network gross profit.",
-   "form": "10-K",
-   "date": "2026-03-09",
-   "accession": "0001104659-26-024827",
-   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000110465926024827/evgo-20251231x10k.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 25900000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Ancillary revenue for the year ended December 31, 2025 included $25.9 million of revenue resulting from the close-out of a contract with a dedicated fleet customer and $5.6 million of financed sales lease revenue.",
-   "form": "10-K",
-   "date": "2026-03-09",
-   "accession": "0001104659-26-024827",
-   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000110465926024827/evgo-20251231x10k.htm"
   }
  ],
  "cik:0001876431": [
@@ -1702,11 +1336,11 @@
   {
    "kind": "contract",
    "value_usd": 3700000.0,
-   "counterparty": "not named",
+   "counterparty": "a customer agreement",
    "named": [],
    "term_years": null,
    "mw": null,
-   "passage": "As of December 31, 2025 and 2024, the Company had restricted cash of $ 3.7 million and $ 3.2 million, respectively, which includes $ 1.4 million restricted cash held in escrow which could be required to be refunded to the customer if conditions occur as defined in the agreement with the customer.",
+   "passage": "Summary of Significant Accounting Policies and Other Information , the Company had restricted cash of $ 3.7 million at December 31, 2025 related to these letters of credit and cash held in escrow due to a customer agreement.",
    "form": "10-K",
    "date": "2026-03-02",
    "accession": "0001628280-26-013207",
@@ -1756,48 +1390,9 @@
    "date": "2026-03-16",
    "accession": "0001630805-26-000018",
    "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000018/bw-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 68400000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "As of June 30, 2026 and December 31, 2025, the asset balances were $ 68.4 million and $ 8.3 million, respectively, and recorded in Customer contract asset current and noncurrent in the Condensed Consolidated Balance Sheets.",
-   "form": "10-Q 10-Q",
-   "date": "2026-08-10",
-   "accession": "0001630805-26-000068",
-   "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000068/bw-20260630.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 65900000.00000001,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "As of September 30, 2026 and December 31, 2025, the asset balances were $ 65.9 million and $ 8.3 million, respectively, and recorded in Customer contract asset current and noncurrent in the Condensed Consolidated Balance Sheets.",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-09",
-   "accession": "0001630805-26-000082",
-   "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000082/bw-20260930.htm"
   }
  ],
  "cik:0000101984": [
-  {
-   "kind": "contract",
-   "value_usd": 41500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Changes in accounts receivables and contract assets resulted in cash inflows of $41.5 million during the year ended December 31, 2025 compared to cash outflows of $12.2 million during the year ended December 31, 2024, largely as a result of decreased sales and improved customer collections.",
-   "form": "10-K",
-   "date": "2026-03-12",
-   "accession": "0000101984-26-000039",
-   "url": "https://www.sec.gov/Archives/edgar/data/101984/000010198426000039/ueic-20251231.htm"
-  },
   {
    "kind": "order",
    "value_usd": 2500000.0,
@@ -1813,19 +1408,6 @@
   }
  ],
  "cik:0001979610": [
-  {
-   "kind": "contract",
-   "value_usd": 5100000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Procurement Contract for Multi-line Air Conditioning\nEquipment \nShanyou HVAC entered into a procurement contract to\nsupply air-conditioning equipment to a construction material distribution company on July 6, 2023 for approximately RMB36.8 million (approximately\n$5.1 million), subject to price adjustments based on actual products supplied and accepted as determined by the customer.",
-   "form": "20-F",
-   "date": "2026-01-30",
-   "accession": "0001731122-26-000158",
-   "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000158/e7256_20-f.htm"
-  },
   {
    "kind": "contract",
    "value_usd": 4099999.9999999995,
@@ -1868,24 +1450,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2064953/000162828025045287/exhibit991-8xk.htm"
   }
  ],
- "cik:0001459200": [
-  {
-   "kind": "contract",
-   "value_usd": 6900000.0,
-   "counterparty": "a customer",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The changes in our contract assets are as follows (in thousands): \n Year Ended December 31, \n 2025 \n 2024 \n 2023 \n Beginning of period balance \n $ \n 12,088 \n $ \n 9,099 \n $ \n 13,975 \n Additions to contract assets \n 15,524 \n 10,292 \n 7,837 \n Reimbursement of previously capitalized upfront payments to customers \n \u2014 \n \u2014 \n ( 6,774 ) \n Amortization or satisfaction of outstanding performance obligation of capitalized contract assets \n ( 9,665 ) \n ( 7,303 ) \n ( 5,939 ) \n End of period balance \n $ \n 17,947 \n $ \n 12,088 \n $ \n 9,099 \n On July 27, 2023, we received $ 6.9 million in cash related to the reimbursement of previously capitalized upfront payments to a customer.",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0001459200-26-000005",
-   "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000005/alrm-20251231.htm"
-  }
- ],
  "cik:0001927958": [
   {
-   "kind": "contract",
+   "kind": "ceiling",
    "value_usd": 5700000000.0,
    "counterparty": "not named",
    "named": [],
@@ -1896,19 +1463,6 @@
    "date": "2026-05-14",
    "accession": "0001493152-26-023110",
    "url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226023110/form10-q.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 1500000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "As is typical for businesses\n serving government and defense customers, revenue recognition may vary meaningfully across\n quarters depending on contract timing, production schedules and delivery milestones. \n\u25cf\n As\n of November 5, 2026, the Company\u2019s total opportunity pipeline totaled approximately\n $1.5 billion, reflecting strong customer demand and expanding opportunities across U.S. and\n allied defense markets.",
-   "form": "8-K EX-99.1",
-   "date": "2026-11-12",
-   "accession": "0001493152-26-051150",
-   "url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051150/ex99-1.htm"
   },
   {
    "kind": "award",
@@ -1965,77 +1519,6 @@
    "date": "2026-03-24",
    "accession": "0001672688-26-000068",
    "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm"
-  }
- ],
- "cik:0001810019": [
-  {
-   "kind": "order",
-   "value_usd": 39000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Private Cloud revenue in the six months ended June 30, 2026 decreased 0.3% on an actual basis and 1.2% on a constant currency basis, from the six months ended June 30, 2025, reflecting customer transitions off legacy platforms, partially offset by revenue from new bookings, including revenue related to certain customer contracts that include embedded sales-type lease arrangements for hardware. \n - 34 - \n Table of Contents \n Cost of Revenue \n Cost of revenue increased $39 million, or 4%, to $1,114 million in the six months ended June 30, 2026 from $1,076 million in the six months ended June 30, 2025.",
-   "form": "10-Q 10-Q",
-   "date": "2026-08-10",
-   "accession": "0001810019-26-000093",
-   "url": "https://www.sec.gov/Archives/edgar/data/1810019/000181001926000093/rxt-20260630.htm"
-  },
-  {
-   "kind": "order",
-   "value_usd": 24000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Private Cloud revenue in 2025 decreased 6.1% on an actual basis and 6.7% on a constant currency basis, from 2024, reflecting customer transitions off legacy platforms, partially offset by revenue from new bookings, including revenue related to certain customer contracts that include embedded sales-type lease arrangements for hardware. \n - 55 - \n Table of Contents \n Cost of Revenue \n Cost of revenue decreased $24 million, or 1%, to $2,179 million in 2025 from $2,204 million in 2024.",
-   "form": "10-K",
-   "date": "2026-03-06",
-   "accession": "0001810019-26-000015",
-   "url": "https://www.sec.gov/Archives/edgar/data/1810019/000181001926000015/rxt-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 7000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Private Cloud revenue in the nine months ended September 30, 2026 increased 1.2% on an actual basis and 0.6% on a constant currency basis, from the nine months ended September 30, 2025, largely due to revenue related to certain customer contracts that include embedded sales-type lease arrangements for hardware. \n - 34 - \n Table of Contents \n Cost of Revenue \n Cost of revenue decreased $7 million, or 0.4%, to $1,610 million in the nine months ended September 30, 2026 from $1,617 million in the nine months ended September 30, 2025.",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-09",
-   "accession": "0001810019-26-000115",
-   "url": "https://www.sec.gov/Archives/edgar/data/1810019/000181001926000115/rxt-20260930.htm"
-  }
- ],
- "cik:0001111485": [
-  {
-   "kind": "colocation / lease",
-   "value_usd": 1100000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "For two of the facilities operating leases, the lessors provided $ 1.1 million in tenant allowances. \n 114 \n 100 and 120 Columbia \n On April 18, 2024, the Company entered into a Fifth Amendment to that certain Commercial Lease Agreement, dated August 31, 2015, as amended November 23, 2015, December 22, 2015, January 18, 2016, and November 12, 2016, with Accuride International Inc., for an approximately 42,106 square foot industrial facility located at 100 Columbia in Aliso Viejo, California (the \u201cApril 2024 100 Columbia Amendment\u201d).",
-   "form": "10-K",
-   "date": "2026-02-25",
-   "accession": "0001193125-26-071775",
-   "url": "https://www.sec.gov/Archives/edgar/data/1111485/000119312526071775/rxst-20251231.htm"
-  }
- ],
- "cik:0001879726": [
-  {
-   "kind": "award",
-   "value_usd": 151000000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": 10,
-   "mw": null,
-   "passage": "Government\nand Defense Contracts: \n \u25cf \n Awarded a ten-year Indefinite Delivery / Indefinite Quantity (IDIQ) contract with Tobyhanna Army Depot (TYAD) to provide fabrication and on-call support for: \n\u25cb\n Electrical harnesses and\n cable assemblies \n\u25cb\n Mechanical components and\n assemblies \n\u25cb\n Welding services \n\u25cf \n Secured a subcontractor role with MobLobSpace under NASA\u2019s SBIR Radar Initiative, utilizing LizzieSat as the hosting platform \n\u25cf\n Named a contract awardee under the Missile Defense Agency (MDA) Scalable Homeland Innovative Enterprise Layered Defense (SHIELD) IDIQ, a homeland defense program with a total potential ceiling of $151 billion.",
-   "form": "10-K",
-   "date": "2026-04-01",
-   "accession": "0001493152-26-014547",
-   "url": "https://www.sec.gov/Archives/edgar/data/1879726/000149315226014547/form10-k.htm"
   }
  ],
  "cik:0001406234": [
@@ -2126,21 +1609,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1078075/000107807526000050/ntct-20260331.htm"
   }
  ],
- "cik:0002033264": [
-  {
-   "kind": "contract",
-   "value_usd": 100000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "A recent report from CBRE showed that 97% of respondents to its survey\nplan to increase their capital deployment in the data center sector, and that 92% of respondents are allocating more than $100 million\nto the data center sector, while 44% are allocating more than $500 million, in 2024. \n 4 \n Sales\nand Marketing \n We\nserve our customers through sales representatives contracted as consultants and commission-based sales agents.",
-   "form": "10-K",
-   "date": "2025-12-29",
-   "accession": "0001493152-25-029443",
-   "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225029443/form10-k.htm"
-  }
- ],
  "cik:0001577526": [
   {
    "kind": "contract",
@@ -2223,19 +1691,6 @@
    "date": "2024-12-13",
    "accession": "0001171843-24-006946",
    "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184324006946/edsa20240930_10k.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 5000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "We have the right to require the Series A-1 Purchaser to purchase additional Series A-1 Preferred Shares and Warrants (up to an aggregate investment of $5.0 million)\u037e provided however, no more than an aggregate of $2.0 million of Series A-1 Preferred Shares and Warrants may be issued and sold pursuant to the Series A-1 Purchase Agreement without shareholder approval in accordance with applicable Canadian securities laws.\n45\nIn October 2023, we entered into the 2023 SIF Agreement with the Canadian Government\u2019s SIF.",
-   "form": "10-K",
-   "date": "2025-12-12",
-   "accession": "0001171843-25-007914",
-   "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184325007914/edsa20250930_10k.htm"
   }
  ],
  "cik:0001005731": [
@@ -2296,36 +1751,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1680873/000168087325000006/hffg-20241231.htm"
   }
  ],
- "cik:0001377936": [
-  {
-   "kind": "contract",
-   "value_usd": 25000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Pursuant to the terms of the Notes Purchase Agreement, upon\nthe mutual agreement of the Company and the Purchaser, the Company may issue additional Notes for sale in one or more subsequent private\nofferings by July 10, 2026, in an aggregate amount of up to $25.0 million, resulting in a total maximum issuance of $50.0 million.",
-   "form": "10-K",
-   "date": "2026-05-05",
-   "accession": "0001213900-26-052176",
-   "url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026052176/ea0283348-10k_saratoga.htm"
-  }
- ],
- "cik:0001747079": [
-  {
-   "kind": "contract",
-   "value_usd": 4000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Bally\u2019s Chicago - In connection with the host community agreement with the City of Chicago to develop, Bally\u2019s Chicago \n Operating Company, LLC (the \u201cDeveloper\u201d), a majority owned subsidiary of the Company, has committed to develop a \n destination casino resort, to be named Bally\u2019s Chicago, in downtown Chicago, Illinois and pay an annual fixed host community \n impact fees of $4.0 million.",
-   "form": "10-K",
-   "date": "2026-03-23",
-   "accession": "0001747079-26-000019",
-   "url": "https://www.sec.gov/Archives/edgar/data/1747079/000174707926000019/baly-20251231.htm"
-  }
- ],
  "cik:0000924383": [
   {
    "kind": "order",
@@ -2380,32 +1805,6 @@
    "date": "2026-02-27",
    "accession": "0000354707-26-000008",
    "url": "https://www.sec.gov/Archives/edgar/data/354707/000035470726000008/he-20251231.htm"
-  },
-  {
-   "kind": "order",
-   "value_usd": 7600000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "For 2025, HEI consolidated and Electric utility adjustments amount to $7.6 million of which, $4.5 million were deferred to a regulatory asset, and are reported on the line \u201cDeferral treatment approved by the PUC.\u201d \n 2 Related to the PUC\u2019s order, received on December 27, 2023, approving deferred accounting treatment for the Utilities\u2019 incremental non-labor expenses related to the August 2023 Maui windstorm and wildfires incurred through December 31, 2024.",
-   "form": "10-K",
-   "date": "2026-02-27",
-   "accession": "0000354707-26-000008",
-   "url": "https://www.sec.gov/Archives/edgar/data/354707/000035470726000008/he-20251231.htm"
-  },
-  {
-   "kind": "order",
-   "value_usd": 3700000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "To improve the timing and certainty of cost recovery, the Utilities have received approval of various recovery mechanisms, including an ECRC (which includes a PUC-ordered 98%/2% risk-sharing split between customers and the Utilities for fossil fuel price variations from baseline prices, with a current annual aggregate exposure cap of +/- $3.7 million), a PPAC, and pension and OPEB tracking mechanisms, as well as a decoupling mechanism, an exceptional project recovery mechanism (EPRM) (formerly Major Project Interim Recovery (MPIR) adjustment mechanism), and a Renewable Energy Infrastructure Program surcharge.",
-   "form": "10-K",
-   "date": "2026-02-27",
-   "accession": "0000354707-26-000008",
-   "url": "https://www.sec.gov/Archives/edgar/data/354707/000035470726000008/he-20251231.htm"
   }
  ],
  "cik:0000101538": [
@@ -2423,36 +1822,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm"
   }
  ],
- "cik:0000792987": [
-  {
-   "kind": "contract",
-   "value_usd": 6600000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "As of December 31, 2024, the Company had contract assets of $ 6.6 million and contract liabilities, excluding customer deposits, of $ 5.8 million, of which $ 1.3 million was deferred revenue related to extended warranties.",
-   "form": "10-K",
-   "date": "2026-02-25",
-   "accession": "0000792987-26-000011",
-   "url": "https://www.sec.gov/Archives/edgar/data/792987/000079298726000011/aste-20251231.htm"
-  }
- ],
- "cik:0001370416": [
-  {
-   "kind": "contract",
-   "value_usd": 16300000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The decrease was primarily driven by the end of the transitional service agreement between Westport and Cespira to provide inventory and contract manufacturing in Q2 2025 in our Heavy-Duty OEM segment, resulting in a decrease $16.3 million compared to prior year.",
-   "form": "20-F",
-   "date": "2026-04-23",
-   "accession": "0001370416-26-000005",
-   "url": "https://www.sec.gov/Archives/edgar/data/1370416/000137041626000005/wprt-20251231.htm"
-  }
- ],
  "cik:0001201792": [
   {
    "kind": "order",
@@ -2466,21 +1835,6 @@
    "date": "2026-03-12",
    "accession": "0001201792-26-000004",
    "url": "https://www.sec.gov/Archives/edgar/data/1201792/000120179226000004/apei-20251231.htm"
-  }
- ],
- "cik:0002052568": [
-  {
-   "kind": "contract",
-   "value_usd": 7400000.0,
-   "counterparty": "a developer in exchange for discounted fees",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Additionally, 2023 gross profit benefited from $7.4 million in revenue related to one-time amendments to several contracts with a developer in exchange for discounted fees.",
-   "form": "10-K",
-   "date": "2026-03-30",
-   "accession": "0002052568-26-000008",
-   "url": "https://www.sec.gov/Archives/edgar/data/2052568/000205256826000008/lgn-20251231.htm"
   }
  ],
  "cik:0000827099": [
@@ -2501,19 +1855,6 @@
  "cik:0001981599": [
   {
    "kind": "contract",
-   "value_usd": 131900000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "As of December 28, 2025 and December 29, 2024, one Non-Union Electric segment customer had a combined accounts receivable and contract asset balance above 10% of the consolidated accounts receivable and contract assets balance, which was $ 131.9 million and $ 52.5 million, respectively, or approximately 19 % and 10 %, respectively, of the consolidated balance of these accounts.",
-   "form": "10-K",
-   "date": "2026-02-26",
-   "accession": "0001981599-26-000020",
-   "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000020/ctri-20251228.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 26500000.0,
    "counterparty": "not named",
    "named": [],
@@ -2524,6 +1865,34 @@
    "date": "2026-02-26",
    "accession": "0001981599-26-000020",
    "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000020/ctri-20251228.htm"
+  }
+ ],
+ "cik:0000914122": [
+  {
+   "kind": "contract",
+   "value_usd": 40700000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Nevertheless, the Company has settled approximately $ 40.7 million as of January 31, 2026 , with a remaining balance due in the amount of $ 1.2 million, all of which pertains to retention clauses within the agreements with the Company's customer, and which become payable by the customer when this project is fully tested and commissioned.",
+   "form": "10-K",
+   "date": "2026-04-16",
+   "accession": "0001437749-26-012499",
+   "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926012499/ppih20260131_10k.htm"
+  },
+  {
+   "kind": "contract",
+   "value_usd": 40100000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Nevertheless, the Company has settled approximately $ 40.1 million as of January 31, 2025 , with a remaining balance due in the amount of $ 1.8 million, all of which pertains to retention clauses within the agreements with the Company's customer, and which become payable by the customer when this project is fully tested and commissioned.",
+   "form": "10-K 10-K",
+   "date": "2025-05-01",
+   "accession": "0001437749-25-014095",
+   "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774925014095/ppih20250131_10k.htm"
   }
  ],
  "cik:0001897087": [
@@ -2630,19 +1999,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 63300000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Results of Operations \n 2025 Compared to 2024 \n Net Income \n Net income increased $63.3 million primarily due to higher retail electric price, higher volume/weather, higher other income, a return on construction work in progress for certain utility plant investments in 2025, and $10.2 million of liquidated damages, net of customer sharing, recognized in 2025 resulting from a counterparty\u2019s termination of a purchased power agreement .",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 47000000.0,
    "counterparty": "ETR",
    "named": [
@@ -2651,21 +2007,6 @@
    "term_years": null,
    "mw": null,
    "passage": "The increase was partially offset by: \n \u2022 contract costs of $47 million in 2024 related to operational performance, customer service, and organizational health initiatives; \n \u2022 a $15 million gain resulting from the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025, which included the derecognition of $7 million of goodwill attributed to the businesses sold; and \n \u2022 a decrease of $11 million in gas operation expenses resulting from the absence of expenses following the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025.",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 18000000.0,
-   "counterparty": "ETR",
-   "named": [
-    "ETR"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "The settlement provided that System Energy would provide a black box refund of $ 18 million (inclusive of interest), plus additional refund amounts with interest to be calculated for certain issues to be distributed to Entergy Arkansas, Entergy Louisiana, and Entergy New Orleans as the Utility operating companies other than Entergy Mississippi purchasing under the Unit Power Sales Agreement.",
    "form": "10-K",
    "date": "2026-02-19",
    "accession": "0000065984-26-000174",
@@ -2832,19 +2173,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 63300000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Results of Operations \n 2025 Compared to 2024 \n Net Income \n Net income increased $63.3 million primarily due to higher retail electric price, higher volume/weather, higher other income, a return on construction work in progress for certain utility plant investments in 2025, and $10.2 million of liquidated damages, net of customer sharing, recognized in 2025 resulting from a counterparty\u2019s termination of a purchased power agreement .",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 47000000.0,
    "counterparty": "ETR",
    "named": [
@@ -2853,21 +2181,6 @@
    "term_years": null,
    "mw": null,
    "passage": "The increase was partially offset by: \n \u2022 contract costs of $47 million in 2024 related to operational performance, customer service, and organizational health initiatives; \n \u2022 a $15 million gain resulting from the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025, which included the derecognition of $7 million of goodwill attributed to the businesses sold; and \n \u2022 a decrease of $11 million in gas operation expenses resulting from the absence of expenses following the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025.",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 18000000.0,
-   "counterparty": "ETR",
-   "named": [
-    "ETR"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "The settlement provided that System Energy would provide a black box refund of $ 18 million (inclusive of interest), plus additional refund amounts with interest to be calculated for certain issues to be distributed to Entergy Arkansas, Entergy Louisiana, and Entergy New Orleans as the Utility operating companies other than Entergy Mississippi purchasing under the Unit Power Sales Agreement.",
    "form": "10-K",
    "date": "2026-02-19",
    "accession": "0000065984-26-000174",
@@ -3034,19 +2347,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 63300000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Results of Operations \n 2025 Compared to 2024 \n Net Income \n Net income increased $63.3 million primarily due to higher retail electric price, higher volume/weather, higher other income, a return on construction work in progress for certain utility plant investments in 2025, and $10.2 million of liquidated damages, net of customer sharing, recognized in 2025 resulting from a counterparty\u2019s termination of a purchased power agreement .",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 47000000.0,
    "counterparty": "ETR",
    "named": [
@@ -3055,21 +2355,6 @@
    "term_years": null,
    "mw": null,
    "passage": "The increase was partially offset by: \n \u2022 contract costs of $47 million in 2024 related to operational performance, customer service, and organizational health initiatives; \n \u2022 a $15 million gain resulting from the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025, which included the derecognition of $7 million of goodwill attributed to the businesses sold; and \n \u2022 a decrease of $11 million in gas operation expenses resulting from the absence of expenses following the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025.",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 18000000.0,
-   "counterparty": "ETR",
-   "named": [
-    "ETR"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "The settlement provided that System Energy would provide a black box refund of $ 18 million (inclusive of interest), plus additional refund amounts with interest to be calculated for certain issues to be distributed to Entergy Arkansas, Entergy Louisiana, and Entergy New Orleans as the Utility operating companies other than Entergy Mississippi purchasing under the Unit Power Sales Agreement.",
    "form": "10-K",
    "date": "2026-02-19",
    "accession": "0000065984-26-000174",
@@ -3236,19 +2521,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 63300000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Results of Operations \n 2025 Compared to 2024 \n Net Income \n Net income increased $63.3 million primarily due to higher retail electric price, higher volume/weather, higher other income, a return on construction work in progress for certain utility plant investments in 2025, and $10.2 million of liquidated damages, net of customer sharing, recognized in 2025 resulting from a counterparty\u2019s termination of a purchased power agreement .",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 47000000.0,
    "counterparty": "ETR",
    "named": [
@@ -3257,21 +2529,6 @@
    "term_years": null,
    "mw": null,
    "passage": "The increase was partially offset by: \n \u2022 contract costs of $47 million in 2024 related to operational performance, customer service, and organizational health initiatives; \n \u2022 a $15 million gain resulting from the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025, which included the derecognition of $7 million of goodwill attributed to the businesses sold; and \n \u2022 a decrease of $11 million in gas operation expenses resulting from the absence of expenses following the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025.",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 18000000.0,
-   "counterparty": "ETR",
-   "named": [
-    "ETR"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "The settlement provided that System Energy would provide a black box refund of $ 18 million (inclusive of interest), plus additional refund amounts with interest to be calculated for certain issues to be distributed to Entergy Arkansas, Entergy Louisiana, and Entergy New Orleans as the Utility operating companies other than Entergy Mississippi purchasing under the Unit Power Sales Agreement.",
    "form": "10-K",
    "date": "2026-02-19",
    "accession": "0000065984-26-000174",
@@ -3438,19 +2695,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 63300000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Results of Operations \n 2025 Compared to 2024 \n Net Income \n Net income increased $63.3 million primarily due to higher retail electric price, higher volume/weather, higher other income, a return on construction work in progress for certain utility plant investments in 2025, and $10.2 million of liquidated damages, net of customer sharing, recognized in 2025 resulting from a counterparty\u2019s termination of a purchased power agreement .",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 47000000.0,
    "counterparty": "ETR",
    "named": [
@@ -3459,21 +2703,6 @@
    "term_years": null,
    "mw": null,
    "passage": "The increase was partially offset by: \n \u2022 contract costs of $47 million in 2024 related to operational performance, customer service, and organizational health initiatives; \n \u2022 a $15 million gain resulting from the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025, which included the derecognition of $7 million of goodwill attributed to the businesses sold; and \n \u2022 a decrease of $11 million in gas operation expenses resulting from the absence of expenses following the sale of the Entergy Louisiana and Entergy New Orleans natural gas distribution businesses on July 1, 2025.",
-   "form": "10-K",
-   "date": "2026-02-19",
-   "accession": "0000065984-26-000174",
-   "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 18000000.0,
-   "counterparty": "ETR",
-   "named": [
-    "ETR"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "The settlement provided that System Energy would provide a black box refund of $ 18 million (inclusive of interest), plus additional refund amounts with interest to be calculated for certain issues to be distributed to Entergy Arkansas, Entergy Louisiana, and Entergy New Orleans as the Utility operating companies other than Entergy Mississippi purchasing under the Unit Power Sales Agreement.",
    "form": "10-K",
    "date": "2026-02-19",
    "accession": "0000065984-26-000174",
@@ -3610,38 +2839,12 @@
   },
   {
    "kind": "order",
-   "value_usd": 636000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The following items contributed to the increase: \n \u2022 A $636 million increase resulting from higher customer collections primarily from higher electric and natural gas sales volumes due to warmer July temperatures and colder winter temperatures in 2025, increased base rates at Ameren Missouri effective June 1, 2025, pursuant to the April 2025 MoPSC electric rate order, and at Ameren Illinois, electric distribution and transmission base rate increases and higher customer collections under cost recovery mechanisms.",
-   "form": "10-K",
-   "date": "2026-02-18",
-   "accession": "0001002910-26-000009",
-   "url": "https://www.sec.gov/Archives/edgar/data/18654/000100291026000009/aee-20251231.htm"
-  },
-  {
-   "kind": "order",
    "value_usd": 249000000.0,
    "counterparty": "not named",
    "named": [],
    "term_years": null,
    "mw": null,
    "passage": "\u2022 Higher electric base rates, excluding the change in base rates for the MEEIA customer energy-efficiency programs and the RESRAM, resulting from the April 2025 MoPSC electric rate order effective June 1, 2025, increased revenues an estimated $249 million .",
-   "form": "10-K",
-   "date": "2026-02-18",
-   "accession": "0001002910-26-000009",
-   "url": "https://www.sec.gov/Archives/edgar/data/18654/000100291026000009/aee-20251231.htm"
-  },
-  {
-   "kind": "order",
-   "value_usd": 218000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "\u2022 A $218 million increase resulting from higher customer collections primarily from higher electric sales volumes due to warmer July temperatures and colder winter temperatures in 2025 and increased base rates effective June 1, 2025, pursuant to the April 2025 MoPSC electric rate order, partially offset by lower customer collections under cost recovery mechanisms.",
    "form": "10-K",
    "date": "2026-02-18",
    "accession": "0001002910-26-000009",
@@ -3661,7 +2864,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/18654/000100291026000009/aee-20251231.htm"
   },
   {
-   "kind": "order",
+   "kind": "contract",
    "value_usd": 7000000.0,
    "counterparty": "not named",
    "named": [],
@@ -3715,7 +2918,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993325000102/nacco-20250930.htm"
   },
   {
-   "kind": "contract",
+   "kind": "ceiling",
    "value_usd": 6000000.0,
    "counterparty": "not named",
    "named": [],
@@ -3739,64 +2942,6 @@
    "date": "2025-08-06",
    "accession": "0000789933-25-000041",
    "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993325000041/nacco-20250630.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 3500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "In prior years, the customer received a $ 3.5 million advance from Sawtooth, which is included in the long-term contract asset.",
-   "form": "10-Q 10-Q",
-   "date": "2025-08-06",
-   "accession": "0000789933-25-000041",
-   "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993325000041/nacco-20250630.htm"
-  }
- ],
- "cik:0001533232": [
-  {
-   "kind": "contract",
-   "value_usd": 1500000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": "2.3 GW",
-   "passage": "Page 68 \n In connection with the sale of a 2.3 GW portfolio of operating utility-scale renewable power projects in the U.S., Brookfield intends to enter into a Framework Agreement with a privately held renewable energy company for potential future sales of renewable assets from Brookfield-managed portfolio companies in the U.S. and Canada representing up to $1.5 billion of equity capital.",
-   "form": "20-F",
-   "date": "2026-02-27",
-   "accession": "0001533232-26-000011",
-   "url": "https://www.sec.gov/Archives/edgar/data/1533232/000153323226000011/bep-20251231.htm"
-  }
- ],
- "cik:0001918080": [
-  {
-   "kind": "contract",
-   "value_usd": 5600000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The Company provided services primarily through contracts with the U.S. federal government, including federal projects, environmental remediation support, consulting services, and technology development grants related to nuclear waste disposal, representing approximately $ 5.6 million, or 91 %, of our total revenue in 2025, as compared to $ 6.5 million, or 92 %, of our total revenue during 2024.",
-   "form": "10-K",
-   "date": "2026-03-30",
-   "accession": "0001918080-26-000004",
-   "url": "https://www.sec.gov/Archives/edgar/data/1918080/000191808026000004/din-20251231.htm"
-  }
- ],
- "cik:0001001807": [
-  {
-   "kind": "colocation / lease",
-   "value_usd": 853000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "This increase was primarily driven by the revenue growth of online game, colocation IDC (Internet Data Center), and Application Service Provider (ASP) service; and \n\u25cf\n An increase in internet, data communication, and information technology services by Rp113 billion, or 0.8%, from Rp14,104 billion in 2024 to Rp14,217 billion (US$853 million) in 2025, primarily driven by the revenue growth of HSI, Wi-Fi, internet, managed service from the B2B ICT segment, and IP transit from B2B Infra segment. \n f.",
-   "form": "20-F",
-   "date": "2026-05-15",
-   "accession": "0001104659-26-062051",
-   "url": "https://www.sec.gov/Archives/edgar/data/1001807/000110465926062051/tmb-20251231x20f.htm"
   }
  ],
  "cik:0001883984": [
@@ -3874,21 +3019,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1582961/000158296126000019/docn-20251231.htm"
   }
  ],
- "cik:0002109869": [
-  {
-   "kind": "contract",
-   "value_usd": 4600000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "This outflow was significantly offset by non-cash adjustments and favorable changes in working capital, including: (i) a change in the fair value of the simple agreements for future equity of $4.6 million; (ii) a decrease in other receivables of $1.7 million due to the offset of investment funds held by an employee against supplier payments made on our behalf; (iii) an increase in refundable deposits payable of $1.2 million, primarily due to higher customer deposits resulting from business expansion; and (iv) an increase in contract liabilities of $0.3 million, mainly driven by an increase in both the customer base and the average revenue per customer resulting from business expansion.",
-   "form": "10-K",
-   "date": "2026-09-28",
-   "accession": "0001829126-26-010462",
-   "url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626010462/exascalelabs_10k.htm"
-  }
- ],
  "cik:0001956955": [
   {
    "kind": "order",
@@ -3934,49 +3064,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1590496/000121390024076149/ea0211024-10ka1_aerkomm.htm"
   }
  ],
- "cik:0001377789": [
-  {
-   "kind": "contract",
-   "value_usd": 4900000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "In addition, the Company had purchase obligations of approximately $ 4.9 million associated with software as a service and software maintenance support. \n 84 \n Financial Guarantees and Commercial Commitments \n Guarantees issued by banks, insurance companies, or other financial institutions are contingent commitments issued to guarantee performance under borrowing arrangements, such as bank overdraft facilities, tax and customs obligations, and similar transactions, or to ensure performance under customer or vendor contracts.",
-   "form": "10-K 10-K",
-   "date": "2025-09-10",
-   "accession": "0001377789-25-000068",
-   "url": "https://www.sec.gov/Archives/edgar/data/1377789/000137778925000068/avnw-20250627.htm"
-  }
- ],
- "cik:0000720500": [
-  {
-   "kind": "order",
-   "value_usd": 20500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Fiscal 2026 Second Quarter Financial and Operational Results: \n \u2022 \n Net revenue of $20.5 million \n \u2022 \n Cash of $24.4 million \n \u2022 \n Cash provided by operations of $2.1 million \n \u2022 \n GAAP net income of $1.2 million \n \u2022 \n Non-GAAP net income of $1.5 million (1) \n \u2022 \n Adjusted EBITDA $2.5 million (1) \n \u2022 \n Customer orders of $21.1 million \n \u2022 \n Backlog of $22.3 million \n (1) See GAAP to non-GAAP and EBITDA and Adjusted EBITDA reconciliation in schedules following this release.",
-   "form": "8-K EX-99.1",
-   "date": "2026-05-07",
-   "accession": "0001193125-26-211838",
-   "url": "https://www.sec.gov/Archives/edgar/data/720500/000119312526211838/asys-ex99_1.htm"
-  },
-  {
-   "kind": "order",
-   "value_usd": 19000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Fiscal 2026 First Quarter Financial and Operational Results: \n \u2022 \n Net revenue of $19.0 million \n \u2022 \n Cash of $22.1 million \n \u2022 \n Cash provided by operations of $4.1 million \n \u2022 \n GAAP net income of $0.1 million \n \u2022 \n Non-GAAP net income of $0.4 million (1) \n \u2022 \n Adjusted EBITDA $1.4 million (1) \n \u2022 \n Customer orders of $20.7 million \n \u2022 \n Backlog of $21.6 million \n (1) See GAAP to non-GAAP and EBITDA and Adjusted EBITDA reconciliation in schedules following this release.",
-   "form": "8-K EX-99.1",
-   "date": "2026-02-05",
-   "accession": "0001193125-26-039351",
-   "url": "https://www.sec.gov/Archives/edgar/data/720500/000119312526039351/asys-ex99_1.htm"
-  }
- ],
  "cik:0001687187": [
   {
    "kind": "award",
@@ -4005,21 +3092,6 @@
    "date": "2025-03-13",
    "accession": "0001040161-25-000010",
    "url": "https://www.sec.gov/Archives/edgar/data/1040161/000104016125000010/pxlw-20241231.htm"
-  }
- ],
- "cik:0001125345": [
-  {
-   "kind": "contract",
-   "value_usd": 40000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "In November 2024, we sold global rights to MARGENZA to TerSera Therapeutics, LLC (TerSera) for an upfront payment of $40.0 million; \n \u2022 contract manufacturing revenue which is earned from providing development and manufacturing services to third parties and manufacturing their drug substance; and \n \u2022 government agreements revenue which reflects amounts earned through grants and/or contracts with the U.S. government and other research institutions on behalf of the U.S. government, primarily with respect to research and development activities related to infectious disease product candidates.",
-   "form": "10-K 10-K",
-   "date": "2025-03-20",
-   "accession": "0001125345-25-000042",
-   "url": "https://www.sec.gov/Archives/edgar/data/1125345/000112534525000042/mgnx-20241231.htm"
   }
  ],
  "cik:0001119769": [
@@ -4065,6 +3137,34 @@
    "url": "https://www.sec.gov/Archives/edgar/data/890394/000101376225004082/ea0235180-10k_perasoinc.htm"
   }
  ],
+ "cik:0001022652": [
+  {
+   "kind": "contract",
+   "value_usd": 15000000.0,
+   "counterparty": "a customer in connection with a two-year service c",
+   "named": [],
+   "term_years": 2,
+   "mw": null,
+   "passage": "In April 2024, the Company received a $15.0 million upfront payment from a customer in connection with a two-year service contract.",
+   "form": "10-K 10-K",
+   "date": "2025-02-20",
+   "accession": "0001022652-25-000005",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022652/000102265225000005/insg-20241231.htm"
+  },
+  {
+   "kind": "contract",
+   "value_usd": 12800000.0,
+   "counterparty": "a major customer that commenced in April 2024",
+   "named": [],
+   "term_years": 2,
+   "mw": null,
+   "passage": "The $12.8 million increase in Services and other revenues is primarily due to increased Inseego Subscribe revenues related to the terms of a two-year service contract renewal with a major customer that commenced in April 2024.",
+   "form": "10-K 10-K",
+   "date": "2025-02-20",
+   "accession": "0001022652-25-000005",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022652/000102265225000005/insg-20241231.htm"
+  }
+ ],
  "cik:0001819142": [
   {
    "kind": "backlog",
@@ -4091,21 +3191,6 @@
    "date": "2025-02-28",
    "accession": "0001819142-25-000017",
    "url": "https://www.sec.gov/Archives/edgar/data/1819142/000181914225000017/ses-20241231x10k.htm"
-  }
- ],
- "cik:0001777393": [
-  {
-   "kind": "contract",
-   "value_usd": 11000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Restricted cash relates to cash deposits restricted under letters of credit issued in support of customer and contract manufacturer agreements and, as of October 31, 2026, $ 11.0 million deposited into an escrow account in connection with the proposed settlement of the securities class action described in Note 7, Commitments and Contingencies. \n 13 \n ChargePoint Holdings, Inc.",
-   "form": "10-Q 10-Q",
-   "date": "2026-12-03",
-   "accession": "0001628280-26-077173",
-   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm"
   }
  ],
  "cik:0001855474": [
@@ -4166,91 +3251,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/910638/000091063824000030/ddd-20231231.htm"
   }
  ],
- "cik:0000353184": [
-  {
-   "kind": "contract",
-   "value_usd": 124900000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "An asset-light, predictable business. * See Adjusted EBITDA reconciliation on slide 16 Twelve-month period ended 3/31 FY26 FY25 Revenue 128.7M$ 124.9M$ Adjusted EBITDA* 6.9M$ 6.8M$ \n Ground Support Equipment 23 SEGMENT 3 \u25a0 We manufacture deicing equipment, scissor lift trucks, and other ground support equipment. \u25a0 Sole-source deicer supplier to the US Air Force for 20+ years. \u25a0 Highly efficient light manufacturing facility. \u25a0 The segment is comprised of Global Ground Support LLC. \u25a0 Air T Company since 1998. \u25a0 Revenue growth reflected new and expanded deicing contracts and catering equipment sales.",
-   "form": "8-K EX-99.1",
-   "date": "2026-06-29",
-   "accession": "0000353184-26-000058",
-   "url": "https://www.sec.gov/Archives/edgar/data/353184/000035318426000058/a2026-03x31airtinvestorp.htm"
-  }
- ],
- "cik:0001826681": [
-  {
-   "kind": "award",
-   "value_usd": 24000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Backlog and Contracted Demand \n As of June 30, 2026, backlog was approximately $24.0 million, up from $17.3 million as of March 31, 2026, reflecting approximately $12.5 million in new customer programs and contract awards secured across the Company\u2019s operations during the quarter, net of revenue recognized.",
-   "form": "8-K EX-99.1",
-   "date": "2026-07-08",
-   "accession": "0001193125-26-297985",
-   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526297985/pdyn-ex99_1.htm"
-  },
-  {
-   "kind": "order",
-   "value_usd": 13000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Contracted Demand Supports Revenue Visibility \n As of December 31, 2025, Palladyne reported backlog of more than $13.0 million, representing the total value of signed and fully funded or committed customer contracts and purchase orders.",
-   "form": "8-K EX-99.1",
-   "date": "2026-01-13",
-   "accession": "0001193125-26-011108",
-   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526011108/pdyn-ex99_1.htm"
-  },
-  {
-   "kind": "backlog",
-   "value_usd": 10000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Backlog, which is primarily acquisition related, increased from approximately $10.0 million in mid-November 2025, when the Company announced its acquisitions, reflecting additional customer programs secured during the fourth quarter.",
-   "form": "8-K EX-99.1",
-   "date": "2026-01-13",
-   "accession": "0001193125-26-011108",
-   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526011108/pdyn-ex99_1.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 6100000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The increase was primarily due to new product development contracts that started during the second quarter of 2026, partially offset by contracts that were completed during the prior year and funding delays during the first quarter of 2026 due to the government delays and shutdowns. \n 31 \n Engineering Services Revenue \n Engineering services revenue was $6.1 million for the nine months ended September 30, 2026.",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-10",
-   "accession": "0001193125-26-454426",
-   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm"
-  },
-  {
-   "kind": "order",
-   "value_usd": 2600000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Army contracts under the Disruptive Applications Broad Agency Announcement to operationally validate SwarmOS and Gremlin-X with 4th Infantry Division warfighters; \n \u2022 \n Secured $2.6 million in orders for BRAIN flight computers from a defense prime, including a $2.3 million contract supporting a low-cost kinetic counter-UAS interceptor; \n \u2022 \n Commenced previously announced $4.2 million Air Force Research Laboratory HANGTIME contract, integrating satellites into a coordinated sensor network for the first time; \n \u2022 \n Received a $2.9 million U.S.",
-   "form": "8-K EX-99.1",
-   "date": "2026-08-06",
-   "accession": "0001193125-26-336621",
-   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526336621/pdyn-ex99_1.htm"
-  }
- ],
  "cik:0001615165": [
   {
-   "kind": "order",
+   "kind": "contract",
    "value_usd": 20000000.0,
    "counterparty": "not named",
    "named": [],
@@ -4292,19 +3295,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 356000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Most recently on October 1, 2026, Sharon AI announced\n it entered into a $ 356,000 thousand GPU-backed SPV debt facility which is secured over relevant\n assets owned by certain SPVs, including the GPUs and the rights under the customer contracts.",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-16",
-   "accession": "0001493152-26-052382",
-   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 15000000.0,
    "counterparty": "not named",
    "named": [],
@@ -4315,36 +3305,6 @@
    "date": "2026-11-16",
    "accession": "0001493152-26-052382",
    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/ex99-1.htm"
-  }
- ],
- "cik:0002063196": [
-  {
-   "kind": "contract",
-   "value_usd": 88700000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The following table summarizes the disaggregation of revenue by geographic area, based on the shipping address of the end customer for contracts through channel partners and direct customers (in thousands): \n Three Months Ended April 30, \n 2026 \n 2025 \n Americas \n $ \n 112,120 \n $ \n 88,090 \n Asia Pacific and Japan (\"APJ\") \n 37,046 \n 29,717 \n Europe, the Middle East, and Africa (\"EMEA\") \n 52,426 \n 39,929 \n Total revenue \n $ \n 201,592 \n $ \n 157,736 \n Reve nue from the United States, which was included within the Americas region in the table above, was $ 88.7 million and $ 70.3 million during the three months ended April 30, 2026 and 2025, respectively.",
-   "form": "10-Q 10-Q",
-   "date": "2026-06-03",
-   "accession": "0001193125-26-255732",
-   "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526255732/ck0002063196-20260430.htm"
-  }
- ],
- "cik:0001964979": [
-  {
-   "kind": "contract",
-   "value_usd": 2000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Pursuant to the Backstop Agreement, each Backstop Purchaser agreed that to the extent any HVL Bridge Notes remain outstanding prior to the consummation of the Business Combination, such Backstop Purchaser would, at the closing of the Business Combination, purchase up to $ 2.0 million of the HVL Bridge Notes from HVL in exchange for shares of Allurion Common Stock (the \u201cBase PubCo Shares\u201d, \u201cBackstop Shares\u201d and \u201cConditional Additional PubCo Shares\u201d).",
-   "form": "10-K/A 10-K/A",
-   "date": "2025-08-19",
-   "accession": "0000950170-25-110133",
-   "url": "https://www.sec.gov/Archives/edgar/data/1964979/000095017025110133/alur-20241231.htm"
   }
  ],
  "cik:0001396536": [
@@ -4373,19 +3333,6 @@
    "date": "2026-11-17",
    "accession": "0001079973-26-001549",
    "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001549/ex99x1.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 176000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The GPU-as-a-Service (\u201cGPUaaS\u201d)\ncontract is expected to generate approximately $176M in revenue over a 36-month term, an initial $18M customer pre-payment, projected\ngross margins exceeding 80% and expected annual EBITDA of approximately $40 million.",
-   "form": "8-K EX-99.1",
-   "date": "2026-03-17",
-   "accession": "0001079973-26-000317",
-   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000317/duot_ex99z1.htm"
   },
   {
    "kind": "backlog",
@@ -4430,21 +3377,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 65000000.0,
-   "counterparty": "NVDA",
-   "named": [
-    "NVDA"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "First\nQuarter 2026 and Recent Operational Highlights \n \u2022 \n Completed\n a $65 million capital raise in March 2026, significantly strengthening the Company\u2019s\n balance sheet and providing capital to fund GPU-as-a-Service (\u201cGPUaaS\u201d) business\n model and accelerate deployment of its Edge Data Center (\u201cEDC\u201d) platform \n \u2022 \n Secured\n $176 million GPUaaS contract in March 2026 with Hydra Host to deploy a high-density NVIDIA\n B300 GPU cluster for a leading global technology company.",
-   "form": "8-K EX-99.1",
-   "date": "2026-05-19",
-   "accession": "0001079973-26-000696",
-   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000696/ex99x1.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 55000000.0,
    "counterparty": "a hyperscale anchor customer",
    "named": [],
@@ -4484,19 +3416,6 @@
   },
   {
    "kind": "contract",
-   "value_usd": 18800000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The improvement\nwas driven primarily by collections of related-party receivables, growth in Technology Solutions customer prepayments and contract liabilities,\nand the $18.8 million deposit received from the GPU-as-a-Service end customer in May 2026.",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-16",
-   "accession": "0001079973-26-001535",
-   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm"
-  },
-  {
-   "kind": "contract",
    "value_usd": 15000000.0,
    "counterparty": "not named",
    "named": [],
@@ -4507,32 +3426,6 @@
    "date": "2026-05-19",
    "accession": "0001079973-26-000696",
    "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000696/ex99x1.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 10000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "An additional amount of approximately $ 10.0 million was withheld in connection with the Company's pro rata portion of any indemnity\nand other similar obligations that may be owed to the purchaser under the asset purchase agreement and is recorded as a holdback receivable\n\u2013 related parties on the accompanying consolidated balance sheet.",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-16",
-   "accession": "0001079973-26-001535",
-   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 5000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Notably, an energy customer prepaid $5 million for services to be provided throughout the year, contributing to the increase in contract\nliabilities and improving short-term cash flow.",
-   "form": "10-K 10-K",
-   "date": "2025-03-31",
-   "accession": "0001079973-25-000555",
-   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997325000555/duos_10k-123124.htm"
   },
   {
    "kind": "contract",
@@ -4589,21 +3482,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1013880/000110465926124608/ttec-20260930x10q.htm"
   }
  ],
- "cik:0001787400": [
-  {
-   "kind": "colocation / lease",
-   "value_usd": 4400000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "In June 2023, the Company entered into an amendment to utilize the additional tenant improvement allowance of $ 4.4 million and under this amendment the Company is required to repay the tenant improvement costs in equal monthly payments at an annual rate of 8.5 % over the remainder of the lease term starting in July 2023. \n 11 \n Vivarium Lease Agreement \n In October 2025, the Company entered into a lease modification agreement for dedicated space in a vivarium in South San Francisco, California, with an expiration date of December 31, 2028 .",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-05",
-   "accession": "0001787400-26-000021",
-   "url": "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm"
-  }
- ],
  "cik:0001809519": [
   {
    "kind": "contract",
@@ -4620,19 +3498,6 @@
   }
  ],
  "cik:0000092103": [
-  {
-   "kind": "contract",
-   "value_usd": 1219000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The higher outflow in 2023 was also due to payments of power purchase contracts that had high gas prices from December 2022, as well as an increase in customer receivables due to various customer protection programs in place. \n 23 \n Table o f Content s \n Net cash provided by regulatory assets and liabilities, including changes in net over or undercollections recorded in balancing accounts, was $1,219 million and $576 million in 2024 and 2023, respectively.",
-   "form": "10-K 10-K",
-   "date": "2025-02-27",
-   "accession": "0000827052-25-000022",
-   "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705225000022/eix-20241231.htm"
-  },
   {
    "kind": "contract",
    "value_usd": 702000000.0,
@@ -4673,26 +3538,13 @@
    "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705225000022/eix-20241231.htm"
   },
   {
-   "kind": "order",
+   "kind": "ceiling",
    "value_usd": 8000000.0,
    "counterparty": "not named",
    "named": [],
    "term_years": null,
    "mw": null,
    "passage": "Additionally, the CPUC has delegated to its staff the authority to issue citations to electric utilities, which can impose fines of up to $100,000 per violation per day (capped at a maximum of $8 million), pursuant to the CPUC's jurisdiction for violations of safety rules found in statutes, regulations, and the CPUC's General Orders.",
-   "form": "10-K 10-K",
-   "date": "2025-02-27",
-   "accession": "0000827052-25-000022",
-   "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705225000022/eix-20241231.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 4000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "\u2022 Expected wildfire claims of $4 million ($3 million after-tax) insured by EIS recorded in 2024 and net earnings of $42 million ($33 million after-tax) recorded in 2023, related to customer revenues for an EIS insurance contract offset by expected wildfire claims insured by EIS.",
    "form": "10-K 10-K",
    "date": "2025-02-27",
    "accession": "0000827052-25-000022",
@@ -4738,88 +3590,6 @@
    "date": "2026-03-16",
    "accession": "0001084991-26-000017",
    "url": "https://www.sec.gov/Archives/edgar/data/1084991/000108499126000017/a20254qearningsreleaseex991.htm"
-  }
- ],
- "cik:0001368265": [
-  {
-   "kind": "contract",
-   "value_usd": 14600000.0,
-   "counterparty": "AMZN",
-   "named": [
-    "AMZN"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "Includes $14.6 million and $66.1 million of Amazon warrant non-cash stock-based sales incentive contra-revenue charges for the three months and year ended December 31, 2025, respectively. \n \u200b \n(3)\n The change in fair value of unsettled derivative instruments is related to the Company\u2019s commodity swap and customer fueling contracts.",
-   "form": "8-K EX-99.1",
-   "date": "2026-02-24",
-   "accession": "0001104659-26-019128",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019128/clne-20260224xex99d1.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 7500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The March 31, 2026 amount is comprised of $7.5 million related to fuel sales and $2.6 million related to facility use fee. \n \u200b \n(3)\n The change in fair value of unsettled derivative instruments is related to the Company\u2019s commodity swap and customer fueling contracts.",
-   "form": "8-K EX-99.1",
-   "date": "2026-05-07",
-   "accession": "0001104659-26-057158",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926057158/clne-20260507xex99d1.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 7100000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "For the three and nine months ended September 30, 2026, contra-revenue charges recognized in fuel sales were $7.1 million and $21.1 million, respectively, and contra-revenue charges recognized in O&M services revenue for the three and nine months ended September 30, 2026, were $3.5 million and $9.2 million, respectively, and total contra-revenue charges of $10.6 million and $30.3 million for the three and nine months ended September 30, 2026, respectively. \n \u200b \n4\n(3)\n The change in fair value of unsettled derivative instruments is related to certain customer fueling contracts.",
-   "form": "8-K EX-99.1",
-   "date": "2026-11-05",
-   "accession": "0001104659-26-123341",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 6700000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The decrease in the contract liability balance in the six months ended June 30, 2026 is mainly driven by billings in excess of revenue recognized and customer advances in the six months ended June 30, 2026, partially offset by $ 6.7 million of revenue recognized relating to the Company\u2019s contract liability balances as of December 31, 2025.",
-   "form": "10-Q 10-Q",
-   "date": "2026-08-06",
-   "accession": "0001104659-26-092061",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926092061/clne-20260630x10q.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 6500000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "For the three and six months ended June 30, 2026, contra-revenue charges recognized in fuel sales were $6.5 million and $14.0 million, respectively, and contra-revenue charges recognized in O&M services revenue for the three and six months ended June 30, 2026, were $3.1 million and $5.7 million, respectively, for a total for the three and six months ended June 30, 2026 of $9.6 million and $19.7 million, respectively, of contra-revenue charges. \n \u200b \n4\n \u200b \n \u200b \n(3)\n The change in fair value of unsettled derivative instruments is related to the Company\u2019s commodity swap and customer fueling contracts.",
-   "form": "8-K EX-99.1",
-   "date": "2026-08-06",
-   "accession": "0001104659-26-092030",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926092030/clne-20260806xex99d1.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 2400000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "The decrease in the contract liability balance in the nine months ended September 30, 2026 is mainly driven by revenue recognized exceeding new billings and customer advances in the nine months ended September 30, 2026, partially offset by $ 2.4 million of revenue recognized relating to the Company\u2019s contract liability balances as of December 31, 2025.",
-   "form": "10-Q 10-Q",
-   "date": "2026-11-05",
-   "accession": "0001104659-26-123377",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm"
   }
  ],
  "cik:0001009759": [
@@ -4876,50 +3646,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1009759/000155837025008930/cgeh-20250331x10k.htm"
   }
  ],
- "cik:0001980088": [
-  {
-   "kind": "contract",
-   "value_usd": 11100000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Additionally, due to changes in certain purchaser contracts in the second quarter of 2025, certain post production-costs that were previously presented as a reduction to natural gas revenue are now presented as gathering and processing expense. \n 34 \n Table of Contents \n Lease operating expense \n Lease operating expense increased $11.1 million, or 13% for the six-month period ended June 30, 2025, as compared to the six-month period ended June 30, 2024, primarily as a result of an increase in company labor and contract services of $4.9 million, higher saltwater disposal related expenses of $3.8 million, and higher compression expenses of $1.3 million.",
-   "form": "10-Q 10-Q",
-   "date": "2025-08-07",
-   "accession": "0001628280-25-038877",
-   "url": "https://www.sec.gov/Archives/edgar/data/1980088/000162828025038877/mnr-20250630.htm"
-  },
-  {
-   "kind": "contract",
-   "value_usd": 3100000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "Additionally, due to changes in certain purchaser contracts in the second quarter of 2025, certain post-production costs that were previously presented as a reduction to gas revenue are now presented as gathering and processing expense. \n 31 \n Table of Contents \n Lease operating expense \n Lease operating expense increased $3.1 million, or 7% for the three-month period ended June 30, 2025, as compared to the three-month period ended June 30, 2024, primarily as a result of an increase in company labor and contract services of $2.5 million.",
-   "form": "10-Q 10-Q",
-   "date": "2025-08-07",
-   "accession": "0001628280-25-038877",
-   "url": "https://www.sec.gov/Archives/edgar/data/1980088/000162828025038877/mnr-20250630.htm"
-  }
- ],
  "cik:0001462056": [
-  {
-   "kind": "contract",
-   "value_usd": 396000000.0,
-   "counterparty": "CRWV",
-   "named": [
-    "CRWV"
-   ],
-   "term_years": null,
-   "mw": null,
-   "passage": "Backblaze \u00a92026 | 14 B2 Growth Accelerating \n Backblaze \u00a92026 | 15 Upmarket Momentum Accelerated $50K+ ARR CUSTOMERS +67% y/y ARR from $50K+ ARR customers +57% y/y customer count growth Q2 $500K+ ARR WINS 4 new deals 3 of 4 were AI-related \n Backblaze \u00a92026 | 16 RPO Reaches ~$396M, Providing Greater Visibility CoreWeave drives the step-change, while momentum continues across the broader business TOTAL RPO ($M) A step-change in contracted demand visibility +$313M CoreWeave contribution $335M commitment less ~$22M warrant value Broader business strength +$6M NOTE: Q4\u201925 RPO has been recast to conform to the methodology adopted in Q1\u201926.",
-   "form": "8-K EX-99.2",
-   "date": "2026-08-03",
-   "accession": "0001628280-26-051812",
-   "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026051812/a992q226erpresentation.htm"
-  },
   {
    "kind": "contract",
    "value_usd": 335100000.0,
@@ -4964,6 +3691,32 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026051812/a992q226erpresentation.htm"
   },
   {
+   "kind": "order",
+   "value_usd": 66000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Backblaze \u00a92026 | 19 \u25cf Record direct sales bookings in Q4 \u25cf RPO increases to $66M, up 60% YoY \u25cf Strengthening forward revenue visibility Record Bookings and Expanding Backlog \n Backblaze \u00a92026 | 20 Financial and Operational Q4 Highlights Revenue ($M) Y/Y Growth Trailing 4-Qtr NRR In-Quarter NRR Gross Customer Retention B2 Cloud Storage $21.3 24% 111% 111% 89% Computer Backup $16.5 Flat 98% 95% 91% Total Company $37.8 12% 105% 104% 91% NOTES: All financial information is for the quarter ended December 31, 2025, with year-over-year revenue comparisons to the same period as of December 31, 2024, and are based on unaudited financial information.",
+   "form": "8-K EX-99.2",
+   "date": "2026-02-23",
+   "accession": "0001628280-26-010594",
+   "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026010594/q4fy2025resultsv23.htm"
+  },
+  {
+   "kind": "contract",
+   "value_usd": 15000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Backblaze \u00a92026 | 10 \u25cf Multiple neoclouds signed as customers \u25cf Roughly 200 neoclouds in the market \u25cf Neocloud storage is estimated to be a $14B opportunity by 2030 Supply Side: Neocloud Opportunity \n Backblaze \u00a92026 | 11 8-Figure, $15M+ TCV Neocloud Win \u25cf Largest agreement in company history \u25cf Positions Backblaze as the storage layer for next-generation AI compute platforms \n Backblaze \u00a92026 | 12 High performance, white-label storage offering New B2 Neo Solution Developed in collaboration with neocloud customers Up to 1 TB/Second throughput speed \n Backblaze \u00a92026 | 13 \u25cf Hundreds of AI companies are B2 customers \u25cb E.g.",
+   "form": "8-K EX-99.2",
+   "date": "2026-02-23",
+   "accession": "0001628280-26-010594",
+   "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026010594/q4fy2025resultsv23.htm"
+  },
+  {
    "kind": "contract",
    "value_usd": 1500000.0,
    "counterparty": "not named",
@@ -4975,21 +3728,6 @@
    "date": "2026-05-04",
    "accession": "0001628280-26-029795",
    "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026029795/ex991blze20260331earningsp.htm"
-  }
- ],
- "cik:0000107815": [
-  {
-   "kind": "order",
-   "value_usd": 85000000000.0,
-   "counterparty": "not named",
-   "named": [],
-   "term_years": null,
-   "mw": null,
-   "passage": "We are currently evaluating the potential operational and financial implications of this order. \n 09/30/2026 Form 10-Q \n 47 \n Wisconsin Electric Power Company \n Table of Contents \n Renewable Energy Legislation \n Infrastructure Investment and Jobs Act \n In November 2021, the Infrastructure Investment and Jobs Act was signed into law and provides for approximately $1.2 trillion of federal spending through 2026, including approximately $85 billion for investments in power, utilities, and renewables infrastructure across the United States.",
-   "form": "10-Q 10-Q",
-   "date": "2026-10-30",
-   "accession": "0000107815-26-000023",
-   "url": "https://www.sec.gov/Archives/edgar/data/107815/000010781526000023/wep-20260930.htm"
   }
  ],
  "cik:0001855467": [
@@ -5005,6 +3743,189 @@
    "date": "2026-10-16",
    "accession": "0001493152-26-047449",
    "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226047449/ex99-1.htm"
+  }
+ ],
+ "cik:0001826681": [
+  {
+   "kind": "award",
+   "value_usd": 24000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Backlog and Contracted Demand \n As of June 30, 2026, backlog was approximately $24.0 million, up from $17.3 million as of March 31, 2026, reflecting approximately $12.5 million in new customer programs and contract awards secured across the Company\u2019s operations during the quarter, net of revenue recognized.",
+   "form": "8-K EX-99.1",
+   "date": "2026-07-08",
+   "accession": "0001193125-26-297985",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526297985/pdyn-ex99_1.htm"
+  },
+  {
+   "kind": "order",
+   "value_usd": 13000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Contracted Demand Supports Revenue Visibility \n As of December 31, 2025, Palladyne reported backlog of more than $13.0 million, representing the total value of signed and fully funded or committed customer contracts and purchase orders.",
+   "form": "8-K EX-99.1",
+   "date": "2026-01-13",
+   "accession": "0001193125-26-011108",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526011108/pdyn-ex99_1.htm"
+  },
+  {
+   "kind": "backlog",
+   "value_usd": 10000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Backlog, which is primarily acquisition related, increased from approximately $10.0 million in mid-November 2025, when the Company announced its acquisitions, reflecting additional customer programs secured during the fourth quarter.",
+   "form": "8-K EX-99.1",
+   "date": "2026-01-13",
+   "accession": "0001193125-26-011108",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526011108/pdyn-ex99_1.htm"
+  },
+  {
+   "kind": "order",
+   "value_usd": 2600000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Army contracts under the Disruptive Applications Broad Agency Announcement to operationally validate SwarmOS and Gremlin-X with 4th Infantry Division warfighters; \n \u2022 \n Secured $2.6 million in orders for BRAIN flight computers from a defense prime, including a $2.3 million contract supporting a low-cost kinetic counter-UAS interceptor; \n \u2022 \n Commenced previously announced $4.2 million Air Force Research Laboratory HANGTIME contract, integrating satellites into a coordinated sensor network for the first time; \n \u2022 \n Received a $2.9 million U.S.",
+   "form": "8-K EX-99.1",
+   "date": "2026-08-06",
+   "accession": "0001193125-26-336621",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526336621/pdyn-ex99_1.htm"
+  }
+ ],
+ "cik:0001943289": [
+  {
+   "kind": "order",
+   "value_usd": 9200000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "We are pleased with our progress and look forward to driving to profitability as the year progresses.\u201d \n Fourth Quarter 2025 and Recent Business Highlights \n \u2022 TCAD bookings up 70% sequentially to $9.2 million driven by second FTCO customer secured in Asia, accelerating adoption of Silvaco\u2019s AI/ML FTCO\u2122 process development solution.",
+   "form": "8-K EX-99.1",
+   "date": "2026-03-12",
+   "accession": "0001628280-26-017254",
+   "url": "https://www.sec.gov/Archives/edgar/data/1943289/000162828026017254/a991q425earningsreleasedat.htm"
+  }
+ ],
+ "cik:0001487952": [
+  {
+   "kind": "order",
+   "value_usd": 102100000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Bookings of $102.1 million increased 25.5% sequentially, reaching the third-highest quarterly level in VPG\u2019s history, driven by a 29.0% sequential bookings growth in our Sensors segment due to strong demand across semiconductor equipment, data centers, avionics, military and space, and select industrial markets.",
+   "form": "8-K EX-99.1",
+   "date": "2026-05-12",
+   "accession": "0001437749-26-016226",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926016226/ex_924354.htm"
+  },
+  {
+   "kind": "order",
+   "value_usd": 95500000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Ziv Shoshani, Chief Executive Officer of VPG, commented, \u201c We delivered another quarter of strong order momentum, with bookings of $95.5 million and a book-to-bill ratio of 1.14, driven by record quarterly orders for our precision resistors serving AI-related semiconductor, data center, aerospace and defense applications.",
+   "form": "8-K EX-99.1",
+   "date": "2026-08-05",
+   "accession": "0001437749-26-025779",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926025779/ex_962771.htm"
+  },
+  {
+   "kind": "order",
+   "value_usd": 1000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "We are also encouraged by our progress in humanoid robotics, with $1.0 million of orders booked in the first quarter and initial engineering discussions underway with a fourth humanoid developer.",
+   "form": "8-K EX-99.1",
+   "date": "2026-05-12",
+   "accession": "0001437749-26-016226",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926016226/ex_924354.htm"
+  }
+ ],
+ "cik:0001125345": [
+  {
+   "kind": "contract",
+   "value_usd": 122500000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "The Transaction was conducted pursuant to the Asset Purchase Agreement, dated as of May 11, 2026 (the \u201cPurchase Agreement\u201d) by and between the Company and the Purchaser, and under the terms of the Purchase Agreement, at Closing the Purchaser paid the Company $122.5 million, before transaction fees and expenses, which is subject to customary post-closing adjustments, and the Purchaser assumed responsibility for the CDMO Operations.",
+   "form": "8-K EX-99.2",
+   "date": "2026-07-07",
+   "accession": "0001125345-26-000045",
+   "url": "https://www.sec.gov/Archives/edgar/data/1125345/000112534526000045/exhibit99-2proforma.htm"
+  }
+ ],
+ "cik:0000882508": [
+  {
+   "kind": "ceiling",
+   "value_usd": 89000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Strategic Radiation Hardened (SRH) FPGA government program, increasing total contract ceiling to approximately $89 million and successfully taped out a test chip on GlobalFoundries 12LP process\n \u2022 \nAnnounced $13 million contract tranche for the U.S.",
+   "form": "8-K EX-99.1",
+   "date": "2026-03-03",
+   "accession": "0001437749-26-006600",
+   "url": "https://www.sec.gov/Archives/edgar/data/882508/000143774926006600/ex_896810.htm"
+  },
+  {
+   "kind": "award",
+   "value_usd": 13000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Government has expanded the scope of our Prime Contract and awarded us a $13 million tranche last month,\" said Brian Faith, CEO of QuickLogic.",
+   "form": "8-K EX-99.1",
+   "date": "2026-03-03",
+   "accession": "0001437749-26-006600",
+   "url": "https://www.sec.gov/Archives/edgar/data/882508/000143774926006600/ex_896810.htm"
+  }
+ ],
+ "cik:0001537435": [
+  {
+   "kind": "order",
+   "value_usd": 8000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Our non-data center backlog currently stands at approximately $8 million with $2 million or more in additional orders expected over the next few months.",
+   "form": "8-K EX-99.1",
+   "date": "2026-08-12",
+   "accession": "0001537435-26-000063",
+   "url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000063/tgenq22026earningsrelease.htm"
+  }
+ ],
+ "cik:0001120370": [
+  {
+   "kind": "order",
+   "value_usd": 6000000.0,
+   "counterparty": "not named",
+   "named": [],
+   "term_years": null,
+   "mw": null,
+   "passage": "Orders grew 38% year-over-year in both segments, reflecting accelerating demand across mid-sized and utility-scale natural gas turbines.\u201d\n\u201cIn March, we received a $6 million order for precision-machined gearing products used in natural gas turbines,\u201d noted Blashford.",
+   "form": "8-K EX-99.1",
+   "date": "2026-03-11",
+   "accession": "0001171843-26-001473",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120370/000117184326001473/exh_991.htm"
   }
  ]
 }

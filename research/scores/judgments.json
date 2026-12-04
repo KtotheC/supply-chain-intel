@@ -10,7 +10,21 @@
   },
   "theme": "gas turbine components",
   "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 1
+  "user_rank": 1,
+  "commitments": [
+   {
+    "kind": "backlog",
+    "value_usd": 96677000,
+    "counterparty": "all customers (continuing operations; IS $56.7M, Gearing $37.8M per research record)",
+    "term_years": null,
+    "mw": null,
+    "date": "2026-11-12",
+    "form": "10-Q",
+    "accession": "0001437749-26-036491",
+    "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/",
+    "passage": "Backlog at end of period $96,677 (Sep 30, 2026) vs $94,686 (Sep 30, 2025); backlog includes $0 and $35,612 from discontinued operations, respectively."
+   }
+  ]
  },
  "TGEN": {
   "moat": {
