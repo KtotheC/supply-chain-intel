@@ -1,0 +1,36 @@
+{
+ "verdict": "pass",
+ "problems": [
+  "Minor: 7.66% dilution is on 11,620,442 shares (2026-08-31), not the 11,629,367 used for the share count (2026-11-09); record's wording 'on 2026-08-31 shares' is right but the two bases should both be stated. Post-money 12,519,367 is calculated from the later base and is consistent with JX 7.12% (890,000/12.52M=7.11%, rounding/base difference in the filing).",
+  "Minor: incremental.basis cites capex 'about JPY 2.3B' (1,455+841) while the rest of the record uses 2,498M (incl. 202M unallocated furnace add-on); harmonise.",
+  "Omission: FY2/2025 net loss attributable to parent was JPY 2,703.6M (EPS -243.91) and FY2/2024 -422M; three straight years of net losses with FY2/2026 ordinary profit 674M vs net loss 538M. Record cites only FY2/2026 loss; risk of earnings quality/extraordinary losses understated.",
+  "financial_period still says 'from search summary' though FY2/2026 figures are now verified from the notice.",
+  "Core claims remain unquantified: rotator revenue, customers, qualified-maker count, cash/debt, current guidance all null; the constraint is unevidenced beyond a cited Fuji Chimera market report (demand rising) in the notice.",
+  "Notice's JPY 25M costs is an estimate excluding consumption tax, so 2,723.32M is an estimate net; record presents it as 'net proceeds' without that caveat."
+ ],
+ "corrections": [
+  {
+   "field": "financing.basis",
+   "was": "Dilution of this placement 7.66% on 2026-08-31 shares",
+   "should_be": "7.66% of 11,620,442 shares at 2026-08-31 (7.65% of 11,629,367 at 2026-11-09); 7.11-7.12% post-money"
+  },
+  {
+   "field": "financing.needs / evidence",
+   "was": "Net proceeds JPY 2,723.32M",
+   "should_be": "Estimated net proceeds (costs JPY 25M estimate, ex-consumption tax)"
+  },
+  {
+   "field": "incremental.basis",
+   "was": "Capex of about JPY 2.3B",
+   "should_be": "JPY 2,498M rotator capex (2,296M identified + 202M unallocated)"
+  },
+  {
+   "field": "risks",
+   "was": "only FY2/2026 loss",
+   "should_be": "add FY2/2025 net loss JPY 2.70B and FY2/2024 -0.42B (10(1))"
+  }
+ ],
+ "evidence_strength": "moderate",
+ "situation": "promising, needs research",
+ "overlooked": "Every verified/calculated claim I re-opened checks out (gross 2,748.32M = 890,000x3,088; net 2,723.32M; 1,455+841+202=2,498; +225=2,723; 3,088/2,454-1=25.84%; 97.5% of 3,168; quotes accurate; JX notice 7.66%/7.12%/2,748M; effect on results 'minor' in both notices). Overlooked: placement price is a formula (97.5% of 1-month average) set on a depressed price, the 1H tanshin and the 8/19 and 10/14 capex notices remain unread so rotator revenue/cash/debt/guidance still unknown; JX lock-up only bars transfers to competitors, and a possible offtake is not in the notice. Three-year loss history and the 2024 warrant failure show financing fragility; not a candidate until segment revenue and customer evidence exist."
+}
