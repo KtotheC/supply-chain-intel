@@ -1,0 +1,21 @@
+{
+ "verdict": "pass",
+ "problems": [
+  "All primary figures re-verified against the PDFs/HTML (orders 274.9/660.9, backlog 549.4, 61%/19%/18% of EUR270.3M equipment revenue, advance payments 309.0 vs 44.5, cash 944.8, conv liability 353.9, net fin. assets 590.9, issued capital 112,851k, guidance 560+/-30/42%/17-20%, conv EUR450M/50.375/38.75/101.26%/7.9%, Lumentum 'multiple orders', no value). Arithmetic checks (46%, USD conversions, EV, Q4 implied, 8.93M shares) all correct.",
+  "Net cash/EV is overstated as 'net cash': EUR944.8M includes ~EUR309M customer advance payments (unearned contract liabilities that fund tool builds). Excess net cash ex-advances is ~EUR186M at convertible face (EUR494.8M-309.0M), not EUR495-591M; EV of [withheld] is therefore too low (~[withheld]+).",
+  "Base-case comparison mixes bases: FY2025 optoelectronics 23% is of systems revenue (EUR101.4M = 18% of total revenue) while 9M2026 46% is of total revenue; the 'doubling' narrative is not like-for-like (like-for-like 9M26 is 61% of equipment revenue). AR optoelectronics also includes solar/telecom, Q3 includes 3D sensing.",
+  "Base net margin 20% is anchored in text to FY26 EBIT guidance 17-20%, but 20% net at Q3-like ~32% tax rate (16.8/52.2) needs EBIT ~27-29%, above guidance and FY2025 (18% EBIT/15% net). Bear 10% net equals the 9M2026 actual (9%): not a real bear. Bear revenue EUR600M is only 7% above 2026 guidance midpoint.",
+  "Exit-PE comparison: 2030 earnings x PE vs today's market cap is undiscounted, so 'roughly fair' is actually unattractive on a 4-year horizon at [withheld] required return.",
+  "capex_usd 25.57M uses 1.17 (9M avg) whereas the rest uses 1.15; unstated. Convertible debt at nominal EUR450M ignores accreted 101.26% redemption (EUR455.7M). Share price/market cap remain unsourced hypothesis (correctly labelled); ~[withheld] vs [withheld] placement price is an unverified [withheld] drawdown. 'AR p.~63' page ref is approximate; the Lumentum release also was not shown to be 'binding'."
+ ],
+ "corrections": [
+  "Report excess net cash after customer advances (~EUR186M) alongside EUR495M/591M; flag EV as lower-bound.",
+  "Restate optoelectronics share like-for-like (share of equipment revenue 9M26 61% vs FY25 23%+ of systems) or note the denominator difference; say FY25 optoelectronics was 18% of total revenue.",
+  "Reword base-margin rationale: 20% net needs ~27%+ EBIT, a peak-like assumption; add a bear with ~6-8% net margin and EUR500-550M revenue.",
+  "Discount 2030 value to today before calling base 'roughly fair'.",
+  "Note capex FX 1.17; show redemption amount EUR455.7M."
+ ],
+ "evidence_strength": "moderate",
+ "situation": "promising, needs research",
+ "overlooked": "Customer-side and constraint checks: whether the binding limit is InP substrate/fab capacity or MOCVD tools; Lumentum/Coherent 10-Q capex and any MOCVD supplier diversification (Veeco, Chinese vendors); backlog cancellation terms vs [withheld] advances; true dated price (stock apparently below the [withheld] placement) and whether AI-optical coverage (15 analysts) already prices the surge."
+}
