@@ -77,6 +77,18 @@ python -m engine.discovery.recursive site datacenter
 - `grow` runs one full step; `report` writes `research/chains/<chain>.md`; `site` writes the page data.
 - `engine.discovery.product_search "phrase" --cue make` is the same search by hand. A product phrase finds
   makers that never mention AI.
+- `discovery` imports the recursive discovery workflow's output
+  (`python -m engine.discovery.recursive discovery datacenter optical research/chains/raw/optical-discovery.json`).
+  Each researched node carries ten attributes: the physical product, demand growth to 2030, makers worldwide,
+  capacity, expansions, qualification requirements and lead times, substitutes, shortage evidence, pricing
+  power, and its upstream suppliers and expansion equipment, which become child nodes until a raw material or
+  an undecomposable process. Levels go past 4. Every claim carries an evidence class: verified (a primary
+  source read), calculated, management_projection or hypothesis. Re-importing a file changes nothing.
+- `engine.discovery.candidates` holds full evaluations of discovered public companies (market cap and EV,
+  relevant revenue share, commitments, incremental revenue and profit, expansion capex, financing and dilution,
+  bear/base/bull to 2030). `engine.valuation.scenarios.reverse` gives the 2030 net income and revenue needed
+  for [withheld], [withheld], [withheld] and [withheld] at several P/E multiples, scaled for expected dilution.
+  Commands: `python -m engine.discovery.candidates import <file> | report | site`.
 
 ### Contracts and customer investments
 
@@ -151,6 +163,38 @@ never enters the repo or the session). With price history, `engine.valuation.his
 fully diluted market cap, EV (fully diluted market cap + debt + noncontrolling interests - cash and
 short-term investments), EV/revenue, EV/EBITDA and FCF yield at every quarter end, and where today's
 multiples sit in their own five-year range.
+
+### Market data, licensing and structural breaks
+
+- **Point in time.** `fundamentals_as_of(f, date)` uses only SEC facts filed on or before the date and the
+  share count from the latest cover page filed by then, so a backtest never sees later filings or restatements.
+- **Historical market cap** is the share count known on each date (count date and filing date on or before it,
+  share classes summed) times the as-traded close, with provider split factors applied between the count date
+  and the price date. It is never today's share count times old prices. The fully diluted series adds options
+  and warrants (treasury method when a strike is reported), in-the-money convertibles, and customer warrants and
+  notes from `research/contracts/contracts.json` by issue date. Instruments not reported are listed, not guessed.
+- **Structural breaks** (`engine/valuation/structural.py`): 8-K items [withheld] (acquisition or divestiture, read
+  from the filing), 1.03, 5.01, 3.03/5.03 (splits only when a ratio is named), Forms 15 and 25, XBRL discontinued
+  operations, business combinations, fresh-start items, share count jumps of 25% or more, and provider splits.
+  Valuation percentiles use only the comparable window since the last break and need two years of it; the
+  full-window figure is kept and marked not comparable. A break of unknown size is flagged, not decided.
+  Broadwind: the tower plants were sold on 2025-09-08 (Manitowoc) and 2026-04-30 (Abilene, the exit from wind,
+  about 65% of revenue per the recast 10-Q), and MCM was acquired on 2026-10-30, so its comparable history
+  starts there and its percentile is unknown.
+- **Licensing.** Tiingo's individual plans do not allow redistribution and this repo is public. Every value
+  computed from a provider price is tagged licensed; `engine.ingestion.market_data.licensing.public_view` is
+  the one function that decides what tracked files may hold (licensed values are dropped and marked "price
+  data private"). `--private` on `engine.valuation.history` and `engine.scoring.score` writes the full version
+  under `private/` (git-ignored), including a private copy of the page. Prices a person types into
+  `quotes.csv` are not licensed.
+- **Tiingo** (`engine/ingestion/market_data/tiingo.py`): daily prices with split factors, daily fundamentals
+  (market cap and EV, a cross-check only, flagged over [withheld]), as-reported statements and metadata. Statuses:
+  ok, no_key, not_entitled, unknown_ticker, rate_limited, blocked. Raw replies are cached under `private/`. To
+  enable it, save a network secret for `api.tiingo.com` (header `Authorization`, value `Token <key>`) in the
+  cloud environment's settings, or set `TIINGO_TOKEN` locally.
+- **Refresh cadence** (`python -m engine.valuation.refresh --sector datacenter [--private] [--dry-run]`): prices,
+  market cap, EV and percentiles daily; shares, warrants and convertibles, relationships and commitments on new
+  SEC filings (detected by accession number); revenue and earnings quarterly. State is kept per company.
 
 ## Setup
 

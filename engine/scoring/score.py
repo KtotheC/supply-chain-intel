@@ -666,8 +666,7 @@ def main(sector, tickers=None, private=False):
     J = json.load(open(jf)) if os.path.exists(jf) else {}
     CM = chain_makers(sector)
     vf = f"{d}/valuation.json"
-    pf = licensing.private_twin(vf, create=False)   # the full file (prices and what comes from them) when this machine has it
-    V = json.load(open(pf if os.path.exists(pf) else vf)) if os.path.exists(pf) or os.path.exists(vf) else {}
+    V = licensing.read_full(vf)   # full records (prices and what comes from them) when this machine has them and they are not older than the tracked file
     by_subj = {}
     for r in rels: by_subj.setdefault(r["subject"], []).append(r)
     has_rel = {s for s, rs in by_subj.items() if any(r["confidence"] == "high" and r["type"] in ("supplies", "purchases_from", "contract_with", "licenses_to") for r in rs)}
@@ -698,15 +697,21 @@ def main(sector, tickers=None, private=False):
                 p, why = FUNCS[k](ctx)
                 if p is not None: p = int(max(0, min(mx, p)))
                 parts[k] = dict(points=p, max=mx, why=why, group=group)
-                if k == "valuation" and ctx["m"].get("market_cap_licensed") and ctx.get("_public_why"):
-                    licensing.tag(parts[k], ["why"]); parts[k]["why_public"] = ctx["_public_why"]["valuation"]
+                if k == "valuation" and ctx["m"].get("market_cap_licensed"):
+                    # computed from a licensed price: tracked files get an unassessed valuation (no points, no price verdict)
+                    licensing.tag(parts[k], ["points", "why"]); parts[k]["points_public"] = None
+                    parts[k]["why_public"] = (ctx.get("_public_why") or {}).get("valuation") or "valuation from price data (private)"
         s = {g: tally(parts, g) for g in SCORES}
         row = dict(ticker=t, cik=cik, name=c.get("name"), scores=s, situation=situation(s, parts), parts=parts,
                          market_cap=ctx["m"].get("market_cap"), market_cap_date=ctx["m"].get("price_date"), market_source=ctx["m"].get("market_source"),
                          public_float=ctx["m"].get("public_float"), public_float_date=ctx["m"].get("public_float_date"),
                          fundamentals=ctx["f"], judged_by=ctx["j"].get("by"), theme=ctx["j"].get("theme"), user_rank=ctx["j"].get("user_rank"),
                          chains=sorted({m["chain"] for m in ctx["makers"]}))
-        if ctx["m"].get("market_cap_licensed"): licensing.tag(row, ["market_cap"])   # a typed quote (quotes.csv) is not licensed
+        if ctx["m"].get("market_cap_licensed"):   # a typed quote (quotes.csv) is not licensed
+            pp = {k: dict(p, points=None) if k == "valuation" else p for k, p in parts.items()}
+            s_pub = {g: tally(pp, g) for g in SCORES}
+            row.update(scores_public=s_pub, situation_public=situation(s_pub, pp))
+            licensing.tag(row, ["market_cap", "scores", "situation"])
         rows.append(row)
     rows.sort(key=lambda r: (-(r["scores"]["business"]["earned"] + r["scores"]["investment"]["earned"]), -r["scores"]["evidence"]["earned"]))
     write(sector, rows, K, private)

@@ -57,6 +57,18 @@ def private_twin(path, create=True):
     p = config.private_dir(os.path.dirname(rel), create=create)
     return os.path.join(p, os.path.basename(rel))
 
+def read_full(path, date_of=lambda v: ((v or {}).get("now") or {}).get("date") or ""):
+    """{key: record} from a tracked file and its twin under private/: per key the private (full) record unless the tracked one
+    is dated later (a later run without --private updated only the tracked file), so a stale private copy is never used."""
+    def rd(p):
+        if not os.path.exists(p): return {}
+        with open(p) as fh: return json.load(fh)
+    pub, priv = rd(path), rd(private_twin(path, create=False))
+    out = dict(pub)
+    for k, v in priv.items():
+        if k not in pub or date_of(v) >= date_of(pub[k]): out[k] = v
+    return out
+
 def write_text(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = f"{path}.{os.getpid()}.tmp"

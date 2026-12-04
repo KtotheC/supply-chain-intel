@@ -257,8 +257,10 @@ async function openRv(page, t) {
       for (const a of tgt.contracts.investments) a.evidence = [{ url: 'javascript:window.__xss=5' }];
       tgt.user_rank = '<img src=x onerror="window.__xss=6">';
       tgt.contracts.contracts.forEach(x => { x.term_years = '<img src=x onerror="window.__xss=7">'; });
+      tgt.market_cap = null; tgt.withheld = '<img src=x onerror="window.__xss=8">price data private';
       const { page, errors } = await openPage(browser, base, { 'chains.json': hostileChains, 'scores.json': sc });
       await page.click('[data-p="all"]');
+      check('withheld market cap shows the note as text', (await rowText(page, tgt.ticker) || '').includes('price data private') && await page.$$eval('#prio img', x => x.length) === 0, await rowText(page, tgt.ticker));
       check('F1 hostile priority: no injected img in chain columns', await page.$$eval('#scCols img', x => x.length) === 0, await page.evaluate(() => document.querySelector('#scCols').innerHTML.slice(0, 400)));
       check('F1 hostile priority: class is not the payload', await page.$eval('[data-nd="n-xss"]', b => b.className.trim()) === 'nd', await page.$eval('[data-nd="n-xss"]', b => b.className));
       check('F1 hostile priority shown as text', /onerror/.test(await page.$eval('[data-nd="n-xss"]', b => b.innerText)));
@@ -283,6 +285,7 @@ async function openRv(page, t) {
       const ch = JSON.parse(fs.readFileSync(path.join(SITE, 'chains.json')));
       const mkChains = (nodeOver, cand) => {
         const c0 = JSON.parse(JSON.stringify(ch.chains[0]));
+        c0.nodes = c0.nodes.filter(n => n.level <= 4);   // column checks below assume a base chain of levels 1-4
         const n0 = c0.nodes.find(n => n.level === 1);
         Object.assign(n0, { id: 'n-disc', researched: true, class_counts: { verified: 2, calculated: 0, management_projection: 1, hypothesis: 1, unknown: 0 }, terminal: { is_terminal: false },
           attrs: [{ n: 1, label: 'Product', items: [{ text: 'InP laser chips, 100G per lane', cls: '', url: null }] },
@@ -321,6 +324,7 @@ async function openRv(page, t) {
     {
       const ch = JSON.parse(fs.readFileSync(path.join(SITE, 'chains.json')));
       const c0 = JSON.parse(JSON.stringify(ch.chains[0]));
+      c0.nodes = c0.nodes.filter(n => n.level <= 4);   // column checks below assume a base chain of levels 1-4
       const n0 = c0.nodes.find(n => n.level === 1);
       const X = n => `<img src=x onerror="window.__xss=${n}">`;
       Object.assign(n0, { id: 'n-h', researched: true, class_counts: { verified: X(20) }, terminal: { is_terminal: true, reason: X(21) },
