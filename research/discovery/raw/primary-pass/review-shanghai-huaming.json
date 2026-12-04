@@ -1,0 +1,18 @@
+{
+ "verdict": "pass",
+ "problems": [
+  "Receivables risk is overstated: accounts receivable rose 536.9m->1,124.7m (+109%), but receivables financing fell 577.5m->184.2m (-68%, notes discounted/collected, Q3 balance sheet notes). Receivables+notes+financing = 1,422.7m vs 1,256.3m (+13%, calculated). The record cites only the +109%.",
+  "2025 operating cash flow 604.0m is down 32% from 889.4m in 2024 (annual report cash-flow notes cite lower power-engineering collections and bill discounting); the record uses 604.0m as a strength without noting the decline.",
+  "relevant_revenue.share_pct 86.63 is power equipment (tap changers + other transmission equipment + maintenance), not OLTC; correctly caveated but the node is oltc, so it overstates OLTC share to an unknown degree.",
+  "CIP: the detailed table totals 122.7m vs 132.1m on the balance sheet (9.4m difference, probably material/other); minor, not mentioned. The 'PV station financed by leasing' claim rests on the Q3 note on early repayment of lease finance, not the CIP table."
+ ],
+ "corrections": [
+  "Add the receivables-financing offset (net +13%) to risks/falsifiers rather than +109% alone.",
+  "Note 2025 OCF fell from 889.4m to 604.0m.",
+  "State that the CIP table sums to 122.7m with the remainder outside the listed projects."
+ ],
+ "checked_ok": "All inspected figures matched the PDFs: segment revenue/cost/margin, 86.63%, overseas 478.8m (+55.65%), exports 714m, top-5 650.1m/26.79%, largest 239.9m/9.89%, shares 896,225,431, restricted cash 126.8m, capex 112.1m/60.6m, Q3 balance sheet items, 9M revenue/net income/OCF 550.0m, SBC 62.05m, FX 20.14m, H-share dates, buyback 1,328,300 shares and 22.70 cap, data-center mention only generic. Evidence classes are honest; market cap/EV correctly hypothesis.",
+ "evidence_strength": "moderate",
+ "situation": "promising, needs research",
+ "overlooked": "Not overlooked: broker-covered and already de-rated ~49% from its 52-week high (market data is broker-only, hypothesis); primary data shows a very profitable tap-changer maker with net cash but no data-center link, no OLTC-only split and a pending H-share dilution, so not a candidate."
+}
