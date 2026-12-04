@@ -1,0 +1,18 @@
+{
+ "verdict": "pass",
+ "problems": [
+  "Receivables risk is overstated: accounts receivable rose 536.9m->1,124.7m (+109%), but receivables financing fell 577.5m->184.2m (-68%, notes discounted/collected, Q3 balance sheet notes). Receivables+notes+financing = 1,422.7m vs 1,256.3m (+13%, calculated). The record cites only the +109%.",
+  "2025 operating cash flow 604.0m is down 32% from 889.4m in 2024 (annual report cash-flow notes cite lower power-engineering collections and bill discounting); the record uses 604.0m as a strength without noting the decline.",
+  "relevant_revenue.share_pct 86.63 is power equipment (tap changers + other transmission equipment + maintenance), not OLTC; correctly caveated but the node is oltc, so it overstates OLTC share to an unknown degree.",
+  "CIP: the detailed table totals 122.7m vs 132.1m on the balance sheet (9.4m difference, probably material/other); minor, not mentioned. The 'PV station financed by leasing' claim rests on the Q3 note on early repayment of lease finance, not the CIP table."
+ ],
+ "corrections": [
+  "Add the receivables-financing offset (net +13%) to risks/falsifiers rather than +109% alone.",
+  "Note 2025 OCF fell from 889.4m to 604.0m.",
+  "State that the CIP table sums to 122.7m with the remainder outside the listed projects."
+ ],
+ "checked_ok": "All inspected figures matched the PDFs: segment revenue/cost/margin, [withheld], overseas [withheld] ([withheld]), exports [withheld], top-5 [withheld]/[withheld], largest [withheld]/[withheld], shares [withheld], restricted cash [withheld], capex [withheld]/60.6m, Q3 balance sheet items, [withheld] revenue/net income/OCF [withheld], SBC [withheld], FX [withheld], H-share dates, buyback [withheld] shares and [withheld] cap, data-center mention only generic. Evidence classes are honest; market cap/EV correctly hypothesis.",
+ "evidence_strength": "moderate",
+ "situation": "promising, needs research",
+ "overlooked": "Not overlooked: broker-covered and already de-rated [withheld] from its 52-week high (market data is broker-only, hypothesis); primary data shows a very profitable tap-changer maker with net cash but no data-center link, no OLTC-only split and a pending H-share dilution, so not a candidate."
+}
