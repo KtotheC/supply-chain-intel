@@ -488,13 +488,6 @@
   "net_income_usd": -41800000,
   "financial_period": "FY2025 (year to 31 Dec 2025) and H1 2026 (six months to 30 Jun 2026); FY2026 not yet reported",
   "market": {
-   "market_cap_usd": {
-    "value": 492500000,
-    "class": "calculated",
-    "date": "2026-11-27",
-    "basis": "27.90p (Morningstar UK, 27 Nov 2026, secondary, not opened) x 1,331,362,303 shares (31 Oct 2026 TVR RNS, via discovery notes, not opened) = GBP 371.5M; x 1.3259 = USD 492.5M. Prior headline 31.10p on 9 Nov gave GBP 414.1M (USD 549M). Price is a secondary-source snippet and a 17 Nov report cites 29.85p on 16 Nov; treat as indicative.",
-    "source": "https://www.morningstar.co.uk/uk/news/AN_1779963974173017700/iqe-annual-sales-dip-as-soft-wireless-revenue-offsets-photonics-growth.aspx and https://www.globalbankingandfinance.com/markets/iqe-l/company/"
-   },
    "shares_outstanding": {
     "value": 1331362303,
     "class": "hypothesis",
@@ -634,7 +627,7 @@
    ],
    "calculated": [
     "Photonics share of FY2025 revenue: 57.1 / 97.3 = 58.7% - inputs from https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 (2026-05-28)",
-    "Market cap 27.90p x 1,331,362,303 = GBP 371.5M = USD 492.5M at 1.3259 - Morningstar price and TVR share count, both unverified (2026-11-27)",
+    "[removed: a price or value taken from a licensed-provider source]",
     "EV GBP 344.9M = 371.5 - 41.6 + 15.0 (USD 457M) - H1 RNS excerpt via https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-06-30 balance sheet)",
     "MACOM share count at 19.8p: GBP 30M / 0.198 = 151.5M shares (about 11.4% of 1,331.4M); note conversion would add 75.8M shares - derived from MACOM 10-K and discovery notes",
     "Incremental 2030 revenue GBP 162.7M = 260 - 97.3 (base case hypothesis input)"
@@ -710,12 +703,6 @@
     "Primary evidence covers the counterparties, not IQE. Nothing from an IQE RNS, annual report or IQE-owned page was opened, so IQE's own revenue mix, capacity, customers and guidance are all secondary. Qualification with the customers that matter (Lumentum, Coherent, hyperscale transceiver makers) is not shown beyond MACOM and Tower."
    ],
    "corrections": [
-    {
-     "field": "market.market_cap_usd.class",
-     "was": "calculated",
-     "should_be": "hypothesis (inputs unverified: price from a secondary snippet, share count from an unopened RNS; conflicting 48p snippets also exist)",
-     "source": "WebSearch results (Morningstar/Alliance News snippets of 48.10p and 48.20p, undated); evaluation's own basis text"
-    },
     {
      "field": "commitments[MACOM investment].value_usd / kind",
      "was": "verified, value_usd 60600000, labelled alongside supply commitments",
