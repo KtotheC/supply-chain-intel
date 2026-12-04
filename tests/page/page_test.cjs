@@ -277,6 +277,73 @@ async function openRv(page, t) {
       check('hostile data: no page errors', errors.length === 0, errors.join('\n'));
       await page.close();
     }
+
+    // ---------------------------------------------------------------- discovery: ten attributes, children, candidates table
+    {
+      const ch = JSON.parse(fs.readFileSync(path.join(SITE, 'chains.json')));
+      const mkChains = (nodeOver, cand) => {
+        const c0 = JSON.parse(JSON.stringify(ch.chains[0]));
+        const n0 = c0.nodes.find(n => n.level === 1);
+        Object.assign(n0, { id: 'n-disc', researched: true, class_counts: { verified: 2, calculated: 0, management_projection: 1, hypothesis: 1, unknown: 0 }, terminal: { is_terminal: false },
+          attrs: [{ n: 1, label: 'Product', items: [{ text: 'InP laser chips, 100G per lane', cls: '', url: null }] },
+                  { n: 2, label: 'Demand growth to 2030', items: [{ text: 'About 3x', cls: 'management_projection', url: 'https://example.com/g1' }] },
+                  { n: 4, label: 'Capacity', items: [{ text: '40M chips a year', cls: 'hypothesis', url: null }] },
+                  { n: 7, label: 'Substitutes', items: [{ text: 'unknown', cls: 'unknown', url: null }] }],
+          children: [{ id: 'kid-known', name: 'Child in the chain', kind: 'material', terminal: false, researched: false },
+                     { id: 'kid-x', name: 'Raw indium', kind: 'raw_material', terminal: true, terminal_reason: 'mined byproduct', researched: false }],
+          unexplored: [{ name: 'Wet bench tools', reason: 'depth limit' }] }, nodeOver || {});
+        c0.nodes.push({ id: 'kid-known', name: 'Child in the chain', level: 2, priority: 'medium', parents: ['n-disc'], makers: 0, small: 0, unknown_cap: 0, researched: false });
+        c0.nodes.push({ id: 'deep-5', name: 'Level five input', level: 5, priority: 'low', parents: ['kid-known'], makers: 0, small: 0, unknown_cap: 0, researched: false });
+        c0.makers = [];
+        return { generated: ch.generated, chains: [c0], candidates: cand };
+      };
+      const good = [
+        { name: 'Alpha Photonics Inc', listing: 'NASDAQ:APHO', country: 'US', node_ids: ['n-disc'], market_cap_usd: 450e6, market_cap_date: '2026-12-01', market_cap_source: 'https://example.com/mc1', strength: 'strong', strength_basis: 'verified 3x2 = 8', base_net_income_2030_usd: 36e6, revenue_needed_3x_usd: 1.8e9, rev3_basis: '3x at 15x P/E', review: 'pass', new_to_engine: true },
+        { name: 'Unsized Co', listing: 'unlisted or unknown', node_ids: ['gone-node'], market_cap_usd: null, market_cap_date: null, strength: 'weak', base_net_income_2030_usd: null, revenue_needed_3x_usd: null, rev3_basis: 'no market cap' }];
+      const { page, errors } = await openPage(browser, base, { 'chains.json': mkChains(null, good) });
+      check('D1 candidates table shown with its heading', await page.$$eval('#cands tbody tr', r => r.length) === 2 && !(await page.$eval('#scCandH', e => e.hidden)));
+      const row = await page.$eval('#cands tbody tr', r => r.innerText);
+      check('D1 candidate row: name, listing, market cap, node, strength, net income, revenue for 3x', /Alpha Photonics Inc/.test(row) && /NASDAQ:APHO/.test(row) && /\$450M/.test(row) && /strong/.test(row) && /\$36\.0M|\$36M/.test(row) && /\$1\.8B/.test(row), row);
+      const row2 = await page.$$eval('#cands tbody tr', r => r[1].innerText);
+      check('D1 unknown market cap, net income and revenue read unknown, not zero', (row2.match(/unknown/g) || []).length >= 3 && !/\$0/.test(row2) && /gone-node/.test(row2), row2);
+      await page.click('[data-nd="n-disc"]');
+      const nodeTxt = await page.$eval('#scNode', e => e.innerText);
+      check('D2 node panel lists attributes with class tags', /Demand growth to 2030: About 3x\s+management projection/.test(nodeTxt) && /Capacity: 40M chips a year\s+hypothesis/.test(nodeTxt) && /Substitutes: unknown\s+unknown/.test(nodeTxt), nodeTxt.slice(0, 700));
+      check('D2 node panel shows class counts and upstream children with terminal reason and unexplored branch', /verified 2/.test(nodeTxt) && /Raw indium[\s\S]*terminal: mined byproduct/.test(nodeTxt) && /Wet bench tools\s+not followed: depth limit/.test(nodeTxt), nodeTxt);
+      check('D2 a known child is a button, an unknown one plain text', await page.$$eval('#scNode button[data-nd]', b => b.map(x => x.dataset.nd).join()) === 'kid-known');
+      check('D3 a node below level 4 gets its own column', await page.$$eval('#scCols h4', h => h.length) === 5 && await page.$$eval('#scCols [data-nd="deep-5"]', x => x.length) === 1);
+      check('D2 class tag has the fixed css class', await page.$$eval('#scNode .badge.cl-management_projection', x => x.length) === 2);   // one in the class counts, one on the attribute
+      check('discovery data: no page errors', errors.length === 0, errors.join('\n'));
+      await page.close();
+    }
+
+    // ---------------------------------------------------------------- hostile discovery data
+    {
+      const ch = JSON.parse(fs.readFileSync(path.join(SITE, 'chains.json')));
+      const c0 = JSON.parse(JSON.stringify(ch.chains[0]));
+      const n0 = c0.nodes.find(n => n.level === 1);
+      const X = n => `<img src=x onerror="window.__xss=${n}">`;
+      Object.assign(n0, { id: 'n-h', researched: true, class_counts: { verified: X(20) }, terminal: { is_terminal: true, reason: X(21) },
+        attrs: [{ n: 1, label: X(22), items: [{ text: X(23), cls: 'verified"><svg onload="window.__xss=24">', url: 'javascript:window.__xss=25' }, { text: 'ok', cls: 'hypothesis', url: 'https://example.com/ok' }] }],
+        children: [{ id: 'k', name: X(26), kind: X(27), terminal: true, terminal_reason: X(28) }], unexplored: [{ name: X(29), reason: X(30) }] });
+      c0.makers = [];
+      c0.nodes.push({ id: 'lvl-x', name: 'bad level', level: '<b>9</b>', priority: 'low', parents: [], makers: 0 }, { id: 'lvl-y', name: 'huge level', level: 5000, priority: 'low', parents: [], makers: 0 });
+      const cand = [{ name: X(31), listing: X(32), country: X(33), node_ids: [X(34)], market_cap_usd: X(35), market_cap_date: X(36), market_cap_source: 'javascript:window.__xss=37',
+                      strength: 'strong"><svg onload="window.__xss=38">', strength_basis: X(39), base_net_income_2030_usd: '<b>1</b>', revenue_needed_3x_usd: Infinity, rev3_basis: X(40), review: X(41), new_to_engine: true }];
+      const { page, errors } = await openPage(browser, base, { 'chains.json': { generated: ch.generated, chains: [c0], candidates: cand } });
+      await page.click('[data-nd="n-h"]');
+      check('H1 hostile attributes: no injected elements in node panel, candidates or columns', await page.$$eval('#scNode img, #scNode svg, #scCand img, #scCand svg, #scCols img, #scCols b', x => x.length) === 0, await page.$eval('#scNode', e => e.innerHTML.slice(0, 500)));
+      check('H1 hostile text is shown as text', /onerror/.test(await page.$eval('#scNode', e => e.innerText)) && /onerror/.test(await page.$eval('#scCand', e => e.innerText)));
+      const hrefs = await page.$$eval('#scNode a, #scCand a', as => as.map(a => a.getAttribute('href')));
+      check('H1 javascript: urls are not links; the https one is', hrefs.length === 1 && hrefs[0] === 'https://example.com/ok', JSON.stringify(hrefs));
+      check('H1 hostile class is not a css class', await page.$$eval('#scNode .badge, #scCand .badge', bs => bs.every(b => b.className.split(/\s+/).every(c => /^(badge|cl-[a-z_]+)$/.test(c)))));
+      check('H1 non-numeric money reads unknown, not NaN or Infinity', !/NaN|Infinity/.test(await page.$eval('#scCand', e => e.innerText)));
+      check('H1 odd level values add no columns (string and huge levels ignored)', await page.$$eval('#scCols h4', h => h.length) === 4);
+      await wait(300);
+      check('H1 no injected script ran', await page.evaluate(() => window.__xss) === undefined, await page.evaluate(() => window.__xss));
+      check('hostile discovery data: no page errors', errors.length === 0, errors.join('\n'));
+      await page.close();
+    }
   } catch (e) {
     failures++; console.log('FAIL exception: ' + (e.stack || e));
   } finally {

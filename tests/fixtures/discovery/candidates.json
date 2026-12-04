@@ -1,0 +1,184 @@
+[
+ {
+  "id": "nasdaq:apho",
+  "name": "Alpha Photonics Inc",
+  "exchange": "NASDAQ",
+  "ticker": "APHO",
+  "country": "US",
+  "currency": "USD",
+  "parent": "",
+  "chain": "fixture-chain",
+  "node_ids": [
+   "laser-chips"
+  ],
+  "new_to_engine": true,
+  "market": {
+   "market_cap_usd": {
+    "value": 450000000.0,
+    "date": "2026-12-01",
+    "source": "https://example.com/mc1",
+    "class": "verified"
+   },
+   "enterprise_value_usd": {
+    "value": 470000000.0,
+    "basis": "market cap + debt 40M - cash 20M",
+    "class": "calculated"
+   },
+   "cash_usd": 20000000.0,
+   "debt_usd": 40000000.0,
+   "shares_outstanding": {
+    "value": 30000000.0,
+    "date": "2026-11-01",
+    "source": "https://example.com/so1"
+   },
+   "fx": {
+    "rate": 1.0,
+    "date": "2026-12-01"
+   }
+  },
+  "relevant_revenue": {
+   "share_pct": 40,
+   "amount_usd": 60000000.0,
+   "period": "FY2026",
+   "basis": "segment note 40% of 150M",
+   "class": "verified",
+   "sources": [
+    "https://example.com/rr1"
+   ]
+  },
+  "commitments": [
+   {
+    "counterparty": "Example Systems Inc",
+    "kind": "supply_agreement",
+    "value_usd": 200000000.0,
+    "term_years": 5,
+    "binding": true,
+    "date": "2026-06-01",
+    "class": "verified",
+    "source": "https://example.com/a1"
+   }
+  ],
+  "incremental": {
+   "revenue_usd_2030": 120000000.0,
+   "operating_profit_usd_2030": 30000000.0,
+   "basis": "agreement 200M / 5y plus new line",
+   "class": "calculated"
+  },
+  "capacity_expansion": {
+   "capex_usd": 120000000.0,
+   "capacity_added": "+30% wafer starts",
+   "timing": "H2 2027",
+   "funded_by": "cash and a term loan",
+   "class": "verified",
+   "source": "https://example.com/e1"
+  },
+  "financing": {
+   "needs": "about $60M beyond cash",
+   "dilution_risk": "medium",
+   "instruments": [
+    "term loan",
+    "ATM equity"
+   ],
+   "basis": "capex 120M vs cash 20M",
+   "class": "calculated"
+  },
+  "scenarios": {
+   "bear": {
+    "revenue_2030_usd": 150000000.0,
+    "net_margin_2030": 0.05,
+    "shares_2030": 36000000.0,
+    "assumptions": "line delayed",
+    "class": "hypothesis"
+   },
+   "base": {
+    "revenue_2030_usd": 300000000.0,
+    "net_margin_2030": 0.12,
+    "shares_2030": 33000000.0,
+    "assumptions": "agreement plus new line ramps",
+    "class": "hypothesis"
+   },
+   "bull": {
+    "revenue_2030_usd": 450000000.0,
+    "net_income_2030_usd": 90000000.0,
+    "shares_2030": 33000000.0,
+    "assumptions": "second customer",
+    "class": "hypothesis"
+   }
+  },
+  "exit_pe": {
+   "low": 10,
+   "mid": 15,
+   "high": 20,
+   "basis": "small-cap component peers"
+  },
+  "evidence": {
+   "verified": [
+    "10-K: makes InP laser chips",
+    "8-K: supply agreement",
+    "Release: $120M line"
+   ],
+   "calculated": [
+    "EV = 450 + 40 - 20"
+   ],
+   "management_projections": [
+    "Guides 3x lane demand"
+   ],
+   "hypotheses": [
+    "Capacity 40M chips"
+   ]
+  },
+  "risks": [
+   "Customer concentration"
+  ],
+  "falsifiers": [
+   "Agreement cancelled"
+  ],
+  "open_questions": [
+   "Margin on the new line"
+  ],
+  "review": {
+   "verdict": "pass",
+   "problems": []
+  }
+ },
+ {
+  "id": "nasdaq:exwf",
+  "name": "Example Wafer Co",
+  "exchange": "NASDAQ",
+  "ticker": "EXWF",
+  "country": "US",
+  "chain": "fixture-chain",
+  "node_ids": [
+   "inp-substrates"
+  ],
+  "new_to_engine": false,
+  "market": {
+   "market_cap_usd": {
+    "value": null
+   }
+  },
+  "scenarios": {
+   "base": {
+    "revenue_2030_usd": 80000000.0,
+    "assumptions": "no margin found"
+   }
+  },
+  "financing": {
+   "dilution_risk": "unknown"
+  },
+  "evidence": {
+   "verified": [
+    "10-K: makes InP substrates"
+   ]
+  },
+  "review": {
+   "verdict": "needs_work",
+   "problems": [
+    "no market cap"
+   ]
+  },
+  "risks": [
+   "Few customers"
+  ]
+ }
+]

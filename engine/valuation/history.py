@@ -27,18 +27,50 @@ For each quarter end over the last five years (and for today):
   EV / revenue     revenue TTM at that quarter end
   EV / EBITDA      EBITDA TTM = operating income + depreciation and amortization
   FCF yield        (operating cash flow - capex) TTM / market cap; unknown when capex is unknown
-Percentile: where today's multiple sits in its own five-year quarterly history (0 = cheapest).
+Percentile: where today's multiple sits in its own quarterly history (0 = cheapest), over the comparable window
+only: the history since the latest structural break (engine.valuation.structural: a material business bought or
+sold, bankruptcy, an unconfirmed split, ...). The full five-year figure is kept beside it as "<k>_pct_full" and
+marked not comparable with the reason ("pct_window"). With less than two years of comparable history, or fewer
+than four quarters, the percentile is None with the reason. An event whose size cannot be computed is a possible
+break: listed in "structural", not decided. Quarter points carry "comparable". Without a structural check
+(events=None) the old five-year, four-quarter rule applies and "pct_window" says it was not checked.
 Public float is not used here; it stays in metrics for liquidity only (with average daily
 dollar volume).
 
-Usage: python -m engine.valuation.history --sector datacenter --provider tiingo [--tickers AXTI,BWEN]
-Out:   sectors/<sector>/data/valuation.json
+Market cap per price date (market_cap_series), never today's share count times an old price: for each price date d
+  shares   the latest cover-page count (share classes summed) with count date <= d AND filed <= d, times the
+           unadjusted close on d; if a split took effect after the count date and on or before d, the count is
+           multiplied by the split factors in between (the provider's factors). A count dated before a split but
+           filed after it may already be on the new basis: flagged basis_uncertain, not comparable. A count older
+           than 400 days is not used (None).
+  fully diluted  shares + the instruments the filings report as outstanding at the latest balance sheet filed by d
+           (not older than 460 days): options and warrants (ClassOfWarrantOrRightOutstanding, options outstanding)
+           by the treasury stock method at the close on d when an exercise price is reported, otherwise the whole
+           count (flag gross); convertible debt or preferred (shares issuable on conversion, else principal /
+           conversion price) as if converted when in the money at d; customer warrants and notes from
+           research/contracts/contracts.json from their issue date (engine.valuation.contracts.dilution; a customer
+           warrant already inside the filer's own warrant count is not counted twice). An instrument not reported is
+           not counted (listed in fd_not_reported), never guessed.
+  split flag  where the provider gives no split factors, a count that jumps by a clean ratio (2x, 1/10, ...) between two
+           filings is a likely split: the dates between the earlier count and the filing of the later one are not
+           comparable (market cap None, flag possible_split); nothing is adjusted by guesswork.
+
+Licensing: with a licensed provider (Tiingo, price history files) every value computed from its prices is tagged
+"licensed" (engine.ingestion.market_data.licensing) and valuation.json holds the public view; --private also writes
+the full file to private/sectors/<sector>/data/valuation.json. Tiingo's own market cap and EV, where its fundamentals
+add-on is available, are a cross-check only ("crosscheck", flagged over 10%); the engine's numbers come from SEC share
+counts and unadjusted closes for every company alike.
+
+Usage: python -m engine.valuation.history --sector datacenter --provider tiingo [--tickers AXTI,BWEN] [--private]
+Out:   sectors/<sector>/data/valuation.json (public view); private/sectors/<sector>/data/valuation.json with --private
 """
 import argparse, bisect, datetime, json, os, sys
 from engine import config
 from engine.ingestion.sec.http import fetch
 from engine.ingestion import market_data
-from engine.valuation.fundamentals import _rows, ttm, _instants, REV_TAGS
+from engine.ingestion.market_data import licensing
+from engine.valuation import structural
+from engine.valuation.fundamentals import _rows, ttm, _instants, REV_TAGS, cover_counts
 
 D = datetime.date.fromisoformat
 # cash and equivalents; the tag that includes restricted cash (and customer funds) only when nothing else is reported
@@ -322,15 +354,174 @@ def point(f, prices, end, as_of=None, today=None, extra_shares=0, converted_debt
     if out["fcf_ttm"] is not None: out["fcf_yield"] = out["fcf_ttm"] / out["market_cap"]
     return out
 
+# ---- market cap per price date -----------------------------------------------------------------------------------
+OPTIONS, OPTION_PX = ["ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber"], ["ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice"]
+WARRANTS, WARRANT_PX = ["ClassOfWarrantOrRightOutstanding"], ["ClassOfWarrantOrRightExercisePriceOfWarrantsOrRights1"]
+CONV_SHARES = ["DebtInstrumentConvertibleNumberOfEquityInstruments1", "ConvertiblePreferredStockSharesIssuableUponConversion", "PreferredStockConvertibleSharesIssuable"]
+CONV_PX, CONV_PRINCIPAL = ["DebtInstrumentConvertibleConversionPrice1"], ["ConvertibleNotesPayable", "ConvertibleDebt"]
+COUNT_MAX_AGE, INSTRUMENT_MAX_AGE = 400, 460   # days a cover-page count / a reported instrument count stays usable
+NOT_COMPARABLE = ("basis_uncertain", "possible_split")
+
+class _Known:
+    """The latest row (by period end) already filed on each date, for one tag; cached per filing."""
+    def __init__(self, rows):
+        self.rows = sorted((r for r in rows if r.get("filed") and r.get("val") is not None), key=lambda r: r["filed"])
+        self.filed, self.cache = [r["filed"] for r in self.rows], {}
+    def at(self, d):
+        i = bisect.bisect_right(self.filed, d)
+        if i not in self.cache:
+            vis = self.rows[:i]
+            self.cache[i] = max(vis, key=lambda r: (r["end"], r["filed"])) if vis else None
+        r = self.cache[i]
+        return r if r and r["end"] <= d else None
+
+def _known(f, tags, unit):
+    return [_Known([r for r in _instants(f, t, unit) if r.get("val")]) for t in tags]
+
+def _first(knowns, d, max_age=INSTRUMENT_MAX_AGE):
+    for k in knowns:
+        r = k.at(d)
+        if r and (D(d) - D(r["end"])).days <= max_age: return r
+    return None
+
+class _Splits:
+    """Provider split factors as a running product: k(a, b) is the product of the factors taking effect in (a, b]."""
+    def __init__(self, prices):
+        self.dates, self.cum, c = [], [], 1.0
+        for p in prices:
+            if p.get("split") and p["split"] != 1: c *= p["split"]; self.dates.append(p["date"]); self.cum.append(c)
+    def C(self, d):
+        i = bisect.bisect_right(self.dates, d)
+        return self.cum[i - 1] if i else 1.0
+    def k(self, a, b): return self.C(b) / self.C(a)
+
+def market_cap_series(f, prices, customer=None, splits_given=None, start=None):
+    """One row per price date: shares (latest cover count filed by then, on that date's share basis), market_cap,
+    fd_shares, fd_market_cap, fd_parts, fd_not_reported, flags, comparable. See the module docstring for the method."""
+    import engine.valuation.contracts as contracts
+    if splits_given is None: splits_given = any(p.get("split") for p in prices)
+    sp, cl = _Splits(prices), cover_counts(f)
+    counts = _Known(cl)
+    opt, optp, war, warp = _known(f, OPTIONS, "shares"), _known(f, OPTION_PX, "USD/shares"), _known(f, WARRANTS, "shares"), _known(f, WARRANT_PX, "USD/shares")
+    cvs, cvp, cvd = _known(f, CONV_SHARES, "shares"), _known(f, CONV_PX, "USD/shares"), _known(f, CONV_PRINCIPAL, "USD")
+    split_days = [p["date"] for p in prices if p.get("split") and p["split"] != 1]
+    windows = []   # likely splits with no provider factor: (earlier count date, filing date of the later count)
+    if not splits_given:
+        for a, b in zip(cl, cl[1:]):
+            c = structural._clean(b["val"] / a["val"])
+            if c and c != 1 and not any(a["end"] < d <= b["end"] for d in split_days): windows.append((a["end"], b["filed"]))
+    ci_list = [ci for ci in (customer or []) if ci.get("date")]
+    out = []
+    for p in prices:
+        d, px = p["date"], p["close"]
+        if start and d < start: continue
+        row = dict(date=d, close=px, shares=None, market_cap=None, fd_shares=None, fd_market_cap=None, flags=[], comparable=True)
+        out.append(row)
+        c = counts.at(d)
+        if c is None: row["flags"].append("no_count"); continue
+        if (D(d) - D(c["end"])).days > COUNT_MAX_AGE: row["flags"].append("count_older_than_400_days"); continue
+        if any(a < d < b for a, b in windows):
+            row["flags"].append("possible_split"); row["comparable"] = False; continue
+        k = sp.k(c["end"], d)
+        sh = c["val"] * k
+        if k != 1: row["flags"].append("split_adjusted")
+        if any(c["end"] < x <= c["filed"] for x in split_days):
+            row["flags"].append("basis_uncertain"); row["comparable"] = False   # dated before a split, filed after it
+        row.update(shares=sh, count_date=c["end"], count_filed=c["filed"], market_cap=px * sh)
+        parts, missing = {}, []
+        def net(n, kp, label):
+            """Instrument shares on d's basis: treasury stock method when an exercise price is reported, else gross."""
+            if n is None: missing.append(label); return None
+            cnt = n["val"] * sp.k(n["end"], d)
+            ex = kp and kp["val"] / sp.k(kp["end"], d)
+            if ex is None: row["flags"].append(label + "_gross"); return cnt
+            return cnt * (1 - ex / px) if px > ex else 0.0
+        parts["options"] = net(_first(opt, d), _first(optp, d), "options")
+        parts["warrants"] = net(_first(war, d), _first(warp, d), "warrants")
+        cs, cp = _first(cvs, d), _first(cvp, d)
+        if cs:
+            cnt, ex = cs["val"] * sp.k(cs["end"], d), cp and cp["val"] / sp.k(cp["end"], d)
+            parts["convertible"] = cnt if ex is None or ex < px else 0.0
+            if ex is None: row["flags"].append("convertible_gross")
+        elif cp and (pr := _first(cvd, d)):
+            ex = cp["val"] / sp.k(cp["end"], d)
+            parts["convertible"] = pr["val"] / ex if ex < px else 0.0
+        else: missing.append("convertible")
+        cw = cust = 0.0
+        for ci in ci_list:
+            if ci["date"][:10] > d: continue
+            frac = contracts.dilution(ci, market_cap=px * sh, shares=sh, date=ci["date"], shares_date=c["end"])
+            if frac: cust += frac * sh
+            cw += (ci.get("warrant_shares") or 0) * sp.k(ci["date"][:10], d)
+        xw = _first(war, d)
+        if cw and xw and xw["val"] * sp.k(xw["end"], d) >= cw:   # the customer's warrants are inside the filer's own count
+            cust -= min(cw, cust); row["flags"].append("customer_warrants_in_filing_count")
+        if ci_list: parts["customer"] = cust
+        parts = {k2: v for k2, v in parts.items() if v is not None}
+        fd = sh + sum(parts.values())
+        row.update(fd_parts={k2: round(v) for k2, v in parts.items()}, fd_not_reported=missing, fd_shares=fd, fd_market_cap=px * fd)
+    return out
+
+def compact_series(rows, splits_given):
+    """Column form of market_cap_series for the file: one list per field."""
+    cols = ("date", "close", "shares", "market_cap", "fd_shares", "fd_market_cap")
+    out = {c: [r[c] for r in rows] for c in cols}
+    out["flags"] = [",".join(r["flags"]) for r in rows]
+    out["method"] = "engine.valuation.history.market_cap_series: cover count filed by the date x unadjusted close; split factors from the provider" if splits_given else \
+                    "engine.valuation.history.market_cap_series: cover count filed by the date x unadjusted close; no provider split factors (clean-ratio jumps flagged)"
+    return out
+
+PCT_KEYS = ("ev_revenue", "ev_ebitda", "fcf_yield", "market_cap")
+MIN_COMPARABLE_DAYS = 730   # two years
+
+def brief(e):
+    keep = ("date", "filed", "kind", "materiality", "materiality_basis", "materiality_reason", "breaks", "evidence_url", "source", "confirmed", "ratio", "detail", "licensed")
+    return {k: e[k] for k in keep if k in e}
+
+def apply_window(now, hist, events, today, notes=()):
+    """Percentiles of today's multiples over the comparable window; "pct_window" and "structural" say how."""
+    if events is None:
+        for k in PCT_KEYS: now[k + "_pct"] = percentile(now.get(k), [h.get(k) for h in hist])
+        now["pct_window"] = dict(structural_checked=False, points=len(hist), full_window_comparable=None,
+                                 reason="structural changes were not checked: the full history is used")
+        now["structural"] = dict(checked=False, notes=list(notes) or ["structural changes were not checked"])
+        return
+    start = structural.comparable_since(events, as_of=today)
+    for h in hist: h["comparable"] = start is None or h["date"] >= start
+    comp = [h for h in hist if h["comparable"]]
+    since = hist[0]["date"] if hist else None
+    base = start or since
+    years = (D(today) - D(base)).days / 365.25 if base else 0.0
+    ok = len(comp) >= 4 and (D(today) - D(base)).days >= MIN_COMPARABLE_DAYS if base else False
+    full_ok = start is None
+    brk = [e for e in events if structural.is_break(e) and since and e["date"] >= since]
+    why = None
+    if not ok:
+        why = (f"less than two years of comparable history ({years:.1f} years" + (f" since {structural.summary(next(e for e in events if e['date'] == start and structural.is_break(e)))}" if start else "") + ")"
+               if years * 365.25 < MIN_COMPARABLE_DAYS else f"fewer than four comparable quarters ({len(comp)})")
+    for k in PCT_KEYS:
+        now[k + "_pct"] = percentile(now.get(k), [h.get(k) for h in comp]) if ok else None
+        if not full_ok: now[k + "_pct_full"] = percentile(now.get(k), [h.get(k) for h in hist])
+    now["pct_window"] = dict(structural_checked=True, start=start, points=len(comp), years=round(years, 2), ok=ok, full_window_comparable=full_ok,
+                             reason=why, full_window_reason=None if full_ok else f"history before {start} is not comparable: " + "; ".join(structural.summary(e) for e in brk))
+    now["structural"] = dict(checked=True, comparable_since=start, breaks=[structural.summary(e) for e in brk],
+                             possible_breaks=[structural.summary(e) for e in structural.possible_breaks(events, since=since, as_of=today)],
+                             events=[brief(e) for e in events if since and e["date"] >= since], notes=list(notes))
+
 def percentile(value, hist):
     h = [x for x in hist if x is not None]
     if value is None or len(h) < 4: return None
     return round(100 * sum(1 for x in h if x <= value) / len(h))
 
-def valuation(f, prices, conversion_usd=0, converted_debt_usd=0):
+def valuation(f, prices, conversion_usd=0, converted_debt_usd=0, events=None, structural_notes=(), splits_given=None, customer=None,
+              series=False, licensed=False):
     """History (quarter ends, as reported then) and today's values with percentiles against that history.
     conversion_usd: amount a customer convertible note converts at (today's conversion shares);
-    converted_debt_usd: that note's principal, taken out of debt when its shares are counted."""
+    converted_debt_usd: that note's principal, taken out of debt when its shares are counted.
+    events: structural events (engine.valuation.structural.build()["events"]); None = not checked. Percentiles are then over
+    the comparable window (see apply_window). series: also the market cap per price date (market_cap_series; customer is
+    the company's customer investments). licensed: the prices come from a licensed provider, so everything computed from
+    them is tagged licensed (engine.ingestion.market_data.licensing)."""
     if not prices: return None
     start = (D(prices[-1]["date"]) - datetime.timedelta(days=5 * 365)).isoformat()
     hist = [point(f, prices, e, as_of=reported_by(f, e)) for e in quarter_ends(f, max(start, prices[0]["date"]))]
@@ -341,9 +532,16 @@ def valuation(f, prices, conversion_usd=0, converted_debt_usd=0):
     # shares and conversion shares are today's
     now = point(f, prices, last_q, today=(prices[-1]["date"], px), extra_shares=conv_sh, converted_debt=converted_debt_usd if conv_sh else 0)
     now.update(date=prices[-1]["date"], fundamentals_as_of=last_q, adv_usd_30d=market_data.adv(prices), conversion_shares=conv_sh)
-    for k in ("ev_revenue", "ev_ebitda", "fcf_yield", "market_cap"):
-        now[k + "_pct"] = percentile(now.get(k), [h.get(k) for h in hist])
-    return dict(now=now, history=hist)
+    apply_window(now, hist, events, prices[-1]["date"], structural_notes)
+    out = dict(now=now, history=hist)
+    if splits_given is None: splits_given = any(p.get("split") for p in prices)
+    if series:
+        out["series"] = compact_series(market_cap_series(f, prices, customer, splits_given, start=max(start, prices[0]["date"])), splits_given)
+    if licensed:
+        derived = licensing.PRICE_DERIVED + (licensing.SPLIT_DERIVED if any(p.get("split") for p in prices) else ())
+        for h in hist + [now]: licensing.tag(h, derived)
+        licensing.tag(out, ["series"])
+    return out
 
 def _read(path, default=None):
     if not os.path.exists(path): return default
@@ -354,20 +552,47 @@ def _write(out, path):
     with open(tmp, "w") as fh: json.dump(out, fh, indent=1)
     os.replace(tmp, path)
 
+def crosscheck(prov, t, now, start, status):
+    """Tiingo's own market cap and enterprise value beside ours, flagged over 10%. A paid add-on: its absence is a
+    status, not an error. Returns the comparison (licensed values) or None."""
+    from engine.ingestion.market_data import tiingo, ProviderError
+    if not hasattr(prov, "fundamentals_daily") or getattr(prov, "fundamentals_blocked", None): return None
+    try:
+        rows = [r for r in prov.fundamentals_daily(t, start) if r.get("date") and r["date"][:10] <= now["date"]]
+    except ProviderError as e:
+        status["fundamentals"] = e.status
+        if e.status in ("not_entitled", "no_key", "blocked", "rate_limited"): prov.fundamentals_blocked = e.status   # no use asking again this run
+        return None
+    except Exception:
+        status["fundamentals"] = "error"; return None
+    if not rows: status["fundamentals"] = "ok, no rows"; return None
+    status["fundamentals"] = "ok"
+    r = max(rows, key=lambda r: r["date"])
+    if (D(now["date"]) - D(r["date"][:10])).days > 7: return None
+    mc, ev = tiingo.crosscheck(now.get("market_cap"), r.get("marketCap")), tiingo.crosscheck(now.get("ev"), r.get("enterpriseVal"))
+    flag = bool(mc["flag"] or ev["flag"]) if mc["flag"] is not None or ev["flag"] is not None else None
+    return dict(date=r["date"][:10], market_cap=mc, ev=ev, flag=flag,
+                note="provider figures are a cross-check only; ours use SEC share counts and unadjusted closes (EV is fully diluted)")
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--sector", required=True)
     ap.add_argument("--provider", default="csv")
     ap.add_argument("--tickers", default="")
+    ap.add_argument("--private", action="store_true", help="also write the full file (licensed values included) under private/")
+    ap.add_argument("--no-crosscheck", action="store_true", help="do not ask the provider for its own market cap and EV")
     a = ap.parse_args(argv)
     d = config.data_dir(a.sector)
     D_ = _read(f"{d}/discovered.json")["companies"]
     K = (_read(f"{d}/contracts.json") or {}).get("companies", {})
     want = {t.upper() for t in a.tickers.split(",") if t}
     prov = market_data.get(a.provider)
+    licensed = bool(getattr(prov, "licensed", False))   # a provider that does not say is not licensed; the built-in ones say
+    splits_given = bool(getattr(prov, "gives_splits", False))
     start = (datetime.date.today() - datetime.timedelta(days=5 * 365 + 30)).isoformat()
     out_p = f"{d}/valuation.json"
-    out = _read(out_p, {})
+    priv_p = licensing.private_twin(out_p, create=False)
+    out = _read(priv_p) or _read(out_p, {})   # the full file when there is one: a partial run keeps the other companies
     try:
         for c in D_:
             t = (c.get("tickers") or [""])[0]
@@ -385,15 +610,31 @@ def main(argv=None):
             if not f: print(f"{t}: no SEC company facts (price and liquidity only)", file=sys.stderr)
             notes = [ci for ci in (K.get(t, {}) or {}).get("customer_investments", []) if "convertible" in (ci.get("instrument") or "")]
             conv = sum((ci.get("debt_usd") or 0) * 1.16 for ci in notes)
-            v = valuation(f, prices, conv, sum(ci.get("debt_usd") or 0 for ci in notes))
+            built = None
+            try:   # structural changes: SEC submissions (8-K items, forms 15 and 25), XBRL, share counts, provider splits
+                sub = json.loads(fetch(f"https://data.sec.gov/submissions/CIK{c['cik']}.json") or b"null")
+                built = structural.build(f, sub if isinstance(sub, dict) else None, c["cik"], prices, splits_given, fetch_doc=fetch)
+            except Exception as e:
+                print(f"{t}: structural check failed ({e})", file=sys.stderr)
+            v = valuation(f, prices, conv, sum(ci.get("debt_usd") or 0 for ci in notes), events=built and built["events"],
+                          structural_notes=built["notes"] if built else ["structural check failed"], splits_given=splits_given,
+                          customer=(K.get(t, {}) or {}).get("customer_investments"), series=bool(f), licensed=licensed)
             if v:
                 v["source"] = f"{prov.name} prices; SEC XBRL fundamentals"
+                st = dict(getattr(prov, "status", {}).get(t.upper(), {}))
+                if not a.no_crosscheck and licensed:
+                    cc = crosscheck(prov, t, v["now"], start, st)
+                    if cc:
+                        v["now"]["crosscheck"], v["now"]["crosscheck_flag"] = cc, cc["flag"]
+                        licensing.tag(v["now"], ["crosscheck"])
+                if st: v["provider_status"] = st
                 out[t] = v
                 n = v["now"]
-                print(f"{t}: {n['date']} mcap {(n.get('market_cap') or 0)/1e6:,.0f}M  EV/rev {n.get('ev_revenue') or 0:.1f} (pct {n.get('ev_revenue_pct')})", file=sys.stderr)
+                print(f"{t}: {n['date']} mcap {(n.get('market_cap') or 0)/1e6:,.0f}M  EV/rev {n.get('ev_revenue') or 0:.1f} (pct {n.get('ev_revenue_pct')})"
+                      + ("  crosscheck FLAG" if n.get("crosscheck_flag") else ""), file=sys.stderr)
     finally:   # companies already done are kept even if the run stops part way
-        _write(out, out_p)
-    print(f"{len(out)} companies -> {out_p}")
+        licensing.write_json(out_p, out, private=a.private)
+    print(f"{len(out)} companies -> {out_p}" + (f" and {priv_p}" if a.private else ""))
 
 if __name__ == "__main__":
     main()
