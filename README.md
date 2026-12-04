@@ -89,6 +89,9 @@ python -m engine.discovery.recursive site datacenter
   bear/base/bull to 2030). `engine.valuation.scenarios.reverse` gives the 2030 net income and revenue needed
   for 2x, 3x, 5x and 10x at several P/E multiples, scaled for expected dilution.
   Commands: `python -m engine.discovery.candidates import <file> | report | site`.
+  Each record carries an adversarial review (verdict, problems, corrections, evidence grade, situation). The
+  computed evidence strength is capped at the reviewer's grade, because the reviewer re-checks what the record
+  calls verified. Wave 2 (24 companies) and what survived are in `research/discovery/shortlist.md`.
 
 ### Contracts and customer investments
 

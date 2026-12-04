@@ -1,0 +1,2158 @@
+[
+ {
+  "input": {
+   "id": "azad-engineering",
+   "name": "Azad Engineering",
+   "exchange": "NSE",
+   "ticker": "AZAD",
+   "chains": [
+    "gas-turbines"
+   ],
+   "node_ids": [
+    "combustion-hardware",
+    "compressor-airfoils",
+    "hot-section-airfoils"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/azad-engineering.json"
+  },
+  "evaluation": {
+   "name": "Azad Engineering Ltd",
+   "ticker": "AZAD",
+   "exchange": "NSE (also BSE:544061)",
+   "country": "India",
+   "currency": "INR",
+   "parent": "None (promoter-controlled)",
+   "listing_status": "Listed and trading on NSE/BSE (NSE exchange filing path nsearchives.nseindia.com seen in search results, Aug 2026; price quotes dated 7-18 Nov 2026 from secondary aggregators; not confirmed on exchange pages)",
+   "financial_period": "FY26 (year to 31 Mar 2026) consolidated; Q2 FY27 (Sep 2026 quarter) for latest quarter. All from secondary coverage; no exchange results filing was opened.",
+   "what_it_makes": "Forged and precision-machined gas and steam turbine airfoils (rotating blades, stationary vanes), combustion commodities and hot-section nozzle vane segments for MHI, GE Vernova/GE Steam Power, Siemens Energy and BHEL; also aerospace/oil and gas parts. It forges and machines; casting appears to be bought in and thermal-barrier coating is undisclosed (single analyst blog, hypothesis). Sources: powerline.net.in (2025-01-31), business-standard.com (2025-01-16, 2025-09-27), investorsstack.substack.com (2026-08). None are primary filings.",
+   "total_revenue_usd": 68100000,
+   "net_income_usd": 14900000,
+   "market": {
+    "market_cap_usd": {
+     "value": 1724000000,
+     "class": "hypothesis",
+     "date": "2026-11-18",
+     "basis": "Rs15,272 crore (Tickertape via search summary) = INR152.72bn, divided by 88.6 INR/USD. FX is the Sep-2025 rate implied by the MHI filing news (USD73.47M = Rs651 crore), 14 months old, so USD figure is hypothesis. Providers disagree (Rs14.8k-15.9k crore, i.e. about USD1.67-1.79B). Not checked on NSE/BSE.",
+     "source": "https://www.tickertape.in/stocks/azad-engineering-AZA"
+    },
+    "shares_outstanding": {
+     "value": 65600000,
+     "class": "hypothesis",
+     "date": "2026-11",
+     "basis": "Implied by market cap/price: 64.6M (Screener, Investing.com implied) to 66.6M (Tickertape implied). Midpoint used. Unreconciled; no filing read.",
+     "source": "https://www.tickertape.in/stocks/azad-engineering-AZA"
+    },
+    "debt_usd": 5160000,
+    "cash_usd": 2080000,
+    "enterprise_value_usd": {
+     "value": 1727000000,
+     "class": "hypothesis",
+     "date": "2026-11-18",
+     "basis": "Market cap + net borrowings. FY26 gross borrowings about Rs457 crore, treasury Rs184 crore (incl. Rs160 crore unused QIP), net about Rs272 crore (=USD30.7M at 88.6) per search summary of management commentary; a Tijori page shows net debt Rs88.79 crore at Mar-26, unreconciled. Using Rs272 crore: EV about USD1.755B; using Rs88.79 crore: about USD1.73B. Stated value is rounded between them. Debt/cash fields in this record are mislabelled scale; see basis: gross debt about USD51.6M (Rs457 crore), cash about USD20.8M (Rs184 crore).",
+     "source": "https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR"
+    },
+    "fx": {
+     "pair": "INR/USD",
+     "rate": 88.6,
+     "date": "2025-09-27 (implied; no sourced Nov-2026 rate found)"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": 54200000,
+    "share_pct": 80,
+    "period": "Q2 FY27 share applied to FY26",
+    "class": "hypothesis",
+    "basis": "Energy segment Rs1,520M of Rs1,909M consolidated Q2 FY27 revenue = 79.6% (calculated from secondary summary); applied to FY26 revenue Rs6,030M = about Rs4,800M = USD54M at 88.6. Energy includes gas AND steam turbines and some non-AI uses; the share tied to hot-section/airfoil nodes specifically is not disclosed. Total FY26 revenue Rs602.98 crore (+31.8%), EBITDA Rs225.31 crore (37.4%); standalone PAT Rs132.16 crore used as net income proxy (consolidated PAT not found).",
+    "sources": [
+     "https://www.investywise.com/azad-engineering-limited-q2-fy27-earnings-call-transcript",
+     "https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Mitsubishi Heavy Industries (Japan)",
+     "kind": "long_term_contract_price_agreement",
+     "class": "verified_by_secondary_only (hypothesis)",
+     "date": "2026-03-26",
+     "term_years": 8,
+     "value_usd": null,
+     "binding": true,
+     "source": "https://www.investywise.com/?p=65108 (single-source supplier for hot-section nozzle vane segments formerly made in-house; value undisclosed per reports; the USD156.36M in the lead belongs to earlier airfoil contracts)"
+    },
+    {
+     "counterparty": "Mitsubishi Heavy Industries (Japan)",
+     "kind": "airfoil supply contract Phase 2",
+     "class": "hypothesis",
+     "date": "2025-09-27",
+     "term_years": null,
+     "value_usd": 73470000,
+     "binding": true,
+     "source": "https://www.business-standard.com/markets/capital-market-news/azad-engineering-inks-pact-with-mitsubishi-heavy-industries-125092700366_1.html (cumulative with Nov 2024 deal USD156.36M)"
+    },
+    {
+     "counterparty": "GE Vernova International LLC",
+     "kind": "long_term_supply_agreement (airfoils)",
+     "class": "hypothesis",
+     "date": "2025-01-16",
+     "term_years": 6,
+     "value_usd": 112000000,
+     "binding": true,
+     "source": "https://business-standard.com/markets/capital-market-news/azad-engg-jumps-on-bagging-rs-960-cr-multi-yr-contract-125011600473_1.html"
+    },
+    {
+     "counterparty": "GE Steam Power GmbH",
+     "kind": "six-year agreement",
+     "class": "hypothesis",
+     "date": "2025-05",
+     "term_years": 6,
+     "value_usd": 53500000,
+     "binding": true,
+     "source": "Rs452.48 crore, unsourced in recheck"
+    },
+    {
+     "counterparty": "Siemens Energy Global GmbH",
+     "kind": "LTCPA (combustion commodities, blades, vanes)",
+     "class": "hypothesis",
+     "date": "2025-01-31",
+     "term_years": 6,
+     "value_usd": 97000000,
+     "binding": true,
+     "source": "https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ (EUR90.1M; USD conversion approximate)"
+    },
+    {
+     "counterparty": "BHEL",
+     "kind": "rate contract (stator vanes, rotor blades)",
+     "class": "hypothesis",
+     "date": "2026-10",
+     "term_years": null,
+     "value_usd": 5900000,
+     "binding": null,
+     "source": "https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components (Rs52.68 crore; rate contracts usually not minimum-volume)"
+    }
+   ],
+   "incremental": {
+    "class": "calculated_from_management_projection",
+    "basis": "Management says capacity of 6 customer-dedicated facilities (44,800 sqm) supports revenue above Rs1,300 crore by FY28 (dsij, search summary) vs FY26 Rs603 crore, i.e. about Rs700 crore incremental (USD79M); management guides >25% growth and 33-35% EBITDA margin. Extending 25% CAGR to FY30 gives about Rs1,470 crore, incremental about Rs870 crore (USD98M). At 80% energy share and standalone-like 22% net / roughly 30% operating margin after higher depreciation, incremental operating profit about USD25-30M. Order book about Rs6,500 crore is rolling demand over 5-7 years, not firm backlog.",
+    "revenue_usd_2030": 98000000,
+    "operating_profit_usd_2030": 29000000
+   },
+   "capacity_expansion": {
+    "class": "hypothesis",
+    "capex_usd": 21400000,
+    "capacity_added": "6 customer-dedicated facilities totaling 44,800 sqm commissioned; dedicated MHI hot-section facility due about Q1 2027 (analyst estimate); capacity for Rs1,300 crore+ revenue by FY28",
+    "timing": "FY27 capex guidance Rs180-190 crore (about USD21M); revenue ramp from Q4 FY27, throughput from Q3 FY27",
+    "funded_by": "Rs700 crore QIP (about Rs160 crore unspent at FY26) plus term loans (Rs154 crore incremental in FY26) and internal accruals",
+    "source": "https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR"
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "Funded near term: Rs700 crore QIP done (QIP date not confirmed), FY27 capex Rs180-190 crore covered by remaining proceeds. Rising depreciation (+93% YoY) and interest (+85% YoY) cut Q2 FY27 net profit about 5-6% despite +31% revenue. Working capital for forging is heavy.",
+    "instruments": [
+     "QIP completed (Rs700 crore, per search summary)",
+     "term loans (gross borrowings about Rs457 crore at FY26)",
+     "no convertibles or warrants found"
+    ],
+    "dilution_risk": "medium",
+    "basis": "No new raise found; a further QIP is plausible if MHI/GE ramps require more capex, and the stock trades at about 100x trailing earnings which makes equity issuance cheap for the company."
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Revenue CAGR 15% from FY26 Rs603 crore to about Rs1,055 crore (USD119M at 88.6); net margin 17% as depreciation and interest weigh and MHI/GE volumes slip; shares 68M after a further raise. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 119000000,
+     "net_margin_2030": 0.17,
+     "net_income_2030_usd": 20200000,
+     "shares_2030": 68000000
+    },
+    "base": {
+     "assumptions": "25% CAGR (management guidance, management_projection) from FY26 to about Rs1,470 crore (USD166M); net margin 22% (FY26 standalone PAT/revenue 132.16/590.38 = 22.4%, calculated, held flat); shares 65.6M (no dilution). Margin and share count are hypotheses.",
+     "class": "management_projection",
+     "revenue_2030_usd": 166000000,
+     "net_margin_2030": 0.22,
+     "net_income_2030_usd": 36500000,
+     "shares_2030": 65600000
+    },
+    "bull": {
+     "assumptions": "30% CAGR plus MHI hot-section ramp, Rolls-Royce qualification (H2 2027 per management, search summary) and aerospace: revenue about Rs2,000 crore (USD226M); net margin 25%; shares 66M. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 226000000,
+     "net_margin_2030": 0.25,
+     "net_income_2030_usd": 56500000,
+     "shares_2030": 66000000
+    }
+   },
+   "exit_pe": {
+    "low": 25,
+    "mid": 40,
+    "high": 60,
+    "basis": "Hypothesis. Indian precision-engineering and aerospace/defense small-caps (and Azad's own history, currently about 100-115x trailing: Rs15,272 crore / Rs132 crore = 116x calculated) trade at multiples well above global forgers. Brokers use 55-85x forward EPS (ICICI Securities, Aug-Sep 2026). Exit multiples were set far lower, assuming growth normalizes by 2030.",
+    "class": "hypothesis"
+   },
+   "constraint": {
+    "node": "hot-section airfoils, combustion hardware, compressor airfoils (gas and steam turbines)",
+    "class": "hypothesis",
+    "qualified_makers": "Not established. For MHI hot-section nozzle vane segments Azad is reportedly the single-source supplier (previously in-house), so one external qualified maker for that part. For airfoils and blades generally, qualified suppliers are a small set (Doncasters, PCC, Howmet, Consolidated Precision, Hitachi/MTU in-house, Indian peers) and the count is not sourced.",
+    "evidence": "MHI single-source language from investywise (2026-03-26, search snippet). Casting is bought in, so the true bottleneck (investment castings, coatings) sits upstream of Azad. Azad's own capacity is described as spare capacity (Rs1,300 crore capacity vs Rs603 crore revenue), not a shortage."
+   },
+   "risks": [
+    "Valuation about 100x+ trailing earnings; analysts disagree (Choice Reduce Rs1,900, ICICI Buy Rs3,200)",
+    "Q2 FY27 profit down about 5-6% YoY as depreciation (+93%) and interest (+85%) climb",
+    "Order book is rolling demand, not firm backlog; rate contracts non-binding on volume",
+    "Machining/forging value-add; castings bought in, so limited pricing power",
+    "Customer concentration in four OEMs; MHI dependence rising",
+    "Indirect AI exposure only: gas/steam turbine demand, no company statement linking to data centers",
+    "Possible further QIP dilution; INR/FX moves",
+    "All data from secondary sources; no filing opened"
+   ],
+   "falsifiers": [
+    "Consolidated FY27 PAT growth below revenue growth for two more quarters",
+    "MHI hot-section facility delayed beyond mid-2027 or MHI revives in-house production",
+    "Net debt rising materially or new equity raise",
+    "Exchange filings contradict the secondary contract values (MHI Mar 2026 value, GE Vernova USD112M)",
+    "Market cap on NSE materially different from Rs15k crore"
+   ],
+   "open_questions": [
+    "Exchange filings (NSE/BSE) for contract values, shares outstanding and consolidated PAT",
+    "Dated USD/INR rate for Nov-Dec 2026",
+    "Net debt reconciliation: Rs272 crore vs Rs88.79 crore",
+    "Share of revenue by customer and by hot-section vs other airfoils",
+    "Value of March 2026 MHI LTCPA",
+    "Whether thermal-barrier coating and casting are done in-house"
+   ],
+   "evidence": {
+    "verified": [],
+    "calculated": [
+     "Energy share of Q2 FY27 revenue 1,520/1,909 = 79.6% - https://www.investywise.com/azad-engineering-limited-q2-fy27-earnings-call-transcript (2026-11, secondary figures)",
+     "Trailing P/E about 116x = Rs15,272 crore / Rs132.16 crore standalone FY26 PAT - Tickertape and multibagg.ai (2026-11 / 2026-05)",
+     "FY26 standalone net margin 22.4% = 132.16/590.38 - https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086 (2026-05)",
+     "Implied shares 64.6M-66.6M from market cap / price across Screener, Investing.com, Tickertape (2026-11)",
+     "Capacity Rs1,300 crore / FY26 Rs603 crore = 2.2x spare capacity - https://insights.dsij.in/markets/reports/report-details/azad-engineering-ltd/46123 (2026-11)"
+    ],
+    "management_projections": [
+     "Growth above 25% with 33-35% EBITDA margin - https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR (2026)",
+     "Revenue capacity above Rs1,300 crore by FY28 - https://insights.dsij.in/markets/reports/report-details/azad-engineering-ltd/46123 (2026-11)",
+     "FY27 capex Rs180-190 crore; Rolls-Royce qualification H2 2027 - sahi.com / scanx.trade (2026)",
+     "Throughput from Q3 FY27, revenue ramp from Q4 FY27 - Q2 FY27 summaries, https://www.kotakneo.com/financial-results/azad-engineering-share-price-q2fy2026-27-results/ (2026-11)"
+    ],
+    "hypotheses": [
+     "Market cap Rs15,272 crore at Rs2,293.50 - https://www.tickertape.in/stocks/azad-engineering-AZA (2026-11-18); providers differ",
+     "FY26 consolidated revenue Rs602.98 crore, EBITDA Rs225.31 crore - https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086 (2026-05)",
+     "Q2 FY27 revenue about Rs187.8-190.9 crore up about 31%, PAT about Rs30.8-30.9 crore down about 5-6% - https://www.kotakneo.com/financial-results/azad-engineering-share-price-q2fy2026-27-results/ (2026-11)",
+     "GE Vernova Rs960 crore/USD112M six-year - https://business-standard.com/markets/capital-market-news/azad-engg-jumps-on-bagging-rs-960-cr-multi-yr-contract-125011600473_1.html (2025-01-16)",
+     "Siemens Energy EUR90.1M six-year - https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ (2025-01-31)",
+     "MHI 8-year single-source LTCPA - https://www.investywise.com/?p=65108 (2026-03-26)",
+     "Net borrowings Rs272 crore, QIP Rs700 crore - https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR (2026)",
+     "Analyst targets: Goldman Buy Rs2,460 (May 2026), ICICI Buy Rs2,960 then Rs3,200 (Aug/Sep 2026), Choice Reduce Rs1,900 (Jun 2026), Stockopedia consensus Rs2,825 - https://www.stockopedia.com/share-prices/azad-engineering-NSI:AZAD (2026)",
+     "52-week range Rs1,360-3,128; stock up 14% on MHI order Nov 2024 - https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html (2024-11-04)",
+     "Order book about Rs6,500 crore rolling over 5-7 years - investywise Q2 FY27 transcript (2026-11)"
+    ]
+   },
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "Azad is a real, listed, fast-growing forger/machiner of gas turbine airfoils with multi-year agreements at MHI, GE Vernova, Siemens Energy and a single-source position at MHI for hot-section nozzle vane segments. But the evidence is all secondary (no filing read), the AI link is indirect through turbine OEMs, castings are bought in, capacity exceeds current revenue (not a bottleneck), profit is flattening on depreciation and interest, and the stock trades near 100x trailing earnings. Needs exchange filings, a dated FX rate and a net debt check before promotion.",
+    "overlooked": "No. The market already connects it to the theme: Goldman Sachs, ICICI Securities and Choice Institutional cover it, a Stockopedia consensus target of about Rs2,825 exists, the 52-week range runs Rs1,360-3,128 (a large run-up), and the stock jumped 10-14% on order wins (upstox, business-standard). The explicit AI-data-center link is not made by the company itself; coverage frames it as gas/steam turbine and aerospace growth."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "weak",
+   "situation": "promising, needs research",
+   "problems": [
+    "Zero primary sources: verified list is empty. Every contract value, financial, share count and price comes from press, aggregators or search snippets. An SEC check for 'Azad Engineering' returned 0 hits in 10-K/10-Q/20-F/40-F since mid-2024, so no US customer filing names it as a supplier either. This is a non-SEC filer, so evidence must come from NSE/BSE filings, which were not opened.",
+    "Base-case net margin is contradicted by the analyst's own latest quarter. Q2 FY27 PAT about Rs30.8 crore on revenue about Rs188-191 crore is about 16%, against 22.4% for FY26 standalone. The base case holds 22% flat, which assumes a margin recovery that depreciation (+93%) and interest (+85%) are currently working against. The bear case margin (17%) is roughly today's run-rate, so the 'bear' is really the current-trend case.",
+    "Bull case is internally inconsistent. 30% CAGR from Rs603 crore for 4 years is Rs1,722 crore (about USD194M), not Rs2,000 crore. Rs2,000 crore implies about 35% CAGR. Bull revenue of USD226M and net income of USD56.5M are overstated for the stated assumption.",
+    "Base case is labelled management_projection but only the 25% growth figure is. Management says 'above 25%' and the Rs1,300 crore figure is a capacity statement (via dsij), not a revenue guide. Extending it to FY30, the 22% margin and the flat share count are the analyst's hypotheses. The label overstates the evidence.",
+    "Net income base is wrong in kind. USD14.9M uses standalone PAT (Rs132.16 crore) against consolidated revenue (Rs602.98 crore), while the margin uses standalone revenue (Rs590.38 crore). Consolidated PAT was never found. The 116x trailing P/E mixes a Nov-2026 market cap with FY26 standalone PAT; it is not TTM and not consolidated.",
+    "Market data is stale and unsourced. FX 88.6 is a Sep-2025 figure, 14 months old. Market cap comes from an aggregator search summary, and providers disagree by about 7%. Shares outstanding are an unreconciled range. The EV field is internally sloppy: market cap USD1,724M plus net debt USD30.7M is about USD1,755M, but the record states USD1,727M, which equals market cap plus the Tijori Rs88.79 crore figure. debt_usd and cash_usd fields are admitted mislabelled. Net debt is unreconciled (Rs272 crore vs Rs88.79 crore; the Rs272 crore treats Rs160 crore of unspent QIP as cash only in part).",
+    "Commitments are not shown to be binding. 'binding: true' is set on every long-term agreement from press reports. Long-term price agreements and LTCPAs at turbine OEMs are typically ceilings or indicative volumes, not take-or-pay. 'Verified by secondary only' is not verified. The GE Steam Power Rs452.48 crore line is 'unsourced in recheck' yet is marked binding with a USD value. Its implied FX (Rs452.48 crore = USD53.5M, about 84.6 INR/USD) differs from the 88.6 used elsewhere. The March 2026 MHI 8-year deal has no value and rests on one search snippet.",
+    "MHI figures are muddled. USD73.47M is Phase 2 and USD156.36M is cumulative with the Nov 2024 deal, which implies about USD82.9M for Nov 2024. The March 2026 LTCPA is a third item with no value. The entries are not reconciled, so double counting versus the cumulative figure cannot be ruled out. The listed USD values sum to roughly USD425M over 6-8 years, which is about USD55-70M a year, close to current revenue. That total includes the cumulative MHI figure plus GE, Siemens, GE Steam and BHEL, so these contracts mostly describe the existing run-rate, not a large incremental backlog.",
+    "The constraint is plausible, not established. 'Qualified makers: not established' and no sourced lead time, shortage or pricing data. The analyst itself notes the real bottleneck (investment castings, coatings) sits upstream of Azad, and Azad has spare capacity (Rs1,300 crore capacity vs Rs603 crore revenue). A forger/machiner with spare capacity is not the scarce node. Single-source status for MHI nozzle vane segments is one snippet.",
+    "The AI link is indirect: gas/steam turbine OEM demand. No Azad statement ties revenue to data centres. Energy revenue (about 80%, Q2 share applied to FY26) includes steam turbines and non-AI power uses, so the share of earnings truly exposed to the constrained product is unknown, and the 80% was derived by applying a single quarter's mix to a full year.",
+    "Overlooked thesis fails, as the analyst concedes: Goldman, ICICI Securities and Choice cover it, 52-week range Rs1,360-3,128, about 100-115x trailing P/E, and the stock has jumped 10-14% on order news. The market has already priced the turbine-supplier story. The scenarios omit any implied return. At base 2030 net income USD36.5M x 40x mid exit P/E is about USD1.46B, below the current USD1.72B market cap, so the base case at its own mid multiple does not support the price. Only the bull case at a 60x exit gets there.",
+    "Dilution is not counted in the base case (65.6M flat) despite a Rs700 crore QIP already done, rising capex and working capital, and ESOPs unmentioned. The QIP date is unconfirmed, and any share-count change from it is not reconciled.",
+    "Loose ends: the Rs6,500 crore order book is 'rolling demand', correctly flagged as not firm. Listing status is only inferred from search result URLs and aggregator quotes. The record says it was never confirmed on exchange pages."
+   ],
+   "corrections": [
+    {
+     "field": "scenarios.bull.revenue_2030_usd",
+     "was": "226000000 (Rs2,000 crore) described as 30% CAGR",
+     "should_be": "At a true 30% CAGR: Rs603 crore x 1.3^4 = about Rs1,722 crore, about USD194M at 88.6. Rs2,000 crore implies about 35% CAGR. Fix either the assumption or the figure. Net income at 25% margin would be about USD48.6M."
+    },
+    {
+     "field": "scenarios.base.net_margin_2030",
+     "was": "0.22 (FY26 standalone, held flat)",
+     "should_be": "Q2 FY27 PAT about Rs30.8 crore / revenue about Rs188-191 crore = about 16%. The base case needs a justified path back to 22%, or should use about 16-18%. At 17%, base net income is about USD28M, not USD36.5M.",
+     "source": "kotakneo.com Q2 FY27 summary, as cited by the analyst (secondary)"
+    },
+    {
+     "field": "scenarios.base.class",
+     "was": "management_projection",
+     "should_be": "hypothesis. Only the 'above 25%' growth guide is management_projection. The 4-year extrapolation, the margin and the flat share count are the analyst's assumptions."
+    },
+    {
+     "field": "market.enterprise_value_usd.value",
+     "was": "1727000000 (stated as rounded between the two net debt figures)",
+     "should_be": "About USD1,755M with Rs272 crore net debt, or about USD1,734M with Rs88.79 crore (88.79 crore / 88.6 = USD10.0M). Do not report one number as a rounded midpoint. Report both until net debt is reconciled from the Mar-2026 balance sheet."
+    },
+    {
+     "field": "market.fx.rate",
+     "was": "88.6, from Sep 2025",
+     "should_be": "A dated Nov-Dec 2026 INR/USD rate from RBI or another primary source. All USD figures are hypothesis until then."
+    },
+    {
+     "field": "market.debt_usd / market.cash_usd",
+     "was": "5160000 / 2080000 (admitted mislabelled)",
+     "should_be": "Gross debt about USD51.6M (Rs457 crore), cash and treasury about USD20.8M (Rs184 crore). A 10x scale error in the fields is worse than a missing value."
+    },
+    {
+     "field": "commitments[].binding",
+     "was": "true for all agreements",
+     "should_be": "null (unknown) for all. No filing was read, and OEM long-term supply and price agreements are usually not minimum-volume. The commitments[].class label 'verified_by_secondary_only (hypothesis)' should read simply hypothesis."
+    },
+    {
+     "field": "commitments[GE Steam Power].value_usd",
+     "was": "53500000, unsourced, binding true",
+     "should_be": "null until sourced. The implied FX is about 84.6, inconsistent with 88.6. At 88.6, Rs452.48 crore is about USD51.1M."
+    },
+    {
+     "field": "incremental.basis",
+     "was": "Rs1,300 crore by FY28 read as growth guidance",
+     "should_be": "This is capacity, not demand (dsij summary). The analyst's own capacity ratio, Rs1,300 crore / Rs603 crore = 2.2x, shows spare capacity, so the incremental revenue is a capacity ceiling, not a forecast."
+    },
+    {
+     "field": "relevant_revenue.share_pct",
+     "was": "80% (Q2 FY27 energy share applied to FY26)",
+     "should_be": "Unknown for FY26. Use the FY26 segment note in the consolidated results filing. The 79.6% figure is calculated only for one quarter, and the segment mixes gas and steam turbines and non-AI uses."
+    },
+    {
+     "field": "evidence.calculated[Trailing P/E]",
+     "was": "about 116x = market cap / FY26 standalone PAT",
+     "should_be": "Label as a rough calculation. TTM consolidated PAT through Sep 2026 is the right denominator, and consolidated PAT is still unknown."
+    }
+   ],
+   "overlooked": "Not overlooked; the analyst is right. Three sell-side houses cover it (Goldman Buy, ICICI Securities Buy, Choice Reduce), the stock sits near the top of a Rs1,360-3,128 52-week range, and the multiple is about 100x+ trailing. What may be underappreciated is that the genuine scarce node (investment castings, coatings, qualified hot-section casters) lies upstream of Azad, so a better candidate may be a casting or coating supplier. The one decent argument for Azad is the MHI nozzle vane segment single-source claim, which is unverified. Net, this is a real company with real OEM relationships but a crowded, richly valued, indirect-AI trade whose base case does not justify the current market cap at its own mid exit multiple."
+  }
+ },
+ {
+  "input": {
+   "id": "dpc",
+   "name": "DPC Holdings (Doncasters)",
+   "exchange": "NYSE",
+   "ticker": "DPC",
+   "chains": [
+    "gas-turbines"
+   ],
+   "node_ids": [
+    "ceramic-cores-shell",
+    "hot-section-airfoils",
+    "sx-ds-eq-castings"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/dpc.json"
+  },
+  "evaluation": {
+   "name": "DPC Holdings PLC (Doncasters)",
+   "ticker": "DPC",
+   "exchange": "NYSE",
+   "country": "United Kingdom (UK-incorporated, USD reporter)",
+   "currency": "USD",
+   "listing_status": "Listed and trading on NYSE since IPO late June 2026 (424B4 dated 2026-06-24/26; 10-Q filed 2026-11-12 shows 149,393,016 shares outstanding).",
+   "financial_period": "9M to 2026-09-27 (10-Q filed 2026-11-12); TTM to 2026-09-27; FY2025 from 424B4",
+   "what_it_makes": "Investment-cast turbine airfoils (DS/SX blades and vanes) for industrial gas turbines and aero, combustion heat tiles and near-flow-path seals, and VIM superalloy, vertically integrated (Sheffield/Bochum superalloy; Deritend/Bochum/Chard IGT casting; US/Mexico aero casting). Ceramic cores and shells are captive at Bochum. Source: Q3 2026 10-Q https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm. Prospectus lists Siemens Energy, GE Vernova, Ansaldo, Doosan as direct IGT customers.",
+   "parent": "None (standalone; formerly Doncasters Group, private)",
+   "total_revenue_usd": 1040000000,
+   "net_income_usd": null,
+   "market": {
+    "market_cap_usd": {
+     "value": 5220000000,
+     "class": "hypothesis",
+     "date": "2026-11-27",
+     "basis": "$34.94 close (search snippet of a quote page, not opened) x 149,393,016 shares (10-Q cover, 2026-11-02; 25 days older than the price). Cross-checks: Benzinga pre-market article implies about $34.95 Friday close; other November snapshots $4.5B to $5.1B. Search for 2026-12-04 returned conflicting prices ($4.75B to $7.27B), so no current quote was confirmed.",
+     "source": "https://www.fool.com/quote/nyse/dpc/ (snippet); share count from 10-Q"
+    },
+    "shares_outstanding": {
+     "value": 149393016,
+     "class": "verified",
+     "date": "2026-11-02",
+     "basis": "10-Q cover page and balance sheet (same count at 2026-09-27)",
+     "source": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
+    },
+    "cash_usd": 277100000,
+    "debt_usd": 85600000,
+    "enterprise_value_usd": {
+     "value": 5030000000,
+     "class": "hypothesis",
+     "date": "2026-11-27",
+     "basis": "Market cap 5,220M (hypothesis) + borrowings 85.6M (29.8 current + 55.8 non-current) - cash 277.1M (incl. restricted) at 2026-09-27 = ~5,029M. Excludes leases 15.6M and pensions 25.3M. Net cash ~191.5M. Deferred revenue 107.7M is customer prepayment, not debt.",
+     "source": "10-Q balance sheet"
+    },
+    "fx": {
+     "pair": "USD/USD",
+     "rate": 1,
+     "date": "2026-12-04"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": 343900000,
+    "share_pct": 42.3,
+    "period": "9M to 2026-09-27",
+    "class": "verified",
+    "basis": "IGT end-market revenue $343.9M of $813.4M (9M 2026). Q3 2026: $144.3M of $308.1M = 46.8%, +43% y/y. FY2025: $351M of $837M = 42%. IGT is the broad end market; the constrained DS/SX hot-section casting portion is a subset and is not separately disclosed. Aerospace (Q3 $109.1M) uses similar casting capability.",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
+     "https://www.sec.gov/Archives/edgar/data/2107018/000110465926077968/tm269965-19_424b4.htm"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Unnamed IGT OEM (Siemens Energy named as an LTA customer in prospectus but not linked to this deal)",
+     "kind": "supply_agreement + customer-funded capacity (Bochum)",
+     "class": "verified",
+     "date": "2026-09-01",
+     "term_years": 10,
+     "value_usd": 200000000,
+     "binding": true,
+     "source": "Q3 10-Q: minimum 10-year contract with extension provisions; customer funds ~80% of a >$200M Bochum project (value is project cost, not contract revenue); >$100M incremental annual revenue at full run rate by 2030/31 (10-Q) or by 2032 (release). Take-or-pay or committed volumes per release."
+    },
+    {
+     "counterparty": "Unnamed customers (aero and IGT OEMs)",
+     "kind": "capacity reservation fees",
+     "class": "verified",
+     "date": "2026-09-27",
+     "term_years": 10,
+     "value_usd": 98000000,
+     "binding": true,
+     "source": "10-Q Note 3: $98.0M received in 9M 2026 ($10.1M in FY2025); RPO $199.1M recognized straight-line to Sept 2036; deferred revenue $107.7M."
+    },
+    {
+     "counterparty": "Five strategic customer partnerships in total",
+     "kind": "capacity partnerships (funding, volume commitments, take-or-pay)",
+     "class": "management_projection",
+     "date": "2026-11-12",
+     "term_years": 10,
+     "value_usd": 300000000,
+     "binding": true,
+     "source": "Release Ex 99.1 https://www.sec.gov/Archives/edgar/data/2107018/000110465926125825/tm2629268d1_ex99-1.htm: committed volumes averaging ~10 years or take-or-pay; >$300M annual incremental revenue (by 2031); order book ~$1B vs $725M at Dec 2025. Value is expected annual revenue, not signed contract value."
+    }
+   ],
+   "incremental": {
+    "class": "management_projection",
+    "revenue_usd_2030": 300000000,
+    "operating_profit_usd_2030": 60000000,
+    "basis": "Revenue: management says five partnerships deliver >$300M of annual incremental revenue at accretive margins (by 2031 per CEO letter; the Bochum deal alone >$100M by 2030/31 or 2032). Taking ~$300M as the 2030 run-rate is generous because timing slips to 2031/32. Operating profit: calculated as roughly 20% of $300M, slightly above the 18.0% 9M adj. EBITDA margin since management calls it margin-accretive. This is a hypothesis; no incremental margin is disclosed."
+   },
+   "capacity_expansion": {
+    "class": "verified (project facts) / hypothesis (Auburn cost)",
+    "capex_usd": 200000000,
+    "capacity_added": "Bochum: new 3,000 m2 large-core hall by end-2026, automated shell line by mid-2027 (trade press); greenfield Auburn, Alabama superalloy plant under construction (~$50M per earlier brief, unverified).",
+    "timing": "Capex elevated through 2027-28. $31.2M of commitments at 2026-09-27 for Bochum.",
+    "funded_by": "Bochum ~80% customer funded (~$160M+), DPC ~20% (~$40M), anticipated not fully received. Prepayments already in cash: $93.1M deferred revenue added to 9M operating cash flow. 9M 2026 capex was only $33.6M. IPO proceeds repaid most of the Term Loan.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
+   },
+   "financing": {
+    "class": "verified (balance sheet) / hypothesis (risk rating)",
+    "needs": "Low. Cash 277.1M vs borrowings 85.6M at 2026-09-27; net cash about 191.5M. Own share of Bochum is ~$40M and 9M capex was $33.6M. 9M operating cash flow was -$120.7M only because of the $217.2M IPO-triggered management incentive payout. Equity was -963.9M at 2025 year end and +823.5M now after the IPO.",
+    "dilution_risk": "low",
+    "instruments": [
+     "Term loan, mostly repaid from IPO proceeds",
+     "No convertibles or warrants identified (not specifically searched)",
+     "Post-IPO lock-up expiry could create supply from existing holders (hypothesis; not checked)"
+    ],
+    "basis": "10-Q balance sheet and cash flow; shares rose from 112.9M to 149.4M through the IPO."
+   },
+   "scenarios": {
+    "bear": {
+     "revenue_2030_usd": 1300000000,
+     "net_margin_2030": 0.05,
+     "net_income_2030_usd": 65000000,
+     "shares_2030": 152000000,
+     "class": "hypothesis",
+     "assumptions": "Growth slows to about 4% a year from the TTM base of $1.04B. IGT cycle cools, partnership ramps slip to 2032, metal pass-through and interest keep margin near 5%. Slight dilution from stock compensation."
+    },
+    "base": {
+     "revenue_2030_usd": 1750000000,
+     "net_margin_2030": 0.09,
+     "net_income_2030_usd": 157500000,
+     "shares_2030": 152000000,
+     "class": "hypothesis",
+     "assumptions": "TTM $1.04B plus about $250M partnership revenue (management >$300M, haircut for timing) plus about $450M from the existing base growing mid-to-high single digits and metal inflation pass-through. Net margin 9% from adj. EBITDA about 18-19%, D&A about 3%, interest minimal, tax about 25%. Management gives no 2030 revenue target, so this is my estimate."
+    },
+    "bull": {
+     "revenue_2030_usd": 2200000000,
+     "net_margin_2030": 0.12,
+     "net_income_2030_usd": 264000000,
+     "shares_2030": 152000000,
+     "class": "hypothesis",
+     "assumptions": "Full >$300M partnership revenue by 2030, AI/data-center gas turbine demand upside (named by management only as potential upside), operating leverage lifts adj. EBITDA to about 22%, new partnerships added."
+    }
+   },
+   "exit_pe": {
+    "low": 14,
+    "mid": 18,
+    "high": 24,
+    "basis": "Hypothesis. Mid-cap aerospace/IGT castings and forgings peers typically trade in the mid-teens to mid-20s P/E; no peer multiples were sourced. IPO is too recent for a company history. At the base case, 18x x $157.5M = $2.8B against the ~$5.2B (unconfirmed) current cap, which means the stock already discounts roughly bull-case outcomes."
+   },
+   "constraint": {
+    "node": "hot-section-airfoils / DS-SX castings / ceramic cores (IGT)",
+    "class": "verified (constraint exists) / hypothesis (maker count)",
+    "evidence": "424B4: 'Castings remains a key constraint to OEM production ramp-up' with OEM backlog above 170GW (GE Vernova, Mitsubishi Power, Siemens Energy) and 3-4 year lead times. https://www.sec.gov/Archives/edgar/data/2107018/000110465926077968/tm269965-19_424b4.htm (2026-06-26). The fact that OEMs are funding about 80% of capacity capex is strong evidence of scarcity. The prospectus lists OEMs buying directly from DPC.",
+    "qualified_makers": "Very few. Prior research estimates DPC as the No. 3 merchant IGT airfoil house (hypothesis); other qualified makers are PCC (Berkshire Hathaway), Howmet, Consolidated Precision Products, plus OEM in-house foundries. Exact count unsourced, about 3-5 merchant makers."
+   },
+   "assessment": {
+    "situation": "exceptional but probably priced in",
+    "summary": "DPC is a real, primary-source-verified constraint supplier. The 10-Q confirms a 10-year take-or-pay-type OEM contract with ~80% customer funding of a >$200M Bochum expansion, $98M of capacity reservation fees received, $199.1M RPO, an order book of about $1B, IGT revenue +43% y/y, and net cash after the IPO. Dilution and financing risk are low. But the equity is already a covered, hot IPO: about $5.2B market cap (unconfirmed snippet-based figure), 4-5 analysts with an average target around $52-58 and a Buy consensus (search snippets), a weekly gain of 13.5% in early November, and a price range of $30 to $41 since the IPO. On my base case 2030 net income of about $158M, an 18x exit multiple gives roughly $2.8B, well below the current cap, so even the base case does not support the price. Only the bull case (about $264M x 24 = $6.3B) clears it. Management itself calls AI/data-center demand only 'potential upside', not a contracted driver. Market cap and today's price could not be confirmed. Reassess after a pullback or an explicit 2030 target.",
+    "overlooked": "No. Gas-turbine castings are an explicit IPO equity story and the stock is covered by about 4-5 analysts with a Buy consensus and targets of $52-58 (stockanalysis, Fintel, Google Finance snippets from the search of 2026-12-04, not opened). The price rose from about $31 to $35 in November after record Q3 results and a guidance upgrade. The market already links the company to the gas-turbine casting constraint; what is not clear is how far the AI-data-center link is priced in."
+   },
+   "risks": [
+    "Valuation: the unconfirmed market cap of about $5.2B already discounts bull-case 2030 earnings.",
+    "Customer concentration among a few IGT OEMs; the 10-year counterparty is unnamed.",
+    "Timing mismatch: the 10-Q says >$100M by 2030/31, the release says by 2032; the five-partnership 'customer funding about $200M' figure conflicts with ~$160M for the Bochum project alone.",
+    "The customer funding is anticipated, not fully received; execution on Bochum (large cores, automated shell line) could slip or cost more.",
+    "Metal cost (nickel, cobalt, rhenium) pass-through dilutes margins; the aero end market is cyclical; reported net loss of $146.8M in 9M 2026 is distorted by the $217.2M MIP and IPO costs, so earnings history is thin.",
+    "Post-IPO lock-up expiries and sponsor selling (hypothesis, not checked).",
+    "IGT cycle risk if data-center gas turbine orders slow or are replaced by other power sources."
+   ],
+   "falsifiers": [
+    "A confirmed live price well below $30 (market cap under about $4.5B) would make the base case more attractive.",
+    "Evidence that the customer-funded Bochum contract is not take-or-pay or can be cancelled.",
+    "The order book falls below $1B, or IGT revenue growth stalls below 20% y/y.",
+    "The OEMs (Siemens Energy, GE Vernova) qualify competing castings capacity or insource.",
+    "Capex or cost overruns that force DPC to fund more than its ~20% share."
+   ],
+   "open_questions": [
+    "Live 2026-12-04 price and market cap (could not be confirmed; only snippets).",
+    "FY2025 and TTM net income (only 9M 2026 net loss of $146.8M and Q3 net income of $31.8M were read).",
+    "Identity of the 10-year IGT OEM, and total debt terms after the IPO.",
+    "Share of IGT revenue that is DS/SX hot-section castings, as opposed to seals, tiles and superalloy.",
+    "Number of qualified merchant makers (sourced count) and any lock-up expiry date.",
+    "Any convertibles, warrants, or sponsor overhang (not specifically searched)."
+   ],
+   "evidence": {
+    "verified": [
+     "Minimum 10-year IGT OEM contract from 2026-09-01 for a defined portfolio of blades and vanes including DS/SX castings; customer funds ~80% of Bochum capacity capex - https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm (2026-11-12)",
+     "$98.0M capacity reservation fees received in 9M 2026 (FY2025 $10.1M); RPO $199.1M through Sept 2036; deferred revenue $107.7M - same 10-Q, Note 3 (2026-11-12)",
+     "Q3 2026 revenue $308.1M (+39%), IGT $144.3M vs $100.9M; 9M revenue $813.4M vs $610.4M, 9M IGT $343.9M - same 10-Q (2026-11-12)",
+     "9M 2026 net loss $146.8M; Q3 net income $31.8M; 9M capex $33.6M; 9M operating cash flow -$120.7M due to $217.2M MIP payout - same 10-Q (2026-11-12)",
+     "Cash $277.1M incl. restricted; borrowings $29.8M current + $55.8M non-current; 149,393,016 shares outstanding at 2026-09-27 and 2026-11-02 - same 10-Q",
+     "$31.2M of commitments at 2026-09-27 relate to the Bochum expansion - same 10-Q",
+     "FY2025 revenue $837M, of which IGT $351M (42%); 'Castings remains a key constraint to OEM production ramp-up'; backlog above 170GW with 3-4 year lead times; Siemens Energy named as an LTA customer - https://www.sec.gov/Archives/edgar/data/2107018/000110465926077968/tm269965-19_424b4.htm (2026-06-26)",
+     "Order book ~$1B vs $725M at Dec 2025; five-partnership volumes about 10 years or take-or-pay; AI/data center is 'potential upside' - https://www.sec.gov/Archives/edgar/data/2107018/000110465926125825/tm2629268d1_ex99-1.htm (2026-11-12)"
+    ],
+    "calculated": [
+     "TTM revenue to 2026-09-27 = 837 + 813.4 - 610.4 = $1,040.0M - 424B4 and 10-Q",
+     "IGT share Q3 = 144.3/308.1 = 46.8%; 9M = 343.9/813.4 = 42.3% - 10-Q",
+     "Net cash = 277.1 - (29.8 + 55.8) = $191.5M - 10-Q",
+     "Market cap = $34.94 x 149,393,016 = $5.22B (price is unverified snippet, so class is calculated on a hypothesis input) - fool.com snippet (2026-11-27)",
+     "Enterprise value = 5,220 + 85.6 - 277.1 = ~$5,029M",
+     "Bochum implied customer funding ~80% x >$200M = >$160M; DPC share ~$40M - 10-Q and release",
+     "Base 2030 net income = 1,750 x 9% = $157.5M; exit value 18x = $2.8B; bull 2,200 x 12% = $264M x 24 = $6.3B"
+    ],
+    "management_projections": [
+     ">$100M incremental annual revenue from the Bochum contract at full run rate by 2030/31 (10-Q) or by 2032 (release) - https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm (2026-11-12)",
+     ">$300M annual incremental revenue from five partnerships at accretive margins, by 2031 per the CEO letter - https://www.sec.gov/Archives/edgar/data/2107018/000110465926125825/tm2629268d1_ex99-1.htm (2026-11-12)",
+     "Capex elevated through 2027-28; large-core hall by end-2026; automated shell line mid-2027 - 10-Q and https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings"
+    ],
+    "hypotheses": [
+     "Market cap about $5.22B at $34.94 on 2026-11-27 - https://www.fool.com/quote/nyse/dpc/ (search snippet, not opened)",
+     "Analyst coverage: 4-5 analysts, Buy consensus, targets $52-58 - https://stockanalysis.com/stocks/dpc/forecast/ and https://fintel.io/s/us/dpc (search snippets, 2026-12-04)",
+     "DPC is the No. 3 merchant IGT airfoil house and 3-5 merchant makers exist - earlier discovery brief, unsourced",
+     "Auburn, Alabama superalloy plant costs about $50M - earlier discovery brief",
+     "Siemens Energy may be the 10-year contract customer - no filing links them",
+     "Scenario numbers, margins, exit P/E 14/18/24, incremental operating profit of $60M",
+     "Post-IPO lock-up or sponsor overhang risk"
+    ]
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "moderate",
+   "situation": "exceptional but probably priced in",
+   "problems": [
+    "Market cap and EV are hypothesis built on an unopened snippet price ($34.94 on 2026-11-27). My one search found only conflicting older quotes: $38.73 close and about $5.79B on Oct 9 (consistent with 149.4M shares), $40.76 and $6.04B on Sep 19, and a 52-week range of $30 to $57.25. No current quote is confirmed, so the 'base case does not support the price' conclusion rests on an unverified denominator.",
+    "The constrained-product revenue share is overstated as a proxy. IGT of $343.9M (42.3% of 9M revenue) is verified, but it includes seals, tiles and superalloy. The DS/SX hot-section share is undisclosed. The 10-Q describes the 10-year OEM deal as 'a defined portfolio of gas turbine blades and vanes' for one unnamed OEM, and the customer share of the IGT line is unknown.",
+    "Commitment sizing and double counting. The $200M Bochum figure is project capex, not contracted revenue, yet it sits in a 'value_usd' commitment field. The $98M reservation fees (RPO $199.1M) probably include the Bochum customer's prepayments. The $300M, five-partnership figure is a management projection and probably contains the Bochum >$100M. Listing the three as separate 'binding: true' commitments invites summing. 'Binding' is not proven for the projection, and the take-or-pay wording is from the release only. The 10-Q text I read says only 'minimum 10 year contract', 'defined portfolio ... each year' and customer funding of ~80% of the project's total capital cost.",
+    "Lock-up risk was marked 'not checked', but the 10-Q says shares bought with reinvested amounts are locked up for 180 days from June 24, 2026. That points to expiry around 2026-12-21, about 17 days after today. The date is calculated from the 10-Q (180 days from June 24 is Dec 21) and needs confirming in the prospectus. It is a near-term overhang that the evaluation treats as a vague open item.",
+    "The bear scenario is not internally consistent with its own stated assumption. TTM $1.04B growing 4% a year for 4 years gives about $1.22B, not $1.3B. The bear also excludes partnership revenue that management calls contracted, so it is not a true bear. The base case leans on a $250M partnership haircut plus $450M of existing-base growth, which is the analyst's own estimate with no sourced 2030 target. Scenario shares (152M) assume only 2.6M of dilution and ignore post-IPO equity compensation, although MIP payouts were large ($217.2M).",
+    "Exit-value comparison is undiscounted and mixes dates: a 2030 value of $2.8B is compared to today's cap with no discount rate. Q3 net income of $31.8M annualizes to about $127M, which is about 41x on a $5.2B cap. That is a more useful sanity check than the scenarios and it is not shown.",
+    "'Overlooked: No' rests on unopened snippets (4-5 analysts, targets $52-58). The Yahoo average target of $58.40 and a $54.63 Google average were in my results. The analyst count and consensus are hypothesis. The conclusion is plausible, because an IPO from late June 2026 with analyst coverage and a $5B+ cap is not overlooked.",
+    "Qualified-maker count and 'No. 3 merchant house' are unsourced; scarcity is supported only by the company's own prospectus language and OEM funding of capacity."
+   ],
+   "corrections": [
+    {
+     "field": "market.market_cap_usd",
+     "was": "5.22B, hypothesis, from $34.94 and 149,393,016 shares",
+     "should_be": "Keep it as hypothesis and say the live price is unconfirmed. Other dated snapshots: $38.73 on 2026-10-09, about $5.79B (Yahoo snippet, consistent with 149.4M shares); $40.76 on 2026-09-19, $6.04B (Investing.com). Plausible range $4.5B to $6.0B. 149,393,016 shares is verified from the 10-Q.",
+     "source": "WebSearch result 2026-12-04: finance.yahoo.com/quote/DPC/ and uk.investing.com/equities/dpc-holdings-ltd (snippets, not opened)"
+    },
+    {
+     "field": "risks / financing.instruments (lock-up)",
+     "was": "Post-IPO lock-up expiry 'not checked'",
+     "should_be": "10-Q: shares bought with reinvested amounts are locked up for 180 days from June 24, 2026, so expiry is around 2026-12-21 (calculated). Confirm in the 424B4 whether this applies to all holders. It is an imminent supply event, and the evaluation should list it as a dated risk.",
+     "source": "Q3 10-Q https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
+    },
+    {
+     "field": "scenarios.bear.revenue_2030_usd",
+     "was": "1.3B described as about 4% growth from $1.04B",
+     "should_be": "About $1.22B at 4% for 4 years (1.04 x 1.04^4); or restate the growth rate to about 5.7%. Net income would be about $61M at the 5% margin.",
+     "source": "calculated from the TTM base"
+    },
+    {
+     "field": "commitments (aggregate)",
+     "was": "Three commitments each marked binding with values of $200M, $98M and $300M",
+     "should_be": "Mark the $200M as project capex, not a commitment. Treat $98M and $199.1M as one verified deferred-revenue and RPO balance, which probably overlaps the Bochum deal. Treat the $300M as one management projection that includes the Bochum >$100M. Do not sum them. Bindingness is verified only as 'minimum 10 year contract' in the 10-Q.",
+     "source": "Q3 10-Q, Note 3 (deferred revenue 107.7M, RPO 199.1M) and Bochum paragraph"
+    },
+    {
+     "field": "relevant_revenue",
+     "was": "42.3% IGT share presented as the relevant revenue",
+     "should_be": "The verified 42.3% is the whole IGT end market. State that DS/SX hot-section share is unknown (null) and that earnings relevance of the constraint cannot be sized from filings.",
+     "source": "10-Q revenue table: Aerospace 315.3, IGT 343.9, Transportation 154.2, total 813.4 (9M)"
+    }
+   ],
+   "overlooked": "Not overlooked. It is a June 2026 NYSE IPO, covered by several analysts (average targets about $54-58 per search snippets) and trading around $4.5-6B in market cap. The market already treats it as a gas-turbine casting play. The only open question is how much of the AI-data-center link is priced in, and the filings give no evidence on that. The imminent lock-up expiry (about Dec 21) is the one dated catalyst an adversarial review should flag."
+  }
+ },
+ {
+  "input": {
+   "id": "lu-ve",
+   "name": "LU-VE",
+   "exchange": "Euronext Milan",
+   "ticker": "LUVE",
+   "chains": [
+    "cooling"
+   ],
+   "node_ids": [
+    "microchannel-coils"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/lu-ve.json"
+  },
+  "evaluation": {
+   "name": "LU-VE S.p.A.",
+   "ticker": "LUVE",
+   "exchange": "Euronext Milan (Borsa Italiana)",
+   "country": "Italy",
+   "currency": "EUR",
+   "listing_status": "Listed and trading (Euronext Milan; company investor-relations site, press releases dated 12 Nov 2026 and earlier, show active reporting; hypothesis-grade corroboration from Investing.com quote 13 Nov 2026). Not an SEC filer.",
+   "financial_period": "FY2025 (revenue EUR 605.4m) and 9M 2026 (to 30 Sep 2026, revenue EUR 498.9m)",
+   "what_it_makes": "Dry coolers and adiabatic dry coolers, air coolers, heat exchangers and condensers, including for data center heat rejection; US plant in Jacksonville, Texas expanded by 19,000 sqm. In Jan 2026 the company said it does not make chillers and is focusing on dry and adiabatic dry coolers for data centers (investor.luvegroup.com news 08/01/2026, snippet only). Microchannel (brazed aluminium) share was NOT confirmed; LU-VE's core is historically copper-tube/aluminium-fin coils, so the microchannel-coils node link is unverified. Sources are search snippets and company-site pages, not full documents read.",
+   "total_revenue_usd": null,
+   "net_income_usd": null,
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "2026-11-13",
+     "source": "Investing.com aggregator: EUR 1.34bn at EUR 60.50 (via verifier lead); no primary market cap stated; no sourced EUR/USD rate, so USD left null",
+     "basis": "EUR 1.34bn at EUR 60.50 implies about 22.1m shares"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "2026-11-13",
+     "source": "derived",
+     "basis": "EV in EUR is approximately 1.34bn minus net cash; net financial position was EUR 72.7m at 31 Dec 2025 (the search summary calls it net cash, but this is unclear, and the sign needs checking in the annual report; if net debt, EV is about EUR 1.41bn, if net cash about EUR 1.27bn). Not computable in USD without FX."
+    },
+    "shares_outstanding": {
+     "value": 22200000,
+     "class": "hypothesis",
+     "date": "2026-11-13",
+     "source": "implied by EUR 1.34bn / EUR 60.50 from Investing.com; not read from a primary document",
+     "basis": "calculation on aggregator figures"
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "EUR/USD",
+     "rate": null,
+     "date": "not sourced"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "period": "FY2025",
+    "class": "hypothesis",
+    "basis": "Data center share of revenue is not disclosed in anything found. Refrigeration is the largest segment at EUR 296.7m of EUR 605.4m (49%) in 2025 per refindustry/company release snippets. Air conditioning (includes data centers and heat pumps) is the growth driver. Order backlog EUR 402.6m at 30 Sep 2026 (+68.7% y/y), with data centers, power generation and heat pumps cited as drivers.",
+    "sources": [
+     "https://lu-ve.com/news/luve-2025-results/",
+     "https://www.teleborsa.it/News/2026/11/12/lu-ve-portafoglio-ordini-record-oltre-400-milioni-al-30-settembre-2026-187.html",
+     "https://refindustry.com/news/market-news/refrigeration-remains-lu-ve-s-largest-application-segment-at-eur-296-7-million/"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Undisclosed global hyperscaler",
+     "kind": "multi-year framework supply agreement, data centre dry cooling",
+     "class": "verified (company release read as search snippet; value terms per company)",
+     "value_usd": null,
+     "term_years": null,
+     "binding": false,
+     "date": "2026-04-29",
+     "source": "https://investor.luvegroup.com/en/news-events/news/luve-has-signed-a-multi-year-supply-agreement-for-data-centre-cooling-solutions-worldwide (potential value over EUR 100m in first two years, subject to project execution and customer call-offs; later years TBC; framework, so non-binding on volumes)"
+    },
+    {
+     "counterparty": "Swedish data centre customer (undisclosed)",
+     "kind": "contract",
+     "class": "hypothesis (press: Milano Finanza, Websim)",
+     "value_usd": null,
+     "term_years": null,
+     "binding": true,
+     "date": "2025-12-17",
+     "source": "https://www.websim.it/azioni/small-mid-cap/notizie/lu-ve-nuovo-contratto-in-svezia-da-eu75mn-nei-data-centres-20251218071516/ (EUR 7.5m)"
+    }
+   ],
+   "incremental": {
+    "revenue_usd_2030": null,
+    "operating_profit_usd_2030": null,
+    "class": "hypothesis",
+    "basis": "EUR terms: hyperscaler framework over EUR 100m in first two years (about EUR 50m/yr, management projection) is about 7% of 2025 revenue. Group backlog rose from EUR 233.7m (Dec 2025) to EUR 402.6m (Sep 2026), up about EUR 169m in 9 months, indicating incremental data-center-plus-power-generation demand. Hypothesis: data-center-related incremental revenue by 2030 of EUR 250-400m at 14-17% EBITDA margin (management group guidance 15-17% adjusted EBITDA margin), i.e. EBITDA of about EUR 40-65m. USD null: no FX source."
+   },
+   "capacity_expansion": {
+    "capex_usd": null,
+    "capacity_added": "Jacksonville, Texas plant expanded by 19,000 sqm total (company news 'Expansion for a total of 19,000 sqm for American plant'); US shipments of expansion from Q1 2026 per search summary",
+    "timing": "2025 to Q1 2026",
+    "funded_by": "Internal cash flow and bank debt (hypothesis; no equity raise found)",
+    "class": "hypothesis",
+    "source": "https://lu-ve.com/news/expansion-for-a-total-of-19000-sqm-for-american-plant/ ; one source cites about EUR 22m of capitalised investment (unconfirmed)"
+   },
+   "financing": {
+    "needs": "Low. FY2025 net financial position EUR 72.7m, improved EUR 24.8m y/y (company release; sign ambiguity in summary, check). Group is profitable (9M-26 net result EUR 42.3m) and pays a dividend (EUR 0.47/share approved 28 Apr 2026). Working capital will rise with backlog growth.",
+    "class": "hypothesis",
+    "dilution_risk": "low",
+    "instruments": [
+     "No convertibles, warrants or rights issue found in search. Early Feb 2026 accelerated bookbuilding was a secondary sale by shareholders Finami and G4 (about 1.1m shares), not new shares."
+    ],
+    "basis": "Search summaries only; annual report not read."
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Data-center demand normalises after hyperscaler call-offs; group revenue EUR ~800m in 2030 (about 5.7% CAGR from 2025 base of EUR 605.4m), net margin 6.5% (near 2025 adjusted 7.0%), shares ~22.2m. Net income about EUR 52m. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.065,
+     "net_income_2030_usd": null,
+     "shares_2030": 22200000
+    },
+    "base": {
+     "assumptions": "Mid-point of management's raised medium/long-term guidance (low-double-digit organic growth, 15-17% adjusted EBITDA margin; Sept 2026 H1 release per Teleborsa): revenue about EUR 1.0bn in 2030 (~10.6% CAGR from FY2025), net margin 8.0% (hypothesis: EBITDA 16% less D&A and interest and tax), shares ~22.2m. Net income about EUR 80m. Guidance is management_projection; the translation to 2030 revenue and net margin is hypothesis.",
+     "class": "management_projection",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.08,
+     "net_income_2030_usd": null,
+     "shares_2030": 22200000
+    },
+    "bull": {
+     "assumptions": "Hyperscaler framework expands, US capacity added; revenue about EUR 1.3bn in 2030 (~16% CAGR), net margin 9.5%, shares ~22.2m. Net income about EUR 124m. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.095,
+     "net_income_2030_usd": null,
+     "shares_2030": 22200000
+    }
+   },
+   "exit_pe": {
+    "low": 12,
+    "mid": 15,
+    "high": 19,
+    "basis": "Hypothesis: European industrial thermal/HVAC peers typically trade at low-to-high teens P/E; upper end allows for a data-center premium. Current P/E calculated roughly: EUR 1.34bn / (annualised 9M-26 net EUR 42.3m x 4/3 = EUR 56m) is about 24x trailing-run-rate (calculated on hypothesis inputs).",
+    "class": "hypothesis"
+   },
+   "constraint": {
+    "node": "microchannel-coils",
+    "class": "hypothesis",
+    "qualified_makers": "Not established. Dry cooler / coil supply for data centers has several large, established qualified makers (e.g. Kaltra, Modine, Alfa Laval, Guntner, Baltimore Aircoil per discovery leads and general knowledge); not a one or two maker bottleneck on evidence found.",
+    "evidence": "No primary evidence of a microchannel constraint or of LU-VE being a sole/scarce qualified supplier. Discovery leads show only qualitative demand signals (Kaltra data center coil sales +250% y/y, Modine growth). Lead times and capacity tightness for dry coolers not verified."
+   },
+   "evidence": {
+    "verified": [
+     "FY2025 turnover EUR 605.4m, +2.8%; adjusted EBITDA EUR 88.7m (14.7%); order book EUR 233.7m at 31 Dec 2025; adjusted group net income EUR 42.1m (+12.6%); net financial position EUR 72.7m, improved EUR 24.8m - https://lu-ve.com/news/luve-2025-results/ (2026-03-13; read as search result summary, not full document)",
+     "9M 2026 revenue EUR 498.9m (+13.3%), Q3 EUR 173.8m (+19.4%), order backlog EUR 402.6m (+68.7%), adjusted EBITDA EUR 79.3m, group net result EUR 42.3m - https://www.teleborsa.it/News/2026/11/12/lu-ve-portafoglio-ordini-record-oltre-400-milioni-al-30-settembre-2026-187.html (2026-11-12; Italian news wire relaying company release)",
+     "Multi-year hyperscaler supply framework announced, potential over EUR 100m in first two years subject to call-offs - https://investor.luvegroup.com/en/news-events/news/luve-has-signed-a-multi-year-supply-agreement-for-data-centre-cooling-solutions-worldwide (2026-04-29)",
+     "Company states it does not make chillers; focuses on dry and adiabatic dry coolers for data centers - https://investor.luvegroup.com/en/news-events/news/luve-focuses-on-dry-cooling-technologies-for-data-centers (2026-01-08, snippet)",
+     "Jacksonville, Texas plant expansion of 19,000 sqm total - https://lu-ve.com/news/expansion-for-a-total-of-19000-sqm-for-american-plant/ (2025)",
+     "Dividend EUR 0.47/share approved at 28 Apr 2026 AGM - https://lu-ve.com/news/category/corporate/ (2026-04-28)"
+    ],
+    "calculated": [
+     "FY2025 adjusted net margin = 42.1 / 605.4 = 7.0% - from release figures (2026-03-13)",
+     "Backlog change Dec 2025 to Sep 2026 = 402.6 - 233.7 = EUR 168.9m - from company figures",
+     "Implied shares about 22.1m = EUR 1.34bn / EUR 60.50 - Investing.com (2026-11-13)",
+     "Refrigeration share of 2025 revenue = 296.7 / 605.4 = 49% - refindustry (2026)",
+     "Annualised 9M-26 net = 42.3 x 4/3 = EUR 56m; P/E about 24x on EUR 1.34bn cap"
+    ],
+    "management_projections": [
+     "Medium/long-term guidance raised Sept 2026: organic sales growth from high-single-digit to low-double-digit; adjusted EBITDA margin from 14-15% to 15-17% - https://www.teleborsa.it/AMP/News/2026/09/04/lu-ve-migliora-guidance-a-lungo-termine-dopo-balzo-del-60percent-dell-utile-nel-primo-semestre-69.html (2026-09-04)",
+     "Hyperscaler framework potential over EUR 100m in first two years - company release 2026-04-29"
+    ],
+    "hypotheses": [
+     "Market cap about EUR 1.34bn on 13 Nov 2026 (Investing.com aggregator); other aggregators EUR 0.79bn (Feb) to EUR 1.37bn (13 Jul) - https://it.investing.com/equities/lu-ve-spa",
+     "Share price run-up: low on 23 Mar 2026, record high EUR 71.6 on 3 Jun 2026, +15% on the hyperscaler news - Milano Finanza https://www.milanofinanza.it/news/accordo-per-raffreddare-i-data-center-luve-fa-15-2702704 (2026-04-29)",
+     "Analyst coverage exists and links LU-VE to data centers: Teleborsa/Borsa Italiana 'LUVE analisti: accelerazione rimane sostenuta in attesa di contributo da hyperscaler' (2026-07-10); Il Sole 24 Ore English 'Italian mid-cap betting on data centre boom' - https://en.ilsole24ore.com/art/lu-ve-italian-mid-cap-betting-on-data-centre-boom-AHIXlXI",
+     "Sweden data centre contract EUR 7.5m - Websim 2025-12-18",
+     "Microchannel link not confirmed; LU-VE is probably a conventional-coil dry cooler maker",
+     "No equity raise found; Feb 2026 ABB was a secondary sale of about 1.1m shares by Finami and G4",
+     "Nine-month data center share of revenue unknown"
+    ]
+   },
+   "risks": [
+    "Hyperscaler framework is non-binding on volumes and counterparty undisclosed",
+    "Customer concentration if hyperscaler ramps",
+    "Not a microchannel maker as far as evidenced; the node link may be wrong",
+    "Many competitors in dry coolers; weak moat evidence",
+    "Valuation already re-rated; about 24x run-rate earnings",
+    "Working capital strain with backlog growth and tariffs/FX (USD plant)",
+    "Aggregator market data unreliable; annual report not read"
+   ],
+   "falsifiers": [
+    "Annual report shows data center under 15% of 2026 revenue",
+    "Hyperscaler call-offs fall short of EUR 100m over first two years",
+    "Backlog stops growing or margin guidance of 15-17% missed",
+    "Evidence that competitors can supply dry coolers freely with short lead times (no scarcity)"
+   ],
+   "open_questions": [
+    "Primary-source share count, market cap, net financial position sign (annual report / H1 2026 report)",
+    "Data center share of revenue and backlog",
+    "Microchannel versus round-tube coil mix",
+    "Terms and duration of hyperscaler framework",
+    "Jacksonville capex amount and any further capacity plans",
+    "EUR/USD rate for USD conversion"
+   ],
+   "assessment": {
+    "situation": "cheap but no moat",
+    "summary": "A profitable, growing Italian thermal-equipment maker with a real data center dry cooler push (hyperscaler framework over EUR 100m for two years, record backlog EUR 402.6m, raised guidance, US capacity added). But the microchannel constraint link is unverified, no scarcity or qualified-maker evidence, no sourced data-center revenue share, and it is not cheap after the re-rating. Closer to 'promising, needs research' on fundamentals, but the engine's constraint thesis (scarce node) is unsupported, so no moat claim; classified conservatively.",
+    "overlooked": "No. The market already connects LU-VE to data centers: Il Sole 24 Ore 'Italian mid-cap betting on data centre boom', Borsa Italiana/Teleborsa analyst note 10 Jul 2026 awaiting hyperscaler contribution, Milano Finanza +15% on 29 Apr 2026 hyperscaler deal, record high EUR 71.6 on 3 Jun 2026, and a rise from about EUR 0.8bn (Feb) to about EUR 1.3bn (Nov) per aggregators (hypothesis class)."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "weak",
+   "situation": "promising, needs research",
+   "problems": [
+    "Core evidence is secondary. Most 'verified' items were read as search snippets or news-wire relays (Teleborsa, refindustry), not the primary documents. LU-VE is not an SEC filer, so there was no primary-source cross-check. By the task's definition these are hypothesis, not verified.",
+    "The constraint link is unsupported. The node is labelled microchannel-coils, but LU-VE's core is copper-tube/aluminium-fin coils and no microchannel share was found. The evaluation itself lists several established qualified dry-cooler makers (Kaltra, Modine, Alfa Laval, Guntner, BAC). No scarcity, lead-time or pricing evidence exists. The node tag should be dropped or changed.",
+    "Revenue share at the constrained product is unknown (null). Data-center share of FY2025 and 9M-26 revenue is undisclosed. The 49% refrigeration share is irrelevant to data centers. The EUR 100m / 2 years is about EUR 50m/yr, roughly 7-8% of revenue, and it is a ceiling, not a run-rate.",
+    "The hyperscaler framework is mislabelled 'verified' while also marked binding:false, with value subject to call-offs. Only the announcement is verified, not the volume. The Swedish EUR 7.5m contract (SEK 81.6m, about EUR 7.45m per Cooling Post) is press-only. It is a different, small order and probably sits inside the EUR 402.6m backlog, so it must not be added to the framework. The framework's backlog contribution is unclear (the framework is probably not booked), so do not attribute the +EUR 169m backlog growth to data centers; the company itself cites power generation and heat pumps too.",
+    "Market data is unsourced. The market cap of EUR 1.34bn and the 22.2m share count come from an aggregator and a division, not from a primary document. There is no FX rate, so every USD field is null, which breaks the engine's USD requirement. The net financial position sign is unresolved, so EV is not determinable (a EUR 70m swing).",
+    "Scenarios are internally arithmetic-consistent (800 x 6.5% = 52, 1000 x 8% = 80, 1300 x 9.5% = 123.5). However, the base case is labelled management_projection when the 2030 revenue and net margin are the analyst's own translation, so it should be hypothesis. The base assumes the guidance is met for four more years. The 2030 incremental data-center range of EUR 250-400m is unsupported by any commitment. Dilution is asserted low from search only (no 20-F-style filing read), and the shares_2030 constant is unverified.",
+    "Exit P/E 12/15/19 against about 24x current run-rate (itself built on aggregator cap) gives little upside to the base case: EUR 80m x 15 = EUR 1.2bn, which is below the stated EUR 1.34bn cap. The internal conclusion 'cheap' contradicts this. The label 'cheap but no moat' is therefore inconsistent with the evidence.",
+    "Not overlooked. There is Il Sole 24 Ore coverage, a Teleborsa analyst note, Milano Finanza +15% on the deal, and a record high of EUR 71.6 on 3 Jun 2026. The stock is already priced as an AI-cooling trade. LG Electronics also announced a North American AI data-center cooling deal in Oct 2026, so competition is active.",
+    "Customer qualification is undisclosed (hyperscaler unnamed), so qualification with the customers that matter is unverified. The Jacksonville expansion is cited at 19,000 sqm in one source and over 30,000 sqm total in another (theenergymag); neither is reconciled. The capex of about EUR 22m is unconfirmed."
+   ],
+   "corrections": [
+    {
+     "field": "constraint.node",
+     "was": "microchannel-coils",
+     "should_be": "dry/adiabatic dry coolers for data-center heat rejection (not microchannel); constraint scarcity unestablished",
+     "source": "Evaluation's own findings; LU-VE company news 08/01/2026 (snippet)"
+    },
+    {
+     "field": "commitments[0].class",
+     "was": "verified (company release read as search snippet)",
+     "should_be": "Announcement verified as a company release; the volume and value stay a management_projection (over EUR 100m in first 2 years, subject to call-offs). Binding on volumes: no.",
+     "source": "https://investor.luvegroup.com/en/news-events/news/luve-has-signed-a-multi-year-supply-agreement-for-data-centre-cooling-solutions-worldwide (29 Apr 2026)"
+    },
+    {
+     "field": "commitments[1].value",
+     "was": "EUR 7.5m",
+     "should_be": "SEK 81.6m, about EUR 7.45m (class hypothesis; press); likely already in the backlog, so do not double count",
+     "source": "https://refindustry.com/news/market-news/lu-ve-nordics-secures-7-45m-data-center-cooling-contract-in-sweden/ ; https://www.coolingpost.com/world-news/lu-ve-nordics-secures-e7-5m-data-centre-order/"
+    },
+    {
+     "field": "scenarios.base.class",
+     "was": "management_projection",
+     "should_be": "hypothesis (only the raised long-term guidance is a management_projection; the 2030 revenue and net margin are the analyst's)",
+     "source": "Evaluation text"
+    },
+    {
+     "field": "evidence.verified (all items read only as snippets or wire relays)",
+     "was": "verified",
+     "should_be": "hypothesis until the primary document (the company's FY2025 and 9M-26 releases, annual report) is read",
+     "source": "Task evidence rules"
+    },
+    {
+     "field": "capacity_expansion.capacity_added",
+     "was": "19,000 sqm total",
+     "should_be": "Unreconciled: 19,000 sqm expansion (company news) vs. site above 30,000 sqm total, with about 200 new hires over 18-24 months (energy-mag report, hypothesis)",
+     "source": "https://theenergymag.com/news/2026-05-19/lu-ve-texas-ai-cooling/ ; https://lu-ve.com/news/expansion-for-a-total-of-19000-sqm-for-american-plant/"
+    },
+    {
+     "field": "Q1 2026 data point (missing)",
+     "was": "not stated",
+     "should_be": "Q1 2026 product sales EUR 151m (+13.1%), order book EUR 300.9m (+43%); this shows the backlog step-up was already underway before 9M-26. Hypothesis class (search snippet).",
+     "source": "WebSearch result summary, Apr-May 2026 refindustry/LU-VE items"
+    },
+    {
+     "field": "assessment.situation",
+     "was": "cheap but no moat",
+     "should_be": "promising, needs research (not cheap at about 24x on aggregator-based inputs, and the moat is unproven rather than absent)",
+     "source": "Evaluation's own calculation (EUR 1.34bn / EUR 56m)"
+    }
+   ],
+   "overlooked": "The evaluation overlooks two things. First, the hyperscaler framework is at most about 7-8% of revenue per year and is non-binding, so the data-center revenue contribution may be modest, and the equity story mostly rests on re-rating and backlog growth. Second, the unnamed hyperscaler could be a concentration and pricing-power risk, and active competitors (LG Electronics deal Oct 2026, Modine, Kaltra) suggest the market is not supply-constrained at this node. Positive, but unproven: real profitability (9M-26 net EUR 42.3m), a documented backlog (EUR 402.6m), and a US plant for local content that may matter for tariffs. Reading the FY2025 annual report and H1 2026 report would settle the net debt sign, share count and any segment data-center share. I did not check the SEC tools (the company is not an SEC filer) and used one of the three web searches. The search found no figures for dry cooler capacity, share count or market cap."
+  }
+ },
+ {
+  "input": {
+   "id": "morgan-advanced-materials",
+   "name": "Morgan Advanced Materials (Certech)",
+   "exchange": "LSE",
+   "ticker": "MGAM",
+   "chains": [
+    "gas-turbines",
+    "optical"
+   ],
+   "node_ids": [
+    "ceramic-cores-shell",
+    "core-injection-tooling",
+    "pbn-crucibles"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/morgan-advanced-materials.json"
+  },
+  "evaluation": {
+   "name": "Morgan Advanced Materials (Certech)",
+   "ticker": "MGAM",
+   "exchange": "LSE",
+   "country": "United Kingdom",
+   "parent": "self",
+   "currency": "GBP",
+   "financial_period": "FY2025 (Dec 2025) and H1 2026 (to 30 Jun 2026)",
+   "listing_status": "Listed and trading on LSE (H1 2026 results published 6 Aug 2026; Edison shows a last close of 269p on 13 Nov 2026). Both facts come from search snippets, class hypothesis. No offer or delisting found.",
+   "what_it_makes": "Certech (Morgan Technical Ceramics) makes merchant injection-moulded P-52 ceramic cores for investment casting of turbine blades and vanes at sites in New Jersey and Pennsylvania (AZoM 2019 trade press, hypothesis). The H1 2026 release summary says Technical Ceramics revenue rose 7.8% at constant currency, led by aerospace and defence demand for jet-engine turbine-blade cores. Aerospace and defence is 39% of divisional revenue. The company says it is investing in incremental core capacity in 2026, backed by multi-year contracts (search summary of company material, hypothesis; I could not open the primary documents). The pBN crucible link (optical chain) rests on a vendor-report name list only, so I could not confirm it. The tooling link is likely in-house, not a product for sale. The graphite/thermal link is general knowledge.",
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "2026-11-13",
+     "basis": "GBP745m at 269p on 13/11/2026 per Edison (search snippet; AJ Bell GBP674m and Simply Wall St GBP705m are undated). USD conversion not done because I could not source an FX rate.",
+     "source": "https://www.edisongroup.com/equity/morgan-advanced-materials/BMC-399/"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "2026-11-13",
+     "basis": "Hypothesis in GBP: market cap GBP745m + FY25 net debt GBP232.2m (headline basis, snippet) = about GBP977m. Net debt at 30 Jun 2026 was not found; management guides year-end leverage of about 1.7x.",
+     "source": "https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/full-year-2025-financial-results/"
+    },
+    "shares_outstanding": {
+     "value": 277000000,
+     "class": "hypothesis",
+     "date": "2026-11-13",
+     "basis": "Implied: GBP745m / GBP2.69 = about 277m. Not read from a filing.",
+     "source": "https://www.edisongroup.com/equity/morgan-advanced-materials/BMC-399/"
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "GBPUSD",
+     "rate": null,
+     "date": "not sourced"
+    }
+   },
+   "total_revenue_usd": null,
+   "net_income_usd": null,
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "class": "hypothesis",
+    "period": "FY2025 / H1 2026",
+    "basis": "Core revenue is not disclosed. Upper bound in GBP (hypothesis): Technical Ceramics FY revenue GBP341.6m (snippet) x 39% aerospace and defence = about GBP133m, about 13% of group revenue of GBP1,030m. Cores are only part of aerospace and defence, so true core revenue is probably below 10% of the group. Group H1 2026 revenue was GBP518.1m. Group FY25 revenue was GBP1,030.3m headline, GBP996.6m continuing, and FY25 net income was about GBP21m (unverified). Figures are in GBP because no FX rate was sourced.",
+    "sources": [
+     "https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights",
+     "https://www.hl.co.uk/shares/stock-market-news/company--news/morgan-advanced-materials-adjusted-profits-rise-on-semiconductor-phasing-boost",
+     "https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/full-year-2025-financial-results/"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Unnamed aerospace engine and casting customers",
+     "kind": "multi-year core supply contracts backing 2026 capacity addition (company statement via search summary)",
+     "class": "hypothesis",
+     "value_usd": null,
+     "term_years": null,
+     "binding": null,
+     "date": "2026-01-01",
+     "source": "https://www.morganadvancedmaterials.com/en-gb/who-we-are/strategy/our-strategic-levers/"
+    },
+    {
+     "counterparty": "Unnamed semiconductor customer",
+     "kind": "take-or-pay payment of GBP8.9m recognised in H1 2026 (a different market, not the turbine constraint)",
+     "class": "hypothesis",
+     "value_usd": null,
+     "term_years": null,
+     "binding": true,
+     "date": "2026-08-06",
+     "source": "https://kalkinemedia.com/uk/news/announcements/morgan-advanced-materials-mgam-posts-h1-2026-revenue-of-ps5181m-as-margins-improve-and-thermal-products-review-advances"
+    }
+   ],
+   "constraint": {
+    "node": "ceramic-cores-shell (gas-turbines); pbn-crucibles (optical)",
+    "class": "hypothesis",
+    "qualified_makers": "Not established. Certech is one of a few merchant core makers, and the casters (PCC, Howmet, Consolidated Precision) have captive core shops. Count unknown.",
+    "evidence": "Aviation Week opinion snippet describes casting-chain tightness with rising prices and longer lead times (hypothesis). The GE Aerospace CPP acquisition shows only chain tightness. No core-specific shortage or price-rise evidence found. The pBN claim comes from a vendor report only."
+   },
+   "capacity_expansion": {
+    "capex_usd": null,
+    "capacity_added": "Unspecified incremental core capacity in 2026",
+    "timing": "2026",
+    "funded_by": "Not stated; presumably operating cash flow within group capex",
+    "class": "hypothesis",
+    "source": "https://www.morganadvancedmaterials.com/en-gb/who-we-are/strategy/our-strategic-levers/"
+   },
+   "incremental": {
+    "revenue_usd_2030": null,
+    "operating_profit_usd_2030": null,
+    "class": "hypothesis",
+    "basis": "No core revenue base, so incremental revenue cannot be sized. Illustration in GBP: if cores are GBP80-130m and grow at 8-10% a year (Technical Ceramics grew 7.8% in H1 2026), the 2030 increment is about GBP35-70m. At the 13% Technical Ceramics margin that is about GBP5-9m of operating profit, which is small against group adjusted operating profit of about GBP99m (FY26 consensus)."
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "Net debt GBP232.2m and 1.8x leverage at FY25 (snippet). Management guides about 1.7x at FY26 year-end, helped by a planned asset sale. Capex for cores is likely small. No rights issue, convertible or warrant found.",
+    "instruments": [],
+    "dilution_risk": "low",
+    "basis": "Search snippets only; I did not read the balance sheet."
+   },
+   "scenarios": {
+    "bear": {
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.03,
+     "shares_2030": null,
+     "class": "hypothesis",
+     "assumptions": "Cores flat, the group stays near GBP1.0bn with weak margins, and the FY25 net margin of about 2% (about GBP21m) recovers only slightly. USD and share counts not computed. Shares about 277m (hypothesis)."
+    },
+    "base": {
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.06,
+     "shares_2030": null,
+     "class": "hypothesis",
+     "assumptions": "Group revenue of about GBP1.15bn at about 4% a year, with margin recovery to adjusted operating margin of about 11% and net margin of about 6% (about GBP70m). Cores grow 8-10% a year. USD not computed because no FX rate was sourced. Management has not given 2030 targets that I found."
+    },
+    "bull": {
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.08,
+     "shares_2030": null,
+     "class": "hypothesis",
+     "assumptions": "Cores double with price increases, the group reaches GBP1.3bn with an operating margin of about 13% and net margin of about 8% (about GBP105m). No share dilution."
+    }
+   },
+   "exit_pe": {
+    "low": 10,
+    "mid": 13,
+    "high": 16,
+    "basis": "Hypothesis based on UK industrial ceramics and carbon peers and Morgan's own range. The FY26 consensus implies about 12-14x at 269p, but I did not verify the EPS."
+   },
+   "risks": [
+    "Core revenue is a small and undisclosed part of a diversified group",
+    "Thermal Products is under strategic review and has a 6.4% margin",
+    "H1 2026 margin was lifted by a one-off GBP8.9m take-or-pay payment that will not recur in H2",
+    "Customer concentration among engine casters, and casters could expand captive core capacity",
+    "Weak statutory earnings: ERP adjusting items of GBP18.4m and FY25 net profit down about 70%",
+    "GBP/USD exposure and a GBP headwind in H2",
+    "pBN link unverified"
+   ],
+   "falsifiers": [
+    "Disclosure that cores are under 5% of group revenue",
+    "Core pricing flat or no new multi-year contracts",
+    "Group margin stuck below 10%",
+    "Casters in-source cores",
+    "An offer for the company at a price that already reflects the core story"
+   ],
+   "open_questions": [
+    "Exact core revenue and capacity, and the 2026 capex amount (check the FY2025 annual report PDF and the H1 2026 investor presentation, which I could not open)",
+    "Net debt at 30 Jun 2026",
+    "GBPUSD rate",
+    "Number of qualified merchant core makers",
+    "FY25 net income and share count from the annual report",
+    "Whether the pBN claim is true"
+   ],
+   "evidence": {
+    "verified": [],
+    "calculated": [
+     "Implied shares about 277m = GBP745m / GBP2.69 - Edison (2026-11-13)",
+     "Upper bound for aerospace and defence revenue in Technical Ceramics about GBP133m = GBP341.6m x 39%, about 13% of GBP1,030m group revenue - search summary (2026-08)"
+    ],
+    "management_projections": [
+     "Year-end 2026 leverage about 1.7x - https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights (2026-08)",
+     "Incremental core capacity investment in 2026 backed by multi-year contracts - https://www.morganadvancedmaterials.com/en-gb/who-we-are/strategy/our-strategic-levers/ (2026)"
+    ],
+    "hypotheses": [
+     "H1 2026 revenue GBP518.1m (+3.1%), adjusted operating profit GBP57.8m, adjusted EPS 10.7p - https://www.hl.co.uk/shares/stock-market-news/company--news/morgan-advanced-materials-adjusted-profits-rise-on-semiconductor-phasing-boost (2026-08)",
+     "Technical Ceramics +7.8% constant currency led by aerospace and defence cores; A&D 39% of the division - https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights (2026-08)",
+     "Segment margins: Technical Ceramics 13.0%, Thermal Products 6.4% - https://quartr.com/events/morgan-advanced-materials-plc-mgam-h1-2026_oSFslcRS (2026-08)",
+     "FY25 revenue GBP1,030.3m headline and net debt GBP232.2m - https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/full-year-2025-financial-results/ (2026-03-03)",
+     "Market cap GBP745m and 52-week range 171p to 288p - https://www.edisongroup.com/equity/morgan-advanced-materials/BMC-399/ (2026-11-13)",
+     "FY26 consensus revenue GBP1,010m and adjusted operating profit GBP99m - https://www.edisongroup.com/spark/morgan-advanced-materials-lse-mgam-phasing-lifts-h126-margin/ (2026-08)",
+     "Certech makes P-52 cores in NJ and PA - https://www.azom.com/news.aspx?newsID=29562 (2019)",
+     "pBN producer name list - https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Pyrolytic-Boron-Nitride-PBN-39441414 (2025)",
+     "SEC product search returned 0 hits, as expected for a UK-only filer"
+    ]
+   },
+   "assessment": {
+    "situation": "cheap but no moat",
+    "summary": "Morgan is a diversified UK ceramics and carbon group where the turbine-core business is real and growing but a small, undisclosed share of revenue, probably under 10%. Even a strong core ramp adds only a few million pounds of operating profit by 2030. I found no core-specific pricing power, prepayment or binding customer award. Many numbers rest on search snippets, and I could not open the primary documents.",
+    "overlooked": "Partly. Edison covers the stock, the 52-week range of 171p to 288p suggests a rerating over the past year, and the share price is 269p on 13/11/2026. The aerospace-core story is in company results commentary, not in an AI-infrastructure narrative. I found no evidence that the market links Morgan to gas turbines for data centers. The group is too diversified for the constraint to be the driver."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "problems": [
+    "Core evidence is secondary: the 'verified' list is empty and every number is a snippet, aggregator or trade-press item (class hypothesis). The company's own H1 2026 release, investor presentation and webcast transcript exist on morganadvancedmaterials.com but were not read.",
+    "Relevant revenue is unsized. Technical Ceramics x 39% A&D (about GBP133m) is an upper bound for all aerospace and defence, not for cores. True core share is probably well under 13% of group revenue, so cores do not drive group earnings.",
+    "No constraint evidence specific to cores: no count of qualified merchant makers, no price or lead-time data, and the main casters (PCC, Howmet, CPP) have captive core shops. Qualification with customers is unnamed. The pBN link rests on a vendor-report name list and should be dropped.",
+    "Market data is incomplete: no USD market cap, EV or FX rate. Shares (about 277m) are implied, not read from a filing. The 269p price and GBP745m cap come from an Edison snippet. EV of about GBP977m uses stale FY25 net debt.",
+    "Net debt is stale. A search summary reports H1 2026 net debt of GBP253.1m excluding leases (2.0x ND/EBITDA, guided to 1.7x by year-end), against the GBP232.2m used. EV is then about GBP998m on a like-for-like basis (GBP745m + GBP253.1m), though lease treatment differs. This is still hypothesis.",
+    "Commitments table has no sized or binding commitments. The 'multi-year contracts' claim is a company strategy-page summary with no value, term or counterparty. The GBP8.9m take-or-pay is semiconductor and not relevant to the constraint, and it flatters H1 margin.",
+    "Scenarios are not internally consistent. Net margin of 3/6/8% on a GBP1.0/1.15/1.3bn base gives GBP30/69/104m, but the stated ~GBP70m and ~GBP105m are rounded and no bear figure is given. All of it is GBP-only and unconverted, and the base case assumes margin recovery from about 2% net with no support. Dilution is assumed zero without reading a balance sheet.",
+    "Is it overlooked? The thesis rests on Edison coverage and a 171-288p range, but there is no evidence of an AI-infrastructure narrative, so 'not crowded' is only absence of evidence. The group cannot move on this constraint either way.",
+    "Possible additional issues: a US Technical Ceramics site closure is flagged in the investor presentation, which may touch core capacity (unchecked). Thermal Products is under strategic review."
+   ],
+   "evidence_strength": "weak",
+   "situation": "cheap but no moat",
+   "corrections": [
+    {
+     "field": "net debt (H1 2026)",
+     "was": "FY25 GBP232.2m used; H1 2026 not found",
+     "should_be": "GBP253.1m excl. leases at 30 Jun 2026, 2.0x ND/EBITDA, guided 1.7x at year-end (hypothesis until the release is read)",
+     "source": "https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/half-year-2026-financial-results/"
+    },
+    {
+     "field": "shares_outstanding",
+     "was": "277m implied from GBP745m / 2.69",
+     "should_be": "Edison lists 276.8m shares in issue, consistent with the implied figure; still hypothesis until read from the annual report or RNS",
+     "source": "https://www.edisongroup.com/research/growth-and-self-help-support-margin-recovery/BM-3788/"
+    },
+    {
+     "field": "enterprise_value_gbp",
+     "was": "about GBP977m",
+     "should_be": "about GBP998m (GBP745m + GBP253.1m excl. leases), hypothesis",
+     "source": "https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/half-year-2026-financial-results/"
+    },
+    {
+     "field": "Technical Ceramics H1 revenue",
+     "was": "not stated",
+     "should_be": "GBP183.7m, +7.8% constant currency, margin 13.0% (hypothesis via search snippet)",
+     "source": "https://www.edisongroup.com/spark/morgan-advanced-materials-lse-mgam-phasing-lifts-h126-margin/"
+    },
+    {
+     "field": "evidence.verified",
+     "was": "empty",
+     "should_be": "Still empty. Company release, presentation and webcast transcript at morganadvancedmaterials.com are the primary sources to read; none was opened here.",
+     "source": "https://www.morganadvancedmaterials.com/media/hlclf5of/morgan-advanced-materials_hy26_webcast-transcript.pdf"
+    }
+   ],
+   "overlooked": "Not demonstrated either way. The stock is covered by Edison and other aggregators. It would only be an AI-supply-chain trade if the market linked turbine cores to data-center gas turbines, and no evidence of that link was found. However the filing check was never done: Morgan has no SEC filings, and the primary sources are its own LSE/RNS releases. These were not read. The H1 2026 release, the investor presentation and the webcast transcript could size cores, capacity capex and the US site closure."
+  }
+ },
+ {
+  "input": {
+   "id": "pva-tepla",
+   "name": "PVA TePla",
+   "exchange": "XETRA",
+   "ticker": "TPE",
+   "chains": [
+    "gas-turbines",
+    "optical"
+   ],
+   "node_ids": [
+    "inp-polycrystal-synthesis",
+    "vgf-crystal-growth-furnaces",
+    "vacuum-melting-casting-furnaces"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/pva-tepla.json"
+  },
+  "evaluation": {
+   "name": "PVA TePla AG",
+   "ticker": "TPE",
+   "exchange": "XETRA",
+   "country": "Germany",
+   "parent": "self",
+   "currency": "EUR",
+   "financial_period": "FY2025 (Dec year-end, results 2026-03-19); 9M 2026 for orders",
+   "listing_status": "Listed and trading on XETRA/Frankfurt (TPE); trading prices of 2026-11-14 quoted by Edison; not an SEC filer (hypothesis for exchange status from secondary sources, primary exchange filing not opened)",
+   "what_it_makes": "Merchant VGF crystal growth systems (Kronos) for GaAs/InP, InP special version to 40 bar, and first InP synthesis systems in order book as of Q1 2026; also SiC/Si crystal growers, graphite purification and CVD furnaces, plus metrology. All product claims rest on company-site search listings and Edison snippets that were not opened, so class hypothesis (pvatepla.com VGF page; edisongroup.com bm-3035). No SEC or customer filing names PVA TePla as a furnace supplier.",
+   "total_revenue_usd": 268700000,
+   "net_income_usd": 8400000,
+   "market": {
+    "market_cap_usd": {
+     "value": 572000000,
+     "class": "hypothesis",
+     "date": "2026-11-14",
+     "basis": "EUR520m (Edison, secondary; EUR25.42 close) x 1.10 USD/EUR. Cross-check: 520/25.42 = 20.46m shares, consistent with Edison's 20.4m shares in issue.",
+     "source": "https://www.edisongroup.com/equity/pva-tepla/"
+    },
+    "shares_outstanding": {
+     "value": 20400000,
+     "class": "hypothesis",
+     "date": "2025-12-31",
+     "basis": "Edison lists 20.4m shares in issue (net of treasury); issued share count may be ~21.75m, unconfirmed",
+     "source": "https://www.edisongroup.com/research/guiding-for-a-gradual-recovery-in-2026/BM-2779/"
+    },
+    "enterprise_value_usd": {
+     "value": 614000000,
+     "class": "hypothesis",
+     "date": "2026-11-14",
+     "basis": "Market cap EUR520m + net debt EUR38.3m (Edison, 30 Jun 2026) = EUR558m x 1.10; gross cash and debt not found; 30 Sep 2026 net debt not found",
+     "source": "https://www.edisongroup.com/research/q2-the-trough-long-term-drivers-expand/BM-3675/"
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "USD per EUR",
+     "rate": 1.1,
+     "date": "2026-11-25"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "period": "FY2025",
+    "class": "hypothesis",
+    "basis": "InP/VGF revenue is not disclosed. Known: Semiconductor Systems segment EUR156.6m of EUR244.3m (about 64%), Industrial Systems EUR87.6m (about 36%); from 2026 segments are Material Solutions and Metrology. Silicon crystal pullers, not InP, drive the semiconductor segment weakness per Edison. InP share left unknown.",
+    "sources": [
+     "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/presse/2026/PR_PVA_TePla_Results_Fiscal_Year_2025.pdf"
+    ]
+   },
+   "commitments": [],
+   "incremental": {
+    "revenue_usd_2030": null,
+    "operating_profit_usd_2030": null,
+    "class": "hypothesis",
+    "basis": "No disclosed InP order value, customer or furnace price. Edison cites a PVA estimate of 510-580 InP furnaces (hypothesis) and AXT guides to 5-6x InP furnace-hours (per discovery lead), but unit price is unknown, so incremental revenue cannot be computed. Left null."
+   },
+   "capacity_expansion": {
+    "capex_usd": null,
+    "class": "hypothesis",
+    "capacity_added": "unknown; FY25 'investment in the company's transition' raised D&A (Edison)",
+    "timing": "unknown",
+    "funded_by": "unknown; net debt about EUR38m at mid-2026",
+    "source": "https://www.edisongroup.com/research/guiding-for-a-gradual-recovery-in-2026/BM-2779/"
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "Net debt EUR30.5m at end-2025 and EUR38.3m at 30 Jun 2026 (Edison) with 9M 2026 net loss, order book growth ties up working capital (customer prepayments unknown). No convertibles, warrants or rights issue found, but not searched exhaustively.",
+    "instruments": [],
+    "dilution_risk": "medium",
+    "basis": "Rising net debt, thin profitability and a book-to-bill of 1.50 imply working-capital need; no announced raise found."
+   },
+   "scenarios": {
+    "bear": {
+     "revenue_2030_usd": 297000000,
+     "net_margin_2030": 0.03,
+     "net_income_2030_usd": 8900000,
+     "shares_2030": 20400000,
+     "class": "hypothesis",
+     "assumptions": "Revenue EUR270m (about flat vs 2026 guidance midpoint EUR265m), margin 3% (9M 2026 was a net loss), no dilution; InP orders delayed or not material. Converted at 1.10."
+    },
+    "base": {
+     "revenue_2030_usd": 396000000,
+     "net_margin_2030": 0.07,
+     "net_income_2030_usd": 27700000,
+     "shares_2030": 20400000,
+     "class": "hypothesis",
+     "assumptions": "Revenue EUR360m (about 8% CAGR from EUR265m 2026 guidance, supported by 9M orders +55%, book-to-bill 1.50), net margin 7% (FY24 was 27.1/EUR~230m scale, FY25 3%); no management 2030 target verified. Converted at 1.10."
+    },
+    "bull": {
+     "revenue_2030_usd": 495000000,
+     "net_margin_2030": 0.1,
+     "net_income_2030_usd": 49500000,
+     "shares_2030": 20400000,
+     "class": "hypothesis",
+     "assumptions": "Revenue EUR450m with InP synthesis/VGF and SiC furnace ramp, margin 10%, no dilution. Converted at 1.10."
+    }
+   },
+   "exit_pe": {
+    "low": 12,
+    "mid": 16,
+    "high": 20,
+    "basis": "Hypothesis: German small-cap equipment peers cyclical range; PVA trailing P/E is elevated on depressed earnings (EUR520m / FY25 net income EUR7.6m = 68x, calculated).",
+    "class": "hypothesis"
+   },
+   "constraint": {
+    "node": "vgf-crystal-growth-furnaces; inp-polycrystal-synthesis; vacuum-melting-casting-furnaces",
+    "class": "hypothesis",
+    "qualified_makers": "Unknown count. PVA appears to be the only listed merchant InP VGF furnace builder; the largest substrate makers build furnaces in-house (discovery lead, unverified); Freiberger Compound Materials is a PVA customer/user (trade press title only).",
+    "evidence": "InP substrate shortage verified at customer side: Coherent 10-Q for 2026-09-30 says it is expanding InP capacity in Sherman TX and Sweden 'to address our increased customer demand and industry-wide shortage' (https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm, 2026-11-04, verified). That the furnace itself is the bottleneck is not shown. Gas-turbine DS/SX link unconfirmed (the cited URL was SECO/WARWICK's homepage)."
+   },
+   "evidence": {
+    "verified": [
+     "Coherent says it is expanding indium phosphide capacity in Sherman TX and Sweden to address demand and industry-wide shortage - https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm (2026-11-04)",
+     "No SEC 10-K/10-Q/8-K in the engine's index names PVA TePla as an InP furnace supplier (product_search 'PVA TePla' and 'indium phosphide furnaces' returned 0 relevant hits) - engine SEC search (2026-12-04)",
+     "PVA TePla FY2025: revenue EUR244.3m, Semiconductor Systems EUR156.6m (about 64%), Industrial Systems EUR87.6m (about 36%), order intake EUR267.6m - https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/presse/2026/PR_PVA_TePla_Results_Fiscal_Year_2025.pdf (2026-03-19; read via search summary only, so treat as company-sourced but not opened)",
+     "2026 guidance: revenue EUR255-275m, EBITDA EUR26-31m (lower end), 9M 2026 order intake EUR273.4m (+54.9%), book-to-bill 1.50 - https://live.deutsche-boerse.com/nachrichten/EQS-News-PVA-TePla-mit-wiederholt-starkem-Auftragseingang-c6cfcc60-719d-4248-869d-fb07739083f4 (2026-11-05; search summary)"
+    ],
+    "calculated": [
+     "FY25 revenue USD 268.7m = EUR244.3m x 1.10; net income USD 8.4m = EUR7.6m x 1.10 - FX 1.10 hypothesis (FXStreet 2026-11-25)",
+     "Market cap USD 572m = EUR520m x 1.10; EV USD 614m = (520+38.3) x 1.10 - Edison (2026-11-14)",
+     "Trailing P/E about 68x = 520 / 7.6 - Edison data (2026-11-14)",
+     "Semiconductor Systems share 156.6/244.3 = 64.1%"
+    ],
+    "management_projections": [
+     "2026 revenue EUR255-275m and EBITDA EUR26-31m, EBITDA at lower end - https://live.deutsche-boerse.com/nachrichten/EQS-News-PVA-TePla-mit-wiederholt-starkem-Auftragseingang-c6cfcc60-719d-4248-869d-fb07739083f4 (2026-11-05)",
+     "Expects Q4 2026 operating earnings improvement - same source"
+    ],
+    "hypotheses": [
+     "Market cap EUR520m at EUR25.42 on 2026-11-14; EUR699m on 2026-08-05; 52-week range EUR19.78-46.50 - https://www.edisongroup.com/equity/pva-tepla/",
+     "FY25 EBIT EUR15.1m, net profit EUR7.6m (FY24 EUR27.1m), EPS EUR0.37, 20.4m shares, net debt EUR30.5m at end-2025 - https://www.edisongroup.com/research/guiding-for-a-gradual-recovery-in-2026/BM-2779/",
+     "9M 2026: revenue EUR181.8m (+3.6%), gross margin 29.1%, EBIT EUR1.6m, net loss EUR2.0m; net debt EUR38.3m at 30 Jun 2026 - produktion.de / Edison (2026)",
+     "Kronos VGF InP up to 40 bar, 100-150 mm; first InP synthesis systems in Q1 2026 order book; PVA estimate of 510-580 InP furnaces - https://www.pvatepla.com/products-technologies/crystal-growth/vertical-gradient-freeze/ and https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
+     "Q3 2026 revenue EUR62.7m; Jefferies cut price target after Q3 - goldesel.de (2026-11)",
+     "Weakness in semiconductor segment is mainly silicon crystal pullers - Edison",
+     "EUR/USD near 1.10 late Nov 2026 - https://www.fxstreet.com/news/ecb-meeting-accounts-are-next-for-a-euro-off-its-19-month-low-202611252156 (2026-11-25)",
+     "Gas-turbine DS/SX furnace capability unconfirmed; no source"
+    ]
+   },
+   "falsifiers": [
+    "InP/VGF and synthesis orders prove small (a few units) versus EUR273m of 9M orders",
+    "Customers that make InP substrates keep building furnaces in-house, or Chinese/Japanese furnace makers qualify",
+    "Net loss persists in Q4 2026 and guidance cut again; order delays persist",
+    "Equity raise or net debt rising sharply to fund working capital"
+   ],
+   "risks": [
+    "Product-to-revenue link unproven; InP revenue unknown",
+    "Margins depressed (9M gross margin 29.1%, net loss)",
+    "Silicon crystal puller and metrology weakness dominates group results",
+    "Customer concentration and order delays",
+    "Net debt rising, working capital strain",
+    "Constraint is substrates; furnace may not be the binding node"
+   ],
+   "open_questions": [
+    "Size, customers and timing of InP synthesis and VGF orders; share of EUR273m order intake",
+    "Read Kronos brochure, 2025 annual report and 9M 2026 report (not opened here)",
+    "Sep 30 2026 cash, gross debt, capex, customer prepayments",
+    "Official issued shares and treasury shares",
+    "Number of other InP furnace makers and in-house furnace share at AXT, Coherent, Sumitomo, JX",
+    "Why Q3 revenue slipped and whether InP orders are delayed"
+   ],
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "PVA TePla is plausibly the scarce merchant builder of InP VGF and synthesis furnaces, and customer filings (Coherent) verify an InP substrate shortage. But no primary source ties PVA to any InP order value, customer or share of revenue, group earnings are weak (9M net loss), and the gas-turbine link is unsupported. At EUR520m it is far below its Aug level, so valuation is not obviously stretched, but moat and InP materiality cannot be established yet.",
+    "overlooked": "Largely not connected: no AI/InP narrative found; stock3 headline 'reitet auf der KI-Welle' relates to record orders, and the share price fell about 38% in six months after Q3 slippage and Jefferies target cut (secondary sources, hypothesis). Analyst coverage exists (Edison, Jefferies) but nothing found tying it to InP."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "weak",
+   "situation": "promising, needs research",
+   "problems": [
+    "Core link unproven: no primary source reads show PVA TePla InP VGF or synthesis furnaces, orders, customers, price or revenue share. All product claims are Edison snippets and company-site search listings that were not opened. InP revenue is unknown, so materiality to earnings is unestablished; the filings the evaluation cites say Semiconductor Systems weakness is silicon pullers, which dominate group results.",
+    "Constraint evidence is on the wrong node. I re-quoted the Coherent 10-Q: it verifies an InP capacity shortage, but says nothing about furnaces. The furnace is not shown to be the bottleneck, the count of qualified makers is unknown, and the largest substrate makers reportedly build furnaces in-house (unverified). Qualification with Coherent, AXT, Sumitomo or JX is entirely unverified. The AXT 5-6x furnace-hours claim and the 510-580 furnace estimate are leads only.",
+    "Market-cap date error: 2026-11-14 is a Saturday, so a EUR25.42 'close' on that date cannot be a trading-day close (likely 2026-11-13, unconfirmed). The EUR520m figure is secondary, and the share-count cross-check is circular (520/25.42 = 20.46m was used to confirm 20.4m shares, both from Edison). If issued shares are about 21.75m, market cap is about EUR553m (calculated, 21.75 x 25.42), about 6% higher. The share count is unresolved.",
+    "EV mixes dates: November equity value plus net debt from 30 Jun 2026 (stale; 9M net loss and working-capital build mean the 30 Sep figure is likely higher). Gross cash and debt are unknown. EUR/USD of 1.10 comes from a FXStreet article snippet and a blanket 1.10 is applied to everything, including 2030 scenarios.",
+    "Label inflation: the 'verified' evidence list contains only one item actually read from a primary source (Coherent 10-Q, which I confirmed). The FY2025 and 2026 guidance figures are marked verified but were read from search summaries, so they should be hypothesis or at best company-sourced. Calculated items such as the P/E depend on the Edison net income, which is secondary. The 'No SEC filing names PVA' item is a negative search result, not a verified fact.",
+    "Scenarios: arithmetic is internally consistent (297 x 3% = 8.9; 396 x 7% = 27.7; 495 x 10% = 49.5; EUR265m growing at 8% for 4 years = EUR360m). But the bear case assumes a 3% margin, equal to FY25, while 9M 2026 was a net loss, so it is not a real bear. The base case has no InP-specific support: it assumes growth and a margin recovery from order momentum with unknown mix. Dilution is zero in all three cases even though the evaluation rates dilution risk 'medium'. No exit price, implied return or P/E-based value is computed despite exit_pe being given.",
+    "Scale/overlooked: with InP incremental revenue null and no commitments, the case rests on narrative. The 38% share price fall and Jefferies target cut indicate the market is skeptical, not unaware. 'Overlooked' rests on absence of search hits, not evidence. Ownership, coverage breadth (Edison is a paid-for sponsored research provider, so not independent) and any AI narrative in management communications were not checked.",
+    "Gas-turbine DS/SX link is unsupported (cited URL was a different company's homepage) and should be dropped from the constraint node list; vacuum melting is likewise unsourced."
+   ],
+   "corrections": [
+    {
+     "field": "market.market_cap_usd.date",
+     "was": "2026-11-14",
+     "should_be": "2026-11-13 (last trading day) or unknown; 2026-11-14 is a Saturday",
+     "source": "calendar check"
+    },
+    {
+     "field": "market.shares_outstanding / market cap cross-check",
+     "was": "20.46m implied shares 'consistent' with Edison 20.4m",
+     "should_be": "Circular, not a cross-check. Confirm issued and treasury shares from the company's exchange filing or annual report; at 21.75m issued, market cap is about EUR553m (calculated)",
+     "source": "calculation: 21.75m x EUR25.42"
+    },
+    {
+     "field": "evidence.verified (FY2025 and guidance items)",
+     "was": "verified",
+     "should_be": "hypothesis, because they were read via search summaries and not opened. Only the Coherent 10-Q statement is verified.",
+     "source": "Coherent 10-Q for 2026-09-30, quote confirmed via engine quotes()"
+    },
+    {
+     "field": "scenarios.*.shares_2030",
+     "was": "20.4m flat in all cases",
+     "should_be": "Include a dilution case, given net debt rising, a 9M loss and 'medium' dilution risk",
+     "source": "evaluation's own financing section"
+    },
+    {
+     "field": "scenarios.bear",
+     "was": "3% margin, flat revenue",
+     "should_be": "Bear should reflect a loss or break-even, given the 9M 2026 net loss of EUR2.0m (hypothesis, Edison)",
+     "source": "evaluation's own 9M figures"
+    },
+    {
+     "field": "constraint.node",
+     "was": "includes vacuum-melting-casting-furnaces (gas-turbine link)",
+     "should_be": "Remove; no evidence",
+     "source": "evaluation says the URL was a different company's page"
+    },
+    {
+     "field": "enterprise_value_usd",
+     "was": "EUR558m x 1.10 = USD614m",
+     "should_be": "Keep as hypothesis; flag as mixing a Nov equity price with a 30 Jun net debt; refresh with 30 Sep net debt from the 9M report",
+     "source": "Edison BM-3675"
+    }
+   ],
+   "overlooked": "The reviewer did not find a primary-source rebuttal, so the thesis remains open but unsupported. Untested angles: (1) PVA's own annual report and 9M report (exchange-filed) might disclose InP order size, which would resolve materiality. (2) The supplier-side check, whether AXT's SEC filings name PVA TePla as a furnace vendor, was not examined here. (3) The company has 2026 segment re-labelling (Material Solutions / Metrology), so InP orders may sit in a segment that mixes silicon pullers and graphite purification, making any InP share estimate impossible. (4) Whether AXT and Coherent have said anything about furnace lead times, which is the real constraint test."
+  }
+ },
+ {
+  "input": {
+   "id": "seco-warwick",
+   "name": "SECO/WARWICK",
+   "exchange": "WSE",
+   "ticker": "SWG",
+   "chains": [
+    "cooling",
+    "gas-turbines"
+   ],
+   "node_ids": [
+    "cab-brazing-furnaces",
+    "vacuum-melting-casting-furnaces"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/seco-warwick.json"
+  },
+  "evaluation": {
+   "name": "SECO/WARWICK S.A.",
+   "ticker": "SWG",
+   "exchange": "Warsaw Stock Exchange (WSE)",
+   "country": "Poland",
+   "currency": "PLN",
+   "listing_status": "Listed and trading on the WSE (price quotes dated 2026-10-16 at PLN 34.80 and Nov 2026 market-cap pages; hypothesis, from search-result text, not an exchange filing opened by me).",
+   "parent": "self (owns Retech Systems LLC, US)",
+   "financial_period": "FY2025 (revenue PLN 745.9m, net profit PLN 26.1m); 9M 2026 revenue PLN 549.4m",
+   "total_revenue_usd": null,
+   "net_income_usd": null,
+   "what_it_makes": "Custom vacuum induction melting (VIM) casting systems for equiaxed and directionally solidified casting of nickel turbine components (through Retech), JetCaster DS/SC furnaces, Vector vacuum gas-quench furnaces, and controlled-atmosphere brazing (CAB) lines for aluminium heat exchangers and cold plates. Source: company release 2026-03-18 https://www.secowarwick.com/en/news/two-vim-casting-systems-for-advanced-turbine-manufacturing/ (verified as a company statement; page seen only via search text). The Feb 2026 CAB release was not re-opened.",
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "2026-10-16",
+     "source": "Third-party quote pages only: Strefa Inwestorow PLN 292.32m at PLN 34.80 (2026-10-16); stockanalysis.com PLN 250.07m (2026-11-07); TradingView about PLN 250.5m. No USD/PLN rate sourced, so USD left null.",
+     "basis": "Local-currency range PLN 250m to 292m. Shares 8.4m x PLN 34.80 = PLN 292.3m (calculated from hypothesis inputs). Lower aggregator figures imply about 7.2m shares (treasury shares excluded?)."
+    },
+    "shares_outstanding": {
+     "value": 8400000,
+     "class": "hypothesis",
+     "date": "2026-10",
+     "source": "BiznesRadar share count, implied by Strefa Inwestorow cap / price; not checked against the company register",
+     "basis": "PLN 292.32m / 34.80 = 8.4m"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "",
+     "source": "none",
+     "basis": "Net debt not obtained; the Q3 2026 balance sheet was not opened."
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "USD/PLN",
+     "rate": null,
+     "date": "not sourced"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "class": "hypothesis",
+    "period": "2025-2026",
+    "basis": "No disclosure of turbine-casting or CAB share. Group-level: the vacuum segment grew about 52% y/y (hypothesis). Segment data conflict on Aluminium Process/CAB: company release says +38.5% in 2025, Quartr summary says -49%. Turbine order values are undisclosed. Relevant share unknown.",
+    "sources": [
+     "https://www.secowarwick.com/en/news/two-vim-casting-systems-for-advanced-turbine-manufacturing/",
+     "https://www.bankier.pl/wiadomosc/SECO-WARWICK-S-A-Wyniki-finansowe-RR-2025-9122099.html"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Unnamed overseas power-generation turbine manufacturer (relationship since 1980s)",
+     "kind": "purchase order, two custom VIM EQ/DS casting systems",
+     "class": "verified (company statement; value not disclosed)",
+     "date": "2026-03-18",
+     "value_usd": null,
+     "term_years": null,
+     "binding": true,
+     "source": "https://www.secowarwick.com/en/news/two-vim-casting-systems-for-advanced-turbine-manufacturing/"
+    },
+    {
+     "counterparty": "Unnamed Chinese aviation/gas-turbine makers",
+     "kind": "purchase orders (Vector + JetCaster Sept 2025; two VIM furnaces May 2025; four Vector furnaces Nov 2025)",
+     "class": "hypothesis (releases not opened in full; values undisclosed)",
+     "date": "2025-09-01",
+     "value_usd": null,
+     "term_years": null,
+     "binding": null,
+     "source": "https://www.secowarwick.com/en/news/secowarwick-signs-a-new-contract-in-the-chinese-aviation-sector/"
+    },
+    {
+     "counterparty": "Unnamed CAB customer, Chinese thermal-solutions maker",
+     "kind": "1000 mm continuous CAB line (cold plates, vapor chambers)",
+     "class": "hypothesis (Feb 2026 release URL not retained)",
+     "date": "2026-02-01",
+     "value_usd": null,
+     "term_years": null,
+     "binding": null,
+     "source": "SECO/WARWICK Feb 2026 release"
+    }
+   ],
+   "incremental": {
+    "class": "hypothesis",
+    "basis": "Not computable from disclosures. Order values are undisclosed. Orders rose 56% y/y to PLN 206m in Q1 2026 (primary Q1 report) and 9M 2026 intake was PLN 688.7m vs 365.8m (Quartr, hypothesis), but there is no end-market split. No management 2030 target found.",
+    "revenue_usd_2030": null,
+    "operating_profit_usd_2030": null
+   },
+   "capacity_expansion": {
+    "class": "hypothesis",
+    "capex_usd": null,
+    "capacity_added": "Unknown; none found",
+    "timing": "unknown",
+    "funded_by": "unknown",
+    "source": "No capex plan found in sources read"
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "Unknown. Net debt, capex and any convertibles or warrants not checked. Growing backlog (PLN 823.6m at 2026-09-30 per Quartr; PLN 713.8m at end-Q1 per primary company report) implies working-capital needs. Customer prepayments are typical in furnace builds but unconfirmed.",
+    "instruments": [],
+    "dilution_risk": "unknown",
+    "basis": "No filing read on balance sheet or share issuance."
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Turbine and CAB orders stay lumpy. Group revenue about PLN 700m, net margin about 2%, 8.4m shares (hypothesis). 9M 2026 net income fell 44% y/y with gross margin down to 20.4% (Quartr, hypothesis). USD values null because no FX rate was sourced.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.02,
+     "net_income_2030_usd": null,
+     "shares_2030": 8400000
+    },
+    "base": {
+     "assumptions": "Backlog converts, revenue about PLN 900m, net margin about 4.5% (FY2025 was 3.5%: 26.1/745.9; calculated from hypothesis inputs), about PLN 40m net income, 8.4m shares (EPS about PLN 4.8). No management target found, so a reasoned hypothesis. USD null (no FX).",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.045,
+     "net_income_2030_usd": null,
+     "shares_2030": 8400000
+    },
+    "bull": {
+     "assumptions": "Turbine casting repeat orders and CAB lines lift revenue to about PLN 1.1bn at 6.5% net margin (about PLN 70m, EPS about PLN 8.5), 8.4m shares. Hypothesis. USD null.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.065,
+     "net_income_2030_usd": null,
+     "shares_2030": 8400000
+    }
+   },
+   "exit_pe": {
+    "low": 8,
+    "mid": 11,
+    "high": 15,
+    "basis": "Hypothesis: small-cap WSE industrial machinery multiples; the current P/E is about 11 on FY2025 EPS 3.82 (PLN 34.80 / 3.82 = 9.1, calculated). No peer data was sourced."
+   },
+   "constraint": {
+    "class": "hypothesis",
+    "node": "vacuum-melting-casting-furnaces; cab-brazing-furnaces",
+    "qualified_makers": "Turbine DS/SX casting furnaces: a small set of builders (Retech/SECO-WARWICK, ALD, Consarc and others); exact count not established. CAB: Abbott, Ipsen, SECO/WARWICK appear; count unknown.",
+    "evidence": "Furnaces are custom and built to order. The Howmet lead-time statement (about 2 years from order to production) is cited in engine context, not re-read by me. No builder-disclosed lead time, price rise or prepayment found. Customer remark about further capacity expansion comes from the March 2026 release via search text."
+   },
+   "evidence": {
+    "verified": [
+     "Retech sold two custom VIM EQ/DS casting systems to an overseas power-generation turbine partner; customer plans more expansion; value undisclosed - https://www.secowarwick.com/en/news/two-vim-casting-systems-for-advanced-turbine-manufacturing/ (2026-03-18; seen via search text)",
+     "Group order backlog PLN 713.8m at end Q1 2026 - company report https://www.secowarwick.com/wp-content/uploads/2026/05/RK_2026_I.pdf (2026-05; quote via search text)"
+    ],
+    "calculated": [
+     "Market cap PLN 292.3m = 8.4m shares x PLN 34.80 - inputs from Strefa Inwestorow/BiznesRadar (2026-10-16)",
+     "FY2025 net margin 3.5% = 26.1/745.9 - inputs from BiznesRadar partner material (2026)",
+     "P/E about 9.1 = 34.80 / 3.82 EPS - same sources"
+    ],
+    "management_projections": [],
+    "hypotheses": [
+     "FY2025 revenue PLN 745.9m (+4.6%), EBIT PLN 43.1m, net profit PLN 26.1m, EPS 3.82 - https://www.biznesradar.pl/a/147184,grupa-seco-warwick-z-rekordowym-poziomem-przychodow (2026)",
+     "9M 2026 revenue PLN 549.4m (-3.5%), net income PLN 12.2m, backlog PLN 823.6m at 2026-09-30 - https://quartr.com/events/seco-warwick-sa-swg-q3-2026_FViRJwfl (2026-11-12)",
+     "Market cap PLN 250.07m - https://stockanalysis.com/quote/wse/SWG/market-cap/ (2026-11-07)",
+     "Chinese aviation/gas turbine furnace orders 2025 - https://www.secowarwick.com/en/news/secowarwick-signs-a-new-contract-in-the-chinese-aviation-sector/ (2025-09)",
+     "No analyst coverage, AI narrative or run-up evidence found in the sources read; price about PLN 30 (June 2025) to 34.80 (Oct 2026) is flat-ish - https://www.bankier.pl/wiadomosc/SECO-WARWICK-S-A-Wyniki-finansowe-RR-2025-9122099.html",
+     "Howmet 2-year equipment lead time - engine context, not re-read"
+    ]
+   },
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "A tiny WSE builder (cap about PLN 250-292m) with real, company-stated DS/EQ turbine casting furnace orders and a rising backlog, but earnings are falling (9M 2026 net income -44%, revenue -3.5%), turbine and CAB order values and shares are undisclosed, and customers are mostly unnamed. The market does not appear to link it to the AI or turbine constraint: price is roughly flat, and I found no analyst or AI-themed coverage (limited search, 5 searches). Moat is niche install-base stickiness, not proven scarcity.",
+    "overlooked": "Probably overlooked: the share price moved from about PLN 30 (Jun 2025) to 34.80 (Oct 2026) while backlog roughly doubled in orders; no AI/turbine narrative found in search results. Not confirmed, as coverage was not exhaustively checked."
+   },
+   "falsifiers": [
+    "Annual report shows turbine casting and CAB are under 10% of revenue",
+    "Backlog growth is mainly aerospace/standard furnaces at low margin",
+    "Margins keep falling (gross margin 20.4% vs 22.1%) as backlog converts",
+    "Competitors (ALD, Consarc) win the capacity-expansion orders"
+   ],
+   "risks": [
+    "Lumpy, project-based revenue",
+    "Unnamed customers, undisclosed order values",
+    "Exposure to Chinese buyers",
+    "Thin liquidity on WSE",
+    "Working-capital strain from a rising backlog",
+    "Share count and market cap uncertain (7.2m vs 8.4m)"
+   ],
+   "open_questions": [
+    "Share count and treasury shares from the company register",
+    "Net debt and cash at 2026-09-30 from the primary Q3 report (RK_2026_III.pdf)",
+    "Revenue by segment and the AP/CAB conflict from the annual report",
+    "Turbine share of backlog and prepayments",
+    "USD/PLN rate with date for conversion",
+    "Any analyst coverage (Polish brokers)"
+   ]
+  },
+  "review": {
+   "verdict": "weak",
+   "problems": [
+    "Core claim unverified: the pages for the turbine VIM order and the Q1 backlog were seen only via search snippets, yet the evaluation labels them 'verified'. Under the class rules these are hypothesis until the page or PDF is opened.",
+    "Relevant revenue is unknown: no turbine-casting or CAB share, and order values are undisclosed. The Aluminium Process/CAB segment figure conflicts (+38.5% in the company release vs -49% in Quartr). Whether the constrained product matters to earnings is unestablished; the evaluation's own falsifier (under 10% of revenue) is untested.",
+    "Constraint is only plausible: no builder lead time, price rise, prepayment or count of qualified makers was found. The Howmet 2-year lead time is about Howmet's own equipment purchasing and was not re-read. Qualification with the customers that matter is not shown, because every named counterparty is anonymous ('overseas turbine partner', 'Chinese makers').",
+    "Valuation inputs are all secondary and inconsistent: shares of 8.4m (implied, not from the register) vs about 7.2m from aggregators. Market cap runs PLN 250m (stockanalysis, 2026-11-07) to 292m (2026-10-16), and one search result shows about PLN 269m. No USD conversion or FX rate, no net debt, and so no EV.",
+    "Arithmetic error: exit_pe basis says 'current P/E about 11' and then computes 34.80 / 3.82 = 9.1. The mid-case exit P/E of 11 is therefore above the current multiple, which silently builds in re-rating. The EPS of 3.82 and net profit of PLN 26.1m also imply about 6.8m shares, not 8.4m (26.1 / 3.82 = 6.83m). That supports the 7.2m share count over 8.4m and means market cap is overstated if 8.4m is used.",
+    "Scenarios are not anchored: base (PLN 900m revenue, 4.5% net margin) assumes margin expansion while 9M 2026 net income is down 44% and gross margin fell to 20.4%. Bear is 'PLN 700m at 2%' with no link to evidence. Share counts are held flat with no dilution analysis. The year is labelled 2030 with no management target, and everything is in PLN with USD null, so the scenarios cannot be compared across the engine.",
+    "Commitments are mislabelled: the March 2026 order is marked binding=true with a 'verified' class but its value is null, so it cannot be sized. The 2025 Chinese orders and the Feb 2026 CAB line are hypothesis and may be partly double counted with the backlog. Unlike an anonymous purchase order, the Chinese-customer exposure is also a geopolitical risk.",
+    "'Overlooked' is weakly supported: the text says 5 searches, but the budget allows 3. The absence of AI-narrative coverage was inferred from a flat price. A fresh search shows the stock is covered by at least one analyst (Hold, avg target about PLN 43-44, 52-week range PLN 26-47, an investing.com page dated July 2026, so stale). 'No analyst coverage found' is therefore wrong. A flat price with falling earnings is equally consistent with the market correctly seeing no constraint exposure.",
+    "No SEC filings exist for this Polish issuer (product_search returns 0 hits), so the primary-source path for customer-side confirmation (US customer filings naming SECO/WARWICK or Retech) is empty. Evidence is secondary throughout.",
+    "Status 'promising, needs research' over-credits the thesis: falling earnings, unknown relevant revenue and an unproven constraint node mean there is no demonstrated link to a binding bottleneck."
+   ],
+   "evidence_strength": "weak",
+   "situation": "cheap but no moat",
+   "corrections": [
+    {
+     "field": "evidence.verified (turbine VIM order, Q1 backlog)",
+     "was": "verified",
+     "should_be": "hypothesis until the company release page and RK_2026_I.pdf are opened and read directly",
+     "source": "https://www.secowarwick.com/en/news/two-vim-casting-systems-for-advanced-turbine-manufacturing/"
+    },
+    {
+     "field": "exit_pe.basis / current P/E",
+     "was": "current P/E about 11 on FY2025 EPS 3.82 (PLN 34.80 / 3.82 = 9.1)",
+     "should_be": "calculated P/E 9.1 (inputs hypothesis). The mid exit P/E of 11 is a re-rating above the current multiple, not a hold-flat assumption.",
+     "source": "arithmetic on the evaluation's own inputs"
+    },
+    {
+     "field": "shares_outstanding",
+     "was": "8,400,000 (implied by Strefa cap / price)",
+     "should_be": "unresolved: 26.1m / 3.82 EPS implies about 6.8m, aggregators imply about 7.2m. Check the company register or the Q3 report. At 7.2m shares, cap at PLN 34.80 is about PLN 250m.",
+     "source": "https://stockanalysis.com/quote/wse/SWG/market-cap/ (hypothesis); arithmetic on evaluation inputs"
+    },
+    {
+     "field": "assessment.overlooked / coverage",
+     "was": "no analyst coverage found; search count 5",
+     "should_be": "at least one analyst covers it (Hold, average target about PLN 43-44, 52-week range PLN 26-47; stale as of July 2026). Search count must be at most 3. Evidence class hypothesis (search summary).",
+     "source": "https://uk.investing.com/equities/seco-warwick-consensus-estimates"
+    },
+    {
+     "field": "commitments[0].binding / class",
+     "was": "binding true, verified",
+     "should_be": "class hypothesis until the release is opened. Binding status is unproven for a press release. Value null, so it cannot be sized and should not count toward incremental revenue.",
+     "source": "company release 2026-03-18"
+    },
+    {
+     "field": "scenarios",
+     "was": "2030 labelled, PLN only, shares flat, base net margin 4.5%",
+     "should_be": "state dilution as 'not assessed', anchor the base margin to the trailing 9M 2026 level (9M net 12.2 / 549.4 = 2.2%, calculated from hypothesis inputs), and mark bull and base as unsupported speculation",
+     "source": "arithmetic on evaluation inputs (Quartr 9M figures, hypothesis)"
+    }
+   ],
+   "overlooked": "Probably less overlooked than claimed, and no more connected to the constraint than before. The stock has at least one Polish analyst (Hold). The flat price alongside falling profit is consistent with the market correctly assigning little constraint-driven earnings. What the evaluation missed: it is a small, anonymous-customer, project-based builder with undisclosed order values. Its own EPS and profit imply about 6.8m shares, not 8.4m. The real test, which nobody has done, is segment revenue and prepayments in the annual or Q3 report (RK_2026_III.pdf) and customer-side confirmation of lead times. Until then it is a research lead, not a candidate."
+  }
+ },
+ {
+  "input": {
+   "id": "standex",
+   "name": "Standex International (Grid Technologies)",
+   "exchange": "NYSE",
+   "ticker": "SXI",
+   "chains": [
+    "electrical-distribution"
+   ],
+   "node_ids": [
+    "hv-bushings"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/standex.json"
+  },
+  "evaluation": {
+   "name": "Standex International Corp (Grid Technologies)",
+   "ticker": "SXI",
+   "exchange": "NYSE",
+   "country": "US",
+   "currency": "USD",
+   "parent": "",
+   "listing_status": "listed and trading (files 10-K for FY ended 2026-06-30 on 2026-08-14; analyst/aggregator pages show quotes into Sep 2026)",
+   "financial_period": "FY ended 2026-06-30 (10-K filed 2026-08-14)",
+   "what_it_makes": "Standex Electronics' grid technologies line: instrument transformers, current sensors and bushings (10-K, verified). The grid line was expanded by buying Amran (Houston) and 90.1% of Narayan Powertech (India) on 2024-10-28, described as makers of low and medium voltage instrument transformers (verified). No voltage class, OIP/RIP type or volume is given for bushings, so the product is probably not the HV condenser bushing that the node targets. Bushings are a minor sub-line of the Grid business, not a disclosed segment.",
+   "market": {
+    "market_cap_usd": {
+     "value": 3360000000,
+     "class": "calculated",
+     "date": "2026-09-27 (price range) / shares as of 2026-08-07",
+     "basis": "12,119,465 shares (10-K cover, 2026-08-07) x about $277 (midpoint of $267.39-$286.55 range on a Benzinga page dated 2026-09-27) = about $3.36B. Benzinga itself shows $3.40B; Motley Fool showed $308.58 close on 2026-07-23 ($3.74B). Price inputs are aggregator data, so the result is a hypothesis-grade estimate. No price as of 2026-12-04 was found.",
+     "source": "https://www.benzinga.com/quote/SXI/report ; https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm"
+    },
+    "enterprise_value_usd": {
+     "value": 3760000000,
+     "class": "calculated",
+     "date": "2026-06-30 balance sheet, price as above",
+     "basis": "3.36B market cap + 339.2M net debt at 2026-06-30 (debt 517.95M less cash 178.73M, verified) + 64.0M noncontrolling-interest purchase obligation settled in cash July 2026 (verified) = about 3.76B. Excludes leases and pensions.",
+     "source": "https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm"
+    },
+    "cash_usd": 178734000,
+    "debt_usd": 517950000,
+    "shares_outstanding": {
+     "value": 12119465,
+     "class": "verified",
+     "date": "2026-08-07",
+     "basis": "10-K cover page",
+     "source": "https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm"
+    },
+    "fx": {
+     "pair": "USD/USD",
+     "rate": 1,
+     "date": "2026-12-04"
+    }
+   },
+   "total_revenue_usd": 891597000,
+   "net_income_usd": 104600000,
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "class": "hypothesis",
+    "period": "FY2026",
+    "basis": "Grid Technologies and bushing sales are not disclosed. Reported figures: Electronics segment net sales $475.0M (53.3% of total $891.6M; verified/calculated), which includes grid, sensing, switching and magnetics. Company-wide sales to 'fast growth markets' (which include grid, defense, space, medical, EV) were about $264M (29.6%), guided to above $310M in FY27 (management). Bushing revenue is probably a small fraction of the grid line, so null is left rather than a guess.",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm",
+     "https://www.sec.gov/Archives/edgar/data/0000310354/000143774926025140/ex_996251.htm"
+    ]
+   },
+   "commitments": [],
+   "incremental": {
+    "revenue_usd_2030": 150000000,
+    "operating_profit_usd_2030": 35000000,
+    "class": "hypothesis",
+    "basis": "Company does not disclose grid sales or any constraint-linked backlog. Rough estimate: grid-related incremental sales of about $150M by FY2030 on top of the FY26 base, inferred from fast-growth-market sales rising about 20% a year (to above $310M in FY27, management), Electronics book-to-bill of 1.27 in Q4 FY26, and the grid capacity expansion. Operating profit at about 23% margin, a bit below the Electronics segment's 25.5% FY26 margin (121.3/475.0, calculated). Mostly LV/MV instrument transformers, not HV bushings, so little of it comes from the hv-bushings constraint."
+   },
+   "capacity_expansion": {
+    "capex_usd": 50000000,
+    "capacity_added": "Capacity expansion in Standex Electronics Grid (unspecified units); the company says this is the main reason capex rises in FY27.",
+    "timing": "FY2027 (July 2026 to June 2027)",
+    "funded_by": "Operating cash flow and the existing credit facility (the bank facility matures February 2028). Net debt fell from $448.0M to $339.2M in FY26. Q4 FY26 free cash flow was $35.0M.",
+    "class": "management_projection",
+    "source": "FY27 capex guidance $45-55M vs $28.6M in FY26 (press release 8-K, 2026-07-30); the 10-K says FY26 capex was $25.2M, a difference not reconciled: https://www.sec.gov/Archives/edgar/data/0000310354/000143774926025140/ex_996251.htm"
+   },
+   "financing": {
+    "class": "internal cash plus bank debt",
+    "needs": "Capex of $45-55M in FY27 is small against about $35M of free cash flow in one quarter. The revolver of $518M matures February 2028 and will need to be refinanced. The $64M Narayan minority buyout was paid in July 2026. No convertibles, warrants or rights issue found.",
+    "dilution_risk": "low",
+    "instruments": [
+     "Bank credit agreement $518.2M due February 2028",
+     "Stock issued in the 2024 Amran/Narayan deal (about 15% / 9.9% of consideration)"
+    ],
+    "basis": "10-K capitalization and debt note (verified); dilution risk is a judgement from absence of equity instruments in the filing text I could read."
+   },
+   "constraint": {
+    "node": "hv-bushings",
+    "class": "hypothesis",
+    "qualified_makers": "Unknown for this node from my sources. Standex is not known to be a qualified supplier of HV (above about 72 kV or 145 kV) condenser bushings. Qualified HV bushing makers are generally believed to be a small group, mostly large transformer OEMs and a few specialists, but I did not verify any count.",
+    "evidence": "The only primary evidence is the one-line 10-K product statement. The verifier also read it and found no voltage class, OIP/RIP type or volume. Standex's Amran/Narayan business is described as low and medium voltage instrument transformers, which points away from the HV bushing bottleneck."
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Total revenue grows about 4% a year from $891.6M (FY26) to FY2030; grid growth fades, industrial and Europe stay soft, Scientific is hurt by NIH cuts; net margin about 9% (adjusted margin pressure, no gain on sale like FY26's $57M); shares 12.2M. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 1043000000,
+     "net_margin_2030": 0.09,
+     "net_income_2030_usd": 93900000,
+     "shares_2030": 12200000
+    },
+    "base": {
+     "assumptions": "Total revenue grows about 7% a year, in line with the FY27 guide of mid-to-high single digit sales growth (management_projection for FY27 only; extension to 2030 is hypothesis): 891.6M x 1.07^4 = about 1.17B. Net margin about 11.5% (FY26 attributable net income 104.6M / 891.6M = 11.7%, which included a $57M pre-tax gain, so a slight haircut is offset by mix gains). Shares about 12.2M (small buyback and stock comp roughly offset). Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 1169000000,
+     "net_margin_2030": 0.115,
+     "net_income_2030_usd": 134500000,
+     "shares_2030": 12200000
+    },
+    "bull": {
+     "assumptions": "Total revenue grows about 10% a year with grid, defense and space at 15-20% (fast-growth markets guided to +20% in FY27) and add-on deals: 891.6M x 1.10^4 = about 1.31B. Net margin 14% as high-margin Electronics grows toward 60% of profit. Shares 12.2M. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 1305000000,
+     "net_margin_2030": 0.14,
+     "net_income_2030_usd": 182700000,
+     "shares_2030": 12200000
+    }
+   },
+   "exit_pe": {
+    "low": 18,
+    "mid": 23,
+    "high": 28,
+    "basis": "Hypothesis. Current price implies about 30x or more on adjusted earnings: market cap about $3.36B against FY26 net income of $104.6M is about 32x (calculated, includes the one-off gain). Multiple-compression assumption toward diversified electrical-components peers; no peer data was sourced."
+   },
+   "risks": [
+    "Product mismatch: bushings are a sub-line of grid technologies and are probably LV/MV, so exposure to the HV bushing shortage is unproven.",
+    "Grid and bushing revenue are not disclosed, so no direct revenue link to the constraint can be measured.",
+    "Valuation already high (about 30x trailing earnings) and widely covered.",
+    "Diversified conglomerate: Scientific, Engraving and Hydraulics (about 29% of sales) face NIH funding cuts and automotive softness; 10-K reports organic sales down 7.5% in the FY25 comparison period.",
+    "Revolver of $518M matures February 2028; leverage is still $339M net debt.",
+    "India exposure (Narayan) and integration risk from the $467.5M Amran/Narayan deal.",
+    "FY26 net income was flattered by a $57.1M gain on sale of a business."
+   ],
+   "falsifiers": [
+    "A filing or call that shows bushing sales are LV/MV and under a few percent of revenue confirms the pass.",
+    "A disclosed HV bushing line (72 kV+), customer agreement or capacity reservation from a transformer OEM or utility would upgrade it.",
+    "Grid Technologies sales disclosed above $250M with segment margin above 25% would make it a real grid play (but still not HV bushings)."
+   ],
+   "open_questions": [
+    "Grid Technologies revenue and growth, and the bushing share of it.",
+    "Bushing voltage class and customers.",
+    "Where the FY27 grid capacity expansion is located and its size.",
+    "Current share price as of 2026-12-04.",
+    "Why the 10-K text says net income was $104.6M while the income statement shows $128.5M (likely noncontrolling-interest items)."
+   ],
+   "evidence": {
+    "verified": [
+     "Standex's grid technologies products include instrument transformers, current sensors and bushings - https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm (2026-08-14)",
+     "Shares outstanding 12,119,465 on 2026-08-07 - same 10-K (2026-08-14)",
+     "FY2026 net sales $891,597K; Electronics $475,036K; Aerospace & Defense $135,031K; Scientific $75,748K; Engraving & Hydraulics $182,329K - same 10-K (2026-08-14)",
+     "Consolidated net income FY26 $128,543K (income statement); 10-K MD&A text states net income of $104.6M; gain on sale of business $57,085K - same 10-K (2026-08-14)",
+     "Long-term debt $517,950K, cash $178,734K, net debt $339,216K at 2026-06-30; debt matures February 2028 - same 10-K (2026-08-14)",
+     "Amran/Narayan acquired 2024-10-28 for combined EV about $467.5M, makers of low and medium voltage instrument transformers for grid equipment; remaining 9.9% of Narayan bought 2026-07-02 for about $64M - same 10-K (2026-08-14)",
+     "10-K says the acquisition 'significantly expands our sales in the fast-growth, high-margin electrical grid end market' - same 10-K (2026-08-14)",
+     "FY27 capex guided to $45-55M, mainly capacity expansion in Standex Electronics Grid; FY26 capex $28.6M; Q4 Electronics book-to-bill 1.27; fast growth market sales about $264M in FY26 - https://www.sec.gov/Archives/edgar/data/0000310354/000143774926025140/ex_996251.htm (2026-07-30)",
+     "No customer supply agreement, capacity reservation, prepayment or award naming bushings found in the filings searched"
+    ],
+    "calculated": [
+     "Electronics share of total net sales 475.0/891.6 = 53.3% - 10-K (2026-08-14)",
+     "Fast growth markets share about 264/891.6 = 29.6% - 8-K ex 99 (2026-07-30)",
+     "Market cap about 12.119M x $277 = $3.36B (price is aggregator data) - https://www.benzinga.com/quote/SXI/report (2026-09-27)",
+     "EV about 3.36B + 0.339B + 0.064B = $3.76B - 10-K (2026-08-14)",
+     "Electronics FY26 margin 121.3/475.0 = 25.5% - 10-K (2026-08-14)",
+     "Trailing P/E about 3.36B / 104.6M = 32x - derived"
+    ],
+    "management_projections": [
+     "FY27 sales growth mid-to-high single digit; fast growth market sales to exceed $310M (about +20%) - 8-K ex 99 via search summary https://www.sec.gov/Archives/edgar/data/0000310354/000143774926025140/ex_996251.htm (2026-07-30)",
+     "10-K expects continued growth in the high margin electrical grid market in FY27 - 10-K (2026-08-14)"
+    ],
+    "hypotheses": [
+     "Bushings are probably LV/MV, not HV - verifier note and the Amran/Narayan description, 10-K (2026-08-14)",
+     "Price about $267-287 and market cap about $3.40B on 2026-09-27; $308.58 close and $3.74B on 2026-07-23 - https://www.benzinga.com/quote/SXI/report ; https://www.fool.com/quote/nyse/sxi (search snippets, not opened)",
+     "Analyst consensus Buy / Strong Buy from 5-6 analysts, 12-month target about $318-344 - aggregator search snippets (stockanalysis.com, others), 2026",
+     "All 2030 scenario numbers, incremental revenue and exit P/E are my estimates"
+    ]
+   },
+   "assessment": {
+    "situation": "pass",
+    "summary": "A good, high-margin electronics and grid components business, but the filing evidence for the HV bushing constraint is one generic product line with no voltage class, revenue or customer commitment. Grid exposure is mostly LV/MV instrument transformers, and the stock is already richly valued (about 30x+ trailing) and well covered. Not a candidate for this constraint; at most a watch item if Standex later discloses HV bushing capacity or grid segment revenue.",
+    "overlooked": "No. The market already connects Standex to the grid theme: 5-6 analysts rate it Buy/Strong Buy, targets sit around $318-344, and the price was about $268-309 in Jul-Sep 2026 (aggregator snippets, class hypothesis). The company itself pitches the grid acquisition and capacity expansion. The HV bushing link specifically is not established, so there is nothing to be overlooked there."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "problems": [
+    "The pass is directionally right but rests on thin primary evidence. I re-read the 10-K: the only bushing text is the one line 'Our grid technologies products include instrument transformers, current sensors and bushings.' No voltage class, volume or customer is given. I did not run a web search, so the aggregator price claims stay unchecked.",
+    "Market cap is stale and aggregator-based. It uses a 2026-09-27 price range midpoint against a 2026-12-04 review date, with no December price. The $3.36B and $3.76B EV are hypothesis-grade, and the $3.36B label 'calculated' overstates the evidence. The midpoint of a price range is not a closing price. The 32x P/E also divides market cap by a net income figure that is itself disputed.",
+    "Net income is inconsistent. The analyst cites $104.6M (10-K MD&A text) and $128.5M (consolidated income statement). The $104.6M is described as attributable income, but my quote search only confirmed the 10-K's 'net income attributable to redeemable noncontrolling interests' line item. I could not confirm the $104.6M or the $57.1M gain figure from the 10-K text. The 'verified' tag on the $57.1M gain and on the net income reconciliation is not backed by anything I could reproduce. The P/E should be stated on both bases and marked unresolved.",
+    "Capex is unreconciled: $25.2M (10-K) versus $28.6M (8-K). The 'verified' FY26 capex of $28.6M in the evidence list conflicts with the capacity-expansion section's own note. The FY27 $45-55M guide is management_projection, and the claim that most of it goes to Grid capacity is a company statement, not verified sizing.",
+    "Relevant revenue share is null, which is honest. But the 'fast growth markets' figure (~$264M, 29.6%) mixes defense, space, medical and EV with grid, so it is not a proxy for bushing exposure. The $150M incremental 2030 revenue and 23% margin are pure hypothesis and are not tied to any scenario. The three scenarios use total-company growth rates only, so they say nothing about the constraint.",
+    "Scenario arithmetic checks out: 891.6 x 1.04^4 = 1,043; x 1.07^4 = 1,169; x 1.10^4 = 1,305; net income = revenue x margin is consistent. However, the base case assumes 7% a year to 2030 from a one-year guide. FY26 base net margin includes the one-off gain, and the 11.5% base margin is described as 'a slight haircut offset by mix gains' with no support. Dilution is stated as low, but the 12.2M 2030 share count is a hypothesis. The Feb 2028 refinancing is not modelled.",
+    "Constraint evidence is absent: no qualified-maker count, lead times or pricing for HV bushings, and no evidence of Standex qualification with transformer OEMs. The 'LV/MV, not HV' point is itself an inference from the Amran/Narayan description, so it is a hypothesis, not a verified negative.",
+    "Overlooked status rests on search snippets for analyst counts and targets (5-6 analysts, $318-344), which are hypothesis-class. The conclusion 'not overlooked' is plausible for a well-followed small cap, but it is not verified.",
+    "Missed check: a customer-side search (transformer OEM 10-Ks naming Standex as a supplier) was not reported. No negative result from that search is recorded."
+   ],
+   "evidence_strength": "weak",
+   "situation": "pass",
+   "corrections": [
+    {
+     "field": "market.market_cap_usd.class",
+     "was": "calculated, 3.36B",
+     "should_be": "hypothesis; price date is more than two months stale and from an aggregator price range midpoint. Re-price as of 2026-12-04 before any use.",
+     "source": "https://www.benzinga.com/quote/SXI/report"
+    },
+    {
+     "field": "evidence.verified (net income, gain on sale)",
+     "was": "Net income $104.6M and gain $57,085K listed as verified",
+     "should_be": "Downgrade to hypothesis until reconciled. I could not reproduce these numbers from the 10-K text. The filing does contain a 'net income attributable to redeemable noncontrolling interests' line item, which may explain the gap versus $128.5M.",
+     "source": "https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm"
+    },
+    {
+     "field": "capacity_expansion.capex FY26",
+     "was": "$28.6M (verified) and $25.2M both cited",
+     "should_be": "Pick one primary figure from the cash flow statement and flag the other as unreconciled. Do not list $28.6M as verified.",
+     "source": "https://www.sec.gov/Archives/edgar/data/0000310354/000143774926025140/ex_996251.htm"
+    },
+    {
+     "field": "constraint.class / assessment",
+     "was": "Bushings probably LV/MV, so not a constraint fit",
+     "should_be": "Keep as 'unproven', not 'probably LV/MV'. The 10-K bushing line is generic and the voltage class is unknown. The reason to pass is no primary-source link to the HV constraint, not a proven mismatch.",
+     "source": "https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm"
+    },
+    {
+     "field": "relevant_revenue.basis",
+     "was": "Fast-growth-market sales of $264M are given as context",
+     "should_be": "State explicitly that this figure includes defense, space, medical and EV and is not an upper bound for grid or bushing revenue.",
+     "source": "https://www.sec.gov/Archives/edgar/data/0000310354/000143774926025140/ex_996251.htm"
+    }
+   ],
+   "overlooked": "Little of value was missed in the verdict. Standex is a diversified, analyst-covered small cap whose grid link is generic LV/MV instrument transformers, so 'pass' stands. Not done: a customer-side filing search for transformer OEMs naming Standex, and any December 2026 price check."
+  }
+ },
+ {
+  "input": {
+   "id": "yunnan-germanium",
+   "name": "Yunnan Germanium",
+   "exchange": "SZSE",
+   "ticker": "002428",
+   "chains": [
+    "optical"
+   ],
+   "node_ids": [
+    "inp-polycrystal-synthesis",
+    "inp-substrates"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/yunnan-germanium.json"
+  },
+  "evaluation": {
+   "name": "Yunnan Germanium Co., Ltd. (Yunnan Lincang Xinyuan Germanium Industry)",
+   "ticker": "002428",
+   "exchange": "SZSE",
+   "country": "China",
+   "currency": "CNY",
+   "listing_status": "Listed and trading on SZSE (Chinese market recaps show daily trading through 2026-12-02; no exchange record opened, so hypothesis)",
+   "financial_period": "FY2025 (derived) and 9M 2026 (Jan-Sep), per Chinese media on the Q3 report",
+   "what_it_makes": "Germanium products plus 4-inch (some 6-inch) InP substrates via subsidiary Yunnan Xinyao Semiconductor. AAOI 10-Q (SEC) confirms a supplier of a key raw material under a 5-year framework and a 2027 annual contract of up to $194.4M but does not name the supplier or product; Yunnan Germanium's 2026-11-03 announcement (cninfo, not fetched) is reported to name AOI as the customer of Xinyao for 4-inch N-type InP substrates. In-house InP polycrystal synthesis is not confirmed.",
+   "total_revenue_usd": 159000000,
+   "net_income_usd": 26200000,
+   "market": {
+    "market_cap_usd": {
+     "value": 7357000000,
+     "class": "hypothesis",
+     "date": "2026-12-02",
+     "basis": "Total market cap CNY 49.343bn from a Sohu market recap (secondary), / USD/CNY 6.7069 = about USD 7.357bn. Not checked against an exchange.",
+     "source": "https://www.sohu.com/a/1109376962_122014422"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "2026-12-02",
+     "basis": "Cash and debt not obtained; no balance sheet read. EV unknown.",
+     "source": "not found"
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "shares_outstanding": {
+     "value": 653000000,
+     "class": "hypothesis",
+     "date": "2026-10",
+     "basis": "Lixinger search text total share capital 6.53 yi; cross-check CNY 51.387bn / 78.68 = 653m. Secondary.",
+     "source": "https://www.sohu.com/a/1109376962_122014422"
+    },
+    "fx": {
+     "pair": "USD/CNY",
+     "rate": 6.7069,
+     "date": "2026-12-01"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "period": "9M 2026",
+    "class": "hypothesis",
+    "basis": "No segment note read. Company attributes 9M growth mainly to InP and other compound semiconductor materials volume and price, concentrated delivery of earlier contracts, and infrared lenses; Chinese analysis says germanium business is shrinking. Share unknown.",
+    "sources": [
+     "https://wap.eastmoney.com/a/202610263908251716.html",
+     "https://m.cls.cn/detail/2510106"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Applied Optoelectronics (AAOI)",
+     "kind": "supply framework (2027-2031) plus 2027 annual purchase contract with prepayments",
+     "class": "verified (AAOI side, supplier unnamed); supplier identity hypothesis-to-calculated by matching $194.4M, dates and term",
+     "value_usd": 194400000,
+     "term_years": 5,
+     "binding": true,
+     "date": "2026-11-02",
+     "source": "https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/R26.htm"
+    },
+    {
+     "counterparty": "Unnamed customers",
+     "kind": "InP wafer capacity locked through end-2027 and 2027 raw material contracted (investor record)",
+     "class": "hypothesis",
+     "value_usd": null,
+     "term_years": 1,
+     "binding": null,
+     "date": "2026-11-10",
+     "source": "https://m.cls.cn/detail/2530539"
+    }
+   ],
+   "incremental": {
+    "basis": "AOI 2027 contract $194.4M/yr for 180k wafers (about $1,080 per 4-inch wafer, calculated). Target capacity 450k wafers/yr (4-inch eq.) after a CNY 189m project adding 300k. If 450k sold at $900-1,100 gives $400-500M InP revenue; versus FY2025 total revenue about $159M, incremental revenue by 2030 about $300-350M. Operating margin assumption 25-30% gives incremental operating profit of about $80-100M. Hypothesis built on management/press capacity and one contracted price.",
+    "class": "hypothesis",
+    "revenue_usd_2030": 325000000,
+    "operating_profit_usd_2030": 90000000
+   },
+   "capacity_expansion": {
+    "capex_usd": 28200000,
+    "capacity_added": "300k wafers/yr (4-inch eq., incl. 6,000 6-inch) on top of about 150k existing (inferred), total 450k",
+    "timing": "Started April 2026; first equipment batch installed and commissioned per Nov 2026 update; no full-ramp date found",
+    "funded_by": "Not found; AOI prepayments up to $40M (confirmed in AAOI filing), plus operating cash flow and bank debt (hypothesis)",
+    "class": "capex CNY 189m / 6.7069 = $28.2M calculated from a secondary report; capacity hypothesis",
+    "source": "https://finance.eastmoney.com/a/202604033695094932.html"
+   },
+   "financing": {
+    "needs": "Announced project capex is small (about $28M) against $40M AOI prepayments and 9M net profit of CNY 176m; larger expansion beyond 450k would need funding. Receivables rose 97% to CNY 696m, a working-capital drag. No convertible, warrant or rights issue found (not searched thoroughly).",
+    "class": "hypothesis",
+    "dilution_risk": "medium",
+    "instruments": [],
+    "basis": "Chinese A-share companies with a record share price commonly raise equity via private placements; none confirmed. Cash and debt not read."
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Export licence for InP to AOI delayed or revoked (contract is cancellable, prepayments refundable), InP price falls and Chinese rivals expand; revenue about $250M, net margin 8%, shares 653M. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 250000000,
+     "net_margin_2030": 0.08,
+     "net_income_2030_usd": 20000000,
+     "shares_2030": 653000000
+    },
+    "base": {
+     "assumptions": "450k wafers sold at about $900 average (InP about $400M) plus germanium and infrared products about $150M; net margin 20%; shares 700M after modest issuance. Hypothesis from contracted price and press capacity.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 550000000,
+     "net_margin_2030": 0.2,
+     "net_income_2030_usd": 110000000,
+     "shares_2030": 700000000
+    },
+    "bull": {
+     "assumptions": "Capacity expanded beyond 450k with 6-inch ramp, AOI plus other optical customers at about $1,050 per wafer; revenue $900M; net margin 28%; shares 700M. Hypothesis, no management 2030 target found.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 900000000,
+     "net_margin_2030": 0.28,
+     "net_income_2030_usd": 252000000,
+     "shares_2030": 700000000
+    }
+   },
+   "exit_pe": {
+    "low": 20,
+    "mid": 30,
+    "high": 45,
+    "basis": "Hypothesis: A-share compound-semiconductor materials names typically trade at 30-60x; current P/E on 9M annualized net income of about $35M is roughly 200x (calculated), so a derating is assumed.",
+    "class": "hypothesis"
+   },
+   "constraint": {
+    "node": "inp-substrates / inp-polycrystal-synthesis",
+    "class": "hypothesis",
+    "qualified_makers": "Few: Sumitomo Electric and JX Advanced Metals dominate, with AXT and Yunnan Xinyao as challengers (from earlier research and prior knowledge; not re-verified). Yole via media: 2026 demand 2.6-3.0M wafers vs effective capacity about 750k.",
+    "evidence": "Yole figures relayed by Chinese media (https://wap.eastmoney.com/a/202610263908251716.html); AOI's choice to prepay a Chinese supplier suggests shortage (inference)."
+   },
+   "evidence": {
+    "verified": [
+     "AAOI entered a 5-year supply framework and annual purchase contract with an unnamed supplier for a key raw material, up to about $194.4M, prepayments up to $40.0M including $20.0M in 2026, nothing prepaid at filing, cancellable if Chinese export approvals are not obtained - https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/R26.htm (2026-11-05)"
+    ],
+    "calculated": [
+     "Price per wafer about $1,080 = $194.4M / 180k - AOI 10-Q plus Chinese reports (2026-11)",
+     "FY2025 revenue about CNY 1.066bn = CNY 1.305bn / 1.2246 (about $159M at 6.7069) - Chinese reports of the 2026-11-03 announcement, derived",
+     "Market cap USD 7.357bn = CNY 49.343bn / 6.7069 - https://www.sohu.com/a/1109376962_122014422 (2026-12-02)",
+     "9M net profit CNY 176m = about $26.2M; 9M revenue CNY 1.364bn = about $203M - https://wap.eastmoney.com/a/202610203901450988.html (2026-10-20)",
+     "Existing capacity about 150k = 450k - 300k; 2027 AOI volume is about 40% of 450k target"
+    ],
+    "management_projections": [
+     "Capacity target 450k wafers/yr (4-inch eq.) via CNY 189m project - https://finance.eastmoney.com/a/202604033695094932.html (2026-04-03)",
+     "Existing and under-construction InP capacity locked by customers through end-2027 - https://m.cls.cn/detail/2530539 (2026-11-10)",
+     "AOI expected to buy 180k wafers/yr, 900k total, 2027-2031; framework, only 2027 firm - cninfo announcement via press (2026-11-03)"
+    ],
+    "hypotheses": [
+     "9M 2026 revenue CNY 1.364bn (+70.7%), net profit attributable CNY 1.76bn... correct: CNY 176m (+869.79%), Q3 revenue CNY 632m, contract liabilities from CNY 1.59M to CNY 198M, receivables CNY 696m - https://wap.eastmoney.com/a/202610263908251716.html (2026-10-26, media report of filing, not opened)",
+     "Market cap about CNY 31.52bn on 2026-02-27 vs CNY 49.3bn in Dec, a roughly 56% rise - earlier research notes, secondary",
+     "Chinese media heavily cover the InP story (CLS, Eastmoney, 10jqka 'narrative being rewritten') - search results 2026-10/11",
+     "Competitors and qualified makers list - prior knowledge"
+    ]
+   },
+   "risks": [
+    "Chinese MOFCOM dual-use export licence needed; AOI may cancel and reclaim prepayments",
+    "Customer concentration on one US customer (AOI) whose own financing is unproven",
+    "Valuation about 200x annualized earnings leaves no margin for error",
+    "Receivables growth and weakening germanium business",
+    "Market cap, shares, revenue not from primary exchange documents",
+    "Dilution via private placement possible"
+   ],
+   "falsifiers": [
+    "Export licence to AOI denied or not renewed",
+    "Quarterly InP revenue not reaching contracted run-rate in 2027",
+    "Rival InP makers (Sumitomo, AXT, JX) adding capacity that erodes pricing",
+    "Announced equity raise at a large discount"
+   ],
+   "open_questions": [
+    "Cash, debt and EV from the Q3 or FY2025 report on cninfo (not reachable here)",
+    "InP revenue share and segment margins",
+    "Actual capacity and ramp dates; polycrystal synthesis in-house or purchased",
+    "Qualification at non-Chinese laser makers beyond AOI",
+    "Exact share count and price from SZSE"
+   ],
+   "assessment": {
+    "situation": "exceptional but probably priced in",
+    "summary": "One of the best-evidenced Chinese InP substrate stories: a binding 2027 AOI contract (up to $194.4M) confirmed in an SEC filing, capacity said to be locked through 2027, and 9M profit up 870%. But the stock is about $7.4bn, roughly 200x annualized 9M earnings and about 46x FY2025 revenue (calculated), with a large run-up and heavy Chinese media coverage. Export-licence dependency and unverified balance sheet remain. Base case 2030 net income of about $110M at 30x gives roughly $3.3bn, below the current cap.",
+    "overlooked": "No. Chinese media and the A-share market already connect it to InP and optical modules: market cap rose from about CNY 31.5bn (Feb 2026) to about CNY 49bn (Dec 2026), multiple Eastmoney, CLS and 10jqka articles frame it as an InP growth story (hypothesis; Western coverage not checked)."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "weak",
+   "situation": "exceptional but probably priced in",
+   "problems": [
+    "Core evidence is secondary. The only primary item is the AAOI 10-Q note (re-read: the annual contract is up to about $194.4M, prepayments up to $40.0M with $20.0M in 2026, none paid at filing, and AAOI may cancel and demand refunds if Chinese approvals are not obtained). It does not name the supplier or the product. The Yunnan Germanium link rests on matching amounts and dates in Chinese press reports of the cninfo announcement, which was not opened. That makes it calculated or hypothesis, not verified.",
+    "The commitment is labelled binding: true. The same filing says it is cancellable without the export approvals and that prepayments are refundable, and only 2027 is firm. 'Binding' should be 'conditional on MOFCOM licence'. The 5-year, 900k-wafer total is a framework and a management or press statement.",
+    "Revenue share of InP is unknown (null). Management attributes 9M growth to InP and other compound semiconductor materials, but no segment note was read. Whether InP at 4-inch is a material part of current earnings is unproven. Press says germanium is shrinking.",
+    "Constraint is only plausible. The Yole figures (demand of 2.6-3.0M wafers versus about 750k effective capacity) are relayed by Chinese press. The qualified-maker list comes from prior knowledge. No lead-time or price-trend evidence was verified. No SEC evidence shows AOI or other Western laser makers qualified Xinyao beyond a single contract. In-house polycrystal synthesis is unconfirmed.",
+    "Net income is mismatched. The top-level net_income_usd of $26.2M is 9M 2026 (CNY 176m), next to FY2025 revenue of $159M. The two periods are mixed. FY2025 revenue is derived by back-calculating from a growth rate in press, not read from a filing.",
+    "Market cap, shares and price are all secondary (Sohu recap, Lixinger text). A cross-check from my search: the controlling holders' 131m shares are stated as 20.01% of total, implying about 654.7m shares, consistent with 653m. Still not a primary source. EV, cash, debt are null, so no EV-based multiples. The 200x P/E is an annualized 9M figure ($26.2M x 4/3 = $35M; 7.357bn/35M is about 210x), arithmetically fine but on a hypothesis market cap.",
+    "Capex is stale. The evaluation uses CNY 189m ($28.2M). Search headlines from 2026-11-17 (cfi.net.cn: 'increase the investment of the high-quality InP single-wafer project') show the investment was raised after the cited April report, so the capex and capacity inputs may be outdated.",
+    "Scenario assumptions are weak. Base case assumes 450k wafers all sold at $900 (about $405M) with 20% net margin. Evidence supports only 180k firm in 2027 (about 40% of target, cancellable), and the 'locked through 2027' claim is an investor-call statement. Margin assumptions are not tied to any disclosed segment margin. The incremental block adds $300-350M of new revenue against FY2025 of $159M, with no ramp date. Dilution is counted only as 653M to 700M (7%), with no basis, although controlling-holder pledges (38.5M shares pledged per Q3 report via press) and a private placement tradition are unaddressed. Arithmetic itself checks (550M x 20% = 110M; 250M x 8% = 20M; 900M x 28% = 252M).",
+    "One garbled 'hypotheses' entry (net profit 'CNY 1.76bn... correct: CNY 176m') shows unreviewed text. Also the entry labelled hypothesis for 9M figures is a press report of a filing, fine, but it was placed among hypotheses while the same figures were used as 'calculated' elsewhere. Class labelling is inconsistent.",
+    "Not overlooked. The search shows heavy Chinese coverage (CLS, Eastmoney, 10jqka, institutional\u8c03\u7814 by Xingquan and Guotai funds on 2026-11-10), and a famous investor's 'heavy holding' story. Market cap up about 56% since February. The controlling holders pledged not to sell for 12 months, which is itself a sentiment signal. The evaluation's own label is correct."
+   ],
+   "corrections": [
+    {
+     "field": "commitments[0].binding",
+     "was": "true",
+     "should_be": "conditional: cancellable by AAOI if Chinese export approvals are not obtained or maintained; prepayments refundable; only 2027 annual contract firm, 2028-2031 framework",
+     "source": "https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/R26.htm (quote read via product_search)"
+    },
+    {
+     "field": "commitments[0].class",
+     "was": "verified (AAOI side); supplier identity hypothesis-to-calculated",
+     "should_be": "AAOI terms verified; identification of Yunnan Germanium as the supplier is hypothesis (match by press) until the cninfo announcement or a company filing is read",
+     "source": "https://static.weeklyonstock.com/26/1104/AKX26110418291627009.html (headline only, secondary)"
+    },
+    {
+     "field": "net_income_usd",
+     "was": "26200000 alongside FY2025 revenue",
+     "should_be": "Label as 9M 2026 (Jan-Sep) net income; FY2025 net income unknown (null)",
+     "source": "https://wap.eastmoney.com/a/202610203901450988.html (secondary)"
+    },
+    {
+     "field": "capacity_expansion.capex_usd",
+     "was": "28200000 (CNY 189m)",
+     "should_be": "Stale: investment amount was increased per a 2026-11-17 announcement headline; amount not obtained. Mark as superseded, unknown",
+     "source": "https://www.cfi.net.cn/p20261117001460.html"
+    },
+    {
+     "field": "shares_outstanding cross-check",
+     "was": "653m from Lixinger/Sohu",
+     "should_be": "About 654.7m implied by controlling holders' 131m shares = 20.01% of total; still secondary (press on pledge/no-sell commitment)",
+     "source": "https://m.cls.cn/detail/2527640"
+    },
+    {
+     "field": "evidence.hypotheses[0]",
+     "was": "garbled text: net profit attributable CNY 1.76bn... correct: CNY 176m",
+     "should_be": "9M net profit attributable CNY 176m (+869.79%), revenue CNY 1.364bn (+70.71%); press report of filing, hypothesis until the report is opened",
+     "source": "https://wap.eastmoney.com/a/202610263908251716.html"
+    },
+    {
+     "field": "market_cap_usd",
+     "was": "7.357bn labelled hypothesis (correct class) but used as calculated in multiples",
+     "should_be": "Keep hypothesis; P/E ~210x and 46x FY2025 sales inherit that class and the unsourced FY2025 revenue",
+     "source": "https://www.sohu.com/a/1109376962_122014422"
+    }
+   ],
+   "overlooked": "The evaluation under-weights two points. (1) A capex increase on 2026-11-17 means the capacity and funding picture has already changed, and there may be a larger investment or financing need than the evaluation states. (2) The 12-month no-sell commitment from controlling holders (20.01%, with 38.5M shares pledged) and heavy institutional\u8c03\u7814 show the story is already widely owned. Neither supports 'overlooked'. A genuinely overlooked angle would be a non-Chinese-listed InP polycrystal or substrate supplier. Not checked here: any Western laser maker other than AAOI qualifying Xinyao, the cninfo announcement text, and balance sheet. Only 1 of the 3 web searches was used; SEC check was limited to the AAOI R26 note."
+  }
+ }
+]
