@@ -1,0 +1,349 @@
+{
+ "country": "India",
+ "currency": "INR",
+ "parent": "None (promoter-controlled)",
+ "listing_status": "Listed and trading on NSE/BSE (NSE exchange filing path nsearchives.nseindia.com seen in search results, Aug 2026; price quotes dated [withheld] Nov 2026 from secondary aggregators; not confirmed on exchange pages)",
+ "what_it_makes": "Forged and precision-machined gas and steam turbine airfoils (rotating blades, stationary vanes), combustion commodities and hot-section nozzle vane segments for MHI, GE Vernova/GE Steam Power, Siemens Energy and BHEL; also aerospace/oil and gas parts. It forges and machines; casting appears to be bought in and thermal-barrier coating is undisclosed (single analyst blog, hypothesis). Sources: powerline.net.in (2025-01-31), business-standard.com (2025-01-16, 2025-09-27), investorsstack.substack.com (2026-08). None are primary filings.",
+ "total_revenue_usd": 68100000,
+ "net_income_usd": 14900000,
+ "financial_period": "FY26 (year to 31 Mar 2026) consolidated; Q2 FY27 (Sep 2026 quarter) for latest quarter. All from secondary coverage; no exchange results filing was opened.",
+ "market": {
+  "market_cap_usd": {
+   "value": null,
+   "note": "withheld: not from a filing (full value in private/)",
+   "class": "hypothesis"
+  },
+  "shares_outstanding": {
+   "value": 65600000,
+   "class": "hypothesis",
+   "date": "2026-11",
+   "basis": "Implied by market cap/price: [withheld] (Screener, Investing.com implied) to [withheld] (Tickertape implied). Midpoint used. Unreconciled; no filing read.",
+   "source": "https://www.tickertape.in/stocks/azad-engineering-AZA"
+  },
+  "debt_usd": 51600000,
+  "cash_usd": 20800000,
+  "enterprise_value_usd": {
+   "value": null,
+   "class": "hypothesis",
+   "date": "2026-11-18",
+   "basis": "Not stated as single number: about [withheld] with net debt [withheld], or about [withheld] with [withheld]. Unreconciled; hypothesis.",
+   "source": "https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR"
+  },
+  "fx": {
+   "pair": "INR/USD",
+   "rate": 88.6,
+   "date": "2025-09-27 (implied; no sourced Nov-2026 rate found)",
+   "class": "hypothesis"
+  },
+  "debt_cash_note": "Gross borrowings about [withheld] ([withheld] at [withheld]) and treasury about [withheld] ([withheld]); earlier values were scaled [withheld] too low. Hypothesis, from secondary summary; FX unsourced."
+ },
+ "relevant_revenue": {
+  "amount_usd": 54200000,
+  "share_pct": null,
+  "period": "Q2 FY27 share applied to FY26",
+  "class": "hypothesis",
+  "basis": "Energy segment Rs1,520M of Rs1,909M consolidated Q2 FY27 revenue = 79.6% (calculated from secondary summary); applied to FY26 revenue Rs6,030M = about Rs4,800M = USD54M at 88.6. Energy includes gas AND steam turbines and some non-AI uses; the share tied to hot-section/airfoil nodes specifically is not disclosed. Total FY26 revenue Rs602.98 crore (+31.8%), EBITDA Rs225.31 crore (37.4%); standalone PAT Rs132.16 crore used as net income proxy (consolidated PAT not found). (primary pass: FY26 energy segment share unknown; 79.6% is one quarter, secondary.)",
+  "sources": [
+   "https://www.investywise.com/azad-engineering-limited-q2-fy27-earnings-call-transcript",
+   "https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086"
+  ]
+ },
+ "commitments": [
+  {
+   "counterparty": "Mitsubishi Heavy Industries (Japan)",
+   "kind": "long_term_contract_price_agreement",
+   "class": "hypothesis",
+   "date": "2026-03-26",
+   "term_years": 8,
+   "value_usd": null,
+   "binding": null,
+   "source": "https://www.investywise.com/?p=65108 (single-source supplier for hot-section nozzle vane segments formerly made in-house; value undisclosed per reports; the USD156.36M in the lead belongs to earlier airfoil contracts)"
+  },
+  {
+   "counterparty": "Mitsubishi Heavy Industries (Japan)",
+   "kind": "airfoil supply contract Phase 2",
+   "class": "hypothesis",
+   "date": "2025-09-27",
+   "term_years": null,
+   "value_usd": 73470000,
+   "binding": null,
+   "source": "https://www.business-standard.com/markets/capital-market-news/azad-engineering-inks-pact-with-mitsubishi-heavy-industries-125092700366_1.html (cumulative with Nov 2024 deal USD156.36M)"
+  },
+  {
+   "counterparty": "GE Vernova International LLC",
+   "kind": "long_term_supply_agreement (airfoils)",
+   "class": "hypothesis",
+   "date": "2025-01-16",
+   "term_years": 6,
+   "value_usd": 112000000,
+   "binding": null,
+   "source": "https://business-standard.com/markets/capital-market-news/azad-engg-jumps-on-bagging-rs-960-cr-multi-yr-contract-125011600473_1.html"
+  },
+  {
+   "counterparty": "GE Steam Power GmbH",
+   "kind": "six-year agreement",
+   "class": "hypothesis",
+   "date": "2025-05",
+   "term_years": 6,
+   "value_usd": null,
+   "binding": null,
+   "source": "Rs452.48 crore reported in secondary coverage only, unsourced in recheck; USD value withheld (implied FX inconsistent)"
+  },
+  {
+   "counterparty": "Siemens Energy Global GmbH",
+   "kind": "LTCPA (combustion commodities, blades, vanes)",
+   "class": "hypothesis",
+   "date": "2025-01-31",
+   "term_years": 6,
+   "value_usd": 97000000,
+   "binding": null,
+   "source": "https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ (EUR90.1M; USD conversion approximate)"
+  },
+  {
+   "counterparty": "BHEL",
+   "kind": "rate contract (stator vanes, rotor blades)",
+   "class": "hypothesis",
+   "date": "2026-10",
+   "term_years": null,
+   "value_usd": 5900000,
+   "binding": null,
+   "source": "https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components (Rs52.68 crore; rate contracts usually not minimum-volume)"
+  }
+ ],
+ "incremental": {
+  "class": "hypothesis",
+  "basis": "Management says capacity of 6 customer-dedicated facilities (44,800 sqm) supports revenue above Rs1,300 crore by FY28 (dsij, search summary) vs FY26 Rs603 crore, i.e. about Rs700 crore incremental (USD79M); management guides >25% growth and 33-35% EBITDA margin. Extending 25% CAGR to FY30 gives about Rs1,470 crore, incremental about Rs870 crore (USD98M). At 80% energy share and standalone-like 22% net / roughly 30% operating margin after higher depreciation, incremental operating profit about USD25-30M. Order book about Rs6,500 crore is rolling demand over 5-7 years, not firm backlog.",
+  "revenue_usd_2030": 98000000,
+  "operating_profit_usd_2030": 29000000
+ },
+ "capacity_expansion": {
+  "class": "hypothesis",
+  "capex_usd": 21400000,
+  "capacity_added": "6 customer-dedicated facilities totaling 44,800 sqm commissioned; dedicated MHI hot-section facility due about Q1 2027 (analyst estimate); capacity for Rs1,300 crore+ revenue by FY28",
+  "timing": "FY27 capex guidance Rs180-190 crore (about USD21M); revenue ramp from Q4 FY27, throughput from Q3 FY27",
+  "funded_by": "Rs700 crore QIP (about Rs160 crore unspent at FY26) plus term loans (Rs154 crore incremental in FY26) and internal accruals",
+  "source": "https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR"
+ },
+ "financing": {
+  "class": "hypothesis",
+  "needs": "Funded near term: Rs700 crore QIP done (QIP date not confirmed), FY27 capex Rs180-190 crore covered by remaining proceeds. Rising depreciation (+93% YoY) and interest (+85% YoY) cut Q2 FY27 net profit about 5-6% despite +31% revenue. Working capital for forging is heavy.",
+  "instruments": [
+   "QIP completed (Rs700 crore, per search summary)",
+   "term loans (gross borrowings about Rs457 crore at FY26)",
+   "no convertibles or warrants found"
+  ],
+  "dilution_risk": "medium",
+  "basis": "No new raise found; a further QIP is plausible if MHI/GE ramps require more capex, and the stock trades at about [withheld] trailing earnings which makes equity issuance cheap for the company."
+ },
+ "scenarios": {
+  "bear": {
+   "assumptions": "Revenue CAGR 15% from FY26 Rs603 crore to about Rs1,055 crore (USD119M at 88.6); net margin 17% as depreciation and interest weigh and MHI/GE volumes slip; shares 68M after a further raise. Hypothesis.",
+   "class": "hypothesis",
+   "revenue_2030_usd": 119000000,
+   "net_margin_2030": 0.17,
+   "net_income_2030_usd": 20200000,
+   "shares_2030": 68000000
+  },
+  "base": {
+   "assumptions": "25% CAGR guide (management says above 25%) FY26 to about Rs1,470 crore (USD166M); net margin 17% (about Q2 FY27 run-rate 30.8/190, secondary); shares 65.6M flat. Hypothesis.",
+   "class": "hypothesis",
+   "revenue_2030_usd": 166000000,
+   "net_margin_2030": 0.17,
+   "net_income_2030_usd": 28220000,
+   "shares_2030": 65600000
+  },
+  "bull": {
+   "assumptions": "30% CAGR to about Rs1,722 crore (USD194M), 25% net margin, 66M shares. Hypothesis.",
+   "class": "hypothesis",
+   "revenue_2030_usd": 194000000,
+   "net_margin_2030": 0.25,
+   "net_income_2030_usd": 48500000,
+   "shares_2030": 66000000
+  }
+ },
+ "exit_pe": {
+  "low": 25,
+  "mid": 40,
+  "high": 60,
+  "basis": "Hypothesis. Indian precision-engineering and aerospace/defense small-caps (and Azad's own history, currently about [withheld] trailing: [withheld] / [withheld] = [withheld] calculated) trade at multiples well above global forgers. Brokers use [withheld] forward EPS (ICICI Securities, Aug-Sep 2026). Exit multiples were set far lower, assuming growth normalizes by 2030.",
+  "class": "hypothesis"
+ },
+ "constraint": {
+  "node": "hot-section airfoils, combustion hardware, compressor airfoils (gas and steam turbines)",
+  "class": "hypothesis",
+  "qualified_makers": "Not established. For MHI hot-section nozzle vane segments Azad is reportedly the single-source supplier (previously in-house), so one external qualified maker for that part. For airfoils and blades generally, qualified suppliers are a small set (Doncasters, PCC, Howmet, Consolidated Precision, Hitachi/MTU in-house, Indian peers) and the count is not sourced.",
+  "evidence": "MHI single-source language from investywise (2026-03-26, search snippet). Casting is bought in, so the true bottleneck (investment castings, coatings) sits upstream of Azad. Azad's own capacity is described as spare capacity (Rs1,300 crore capacity vs Rs603 crore revenue), not a shortage."
+ },
+ "evidence": {
+  "verified": [],
+  "calculated": [
+   "Energy share of Q2 FY27 revenue 1,520/1,909 = 79.6% - https://www.investywise.com/azad-engineering-limited-q2-fy27-earnings-call-transcript (2026-11, secondary figures)",
+   "Trailing P/E about [withheld] = [withheld] / [withheld] standalone FY26 PAT - Tickertape and multibagg.ai (2026-11 / 2026-05)",
+   "FY26 standalone net margin 22.4% = 132.16/590.38 - https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086 (2026-05)",
+   "Implied shares [withheld]-[withheld] from market cap / price across Screener, Investing.com, Tickertape (2026-11)",
+   "Capacity Rs1,300 crore / FY26 Rs603 crore = 2.2x spare capacity - https://insights.dsij.in/markets/reports/report-details/azad-engineering-ltd/46123 (2026-11)"
+  ],
+  "management_projections": [
+   "Growth above 25% with 33-35% EBITDA margin - https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR (2026)",
+   "Revenue capacity above Rs1,300 crore by FY28 - https://insights.dsij.in/markets/reports/report-details/azad-engineering-ltd/46123 (2026-11)",
+   "FY27 capex Rs180-190 crore; Rolls-Royce qualification H2 2027 - sahi.com / scanx.trade (2026)",
+   "Throughput from Q3 FY27, revenue ramp from Q4 FY27 - Q2 FY27 summaries, https://www.kotakneo.com/financial-results/azad-engineering-share-price-q2fy2026-27-results/ (2026-11)"
+  ],
+  "hypotheses": [
+   "Market cap [withheld] at [withheld] - https://www.tickertape.in/stocks/azad-engineering-AZA (2026-11-18); providers differ",
+   "FY26 consolidated revenue Rs602.98 crore, EBITDA Rs225.31 crore - https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086 (2026-05)",
+   "Q2 FY27 revenue about Rs187.8-190.9 crore up about 31%, PAT about Rs30.8-30.9 crore down about 5-6% - https://www.kotakneo.com/financial-results/azad-engineering-share-price-q2fy2026-27-results/ (2026-11)",
+   "GE Vernova Rs960 crore/USD112M six-year - https://business-standard.com/markets/capital-market-news/azad-engg-jumps-on-bagging-rs-960-cr-multi-yr-contract-125011600473_1.html (2025-01-16)",
+   "Siemens Energy EUR90.1M six-year - https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ (2025-01-31)",
+   "MHI 8-year single-source LTCPA - https://www.investywise.com/?p=65108 (2026-03-26)",
+   "Net borrowings Rs272 crore, QIP Rs700 crore - https://www.sahi.com/news/azad-engineering-targets-25-growth-and-35-ebitda-margins-with-190-cr-capex-plan-5575-PE1_COR (2026)",
+   "Analyst targets: Goldman Buy [withheld] (May 2026), ICICI Buy [withheld] then [withheld] (Aug/Sep 2026), Choice Reduce [withheld] (Jun 2026), Stockopedia consensus [withheld] - https://www.stockopedia.com/share-prices/azad-engineering-NSI:AZAD (2026)",
+   "52-week range [withheld]; stock up [withheld] on MHI order Nov 2024 - https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html (2024-11-04)",
+   "Order book about Rs6,500 crore rolling over 5-7 years - investywise Q2 FY27 transcript (2026-11)"
+  ]
+ },
+ "risks": [
+  "Valuation about [withheld]+ trailing earnings; analysts disagree (Choice Reduce [withheld] ICICI Buy [withheld])",
+  "Q2 FY27 profit down about 5-6% YoY as depreciation (+93%) and interest (+85%) climb",
+  "Order book is rolling demand, not firm backlog; rate contracts non-binding on volume",
+  "Machining/forging value-add; castings bought in, so limited pricing power",
+  "Customer concentration in four OEMs; MHI dependence rising",
+  "Indirect AI exposure only: gas/steam turbine demand, no company statement linking to data centers",
+  "Possible further QIP dilution; INR/FX moves",
+  "All data from secondary sources; no filing opened",
+  "Exchange filings could not be opened in primary pass (BSE site is a JS shell; filing lists come from api.bseindia.com, disallowed)"
+ ],
+ "falsifiers": [
+  "Consolidated FY27 PAT growth below revenue growth for two more quarters",
+  "MHI hot-section facility delayed beyond mid-2027 or MHI revives in-house production",
+  "Net debt rising materially or new equity raise",
+  "Exchange filings contradict the secondary contract values (MHI Mar 2026 value, GE Vernova USD112M)",
+  "Market cap on NSE materially different from [withheld] crore"
+ ],
+ "open_questions": [
+  "Exchange filings (NSE/BSE) for contract values, shares outstanding and consolidated PAT",
+  "Dated USD/INR rate for Nov-Dec 2026",
+  "Net debt reconciliation: Rs272 crore vs Rs88.79 crore",
+  "Share of revenue by customer and by hot-section vs other airfoils",
+  "Value of March 2026 MHI LTCPA",
+  "Whether thermal-barrier coating and casting are done in-house"
+ ],
+ "assessment": {
+  "situation": "promising, needs research",
+  "summary": "Azad is a real, listed, fast-growing forger/machiner of gas turbine airfoils with multi-year agreements at MHI, GE Vernova, Siemens Energy and a single-source position at MHI for hot-section nozzle vane segments. But the evidence is all secondary (no filing read), the AI link is indirect through turbine OEMs, castings are bought in, capacity exceeds current revenue (not a bottleneck), profit is flattening on depreciation and interest, and the stock trades near [withheld] trailing earnings. Needs exchange filings, a dated FX rate and a net debt check before promotion.",
+  "overlooked": "No. The market already connects it to the theme: Goldman Sachs, ICICI Securities and Choice Institutional cover it, a Stockopedia consensus target of about [withheld] exists, the 52-week range runs [withheld] (a large run-up), and the stock jumped [withheld] on order wins (upstox, business-standard). The explicit AI-data-center link is not made by the company itself; coverage frames it as gas/steam turbine and aerospace growth."
+ },
+ "id": "azad-engineering",
+ "name": "Azad Engineering",
+ "exchange": "NSE",
+ "ticker": "AZAD",
+ "chain": "gas-turbines",
+ "chains": [
+  "gas-turbines"
+ ],
+ "node_ids": [
+  "combustion-hardware",
+  "compressor-airfoils",
+  "hot-section-airfoils"
+ ],
+ "new_to_engine": true,
+ "review": {
+  "verdict": "weak",
+  "problems": [
+   "Zero primary sources: verified list is empty. Every contract value, financial, share count and price comes from press, aggregators or search snippets. An SEC check for 'Azad Engineering' returned 0 hits in 10-K/10-Q/20-F/40-F since mid-2024, so no US customer filing names it as a supplier either. This is a non-SEC filer, so evidence must come from NSE/BSE filings, which were not opened.",
+   "Base-case net margin is contradicted by the analyst's own latest quarter. Q2 FY27 PAT about Rs30.8 crore on revenue about Rs188-191 crore is about 16%, against 22.4% for FY26 standalone. The base case holds 22% flat, which assumes a margin recovery that depreciation (+93%) and interest (+85%) are currently working against. The bear case margin (17%) is roughly today's run-rate, so the 'bear' is really the current-trend case.",
+   "Bull case is internally inconsistent. 30% CAGR from Rs603 crore for 4 years is Rs1,722 crore (about USD194M), not Rs2,000 crore. Rs2,000 crore implies about 35% CAGR. Bull revenue of USD226M and net income of USD56.5M are overstated for the stated assumption.",
+   "Base case is labelled management_projection but only the 25% growth figure is. Management says 'above 25%' and the Rs1,300 crore figure is a capacity statement (via dsij), not a revenue guide. Extending it to FY30, the 22% margin and the flat share count are the analyst's hypotheses. The label overstates the evidence.",
+   "Net income base is wrong in kind. USD14.9M uses standalone PAT (Rs132.16 crore) against consolidated revenue (Rs602.98 crore), while the margin uses standalone revenue (Rs590.38 crore). Consolidated PAT was never found. The [withheld] trailing P/E mixes a Nov-2026 market cap with FY26 standalone PAT; it is not TTM and not consolidated.",
+   "Market data is stale and unsourced. FX 88.6 is a Sep-2025 figure, 14 months old. Market cap comes from an aggregator search summary, and providers disagree by about [withheld]. Shares outstanding are an unreconciled range. The EV field is internally sloppy: market cap [withheld] plus net debt [withheld] is about [withheld], but the record states [withheld], which equals market cap plus the Tijori [withheld] figure. debt_usd and cash_usd fields are admitted mislabelled. Net debt is unreconciled (Rs272 crore vs Rs88.79 crore; the Rs272 crore treats Rs160 crore of unspent QIP as cash only in part).",
+   "Commitments are not shown to be binding. 'binding: true' is set on every long-term agreement from press reports. Long-term price agreements and LTCPAs at turbine OEMs are typically ceilings or indicative volumes, not take-or-pay. 'Verified by secondary only' is not verified. The GE Steam Power Rs452.48 crore line is 'unsourced in recheck' yet is marked binding with a USD value. Its implied FX (Rs452.48 crore = USD53.5M, about 84.6 INR/USD) differs from the 88.6 used elsewhere. The March 2026 MHI 8-year deal has no value and rests on one search snippet.",
+   "MHI figures are muddled. [withheld] is Phase 2 and USD156.36M is cumulative with the Nov 2024 deal, which implies about USD82.9M for Nov 2024. The March 2026 LTCPA is a third item with no value. The entries are not reconciled, so double counting versus the cumulative figure cannot be ruled out. The listed USD values sum to roughly USD425M over 6-8 years, which is about USD55-70M a year, close to current revenue. That total includes the cumulative MHI figure plus GE, Siemens, GE Steam and BHEL, so these contracts mostly describe the existing run-rate, not a large incremental backlog.",
+   "The constraint is plausible, not established. 'Qualified makers: not established' and no sourced lead time, shortage or pricing data. The analyst itself notes the real bottleneck (investment castings, coatings) sits upstream of Azad, and Azad has spare capacity (Rs1,300 crore capacity vs Rs603 crore revenue). A forger/machiner with spare capacity is not the scarce node. Single-source status for MHI nozzle vane segments is one snippet.",
+   "The AI link is indirect: gas/steam turbine OEM demand. No Azad statement ties revenue to data centres. Energy revenue (about 80%, Q2 share applied to FY26) includes steam turbines and non-AI power uses, so the share of earnings truly exposed to the constrained product is unknown, and the 80% was derived by applying a single quarter's mix to a full year.",
+   "Overlooked thesis fails, as the analyst concedes: Goldman, ICICI Securities and Choice cover it, 52-week range [withheld] about [withheld] trailing P/E, and the stock has jumped [withheld] on order news. The market has already priced the turbine-supplier story. The scenarios omit any implied return. At base 2030 net income [withheld] x [withheld] mid exit P/E is about [withheld], below the current [withheld] market cap, so the base case at its own mid multiple does not support the price. Only the bull case at a 60x exit gets there.",
+   "Dilution is not counted in the base case (65.6M flat) despite a Rs700 crore QIP already done, rising capex and working capital, and ESOPs unmentioned. The QIP date is unconfirmed, and any share-count change from it is not reconciled.",
+   "Loose ends: the Rs6,500 crore order book is 'rolling demand', correctly flagged as not firm. Listing status is only inferred from search result URLs and aggregator quotes. The record says it was never confirmed on exchange pages."
+  ],
+  "corrections": [
+   {
+    "field": "scenarios.bull.revenue_2030_usd",
+    "was": "226000000 (Rs2,000 crore) described as 30% CAGR",
+    "should_be": "At a true 30% CAGR: Rs603 crore x 1.3^4 = about Rs1,722 crore, about USD194M at 88.6. Rs2,000 crore implies about 35% CAGR. Fix either the assumption or the figure. Net income at 25% margin would be about USD48.6M."
+   },
+   {
+    "field": "scenarios.base.net_margin_2030",
+    "was": "0.22 (FY26 standalone, held flat)",
+    "should_be": "Q2 FY27 PAT about Rs30.8 crore / revenue about Rs188-191 crore = about 16%. The base case needs a justified path back to 22%, or should use about 16-18%. At 17%, base net income is about USD28M, not [withheld].",
+    "source": "kotakneo.com Q2 FY27 summary, as cited by the analyst (secondary)"
+   },
+   {
+    "field": "scenarios.base.class",
+    "was": "management_projection",
+    "should_be": "hypothesis. Only the 'above 25%' growth guide is management_projection. The 4-year extrapolation, the margin and the flat share count are the analyst's assumptions."
+   },
+   {
+    "field": "market.enterprise_value_usd.value",
+    "was": "[withheld] (stated as rounded between the two net debt figures)",
+    "should_be": "About [withheld] with [withheld] net debt, or about [withheld] with [withheld] ([withheld] / [withheld] = [withheld]). Do not report one number as a rounded midpoint. Report both until net debt is reconciled from the Mar-2026 balance sheet."
+   },
+   {
+    "field": "market.fx.rate",
+    "was": "88.6, from Sep 2025",
+    "should_be": "A dated Nov-Dec 2026 INR/USD rate from RBI or another primary source. All USD figures are hypothesis until then."
+   },
+   {
+    "field": "market.debt_usd / market.cash_usd",
+    "was": "5160000 / 2080000 (admitted mislabelled)",
+    "should_be": "Gross debt about [withheld] (Rs457 crore), cash and treasury about [withheld] (Rs184 crore). A [withheld] scale error in the fields is worse than a missing value."
+   },
+   {
+    "field": "commitments[].binding",
+    "was": "true for all agreements",
+    "should_be": "null (unknown) for all. No filing was read, and OEM long-term supply and price agreements are usually not minimum-volume. The commitments[].class label 'verified_by_secondary_only (hypothesis)' should read simply hypothesis."
+   },
+   {
+    "field": "commitments[GE Steam Power].value_usd",
+    "was": "53500000, unsourced, binding true",
+    "should_be": "null until sourced. The implied FX is about 84.6, inconsistent with 88.6. At 88.6, Rs452.48 crore is about USD51.1M."
+   },
+   {
+    "field": "incremental.basis",
+    "was": "Rs1,300 crore by FY28 read as growth guidance",
+    "should_be": "This is capacity, not demand (dsij summary). The analyst's own capacity ratio, Rs1,300 crore / Rs603 crore = 2.2x, shows spare capacity, so the incremental revenue is a capacity ceiling, not a forecast."
+   },
+   {
+    "field": "relevant_revenue.share_pct",
+    "was": "80% (Q2 FY27 energy share applied to FY26)",
+    "should_be": "Unknown for FY26. Use the FY26 segment note in the consolidated results filing. The 79.6% figure is calculated only for one quarter, and the segment mixes gas and steam turbines and non-AI uses."
+   },
+   {
+    "field": "evidence.calculated[Trailing P/E]",
+    "was": "about [withheld] = market cap / FY26 standalone PAT",
+    "should_be": "Label as a rough calculation. TTM consolidated PAT through Sep 2026 is the right denominator, and consolidated PAT is still unknown."
+   }
+  ],
+  "evidence_strength": "weak",
+  "situation": "promising, needs research",
+  "overlooked": "Not overlooked; the analyst is right. Three sell-side houses cover it (Goldman Buy, ICICI Securities Buy, Choice Reduce), the stock sits near the top of a [withheld] 52-week range, and the multiple is about [withheld]+ trailing. What may be underappreciated is that the genuine scarce node (investment castings, coatings, qualified hot-section casters) lies upstream of Azad, so a better candidate may be a casting or coating supplier. The one decent argument for Azad is the MHI nozzle vane segment single-source claim, which is unverified. Net, this is a real company with real OEM relationships but a crowded, richly valued, indirect-AI trade whose base case does not justify the current market cap at its own mid exit multiple."
+ },
+ "primary_pass": {
+  "documents_read": [
+   "https://www.bseindia.com/stock-share-price/azad-engineering-ltd/azad/544061/ - HTTP 200, 16.6KB Angular shell, no company data in HTML",
+   "https://www.bseindia.com/corporates/ann?scrip=544061 - 200, same JS shell, no filing links"
+  ],
+  "hosts_blocked": [
+   "api.bseindia.com (disallowed by brief; the only source of filing lists/PDF links, so no AttachLive PDF URL could be discovered)",
+   "nsearchives.nseindia.com - retried once: host answers (404 on guessed paths) but filing file names cannot be guessed, so nothing opened",
+   "www.bseindia.com/xml-data/corpfiling/AttachLive/ and /bseplus/AnnualReport/544061/ - 404 (directory/guessed paths)"
+  ],
+  "what_changed": [
+   "No primary documents obtained; verified list stays empty.",
+   "Applied reviewer corrections that need no new data: commitments binding=null and class hypothesis; GE Steam Power USD value withheld; debt/cash rescaled to [withheld]/[withheld] (hypothesis); EV not stated as a single number; fx class hypothesis; relevant_revenue.share_pct null; base scenario margin 17% and class hypothesis (NI USD28.2M); bull revenue fixed to USD194M at 30% CAGR (NI USD48.5M)."
+  ],
+  "open_after": [
+   "Contract values (MHI x3, GE Vernova, Siemens Energy), consolidated PAT, share count, cash/debt remain unverified; need exact BSE AttachLive PDF URLs (GUID names) or NSE archive file names from a person/other session",
+   "Dated INR/USD rate",
+   "FY26 consolidated segment note"
+  ]
+ }
+}
