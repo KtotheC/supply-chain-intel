@@ -70,6 +70,7 @@ class TestFromRealFilings(unittest.TestCase):
             ("On August 11, 2026, Netlist filed a similar complaint with the USITC against Micron and certain downstream customers, including the Company.", "Micron"),
             ("While at NRG Energy, he built multiple revenue streams and represented approximately 40% of new revenue of NRG Energy Home division.", "NRG Energy"),
             ("On August 14, 2025, the Company sold its automotive ethernet business to Infineon Technologies AG for $2.5 billion.", "Infineon Technologies"),
+            ("He has over 20 years of business and strategic leadership experience in multinational companies, mainly at automotive suppliers such as Infineon Technologies and Robert Bosch.", "Infineon Technologies"),
             ("Broadcom, Dell, Google, HPE, Meta, Microsoft, Oracle, Red Hat have signed on as founding members.", "Oracle"),
         ]:
             self.assertNotEqual(classify(t, name)["confidence"], "high", t)

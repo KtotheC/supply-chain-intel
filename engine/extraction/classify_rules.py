@@ -68,7 +68,7 @@ PATTERNS = [
 # so the passage goes to review instead of the graph.
 CONTEXT = [
     ("litigation", _rx(r"\b(complaint|lawsuit|litigation|infring\w*|plaintiffs?|defendants?|patent suit|ITC|USITC|arbitration|filed suit|sued)\b")),
-    ("biography", _rx(r"\b(he|she)\s+(served|was|held|joined|led|built|managed|oversaw|worked)\b|\b(prior to joining|while at|previously served|was employed by|served as|years at)\b")),
+    ("biography", _rx(r"\b(he|she)\s+(served|was|held|joined|led|built|managed|oversaw|worked)\b|\b(he|she)\s+has\s+(over\s+|more than\s+|nearly\s+)?\d+\s+years\b|\b(prior to joining|while at|previously served|was employed by|served as|years at|years of (business|industry|leadership|experience))\b")),
     ("transaction", _rx(r"\b(sold|divested|divestiture of|acquired|acquisition of|merger with|to acquire)\b[^.;]{0,80}\b(business|segment|division|company|assets|stake)\b")),
     ("third_party", _rx(r"\b(our|its)\s+(competitors|customers|peers)\s+(rely|relies|depend|depends|use|uses|purchase|source)\b|\bmost of our competitors\b")),
     ("competition", _rx(r"\b(competitive landscape|we compete|compete with|competitors? (include|such as|are)|primary competitors|principal competitors)\b")),
