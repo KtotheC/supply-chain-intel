@@ -5,6 +5,7 @@ customer is often unnamed ("a leading hyperscaler", "a natural gas turbine OEM")
 become relationships, because there is no company B to link to, but they are the clearest
 evidence of demand committed before it reaches the income statement.
 
+A ceiling (IDIQ vehicle, "up to", not-to-exceed) is kept as kind "ceiling" and scores little.
 A sentence qualifies when it is in the company's own filing and has a dollar amount, a
 commitment word (agreement, contract, order, award, backlog, reservation...) and a customer
 word, and is not about the company's own financing, acquisitions or leases.
@@ -24,7 +25,7 @@ KIND = [("capacity reservation", r"capacity reservation|reserv\w+ capacity"),
         ("order", r"purchase orders?|\border(s|ed)?\b|bookings"),
         ("award", r"\baward(s|ed)?\b"),
         ("backlog", r"\bbacklog\b|remaining performance obligations?"),
-        ("contract", r"\bcontract(s|ed)?\b|\bagreement\b")]
+        ("contract", r"\bcontract(s|ed)?\b(?!\s+(logistics|manufactur\w*|research|development organi[sz]ation|liabilit\w+|assets?|balances?))|\bagreement\b")]
 CUSTOMER = re.compile(r"\b(customer|client|tenant|offtaker|hyperscal\w*|neocloud|utility|utilities|OEM|operator|developer|"
                       r"data cent(er|re)s?|purchaser|end user|government|department of|navy|army|air force)\b", re.I)
 EXCLUDE = re.compile(r"\b(credit (agreement|facility)|loan|notes? (offering|due|payable)|convertible|private placement|"
@@ -42,13 +43,20 @@ def money(s):
     m = MONEY.search(s)
     return float(m.group(1).replace(",", "")) * SCALE[m.group(2).lower()] if m else None
 
+CEILING = re.compile(r"\b(ceiling|idiq|indefinite[- ]delivery|multiple[- ]award|eligible to compete|up to \$|not-to-exceed|potential value)\b", re.I)
+REVENUE_FIG = re.compile(r"^\s*(of|in)\s+(total\s+|net\s+|annual\s+)?(revenues?|net sales|sales)\b", re.I)
+
 def extract(text, names):
     out = []
     for s in SENT.split(text):
         if len(s) > 700 or "$" not in s or EXCLUDE.search(s) or not CUSTOMER.search(s): continue
-        kind = next((k for k, rx in KIND if re.search(rx, s, re.I)), None)
+        m = MONEY.search(s)
+        if not m or REVENUE_FIG.match(s[m.end():]): continue          # "$1.7 billion of revenue" is not a contract
         v = money(s)
+        window = s[max(0, m.start() - 150):m.end() + 150]               # the commitment word must be near the amount
+        kind = next((k for k, rx in KIND if re.search(rx, window, re.I)), None)
         if not kind or not v or v < 1e6: continue
+        if CEILING.search(window): kind = "ceiling"                     # a cap or vehicle, not a commitment
         named = [n for n, rx in names if rx.search(s)]
         u = UNNAMED.search(s)
         term = TERM.search(s)
