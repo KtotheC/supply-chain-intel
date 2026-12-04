@@ -1,5 +1,5 @@
 // Regression checks for sectors/datacenter/site/index.html (findings on commit 316de4c, area "page").
-// Usage: NODE_PATH=$(npm root -g) node tests/page/page_test.js sectors/datacenter/site
+// Usage: NODE_PATH=$(npm root -g) node tests/page/page_test.cjs sectors/datacenter/site
 // Serves the site with python -m http.server on a free port, loads it in chromium, and checks:
 //  real data: no page errors; table and panel behaviours for each finding
 //  hostile data (served through route interception): no script runs and no javascript: links
