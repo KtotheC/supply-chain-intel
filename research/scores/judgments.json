@@ -1,173 +1,256 @@
 {
+ "_doc": "Judgment inputs for engine.scoring.score: bottleneck (0-25), substitution (0-20), pricing_power (0-15), capacity (0-15), optional incremental_profitability (0-25). Whole numbers. Leave a criterion out to keep it unknown. bottleneck is filled from chain research when no judgment exists.",
  "BWEN": {
-  "moat": {
-   "points": 8,
-   "why": "precision machining, gearing and turbine kitting: skilled but replicable job-shop work; no sole-source language in filings"
-  },
-  "capacity": {
-   "points": 6,
-   "why": "existing plants; Industrial Solutions backlog up ~58% YoY; small headcount (341 at YE2025)"
-  },
   "theme": "gas turbine components",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
   "user_rank": 1,
-  "commitments": [
-   {
-    "kind": "backlog",
-    "value_usd": 96677000,
-    "counterparty": "all customers (continuing operations; IS $56.7M, Gearing $37.8M per research record)",
-    "term_years": null,
-    "mw": null,
-    "date": "2026-11-12",
-    "form": "10-Q",
-    "accession": "0001437749-26-036491",
-    "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/",
-    "passage": "Backlog at end of period $96,677 (Sep 30, 2026) vs $94,686 (Sep 30, 2025); backlog includes $0 and $35,612 from discontinued operations, respectively."
-   }
-  ]
- },
- "TGEN": {
-  "moat": {
-   "points": 14,
-   "why": "gas-engine-driven chillers are a niche few make; value rises where grid power is the constraint; electric chillers substitute elsewhere"
-  },
-  "capacity": {
-   "points": 4,
-   "why": "small plant; cash $5.3M at Sep 2026; filings say more financing may be needed to scale"
-  },
-  "theme": "power-constrained data center cooling",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 2
- },
- "SVCO": {
-  "moat": {
-   "points": 13,
-   "why": "process simulation (TCAD) niche against much larger EDA vendors; Micron is customer and note holder"
-  },
-  "capacity": {
-   "points": 9,
-   "why": "software: scales without plants, but cash burn ~$27M/yr"
-  },
-  "theme": "semiconductor manufacturing software",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 3
- },
- "DUOT": {
-  "moat": {
-   "points": 6,
-   "why": "modular data centers; the scarce input is powered land and interconnection, not the product"
-  },
-  "capacity": {
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
    "points": 5,
-   "why": "growth depends on financing new MW; shares +68% YoY"
+   "why": "kitting, fabrication and supply chain services for a gas turbine OEM: turbines are constrained, but no filing shows Broadwind's work is a constrained or qualified input (reduced per review; raise only on evidence of proprietary manufacturing, OEM qualification or pricing power)"
   },
-  "theme": "data center developer / colocation",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 4
- },
- "AOSL": {
-  "moat": {
-   "points": 12,
-   "why": "power MOSFETs and DrMOS for AI servers; competes with Infineon, MPS, Vishay, onsemi"
-  },
-  "capacity": {
-   "points": 8,
-   "why": "own fabs (Oregon, Chongqing JV) give capacity control"
-  },
-  "theme": "AI server power semiconductors",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 5
- },
- "BLZE": {
-  "moat": {
-   "points": 9,
-   "why": "low-cost object storage; cost position, not a physical bottleneck"
-  },
-  "capacity": {
-   "points": 6,
-   "why": "needs capex for exabytes; free cash flow positive"
-  },
-  "theme": "AI storage infrastructure",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 6
- },
- "AXTI": {
-  "moat": {
-   "points": 22,
-   "why": "indium phosphide substrates: two suppliers hold most of world capacity (per review); customers reserving capacity"
-  },
-  "capacity": {
-   "points": 6,
-   "why": "China-based production under export controls; shares +41% YoY from raising for capacity"
-  },
-  "theme": "optical semiconductor substrates",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 7
- },
- "AIP": {
-  "moat": {
-   "points": 15,
-   "why": "network-on-chip IP: designed in, costly to switch; competes with in-house teams and Arm"
-  },
-  "capacity": {
-   "points": 10,
-   "why": "IP licensing scales without plants"
-  },
-  "theme": "custom AI chip design IP",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": 8
- },
- "NRGV": {
-  "moat": {
-   "points": 5,
-   "why": "integrator/developer; batteries from CATL, transformers from Siemens Energy"
-  },
-  "capacity": {
+  "substitution": {
    "points": 4,
-   "why": "capital intensive; $90M net loss 9M 2026 (review)"
+   "why": "job-shop fabrication, gearing and kitting; no qualification barrier or sole-source language in filings"
   },
-  "theme": "data center power infrastructure",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": null
- },
- "CEVA": {
-  "moat": {
-   "points": 11,
-   "why": "connectivity and AI inference IP; mostly mobile/IoT today"
-  },
-  "capacity": {
-   "points": 10,
-   "why": "IP licensing"
-  },
-  "theme": "AI inference processor IP",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": null
- },
- "MX": {
-  "moat": {
-   "points": 6,
-   "why": "power discretes; Q4 gross margin guidance 10-12% (review)"
+  "pricing_power": {
+   "points": 2,
+   "why": "best net margin 3.8% (2023); continuing operations lost money every 2026 quarter; Q3 orders -1.1% combined (Gearing -38.3%, Industrial Solutions +41.6%)"
   },
   "capacity": {
    "points": 7,
-   "why": "own fab in Korea"
-  },
-  "theme": "power semiconductor turnaround",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": null
+   "why": "existing plants; Industrial Solutions backlog up about 58% YoY; 341 employees at YE2025"
+  }
  },
- "MNR": {
-  "moat": {
-   "points": 3,
-   "why": "commodity natural gas producer"
+ "TGEN": {
+  "theme": "power-constrained data center cooling",
+  "user_rank": 2,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 10,
+   "why": "gas-engine-driven chillers cut grid power per MW of cooling; few makers, but only valuable where grid power is the binding constraint"
+  },
+  "substitution": {
+   "points": 8,
+   "why": "electric chillers substitute wherever grid power is available"
+  },
+  "pricing_power": {
+   "points": 5,
+   "why": "no pricing evidence in filings; small scale"
+  },
+  "capacity": {
+   "points": 4,
+   "why": "small plant; cash $5.3M at Sep 2026; filings say scaling may need financing"
+  }
+ },
+ "SVCO": {
+  "theme": "semiconductor manufacturing software",
+  "user_rank": 3,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 7,
+   "why": "TCAD and fab co-optimization software: improves yield, not a physical supply constraint"
+  },
+  "substitution": {
+   "points": 12,
+   "why": "TCAD has few credible vendors (Synopsys, Silvaco); switching costs in process flows"
+  },
+  "pricing_power": {
+   "points": 6,
+   "why": "revenue down about 13% TTM; no pricing evidence"
+  },
+  "capacity": {
+   "points": 12,
+   "why": "software: delivery scales without plants"
+  }
+ },
+ "DUOT": {
+  "theme": "data center developer / colocation",
+  "user_rank": 4,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 6,
+   "why": "power-ready sites are scarce, but modular colocation itself is replicable"
+  },
+  "substitution": {
+   "points": 4,
+   "why": "customers can colocate elsewhere where power exists"
+  },
+  "pricing_power": {
+   "points": 5,
+   "why": "not shown; hosting includes pass-through GPU rental"
   },
   "capacity": {
    "points": 6,
-   "why": "producing reserves"
+   "why": "growth needs large capital for each site; GPUaaS entity sold to free capital"
+  }
+ },
+ "AOSL": {
+  "theme": "AI server power semiconductors",
+  "user_rank": 5,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 8,
+   "why": "power MOSFETs and modules for AI servers: competitive, several qualified suppliers"
   },
+  "substitution": {
+   "points": 9,
+   "why": "design-ins create switching cost within a platform generation"
+  },
+  "pricing_power": {
+   "points": 6,
+   "why": "margins mid-20s%; no pricing power shown"
+  },
+  "capacity": {
+   "points": 10,
+   "why": "own fab capacity (Oregon) and JV history"
+  }
+ },
+ "BLZE": {
+  "theme": "AI storage infrastructure",
+  "user_rank": 6,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 4,
+   "why": "cloud storage is not a supply bottleneck"
+  },
+  "substitution": {
+   "points": 5,
+   "why": "hyperscaler and other object stores substitute"
+  },
+  "pricing_power": {
+   "points": 5,
+   "why": "price-led positioning"
+  },
+  "capacity": {
+   "points": 9,
+   "why": "capacity is purchased hardware; scales with capital"
+  }
+ },
+ "AXTI": {
+  "theme": "optical semiconductor substrates",
+  "user_rank": 7,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 22,
+   "why": "InP substrates for AI optical lasers: a handful of merchant makers (AXT, Sumitomo Electric, JX Advanced Metals); customers pay deposits to reserve capacity"
+  },
+  "substitution": {
+   "points": 17,
+   "why": "InP lasers and detectors need InP substrates; new suppliers need long qualification, 6-inch transition under way"
+  },
+  "pricing_power": {
+   "points": 11,
+   "why": "Lumentum $87M and Coherent $22.3M capacity deposits and prepayments show buyers paying to secure supply"
+  },
+  "capacity": {
+   "points": 7,
+   "why": "expanding in China; shipments need Chinese export licences; expansion financed with deposits and Tongmei equity (minority dilution)"
+  }
+ },
+ "AIP": {
+  "theme": "custom AI chip design IP",
+  "user_rank": 8,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 6,
+   "why": "network-on-chip IP: not a physical constraint"
+  },
+  "substitution": {
+   "points": 12,
+   "why": "NoC IP is embedded in chip designs; sticky across generations"
+  },
+  "pricing_power": {
+   "points": 9,
+   "why": "royalty and licence model"
+  },
+  "capacity": {
+   "points": 13,
+   "why": "IP licensing scales without plants"
+  }
+ },
+ "NRGV": {
+  "theme": "data center power infrastructure",
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 4,
+   "why": "storage and power project developer; many competitors"
+  },
+  "substitution": {
+   "points": 3,
+   "why": "replicable"
+  },
+  "pricing_power": {
+   "points": 3,
+   "why": "project margins"
+  },
+  "capacity": {
+   "points": 4,
+   "why": "capital-limited"
+  }
+ },
+ "CEVA": {
+  "theme": "AI inference processor IP",
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 6,
+   "why": "DSP and AI inference IP: not a supply constraint"
+  },
+  "substitution": {
+   "points": 9,
+   "why": "licensed IP with switching costs"
+  },
+  "pricing_power": {
+   "points": 7,
+   "why": "royalty model"
+  },
+  "capacity": {
+   "points": 13,
+   "why": "IP scales"
+  }
+ },
+ "MX": {
+  "theme": "power semiconductor turnaround",
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 4,
+   "why": "display drivers and power discretes; not constrained"
+  },
+  "substitution": {
+   "points": 5,
+   "why": "several suppliers"
+  },
+  "pricing_power": {
+   "points": 3,
+   "why": "losses"
+  },
+  "capacity": {
+   "points": 8,
+   "why": "fab capacity available"
+  }
+ },
+ "MNR": {
   "theme": "natural gas demand (indirect)",
-  "by": "draft by Claude from filings and the Dec 2026 review; overwrite with your own",
-  "user_rank": null
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 2,
+   "why": "natural gas mineral royalties: indirect exposure only"
+  },
+  "substitution": {
+   "points": 2,
+   "why": "commodity"
+  },
+  "pricing_power": {
+   "points": 2,
+   "why": "price taker"
+  },
+  "capacity": {
+   "points": 6,
+   "why": "no capacity constraint"
+  }
  },
  "SODI": {
   "theme": "defense, aerospace",

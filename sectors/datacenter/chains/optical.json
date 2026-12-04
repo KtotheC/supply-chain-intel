@@ -1,0 +1,1418 @@
+{
+ "chain": "optical",
+ "title": "Optical interconnect: transceivers, lasers, indium phosphide",
+ "updated": "2026-12-04",
+ "end_demand": [
+  {
+   "metric": "Big-4 hyperscaler capex (Google, Amazon, Microsoft, Meta)",
+   "value": "about $725B in 2026, up 77% from $410B in 2025",
+   "period": "CY2026 guidance as of Q1 2026 earnings",
+   "source": "news | https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html | FT compilation: four companies plan $725bn capex in 2026, +77% vs $410bn",
+   "note": "Later reports differ by company. Microsoft CY2026 is $175-190B depending on source; Alphabet $180-190B. No consolidated 2027 total was found, though Alphabet says 2027 capex will rise 'significantly'."
+  },
+  {
+   "metric": "AI optical transceiver market value",
+   "value": "$16.5B (2025) to $26B (2026)",
+   "period": "2025-2026",
+   "source": "industry_report | https://www.trendforce.com/presscenter/news/20260420-13017.html | TrendForce: AI optical transceiver market from $16.5bn in 2025 to $26bn in 2026; component shortages are the main bottleneck to capacity expansion"
+  },
+  {
+   "metric": "Ethernet optical transceiver sales growth",
+   "value": "+120% in 2026, +76% in 2027, slowing to 20% by 2031",
+   "period": "2026-2031 (LightCounting 'Soft Landing' scenario)",
+   "source": "industry_report | https://www.lightwaveonline.com/home/news/55410716/ethernet-optical-transceiver-set-to-grow-120-in-2026 | LightCounting forecasts 120% growth for 2026, 76% for 2027 and 20% by 2031"
+  },
+  {
+   "metric": "Transceiver demand vs supply gap",
+   "value": "demand about 30% above supply",
+   "period": "April 2026",
+   "source": "news | https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory | LightCounting April 2026: demand ~30% above supply, easing by end of 2026; Lumentum CEO: EML and pump-laser gap >30%",
+   "note": "Forecasters disagree. LightCounting expects the shortage to ease by end-2026. Yole and TrendForce expect laser and InP constraints to last through 2027 or beyond."
+  },
+  {
+   "metric": "800G-and-above transceiver units",
+   "value": "about 150 million units",
+   "period": "2026 and 2027 (wording ambiguous; may be cumulative)",
+   "source": "industry_report | https://www.yolegroup.com/strategy-insights/opinion-optical-transceivers-at-the-chokepoint-of-ai-growth-and-supply-chain-constraints/ | Yole expects ~150M 800G-and-above transceivers in 2026 and 2027; lasers are a significant upstream bottleneck"
+  },
+  {
+   "metric": "1.6T module units",
+   "value": ">10 million units in 2026; 800G shipments more than double",
+   "period": "2026",
+   "source": "industry_report | https://www.lightwaveonline.com/home/article/55387778/cignal-ai-says-hyperscaler-investment-is-radically-reshaping-the-optical-components-market?es_id=5a3cfd2411 | Cignal AI: 1.6TbE module market on track to surpass 10M units in 2026",
+   "note": "Another search summary attributes the >10M 1.6T figure to Yole. A Chinese analysis (https://hao.cnyes.com/post/271963) puts 1.6T demand near 30M units against 15-20M deliverable. These are analyst estimates and need checking."
+  },
+  {
+   "metric": "Optical transceivers per GPU (scale-out plus front-end, no spares)",
+   "value": "~4 per GPU (GB300, all 800G); ~5 per GPU (Vera Rubin, 800G NIC side with 1.6T switch side); roughly double that if Rubin uses all-800G pluggables",
+   "period": "2026-2027 platforms (modeled)",
+   "source": "company_site | https://www.naddod.com/ai-insights/vera-rubin-vs-gb300-how-does-the-architecture-upgrade-change-demand-for-switches-and-optical-transceivers | NADDOD model: Rubin has 2x ConnectX-9 per GPU (1.6 Tb/s), so transceivers per GPU go from ~4 to ~5",
+   "note": "This is a vendor's model, not shipment data. NVLink scale-up within the NVL72 rack is still copper."
+  },
+  {
+   "metric": "1.6T DSP supply gap",
+   "value": "2026 demand >20M against 16-17M shipped (gap 3-4M); 2027 gap >20M; 1.6T DSP LTA price $120-150",
+   "period": "2026-2027",
+   "source": "web_snippet | https://hao.cnyes.com/post/269604 | Nomura expert call (Sept 22, 2026) as reported by cnyes: 1.6T supply is the main bottleneck, with the gap lasting at least to 2H27 because of TSMC 3nm",
+   "note": "Single expert call reported second-hand."
+  },
+  {
+   "metric": "EML plus CW-DFB laser capacity",
+   "value": "about 50.7M units per month in 2026, roughly double 2025",
+   "period": "2026",
+   "source": "industry_report | https://www.trendforce.com/presscenter/news/20260603-13077.html | TrendForce: combined monthly EML and CW-DFB LD capacity reaches ~50.7M units in 2026. Top-3 EML vendors (Lumentum, Broadcom, Mitsubishi Electric) hold 72%; top CW-DFB vendors hold ~74%"
+  },
+  {
+   "metric": "InP substrate demand vs effective capacity (China industry estimates)",
+   "value": "2.6-3.0M wafers/yr demand in 2026 vs ~0.75M effective capacity; lead times 24-40 weeks",
+   "period": "2026",
+   "source": "web_snippet | https://www.huxiu.com/article/4883468.html | Chinese industry reports: global InP demand 2.6-3.0M wafers/yr against ~750k effective capacity; customers wait 24-40 weeks",
+   "note": "Wafer-size basis is not stated, and the industry is cautious about the '>70% gap' claim. Treat as directional."
+  },
+  {
+   "metric": "Nvidia strategic optics investments",
+   "value": "$2B each in Lumentum and Coherent ($4B total), with multibillion-dollar purchase commitments and capacity access rights",
+   "period": "announced 2026-03-02",
+   "source": "company_release | https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology | NVIDIA strategic partnership with Lumentum: investment plus multibillion purchase commitment and future capacity access rights for advanced laser components"
+  },
+  {
+   "metric": "Lumentum revenue and OCS revenue",
+   "value": "FQ1'27 revenue $1.26B (+137% y/y); OCS revenue >$108.0M in the quarter; FQ2'27 guidance $1.575-1.625B",
+   "period": "quarter ended 2026-09-26",
+   "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm | 'continued the ramp of optical circuit switch shipments, which contributed more than $108.0 million of revenue during the three months ended September 26, 2026'",
+   "note": "Revenue and guidance come from https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx. Reuters, via miningweekly, reports Lumentum is sold out through 2028."
+  },
+  {
+   "metric": "AXT InP substrate revenue",
+   "value": "Q3 2026 InP revenue ~$54.3M vs $13.1M a year earlier; total revenue $73.4M; GAAP gross margin 56.0%",
+   "period": "Q3 2026",
+   "source": "trade_press | https://semiconductor-today.com/news_items/2026/nov/axt-161126.shtml | InP revenue $54.3m, more than four times the $13.1m of a year earlier and +77% q/q, driven by optical connectivity for AI data centers"
+  },
+  {
+   "metric": "MOCVD order intake (Aixtron)",
+   "value": "Q3 2026 orders EUR274.9M (+122% y/y), ~68% optoelectronics; equipment backlog EUR549.4M; FY2026 revenue guidance ~EUR560M",
+   "period": "Q3 2026",
+   "source": "trade_press | https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml | Demand for InP-based optical components continues to exceed expectations; backlog gives visibility into 2027"
+  },
+  {
+   "metric": "Silicon photonics foundry commitments (Tower)",
+   "value": "$1.3B of 2027 SiPho revenue under contract; $290M customer prepayments for capacity reservation; Japan capacity to reach ~40x 2025 levels by 2029",
+   "period": "announced May 2026",
+   "source": "trade_press | https://www.semiconductor-today.com/news_items/2026/may/tower-140526.shtml | Tower SiPho contracts for 2027 revenue and capacity-reservation prepayments"
+  },
+  {
+   "metric": "Photonics-SOI wafer revenue (Soitec)",
+   "value": "FY27 (to Mar-2027) photonics-SOI revenue 2.5-3x FY26 (~$100M); a later report says >$300M",
+   "period": "FY2027",
+   "source": "company_release | https://www.nasdaq.com/press-release/soitec-trading-update-2026-09-02 | Soitec trading update: photonics-SOI revenue 2.5-3x the FY26 level",
+   "note": "The >$300M figure comes from https://finance.technews.tw/2026/11/20/soitec-reports-second-quarter-revenue-and-halfyear-results-of-fiscal-year-2027/ and has not been checked against Soitec's own release."
+  },
+  {
+   "metric": "Optical fiber shortage",
+   "value": "180M fiber-km shortfall in 2026; plant utilization 92%; inventory down to 1 month; bend-insensitive fiber spot price >5x 2025; tight through 2028",
+   "period": "2026-2028",
+   "source": "industry_report | https://www.trendforce.com/presscenter/news/20261019-13275.html | TrendForce (Oct 19, 2026): fiber shortage from AI data centers; finished-fiber prices 2.8x to >5x 2025 levels; operators moving to LTAs",
+   "note": "Preform capacity takes 18-24 months to expand (https://atmarkit.itmedia.co.jp/ait/articles/2610/22/news030.html)."
+  },
+  {
+   "metric": "CPO switch ramp",
+   "value": "Nvidia Spectrum-X CPO switch shipping to select partners and Broadcom 51.2T Bailly CPO entering volume manufacturing (mid-2026); volume ramp expected 2027-2028",
+   "period": "2026-2028",
+   "source": "industry_report | https://www.trendforce.com/presscenter/news/20260727-13151.html | TrendForce: CPO switches in early shipment. Bottlenecks are optical engine yield, silicon photonics supply and advanced packaging capacity"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "pluggable-transceivers",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "800G/1.6T pluggable optical transceivers (DR/FR/SR, incl. LPO/LRO and AOC variants)",
+   "what": "OSFP/QSFP-DD modules that link GPU NICs to leaf and spine switches in scale-out and front-end networks. Each contains lasers (EML, or CW plus SiPh, or VCSEL), photodetectors, a DSP (except LPO), TIAs and drivers, isolators, lenses, a fiber array and a TEC. Active optical cables use the same bill of materials and are folded in here.",
+   "content_per_parent": "About 4 transceivers per GPU (GB300, all 800G) and about 5 per GPU (Rubin, mixed 800G/1.6T), excluding spares (NADDOD estimate)",
+   "constraint": "Module assembly scales in months (AOI went from ~100k to a target of 500-650k units/month within 2026). The binding constraints are upstream: InP lasers, 3nm DSPs, Faraday rotators and InP substrates. Lumentum is reportedly sold out through 2028.",
+   "substitution": "CPO and NPO replace switch-side pluggables from 2027-28. Copper (AEC/DAC) works only within a rack or row. LPO removes the DSP but not the lasers.",
+   "known_makers": [
+    "Innolight (300308.SZ) [unverified]",
+    "Eoptolink (300502.SZ) [unverified]",
+    "Coherent (COHR) [src]",
+    "Lumentum (LITE) [src]",
+    "Applied Optoelectronics (AAOI) [src]",
+    "Fabrinet (FN), contract manufacturer [unverified]",
+    "Accelink (002281.SZ) [unverified]",
+    "Hisense Broadband [unverified]",
+    "Source Photonics (private) [unverified]"
+   ],
+   "phrases": [
+    "800G optical transceivers",
+    "1.6T transceivers",
+    "pluggable optical transceivers",
+    "linear pluggable optics",
+    "OSFP transceivers"
+   ],
+   "priority": "medium",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm | Coherent 10-K: 'Datacom transceivers and components for datacom transceivers 800G/1.6T transceivers, CPO, VCSELs, EMLs, silicon photonics, ICs, isolators, and thermoelectric coolers'",
+    "news | https://www.fool.com/earnings/call-transcripts/2026/05/07/aaoi-q1-2026-earnings-call-transcript/ | AOI exited Q1 2026 near 100k units/month of 800G/1.6T capacity, expanding to ~150k in Q2 and >500k by year-end; management says the industry is short of InP laser capacity",
+    "company_site | https://www.naddod.com/ai-insights/vera-rubin-vs-gb300-how-does-the-architecture-upgrade-change-demand-for-switches-and-optical-transceivers | transceivers per GPU go from about 4 to 5 between GB300 and Rubin"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "cpo-optical-engines",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Co-packaged / near-packaged optics engines and external laser source (ELS) modules",
+   "what": "Silicon-photonics optical engines packaged next to the switch ASIC (Nvidia Quantum-X and Spectrum-X Photonics, Broadcom Bailly), fed by pluggable external laser source modules that hold high-power CW lasers.",
+   "content_per_parent": "Quantum-X switch: 144 ports at 800G (115 Tb/s). Spectrum-X SN6810: 128 ports and SN6800: 512 ports at 800G. Many optical engines and FAUs per switch (exact count unknown). A CPO module may need more than 100 active-alignment steps.",
+   "constraint": "Optical engine yield, SiPh supply and CoWoS-class advanced packaging, which competes with AI accelerators (TrendForce). Equipment and qualified component lead times are 3-4 months, and Taiwan tool suppliers are adding shifts.",
+   "substitution": "High-density pluggables (1.6T/3.2T) and NPO. Adoption is gated by serviceability and yield.",
+   "known_makers": [
+    "Nvidia (with TSMC COUPE) [src]",
+    "Broadcom (Bailly 51.2T CPO) [src]",
+    "TSMC (COUPE packaging) [src: TrendForce report title]",
+    "T&S Communications / TFC (300394.SZ), FAU and ELS for CPO [src]",
+    "Lumentum (NPO/CPO lasers) [src]",
+    "Coherent (CPO) [src]"
+   ],
+   "phrases": [
+    "co-packaged optics",
+    "optical engine",
+    "external laser source",
+    "silicon photonics switch",
+    "near-packaged optics"
+   ],
+   "priority": "high",
+   "sources": [
+    "industry_report | https://www.trendforce.com/presscenter/news/20260727-13151.html | Nvidia shipping Spectrum-X CPO switches to select partners; Broadcom Bailly entering volume manufacturing; bottlenecks are optical engine yield, SiPh supply and advanced packaging",
+    "news | https://www.tomshardware.com/networking/nvidia-outlines-plans-for-using-light-for-communication-between-ai-gpus-by-2026-silicon-photonics-and-co-packaged-optics-may-become-mandatory-for-next-gen-ai-data-centers | Quantum-X 144x800G ports; Spectrum-X SN6810 128 ports and SN6800 512 ports",
+    "company_release | https://www.senko.com/de/aerotech-santec-and-senko-unveil-advanced-active-alignment-architecture-for-high-volume-co-packaged-optics/ | a CPO module may require more than 100 active alignment steps",
+    "web_snippet | https://data.eastmoney.com/report/info/AP202608201828192006.html | broker report (Aug 2026): TFC 1.6T optical engine in mass production; CPO FAU and ELS products in stable delivery"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "optical-circuit-switches",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Optical circuit switches (OCS)",
+   "what": "All-optical NxN fiber switches used to reconfigure the spine or scale-up topology of AI clusters (Google TPU-style), switching light without O-E-O conversion. Lumentum uses MEMS mirrors, Coherent uses liquid crystal, Polatis uses piezo beam steering, and robotic patch panels also exist.",
+   "content_per_parent": "An NxN MEMS switch needs 2N mirrors (about 600 for a 300x300 R300, by calculation). Each OCS also needs OCS-optimized transceivers with extra loss budget.",
+   "constraint": "Few qualified vendors and specialized MEMS fabrication and packaging. Lumentum reports a backlog above $400M (Feb 2026) and says it is expanding manufacturing over coming quarters.",
+   "substitution": "Electrical packet switches with more optics. Liquid-crystal and piezo alternatives exist from few vendors.",
+   "known_makers": [
+    "Lumentum (LITE) R300/R64 [src]",
+    "Coherent (COHR) liquid-crystal OCS [src]",
+    "HUBER+SUHNER Polatis (HUBN.SW) [src]",
+    "DiCon Fiberoptics (private) [src: market report]",
+    "Accelink (002281.SZ) 320x320 at OFC 2026 [src: market report]",
+    "Google (in-house designs) [unverified]"
+   ],
+   "phrases": [
+    "optical circuit switch",
+    "optical circuit switches",
+    "MEMS optical switch",
+    "OCS"
+   ],
+   "priority": "high",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm | OCS shipments contributed >$108.0M of revenue in the quarter ended Sept 26, 2026; manufacturing expansion over coming quarters",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm | Coherent 10-K: 'Transceivers, co-packaged optics, optical circuit switches...'",
+    "company_site | https://www.lumentum.com/en/blog/mems-mirrors-and-evolution-optical-switching-ai-data-centers | an NxN MEMS switch requires 2N mirrors",
+    "industry_report | https://www.marketsandmarkets.com/ResearchInsight/optical-circuit-switches-companies.asp | major players: Coherent, Lumentum, DiCon, Accelink, HUBER+SUHNER; Accelink showed a 320x320 OCS at OFC 2026"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "fiber-cabling-connectivity",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Data center fiber cabling and multifiber connectivity (high-fiber-count trunks, MPO/MMC, TMT/MT ferrules)",
+   "what": "Structured fiber plant between GPU racks, leaf, spine and OCS layers, moving from MPO to VSFF MMC connectors with TMT ferrules.",
+   "content_per_parent": "Unknown per GPU. Thousands of fibers per row; bend-insensitive fiber is used inside buildings.",
+   "constraint": "Fiber supply short by 180M fiber-km in 2026, prices up 2.8x to >5x, shortage through 2028. New ferrule formats have few makers, and second-source agreements were only signed in Feb 2026.",
+   "substitution": "Multicore and hollow-core fiber are emerging. Connector formats can be swapped but the fiber cannot.",
+   "known_makers": [
+    "Corning (GLW) MMC with PRIZM TMT [src]",
+    "US Conec (private) [src]",
+    "Hakusan (private), TMT ferrule second source [src]",
+    "Sanwa Technologies (private) [src]",
+    "Senko (private) [unverified]",
+    "Fujikura (5803.T) [unverified]",
+    "Sumitomo Electric (5802.T) [unverified]"
+   ],
+   "phrases": [
+    "MPO connectors",
+    "MMC connector",
+    "TMT ferrule",
+    "high fiber count cable",
+    "multi-fiber connectors"
+   ],
+   "priority": "medium",
+   "sources": [
+    "trade_press | https://cablinginstall.com/data-center/press-release/55358203/us-conec-bolsters-supply-of-mmc-connectors-tmt-ferrules | Feb 17, 2026: US Conec, Hakusan and Sanwa agreements to bolster supply of MMC VSFF connectors and TMT ferrules; Hakusan makes 12- and 16-fiber TMT ferrules",
+    "company_site | https://www.corning.com/optical-communications/worldwide/en/home/the-signal-network-blog/mmc-connector-with-prizm-tmt-ferrule.html | Corning MMC connector with PRIZM TMT ferrule for AI data centers",
+    "industry_report | https://iconnect007.com/article/152032/optical-fiber-prices-surge-amid-data-centerdriven-shortages-through-2028/152029/ein | TrendForce: 2026 fiber shortfall of 180M fiber-km, 92% utilization, inventory down to one month"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "eml-lasers",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers"
+   ],
+   "name": "InP electro-absorption modulated lasers (EML), 100G/200G per lane",
+   "what": "InP DFB laser monolithically integrated with an electro-absorption modulator. The main transmitter for 800G/1.6T DR/FR single-mode modules.",
+   "content_per_parent": "4 EMLs per 800G (4x200G); 8 per 800G DR8 (8x100G) or 1.6T DR8 (8x200G). Mitsubishi: four 200G EMLs make 800G, eight make 1.6T.",
+   "constraint": "Three vendors hold 72% of supply. Nvidia has locked capacity, pushing lead times beyond 2027. Lumentum CEO says the EML gap exceeds 30%. New InP fab lines take 2-3 years, and Lumentum's new US 6-inch fab is not in mass production until mid-2028. Each wafer needs regrowth, e-beam or DTL gratings, facet coating and burn-in.",
+   "substitution": "Partly: SiPh modulators with CW lasers, which moves the bottleneck to CW lasers. VCSELs only for short reach. TFLN for 400G/lane later.",
+   "known_makers": [
+    "Lumentum (LITE) [src]",
+    "Broadcom (AVGO) [src]",
+    "Mitsubishi Electric (6503.T) [src]",
+    "Coherent (COHR) [src]",
+    "Sumitomo Electric (5802.T) [unverified]",
+    "Yuanjie Semiconductor (688498.SS): 100G EML validated, 200G EML in customer validation [src]"
+   ],
+   "phrases": [
+    "electro-absorption modulated laser",
+    "EML chips",
+    "200G EML",
+    "InP laser chips",
+    "DFB laser"
+   ],
+   "priority": "high",
+   "sources": [
+    "industry_report | https://www.trendforce.com/presscenter/news/20260603-13077.html | EML top-3 (Lumentum, Broadcom, Mitsubishi Electric) hold a combined 72%",
+    "trade_press | https://iconnect007.com/article/147995/ai-boom-sparks-laser-crunch-as-nvidia-tightens-grip-on-supply-chain/147992/design | TrendForce: Nvidia secured EML capacity at key suppliers, extending lead times beyond 2027",
+    "company_release | https://www.businesswire.com/news/home/20230301005514/en/ | Mitsubishi Electric 200Gbps EML: four chips achieve 800Gbps, eight achieve 1.6Tbps",
+    "news | https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory | Lumentum CEO: shortfall already ~30% below customer needs",
+    "web_snippet | https://m.c114.com.cn/w5472-1321079.html | Yuanjie: 200G EML customer validation progressing; mass-production timing uncertain"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "cw-dfb-lasers",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source)",
+   "what": "Continuous-wave InP DFB laser dies (~70 mW up to 300 mW class) that feed SiPh modulators in DR8 modules and fill ELS modules for CPO.",
+   "content_per_parent": "Estimate: 1-2 per 800G SiPh DR8 (one CW split across 4 lanes), 2-4 per 1.6T; several to 16 per CPO ELS module (estimate).",
+   "constraint": "TrendForce: long equipment lead times plus labor-intensive die-cutting and aging (burn-in) tests, much of it outsourced; 'the CW ecosystem is approaching a capacity crunch'. Top CW-DFB vendors hold ~74% of capacity. Uses the same InP substrate and epi supply as EMLs.",
+   "substitution": "Low: every SiPh design needs an InP or III-V laser. Quantum-dot lasers and heterogeneous InP-on-Si are in development.",
+   "known_makers": [
+    "Broadcom (AVGO) [src]",
+    "Sumitomo Electric (5802.T) [src]",
+    "Coherent (COHR) [src]",
+    "LandMark Optoelectronics / LuxNet (3081.TWO) [src]",
+    "Lumentum (LITE) [src]",
+    "Applied Optoelectronics (AAOI), in-house InP fab [src]",
+    "Yuanjie Semiconductor (688498.SS) [src]",
+    "GCS Holdings (4991.TWO) [src]",
+    "Mitsubishi Electric (6503.T) [unverified]",
+    "MACOM (MTSI) [unverified]"
+   ],
+   "phrases": [
+    "CW laser",
+    "continuous wave laser",
+    "high-power CW DFB",
+    "external laser source",
+    "laser chips for silicon photonics"
+   ],
+   "priority": "high",
+   "sources": [
+    "industry_report | https://www.trendforce.com/presscenter/news/20260603-13077.html | CW-DFB LD suppliers (Broadcom, Sumitomo Electric, Coherent, LandMark/LuxNet) account for ~74% of capacity",
+    "trade_press | https://iconnect007.com/article/147995/ai-boom-sparks-laser-crunch-as-nvidia-tightens-grip-on-supply-chain/147992/design | CW constrained by long equipment lead times and labor-intensive die-cutting and aging tests",
+    "web_snippet | https://m.c114.com.cn/w5472-1321079.html | Yuanjie Q3 2026 revenue RMB684M (+283.6% y/y); RMB1.744B order for high-power laser chips from 'customer B' (Nov 2026); capacity being allocated toward CW",
+    "trade_press | https://www.digitimes.com/news/a20260319PD206/nvidia-optical-communications-cpo-intelliepi.html | GCS planned mass production of 200G PDs and CW lasers in 2026",
+    "news | https://www.nasdaq.com/articles/applied-optoelectronics-q1-earnings-call-highlights | AOI sees an industry shortage of InP laser capacity and is expanding its laser fab"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "vcsels",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers"
+   ],
+   "name": "GaAs VCSELs (100G/200G per lane, multimode SR links and AOCs)",
+   "what": "Vertical-cavity surface-emitting lasers on GaAs, used for short-reach multimode links inside rows and in AOCs.",
+   "content_per_parent": "8 per 800G SR8 (estimate, one per lane)",
+   "constraint": "Lower than InP. GaAs supply is broader, but 200G VCSELs are still in development and China requires export permits for GaAs wafers too.",
+   "substitution": "Single-mode SiPh or EML links are replacing multimode at 200G/lane.",
+   "known_makers": [
+    "Coherent (COHR), 6-inch GaAs VCSEL fabs [src]",
+    "Broadcom [unverified]",
+    "Lumentum [unverified]",
+    "Trumpf Photonic Components (private) [unverified]",
+    "WIN Semiconductors (3105.TWO) foundry [unverified]",
+    "IntelliEPI (4971.TWO), 200G VCSEL epi in development [src]"
+   ],
+   "phrases": [
+    "VCSEL",
+    "vertical-cavity surface-emitting laser",
+    "VCSEL arrays",
+    "GaAs VCSEL"
+   ],
+   "priority": "low",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm | Coherent: 'operating multiple 6-inch GaAs VCSEL manufacturing facilities'",
+    "trade_press | https://www.digitimes.com/news/a20260319PD206/nvidia-optical-communications-cpo-intelliepi.html | IntelliEPI developing 200G VCSEL and quantum-dot laser epiwafers"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "photodetectors",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "InP PIN/APD photodetectors (100G/200G per lane) and Ge-on-Si PDs",
+   "what": "Receiver photodiodes, mostly InGaAs/InP PIN arrays for 200G/lane, plus germanium photodiodes integrated in SiPh PICs.",
+   "content_per_parent": "One per lane: 4-8 per module (estimate)",
+   "constraint": "Shares InP epi and fab capacity with lasers, and 200G PDs need new qualification. Less acute than lasers.",
+   "substitution": "Ge-on-Si PDs inside SiPh receivers.",
+   "known_makers": [
+    "Coherent [src]",
+    "MACOM (MTSI) [src]",
+    "Broadcom [src]",
+    "Lumentum [src]",
+    "Mitsubishi Electric (6503.T), 200G PIN-PD [src]",
+    "GCS Holdings (4991.TWO) [src]",
+    "Hamamatsu Photonics (6965.T) [unverified]"
+   ],
+   "phrases": [
+    "PIN photodiode",
+    "200G photodiode",
+    "photodetector arrays",
+    "avalanche photodiode",
+    "InGaAs photodiode"
+   ],
+   "priority": "medium",
+   "sources": [
+    "industry_report | https://www.trendforce.com/presscenter/news/20251208-12823.html | Coherent, MACOM, Broadcom and Lumentum have all released 200G PDs",
+    "company_release | https://businesswire.com/news/home/20240819633951/en | Mitsubishi Electric to ship samples of 200Gbps PIN-PD for 800G and 1.6T",
+    "trade_press | https://www.digitimes.com/news/a20260319PD206/nvidia-optical-communications-cpo-intelliepi.html | IntelliEPI expects 200G PIN PDs to drive 2026 growth; GCS volume 200G PD for a major customer in Q2 2026"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "siph-pics",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "Silicon photonics PICs and foundry capacity",
+   "what": "SOI-based photonic ICs (MZM or ring modulators, Ge PDs, waveguides, couplers) for DR8 transceivers and CPO engines, made at specialty foundries.",
+   "content_per_parent": "1 PIC per SiPh pluggable; one or more per CPO optical engine (estimate)",
+   "constraint": "Few volume foundries. Tower has $1.3B of 2027 SiPho revenue contracted, $290M of prepayments, and its new 300mm Japan capacity is not ready until Q4 2027. Yole cites SiPh foundry yield and known-good-die testing as bottlenecks.",
+   "substitution": "EML-based designs (also constrained); TFLN or InP PICs for 400G/lane.",
+   "known_makers": [
+    "Tower Semiconductor (TSEM) [src]",
+    "GlobalFoundries (GFS), including AMF Singapore [src]",
+    "TSMC (2330.TW) COUPE [src: TrendForce report title]",
+    "Intel [unverified]",
+    "Designers: Broadcom, Nvidia, Marvell, Coherent, Lumentum, Innolight [unverified]"
+   ],
+   "phrases": [
+    "silicon photonics",
+    "silicon photonics foundry",
+    "photonic integrated circuits",
+    "SiPho",
+    "PH18"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://www.semiconductor-today.com/news_items/2026/may/tower-140526.shtml | Tower: $1.3B of 2027 SiPho contracts; $290M prepayments for capacity reservation",
+    "news | https://www.tomshardware.com/tech-industry/photonics/tower-semiconductor-to-invest-usd4-billion-in-japanese-ops-to-set-up-massive-optical-connectivity-hub-dual-track-expansion-aims-to-increase-output-by-40-times-by-2029 | Tower Japan capacity to ~45,000 300mm wafers/month by 2029, ~40x 2025",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm | GlobalFoundries 20-F: 'AMF is a pioneering silicon photonics foundry based in Singapore'",
+    "industry_report | https://www.yolegroup.com/strategy-insights/opinion-optical-transceivers-at-the-chokepoint-of-ai-growth-and-supply-chain-constraints/ | pressure moves to CW laser availability, SiPh foundry yield, known-good-die testing and packaging"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "optical-dsps",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers"
+   ],
+   "name": "PAM4 optical DSPs (3nm, 200G/lane for 1.6T)",
+   "what": "Mixed-signal DSP that retimes and equalizes PAM4 lanes in each pluggable module.",
+   "content_per_parent": "1 per pluggable module; 0 for LPO",
+   "constraint": "Broadcom/Marvell duopoly, TSMC 3nm capacity and yield, and about 2 years of customer qualification for new entrants. Reported 2026 gap of 3-4M units, widening to >20M in 2027.",
+   "substitution": "LPO/LRO (no DSP or half DSP) and CPO (DSP-less engines next to the switch ASIC).",
+   "known_makers": [
+    "Broadcom (AVGO) Taurus BCM83640 [src]",
+    "Marvell (MRVL) Ara [src]",
+    "Credo (CRDO) [unverified]",
+    "MaxLinear (MXL) [unverified]"
+   ],
+   "phrases": [
+    "PAM4 DSP",
+    "optical DSP",
+    "1.6T DSP",
+    "3nm DSP"
+   ],
+   "priority": "high",
+   "sources": [
+    "web_snippet | https://hao.cnyes.com/post/269604 | Nomura expert call: 1.6T DSP demand >20M vs 16-17M shipped in 2026; 3nm capacity not meaningfully released until 2H27; ~2-year qualification",
+    "news | https://futurumgroup.com/insights/broadcoms-dsp-launch-intensifies-the-ai-optics-race-with-marvell/ | Broadcom 3nm Taurus 1.6T DSP vs Marvell Ara"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "tia-drivers",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "TIAs and laser/modulator drivers",
+   "what": "SiGe/BiCMOS or CMOS analog front-end ICs: transimpedance amplifiers on receive, EML and MZM drivers on transmit.",
+   "content_per_parent": "Roughly 1-2 multi-channel TIAs plus 1-2 drivers per module (estimate)",
+   "constraint": "Moderate. Depends on SiGe BiCMOS foundry capacity (Tower and GF are also filling SiPh), and 200G/lane parts need requalification.",
+   "substitution": "Integration into DSP or CMOS for LPO and CPO.",
+   "known_makers": [
+    "Semtech (SMTC) [unverified]",
+    "MACOM (MTSI) [unverified]",
+    "Marvell (MRVL) [unverified]",
+    "Broadcom [unverified]",
+    "Analog Devices (ADI) [unverified]"
+   ],
+   "phrases": [
+    "transimpedance amplifier",
+    "modulator driver",
+    "laser driver",
+    "TIA"
+   ],
+   "priority": "low",
+   "sources": [
+    "news | https://seekingalpha.com/news/4623386-tower-semiconductor-ramps-up-sipho-capacity-ahead-of-q2-results-wedbush | Wedbush: Tower expects to fully use existing SiPh and SiGe capacity (search summary)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "optical-isolators",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "Free-space optical isolators",
+   "what": "Assembly of a Faraday rotator, polarizers and a magnet that blocks back-reflection into the EML or CW laser. Needed in single-mode EML and SiPh modules and in ELS.",
+   "content_per_parent": "Estimate: 1-2 per single-mode module, or 1 per laser path or array",
+   "constraint": "Isolators are reported as a bottleneck for 800G/1.6T capacity because Faraday rotators are short. Isolator makers prepay to lock rotator capacity for 2026-27, and prices are up about 50%.",
+   "substitution": "Hard: on-chip isolators are not production-ready. Some SiPh designs reduce the count.",
+   "known_makers": [
+    "Coherent (COHR) [src]",
+    "Henan Xinyu Guangke (private, China) [src]",
+    "Fujian Castech (002222.SZ) [src]",
+    "Shin-Etsu Chemical (4063.T) [src, older article]",
+    "Kyocera (6971.T) [unverified]"
+   ],
+   "phrases": [
+    "optical isolators",
+    "isolator cores",
+    "free-space isolator",
+    "光隔离器"
+   ],
+   "priority": "medium",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm | Coherent datacom components include 'isolators, and thermoelectric coolers'",
+    "web_snippet | https://gmt8press.com/content/detail/338780 | isolators are a capacity bottleneck for 800G/1.6T modules because of the global Faraday rotator shortage; Coherent (II-VI) and GRANOPT dominate",
+    "web_snippet | https://finance.ifeng.com/c/8xxi9LgO6d5 | isolator makers prepaying to lock rotator capacity for 2026-2027"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "micro-optics-lenses",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "Micro-optics: silicon lenses, glass-molded aspheric lenses, lens arrays, WLO",
+   "what": "Coupling lenses and lens arrays between laser, PIC and fiber, including silicon micro-lenses and wafer-level optics for CPO connectors.",
+   "content_per_parent": "Estimate: 2-8 lens elements or arrays per module",
+   "constraint": "Chinese press lists silicon lenses among upstream bottlenecks. One analysis says capacity is limited by cleanrooms, imported equipment and optical-grade silicon, with a gap above 40% (source unclear). New suppliers need 3-6 months of qualification to meet consistency specs.",
+   "substitution": "Moderate: glass molded lenses vs silicon lenses vs WLO, but each change needs requalification.",
+   "known_makers": [
+    "Lante Optics (688127.SS) [src]",
+    "Union Optech (300790.SZ), sampling to O-Net [src]",
+    "Himax (HIMX) WLO with FOCI for CPO [src]",
+    "LightPath (LPTH): makes molded glass aspheres but its 10-Q shows no datacom exposure [src]"
+   ],
+   "phrases": [
+    "silicon lens",
+    "micro lens array",
+    "glass molded aspheric lens",
+    "wafer-level optics",
+    "collimating lens"
+   ],
+   "priority": "medium",
+   "sources": [
+    "web_snippet | https://finance.eastmoney.com/a/202605293753181511.html | Securities Times survey: InP substrates, EML, DSP, Faraday rotators and silicon lenses all show capacity bottlenecks",
+    "web_snippet | https://hao.cnyes.com/post/265312 | Union Optech sampling glass-molded aspheric lenses to O-Net for 800G; batch consistency below spec; 3-6 months to qualify; Lante Optics is the incumbent",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm | Himax with FOCI unveiled CPO technology using Himax WLO",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/889971/000143774926036178/lpth20260922_10q.htm | LightPath: 'precision molded glass aspheric optics'; fiber collimators 'now a very small part of our activity'"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "fiber-arrays-fau",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines",
+    "fiber-cabling-connectivity"
+   ],
+   "name": "Fiber array units (FAU), CPO fiber attach and shuffles, MT ferrule assemblies",
+   "what": "Precision V-groove glass fiber arrays and ferrule assemblies that couple fibers to PICs (edge or grating couplers) and route fibers out of CPO switches.",
+   "content_per_parent": "About 1 FAU per SiPh pluggable (estimate); many per CPO switch, one or more per optical engine (estimate)",
+   "constraint": "Sub-micron coupling tolerance, customer-specific qualification, and fast-rising CPO demand. TFC said 1.6T engine output was below plan in April 2026 because of individual material shortages.",
+   "substitution": "Low within a design. Vendors can be second-sourced over months.",
+   "known_makers": [
+    "T&S Communications / TFC (300394.SZ) [src]",
+    "Advanced Fiber Resources (300620.SZ) via Agix [src]",
+    "Hengdong Light (private, China) [src]",
+    "FOCI Fiber Optic Communications (3363.TWO) [src]",
+    "US Conec (private) [src]",
+    "Hakusan (private) [src]",
+    "Senko (private) [src]",
+    "Corning (GLW) [src]"
+   ],
+   "phrases": [
+    "fiber array unit",
+    "FAU",
+    "fiber array",
+    "fiber attach",
+    "MT ferrule"
+   ],
+   "priority": "high",
+   "sources": [
+    "web_snippet | https://finance.eastmoney.com/a/202604223714313864.html | TFC: 1.6T optical engines in mass production but below expected output due to individual material shortages",
+    "web_snippet | https://data.eastmoney.com/report/info/AP202608201828192006.html | TFC CPO FAU and ELS in stable delivery; Thailand passive capacity expanding",
+    "web_snippet | https://wap.stockstar.com/detail/IG2026112500035029 | Advanced Fiber Resources' Agix is a main FAU supplier to Innolight; Hengdong Light gaining FAU share (attribution among search results uncertain)",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm | FOCI described as 'a world leader in silicon photonics connector'"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "thermoelectric-coolers",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "Micro thermoelectric coolers (TEC)",
+   "what": "Bi2Te3 Peltier micro-modules that stabilize EML and CW laser wavelength and power inside modules and ELS.",
+   "content_per_parent": "About 1 per EML-based module; SiPh CW designs vary (estimate)",
+   "constraint": "Moderate. Few volume micro-TEC makers. Ferrotec reports transceiver TEC demand above plan and is adding and automating capacity; a Chinese vendor cites single-point supply risk.",
+   "substitution": "Uncooled lasers in some SiPh designs.",
+   "known_makers": [
+    "Ferrotec (6890.T) [src]",
+    "KELK (Komatsu subsidiary) [src]",
+    "Coherent (COHR) [src]",
+    "Phononic (private) [src]",
+    "Tark Thermal Solutions (private) [src]",
+    "Sheetak (private) [src]",
+    "Guangdong Fuxin Technology (688662.SS) [unverified]"
+   ],
+   "phrases": [
+    "thermoelectric coolers",
+    "thermoelectric modules",
+    "micro TEC",
+    "Peltier modules"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://www.ferrotec.co.jp/optical_transceiver/en/ | Ferrotec: 1.6T rolling out in 2026; enhancing production capacity and automating manufacturing",
+    "news | https://finance.logmi.jp/en/articles/384857 | Ferrotec: thermoelectric module sales for AI optical transceivers driving Electronic Devices growth",
+    "company_site | https://www.hitachi-hightech.com/global/products/advanced/electronics/optical/kelk.html?from=list | KELK TECs for TOSA packages and lasers",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm | Coherent lists thermoelectric coolers among datacom components"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "ocs-mems-mirror-arrays",
+   "level": 2,
+   "parents": [
+    "optical-circuit-switches"
+   ],
+   "name": "OCS MEMS mirror arrays and 2D fiber collimator arrays",
+   "what": "2D arrays of tilting MEMS micromirrors plus matched 2D collimator and lens arrays that steer beams between input and output fibers in MEMS OCS.",
+   "content_per_parent": "2N mirrors per NxN switch (e.g. about 600 for a 300x300); 2 collimator arrays per switch (estimate)",
+   "constraint": "Specialized MEMS fabrication and hermetic packaging, mostly in-house at Lumentum and Google. External suppliers not identified.",
+   "substitution": "Liquid-crystal (Coherent) or piezo (Polatis) switching engines.",
+   "known_makers": [
+    "Lumentum (in-house MEMS) [src]",
+    "Google (in-house) [unverified]",
+    "DiCon Fiberoptics (private) [unverified as MEMS supplier]"
+   ],
+   "phrases": [
+    "MEMS mirror array",
+    "2D MEMS",
+    "fiber collimator array",
+    "micromirror"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://www.lumentum.com/en/blog/mems-mirrors-and-evolution-optical-switching-ai-data-centers | Lumentum OCS uses arrays of tilting mirrors; NxN needs 2N mirrors",
+    "industry_report | https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2026/0705/Documents/05-Session1-Amjad.pdf | presentation lists OCS technologies by vendor: MEMS (Lumentum), piezo (Polatis), robotic, liquid crystal (Coherent)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "tfln-modulators",
+   "level": 2,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines"
+   ],
+   "name": "Thin-film lithium niobate (TFLN) modulators/PICs for 400G per lane",
+   "what": "Electro-optic modulators on LN-on-insulator wafers with ~100+ GHz bandwidth, candidates for 3.2T (8x400G) and coherent DCI.",
+   "content_per_parent": "Estimate: 1 modulator array per 400G/lane module (from 2027+)",
+   "constraint": "Foundry readiness and LNOI wafer supply chain maturity; few volume fabs.",
+   "substitution": "SiPh MZMs at 400G/lane, InP EMLs, or plasmonic and polymer modulators.",
+   "known_makers": [
+    "HyperLight (private) [src]",
+    "Quantum Computing Inc (QUBT), TFLN foundry [src]",
+    "Sumitomo Osaka Cement (5232.T) [unverified]",
+    "Fujitsu Optical Components / 1Finity [unverified]",
+    "Advanced Fiber Resources (300620.SZ) [unverified]"
+   ],
+   "phrases": [
+    "thin-film lithium niobate",
+    "TFLN modulator",
+    "lithium niobate on insulator",
+    "LNOI"
+   ],
+   "priority": "low",
+   "sources": [
+    "company_release | https://www.businesswire.com/news/home/20260317190165/en/HyperLight-Introduces-400G-per-lane-PICs-on-its-TFLN-Chiplet-Platform-for-Next-Generation-AI-Interconnects | HyperLight 400G-per-lane TFLN PICs (Mar 2026), tied to the Broadcom Taurus DSP",
+    "trade_press | https://picmagazine.net/article/124634/Making_terabit_optics_What_400G_per_lane_really_demands_from_the_photonic_engine | TFLN success depends on foundry readiness and supply-chain maturity",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1758009/000162828026072119/qubt-20260930.htm | QCi: NHanced strengthens production infrastructure for TFLN"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "inp-substrates",
+   "level": 3,
+   "parents": [
+    "eml-lasers",
+    "cw-dfb-lasers",
+    "photodetectors",
+    "inp-epiwafers"
+   ],
+   "name": "Indium phosphide (InP) substrates, 2- to 6-inch",
+   "what": "VGF- or VB-grown single-crystal InP wafers (n-type and semi-insulating), epi-ready polished, the base for all InP lasers and PDs.",
+   "content_per_parent": "Estimate: a 3-inch wafer yields thousands of laser dies before yield. Coherent says 6-inch gives more than 4x the devices of 3-inch at less than half the cost.",
+   "constraint": "Three makers hold about 80-90% of supply (Sumitomo, AXT, JX). China has required export permits since Feb 2025, and AXT calls permits its biggest challenge. Lead times are 24-40 weeks and 6-inch prices are up sharply. New crystal-growth capacity takes 18 months to several years: JX's new capacity arrives after 2028, and Yunnan Xinyao's project reaches full output in 2H27.",
+   "substitution": "None for InP lasers. Heterogeneous InP-on-Si and 6-inch migration reduce substrate area per device.",
+   "known_makers": [
+    "Sumitomo Electric (5802.T) [src]",
+    "JX Advanced Metals (5016.T) [src]",
+    "AXT / Beijing Tongmei (AXTI) [src]",
+    "Freiberger Compound Materials (private) [src]",
+    "Yunnan Germanium / Yunnan Xinyao (002428.SZ) [src]",
+    "Wuhan Tianyuan / Zhongxun Semiconductor (entering, no revenue as of 1H26) [src]"
+   ],
+   "phrases": [
+    "indium phosphide substrates",
+    "InP substrates",
+    "InP wafers",
+    "semi-insulating InP",
+    "磷化铟衬底"
+   ],
+   "priority": "high",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | AXT 10-Q: 'On February 4, 2025, China added indium phosphide substrates to its export control list... InP export permits represent the most significant challenge we currently face'; 2026 capacity-reservation agreements commit AXT to reserve and deliver specified InP capacity",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/0001051627/000143774926024883/ex_993544.htm | AXT-Lumentum agreement: minimum annual InP commitment through Dec 31, 2031; two $43.5M deposits applied as shipment credits",
+    "news | https://www.miningweekly.com/article/chinas-control-over-indium-phosphide-exports-threatens-ai-data-centre-rollout-2026-06-11 | Reuters: AXT and Sumitomo ~80% of InP substrate production, JX ~10%; Sumitomo saw no production impact from Chinese controls",
+    "trade_press | https://www.trendforce.com/news/2026/06/16/news-jx-advanced-metals-to-invest-jpy-120b-through-fy2030-expand-inp-capacity-up-to-10x-as-cpo-demand-accelerates/ | JX to invest up to JPY120B through FY2030; capacity 7-10x FY2025",
+    "trade_press | https://technews.tw/2026/07/03/sumitomo-electric-industries-raised-inp-capex/ | Sumitomo Electric ~JPY18B to raise InP capacity to 3.1x FY2024 by FY2028 at Itami (Nikkei-based)",
+    "web_snippet | https://finance.eastmoney.com/a/202611033920430091.html | Yunnan Xinyao (Yunnan Germanium) LTA with AOI: 180k 4-inch InP wafers/yr 2027-2031 (900k total); 2027 contract $194.4M; cancellable if export permits are not obtained",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm | Coherent sources 'InP substrates' from third parties and is expanding InP capacity in Sherman TX 'to address... industry-wide shortage'",
+    "trade_press | https://uanalyze.com.tw/articles/1425361511 | Freiberger made a ~6-inch InP crystal under an EU project; 4-inch is the commercial product; no mass-production date",
+    "trade_press | https://xenospectrum.com/en/inp-wafer-sumitomo-chemical-tianyuan/ | Wuhan Tianyuan took 60% of Zhongxun Semiconductor (InP substrates); no commercial revenue as of 1H26"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "inp-epiwafers",
+   "level": 3,
+   "parents": [
+    "eml-lasers",
+    "cw-dfb-lasers",
+    "photodetectors"
+   ],
+   "name": "InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures)",
+   "what": "Multi-quantum-well laser, EAM and PD epi stacks grown on InP substrates, either in-house by laser makers or by merchant epi houses.",
+   "content_per_parent": "1 epi wafer per device wafer; EMLs need extra butt-joint and regrowth steps",
+   "constraint": "MOCVD tool backlogs, substrate allocation, and long qualification (over 2 years for InP foundry capacity, per a sponsored DCF article). IntelliEPI says substrate shortages cut its InP epi output in 2H25.",
+   "substitution": "In-house epi at large laser makers; merchant epi is hard to switch once qualified.",
+   "known_makers": [
+    "IQE (IQE.L) [src]",
+    "LandMark Optoelectronics (3081.TWO) [src]",
+    "IntelliEPI (4971.TWO) [src]",
+    "Sumitomo Chemical (4005.T) [src]",
+    "Visual Photonics Epitaxy (2455.TW) [unverified]"
+   ],
+   "phrases": [
+    "InP epitaxial wafers",
+    "InP epiwafers",
+    "epitaxial wafers for lasers",
+    "MOCVD epitaxy",
+    "InP epi"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://optics.org/news/tower-and-iqe-team-up-for-silicon-photonics-ramp | IQE multi-year InP epiwafer supply agreement with Tower for SiPh; photonics revenue £57.1M in FY2025",
+    "trade_press | https://compoundsemiconductor.net/article/124088/IQE_announces_%C2%A381m_investment_led_by_Macom | ~£81M investment led by MACOM ended IQE's sale review (Apr 2026)",
+    "trade_press | https://www.digitimes.com/news/a20260319PD206/nvidia-optical-communications-cpo-intelliepi.html | IntelliEPI InP epi sales +97.23% in 2025; Chinese export controls cut InP epi output in 2H25",
+    "trade_press | https://www.digitimes.com/news/a20260422PD243.html | Digitimes: LandMark 1Q26 profit up ~650%; deal for 5-year InP substrate supply (URL attribution from search listing; verify)",
+    "trade_press | https://semiconductor-today.com/news_items/2026/aug/sumitomochemical-310826.shtml | Sumitomo Chemical began mass production and sales of 4-inch InP epiwafers at Ibaraki (Aug 31, 2026)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "indium-and-inp-polycrystal",
+   "level": 3,
+   "parents": [
+    "inp-substrates",
+    "mocvd-precursors"
+   ],
+   "name": "High-purity indium (6N-7N) and InP polycrystalline feedstock",
+   "what": "Refined indium purified to 6N+ and synthesized with red phosphorus into InP polycrystal charge for single-crystal growth. Also feedstock for TMIn.",
+   "content_per_parent": "Estimate: about 10 g of indium in a polished 3-inch, 600-um InP wafer (InP is ~79% In by mass), several times that before growth and slicing losses",
+   "constraint": "Indium is a by-product of zinc refining and cannot be scaled on its own. China makes about 70% of world output, and customs scrutiny of indium exports tightened in June 2026. 6N indium rose from ~$388/kg (Dec 2025) to ~$600/kg (Feb 2026).",
+   "substitution": "Recycling of InP scrap and ITO; no substitute element.",
+   "known_makers": [
+    "Indium Corporation (private) [src]",
+    "AXT raw-material subsidiaries (InP starting material) [src]",
+    "Feinan Resources (4N7 refined indium) [src]",
+    "Korea Zinc (010130.KS) [unverified]",
+    "Dowa (5714.T) [unverified]",
+    "Umicore (UMI.BR) [unverified]",
+    "Nyrstar [unverified]",
+    "Shaanxi Yinjie (private, InP polycrystal) [unverified]"
+   ],
+   "phrases": [
+    "high purity indium",
+    "6N indium",
+    "indium phosphide polycrystalline",
+    "indium ingots",
+    "高纯铟"
+   ],
+   "priority": "high",
+   "sources": [
+    "news | https://www.business-standard.com/world-news/china-tightens-indium-metal-s-export-scrutiny-as-ai-demand-increases-126061901430_1.html | June 2026: China tightens indium export scrutiny; indium metal not on the list, InP controlled since Feb 2025",
+    "web_snippet | https://metal.com/price/Minor-Metals/Indium-Germanium-Gallium | China 6N indium ~$599.96/kg on Feb 11, 2026 vs ~$388.38/kg Dec 18, 2025",
+    "company_site | https://www.indium.com/products/high-purity-indium/ | Indium Corporation sells high-purity indium in 6N and 6N5 grades",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | AXT raw-material companies produce 'raw gallium (4N Ga), high purity gallium (6N and 7N Ga), starting material for InP, arsenic, germanium, germanium dioxide, pBN crucibles, quartz tubing and boron oxide'"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "gaas-substrates",
+   "level": 3,
+   "parents": [
+    "vcsels"
+   ],
+   "name": "GaAs substrates (6-inch, for VCSELs)",
+   "what": "VGF-grown semi-insulating and n-type GaAs wafers for VCSEL epi.",
+   "content_per_parent": "Unknown; a 6-inch wafer carries tens of thousands of VCSEL dies (estimate)",
+   "constraint": "Moderate. GaAs from China also needs export permits (AXT's three product families). Non-China supply is broader.",
+   "substitution": "Low for VCSELs; SiPh or EML displace multimode links.",
+   "known_makers": [
+    "Freiberger Compound Materials (private) [unverified]",
+    "Sumitomo Electric (5802.T) [unverified]",
+    "AXT (AXTI) [src]"
+   ],
+   "phrases": [
+    "gallium arsenide substrates",
+    "GaAs wafers",
+    "semi-insulating GaAs",
+    "VGF GaAs"
+   ],
+   "priority": "low",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | the three wafer families made by Tongmei all require Ministry of Commerce permits before export"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "high-purity-gallium",
+   "level": 3,
+   "parents": [
+    "gaas-substrates",
+    "mocvd-precursors"
+   ],
+   "name": "High-purity gallium (6N-7N)",
+   "what": "Refined gallium for GaAs crystal growth and for TMGa/TEGa precursors used in InGaAs(P) and InGaAlAs layers.",
+   "content_per_parent": "Unknown per wafer",
+   "constraint": "China makes about 99% of refined gallium. The ban on exports to the US is suspended only to Jan 27, 2027, and licensing still applies. Western refinery projects start 2027-28.",
+   "substitution": "Recycling. No substitute element in III-V epi.",
+   "known_makers": [
+    "AXT subsidiary (6N/7N Ga) [src]",
+    "DOWA (5714.T) [src, aggregator]",
+    "5N Plus (VNP.TO) [src, aggregator]",
+    "Indium Corporation (private) [src, aggregator]",
+    "Nichia (private) [src, aggregator]",
+    "Metlen (MTLN), planned Greek plant [src]",
+    "Rio Tinto / Indium Corp pilot in Quebec (2027) [src]"
+   ],
+   "phrases": [
+    "high purity gallium",
+    "7N gallium",
+    "gallium metal",
+    "refined gallium"
+   ],
+   "priority": "medium",
+   "sources": [
+    "news | https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027 | China extends suspension of the Ga/Ge/Sb ban for the US to Jan 27, 2027; licensing remains; China ~99% of refined gallium (IEA)",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | AXT consolidated subsidiaries sell 'high purity gallium (7N Ga)'",
+    "news | https://www.kitco.com/news/off-the-wire/2026-09-18/niche-metals-test-wests-resilience-chinese-export-curbs | Western niche-metal projects (Metlen, Rio Tinto/Indium Corp) remain early-stage (search summary)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "mocvd-precursors",
+   "level": 3,
+   "parents": [
+    "inp-epiwafers"
+   ],
+   "name": "Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn)",
+   "what": "Ultra-high-purity organometallics for MOCVD growth of InP-based laser and PD structures. Solid TMIn is the key indium source.",
+   "content_per_parent": "Unknown grams per epi run",
+   "constraint": "Few qualified electronic-grade makers, and requalification is slow for laser epi. Indium cost passes through: JX raised TMIn/TEIn prices in June 2026. Nata's high-purity TMIn capacity is reportedly ~2 t/yr out of 5 t total.",
+   "substitution": "Low once qualified.",
+   "known_makers": [
+    "Nouryon (private) TMIn SSG [src]",
+    "Jiangsu Nata Opto-electronic (300346.SZ) [src]",
+    "JX Advanced Metals (5016.T) [src]",
+    "Merck / EMD Electronics [unverified]",
+    "Dockweiler Chemicals (private) [unverified]",
+    "UP Chemical (Yoke Technology) [unverified]"
+   ],
+   "phrases": [
+    "trimethylindium",
+    "TMIn",
+    "MOCVD precursors",
+    "metalorganic precursors",
+    "MO source"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://nouryon.com/ja-jp/product/tmin-ssg-trimethylindium-cas-3385-78-2 | Nouryon TMIn SSG: solid indium precursor for compound semiconductors",
+    "trade_press | https://xenospectrum.com/en/inp-shortage-ai-optical-supply/ | June 2026: JX raised prices on materials including trimethylindium and triethylindium",
+    "web_snippet | https://caifuhao.eastmoney.com/news/20260623230148911234920 | Nata: TMIn capacity 5 t/yr, high-purity grade ~2 t/yr (board-secretary reply; attribution among search results uncertain)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "hydride-gases",
+   "level": 3,
+   "parents": [
+    "inp-epiwafers"
+   ],
+   "name": "MOCVD-grade phosphine and arsine",
+   "what": "7N PH3 and AsH3 group-V sources for InP and InGaAsP epitaxy, including safe-delivery cylinders.",
+   "content_per_parent": "Unknown per run",
+   "constraint": "Low to moderate. Several qualified industrial-gas makers; purity drives InP mobility and laser yield.",
+   "substitution": "TBP and TBAs liquid precursors (niche).",
+   "known_makers": [
+    "Merck / EMD Electronics [src]",
+    "Matheson (Nippon Sanso) [src]",
+    "Jiangsu Nata (300346.SZ), ~140 t phosphine [src]",
+    "Linde [unverified]",
+    "Air Liquide [unverified]",
+    "Nippon Chemical Industrial (4092.T) [unverified]",
+    "Entegris (ENTG) [unverified]"
+   ],
+   "phrases": [
+    "phosphine MOCVD",
+    "high purity phosphine",
+    "electronic grade arsine",
+    "PH3"
+   ],
+   "priority": "low",
+   "sources": [
+    "company_site | https://www.emdgroup.com/en/expertise/semiconductors/offering/phosphine-mocvd.html | EMD MOCVD phosphine 99.9998%",
+    "trade_press | https://compoundsemiconductor.net/article/81557/Matheson_Unveils_High-Mobility__Phosphine | Matheson Ultima PH3 gives >30% higher InP mobility (vendor claim)",
+    "industry_report | https://www.marketresearchforecast.com/reports/high-purity-phosphine-367058 | Jiangsu Nata high-purity phosphine capacity 140 t (attribution among market-report results uncertain)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "pbn-crucibles",
+   "level": 3,
+   "parents": [
+    "inp-substrates",
+    "gaas-substrates"
+   ],
+   "name": "Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant",
+   "what": "CVD-deposited pBN crucibles that hold InP or GaAs melts in VGF/VB/LEC growth, plus pBN parts for MOCVD and MBE. Boron oxide (B2O3) is the liquid encapsulant.",
+   "content_per_parent": "1 crucible per growth run; crucible life is limited, and patent literature cites about 10-15 uses before delamination",
+   "constraint": "A consumable that scales directly with InP and GaAs ingot runs. Few high-purity CVD pBN makers, and AXT supplies its own growth plus the open market from a Chinese subsidiary (so export risk applies).",
+   "substitution": "Quartz or graphite only for some processes; pBN is standard for VGF InP.",
+   "known_makers": [
+    "AXT consolidated subsidiary (China) [src]",
+    "Shin-Etsu Chemical / Shin-Etsu MicroSi (4063.T) [src]",
+    "Xiamen Innovacera (private) [src]",
+    "CG Material (private) [src]",
+    "Momentive Technologies (private) [unverified]",
+    "Denka (4061.T) [unverified]"
+   ],
+   "phrases": [
+    "pyrolytic boron nitride crucibles",
+    "pBN crucibles",
+    "PBN VGF crucible",
+    "boron oxide encapsulant",
+    "pBN insulating parts"
+   ],
+   "priority": "medium",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | 'One of these consolidated companies produces pyrolytic boron nitride (pBN) crucibles used in the high temperature... growth process of single crystal ingots... We use these pBN crucibles in our own ingot growth processes and they are also sold in the open market'",
+    "company_site | https://www.microsi.com/?p=178 | Shin-Etsu MicroSi PBN crucibles, boats and parts by high-temperature CVD (undated)",
+    "company_site | https://cgmaterial.com/products/pyrolytic-boron-nitride-crucible-pbn-crucible-vgf-type | PBN VGF crucibles for GaAs, InP and GaP, >=99.99% purity",
+    "web_snippet | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5762865 | PBN crucible patents describe limited life from layer peeling; one cites 10-15 uses (which patent is uncertain)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "photonics-soi-wafers",
+   "level": 3,
+   "parents": [
+    "siph-pics"
+   ],
+   "name": "Photonics-SOI wafers (200/300mm)",
+   "what": "Silicon-on-insulator wafers with buried-oxide and top-Si thickness tuned for waveguides, the starting substrate for SiPh PICs.",
+   "content_per_parent": "A small fraction of a 300mm wafer per PIC (hundreds of PICs per wafer, estimate)",
+   "constraint": "Soitec holds about 95% share (UBS). Customers sign multi-year capacity reservations with deposits. Only France and Singapore are qualified; no new plant is needed until ~2029.",
+   "substitution": "Bulk-Si SiPh processes and SiN platforms for some functions; other SOI makers would need long requalification.",
+   "known_makers": [
+    "Soitec (SOI.PA) [src]",
+    "Shin-Etsu Handotai (4063.T) [unverified]",
+    "GlobalWafers (6488.TWO) [unverified]",
+    "Okmetic (private) [unverified]"
+   ],
+   "phrases": [
+    "photonics-SOI",
+    "silicon-on-insulator wafers",
+    "SOI wafers for silicon photonics",
+    "Smart Cut"
+   ],
+   "priority": "high",
+   "sources": [
+    "company_release | https://www.nasdaq.com/press-release/soitec-trading-update-2026-09-02 | FY27 photonics-SOI revenue 2.5-3x FY26 (just over $100M)",
+    "news | https://www.thestar.com.my/tech/tech-news/2026/08/31/soitec-locks-customers-into-multi-year-deals-as-ai-wafer-demand-surges | multi-year capacity reservations with deposits; UBS estimates ~95% share; Singapore qualified; no new plant until ~2029",
+    "trade_press | https://finance.technews.tw/2026/11/20/soitec-reports-second-quarter-revenue-and-halfyear-results-of-fiscal-year-2027/ | FY27 photonics-SOI expected >$300M (unverified against Soitec release)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "faraday-rotator-garnet",
+   "level": 3,
+   "parents": [
+    "optical-isolators"
+   ],
+   "name": "Faraday rotator crystals (Bi-substituted rare-earth iron garnet LPE films on SGGG substrates)",
+   "what": "Magneto-optic garnet films grown by liquid-phase epitaxy on (GdCa)3(GaMgZr)5O12 substrates. The core of every free-space optical isolator.",
+   "content_per_parent": "1 rotator chip per isolator",
+   "constraint": "Concentrated: Coherent and Granopt dominate, and Coherent reportedly stopped direct external sales in 2025. Rare earths for SGGG come almost entirely from China, which caused Granopt production cuts from Jan 2026. A furnace restart takes about 6 months. Rotator prices are up about 50%. New capacity arrives in 2H FY2026-27 (Oxide) and by FY2027 (Granopt 3x).",
+   "substitution": "Very low in the near term.",
+   "known_makers": [
+    "Granopt (Sumitomo Metal Mining 51% / Mitsubishi Gas Chemical 49%) [src]",
+    "Coherent (COHR), largely captive [src]",
+    "Oxide Corporation (6521.T) [src]",
+    "Fujian Castech (002222.SZ) [src]",
+    "Senyi Quantum (private, Xiamen) [src]",
+    "Shin-Etsu Chemical (4063.T) [src, older]"
+   ],
+   "phrases": [
+    "Faraday rotator",
+    "magneto-optical garnet",
+    "bismuth-substituted iron garnet",
+    "法拉第旋光片",
+    "ファラデー回転子"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://www.logi-today.com/990053 | Oxide Corp: JPY1.455B capex to expand Faraday rotator capacity at its No.6 plant (Hokuto, Yamanashi); start in 2H of FY ending Feb 2027. A further JPY0.841B was added in Oct 2026 (https://www.logi-today.com/1011115)",
+    "trade_press | https://monoist.itmedia.co.jp/mn/spv/2606/23/news033.html | Granopt (SMM 51%/MGC 49%) to triple Faraday rotator output by end FY2027 vs FY2025",
+    "web_snippet | https://news.metal.com/index2.php/newscontent/103822334-GRANOPT-to-Cut-Faraday-Rotator-Production-Due-to-Rare-Earth-Supply-Delays-from-China | Granopt cutting production from Jan 2026; substrate supplier SMM Precision relies on Chinese rare earths awaiting MOFCOM approvals",
+    "web_snippet | https://finance.eastmoney.com/a/202603273687008773.html | Chinese reports: Coherent and Granopt monopolize rotators; Coherent stopped direct sales in 2025; restart cycle ~6 months; Castech rotators ~1% of revenue; Senyi Quantum expanding and is the top supplier to Henan Xinyu (attribution split with https://finance.ifeng.com/c/8xxi9LgO6d5)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "optical-fiber-preform",
+   "level": 3,
+   "parents": [
+    "fiber-cabling-connectivity",
+    "fiber-arrays-fau"
+   ],
+   "name": "Optical fiber and fiber preform (incl. bend-insensitive single-mode)",
+   "what": "Glass preforms (MCVD/OVD/VAD) drawn into single-mode, bend-insensitive and multimode fiber for data center cabling, FAUs and patch cords.",
+   "content_per_parent": "Unknown per GPU; the 2026 shortfall is 180M fiber-km",
+   "constraint": "Utilization 92%, inventory down to 1 month, preform expansion takes 18-24 months, and the shortage lasts through 2028.",
+   "substitution": "None for fiber. Multicore fiber raises density per strand.",
+   "known_makers": [
+    "Corning (GLW) [unverified]",
+    "Fujikura (5803.T) [unverified]",
+    "Sumitomo Electric (5802.T) [unverified]",
+    "Furukawa Electric / OFS (5801.T) [unverified]",
+    "YOFC (6869.HK) [unverified]",
+    "Hengtong Optic-Electric (600487.SS) [unverified]",
+    "Prysmian (PRY.MI) [unverified]",
+    "Shin-Etsu Chemical (preform) [unverified]"
+   ],
+   "phrases": [
+    "optical fiber preform",
+    "bend-insensitive fiber",
+    "single-mode optical fiber",
+    "fiber drawing",
+    "光ファイバ母材"
+   ],
+   "priority": "high",
+   "sources": [
+    "industry_report | https://www.trendforce.com/presscenter/news/20261019-13275.html | finished fiber prices up 2.8x to >5x vs 2025; operators securing LTAs",
+    "trade_press | https://atmarkit.itmedia.co.jp/ait/articles/2610/22/news030.html | preform capacity expansion usually takes 18-24 months; shortage to at least 2028",
+    "industry_report | https://iconnect007.com/article/152032/optical-fiber-prices-surge-amid-data-centerdriven-shortages-through-2028/152029/ein | 2026 shortfall 180M fiber-km; utilization 92%; inventory down from 4 months to 1"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "germanium-tetrachloride",
+   "level": 3,
+   "parents": [
+    "optical-fiber-preform"
+   ],
+   "name": "Germanium tetrachloride (GeCl4), fiber-optic grade",
+   "what": "Core-dopant precursor used in MCVD/OVD/VAD preform deposition to raise the core's refractive index.",
+   "content_per_parent": "Unknown per km. Fiber preform making consumes about 30-35% of global germanium.",
+   "constraint": "China controls about 60-68% of germanium supply and requires licenses; Chinese exports were reportedly near zero in April 2026. Ge prices outside China are $2,500-6,500/kg. Tetrachloride-specific trade data is thin.",
+   "substitution": "Pure-silica-core fiber (fluorine-doped cladding) for some types; recycling.",
+   "known_makers": [
+    "Umicore (UMI.BR) [unverified]",
+    "Yunnan Germanium (002428.SZ) [unverified]",
+    "AXT subsidiaries (germanium, germanium dioxide) [src]",
+    "Teck Resources (germanium) [unverified]",
+    "5N Plus (VNP.TO) [unverified]"
+   ],
+   "phrases": [
+    "germanium tetrachloride",
+    "GeCl4",
+    "fiber optic grade germanium",
+    "germanium dioxide"
+   ],
+   "priority": "medium",
+   "sources": [
+    "industry_report | https://fiberbroadband.org/resources/fiber-network-materials-outlook/ | fiber preform manufacturing consumes ~35% of global germanium; China controls ~60-68%; prices $2,500-6,500/kg",
+    "trade_press | https://www.metaltechnews.com/story/2026/08/25/critical-minerals-alliances-2026/allies-race-to-rebuild-germanium-supply/2903.html | April 2026 Chinese germanium exports effectively zero (Tradium); tetrachloride not separately tracked",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | AXT raw-material companies produce germanium and germanium dioxide"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "mocvd-reactors",
+   "level": 4,
+   "parents": [
+    "inp-epiwafers"
+   ],
+   "name": "MOCVD reactors for InP/GaAs photonics (As/P-capable)",
+   "what": "Planetary or close-coupled-showerhead (Aixtron G10-AsP) and TurboDisc (Veeco Lumina) reactors that grow laser and PD epi, including regrowth.",
+   "content_per_parent": "Unknown wafers per tool per month",
+   "constraint": "Essentially two Western vendors. Aixtron's equipment backlog is EUR549M with visibility into 2027, and Veeco took >$250M of InP-laser orders in one release. Tool install plus process qualification takes many months.",
+   "substitution": "MBE for some structures; low otherwise.",
+   "known_makers": [
+    "Aixtron (AIXA.DE) [src]",
+    "Veeco Instruments (VECO), pending merger with Axcelis [src]",
+    "AMEC (688012.SS) [unverified]",
+    "Taiyo Nippon Sanso (4091.T) [unverified]"
+   ],
+   "phrases": [
+    "MOCVD systems",
+    "G10-AsP",
+    "Lumina MOCVD",
+    "metal organic chemical vapor deposition"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml | Aixtron Q3 2026 orders EUR274.9M (+122%), ~68% optoelectronics; backlog EUR549.4M",
+    "company_release | https://www.barchart.com/story/news/509982/veeco-books-multi-system-lumina-and-spector-orders-for-manufacturing-indium-phosphide-inp-based-optical-components | Mar 2, 2026: a global optical laser maker ordered multiple Lumina MOCVD and Spector IBD systems for InP laser production",
+    "trade_press | https://semiconductor-today.com/news_items/2026/may/veeco-060526.shtml | Veeco >$250M of equipment orders for InP laser manufacturing (Spector, Lumina, WaferEtch)",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm | Veeco 10-Q: benefiting from AI demand via 'Indium Phosphide (InP) lasers'; 'Pending Merger with Axcelis Technologies'"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "vgf-crystal-growth-furnaces",
+   "level": 4,
+   "parents": [
+    "inp-substrates",
+    "gaas-substrates"
+   ],
+   "name": "VGF/VB crystal growth furnaces for InP and GaAs",
+   "what": "High-pressure (up to ~40 bar for InP) vertical gradient freeze furnaces with multi-zone heaters for 4-6 inch III-V single crystals.",
+   "content_per_parent": "Unknown ingots per furnace-year. One Chinese project plans 300 InP growth furnaces for 250k wafers/yr (company unnamed).",
+   "constraint": "Specialized and often built in-house (AXT, Sumitomo). 6-inch InP growth recipes take years to qualify. Few merchant vendors.",
+   "substitution": "LEC or VB methods (also specialized).",
+   "known_makers": [
+    "PVA TePla (TPE.DE) Kronos VGF [src]",
+    "Kobelco (vertical Bridgman) [src]",
+    "In-house builds at AXT and Sumitomo Electric [unverified]"
+   ],
+   "phrases": [
+    "vertical gradient freeze",
+    "VGF furnace",
+    "crystal growing systems",
+    "InP crystal growth",
+    "磷化铟长晶炉"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://www.pvatepla.com/products-technologies/crystal-growth/vertical-gradient-freeze/ | PVA TePla Kronos VGF for InP single crystals; crucible 4-6 inch; up to 40 bar",
+    "trade_press | https://siliconsemiconductor.net/article/66800/Freiberger_installs_VGF_for_InP | Freiberger installed the first commercial production VGF system (PVA) for InP",
+    "web_snippet | https://www.huxiu.com/article/4883468.html | a Chinese InP substrate project plans 300 new InP crystal growers for 250k wafers/yr, phase 1 in Q4 2026 (company not identified)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "grating-lithography",
+   "level": 4,
+   "parents": [
+    "eml-lasers",
+    "cw-dfb-lasers"
+   ],
+   "name": "DFB grating lithography: e-beam lithography and displacement Talbot lithography",
+   "what": "Tools that write the sub-micron Bragg gratings (with phase shifts) that set DFB/EML wavelength. E-beam direct write is the standard; DTL (Eulitha) is a high-throughput DUV alternative.",
+   "content_per_parent": "Every DFB/EML wafer needs one grating write step (estimate)",
+   "constraint": "E-beam throughput is low: one customer said the alternative was buying 'tens of e-beam tools'. Eulitha's backlog fills its capacity until mid-2028, with new capacity from Q1 2027. Vendors are few and mostly private.",
+   "substitution": "Holographic or interference lithography (lower flexibility) and nanoimprint (unverified for volume).",
+   "known_makers": [
+    "Eulitha (private, Switzerland) [src]",
+    "JEOL (6951.T) [src]",
+    "Raith (private) [unverified]",
+    "Elionix (private) [unverified]",
+    "Vistec Electron Beam (private) [unverified]"
+   ],
+   "phrases": [
+    "electron beam lithography",
+    "e-beam lithography system",
+    "displacement Talbot lithography",
+    "DFB grating",
+    "電子ビーム描画装置"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://semiconductor-today.com/news_items/2026/nov/eulitha-041126.shtml | Eulitha delivered multiple automated DTL tools to foundries making InP DFB lasers; customer: the alternative was to purchase tens of e-beam tools",
+    "trade_press | https://compoundsemiconductor.net/article/125794/Eulitha_ramps_tool_deliveries_for_InP_lasers | order backlog fills Eulitha capacity until mid-2028; new capacity Q1 2027",
+    "industry_report | https://www.seaj.or.jp/file/191_semikonfuture.pdf | JEOL listed as an electron-beam lithography system maker (SEAJ SEMICON Japan 2025)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "inp-etch-tools",
+   "level": 4,
+   "parents": [
+    "eml-lasers",
+    "cw-dfb-lasers",
+    "photodetectors"
+   ],
+   "name": "InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch)",
+   "what": "Chlorine/methane-hydrogen ICP etchers and wet benches for ridge waveguides, mesas, gratings and EAM isolation on InP.",
+   "content_per_parent": "Multiple etch steps per laser wafer",
+   "constraint": "Moderate. Specialty vendors; Samco reports record orders and a backlog more than doubled, driven by data-center optical devices.",
+   "substitution": "Between qualified vendors, with requalification.",
+   "known_makers": [
+    "Samco (6387.T) [src]",
+    "Oxford Instruments (OXIG.L) [src]",
+    "Veeco WaferEtch (wet) [src]",
+    "SPTS (KLA) [unverified]",
+    "Plasma-Therm (private) [unverified]"
+   ],
+   "phrases": [
+    "ICP etching",
+    "InP etch",
+    "plasma etch systems for compound semiconductors",
+    "reactive ion etching"
+   ],
+   "priority": "medium",
+   "sources": [
+    "news | https://toyokeizai.net/articles/-/949912 | Samco: capturing optical-device demand for data-center communications; results well above prior assumptions; record orders and backlog more than doubled (per search summary)",
+    "company_site | https://www.oxinst.com/learning/view/article/front-end-plasma-solutions-for-inp-based-lasers-and-photodiodes | Oxford Instruments front-end plasma solutions for InP lasers and photodiodes",
+    "trade_press | https://semiconductor-today.com/news_items/2026/may/veeco-060526.shtml | Veeco orders include WaferEtch systems for InP laser manufacturing"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "facet-coating",
+   "level": 4,
+   "parents": [
+    "eml-lasers",
+    "cw-dfb-lasers"
+   ],
+   "name": "Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving",
+   "what": "After cleaving into bars, laser facets are passivated and coated with AR/HR dielectric stacks. This sets output power and reliability, and is critical for high-power CW.",
+   "content_per_parent": "Every laser bar or die is coated",
+   "constraint": "Specialized tools (Veeco Spector IBD is named tool of record) and bar-handling throughput. The labor-intensive die-cutting step is a known CW bottleneck.",
+   "substitution": "Moderate. ECR sputtering or IAD e-beam, with requalification.",
+   "known_makers": [
+    "Veeco Instruments (VECO) Spector IBD [src]",
+    "Oxford Instruments [unverified]",
+    "Optorun (6235.T) [unverified]",
+    "Shincron (private) [unverified]"
+   ],
+   "phrases": [
+    "ion beam deposition",
+    "facet coating",
+    "laser facet passivation",
+    "ECR sputtering",
+    "laser bar cleaving"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_release | https://www.barchart.com/story/news/509982/veeco-books-multi-system-lumina-and-spector-orders-for-manufacturing-indium-phosphide-inp-based-optical-components | Spector systems deposit optical coatings on laser diode facets",
+    "trade_press | https://iconnect007.com/article/147995/ai-boom-sparks-laser-crunch-as-nvidia-tightens-grip-on-supply-chain/147992/design | TrendForce: strict reliability standards require labor-intensive die-cutting and aging tests, often outsourced"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "laser-burn-in-test",
+   "level": 4,
+   "parents": [
+    "eml-lasers",
+    "cw-dfb-lasers",
+    "siph-pics"
+   ],
+   "name": "Laser burn-in, reliability and wafer-level burn-in systems",
+   "what": "Chip-on-carrier and bar burn-in racks, LIV characterization, and wafer-level burn-in for SiPh wafers with integrated lasers.",
+   "content_per_parent": "All laser dies go through burn-in (hours to days); SiPh wafers increasingly get wafer-level burn-in",
+   "constraint": "Burn-in time limits throughput. TrendForce flags aging tests as a CW bottleneck. Aehr's lead SiPh customer keeps placing follow-on orders, and OpenLight placed its first production order in Dec 2026.",
+   "substitution": "More racks (capital) or wafer-level burn-in instead of die-level.",
+   "known_makers": [
+    "Chroma ATE (2360.TW) [src]",
+    "Aehr Test Systems (AEHR) FOX-XP [src]",
+    "Yelo (private, UK) [src]",
+    "MKS / Newport (MKSI) [src]"
+   ],
+   "phrases": [
+    "laser diode burn-in",
+    "wafer level burn-in",
+    "burn-in and reliability test system",
+    "laser diode characterization"
+   ],
+   "priority": "high",
+   "sources": [
+    "company_site | https://chromaus.com/product/58605/58605-EN.pdf | Chroma 58605: modular laser diode burn-in and lifetime test, up to 768 SMU channels",
+    "trade_press | https://semiconductor-today.com/news_items/2026/dec/aehr-openlight-011226.shtml | Aehr receives first FOX-XP production wafer-level burn-in order from OpenLight for SiPh with integrated lasers",
+    "trade_press | https://semiconductor-today.com/news_items/2026/aug/aehr-040826.shtml | follow-on production order from lead SiPh customer; shipment 1H 2027",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm | Aehr 10-Q: demand influenced by 'generative AI, silicon photonics and power semiconductors'",
+    "trade_press | https://www.digitimes.com/news/a20260504PD202.html | Chroma Semiconductor/Photonics Test Solutions ~37% of Q1 2026 sales (search summary)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "die-bonders-active-alignment",
+   "level": 4,
+   "parents": [
+    "pluggable-transceivers",
+    "cpo-optical-engines",
+    "fiber-arrays-fau"
+   ],
+   "name": "Precision die bonders and active-alignment / fiber-coupling equipment",
+   "what": "Sub-micron die attach (lasers, PDs, lenses) and multi-axis active alignment of lenses and FAUs to PICs; CPO coupling cells.",
+   "content_per_parent": "Several bonding steps per module; more than 100 active-alignment steps per CPO module",
+   "constraint": "CPO tool suppliers are adding shifts, and component delivery times are 3-4 months. TrendForce says the bottleneck is shifting from alignment accuracy to test speed. Few qualified high-volume vendors.",
+   "substitution": "Passive alignment and self-aligned connectors (long term).",
+   "known_makers": [
+    "MRSI Systems / Mycronic (MYCR.ST) [src]",
+    "ficonTEC, owned by RoboTechnik (300757.SZ) [src]",
+    "Suruga Seiki [src]",
+    "TOYO Automation [src]",
+    "GMT Global [src]",
+    "Allring Tech [src]",
+    "FitTech [src]",
+    "Aerotech (private) / Santec (6777.T) / Senko PICAlign [src]",
+    "ASMPT (0522.HK) [unverified]",
+    "Palomar Technologies (private) [unverified]"
+   ],
+   "phrases": [
+    "active alignment",
+    "die bonder",
+    "fiber alignment system",
+    "photonics assembly equipment",
+    "optical coupling equipment"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://iconnect007.com/article/150786/mycronic-raises-2026-sales-outlook-after-strong-q2-results/150783/design | Mycronic: strong demand for die bonders in optical communications; raised 2026 outlook",
+    "industry_report | https://www.trendforce.com/presscenter/news/20261013-13267.html | RoboTechnik completed acquisition of ficonTEC; ficonTEC, Suruga Seiki, TOYO Automation, GMT Global, Allring Tech and FitTech updated CPO coupling equipment",
+    "web_snippet | https://www.remio.ai/post/cpo-equipment-shortage-spreads-as-nvidia-and-broadcom-push-toward-scale | Taiwan CPO equipment suppliers adding shifts; 3-4 month delivery for some components; Hiwin inspection orders into 2Q27"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "siph-wafer-test",
+   "level": 4,
+   "parents": [
+    "siph-pics",
+    "cpo-optical-engines"
+   ],
+   "name": "Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD)",
+   "what": "Wafer probers with optical probe heads (edge or grating coupling) and combined test cells that screen PICs and engines before costly CPO packaging.",
+   "content_per_parent": "Every PIC wafer is tested; KGD screening before CPO assembly",
+   "constraint": "Moderate. Few integrated optical-electrical probe platforms. FormFactor's 2026 CPO revenue is running well above plan.",
+   "substitution": "Between vendors.",
+   "known_makers": [
+    "FormFactor (FORM) [src]",
+    "Advantest (6857.T) [src]",
+    "Teradyne (TER) via Quantifi Photonics [src]",
+    "Chroma ATE (2360.TW) CPO test [src]",
+    "MPI Corporation (6223.TWO) [unverified]"
+   ],
+   "phrases": [
+    "silicon photonics test",
+    "optical probe",
+    "wafer-level optical test",
+    "known good die"
+   ],
+   "priority": "medium",
+   "sources": [
+    "news | https://www.nasdaq.com/articles/formfactor-q2-earnings-call-highlights | FormFactor raised 2026 CPO outlook from $10-20M to well above $20M; SAM ~$400M by 2030",
+    "company_release | https://investors.formfactor.com/news-releases/news-release-details/formfactor-expands-silicon-photonics-test-capabilities | FormFactor acquired Keystone Photonics (optical probing for SiPh/CPO)",
+    "industry_report | https://www.trendforce.com/insights/cpo-testing-market-opportunities | Teradyne acquired Quantifi Photonics in 2025; Chroma investing in CPO test equipment"
+   ],
+   "added_by": "research"
+  }
+ ],
+ "makers": [],
+ "buyers": [],
+ "proposals": [],
+ "dropped": [],
+ "customer_investments": [],
+ "hypotheses": null,
+ "reviews": [],
+ "runs": [
+  {
+   "kind": "research",
+   "date": "2026-12-04",
+   "source": "../../../tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/optical_map.json"
+  }
+ ]
+}
