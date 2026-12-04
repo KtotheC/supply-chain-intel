@@ -1,0 +1,265 @@
+{
+ "country": "Germany",
+ "currency": "EUR",
+ "parent": "",
+ "listing_status": "Listed and trading on Xetra (AIXA). Not an SEC filer. Primary documents read: Q3/2026 Quarterly Group Statement (published 2026-10-29), Annual Report 2025, Lumentum order release (2026-05-19), convertible bond release (April 2026). No exchange close read from a primary source.",
+ "what_it_makes": "Planetary MOCVD reactors. The G10-AsP system is for InP/GaAs lasers and photodetectors (optical interconnect epi). Also GaN/SiC power MOCVD and LED/Micro LED systems. Verified (Lumentum release, 2026-05-19): 'Lumentum ... has placed multiple orders for the G10-AsP platform'; the G10-AsP handles 6-inch InP wafers.",
+ "total_revenue_usd": null,
+ "net_income_usd": null,
+ "financial_period": "FY2025 (Dec 2025) EUR556.6M revenue / EUR85.3M net profit; 9M 2026 EUR358.1M revenue / EUR32.6M profit; Q3 2026 EUR183.6M / EUR35.4M. Reporting currency EUR; USD fields below converted at filing-stated average rates.",
+ "market": {
+  "shares_outstanding": {
+   "value": 112851000,
+   "basis": "Q3/2026 statement balance sheet: Issued Capital EUR112,851k at EUR1.00 per share (31.12.25: EUR112,786k, equal to the weighted average shares 112,785,858 in the Annual Report EPS note, i.e. net of treasury shares). Total issued shares are 113,456,120 incl. 670,262 treasury shares (AR 2025). Convertible bond (EUR450M, conv. price EUR50.375) could add ~8.9M new/existing shares (about 7.9% of capital per release).",
+   "class": "verified",
+   "date": "2026-09-30",
+   "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf"
+  },
+  "market_cap_usd": {
+   "value": 3920000000,
+   "basis": "112.85M shares x ~EUR30.24 (Tradegate 2026-11-20, search snippet, NOT read from a primary/exchange source) x 1.15 (Q3/2026 average rate from the statement, not a spot rate). No dated close was read from a primary source, so this is hypothesis. Only primary price datapoint: EUR38.75 clearing price of the concurrent share offering, April 2026 (convertible release).",
+   "class": "hypothesis",
+   "date": "2026-11-20",
+   "source": "https://www.kapitalmarktexperten.de/aktie/aixtron/"
+  },
+  "cash_usd": 1086520000,
+  "debt_usd": 517500000,
+  "enterprise_value_usd": {
+   "value": 3350980000,
+   "basis": "Market cap (hypothesis) less net cash at convertible face value: cash and other current financial assets EUR944.8M (verified, 2026-09-30) minus convertible nominal EUR450.0M (liability component EUR353.9M; company-stated net financial assets EUR590.9M on that basis), x1.15. No bank borrowings; EUR200M revolver undrawn. Using face value is the conservative net-cash measure.",
+   "class": "hypothesis",
+   "date": "2026-11-20",
+   "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf"
+  },
+  "fx": {
+   "pair": "EURUSD",
+   "rate": 1.15,
+   "date": "2026-09-30",
+   "basis": "Q3 2026 average rate used by Aixtron (Q3 statement p.5: 'Q3/2026: 1.15; ... 9M 1.17'); an average, not a spot rate",
+   "class": "verified",
+   "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf"
+  }
+ },
+ "relevant_revenue": {
+  "amount_usd": 192913110,
+  "share_pct": 46.0,
+  "period": "9M 2026 (Jan-Sep)",
+  "basis": "Q3 statement p.5: 'over 61% of equipment revenue came from the optoelectronics equipment business, particularly for the manufacture of lasers for optical data communication and 3D sensing'; equipment revenue 9M 2026 EUR270.3M. 0.61 x 270.3 = EUR164.9M (a floor, since 'over 61%'), = 46% of total revenue EUR358.1M; USD at 9M average 1.17. Power (GaN/SiC) 19%, LED/Micro LED 18% of equipment revenue. Optoelectronics includes 3D sensing/VCSEL, so InP-only share is smaller and not disclosed. Comparison: FY2025 optoelectronics EUR101.4M = 23% of systems revenue (AR 2025 p.~63 'MOCVD systems for optoelectronics (lasers, solar, and telecom) contributed EUR 101.4 million (23%)'), vs power 57% (EUR254.9M), LED 15% (EUR65.4M). Q3 2026 equipment orders: optoelectronics ~68%, power ~24%. InP-based components 'now account for the majority of the order backlog'.",
+  "class": "calculated",
+  "sources": [
+   "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf",
+   "https://www.aixtron.com/investoren/publikationen/2025/en/Annual%20Report%202025.pdf"
+  ]
+ },
+ "commitments": [
+  {
+   "counterparty": "Lumentum",
+   "kind": "multiple orders for G10-AsP MOCVD systems (InP lasers/detectors, 800G and beyond)",
+   "class": "verified",
+   "date": "2026-05-19",
+   "value_usd": null,
+   "term_years": null,
+   "binding": null,
+   "source": "https://www.aixtron.com/en/press/press-releases/AIXTRON%20receives%20multiple%20orders%20for%20G10-AsP%20MOCVD%20Systems%20from%20Lumentum%20to%20support%20expansion%20of%20High-Speed%20Optical%20Solutions%20for%20AI%20Networks_n13987",
+   "basis": "Release says 'has placed multiple orders for the G10-AsP platform'. No number of systems, value, or terms stated; binding status not stated."
+  },
+  {
+   "counterparty": "Customer base (aggregate equipment backlog, all end markets)",
+   "kind": "equipment order backlog EUR549.4M at 2026-09-30 (EUR257.8M end-2025; EUR286.5M a year earlier); InP optical components 'now account for the majority of the order backlog' with revenue visibility 'well into 2027'",
+   "class": "verified",
+   "date": "2026-09-30",
+   "value_usd": 631810000,
+   "term_years": null,
+   "binding": null,
+   "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf",
+   "basis": "USD at 1.15 (calculated). Aggregate backlog, not an optical-only or Lumentum figure."
+  },
+  {
+   "counterparty": "Customer base (advance payments)",
+   "kind": "contract liabilities for advance payments EUR309.0M at 2026-09-30 (EUR44.5M at 2025-12-31); AR 2025 note 26: 'advance payments are up to 50% of the total contract price'",
+   "class": "verified",
+   "date": "2026-09-30",
+   "value_usd": 355350000,
+   "term_years": null,
+   "binding": null,
+   "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf",
+   "basis": "Q3 statement: 'advance payments are helping to finance the upcoming production ramp-up'; 9M operating cash flow EUR311.1M driven by customer advance payments (cash flow line: advance payments from customers +EUR261.7M)."
+  }
+ ],
+ "incremental": {
+  "basis": "Base 2030 revenue EUR900M less FY2025 EUR556.6M = EUR343.4M x1.15 = USD395M incremental revenue (calculated). Incremental EBIT margin 25% assumed (hypothesis): between FY2026 guidance of 17-20% and Q3 2026 actual 31%. Mix assumption (optical most of the increment) is consistent with 9M orders but not a guarantee.",
+  "class": "hypothesis",
+  "revenue_usd_2030": 395000000,
+  "operating_profit_usd_2030": 99000000
+ },
+ "capacity_expansion": {
+  "capex_usd": 25571520,
+  "capacity_added": "New production facility in Penang, Malaysia announced March 2026, 'construction is proceeding as planned'; output 'increasing in every quarter' and expected to rise in Q4. Tool/year capacity and lead times are not stated in the documents read.",
+  "timing": "Q3 statement: backlog gives revenue visibility 'well into 2027'; guidance for FY2027 not given in the statement.",
+  "funded_by": "Customer advance payments, operating cash flow and EUR450M convertible bond (proceeds for general corporate purposes incl. organic growth, M&A, share buybacks). 9M 2026 capex: PPE EUR18.6M + intangibles EUR3.3M.",
+  "class": "verified",
+  "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf"
+ },
+ "financing": {
+  "class": "verified",
+  "needs": "No external financing need apparent. Cash, cash equivalents and other current financial assets EUR944.8M at 2026-09-30 (EUR224.6M at 2025-12-31); free cash flow 9M 2026 EUR289.9M (Q3 EUR127.8M); no bank borrowings; EUR200M undrawn revolver. Equity ratio 58% (88% at end-2025).",
+  "instruments": [
+   "EUR450M zero-coupon convertible bond due 2031-04-23 (accreted redemption 101.26%; conversion price EUR50.375 = 30% premium over EUR38.75 reference price; liability component EUR353.9M at 2026-09-30; ~8.9M shares, ~7.9% of capital)",
+   "EUR200M revolving credit facility, undrawn"
+  ],
+  "dilution_risk": "medium",
+  "basis": "Q3 statement p.6-7; convertible release April 2026; Annual Report 2025 (no debt at end-2025). Inventories EUR323.3M (EUR283.6M end-2025). Dilution_risk medium: convertible adds up to ~7.9% of capital only if the share price exceeds ~EUR50.375; proceeds may also fund buybacks.",
+  "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf"
+ },
+ "scenarios": {
+  "bear": {
+   "assumptions": "InP order surge proves a one-off as optical customers digest capacity; power stays weak. Revenue EUR600M, net margin 10% (below FY2025's 15.3%, a cyclical trough), shares 112.85M basic. USD at 1.15.",
+   "class": "hypothesis",
+   "revenue_2030_usd": 690000000,
+   "net_margin_2030": 0.1,
+   "net_income_2030_usd": 69000000,
+   "shares_2030": 112851000
+  },
+  "base": {
+   "assumptions": "Optical ramp lifts revenue to EUR900M (FY26 guidance EUR560M +/-30M; Q3 orders EUR274.9M and backlog EUR549.4M; FY27 growth expected). Net margin 20% (FY2026 guided EBIT margin 17-20%, Q3 actual 31%; FY2025 net 15.3% on EBIT 18%). Shares 112.85M (convertible out of the money below EUR50.375). USD at 1.15.",
+   "class": "hypothesis",
+   "revenue_2030_usd": 1035000000,
+   "net_margin_2030": 0.2,
+   "net_income_2030_usd": 207000000,
+   "shares_2030": 112851000
+  },
+  "bull": {
+   "assumptions": "Sustained AI optical build-out and share held; revenue EUR1.3B, net margin 24% (EBIT ~30% as in Q3 2026), convertible converts (+8.9M shares).",
+   "class": "hypothesis",
+   "revenue_2030_usd": 1495000000,
+   "net_margin_2030": 0.24,
+   "net_income_2030_usd": 358800000,
+   "shares_2030": 121800000
+  }
+ },
+ "exit_pe": {
+  "low": 15,
+  "mid": 20,
+  "high": 28,
+  "basis": "Cyclical semiconductor-equipment multiples (hypothesis). Base: USD207M x 20 = USD4.1B vs market cap about USD3.9B (hypothesis, price unsourced) i.e. roughly fair on the base case; upside needs the bull case (USD358.8M x 20 = USD7.2B before convertible effect). FY2025 EPS was EUR0.76 (AR 2025), 9M 2026 EPS EUR0.29 (Q3 statement).",
+  "class": "hypothesis"
+ },
+ "constraint": {
+  "node": "mocvd-reactors",
+  "class": "hypothesis",
+  "qualified_makers": "Effectively one dominant supplier for InP laser epi (Aixtron, ~70% share per Chinese trade press); the other qualified tool makers (e.g. Veeco in InP/GaAs MOCVD, and Japanese/Chinese suppliers) were not checked in this run.",
+  "evidence": "Q3 statement: market momentum for optical connectivity 'currently exceeding original expectations'; production ramp 'progressing as planned', Penang facility under construction; Lumentum release calls G10-AsP 'the industry benchmark for high-volume ... InP production'. Share (~70%), tool capacity (~120/yr) and lead time are NOT in the documents read: remain hypothesis (press). Competitors not checked."
+ },
+ "evidence": {
+  "verified": [
+   "Q3/2026 Quarterly Group Statement p.2: order intake Q3 EUR274.9M (9M EUR660.9M); backlog EUR549.4M; revenue Q3 EUR183.6M, 9M EUR358.1M; Q3 gross margin 48%, EBIT EUR56.7M (31%); profit Q3 EUR35.4M, 9M EUR32.6M; FCF 9M EUR289.9M - https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf",
+   "Same, p.2 balance sheet 2026-09-30: cash, cash equivalents and other current financial assets EUR944.8M; convertible liability component EUR353.9M; contract liabilities for advance payments EUR309.0M (EUR44.5M at 2025-12-31); equity EUR1,030.8M, 58% ratio",
+   "Same, p.3: 'Optoelectronics accounted for around 68% of equipment order intake ... power electronics ... around 24%'; 'InP-based optical components ... now accounts for the majority of the order backlog, which provides revenue visibility well into 2027'",
+   "Same, p.5: 'over 61% of equipment revenue came from the optoelectronics equipment business'; power 19%, LED 18%; equipment revenue 9M EUR270.3M; average FX 1.17 USD/EUR (Q3 1.15)",
+   "Same, p.7: 'did not have any bank borrowings'; unused revolver EUR200.0M; net financial assets EUR590.9M after the convertible liability component; guidance FY2026 revenue EUR560M +/-EUR30M, gross margin ~42%, EBIT margin 17-20%",
+   "Same, p.3-4: convertible EUR450M placed April 2026, due April 2031, no periodic interest; Penang production facility under construction; Issued capital EUR112,851k (balance sheet)",
+   "Annual Report 2025 (www.aixtron.com): revenue EUR556.6M, EBIT EUR100.3M (18%), profit EUR85.3M; systems revenue EUR444.6M: power EUR254.9M (57%), optoelectronics EUR101.4M (23%), LED EUR65.4M (15%); contract liabilities EUR44.5M; backlog EUR257.8M; share capital 113,456,120 shares, 670,262 treasury, weighted avg 112,785,858; FY2025 guidance for 2026 initially EUR520M +/-30M (later raised to EUR560M, per Q3 statement) - https://www.aixtron.com/investoren/publikationen/2025/en/Annual%20Report%202025.pdf",
+   "Lumentum release 2026-05-19 (Aixtron press release): Lumentum 'has placed multiple orders for the G10-AsP platform'; no value, quantity or terms stated - https://www.aixtron.com/en/press/press-releases/AIXTRON%20receives%20multiple%20orders%20for%20G10-AsP%20MOCVD%20Systems%20from%20Lumentum%20to%20support%20expansion%20of%20High-Speed%20Optical%20Solutions%20for%20AI%20Networks_n13987",
+   "Convertible release (April 2026): initial conversion price EUR50.375 (30% premium to reference EUR38.75), ~7.9% of share capital, accreted redemption 101.26% - https://www.aixtron.com/en/investors/news/finance-news/AIXTRON%20SE%20successfully%20placed%20EUR%20450%20million%20convertible%20bonds_n13941",
+   "Preliminary Q3 release 2026-10-15: order intake approx. EUR275M vs median analyst estimate EUR214.6M and EUR214.5M in Q2 - https://www.aixtron.com/en/investors/news/finance-news/AIXTRON%20Q3%202026%20Order%20intake%20and%20operating%20profitability%20significantly%20exceed%20market%20expectations_n5412642"
+  ],
+  "calculated": [
+   "Optoelectronics revenue 9M 2026 >= 0.61 x EUR270.3M = EUR164.9M = 46% of EUR358.1M total (USD ~193M at 1.17)",
+   "Net cash at convertible face value: EUR944.8M - EUR450.0M = EUR494.8M (company basis using liability component: EUR590.9M)",
+   "Convertible shares: EUR450M / EUR50.375 = 8.93M, 7.9% of 113.46M issued shares",
+   "Implied Q4 2026 revenue at guidance midpoint: EUR560M - EUR358.1M = ~EUR202M; implied FY EBIT EUR95-112M less 9M EBIT EUR49.1M = Q4 EBIT EUR46-63M (23-31%)",
+   "Advance payments EUR309.0M = 56% of backlog EUR549.4M (a ratio of different bases, indicative only)"
+  ],
+  "management_projections": [
+   "FY2026 guidance (confirmed in Q3 statement, originally raised 2026-04-14): revenue EUR560M +/-EUR30M, gross margin ~42%, EBIT margin 17-20% - https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf",
+   "'expects to maintain or further grow the current strong level of order intake over the coming quarters'; backlog 'provides revenue visibility well into 2027'; production output expected to rise further in Q4 - https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf"
+  ],
+  "hypotheses": [
+   "Share price ~EUR30.24 (Tradegate 2026-11-20) and EUR30.41 (Xetra 2026-11-06) from search snippets (kapitalmarktexperten.de, aktiencheck.de); not opened. Analyst targets (Jefferies EUR73) and ~70% InP MOCVD share, ~120 tools/yr capacity, 12-14 month lead time are press/aggregator claims, unverified",
+   "Chinese and other competitor position in InP MOCVD not examined"
+  ]
+ },
+ "risks": [
+  "Cyclical equipment demand: FY2025 revenue fell 12%, 9M 2026 revenue still -3% yoy; the order surge may reverse",
+  "Customer concentration (Lumentum and a few optical makers); Lumentum order value and binding status undisclosed",
+  "Q3 margin (48% gross, 31% EBIT) benefited from a favourable product and regional mix and may not persist; FY guide implies lower Q4 margin at the low end",
+  "Power (GaN/SiC) recovery only just beginning; SiC overcapacity",
+  "Ramp-up execution (hiring, suppliers, Penang) limits revenue conversion",
+  "Convertible overhang and possible buybacks/M&A use of proceeds",
+  "USD depreciation (9M average 1.17 vs 1.11) reduces EUR revenue from USD contracts"
+ ],
+ "falsifiers": [
+  "Optoelectronics order share falls well below ~68% or InP ceases to be the majority of backlog in later statements",
+  "Another qualified supplier wins large InP laser epi orders at Lumentum, Coherent or others",
+  "Optical customers cut capex or cancel/delay orders (advance payments of EUR309M would unwind)",
+  "Q4 2026 or Q1 2027 gross margin reverts toward 40% with the mix normalising",
+  "Lumentum order shown to be small (a handful of tools)"
+ ],
+ "open_questions": [
+  "Value, number of tools and binding terms of the Lumentum G10-AsP orders (release gives none)",
+  "Current share price and EUR/USD spot from an exchange/ECB source (none read)",
+  "InP-only revenue within optoelectronics (includes 3D sensing/VCSEL); backlog split not quantified beyond 'majority'",
+  "Competitors qualified for InP MOCVD (Veeco, others) and Aixtron's actual market share and capacity",
+  "Customer filings (Lumentum, Coherent 10-K/10-Q) for MOCVD capex commitments",
+  "Whether the bottleneck is MOCVD tools or InP substrates / fab capacity"
+ ],
+ "assessment": {
+  "situation": "exceptional operations, valuation unresolved",
+  "summary": "Primary documents confirm a step change: Q3 2026 orders EUR274.9M (+122%), backlog EUR549.4M (+92% yoy), majority InP, advance payments up to EUR309M, Q3 EBIT margin 31%, net cash about EUR0.5-0.6B after a EUR450M convertible. But revenue is still not up (9M -3%), optoelectronics was 46% of 9M revenue (23% of FY2025 systems revenue), and the Lumentum order has no disclosed value. At an unsourced ~EUR30 the market cap is about USD3.9B, roughly in line with the base case (USD4.1B at 20x), so upside requires the bull case. Widely covered, not overlooked.",
+  "overlooked": "No. Coverage (Q3 coverage, 15 analysts per prior record) explicitly links Aixtron to AI optical; the company's own statement says AI optical demand exceeds expectations. Not an overlooked name."
+ },
+ "id": "aixtron",
+ "name": "Aixtron",
+ "exchange": "XETRA",
+ "ticker": "AIXA",
+ "chain": "optical",
+ "chains": [
+  "optical"
+ ],
+ "node_ids": [
+  "mocvd-reactors"
+ ],
+ "new_to_engine": true,
+ "review": {
+  "verdict": "improved",
+  "problems": [
+   "Share price and market cap still not from a primary/exchange source",
+   "Lumentum order value undisclosed",
+   "InP-only revenue not separable from optoelectronics",
+   "Scenarios remain hypothesis with margins anchored to guidance/Q3 actuals"
+  ],
+  "corrections": [],
+  "evidence_strength": "moderate",
+  "situation": "promising, needs price check",
+  "overlooked": "Customer filings and competitor checks remain undone."
+ },
+ "primary_pass": {
+  "documents_read": [
+   "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf (Q3/2026 Quarterly Group Statement, 12 pp)",
+   "https://www.aixtron.com/investoren/publikationen/2025/en/Annual%20Report%202025.pdf (Annual Report 2025)",
+   "https://www.aixtron.com/en/press/press-releases/AIXTRON%20receives%20multiple%20orders%20for%20G10-AsP%20MOCVD%20Systems%20from%20Lumentum%20to%20support%20expansion%20of%20High-Speed%20Optical%20Solutions%20for%20AI%20Networks_n13987 (Lumentum G10-AsP release 2026-05-19)",
+   "https://www.aixtron.com/en/investors/news/finance-news/AIXTRON%20SE%20successfully%20placed%20EUR%20450%20million%20convertible%20bonds_n13941 (convertible bond release April 2026)",
+   "https://www.aixtron.com/en/investors/news/finance-news/AIXTRON%20Q3%202026%20Order%20intake%20and%20operating%20profitability%20significantly%20exceed%20market%20expectations_n5412642 (preliminary Q3 release 2026-10-15)",
+   "https://www.aixtron.com/en/investors/publications (index; PDF links found)"
+  ],
+  "hosts_blocked": [
+   "live.deutsche-boerse.com (proxy 403; the same release was read on aixtron.com instead)"
+  ],
+  "what_changed": [
+   "Previous record missed the EUR450M convertible (April 2026): cash EUR944.8M (not EUR224.6M), convertible debt EUR450M nominal, so debt_usd was wrongly null",
+   "Customer advance payments EUR309.0M vs EUR44.5M at end-2025 (not previously quantified)",
+   "Share count verified 112.85M outstanding at 2026-09-30 (not ~112.5M); convertible adds up to 8.9M",
+   "Relevant revenue now calculated: optoelectronics >=61% of 9M equipment revenue = ~EUR165M = 46% of revenue; FY2025 was only 23% of systems revenue",
+   "Backlog reclassified as aggregate; InP is the majority of backlog (verified quote); FY2026 guidance raised from EUR520M to EUR560M (April 2026)",
+   "Lumentum release read: no value, quantity or terms disclosed",
+   "Scenario margins raised (net 10/20/24%) to be consistent with Q3 31% EBIT; base value roughly equals market cap (hypothesis price)",
+   "Q3 gross margin 48%, EBIT 31%, net profit EUR35.4M confirmed; tax expense Q3 EUR16.8M (deferred tax asset reduction) held net margin to 19%"
+  ],
+  "open_after": [
+   "Dated exchange close and EUR/USD spot from a primary source",
+   "Lumentum order size",
+   "Competitor/capacity check, customer filings",
+   "Convertible terms beyond the release (conversion price adjustments, issuer call)"
+  ]
+ }
+}
