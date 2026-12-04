@@ -408,6 +408,20 @@ class TestCandidates(Temp):
         r3 = copy.deepcopy(r); r3["evidence"] = dict(verified=[], calculated=[], management_projections=[], hypotheses=["a", "b", "c"]); r3["commitments"] = []
         self.assertEqual(CD.strength(r3), dict(label="weak", score=1, basis=CD.strength(r3)["basis"]))     # only the market cap counts
 
+    def test_reviewer_grade_caps_strength(self):
+        r = self.recs()[0]                                                         # computed strong (10)
+        r4 = copy.deepcopy(r); r4["review"]["evidence_strength"] = "weak"
+        s = CD.strength(r4)
+        self.assertEqual((s["label"], s["score"]), ("weak", 10)); self.assertIn("reviewer's evidence grade (computed strong)", s["basis"])
+        r5 = copy.deepcopy(r); r5["review"]["evidence_strength"] = "Moderate"
+        self.assertEqual(CD.strength(r5)["label"], "moderate")
+        r6 = copy.deepcopy(r); r6["review"]["evidence_strength"] = "strong"
+        self.assertEqual(CD.strength(r6)["label"], "strong")                       # a grade never raises the computed label
+        r7 = copy.deepcopy(r); r7["evidence"]["verified"] = []; r7["review"]["evidence_strength"] = "strong"
+        self.assertEqual(CD.strength(r7)["label"], CD.strength(dict(r7, review={}))["label"])
+        r8 = copy.deepcopy(r); r8["review"]["evidence_strength"] = "excellent"     # not a grade: ignored
+        self.assertEqual(CD.strength(r8)["label"], "strong")
+
     def test_ranking_and_report(self):
         extra = copy.deepcopy(self.recs()[0]); extra.update(name="Cheaper Co", ticker="CHEP", id="nasdaq:chep"); extra["scenarios"]["base"]["net_margin_2030"] = 0.30
         weak = dict(name="Aaa Weak Co", exchange="TSE", ticker="1")

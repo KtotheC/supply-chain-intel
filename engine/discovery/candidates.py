@@ -22,6 +22,7 @@ TODAY = datetime.date.today().isoformat()
 DILUTION = ("low", "medium", "high", "unknown")
 CASES = ("bear", "base", "bull")
 EVIDENCE = ("verified", "calculated", "management_projections", "hypotheses")
+STRENGTH = ("weak", "moderate", "strong")
 SECTIONS = ("market", "relevant_revenue", "incremental", "capacity_expansion", "financing", "scenarios", "exit_pe", "evidence", "review")
 LICENSED_SOURCES = re.compile(r"\b(tiingo|bloomberg|factset|refinitiv|capital\s*iq|s&p global|morningstar)\b", re.I)
 SCEN_INPUTS = ("revenue_2030_usd", "net_margin_2030", "net_income_2030_usd")   # replaced together when a case is updated
@@ -291,10 +292,16 @@ def strength(r):
     bind = 1 if any(isinstance(x, dict) and x.get("binding") is True and x.get("class") == "verified" for x in r.get("commitments") or []) else 0
     pts = min(v, 3) * 2 + min(c, 2) + min(m, 1) + cap + bind
     label = "strong" if pts >= 8 else "moderate" if pts >= 4 else "weak"
-    verdict = str(_d(r.get("review")).get("verdict") or "").lower()
-    if verdict in ("fail", "failed", "reject", "rejected", "refuted") and label != "weak": label = "weak"
-    return dict(label=label, score=pts, basis=f"verified {min(v, 3)}x2 + calculated {min(c, 2)} + projection {min(m, 1)} + market cap {cap} + binding commitment {bind} = {pts}"
-                + (f"; capped at weak by review verdict {verdict}" if label == "weak" and pts >= 4 else ""))
+    basis = f"verified {min(v, 3)}x2 + calculated {min(c, 2)} + projection {min(m, 1)} + market cap {cap} + binding commitment {bind} = {pts}"
+    rv = _d(r.get("review"))
+    verdict = str(rv.get("verdict") or "").lower()
+    if verdict in ("fail", "failed", "reject", "rejected", "refuted") and label != "weak":
+        label = "weak"; basis += f"; capped at weak by review verdict {verdict}"
+    # the reviewer re-checks what the record calls verified (often a search snippet), so its grade is a ceiling
+    graded = str(rv.get("evidence_strength") or "").lower()
+    if graded in STRENGTH and STRENGTH.index(graded) < STRENGTH.index(label):
+        basis += f"; capped at {graded} by the reviewer's evidence grade (computed {label})"; label = graded
+    return dict(label=label, score=pts, basis=basis)
 
 def compute(r):
     """Scenario outputs and reverse valuation from the record's inputs (engine.valuation.scenarios)."""
@@ -400,7 +407,11 @@ def report():
         for k, lab in (("risks", "Risks"), ("falsifiers", "Would be disproved by"), ("open_questions", "Open questions")):
             if r.get(k): L += [f"- {lab}: " + "; ".join(map(str, r[k]))]
         rv = _d(r.get("review"))
-        if rv: L.append(f"- Review: {rv.get('verdict') or 'no verdict'}" + (": " + "; ".join(map(str, rv.get("problems") or [])) if rv.get("problems") else ""))
+        if rv:
+            L.append(f"- Review: {rv.get('verdict') or 'no verdict'}" + (f"; evidence {rv['evidence_strength']}" if rv.get("evidence_strength") else "")
+                     + (f"; situation {rv['situation']}" if rv.get("situation") else "") + (": " + "; ".join(map(str, rv.get("problems") or [])) if rv.get("problems") else ""))
+            if rv.get("overlooked"): L.append(f"- Reviewer on whether it is overlooked: {rv['overlooked']}")
+            if rv.get("corrections"): L.append("- Reviewer corrections: " + "; ".join(map(str, rv["corrections"])))
         if r.get("warnings"): L += [f"- Import warning: {w}" for w in r["warnings"]]
         if r.get("history"): L.append(f"- {len(r['history'])} earlier values kept in `history` in the JSON")
         L.append("")
@@ -421,7 +432,8 @@ def site_rows():
                         market_cap_usd=v, market_cap_date=d, market_cap_class=cl, market_cap_source=mc.get("source"),
                         strength=c["strength"]["label"], strength_basis=c["strength"]["basis"], base_net_income_2030_usd=c["base_net_income_2030_usd"],
                         pe_needed_3x=c["pe_needed_3x"], revenue_needed_3x_usd=c["revenue_needed_3x_usd"], rev3_basis=c["rev3_basis"],
-                        review=_d(r.get("review")).get("verdict"), new_to_engine=bool(r.get("new_to_engine"))))
+                        review=_d(r.get("review")).get("verdict"), situation=_d(r.get("review")).get("situation") or _d(r.get("assessment")).get("situation"),
+                        what_it_makes=r.get("what_it_makes"), new_to_engine=bool(r.get("new_to_engine"))))
     return out
 
 def site(sector="datacenter"):
