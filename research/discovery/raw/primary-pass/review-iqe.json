@@ -1,0 +1,18 @@
+{
+ "verdict": "pass",
+ "problems": [
+  "Scenario assumption text is internally inconsistent: base 'Shares 1.38B...' then revised to 1.50B in same string; bull assumptions say 'Shares 1.40B' while shares_2030 is 1.56B. Numeric fields are right, prose is stale.",
+  "FX inconsistency: scenario/incremental USD figures use ~1.326-1.327 (e.g. 260M GBP -> 345M USD, 162.7M -> 216M) while the record states 1.34 everywhere else; 260 x 1.34 = 348M.",
+  "Net cash/EV nets MACOM CLN at carrying value 11.4M (company's own 30.2M), but principal is 15.0M and leases 42.5M are excluded; EV understates claims. Disclosed, but flatter than a principal+lease EV.",
+  "Market cap rests on undated iqep.com widget (26.92GBX reproduced today 14:47 UTC, no date on widget); correctly marked hypothesis. Price is ~30% below the 30 Jun implied 38.7p despite upgraded guidance, so unexplained and worth a dated close.",
+  "58.7% 'relevant revenue' is all Photonics (GaAs VCSEL + defence IR + InP); correctly flagged as upper bound. FY25 RNS says capex mid-single-digit 'FY26 and H1 FY27' whereas H1 note 3 says high-single-digit 2027; record cites only the latter."
+ ],
+ "corrections": [
+  "Rewrite stale share-count prose in base/bull scenario assumptions to match 1.50B/1.56B; use one FX rate (1.34) or label the USD scenario conversions as ~1.327.",
+  "Show EV also at CLN principal (GBP 15.0M) and with leases as a sensitivity.",
+  "Obtain a dated LSE close before using market cap/EV."
+ ],
+ "evidence_strength": "moderate",
+ "situation": "promising, needs research",
+ "overlooked": "I re-opened all cited RNS and the annual report and everything marked verified/calculated reproduced: segment split 57.134/97.300 and 38.535/64.558, shares 1,333,127,889 (TVR 1 Dec), cash 41.596, CLN 11.411, leases 37.065+5.463, adj net cash 30.2, MACOM 151,515,151 shares/GBP 15M note/75,757,575 warrants/2.165M sales, 153,882,343 noteholder warrants (with price-adjustment formula), guidance >40% and mid-teens EBITDA, 17.2% dilution arithmetic, 18% largest customer. Not stated by the record: H1 diluted EPS already counts ~81.6M warrant shares as dilutive (so warrants are in the money, dilution is not hypothetical); and H1 adjusted EBITDA 6.0M is flattered by Photonics 9.5M EBITDA with US defence funding releases, so the InP/AI thesis is still unquantified (InP share undisclosed, gross margin ~10%, MACOM is shareholder, noteholder-secured and customer). Constraint evidence is thin; market likely partly pricing it (2.5x share price rise since 19.8p) but unclear."
+}
