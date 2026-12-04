@@ -1,0 +1,18 @@
+{
+ "verdict": "pass",
+ "problems": [
+  "relevant_revenue/scenarios claim 'no management 2030 target verified', but the annual report (management report and Capital Markets Day text) states a medium-term goal of approx. EUR500m consolidated revenue (grep: 'approximately EUR 500 million in the medium term'); omitted, and the bull case (EUR450m) is framed without it.",
+  "Q1 2026 statement attributes the InP item to 'synthesis ... including initial equipment for the production of indium phosphide crystals'; record's commitment #1 labels it crystal-production equipment without noting the statement groups it under synthesis; minor wording.",
+  "total_revenue_usd 268.7m and net_income_usd 8.4m are EUR x 1.10 with the FX flagged hypothesis only inside market.fx; top-level fields carry no class note.",
+  "Market-cap/P/E ratio (68x) rests on Edison EUR520m, a secondary hypothesis; fine as labelled but verdict-relevant valuation is effectively unknown.",
+  "FY2025 Semiconductor Systems 156.6m / order split 185.3 / 82.3 were not re-opened by the author; I did not re-check them either (not material)."
+ ],
+ "corrections": [
+  "Add management_projection: medium-term revenue target approx. EUR500m (annual report, Capital Markets Day 2025-09-02, no date for 'medium term'); drop 'no management 2030 target verified' wording.",
+  "Add class note 'FX 1.10 hypothesis' to total_revenue_usd and net_income_usd.",
+  "Soften commitment #1 'what' to quote the Q1 wording (synthesis incl. initial equipment for InP crystal production)."
+ ],
+ "evidence_strength": "weak",
+ "situation": "promising, needs research",
+ "overlooked": "The ~EUR500m medium-term revenue goal (about 2x 2026 guidance) was missed in the record; it sits in the same annual report. Also worth checking: Metrology (54% of 9M orders, +76%) is the actual order driver, so the stock may be a SAM/HBM-metrology story rather than InP; InP value stays undisclosed. Re-verified: all cited figures (order intake 273.4/125.0/148.4, revenue 181.8, net loss 2.0, cash 5.752, financial liabilities 24.916+23.634, net debt 42.8, treasury 1,327,398, authorized capital 5,437,497 =25%, guidance 255-275, Q3 slide quote) match primary PDFs; scenario arithmetic checks out."
+}
