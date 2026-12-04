@@ -70,6 +70,11 @@ details.m li{margin:4px 0;max-width:84ch}
 #load{color:var(--mute)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack td.r{text-align:start}}
 @media(prefers-reduced-motion:no-preference){#map circle{transition:opacity .25s}}
+.sccols{display:grid;grid-template-columns:repeat(4,minmax(220px,1fr));gap:12px;min-width:900px;margin:10px 0}
+.sccols h4{margin:0 0 6px;font-size:14px}.sccols .nd{display:block;width:100%;text-align:left;border-radius:10px;min-height:0;padding:7px 10px;margin:0 0 6px;font-weight:600;font-size:13px;line-height:1.3}
+.sccols .nd small{display:block;font-weight:400;color:var(--mute)}.sccols .nd.high{border-color:var(--l2)}.sccols .nd[aria-pressed=true] small{color:inherit}
+.hyp{border:1.5px solid var(--rule);border-radius:12px;padding:12px 14px;margin:0 0 12px}.hyp p{margin:6px 0;max-width:90ch}.hyp .st{font-weight:600}
+.sk{font-size:13px;margin-top:6px}.sk.bad{color:light-dark(#a3241a,#ff8a80)}.sk.ok{color:light-dark(#0b6b3b,#7ee0a8)}
 .rv{margin-top:18px;padding:16px;border:1px solid var(--line,#ccc);border-radius:10px}.rv h3{margin:0 0 6px}.rv label{display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0;font-size:14px}.rv input,.rv select{font:inherit;width:6.5em}.rv .out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:12px 0}.rv .out div{background:var(--soft);border-radius:8px;padding:8px 10px}.rv .out b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.rv ul{margin:6px 0 0;padding-left:18px}tr.on td{background:var(--hl)}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
@@ -96,14 +101,25 @@ details.m li{margin:4px 0;max-width:84ch}
 </div></section>
 
 <section class="band top0" id="prio-sec"><div class="wrap">
-  <h2>Research priorities</h2>
-  <p class="note sub">Each company is scored out of 100 on six parts: bottleneck or moat (25), valuation (20), committed demand (20), revenue growth (15), financial health and dilution (10), and capacity (10). Parts with no input yet show a dash; "of" is the points that had inputs. Rankings count missing points at half marks. Moat and capacity are judgments; the rest come from SEC filings and a dated market cap. A research priority, not a recommendation.</p>
+  <h2>Three scores per company</h2>
+  <p class="note sub">Each company gets three separate scores out of 100. <b>Business</b>: bottleneck severity 25, substitution difficulty 20, demand growth 20, commercial commitments 20, pricing power 15. <b>Investment</b>: valuation against future earnings 30, incremental profitability 25, balance sheet and cash flow 20, capacity to scale 15, dilution risk 10. <b>Evidence</b>: primary-source verification 30, independent customer confirmation 25, financial data completeness 20, product and chain specificity 15, freshness 10. A score reads earned / assessed; when some criteria have no input yet, the brackets give the range it could still reach. Unknown is never counted as zero or as half marks. Bottleneck, substitution, pricing power and capacity are judgments until chain research fills them. A research priority, not a recommendation.</p>
   <div class="bar" role="group" aria-label="Which companies">
-    <button data-p="short" aria-pressed="true">Review shortlist</button><button data-p="small" aria-pressed="false">Float $20M–$500M</button><button data-p="all" aria-pressed="false">All with confirmed links</button>
+    <button data-p="short" aria-pressed="true">Review shortlist</button><button data-p="chain" aria-pressed="false">In a researched chain</button><button data-p="all" aria-pressed="false">All scored</button>
   </div>
   <p class="note" id="prioN"></p>
-  <div class="scroll"><table class="stack" id="prio"><thead><tr><th>Company</th><th class="r">Score</th><th class="r">Moat</th><th class="r">Value</th><th class="r">Commit</th><th class="r">Growth</th><th class="r">Health</th><th class="r">Capacity</th><th>Strongest commitment</th><th class="r">Market cap</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="prio"><thead><tr><th>Company</th><th class="r">Business</th><th class="r">Investment</th><th class="r">Evidence</th><th>Situation</th><th class="r">Contracted a year</th><th>Customer investment</th><th class="r">Market cap</th></tr></thead><tbody></tbody></table></div>
   <div id="rv" class="rv" hidden></div>
+</div></section>
+
+<section class="band top0" id="sc-sec" hidden><div class="wrap">
+  <h2>Supply chains, end demand to manufacturing enablers</h2>
+  <p class="note sub">Each chain runs from end demand (level 0) through equipment (1), components (2) and materials (3) to manufacturing enablers (4). Makers come from SEC full-text search, the makers' own annual reports (the inputs they say they buy become the next level down), and research agents searching worldwide, including companies that file nothing with the SEC. Each small or unknown-size listed maker was checked by a second agent trying to disprove it. <b>keep</b> = product confirmed; <b>flagged</b> = plausible, needs evidence; <b>candidate</b> = the company's own filing pairs the product with a maker verb, not yet reviewed.</p>
+  <div class="bar" role="group" aria-label="Chain" id="scBtns"></div>
+  <div id="scDemand"></div>
+  <div class="scroll"><div id="scCols" class="sccols"></div></div>
+  <div id="scNode"></div>
+  <h3 id="scHypH">Bottleneck hypotheses</h3>
+  <div id="scHyp"></div>
 </div></section>
 
 <section class="band top0" id="screen-sec"><div class="wrap">
@@ -164,7 +180,7 @@ let M,C,N={},links=[],facBy={},sel=null,selFac=null,minDocs=4,verOnly=true,showD
 let fBand='20-500',sVer=true,sSell=true,sPct=false,sq='',S=null,pSet='short',pSel=null;
 const pctTxt=L=>(L.pctQ==='more_than'?'>':'')+L.pct+'%';
 
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('chain.json').then(r=>r.json()),fetch('scores.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([m,c,s])=>{S=s;init(m,c);prio()}).catch(e=>{$('#load').textContent='Could not load data: '+e.message});
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('chain.json').then(r=>r.json()),fetch('scores.json').then(r=>r.ok?r.json():null).catch(()=>null),fetch('chains.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([m,c,s,ch])=>{S=s;CH=ch;init(m,c);prio();chains()}).catch(e=>{$('#load').textContent='Could not load data: '+e.message});
 
 function init(m,c){
   M=m;C=c;
@@ -248,15 +264,18 @@ function panel(){
 
 const pc=v=>v==null?'–':(v>=0?'+':'−')+Math.abs(v*100).toFixed(0)+'%';
 const pt=p=>p.points==null?'<span class="note">–</span>':p.points;
+function sc(x){return x.assessed?`<b>${x.earned}</b><span class="note">/${x.assessed}</span>${x.assessed<100?`<div class="note">${x.low}–${x.high}</div>`:''}`:'<span class="note">unknown</span>'}
 function prio(){
-  if(!S){$('#prio-sec').hidden=true;return}
-  const rows=S.companies.filter(c=>pSet==='all'||(pSet==='short'?(c.user_rank||c.parts.moat.points!=null):(c.public_float!=null&&c.public_float>=20e6&&c.public_float<=500e6)))
-    .sort((a,b)=>pSet==='short'&&(a.user_rank||b.user_rank)?(a.user_rank||99)-(b.user_rank||99):b.rank_score-a.rank_score);
-  $('#prioN').textContent=`${rows.length} companies. ${pSet==='short'?'In the order of the research review, then by score.':'Sorted by rank score: the score plus half of any points that have no input yet, so missing data neither lifts nor sinks a company.'} Select a company for the reverse valuation.`;
-  $('#prio tbody').innerHTML=rows.map(c=>{const P=c.parts,why=(P.commitments.why||'').replace(/_/g,' ');
-    return `<tr data-t="${esc(c.ticker)}" class="${c.ticker===pSel?'on':''}"><td><button class="lk" data-rv="${esc(c.ticker)}">${esc(c.ticker)}</button> ${esc(c.name)}<div class="note">${esc(c.theme||'')}${c.user_rank?' · review rank '+c.user_rank:''}</div></td>
-    <td class="r"><b>${c.score}</b> <span class="note">of ${c.scored}</span></td><td class="r">${pt(P.moat)}</td><td class="r">${pt(P.valuation)}</td><td class="r">${pt(P.commitments)}</td><td class="r">${pt(P.growth)}</td><td class="r">${pt(P.health)}</td><td class="r">${pt(P.capacity)}</td>
-    <td><span class="note">${esc(why)}</span></td><td class="r">${c.market_cap?fmt(c.market_cap)+'<div class="note">'+esc(c.market_cap_date||'')+'</div>':'<span class="note">not refreshed</span>'}</td></tr>`}).join('');
+  if(!S||!S.scores){$('#prio-sec').hidden=true;return}
+  const rows=S.companies.filter(c=>pSet==='all'||(pSet==='short'?(c.user_rank||c.judged_by):(c.chains&&c.chains.length)))
+    .sort((a,b)=>pSet==='short'&&(a.user_rank||b.user_rank)?(a.user_rank||99)-(b.user_rank||99):(b.scores.business.earned+b.scores.investment.earned)-(a.scores.business.earned+a.scores.investment.earned));
+  $('#prioN').textContent=`${rows.length} companies. ${pSet==='short'?'In the order of the research review.':'Sorted by business plus investment points earned; check the brackets for how much is still unknown.'} Select a company for its contracts, score reasons and the reverse valuation.`;
+  $('#prio tbody').innerHTML=rows.map(c=>{const k=c.contracts,t=k&&k.totals,inv=k&&k.investments&&k.investments[0];
+    return `<tr class="${c.ticker===pSel?'on':''}"><td><button class="lk" data-rv="${esc(c.ticker)}">${esc(c.ticker)}</button> ${esc(c.name)}<div class="note">${esc(c.theme||'')}${c.user_rank?' · review rank '+c.user_rank:''}</div></td>
+    <td class="r">${sc(c.scores.business)}</td><td class="r">${sc(c.scores.investment)}</td><td class="r"><b>${c.scores.evidence.earned}</b></td><td>${esc(c.situation)}</td>
+    <td class="r">${t&&t.committed_annual_usd?(t.committed_qualifier?'≥ ':'')+fmt(t.committed_annual_usd)+(t.incremental_annual_usd?'<div class="note">new: '+fmt(t.incremental_annual_usd)+'</div>':''):'<span class="note">–</span>'}</td>
+    <td>${inv?esc(inv.investor)+'<div class="note">'+esc(inv.instrument)+' '+fmt(inv.principal_usd)+'</div>':''}</td>
+    <td class="r">${c.market_cap?fmt(c.market_cap)+'<div class="note">'+esc(c.market_cap_date||'')+'</div>':'<span class="note">not refreshed</span>'}</td></tr>`}).join('');
   rv();
 }
 function rv(){
@@ -264,23 +283,50 @@ function rv(){
   if(!c){box.hidden=true;return}
   box.hidden=false;
   const v=id=>+($('#rv-'+id)?.value??{m:5,pe:20,mg:10,dl:0}[id]);
-  const cap=c.market_cap,f=c.f,P=c.parts;
-  const parts=Object.entries(P).map(([k,p])=>`<li><b>${esc(k)}</b> ${p.points==null?'no input yet':p.points+' of '+p.max}${p.why?': '+esc(p.why.replace(/_/g,' ')):''}</li>`).join('');
-  const com=(c.commits||[]).map(x=>`<li>${fmt(x.value_usd)} ${esc(x.kind)}, ${esc(x.counterparty)}${x.term_years?', '+x.term_years+' years':''}${x.mw?', '+esc(x.mw):''} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.form)} ${esc(x.date)}</a><div class="q">${esc(x.passage.slice(0,260))}</div></li>`).join('');
-  box.innerHTML=`<h3>${esc(c.ticker)} · ${esc(c.name)}</h3>
-   <p class="note">Latest quarter ${fmt(f.revenue_q)} (${pc(f.revenue_q_yoy)} YoY, ${esc(f.revenue_q_end||'')}); year to date ${pc(f.revenue_ytd_yoy)}; gross margin ${f.gross_margin_ttm==null?'–':(f.gross_margin_ttm*100).toFixed(0)+'%'}; free cash flow ${fmt(f.fcf_ttm)}${f.runway_years?' ('+f.runway_years.toFixed(1)+' years of cash)':''}; shares ${pc(f.shares_yoy)} YoY${f.rpo?'; contracted, not yet recognised (RPO) '+fmt(f.rpo)+' at '+esc(f.rpo_date):''}.${f.revenue_restated?' Recent revenue was restated (a business sold), so trailing figures mix bases and are not used.':''}</p>
+  const cap=c.market_cap,f=c.f,k=c.contracts,runRate=f.revenue_ttm||(f.revenue_q?f.revenue_q*4:null);
+  const grp=g=>`<h4>${g[0].toUpperCase()+g.slice(1)} ${c.scores[g].earned}/${c.scores[g].assessed}</h4><ul>`+Object.entries(c.parts).filter(([,p])=>p.group===g).map(([n,p])=>`<li><b>${esc(n.replace(/_/g,' '))}</b> ${p.points==null?'unknown':p.points+' of '+p.max}: ${esc(p.why||'')}</li>`).join('')+'</ul>';
+  const ctab=k&&k.contracts.length?`<div class="scroll"><table><thead><tr><th>Contract</th><th>Status</th><th class="r">Total</th><th class="r">Term</th><th class="r">A year</th><th class="r">Not yet in revenue</th><th>Conditions</th></tr></thead><tbody>${k.contracts.map(x=>`<tr><td>${esc(x.counterparty||'')}<div class="note">${esc(x.id)} · ${esc(x.kind||'')}</div></td><td>${esc((x.status||'').replace(/_/g,' '))}</td><td class="r">${x.total_value_usd?(x.value_qualifier==='more_than'?'> ':'')+fmt(x.total_value_usd):'–'}</td><td class="r">${x.term_years?x.term_years+' y':'–'}</td><td class="r">${fmt(x.annual_usd)}</td><td class="r">${fmt(x.incremental_annual_usd)}</td><td><span class="note">${esc(x.conditions||'')}</span></td></tr>`).join('')}</tbody></table></div>`:'';
+  const extra=k?[...k.aggregates.map(a=>`<li>${esc(a.kind.toUpperCase())} ${fmt(a.total_value_usd)} as of ${esc(a.as_of||'?')}: reported on its own, never added to the contracts</li>`),
+    ...k.excluded.map(a=>`<li>Excluded: ${esc(a.counterparty||a.id)} ${fmt(a.total_value_usd)} (${esc(a.excluded_reason||'')})</li>`),
+    ...k.investments.map(a=>a.warrant_shares?`<li><b>Customer warrant</b>: ${esc(a.investor)}, ${a.warrant_shares.toLocaleString()} shares at $${(+a.strike_usd).toFixed(2)} (${esc(a.date||'')}). Vesting: ${esc((a.vesting||'').replace(/\.$/,''))}.${a.purchase_cap_usd?' Purchase cap '+fmt(a.purchase_cap_usd)+': the most the customer may buy, not a commitment.':''} Not revenue; up to ${a.dilution_at_current_price!=null?(a.dilution_at_current_price*100).toFixed(1)+'% more shares':'unknown dilution'}. <a href="${esc(a.evidence&&a.evidence[0]&&a.evidence[0].url||'')}" target="_blank" rel="noopener">source</a></li>`:`<li><b>Customer investment</b>: ${esc(a.investor)} ${esc(a.instrument)} ${fmt(a.principal_usd)} on ${esc(a.date||'')}${a.repeat?' (repeat investor)':''}. ${esc(a.purpose||'')}. Not revenue${a.debt_usd?'; adds debt '+fmt(a.debt_usd):a.liability_usd?'; adds a liability '+fmt(a.liability_usd):''}${a.dilution_at_current_price?'; potential dilution about '+(a.dilution_at_current_price*100).toFixed(1)+'%':''}. <a href="${esc(a.evidence&&a.evidence[0]&&a.evidence[0].url||'')}" target="_blank" rel="noopener">source</a></li>`)].join(''):'';
+  box.innerHTML=`<h3>${esc(c.ticker)} · ${esc(c.name)} · ${esc(c.situation)}</h3>
+   <p class="note">Latest quarter ${fmt(f.revenue_q)} (${pc(f.revenue_q_yoy)} YoY, ${esc(f.revenue_q_end||'')}); year to date ${pc(f.revenue_ytd_yoy)}; gross margin ${f.gross_margin_ttm==null?'–':(f.gross_margin_ttm*100).toFixed(0)+'%'}; free cash flow ${fmt(f.fcf_ttm)}${f.runway_years?' ('+f.runway_years.toFixed(1)+' years of cash)':''}; shares ${pc(f.shares_yoy)} YoY.${f.revenue_restated?' Recent revenue was restated (a business sold), so trailing figures mix bases and are not used.':''}</p>
+   ${k?`<h3>Contracts, each counted once</h3>${k.totals.committed_annual_usd?`<p class="note">Active individual contracts add up to ${k.totals.committed_qualifier?'at least ':''}${fmt(k.totals.committed_annual_usd)} a year, of which ${fmt(k.totals.incremental_annual_usd)} is not yet in reported revenue${k.totals.incremental_unknown?' (for '+k.totals.incremental_unknown+' contract(s) that cannot be told)':''}. Margin on it is ${k.totals.gross_margin_known?'partly':'not'} disclosed, so the added profit is unknown.</p>`:''}${ctab}<ul>${extra}</ul>`:''}
    <h3>Reverse valuation</h3>
    ${cap?`<p class="note">From a market cap of ${fmt(cap)} (${esc(c.market_cap_date||'')}, ${esc(c.market_source||'')}). Illustrative arithmetic, not a forecast.</p>
    <div><label>Return <select id="rv-m">${[2,3,5,10].map(x=>`<option ${x===5?'selected':''}>${x}</option>`).join('')}</select>×</label><label>Future P/E <select id="rv-pe">${[10,15,20,25,30].map(x=>`<option ${x===20?'selected':''}>${x}</option>`).join('')}</select></label><label>Net margin <input id="rv-mg" type="number" min="1" max="60" value="10">%</label><label>Dilution <input id="rv-dl" type="number" min="0" max="300" value="0">%</label></div>
-   <div class="out" id="rv-out"></div>`:`<p class="note">No current market cap for ${esc(c.ticker)} yet. Public float was ${fmt(c.public_float)} on ${esc(c.public_float_date||'?')}, which is not market cap. Add a dated market cap to research/market_data/quotes.csv to use the calculator.</p>`}
-   <h3>Score parts</h3><ul>${parts}</ul>
-   ${com?`<h3>Commitments announced in the last 12 months</h3><ul>${com}</ul>`:''}`;
-  const calc=()=>{const m=v('m'),pe=v('pe'),mg=v('mg')/100,dl=v('dl')/100,fut=cap*m*(1+dl),ni=fut/pe,rev=ni/mg,now=c.run_rate;
+   <div class="out" id="rv-out"></div>`:`<p class="note">No current market cap for ${esc(c.ticker)} yet. Public float was ${fmt(c.public_float)} on ${esc(c.public_float_date||'?')}, which is not market cap and is used only for liquidity.</p>`}
+   <h3>Why these scores</h3>${grp('business')}${grp('investment')}${grp('evidence')}`;
+  const calc=()=>{const m=v('m'),pe=v('pe'),mg=v('mg')/100,dl=v('dl')/100,fut=cap*m*(1+dl),ni=fut/pe,rev=ni/mg,now=runRate;
     $('#rv-out').innerHTML=`<div>Required market cap<b>${fmt(fut)}</b></div><div>Required net profit<b>${fmt(ni)}</b><span class="note">a year, at ${pe}× earnings</span></div><div>Required revenue<b>${fmt(rev)}</b><span class="note">at ${(mg*100).toFixed(0)}% net margin</span></div><div>Versus revenue now<b>${now?(rev/now).toFixed(1)+'×':'–'}</b><span class="note">${now?'current run rate '+fmt(now):''}</span></div>`};
   if(cap){box.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',calc));calc()}
 }
+let CH=null,chSel=null,ndSel=null;
+const lvName=['End demand','Equipment','Components','Materials','Manufacturing enablers'];
+function chains(){
+  if(!CH||!CH.chains||!CH.chains.length){$('#sc-sec').hidden=true;return}
+  $('#sc-sec').hidden=false;
+  if(!chSel)chSel=CH.chains[0].chain;
+  $('#scBtns').innerHTML=CH.chains.map(c=>`<button data-ch="${esc(c.chain)}" aria-pressed="${c.chain===chSel}">${esc(c.short||c.chain)}</button>`).join('');
+  const c=CH.chains.find(x=>x.chain===chSel);
+  $('#scDemand').innerHTML=c.end_demand&&c.end_demand.length?`<details class="m"><summary>Level 0: end demand (${c.end_demand.length} figures)</summary><ul>${c.end_demand.map(d=>`<li><b>${esc(d.metric)}</b>: ${esc(d.value)}${d.period?' ('+esc(d.period)+')':''} <span class="note">${esc(d.source||'')}</span></li>`).join('')}</ul></details>`:'';
+  const cols=[1,2,3,4].map(l=>`<div><h4>L${l} ${lvName[l]}</h4>${c.nodes.filter(n=>n.level===l).sort((a,b)=>(a.priority!=='high')-(b.priority!=='high')).map(n=>`<button class="nd ${n.priority}" data-nd="${esc(n.id)}" aria-pressed="${n.id===ndSel}">${esc(n.name)}<small>${n.priority} · ${n.makers} makers${n.small?' · '+n.small+' small listed':''}</small></button>`).join('')}</div>`).join('');
+  $('#scCols').innerHTML=cols;
+  const n=c.nodes.find(x=>x.id===ndSel);
+  $('#scNode').innerHTML=n?`<div class="rv"><h3>${esc(n.name)}</h3><p class="note">${[n.content_per_parent&&'Per parent unit: '+n.content_per_parent,n.constraint&&'Constraint: '+n.constraint,n.qualified_count&&'Qualified makers: '+n.qualified_count].filter(Boolean).map(esc).join('<br>')}</p>
+    ${n.substitution?'<p class="note">Substitution: '+esc(n.substitution)+'</p>':''}
+    ${n.known_makers&&n.known_makers.length?'<p class="note">Named in the chain map (not yet verified): '+esc(n.known_makers.join('; '))+'</p>':''}
+    ${c.makers.some(m=>m.node_id===n.id)?'':'<p class="note">No verified makers yet.</p>'}<div class="scroll" ${c.makers.some(m=>m.node_id===n.id)?'':'hidden'}><table><thead><tr><th>Maker</th><th>Listing</th><th class="r">Market cap</th><th>Check</th><th>Makes</th><th>Agreements</th></tr></thead><tbody>${c.makers.filter(m=>m.node_id===n.id).map(m=>`<tr><td>${esc(m.name)}<div class="note">${esc(m.country||'')}</div></td><td>${esc(m.listing)}</td><td class="r">${m.market_cap_usd?fmt(m.market_cap_usd)+'<div class="note">'+esc(m.market_cap_date||'')+'</div>':'<span class="note">unknown</span>'}</td><td>${esc((m.verdict||'').replace('keep_flagged','flagged').replace('sec_candidate','candidate').replace('not_checked','not re-checked'))}</td><td><span class="note">${esc((m.makes||'').slice(0,160))}</span>${m.url?` <a href="${esc(m.url)}" target="_blank" rel="noopener">source</a>`:''}</td><td><span class="note">${esc(m.agreements||'')}</span></td></tr>`).join('')}</tbody></table></div></div>`:'<p class="note">Select a node to see who makes it.</p>';
+  const H=c.hypotheses||[];
+  $('#scHypH').hidden=!H.length;
+  $('#scHyp').innerHTML=H.map(h=>{const r=h.review;return `<div class="hyp"><div class="note">#${h.rank} · evidence ${esc(h.evidence_quality)} · ${esc((h.chain_path||[]).join(' → '))}</div><p class="st">${esc(h.statement)}</p>
+    ${h.profit_impact?`<p class="note">Profit impact: ${esc(h.profit_impact)}</p>`:''}${h.unknowns&&h.unknowns.length?`<p class="note">Unknown: ${esc(h.unknowns.join('; '))}</p>`:''}
+    ${r?`<div class="sk ${r.refuted?'bad':'ok'}">Skeptic: ${r.refuted?'refuted':'survived'}, confidence ${esc(r.revised_confidence)}. ${esc((r.problems||[]).slice(0,3).join(' '))}</div>`:'<div class="sk">Not reviewed by a skeptic.</div>'}</div>`}).join('');
+}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-rv]');if(b){pSel=b.dataset.rv;prio();$('#rv').scrollIntoView({behavior:'smooth',block:'nearest'})}
-  const p=e.target.closest('[data-p]');if(p){pSet=p.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===p));prio()}});
+  const p=e.target.closest('[data-p]');if(p){pSet=p.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===p));prio()}
+  const ch=e.target.closest('[data-ch]');if(ch){chSel=ch.dataset.ch;ndSel=null;chains()}
+  const nd=e.target.closest('[data-nd]');if(nd){ndSel=nd.dataset.nd;chains();$('#scNode').scrollIntoView({behavior:'smooth',block:'nearest'})}});
 function screen(){
   const [lo,hi]=fBand==='all'?[-Infinity,Infinity]:fBand.split('-').map(v=>+v*1e6);
   const q=sq.toLowerCase();
