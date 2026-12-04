@@ -1,0 +1,226 @@
+{
+ "country": "China",
+ "currency": "CNY",
+ "parent": null,
+ "listing_status": "Listed and trading (SZSE ChiNext 300346, company name in filings: Jiangsu Nata Opto-electronic Material Co., Ltd.; cninfo filings through 2026-11-27 read in listing; Q3 2026 report filed 2026-10-27)",
+ "what_it_makes": "Three segments per the FY2025 annual report: advanced precursors (ALD/CVD precursors for wafer fabs, silicon/metal/high-K/low-K, PLUS MO sources, reported as one line 'precursor materials incl. MO sources'), electronic specialty gases (hydrogen-type: phosphine, arsine, safety sources; fluorine-type: NF3) and ArF photoresists/ancillaries. Verified: MO source products are >=6N, 'full series' of TMGa/TMIn/TMAl etc. (annual report s.3 business description); MD&A states the MO source business 'faces LED market price decline and profit decline' and has 'begun bulk supply to semiconductor customers' (MD&A s.3 para 2). The report never discloses TMIn revenue, volume, price or customers. Interactive-platform capacity claims (TMIn 5 t/yr, ~2 t/yr high purity) remain unverified hypothesis.",
+ "total_revenue_usd": 364149668,
+ "net_income_usd": 45035972,
+ "financial_period": "FY2025 (annual report filed 2026-04-09, opened and read); 9M 2026 from Q3 2026 report (filed 2026-10-27, unaudited). CNY->USD at an assumed 7.1 (hypothesis, no filing-stated rate)",
+ "market": {
+  "market_cap_usd": {
+   "value": null,
+   "note": "withheld: not from a filing (full value in private/)",
+   "class": "hypothesis"
+  },
+  "shares_outstanding": {
+   "value": 691156903,
+   "class": "verified",
+   "date": "2026-09-30",
+   "basis": "Q3 2026 report balance sheet 'share capital' [withheld] (unchanged vs 2025-12-31). Increase from [withheld] was a 2-for-10 capital-reserve conversion (bonus shares) registered 2025-05-09, NOT a placement (annual report, share-change note: 'every 10 shares converted to 2 ... total share capital rose from [withheld] to [withheld]'). Top-10 holder table in Q3 report gives total capital base consistent with this.",
+   "source": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF"
+  },
+  "cash_usd": {
+   "value": 282060547,
+   "class": "calculated",
+   "date": "2026-09-30",
+   "basis": "CNY inputs verified (Q3 2026 balance sheet): cash [withheld] + trading financial assets [withheld] (wealth-management products, fair value) = [withheld]; /7.1 (assumed FX, hypothesis) = [withheld]. Cash alone [withheld] = [withheld]. Also [withheld] foreign-currency term deposits in other current assets (Q3 note) not included.",
+   "source": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF"
+  },
+  "debt_usd": {
+   "value": 10812848,
+   "class": "calculated",
+   "date": "2026-09-30",
+   "basis": "CNY inputs verified (Q3 2026 balance sheet): short-term borrowings [withheld] + current portion of non-current liabilities [withheld] (mostly the [withheld] long-term loan reclassified as due within a year; includes ~[withheld] current lease liability at 2025 year end) = [withheld]; long-term borrowings now nil. /7.1 = [withheld]. Year-end 2025: borrowings [withheld] ST + [withheld] current LT + [withheld] LT = [withheld], plus lease liabilities [withheld] (annual report balance sheet and notes).",
+   "source": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF"
+  },
+  "enterprise_value_usd": {
+   "value": null,
+   "class": "hypothesis",
+   "date": "",
+   "basis": "Net cash of about [withheld] (calculated: [withheld] - [withheld]) at 2026-09-30, i.e. about [withheld] of the hypothesis market cap; EV not computed because market cap has no primary close.",
+   "source": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF"
+  },
+  "fx": {
+   "pair": "CNY/USD",
+   "rate": 7.1,
+   "date": "2026-12-04 (assumed approximate; no filing states a rate; class hypothesis)",
+   "class": "hypothesis"
+  }
+ },
+ "relevant_revenue": {
+  "amount_usd": null,
+  "class": "verified",
+  "period": "FY2025",
+  "share_pct": null,
+  "basis": "TMIn revenue is NOT disclosed in the FY2025 annual report, H1 2026 report or Q3 2026 report; MO sources are not split from ALD/CVD precursors. Verified: 'precursor materials (incl. MO sources)' revenue CNY 713,846,189.87 = 27.61% of CNY 2,585,462,641.18 total (+23.46% y/y; gross margin 50.88%; sales volume 489,791.72 kg; capacity 534,900 kg, output 392,526 kg, utilisation 73%) (annual report s.3 revenue table). That line is an UPPER BOUND on all MO sources (TMGa, TMIn, TMAl, TEGa etc., mostly LED) and TMIn is a subset. Hypothesis-class bound: subsidiary 南大光电半导体材料 (ALD/CVD precursor subsidiary) booked revenue CNY 507.8m (annual report s.3 subsidiary table), leaving at most about CNY 206m (about 8% of group revenue) for everything else in the line incl. MO sources, if that subsidiary books only ALD/CVD precursors (not confirmed). Average precursor-line price = 713.85m/489,792 kg = CNY 1,457/kg (calculated), far below any 6N+ TMIn price, so the volume is dominated by lower-value ALD/CVD precursors. H1 2026: precursor line CNY 403.5m (+18.12%, GM 60.13%, volume 308,580 kg +43%, capacity 252,825 kg, 70,000 kg under construction, utilisation 95%) (H1 2026 report, MD&A revenue table). Management text: MO source business faces LED price decline and profit decline (FY2025 MD&A). Conclusion: TMIn share of group revenue is not disclosed and probably low single digits; the thesis cannot be sized from filings.",
+  "sources": [
+   "https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF",
+   "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517020.PDF"
+  ]
+ },
+ "commitments": [],
+ "incremental": {
+  "class": "hypothesis",
+  "basis": "Unchanged logic, now explicitly unsupported by primary data: TMIn revenue undisclosed. If TMIn is a few percent of CNY 2.59bn (CNY 50-100m, hypothesis) and InP optical demand doubled, incremental revenue would be about USD 7-14m by 2030 on the filing-implied base; the earlier USD 30M assumed a TMIn market of USD 100-150M, inconsistent with the third-party USD 47-82M. Keep at USD 15M revenue / USD 5M operating profit as an illustration only.",
+  "revenue_usd_2030": 15000000,
+  "operating_profit_usd_2030": 5000000
+ },
+ "capacity_expansion": {
+  "class": "verified",
+  "capacity_added": "Verified at line level only: precursor materials (incl. MO sources) capacity 534,900 kg at FY2025 (output 392,526 kg, 73% utilisation) and 252,825 kg at H1 2026 (output 239,990 kg, 95% utilisation) with 70,000 kg under construction; specialty gases 3.8m kg under construction at FY2025 and 2.2m kg at H1 2026. The line mixes ALD/CVD precursors and MO sources; no TMIn-specific capacity in any filing (the 5 t/yr / 2 t/yr high-purity claim stays a forum reply). H1 2026 MD&A: 'MO source business seizes compound-semiconductor opportunity, speeds up product upgrade and capacity conversion' (no numbers). Construction in progress rose from CNY 93.2m to CNY 383.3m during 9M 2026 (Q3 report) for subsidiary projects (not itemised).",
+  "capex_usd": null,
+  "timing": "2026 (CIP build-up); not itemised",
+  "funded_by": "Operating cash flow (CNY 520.9m in 9M 2026) and a large cash/wealth-product balance; IPO-proceeds projects were closed in 2025 with surplus funds redirected (annual report, use-of-proceeds section)",
+  "source": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF ; https://static.cninfo.com.cn/finalpage/2026-08-28/1225517020.PDF ; https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF"
+ },
+ "financing": {
+  "class": "verified",
+  "needs": "No funding need. 30 Sep 2026: cash CNY 563.3m + trading financial assets CNY 1,439.4m vs borrowings CNY 76.8m (calculated net cash about [withheld]). FY2025 operating cash flow CNY 732.5m (verified, +16.76%); 9M 2026 CNY 520.9m (-16.74%, company says due to lower note discounting and lower subsidies). Dividend for FY2025 CNY 0.28/share (CNY 193.5m) and an H1 2026 interim distribution exist (annual report profit distribution section; 2026-09-03 distribution notice, not opened). Buyback plan filed 2026-11-26: CNY 20-35m at max CNY 61.70/share, 324,150-567,260 shares = 0.05-0.08% of capital, for cancellation (verified, buyback announcement); immaterial.",
+  "instruments": [],
+  "dilution_risk": "low",
+  "basis": "Verified: 2025 share count rise was a bonus conversion, not a placement; net cash large; no convertible or warrant in the balance sheet seen. A subsidiary stake option plan (22m options in the semiconductor subsidiary, H1 2026 report) dilutes minority interest at subsidiary level only.",
+  "source": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF ; https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF ; https://static.cninfo.com.cn/finalpage/2026-11-26/1225687590.PDF"
+ },
+ "scenarios": {
+  "bear": {
+   "revenue_2030_usd": 450000000,
+   "net_income_2030_usd": 40500000,
+   "net_margin_2030": 0.09,
+   "shares_2030": 691156903,
+   "class": "hypothesis",
+   "assumptions": "Revenue CNY 3.2bn (about 4.4% CAGR); gases stay about 59% of mix with margin pressure (gas GM fell 3.2pt to 36.74% in FY2025); precursors slow; margin 9%."
+  },
+  "base": {
+   "revenue_2030_usd": 634000000,
+   "net_income_2030_usd": 82000000,
+   "net_margin_2030": 0.13,
+   "shares_2030": 691156903,
+   "class": "hypothesis",
+   "assumptions": "Revenue CNY 4.5bn (about 11.7% CAGR from verified FY2025 CNY 2.585bn; 9M 2026 revenue +13.12% y/y per Q3 report supports the pace); margin 13% vs verified FY2025 12.4% (319.76/2585.46) and 9M 2026 16.9% (359.26/2131.56); shares flat at 691.16m (buyback 0.05-0.08% only). Growth inputs remain hypothesis; no management targets found in the annual report."
+  },
+  "bull": {
+   "revenue_2030_usd": 915000000,
+   "net_income_2030_usd": 155600000,
+   "net_margin_2030": 0.17,
+   "shares_2030": 691156903,
+   "class": "hypothesis",
+   "assumptions": "Revenue CNY 6.5bn (about 20% CAGR); precursor line (+23% FY2025, +18% H1 2026) and ArF photoresist (>CNY 20m FY2025, +48% H1 2026) keep scaling; margin 17% (close to 9M 2026 actual 16.9%). Shares flat."
+  }
+ },
+ "exit_pe": {
+  "low": 20,
+  "mid": 30,
+  "high": 40,
+  "basis": "Hypothesis multiples. Trailing P/E now about [withheld] (hypothesis market cap [withheld] / LTM attributable profit [withheld] = FY2025 [withheld] + 9M26 [withheld] - 9M25 [withheld]; 9M25 = Q1 [withheld] + Q2 [withheld] + Q3 [withheld] from the annual report quarterly table; calculated from filings). Base-case [withheld] on [withheld] = about [withheld], below the hypothesis [withheld] market cap."
+ },
+ "constraint": {
+  "node": "mocvd-precursors",
+  "class": "hypothesis",
+  "qualified_makers": "Not established. Nata claimed to hold over 80% of domestic InP optical-chip TMIn (unconfirmed). Global makers of high-purity MO sources (e.g. Nouryon, Dow, Merck, SAFC, Sumitomo-type suppliers) were not checked here.",
+  "evidence": "Primary data does not establish the constraint: the annual report calls MO sources a business under LED price pressure, with 'bulk supply to semiconductor customers' only newly achieved; it gives a third-party global MO-source market of about USD 150M in 2022 (Markets and Research, annual report industry section; the whole MO-source market, USD 180M expected 2025). Nata describes itself as 'one of the world's main MO source makers' with >=6N purity, leader in the domestic market, exporting to Europe/US/APAC (company statement, not independently confirmed). No TMIn volume, price, customer or lead-time data. Indium metal/InP substrate remain the tighter nodes (hypothesis from earlier pass)."
+ },
+ "evidence": {
+  "verified": [
+   "FY2025: revenue CNY 2,585,462,641.18 (+9.93%), attributable net profit [withheld] (CNY 31,975.54 x 10k, +18.00%), ex-items profit CNY 253.56m (+31.49%), operating cash flow CNY 732.52m (+16.76%), equity attributable CNY 3,482.28m - https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF (annual report MD&A 'management discussion' para 1 and s.2 key data). Quote: '2025年，公司实现营业收入258,546.26万元，同比增长9.93%；归属于上市公司股东的净利润31,975.54万元，同比增长18.00%'",
+   "Revenue by product FY2025: precursors incl. MO CNY 713.85m (27.61%, +23.46%), gases CNY 1,535.53m (59.39%, +1.94%), other CNY 336.09m (13.00%, +25.72%); domestic 92.39%, export 7.61% - https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF (s.3 revenue composition table). The earlier '2,459.82m' figure is main-business revenue (total less other business CNY 125.64m), not a different total: https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF (s.3 table of gross margin by product: 'Semiconductor materials 2,459,824,967.54')",
+   "Precursor line volume/capacity FY2025: sales 489,791.72 kg (+27.84%), gross margin 50.88%, capacity 534,900 kg, output 392,526 kg, utilisation 73% - https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF (s.3 product sales table)",
+   "H1 2026: revenue CNY 1.368bn (+11.35%), attributable profit CNY 256m (+23.10%); precursor line CNY 403.5m (+18.12%, GM 60.13%, 308,580 kg, capacity 252,825 kg, 70,000 kg under construction); ArF photoresist sales +48% - https://static.cninfo.com.cn/finalpage/2026-08-28/1225517020.PDF (MD&A)",
+   "9M 2026: revenue CNY 2,131,559,822.07 (+13.12%), attributable profit CNY 359,258,171.66 (+19.44%), Q3 alone revenue CNY 763.15m (+16.44%) and profit CNY 103.44m (+11.26%), operating cash flow CNY 520.88m, cash [withheld], trading financial assets [withheld], CIP CNY 383.28m - https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF",
+   "Customers FY2025: top-5 customers CNY 820.89m = 31.75% of sales (largest 12.02%, none related); names are anonymised - https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF (s.3 major customers)",
+   "Share capital 691,156,903 at 2026-09-30; rise from 575,964,086 was a 2-for-10 capital reserve conversion on 2025-05-09 - https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF and https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF (share capital change note)",
+   "Company has no controlling shareholder; largest holder 8.75% (with concert party 10.70%) - https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF (shareholder table)",
+   "Buyback plan CNY 20-35m, cap CNY 61.70/share, for cancellation, 0.05-0.08% of capital - https://static.cninfo.com.cn/finalpage/2026-11-26/1225687590.PDF",
+   "Annual report is by 'Jiangsu Nata Opto-electronic Material Co., Ltd.' (江苏南大光电材料股份有限公司), SZSE 300346 - cninfo search topSearch and hisAnnouncement API (annual report PDF 2026-04-09)"
+  ],
+  "calculated": [
+   "Net margin FY2025 = 319.76/2585.46 = 12.37%; 9M 2026 = 359.26/2131.56 = 16.85%; Q4 2025 margin = 18.97/701.18 = 2.7% (Q4 2025 profit CNY 18.97m verified in annual report quarterly table; Q4 ex-items profit was CNY 25.0m)",
+   "Average precursor-line price FY2025 = 713,846,190/489,791.72 kg = CNY 1,457/kg; H1 2026 = 403,525,120/308,579.61 = CNY 1,308/kg (both inputs verified)",
+   "Net cash 2026-09-30 = (563.27+1,439.36) - (5.20+71.57) = CNY 1,926m (about USD 271m at assumed 7.1)",
+   "LTM attributable profit = [withheld] + [withheld] = [withheld]; trailing P/E about [withheld] at hypothesis market cap [withheld]"
+  ],
+  "management_projections": [],
+  "hypotheses": [
+   "TMIn 5 t/yr total, about 2 t/yr high-purity - https://www.stcn.com/article/detail/4066202.html (2026-08-07); https://wap.stockstar.com/detail/RB2026072500006368 (2026-07-25)",
+   "Peak price [withheld] on 2026-06-11 at about [withheld] market cap - https://www.stcn.com/article/detail/3955290.html (2026-06)",
+   "Close [withheld] on 2026-11-04 ([withheld]), [withheld] on 2026-11-25 ([withheld]) - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html",
+   "Chairman proposed a buyback for cancellation 2026-11-06 - Sina/Stockstar pages (2026-11)",
+   "Refined indium hit CNY 4,950/kg in March 2026, ten-year high - https://finance.sina.com.cn/stock/zqgd/2026-04-22/doc-inhvinun9551327.shtml",
+   "InP price rise lifted concept stocks on 2026-08-07 (Nata not named among limit-up names) - https://news.10jqka.com.cn/20260807/c678753462.shtml",
+   "Margin financing balance [withheld], about [withheld] of float cap, below [withheld]0th percentile of the past year (2026-11-13) - https://finance.sina.cn/2026-11-16/detail-iniywstm2573972.d.html",
+   "No SEC filings name Nata as a supplier (product_search returned 0 hits)",
+   "Market cap input (close [withheld] on 2026-11-25) is aggregator-sourced - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html (not opened)",
+   "Subsidiary-based upper bound on MO sources: Nata Semiconductor Materials subsidiary revenue CNY 507.8m in annual report subsidiary table vs line CNY 713.8m leaves about CNY 206m for other items incl. MO; attribution not confirmed, treat as loose bound",
+   "Pre-announced net profit CNY 653-[withheld] (Feb 2026 article): not in the annual report; annual report shows [withheld]. Treated as noise (hypothesis, not found in any filing I opened)"
+  ]
+ },
+ "risks": [
+  "TMIn revenue undisclosed and MO sources are only a part of a 27.6% precursor line (itself mostly ALD/CVD precursors): thesis cannot move earnings much",
+  "Company's own MD&A says MO source business faces LED price decline and profit decline",
+  "Gases are 59% of revenue with margin falling (GM 36.74%, -3.21pt) and NF3 over-capacity/homogeneous competition (annual report)",
+  "Q4 2025 profit only CNY 19.0m (2.7% margin); earnings can be lumpy (impairments of CNY 24.4m in H1 2026)",
+  "Trailing P/E about [withheld] at hypothesis cap; Chinese policy and export-control risk",
+  "A-share access/liquidity limits for foreign investors",
+  "Capacity claims for TMIn (5 t/yr, 2 t/yr high purity) rest on interactive-platform replies, not filings"
+ ],
+ "falsifiers": [
+  "Annual report shows TMIn revenue under about 3% of sales (cannot be tested: not disclosed; precursor line CNY 713.8m includes ALD/CVD precursors)",
+  "No non-domestic or Tier-1 InP laser epi house qualifies Nata (no customer names in any filing)",
+  "Indium and TMIn prices continue falling",
+  "Other makers disclose comparable high-purity TMIn capacity",
+  "Company never itemises MO-source/TMIn revenue in 2026 reports (so far true in H1 and Q3 2026)"
+ ],
+ "open_questions": [
+  "TMIn revenue/volume/price: not in AR, H1 or Q3 2026 reports; only an investor-relations record or exchange Q&A could give it",
+  "MO source vs ALD/CVD precursor split of the CNY 713.8m line (subsidiary data suggests MO <= about CNY 206m)",
+  "Named InP epi/optical customers (filings anonymise customers); Lumentum/Coherent qualification",
+  "Source of the 'over 80% domestic InP TMIn share' and 'booked to 2027' claims",
+  "Feiyuan Gas ownership and phosphine capacity (gas segment, not opened)",
+  "Official FX rate and exchange-quoted close for market cap",
+  "What the CNY 290m rise in construction-in-progress during 9M 2026 is building (subsidiary projects; not itemised in Q3 report)"
+ ],
+ "assessment": {
+  "situation": "promising, needs research -> primary data weakens the thesis",
+  "summary": "Annual report opened: Nata is a CNY 2.59bn-revenue semiconductor materials group (gases 59%, precursors 27.6%, other 13%). The precursor line combines ALD/CVD precursors and MO sources, and the company does not disclose TMIn revenue, volume or customers anywhere in the FY2025, H1 2026 or Q3 2026 reports. Average realised price of the line (CNY 1,457/kg) and the MD&A statement that MO sources face LED price and profit declines both say MO is a small, pressured part of the line. Financials are strong and clean (net cash about [withheld], operating cash flow [withheld], growth [withheld] in [withheld] 2026, no dilution), but at a hypothesis cap of about [withheld] (about [withheld] trailing) the TMIn/InP angle cannot be sized from primary documents and is almost certainly immaterial to earnings.",
+  "overlooked": "Not overlooked in China (known InP concept name). The primary documents show an ordinary diversified materials grower (revenue +13%, profit +19% in 9M 2026) whose TMIn exposure is undisclosed; no evidence of mispricing from the constraint."
+ },
+ "id": "jiangsu-nata",
+ "name": "Jiangsu Nata Opto-electronic Material",
+ "exchange": "SZSE",
+ "ticker": "300346",
+ "chain": "optical",
+ "chains": [
+  "optical"
+ ],
+ "node_ids": [
+  "mocvd-precursors"
+ ],
+ "new_to_engine": true,
+ "primary_pass": {
+  "documents_read": [
+   "https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF - FY2025 annual report (cninfo, filed 2026-04-09): MD&A, revenue/product tables, volumes/capacity, top customers, subsidiaries, balance sheet, share capital, profit distribution",
+   "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517020.PDF - H1 2026 report (filed 2026-08-27): MD&A, product revenue/volume/capacity table",
+   "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628538.PDF - Q3 2026 report (filed 2026-10-27): headline financials, balance sheet, cash/debt, shares, shareholders",
+   "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687590.PDF - buyback plan (2026-11-25/26)",
+   "https://www.cninfo.com.cn/new/hisAnnouncement/query (POST; needs stock=300346,9900022326 with orgId; announcement list read; category_ndbg_szsh filter for annual report)"
+  ],
+  "hosts_blocked": [
+   "none; note the first hisAnnouncement queries with stock=300346 alone returned 0 rows, orgId 9900022326 (from topSearch) was needed; page-2 pagination repeated page 1"
+  ],
+  "what_changed": [
+   "Revenue conflict resolved: CNY 2,585.46m total (verified); 2,459.82m is main-business revenue (ex CNY 125.64m other business). Net profit [withheld] verified; 653-[withheld] pre-announcement not in the report, drop",
+   "Share count 691,156,903 verified; the +20% was a 2-for-10 bonus conversion, not a placement; dilution risk low confirmed; buyback is CNY 20-35m (0.05-0.08%), immaterial",
+   "Cash CNY 563m + CNY 1.44bn wealth products vs borrowings CNY 77m (2026-09-30): net cash about [withheld]; added cash_usd and debt_usd",
+   "TMIn revenue NOT disclosed and MO is not split from ALD/CVD precursors; precursor line CNY 713.8m (27.6%, +23.5%, GM 50.9%); H1 2026 CNY 403.5m (+18%, GM 60%)",
+   "Customers: top-5 = 31.75%, largest 12.02%, all unnamed; no InP/optical customer identifiable",
+   "[withheld] 2026: revenue [withheld], profit [withheld] ([withheld]); trailing P/E recalculated to about [withheld] (hypothesis cap); incremental TMIn revenue cut to [withheld] (inconsistent TAM removed)",
+   "Annual report states MO source business faces LED price decline and profit decline, and has only just achieved bulk supply to semiconductor customers"
+  ],
+  "open_after": [
+   "TMIn revenue/volume/customers (needs exchange investor Q&A or IR record; not in periodic reports)",
+   "MO vs ALD precursor split",
+   "Exchange-sourced close and official FX for a primary market cap",
+   "Nature of CIP build-up (CNY 383m)"
+  ]
+ }
+}
