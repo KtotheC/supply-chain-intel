@@ -46,7 +46,9 @@ def main(sector, edges_f, rel_f, disc_f, out_f):
         t = r["type"]
         if t in SUP:
             s_, c_ = (a, b) if SUP[t] else (b, a)
-            ver = r["confidence"] in ("high", "medium")
+            # confirmed = high confidence; medium is a likely lead that still needs review
+            ver = r["confidence"] == "high"
+            if r["confidence"] == "medium": L0 = link(*((a["id"], b["id"]) if SUP[t] else (b["id"], a["id"]))); L0["likely"] = True
         else:  # contract, partner, mention: direction by tier, never confirmed
             if a["level"] is None or b["level"] is None or a["level"] == b["level"]: continue
             s_, c_ = (a, b) if a["level"] < b["level"] else (b, a); ver = False
@@ -54,13 +56,15 @@ def main(sector, edges_f, rel_f, disc_f, out_f):
         L["verified"] |= ver; L["kinds"].add(t)
         L["corroborated"] = L.get("corroborated", False) or r["corroborated"]
         rank = {"high": 3, "medium": 2, "low": 1}
-        if ver and rank[r["confidence"]] > rank.get(L.get("conf"), 0): L["conf"] = r["confidence"]
-        if r.get("exposure_pct") is not None and t == "supplies":  # supplier disclosed customer share of its revenue
-            L["pct"] = max(L["pct"] or 0, r["exposure_pct"])
+        if t in SUP and r["confidence"] != "low" and rank[r["confidence"]] > rank.get(L.get("conf"), 0): L["conf"] = r["confidence"]
+        if r.get("exposure_pct") is not None and t == "supplies" and r["confidence"] != "low":  # supplier disclosed customer share of its revenue
+            if r["exposure_pct"] > (L["pct"] or 0):
+                L["pct"], L["pctQ"] = r["exposure_pct"], r.get("exposure_qualifier")
+        if r.get("combined_exposure_pct") and t == "supplies": L["pctComb"] = r["combined_exposure_pct"]
         if r.get("contract_value_usd"): L["value"] = max(L.get("value") or 0, r["contract_value_usd"])
         for q in r["evidence"][:3]:
             L["quotes"].append(dict(t=q["passage"], by=a["name"], cls=t, conf=q["confidence"], form=q["form"], date=q["filing_date"],
-                                    acc=q["accession"], url=q["url"], pct=q.get("exposure_pct"), llm=bool(q.get("llm"))))
+                                    acc=q["accession"], url=q["url"], pct=q.get("exposure_pct"), pctQ=q.get("exposure_qualifier"), llm=bool(q.get("llm"))))
     out_links = []
     for L in links.values():
         L["kinds"] = sorted(L["kinds"])

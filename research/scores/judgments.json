@@ -1,0 +1,464 @@
+{
+ "_doc": "Judgment inputs for engine.scoring.score: bottleneck (0-25), substitution (0-20), pricing_power (0-15), capacity (0-15), optional incremental_profitability (0-25). Whole numbers. Leave a criterion out to keep it unknown. bottleneck is filled from chain research when no judgment exists.",
+ "BWEN": {
+  "theme": "gas turbine components",
+  "user_rank": 1,
+  "by": "draft by Claude from filings, the Dec 2026 review and the gas-turbine chain research, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 4,
+   "why": "Industrial Solutions kits bought-in balance-of-package content (instrumentation and controls, valve assemblies, sensors, fuel-system parts, junction boxes, wiring) and Gearing makes load gearing for midsize turbines; turbine output is constrained, but the chain research puts the constraint and the profit in hot-section castings, large superalloy forgings and coatings, not in kitting (research/chains/gas-turbines.md, hypothesis gt-h8)"
+  },
+  "substitution": {
+   "points": 3,
+   "why": "10-K FY25: in Industrial Solutions 'we compete with electrical supply distributors. Our key competitors include Gexpro and other small independent companies'; gearing has several named gear houses plus OEM in-house capacity; no sole-source or qualification language"
+  },
+  "pricing_power": {
+   "points": 2,
+   "why": "company adjusted EBITDA 2.0% of revenue in Q3 2026; continuing operations lost money in every 2026 quarter; Industrial Solutions segment EBITDA 13.1%; Industrial Solutions sales are individual purchase orders; Q3 orders -1.1% combined (Gearing -38.3%, Industrial Solutions +41.6%)"
+  },
+  "capacity": {
+   "points": 9,
+   "why": "10-K FY25: 'Subject to labor availability, we have manufacturing capacity available that could support a significant increase in our annual revenues for gearing and industrial solutions'; Sanford lease enlarged in 2026; Industrial Solutions backlog $56.7M, +58% YoY"
+  },
+  "raise_if": "a multi-year, take-or-pay or customer-funded agreement with a turbine OEM; Industrial Solutions margin structurally above ~20% while volumes grow; filings showing a qualified, sole-sourced fuel-system or I&C assembly rather than bought-in kits"
+ },
+ "TGEN": {
+  "theme": "power-constrained data center cooling",
+  "user_rank": 2,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 10,
+   "why": "gas-engine-driven chillers cut grid power per MW of cooling; few makers, but only valuable where grid power is the binding constraint"
+  },
+  "substitution": {
+   "points": 8,
+   "why": "electric chillers substitute wherever grid power is available"
+  },
+  "pricing_power": {
+   "points": 5,
+   "why": "no pricing evidence in filings; small scale"
+  },
+  "capacity": {
+   "points": 4,
+   "why": "small plant; cash $5.3M at Sep 2026; filings say scaling may need financing"
+  }
+ },
+ "SVCO": {
+  "theme": "semiconductor manufacturing software",
+  "user_rank": 3,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 7,
+   "why": "TCAD and fab co-optimization software: improves yield, not a physical supply constraint"
+  },
+  "substitution": {
+   "points": 12,
+   "why": "TCAD has few credible vendors (Synopsys, Silvaco); switching costs in process flows"
+  },
+  "pricing_power": {
+   "points": 6,
+   "why": "revenue down about 13% TTM; no pricing evidence"
+  },
+  "capacity": {
+   "points": 12,
+   "why": "software: delivery scales without plants"
+  }
+ },
+ "DUOT": {
+  "theme": "data center developer / colocation",
+  "user_rank": 4,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 6,
+   "why": "power-ready sites are scarce, but modular colocation itself is replicable"
+  },
+  "substitution": {
+   "points": 4,
+   "why": "customers can colocate elsewhere where power exists"
+  },
+  "pricing_power": {
+   "points": 5,
+   "why": "not shown; hosting includes pass-through GPU rental"
+  },
+  "capacity": {
+   "points": 6,
+   "why": "growth needs large capital for each site; GPUaaS entity sold to free capital"
+  }
+ },
+ "AOSL": {
+  "theme": "AI server power semiconductors",
+  "user_rank": 5,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 8,
+   "why": "power MOSFETs and modules for AI servers: competitive, several qualified suppliers"
+  },
+  "substitution": {
+   "points": 9,
+   "why": "design-ins create switching cost within a platform generation"
+  },
+  "pricing_power": {
+   "points": 6,
+   "why": "margins mid-20s%; no pricing power shown"
+  },
+  "capacity": {
+   "points": 10,
+   "why": "own fab capacity (Oregon) and JV history"
+  }
+ },
+ "BLZE": {
+  "theme": "AI storage infrastructure",
+  "user_rank": 6,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 4,
+   "why": "cloud storage is not a supply bottleneck"
+  },
+  "substitution": {
+   "points": 5,
+   "why": "hyperscaler and other object stores substitute"
+  },
+  "pricing_power": {
+   "points": 5,
+   "why": "price-led positioning"
+  },
+  "capacity": {
+   "points": 9,
+   "why": "capacity is purchased hardware; scales with capital"
+  }
+ },
+ "AXTI": {
+  "theme": "optical semiconductor substrates",
+  "user_rank": 7,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 22,
+   "why": "InP substrates for AI optical lasers: a handful of merchant makers (AXT, Sumitomo Electric, JX Advanced Metals); customers pay deposits to reserve capacity"
+  },
+  "substitution": {
+   "points": 17,
+   "why": "InP lasers and detectors need InP substrates; new suppliers need long qualification, 6-inch transition under way"
+  },
+  "pricing_power": {
+   "points": 11,
+   "why": "Lumentum $87M and Coherent $22.3M capacity deposits and prepayments show buyers paying to secure supply"
+  },
+  "capacity": {
+   "points": 7,
+   "why": "expanding in China; shipments need Chinese export licences; expansion financed with deposits and Tongmei equity (minority dilution)"
+  }
+ },
+ "AIP": {
+  "theme": "custom AI chip design IP",
+  "user_rank": 8,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 6,
+   "why": "network-on-chip IP: not a physical constraint"
+  },
+  "substitution": {
+   "points": 12,
+   "why": "NoC IP is embedded in chip designs; sticky across generations"
+  },
+  "pricing_power": {
+   "points": 9,
+   "why": "royalty and licence model"
+  },
+  "capacity": {
+   "points": 13,
+   "why": "IP licensing scales without plants"
+  }
+ },
+ "NRGV": {
+  "theme": "data center power infrastructure",
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 4,
+   "why": "storage and power project developer; many competitors"
+  },
+  "substitution": {
+   "points": 3,
+   "why": "replicable"
+  },
+  "pricing_power": {
+   "points": 3,
+   "why": "project margins"
+  },
+  "capacity": {
+   "points": 4,
+   "why": "capital-limited"
+  }
+ },
+ "CEVA": {
+  "theme": "AI inference processor IP",
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 6,
+   "why": "DSP and AI inference IP: not a supply constraint"
+  },
+  "substitution": {
+   "points": 9,
+   "why": "licensed IP with switching costs"
+  },
+  "pricing_power": {
+   "points": 7,
+   "why": "royalty model"
+  },
+  "capacity": {
+   "points": 13,
+   "why": "IP scales"
+  }
+ },
+ "MX": {
+  "theme": "power semiconductor turnaround",
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 4,
+   "why": "display drivers and power discretes; not constrained"
+  },
+  "substitution": {
+   "points": 5,
+   "why": "several suppliers"
+  },
+  "pricing_power": {
+   "points": 3,
+   "why": "losses"
+  },
+  "capacity": {
+   "points": 8,
+   "why": "fab capacity available"
+  }
+ },
+ "MNR": {
+  "theme": "natural gas demand (indirect)",
+  "user_rank": null,
+  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "bottleneck": {
+   "points": 2,
+   "why": "natural gas mineral royalties: indirect exposure only"
+  },
+  "substitution": {
+   "points": 2,
+   "why": "commodity"
+  },
+  "pricing_power": {
+   "points": 2,
+   "why": "price taker"
+  },
+  "capacity": {
+   "points": 6,
+   "why": "no capacity constraint"
+  }
+ },
+ "SODI": {
+  "theme": "defense, aerospace",
+  "by": "theme from the Dec 2026 review"
+ },
+ "SYPR": {
+  "theme": "defense, industrial",
+  "by": "theme from the Dec 2026 review"
+ },
+ "IA": {
+  "theme": "commercial aviation",
+  "by": "theme from the Dec 2026 review"
+ },
+ "SND": {
+  "theme": "natural gas production",
+  "by": "theme from the Dec 2026 review"
+ },
+ "NGS": {
+  "theme": "natural gas infrastructure",
+  "by": "theme from the Dec 2026 review"
+ },
+ "UEIC": {
+  "theme": "HVAC, automation",
+  "by": "theme from the Dec 2026 review"
+ },
+ "PDYN": {
+  "theme": "industrial automation",
+  "by": "theme from the Dec 2026 review"
+ },
+ "AIRO": {
+  "theme": "defense",
+  "by": "theme from the Dec 2026 review"
+ },
+ "NLST": {
+  "theme": "AI memory, patent licensing",
+  "by": "theme from the Dec 2026 review"
+ },
+ "GSIT": {
+  "theme": "alternative AI architecture",
+  "by": "theme from the Dec 2026 review"
+ },
+ "QUIK": {
+  "theme": "custom silicon",
+  "by": "theme from the Dec 2026 review"
+ },
+ "MOBX": {
+  "theme": "defense, communications",
+  "by": "theme from the Dec 2026 review"
+ },
+ "GCTS": {
+  "theme": "communications",
+  "by": "theme from the Dec 2026 review"
+ },
+ "BZAI": {
+  "theme": "edge computing",
+  "by": "theme from the Dec 2026 review"
+ },
+ "NEON": {
+  "theme": "industrial sensors",
+  "by": "theme from the Dec 2026 review"
+ },
+ "VPG": {
+  "theme": "industrial manufacturing",
+  "by": "theme from the Dec 2026 review"
+ },
+ "INFQ": {
+  "theme": "quantum computing",
+  "by": "theme from the Dec 2026 review"
+ },
+ "WSTRF": {
+  "theme": "nuclear energy",
+  "by": "theme from the Dec 2026 review"
+ },
+ "HYSR": {
+  "theme": "alternative energy",
+  "by": "theme from the Dec 2026 review"
+ },
+ "CEPL": {
+  "theme": "distributed power; verify entity",
+  "by": "theme from the Dec 2026 review"
+ },
+ "CLNE": {
+  "theme": "transportation",
+  "by": "theme from the Dec 2026 review"
+ },
+ "OPAL": {
+  "theme": "energy",
+  "by": "theme from the Dec 2026 review"
+ },
+ "INGM": {
+  "theme": "AI hardware distribution",
+  "by": "theme from the Dec 2026 review"
+ },
+ "RXT": {
+  "theme": "AI hosting",
+  "by": "theme from the Dec 2026 review"
+ },
+ "XPER": {
+  "theme": "consumer electronics",
+  "by": "theme from the Dec 2026 review"
+ },
+ "IMMR": {
+  "theme": "patent licensing",
+  "by": "theme from the Dec 2026 review"
+ },
+ "CRNC": {
+  "theme": "automotive AI",
+  "by": "theme from the Dec 2026 review"
+ },
+ "VERI": {
+  "theme": "enterprise automation",
+  "by": "theme from the Dec 2026 review"
+ },
+ "EGAN": {
+  "theme": "enterprise AI",
+  "by": "theme from the Dec 2026 review"
+ },
+ "EVGO": {
+  "theme": "transportation",
+  "by": "theme from the Dec 2026 review"
+ },
+ "CHPT": {
+  "theme": "transportation",
+  "by": "theme from the Dec 2026 review"
+ },
+ "VUZI": {
+  "theme": "wearable computing",
+  "by": "theme from the Dec 2026 review"
+ },
+ "LIDR": {
+  "theme": "autonomous systems",
+  "by": "theme from the Dec 2026 review"
+ },
+ "INSG": {
+  "theme": "telecommunications",
+  "by": "theme from the Dec 2026 review"
+ },
+ "ALMU": {
+  "theme": "optical photodetectors and lasers (early stage)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "OSS": {
+  "theme": "specialized computing systems",
+  "by": "theme from the Dec 2026 review"
+ },
+ "RELL": {
+  "theme": "power management components",
+  "by": "theme from the Dec 2026 review"
+ },
+ "LSF": {
+  "theme": "consumer (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "GDRX": {
+  "theme": "consumer (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "MGNX": {
+  "theme": "biotech (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "OBIO": {
+  "theme": "medical (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "CUE": {
+  "theme": "biotech (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "OTLK": {
+  "theme": "biotech (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "INGN": {
+  "theme": "medical equipment (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "GPRO": {
+  "theme": "consumer hardware (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "FFAI": {
+  "theme": "electric vehicles (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "EGHT": {
+  "theme": "enterprise communications (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "OOMA": {
+  "theme": "enterprise communications (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "RMNI": {
+  "theme": "enterprise software (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "NXH": {
+  "theme": "verify entity (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "GLTK": {
+  "theme": "verify entity (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ },
+ "BRQSF": {
+  "theme": "verify entity (low priority for this theme)",
+  "by": "theme from the Dec 2026 review"
+ }
+}

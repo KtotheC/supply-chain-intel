@@ -1,0 +1,16 @@
+{"verdict":"weak",
+"problems":[
+"No primary document opened; verified list empty (honest). BSE pages are JS shells; api.bseindia.com tunnel 403 for me too; no filing located in my 2 attempts.",
+"evidence.calculated entries rest on secondary inputs (aggregators, call-transcript sites); under the strict brief these are hypothesis-grade, not calculated.",
+"All USD figures use a stale 88.6 INR/USD (Sep 2025 implied); GE Vernova Rs960cr=USD112M implies ~85.7, inconsistent with 88.6 (Rs960cr at 88.6 = 108.4M). Arithmetic otherwise checks (603cr=68.1M, PAT 132.16cr=14.9M, debt 51.6M, cash 20.8M, mcap 1.724B, scenarios 119/166/194M, NI 20.2/28.2/48.5M; INR crore scaling correct).",
+"net_income_usd 14.9M is standalone PAT paired with consolidated revenue; relevant_revenue 54.2M applies a one-quarter segment mix (79.6%) to a full year.",
+"MHI USD73.47M and cumulative USD156.36M plus an undated-value Mar-2026 deal may double count; contract values are mostly existing run-rate, not backlog; binding is null (fine).",
+"Base-case 2030 NI 28.2M x 40x mid PE = ~1.13B, well below 1.72B mcap; shares 65.6M flat ignores dilution; listed scrip code and exchange listing not confirmed from exchange pages."],
+"corrections":[
+"Relabel evidence.calculated items as hypothesis (secondary inputs) or keep 'calculated' only with a note that inputs are unverified.",
+"Use a dated Nov-Dec 2026 INR/USD rate and apply one rate to all lines (GE Vernova value_usd).",
+"Use consolidated PAT and consolidated FY26 segment note from the results filing before using 54.2M or 14.9M.",
+"State implied base-case return explicitly (below current mcap at mid PE)."],
+"evidence_strength":"weak",
+"situation":"exceptional but probably priced in",
+"overlooked":"Likely not overlooked: sell-side covered, ~100x+ trailing PE, and Azad forges/machines with spare capacity while the scarce nodes (investment castings, coatings) sit upstream; the single-source MHI nozzle-vane claim is the only interesting angle and is unverified. Needs BSE/NSE filing PDFs (contract values, consolidated PAT, segment note) to go further."}
