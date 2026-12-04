@@ -7,6 +7,7 @@ Usage: python3 fetch_sec.py OUT.json
 import json, sys, time, datetime, hashlib, os, threading, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from engine import config
+from engine.ingestion.sec.http import _wait_turn
 
 UA = {"User-Agent": "DCSupplyChainMap/0.1"}
 FORMS = "10-K,10-Q,8-K,20-F,6-K,40-F"
@@ -27,10 +28,7 @@ def get(url):
 
 def _fetch(url):
     for i in range(5):
-        with _lock:  # global pacing: at most ~7 requests/second across threads
-            wait = 0.15 - (time.time() - _last[0])
-            if wait > 0: time.sleep(wait)
-            _last[0] = time.time()
+        _wait_turn(0.15)  # shared pacing across threads and processes (engine.ingestion.sec.http)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return json.load(r)
