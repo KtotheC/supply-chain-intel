@@ -333,7 +333,7 @@ async function openRv(page, t) {
       c0.makers = [];
       c0.nodes.push({ id: 'lvl-x', name: 'bad level', level: '<b>9</b>', priority: 'low', parents: [], makers: 0 }, { id: 'lvl-y', name: 'huge level', level: 5000, priority: 'low', parents: [], makers: 0 });
       const cand = [{ name: X(31), listing: X(32), country: X(33), node_ids: [X(34)], market_cap_usd: X(35), market_cap_date: X(36), market_cap_source: 'javascript:window.__xss=37',
-                      strength: 'strong"><svg onload="window.__xss=38">', strength_basis: X(39), base_net_income_2030_usd: '<b>1</b>', revenue_needed_3x_usd: Infinity, rev3_basis: X(40), review: X(41), new_to_engine: true }];
+                      strength: 'strong"><svg onload="window.__xss=38">', strength_basis: X(39), base_net_income_2030_usd: '<b>1</b>', revenue_needed_3x_usd: Infinity, rev3_basis: X(40), review: X(41), situation: X(42), new_to_engine: true }];
       const { page, errors } = await openPage(browser, base, { 'chains.json': { generated: ch.generated, chains: [c0], candidates: cand } });
       await page.click('[data-nd="n-h"]');
       check('H1 hostile attributes: no injected elements in node panel, candidates or columns', await page.$$eval('#scNode img, #scNode svg, #scCand img, #scCand svg, #scCols img, #scCols b', x => x.length) === 0, await page.$eval('#scNode', e => e.innerHTML.slice(0, 500)));
