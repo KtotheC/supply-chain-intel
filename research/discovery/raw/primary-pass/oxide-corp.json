@@ -1,0 +1,256 @@
+{
+ "country": "Japan",
+ "currency": "JPY",
+ "parent": null,
+ "listing_status": "listed and trading on TSE Growth (code 6521); TDnet notices of 2026-11-09 and 2026-11-25 carry 'コード番号：6521 東証グロース' and list the company as G-Oxide",
+ "what_it_makes": "Optical single crystals (core technology) for semiconductor, healthcare and new-field businesses; per the 2026-11-09 TDnet notice it is increasing Faraday rotator production capacity for optical isolators used in AI data-center transceivers, and is starting quantum-related R&D capex (wavelength conversion devices). Source: https://www.release.tdnet.info/inbs/140120261109568806.pdf (section 3(2)). Segment revenue split not read (tanshin outside TDnet window).",
+ "total_revenue_usd": null,
+ "net_income_usd": null,
+ "financial_period": "FY ended Feb 2026 (actual, from search summary); FY Feb 2027 company forecast; 1H FY2/2027 reported",
+ "market": {
+  "market_cap_usd": {
+   "value": null,
+   "class": "hypothesis",
+   "basis": "No FX rate stated in a filing and no post-announcement close read from a primary source. Primary data points: close [withheld] on 2026-11-06 (pre-announcement; TDnet notice section 5(3)); placement price [withheld] ([withheld] premium to that close). At [withheld] x [withheld] shares = [withheld] (calculated, placement-price basis, not a market close). Earlier [withheld] close of 2026-11-13 remains a snippet (hypothesis).",
+   "date": "2026-11-09",
+   "source": "https://www.release.tdnet.info/inbs/140120261109568806.pdf"
+  },
+  "enterprise_value_usd": {
+   "value": null,
+   "class": "hypothesis",
+   "basis": "Not obtained: 1H FY2/2027 balance sheet is in the tanshin (published about mid-Oct 2026), which is outside the TDnet 31-day window (earliest listing reachable 2026-10-26). Notice discloses only that the [withheld] Aug-2026 capex was paid early with bridge borrowings pending the placement.",
+   "date": "",
+   "source": ""
+  },
+  "shares_outstanding": {
+   "value": 11629367,
+   "class": "verified",
+   "basis": "Issued shares [withheld] at 2026-11-09 (TDnet notice, section 10(2)); [withheld] new shares paid in on 2026-11-25 -> [withheld] after (calculated; the payment-completion notice does not restate the total). Potential shares [withheld] (stock options, [withheld]).",
+   "date": "2026-11-09",
+   "source": "https://www.release.tdnet.info/inbs/140120261109568806.pdf",
+   "post_placement_calculated": 12519367
+  },
+  "cash_usd": null,
+  "debt_usd": null,
+  "fx": {
+   "pair": "JPY/USD",
+   "rate": null,
+   "date": ""
+  }
+ },
+ "relevant_revenue": {
+  "amount_usd": null,
+  "share_pct": null,
+  "period": "FY2/2026",
+  "class": "hypothesis",
+  "basis": "Still no disclosed Faraday-rotator revenue. Primary facts: FY2/2026 consolidated revenue JPY 10,040,393 thousand, operating profit JPY 542,745 thousand, but net loss attributable to parent JPY 538,075 thousand (TDnet 2026-11-09 notice, section 10(1)). Segment split and 1H FY2/2027 not read (tanshin not reachable).",
+  "sources": [
+   "https://www.release.tdnet.info/inbs/140120261109568806.pdf (section 10(1))"
+  ]
+ },
+ "commitments": [],
+ "incremental": {
+  "basis": "Cannot be sized. Rotator revenue, price per unit, capacity and customers are all undisclosed, so no basis exists for incremental revenue or profit. Capex of about JPY 2.3B against group revenue of about JPY 10B suggests a material but modest step-up; this is an inference, not a number.",
+  "class": "hypothesis",
+  "revenue_usd_2030": null,
+  "operating_profit_usd_2030": null
+ },
+ "capacity_expansion": {
+  "capex_usd": null,
+  "class": "verified",
+  "capacity_added": "Crystal-growth furnace count for Faraday rotator single crystal to become 'about 2x or slightly more' vs before (約2倍強); rotator unit output not disclosed. Quote: '本設備投資により、当該結晶育成装置の稼働台数は従来比で約 2 倍強となる見込みです'.",
+  "timing": "Use-of-proceeds schedule for the rotator capex: 2026-11 to 2027-08; [withheld] (announced 2026-08-19) already paid ahead using bridge borrowings",
+  "funded_by": "Placement net proceeds JPY 2,723.32M: JPY 2,498M rotator capex (of which [withheld] announced 2026-08-19 and already paid via bridge loans, 841M announced 2026-10-14 add-on, 202M further furnace/peripheral capacity) plus JPY 225M quantum R&D equipment (2027-02 to 2027-08). Until spent, proceeds held in bank deposits.",
+  "source": "https://www.release.tdnet.info/inbs/140120261109568806.pdf (section 3(2)); 2026-08-19 and 2026-10-14 capex notices not opened (outside TDnet window)",
+  "capex_jpy_m": 2498
+ },
+ "financing": {
+  "needs": "Placement closed: payment completed 2026-11-25. Net proceeds JPY 2,723.32M (gross 2,748.32M less JPY 25M estimated costs) fully allocated: JPY 2,498M rotator capex, JPY 225M quantum R&D. Part ([withheld]) refinances bridge borrowings already used. Cash and total debt as of 2026-08-31 not read.",
+  "instruments": [
+   "Third-party allotment of 890,000 new shares at JPY 3,088 to JX Advanced Metals, paid 2026-11-25 (verified)",
+   "Bridge borrowings used to pre-fund the [withheld] capex (amount not stated)",
+   "527,000 stock options outstanding (4.5% of shares)"
+  ],
+  "dilution_risk": "medium",
+  "class": "verified",
+  "basis": "Payment completion notice https://www.release.tdnet.info/inbs/140120261125585663.pdf: '本日払込手続が完了いたしました'; payment total JPY 2,748,320,000, funds raised JPY 2,723,320,000. Details in https://www.release.tdnet.info/inbs/140120261109568806.pdf sections 1-3. Notice also says debt and warrants were rejected as methods; a prior Series 8 warrant program (Aug 2024) was cancelled 2025-01-28 after raising only JPY 163.7M of a planned ~JPY 6.2B, a sign of financing difficulty before this deal. Dilution of this placement 7.66% on 2026-08-31 shares."
+ },
+ "scenarios": {
+  "bear": {
+   "assumptions": "Rotator demand is captured by larger competitors or the new capacity is underused; group revenue stays near the JPY 9.8B FY2/2027 forecast. Hypothesis.",
+   "class": "hypothesis",
+   "revenue_2030_usd": null,
+   "net_income_2030_usd": null,
+   "net_margin_2030": 0.04,
+   "shares_2030": 12519367
+  },
+  "base": {
+   "assumptions": "Base revenue is unknown because rotator revenue is undisclosed. Management FY2/2027 guidance (revenue JPY 9,828M, net income [withheld], net margin about 6%) is the only anchor and it does not reach 2030. Left null.",
+   "class": "hypothesis",
+   "revenue_2030_usd": null,
+   "net_income_2030_usd": null,
+   "net_margin_2030": null,
+   "shares_2030": 12519367
+  },
+  "bull": {
+   "assumptions": "Rotator volume doubles on AI transceiver demand and the JX alliance adds InP-related business; margin reaches about 12%. Pure hypothesis; revenue left null.",
+   "class": "hypothesis",
+   "revenue_2030_usd": null,
+   "net_income_2030_usd": null,
+   "net_margin_2030": 0.12,
+   "shares_2030": 13000000
+  }
+ },
+ "exit_pe": {
+  "low": 12,
+  "mid": 20,
+  "high": 30,
+  "basis": "Hypothesis. Earlier [withheld] trailing multiple is unreliable (FY2/2026 was a net loss; 1H and current guidance not read).",
+  "class": "hypothesis"
+ },
+ "constraint": {
+  "node": "faraday-rotator-garnet",
+  "class": "hypothesis",
+  "qualified_makers": "Unknown. Oxide is labelled a challenger in earlier research; incumbents are not named in anything I read. The number of qualified makers could not be established.",
+  "evidence": "No source found on the maker count or on Oxide's qualification status with transceiver makers. Reports only say the isolator is a required part of each transceiver."
+ },
+ "evidence": {
+  "verified": [
+   "Placement priced 890,000 shares x [withheld] = [withheld], allotted wholly to JX Advanced Metals, board resolution and agreement 2026-11-09, payment due 2026-11-25 - https://www.release.tdnet.info/inbs/140120261109568806.pdf (Part II, 1 and appendix: '払込金額の総額 2,748,320,000 円')",
+   "Payment completed 2026-11-25: '払込手続が完了いたしました'; 890,000 shares; funds raised JPY 2,723,320,000 - https://www.release.tdnet.info/inbs/140120261125585663.pdf (TDnet 12:00, 2026-11-25)",
+   "Use of proceeds: JPY 2,498M Faraday rotator manufacturing capex (2026-11 to 2027-08) and JPY 225M quantum R&D equipment; rotator crystal-growth furnaces to roughly double ('約2倍強'); [withheld] of it already paid with bridge loans - https://www.release.tdnet.info/inbs/140120261109568806.pdf section 3(2)",
+   "Issued shares 11,629,367 at 2026-11-09; options 527,000 (4.5%); pre-placement holders on 2026-08-31 include KLA-Tencor 8.18%, NTT Advanced Technology 5.77%; JX 7.12% after - https://www.release.tdnet.info/inbs/140120261109568806.pdf sections 7 and 10(2)",
+   "Close [withheld] on 2026-11-06 (last trading day before announcement); price [withheld] = [withheld] of one-month average close [withheld] and a [withheld] premium to the 2026-11-06 close - https://www.release.tdnet.info/inbs/140120261109568806.pdf sections 5(1), 5(3)",
+   "FY2/2026 revenue JPY 10,040,393k, operating profit JPY 542,745k, net LOSS attributable to parent JPY 538,075k, EPS -46.99, BVPS 405.95; FY2/2025 revenue 8,394,851k, op profit 126,320k - https://www.release.tdnet.info/inbs/140120261109568806.pdf section 10(1)",
+   "Alliance scope: AI data-center magneto-optical materials and devices, quantum optical materials, semiconductor/photonics-electronics convergence materials; effect on current-year consolidated results 'minor' - https://www.release.tdnet.info/inbs/140120261109568806.pdf Part I section 2, Part II section 8",
+   "JX Advanced Metals announces taking 7.66% of Oxide shares, investment JPY 2,748M, stake 7.12% after - https://www.release.tdnet.info/inbs/140120261109568785.pdf (JX-side TDnet notice)",
+   "Monthly price table (TDnet notice section 10(3)): June 2026 close [withheld] (high [withheld]); July 2,903; Aug 3,260; Sep 3,250; Oct 3,100; Nov-to-6th 2,454 (low 2,285) - https://www.release.tdnet.info/inbs/140120261109568806.pdf"
+  ],
+  "calculated": [
+   "11,629,367 + 890,000 = 12,519,367 shares after placement (inputs from https://www.release.tdnet.info/inbs/140120261109568806.pdf section 10(2) and payment notice)",
+   "3,[withheld] [withheld] = [withheld] placement-price valuation of the post-money share count (not a market cap)",
+   "3,088 / 2,454 - 1 = 25.84%, matching the premium stated in the notice",
+   "Capex mix: 1,455 + 841 + 202 = JPY 2,498M; 2,498 + 225 = 2,723M, matching net proceeds",
+   "Gross minus costs: 2,748.32M - 25.0M = JPY 2,723.32M"
+  ],
+  "management_projections": [
+   "Rotator crystal-growth furnace count to roughly double from the capex program (company statement in the 2026-11-09 notice); Factory 6 operation timing from earlier press (secondary) not re-verified"
+  ],
+  "hypotheses": [
+   "FY2/2027 company forecast (revenue JPY 9,828M, op profit JPY 933M, net income [withheld]) and 1H results (net income about [withheld], revenue +19%) - search summaries only, tanshin not opened; may be stale or revised",
+   "Semiconductor segment about 66% of revenue - https://minkabu.jp/news/4674214 (not opened)",
+   "Close 2026-11-13 [withheld] - https://finance.yahoo.co.jp/quote/6521.T/history (snippet); stock reported limit-up after the 2026-11-09 announcement (press, not opened)"
+  ]
+ },
+ "risks": [
+  "Rotator revenue share undisclosed; the thesis may be a small part of the business",
+  "No named customer, offtake or prepayment found",
+  "Small TSE Growth company, liquidity and dilution risk",
+  "Net margin about 6% on guidance; FY2/2027 revenue guided down 2.1% despite 1H growth of 19%",
+  "Competition from larger incumbent garnet/isolator material makers (unnamed)",
+  "FY2/2026 net loss attributable to parent JPY 538M despite operating profit JPY 542M; earnings quality and below-the-line items unexplained",
+  "Funding history: Series 8 warrants (Aug 2024) cancelled with only JPY 163.7M raised; repeated reliance on dilutive financing",
+  "Rotator revenue share still undisclosed; JX stake is only 7.12% and no offtake or supply agreement is stated in the notice",
+  "Cash, debt and 1H balance sheet not read (tanshin outside TDnet window); bridge loans existed"
+ ],
+ "falsifiers": [
+  "Segment notes show rotator sales are below about 10% of revenue",
+  "Customer disclosures show no new rotator volume after Factory 6 starts",
+  "A follow-on equity raise at a lower price",
+  "A larger competitor announces matching capacity",
+  "1H FY2/2027 tanshin segment note shows rotator revenue under about 10% of sales",
+  "Rotator capex is delayed beyond 2027-08 or utilisation stays low"
+ ],
+ "open_questions": [
+  "1H FY2/2027 tanshin (about mid-Oct 2026): segment revenue, cash, debt, equity, current full-year guidance (not reachable: TDnet listing starts 2026-10-26)",
+  "Rotator revenue, unit capacity, customers and qualified competitors (still undisclosed)",
+  "Terms of any JX supply/offtake or joint development beyond the four focus areas",
+  "Whether the stock rose from [withheld] to the placement-level after the 2026-11-09 announcement (limit-up reported by press only)"
+ ],
+ "assessment": {
+  "situation": "promising, needs research",
+  "summary": "Verified: JX Advanced Metals paid JPY 2.748B for 890,000 new Oxide shares on 2026-11-25 (7.12% stake), net JPY 2.723B, 92% (JPY 2,498M) earmarked for Faraday rotator crystal-growth capex that roughly doubles furnace count. The deal price ([withheld]) was a [withheld] premium to the 2026-11-06 close of [withheld] (the stock had fallen about [withheld] from June). Still unknown: rotator revenue, customers, qualified-maker count, cash/debt and segment data (tanshin outside TDnet window). FY2/2026 showed a net loss. The thesis is credible as a capacity expansion with a strategic investor but earnings relevance is unproven.",
+  "overlooked": "Mixed. The stock was weak into the announcement (2,454 on 2026-11-06, verified, vs 4,710 in June), so the JX deal priced at a premium to a depressed price; a limit-up reaction afterward is reported by press only (hypothesis). Not a clean undiscovered name once JX and AI-optics framing appeared."
+ },
+ "id": "oxide-corp",
+ "name": "Oxide Corporation",
+ "exchange": "TSE",
+ "ticker": "6521",
+ "chain": "optical",
+ "chains": [
+  "optical"
+ ],
+ "node_ids": [
+  "faraday-rotator-garnet"
+ ],
+ "new_to_engine": true,
+ "review": {
+  "verdict": "weak",
+  "problems": [
+   "Core claim (Oxide makes Faraday rotator garnet and is expanding it) rests on secondary press (dempa-digital, semiconductor-today, logi-today, minkabu); no TDnet or exchange filing was read. Nothing is verified, so evidence is weak.",
+   "Rotator revenue, unit capacity, price, customers and qualification are all null. Earnings relevance is unproven: semiconductor segment is about 66% of sales, but it is wafer-inspection crystals (the 'about 95% world share' headline appears to refer to a different crystal, not rotators), so most of the earnings come from something other than the AI-isolator constraint.",
+   "Constraint is only plausible: no maker count, lead times, shortage or pricing evidence, and no named customer qualification. Fails the 'constraint real and company qualified' test.",
+   "Market cap, EV, shares and FX are all unsourced. Market cap about [withheld] rests on shares inferred from a percentage and a price snippet. If shares are about [withheld] and price [withheld] the figure is arithmetically consistent, but the exit-P/E basis (about [withheld]) is hypothesis. The same 7.12% JX stake figure also implies about 12.5M shares only if the 7.66% dilution is on pre-placement shares; 7.66% and 7.12% are consistent (890,000/11.62M and 890,000/12.51M).",
+   "Financing figures conflict across press: net proceeds about JPY 2.723B versus investment JPY 2.748B (likely gross versus net, unresolved). The 'covered' conclusion (capex JPY 2.30B vs JPY 2.75B) assumes the JX placement closed on 2026-11-25, which was not confirmed. The capex sum (1,455 + 841) is two press-quoted numbers; it is calculated only from unverified inputs, and may include non-rotator capex.",
+   "Scenarios are not internally usable: bear/base/bull revenue is null, only net margins (4%, null, 12%) and shares are set, so no value or return can be computed. Bull margin of 12% has no basis; dilution beyond one placement is only assumed. Base case is empty, which is honest but means the evaluation has no valuation.",
+   "Overlooked label is unsupported or wrong in direction: the search shows the stock hit limit-up (ストップ高) after the JX announcement on 2026-11-09, and the company is covered by Shared Research and mainstream Japanese retail media framing it as 'AI optical communications materials'. The evaluation says there was 'no clear run-up' based on a single 2026-11-13 close versus a June price; the move around the announcement is the relevant event and was missed. The theme is therefore visibly connected to AI by the market already.",
+   "Internal tension unresolved: FY2/2027 guided revenue down 2.1% while 1H grew 19%, and an upward revision was reported but not resolved; the guidance figures used (revenue 9,828M, OP 933M, NI [withheld]) may be stale. Note 1H net income about [withheld] against full-year guide [withheld] implies the guide is very likely stale or conservative, which also makes the [withheld] multiple likely wrong."
+  ],
+  "corrections": [
+   {
+    "field": "assessment.overlooked",
+    "was": "Partly; no clear run-up into November",
+    "should_be": "Not overlooked as of 2026-11-09: stock reported limit-up (stop-high) on the JX Advanced Metals tie-up announcement, with retail-media framing as an AI optical-communications supplier. Price reaction around 2026-11-10 to [withheld] should be checked; the [withheld] close may already be post-spike.",
+    "source": "https://minkabu.jp/news/4674214 (search result, snippet only; hypothesis)"
+   },
+   {
+    "field": "financing.instruments / capacity_expansion.funded_by",
+    "was": "JPY 2.748B gross; treated as proceeds",
+    "should_be": "Reports differ: JX investment JPY 2.748B versus estimated net proceeds about JPY 2.723B. Use the net figure for funding sufficiency; confirm in TDnet release. Closing date 2026-11-25 is only scheduled, not confirmed.",
+    "source": "minkabu.jp search results (hypothesis)"
+   },
+   {
+    "field": "exit_pe.basis / market multiple",
+    "was": "about [withheld] guided FY2/2027 net income",
+    "should_be": "Unreliable: 1H net income about [withheld] already approaches the full-year guide of [withheld], implying either stale guidance or an unresolved upward revision. Do not use [withheld] until the latest guidance is read from TDnet.",
+    "source": "evaluation's own figures; unresolved"
+   },
+   {
+    "field": "evidence.hypotheses (what_it_makes)",
+    "was": "Rotator described as the core product",
+    "should_be": "The semiconductor (wafer-inspection crystal) segment is about 66% of sales; rotator is an expansion line of unknown size. Headline of the minkabu article cites about 95% world share for a different (inspection) crystal, not Faraday rotators.",
+    "source": "https://minkabu.jp/news/4674214 (hypothesis; not opened)"
+   }
+  ],
+  "evidence_strength": "moderate",
+  "situation": "promising, needs research",
+  "overlooked": "The evaluation understates that the market already reacted: limit-up on the 2026-11-09 JX announcement and AI optical-communications framing in Japanese retail media. It also did not check whether JX Advanced Metals itself (InP substrates, listed, 5016) is the cleaner AI optical play, nor named Oxide's real incumbents or customers (Japanese garnet makers supplying isolator makers). Positive overlooked point: a strategic investor placing JPY 2.7B at a stated price (JPY 3,088) is a real data point worth verifying in the TDnet release."
+ },
+ "primary_pass": {
+  "documents_read": [
+   "https://www.release.tdnet.info/inbs/140120261109568806.pdf - Oxide TDnet 2026-11-09 15:45: JX capital/business alliance and third-party placement (13pp; price, use of proceeds, share count, price history, 3-yr results)",
+   "https://www.release.tdnet.info/inbs/140120261125585663.pdf - Oxide TDnet 2026-11-25 12:00: payment completion notice",
+   "https://www.release.tdnet.info/inbs/140120261109568785.pdf - JX Advanced Metals TDnet 2026-11-09 15:45 notice (stake 7.66%/7.12%, JPY 2,748M)",
+   "TDnet day listings I_list_00N_YYYYMMDD.html for 2026-10-26 to 2026-12-04 scanned for Oxide: only the two notices above found"
+  ],
+  "hosts_blocked": [
+   "TDnet listings before 2026-10-26 return 404 (about 40 days of history available), so the 1H FY2/2027 tanshin (about mid-Oct), the 2026-08-19 and 2026-10-14 capex notices and the Oct revision (if any) are unreachable",
+   "EDINET needs a key (not attempted)"
+  ],
+  "what_changed": [
+   "Closing confirmed: payment completed 2026-11-25, shares 890,000, JPY 2,748.32M gross, 2,723.32M net",
+   "Net-vs-gross conflict resolved (25M costs)",
+   "Use of proceeds: 2,498M rotator capex + 225M quantum R&D; furnaces ~2x",
+   "Share count verified: 11,629,367 (2026-11-09); 12,519,367 after (calculated)",
+   "Pre-announcement close [withheld] (not [withheld]); price had dropped from [withheld] in June; premium [withheld]",
+   "FY2/2026 net result was a LOSS of JPY 538M, correcting earlier profit-based multiples",
+   "[withheld] capex already paid by bridge loans",
+   "Series 8 warrant history (only JPY 163.7M raised) found"
+  ],
+  "open_after": [
+   "Tanshin segment revenue, cash, debt, guidance",
+   "Rotator revenue/customers/competitors",
+   "FX rate and market-close-based market cap in USD"
+  ]
+ }
+}
