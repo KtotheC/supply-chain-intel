@@ -512,6 +512,18 @@ class TestReviewFixes(Temp):
         self.assertNotIn("3000000000", txt); self.assertNotIn("Tiingo", txt)
         self.assertEqual(self.stored()["market"]["cash_usd"], 5e6)
 
+    def test_licensed_source_in_a_list_item_is_dropped(self):
+        corr = [dict(field="market.market_cap_usd", was="x", should_be="y", source="Morningstar snippet of 48.10p"),
+                dict(field="shares", was="a", should_be="b", source="annual report p.3")]
+        r, W, _ = CD.validate(_rec(review=dict(verdict="weak", corrections=corr), commitments=[dict(counterparty="C", kind="supply", source="Bloomberg terminal")]))
+        self.assertEqual([c["field"] for c in r["review"]["corrections"]], ["shares"]); self.assertEqual(r["commitments"], [])
+        self.assertTrue(any("licensed" in w for w in W))
+        # a record already in the store from before the filter is cleaned on the next save
+        CD.import_file(self.write("a.json", [_rec(name="Old", ticker="OLD")]))
+        st = CD.load(); st[0]["review"] = dict(verdict="weak", corrections=corr); CD.save(st)
+        txt = open(CD.store_path()).read()
+        self.assertNotIn("Morningstar", txt); self.assertNotIn("48.10p", txt); self.assertIn("annual report p.3", txt)
+
     def test_null_and_non_dict_sections_do_not_crash(self):
         recs = [_rec(name="A", ticker="A", market=None), _rec(name="B", ticker="B", evidence=None), _rec(name="F", ticker="F", incremental="x", review=None, scenarios="y", commitments="z"),
                 _rec(name="OK", ticker="OK", market=_mc(1e9, "2026-12-01")), "not an object"]

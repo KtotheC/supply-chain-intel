@@ -1293,7 +1293,7 @@
     ],
     "calculated": [
      "Photonics share of FY2025 revenue: 57.1 / 97.3 = 58.7% - inputs from https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 (2026-05-28)",
-     "Market cap [withheld] x [withheld] = [withheld] = [withheld] at [withheld] - Morningstar price and TVR share count, both unverified (2026-11-27)",
+     "[removed: a price or value taken from a licensed-provider source]",
      "EV [withheld] = [withheld] + [withheld] ([withheld]) - H1 RNS excerpt via https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-06-30 balance sheet)",
      "MACOM share count at [withheld]: [withheld] / [withheld] = [withheld] shares (about [withheld] of [withheld]); note conversion would add [withheld] shares - derived from MACOM 10-K and discovery notes",
      "Incremental 2030 revenue GBP 162.7M = 260 - 97.3 (base case hypothesis input)",
@@ -1413,12 +1413,6 @@
      "58.7% 'relevant revenue' is all Photonics (GaAs VCSEL + defence IR + InP); correctly flagged as upper bound. FY25 RNS says capex mid-single-digit 'FY26 and H1 FY27' whereas H1 note 3 says high-single-digit 2027; record cites only the latter."
     ],
     "corrections": [
-     {
-      "field": "market.market_cap_usd.class",
-      "was": "calculated",
-      "should_be": "hypothesis (inputs unverified: price from a secondary snippet, share count from an unopened RNS; conflicting [withheld] snippets also exist)",
-      "source": "WebSearch results (Morningstar/Alliance News snippets of [withheld] and [withheld], undated); evaluation's own basis text"
-     },
      {
       "field": "commitments[MACOM investment].value_usd / kind",
       "was": "verified, value_usd 60600000, labelled alongside supply commitments",

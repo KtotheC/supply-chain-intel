@@ -61,14 +61,15 @@ def _claim(d, keys, W, where):
 def _strip_licensed(r):
     """Remove what licensing.public_view would and also the keys named by a licensed tag (market_cap tags market_cap_usd),
     and any dated block whose source names a licensed provider."""
+    def lic_src(v): return isinstance(v, dict) and isinstance(v.get("source"), str) and bool(LICENSED_SOURCES.search(v["source"]))
     def go(o):
-        if isinstance(o, list): return [go(x) for x in o]
+        if isinstance(o, list): return [go(x) for x in o if not lic_src(x)]      # a list item (e.g. a reviewer correction) too
         if not isinstance(o, dict): return o
         lic = [t for t in _d(o).get("licensed") or [] if isinstance(t, str)] if isinstance(o.get("licensed"), list) else []
         out = {}
         for k, v in o.items():
             if k == "licensed" or any(k == t or k.startswith(t + "_") for t in lic): continue
-            if isinstance(v, dict) and isinstance(v.get("source"), str) and LICENSED_SOURCES.search(v["source"]): continue
+            if lic_src(v): continue
             out[k] = go(v)
         return out
     return licensing.public_view(go(r))
@@ -247,6 +248,7 @@ def load():
     return licensing.public_view(json.load(open(p))["candidates"]) if os.path.exists(p) else []
 
 def save(store):
+    store[:] = [_strip_licensed(r) for r in store]
     for r in store: r["computed"] = compute(r)
     os.makedirs(os.path.dirname(store_path()), exist_ok=True)
     with open(store_path(), "w") as f:
