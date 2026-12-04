@@ -101,11 +101,11 @@ details.m li{margin:4px 0;max-width:84ch}
     <button data-f="0-20" aria-pressed="false">Float under $20M</button><button data-f="20-500" aria-pressed="true">$20M–$500M</button><button data-f="500-2000" aria-pressed="false">$500M–$2B</button><button data-f="all" aria-pressed="false">Any size</button>
   </div>
   <div class="bar">
-    <button id="sVer" aria-pressed="true">Confirmed supplier or customer</button><button id="sPct" aria-pressed="false">Discloses % of revenue</button>
+    <button id="sSell" aria-pressed="true">Sells into the chain</button><button id="sVer" aria-pressed="true">Confirmed only</button><button id="sPct" aria-pressed="false">Discloses % of revenue</button>
     <input type="search" id="sq" placeholder="Filter by name, customer or industry" aria-label="Filter overlooked suppliers">
   </div>
   <p class="note" id="scrN"></p>
-  <div class="scroll"><table class="stack" id="scr"><thead><tr><th>Company</th><th>Named in its filings</th><th class="r">Revenue (FY)</th><th class="r">Net income</th><th class="r">Public float</th><th>Evidence</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="scr"><thead><tr><th>Company</th><th>Named in its filings</th><th class="r">Revenue (FY)</th><th class="r">Net income</th><th class="r">Public float</th><th class="r">Market cap</th><th>Evidence</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band top0"><div class="wrap">
@@ -132,9 +132,9 @@ details.m li{margin:4px 0;max-width:84ch}
 <section class="band top0"><div class="wrap">
 <details class="m"><summary>Method and caveats</summary><ul>
 <li><b>Universe.</b> 157 companies in seven stations. Non-US suppliers that don't file with the SEC (Samsung, SK hynix, Foxconn, Hitachi Energy and others) appear only when a US filer names them.</li>
-<li><b>Confirmed links.</b> Each sentence naming another company is classified by its wording: supplier ("rely on", "foundry", "sole source"), customer ("customer", "% of revenue", "lease", "power purchase agreement"), competitor or partner. A link is confirmed when the dominant wording says who supplies whom. Rules make mistakes, so read the quoted sentence before relying on a link.</li>
-<li><b>Exposure.</b> The percentage in a customer sentence ("accounted for 21% of net sales"). It is the most recent figure found, not necessarily the latest fiscal year.</li>
-<li><b>Overlooked suppliers.</b> EDGAR full-text search for filings containing a tracked company's name and "customer" or "supplier", excluding financial filers (SIC 6000–6799). Public float is self-reported annually and can be up to a year old; it is not live market cap.</li>
+<li><b>Confirmed links.</b> Each sentence naming another company is classified by its wording: supplier ("rely on", "foundry", "sole source"), customer ("customer", "% of revenue", "lease", "power purchase agreement"), competitor or partner. A link is confirmed only at high confidence: an anchored phrase settles who supplies whom and nothing in the sentence contradicts it. Sentences about lawsuits, executives' past employers, sales of a business, industry groups, competitors or other companies' suppliers are held back for review. "Likely" links rest on weaker wording and have not been reviewed. In a hand check of 50 random confirmed links, about 4 in 5 were right, so read the quoted sentence before relying on one.</li>
+<li><b>Exposure.</b> The percentage in a customer sentence ("accounted for 21% of net sales"). It is the most recent figure found, not necessarily the latest fiscal year. "&gt;10%" means the filing only says "more than 10%". A share stated jointly for several customers ("a combined 76%") is shown as combined, not as each customer's share.</li>
+<li><b>Overlooked suppliers.</b> EDGAR full-text search for filings containing a tracked company's name and "customer" or "supplier", excluding financial filers (SIC 6000–6799). Public float is the market value of shares held by non-insiders, from the 10-K cover, as of the filer's second fiscal quarter; it can be more than a year old and is not market cap. Market cap (price × shares outstanding) stays blank until a price source is connected.</li>
 <li><b>Permits.</b> EPA ECHO air-program facilities (NAICS 518210 plus name searches), unrelated industries removed. Shell LLCs are attributed only where the alias is widely reported.</li>
 <li id="gen"></li>
 </ul></details>
@@ -148,7 +148,8 @@ const COLS=['Raw materials','Components & fab inputs','Chips & optics','Systems 
 const ST={'Operating':'op','Planned Facility':'pipe','Under Construction':'pipe','Permanently Closed':'closed','Temporarily Closed':'closed'};
 const fmt=v=>v==null?'–':(v<0?'−':'')+'$'+(Math.abs(v)>=1e9?(Math.abs(v)/1e9).toFixed(1)+'B':Math.abs(v)>=1e6?(Math.abs(v)/1e6).toFixed(Math.abs(v)<1e7?1:0)+'M':Math.round(Math.abs(v)/1e3)+'K');
 let M,C,N={},links=[],facBy={},sel=null,selFac=null,minDocs=4,verOnly=true,showDisc=false,zoom='us',show={op:true,pipe:true,closed:false};
-let fBand='20-500',sVer=true,sPct=false,sq='';
+let fBand='20-500',sVer=true,sSell=true,sPct=false,sq='';
+const pctTxt=L=>(L.pctQ==='more_than'?'>':'')+L.pct+'%';
 
 Promise.all([fetch('data.json').then(r=>r.json()),fetch('chain.json').then(r=>r.json())]).then(([m,c])=>init(m,c)).catch(e=>{$('#load').textContent='Could not load data: '+e.message});
 
@@ -191,7 +192,7 @@ function drawChain(){
     const back=a.x>=b.x,x1=a.x+5,x2=b.x-5,mx=(x1+x2)/2;
     const d=back?`M${a.x},${a.y}C${a.x+60},${a.y} ${b.x+60},${b.y} ${b.x},${b.y}`:`M${x1},${a.y}C${mx},${a.y} ${mx},${b.y} ${x2},${b.y}`;
     const op=sel?(on?.9:.04):(L.verified?.32:.12),w=L.verified?(L.pct?2.6:1.6):1;
-    return `<path d="${d}" stroke="${LV[a.level]}" stroke-width="${w}" ${L.verified?'':'stroke-dasharray="3 3"'} opacity="${op}"><title>${esc(a.name)} → ${esc(b.name)}${L.verified?' (confirmed)':' (lead)'}${L.pct?' · '+L.pct+'% of revenue':''}</title></path>`}).join('');
+    return `<path d="${d}" stroke="${LV[a.level]}" stroke-width="${w}" ${L.verified?'':'stroke-dasharray="3 3"'} opacity="${op}"><title>${esc(a.name)} → ${esc(b.name)}${L.verified?' (confirmed)':' (lead)'}${L.pct?' · '+pctTxt(L)+' of revenue':''}</title></path>`}).join('');
   const nodes=cols.flat().map(n=>{const dim=sel&&n.id!==sel&&!rel.has(n.id);
     return (n.grp?`<text class="grp" x="${n.x}" y="${n.y-14}">${esc(n.grp.length>34?n.grp.slice(0,33)+'…':n.grp)}</text>`:'')+
     `<g data-n="${esc(n.id)}" opacity="${dim?.22:1}"><circle cx="${n.x}" cy="${n.y}" r="${n.id===sel?7:n.disc?3.5:5}" fill="${n.disc?'var(--bg)':LV[n.level]}" stroke="${n.disc?LV[n.level]:'var(--bg)'}" stroke-width="2"/><text x="${n.x+10}" y="${n.y+4}" style="font-weight:${n.id===sel?800:400}">${esc(n.name.length>26?n.name.slice(0,25)+'…':n.name)}</text></g>`}).join('');
@@ -203,7 +204,7 @@ function hiName(t,names){let s=esc(t);for(const nm of names){if(!nm||nm.length<3
 const short=n=>n.name.split(' /')[0];
 function quote(L){const q=L.quotes&&L.quotes[0];if(!q)return L.ev&&L.ev[0]?`<div class="note"><a href="${esc(L.ev[0].url)}" target="_blank" rel="noopener">${esc(L.ev[0].form)} ${esc(L.ev[0].date)}</a> (named; no sentence extracted)</div>`:'';
   return `<blockquote>${hiName(q.t,[short(N[L.s]),short(N[L.c])])}</blockquote><div class="note">${esc(q.by)} · <a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.form)} ${esc(q.date)}</a></div>`}
-function badges(L){return (L.verified?'<span class="badge v">confirmed</span>':'<span class="badge">lead</span>')+(L.pct?`<span class="badge p">${L.pct}% of revenue</span>`:'')}
+function badges(L){return (L.verified?'<span class="badge v">confirmed</span>':L.likely?'<span class="badge">likely, unreviewed</span>':'<span class="badge">lead</span>')+(L.pct?`<span class="badge p">${pctTxt(L)} of revenue</span>`:'')+(L.pctComb?`<span class="badge">${L.pctComb}% combined with other customers</span>`:'')}
 function ord(a,b){return (b.verified-a.verified)||((b.pct||0)-(a.pct||0))||((b.quotes?.length||0)-(a.quotes?.length||0))||(b.docs-a.docs)}
 const ok=L=>L.verified||(!verOnly&&L.docs>=minDocs);
 
@@ -235,20 +236,20 @@ function panel(){
 function screen(){
   const [lo,hi]=fBand==='all'?[-Infinity,Infinity]:fBand.split('-').map(v=>+v*1e6);
   const q=sq.toLowerCase();
-  const rows=Object.values(N).filter(n=>n.disc).map(n=>{const ds=n.down.filter(L=>!sVer||L.verified),us=n.up.filter(L=>!sVer||L.verified);return{n,ls:[...ds,...us].sort(ord),pct:Math.max(0,...ds.map(L=>L.pct||0))}})
+  const rows=Object.values(N).filter(n=>n.disc).map(n=>{const ds=n.down.filter(L=>!sVer||L.verified),us=sSell?[]:n.up.filter(L=>!sVer||L.verified);return{n,ls:[...ds,...us].sort(ord),pct:Math.max(0,...ds.map(L=>L.pct||0))}})
     .filter(r=>r.ls.length&&(fBand==='all'||(r.n.flt!=null&&r.n.flt>=lo&&r.n.flt<hi))&&(!sPct||r.pct>0))
     .filter(r=>!q||(r.n.name+' '+(r.n.ticker||'')+' '+r.n.tierName+' '+r.ls.map(L=>N[L.c].name+' '+N[L.s].name).join(' ')).toLowerCase().includes(q))
     .sort((a,b)=>(b.pct-a.pct)||(b.ls.filter(L=>L.verified).length-a.ls.filter(L=>L.verified).length)||((a.n.flt??9e15)-(b.n.flt??9e15)));
   $('#scrN').textContent=`${rows.length} companies. Sorted by disclosed share of revenue, then by number of confirmed links.`;
   $('#scr tbody').innerHTML=rows.slice(0,150).map(({n,ls})=>{const L=ls[0],q=L.quotes&&L.quotes[0];
     return `<tr><td><button class="lk" data-n="${esc(n.id)}">${esc(n.name)}</button><div class="note">${esc(n.ticker||'')}${n.exch?' · '+esc(n.exch):''} · ${esc(n.tierName.replace('Discovered: ',''))}</div></td>
-    <td>${ls.slice(0,4).map(L=>{const other=L.s===n.id?N[L.c]:N[L.s];return `<div>${L.s===n.id?'Sells to':'Buys from'} <button class="lk" data-n="${esc(other.id)}">${esc(other.name)}</button>${L.pct?`<span class="badge p">${L.pct}%</span>`:''}${L.verified?'':'<span class="badge">lead</span>'}</div>`}).join('')}</td>
-    <td class="r">${fmt(n.rev)}</td><td class="r">${fmt(n.ni)}</td><td class="r">${fmt(n.flt)}</td>
-    <td>${q?`<div class="q">“${hiName(q.t.length>260?q.t.slice(0,258)+'…':q.t,[short(N[L.s]),short(N[L.c])])}”</div><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.form)} ${esc(q.date)}</a>`:'<span class="note">Search hit only</span>'}</td></tr>`}).join('')||'<tr><td colspan="6" class="note">No companies match these filters.</td></tr>';
+    <td>${ls.slice(0,4).map(L=>{const other=L.s===n.id?N[L.c]:N[L.s];return `<div>${L.s===n.id?'Sells to':'Buys from'} <button class="lk" data-n="${esc(other.id)}">${esc(other.name)}</button>${L.pct?`<span class="badge p">${pctTxt(L)}</span>`:''}${L.verified?'':L.likely?'<span class="badge">likely</span>':'<span class="badge">lead</span>'}</div>`}).join('')}</td>
+    <td class="r">${fmt(n.rev)}</td><td class="r">${fmt(n.ni)}</td><td class="r">${fmt(n.flt)}</td><td class="r">${fmt(n.mcap)}</td>
+    <td>${q?`<div class="q">“${hiName(q.t.length>260?q.t.slice(0,258)+'…':q.t,[short(N[L.s]),short(N[L.c])])}”</div><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.form)} ${esc(q.date)}</a>`:'<span class="note">Search hit only</span>'}</td></tr>`}).join('')||'<tr><td colspan="7" class="note">No companies match these filters.</td></tr>';
 }
 function expTable(){
   const top=links.filter(L=>L.pct&&L.verified).sort((a,b)=>b.pct-a.pct).slice(0,40);
-  $('#tbl tbody').innerHTML=top.map(L=>{const q=L.quotes.find(q=>q.pct)||L.quotes[0];return `<tr><td><button class="lk" data-n="${esc(L.s)}">${esc(N[L.s].name)}</button>${N[L.s].disc?'<div class="note">discovered</div>':''}</td><td><button class="lk" data-n="${esc(L.c)}">${esc(N[L.c].name)}</button></td><td class="r">${L.pct}%</td><td><div class="q">“${hiName(q.t.length>280?q.t.slice(0,278)+'…':q.t,[short(N[L.c])])}”</div><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.by)} ${esc(q.form)} ${esc(q.date)}</a></td></tr>`}).join('')||'<tr><td colspan="4" class="note">No percentage disclosures found.</td></tr>';
+  $('#tbl tbody').innerHTML=top.map(L=>{const q=L.quotes.find(q=>q.pct)||L.quotes[0];return `<tr><td><button class="lk" data-n="${esc(L.s)}">${esc(N[L.s].name)}</button>${N[L.s].disc?'<div class="note">discovered</div>':''}</td><td><button class="lk" data-n="${esc(L.c)}">${esc(N[L.c].name)}</button></td><td class="r">${pctTxt(L)}</td><td><div class="q">“${hiName(q.t.length>280?q.t.slice(0,278)+'…':q.t,[short(N[L.c])])}”</div><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.by)} ${esc(q.form)} ${esc(q.date)}</a></td></tr>`}).join('')||'<tr><td colspan="4" class="note">No percentage disclosures found.</td></tr>';
 }
 function candTable(){
   $('#cand tbody').innerHTML=(C.candidates||[]).slice(0,40).map(c=>`<tr><td><b>${esc(c.name)}</b></td><td class="r">${c.n}</td><td>${c.filers.slice(0,6).map(f=>N[f]?esc(N[f].name):esc(f)).join(', ')}</td><td><div class="q">${esc((c.quote?.text||'').slice(0,240))}</div>${c.quote?`<a href="${esc(c.quote.url)}" target="_blank" rel="noopener">source</a>`:''}</td></tr>`).join('')||'<tr><td colspan="4" class="note">None found.</td></tr>';
@@ -282,6 +283,7 @@ document.addEventListener('click',e=>{
 $('#tVer').onclick=e=>{verOnly=!verOnly;e.target.setAttribute('aria-pressed',verOnly);drawChain();panel()};
 $('#tDisc').onclick=e=>{showDisc=!showDisc;e.target.setAttribute('aria-pressed',showDisc);drawChain();panel()};
 $('#sVer').onclick=e=>{sVer=!sVer;e.target.setAttribute('aria-pressed',sVer);screen()};
+$('#sSell').onclick=e=>{sSell=!sSell;e.target.setAttribute('aria-pressed',sSell);screen()};
 $('#sPct').onclick=e=>{sPct=!sPct;e.target.setAttribute('aria-pressed',sPct);screen()};
 $('#sq').oninput=e=>{sq=e.target.value.trim();screen()};
 $('#min').oninput=e=>{minDocs=+e.target.value;$('#minv').textContent=minDocs;drawChain();panel()};
