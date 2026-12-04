@@ -20,7 +20,10 @@ class Provider:
         raise NotImplementedError
 
 class CSVProvider(Provider):
-    """Columns: ticker,price,date[,adv_usd_30d]. Extra columns are ignored."""
+    """Columns: ticker,price,date[,adv_usd_30d,market_cap,source].
+
+    A row may give market_cap instead of price, for a figure read from a quote page or
+    supplied by a person; `source` says where it came from. Extra columns are ignored."""
     name = "csv"
     def __init__(self, path=None):
         self.path = path or os.path.join(config.ROOT, "research", "market_data", "quotes.csv")
@@ -30,10 +33,11 @@ class CSVProvider(Provider):
         with open(self.path, newline="") as f:
             for r in csv.DictReader(f):
                 t = (r.get("ticker") or "").strip().upper()
-                if t not in want or not r.get("price"): continue
-                q = dict(ticker=t, price=float(r["price"]), date=r.get("date") or None,
+                if t not in want or not (r.get("price") or r.get("market_cap")): continue
+                src = f"csv:{os.path.relpath(self.path, config.ROOT)}" + (f" ({r['source']})" if r.get("source") else "")
+                q = dict(ticker=t, price=float(r["price"]) if r.get("price") else None, date=r.get("date") or None,
                          adv_usd_30d=float(r["adv_usd_30d"]) if r.get("adv_usd_30d") else None,
-                         source=f"csv:{os.path.relpath(self.path, config.ROOT)}")
+                         market_cap=float(r["market_cap"]) if r.get("market_cap") else None, source=src)
                 if t not in out or (q["date"] or "") > (out[t]["date"] or ""): out[t] = q
         return out
 
