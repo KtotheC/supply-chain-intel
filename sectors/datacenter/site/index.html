@@ -97,7 +97,7 @@ details.m li{margin:4px 0;max-width:84ch}
 
 <section class="band top0" id="prio-sec"><div class="wrap">
   <h2>Research priorities</h2>
-  <p class="note sub">Each company is scored out of 100 on six parts: bottleneck or moat (25), valuation (20), committed demand (20), revenue growth (15), financial health and dilution (10), and capacity (10). Parts with no input yet show a dash and are not counted against the company, so read the score with the "of" column. Moat and capacity are judgments; the rest come from SEC filings and a dated market cap. A research priority, not a recommendation.</p>
+  <p class="note sub">Each company is scored out of 100 on six parts: bottleneck or moat (25), valuation (20), committed demand (20), revenue growth (15), financial health and dilution (10), and capacity (10). Parts with no input yet show a dash; "of" is the points that had inputs. Rankings count missing points at half marks. Moat and capacity are judgments; the rest come from SEC filings and a dated market cap. A research priority, not a recommendation.</p>
   <div class="bar" role="group" aria-label="Which companies">
     <button data-p="short" aria-pressed="true">Review shortlist</button><button data-p="small" aria-pressed="false">Float $20M–$500M</button><button data-p="all" aria-pressed="false">All with confirmed links</button>
   </div>
@@ -251,9 +251,9 @@ const pt=p=>p.points==null?'<span class="note">–</span>':p.points;
 function prio(){
   if(!S){$('#prio-sec').hidden=true;return}
   const rows=S.companies.filter(c=>pSet==='all'||(pSet==='short'?(c.user_rank||c.parts.moat.points!=null):(c.public_float!=null&&c.public_float>=20e6&&c.public_float<=500e6)))
-    .sort((a,b)=>pSet==='short'&&(a.user_rank||b.user_rank)?(a.user_rank||99)-(b.user_rank||99):((a.scored<45)-(b.scored<45))||((b.score/b.scored||0)-(a.score/a.scored||0)));
-  $('#prioN').textContent=`${rows.length} companies. ${pSet==='short'?'In the order of the research review, then by score.':'Companies with at least 45 points of inputs first, each group sorted by score as a share of the points that could be scored.'} Select a company for the reverse valuation.`;
-  $('#prio tbody').innerHTML=rows.map(c=>{const P=c.parts,why=P.commitments.why||'';
+    .sort((a,b)=>pSet==='short'&&(a.user_rank||b.user_rank)?(a.user_rank||99)-(b.user_rank||99):b.rank_score-a.rank_score);
+  $('#prioN').textContent=`${rows.length} companies. ${pSet==='short'?'In the order of the research review, then by score.':'Sorted by rank score: the score plus half of any points that have no input yet, so missing data neither lifts nor sinks a company.'} Select a company for the reverse valuation.`;
+  $('#prio tbody').innerHTML=rows.map(c=>{const P=c.parts,why=(P.commitments.why||'').replace(/_/g,' ');
     return `<tr data-t="${esc(c.ticker)}" class="${c.ticker===pSel?'on':''}"><td><button class="lk" data-rv="${esc(c.ticker)}">${esc(c.ticker)}</button> ${esc(c.name)}<div class="note">${esc(c.theme||'')}${c.user_rank?' · review rank '+c.user_rank:''}</div></td>
     <td class="r"><b>${c.score}</b> <span class="note">of ${c.scored}</span></td><td class="r">${pt(P.moat)}</td><td class="r">${pt(P.valuation)}</td><td class="r">${pt(P.commitments)}</td><td class="r">${pt(P.growth)}</td><td class="r">${pt(P.health)}</td><td class="r">${pt(P.capacity)}</td>
     <td><span class="note">${esc(why)}</span></td><td class="r">${c.market_cap?fmt(c.market_cap)+'<div class="note">'+esc(c.market_cap_date||'')+'</div>':'<span class="note">not refreshed</span>'}</td></tr>`}).join('');
@@ -265,7 +265,7 @@ function rv(){
   box.hidden=false;
   const v=id=>+($('#rv-'+id)?.value??{m:5,pe:20,mg:10,dl:0}[id]);
   const cap=c.market_cap,f=c.f,P=c.parts;
-  const parts=Object.entries(P).map(([k,p])=>`<li><b>${esc(k)}</b> ${p.points==null?'no input yet':p.points+' of '+p.max}${p.why?': '+esc(p.why):''}</li>`).join('');
+  const parts=Object.entries(P).map(([k,p])=>`<li><b>${esc(k)}</b> ${p.points==null?'no input yet':p.points+' of '+p.max}${p.why?': '+esc(p.why.replace(/_/g,' ')):''}</li>`).join('');
   const com=(c.commits||[]).map(x=>`<li>${fmt(x.value_usd)} ${esc(x.kind)}, ${esc(x.counterparty)}${x.term_years?', '+x.term_years+' years':''}${x.mw?', '+esc(x.mw):''} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.form)} ${esc(x.date)}</a><div class="q">${esc(x.passage.slice(0,260))}</div></li>`).join('');
   box.innerHTML=`<h3>${esc(c.ticker)} · ${esc(c.name)}</h3>
    <p class="note">Latest quarter ${fmt(f.revenue_q)} (${pc(f.revenue_q_yoy)} YoY, ${esc(f.revenue_q_end||'')}); year to date ${pc(f.revenue_ytd_yoy)}; gross margin ${f.gross_margin_ttm==null?'–':(f.gross_margin_ttm*100).toFixed(0)+'%'}; free cash flow ${fmt(f.fcf_ttm)}${f.runway_years?' ('+f.runway_years.toFixed(1)+' years of cash)':''}; shares ${pc(f.shares_yoy)} YoY${f.rpo?'; contracted, not yet recognised (RPO) '+fmt(f.rpo)+' at '+esc(f.rpo_date):''}.${f.revenue_restated?' Recent revenue was restated (a business sold), so trailing figures mix bases and are not used.':''}</p>
