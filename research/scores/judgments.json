@@ -3,23 +3,24 @@
  "BWEN": {
   "theme": "gas turbine components",
   "user_rank": 1,
-  "by": "draft by Claude from filings and the Dec 2026 review, 2026-12-04; overwrite with your own",
+  "by": "draft by Claude from filings, the Dec 2026 review and the gas-turbine chain research, 2026-12-04; overwrite with your own",
   "bottleneck": {
-   "points": 5,
-   "why": "kitting, fabrication and supply chain services for a gas turbine OEM: turbines are constrained, but no filing shows Broadwind's work is a constrained or qualified input (reduced per review; raise only on evidence of proprietary manufacturing, OEM qualification or pricing power)"
+   "points": 4,
+   "why": "Industrial Solutions kits bought-in balance-of-package content (instrumentation and controls, valve assemblies, sensors, fuel-system parts, junction boxes, wiring) and Gearing makes load gearing for midsize turbines; turbine output is constrained, but the chain research puts the constraint and the profit in hot-section castings, large superalloy forgings and coatings, not in kitting (research/chains/gas-turbines.md, hypothesis gt-h8)"
   },
   "substitution": {
-   "points": 4,
-   "why": "job-shop fabrication, gearing and kitting; no qualification barrier or sole-source language in filings"
+   "points": 3,
+   "why": "10-K FY25: in Industrial Solutions 'we compete with electrical supply distributors. Our key competitors include Gexpro and other small independent companies'; gearing has several named gear houses plus OEM in-house capacity; no sole-source or qualification language"
   },
   "pricing_power": {
    "points": 2,
-   "why": "best net margin 3.8% (2023); continuing operations lost money every 2026 quarter; Q3 orders -1.1% combined (Gearing -38.3%, Industrial Solutions +41.6%)"
+   "why": "company adjusted EBITDA 2.0% of revenue in Q3 2026; continuing operations lost money in every 2026 quarter; Industrial Solutions segment EBITDA 13.1%; Industrial Solutions sales are individual purchase orders; Q3 orders -1.1% combined (Gearing -38.3%, Industrial Solutions +41.6%)"
   },
   "capacity": {
-   "points": 7,
-   "why": "existing plants; Industrial Solutions backlog up about 58% YoY; 341 employees at YE2025"
-  }
+   "points": 9,
+   "why": "10-K FY25: 'Subject to labor availability, we have manufacturing capacity available that could support a significant increase in our annual revenues for gearing and industrial solutions'; Sanford lease enlarged in 2026; Industrial Solutions backlog $56.7M, +58% YoY"
+  },
+  "raise_if": "a multi-year, take-or-pay or customer-funded agreement with a turbine OEM; Industrial Solutions margin structurally above ~20% while volumes grow; filings showing a qualified, sole-sourced fuel-system or I&C assembly rather than bought-in kits"
  },
  "TGEN": {
   "theme": "power-constrained data center cooling",
