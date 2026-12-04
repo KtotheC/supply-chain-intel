@@ -37,20 +37,71 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
   - **L2 GaAs VCSELs (100G/200G per lane, multimode SR links and AOCs)** `vcsels` (low, 0 makers)
     - **L3 GaAs substrates (6-inch, for VCSELs)** `gaas-substrates` (low, 0 makers)
       - **L3 High-purity gallium (6N-7N)** `high-purity-gallium` (medium, 8 makers)
-      - **L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant** `pbn-crucibles` (medium, 6 makers)
-      - **L4 VGF/VB crystal growth furnaces for InP and GaAs** `vgf-crystal-growth-furnaces` (medium, 4 makers)
+      - **L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant** `pbn-crucibles` (medium, 10 makers)
+        - **L4 Boric acid / boron oxide feedstock for B2O3 encapsulant** `boron-oxide-feedstock` (medium, 0 makers)
+        - **L4 Boron precursors (BCl3, BF3) and high-purity ammonia for pBN CVD** `boron-halide-ammonia-precursors` (medium, 0 makers)
+        - **L4 CVD furnaces for pBN deposition (graphite-heated, BCl3/NH3 or B-halide plus ammonia, high temperature and low pressure)** `pbn-cvd-furnaces` (low, 1 makers)
+          - **L5 Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers** `custom-high-temp-vacuum-furnace-builders` (medium, 0 makers)
+          - **L5 Electronic-grade BCl3 and NH3 precursors** `bcl3-boron-halide-nh3-gases` (medium, 0 makers)
+          - **L5 High-purity isostatic graphite heaters, insulation and mandrels for 1,800-2,000 C CVD** `high-purity-graphite-hot-zones` (medium, 0 makers)
+        - **L4 High-purity isostatic graphite mandrels, heaters and furnace parts for pBN CVD** `high-purity-graphite-mandrels` (medium, 0 makers)
+      - **L4 VGF/VB crystal growth furnaces for InP and GaAs** `vgf-crystal-growth-furnaces` (medium, 5 makers)
+        - **L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant** `pbn-crucibles` (medium, 10 makers) (seen above)
+        - **L5 High-purity graphite hot zones, heaters and insulation** `hot-zone-graphite-insulation` (medium, 0 makers)
+        - **L5 InP polycrystal synthesis systems and 6N-7N indium and red phosphorus** `inp-polycrystal-synthesis` (high, 6 makers)
+          - **L6 6N-7N high-purity indium metal** `high-purity-indium-6n-7n` (high, 7 makers)
+            - **L7 Zone-refining, vacuum-distillation and electro-refining equipment for 6N-7N metal** `indium-purification-equipment` (medium, 0 makers)
+          - **L6 6N-7N red/yellow phosphorus** `high-purity-phosphorus-6n-7n` (medium, 0 makers)
+          - **L6 High-pressure InP synthesis furnaces** `inp-polycrystal-synthesis-furnaces` (medium, 1 makers)
+            - **L7 High-pressure vessels, forgings and refractory or quartz liners for synthesis** `high-pressure-vessels-forgings` (medium, 0 makers)
+            - **L7 PBN crucibles and high-purity graphite hot-zone parts** `pbn-crucibles-graphite` (medium, 0 makers)
+          - **L6 pBN crucibles and B2O3 encapsulant** `pbn-crucibles-b2o3` (medium, 0 makers)
+        - **L5 Pressure vessels, multi-zone power and temperature controls** `high-pressure-vessels-controls` (medium, 0 makers)
   - **L2 High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source)** `cw-dfb-lasers` (high, 13 makers)
     - **L2 Laser submounts and chip carriers (AlN/CuW/SiC, pre-deposited AuSn) and hermetic ceramic packages and feedthroughs for TOSA/ROSA and external laser source modules** `laser-submounts-ceramic-packages` (medium, 0 makers)
     - **L3 InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures)** `inp-epiwafers` (high, 5 makers)
       - **L3 Indium phosphide (InP) substrates, 2- to 6-inch** `inp-substrates` (high, 7 makers)
-        - **L3 High-purity indium (6N-7N) and InP polycrystalline feedstock** `indium-and-inp-polycrystal` (high, 3 makers)
-        - **L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant** `pbn-crucibles` (medium, 6 makers) (seen above)
-        - **L4 VGF/VB crystal growth furnaces for InP and GaAs** `vgf-crystal-growth-furnaces` (medium, 4 makers) (seen above)
+        - **L3 High-purity indium (6N-7N) and InP polycrystalline feedstock** `indium-and-inp-polycrystal` (high, 8 makers)
+          - **L4 High-purity quartz, graphite and pBN crucibles and boats for ultra-pure indium handling** `high-purity-quartz-graphite-crucibles-indium` (medium, 0 makers)
+          - **L4 Indium-bearing zinc concentrate and smelter residues (leach residues, flue dust)** `zinc-smelter-indium-residues` (medium, 0 makers)
+          - **L4 Recycled ITO sputtering-target scrap (4N indium feed)** `indium-itos-scrap-recycling` (low, 7 makers)
+            - **L5 Electrolysis and acid-leach refining lines for indium reclaim** `indium-electrolytic-refining-equipment` (medium, 0 makers)
+            - **L5 ITO target manufacturing and display sputtering fabs (source of scrap)** `ito-target-makers-scrap-supply` (medium, 0 makers)
+          - **L4 Zone refiners, vacuum distillation and electrorefining cells for 6N-7N indium** `zone-refining-vacuum-distillation-equipment` (medium, 0 makers)
+        - **L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant** `pbn-crucibles` (medium, 10 makers) (seen above)
+        - **L4 VGF/VB crystal growth furnaces for InP and GaAs** `vgf-crystal-growth-furnaces` (medium, 5 makers) (seen above)
       - **L3 MOCVD-grade phosphine and arsine** `hydride-gases` (low, 0 makers)
-      - **L3 Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn)** `mocvd-precursors` (medium, 9 makers)
+      - **L3 Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn)** `mocvd-precursors` (high, 14 makers)
         - **L3 High-purity gallium (6N-7N)** `high-purity-gallium` (medium, 8 makers) (seen above)
-        - **L3 High-purity indium (6N-7N) and InP polycrystalline feedstock** `indium-and-inp-polycrystal` (high, 3 makers) (seen above)
-      - **L4 MOCVD reactors for InP/GaAs photonics (As/P-capable)** `mocvd-reactors` (high, 4 makers)
+        - **L3 High-purity indium (6N-7N) and InP polycrystalline feedstock** `indium-and-inp-polycrystal` (high, 8 makers) (seen above)
+        - **L4 Alkyl feedstocks (methyl/ethyl halides, trialkylaluminium) and high-purity distillation/purification** `mo-synthesis-alkyl-feedstock` (medium, 0 makers)
+        - **L4 Electropolished stainless bubblers, cylinders, VCR valves; point-of-use gas purifiers** `mo-cylinders-valves-purifiers` (medium, 0 makers)
+        - **L4 High-purity red/yellow phosphorus and 7N arsenic** `high-purity-red-phosphorus-arsenic` (medium, 6 makers)
+          - **L5 Crude arsenic metal/arsenic trioxide from smelter by-product** `crude-arsenic-trioxide` (medium, 0 makers)
+          - **L5 Vacuum sublimation / zone refining / distillation equipment and quartz/PBN ware for P and As purification** `zone-refining-sublimation-equipment` (medium, 0 makers)
+          - **L5 Yellow (white) phosphorus feedstock and electric-furnace phosphorus** `yellow-phosphorus-crude` (medium, 0 makers)
+        - **L4 ICP-MS/GC and moisture/oxygen analyzers for ppb impurity certification** `trace-impurity-analytics` (medium, 0 makers)
+        - **L4 MOCVD reactors for InP/GaAs photonics (As/P-capable)** `mocvd-reactors` (high, 4 makers)
+          - **L5 Gas panels, mass flow controllers and valves for MOCVD (hydride and metalorganic lines)** `mocvd-gas-delivery-mfc` (medium, 0 makers)
+          - **L5 In-situ reflectance, curvature and temperature metrology for MOCVD** `mocvd-insitu-metrology` (medium, 0 makers)
+          - **L5 Pyrolytic boron nitride crucibles and effusion cells for MBE** `pbn-crucibles-effusion-cells` (medium, 0 makers)
+          - **L5 Quartzware, showerheads and reactor liners** `mocvd-quartzware-showerheads` (medium, 0 makers)
+          - **L5 SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE** `sic-coated-graphite-susceptors` (medium, 9 makers)
+            - **L6 CVD SiC coating furnaces and graphite purification/graphitization furnaces** `cvd-sic-coating-furnaces` (medium, 5 makers)
+              - **L7 High-purity graphite hot-zone parts and carbon felt insulation for furnaces** `furnace-hot-zone-graphite-insulation` (medium, 0 makers)
+              - **L7 Methyltrichlorosilane (MTS) and process gases for CVD SiC** `mts-methyltrichlorosilane-precursor` (medium, 0 makers)
+              - **L7 Vacuum pumps, halogen gas handling and scrubbers** `furnace-vacuum-pumps-gas-scrubbing` (medium, 0 makers)
+            - **L6 Calcined petroleum coke and coal-tar pitch binder** `petroleum-coke-pitch-feedstock` (medium, 0 makers)
+            - **L6 Cold isostatic presses and graphitization (Acheson/LWG) furnaces for isostatic graphite** `cip-presses-graphite-forming` (medium, 0 makers)
+            - **L6 High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified)** `semiconductor-grade-isostatic-graphite` (medium, 7 makers)
+              - **L7 Fine calcined coke filler and coal-tar/petroleum pitch binder** `graphite-calcined-coke-pitch-binder` (medium, 0 makers)
+              - **L7 Halogen gases (chlorine/freon) for purification** `halogen-purification-gases` (medium, 0 makers)
+              - **L7 Halogen purification and graphitization furnaces** `graphite-purification-furnaces` (medium, 0 makers)
+              - **L7 Large cold isostatic presses (CIP)** `graphite-cip-presses` (medium, 0 makers)
+            - **L6 Methyltrichlorosilane (MTS) or equivalent SiC CVD precursor** `methyltrichlorosilane-mts` (medium, 0 makers)
+            - **L6 Precision CNC machining of graphite susceptor geometry** `precision-graphite-machining` (medium, 0 makers)
+          - **L5 Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust** `mocvd-vacuum-and-abatement` (medium, 0 makers)
+      - **L4 MOCVD reactors for InP/GaAs photonics (As/P-capable)** `mocvd-reactors` (high, 4 makers) (seen above)
     - **L3 Indium phosphide (InP) substrates, 2- to 6-inch** `inp-substrates` (high, 7 makers) (seen above)
     - **L4 DFB grating lithography: e-beam lithography and displacement Talbot lithography** `grating-lithography` (high, 7 makers)
     - **L4 InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch)** `inp-etch-tools` (medium, 4 makers)
@@ -107,6 +158,7 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Company | Listing | Market cap (date) | Node | Verdict | Makes | Evidence |
 |---|---|---|---|---|---|---|
 | IQE plc | LSE AIM:IQE.L | $549M (2026-11-09) | inp-epiwafers | keep | InP epiwafers for lasers and PDs, and InP epi for SiPh hybrid integration (Cardiff, Newport) | https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm |
+| Toyo Tanso Co., Ltd. | TSE:5310 | $689M (2026-03-05) | sic-coated-graphite-susceptors | keep | Isostatic graphite and in-house SiC/TaC-coated graphite (PERMA KOTE brand) susceptors for semiconductor epitaxy; stated  | https://kitaishihon.com/company/5310/story |
 | Aehr Test Systems | Nasdaq:AEHR | $1.62B (2026-11-18) | laser-burn-in-test | keep | FOX-XP wafer-level test and burn-in systems (WaferPak) for silicon photonics wafers with integrated lasers, plus SiC/GaN | https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm |
 | Lumentum Holdings | NASDAQ:LITE | unknown (-) | eml-lasers | keep | InP EML chips (100G/200G per lane) made in-house in its InP fabs, including Sagamihara, Japan; also lasers for CPO | https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm |
 | Broadcom | NASDAQ:AVGO | unknown (-) | eml-lasers | keep | InP EMLs and side-emitting lasers from its internal fab | https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm |
@@ -151,6 +203,10 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Fabrinet | NYSE:FN | unknown (-) | optical-module-contract-manufacturing | keep | Advanced optical packaging and precision optical manufacturing services for optical communication modules and sub-system | https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/fn-20260925.htm |
 | MACOM Technology Solutions Holdings, Inc. | Nasdaq:MTSI | unknown (-) | tia-drivers | keep | TIAs, modulator drivers, lasers and photodetectors as chipsets for single-mode, multimode and silicon photonics transcei | https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm |
 | Marvell Technology, Inc. | Nasdaq:MRVL | unknown (-) | tia-drivers | keep | Laser drivers, TIAs and LPO chipsets, alongside PAM4 DSPs, silicon photonics and CPO | https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm |
+| SGL Carbon SE | XETRA:SGL | unknown (-) | sic-coated-graphite-susceptors | keep | SIGRAFINE isostatic graphite and graphite susceptors with SiC coating for LED/MOCVD and Si/SiC epitaxy; coats parts abov | https://www.sglcarbon.com/en/markets-solutions/applications/silicon-and-sic-epitaxy/ |
+| Toyo Tanso Co., Ltd. | TSE:5310 | unknown (-) | semiconductor-grade-isostatic-graphite | keep | Isotropic graphite (world's largest claimed), SiC-coated semiconductor parts | https://kitaishihon.com/company/5310/story |
+| SGL Carbon SE | Xetra:SGL | unknown (-) | semiconductor-grade-isostatic-graphite | keep | Isostatic graphite (Bonn), SiC-coated semiconductor components | https://www.sglcarbon.com/en/markets-solutions/material/sigrafine-isostatic-graphite/ |
+| PVA TePla AG | Xetra/Frankfurt (also Vienna):TPE | unknown (2026-11-14) | cvd-sic-coating-furnaces | keep | Graphite purification furnaces (Carbon.Pure, 2,200-2,400 C), CVD systems for SiC coating/HTCVD, high-temperature vacuum  | https://www.pvatepla.com/products-technologies/purification/graphite-purification/ |
 | Sumitomo Electric Industries | TSE:5802.T | unknown (-) | eml-lasers | keep_flagged | InP lasers. Strong in CW-DFB; its EML volume is not confirmed in this pass | https://udn.com/news/story/7240/9543590 |
 | Accelink Technologies (光迅科技) | SZSE:002281.SZ | unknown (-) | eml-lasers | keep_flagged | In-house EML chips (small-batch trial production) | https://caifuhao.eastmoney.com/news/20260418123730643587940 |
 | LuxNet Corporation (華星光通) | TPEx:4979.TWO | unknown (-) | eml-lasers | keep_flagged | EML laser line (volume production started Q3 2026); also back-end processing of LandMark CW lasers | https://uanalyze.com.tw/articles/9075056989 |
@@ -170,7 +226,7 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Corning | NYSE:GLW | unknown (-) | fiber-arrays-fau | keep_flagged | Optical fiber and connectivity (FAU/CPO fiber-routing role per the task list; product-level FAU evidence not retrieved i | https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm |
 | Henan Shijia Photons (仕佳光子) | SSE STAR:688313.SS | unknown (-) | fiber-arrays-fau | keep_flagged | AWG chips, MPO/MMC and FAU arrays (investor commentary); funding MPO/MMC capacity | https://caifuhao.eastmoney.com/news/20260617200701256063040 |
 | IntelliEPI (英特磊) | TPEx:4971.TWO | unknown (-) | inp-epiwafers | keep_flagged | MBE-grown InP epiwafers (PD, laser, HBT) | https://www.digitimes.com/news/a20260319PD206/nvidia-optical-communications-cpo-intelliepi.html |
-| Teck Resources Ltd (Trail Operations) | NYSE / TSX:TECK / TECK.B | unknown (-) | indium-and-inp-polycrystal | keep_flagged | Primary refined indium, a by-product of zinc refining at Trail BC, sold into the US. Purity is not stated; not shown to  | https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx993mda.htm |
+| Teck Resources Ltd (Trail Operations) | NYSE / TSX:TECK / TECK.B | unknown (-) | indium-and-inp-polycrystal | keep_flagged | Primary refined indium, a by-product of zinc refining at Trail BC, sold into the US. Purity is not stated; not shown to  | https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx991aif.htm |
 | GlobalWafers | TPEx:6488.TWO | unknown (-) | photonics-soi-wafers | keep_flagged | Silicon wafers (SOI capability). Photonics-SOI qualification unverified. | https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm |
 | Coherent Corp. | NYSE:COHR | unknown (-) | faraday-rotator-garnet | keep_flagged | Magneto-optic garnet rotators and isolators, mostly for its own transceivers and isolators | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm |
 | Fujian Castech Crystals (福晶科技) | SZSE:002222.SZ | unknown (-) | faraday-rotator-garnet | keep_flagged | Faraday rotators (about 1% of revenue) | https://finance.eastmoney.com/a/202603273687008773.html |
@@ -178,8 +234,7 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Zhongtian Technology (ZTT) | SSE:600522.SS | unknown (-) | optical-fiber-preform | keep_flagged | Fiber preform, optical fiber and cable | https://finance.eastmoney.com/a/202606233778478541.html |
 | FiberHome Telecommunication Technologies | SSE:600498.SS | unknown (-) | optical-fiber-preform | keep_flagged | Fiber preform, optical fiber and cable | https://finance.eastmoney.com/a/202606233778478541.html |
 | Shin-Etsu Chemical | TSE:4063.T | unknown (-) | optical-fiber-preform | keep_flagged | Synthetic quartz and preform materials for optical fiber (merchant preform role not verified in this pass) | https://www.marketresearch.com/APO-Research-Inc-v4273/Global-Quartz-Glass-Fiber-Optics-43614937 |
-| Advanced Micro-Fabrication Equipment (AMEC) | SSE STAR:688012.SS | unknown (-) | mocvd-reactors | keep_flagged | MOCVD reactors, mainly for GaN/GaAs/LED; not yet volume-qualified for InP laser epi | https://hao.cnyes.com/post/256393 |
-| Riber | Euronext Growth Paris:RIB.PA | unknown (-) | mocvd-reactors | keep_flagged | MBE production systems (MBE 6000) used for InP photonic chips, a substitute for MOCVD in some structures | https://semiconductor-today.com/news_items/2025/dec/riber-291225.shtml |
+| Riber | Euronext Growth Paris:RIB.PA | unknown (-) | mocvd-reactors | keep_flagged | MBE production systems (MBE 6000) used for InP photonic chips, a substitute for MOCVD in some structures | https://www.optionfinance.fr/info-financiere-en-continu/d/2026-07-22-riber.html |
 | JEOL | TSE:6951.T | unknown (-) | grating-lithography | keep_flagged | Electron-beam lithography systems (JBX-8100FS series) used for DFB laser grating writing | https://meeting.jsap.or.jp/jsapm/wp-content/uploads/2026/02/0316_W8E-101_JEOL-1.pdf |
 | Ushio | TSE:6925.T | unknown (-) | grating-lithography | keep_flagged | Interference (holographic) exposure system for DFB gratings: 266nm DPSS source, pitch-compensation optics (0.01nm fringe | https://eetimes.itmedia.co.jp/ee/articles/2508/27/news044.html |
 | Chroma ATE | TWSE:2360.TW | unknown (-) | laser-burn-in-test | keep_flagged | Laser diode burn-in and lifetime test systems (58604/58605 modules with up to 256/768 SMU channels, ACC/APC modes); CPO  | https://chromaus.com/product/58605/58605-EN.pdf |
@@ -209,10 +264,10 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Rio Tinto with Indium Corporation (Quebec gallium pilot) | NYSE/LSE/ASX:RIO | unknown (-) | high-purity-gallium | not_checked | Pilot gallium recovery from alumina in Quebec, with Indium Corp refining | https://www.kitco.com/news/off-the-wire/2026-09-18/niche-metals-test-wests-resilience-chinese-export-curbs |
 | DOWA Holdings (DOWA Electronics Materials) | TSE:5714 | unknown (-) | high-purity-gallium | keep_flagged | High-purity gallium refining and recycling (prior knowledge; Japan is named as a refined producer country) | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
 | Sumitomo Chemical | TSE:4005 | unknown (-) | high-purity-gallium | keep_flagged | High-purity gallium refining and recycling for GaAs/GaN (prior knowledge, unverified this run) | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
-| Jiangsu Nata Opto-electronic Material | SZSE ChiNext:300346 | unknown (-) | mocvd-precursors | keep_flagged | MO sources (TMIn, TMGa, TEGa, TMAl), plus electronic specialty gases and photoresists | https://caifuhao.eastmoney.com/news/20260623230148911234920 |
-| JX Advanced Metals | TSE:5016 | unknown (-) | mocvd-precursors | keep_flagged | Trimethylindium and triethylindium, plus InP substrates and indium | https://xenospectrum.com/en/inp-shortage-ai-optical-supply/ |
-| Merck KGaA / EMD Electronics | XETRA:MRK | unknown (-) | mocvd-precursors | keep_flagged | Metalorganic precursors (TMGa, TEGa) for MOCVD, named as a principal western precursor producer | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
-| Air Liquide | Euronext Paris:AI | unknown (-) | mocvd-precursors | keep_flagged | Gallium precursors (TMGa/TEGa), per the Ramaco TRS | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
+| Jiangsu Nata Opto-electronic Material | SZSE ChiNext:300346 | unknown (-) | mocvd-precursors | keep_flagged | MO sources (TMIn, TMGa, TEGa, TMAl), plus electronic specialty gases and photoresists | https://szse.io/releases/300346-jiangsu-nata-opto-electronic-material-co-ltd/1225087490-notice-of-disclosure-for-the-2025-annual-report |
+| JX Advanced Metals | TSE:5016 | unknown (-) | mocvd-precursors | keep_flagged | Trimethylindium and triethylindium, plus InP substrates and indium | https://www.trendforce.com/news/2026/06/16/news-jx-advanced-metals-to-invest-jpy-120b-through-fy2030-expand-inp-capacity-up-to-10x-as-cpo-demand-accelerates/ |
+| Merck KGaA / EMD Electronics | XETRA:MRK | unknown (-) | mocvd-precursors | keep_flagged | Metalorganic precursors (TMGa, TEGa) for MOCVD, named as a principal western precursor producer | https://www.marketresearch.com/Bosson-Research-v4252/Global-High-Purity-Metalorganic-Precursors-40703014 |
+| Air Liquide | Euronext Paris:AI | unknown (-) | mocvd-precursors | keep_flagged | Gallium precursors (TMGa/TEGa), per the Ramaco TRS | https://www.giiresearch.com/report/ires1950278-trimethylindium-market-by-production-process-form.html |
 | Entegris | Nasdaq:ENTG | unknown (-) | mocvd-precursors | keep_flagged | Organometallic and inorganic deposition precursors. Its own 10-K lists Mo, W, Ti, Hf, Zr and Al films; III-V (Ga/In) MO  | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
 | Albemarle | NYSE:ALB | unknown (-) | mocvd-precursors | keep_flagged | Aluminum, magnesium and zinc alkyls 'used in ... electronics' (possible TMAl/DEZn feedstock). MOCVD/electronic grade is  | https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm |
 | Shin-Etsu Chemical (Shin-Etsu MicroSi) | TSE:4063 | unknown (-) | pbn-crucibles | keep_flagged | PBN crucibles, boats and parts made by high-temperature CVD | https://www.microsi.com/?p=178 |
@@ -234,6 +289,40 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | ASE Technology Holding Co., Ltd. | NYSE / TWSE:ASX / 3711.TW | unknown (-) | cpo-advanced-packaging | keep_flagged | Co-packaged optics processing capability within its advanced packaging portfolio (FOCoS, 2.5D/3D) | https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm |
 | Amkor Technology, Inc. | Nasdaq:AMKR | unknown (-) | cpo-advanced-packaging | keep_flagged | Silicon photonics and CPO packaging solutions in co-development with customers | https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm |
 | Optical Cable Corporation | Nasdaq:OCC | unknown (-) | fiber-cabling-connectivity | keep_flagged | Fiber optic and copper data communication cabling and connectivity for enterprise, data center and harsh-environment mar | https://www.sec.gov/Archives/edgar/data/1000230/000143774926029950/occ20260731_10q.htm |
+| PVA TePla AG (Kronos VGF; InP synthesis systems) | XETRA (Germany):TPE | unknown (-) | vgf-crystal-growth-furnaces | keep_flagged | Merchant VGF crystal growth systems for GaAs and InP (standard up to ~10 bar; InP special version up to 40 bar) and InP  | https://www.pvatepla.com/products-technologies/crystal-growth/vertical-gradient-freeze/ |
+| CVD Equipment Corp | Nasdaq:CVV | unknown (-) | mocvd-reactors | keep_flagged | ET-3000 MOCVD for compound semiconductor R&D; not a production InP supplier | https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm |
+| Jiangsu Nata Opto-electronic Material (Nata, subsidiary Feiyuan Gas runs phosphine) | SZSE ChiNext:300346.SZ | unknown (-) | mocvd-precursors | not_checked | TMIn (5 t/yr nameplate, ~2 t/yr high-purity), other MO sources (TMGa, TMAl etc.), 7N phosphine and arsenic hydride via F | https://wap.stockstar.com/detail/RB2026072500006368 |
+| Nippon Chemical Industrial | TSE:4092 | unknown (-) | mocvd-precursors | keep_flagged | High-purity red phosphorus (feed for InP polycrystal and phosphine/dopant uses); not phosphine itself | https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html |
+| Air Liquide / Linde / Matheson (Taiyo Nippon Sanso, Nippon Sanso Holdings 4091.T) | public | unknown (-) | mocvd-precursors | not_checked | Electronic-grade phosphine and arsine and some MO sources (Air Liquide named as a leading TMIn competitor in a market re | https://www.giiresearch.com/report/ires1950278-trimethylindium-market-by-production-process-form.html |
+| Shin-Etsu Chemical | TSE:4063 | unknown (-) | pbn-crucibles | keep_flagged | PBN products listed among major manufacturers in a vendor report; engine context lists Shin-Etsu MicroSi. Not confirmed  | https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Pyrolytic-Boron-Nitride-PBN-39441414 |
+| Morgan Advanced Materials | LSE:MGAM | unknown (-) | pbn-crucibles | keep_flagged | Listed among major PBN producers in a vendor report. Unverified. | https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Pyrolytic-Boron-Nitride-PBN-39441414 |
+| Kennametal (Sintec Ceramics, PBN components) | NYSE:KMT | unknown (-) | pbn-crucibles | keep_flagged | Kennametal's site has a PBN components page under its Sintec Ceramics boron nitride and ceramic components line. | https://kennametal.com/co/en/products/sintec-ceramics/boron-nitride-and-ceramic-components/pbn.html |
+| Yunnan Germanium Co (Yunnan Xinyao Semiconductor sub) | SZSE:002428 | unknown (2026-11-10) | inp-polycrystal-synthesis | keep_flagged | Germanium and InP substrates; reportedly integrated into InP raw material supply and says it has contracted 2027 InP raw | https://m.cls.cn/detail/2530539 |
+| AXT Inc (Tongmei and raw-material affiliates) | NASDAQ:AXTI | unknown (-) | inp-polycrystal-synthesis | keep_flagged | Captive InP polycrystal and raw materials; sells 7N gallium, pBN crucibles, B2O3 via subsidiaries; holds equity in priva | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm |
+| PVA TePla AG (synthesis and VGF systems) | XETRA:TPE | unknown (-) | inp-polycrystal-synthesis | keep_flagged | Kronos VGF InP crystal growth systems (4 and 6 inch); InP synthesis systems per engine context, not independently confir | https://www.pvatepla.com/fileadmin/sitepackage/pdf/brochures/PVA_KronosVGF.pdf |
+| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | sic-coated-graphite-susceptors | keep_flagged | Ultra-high-purity isostatic graphite and SiC/TaC-coated semiconductor components (claim from secondary sources) | https://issuu.com/adityasable/docs/sic_susceptor_market |
+| Mersen S.A. | Euronext Paris:MRN | unknown (-) | sic-coated-graphite-susceptors | keep_flagged | Isostatic extruded graphite and high-purity graphite tooling for semiconductor, compound semiconductor and PV; coated pa | https://us.mersen.com/en/products/isostatic-extruded-graphite |
+| Entegris (Poco Graphite) | NASDAQ:ENTG | unknown (-) | sic-coated-graphite-susceptors | keep_flagged | Poco graphite and SiC-coated graphite components for semiconductor (unverified in this run) | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Young Poong Corp. (Seokpo smelter) | KRX:000670 | unknown (-) | indium-and-inp-polycrystal | keep_flagged | Indium from zinc smelting at Seokpo. Index Mundi table gives 110 t capacity (undated); market cap not found. | https://www.indexmundi.com/en/commodities/minerals/indium/indium_t2.html |
+| Nippon Chemical Industrial Co., Ltd. | TSE:4092 | unknown (2026-09-15) | high-purity-red-phosphorus-arsenic | keep_flagged | 6N (99.9999%) high-purity red phosphorus, from Fukushima plants, for InP optical compound semiconductors and semiconduct | https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html |
+| AXT Inc (raw material subsidiaries in China) | Nasdaq:AXTI | unknown (-) | high-purity-red-phosphorus-arsenic | not_checked | Arsenic, InP poly-crystal starting material, 4N-8N gallium, germanium, pBN crucibles, via China JV raw-material companie | https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm |
+| Korea Zinc | KRX:010130 | unknown (-) | high-purity-indium-6n-7n | keep_flagged | Refined indium up to 99.999% (5N) at Onsan; described as the world's largest refined indium producer | https://www.asiae.co.kr/en/article/2025021808373763372 |
+| DOWA Holdings | TSE:5714 | unknown (-) | high-purity-indium-6n-7n | keep_flagged | High-purity indium (named as known maker in the engine context; not verified in this run) | https://www.dowa.co.jp |
+| JX Advanced Metals | TSE:5016 | unknown (-) | high-purity-indium-6n-7n | keep_flagged | High-purity indium and InP materials (engine context; not verified here) | https://www.nikko-metal.jp |
+| 5N Plus | TSX:VNP | unknown (-) | high-purity-indium-6n-7n | keep_flagged | High-purity indium and compounds; Teck feedstock agreements for indium and germanium (dates inconsistent in search resul | https://newswire.ca/news-releases/5n-plus-inc-and-teck-metals-ltd-sign-memorandum-of-understanding-forlong-term-supply-of-strategic-metals-539048151.html |
+| Umicore | Euronext Brussels:UMI | unknown (-) | high-purity-indium-6n-7n | keep_flagged | High-purity indium and germanium products (engine context) | https://www.umicore.com |
+| PVA TePla AG | XETRA:TPE.DE | unknown (-) | inp-polycrystal-synthesis-furnaces | keep_flagged | KRONOS VGF crystal growth systems (100-150 mm InP) and, per analyst notes, InP synthesis systems. | https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035 |
+| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | semiconductor-grade-isostatic-graphite | keep_flagged | Ultra-high-purity isostatic graphite for semiconductor use (per market reports) | https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies |
+| Mersen | Euronext Paris:MRN | unknown (-) | semiconductor-grade-isostatic-graphite | keep_flagged | Isostatic and extruded graphite, US plant Columbia TN, semiconductor focus | https://www.mersen.com/en/news-and-events/mersen-inaugurates-graphite-manufacturing-capacities-usa |
+| Fangda Carbon New Material | SSE:600516 | unknown (-) | semiconductor-grade-isostatic-graphite | keep_flagged | Ultra-high-purity isostatic graphite; claims 6N batch supply to SiC/Si semiconductor makers, substituting imports | https://stock.10jqka.com.cn/20260917/c680008865.shtml |
+| Dongfang Tanso (Dongfang Carbon) | Beijing Stock Exchange:832175 | unknown (-) | semiconductor-grade-isostatic-graphite | keep_flagged | Isostatic ultrafine graphite, 10,000 t/yr line, semiconductor and PV uses | https://www.chyxx.com/industry/1224709.html |
+| Entegris (POCO) | Nasdaq:ENTG | unknown (-) | semiconductor-grade-isostatic-graphite | keep_flagged | POCO premium graphite for EDM, glass, other uses; semiconductor use implied | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Chugai Ro Co., Ltd. | TSE:1964 | unknown (-) | cvd-sic-coating-furnaces | keep_flagged | Industrial furnaces including carbonizing, graphitizing and purification furnaces for carbon materials, 3,000 C+ ultra-h | https://chugai.co.jp/wp/wp-content/uploads/2021/07/highf/pdf/CR_HIGH_PERFORMANCE_ALLOYS_06.pdf |
+| Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan) | SZSE:000711 | unknown (-) | indium-itos-scrap-recycling | not_checked | Zinc-residue indium recovery (crude indium via Guizhou Hongtai); ITO target line in restart; planned indium recycling | https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-05-27/19ae335c-3aa9-412e-88a9-d7a7e1788ea5.PDF |
+| JX Advanced Metals | TSE:5016 | unknown (-) | indium-itos-scrap-recycling | keep_flagged | Indium recovery from ITO scrap (US patent family 'Method for collection of valuable metal from ITO scrap', assignee not  | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8003065 |
+| Mitsui Mining & Smelting | TSE:5706 | unknown (-) | indium-itos-scrap-recycling | keep_flagged | ITO targets and indium recycling (named in node seed; not verified) | https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf |
+| Sumitomo Metal Mining | TSE:5713 | unknown (-) | indium-itos-scrap-recycling | keep_flagged | Indium refining and ITO target feed (seed list; not verified) | https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf |
+| Korea Zinc | KRX:010130 | unknown (-) | indium-itos-scrap-recycling | keep_flagged | 99.99%+ indium ingot from zinc by-product at Onsan (primary, not scrap) | https://v.daum.net/v/4JVSH4IkXb |
 
 ## Makers by node
 
@@ -551,14 +640,20 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 - Content per parent: Estimate: about 10 g of indium in a polished 3-inch, 600-um InP wafer (InP is ~79% In by mass), several times that before growth and slicing losses
 - Constraint: Indium is a by-product of zinc refining and cannot be scaled on its own. China makes about 70% of world output, and customs scrutiny of indium exports tightened in June 2026. 6N indium rose from ~$388/kg (Dec 2025) to ~$600/kg (Feb 2026).
 - Substitution: Recycling of InP scrap and ITO; no substitute element.
-- Qualified makers: Only 2 makers are confirmed in this pass: Indium Corporation (6N/6N5 indium) and AXT's raw-material subsidiaries (InP starting material). Sumitomo and JX likely synthesize InP polycrystal in-house, but this is unverified. Many zinc refiners recover indium (Korea Zinc, Dowa, Umicore, Nyrstar, Yunnan Tin, Zhuzhou Smelter, Teck). 5N Plus, Vital/PPM and Zhuzhou Keneng are plausible 6N-7N purifiers. Feinan Resources and Shaanxi Yinjie are listed in the task but no source was retrieved for either, so all of these stay unverified.
-- Concentration: Raw indium: China makes about 70% of world output as a by-product of zinc, and customs scrutiny tightened in June 2026. 6N indium rose from about $388/kg (Dec 2025) to about $600/kg (Feb 2026). InP polycrystal is mostly captive at substrate makers.
+- Qualified makers: Unknown for 6N-7N specifically. At least 5 ex-China producers (Korea Zinc, Young Poong, Teck, Nyrstar, plus Japanese refiners) plus Indium Corporation as a high-purity processor, but which of them hold qualifications at TMIn makers (Nouryon, JX, Nata) was not found.
+- Concentration: By USGS 2025 estimates China makes about 760 t of roughly 1,000+ t of world refinery output, and South Korea (180 t) plus Japan (65 t) and Canada (40 t) make most of the rest. Korea Zinc alone is about 97 t. Concentration is high and rising, because China controls InP exports (since Feb 2025) and tightened scrutiny of indium metal in June 2026.
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Indium Corporation | US | private | unknown | not_checked | leading Western refiner |  |
+| Korea Zinc Co., Ltd. | South Korea | KRX:010130 | $17.67B | keep_flagged | Largest non-Chinese refiner; Young Poong is the other Korean producer. |  |
+| DOWA Holdings (Dowa Metals & Mining) | Japan | TSE:5714 | $3.63B | not_checked |  |  |
+| Indium Corporation | US | private | unknown | not_checked | leading Western refiner | other Rio Tinto 2026-02-19 |
 | AXT Inc. raw-material subsidiaries | China | subsidiary | unknown | not_checked | captive / merchant |  |
 | Teck Resources Ltd (Trail Operations) | Canada | NYSE / TSX:TECK / TECK.B | unknown | keep_flagged | One of the few non-Chinese primary indium producers. Corporate status after the  |  |
+| Young Poong Corp. (Seokpo smelter) | South Korea | KRX:000670 | unknown | keep_flagged |  |  |
+| Nyrstar (Auby, France; Port Pirie, Australia) | France / Australia | private | unknown | not_checked |  |  |
+| Chinese refiners (Feinan Resources, Yunnan Chihong Zinc and Germanium, Zhuzhou Smelter and others) |  | unknown | unknown | not_checked |  |  |
+| Umicore | Belgium | Euronext Brussels:UMI | unknown | drop |  |  |
 
 ### L3 InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures) (`inp-epiwafers`)
 
@@ -596,10 +691,11 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 
 ### L3 Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn) (`mocvd-precursors`)
 
-- Content per parent: Unknown grams per epi run
+- Content per parent: Not found. TMIn and phosphine are consumed in grams to kilograms per epi run, and precursor spend is a low single-digit percent of epiwafer cost (hypothesis; no source). Cost leverage is therefore small, but supply interruption stops epi.
 - Constraint: Few qualified electronic-grade makers, and requalification is slow for laser epi. Indium cost passes through: JX raised TMIn/TEIn prices in June 2026. Nata's high-purity TMIn capacity is reportedly ~2 t/yr out of 5 t total.
 - Substitution: Low once qualified.
-- Qualified makers: I estimate 4-6 electronic-grade trimethylindium (TMIn) makers qualified for InP laser epi: Nouryon, Merck/EMD (ex-SAFC Hitech), Jiangsu Nata, JX Advanced Metals, Sumitomo Chemical, plus possible Chinese second-tier makers (e.g., Anhui Argosun, unverified). For TMGa/TEGa/TMAl, Ramaco names Merck/EMD, Entegris and Air Liquide as the principal western suppliers to US fabs; Tosoh Finechem, Lake Materials, Albemarle and Dockweiler are also possible (unverified). Concentration is high. Nata's TMIn capacity is about 5 t/yr, of which about 2 t/yr is high-purity grade. JX raised TMIn/TEIn prices in June 2026. Requalification for laser epi is slow.
+- Qualified makers: Not found in any primary source. Engine map lists about 6 TMIn makers.
+- Concentration: Few qualified makers for laser-grade TMIn (Nouryon, Nata, JX, Merck/EMD, UP Chemical/Yoke, plus a few private European). Phosphine/arsine are served by more industrial-gas makers. Chokepoint is upstream indium refining, not synthesis.
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
@@ -612,6 +708,11 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Albemarle | US | NYSE:ALB | unknown | keep_flagged | Bulk metal-alkyl producer; electronic-grade role uncertain |  |
 | Dockweiler Chemicals | Germany | private | unknown | not_checked | Niche |  |
 | UP Chemical (subsidiary of Jiangsu Yoke Technology) | South Korea | subsidiary | unknown | not_checked | unknown for TMIn/TMGa |  |
+| Jiangsu Nata Opto-electronic Material (Nata, subsidiary Feiyuan Gas runs phosphine) | China | SZSE ChiNext:300346.SZ | unknown | not_checked | Largest China MO-source maker; already in the engine; claimed >80% domestic opti |  |
+| Nouryon (HPMO business) | Netherlands/Sweden | private | unknown | not_checked | Historic leader in MO sources for LED/laser |  |
+| Nippon Chemical Industrial | Japan | TSE:4092 | unknown | keep_flagged | Small-cap Japanese chemical firm feeding the P side of InP; announced expansion  |  |
+| UP Chemical (Yoke Technology) | South Korea | subsidiary | unknown | keep_flagged | Korean precursor maker; parent Yoke Technology |  |
+| Air Liquide / Linde / Matheson (Taiyo Nippon Sanso, Nippon Sanso Holdings 4091.T) | France/Germany-US/Japan | public | unknown | not_checked | Large caps, one line; Nippon Sanso Holdings (Matheson) is not in the engine's kn |  |
 
 ### L3 Optical fiber and fiber preform (incl. bend-insensitive single-mode) (`optical-fiber-preform`)
 
@@ -639,7 +740,8 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 - Content per parent: 1 crucible per growth run; crucible life is limited, and patent literature cites about 10-15 uses before delamination
 - Constraint: A consumable that scales directly with InP and GaAs ingot runs. Few high-purity CVD pBN makers, and AXT supplies its own growth plus the open market from a Chinese subsidiary (so export risk applies).
 - Substitution: Quartz or graphite only for some processes; pBN is standard for VGF InP.
-- Qualified makers: I estimate 4-6 high-purity CVD pBN makers: Shin-Etsu (MicroSi), Momentive Technologies, AXT/BoYu, Denka, and Chinese makers such as CG Material and Innovacera (these two may be fabricators or resellers). For VGF InP crucibles, supply probably rests on 3-4 (Shin-Etsu, Momentive, BoYu; my estimate, no share data). B2O3 encapsulant comes from AXT subsidiaries and specialty chemical suppliers. Concentration is high. AXT's open-market pBN sales are growing, and its supply comes from China.
+- Qualified makers: unknown; roughly 5-8 names appear in vendor reports, none verified as qualified for InP
+- Concentration: Very concentrated for merchant high-purity pBN and thinly evidenced. Only one US filer (AXT) discloses pBN sales, via a Chinese consolidated subsidiary; other named makers (Shin-Etsu, Momentive, Morgan, Kennametal, Chinese privates) rest on vendor-report lists or a product page and are unconfirmed.
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
@@ -649,6 +751,10 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Xiamen Innovacera | China | private | unknown | not_checked | Niche |  |
 | Momentive Technologies | US | private | unknown | not_checked | Historically a leader (ex-GE Advanced Ceramics) |  |
 | Denka | Japan | TSE:4061 | unknown | keep_flagged | unknown |  |
+| Shin-Etsu Chemical | Japan | TSE:4063 | unknown | keep_flagged | Large cap, one line only. |  |
+| Morgan Advanced Materials | UK | LSE:MGAM | unknown | keep_flagged | Mid cap UK advanced ceramics and carbon group; PBN would be a very small part of |  |
+| Kennametal (Sintec Ceramics, PBN components) | US/Germany | NYSE:KMT | unknown | keep_flagged | Large industrial tools group; PBN immaterial to revenue. Worth a follow-up only  |  |
+| Guojing New Material, Thermic Edge, CVT, Stanford Advanced Materials, CG Material |  | unknown | unknown | not_checked |  |  |
 
 ### L3 Photonics-SOI wafers (200/300mm) (`photonics-soi-wafers`)
 
@@ -734,6 +840,41 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Elionix | Japan | private | unknown | not_checked | niche |  |
 | Crestec | Japan | private | unknown | not_checked | niche |  |
 
+### L4 High-purity red/yellow phosphorus and 7N arsenic (`high-purity-red-phosphorus-arsenic`)
+
+- Content per parent: Small mass per wafer; one MOCVD InP epi run consumes grams of phosphine; elemental P/As tonnage low (unquantified)
+- Constraint: Nippon Chemical Industrial announced +60% high-purity red phosphorus capacity by FY2027, which hints demand pressure; arsenic 7N supply is China-heavy but not checked.
+- Substitution: Lower-grade (5N) phosphorus/arsenic with in-house purification (Partial; adds cost and yield risk, vertical integration (AXT) is the real workaround); Alternative P/As sources for MOCVD, e.g. tertiarybutylphosphine/arsine alternatives (TBP, TBA) (Reduces phosphine/arsine use for safety but TBP/TBA still derive from the same elemental P/As; no true substitute for the element); Non-InP technologies (silicon photonics with external CW lasers, VCSEL on GaAs) (GaAs also needs arsenic; SiPh still needs InP lasers; no near-term elimination)
+- Qualified makers: unknown
+- Concentration: China-heavy for arsenic and red phosphorus; Japan (NCI, Furukawa Denshi) the main non-China supply; AXT is vertically integrated in China. Based on limited evidence.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Nippon Chemical Industrial Co., Ltd. | Japan | TSE:4092 | unknown | keep_flagged | Only non-Chinese maker identified with a stated 6N red phosphorus expansion, +60 |  |
+| AXT Inc (raw material subsidiaries in China) | US/China | Nasdaq:AXTI | unknown | not_checked | Vertically integrated consumer of own arsenic; formed a new arsenic subsidiary |  |
+| Furukawa Denshi (Furukawa group; exact parent not confirmed) |  | unknown | unknown | not_checked |  |  |
+| Donghai Dongfang High-purity Electronic Material | China | private | unknown | not_checked |  |  |
+| PPM Pure Metals (arsenic; Germany) | Germany | subsidiary | unknown | not_checked |  |  |
+| Sichuan Western Minmetals / Emei Semiconductor Material / Shandong Humon / Haichen Optoelectronic / Jiangxi Deyi | China | private | unknown | not_checked |  |  |
+
+### L4 Recycled ITO sputtering-target scrap (4N indium feed) (`indium-itos-scrap-recycling`)
+
+- Constraint: Not researched. Display-target recycling is a known second feed in Japan, Korea and China, but I found no tonnage or filing in this pass.
+- Substitution: Primary indium from zinc smelter by-product (Teck Trail, Korea Zinc Onsan, Chinese smelters) (Main alternative; 4N feed is fungible with scrap-derived indium, so scrap is a price-sensitive swing supplier, not a unique input.); Indium from zinc-residue / solid hazardous waste recovery (Chinese) (Operating at small scale (6.63 t crude in 2025 at one unit).); Non-indium transparent conductors (AZO, graphene, metal mesh) reduce ITO demand and future scrap (Partial, display-dependent; no effect on InP photonics feed.)
+- Qualified makers: unknown
+- Concentration: Unknown; recovery reported mainly in Japan and Korea (USGS), with Chinese entrants emerging.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Indium Corporation | US | private | unknown | keep_flagged |  |  |
+| Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan) | China | SZSE:000711 | unknown | not_checked | Speculative small cap; not yet a proven ITO scrap recycler |  |
+| JX Advanced Metals | Japan | TSE:5016 | unknown | keep_flagged |  |  |
+| Mitsui Mining & Smelting | Japan | TSE:5706 | unknown | keep_flagged |  |  |
+| Sumitomo Metal Mining | Japan | TSE:5713 | unknown | keep_flagged |  |  |
+| Korea Zinc | Korea | KRX:010130 | unknown | keep_flagged |  |  |
+| Samsung Corning Advanced Glass | Korea | private | unknown | not_checked |  |  |
+| SCI Engineered Materials | US | NASDAQ:SCIA | unknown | drop |  |  |
+
 ### L4 InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) (`inp-etch-tools`)
 
 - Content per parent: Multiple etch steps per laser wafer
@@ -770,15 +911,18 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 - Content per parent: Unknown wafers per tool per month
 - Constraint: Essentially two Western vendors. Aixtron's equipment backlog is EUR549M with visibility into 2027, and Veeco took >$250M of InP-laser orders in one release. Tool install plus process qualification takes many months.
 - Substitution: MBE for some structures; low otherwise.
-- Qualified makers: 2 qualified volume vendors for As/P (InP/GaAs) MOCVD in optical communications: Aixtron about 70% and Veeco about 20% of InP MOCVD per Chinese trade press. AMEC and NAURA focus on GaAs/LED MOCVD and are not yet qualified for InP laser epi at volume; Chinese-built tools are at lab stage (Jiufengshan Lab 6-inch InP PIN/FP epi, 2025). Taiyo Nippon Sanso not verified in this pass. MBE substitutes: Riber, plus Veeco's own MBE.
-- Concentration: Very high (duopoly). Aixtron tool lead time is about 14 months per Chinese press. US and Wassenaar dual-use controls require licences for compound-semi MOCVD exports to China, with a presumption of denial. The Veeco-Axcelis merger now targets close by end of Q1 2027, pending China SAMR approval and an HSR refiling.
+- Qualified makers: Two Western production MOCVD suppliers shown to be qualified for InP optical laser production (Aixtron, Veeco). MBE: Riber and Veeco. No confirmed InP optical order for AMEC or Taiyo Nippon Sanso.
+- Concentration: Two vendors dominate InP optical MOCVD (Aixtron about 70%, Veeco about 20%, both press estimates, unverified). Veeco is merging into Axcelis (close expected by end Q1 2027).
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Aixtron | Germany | Xetra:AIXA.DE | $4.52B | keep | leader, about 70% of InP MOCVD for optical communications (Chinese trade press) | purchase_order Lumentum 2026-05-19 multiple G10-AsP systems (value undisclosed); purchase_order Nokia 2026-11-24 repeat G10-AsP orders (undisclosed) |
 | Veeco Instruments | US | Nasdaq:VECO | unknown | keep | challenger, about 20% of InP MOCVD (Chinese trade press) | purchase_order unnamed global optical laser maker 2026-03-02 multiple Lumina MOCVD and Spector IBD systems; purchase_order InP laser makers (unnamed) 2026-05 >$ |
-| Advanced Micro-Fabrication Equipment (AMEC) | China | SSE STAR:688012.SS | unknown | keep_flagged | challenger (domestic), focused on GaAs |  |
 | Riber | France | Euronext Growth Paris:RIB.PA | unknown | keep_flagged | niche (MBE alternative) | purchase_order unnamed European photonics maker (targets optical connectivity for AI data centers) 2025-12-29 two MBE 6000 production systems with services; pur |
+| CVD Equipment Corp | US | Nasdaq:CVV | unknown | keep_flagged |  |  |
+| Advanced Micro-Fabrication Equipment (AMEC) | China | SSE STAR:688012.SS | unknown | drop | challenger (domestic), focused on GaAs |  |
+| Taiyo Nippon Sanso (Nippon Sanso Holdings) | Japan | TSE:4091.T | unknown | drop |  |  |
+| Axcelis Technologies | US | Nasdaq:ACLS | unknown | drop |  |  |
 
 ### L4 Optical module contract manufacturing and precision optical assembly (EMS for transceivers, CPO subassemblies and OCS) (`optical-module-contract-manufacturing`)
 
@@ -789,6 +933,19 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Fabrinet | Cayman Islands (operations in Thailand) | NYSE:FN | unknown | keep |  |  |
+
+### L4 CVD furnaces for pBN deposition (graphite-heated, BCl3/NH3 or B-halide plus ammonia, high temperature and low pressure) (`pbn-cvd-furnaces`)
+
+- Constraint: Qualification is reportedly per furnace (hypothesis), so adding furnaces is slow. Furnaces are likely built in-house or custom made; no merchant builder was identified.
+- Substitution: Build the CVD furnace in-house (as the pBN makers appear to do) (Most likely the dominant route; needs process know-how and graphite hot zones, not purchasable off the shelf as a turnkey pBN line); Generic high-temperature graphite vacuum furnace builders or CVD/CVI turnkey suppliers (e.g. Hakuto offers custom CVD/CVI systems per its listing; Chinese listing of 'BN coating deposition furnace' with graphite heater >1600 C) (Plausible for customization; capability for pBN at 1,800-2,000 C and quality is unproven); Alternatives to pBN crucibles (quartz for GaAs/InP LEC is not viable for B2O3/high-T; hot-pressed BN or PG-coated graphite) (Poor for VGF/LEC InP: pBN is preferred for purity; sintered BN adds contamination)
+- Qualified makers: unknown
+- Concentration: Likely highly concentrated and mostly vertically integrated (furnaces built in-house by pBN makers); no merchant builder confirmed.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Acme furnace (marketplace listing: 'BN coating boron nitride deposition furnace') | China | private | unknown | not_checked |  |  |
+| Hakuto Co., Ltd. (CVD/CVI turnkey systems, as listed) | Japan | TSE:7433 | unknown | drop | Possible custom CVD builder, unconfirmed for pBN |  |
+| AXT Inc (Beijing BoYu pBN subsidiary; furnaces presumed in-house) | US/China | Nasdaq:AXTI | unknown | drop | End-user of furnaces, not a furnace supplier |  |
 
 ### L4 Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) (`siph-wafer-test`)
 
@@ -810,14 +967,511 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-04. Researc
 - Content per parent: Unknown ingots per furnace-year. One Chinese project plans 300 InP growth furnaces for 250k wafers/yr (company unnamed).
 - Constraint: Specialized and often built in-house (AXT, Sumitomo). 6-inch InP growth recipes take years to qualify. Few merchant vendors.
 - Substitution: LEC or VB methods (also specialized).
-- Qualified makers: Merchant vendors of high-pressure VGF/VB furnaces for InP/GaAs are 2-3: PVA TePla (Kronos) and Kobelco, plus possibly Cyberstar (France) and unnamed Chinese domestic builders. Most InP and GaAs capacity runs on captive furnaces at AXT/Tongmei, Sumitomo Electric, JX, Coherent and Freiberger. A Chinese project plans 300 InP growers for 250k wafers/yr. Concentration of merchant supply is very high.
+- Qualified makers: Unknown. One merchant vendor identified (PVA TePla); in-house at AXT confirmed.
+- Concentration: Thin. Merchant InP furnace supply appears to be PVA TePla alone; the three largest substrate makers (AXT, Sumitomo, JX) build or modify their own. Only AXT's in-house claim is verified from a filing.
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| AXT Inc / Beijing Tongmei Xtal (in-house) | US (production in China) | Nasdaq:AXTI | $2.50B | not_checked | Captive |  |
+| AXT Inc / Beijing Tongmei Xtal (in-house) | US (production in China) | Nasdaq:AXTI | $2.50B | keep_flagged | Captive |  |
 | PVA TePla | Germany | XETRA:TPE | unknown | keep_flagged | Leading merchant VGF vendor; supplied the first commercial production VGF for In |  |
 | Kobe Steel (Kobelco) | Japan | TSE:5406 | unknown | keep_flagged | Niche merchant vendor |  |
 | Sumitomo Electric Industries (in-house) | Japan | TSE:5802 | unknown | keep_flagged | Captive |  |
+| PVA TePla AG (Kronos VGF; InP synthesis systems) | Germany | XETRA (Germany):TPE | unknown | keep_flagged | Only listed merchant supplier of InP VGF furnaces found |  |
+| Sumitomo Electric (in-house, unverified) | Japan | TSE:5802 | unknown | drop |  |  |
+| JX Advanced Metals (in-house, unverified) | Japan | TSE:5016 | unknown | drop |  |  |
+| Kobelco (vertical Bridgman, from engine context) | Japan | TSE:5406 | unknown | drop |  |  |
+
+### L5 InP polycrystal synthesis systems and 6N-7N indium and red phosphorus (`inp-polycrystal-synthesis`)
+
+- Constraint: Engine node indium-and-inp-polycrystal: 6N indium price up sharply and Chinese export scrutiny. PVA TePla's InP synthesis systems entered the order book in Q1 2026 (Edison snippet).
+- Substitution: In-situ synthesis in the growth furnace (inject P into In melt) instead of pre-synthesised polycrystal (Used by some, notably in LEC; lower yield and harder stoichiometry control for VGF. Partial substitute only.); Recycled InP and indium from scrap/sputter targets, with refining (Meaningful marginal supply (indium is largely recycled), but needs 6N refining. Does not remove need for synthesis.); Non-InP platforms (silicon photonics with external CW lasers still need InP; thin-film lithium niobate, GaAs QD lasers) (Reduces but does not eliminate InP demand through 2030.)
+- Qualified makers: Unknown
+- Concentration: Unknown. China dominates indium supply (about 70%, search snippet, hypothesis). Merchant polycrystal reportedly dominated by a few Chinese private makers; Japanese and AXT supply is captive.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Yunnan Germanium Co (Yunnan Xinyao Semiconductor sub) | China | SZSE:002428 | unknown | keep_flagged | Chinese InP substrate maker (about 1.3 万 6-inch wafers, about CNY 300m order boo |  |
+| Shaanxi Indium Jie | China | private | unknown | not_checked | Reported leading independent polycrystal supplier in China (single unverified so |  |
+| Beijing Mingjia | China | private | unknown | not_checked | Small Chinese merchant polycrystal maker. |  |
+| AXT Inc (Tongmei and raw-material affiliates) | US/China | NASDAQ:AXTI | unknown | keep_flagged | Substrate maker vertically integrating upstream. |  |
+| PVA TePla AG (synthesis and VGF systems) | Germany | XETRA:TPE | unknown | keep_flagged | Equipment, not material. |  |
+| Indium Corporation (private, US) | US | private | unknown | not_checked | Refiner. |  |
+| Sumitomo Electric Industries | Japan | TSE:5802 | unknown | drop | Large cap; one line only. |  |
+| Dowa Holdings, JX Advanced Metals, Umicore, 5N Plus, Vital Materials | Japan/Belgium/Canada/China | public | unknown | drop | Candidate 6N indium suppliers; unverified. |  |
+
+### L5 SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE (`sic-coated-graphite-susceptors`)
+
+- Constraint: No primary evidence of shortage found; one search returned only market-research claims (unverified) that Japanese and European suppliers control most semiconductor-grade isostatic graphite. Parts are reactor-specific, so changing supplier needs requalification.
+- Substitution: TaC-coated graphite (higher-temperature, longer life; used in SiC and some GaN epi) (Same makers (Toyo Tanso, Semicera, Tokai) offer it; costlier; needs requalification. Not a way around graphite-supplier concentration.); Bare or pyrolytic-carbon (PyC) coated graphite (Used in some processes (Semicera lists PyC); contamination limits for InP/As/P chemistry unknown.); Non-graphite carriers (molybdenum, sapphire, SiC bulk) in MBE and some MOCVD (MBE uses Mo blocks widely; for planetary MOCVD graphite is standard. Bulk sintered SiC is possible but costly. Feasibility for InP volume production unverified.)
+- Qualified makers: Unknown; at least 4 listed public makers and 4 or more private ones.
+- Concentration: Appears concentrated in a handful of Japanese/European makers plus a rising set of Chinese private coaters; unquantified, based on market-report lists only.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Toyo Tanso Co., Ltd. | Japan | TSE:5310 | $689M | keep | Vertically integrated (graphite plus coating); likely the leading maker |  |
+| Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | keep_flagged |  |  |
+| SGL Carbon SE | Germany | XETRA:SGL | unknown | keep |  |  |
+| Mersen S.A. | France | Euronext Paris:MRN | unknown | keep_flagged |  |  |
+| Entegris (Poco Graphite) | United States | NASDAQ:ENTG | unknown | keep_flagged |  |  |
+| Schunk Xycarb Technology | Netherlands | private | unknown | not_checked |  |  |
+| Semicera | China | private | unknown | not_checked |  |  |
+| Xiangshang Carbon / Henergy / Guojing New Material | China | unknown | unknown | not_checked |  |  |
+| Ibiden / Netzsch Graphite / GrafTech |  | unknown | unknown | not_checked |  |  |
+
+### L6 CVD SiC coating furnaces and graphite purification/graphitization furnaces (`cvd-sic-coating-furnaces`)
+
+- Content per parent: unknown; one coating furnace JPY 2bn (reported) per roughly +50% coating capacity at Toyo Tanso
+- Constraint: Toyo Tanso spent JPY 2bn on one coating furnace (press); furnaces often built in-house or by specialist furnace makers; makers not identified.
+- Substitution: Buy coated susceptors from Chinese coaters (Semicorex etc.) instead of building furnaces (Partial; quality and purity qualification for InP epi unproven); Bulk CVD SiC or solid SiC parts, or TaC/other coatings (Possible for some SiC epi uses; costly, not a drop-in for InP/GaN susceptors)
+- Qualified makers: unknown
+- Concentration: Few identified makers: PVA TePla (Germany) and Chugai Ro (Japan) are the public ones found; most large coaters build or specify furnaces in-house; Chinese vendors list low-cost furnaces. Concentration not quantified.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| PVA TePla AG | Germany | Xetra/Frankfurt (also Vienna):TPE | unknown | keep | Western specialist for graphite purification and CVD furnaces; lists SiC CVD for |  |
+| Chugai Ro Co., Ltd. | Japan | TSE:1964 | unknown | keep_flagged | Japanese furnace maker with carbon-material furnace delivery record |  |
+| Ruideer / Sinter HIP Furnace (listing site) | China | private | unknown | not_checked | Chinese vendor, low-cost |  |
+| Semicorex | China | private | unknown | not_checked | Coater and furnace supplier |  |
+| Shinko Yogyo (Kakino) / Thermonic ENG / Centorr Vacuum Industries / Ipsen | Japan/US | private | unknown | not_checked | Smaller graphitization/vacuum furnace makers |  |
+| Toyo Tanso Co., Ltd. (in-house furnaces, also end user) | Japan | TSE:5310 | unknown | drop | Main user of the equipment; the parent node |  |
+
+### L6 6N-7N high-purity indium metal (`high-purity-indium-6n-7n`)
+
+- Constraint: Indium is a by-product of zinc smelting; China about 70% of supply; refined indium price up about 80% YTD 2026 (SMM, hypothesis); China export scrutiny tightened June 2026 and InP and indium compounds controlled since Feb 2025.
+- Substitution: Recycled indium (ITO sputtering target scrap) re-refined to 6N (Feasible and widely used in Japan, Korea and China; supply is itself tied to ITO demand); GaAs or silicon-photonics architectures that need less InP (external CW lasers still need InP) (Partial; no substitute for InP in 1310/1550 nm lasers and detectors)
+- Qualified makers: Unknown
+- Concentration: China about 70% of refined indium supply (engine context, SMM, hypothesis). Korea Zinc about 11% of global demand (press, hypothesis).
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Indium Corporation | US | private | unknown | not_checked |  |  |
+| Korea Zinc | South Korea | KRX:010130 | unknown | keep_flagged |  |  |
+| DOWA Holdings | Japan | TSE:5714 | unknown | keep_flagged |  |  |
+| JX Advanced Metals | Japan | TSE:5016 | unknown | keep_flagged |  |  |
+| 5N Plus | Canada | TSX:VNP | unknown | keep_flagged |  |  |
+| Umicore | Belgium | Euronext Brussels:UMI | unknown | keep_flagged |  |  |
+| Vital Materials | China | private | unknown | not_checked |  |  |
+| Yunnan Chihong Zinc & Germanium | China | SSE:600497 | unknown | drop |  |  |
+
+### L6 High-pressure InP synthesis furnaces (`inp-polycrystal-synthesis-furnaces`)
+
+- Constraint: PVA TePla synthesis systems reportedly in order book Q1 2026 (engine context); no lead time or other maker found.
+- Substitution: In-house synthesis (substrate makers build their own, as AXT's raw-material subsidiaries and Sumitomo Electric reportedly do) or in-situ synthesis inside the LEC puller. (Feasible but not a way around the equipment need. It means building or buying the same class of tool. Source: engine context only.); Buying finished polycrystal or indium-phosphorus melt from third parties. (Limited by merchant polycrystal capacity, which is the constraint itself.)
+- Qualified makers: unknown
+- Concentration: Appears highly concentrated (PVA TePla the only named merchant maker), but this rests on thin evidence.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| PVA TePla AG | Germany | XETRA:TPE.DE | unknown | keep_flagged |  |  |
+
+### L6 High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified) (`semiconductor-grade-isostatic-graphite`)
+
+- Constraint: Market-report claims only that a few Japanese and European firms (Toyo Tanso, Tokai, SGL, Mersen, Ibiden) dominate; sub-ppm purity raises barriers. No primary shortage evidence.
+- Substitution: Coated metal or SiC/ceramic bulk susceptors; extruded graphite for non-critical parts (Low for MOCVD heated susceptors (graphite thermal and RF coupling properties); partial for some hot-zone parts. Unverified.)
+- Qualified makers: unknown
+- Concentration: Reported as concentrated among a few Japanese and European firms, with Chinese entrants (Fangda, Dongfang) claiming import substitution; unverified.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Toyo Tanso Co., Ltd. | Japan | TSE:5310 | unknown | keep |  |  |
+| Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | keep_flagged |  |  |
+| Mersen | France | Euronext Paris:MRN | unknown | keep_flagged |  |  |
+| SGL Carbon SE | Germany | Xetra:SGL | unknown | keep |  |  |
+| Fangda Carbon New Material | China | SSE:600516 | unknown | keep_flagged |  |  |
+| Dongfang Tanso (Dongfang Carbon) | China | Beijing Stock Exchange:832175 | unknown | keep_flagged |  |  |
+| Entegris (POCO) | US | Nasdaq:ENTG | unknown | keep_flagged |  |  |
+| Ibiden | Japan | TSE:4062 | unknown | drop |  |  |
+
+## Researched nodes: ten attributes
+
+Tags give the evidence class of each claim: verified (a fact from a primary source read), calculated (arithmetic on verified inputs), management_projection (the company's own target), hypothesis (anything else), unknown (not found).
+
+### L3 High-purity indium (6N-7N) and InP polycrystalline feedstock (`indium-and-inp-polycrystal`)
+
+Claims by class: verified 2, hypothesis 13 | priority high
+
+1. **Product**: Indium metal, 99.9999% (6N) to 99.99999% (7N), ingots, shot or wire, used as the sole metal feed for trimethylindium (TMIn) and triethylindium, and for InP polycrystal synthesis. It is made from crude/4N indium recovered from zinc-smelter residues and then refined by electrorefining, vacuum distillation and zone refining.
+2. **Demand growth to 2030**: Unknown in tonnes for the AI-optics slice. Only generic market forecasts found: one market-research firm projects total indium demand of about 2.68 kt in 2026 rising to 3.73 kt in 2031 (about +39% over five years). Lumentum and LightCounting report InP laser demand about 30% above supply in April 2026. Indium for TMIn and InP is a small share of total tonnage (ITO and solder dominate), so price and export-control exposure matters more than volume. (Japanese search snippet citing a market-research firm (gii.co.jp); the LightCounting and Lumentum figures come from context notes. I could not open the primary reports.) [hypothesis] <https://www.gii.co.jp/report/moi2062126-indium-market-share-analysis-industry-trends.html>
+3. **Makers**: 8 makers: 3 keep_flagged, 5 not_checked; listed: AXT Inc. raw-material subsidiaries (subsidiary), Teck Resources Ltd (Trail Operations) (NYSE / TSX:TECK / TECK.B), Korea Zinc Co., Ltd. (KRX:010130), Young Poong Corp. (Seokpo smelter) (KRX:000670), DOWA Holdings (Dowa Metals & Mining) (TSE:5714)
+4. **Capacity**: 2025 refinery output (USGS estimate): China about 760 t, South Korea 180 t, Japan 65 t, Canada 40 t. Refinery capacity: China about 1,100 t, South Korea 310 t, Japan 70 t, Canada 70 t. The US recovered no indium from ores in 2025 and imported about 220 t. Global primary refined output was about 1,020 t in 2023 (USGS). These figures cover all grades; the 6N-7N share is not stated anywhere I found. (USGS MCS 2026 figures seen only through a search summary; the PDF was not opened. Class is therefore hypothesis, although USGS is a government source and would be verified if read directly.) [hypothesis] <https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf>
+5. **Capacity expansions**: Korea Zinc (010130.KS); Reports indium output of about 90-100 t per year, 97 t in 2025. Press also mentions a separate rare-metals recovery project (2028 start, 15.5 t per year), but the metal is not named in the snippet and I could not confirm it is indium.; 2028 for the 15.5 t project (unconfirmed); unknown [hypothesis] <https://www.segye.com/newsView/20251019510594>; Rio Tinto with Indium Corporation; First primary gallium extracted in an R&D project. This is gallium, not indium, and is shown only as evidence of Indium Corporation's partner activity.; 2025 annual report; completed [verified] <https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm>; No indium-metal refining expansion by Teck, Dowa, Umicore or Nyrstar found; A Japanese search for Dowa, Sumitomo Metal Mining and Mitsui Kinzoku found no indium refining expansion. JX Advanced Metals is spending up to JPY 120bn over four years on InP substrates (downstream of this node, not indium metal).; 2026-2030; unknown [hypothesis] <https://monoist.itmedia.co.jp/mn/articles/2606/17/news019.html>
+6. **Qualification and lead times**: The metal itself needs trace-impurity certification (ICP-MS/GDMS at ppb level for Si, S, Zn, Fe, Cu and others), and the TMIn makers then requalify each indium lot and refiner. For laser-grade epi, the precursor and the epiwafer both have to be requalified at the device maker, and that step is the slow one. Specific months are not stated in anything I read.; lead time Unknown. New refining lines depend on zinc-smelter by-product feed, so output cannot be added without more zinc throughput or new residue sources. [hypothesis]
+7. **Substitutes**: No substitute for indium in InP lasers and detectors, or for TMIn in InP and InGaAs epi.: None in the near term. Silicon photonics with external lasers still needs InP CW lasers. Recycling of ITO sputtering scrap (Japan, Korea) can supply 4N feed that is then re-refined to 6N, and that is the main alternative source. [hypothesis]; Non-Chinese primary indium (Korea Zinc, Teck Trail, Nyrstar, Dowa, Umicore) in place of Chinese supply.: Partly feasible, but ex-China capacity is thin: Korea and Japan together are about 380 t of capacity against about 1,100 t in China. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: The SMM average refined indium price is up about 80% cumulatively since the start of 2026. (2026) [hypothesis] <https://news.metal.com/newscontent/104102348-indium-prices-continue-to-rise-smm-indium-spot-weekly-review>; Shortage: Korean press puts the March 2026 average indium price at USD 725/kg, about 85% above a year earlier. Expert Market Research cites about $680/kg global average for Q2 2026. (2026-03) [hypothesis] <https://www.etoday.co.kr/news/view/2566351>; Shortage: China tightened customs scrutiny of indium metal in June 2026. InP has been on China's export control list since Feb 2025, and AXT calls export permits its biggest current challenge. (2026-06) [hypothesis] <https://www.kitco.com/news/off-the-wire/2026-06-11/chinas-control-over-indium-phosphide-exports-threatens-ai-data-centre>; Shortage: The US Defense Logistics Agency cancelled an indium metal purchase request, with sources citing lack of supply. (unknown) [hypothesis] <https://www.fastmarkets.com/insights/us-defense-logistics-agency-cancels-indium-metal-request-sources-cite-lack-of-supply/>; Shortage: Smelters are moving to separate indium payables in zinc concentrate contracts as prices rise. (2026) [hypothesis] <https://www.fastmarkets.com/insights/rising-indium-prices-drive-shift-towards-separate-concentrate-payables-lme-week/>; Shortage: Teck says improved by-product prices, including indium, lifted Q4 profitability. (2026-02-19) [verified] <https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx991aif.htm>; Pricing: Producers hold pricing power, because indium is a by-product with output tied to zinc throughput. Contract terms are shifting toward separate indium payables. [hypothesis] <https://www.fastmarkets.com/insights/rising-indium-prices-drive-shift-towards-separate-concentrate-payables-lme-week/>
+9. **Inputs (suppliers to the makers)**: Indium-bearing zinc concentrate and smelter residues (leach residues, flue dust) (raw_material; constrained: yes; terminal: By-product of mined zinc ore; cannot be decomposed further.); Recycled ITO sputtering-target scrap (4N indium feed) (raw_material; constrained: unknown); High-purity quartz, graphite and pBN crucibles and boats for ultra-pure indium handling (component; constrained: unknown)
+10. **Expansion equipment**: Zone refiners, vacuum distillation and electrorefining cells for 6N-7N indium (equipment; constrained: unknown)
+
+### L3 Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn) (`mocvd-precursors`)
+
+Claims by class: hypothesis 15, unknown 1 | priority high
+
+1. **Product**: Electronic/semiconductor-grade metalorganics (trimethylindium TMIn, triethylindium, TMGa/TEGa, TMAl, DEZn, dopants such as DMZn/CBr4/disilane) at 6N-7N metal purity with ppb-level oxygen, water and Si/C/Zn impurities, supplied as solid TMIn or liquids in electropolished stainless bubblers/cylinders; plus 6N-7N phosphine and arsine in cylinders (including sub-atmospheric adsorbent SDS cylinders). Laser/photodetector InP epi (EML, CW-DFB, PIN/APD) is the most purity-sensitive use because residual oxygen and carbon degrade carrier lifetime and laser yield. Solid-TMIn delivery stability (vapor pressure consistency) is an additional spec.
+2. **Demand growth to 2030**: No primary-source tonnage forecast found. Directional only: InP-based 800G/1.6T optical demand is pulling InP substrates and epi up sharply (AXT reports Q3-2026 revenue +162% y/y on InP; JX plans ~3x InP substrate capacity by 2030 vs 2025, ~10x per Taiwanese press). Third-party market reports put TMIn at roughly $47M (2025) to $54.5M (2026) with 7.5% CAGR, or $82.5M in 2026 rising to $185M by 2035, and they disagree by about 2x, so the market is small in dollars and the forecasts are unreliable. (Precursor demand scales with InP epi wafer starts, which scale with laser count per transceiver (1.6T needs more lasers). Because TMIn is consumed in grams per wafer-run, dollar demand is small compared with the cost of an outage to the laser chain. No verified tonnes figure.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926033941/ex_1013304.htm>
+3. **Makers**: 14 makers: 8 keep_flagged, 6 not_checked; listed: Jiangsu Nata Opto-electronic Material (SZSE ChiNext:300346), JX Advanced Metals (TSE:5016), Merck KGaA / EMD Electronics (XETRA:MRK), Air Liquide (Euronext Paris:AI), Entegris (Nasdaq:ENTG), Albemarle (NYSE:ALB)
+4. **Capacity**: Only one maker-level figure found: Jiangsu Nata (300346.SZ) TMIn nameplate 5 t/yr, of which high-purity (laser-grade) about 2 t/yr (up from earlier figure, raised per company reply); a third-party article claims 1.5 t/yr of 7N optical-chip TMIn, full, with orders booked to 2027, and >80% domestic share (unconfirmed by company). Nata phosphine ~140 t/yr from existing engine map (not re-verified here). World total electronic-grade TMIn, TMGa, arsine and phosphine capacity not found. (Company interactive-platform reply (secondary retelling via web-search summary, not opened). Global capacity by maker not published; Nouryon, Merck/EMD, JX, UP Chemical, Adeka/Tosoh do not disclose.) [unknown] <https://wap.stockstar.com/detail/RB2026072500006368>
+5. **Capacity expansions**: Jiangsu Nata Opto-electronic (300346.SZ); Raised high-purity TMIn capacity to ~2 t/yr within 5 t/yr total, per company reply on investor platform; adds high-purity share raised to about 2 t/yr; capex unknown; 2026; completed [hypothesis] <https://wap.stockstar.com/detail/RB2026072500006368>; Nippon Chemical Industrial (4092.T); Expand high-purity red phosphorus production at Fukushima No.2 plant (phosphorus feed for InP polycrystal/dopants), about +60% capacity; adds about +60% vs current; capex unknown; completion and start of operations FY2027; announced [hypothesis] <https://eetimes.itmedia.co.jp/ee/articles/2608/13/news030.html>; JX Advanced Metals (5016.T); InP substrate expansion (demand pull on TMIn/TEIn); reported price hikes, with press tying them to trimethylindium and triethylindium cost pass-through; adds 3x InP substrates vs 2025 (Japanese press) / 10x (Taiwanese press); capex unknown; 2030 target; announced [hypothesis] <https://technews.tw/2026/06/17/jx-metals-expands-inp-substrate-production-tenfold-customer-demand-plans-price-hike/>; Aeluma (ALMU); Customer-side: bought Aixtron 200 mm MOCVD system for non-InP photonics (consumes TMGa/TMAl/arsine); adds unknown; capex unknown; 2026-11; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1828805/000121390026119000/ea031196101ex99-1.htm>
+6. **Qualification and lead times**: Laser-grade epi requires per-lot certificates (ICP-MS metals, GC/FTIR impurities, O/H2O), then growth of test structures (PL, SIMS, mobility, laser threshold/lifetime) on the customer's own MOCVD reactor; any change of precursor source or bubbler fill process normally triggers requalification. Solid TMIn needs delivery-rate stability testing. Telecom/datacom laser reliability testing (burn-in, Telcordia-type lifetime) extends this.; lead time Not found in a primary source; industry practice is roughly 6-18 months for new precursor source qualification at an InP laser epi house (hypothesis, not verified). [hypothesis]
+7. **Substitutes**: Alternative indium sources/forms (triethylindium, solid-source TMIn from a different maker): Medium for sourcing within qualified makers; TEIn is also hit by the same indium cost. Each switch needs requalification. [hypothesis]; Non-InP photonics (GaAs/SiPh/TFLN lasers or external CW sources, VCSEL multimode): Low-medium. Aeluma explicitly buying Aixtron MOCVD for non-InP photonics; but long-reach EML/CW lasers for 800G/1.6T DR/FR remain InP. These substitutes still use TMGa/TMAl/arsine so they do not remove the node. [hypothesis]; Solid-source MBE (elemental In, P cracker) replacing MOCVD for some InP epi: Low for volume; MBE throughput is much lower and the industry is MOCVD-based. [hypothesis]; Safer alternatives to arsine/phosphine (TBAs, TBP): Medium; used in some lines for safety, but not drop-in for qualified laser recipes. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Indium refined prices at decade highs: Rotterdam benchmark $500-600/kg Feb 2026; SMM refined indium about +80% cumulative in 2026 (date unclear). Engine map: 6N indium ~$388/kg (Dec 2025) to ~$600/kg (Feb 2026). [hypothesis] <https://news.metal.com/newscontent/MEYHICMJFQ7INA4FCWCMUFSH47B4E3DUMRVOEWI-indium-prices-continue-to-rise-smm-indium-spot-weekly-review>; Shortage: China's Feb-2025 export controls on indium compounds (InP, TMIn, TEIn and production technology) were left out of the Nov-2025 trade truce that paused gallium/germanium/antimony controls; precursor makers outside China depend on non-Chinese indium refining. [hypothesis] <https://www.csis.org/analysis/us-china-trade-truce-has-not-solved-gallium-problem>; Shortage: Gallium spot hit record $1,850/kg in April 2026 (Fastmarkets); Chinese unwrought gallium exports down 94% in 2025 vs 2024. Raises TMGa input cost. [hypothesis] <https://www.mining.com/web/gallium-price-jumps-as-buyers-lock-in-supply-before-china-export-controls/>; Shortage: Nata high-purity TMIn reported full with orders booked to 2027 (third-party, unconfirmed). [hypothesis] <https://wap.stockstar.com/detail/RB2026072500006368>; Pricing: Press says JX InP substrate price revisions could double or triple prices and flow through to TMIn/TEIn; no JX-published TMIn price list or percentage found. (2026-06) [hypothesis] <https://technews.tw/2026/06/17/jx-metals-expands-inp-substrate-production-tenfold-customer-demand-plans-price-hike/>
+9. **Inputs (suppliers to the makers)**: High-purity indium (6N-7N) refined from zinc by-product (raw_material; constrained: yes); High-purity gallium (6N-7N) (raw_material; constrained: yes); High-purity red/yellow phosphorus and 7N arsenic (raw_material; constrained: unknown); Alkyl feedstocks (methyl/ethyl halides, trialkylaluminium) and high-purity distillation/purification (chemical; constrained: unknown)
+10. **Expansion equipment**: Electropolished stainless bubblers, cylinders, VCR valves; point-of-use gas purifiers (equipment; constrained: unknown); MOCVD reactors (consumers of the precursors; gate on epi growth) (equipment; constrained: unknown); ICP-MS/GC and moisture/oxygen analyzers for ppb impurity certification (equipment; constrained: unknown)
+
+### L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant (`pbn-crucibles`)
+
+Claims by class: verified 1, calculated 1, hypothesis 5, unknown 1 | priority medium
+
+1. **Product**: Pyrolytic boron nitride (pBN) crucibles (CVD-deposited free-standing vessels, used roughly 500-1,500 C per AXT) for VGF/VB growth of InP and GaAs ingots, plus high-purity anhydrous B2O3 encapsulant (used for LEC). The same pBN is also sold for MBE/MOCVD hardware and OLED effusion cells. Specific purity, wall thickness and diameter specs were not found in primary sources.
+2. **Demand growth to 2030**: unknown (no primary-source figure found). Demand is derived from InP/GaAs ingot runs. A Chinese press piece (Huxiu, via search snippet) puts 2026 global InP substrate demand at about 2M wafers and 2027 at 2.5-2.8M, roughly +25-40% in one year. Vendor market reports give 375.5M USD (2025) to 618.9M USD (2032), CAGR 7.4%, for the crucible market, but these are inconsistent with a 198.8M USD (2025) estimate for all PBN. (Industry-report and press snippets could not be opened and are mutually inconsistent. The only primary signal is AXT's 10-Q: raw materials sales (gallium and pBN crucibles) rose 44.3% to $9.7M in Q3 2026 and 26.2% to $27.3M in the nine months, 'resulting from stronger market demand'. That figure mixes gallium and pBN.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm>
+3. **Makers**: 10 makers: 5 keep_flagged, 5 not_checked; listed: AXT Inc (Beijing BoYu Semiconductor Vessel Craftwork Technology, consolidated) (Nasdaq:AXTI), Shin-Etsu Chemical (Shin-Etsu MicroSi) (TSE:4063), Denka (TSE:4061), Shin-Etsu Chemical (TSE:4063), Morgan Advanced Materials (LSE:MGAM), Kennametal (Sintec Ceramics, PBN components) (NYSE:KMT)
+4. **Capacity**: unknown. No maker publishes pBN crucible capacity. CVD furnace count and output per maker are not disclosed in anything found. (No capacity data in SEC filings or search results. Search summaries only say entry barriers are high and that each new CVD furnace needs months of qualification, with buyers approving furnaces one by one (hypothesis, vendor report).) [unknown]
+5. **Capacity expansions**: unknown [unknown]
+6. **Qualification and lead times**: High purity to avoid melt contamination (Si, C, B-related defects) and consistent wall thickness and density. Search summaries (hypothesis) say customers approve each CVD furnace separately and qualification takes months. Crucibles are consumable, used for a limited number of runs, so qualification gates repeat supply.; lead time Months per new CVD furnace qualification (hypothesis, report snippet). Not confirmed by a primary source. [hypothesis] <https://www.futuremarketinsights.com/competitive-analysis/pyrolytic-boron-nitride-market>
+7. **Substitutes**: Quartz (fused silica) crucibles / ampoules for GaAs and InP LEC or Bridgman: Poor for InP VGF: Si contamination and wetting/sticking with melt; the standard high-purity path uses pBN. Not verified from primary source. [hypothesis]; Graphite crucibles with pBN coating, or sintered hBN: Lower purity, so only marginal for semi-insulating or optical-grade InP. Coating still needs CVD pBN. [hypothesis]; Captive production by substrate makers (AXT through its consolidated subsidiary; Sumitomo Electric and JX likely in-house or via Japanese suppliers): Only available to vertically integrated producers; it is the main route around open-market scarcity. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: AXT's pBN crucible and refined gallium sales grew on 'stronger market demand' (Q3 and 9M 2026). [verified] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm>; Shortage: No primary-source evidence of price increases, allocation, prepayments or long-term agreements for pBN crucibles was found. AXT's raw materials sales are small ($27.3M for nine months) against its $73.4M Q3 revenue. [calculated] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm>
+9. **Inputs (suppliers to the makers)**: High-purity isostatic graphite mandrels, heaters and furnace parts for pBN CVD (material; constrained: unknown); Boron precursors (BCl3, BF3) and high-purity ammonia for pBN CVD (chemical; constrained: no; terminal: Commodity industrial gases); Boric acid / boron oxide feedstock for B2O3 encapsulant (raw_material; constrained: no; terminal: Mined borate / commodity chemical)
+10. **Expansion equipment**: CVD furnaces for pBN deposition (graphite-heated, BCl3/NH3 or B-halide plus ammonia, high temperature and low pressure) (equipment; constrained: unknown)
+
+### L4 High-purity red/yellow phosphorus and 7N arsenic (`high-purity-red-phosphorus-arsenic`)
+
+Claims by class: verified 2, hypothesis 9, unknown 1 | priority medium
+
+1. **Product**: 6N-7N (99.9999-99.99999%) red phosphorus (lump/pieces, 2-10 mm) used for InP polycrystal synthesis and MOCVD phosphine; 6N-7N5 metallic arsenic (lump) for GaAs/InGaAs/arsine and GaAs crystal growth. Trace metal and oxide impurities at ppb level; packed under inert atmosphere.
+2. **Demand growth to 2030**: unknown (no quantified tonnage found); qualitative: InP demand for AI optical links described as rising, with Nippon Chemical sizing a +60% red phosphorus capacity step by FY2027 (No source found giving tonnes of 6N phosphorus/arsenic demand. Only the NCI expansion size and LightCounting/Lumentum InP shortage commentary (in existing context) are available. Physical content per InP wafer is tiny, so the input is a small-tonnage market.) [hypothesis] <https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html>
+3. **Makers**: 6 makers: 1 keep_flagged, 5 not_checked; listed: Nippon Chemical Industrial Co., Ltd. (TSE:4092), AXT Inc (raw material subsidiaries in China) (Nasdaq:AXTI), PPM Pure Metals (arsenic; Germany) (subsidiary)
+4. **Capacity**: unknown globally; Nippon Chemical Industrial +~60% vs current at Fukushima No.2 (absolute tonnes not found); Donghai Dongfang claims tens of tonnes of 7N arsenic supplied to China market since 2015 (No primary capacity data located. 7N arsenic tens-of-tonnes figure is company self-description via search snippet (hypothesis).) [unknown] <https://mono.ipros.com/product/detail/2000790625>
+5. **Capacity expansions**: Nippon Chemical Industrial (4092.T); High-purity red phosphorus production equipment expansion at Fukushima No.2 plant (Miharu, Fukushima); 6N product; adds approx +60% vs current; capex unknown (not found); completion and start of operation within FY2027; announced [hypothesis] <https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html>; AXT Inc; Newly formed subsidiary focused on production and sale of arsenic (China raw-material arm); adds unknown; capex unknown; per FY2025 10-K; unknown [verified] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm>
+6. **Qualification and lead times**: Customer (InP/GaAs polycrystal, substrate and hydride-gas makers) qualification on impurity assay (GDMS), lot consistency, packaging; epi-grade end use means downstream qualification chain is long. AXT states it keeps vertically integrated raw-material companies for reliable supply and shorter lead times. Specific months not found.; lead time unknown; NCI plant expansion completes within FY2027 (about 12-16 months from Aug 2026 announcement) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm>
+7. **Substitutes**: Lower-grade (5N) phosphorus/arsenic with in-house purification: Partial; adds cost and yield risk, vertical integration (AXT) is the real workaround [hypothesis]; Alternative P/As sources for MOCVD, e.g. tertiarybutylphosphine/arsine alternatives (TBP, TBA): Reduces phosphine/arsine use for safety but TBP/TBA still derive from the same elemental P/As; no true substitute for the element [hypothesis]; Non-InP technologies (silicon photonics with external CW lasers, VCSEL on GaAs): GaAs also needs arsenic; SiPh still needs InP lasers; no near-term elimination [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Nippon Chemical Industrial is expanding high-purity red phosphorus 60% specifically for InP optical comms, indicating demand above existing capacity (2026-08-10) [hypothesis] <https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html>; Shortage: A Chinese brokerage report (July 2026) calls high-purity red phosphorus a bottleneck with supply-disruption risk (snippet only, not opened) (2026-07-23) [hypothesis] <https://pdf.dfcfw.com/pdf/H3_AP202607231827274688_1.pdf>; Shortage: AXT stockpiles arsenic/gallium during Chinese export restriction periods; China export permits are a risk to the arsenic/GaAs/InP chain (2026-03-17) [verified] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm>; Pricing: No price increases, allocation or LTAs found for P/As. SMM publishes a China 7N arsenic price but value not retrievable. Arsenic itself not confirmed on China's MOFCOM export-control list; gallium/germanium are. (2026-07) [hypothesis] <https://www.metal.com/other-minor-metals/202209070004>
+9. **Inputs (suppliers to the makers)**: Yellow (white) phosphorus feedstock and electric-furnace phosphorus (raw_material; constrained: unknown; terminal: Commodity chemical from phosphate rock; purification is the value-add of the node); Crude arsenic metal/arsenic trioxide from smelter by-product (raw_material; constrained: unknown; terminal: Smelter by-product commodity)
+10. **Expansion equipment**: Vacuum sublimation / zone refining / distillation equipment and quartz/PBN ware for P and As purification (equipment; constrained: unknown)
+
+### L4 Recycled ITO sputtering-target scrap (4N indium feed) (`indium-itos-scrap-recycling`)
+
+Claims by class: hypothesis 7, unknown 1 | priority low
+
+1. **Product**: Spent ITO (In2O3:SnO2, typically 90:10 wt%) sputtering-target remnants, target-manufacturing offcuts/grinding sludge and chamber-deposit residues, reclaimed by acid dissolution or electrolysis to 4N (99.99%) indium, then refined to 5N-7N for TMIn, InP polycrystal and InP substrate feed. Form: indium ingot/shot at 4N-4N5, or In-Sn alloy intermediate that must be split.
+2. **Demand growth to 2030**: Unknown as a stand-alone figure. 2025 context (hypothesis): world indium output about 1,100 t (China ~760 t); world refined indium consumption 2,316 t (Antaike). ITO is most of indium consumption. No source quantifies scrap-derived indium (USGS says scrap-recovery data are not available). (Search snippets only; USGS MCS 2026 chapter not opened.) [hypothesis] <https://www.chyxx.com/industry/1245077.html>
+3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan) (SZSE:000711), JX Advanced Metals (TSE:5016), Mitsui Mining & Smelting (TSE:5706), Sumitomo Metal Mining (TSE:5713), Korea Zinc (KRX:010130)
+4. **Capacity**: Unknown. No ITO-scrap recycling capacity tonnage found for any maker. Only data points: Indium Target New Materials' Guizhou Hongtai unit processed 3,181.87 t solid/hazardous waste and made 6.63 t crude indium in 2025 (zinc-residue based, not ITO scrap); planned 500 t/yr high-purity indium recycling project in Chuxiong (community post, low reliability). (Searched English, Japanese, Korean, Chinese; no company or government capacity figure surfaced.) [unknown] <https://caifuhao.eastmoney.com/news/20260724085156138469860>
+5. **Capacity expansions**: Indium Target New Materials (Harbin) Co., 000711.SZ (formerly ST Jinglan); Hongling subsidiary ITO target project reported in trial operation, phase 1 50 t/yr; planned 500 t/yr high-purity indium recycling project; adds 50 t/yr ITO targets (phase 1); 500 t/yr indium recycling (planned); capex unknown; 2026-07 trial run; announced [hypothesis] <https://caifuhao.eastmoney.com/news/20260724085156138469860>
+6. **Qualification and lead times**: Scrap must be segregated by target type (ITO vs IGZO vs AZO) and Sn content; reclaimed indium must reach 4N then be refined to 6N-7N, and trace metals (Fe, Cu, Pb, Sn, Zn) controlled before use in TMIn or InP. Photonics customers requalify any new indium source or process. Specific timelines not found.; lead time Unknown [hypothesis] <https://www.indium.com/ja/blog/indium-corporations-ito-and-igzo-reclaim-and-recycle-program-helps-customers-increase-roi/>
+7. **Substitutes**: Primary indium from zinc smelter by-product (Teck Trail, Korea Zinc Onsan, Chinese smelters): Main alternative; 4N feed is fungible with scrap-derived indium, so scrap is a price-sensitive swing supplier, not a unique input. [hypothesis]; Indium from zinc-residue / solid hazardous waste recovery (Chinese): Operating at small scale (6.63 t crude in 2025 at one unit). [hypothesis]; Non-indium transparent conductors (AZO, graphene, metal mesh) reduce ITO demand and future scrap: Partial, display-dependent; no effect on InP photonics feed. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Photonics-relevant indium tightening: 6N indium reported ~$388/kg (Dec 2025) to ~$600/kg (Feb 2026), and China customs scrutiny of indium exports tightened June 2026 (from existing chain map, not rechecked). [hypothesis] <https://v.daum.net/v/4JVSH4IkXb>
+9. **Inputs (suppliers to the makers)**: ITO target manufacturing and display sputtering fabs (source of scrap) (process; constrained: no)
+10. **Expansion equipment**: Electrolysis and acid-leach refining lines for indium reclaim (equipment; constrained: unknown)
+
+### L4 MOCVD reactors for InP/GaAs photonics (As/P-capable) (`mocvd-reactors`)
+
+Claims by class: verified 2, hypothesis 11 | priority high
+
+1. **Product**: Production MOCVD reactors able to handle arsenide-phosphide chemistry (AsH3/PH3, TMIn/TMGa/TMAl) on 3-inch to 6-inch InP and GaAs wafers: Aixtron G10-AsP (planetary/close-coupled showerhead, tool of record for laser epi), Veeco Lumina/Lumina+ (TurboDisc). Production MBE for InP/GaAs and quantum-dot lasers (Riber, Veeco). Critical consumable parts: SiC-coated graphite susceptors/satellite discs, showerheads, quartzware, gas panels with MFCs, in-situ reflectance/curvature metrology, pBN crucibles and MBE effusion cells.
+2. **Demand growth to 2030**: No 2030 tool-unit forecast found. Near-term: Aixtron equipment backlog EUR549.4M at 2026-09-30 (vs EUR257.8M end-2025), Q3 orders EUR274.9M (+122% y/y), optoelectronics about 68% of Q3 orders, mostly InP optical. Veeco says deliveries of its $250M+ InP laser orders begin 2026 and accelerate significantly in 2027; Veeco compound-semi revenue +268% y/y in Q3 2026 (19% of revenue). A Jiwei report says optical comms/lasers are about 15% of global MOCVD applications. (Aixtron figures come from search-result summaries (Quartr, Semiconductor Today), not the primary release, which I could not open. Veeco Q3 revenue growth and 19% share are from the 10-Q (verified, see sources). No 2030 equipment forecast located.) [hypothesis] <https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml>
+3. **Makers**: 4 makers: 2 keep, 2 keep_flagged; listed: Aixtron (Xetra:AIXA.DE), Veeco Instruments (Nasdaq:VECO), Riber (Euronext Growth Paris:RIB.PA), CVD Equipment Corp (Nasdaq:CVV)
+4. **Capacity**: Aixtron roughly 120 MOCVD tools/yr (all applications) per a Taiwan financial article; orders reportedly exceed this. Veeco says it is executing a manufacturing expansion plan; no unit figure found. Riber delivered 12 MBE machines in 2025. (Aixtron 120/yr is a press figure (cnyes) I could not verify against a primary source. Riber 12 machines and EUR30.9M MBE sales are from Riber results as seen in search snippets. Veeco expansion statement is from its Q3 2026 earnings deck (SEC exhibit 99.2).) [hypothesis] <https://hao.cnyes.com/post/256393>
+5. **Capacity expansions**: Aixtron; Multiple G10-AsP orders from Lumentum for InP lasers and detectors; 2026-2027; announced [hypothesis] <https://www.trendforce.com/news/2026/05/29/news-aixtron-received-multiple-orders-from-lumentum-due-to-ai-optical-communication-boom/>; Veeco; $250M+ orders for Spector IBD, Lumina MOCVD, WaferEtch for InP lasers; further Lumina+ order Aug 2026; capex customer order value, not supplier capex; deliveries 2026-2027; announced [verified] <https://www.laserfocusworld.com/directory/laser-sources/lasers-solid-state/press-release/55375730/veeco-instruments-inc-veeco-announces-250-million-in-equipment-orders-for-manufacturing-indium-phosphide-lasers>; Riber; MBE order book EUR26.8M at 2026-06-30; ROSIE platform; announced [hypothesis] <https://www.optionfinance.fr/info-financiere-en-continu/d/2026-07-22-riber.html>
+6. **Qualification and lead times**: Customer qualifies the tool and then the epi process (uniformity, defectivity, long-campaign stability, P/As switching, Fe or Zn/Si doping control). Veeco says the Lumina order makes it the customer's production tool of record, i.e. tool choice is sticky once qualified. Parts such as susceptors are tuned per reactor, so second-sourcing needs requalification.; lead time Aixtron lead time reportedly about 12 months (CEO, via earnings-call summary); a Taiwan article says orders placed now deliver in Q2 2027. Tool install plus process qualification takes many months (from the engine's prior context). [hypothesis] <https://www.laserfocusworld.com/directory/laser-sources/lasers-solid-state/press-release/55375730/veeco-instruments-inc-veeco-announces-250-million-in-equipment-orders-for-manufacturing-indium-phosphide-lasers>
+7. **Substitutes**: MBE instead of MOCVD for InP/GaAs lasers: Partial. AAOI runs both MBE and MOCVD in house (10-Q). Riber targets quantum-dot lasers for data centers, but MBE throughput per tool is lower and the EML/DFB industry standard is MOCVD. [hypothesis]; Chinese MOCVD (AMEC, Naura) for InP: Not yet shown. Jiwei says domestic tools are 78% of new China installs, but this is mostly LED/GaN; I found no confirmed InP optical order for AMEC. [hypothesis]; Silicon photonics with external CW lasers: Does not remove demand, it still needs InP CW-DFB lasers. [hypothesis]; Taiyo Nippon Sanso MOCVD: Its published tools are GaN and gallium oxide; no InP optical order found. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Lead times about 12 months and new orders deliver Q2 2027; demand exceeds Aixtron's roughly 120 tool/yr capacity [hypothesis] <https://hao.cnyes.com/post/256393>; Shortage: No evidence found of a shortage of susceptors, showerheads or MFCs limiting reactor output; the SiC-coated graphite search returned only market-research pages [verified] <https://www.sglcarbon.com/en/markets-solutions/applications/silicon-and-sic-epitaxy/>; Pricing: Aixtron backlog more than doubled in 2026 with visibility into 2027; capacity reservations and contract structures reported to shift delivery timing [hypothesis] <https://quartr.com/events/aixtron-se-aixa-q3-2026_oqrHH8Cp>
+9. **Inputs (suppliers to the makers)**: SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE (component; constrained: unknown); Gas panels, mass flow controllers and valves for MOCVD (hydride and metalorganic lines) (component; constrained: unknown); Quartzware, showerheads and reactor liners (component; constrained: unknown); Pyrolytic boron nitride crucibles and effusion cells for MBE (component; constrained: unknown)
+10. **Expansion equipment**: In-situ reflectance, curvature and temperature metrology for MOCVD (equipment; constrained: unknown); Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust (equipment; constrained: unknown)
+
+### L4 CVD furnaces for pBN deposition (graphite-heated, BCl3/NH3 or B-halide plus ammonia, high temperature and low pressure) (`pbn-cvd-furnaces`)
+
+Claims by class: hypothesis 4, unknown 2 | priority low
+
+1. **Product**: Batch hot-wall CVD reactor: vacuum-tight water-cooled chamber, graphite heater and insulation, 1,500-2,000 C operation at low pressure (torr range), mandrels/graphite tooling, BCl3 (or other B-halide) and NH3 gas delivery, vacuum pumping, and HCl/NH4Cl scrubbing. Output is free-standing pyrolytic boron nitride (typically wall <=3 mm) shaped on mandrels into VGF/LEC/MBE crucibles. Largely custom-built, high-temperature vacuum furnace engineering.
+2. **Demand growth to 2030**: Unknown. No quantified pBN furnace or pBN crucible demand forecast found. Demand is derivative of InP/GaAs ingot growth (InP substrate output for optical lasers) and OLED/MBE/MOCVD use. (No source found in 5 allowed searches or in SEC full text. Derivative inference only: InP substrate demand tied to AI optical transceivers, which the parent nodes of this chain describe as growing strongly.) [unknown]
+3. **Makers**: 1 makers: 1 not_checked
+4. **Capacity**: Unknown. No furnace counts or pBN output by maker found. (AXT 10-K (FY2025) and 10-Q (Q3 2026) disclose that a consolidated China subsidiary makes pBN crucibles and sells them on the open market, but give no furnace count or capacity.) [unknown]
+5. **Capacity expansions**: unknown [unknown]
+6. **Qualification and lead times**: Process qualification is by deposited pBN purity and density/columnar microstructure; reportedly per furnace and per recipe (hypothesis). Furnace thermal uniformity, graphite purity and gas flow design drive yield. No primary-source lead times for building a furnace found.; lead time Unknown [hypothesis]
+7. **Substitutes**: Build the CVD furnace in-house (as the pBN makers appear to do): Most likely the dominant route; needs process know-how and graphite hot zones, not purchasable off the shelf as a turnkey pBN line [hypothesis]; Generic high-temperature graphite vacuum furnace builders or CVD/CVI turnkey suppliers (e.g. Hakuto offers custom CVD/CVI systems per its listing; Chinese listing of 'BN coating deposition furnace' with graphite heater >1600 C): Plausible for customization; capability for pBN at 1,800-2,000 C and quality is unproven [hypothesis]; Alternatives to pBN crucibles (quartz for GaAs/InP LEC is not viable for B2O3/high-T; hot-pressed BN or PG-coated graphite): Poor for VGF/LEC InP: pBN is preferred for purity; sintered BN adds contamination [hypothesis]
+8. **Shortage and pricing evidence**: unknown [unknown]
+9. **Inputs (suppliers to the makers)**: High-purity isostatic graphite heaters, insulation and mandrels for 1,800-2,000 C CVD (component; constrained: unknown); Electronic-grade BCl3 and NH3 precursors (chemical; constrained: no; terminal: Commodity specialty chemicals)
+10. **Expansion equipment**: Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers (equipment; constrained: unknown)
+
+### L4 VGF/VB crystal growth furnaces for InP and GaAs (`vgf-crystal-growth-furnaces`)
+
+Claims by class: verified 2, management_projection 1, hypothesis 5, unknown 1 | priority medium
+
+1. **Product**: Vertical gradient freeze / vertical Bridgman furnaces for single-crystal InP boules (2- to 6-inch), with multi-zone heater hot zones, graphite/insulation, pBN crucibles and pressure-rated vessels (PVA TePla offers a special InP version up to 40 bar; standard GaAs version about 10 bar); plus InP synthesis (polycrystal) systems and, for LEC, high-pressure puller vessels. Mostly custom-built, with temperature control and gradient profiles as the know-how.
+2. **Demand growth to 2030**: No furnace-unit forecast found. Indirect: AXT guides InP capacity to about 2.75-3x its year-end-2025 level by end-2026 and a further doubling in 2027, which implies roughly 5-6x furnace-hours at AXT alone versus end-2025 (inference). InP is an AI optical bottleneck; LightCounting forecasts Ethernet transceiver sales +120% in 2026 and +76% in 2027. (AXT target is a management projection (via search snippet of Q3-2026 release, not read directly); the multiple is my arithmetic: 2.75-3x then 2x = 5.5-6x. No equipment-specific market size found.) [hypothesis] <https://semiconductor-today.com/news_items/2026/nov/axt-161126.shtml>
+3. **Makers**: 5 makers: 5 keep_flagged; listed: PVA TePla (XETRA:TPE), Kobe Steel (Kobelco) (TSE:5406), AXT Inc / Beijing Tongmei Xtal (in-house) (Nasdaq:AXTI), Sumitomo Electric Industries (in-house) (TSE:5802), PVA TePla AG (Kronos VGF; InP synthesis systems) (XETRA (Germany):TPE)
+4. **Capacity**: Unknown. No source states global furnace count or boule output. Substrate supply is concentrated in Sumitomo Electric, AXT (Tongmei) and JX Advanced Metals (about 80-90% per the engine's inp-substrates node). Merchant furnace builders (PVA TePla) are a small supplier set; the largest substrate makers build their own. (Not found in the sources searched.) [unknown]
+5. **Capacity expansions**: AXT Inc (Tongmei); InP capacity doubling target for 2026 surpassed in August; now about 2.75-3x year-end 2025 by end-2026; another doubling targeted in 2027. 10-Q also mentions an acquisition to support future manufacturing capacity expansion in China, and a Dingxing government agreement covering equipment that might be used for InP and germanium substrates.; capex Not found; 2026-2027; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm>
+6. **Qualification and lead times**: Furnaces: thermal-field tuning to low-dislocation, twin-free growth; AXT lists furnace temperature and pressure control as a yield driver. Crystals: customer qualification of each substrate source, then lead time and quality dominate (AXT 10-K). 6-inch InP recipes reportedly take years (engine node note, unverified).; lead time Not found for furnaces. PVA TePla listed first InP synthesis systems in its order book in Q1 2026 (Edison, search snippet). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm>
+7. **Substitutes**: Build furnaces in-house (AXT/Tongmei, Sumitomo, JX do this): Feasible for incumbents, which is why furnace supply is not the first bottleneck for them; hard for new entrants. [hypothesis]; Buy merchant VGF/VB systems (PVA TePla Kronos, Freiberger Compound Materials used PVA's first commercial VGF): Available but with a thin vendor set; recipe know-how still has to be developed. [verified]; LEC (liquid-encapsulated Czochralski) high-pressure pullers: Established InP route, but higher dislocation density than VGF; not a clean substitute for laser-grade 6-inch (general industry knowledge, unverified). [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: AXT CEO says InP demand continues to exceed supply; Q3-2026 revenue $73.4M vs $28.0M a year earlier; InP $54.3M. About $90M of Q4 revenue is supported by existing export permits. [hypothesis] <https://finviz.com/news/412101/axt-inc-announces-third-quarter-2026-financial-results>; Shortage: AXT sells pBN crucibles on the open market and says raw-materials revenue rose on stronger pBN crucible demand (Q3 2026 vs Q3 2025). [verified] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm>
+9. **Inputs (suppliers to the makers)**: pBN crucibles and B2O3 encapsulant (component; constrained: unknown); InP polycrystal synthesis systems and 6N-7N indium and red phosphorus (material; constrained: yes)
+10. **Expansion equipment**: High-purity graphite hot zones, heaters and insulation (component; constrained: unknown); Pressure vessels, multi-zone power and temperature controls (equipment; constrained: unknown)
+
+### L5 InP polycrystal synthesis systems and 6N-7N indium and red phosphorus (`inp-polycrystal-synthesis`)
+
+Claims by class: verified 3, hypothesis 12 | priority high
+
+1. **Product**: Stoichiometric polycrystalline InP charge (typically synthesised from 6N-7N indium plus 6N-7N red/yellow phosphorus; used as the feed for VGF/VB/LEC boules), the high-pressure synthesis furnaces that make it, and the 6N-7N indium metal and phosphorus feed. Specification: 6N+ purity, low carrier concentration, correct stoichiometry, low oxide and inclusions. Form: polycrystal ingots or lumps of several kg per charge.
+2. **Demand growth to 2030**: Unknown in tonnes. Demand is derived from InP substrate demand (EML/CW lasers, photodetectors). Press sources describe an InP shortage with demand about 30% above supply in April 2026; no sourced polycrystal tonnage forecast found. (Existing engine context (LightCounting via Tom's Hardware, April 2026) and Chinese media; no primary source for polycrystal volume.) [hypothesis] <https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory>
+3. **Makers**: 6 makers: 3 keep_flagged, 3 not_checked; listed: Yunnan Germanium Co (Yunnan Xinyao Semiconductor sub) (SZSE:002428), AXT Inc (Tongmei and raw-material affiliates) (NASDAQ:AXTI), PVA TePla AG (synthesis and VGF systems) (XETRA:TPE)
+4. **Capacity**: Independent (merchant) polycrystal in China reported at about 250 t/yr for Shaanxi Indium Jie (50 t existing plus 200 t phase 2 targeted for end-2026) and Beijing Mingjia about 23 t/yr target. Sumitomo Electric and AXT are mainly captive. Global total unknown. (Single Chinese-language investment article reposted on Eastmoney via search snippet; not opened, figures unverified.) [hypothesis] <https://caifuhao.eastmoney.com/news/20260409130542420422060>
+5. **Capacity expansions**: Shaanxi Indium Jie (private, China); InP polycrystal phase 2, +200 t/yr; adds 200 t/yr; target end-2026; announced [hypothesis] <https://caifuhao.eastmoney.com/news/20260409130542420422060>; Beijing Mingjia (private, China); InP polycrystal from 3 t to 20 t/yr; adds 17 t/yr; end-2026; announced [hypothesis] <https://caifuhao.eastmoney.com/news/20260409130542420422060>; PVA TePla (XETRA:TPE); InP synthesis systems entered order book Q1 2026 per engine context (Edison); I could not confirm a PVA synthesis product page, only the Kronos VGF growth system brochure.; adds unknown; 2026; unknown [verified] <https://www.pvatepla.com/fileadmin/sitepackage/pdf/brochures/PVA_KronosVGF.pdf>
+6. **Qualification and lead times**: Polycrystal is qualified inside the substrate maker's own process (boule yield, EPD, carrier concentration). Merchant polycrystal buyers must pass wafer-level yield trials. Indium and phosphorus lots need ICP-MS/GDMS certification at 6N+. Chinese media state that purification, yield and certification are the weak links for domestic chains.; lead time Unknown; no sourced figure. Synthesis furnaces are custom high-pressure builds (not found quoted). [hypothesis] <https://cj.sina.com.cn/articles/view/2868676035/aafc85c302001vrk6>
+7. **Substitutes**: In-situ synthesis in the growth furnace (inject P into In melt) instead of pre-synthesised polycrystal: Used by some, notably in LEC; lower yield and harder stoichiometry control for VGF. Partial substitute only. [hypothesis]; Recycled InP and indium from scrap/sputter targets, with refining: Meaningful marginal supply (indium is largely recycled), but needs 6N refining. Does not remove need for synthesis. [hypothesis]; Non-InP platforms (silicon photonics with external CW lasers still need InP; thin-film lithium niobate, GaAs QD lasers): Reduces but does not eliminate InP demand through 2030. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: China placed indium phosphide and related indium compounds under export control in February 2025; further indium-related controls reported Feb 2026; June 2026 Reuters-sourced reports of slower approvals and tighter customs checks on indium exports. (2026-06) [hypothesis] <https://chinaglobalsouth.com/2026/06/19/china-indium-export-checks-ai-demand-surge/>; Shortage: SMM: average refined indium price up about 80% since start of 2026, decade high (refined indium, not 6N-specific). (2026) [hypothesis] <https://news.metal.com/newscontent/104102348-indium-prices-continue-to-rise-smm-indium-spot-weekly-review>; Shortage: Yunnan Germanium (002428.SZ) says existing and under-construction InP wafer capacity is locked by customers through end-2027 and it has contracted 2027 InP raw material supply (Nov 10 2026 investor record). (2026-11-10) [hypothesis] <https://m.cls.cn/detail/2530539>; Shortage: Coherent 10-Q: expanding InP capacity in Sherman TX and Sweden to address increased demand and industry-wide shortage. (2026-11-04) [verified] <https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm>; Shortage: AXT 10-Q 2026-11-12: it invests in privately held Chinese raw-material companies to secure critical raw materials at competitive cost; raw material inventory rose to $42.0m from $24.1m at 31 Dec 2025. (2026-11-12) [verified] <https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm>; Pricing: Refined indium price roughly +80% YTD 2026 (SMM); 6N-specific price not found. (2026) [hypothesis] <https://news.metal.com/newscontent/104102348-indium-prices-continue-to-rise-smm-indium-spot-weekly-review>
+9. **Inputs (suppliers to the makers)**: 6N-7N high-purity indium metal (material; constrained: yes); 6N-7N red/yellow phosphorus (chemical; constrained: unknown); pBN crucibles and B2O3 encapsulant (component; constrained: unknown)
+10. **Expansion equipment**: High-pressure InP synthesis furnaces (equipment; constrained: unknown)
+
+### L5 SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE (`sic-coated-graphite-susceptors`)
+
+Claims by class: hypothesis 10 | priority medium
+
+1. **Product**: Wafer carriers (susceptors, satellite discs, planetary-reactor ceiling/cover parts) machined from fine-grain, high-purity isostatic (CIP-molded) graphite, then purified (halogen, typically <5 ppm ash class) and coated with dense CVD silicon carbide (tens to ~100+ micrometres) so graphite does not outgas or contaminate InP/GaAs epitaxy. Reactor-specific geometry (Aixtron planetary satellites, Veeco/Emcore turbodisc carriers, 4-6 inch pockets). Consumable with periodic recoat or replacement. For some chemistries (GaN, high-temp SiC epi) TaC coating is an alternative. Not identical to SiC-epi susceptors, though the same makers serve both.
+2. **Demand growth to 2030**: Unknown in physical units. Third-party market-report claims only: SiC-coated graphite susceptor market about $331M (2025) to $609M (2032), roughly 9% CAGR; another report $220M (2024) to $456M (2032). The two bases disagree. Toyo Tanso plans about 3x SiC susceptor capacity by 2028, but its demand is mostly SiC power-device epitaxy, not InP. (Search snippets of paid market reports (marketresearch.com / LP Information, issuu); not opened, no methodology. InP-specific susceptor demand not found; InP laser/EML epi growth (optical chain context) would raise installed MOCVD/MBE base and replacement demand, but no quantification found.) [hypothesis] <https://www.marketresearch.com/LP-Information-Inc-v4134/Global-SiC-Coated-Graphite-Susceptor-44861402/>
+3. **Makers**: 9 makers: 2 keep, 3 keep_flagged, 4 not_checked; listed: Toyo Tanso Co., Ltd. (TSE:5310), Tokai Carbon Co., Ltd. (TSE:5301), SGL Carbon SE (XETRA:SGL), Mersen S.A. (Euronext Paris:MRN), Entegris (Poco Graphite) (NASDAQ:ENTG)
+4. **Capacity**: Unknown in total. Only fragments: Toyo Tanso targets about 3x current SiC susceptor capacity by 2028 (press); Semicera (China, private) claims >10,000 susceptor units shipped in 2025 on about $55M revenue (self-reported marketing). (Press and company marketing snippets; no filing-level capacity data found. SEC full-text search returned zero hits for susceptor/SiC-coated graphite phrases among US filers, so the node is dominated by non-US private or foreign-listed makers.) [hypothesis] <https://newswitch.jp/p/41808>
+5. **Capacity expansions**: Toyo Tanso (TSE:5310); Plans about 3x SiC susceptor production capacity by 2028; JPY 2.0bn SiC coating furnace at Production Technology Center (Kanonji) to start 2024; isostatic graphite capacity reinforcement at Takuma plant due to complete H2 2024; capex plan FY2024-28 raised to JPY 76.5bn (+49%); capex JPY 76.5bn FY2024-28 group plan; JPY 2.0bn coating furnace; 2024-2028; announced [hypothesis] <https://www.toyotanso.co.jp/News/180713.release.investment.sic.pdf>; Tokai Carbon (TSE:5301); New production facility commissioned 2023 for 200mm SiC wafer demand (unverified secondary claim); capex unknown; 2023; completed [hypothesis] <https://issuu.com/adityasable/docs/sic_susceptor_market>; Semicera (China, private); New 59,000 sqm campus for SiC, TaC, PyC coatings launched 2025; capex unknown; 2025; completed [hypothesis] <https://www.semi-cera.com/news/semicera-announces-new-manufacturing-facility-for-advanced-sic-tac-and-pyc-coating-technologies/>
+6. **Qualification and lead times**: Customer (reactor OEM or fab) qualification on purity (particles, metal contamination, outgassing), coating uniformity and adhesion, thermal profile/emissivity and flatness of pockets, and thermal-cycle life; geometry is reactor-specific, so switching supplier needs requalification of epi uniformity and wavelength/thickness control. Lead time not found.; lead time Not found in a primary source; typical several months to a year is my inference only. [hypothesis]
+7. **Substitutes**: TaC-coated graphite (higher-temperature, longer life; used in SiC and some GaN epi): Same makers (Toyo Tanso, Semicera, Tokai) offer it; costlier; needs requalification. Not a way around graphite-supplier concentration. [hypothesis]; Bare or pyrolytic-carbon (PyC) coated graphite: Used in some processes (Semicera lists PyC); contamination limits for InP/As/P chemistry unknown. [hypothesis]; Non-graphite carriers (molybdenum, sapphire, SiC bulk) in MBE and some MOCVD: MBE uses Mo blocks widely; for planetary MOCVD graphite is standard. Bulk sintered SiC is possible but costly. Feasibility for InP volume production unverified. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: No primary-source evidence of a susceptor shortage, price increase or allocation was found. Toyo Tanso management reportedly describes SiC-power-related demand as significantly declining as of FY2026 Q1, which points to spare capacity in SiC-coated graphite, not scarcity. (2026) [hypothesis] <https://quartr.com/events/toyo-tanso-co-ltd-5310-q1-2026_Ftgfj9Cb>
+9. **Inputs (suppliers to the makers)**: High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified) (material; constrained: unknown); Methyltrichlorosilane (MTS) or equivalent SiC CVD precursor (chemical; constrained: no; terminal: Commodity organosilicon chemical); Calcined petroleum coke and coal-tar pitch binder (raw_material; constrained: no; terminal: Commodity raw material); Precision CNC machining of graphite susceptor geometry (process; constrained: no; terminal: Generic machining)
+10. **Expansion equipment**: CVD SiC coating furnaces and graphite purification/graphitization furnaces (equipment; constrained: unknown); Cold isostatic presses and graphitization (Acheson/LWG) furnaces for isostatic graphite (equipment; constrained: unknown)
+
+### L6 CVD SiC coating furnaces and graphite purification/graphitization furnaces (`cvd-sic-coating-furnaces`)
+
+Claims by class: management_projection 1, hypothesis 5, unknown 1 | priority medium
+
+1. **Product**: (a) Hot-wall vacuum CVD furnaces for depositing dense beta-SiC (typically MTS/H2 chemistry, about 1100-1400 C) on isostatic graphite susceptors, satellite discs and rings, with large batch chambers. (b) Graphite purification furnaces (halogen/Cl2 or vacuum, 2,200-2,400 C) and graphitization furnaces (Acheson or direct-resistance, up to about 3,000 C+) to get ash below ppm levels.
+2. **Demand growth to 2030**: unknown; no furnace-unit forecast found. Derived demand follows MOCVD/epi susceptor volume (InP lasers, GaN, SiC epi), which is expected to rise with the 800G/1.6T transceiver ramp. (Only indirect evidence: Toyo Tanso plans JPY 12.5bn semiconductor capex FY2021-26 for coating and purification capacity (news, hypothesis class).) [unknown]
+3. **Makers**: 5 makers: 1 keep, 1 keep_flagged, 3 not_checked; listed: PVA TePla AG (Xetra/Frankfurt (also Vienna):TPE), Chugai Ro Co., Ltd. (TSE:1964)
+4. **Capacity**: unknown in absolute terms; Toyo Tanso coating capacity reportedly to rise about 50% vs 2022 after the new JPY 2bn furnace (Single Japanese press article (Newswitch) seen via search snippet; the article is from about 2022 and the later outcome was not verified.) [hypothesis] <https://newswitch.jp/p/35816>
+5. **Capacity expansions**: Toyo Tanso (TSE 5310); New CVD-SiC coating furnace, Kannonji production technology center, JPY 2bn; adds +50% coating capacity vs 2022 (plan); capex JPY 2bn (plan); operation planned 2024; unknown [management_projection] <https://newswitch.jp/p/35816>
+6. **Qualification and lead times**: Furnace qualification is internal to the coater: furnace and process must yield coating density, thickness uniformity and purity that the MOCVD customer (Aixtron, Veeco, epi houses) accepts, which then needs customer susceptor qualification (months to over a year, unconfirmed). Graphite purification needs halogen gas handling and scrubbers.; lead time One Chinese vendor listing states 5-6 months lead time for a SiC CVD coating furnace (marketing claim only). [hypothesis] <https://www.sinterhipfurnace.com/sale-49000398-silicon-carbide-cvd-coating-furnace-for-graphite-susceptor-or-etching-ring.html>
+7. **Substitutes**: Buy coated susceptors from Chinese coaters (Semicorex etc.) instead of building furnaces: Partial; quality and purity qualification for InP epi unproven [hypothesis]; Bulk CVD SiC or solid SiC parts, or TaC/other coatings: Possible for some SiC epi uses; costly, not a drop-in for InP/GaN susceptors [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: No evidence found of a furnace-maker shortage or allocation; furnaces are often in-house or custom built. Constraint is inferred only from the single-plant scale of Toyo Tanso spending. [hypothesis] <https://newswitch.jp/p/35816>
+9. **Inputs (suppliers to the makers)**: High-purity graphite hot-zone parts and carbon felt insulation for furnaces (component; constrained: unknown); Methyltrichlorosilane (MTS) and process gases for CVD SiC (chemical; constrained: no; terminal: commodity chemical)
+10. **Expansion equipment**: Vacuum pumps, halogen gas handling and scrubbers (equipment; constrained: unknown)
+
+### L6 6N-7N high-purity indium metal (`high-purity-indium-6n-7n`)
+
+Claims by class: verified 1, hypothesis 10, unknown 1 | priority high
+
+1. **Product**: Refined indium metal at 99.9999% (6N) to 99.99999% (7N) purity, as ingot, shot or bar, further purified (zone refining, vacuum distillation, electro-refining) from 4N-5N refinery output. Main mass input to InP polycrystal synthesis (with 6N-7N red phosphorus) and to MOCVD precursors (TMI/TEI). Lower grades go to ITO, solders, CIGS and InSb.
+2. **Demand growth to 2030**: Unknown for 6N-7N specifically. Primary indium demand is dominated by ITO, so InP is a small mass sink but the fastest-growing one; no sourced tonnage forecast for InP-grade indium found. (Not found within the search budget. Transceiver market growth in the engine context (LightCounting: Ethernet optical transceiver sales +120% in 2026, +76% in 2027) implies strong InP wafer demand, but I did not convert it to indium tonnes.) [unknown] <https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf>
+3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: Korea Zinc (KRX:010130), DOWA Holdings (TSE:5714), JX Advanced Metals (TSE:5016), 5N Plus (TSX:VNP), Umicore (Euronext Brussels:UMI)
+4. **Capacity**: Global refined indium supply is roughly 1,000-1,400 t/yr; the 6N-7N share is unknown. Korea Zinc reportedly about 150 t/yr (about 11% of global demand). (The Korea Zinc figure is from a press snippet that I could not open. The 1,360 t total is my arithmetic (150 / 0.11), not a stated number. China is about 70% of supply per the engine's context (SMM, hypothesis).) [hypothesis] <https://www.asiae.co.kr/en/article/2025021808373763372>
+5. **Capacity expansions**: Korea Zinc (KRX: 010130); Planned gallium plant at Onsan; expected to yield more than 16 t/yr of indium as by-product, with the gallium plant at 15 t/yr by 2028; adds more than 16 t/yr indium (by-product); capex unknown; 2028; announced [hypothesis] <https://www.asiae.co.kr/en/article/2025101912133200337>; 5N Plus (TSX: VNP); 50% expansion of the St. George, Utah facility (germanium, InSb, GaAs, CdTe, CZT); the release does not state indium capacity; adds about 50% of the site; indium share not disclosed; capex unknown; Construction from Q3 2026, completion in H2 2027; announced [hypothesis] <https://www.newswire.ca/news-releases/5n-to-expand-st-george-utah-production-facility-by-50-to-support-future-growth-857059381.html>
+6. **Qualification and lead times**: InP substrate makers qualify indium lots on impurity profile (sub-ppm metals, low S, Si and Zn) and the resulting boule yield and dislocation density; the downstream substrate-to-laser-maker qualification takes many months. Specific indium-lot qualification times were not found.; lead time Unknown [hypothesis]
+7. **Substitutes**: Recycled indium (ITO sputtering target scrap) re-refined to 6N: Feasible and widely used in Japan, Korea and China; supply is itself tied to ITO demand [hypothesis]; GaAs or silicon-photonics architectures that need less InP (external CW lasers still need InP): Partial; no substitute for InP in 1310/1550 nm lasers and detectors [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: China controls on InP and indium compounds since Feb 2025, expanded Feb 4, 2026; scrutiny of indium metal export tightened in June 2026. Refined indium metal was not on the control list as of the reports found. [hypothesis] <https://www.kitco.com/news/off-the-wire/2026-06-11/chinas-control-over-indium-phosphide-exports-threatens-ai-data-centre>; Shortage: US Defense Logistics Agency cancelled an indium metal solicitation, with sources citing lack of supply. [hypothesis] <https://www.fastmarkets.com/insights/us-defense-logistics-agency-cancels-indium-metal-request-sources-cite-lack-of-supply/>; Shortage: Lumentum 10-K FY2026 and Coherent 10-K FY2026 list InP among materials available from a single or limited number of suppliers; Broadcom's 10-Q (Sept 2026) says the same for InP wafers. [verified] <https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm>; Pricing: Refined indium started 2026 at $383/kg and peaked at $408/kg in June (USGS price series, per search summary). Other series differ: SMM and Expert Market Research show roughly $680-775/kg. The engine context's 'about 80% YTD' remains hypothesis. [hypothesis] <https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf>; Pricing: China indium-related exports in July 2026 were about 20.3 t, down 66.8% YoY, under export controls (SMM, customs data). [hypothesis] <https://news.metal.com/newscontent/MEYHICMJFQ7INA4FCWCMUFSH47B4E3DUMRVOEWI-indium-prices-continue-to-rise-smm-indium-spot-weekly-review>
+9. **Inputs (suppliers to the makers)**: Zinc smelter indium-bearing residues and concentrate (raw_material; constrained: yes; terminal: By-product of mined zinc ore.)
+10. **Expansion equipment**: Zone-refining, vacuum-distillation and electro-refining equipment for 6N-7N metal (equipment; constrained: unknown)
+
+### L6 High-pressure InP synthesis furnaces (`inp-polycrystal-synthesis-furnaces`)
+
+Claims by class: hypothesis 6, unknown 1 | priority medium
+
+1. **Product**: High-pressure (tens of bar) in-situ or injection InP synthesis systems that react 6N-7N indium with red or white phosphorus in a pressure vessel to produce stoichiometric polycrystalline InP charge for VGF/VB/LEC growth. Specific pressure, charge size and grade specifications were not found in any primary source.
+2. **Demand growth to 2030**: Unknown for synthesis furnaces specifically. Only a PVA TePla estimate of 510-580 InP growth furnaces (a different product), relayed by an analyst note. (Edison Research summary seen only as a search snippet and not opened. Synthesis-system demand is not quantified anywhere I found.) [hypothesis] <https://www.edisongroup.com/research/q2-the-trough-long-term-drivers-expand/BM-3675/>
+3. **Makers**: 1 makers: 1 keep_flagged; listed: PVA TePla AG (XETRA:TPE.DE)
+4. **Capacity**: Unknown. No merchant capacity figure for InP synthesis furnaces, or for the polycrystal they produce, was found. (No SEC or primary-source figure found.) [unknown]
+5. **Capacity expansions**: PVA TePla; InP is named as an R&D and growth focus, with the first InP synthesis systems ordered and being delivered in 2026.; 2026; unknown [hypothesis] <https://quartr.com/events/pva-tepla-ag-tpe-q2-2026_FG5b9chq>
+6. **Qualification and lead times**: Not found in any source. Inferred only: synthesis charge purity (low Si, S, Fe) feeds directly into substrate yield, so substrate makers must requalify any new polycrystal source.; lead time Equipment lead time not found. [hypothesis]
+7. **Substitutes**: In-house synthesis (substrate makers build their own, as AXT's raw-material subsidiaries and Sumitomo Electric reportedly do) or in-situ synthesis inside the LEC puller.: Feasible but not a way around the equipment need. It means building or buying the same class of tool. Source: engine context only. [hypothesis]; Buying finished polycrystal or indium-phosphorus melt from third parties.: Limited by merchant polycrystal capacity, which is the constraint itself. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: PVA TePla InP synthesis systems are in the order book (Q1 2026) and first systems are being delivered in 2026. Customer and value are not named. [hypothesis] <https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035>
+9. **Inputs (suppliers to the makers)**: High-pressure vessels, forgings and refractory or quartz liners for synthesis (component; constrained: unknown); PBN crucibles and high-purity graphite hot-zone parts (component; constrained: unknown)
+10. **Expansion equipment**: unknown [unknown]
+
+### L6 High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified) (`semiconductor-grade-isostatic-graphite`)
+
+Claims by class: hypothesis 8 | priority medium
+
+1. **Product**: Isotropic graphite blocks, CIP-molded from fine coke/pitch powder (grain about 5-20 um), baked, graphitized and halogen-purified to very low ash (semiconductor grade is low-ppm; some Chinese makers claim 6N). Supplied as blocks/discs, then machined and SiC CVD-coated into MOCVD/MBE susceptors and satellite discs.
+2. **Demand growth to 2030**: No quantified InP/MOCVD figure found. Toyo Tanso targets SiC-semiconductor sales about 4x FY2023 by FY2028; China special-graphite demand 115kt (2019) to 250kt (2024). Toyo Tanso also reports SiC demand declining in FY2026 Q1. InP epi is a small slice. (Search snippets only; pages not opened.) [hypothesis] <https://marketscreener.com/quote/stock/TOYO-TANSO-CO-LTD-6498714/news/Toyo-Tanso-Medium-Term-Management-Plan-2024-2028-46114412>
+3. **Makers**: 7 makers: 2 keep, 5 keep_flagged; listed: Toyo Tanso Co., Ltd. (TSE:5310), Tokai Carbon Co., Ltd. (TSE:5301), Mersen (Euronext Paris:MRN), SGL Carbon SE (Xetra:SGL), Fangda Carbon New Material (SSE:600516), Dongfang Tanso (Dongfang Carbon) (Beijing Stock Exchange:832175)
+4. **Capacity**: Global total not found. Toyo Tanso: 15,000 t/yr system decided 2007, plus about 30% material capacity increase vs 2019 during 2024. Mersen Columbia TN: 2,000 t/yr isostatic. SGL Bonn: 5,000 to 15,000 t/yr (2010 announcement). Dongfang Tanso (BSE 832175): 10,000 t/yr isostatic line. (Snippets and a 2010 trade-press item; none opened or current.) [hypothesis] <https://newswitch.jp/p/41808>
+5. **Capacity expansions**: Toyo Tanso (5310.T); New purification-process building at Takuma (Kagawa), JPY5bn, +50% purification capacity vs 2022, due 2025; SiC-coating furnace completed 2H2024; capex plan JPY76.5bn FY2024-28; capex JPY5bn (plant); JPY76.5bn (plan); 2024-2026; announced [hypothesis] <https://newswitch.jp/p/41808>; Mersen; US isostatic graphite production at Columbia TN; acquired Graphite Machining Inc. July 2024; 2024; completed [hypothesis] <https://us.mersen.com/en/news-and-events/acquisition-specialty-graphite-production-capacity-mersen>
+6. **Qualification and lead times**: Sub-ppm to low-ppm metal impurities, density/grain uniformity, then SiC coating adhesion and thermal-cycle life; every reactor/epi customer qualifies susceptor plus graphite. Lead times not found. [hypothesis]
+7. **Substitutes**: Coated metal or SiC/ceramic bulk susceptors; extruded graphite for non-critical parts: Low for MOCVD heated susceptors (graphite thermal and RF coupling properties); partial for some hot-zone parts. Unverified. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: No primary shortage or allocation evidence found; SiC-linked demand reported weak in 2026 (Toyo Tanso, SGL). (2026) [hypothesis] <https://envalith.com/en/companies/5310/overview>; Pricing: None found for isostatic graphite; GrafTech electrode price hikes are a different product. [hypothesis] <https://www.nasdaq.com/press-release/graftech-announces-graphite-electrode-price-increase-2026-03-26>
+9. **Inputs (suppliers to the makers)**: Fine calcined coke filler and coal-tar/petroleum pitch binder (raw_material; constrained: unknown); Halogen gases (chlorine/freon) for purification (chemical; constrained: no; terminal: Commodity chemical)
+10. **Expansion equipment**: Halogen purification and graphitization furnaces (equipment; constrained: unknown); Large cold isostatic presses (CIP) (equipment; constrained: unknown)
+
+## Upstream tree
+
+Every node from end demand down; researched nodes are marked, terminal ones give the reason, and branches the run did not follow say why.
+
+- L1 800G/1.6T pluggable optical transceivers (DR/FR/SR, incl. LPO/LRO and AOC variants) `pluggable-transceivers` (not researched)
+  - L2 Fiber array units (FAU), CPO fiber attach and shuffles, MT ferrule assemblies `fiber-arrays-fau` (not researched)
+    - L3 Optical fiber and fiber preform (incl. bend-insensitive single-mode) `optical-fiber-preform` (not researched)
+      - L3 Germanium tetrachloride (GeCl4), fiber-optic grade `germanium-tetrachloride` (not researched)
+    - L4 Precision die bonders and active-alignment / fiber-coupling equipment `die-bonders-active-alignment` (not researched)
+  - L2 Free-space optical isolators `optical-isolators` (not researched)
+    - L3 Faraday rotator crystals (Bi-substituted rare-earth iron garnet LPE films on SGGG substrates) `faraday-rotator-garnet` (not researched)
+  - L2 GaAs VCSELs (100G/200G per lane, multimode SR links and AOCs) `vcsels` (not researched)
+    - L3 GaAs substrates (6-inch, for VCSELs) `gaas-substrates` (not researched)
+      - L3 High-purity gallium (6N-7N) `high-purity-gallium` (not researched)
+      - L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant `pbn-crucibles` (researched)
+        - L4 Boric acid / boron oxide feedstock for B2O3 encapsulant `boron-oxide-feedstock` (not researched; terminal: Mined borate / commodity chemical; constrained: no)
+        - L4 Boron precursors (BCl3, BF3) and high-purity ammonia for pBN CVD `boron-halide-ammonia-precursors` (not researched; terminal: Commodity industrial gases; constrained: no)
+        - L4 CVD furnaces for pBN deposition (graphite-heated, BCl3/NH3 or B-halide plus ammonia, high temperature and low pressure) `pbn-cvd-furnaces` (researched; constrained: unknown)
+          - L5 Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers `custom-high-temp-vacuum-furnace-builders` (not researched; constrained: unknown; not followed: agent cap for this run)
+          - L5 Electronic-grade BCl3 and NH3 precursors `bcl3-boron-halide-nh3-gases` (not researched; terminal: Commodity specialty chemicals; constrained: no)
+          - L5 High-purity isostatic graphite heaters, insulation and mandrels for 1,800-2,000 C CVD `high-purity-graphite-hot-zones` (not researched; constrained: unknown)
+        - L4 High-purity isostatic graphite mandrels, heaters and furnace parts for pBN CVD `high-purity-graphite-mandrels` (not researched; constrained: unknown)
+      - L4 VGF/VB crystal growth furnaces for InP and GaAs `vgf-crystal-growth-furnaces` (researched)
+        - L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant `pbn-crucibles` (researched) (seen above)
+        - L5 High-purity graphite hot zones, heaters and insulation `hot-zone-graphite-insulation` (not researched; constrained: unknown)
+        - L5 InP polycrystal synthesis systems and 6N-7N indium and red phosphorus `inp-polycrystal-synthesis` (researched; constrained: yes)
+          - L6 6N-7N high-purity indium metal `high-purity-indium-6n-7n` (researched; constrained: yes)
+            - L7 Zone-refining, vacuum-distillation and electro-refining equipment for 6N-7N metal `indium-purification-equipment` (not researched; constrained: unknown; not followed: agent cap for this run)
+          - L6 6N-7N red/yellow phosphorus `high-purity-phosphorus-6n-7n` (not researched; constrained: unknown)
+          - L6 High-pressure InP synthesis furnaces `inp-polycrystal-synthesis-furnaces` (researched; constrained: unknown)
+            - L7 High-pressure vessels, forgings and refractory or quartz liners for synthesis `high-pressure-vessels-forgings` (not researched; constrained: unknown)
+            - L7 PBN crucibles and high-purity graphite hot-zone parts `pbn-crucibles-graphite` (not researched; constrained: unknown)
+          - L6 pBN crucibles and B2O3 encapsulant `pbn-crucibles-b2o3` (not researched; constrained: unknown)
+        - L5 Pressure vessels, multi-zone power and temperature controls `high-pressure-vessels-controls` (not researched; constrained: unknown)
+  - L2 High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source) `cw-dfb-lasers` (not researched)
+    - L2 Laser submounts and chip carriers (AlN/CuW/SiC, pre-deposited AuSn) and hermetic ceramic packages and feedthroughs for TOSA/ROSA and external laser source modules `laser-submounts-ceramic-packages` (not researched)
+    - L3 InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures) `inp-epiwafers` (not researched)
+      - L3 Indium phosphide (InP) substrates, 2- to 6-inch `inp-substrates` (not researched)
+        - L3 High-purity indium (6N-7N) and InP polycrystalline feedstock `indium-and-inp-polycrystal` (researched)
+          - L4 High-purity quartz, graphite and pBN crucibles and boats for ultra-pure indium handling `high-purity-quartz-graphite-crucibles-indium` (not researched; constrained: unknown)
+          - L4 Indium-bearing zinc concentrate and smelter residues (leach residues, flue dust) `zinc-smelter-indium-residues` (not researched; terminal: By-product of mined zinc ore; cannot be decomposed further.; constrained: yes)
+          - L4 Recycled ITO sputtering-target scrap (4N indium feed) `indium-itos-scrap-recycling` (researched; constrained: unknown)
+            - L5 Electrolysis and acid-leach refining lines for indium reclaim `indium-electrolytic-refining-equipment` (not researched; constrained: unknown)
+            - L5 ITO target manufacturing and display sputtering fabs (source of scrap) `ito-target-makers-scrap-supply` (not researched; constrained: no)
+          - L4 Zone refiners, vacuum distillation and electrorefining cells for 6N-7N indium `zone-refining-vacuum-distillation-equipment` (not researched; constrained: unknown)
+        - L3 Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant `pbn-crucibles` (researched) (seen above)
+        - L4 VGF/VB crystal growth furnaces for InP and GaAs `vgf-crystal-growth-furnaces` (researched) (seen above)
+      - L3 MOCVD-grade phosphine and arsine `hydride-gases` (not researched)
+      - L3 Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn) `mocvd-precursors` (researched)
+        - L3 High-purity gallium (6N-7N) `high-purity-gallium` (not researched) (seen above)
+        - L3 High-purity indium (6N-7N) and InP polycrystalline feedstock `indium-and-inp-polycrystal` (researched) (seen above)
+        - L4 Alkyl feedstocks (methyl/ethyl halides, trialkylaluminium) and high-purity distillation/purification `mo-synthesis-alkyl-feedstock` (not researched; constrained: unknown)
+        - L4 Electropolished stainless bubblers, cylinders, VCR valves; point-of-use gas purifiers `mo-cylinders-valves-purifiers` (not researched; constrained: unknown)
+        - L4 High-purity red/yellow phosphorus and 7N arsenic `high-purity-red-phosphorus-arsenic` (researched; constrained: unknown)
+          - L5 Crude arsenic metal/arsenic trioxide from smelter by-product `crude-arsenic-trioxide` (not researched; terminal: Smelter by-product commodity; constrained: unknown)
+          - L5 Vacuum sublimation / zone refining / distillation equipment and quartz/PBN ware for P and As purification `zone-refining-sublimation-equipment` (not researched; constrained: unknown)
+          - L5 Yellow (white) phosphorus feedstock and electric-furnace phosphorus `yellow-phosphorus-crude` (not researched; terminal: Commodity chemical from phosphate rock; purification is the value-add of the node; constrained: unknown)
+        - L4 ICP-MS/GC and moisture/oxygen analyzers for ppb impurity certification `trace-impurity-analytics` (not researched; constrained: unknown)
+        - L4 MOCVD reactors for InP/GaAs photonics (As/P-capable) `mocvd-reactors` (researched; constrained: unknown)
+          - L5 Gas panels, mass flow controllers and valves for MOCVD (hydride and metalorganic lines) `mocvd-gas-delivery-mfc` (not researched; constrained: unknown)
+          - L5 In-situ reflectance, curvature and temperature metrology for MOCVD `mocvd-insitu-metrology` (not researched; constrained: unknown)
+          - L5 Pyrolytic boron nitride crucibles and effusion cells for MBE `pbn-crucibles-effusion-cells` (not researched; constrained: unknown)
+          - L5 Quartzware, showerheads and reactor liners `mocvd-quartzware-showerheads` (not researched; constrained: unknown)
+          - L5 SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE `sic-coated-graphite-susceptors` (researched; constrained: unknown)
+            - L6 CVD SiC coating furnaces and graphite purification/graphitization furnaces `cvd-sic-coating-furnaces` (researched; constrained: unknown)
+              - L7 High-purity graphite hot-zone parts and carbon felt insulation for furnaces `furnace-hot-zone-graphite-insulation` (not researched; constrained: unknown)
+              - L7 Methyltrichlorosilane (MTS) and process gases for CVD SiC `mts-methyltrichlorosilane-precursor` (not researched; terminal: commodity chemical; constrained: no)
+              - L7 Vacuum pumps, halogen gas handling and scrubbers `furnace-vacuum-pumps-gas-scrubbing` (not researched; constrained: unknown)
+            - L6 Calcined petroleum coke and coal-tar pitch binder `petroleum-coke-pitch-feedstock` (not researched; terminal: Commodity raw material; constrained: no)
+            - L6 Cold isostatic presses and graphitization (Acheson/LWG) furnaces for isostatic graphite `cip-presses-graphite-forming` (not researched; constrained: unknown)
+            - L6 High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified) `semiconductor-grade-isostatic-graphite` (researched; constrained: unknown)
+              - L7 Fine calcined coke filler and coal-tar/petroleum pitch binder `graphite-calcined-coke-pitch-binder` (not researched; constrained: unknown; not followed: agent cap for this run)
+              - L7 Halogen gases (chlorine/freon) for purification `halogen-purification-gases` (not researched; terminal: Commodity chemical; constrained: no)
+              - L7 Halogen purification and graphitization furnaces `graphite-purification-furnaces` (not researched; constrained: unknown; not followed: breadth limit)
+              - L7 Large cold isostatic presses (CIP) `graphite-cip-presses` (not researched; constrained: unknown)
+            - L6 Methyltrichlorosilane (MTS) or equivalent SiC CVD precursor `methyltrichlorosilane-mts` (not researched; terminal: Commodity organosilicon chemical; constrained: no)
+            - L6 Precision CNC machining of graphite susceptor geometry `precision-graphite-machining` (not researched; terminal: Generic machining; constrained: no)
+          - L5 Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust `mocvd-vacuum-and-abatement` (not researched; constrained: unknown)
+      - L4 MOCVD reactors for InP/GaAs photonics (As/P-capable) `mocvd-reactors` (researched; constrained: unknown) (seen above)
+    - L3 Indium phosphide (InP) substrates, 2- to 6-inch `inp-substrates` (not researched) (seen above)
+    - L4 DFB grating lithography: e-beam lithography and displacement Talbot lithography `grating-lithography` (not researched)
+    - L4 InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) `inp-etch-tools` (not researched)
+    - L4 Laser burn-in, reliability and wafer-level burn-in systems `laser-burn-in-test` (not researched)
+    - L4 Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving `facet-coating` (not researched)
+  - L2 InP PIN/APD photodetectors (100G/200G per lane) and Ge-on-Si PDs `photodetectors` (not researched)
+    - L3 InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures) `inp-epiwafers` (not researched) (seen above)
+    - L3 Indium phosphide (InP) substrates, 2- to 6-inch `inp-substrates` (not researched) (seen above)
+    - L4 InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) `inp-etch-tools` (not researched) (seen above)
+  - L2 InP electro-absorption modulated lasers (EML), 100G/200G per lane `eml-lasers` (not researched)
+    - L2 Laser submounts and chip carriers (AlN/CuW/SiC, pre-deposited AuSn) and hermetic ceramic packages and feedthroughs for TOSA/ROSA and external laser source modules `laser-submounts-ceramic-packages` (not researched) (seen above)
+    - L3 InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures) `inp-epiwafers` (not researched) (seen above)
+    - L3 Indium phosphide (InP) substrates, 2- to 6-inch `inp-substrates` (not researched) (seen above)
+    - L4 DFB grating lithography: e-beam lithography and displacement Talbot lithography `grating-lithography` (not researched) (seen above)
+    - L4 InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) `inp-etch-tools` (not researched) (seen above)
+    - L4 Laser burn-in, reliability and wafer-level burn-in systems `laser-burn-in-test` (not researched) (seen above)
+    - L4 Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving `facet-coating` (not researched) (seen above)
+  - L2 Laser submounts and chip carriers (AlN/CuW/SiC, pre-deposited AuSn) and hermetic ceramic packages and feedthroughs for TOSA/ROSA and external laser source modules `laser-submounts-ceramic-packages` (not researched) (seen above)
+  - L2 Micro thermoelectric coolers (TEC) `thermoelectric-coolers` (not researched)
+  - L2 Micro-optics: silicon lenses, glass-molded aspheric lenses, lens arrays, WLO `micro-optics-lenses` (not researched)
+  - L2 PAM4 optical DSPs (3nm, 200G/lane for 1.6T) `optical-dsps` (not researched)
+  - L2 Silicon photonics PICs and foundry capacity `siph-pics` (not researched)
+    - L3 Photonics-SOI wafers (200/300mm) `photonics-soi-wafers` (not researched)
+    - L4 Laser burn-in, reliability and wafer-level burn-in systems `laser-burn-in-test` (not researched) (seen above)
+    - L4 Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) `siph-wafer-test` (not researched)
+  - L2 TIAs and laser/modulator drivers `tia-drivers` (not researched)
+  - L2 Thin-film lithium niobate (TFLN) modulators/PICs for 400G per lane `tfln-modulators` (not researched)
+  - L4 Optical module contract manufacturing and precision optical assembly (EMS for transceivers, CPO subassemblies and OCS) `optical-module-contract-manufacturing` (not researched)
+  - L4 Precision die bonders and active-alignment / fiber-coupling equipment `die-bonders-active-alignment` (not researched) (seen above)
+- L1 Co-packaged / near-packaged optics engines and external laser source (ELS) modules `cpo-optical-engines` (not researched)
+  - L2 Fiber array units (FAU), CPO fiber attach and shuffles, MT ferrule assemblies `fiber-arrays-fau` (not researched) (seen above)
+  - L2 Free-space optical isolators `optical-isolators` (not researched) (seen above)
+  - L2 High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source) `cw-dfb-lasers` (not researched) (seen above)
+  - L2 InP PIN/APD photodetectors (100G/200G per lane) and Ge-on-Si PDs `photodetectors` (not researched) (seen above)
+  - L2 Laser submounts and chip carriers (AlN/CuW/SiC, pre-deposited AuSn) and hermetic ceramic packages and feedthroughs for TOSA/ROSA and external laser source modules `laser-submounts-ceramic-packages` (not researched) (seen above)
+  - L2 Micro thermoelectric coolers (TEC) `thermoelectric-coolers` (not researched) (seen above)
+  - L2 Micro-optics: silicon lenses, glass-molded aspheric lenses, lens arrays, WLO `micro-optics-lenses` (not researched) (seen above)
+  - L2 Silicon photonics PICs and foundry capacity `siph-pics` (not researched) (seen above)
+  - L2 TIAs and laser/modulator drivers `tia-drivers` (not researched) (seen above)
+  - L2 Thin-film lithium niobate (TFLN) modulators/PICs for 400G per lane `tfln-modulators` (not researched) (seen above)
+  - L4 CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) `cpo-advanced-packaging` (not researched)
+  - L4 Optical module contract manufacturing and precision optical assembly (EMS for transceivers, CPO subassemblies and OCS) `optical-module-contract-manufacturing` (not researched) (seen above)
+  - L4 Precision die bonders and active-alignment / fiber-coupling equipment `die-bonders-active-alignment` (not researched) (seen above)
+  - L4 Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) `siph-wafer-test` (not researched) (seen above)
+- L1 Data center fiber cabling and multifiber connectivity (high-fiber-count trunks, MPO/MMC, TMT/MT ferrules) `fiber-cabling-connectivity` (not researched)
+  - L2 Fiber array units (FAU), CPO fiber attach and shuffles, MT ferrule assemblies `fiber-arrays-fau` (not researched) (seen above)
+  - L3 Optical fiber and fiber preform (incl. bend-insensitive single-mode) `optical-fiber-preform` (not researched) (seen above)
+- L1 Optical circuit switches (OCS) `optical-circuit-switches` (not researched)
+  - L2 OCS MEMS mirror arrays and 2D fiber collimator arrays `ocs-mems-mirror-arrays` (not researched)
+  - L4 Optical module contract manufacturing and precision optical assembly (EMS for transceivers, CPO subassemblies and OCS) `optical-module-contract-manufacturing` (not researched) (seen above)
+
+## Shortlist: public suppliers worth a full evaluation
+
+| Company | Listing | Market cap (date) | Evidence strength | Nodes | Why | Open questions |
+|---|---|---|---|---|---|---|
+| AXT Inc | NASDAQ:AXTI | unknown (-) | strong | pbn-crucibles, vgf-crystal-growth-furnaces, inp-polycrystal-synthesis, high-purity-red-phosphorus-arsenic | Included as the demand anchor and as the only SEC-verified pBN crucible seller. 10-Q: its subsidiary makes pBN crucibles used in its own ingot growth and sold on the open market; raw materials revenue rose on refined gallium and pBN crucibles. Raw materials (gallium, pBN, B2O3) were $9.7M of $73.4M  | Market cap; Export permit renewal risk; pBN crucible revenue split and third-party sales; Whether it is already priced as the InP play (known to engine) |
+| Veeco Instruments | NASDAQ:VECO | unknown (-) | strong | mocvd-reactors | One of two Western production MOCVD makers shown qualified for InP optical lasers (with Aixtron), plus MBE. 10-Q 2026-11-04 states AI demand via silicon photonics and InP lasers; compound semiconductor was 19% of Q3 revenue, up 268% (company-sourced). Earnings lever: laser-maker orders, which manage | Merger terms and what Axcelis holders get; Where the $250M order statement came from; Market cap |
+| Aixtron SE | Xetra:AIXA | unknown (-) | moderate | mocvd-reactors | Tool of record for InP laser epi (G10-AsP). Backlog EUR549.4M at 2026-09-30 vs EUR257.8M at end-2025 and Q3 orders EUR274.9M (+122%), about 68% optoelectronics (press summaries, hypothesis). Lumentum ordered multiple G10-AsP systems (announced 2026-05-19, value undisclosed). Large relative to its si | Press release was not opened; confirm text; Market cap and how much is already in the price; Share of InP in the backlog |
+| Nippon Chemical Industrial Co., Ltd. (new to the engine) | TSE:4092 | unknown (-) | moderate | high-purity-red-phosphorus-arsenic, mocvd-precursors | Makes 6N red phosphorus, the phosphorus feed for InP polycrystal and phosphine. Announced in Aug 2026 a roughly 60% capacity increase at Fukushima No.2, onstream within FY2027, explicitly for InP optical devices. Press says it and Rasa Industries split the world market, so qualified supply is two or | Get the TDnet release of Aug 2026 (capex amount, tonnes, start date); Red phosphorus share of sales and margin; Rasa Industries (TSE 4022, not verified as listing) as a second name; Any customer agree |
+| PVA TePla AG | XETRA:TPE | unknown (2026-11-14) | moderate | vgf-crystal-growth-furnaces, inp-polycrystal-synthesis-furnaces, inp-polycrystal-synthesis, cvd-sic-coating-furnaces | Only merchant furnace builder identified for InP crystal growth (Kronos VGF, special InP version to 40 bar) and first InP synthesis systems. Constraint: the largest substrate makers build furnaces in-house, so a merchant supplier is scarce, and AXT alone guides to 5-6x InP furnace-hours versus end-2 | Size and customers of InP synthesis and VGF orders; share of order book; Read the Kronos product page and annual report (verifier says never opened); Why Q3 revenue slipped and whether InP orders are  |
+| Jiangsu Nata Opto-electronic Material | SZSE ChiNext:300346 | unknown (-) | weak | mocvd-precursors | Metalorganic precursor maker (TMIn, TMGa, TMAl) and phosphine; reported TMIn nameplate 5 t/yr with about 2 t/yr laser-grade, said to be full with orders booked to 2027 and over 80% domestic share. TMIn is a small dollar market (third-party reports $47-82M, disagreeing 2x) but a purity-gated input to | Annual report MD&A search: 南大光电 三甲基铟 年度报告; TMIn revenue and margin; Feiyuan Gas ownership; Whether any non-Chinese InP epi house qualifies Nata; Market cap |
+| Riber SA | Euronext Growth Paris:RIB | unknown (-) | weak | mocvd-reactors | Production MBE systems for InP and GaAs lasers; MBE was about 77% of 2025 revenue (30.9 of 40.3, calculated from press numbers) and 12 MBE machines were delivered in 2025. A very small company where a few laser-maker orders would change earnings. | Order intake and backlog from the latest results; Any InP optical customer; Market cap and liquidity |
+| Toyo Tanso Co., Ltd. (new to the engine) | TSE:5310 | unknown (-) | weak | sic-coated-graphite-susceptors, semiconductor-grade-isostatic-graphite | Confirmed by the verifier as a maker of isostatic graphite and SiC-coated susceptors; FY2025 (Mar 2025) net sales JPY 46.2bn. It is a watch candidate rather than a thesis: the SiC-power demand it serves is reported weak in FY2026 Q1, so spare capacity, not scarcity, is the evidence. Upside only if I | InP share of susceptor sales; Securities report segment data; Market cap with a source |
+| Yunnan Germanium Co., Ltd. (new to the engine) | SZSE:002428 | unknown (2026-11-10) | weak | inp-polycrystal-synthesis | Chinese germanium and InP wafer maker (Yunnan Xinyao). A Nov 10 2026 investor record, per CLS news, says existing and under-construction InP wafer capacity is locked by customers through end-2027 and 2027 InP raw material supply is contracted. That is the strongest 'sold out' statement in the batch, | Obtain the Shenzhen investor-relations record itself; InP wafer capacity and share of revenue; Qualification at non-Chinese laser makers |
+
+### Private makers to watch
+
+- Nouryon (HPMO) (Nouryon, Carlyle-owned): Major TMIn and metalorganic precursor maker; no public exposure.
+- Dockweiler Chemicals (Private): Metalorganic precursor maker; low confidence.
+- Schunk Xycarb Technology (Schunk Group (private, Germany)): SiC-coated graphite susceptors; no shortage evidence.
+- Shaanxi Indium Jie (Private, China): Merchant InP polycrystal, about 50 t existing plus 200 t phase 2 targeted for end-2026 (press).
+- Indium Corporation (Private, US): High-purity indium processor; relevant to ex-China supply.
+- Rasa Industries (Believed listed in Tokyo (TSE 4022, not verified)): Named in press as the other high-purity red phosphorus maker; check listing and evidence.
+
+### Rejected
+
+- Korea Zinc: Large cap; indium is a minor by-product refined to about 5N, not the 6N-7N the chain needs; the 97 t and 150 t figures are press only and the market cap given earlier was unsourced.
+- Hakuto: Verifier: trading company and agent, no pBN furnace capability shown.
+- Sumitomo Electric, JX Advanced Metals (as furnace or polycrystal makers), Kobelco: Dropped by verifier: no source for the furnace or polycrystal claims; captive use anyway. JX stays relevant for InP substrates only.
+- Axcelis: Does not make the product; only the acquirer of Veeco.
+- AMEC and Taiyo Nippon Sanso: Different grade (GaN LED or power), no InP tool shown; dropped by verifier.
+- SCI Engineered Materials: Consumer of indium, not a refiner or precursor maker.
+- Umicore, Yunnan Chihong, Ibiden, PPM Pure Metals, the Dowa/JX/Umicore/5N/Vital bundle: Verifier dropped: no evidence or placeholder source, or not a public company.
+- Dowa, 5N Plus, Mersen, SGL Carbon, Tokai Carbon, Entegris, Merck KGaA, Fangda Carbon, Dongfang Tanso: Product link to the InP chain is unverified or immaterial to earnings. 5N Plus-Teck is an MOU with no date or value. SGL reports SiC weakness; Entegris and Merck are large and already followed.
+- CVD Equipment Corp: Its MOCVD tool is R&D grade, not a production InP reactor; not a meaningful supplier.
+- Kennametal, Shin-Etsu, Morgan Advanced Materials: pBN named only in market-report lists or an unopened page, and immaterial to such large companies.
+- Indium Target New Materials (000711): Loss-making with tiny volume; not a refiner or precursor maker.
+
+### Chain findings
+
+- The tightest verified constraint is InP substrates and the capacity behind them: Coherent's 10-Q (2026-11-04) cites an 'industry-wide shortage', and AXT's Q3 revenue is $73.4M vs $28.0M a year earlier. The constraint is substrates, not the equipment that makes them.
+- Reactors are the second real queue: Aixtron backlog EUR549.4M with about 12-month lead times, and Veeco guides InP laser deliveries to accelerate in 2027. Most of this evidence is press or management commentary, not filings.
+- Furnaces: no filing shows a merchant-furnace bottleneck. Big substrate makers build in-house; PVA TePla is the only merchant name, and its InP evidence is one Edison snippet.
+- Inputs: indium (+80% year to date per SMM, unverified, and USGS series differ: $383-408/kg) and China's export controls on InP and indium compounds are the likeliest cause of price pressure. The precursor market is small in dollars ($47-82M TMIn), so it matters through purity and supply security rather than revenue size.
+- Not a bottleneck on the evidence found: SiC-coated graphite susceptors and isostatic graphite (SiC-power demand weak at Toyo Tanso and SGL), and pBN crucibles (AXT raw materials only 13% of revenue, no price or allocation evidence).
+- Red phosphorus is the most under-covered node: a duopoly per press (Nippon Chemical and Rasa Industries) with a 60% expansion announced by Nippon Chemical, yet no English-language or filing coverage.
+- Gaps: web budget was 2 of 3 searches used; SEC searches for trimethylindium and InP sole-source returned no foreign makers, so no new private makers were discovered. Market caps are mostly unknown; only PVA TePla has one (secondary, EUR520m on 2026-11-14).
 
 ## Bottleneck hypotheses
 
@@ -1027,8 +1681,9 @@ Global InP laser capacity is expected to reach about 50.7M units per month in 20
 | Applied Optoelectronics | Amazon (affiliate) | 2025-03-13 | Customer warrant | Up to 7,945,399 shares at $23.6956 | 10-year term. 1,324,233 shares exercisable at issuance; the rest vest with Amazon purchases of up to $4B of AAOI products. Accounted for as  | https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm |
 | Lumentum Holdings | Unnamed customer | 2026-09 | Manufacturing capacity reservation agreement | $100.0M (accrued A/R with an offsetting non-current contract liability) | Product line and term not disclosed in the quoted text | https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm |
 | Tower Semiconductor | Unnamed SiPho customers | 2026 | Committed capacity reservation with prepayments | Not stated in the quote (the tree cites $290M of prepayments) | Capacity reserved through 2028 in exchange for prepayments received and to be received, credited against future purchases | https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm |
+| Private Chinese raw-material companies | AXT Inc | 2026-11-12 | equity investments | unknown from my read | Strategic investments to gain raw material access at competitive cost (Note 7) | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm |
 
-## Dropped by verifiers (9)
+## Dropped by verifiers (25)
 
 - Aeluma (cw-dfb-lasers): An R&D aspiration, not a CW-DFB product today. The 10-K figure of $276.2M as of Dec 31, 2025 is non-affiliate market value (public float), not market cap.
 - Aeluma (photodetectors): Aeluma is development-stage, with revenue mainly from government contracts. It does not commercially supply data-center photodetectors today, an R&D aspiration under the task rules. Revisit if it anno
@@ -1039,4 +1694,20 @@ Global InP laser capacity is expected to reach about 50.7M units per month in 20
 - Teck Resources (Trail Operations) (germanium-tetrachloride): Teck is an upstream germanium producer, not a GeCl4 maker. Reassign it to an upstream germanium node. The merger is pending; it is a large cap. Source for merger status: https://www.sec.gov/Archives/e
 - AXT Inc (China raw-material subsidiaries) (germanium-tetrachloride): AXT makes Ge and GeO2, used mainly for its own Ge substrates. It does not make fiber-grade GeCl4, so it is the wrong node.
 - Coherent Corp (in-house) (vgf-crystal-growth-furnaces): The finder's evidence is the FY2024 10-K, which is outdated. The current 10-K says Coherent buys InP substrates from third parties, consistent with its June 2026 AXT prepayment deal. Coherent is not a
+- Hakuto Co., Ltd. (CVD/CVI turnkey systems, as listed) (pbn-cvd-furnaces): Hakuto is a trading and technical-sales company. The listing is a catalogue entry for customer-designed CVD/CVI systems; no PBN furnace capability and no maker status shown. Treat as a likely distribu
+- Sumitomo Electric (in-house, unverified) (vgf-crystal-growth-furnaces): The only source cited is AXT's 10-K, which says nothing about Sumitomo furnaces. No evidence for this product.
+- JX Advanced Metals (in-house, unverified) (vgf-crystal-growth-furnaces): The only source cited is AXT's 10-K, which says nothing about JX furnaces. No evidence for this product.
+- Kobelco (vertical Bridgman, from engine context) (vgf-crystal-growth-furnaces): No source read for this claim; the cited PVA TePla page does not mention Kobelco.
+- Sumitomo Electric Industries (inp-polycrystal-synthesis): Captive use per a Chinese web snippet only. If captive, not a supplier of the product.
+- Dowa Holdings, JX Advanced Metals, Umicore, 5N Plus, Vital Materials (inp-polycrystal-synthesis): No evidence supplied and no distinct company; entry cannot be assessed as a maker. Split and re-source individually.
+- AXT Inc (Beijing BoYu pBN subsidiary; furnaces presumed in-house) (pbn-cvd-furnaces): Evidence is about pBN crucibles, not about building or selling CVD furnaces. Presuming in-house furnaces is inference, not a source.
+- Yunnan Chihong Zinc & Germanium (high-purity-indium-6n-7n): The evidence URL is example.invalid, a placeholder, so there is no real source at all. Indium by-product claim is unsupported.
+- Advanced Micro-Fabrication Equipment (AMEC) (mocvd-reactors): GaN LED/power MOCVD is a different grade from InP. Drop from the InP node unless an InP tool is shown.
+- Taiyo Nippon Sanso (Nippon Sanso Holdings) (mocvd-reactors): Different grade: not an InP reactor maker on the evidence. Drop.
+- Axcelis Technologies (mocvd-reactors): Does not make the product today. Treat it as a Veeco acquirer or proxy only, not a maker.
+- Ibiden (semiconductor-grade-isostatic-graphite): Only a company list. Drop unless a primary source shows semiconductor-grade isostatic graphite.
+- Toyo Tanso Co., Ltd. (in-house furnaces, also end user) (cvd-sic-coating-furnaces): In-house use, not a furnace seller. Belongs in the susceptor node, not the furnace-maker node. Drop here.
+- SCI Engineered Materials (indium-itos-scrap-recycling): Not a recycler, indium refiner or precursor maker; it is a consumer of indium. Off-chain for epitaxy precursors.
+- Umicore (indium-and-inp-polycrystal): No support for an indium or InP polycrystal maker claim.
+- PPM Pure Metals (Germany) (high-purity-red-phosphorus-arsenic): Not a public company; the parent listing is unverified.
 

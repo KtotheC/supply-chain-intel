@@ -84,7 +84,7 @@ def reverse(market_cap_usd, shares_now=None, shares_2030=None, net_debt_usd=None
     head = f"market cap {usd(market_cap_usd)}; " + (f"dilution: shares {shares_now:,.0f} -> {shares_2030:,.0f}, equity scaled x{scale:.3f} so the per-share outcome is k" if dil
                                                     else "dilution not applied (shares now and in 2030 are not both given), so an outcome is k x market cap")
     if net_debt_usd is not None: head += f"; net debt {usd(net_debt_usd)} (enterprise value = equity + net debt)"
-    mg_ok = _num(net_margin) and net_margin > 0
+    mg_ok = _num(net_margin) and 0 < net_margin <= 1
     needs = []
     for k in outcomes:
         eq = k * market_cap_usd * scale
@@ -93,7 +93,7 @@ def reverse(market_cap_usd, shares_now=None, shares_2030=None, net_debt_usd=None
         for p in pe:
             ni = eq / p
             r = dict(pe=p, net_income_needed_usd=ni, revenue_needed_usd=ni / net_margin if mg_ok else None,
-                     revenue_reason=None if mg_ok else ("no net margin given" if net_margin is None else "net margin must be positive"))
+                     revenue_reason=None if mg_ok else ("no net margin given" if net_margin is None else "net margin must be a fraction above 0 and at most 1 (0.12 for 12%)"))
             row["by_pe"].append(r)
             b.append(f"at {_g(p)}x P/E net income = {usd(eq)} / {_g(p)} = {usd(ni)}" + (f", revenue at {_g(net_margin)} margin = {usd(ni)} / {_g(net_margin)} = {usd(r['revenue_needed_usd'])}" if mg_ok else ""))
         row["basis"] = "; ".join(b)
@@ -104,9 +104,10 @@ def reverse(market_cap_usd, shares_now=None, shares_2030=None, net_debt_usd=None
         for name, case in scenarios.items():
             s = scenario(case, pe)
             case = case or {}
-            own = _num(shares_now) and shares_now > 0 and s["shares_2030"] and s["shares_2030"] > 0
-            sc_scale = s["shares_2030"] / shares_now if own else scale
-            note = "" if own or dil else "; no dilution applied"
+            now = case.get("shares_now") if _num(case.get("shares_now")) and case.get("shares_now") > 0 else shares_now
+            own = _num(now) and now > 0 and s["shares_2030"] and s["shares_2030"] > 0
+            sc_scale = s["shares_2030"] / now if own else 1.0       # only a case that states its own share count is scaled
+            note = "" if own else "; no dilution stated for this case, so none applied"
             ni = s["net_income_2030_usd"]
             rows = []
             for v in s["values"]:

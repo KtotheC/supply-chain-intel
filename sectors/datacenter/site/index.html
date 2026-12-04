@@ -290,7 +290,7 @@ function prio(){
     <td class="r">${sc(c.scores.business)}</td><td class="r">${sc(c.scores.investment)}</td><td class="r"><b>${esc(c.scores.evidence.earned)}</b></td><td>${esc(c.situation)}</td>
     <td class="r">${t&&t.committed_annual_usd?(t.committed_qualifier?'≥ ':'')+fmt(t.committed_annual_usd)+(t.incremental_annual_usd?'<div class="note">new: '+(t.incremental_qualifier?'≥ ':'')+fmt(t.incremental_annual_usd)+'</div>':''):'<span class="note">–</span>'}</td>
     <td>${invs.map(invCell).join('')}</td>
-    <td class="r">${c.market_cap?fmt(c.market_cap)+'<div class="note">'+esc(c.market_cap_date||'')+'</div>':'<span class="note">not refreshed</span>'}</td></tr>`}).join('');
+    <td class="r">${c.market_cap?fmt(c.market_cap)+'<div class="note">'+esc(c.market_cap_date||'')+'</div>':'<span class="note">'+(c.withheld?esc(c.withheld):'not refreshed')+'</span>'}</td></tr>`}).join('');
   rv();
 }
 function rv(){
