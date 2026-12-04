@@ -70,6 +70,7 @@ details.m li{margin:4px 0;max-width:84ch}
 #load{color:var(--mute)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack td.r{text-align:start}}
 @media(prefers-reduced-motion:no-preference){#map circle{transition:opacity .25s}}
+.rv{margin-top:18px;padding:16px;border:1px solid var(--line,#ccc);border-radius:10px}.rv h3{margin:0 0 6px}.rv label{display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0;font-size:14px}.rv input,.rv select{font:inherit;width:6.5em}.rv .out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:12px 0}.rv .out div{background:var(--soft);border-radius:8px;padding:8px 10px}.rv .out b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.rv ul{margin:6px 0 0;padding-left:18px}tr.on td{background:var(--hl)}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
 <header class="band"><div class="wrap">
@@ -92,6 +93,17 @@ details.m li{margin:4px 0;max-width:84ch}
     <div class="chainbox"><svg id="chain" aria-label="Supply chain diagram"></svg></div>
     <aside class="panel" id="panel" aria-live="polite"></aside>
   </div>
+</div></section>
+
+<section class="band top0" id="prio-sec"><div class="wrap">
+  <h2>Research priorities</h2>
+  <p class="note sub">Each company is scored out of 100 on six parts: bottleneck or moat (25), valuation (20), committed demand (20), revenue growth (15), financial health and dilution (10), and capacity (10). Parts with no input yet show a dash and are not counted against the company, so read the score with the "of" column. Moat and capacity are judgments; the rest come from SEC filings and a dated market cap. A research priority, not a recommendation.</p>
+  <div class="bar" role="group" aria-label="Which companies">
+    <button data-p="short" aria-pressed="true">Review shortlist</button><button data-p="small" aria-pressed="false">Float $20M–$500M</button><button data-p="all" aria-pressed="false">All with confirmed links</button>
+  </div>
+  <p class="note" id="prioN"></p>
+  <div class="scroll"><table class="stack" id="prio"><thead><tr><th>Company</th><th class="r">Score</th><th class="r">Moat</th><th class="r">Value</th><th class="r">Commit</th><th class="r">Growth</th><th class="r">Health</th><th class="r">Capacity</th><th>Strongest commitment</th><th class="r">Market cap</th></tr></thead><tbody></tbody></table></div>
+  <div id="rv" class="rv" hidden></div>
 </div></section>
 
 <section class="band top0" id="screen-sec"><div class="wrap">
@@ -134,7 +146,8 @@ details.m li{margin:4px 0;max-width:84ch}
 <li><b>Universe.</b> 157 companies in seven stations. Non-US suppliers that don't file with the SEC (Samsung, SK hynix, Foxconn, Hitachi Energy and others) appear only when a US filer names them.</li>
 <li><b>Confirmed links.</b> Each sentence naming another company is classified by its wording: supplier ("rely on", "foundry", "sole source"), customer ("customer", "% of revenue", "lease", "power purchase agreement"), competitor or partner. A link is confirmed only at high confidence: an anchored phrase settles who supplies whom and nothing in the sentence contradicts it. Sentences about lawsuits, executives' past employers, sales of a business, industry groups, competitors or other companies' suppliers are held back for review. "Likely" links rest on weaker wording and have not been reviewed. In a hand check of 50 random confirmed links, about 4 in 5 were right, so read the quoted sentence before relying on one. For companies with a public float of $20M to $500M, every sentence the rules could not settle (484 of them) was then read and labelled by hand: 269 labels changed, mostly to "mentions" (a former employer, a place named Eaton Canyon, an analyst's question) or "partner" (fund stakes, alliances).</li>
 <li><b>Exposure.</b> The percentage in a customer sentence ("accounted for 21% of net sales"). It is the most recent figure found, not necessarily the latest fiscal year. "&gt;10%" means the filing only says "more than 10%". A share stated jointly for several customers ("a combined 76%") is shown as combined, not as each customer's share.</li>
-<li><b>Overlooked suppliers.</b> EDGAR full-text search for filings containing a tracked company's name and "customer" or "supplier", excluding financial filers (SIC 6000–6799). Public float is the market value of shares held by non-insiders, from the 10-K cover, as of the filer's second fiscal quarter; it can be more than a year old and is not market cap. Market cap (price × shares outstanding) stays blank until a price source is connected.</li>
+<li><b>Overlooked suppliers.</b> EDGAR full-text search for filings containing a tracked company's name and "customer" or "supplier", excluding financial filers (SIC 6000–6799). Public float is the market value of shares held by non-insiders, from the 10-K cover, as of the filer's second fiscal quarter; it can be more than a year old and is not market cap. Market cap is blank unless a dated figure has been supplied (five so far, from the December 2026 review); no price feed is connected yet.</li>
+<li><b>Research score.</b> Commitment levels, strongest first: capacity reservation or purchase commitment; supply agreement, signed contract with a dollar value, or contracted demand; customer above 10% of total revenue; distribution or strategic investment; plain customer; prospective (MOU, letter of intent, negotiation, "potential customers"). Commitments also come from remaining performance obligations in XBRL and from dollar contracts in the company's own 8-K releases of the last 12 months, whether or not the customer is named. Growth averages the latest quarter and year to date against a year earlier. When a business was sold and earlier figures restated, trailing-twelve-month sums are not used. Health combines cash runway (or positive free cash flow) and the change in share count.</li>
 <li><b>Permits.</b> EPA ECHO air-program facilities (NAICS 518210 plus name searches), unrelated industries removed. Shell LLCs are attributed only where the alias is widely reported.</li>
 <li id="gen"></li>
 </ul></details>
@@ -148,10 +161,10 @@ const COLS=['Raw materials','Components & fab inputs','Chips & optics','Systems 
 const ST={'Operating':'op','Planned Facility':'pipe','Under Construction':'pipe','Permanently Closed':'closed','Temporarily Closed':'closed'};
 const fmt=v=>v==null?'–':(v<0?'−':'')+'$'+(Math.abs(v)>=1e9?(Math.abs(v)/1e9).toFixed(1)+'B':Math.abs(v)>=1e6?(Math.abs(v)/1e6).toFixed(Math.abs(v)<1e7?1:0)+'M':Math.round(Math.abs(v)/1e3)+'K');
 let M,C,N={},links=[],facBy={},sel=null,selFac=null,minDocs=4,verOnly=true,showDisc=false,zoom='us',show={op:true,pipe:true,closed:false};
-let fBand='20-500',sVer=true,sSell=true,sPct=false,sq='';
+let fBand='20-500',sVer=true,sSell=true,sPct=false,sq='',S=null,pSet='short',pSel=null;
 const pctTxt=L=>(L.pctQ==='more_than'?'>':'')+L.pct+'%';
 
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('chain.json').then(r=>r.json())]).then(([m,c])=>init(m,c)).catch(e=>{$('#load').textContent='Could not load data: '+e.message});
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('chain.json').then(r=>r.json()),fetch('scores.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([m,c,s])=>{S=s;init(m,c);prio()}).catch(e=>{$('#load').textContent='Could not load data: '+e.message});
 
 function init(m,c){
   M=m;C=c;
@@ -233,6 +246,41 @@ function panel(){
   ${fs.length?`<h4>Permitted sites (${fs.length})</h4><p class="note">Highlighted on the map below.</p>`:''}`;
 }
 
+const pc=v=>v==null?'–':(v>=0?'+':'−')+Math.abs(v*100).toFixed(0)+'%';
+const pt=p=>p.points==null?'<span class="note">–</span>':p.points;
+function prio(){
+  if(!S){$('#prio-sec').hidden=true;return}
+  const rows=S.companies.filter(c=>pSet==='all'||(pSet==='short'?(c.user_rank||c.parts.moat.points!=null):(c.public_float!=null&&c.public_float>=20e6&&c.public_float<=500e6)))
+    .sort((a,b)=>pSet==='short'&&(a.user_rank||b.user_rank)?(a.user_rank||99)-(b.user_rank||99):((a.scored<45)-(b.scored<45))||((b.score/b.scored||0)-(a.score/a.scored||0)));
+  $('#prioN').textContent=`${rows.length} companies. ${pSet==='short'?'In the order of the research review, then by score.':'Companies with at least 45 points of inputs first, each group sorted by score as a share of the points that could be scored.'} Select a company for the reverse valuation.`;
+  $('#prio tbody').innerHTML=rows.map(c=>{const P=c.parts,why=P.commitments.why||'';
+    return `<tr data-t="${esc(c.ticker)}" class="${c.ticker===pSel?'on':''}"><td><button class="lk" data-rv="${esc(c.ticker)}">${esc(c.ticker)}</button> ${esc(c.name)}<div class="note">${esc(c.theme||'')}${c.user_rank?' · review rank '+c.user_rank:''}</div></td>
+    <td class="r"><b>${c.score}</b> <span class="note">of ${c.scored}</span></td><td class="r">${pt(P.moat)}</td><td class="r">${pt(P.valuation)}</td><td class="r">${pt(P.commitments)}</td><td class="r">${pt(P.growth)}</td><td class="r">${pt(P.health)}</td><td class="r">${pt(P.capacity)}</td>
+    <td><span class="note">${esc(why)}</span></td><td class="r">${c.market_cap?fmt(c.market_cap)+'<div class="note">'+esc(c.market_cap_date||'')+'</div>':'<span class="note">not refreshed</span>'}</td></tr>`}).join('');
+  rv();
+}
+function rv(){
+  const c=S&&S.companies.find(x=>x.ticker===pSel),box=$('#rv');
+  if(!c){box.hidden=true;return}
+  box.hidden=false;
+  const v=id=>+($('#rv-'+id)?.value??{m:5,pe:20,mg:10,dl:0}[id]);
+  const cap=c.market_cap,f=c.f,P=c.parts;
+  const parts=Object.entries(P).map(([k,p])=>`<li><b>${esc(k)}</b> ${p.points==null?'no input yet':p.points+' of '+p.max}${p.why?': '+esc(p.why):''}</li>`).join('');
+  const com=(c.commits||[]).map(x=>`<li>${fmt(x.value_usd)} ${esc(x.kind)}, ${esc(x.counterparty)}${x.term_years?', '+x.term_years+' years':''}${x.mw?', '+esc(x.mw):''} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.form)} ${esc(x.date)}</a><div class="q">${esc(x.passage.slice(0,260))}</div></li>`).join('');
+  box.innerHTML=`<h3>${esc(c.ticker)} · ${esc(c.name)}</h3>
+   <p class="note">Latest quarter ${fmt(f.revenue_q)} (${pc(f.revenue_q_yoy)} YoY, ${esc(f.revenue_q_end||'')}); year to date ${pc(f.revenue_ytd_yoy)}; gross margin ${f.gross_margin_ttm==null?'–':(f.gross_margin_ttm*100).toFixed(0)+'%'}; free cash flow ${fmt(f.fcf_ttm)}${f.runway_years?' ('+f.runway_years.toFixed(1)+' years of cash)':''}; shares ${pc(f.shares_yoy)} YoY${f.rpo?'; contracted, not yet recognised (RPO) '+fmt(f.rpo)+' at '+esc(f.rpo_date):''}.${f.revenue_restated?' Recent revenue was restated (a business sold), so trailing figures mix bases and are not used.':''}</p>
+   <h3>Reverse valuation</h3>
+   ${cap?`<p class="note">From a market cap of ${fmt(cap)} (${esc(c.market_cap_date||'')}, ${esc(c.market_source||'')}). Illustrative arithmetic, not a forecast.</p>
+   <div><label>Return <select id="rv-m">${[2,3,5,10].map(x=>`<option ${x===5?'selected':''}>${x}</option>`).join('')}</select>×</label><label>Future P/E <select id="rv-pe">${[10,15,20,25,30].map(x=>`<option ${x===20?'selected':''}>${x}</option>`).join('')}</select></label><label>Net margin <input id="rv-mg" type="number" min="1" max="60" value="10">%</label><label>Dilution <input id="rv-dl" type="number" min="0" max="300" value="0">%</label></div>
+   <div class="out" id="rv-out"></div>`:`<p class="note">No current market cap for ${esc(c.ticker)} yet. Public float was ${fmt(c.public_float)} on ${esc(c.public_float_date||'?')}, which is not market cap. Add a dated market cap to research/market_data/quotes.csv to use the calculator.</p>`}
+   <h3>Score parts</h3><ul>${parts}</ul>
+   ${com?`<h3>Commitments announced in the last 12 months</h3><ul>${com}</ul>`:''}`;
+  const calc=()=>{const m=v('m'),pe=v('pe'),mg=v('mg')/100,dl=v('dl')/100,fut=cap*m*(1+dl),ni=fut/pe,rev=ni/mg,now=c.run_rate;
+    $('#rv-out').innerHTML=`<div>Required market cap<b>${fmt(fut)}</b></div><div>Required net profit<b>${fmt(ni)}</b><span class="note">a year, at ${pe}× earnings</span></div><div>Required revenue<b>${fmt(rev)}</b><span class="note">at ${(mg*100).toFixed(0)}% net margin</span></div><div>Versus revenue now<b>${now?(rev/now).toFixed(1)+'×':'–'}</b><span class="note">${now?'current run rate '+fmt(now):''}</span></div>`};
+  if(cap){box.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',calc));calc()}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rv]');if(b){pSel=b.dataset.rv;prio();$('#rv').scrollIntoView({behavior:'smooth',block:'nearest'})}
+  const p=e.target.closest('[data-p]');if(p){pSet=p.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===p));prio()}});
 function screen(){
   const [lo,hi]=fBand==='all'?[-Infinity,Infinity]:fBand.split('-').map(v=>+v*1e6);
   const q=sq.toLowerCase();
