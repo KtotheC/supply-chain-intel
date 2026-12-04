@@ -1,0 +1,1974 @@
+[
+ {
+  "input": {
+   "id": "aixtron",
+   "name": "Aixtron",
+   "exchange": "XETRA",
+   "ticker": "AIXA",
+   "chains": [
+    "optical"
+   ],
+   "node_ids": [
+    "mocvd-reactors"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/aixtron.json"
+  },
+  "evaluation": {
+   "name": "Aixtron SE",
+   "ticker": "AIXA",
+   "exchange": "XETRA",
+   "country": "Germany",
+   "parent": "",
+   "currency": "EUR",
+   "financial_period": "FY2025 (Dec 2025) plus 9M/Q3 2026",
+   "listing_status": "Listed and trading on Xetra (AIXA); Q3 2026 results published 2026-11 and a price of [withheld] dated 2026-10-29 (hypothesis: aggregator pages seen in search, not opened). Not an SEC filer, so there is no SEC primary source.",
+   "what_it_makes": "Planetary MOCVD reactors. The G10-AsP system is for InP/GaAs lasers and photodetectors (the optical interconnect epi step). Aixtron also makes GaN/SiC power MOCVD. Company release 19 May 2026 (via Deutsche Boerse): Lumentum placed multiple G10-AsP orders for InP lasers and detectors. The release was seen only as a search result and not opened here, so this is partly hypothesis.",
+   "total_revenue_usd": 646000000,
+   "net_income_usd": 99000000,
+   "market": {
+    "shares_outstanding": {
+     "value": 112500000,
+     "basis": "[withheld] net income / EPS [withheld] = [withheld] implied; roughly [withheld] commonly cited. Exact count not read from the annual report.",
+     "class": "calculated",
+     "date": "2025-12-31",
+     "source": "https://compoundsemiconductor.net/article/123615/Aixtron_posts_robust_results_in_a_tough_market"
+    },
+    "market_cap_usd": {
+     "value": null,
+     "note": "withheld: not from a filing (full value in private/)",
+     "class": "hypothesis"
+    },
+    "cash_usd": 260000000,
+    "debt_usd": null,
+    "enterprise_value_usd": {
+     "value": null,
+     "note": "withheld: not from a filing (full value in private/)"
+    },
+    "fx": {
+     "pair": "EURUSD",
+     "rate": 1.16,
+     "date": "assumed 2026-12 (not sourced)"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "period": "Q3 2026 orders (not revenue)",
+    "basis": "Optoelectronics was about 68% of Q3 2026 equipment orders of EUR274.9M, per trade-press summaries. The share of revenue, and the InP-only part of it, is not disclosed in anything I read. Aixtron's end markets are optoelectronics (InP/GaAs laser, detector), power (GaN/SiC) and others.",
+    "class": "hypothesis",
+    "sources": [
+     "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml",
+     "https://quartr.com/events/aixtron-se-aixa-q3-2026_oqrHH8Cp"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Lumentum",
+     "kind": "purchase order for multiple G10-AsP systems",
+     "class": "hypothesis",
+     "date": "2026-05-19",
+     "value_usd": null,
+     "term_years": null,
+     "binding": null,
+     "source": "https://live.deutsche-boerse.com/news/AIXTRON-receives-multiple-orders-for-G10-AsP-MOCVD-Systems-from-Lumentum-to-support-expansion-of-High-Speed-Optical-Solutions-for-AI-Networks-12201f09-f0ac-4b41-b535-8991bbb0f139"
+    },
+    {
+     "counterparty": "Customer base (aggregate backlog)",
+     "kind": "equipment order backlog EUR549.4M at 2026-09-30 (vs EUR257.8M end-2025); Q3 orders EUR274.9M",
+     "class": "hypothesis",
+     "date": "2026-09-30",
+     "value_usd": 637000000,
+     "term_years": null,
+     "binding": null,
+     "source": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml"
+    }
+   ],
+   "incremental": {
+    "basis": "Base case 2030 revenue of EUR900M versus EUR556.6M in FY2025 gives about EUR343M of incremental revenue (USD ~398M at 1.16). The optical share is assumed to be most of it. Operating margin assumed at ~20%, the top of 2026 guidance (17-20%), giving ~USD80M. The mix is my own estimate.",
+    "class": "hypothesis",
+    "revenue_usd_2030": 398000000,
+    "operating_profit_usd_2030": 80000000
+   },
+   "capacity_expansion": {
+    "capex_usd": null,
+    "capacity_added": "Reported capacity about 120 tools/yr and lead time 12-14 months (trade press and earnings-call summaries, hypothesis). Management says FY27 growth depends on hiring and supplier ramp-up.",
+    "timing": "FY27 stated to be clearly ahead of FY26 (no formal guidance)",
+    "funded_by": "Internal cash flow (FY2025 operating cash flow EUR208.4M, free cash flow EUR181.9M; Q3 2026 free cash flow about [withheld])",
+    "class": "hypothesis",
+    "source": "https://quartr.com/events/aixtron-se-aixa-q3-2026_oqrHH8Cp"
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "No external financing need apparent. Capex is modest for an asset-light tool maker, and cash is rising on customer prepayments and free cash flow. Inventory rose from EUR283.6M to EUR323.3M.",
+    "instruments": [],
+    "dilution_risk": "low",
+    "basis": "Cash [withheld] at end-2025 and positive free cash flow. I found no convertibles, warrants or rights issue, but did not check filings directly."
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "InP order surge proves a one-off, as Lumentum and peers digest the added capacity, and MOCVD revenue is back to a normal cycle; GaN/SiC remains weak. Revenue EUR600M, net margin 12% (FY2025 was 15.3%), [withheld] shares. USD at 1.16.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 696000000,
+     "net_margin_2030": 0.12,
+     "net_income_2030_usd": 83500000,
+     "shares_2030": 112500000
+    },
+    "base": {
+     "assumptions": "Optical capacity ramp lifts revenue to EUR900M (FY26 guidance EUR560M +/-30M; FY27 'clearly ahead'). Net margin 15% (2026 EBIT guidance 17-20%, after tax and normalisation). Shares flat.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 1044000000,
+     "net_margin_2030": 0.15,
+     "net_income_2030_usd": 156600000,
+     "shares_2030": 112500000
+    },
+    "bull": {
+     "assumptions": "Sustained AI optical build-out and share held at roughly 70% of InP MOCVD; revenue EUR1.3B, net margin 18%, shares flat.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 1508000000,
+     "net_margin_2030": 0.18,
+     "net_income_2030_usd": 271400000,
+     "shares_2030": 112500000
+    }
+   },
+   "exit_pe": {
+    "low": 15,
+    "mid": 20,
+    "high": 28,
+    "basis": "Cyclical semiconductor-equipment multiples (hypothesis). The stock traded near [withheld] trailing earnings at about [withheld] in mid-2026 per Boerse-Express, so a normalised exit multiple is well below today's. Base case: [withheld] x 20 = [withheld] versus about [withheld] market cap now, so 2030 base value is below today's price.",
+    "class": "hypothesis"
+   },
+   "constraint": {
+    "node": "mocvd-reactors",
+    "class": "hypothesis",
+    "qualified_makers": "Effectively one dominant supplier for InP laser epi (Aixtron, ~70% share per Chinese trade press); the other qualified tool makers (e.g. Veeco in InP/GaAs MOCVD, and Japanese/Chinese suppliers) were not checked in this run.",
+    "evidence": "Lead time of 12-14 months and capacity of about 120 tools/yr from earnings-call summaries and press; the discovery agents found no shortage in susceptors, showerheads or mass-flow controllers. Share and capacity figures are unverified."
+   },
+   "evidence": {
+    "verified": [],
+    "calculated": [
+     "Implied shares [withheld] = [withheld] net income / EUR0.76 EPS - https://compoundsemiconductor.net/article/123615/Aixtron_posts_robust_results_in_a_tough_market (2026-02-26)",
+     "FY2025 net margin 15.3% = 85.3 / 556.6 - same source (2026-02-26)"
+    ],
+    "management_projections": [
+     "FY2026 revenue guidance EUR560M +/-30M, gross margin ~42%, EBIT margin 17-20%; FY27 'clearly ahead of FY26' - https://quartr.com/events/aixtron-se-aixa-q3-2026_oqrHH8Cp (2026-11)"
+    ],
+    "hypotheses": [
+     "Aixtron is not an SEC filer and I did not open any Aixtron primary document, so all figures below are from search snippets of Aixtron's results coverage and are hypothesis (Aixtron's own release is the primary source, unopened).",
+     "FY2025 revenue EUR556.6M, net income [withheld], EBIT EUR100.3M, cash incl. financial assets [withheld] - https://compoundsemiconductor.net/article/123615/Aixtron_posts_robust_results_in_a_tough_market (2026-02-26)",
+     "Q3 2026 revenue EUR183.6M, EBIT EUR56.7M, net profit [withheld]; 9M revenue EUR358.1M; orders EUR274.9M; backlog EUR549.4M - https://quartr.com/events/aixtron-se-aixa-q3-2026_oqrHH8Cp (2026-11)",
+     "Lumentum multiple G10-AsP orders announced 2026-05-19, value undisclosed - https://live.deutsche-boerse.com/news/AIXTRON-receives-multiple-orders-for-G10-AsP-MOCVD-Systems-from-Lumentum-to-support-expansion-of-High-Speed-Optical-Solutions-for-AI-Networks-12201f09-f0ac-4b41-b535-8991bbb0f139 (2026-05-19)",
+     "Share price [withheld] on 2026-10-29, [withheld] in Jun-Jul 2026; Jefferies target [withheld] (Buy, 2026-06-19); consensus ~[withheld] from 15 analysts, 14 neutral per Lynx; P/E nearly [withheld] at [withheld] - https://www.lynxbroker.de/aktien/aixtron-aktie and https://www.boerse-express.com/news/articles/aixtron-aktie-jefferies-hebt-kursziel-auf-73-euro-922562",
+     "Optoelectronics ~68% of Q3 orders, backlog EUR257.8M at end-2025 - https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml (2026-11-11)"
+    ]
+   },
+   "falsifiers": [
+    "Aixtron's own Q3 release shows optoelectronics revenue below ~50% of the order book or the backlog is mostly non-InP",
+    "Another qualified supplier wins a large InP laser epi order at Lumentum, Coherent or others",
+    "Optical customers cut capex or cancel/delay G10-AsP orders",
+    "Shares outstanding or debt figures from the annual report differ materially from the assumptions here"
+   ],
+   "risks": [
+    "Cyclical equipment demand: orders can reverse quickly and FY2025 revenue fell 12%",
+    "Customer concentration (Lumentum and a few optical makers)",
+    "Power GaN/SiC end market still soft",
+    "Chinese competition in MOCVD",
+    "Hiring and supplier ramp limit output",
+    "All current figures are from press snippets, not read primary documents"
+   ],
+   "open_questions": [
+    "Open Aixtron's Q3 2026 release and 2025 annual report to confirm revenue by end market, debt, exact share count and prepayments",
+    "Current share price after Q3 results (the latest price I found is dated 2026-10-29) and the EUR/USD rate",
+    "Value of the Lumentum order and whether it is binding",
+    "Share of InP versus GaN/SiC in the backlog",
+    "Who else makes qualified InP epi tools (Veeco and others)"
+   ],
+   "assessment": {
+    "situation": "exceptional but probably priced in",
+    "summary": "Aixtron is the clear tool of record for InP laser epi, orders and backlog have roughly doubled, and net margin should recover. But it is a widely covered stock (15 analysts, Jefferies [withheld] target), had run from about [withheld] to [withheld] earlier in 2026, and traded near [withheld] earnings. My base case gives a 2030 value of about [withheld] at [withheld], below the market cap of about [withheld] (which uses a five-week-old price). The upside needs the bull case. Evidence is mostly secondary and unopened, so treat it as a lead to confirm.",
+    "overlooked": "No. The market already links Aixtron to AI optical demand: Q3 coverage cites 'AI data-center optical demand', 15 analysts follow it, Jefferies raised its target to [withheld] on 2026-06-19, and the stock reached about [withheld] in mid-2026 (Boerse-Express, Lynx, Quartr; all search snippets). The stock fell back to [withheld] by 2026-10-29, which shows some scepticism, but the connection is not overlooked."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "problems": [
+    "Core evidence is all secondary: no Aixtron primary document (Q3 release, annual report, Lumentum order release) was opened, and the evidence block lists zero verified items. Revenue, net income, cash, orders, backlog and the Lumentum order are all hypothesis. This is a lead, not a case.",
+    "The relevant-revenue figure is missing. The only share is 68% of Q3 orders, which is not revenue. 'Optoelectronics' also covers GaAs (VCSEL, LED, microLED) and not just the InP laser/detector step, so the InP-specific exposure is unknown. The base case 'optical is most of the incremental revenue' is an unevidenced assumption.",
+    "The market cap is stale and probably too high. The price used is [withheld] (29 Oct, an aggregator snippet). My search found Xetra close [withheld] on 6 Nov (Aktiencheck, market cap [withheld]) and Tradegate [withheld] on 20 Nov (kapitalmarktexperten.de, market cap [withheld]), both hypothesis grade. At [withheld] x [withheld] shares = [withheld], or about [withheld] at the unsourced 1.16, about 11% below the [withheld] used. FX is assumed and not looked up. Debt is 'assumed negligible' and unchecked, so EV is unsupported.",
+    "The 'priced in' conclusion rests on 'about [withheld] trailing P/E at [withheld]', but trailing FY25 EPS of [withheld] gives 46/0.76 = about [withheld]. With [withheld] 2026 net profit rising (Q3 alone [withheld]), forward P/E at [withheld] is far lower. The valuation framing is stale. The base-case exit multiple ([withheld]) applied to 2030 net income is below the multiple at which the market is plausibly pricing 2027 earnings.",
+    "The scenarios are inconsistent with current run-rates. Q3 2026 EBIT margin was 56.7/183.6 = 31%, and gross margin rose to 48% (vs the 42% guided for FY). The base case nonetheless assumes a 15% net margin, below FY25's 15.3% and far below the Q3 run-rate. This makes the conclusion 'base 2030 value < today' an artifact of an arbitrary low margin. Bear net income (USD83.5M) sits below FY25 (USD99M) despite higher revenue (EUR600M vs EUR556.6M), a margin cut with no stated reason. The 'incremental' block mixes an operating margin (20%) with net-margin scenarios. The arithmetic itself checks (e.g. 900x1.16=1044, x15%=156.6), but the economic logic is weak. Bear/base/bull are not tied to any evidence-based driver such as tool count x ASP.",
+    "The commitments are mislabeled. The aggregate backlog (EUR549.4M, USD637M) is a total across all end markets (power is about 24% of Q3 orders) and is not a Lumentum or optical commitment, and its binding status is unknown. It should not sit in the commitments list as if it were an optical-specific order. The Lumentum order has no value or term and is not read from the release (hypothesis, as flagged).",
+    "The constraint is only plausible. The 70% share comes from Chinese trade press and the 12-14 month lead time and 120 tools/yr from call summaries. Competitors (Veeco, Japanese makers such as Taiyo Nippon Sanso, Chinese makers) were not checked. Qualification with Lumentum is supported only by a release headline, and qualification with Coherent, Broadcom/laser makers and others is not evidenced. The real chokepoint may be InP substrates or laser-fab capacity, not MOCVD tools.",
+    "The dilution and financing conclusion ('low') was never checked against filings, but it is plausible given positive FCF. Customer prepayments could be a financing source and a risk (cancellation). Inventory build (EUR283.6M to EUR323.3M) is noted but not analysed."
+   ],
+   "evidence_strength": "weak",
+   "situation": "promising, needs research",
+   "corrections": [
+    {
+     "field": "market.market_cap_usd",
+     "was": "[withheld] at [withheld] (29 Oct)",
+     "should_be": "About [withheld] (price [withheld] on 20 Nov; [withheld] on 6 Nov), roughly [withheld] at an assumed [withheld]. This is still hypothesis grade; get the share count from the annual report and the price and EUR/USD from an exchange or ECB source.",
+     "source": "https://www.kapitalmarktexperten.de/aktie/aixtron/ and https://www.aktiencheck.de/aktien/aixtron-aktie (search snippets, not opened)"
+    },
+    {
+     "field": "financials Q3 2026 / margin",
+     "was": "Base net margin 15%, gross margin ~42% guidance",
+     "should_be": "Q3 2026 gross margin 48% (vs 39% a year earlier), EBIT EUR56.7M on EUR183.6M revenue = 31% margin; Q4 revenue guided around EUR200M. The 15% base margin ignores this and should be justified or raised.",
+     "source": "https://www.rttnews.com/3699662/aixtron-se-q3-preliminary-revenue-ebit-rise-reaffirms-fy26-view.aspx and https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml (snippets)"
+    },
+    {
+     "field": "exit_pe.basis",
+     "was": "About [withheld] trailing earnings at [withheld]",
+     "should_be": "[withheld] / EPS [withheld] = about [withheld] trailing on FY25. At [withheld] the trailing multiple on FY25 is about [withheld], and lower on 2026 earnings.",
+     "source": "calculated from the evaluation's own inputs"
+    },
+    {
+     "field": "commitments[1]",
+     "was": "Backlog USD637M listed as a customer commitment",
+     "should_be": "Total equipment backlog, not an optical-specific commitment. Reclassify it as a backlog metric; the optoelectronics share (about 68% of Q3 orders) is orders, not backlog.",
+     "source": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml"
+    },
+    {
+     "field": "assessment.overlooked / valuation framing",
+     "was": "Priced in; the stock ran to about [withheld]",
+     "should_be": "The stock has since fallen to about [withheld] (about [withheld] below the [withheld] mid-2026 level), while orders and backlog doubled. The 'priced in' label needs rework, but 'overlooked' is still not supported: it is widely covered and the AI optical link is explicit in the coverage. The honest label is that it is not overlooked, and that valuation is unresolved pending a primary-source rebuild.",
+     "source": "https://www.kapitalmarktexperten.de/aktie/aixtron/ (snippet)"
+    },
+    {
+     "field": "filing status / source type",
+     "was": "Not an SEC filer, so there is no SEC primary source",
+     "should_be": "True for Aixtron's own filings, but a US customer's 10-K/10-Q (for example Lumentum, Coherent) could name Aixtron or MOCVD capacity commitments and was not searched. That check is missing."
+    }
+   ],
+   "overlooked": "The analysis undersells the margin trajectory and ignores the roughly [withheld] price decline since its cited date. It does not use Lumentum's or other customers' SEC filings for capex or MOCVD capacity commitments, which would be a primary-source way to test the optical demand and the supplier qualification. It also does not separate InP from GaAs within optoelectronics, or check whether the actual bottleneck is InP substrates and laser fab capacity rather than MOCVD tools. The Chinese-press 70% share claim is not cross-checked, and neither are Veeco and other qualified makers. Customer prepayment terms (a hidden financing and cancellation-risk factor) are not examined."
+  }
+ },
+ {
+  "input": {
+   "id": "baoguang",
+   "name": "Shaanxi Baoguang Vacuum Electric Device",
+   "exchange": "SSE",
+   "ticker": "600379",
+   "chains": [
+    "electrical-distribution"
+   ],
+   "node_ids": [
+    "cucr-contact",
+    "metallized-alumina-envelope",
+    "vac-interrupter"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/baoguang.json"
+  },
+  "evaluation": {
+   "name": "Shaanxi Baoguang Vacuum Electric Device",
+   "ticker": "600379",
+   "exchange": "SSE",
+   "country": "China",
+   "currency": "CNY",
+   "parent": "Baoji state-owned group (not verified)",
+   "listing_status": "Listed and trading on the Shanghai Stock Exchange. Evidence: a broker note dated 2026-10-22 quotes a close of [withheld], and the Q3 2026 report was published 2026-10-22 (secondary sources, not opened on the exchange site).",
+   "financial_period": "FY2025 (revenue and net income); Q1-Q3 2026 (trend)",
+   "what_it_makes": "Vacuum interrupters for medium-voltage switchgear; 126 kV and 252 kV are in development. It also makes metallized alumina ceramic envelopes, mainly for its own interrupters and extending to X-ray tube, medical and semiconductor ceramics. The company says it is vertically integrated; in-house CuCr contacts are not confirmed. The sources are the FY2025 annual report summary as relayed by Jiemian and 10jqka, and Dongwu and other broker notes (hypothesis; no primary document was opened). SEC filings are not applicable because it is a China A-share company.",
+   "total_revenue_usd": 177600000,
+   "net_income_usd": 7230000,
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "note": "withheld: not from a filing (full value in private/)",
+     "class": "calculated"
+    },
+    "shares_outstanding": {
+     "value": 330200000,
+     "class": "hypothesis",
+     "basis": "Total share capital of [withheld] as listed in the Dongwu broker note. The exchange filing was not opened.",
+     "date": "2026-10-22",
+     "source": "https://data.eastmoney.com/report/info/AP202610221830783871.html"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "basis": "Cash and interest-bearing debt are not found. The only balance sheet fact is a debt-to-assets ratio of [withheld] in the broker note, which is not usable for EV.",
+     "date": "",
+     "source": "https://data.eastmoney.com/report/info/AP202610221830783871.html"
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "CNY/USD",
+     "rate": 7.1,
+     "date": "assumed, not sourced (hypothesis)"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": 177600000,
+    "share_pct": null,
+    "class": "hypothesis",
+    "period": "FY2025",
+    "basis": "Vacuum interrupters are the core business, so most of the RMB 1.261bn FY2025 revenue is likely node-relevant, but the product-line split is not disclosed in the sources reached. Metallized ceramics are above 10% of revenue (annual report summary). Overseas revenue is about 12%. Converted at an assumed 7.1 RMB/USD. The figure is therefore total revenue, an upper bound for node revenue.",
+    "sources": [
+     "https://m.jiemian.com/article/14242595.html",
+     "https://pdf.dfcfw.com/pdf/H3_AP202609111829261657_1.pdf"
+    ]
+   },
+   "commitments": [],
+   "capacity_expansion": {
+    "class": "hypothesis",
+    "capacity_added": "Output above 1.53m interrupters in 2025 (broker snippet); no expansion project found",
+    "capex_usd": null,
+    "timing": "unknown",
+    "funded_by": "unknown",
+    "source": "https://pdf.dfcfw.com/pdf/H3_AP202608211828260135_1.pdf"
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "Operating cash flow was negative in FY2025 (RMB -24.3m) and in Q1-Q3 2026 (about RMB -18.5m). The company still pays dividends (about 40% payout). No capex program is disclosed. Cash and debt were not found.",
+    "instruments": [],
+    "dilution_risk": "unknown",
+    "basis": "No convertible, warrant or rights issue was found, but the search was shallow, and the negative cash flow with a debt-to-assets ratio of 55% is a watch item."
+   },
+   "incremental": {
+    "class": "hypothesis",
+    "basis": "No customer commitments or capacity-driven upside are documented. Management and broker commentary points to high-end products (+196% in Q3 2026), metallized ceramics and 126/252 kV validation. Growth is modest and price-competitive, so the 2030 increment is placed at about RMB 0.7bn of revenue (base) at a 7% margin.",
+    "revenue_usd_2030": 98600000,
+    "operating_profit_usd_2030": 8500000
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Price pressure and copper/silver costs persist, revenue stays about flat at RMB 1.3bn, margin 3% (FY2025 was 4.1%), and shares are unchanged at 330m. Hypothesis. Figures in USD at an assumed 7.1 RMB/USD.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 183000000,
+     "net_margin_2030": 0.03,
+     "net_income_2030_usd": 5500000,
+     "shares_2030": 330200000
+    },
+    "base": {
+     "assumptions": "Revenue grows about 10% a year to RMB 2.0bn, driven by high-end interrupters, ceramics and exports. Net margin 7%, in line with a recovery toward earlier years, and the broker FY2026 net income estimate of RMB 65m is the starting point. Shares unchanged. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 281700000,
+     "net_margin_2030": 0.07,
+     "net_income_2030_usd": 19700000,
+     "shares_2030": 330200000
+    },
+    "bull": {
+     "assumptions": "126/252 kV and ceramics scale, with revenue of RMB 2.8bn and a 10% margin. Shares unchanged. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": 394000000,
+     "net_margin_2030": 0.1,
+     "net_income_2030_usd": 39400000,
+     "shares_2030": 330200000
+    }
+   },
+   "exit_pe": {
+    "low": 25,
+    "mid": 35,
+    "high": 50,
+    "basis": "Hypothesis. A-share electrical equipment small caps trade at high multiples; the broker note implies about [withheld] FY2026 earnings at the current price, which is not a sustainable exit multiple. Base value of about [withheld] [withheld] = [withheld], only about [withheld] above the [withheld] market cap.",
+    "class": "hypothesis"
+   },
+   "constraint": {
+    "node": "vac-interrupter / metallized-alumina-envelope / cucr-contact",
+    "class": "hypothesis",
+    "qualified_makers": "Unknown. The company claims domestic share number one in China; there are several other Chinese makers (not enumerated here), plus ABB, Siemens, Eaton and Meidensha, from general knowledge.",
+    "evidence": "No shortage, allocation or price-increase evidence. The company itself reports falling vacuum-switch prices and price pressure, which points to a competitive, not tight, market."
+   },
+   "evidence": {
+    "verified": [],
+    "calculated": [
+     "Market cap [withheld] = [withheld] shares x [withheld] - https://stock.10jqka.com.cn/20261022/c680971009.shtml (2026-10-22), shares from https://data.eastmoney.com/report/info/AP202610221830783871.html",
+     "FY2025 net margin 4.07% = 51.30m / 1,261m - https://m.jiemian.com/article/14242595.html (2026-04)",
+     "Q1-Q3 2026 net margin about 5.8% = [withheld] / 1,035m - https://stock.10jqka.com.cn/20261022/c680962320.shtml (2026-10-22)"
+    ],
+    "management_projections": [
+     "Broker (Dongwu) FY2026 net income estimate RMB 65m (broker, not management) - https://stock.10jqka.com.cn/20261022/c680971009.shtml (2026-10-22)"
+    ],
+    "hypotheses": [
+     "FY2025 revenue RMB 1.261bn (down 13.88%), net income [withheld] (down 43.23%), operating cash flow RMB -24.3m, via annual report summary - https://m.jiemian.com/article/14242595.html (2026-04)",
+     "Q1-Q3 2026 revenue RMB 1.035bn (+8.66%), net income [withheld] (+20.59%), Q3 net income +71%, high-end product revenue +196%, operating cash flow about RMB -18.5m - https://stock.10jqka.com.cn/20261022/c680962320.shtml (2026-10-22)",
+     "Metallized ceramics above 10% of FY2025 revenue; copper and silver cost pressure - https://m.jiemian.com/article/14242595.html",
+     "Output above 1.53m interrupters in 2025, domestic share number one, 126/252 kV development - https://pdf.dfcfw.com/pdf/H3_AP202609111829261657_1.pdf (2026-09)",
+     "Dongwu Buy rating, metallized ceramics as second growth curve - https://stock.10jqka.com.cn/20261022/c680971009.shtml (2026-10-22)",
+     "Sharp sell-off in May 2026 per exchange volatility notice (from discovery file; not re-checked)",
+     "Debt-to-assets ratio 55.34% - https://data.eastmoney.com/report/info/AP202610221830783871.html (2026-10-22)",
+     "FX 7.1 RMB/USD is an assumption, not sourced"
+    ]
+   },
+   "assessment": {
+    "situation": "cheap but no moat",
+    "summary": "Baoguang is a real vacuum interrupter maker with a ceramics side line, but the sources describe price-competitive, low-margin (4-6% net) business with falling interrupter prices, negative operating cash flow and no customer commitments or shortage evidence. At [withheld] (about [withheld] on an assumed FX) it trades at roughly [withheld] FY2025 net income and [withheld] the broker FY2026 estimate, so it is not cheap on earnings either. The prompt label 'cheap but no moat' is the closest fit, though valuation is rich; 'pass' for the AI-constraint thesis unless OLTC or 252 kV products show a real tightness. Most key facts are secondary (annual report summary and broker notes); the exchange filings were not opened and cash, debt and the product split are unknown.",
+    "overlooked": "Partly covered. Dongwu and at least one other broker cover it with Buy ratings (2026-08, 09 and 10 notes), and the stock fell sharply in May 2026 and is valued at a high multiple. There is no AI-data-center narrative in the evidence found; the market connects it to grid build-out, SF6-free switchgear and new products, not to an AI constraint."
+   },
+   "risks": [
+    "Price pressure in domestic distribution switchgear and falling vacuum-switch prices",
+    "Copper and silver cost volatility; the company's price-linkage mechanism is only partly effective",
+    "Negative operating cash flow in FY2025 and Q1-Q3 2026, with a debt-to-assets ratio of 55%",
+    "Valuation at [withheld]+ forward earnings leaves little margin of safety",
+    "Dependence on State Grid and domestic grid build-out pace",
+    "Data quality: sources are secondary and the exchange filings were not read"
+   ],
+   "falsifiers": [
+    "Disclosed supply agreements or capacity reservations from non-captive buyers for OLTC or high-voltage interrupters",
+    "Net margin sustained above 10% for several quarters, which would indicate pricing power",
+    "Evidence that qualified makers of 126/252 kV interrupters or OLTC-grade interrupters number very few",
+    "Revenue split showing most of the revenue is from the constrained node and growing above 20% a year"
+   ],
+   "open_questions": [
+    "Exact segment split and gross margin by product (interrupters, ceramics, switches) in the FY2025 annual report",
+    "Cash and interest-bearing debt at 2026-09-30",
+    "Current share price and market cap (the latest figure is from 2026-10-22)",
+    "Whether it makes OLTC-grade interrupters (about 400 A, 1,500 V step)",
+    "Customer concentration and any State Grid awards",
+    "Whether the CuCr contact material is made in-house",
+    "CNY/USD rate on the valuation date"
+   ]
+  },
+  "review": {
+   "verdict": "weak",
+   "problems": [
+    "Core evidence is entirely secondary. Every operating number comes from broker notes and press (Jiemian, 10jqka, Dongwu). No exchange filing or annual report was opened. The 'calculated' items (market cap, net margins) rest on unopened inputs, so they should be hypothesis, not calculated. The verified list is empty.",
+    "Wrong node mapping. The constraint is AI data center electrical distribution, but Baoguang sells medium-voltage vacuum interrupters mainly into Chinese grid and distribution switchgear. The sources show no AI or data-center customer, no US or hyperscaler-linked qualification, and about 12% overseas revenue. Relevant AI revenue share is effectively unknown or near zero. Using total revenue ($177.6m) as 'relevant revenue' overstates exposure.",
+    "Constraint not shown. The company itself reports falling vacuum-switch prices and price competition. There are several Chinese competitors, and the evaluation does not enumerate them. There is no shortage, lead-time or allocation evidence, and no qualification with a customer that matters. The 126/252 kV products are still in development.",
+    "Market cap is stale and inconsistent. A search found a Dongwu note dated 2026-09-11 with close [withheld] and market cap [withheld] (about [withheld]), and an etnet quote of [withheld] (float cap [withheld]) apparently dated 2026-11-06, which is inferred. The evaluation's [withheld] on 2026-10-22 sits between these. The stock is volatile (about [withheld] from September to November), so there is no current (December 2026) price. One search result also showed an undated RMB 15.39. The valuation is therefore uncertain by roughly +/[withheld] or more.",
+    "FX of 7.1 is assumed and unsourced; USD figures inherit that. Shares of 330.2m are consistent with 'total share capital 3.30bn' (3.30 hundred million) in the search results, but they are still a broker figure, not a filing.",
+    "Arithmetic mostly checks: 1.261bn/7.1 = 177.6m; [withheld]/7.1 = 577m; scenario USD conversions are correct; [withheld] [withheld] = [withheld]. One error: the incremental block shows 2030 operating profit of $8.5m on $98.6m revenue, which is 8.6%, not the stated 7% (7% gives $6.9m). It also mixes operating profit and net margin labels.",
+    "Base-case margin of 7% net is unsupported. Implied FY2024 net margin is about 6.2% (NI 90.4m / revenue 1.464bn, back-calculated from the stated -43.23% and -13.88%). So 7% exceeds the prior-year margin, and 'recovery toward earlier years' is not shown with data. Q1-Q3 2026 margin is 5.8%. Operating cash flow is negative. Implied Q4 2025 net income is only about [withheld] ([withheld] minus [withheld]/1.2059), so the quarterly pattern is very lumpy and trailing P/E is about [withheld] depending on the base.",
+    "Scenario outputs: at [withheld]/[withheld]/[withheld] exit P/E on [withheld]/[withheld]/280m RMB net income, bear = about [withheld] ([withheld] versus [withheld]), base = [withheld] ([withheld]), bull = [withheld] ([withheld]). Base is only +20% over five years, which is below a reasonable cost of capital, so even the base case does not support an overlooked-upside thesis. The exit multiple is a hypothesis with no support. Dilution is assumed zero, though the company has negative operating cash flow and 55% debt-to-assets; this is not examined.",
+    "Commitments are empty and correctly empty. Capacity expansion is unknown. The 'output above 1.53m interrupters' figure is a broker snippet. The May 2026 sell-off is unverified.",
+    "Overlooked label is wrong in one direction: it is covered by several brokers with Buy ratings and has been volatile on a retail-heavy A-share market, but it is not linked to AI. It is not a crowded AI trade, but it is also not connected to the constraint at all."
+   ],
+   "evidence_strength": "weak",
+   "situation": "pass",
+   "corrections": [
+    {
+     "field": "assessment.situation",
+     "was": "cheap but no moat",
+     "should_be": "pass (it is not even cheap: about [withheld] earnings; the label 'cheap' is wrong)",
+     "source": "Arithmetic: [withheld] / [withheld] = [withheld] FY2025; / [withheld] = [withheld] FY2026E"
+    },
+    {
+     "field": "market.market_cap_usd.class",
+     "was": "calculated",
+     "should_be": "hypothesis (inputs are unopened broker figures; price date is six weeks old; FX is assumed)",
+     "source": "https://stock.10jqka.com.cn/20261022/c680971009.shtml"
+    },
+    {
+     "field": "market.market_cap_usd.value / date",
+     "was": "[withheld] at [withheld] on 2026-10-22",
+     "should_be": "Range: [withheld] float cap at [withheld] (etnet, around 2026-11-06, date inferred) to [withheld] at [withheld] (Dongwu, 2026-09-11); no December figure found; label as unknown or a range",
+     "source": "https://pdf.dfcfw.com/pdf/H3_AP202609111829261657_1.pdf and https://www.etnet.com.hk/www/tc/ashares/quote.php?code=[withheld]"
+    },
+    {
+     "field": "incremental.operating_profit_usd_2030",
+     "was": "8,500,000",
+     "should_be": "6,900,000 at the stated 7% margin on 98.6m revenue (or restate the margin as 8.6% and justify it)",
+     "source": "Arithmetic: 0.07 x 98.6m = 6.9m"
+    },
+    {
+     "field": "relevant_revenue.amount_usd / share_pct",
+     "was": "177,600,000 (total revenue as upper bound)",
+     "should_be": "null for the AI-constraint node; the AI-data-center share is unknown and likely near zero. Total revenue is not an upper bound on node revenue; it is the whole company",
+     "source": "https://m.jiemian.com/article/14242595.html"
+    },
+    {
+     "field": "scenarios.base.assumptions",
+     "was": "7% net margin 'in line with a recovery toward earlier years'",
+     "should_be": "Implied FY2024 margin is about 6.2%, Q1-Q3 2026 is 5.8%; 7% is above both and is not supported without multi-year history from filings",
+     "source": "Calculated from https://m.jiemian.com/article/14242595.html: 51.3/(1-0.4323) = 90.4m; 1,261/(1-0.1388) = 1,464m"
+    },
+    {
+     "field": "evidence.calculated (net margins)",
+     "was": "calculated",
+     "should_be": "hypothesis, because both inputs come from unopened secondary sources",
+     "source": "https://stock.10jqka.com.cn/20261022/c680962320.shtml"
+    }
+   ],
+   "overlooked": "Not overlooked in the sense that matters. A-share brokers (Dongwu and others) cover it with Buy ratings, and the stock is volatile and retail-driven. But no AI-data-center narrative exists, and the primary evidence for an AI link is absent. The honest status is: not connected to the constraint, so there is nothing for the market to overlook. A reviewer should not spend more of the web budget here. If anything is revisited, the single falsifier worth checking is a filing-level segment split and any export or data-center switchgear customer. The company's FY2025 annual report on the SSE site would need to be opened (not reachable through the SEC tools)."
+  }
+ },
+ {
+  "input": {
+   "id": "iqe",
+   "name": "IQE plc",
+   "exchange": "LSE AIM",
+   "ticker": "IQE",
+   "chains": [
+    "optical"
+   ],
+   "node_ids": [
+    "inp-epiwafers"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/iqe.json"
+  },
+  "evaluation": {
+   "name": "IQE plc",
+   "ticker": "IQE",
+   "exchange": "LSE AIM",
+   "country": "United Kingdom",
+   "currency": "GBP",
+   "parent": "None (MACOM holds about 11-12% and two board seats)",
+   "listing_status": "Listed and trading on AIM. Trading updates of 21 Jul 2026 and 17 Nov 2026 and a director share purchase on 23 Nov 2026 indicate it is live (search results; LSE RNS pages could not be opened). The MACOM 10-K dated 2026-11-12 describes the investee as a current counterparty.",
+   "financial_period": "FY2025 (year to 31 Dec 2025) and H1 2026 (six months to 30 Jun 2026); FY2026 not yet reported",
+   "what_it_makes": "IQE is a merchant (contract) epitaxy house. It grows compound-semiconductor epitaxial wafers, including InP epiwafers for lasers and photodiodes used in datacom and telecom transceivers (Cardiff and Newport sites), plus GaAs VCSEL and wireless (RF) epi. Photonics was \u00a357.1M of FY2025 revenue (company results, via search excerpts). The InP share of Photonics is not disclosed, and Photonics also includes GaAs VCSEL and infrared work for defence and sensing. Tower's 6-K of 2026-06-15 confirms an InP epiwafer supply agreement for 200G/lane transceivers, 400G/lane modulators and optical circuit switches (https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm). The product list is a lead from discovery and was not confirmed from a primary IQE page.",
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "note": "withheld: not from a filing (full value in private/)",
+     "class": "calculated"
+    },
+    "shares_outstanding": {
+     "value": 1331362303,
+     "class": "hypothesis",
+     "date": "2026-10-31",
+     "basis": "[withheld] issued less [withheld] treasury per Total Voting Rights RNS; the RNS was not opened by discovery or by the re-check, so it stays unverified",
+     "source": "discovery notes (iqe.json verified_claims)"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "note": "withheld: not from a filing (full value in private/)"
+    },
+    "cash_usd": 55200000,
+    "debt_usd": 19900000,
+    "fx": {
+     "pair": "GBP/USD",
+     "rate": 1.3259,
+     "date": "2026-06-30"
+    }
+   },
+   "total_revenue_usd": 129000000,
+   "net_income_usd": -41800000,
+   "relevant_revenue": {
+    "amount_usd": 75700000,
+    "share_pct": 58.7,
+    "period": "FY2025",
+    "class": "calculated",
+    "basis": "Photonics GBP 57.1M / total GBP 97.3M = 58.7%; x 1.3259 = USD 75.7M. Photonics is broader than data-centre InP (includes GaAs VCSELs and defence-funded IR), so the InP optical-interconnect revenue is smaller and not disclosed. H1 2026: Photonics GBP 38.5M of GBP 64.6M (59.6%). FY2025 net loss after tax GBP 31.5M x 1.3259 = USD 41.8M loss (Quartr summary, secondary).",
+    "sources": [
+     "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930",
+     "https://www.ajbell.co.uk/news/articles/iqe-annual-sales-dip-soft-wireless-revenue-offsets-photonics-growth",
+     "https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "MACOM Technology Solutions",
+     "kind": "customer_investment plus long-term supply agreements",
+     "class": "verified",
+     "date": "2026-05-28",
+     "value_usd": 60600000,
+     "term_years": 5,
+     "binding": true,
+     "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm (MACOM 10-K, filed 2026-11-12). GBP 30.0M ($40.4M) equity for about 12% plus [withheld] ([withheld]) 5-year zero-coupon convertible note (repayment expected from year 3; warrants in lieu of conversion), two board seats; closed 28 May 2026. The supply agreement's volumes and price are not disclosed."
+    },
+    {
+     "counterparty": "MACOM (inventory purchases under the supply agreements)",
+     "kind": "purchases",
+     "class": "verified",
+     "date": "2026-10-02",
+     "value_usd": 10300000,
+     "term_years": null,
+     "binding": false,
+     "source": "MACOM 10-K Note 21: $10.3M of inventory bought from IQE between 28 May and 2 Oct 2026; actual purchases, not a commitment"
+    },
+    {
+     "counterparty": "Tower Semiconductor",
+     "kind": "supply_agreement (InP epiwafers for SiPh)",
+     "class": "verified",
+     "date": "2026-06-15",
+     "value_usd": null,
+     "term_years": null,
+     "binding": true,
+     "source": "https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm (Tower 6-K). Minimum purchase by Tower in year one, reciprocal IQE supply commitment, minimum volumes after; the value is undisclosed and the term is described only as multi-year. Also settles litigation with a royalty-free porous-silicon patent licence."
+    }
+   ],
+   "incremental": {
+    "revenue_usd_2030": 216000000,
+    "operating_profit_usd_2030": 33000000,
+    "class": "hypothesis",
+    "basis": "Base case 2030 group revenue GBP 260M less FY2025 GBP 97.3M = GBP 162.7M incremental (USD 216M at 1.3259), assumed to come mostly from Photonics and InP for AI. At an assumed 15% incremental operating margin that is about GBP 24M (USD 33M). The assumed 2030 revenue is a reasoned hypothesis: FY2026 guidance of more than 40% growth implies above GBP 136M, and Peel Hunt (mid-2026) had [withheld]. IQE's own 2030 targets were not found."
+   },
+   "capacity_expansion": {
+    "capex_usd": null,
+    "capacity_added": "Not disclosed. No stated capex budget or InP capacity figure found; a July 2026 article says the raise funds capacity additions as orders build.",
+    "timing": "Unknown",
+    "funded_by": "May 2026 GBP 81M raise (MACOM GBP 30M equity, GBP 15M convertible note, placing and retail offer); repaid the HSBC revolving credit facility; net inflow about GBP 27.9M per FY2025 results excerpt",
+    "class": "hypothesis",
+    "source": "https://thenextweb.com/news/iqe-2026-forecast-ai-data-centre-demand"
+   },
+   "financing": {
+    "needs": "Adjusted net cash [withheld] at 30 Jun 2026 (H1 RNS excerpt) and bank-debt free after the raise, but the company was loss-making (FY2025 loss before tax GBP 37.0M, adjusted EBITDA GBP 3.2M). A capacity ramp would need working capital and capex, and the GBP 15M note starts to be repaid around year 3 (2029).",
+    "instruments": [
+     "GBP 15M 5-year zero-coupon secured convertible loan note (MACOM) with warrants in lieu of conversion",
+     "[withheld] subscription at May 2026 (about [withheld] shares to MACOM, calculated)",
+     "May 2026 placing and retail offer (GBP 81M total)"
+    ],
+    "dilution_risk": "medium",
+    "class": "hypothesis",
+    "basis": "Net cash is positive and EBITDA is turning, but a history of losses plus a capacity build makes another raise plausible. Conversion of the note at [withheld] would add about [withheld] shares (about [withheld], calculated: [withheld] / [withheld])."
+   },
+   "scenarios": {
+    "bear": {
+     "revenue_2030_usd": 199000000,
+     "net_margin_2030": 0.02,
+     "net_income_2030_usd": 4000000,
+     "shares_2030": 1450000000,
+     "class": "hypothesis",
+     "assumptions": "Revenue GBP 150M: the AI InP ramp stalls, Wireless stays weak, US defence funding fades. Net margin 2% on price pressure and under-utilised fixed cost. Shares rise about [withheld] from a further raise plus note conversion. Hypothesis."
+    },
+    "base": {
+     "revenue_2030_usd": 345000000,
+     "net_margin_2030": 0.1,
+     "net_income_2030_usd": 34500000,
+     "shares_2030": 1380000000,
+     "class": "hypothesis",
+     "assumptions": "Revenue GBP 260M: FY2026 above GBP 136M (management projection of more than 40% growth), then about 17% a year as InP/SiPh demand from MACOM and Tower grows. Net margin 10% (GBP 26M) with operating leverage. Shares 1.38B including note conversion and employee shares. Management has not published 2030 targets."
+    },
+    "bull": {
+     "revenue_2030_usd": 530000000,
+     "net_margin_2030": 0.15,
+     "net_income_2030_usd": 79500000,
+     "shares_2030": 1400000000,
+     "class": "hypothesis",
+     "assumptions": "Revenue GBP 400M: InP epi is allocated like a scarce input, and IQE wins 300mm-class and 400G/lane share. Net margin 15%. Shares 1.40B. Hypothesis."
+    }
+   },
+   "exit_pe": {
+    "low": 10,
+    "mid": 15,
+    "high": 22,
+    "basis": "Hypothesis. Compound-semiconductor peers and IQE's own history are not sourced here. Cyclical, small-cap AIM epi supplier; [withheld] for a bear market, [withheld] if AI optical scarcity is recognised."
+   },
+   "constraint": {
+    "node": "inp-epiwafers",
+    "class": "hypothesis",
+    "qualified_makers": "Roughly 4 to 6 merchant or captive InP epi sources worldwide at transceiver-laser qualification (IQE, Sumitomo Electric, LandMark Optoelectronics, VPEC, IntelliEPI; Coherent and Lumentum have in-house epi). The count is from general knowledge and was not verified in this session.",
+    "evidence": "MACOM's 10-K says it made a strategic investment in IQE 'to secure access to wafer capacity and critical materials' and notes suppliers may require prepayments, capacity reservation fees or take-or-pay (https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm). The filing says nothing about IQE's capacity being scarce itself. Tower's 6-K shows reciprocal supply and minimum volumes (verified)."
+   },
+   "risks": [
+    "Photonics is mixed: GaAs VCSEL and US defence funding releases drove part of the growth, so data-centre InP exposure is smaller than the 59% headline.",
+    "History of losses (FY2025 loss before tax GBP 37.0M) and Wireless still weak (down 40% in FY2025).",
+    "Share price fell about [withheld] from the [withheld] peak on 6 Oct to about [withheld] in Nov despite two guidance upgrades, signalling market doubt or liquidity effects; reasons not established.",
+    "Customer concentration: MACOM is both a shareholder, a board-seat holder and a customer; MACOM may set terms and could reduce purchases.",
+    "Larger vertically integrated players (Coherent, Lumentum, Sumitomo) and Asian epi houses may out-scale IQE; no moat evidence from pricing or share data.",
+    "Dilution: GBP 15M note, warrants, and possible new raise to fund capacity.",
+    "Data quality: price, share count, H1 figures and trading-update details come from secondary snippets; the IQE RNS pages were not opened."
+   ],
+   "falsifiers": [
+    "FY2026 results (expected spring 2027) show Photonics growth coming mainly from defence/VCSEL rather than InP data-centre products.",
+    "No disclosed multi-year volumes or pricing in the MACOM supply agreement; MACOM purchases stall near the $10.3M level over 4 months.",
+    "A further equity raise below [withheld].",
+    "Evidence that Coherent, Lumentum or Asian epi houses are supplying MACOM/Tower InP epi at scale and IQE's InP is not capacity-limited.",
+    "Adjusted EBITDA guidance not turning into positive operating profit and cash flow in FY2027."
+   ],
+   "open_questions": [
+    "InP share of Photonics revenue and the FY2026 mix (RNS pages on iqep.com and londonstockexchange.com were blocked).",
+    "Capex budget, InP reactor capacity and utilisation, and Newport/Cardiff plans.",
+    "Terms of the MACOM supply agreements (volume, price, term, exclusivity).",
+    "Exact current share price and market cap; trading-update EBITDA guidance (mid-teens GBP M reported by one source, unconfirmed).",
+    "Whether the [withheld] adjusted net cash includes the MACOM note.",
+    "Number of qualified InP epi makers from a primary source."
+   ],
+   "evidence": {
+    "verified": [
+     "MACOM invested GBP 30.0M for about 12% of IQE's shares, plus a [withheld] 5-year zero-coupon convertible note, supply agreements and two board seats, closed 28 May 2026 - https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm (2026-11-12)",
+     "MACOM states it invested in IQE 'to secure access to wafer capacity and critical materials' - same MACOM 10-K (2026-11-12)",
+     "MACOM purchased $10.3M of inventory from IQE between 28 May and 2 Oct 2026 - same MACOM 10-K Note 21 (2026-11-12)",
+     "Tower-IQE InP epiwafer agreement: Tower minimum purchase in year one, reciprocal IQE supply commitment, minimum volumes thereafter - https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm (2026-06-15)",
+     "MACOM's fair value of IQE stakes was [withheld] equity and [withheld] note at 2 Oct 2026 - MACOM 10-K"
+    ],
+    "calculated": [
+     "Photonics share of FY2025 revenue: 57.1 / 97.3 = 58.7% - inputs from https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 (2026-05-28)",
+     "Market cap [withheld] x [withheld] = [withheld] = [withheld] at [withheld] - Morningstar price and TVR share count, both unverified (2026-11-27)",
+     "EV [withheld] = [withheld] + [withheld] ([withheld]) - H1 RNS excerpt via https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-06-30 balance sheet)",
+     "MACOM share count at [withheld]: [withheld] / [withheld] = [withheld] shares (about [withheld] of [withheld]); note conversion would add [withheld] shares - derived from MACOM 10-K and discovery notes",
+     "Incremental 2030 revenue GBP 162.7M = 260 - 97.3 (base case hypothesis input)"
+    ],
+    "management_projections": [
+     "FY2026 revenue growth guided to more than 40% YoY, upgraded from more than 30% in July and more than 20% in May - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9878181 (2026-11-17, headline seen in search result, RNS body not opened)",
+     "Management cites strong order book cover for 2027 - same search result summary (2026-11-17)"
+    ],
+    "hypotheses": [
+     "FY2025 revenue GBP 97.3M (down from 118.0M), Photonics GBP 57.1M, Wireless GBP 40.1M, loss before tax GBP 37.0M, adjusted EBITDA GBP 3.2M, loss after tax GBP 31.5M - search summaries of https://www.iqep.com/media/press-releases/2026/full-year-2025-results/ and Quartr (2026-05-28)",
+     "H1 2026 revenue GBP 64.6M (+43%), Photonics GBP 38.5M, adjusted net cash [withheld], cash [withheld] - discovery notes citing https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-09)",
+     "Price [withheld] on 9 Nov; [withheld] on 27 Nov; [withheld] on 16 Nov; peak [withheld] on 6 Oct - secondary sources, https://kalkine.co.uk/news/technology/iqe-lseiqe-rides-the-ai-and-data-centre-wave-with-a-return-to-ebitda-profit and discovery notes",
+     "Analyst coverage: Deutsche Numis [withheld] target, Peel Hunt buy [withheld] (2026 revenue forecast [withheld]), Panmure Liberum hold [withheld], mean target [withheld] at [withheld] Jul 2026 - https://www.proactiveinvestors.co.uk/companies/news/1091435 and https://www.ii.co.uk/analysis-commentary/what-city-thinks-iqe-best-performing-share-2026-ii539171 (2026-07)",
+     "Number of InP epi makers and peers - general knowledge, not verified",
+     "Scenario revenue, margin and share figures for 2030 and the 10/15/22 exit P/E - reasoned hypotheses",
+     "Capex and capacity: no figure found"
+    ]
+   },
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "IQE has hard evidence of a customer paying to secure supply: MACOM's 10-K shows a GBP 45M equity and convertible investment in IQE 'to secure access to wafer capacity', and a MACOM purchase run-rate that is rising. Tower's 6-K shows a binding InP supply agreement with minimum volumes. Photonics revenue is 59% of the group and growing, and FY2026 guidance was raised twice to more than 40% growth. But the business is still loss-making, InP data-centre revenue within Photonics is undisclosed, capex and capacity are unknown, and the moat is unproven against integrated peers. The stock has fallen about [withheld] from its October peak, so the entry price is better than it was but the cause of the drop is not established.",
+    "overlooked": "Largely already connected. Brokers (Deutsche Numis, Peel Hunt, Panmure) link IQE to AI data-centre InP demand, ii.co.uk calls it the best-performing share of 2026, and a Proactive piece ties it to Nvidia. Evidence: https://www.ii.co.uk/analysis-commentary/what-city-thinks-iqe-best-performing-share-2026-ii539171 and https://www.proactiveinvestors.co.uk/companies/news/1091435. Coverage is thin (few brokers) and the post-peak drawdown suggests the narrative is not fully priced at the current level; this is hypothesis from search snippets. Research, not investment advice."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "moderate",
+   "situation": "promising, needs research",
+   "problems": [
+    "Market cap and price are not reliable. The [withheld] (27 Nov) and the claimed [withheld] drop from a [withheld] peak come from unopened secondary snippets. My one web search returned undated snippets showing [withheld] and [withheld] (after a [withheld] fall), which conflicts with [withheld]. MACOM's 10-K fair value for the IQE equity ([withheld], Level 1 marketable) implies about [withheld] at [withheld] Oct 2026 (my calculation: [withheld] / [withheld] shares = [withheld], about [withheld] at [withheld]), so the October peak is plausible. The November level is unverified. Treat the [withheld] cap and [withheld] EV as indicative only, not calculated from verified inputs.",
+    "Share count of [withheld] is unverified (TVR RNS not opened) and correctly labelled hypothesis, yet the market cap is labelled 'calculated' from it. That label should be 'hypothesis' because a calculation on unverified inputs is not verified arithmetic.",
+    "FX is inconsistent and unsourced. [withheld] is dated 30 Jun 2026 but applied to a 27 Nov valuation, and also to FY2025 income-statement items, which should use an average rate. MACOM's 10-K implies about 1.347 (40.4/30.0 and 20.2/15.0) at the May 2026 closing. No FX source is cited.",
+    "EV mixes a Nov price with a 30 Jun balance sheet. It subtracts [withheld] cash and adds the GBP 15M note at principal. MACOM carries the note at fair value of only [withheld] (10-K), about 58% of the [withheld] principal, so principal overstates the debt-like claim. It is also unclear whether adjusted net cash of [withheld] already includes the note. H1 cash and net cash are unverified (H1 RNS not opened).",
+    "Dilution logic is internally inconsistent. The 10-K says warrants are exercisable 'in lieu of conversion' under early-repayment terms. The [withheld] conversion price and the [withheld]-share dilution are therefore not verified from the filing; the [withheld] price itself comes from the same unverified secondary material. The scenario share counts are also inconsistent with it: 1,331M + [withheld] = 1,407M, yet the base case says 1.38B 'including note conversion' and the bull says 1.40B, both below that sum. Dilution is therefore understated in base and bull.",
+    "Relevant revenue is overstated as a measure of data-centre InP exposure. The 58.7% share is all of Photonics, which includes GaAs VCSEL and defence IR. The InP/data-centre share is undisclosed. The FY2025 and H1 2026 figures come from search summaries, not an opened IQE RNS, so they should stay hypothesis. They are plausible: 97.3/118.0 = -17.5% (reported as -18%), and 57.1/97.3 = 58.7% is correct arithmetic on those inputs.",
+    "Constraint is not evidenced. The MACOM 10-K sentence 'to secure access to wafer capacity and critical materials' is generic supply-chain risk-factor text: 'we have made, and may in the future make, strategic investments in suppliers, such as our investment in Investee (IQE plc), and suppliers may require prepayments, capacity reservation fees or take-or-pay commitments.' It does not say InP epi is scarce or that IQE is capacity-limited. The 4-6 qualified-makers count is general knowledge and unverified. The assessment line that this is 'hard evidence of a customer paying to secure supply' somewhat overreads the filing.",
+    "Commitments are partly overstated. The $60.6M MACOM figure is investment in IQE equity and a note, not a purchase commitment to IQE. It is MACOM's cash into the company, not a take-or-pay revenue contract. Supply-agreement volumes, price and exclusivity are undisclosed, so no binding revenue commitment is evidenced from MACOM. 'binding: true' for the investment is fine, but the entry should not be read as a revenue floor. The Tower 6-K minimums are verified but their size is unknown. The $10.3M inventory purchase (28 May to 2 Oct) is verified. MACOM is an equity-method investor with two board seats, so the customer and shareholder roles are entangled.",
+    "Scenarios are arithmetically consistent (GBP 150M x 2% = 3.0M = $4.0M; 260 x 10% = 26M = $34.5M; 400 x 15% = 60M = $79.5M; 162.7 x 15% = 24.4M = $32-33M). The assumptions are weak. The base case jumps from a FY2025 net loss of about -32% (31.5/97.3) to a 10% net margin, with no cost or capacity evidence and no capex or capacity data. Revenue growth of about 17% a year after 2026 rests on management's >40% 2026 guidance, which was seen only as a headline. No valuation (price/EPS/IRR) is produced from the exit P/Es, and the P/Es are unsourced.",
+    "Overlooked claim is weak. The evaluation itself concedes broker coverage (Deutsche Numis, Peel Hunt, Panmure), 'best-performing share of 2026' press, and a Proactive Nvidia link. A MACOM investment, a Tower deal and a roughly [withheld] move from [withheld] to the Oct peak mean the AI-optics link is already well known, at least to UK investors. The drawdown reason is not established.",
+    "Primary evidence covers the counterparties, not IQE. Nothing from an IQE RNS, annual report or IQE-owned page was opened, so IQE's own revenue mix, capacity, customers and guidance are all secondary. Qualification with the customers that matter (Lumentum, Coherent, hyperscale transceiver makers) is not shown beyond MACOM and Tower."
+   ],
+   "corrections": [
+    {
+     "field": "market.market_cap_usd.class",
+     "was": "calculated",
+     "should_be": "hypothesis (inputs unverified: price from a secondary snippet, share count from an unopened RNS; conflicting [withheld] snippets also exist)",
+     "source": "WebSearch results (Morningstar/Alliance News snippets of [withheld] and [withheld], undated); evaluation's own basis text"
+    },
+    {
+     "field": "commitments[MACOM investment].value_usd / kind",
+     "was": "verified, value_usd 60600000, labelled alongside supply commitments",
+     "should_be": "Equity $40.4M + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value [withheld] and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
+     "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm"
+    },
+    {
+     "field": "constraint.evidence",
+     "was": "MACOM invested 'to secure access to wafer capacity' (treated as evidence of constraint)",
+     "should_be": "Quote is generic risk-factor language: 'To secure access to wafer capacity and critical materials, we have made, and may in the future make, strategic investments in suppliers, such as our investment in Investee (IQE plc), and suppliers may require prepayments...'. It supports MACOM securing supply, not that InP epi is scarce. Constraint stays hypothesis.",
+     "source": "MACOM 10-K (read via product_search quotes)"
+    },
+    {
+     "field": "financing.instruments / dilution",
+     "was": "Note conversion at [withheld] adds about [withheld] shares ([withheld])",
+     "should_be": "Conversion price and share count not verified. The 10-K says warrants are exercisable in lieu of conversion under early-repayment terms. Scenario share counts (1.38B base, 1.40B bull) are below 1,331M + [withheld] = 1,407M, so are internally inconsistent with the stated dilution.",
+     "source": "MACOM 10-K Note 5; evaluation arithmetic"
+    },
+    {
+     "field": "market.fx",
+     "was": "[withheld] at 2026-06-30 applied to 27 Nov valuation and FY2025 P&L",
+     "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ($40.4M/GBP 30.0M; [withheld]/[withheld]).",
+     "source": "MACOM 10-K"
+    },
+    {
+     "field": "enterprise_value_usd.basis",
+     "was": "Note at principal [withheld] added as debt",
+     "should_be": "MACOM fair value is [withheld] (about [withheld] at [withheld], calculated), vs principal [withheld]. State whether adjusted net cash of [withheld] already nets the note. Unresolved.",
+     "source": "MACOM 10-K fair value table"
+    },
+    {
+     "field": "evidence.verified (Tower)",
+     "was": "verified",
+     "should_be": "Confirmed verified: the Tower 6-K (2026-06-15) contains a multi-year InP epiwafer supply agreement for AI data-centre optical connectivity, a first-year minimum purchase by Tower, a reciprocal IQE supply commitment, minimum volumes thereafter, and a royalty-free porous-silicon licence to IQE. No value or term is disclosed.",
+     "source": "https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm"
+    },
+    {
+     "field": "evidence.verified (MACOM inventory)",
+     "was": "verified",
+     "should_be": "Confirmed verified: MACOM purchased $10.3M of inventory from IQE after 28 May 2026 during FY ended 2 Oct 2026. These are actual purchases, not a commitment, and not annualised in the filing.",
+     "source": "MACOM 10-K"
+    }
+   ],
+   "overlooked": "Not overlooked in the UK. The evaluation's own sources show ii.co.uk calling IQE the best-performing share of 2026, a Proactive piece linking it to Nvidia, three brokers with targets of [withheld], MACOM taking a roughly [withheld] stake, and two guidance upgrades. The possibly overlooked angle is for US and global investors, where it is an AIM small cap and the InP epiwafer link to MACOM and Tower may be less followed. The InP-specific share of IQE's revenue is undisclosed, and the October drawdown is unexplained, so this is not shown to be overlooked. What the filings do show, and the evaluation underplays, is that IQE sells epi into MACOM and Tower. Tower is a silicon-photonics foundry customer, not a transceiver maker, and MACOM's $10.3M of purchases in about 18 weeks is small against IQE's roughly GBP 100M+ revenue base."
+  }
+ },
+ {
+  "input": {
+   "id": "magnetic-valley",
+   "name": "Magnetic Valley Technology (Ci Gu Ke Ji)",
+   "exchange": "SSE STAR",
+   "ticker": "688448",
+   "chains": [
+    "cooling"
+   ],
+   "node_ids": [
+    "mag-bearing-motors"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/magnetic-valley.json"
+  },
+  "evaluation": {
+   "name": "Magnetic Valley Technology (Nanjing Cigu Technology, \u78c1\u8c37\u79d1\u6280)",
+   "ticker": "688448",
+   "exchange": "SSE STAR Market",
+   "country": "China",
+   "currency": "CNY",
+   "listing_status": "Listed and trading on SSE STAR (quote pages and margin-financing data dated 2026-11-19/20 show active trading); source: search results from cfi.cn and 10jqka, not an exchange filing I opened. Hypothesis-grade.",
+   "financial_period": "FY2025 (revenue RMB 368.2m, net income to parent RMB 9.95m); 9M2026 revenue RMB 251m, net loss RMB 1.49m",
+   "what_it_makes": "Magnetic-levitation (oil-free) centrifugal blowers, air compressors and special-medium (refrigerant) compressors with in-house magnetic bearings, high-speed motors and drives; the chiller-compressor line is the data center cooling exposure. Product description comes from search snippets of the company's exchange inquiry reply (pdf.dfcfw.com) and baike; I could not open a filing. The bulk of revenue is magnetic-levitation AIR products (blowers for wastewater), not refrigerant compressors for data center chillers. No SEC filing exists (STAR-only issuer).",
+   "total_revenue_usd": 51900000,
+   "net_income_usd": 1400000,
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "period": "FY2025",
+    "class": "hypothesis",
+    "basis": "Magnetic-levitation special-medium (refrigerant) products are the data-center-relevant line. FY2025 magnetic-levitation air products were RMB 310m (~84% of RMB 368.2m, calculated); special-medium revenue fell 35.37% but its absolute size and the data center share were not found. Chiller/data center share of sales is unknown.",
+    "sources": [
+     "https://pdf.dfcfw.com/pdf/H2_AN202607091826847653_1.pdf (inquiry reply snippet, 2026-07)"
+    ]
+   },
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "note": "withheld: not from a filing (full value in private/)",
+     "class": "calculated"
+    },
+    "shares_outstanding": {
+     "value": 97518940,
+     "class": "hypothesis",
+     "date": "2026-11",
+     "source": "sina/cfi quote page snippet ([withheld]\u80a1). Consistent with [withheld] shares (cnstock, 2026-05) x [withheld] = [withheld] after the proposed [withheld]-for-10 capital-reserve bonus issue (calculated)",
+     "basis": "Bonus issue appears to have been completed; no dilution of value."
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "",
+     "source": "cash and debt not obtained (no annual report or 10-Q access; search snippets only)",
+     "basis": "Unknown stays unknown"
+    },
+    "fx": {
+     "pair": "USD/CNY",
+     "rate": 7.1,
+     "date": "assumed, unsourced"
+    }
+   },
+   "commitments": [
+    {
+     "counterparty": "Bitzer China (JV, Nanjing, magnetic-levitation centrifugal refrigerant compressors)",
+     "kind": "joint venture",
+     "class": "hypothesis",
+     "date": "2026-05",
+     "value_usd": null,
+     "term_years": null,
+     "binding": null,
+     "source": "https://wap.stockstar.com/detail/IG2026111800000077 (news). Two further Chinese searches found no announcement; unverified."
+    },
+    {
+     "counterparty": "Epic Data (JV)",
+     "kind": "joint venture",
+     "class": "hypothesis",
+     "date": "",
+     "value_usd": null,
+     "term_years": null,
+     "binding": null,
+     "source": "same Stockstar news item; unverified"
+    },
+    {
+     "counterparty": "Nanjing Airport Economic Development Zone (Jiangning) management committee",
+     "kind": "investment/construction agreement for magnetic-levitation compressor plant (total planned RMB 700m)",
+     "class": "management_projection",
+     "date": "2025-08-07",
+     "value_usd": 98600000,
+     "term_years": null,
+     "binding": null,
+     "source": "Company announcement reported in search result (2025-08-07); RMB 700m / 7.1 assumed FX. Not a customer commitment."
+    }
+   ],
+   "incremental": {
+    "class": "hypothesis",
+    "basis": "Phase 1 plant (3,000 units/yr, in use Dec 2028) is the capacity lever. At an assumed RMB 150-250k per refrigerant compressor unit, full utilisation would be RMB 450-[withheld] of revenue, mostly after 2028; ramp by 2030 maybe 50-70%. Incremental revenue vs FY2025 base of RMB 368m ~ RMB 300-500m by 2030, at 10-15% operating margin. Unit price is my assumption, not sourced.",
+    "revenue_usd_2030": 56000000,
+    "operating_profit_usd_2030": 7000000
+   },
+   "capacity_expansion": {
+    "capex_usd": 43000000,
+    "class": "management_projection",
+    "capacity_added": "3,000 compressor units/yr (phase 1)",
+    "timing": "in use by Dec 2028",
+    "funded_by": "Not found. Phase 1 RMB 305m (/7.1 = $43m); broader project RMB 700m total investment (2025-08 announcement). Funding source (IPO proceeds, own cash, debt) unverified.",
+    "source": "https://wap.stockstar.com/detail/IG2026111800000077 (news, 2026-11-18); company announcement 2025-08-07 per search result"
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "Phase 1 capex RMB 305m (total RMB 700m) vs a company with FY2025 net income RMB 10m, Q1-2026 loss RMB 4.8m and 9M2026 loss RMB 1.5m; internal cash generation cannot fund it. Cash balance unknown.",
+    "instruments": [
+     "IPO proceeds (unverified)",
+     "bank debt",
+     "possible STAR follow-on / private placement",
+     "capital-reserve bonus issue (3.5 for 10, non-dilutive in value)"
+    ],
+    "dilution_risk": "medium",
+    "basis": "Capex is about [withheld] of market cap; a STAR placement is plausible but no filing seen"
+   },
+   "scenarios": {
+    "bear": {
+     "revenue_2030_usd": 63000000,
+     "net_income_2030_usd": 1900000,
+     "net_margin_2030": 0.03,
+     "shares_2030": 97500000,
+     "class": "hypothesis",
+     "assumptions": "Revenue RMB 450m (~+7% CAGR from RMB 368m): wastewater blower weakness persists (-23% in FY2025), data center chiller business slow, plant underutilised; 3% margin. Shares flat."
+    },
+    "base": {
+     "revenue_2030_usd": 127000000,
+     "net_income_2030_usd": 15200000,
+     "net_margin_2030": 0.12,
+     "shares_2030": 100000000,
+     "class": "hypothesis",
+     "assumptions": "Revenue RMB 900m (~19% CAGR) with data-center chiller compressors reaching 40-50% of sales; margin 12% (above FY2025 2.7%, below the broker's implied ~2030 trajectory); small placement raises shares ~3%. Broker forecast NI RMB 22m/184m/398m for 2026-28 (hypothesis, Eastmoney 2026-07-31) is far above this and already looks too high given 9M2026 loss."
+    },
+    "bull": {
+     "revenue_2030_usd": 225000000,
+     "net_income_2030_usd": 40600000,
+     "net_margin_2030": 0.18,
+     "shares_2030": 105000000,
+     "class": "hypothesis",
+     "assumptions": "Revenue RMB 1.6bn: Bitzer JV and plant ramp deliver 3,000+ units/yr plus data center orders; 18% margin; ~8% dilution from financing."
+    }
+   },
+   "exit_pe": {
+    "low": 15,
+    "mid": 25,
+    "high": 35,
+    "basis": "Hypothesis: STAR industrial-equipment small caps often trade at [withheld] forward; chiller peers (Western/mainland HVAC) lower. Not sourced."
+   },
+   "constraint": {
+    "node": "mag-bearing-motors",
+    "class": "hypothesis",
+    "qualified_makers": "Many: Danfoss Turbocor, Daikin, Johnson Controls/York, Carrier, Trane (oil-free centrifugal chillers), plus Chinese players (Gree, Midea, Haier, etc.); Bitzer JV claimed. Not a single-source or sole-supplier bottleneck.",
+    "evidence": "Broker snippet says domestic share is at most 30% for high-power magnetic bearings and at most 20% for high-speed PM motors (import dependence, hypothesis). Danfoss Turbocor and Atlas Copco oil-free compressors are available (search results). No verified shortage or lead-time constraint."
+   },
+   "evidence": {
+    "verified": [],
+    "calculated": [
+     "FY2025 magnetic-levitation air products RMB 310m / total RMB 368.2m = ~84% - derived from inquiry reply snippet https://pdf.dfcfw.com/pdf/H2_AN202607091826847653_1.pdf (2026-07)",
+     "Market cap ~[withheld] = [withheld] [withheld] shares; ~[withheld] at assumed [withheld] - quote.cfi.cn quote_688448 (2026-10-15)",
+     "72,276,000 x 1.35 = [withheld] ~ [withheld] current shares, consistent with the bonus issue - cnstock (2026-05) and sina/cfi",
+     "Phase 1 capex RMB 305m / 7.1 = USD 43m - Stockstar news (2026-11-18)"
+    ],
+    "hypotheses": [
+     "FY2025 revenue RMB 368.2m (-23.05%), net income to parent RMB 9.95m (-80.68%) - from a search-engine summary of an SSE inquiry reply, not opened: https://pdf.dfcfw.com/pdf/H2_AN202607091826847653_1.pdf (2026-07)",
+     "Q1 2026 net loss RMB 4.82m - same source",
+     "9M2026 revenue RMB 251m (+5.1%), net loss RMB 1.49m - https://wap.stockstar.com/detail/IG2026111800000077 (2026-11-18)",
+     "Proposed 3.5-for-10 capital-reserve bonus issue - same inquiry reply snippet",
+     "Bitzer China and Epic Data JVs; plant RMB 305m / 3,000 units - Stockstar news, unconfirmed by filing (2026-11-18); a search for a Bitzer JV announcement returned nothing",
+     "RMB 700m magnetic-levitation compressor base with Jiangning zone - company announcement 2025-08-07 per search result",
+     "Broker initiation Buy, NI forecast RMB 22m/184m/398m for 2026-28 - https://data.eastmoney.com/report/info/AP202607311827529777.html (2026-07-31)",
+     "Margin financing balance [withheld] on 2026-11-20, [withheld] of free-float market cap (implies ~[withheld] float cap, calculated from a snippet) - https://stock.10jqka.com.cn/20261121/c682070761.shtml",
+     "China maglev centrifugal compressor market RMB 5.04bn in 2024, +31.8% (Zhiyan via Stockstar) - industry estimate"
+    ],
+    "management_projections": [
+     "Phase 1 plant of 3,000 units/yr in use by Dec 2028, RMB 305m - https://wap.stockstar.com/detail/IG2026111800000077 (2026-11-18, news report of management plan)"
+    ]
+   },
+   "risks": [
+    "Revenue fell 23% and profit 81% in FY2025; 9M2026 still loss-making; core sales are wastewater blowers, not data center",
+    "Bitzer JV and data center orders unverified",
+    "Large capex vs tiny profit base; placement/dilution risk",
+    "Many global and Chinese competitors in maglev compressors (Danfoss Turbocor, Daikin, Gree, Midea)",
+    "Valuation already [withheld] base-case 2030 NI at current cap (calculated: [withheld] / ~[withheld])",
+    "No SEC filings; all evidence is search snippets and news; FX and price assumed/stale",
+    "Broker forecast looks aggressive relative to reported trend"
+   ],
+   "falsifiers": [
+    "Exchange announcement of a binding Bitzer JV or data center supply contract with value",
+    "Data center / chiller product revenue disclosed above ~30% of sales",
+    "Revenue growth returning above 20% with positive net income in FY2026 annual report",
+    "Plant phase 1 financed without large dilution, on schedule for Dec 2028"
+   ],
+   "open_questions": [
+    "Cash, debt and funding of the RMB 305m plant (need FY2025 annual report/Q3 2026 report)",
+    "Data center share of refrigerant compressor sales",
+    "Binding status and date of the Bitzer China and Epic Data JVs",
+    "Current December 2026 share price and a sourced USD/CNY rate",
+    "Segment revenue for special-medium products in absolute terms"
+   ],
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "Real maglev compressor maker with in-house bearings, motors and drives, but today a small, shrinking, barely profitable business whose revenue is mostly wastewater blowers; data center link, Bitzer JV and customer commitments are unverified; no real bottleneck (many qualified makers). Market cap of about [withheld] (~[withheld], rough) already prices a large recovery. Needs primary-source filings (annual report, JV announcement) before being a candidate.",
+    "overlooked": "Largely not overlooked: a broker initiated with Buy in July 2026 citing data center maglev chillers, the stock carries margin financing of [withheld] (Nov 2026), and the AI cooling narrative is explicit in coverage (Eastmoney report, Stockstar). Share price run-up not quantified (no price history found)."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "weak",
+   "situation": "cheap but no moat",
+   "problems": [
+    "Core evidence is secondary: no primary filing (annual report, inquiry reply, JV announcement) was opened. FY2025 revenue/profit, 9M2026 loss, plant capex and JVs all rest on search snippets and news, so nothing is verified.",
+    "Product exposure is not established: about 84% of FY2025 revenue is maglev air blowers (wastewater), and special-medium (refrigerant) revenue fell 35%. Data-center share is unknown and likely very small today, so the company is not making the constrained product at a scale that matters to earnings.",
+    "The constraint is not real: the evaluation itself finds many qualified makers (Danfoss Turbocor, Daikin, JCI, Carrier, Trane, Gree, Midea) and no verified shortage, lead time or pricing power. Qualification with hyperscalers or chiller OEMs is not shown.",
+    "Market cap is stale and uses an unsourced FX rate. The price is from 2026-10-15 and USD/[withheld] is assumed. The share count is a snippet. The [withheld] / [withheld] figure should stay hypothesis or rough-calculated, not 'calculated'. EV is null, with no cash or debt.",
+    "Commitments are weak. The Bitzer JV and Epic Data (\u6613\u666e\u96c6) JV appear only in a broker report and news; the broker report (Eastmoney AP202607311827529777) states them, but no announcement was found, so binding status, equity share and value are unknown. The RMB 700m / 305m plant is a government investment agreement and company capex plan, not a customer order. It should not be read as demand.",
+    "The incremental revenue case rests on an assumed unit price of RMB 150-250k per compressor, which is unsourced. The scenario table is also internally inconsistent. Base: RMB 900m x 12% = [withheld], but USD 15.2m x 7.1 = [withheld], which does match. Bear: USD 63m x 3% = USD 1.9m, which matches. Bull: USD 225m x 18% = USD 40.5m, which matches. The 'incremental' block (USD 56m revenue, USD 7m operating profit by 2030) conflicts with the base case (RMB 900m, about +RMB 530m over FY2025), and the base case's 40-50% data-center mix has no evidence behind it.",
+    "Dilution is underweighted. Capex of RMB 305m (RMB 700m total) against FY2025 net income of RMB 10m and 9M2026 losses implies external financing. Treating about 3% (base) to 8% (bull) dilution as medium risk is arbitrary. Cash and IPO proceeds are unchecked.",
+    "Exit P/E multiples of [withheld] are unsourced, and no explicit return or implied-price calculation is shown.",
+    "Not overlooked: a broker Buy initiation (2026-07), AI data-center cooling narrative coverage, margin financing of [withheld] and the AHRI certification news all show the story is already in the trade. The company is loss-making yet carries a [withheld]+ valuation."
+   ],
+   "corrections": [
+    {
+     "field": "commitments[Bitzer JV, Epic Data JV]",
+     "was": "unverified, no announcement found",
+     "should_be": "Mention is corroborated by a broker report and a news article, but still no exchange announcement. Keep as hypothesis. The Epic Data JV (\u6613\u666e\u96c6, modular prefab data centers) is Nanjing Magpro (\u5357\u4eac\u78c1\u666e\u79d1\u6280), air-cooled maglev chillers for water-scarce AI data centers, which received US AHRI certification (10jqka 2026-10-21). That is a data-center link but not a binding order.",
+     "source": "https://data.eastmoney.com/report/info/AP202607311827529777.html; https://stock.10jqka.com.cn/20261021/c680925919.shtml"
+    },
+    {
+     "field": "capacity_expansion.funded_by / timing",
+     "was": "Phase 1 RMB 305m, sourced to the Stockstar news item",
+     "should_be": "Phase 1 investment of RMB 305m was stated by the company at its Q3 2026 results briefing (per search summary). Still hypothesis until the announcement is read; funding source remains unknown.",
+     "source": "https://wap.stockstar.com/detail/IG2026111800000077"
+    },
+    {
+     "field": "market.market_cap_usd.class",
+     "was": "calculated",
+     "should_be": "hypothesis (rough). The price is from a snippet 7 weeks old, the share count is a snippet and FX is assumed. Re-price with a December close and a sourced USD/CNY rate (for example the PBoC central parity rate), or leave null.",
+     "source": "quote.cfi.cn (snippet); no FX source"
+    },
+    {
+     "field": "overlooked",
+     "was": "Largely not overlooked",
+     "should_be": "Agree. Add that the Epic Data JV and AHRI certification are already in the public narrative (10jqka 2026-10-21).",
+     "source": "https://stock.10jqka.com.cn/20261021/c680925919.shtml"
+    }
+   ],
+   "overlooked": "The analyst's own caveats are already in place. Worth flagging: (1) the Epic Data JV (Nanjing Magpro) is the more concrete data-center link than Bitzer, because air-cooled maglev chillers for water-scarce AI data centers have AHRI certification, but the JV's equity share, revenue and customers are unknown. (2) The 9M2026 revenue growth of +5.1% with a small loss suggests no data-center inflection yet. (3) Download the FY2025 annual report and the SSE inquiry reply from sse.com.cn (not reachable here) to confirm segment revenue, cash and IPO proceeds before considering it further."
+  }
+ },
+ {
+  "input": {
+   "id": "nippon-chemical-industrial",
+   "name": "Nippon Chemical Industrial",
+   "exchange": "TSE",
+   "ticker": "4092",
+   "chains": [
+    "optical"
+   ],
+   "node_ids": [
+    "high-purity-red-phosphorus-arsenic",
+    "mocvd-precursors"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/nippon-chemical-industrial.json"
+  },
+  "evaluation": {
+   "name": "Nippon Chemical Industrial Co., Ltd.",
+   "ticker": "4092",
+   "exchange": "TSE (Prime)",
+   "country": "Japan",
+   "currency": "JPY",
+   "financial_period": "FY ended 2026-03 (consolidated, Japanese GAAP)",
+   "listing_status": "Listed and trading, TSE Prime (Matsui page lists 4092 as TSE Prime; TSE kessan tanshin dated 2026-05-13 found by search, not opened)",
+   "what_it_makes": "6N high-purity red phosphorus at Fukushima plants, used as dopant material and as feed for InP compound semiconductors for optical devices. It is a raw-material feed, not phosphine or an epitaxy precursor. Source: trade press on the 2026-08-10 announcement (hypothesis); company TDnet release not opened.",
+   "total_revenue_usd": null,
+   "net_income_usd": null,
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "basis": "Only aggregator snippets ([withheld], Aug-Sep 2026, mutually inconsistent). No primary share price; no FX source, so USD not computed. [withheld] is a rough hypothesis.",
+     "date": "2026-09-15",
+     "source": "https://scouter.monex.co.jp/report/zaimu/4092"
+    },
+    "shares_outstanding": {
+     "value": 8700000,
+     "class": "calculated",
+     "basis": "Net income [withheld] / EPS [withheld] = [withheld] weighted shares; equity [withheld] / BPS [withheld] = [withheld]. Approximate; exact count and treasury shares not verified.",
+     "date": "2026-03-31",
+     "source": "TSE kessan tanshin 2026-05-13 https://www2.jpx.co.jp/disc/40920/081220260513529107_tse-acedjpsm-40920-20260513340920-ixbrl.htm (via search summary)"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "basis": "Cash and debt not obtained (only total assets [withheld], net assets [withheld], equity ratio [withheld], from search summary of the tanshin). EV not computable.",
+     "date": "",
+     "source": ""
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "JPY/USD",
+     "rate": null,
+     "date": ""
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "class": "hypothesis",
+    "period": "FY2026-03",
+    "basis": "Red phosphorus sales are not disclosed in anything I could read. The company is a diversified inorganic chemicals group (phosphorus compounds, chromium, MLCC materials, etc.). Share unknown.",
+    "sources": [
+     "https://www2.jpx.co.jp/disc/40920/081220260513529107_tse-acedjpsm-40920-20260513340920-ixbrl.htm"
+    ]
+   },
+   "commitments": [],
+   "capacity_expansion": {
+    "class": "hypothesis",
+    "capacity_added": "About +60% high-purity red phosphorus at Fukushima No.2; base tonnage unknown",
+    "timing": "Announced 2026-08-10; completion and start in FY2027",
+    "capex_usd": null,
+    "funded_by": "Unknown; capex amount not in any article found. Balance sheet equity ratio 64.1% suggests internal funding is plausible (hypothesis).",
+    "source": "https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html; https://www.logi-today.com/987568"
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "Not quantified. An earlier unrelated phosphorus expansion (2021, quantum-dot material) was ~JPY 0.8bn, so this one is probably modest versus [withheld] equity.",
+    "basis": "Equity ratio 64.1% from tanshin summary; no convertibles, warrants or rights issue found.",
+    "instruments": [],
+    "dilution_risk": "low"
+   },
+   "incremental": {
+    "class": "hypothesis",
+    "basis": "No product revenue base and no price or volume data, so no defensible estimate. Red phosphorus is likely a small fraction of JPY 40bn sales. Even doubling a niche line plausibly adds low single-digit JPY bn revenue; this is inference only.",
+    "revenue_usd_2030": null,
+    "operating_profit_usd_2030": null
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Red phosphorus stays a small line; expansion fills slowly; chemicals margins stay compressed (FY2026 operating profit fell 27.7%). Net income roughly flat at ~JPY 2.5-3bn. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.06,
+     "shares_2030": 8700000
+    },
+    "base": {
+     "assumptions": "Revenue ~JPY 45-[withheld] (hypothesis: growth from MLCC and InP materials). Net margin ~7-8%, about JPY 3.5bn. Company FY2027-03 ordinary profit guidance [withheld] ([withheld]) is management_projection from the Monex summary. Revenue USD left null because no FX source.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.075,
+     "shares_2030": 8700000
+    },
+    "bull": {
+     "assumptions": "InP optical demand lifts red phosphorus pricing and volume; revenue ~JPY 52bn, net margin ~10%, about JPY 5bn. Hypothesis.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.1,
+     "shares_2030": 8700000
+    }
+   },
+   "exit_pe": {
+    "low": 8,
+    "mid": 11,
+    "high": 15,
+    "basis": "Hypothesis: typical Japanese small-cap specialty chemicals multiples; the stock trades near [withheld] book and [withheld] FY2026 EPS using [withheld] / [withheld] (calculated from unverified aggregator market cap).",
+    "mid_note": null
+   },
+   "constraint": {
+    "node": "high-purity-red-phosphorus-arsenic / mocvd-precursors",
+    "class": "hypothesis",
+    "qualified_makers": "Press claims Nippon Chemical and Rasa Industries split the world market (2-3 names, plus possibly Chinese makers); unverified",
+    "evidence": "Duopoly claim from Japanese trade press (not opened); Chinese brokerage snippet calling high-purity red phosphorus a bottleneck (Jul 2026, snippet). The 60% expansion itself is a sign the company sees tight InP feed demand. Not verified by primary source."
+   },
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "A real, small, plausible chokepoint supplier (6N red phosphorus for InP) with a 60% expansion announced 2026-08-10. But the red phosphorus revenue share, capex, margins, customers and qualified-maker count are all unknown, there are no confirmed commitments, and consolidated profit was falling in FY2026. Need the TDnet release and segment data before any conclusion.",
+    "overlooked": "Partly. Trade press (EE Times Japan, Monoist, NewsSwitch) explicitly ties the expansion to AI/InP optical demand, and a Chinese brokerage mentions the bottleneck, but I found no sign of sell-side AI-themed coverage or a share price run-up; market cap fell from [withheld] (early Aug) to [withheld] (Sep) per inconsistent aggregators, so no evidence of a re-rating. Not checked: price chart, analyst coverage."
+   },
+   "evidence": {
+    "verified": [],
+    "calculated": [
+     "Weighted shares [withheld] = [withheld] net income / JPY 331.39 EPS - TSE tanshin summary https://www2.jpx.co.jp/disc/40920/081220260513529107_tse-acedjpsm-40920-20260513340920-ixbrl.htm (2026-05-13)",
+     "Implied P/E [withheld] = ~[withheld] market cap (aggregator) / [withheld] - https://scouter.monex.co.jp/report/zaimu/4092 (2026-09)"
+    ],
+    "management_projections": [
+     "FY2027-03 ordinary profit forecast [withheld] ([withheld]) - Monex news summary https://scouter.monex.co.jp/news/detail/4092_20260513_act_20260513_160054_2 (2026-05-13)",
+     "High-purity red phosphorus capacity +~60% at Fukushima No.2, completion in FY2027 - https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html (2026-08-10, trade press reporting company announcement)"
+    ],
+    "hypotheses": [
+     "FY2026-03 sales JPY 40.18bn (+3.4%), operating profit JPY 2.415bn (-27.7%), ordinary profit JPY 2.375bn (-25.8%), net income [withheld] (+13.1%), EPS JPY 331.39, equity ratio 64.1%, total assets [withheld] - web search summary of the TSE tanshin, document not opened - https://www2.jpx.co.jp/disc/40920/081220260513529107_tse-acedjpsm-40920-20260513340920-ixbrl.htm (2026-05-13); likely accurate but not read directly",
+     "Market cap [withheld] - aggregator snippets - https://scouter.monex.co.jp/report/zaimu/4092 (2026-08/09)",
+     "Duopoly with Rasa Industries - trade press - https://newswitch.jp/p/30464 (2026-08)",
+     "Chinese brokerage calls high-purity red phosphorus a bottleneck - snippet via discovery agent (2026-07)",
+     "No SEC filings: engine product_search found 0 hits (Japanese domestic issuer, not an SEC filer); no US customer names it"
+    ]
+   },
+   "risks": [
+    "Red phosphorus may be a tiny share of sales, so the AI exposure may not move earnings",
+    "Capex, margin and pricing unknown",
+    "Operating profit fell 27.7% in FY2026; MLCC and other chemical lines drive results",
+    "Duopoly/qualification claims unverified; Chinese makers may compete",
+    "No customer commitments found; demand may be spot",
+    "Thin liquidity for a ~[withheld] small cap"
+   ],
+   "falsifiers": [
+    "TDnet release shows red phosphorus under ~5% of sales",
+    "Capex immaterial and capacity increase on a tiny base",
+    "Multiple qualified non-Chinese makers beyond Rasa",
+    "Margins on the line below group average"
+   ],
+   "open_questions": [
+    "Fetch the 2026-08-10 TDnet release: capex, tonnes, start date",
+    "Segment/product sales split and margins from the tanshin and securities report",
+    "Cash and debt for EV; exact shares outstanding and a dated share price; FX rate",
+    "Customer names (InP substrate makers such as Sumitomo Electric, JX, AXT) and any long-term agreements",
+    "Rasa Industries status and other 6N red phosphorus makers",
+    "Analyst coverage and share price trend since August"
+   ]
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "weak",
+   "situation": "promising, needs research",
+   "problems": [
+    "Core product facts are secondary: nothing verified from a primary source. The company TDnet release and the tanshin were never opened. Every financial figure (sales 40.18bn, OP 2.415bn, NI [withheld], EPS 331.39) is only a search summary and is labelled hypothesis, which is correct, but it means the whole evaluation has no verified base.",
+    "Relevant revenue share is unknown (null). Without it the thesis (does InP red phosphorus move earnings?) cannot be tested. Group is diversified inorganic chemicals. Not shown to matter to earnings.",
+    "Capex, tonnage and base capacity unknown. The +60% figure is on an unknown base. The 2021 expansion was reportedly about JPY 3bn for 2x capacity (search result), not the JPY 0.8bn the evaluation cites for a quantum-dot line, so the 'probably modest' capex inference rests on a wrong or mismatched anchor. Press says no capex amount found in my search either.",
+    "Constraint is plausible, not shown. Duopoly with Rasa Industries is trade press only; no qualification, customer, lead-time or pricing evidence. No customer commitments. Chinese red phosphorus makers not ruled out.",
+    "Market cap is stale and wrong. Evaluation uses [withheld] (Aug-Sep). Search of aggregator pages (kabutan, Google Finance; hypothesis, not opened) shows [withheld] on 2026-11-20, market cap about [withheld]; [withheld] / [withheld] around 2026-11-13; [withheld] / [withheld] on 2026-09-25; [withheld] / [withheld] on 2026-04-28. The [withheld] P/E claim is therefore out of date: at ~[withheld] it is about [withheld] FY2026 net income ([withheld]/2.894), and the stock is about [withheld] book (equity [withheld]).",
+    "Shares: evaluation says ~8.7m (calculated from weighted EPS). Kabutan snippet states [withheld] issued shares (aggregator, hypothesis), consistent with 3,[withheld] [withheld] = [withheld]. Weighted average is not period-end count; treasury shares unchecked. No FX rate given, so no USD figures at all (EV, cash, debt, revenue all null); the evaluation is not usable in USD terms.",
+    "Net income [withheld] exceeds ordinary profit JPY 2,375m (+13.1% NI vs -25.8% ordinary profit), implying large extraordinary gains or tax effects. The evaluation uses NI for P/E and scenario margins without examining this; earnings quality is unexamined and the [withheld]/[withheld] multiple is flattered by non-operating items.",
+    "Scenarios are not internally consistent and are almost entirely assumption. Base revenue JPY 45-[withheld] x 7.5% net margin = 3.4-3.6bn (ok arithmetically), but bull 52bn x 10% = 5.2bn and bear is only 'roughly flat' with 6% margin on an unstated revenue; all USD fields null. Net margin of 7.5-10% exceeds FY2026 net margin (2.894/40.18 = 7.2% only because of the non-operating boost; operating margin 6.0%). Nothing links the red phosphorus expansion to the scenario uplift. Base case assumes growth the evidence does not support. Dilution is stated 'low' with no evidence beyond equity ratio.",
+    "Overlooked claim is unsupported and probably wrong. The stock moved from [withheld] (Apr) to [withheld] (Sep 25), [withheld], then fell to [withheld] (Nov 20, [withheld] in one day), roughly [withheld] from peak. That is a volatile AI/InP-themed small-cap move, with trade press and Chinese broker coverage tying it to AI optics; the evaluation's 'no sign of a run-up' and 'market cap fell from early Aug' missed this. The current post-spike drawdown may mean the theme is partly priced out rather than uncovered. Not checked: analyst coverage (kabuyoho has an analyst page).",
+    "Sources are cited for URLs the analyst did not open (Monoist, Logi-Today, NewsSwitch, Monex). Management projection label for the +60% expansion is relayed through trade press, so should be hypothesis until the company release is read."
+   ],
+   "corrections": [
+    {
+     "field": "market.market_cap_usd / market cap JPY",
+     "was": "[withheld] (Aug-Sep 2026)",
+     "should_be": "About [withheld] at [withheld] on 2026-11-20 (aggregator snippet, class hypothesis; calculated cross-check 3,[withheld] [withheld] = [withheld]). USD needs an FX source and date; none given.",
+     "source": "Search results: kabutan.jp/stock/?code=[withheld], kabuyoho.jp (snippets, not opened)"
+    },
+    {
+     "field": "shares_outstanding",
+     "was": "8,700,000 (weighted, calculated)",
+     "should_be": "[withheld] issued shares per Kabutan snippet (hypothesis); verify against securities report and treasury shares",
+     "source": "https://kabutan.jp/stock/?code=4092"
+    },
+    {
+     "field": "exit_pe.basis / implied P/E",
+     "was": "[withheld] on [withheld]; [withheld] book",
+     "should_be": "About [withheld] FY2026 net income and about [withheld] book at [withheld] (calculated from unverified market cap); about [withheld] at the 2026-11-13 [withheld] level. P/E rests on net income inflated relative to ordinary profit.",
+     "source": "Calculation from [withheld]/2.894 and [withheld]/50.3"
+    },
+    {
+     "field": "financing.basis (2021 expansion capex)",
+     "was": "2021 quantum-dot phosphorus expansion about JPY 0.8bn",
+     "should_be": "A 2021 high-purity red phosphorus building at Fukushima No.2 was reported at about JPY 3bn for 2x capacity (search summary, unverified); the 0.8bn anchor is unsupported. Capex for 2026 still unknown.",
+     "source": "WebSearch result summary, 2026-12-04"
+    },
+    {
+     "field": "assessment.overlooked",
+     "was": "Partly; no re-rating, no run-up",
+     "should_be": "Stock ran about [withheld] from [withheld] (2026-04-28) to [withheld] (2026-09-25), then fell to [withheld] (2026-11-20). Theme already traded; drawdown not a clean 'unnoticed' signal.",
+     "source": "Search snippets from Google Finance and Kabutan, hypothesis"
+    },
+    {
+     "field": "evidence class of FY2026 financials",
+     "was": "hypothesis (search summary)",
+     "should_be": "Keep hypothesis until the tanshin is opened. Flag that NI ([withheld]) exceeds ordinary profit (2.375bn); investigate extraordinary items.",
+     "source": "Evaluation's own figures"
+    }
+   ],
+   "overlooked": "The evaluation missed several things. (1) The sharp price path since April ([withheld] to [withheld] to [withheld]) shows the market already trades this as an InP/AI optics theme, and the [withheld] one-day drop on 2026-11-20 is a fresh data point to explain. (2) JX Metals is investing about JPY 20bn more in InP substrates (Feb 2026), which confirms InP demand is real and gives the customer side to check (substrate makers are the likely buyers of 6N red phosphorus), but nothing shows Nippon Chemical is qualified at JX, Sumitomo Electric or AXT. (3) The 2021 capacity doubling for about JPY 3bn suggests this expansion may be small in absolute JPY, so even +60% may be immaterial against JPY 40bn sales. (4) NI above ordinary profit. (5) Web budget used was 2 of 3; the TDnet release and the securities report (segment sales, capex) remain the decisive unread documents. No SEC filings exist for this domestic issuer, so no SEC-based verification is possible; US customer filings naming the company were not found."
+  }
+ },
+ {
+  "input": {
+   "id": "rasa-industries",
+   "name": "Rasa Industries",
+   "exchange": "TSE",
+   "ticker": "4022",
+   "chains": [
+    "optical"
+   ],
+   "node_ids": [
+    "high-purity-red-phosphorus-arsenic"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/nippon-chemical-industrial.json"
+  },
+  "evaluation": {
+   "name": "Rasa Industries, Ltd.",
+   "ticker": "4022",
+   "exchange": "TSE (Prime)",
+   "country": "Japan",
+   "currency": "JPY",
+   "parent": "none",
+   "listing_status": "listed and trading (TSE Prime; quotes dated 2026-11-18 in search snippets from Monex/Kabutan/Matsui; no SEC filings, so not verified from a primary source)",
+   "financial_period": "FY ended 2026-03 (consolidated, JGAAP); H1 FY3/2027 interim released 2026-11-11",
+   "what_it_makes": "Rasa's electronic materials segment makes high-purity inorganic materials for compound semiconductors (press describes the InP feedstock red phosphorus as split worldwide between Nippon Chemical Industrial and Rasa; Rasa also known for high-purity arsenic, which the 'high-purity-red-phosphorus-arsenic' node assumes). The company's own 2026-11-04 forecast revision attributes higher sales of high-purity inorganic materials for compound semiconductors to AI-datacenter optical-transceiver demand (search summary of the TDnet release, not opened). The core group business is phosphoric acid chemicals (about 84% of sales). A Taiwan subsidiary started a high-purity phosphoric acid expansion in April 2026 (semiconductor wet-process, not optical). I could not open the company's own product pages; exact red phosphorus and arsenic grades and volumes are unconfirmed.",
+   "total_revenue_usd": null,
+   "net_income_usd": null,
+   "market": {
+    "shares_outstanding": {
+     "value": 39700000,
+     "basis": "Derived: market cap [withheld] / price [withheld] = about [withheld] shares; cross-check [withheld] net income / EPS [withheld] = [withheld]. Treasury shares and any stock split not checked.",
+     "class": "hypothesis",
+     "date": "2026-11-18",
+     "source": "https://scouter.monex.co.jp/report/chart/4022 (search snippet)"
+    },
+    "market_cap_usd": {
+     "value": null,
+     "basis": "[withheld] at 2026-11-18 (price [withheld]) per aggregator snippet; earlier [withheld] at 2026-08-10 (price [withheld]), [withheld] at 2026-09-30, [withheld] at 2026-11-13 ([withheld]). Aggregator figures, snippets only. USD not computed: no sourced FX rate available.",
+     "class": "hypothesis",
+     "date": "2026-11-18",
+     "source": "https://scouter.monex.co.jp/report/zaimu/4022"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "basis": "Cash and debt not obtained (equity ratio [withheld] per tanshin snippet suggests low leverage; net debt unknown). The announced [withheld] Taiwan phosphoric acid plant is large against a [withheld] market cap.",
+     "class": "hypothesis",
+     "date": "2026-11-18",
+     "source": "https://www2.jpx.co.jp/disc/40220/081220260427512361_tse-acedjpsm-40220-20260514340220-ixbrl.htm"
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "JPY/USD",
+     "rate": null,
+     "date": "not obtained"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": null,
+    "period": "FY3/2026",
+    "class": "hypothesis",
+    "basis": "Electronic materials is a small segment beside chemicals (about 84% of sales, mostly phosphoric acid), civil/construction machinery and other. Segment sales and the red phosphorus/arsenic share were not found; segment note not opened. If chemicals is 84%, the other three segments together are about 16% (about JPY 7bn), so the optical-relevant line is below that.",
+    "sources": [
+     "https://www.crex-data.com/company/4022",
+     "https://www.logi-today.com/1005822"
+    ]
+   },
+   "commitments": [],
+   "capacity_expansion": {
+    "class": "hypothesis",
+    "capacity_added": "Optical/InP materials: no Rasa expansion found. Separate: Taiwan subsidiary high-purity phosphoric acid (semiconductor wet chemicals) new plant, completion FY2028; an earlier phosphoric acid expansion started up April 2026 ahead of plan.",
+    "capex_usd": null,
+    "timing": "Taiwan plant [withheld] total, completion FY2028 (trade press snippet)",
+    "funded_by": "unknown; not checked (likely cash and bank debt; equity ratio 63.7%)",
+    "source": "https://www.logi-today.com/1005822"
+   },
+   "incremental": {
+    "class": "hypothesis",
+    "basis": "Cannot size: no segment revenue, margins, capacity or price data for red phosphorus/arsenic. Only evidence is the guidance: H1 FY3/2027 ordinary profit raised from JPY 2.9bn to 3.6bn (+JPY 0.7bn), attributed to compound-semiconductor high-purity materials and the Taiwan acid ramp-up. That is the observable run-rate uplift.",
+    "revenue_usd_2030": null,
+    "operating_profit_usd_2030": null
+   },
+   "financing": {
+    "class": "hypothesis",
+    "needs": "[withheld] Taiwan plant over about 2 years is roughly [withheld] of the equity-market cap and well above one year's net income ([withheld]); likely funded by cash, loans and operating cash flow.",
+    "instruments": [],
+    "dilution_risk": "unknown",
+    "basis": "No convertibles, warrants or rights issue found, but I did not read the filings. Debt level unknown."
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Optical uplift is temporary or competitors (Nippon Chemical, Chinese makers) take share; group stays near management's FY3/2027 plan (revenue JPY 54bn, net income JPY 4.3bn), margin about 8%, shares about [withheld]. Hypothesis. USD not computed (no FX).",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.08,
+     "shares_2030": 39700000
+    },
+    "base": {
+     "assumptions": "Base revenue for 2030 not set: no segment data or management 2030 target, and only a one-year guidance. Left null rather than guessed.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": null,
+     "shares_2030": null
+    },
+    "bull": {
+     "assumptions": "Electronic materials scales with InP demand, lifting group net margin toward 12%; shares about [withheld]. Hypothesis only.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_income_2030_usd": null,
+     "net_margin_2030": 0.12,
+     "shares_2030": 39700000
+    }
+   },
+   "exit_pe": {
+    "low": 8,
+    "mid": 12,
+    "high": 18,
+    "basis": "Hypothesis: Japanese small-cap chemicals typically [withheld]; materials with AI exposure can re-rate toward [withheld]. Current trailing P/E is about [withheld] ([withheld] / [withheld]), calculated from snippet figures.",
+    "}": null
+   },
+   "constraint": {
+    "class": "hypothesis",
+    "node": "high-purity-red-phosphorus-arsenic",
+    "qualified_makers": "Two named (Nippon Chemical Industrial and Rasa Industries) per Japanese trade press, plus Chinese makers not assessed; so a duopoly outside China.",
+    "evidence": "Trade press (Logistics Today, Newswitch, EE Times Japan, Aug 2026) says the InP raw material high-purity red phosphorus is split worldwide between Nippon Chemical and Rasa. Rasa has no announced expansion, while Nippon Chemical is adding about 60%, so Rasa may be capacity-limited or not expanding. Not verified from a primary source."
+   },
+   "evidence": {
+    "verified": [],
+    "calculated": [
+     "Trailing P/E about [withheld] = market cap [withheld] / FY3/2026 net income [withheld] - Monex and tanshin snippets (2026-11-18, 2026-05)",
+     "Share count about [withheld] = [withheld] / JPY 1,271 - https://scouter.monex.co.jp/report/chart/4022 (2026-11-18)",
+     "Market cap fell about [withheld] from [withheld] (2026-08-10) to [withheld] (2026-11-18) - Monex snippets (2026-11)"
+    ],
+    "management_projections": [
+     "FY3/2027 guidance: revenue JPY 54.0bn, operating profit JPY 6.2bn, net income JPY 4.3bn - https://www2.jpx.co.jp/disc/40220/081220260427512361_tse-acedjpsm-40220-20260514340220-ixbrl.htm (2026-05, snippet)",
+     "H1 FY3/2027 ordinary profit forecast raised from JPY 2.9bn to JPY 3.6bn on compound-semiconductor high-purity materials demand (AI optical transceivers) - TDnet 2026-11-04 via search summary"
+    ],
+    "hypotheses": [
+     "FY3/2026 consolidated: revenue JPY 47.727bn (+5.1%), operating profit JPY 6.012bn, net income [withheld], equity ratio 63.7% - tanshin snippet https://www2.jpx.co.jp/disc/40220/081220260427512361_tse-acedjpsm-40220-20260514340220-ixbrl.htm (2026-05); a second source gives FY2025 sales JPY 45.4bn (+6.2%), possible fiscal-label mismatch",
+     "Segments: chemicals about 84% of sales; electronic materials is a separate small segment - https://www.crex-data.com/company/4022",
+     "Red phosphorus duopoly Nippon Chemical / Rasa - https://newswitch.jp/p/30464 and https://www.logi-today.com/1005822 (2026-08)",
+     "Taiwan subsidiary high-purity phosphoric acid plant [withheld], completion FY2028 - https://www.logi-today.com/1005822",
+     "Share price [withheld] (52-week high 2026-06-04) to [withheld] (2026-11-18); fell [withheld] on 2026-11-05 and [withheld] on 2026-11-06 after raised guidance; attributed by press to semiconductor stock weakness and lower margin (Q3 operating margin [withheld] vs [withheld]) - https://finance.yahoo.co.jp/quote/4022.T/ai-topics, https://s.kabutan.jp/news/k202611110127/",
+     "Nomura holding fell below 5% (4.86%) - https://finance.matsui.co.jp/news/629363/index",
+     "No SEC filings: product_search returned 0 hits; no customer named in any SEC filing; no supply agreements found"
+    ]
+   },
+   "risks": [
+    "Optical segment too small to move group earnings; chemicals phosphoric acid dominates",
+    "Nippon Chemical's +60% expansion could erode Rasa's share and pricing",
+    "Large Taiwan capex ([withheld]) strains cash flow",
+    "Margin compression (Q3 op margin 11.0% vs 12.6%)",
+    "Stock is volatile and the market has already de-rated it about [withheld] from its June high",
+    "Data from aggregator snippets, no primary document opened; fiscal-year labels inconsistent"
+   ],
+   "falsifiers": [
+    "Segment note shows electronic materials below about 10% of sales with flat margins",
+    "Rasa has no capacity expansion for red phosphorus/arsenic and is losing share",
+    "Chinese makers qualified at InP wafer makers in volume",
+    "InP wafer demand slows (optical transceiver orders cut)"
+   ],
+   "open_questions": [
+    "Open the 2026-11-04 TDnet revision and the securities report (filed 2026-06-22) for electronic materials segment sales and operating profit",
+    "What Rasa actually makes (red phosphorus grade, 7N arsenic) and capacity",
+    "Customers (InP wafer makers such as Sumitomo Electric, JX) and any long-term agreements",
+    "Net debt and financing of the Taiwan plant",
+    "Exact shares outstanding, treasury shares, and any 2026 stock split",
+    "Current price on 2026-12-04 and FX rate",
+    "Analyst coverage"
+   ],
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "Rasa is a listed Japanese phosphoric-acid chemicals group with a small electronic materials segment that sits at the second of two named non-Chinese suppliers of InP feedstock. Management already links an upgraded H1 forecast to AI optical transceiver demand, so the link is stated by the company, but the dollar value of the optical line is unknown and no customer commitments or Rasa-specific expansion were found. Stock has fallen about [withheld] from its June peak despite raised guidance, trailing P/E about [withheld]. Needs the segment note and customer data before it can be a candidate.",
+    "overlooked": "Partly connected. Company guidance and trade press name the AI optical link, and the stock ran to [withheld] in June 2026 before falling to about [withheld] in November, suggesting the market had priced the theme and then sold it with semiconductor stocks. No analyst coverage found (not checked). Evidence: Kabutan and Yahoo Finance snippets, 2026-11."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "problems": [
+    "Every core fact is secondary. The verified list is empty. Market cap, price, share count, FY3/2026 results and the TDnet revision all come from aggregator snippets or search summaries. No primary document was opened. The EDINET securities report exists but was not read.",
+    "Relevant revenue is not 'unknown but small'. A search of aggregator data (kabuyoho, hypothesis) gives FY3/2026 electronic materials sales of about [withheld], [withheld] of the [withheld] group total, with chemicals at [withheld]. The optical-relevant slice is only part of that 5%, since the segment also covers gallium, indium and boron oxide. This is too small to matter to earnings unless it is growing sharply. The analyst's 'about JPY 7bn' for the other three segments is the wrong frame.",
+    "The H1 ordinary profit uplift of JPY 0.7bn (2.9bn to 3.6bn) is attributed to InP optical materials plus the Taiwan acid ramp-up. Against a segment with about [withheld] of annual sales, an optical-only uplift of that size would be implausible. It is likely mostly phosphoric acid or Taiwan, so the optical link is overstated. The TDnet release was never opened.",
+    "The constraint is only plausible. The duopoly claim (Nippon Chemical Industrial and Rasa) rests on trade press. Nikkan Gendai (paywalled, partial) frames Rasa's red phosphorus as serving power semiconductors and EVs at full utilisation, not specifically InP optics. Arsenic is assumed. The product search did not find arsenic or InP in connection with Rasa. No customer qualification, lead time, price or shortage data was found. No SEC filing names Rasa as a supplier.",
+    "Market data is stale and unconverted. It dates from 2026-11-18, not 2026-12-04. Share count is derived from a snippet and cross-checks inconsistently ([withheld] vs [withheld] from net income / EPS), with treasury shares unchecked. No FX rate, so no USD market cap. EV, cash and debt are missing, and the [withheld] Taiwan capex makes net debt material.",
+    "Arithmetic that checks out: P/E [withheld]/4.359 = [withheld]; the [withheld] market-cap decline ([withheld]/89.4); the [withheld] price decline ([withheld]/2,[withheld]); net margin [withheld]/54 = [withheld]; capex about [withheld] of market cap, which the analyst calls roughly [withheld].",
+    "The scenarios are not usable. The base case is empty. The bear case is simply management's FY3/2027 plan at 8% margin, which is a base case, not a bear. The bull's 12% group margin is unsupported given electronic materials is about 5% of sales. Nothing is computed for 2030. Dilution is 'unknown', and the share count is held flat without evidence.",
+    "The exit P/E block contains a malformed key (\"}\"), and the 'basis' is a generic hypothesis.",
+    "Commitments are empty and the capacity expansion for optics is none found. The Taiwan plant is phosphoric acid, unrelated to optics, and so should not be treated as supporting the constraint thesis. The stock rose to [withheld] in June and has since de-rated. The 12% and 8% drops on 2026-11-05 and 11-06 came after raised guidance on lower margins. This suggests the theme was already traded, so 'overlooked' cannot be claimed as an advantage. 'Promising, needs research' is generous."
+   ],
+   "corrections": [
+    {
+     "field": "relevant_revenue.amount_usd / share_pct",
+     "was": "null; implied 'about JPY 7bn' for non-chemical segments",
+     "should_be": "Electronic materials about [withheld], about 5.0% of FY3/2026 sales; chemicals 83.7%. Class: hypothesis (aggregator snippet). Verify in the EDINET securities report S100YD99. Optical-relevant revenue is a subset of this 5%.",
+     "source": "https://kabuyoho.jp/reportTop?bcode=4022 ; https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD99.pdf"
+    },
+    {
+     "field": "what_it_makes / constraint",
+     "was": "InP feedstock red phosphorus and high-purity arsenic",
+     "should_be": "Trade press describes high-purity red phosphorus at full utilisation, tied to power semiconductors and EVs; arsenic and InP use are not confirmed. The segment also includes gallium, indium and boron oxide.",
+     "source": "https://www.nikkan-gendai.com/articles/view/money/311773 ; https://scouter.monex.co.jp/report/zaimu/4022"
+    },
+    {
+     "field": "scenarios.bear",
+     "was": "Management's FY3/2027 plan at 8% margin",
+     "should_be": "That is a base or management case, not a bear. A bear would assume lower margin or revenue than guidance.",
+     "source": "internal consistency"
+    },
+    {
+     "field": "evidence.hypotheses vs calculated",
+     "was": "Share count labelled calculated from a hypothesis input",
+     "should_be": "Calculated results inherit hypothesis class when inputs are snippets. Two derivations differ ([withheld] vs [withheld]), so share count is unresolved.",
+     "source": "internal consistency"
+    },
+    {
+     "field": "assessment.situation",
+     "was": "promising, needs research",
+     "should_be": "cheap but no moat is not proven either; the best label is 'promising, needs research' only if the segment note shows growth, otherwise 'pass'. Given 5% share and secondary evidence, I would assign 'pass' pending primary data.",
+     "source": "kabuyoho segment share"
+    }
+   ],
+   "evidence_strength": "weak",
+   "situation": "pass",
+   "overlooked": "One thing was missed and it cuts against the thesis. Electronic materials is only about 5% of sales (about [withheld]). That makes it a minor line in a phosphoric-acid group, not a hidden AI-optics supplier. A positive that was overlooked: Nikkan Gendai describes red phosphorus as running at full utilisation with high share, so there may be real tightness. It should be checked in the EDINET report and the 2026-11-04 TDnet release, which were not opened. This check also did not look for a Rasa red phosphorus expansion in the securities report's capex section. Only one web search was used; budget remains for two more."
+  }
+ },
+ {
+  "input": {
+   "id": "shanghai-huaming",
+   "name": "Shanghai Huaming Power Equipment",
+   "exchange": "SZSE",
+   "ticker": "002270",
+   "chains": [
+    "electrical-distribution"
+   ],
+   "node_ids": [
+    "oltc"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/shanghai-huaming.json"
+  },
+  "evaluation": {
+   "name": "Shanghai Huaming Power Equipment (\u534e\u660e\u88c5\u5907)",
+   "ticker": "002270",
+   "exchange": "SZSE",
+   "country": "China",
+   "currency": "CNY",
+   "listing_status": "Listed and trading on SZSE: a 2025 annual report was published 2026-02-26 and a Guosen broker note priced the stock on 2026-11-11 (stockstar mirror of SZSE filing; broker PDF). Search snippets only, not opened as primary documents.",
+   "financial_period": "FY2025 (revenue and net income from the 2026-01-23 flash report, via search summary) and 9M 2026 (broker-reported)",
+   "what_it_makes": "On-load tap changers (OLTC, including vacuum OLTCs), de-energized tap changers, and transformer accessories and lifecycle maintenance. It also has CNC equipment and a loss-making power engineering segment. Source: the 2025 annual report mirror at https://stock.stockstar.com/notice/SN2026022600035889.shtml (2026-02-26), read only as search-result text. The PDF was not opened.",
+   "market": {
+    "market_cap_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "basis": "No sourced USD FX rate, so no USD conversion. [withheld] (market cap stated by Guosen on 2026-11-11 at a close of [withheld]) is a broker-stated figure, not a primary source. Cross-check: [withheld] shares x [withheld] = [withheld]. A later broker (Huaxin) gave about [withheld] at [withheld] on 2026-11-06. Stale by about 3 weeks.",
+     "date": "2026-11-11",
+     "source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf"
+    },
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "basis": "Cash and debt not found this session; needs the 2026 Q3 report balance sheet. Dividends of about [withheld]/yr suggest a net-cash position, but that is unverified.",
+     "date": "2026-11-11",
+     "source": "none"
+    },
+    "shares_outstanding": {
+     "value": 896225431,
+     "class": "verified",
+     "basis": "Dividend base share count excluding the buyback account ([withheld] per 10 shares), from the 2025 annual report summary.",
+     "date": "2026-02-26",
+     "source": "https://stock.stockstar.com/notice/SN2026022600035890.shtml"
+    },
+    "cash_usd": null,
+    "debt_usd": null,
+    "fx": {
+     "pair": "CNY/USD",
+     "rate": null,
+     "date": ""
+    }
+   },
+   "total_revenue_usd": null,
+   "net_income_usd": null,
+   "relevant_revenue": {
+    "amount_usd": null,
+    "share_pct": 96.7,
+    "class": "calculated",
+    "period": "FY2025",
+    "basis": "Equipment manufacturing revenue of about RMB 2.347bn (annual report mirror) divided by total revenue of RMB 2.427bn (flash report) = 96.7%. This includes CNC equipment, so it overstates tap-changer share. A broker says tap changers are about 80% of revenue (hypothesis). Tap-changer gross margin was 59.6% in 2025 (broker, hypothesis). Net income RMB 710m on revenue RMB 2,427m gives a 29.3% net margin (calculated). In 9M 2026, power equipment revenue was RMB 1.743bn (+13.55%); direct and indirect exports were RMB 709m (+45.9%), 40.7% of power equipment revenue (Guosen, hypothesis).",
+    "sources": [
+     "https://stock.stockstar.com/notice/SN2026022600035889.shtml",
+     "https://quote.cfi.cn/jyzj/9920/002270.html",
+     "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf"
+    ]
+   },
+   "commitments": [],
+   "incremental": {
+    "revenue_usd_2030": null,
+    "operating_profit_usd_2030": null,
+    "class": "hypothesis",
+    "basis": "No customer commitments or management 2030 target found. Guosen forecasts net income of RMB 793m / 1,012m / 1,272m for 2026-28 (broker, hypothesis), against RMB 710m in 2025. The AI data center link is a broker narrative only. Frost & Sullivan puts the global tap-changer market at about RMB 15.4bn by 2030 (hypothesis). Incremental revenue from data center demand specifically cannot be isolated; the engine left USD null for want of an FX source."
+   },
+   "capacity_expansion": {
+    "capex_usd": null,
+    "capacity_added": "unknown",
+    "timing": "unknown",
+    "funded_by": "unknown; likely internal cash given high margins (hypothesis)",
+    "class": "hypothesis",
+    "source": "none found; an in-house share of about 80% for non-standard parts is a broker claim"
+   },
+   "financing": {
+    "needs": "Not established; no balance sheet read. High margin and dividend payer suggest low external funding need.",
+    "class": "hypothesis",
+    "basis": "RMB 2.10 per 10 shares dividend on 896m shares, about [withheld]. A 2026 equity incentive carries a cost of about RMB 62m (Guosen). No convertible, warrant or rights issue found.",
+    "instruments": [],
+    "dilution_risk": "low"
+   },
+   "scenarios": {
+    "bear": {
+     "assumptions": "Hypothesis. Domestic grid capex stalls, price competition, and export growth fades. Revenue RMB 2.8bn (about 3% CAGR from RMB 2.43bn), net margin 24%, so net income about RMB 0.67bn. Shares 0.90bn. USD left null for lack of an FX source.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.24,
+     "net_income_2030_usd": null,
+     "shares_2030": 900000000
+    },
+    "base": {
+     "assumptions": "Hypothesis. Revenue RMB 4.0bn (about 10.5% CAGR from RMB 2.43bn; 9M 2026 growth was 10.5%), net margin 30% (2025 was 29.3%), so net income about RMB 1.2bn. This is below the Guosen 2028 forecast of RMB 1.27bn. Shares 0.90bn. No management target exists. USD left null for lack of an FX source.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.3,
+     "net_income_2030_usd": null,
+     "shares_2030": 900000000
+    },
+    "bull": {
+     "assumptions": "Hypothesis. Exports above 50% of power equipment revenue and a vacuum OLTC upcycle. Revenue RMB 5.0bn (about 15.5% CAGR), net margin 31%, so net income about RMB 1.55bn. Shares 0.91bn. USD left null for lack of an FX source.",
+     "class": "hypothesis",
+     "revenue_2030_usd": null,
+     "net_margin_2030": 0.31,
+     "net_income_2030_usd": null,
+     "shares_2030": 910000000
+    }
+   },
+   "exit_pe": {
+    "low": 14,
+    "mid": 20,
+    "high": 26,
+    "basis": "Hypothesis. Guosen cites forward P/E of about [withheld] / [withheld] / [withheld] for 2026-28 at [withheld] (calculated check: [withheld] / [withheld] = [withheld]). The stock traded at a 52-week high of [withheld], roughly double the current price, so the market has de-rated.",
+    "class": "hypothesis"
+   },
+   "constraint": {
+    "node": "oltc",
+    "class": "hypothesis",
+    "qualified_makers": "About 3 global-scale makers (MR, which is private, leads; Huaming is #2; another is the third). Top 3 hold about 82.5% of revenue per a prospectus-derived figure, and Huaming has a 17.9% global share in 2024 (broker). All hypothesis-class.",
+    "evidence": "Stable gross margin above 50% over 2016-2025 implies pricing power (broker). Vacuum OLTC lead times of 65-90 weeks come from a single third-party estimate, which conflicts with MR marketing of 10-16 weeks. Unresolved. Huaming acquired its largest domestic competitor in 2018 (broker). No primary source read."
+   },
+   "evidence": {
+    "verified": [
+     "Listed on SZSE; 2025 annual report published 2026-02-26; main business is transformer tap changers plus CNC equipment and power engineering - https://stock.stockstar.com/notice/SN2026022600035889.shtml (2026-02-26), read as search-result text only",
+     "Dividend of RMB 2.10 per 10 shares on a base of 896,225,431 shares - https://stock.stockstar.com/notice/SN2026022600035890.shtml (2026-02-26)"
+    ],
+    "calculated": [
+     "Net margin 2025 about 29.3% = 710 / 2,427 (flash report) - https://quote.cfi.cn/jyzj/9920/002270.html (2026-01-23)",
+     "Overseas revenue 479 / 2,427 = 19.7% - third-party figure, so the inputs are hypothesis - https://stock.stockstar.com/notice/SN2026022600035889.shtml (2026-02-26)",
+     "Market cap cross-check [withheld] x [withheld] = [withheld], matching the broker's [withheld] - https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf (2026-11-11)",
+     "Trailing P/E about [withheld] = [withheld] / [withheld] and 2026 forward P/E [withheld] = [withheld] / [withheld] - same source (2026-11-11)",
+     "Equipment manufacturing 2.347bn / revenue 2.427bn = 96.7% (includes CNC) - annual report mirror (2026-02-26)",
+     "Price vs the 52-week high: [withheld] / [withheld] = [withheld] - https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf (2026-11-11)"
+    ],
+    "management_projections": [],
+    "hypotheses": [
+     "Flash report: 2025 revenue RMB 2.427bn, net income RMB 710m, EPS 0.79; 2024 revenue 2.322bn, net income 614m - https://quote.cfi.cn/jyzj/9920/002270.html (2026-01-23); not checked against the annual report, and attribution to the parent is unstated",
+     "9M 2026: revenue RMB 2.006bn (+10.5%), parent net income RMB 618m (+6.45%); Q3 net income 229m; incentive cost about RMB 62m; power equipment revenue 1.743bn (+13.55%); exports 709m (+45.9%), 40.7% share - Guosen via https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf (2026-11-11)",
+     "Guosen: net income forecasts RMB 793m / 1,012m / 1,272m for 2026-28; rating outperform; also Kaiyuan (buy) and CSC covering - https://m.gelonghui.com/news/5354621 (2026-11)",
+     "Tap changers about 80% of revenue; gross margin 59.6% in 2025; global #2 with 17.9% share; data center and grid upgrade demand narrative; market size about RMB 15.4bn by 2030 (Frost & Sullivan) - https://m.gelonghui.com/news/5260960 and https://pdf.dfcfw.com/pdf/H3_AP202605251822848162_1.pdf (2026)",
+     "Management says UHV share is low and will not contribute much in the short term; no data-center-specific orders or capacity figures found - https://m.gelonghui.com/news/5260960 (2026)",
+     "Market cap [withheld] at [withheld] (2025-08), 52-week range [withheld] then; now 52-week range [withheld] - https://pdf.dfcfw.com/pdf/H3_AP202508121725943369_1.pdf and the Guosen 2026-11-11 report"
+    ]
+   },
+   "falsifiers": [
+    "The annual report shows tap-changer revenue below about 60% of revenue or the global share is well below 17.9%",
+    "Competitors (MR or Chinese rivals) gain qualification in the export markets Huaming relies on, or OLTC pricing falls",
+    "Export growth (+46% in 9M 2026) reverses or FX losses keep eroding profit",
+    "Cash and capex review shows heavy capex or a financing need that contradicts the low-dilution view",
+    "Data-center-driven transformer orders do not materialise, so growth stays near 10%"
+   ],
+   "risks": [
+    "Evidence is almost entirely broker or snippet; no primary document opened (SEC tools cannot reach SZSE filers)",
+    "Concentrated niche but at least one larger rival (MR, private) is the leader",
+    "Cyclical dependence on China grid capex and transformer makers",
+    "FX losses, equity-incentive costs, and the loss-making power engineering segment",
+    "Stock halved from its 52-week high, so momentum is negative"
+   ],
+   "open_questions": [
+    "Tap-changer revenue and profit split from the annual report (PDF at disc.static.szse.cn, 2026-02-27)",
+    "Cash, debt and EV from the 2026 Q3 report",
+    "Capacity, utilisation, capex plan and any overseas plant",
+    "Real global share and number of qualified makers",
+    "Any named customer awards or long-term supply agreements",
+    "Current price and FX (CNY/USD) for USD conversion"
+   ],
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "Huaming is a real, profitable (about 29% net margin) global #2 in a concentrated niche (OLTC) with strong export growth, but the AI data center link is a broker narrative with no confirmed customer commitments, capacity data or primary-source segment numbers. At about [withheld] market cap (hypothesis-class source), about [withheld] 2026 broker earnings, and roughly half its 52-week high, it is not priced for a data center run-up. Verification of the annual report PDF and balance sheet is the next step.",
+    "overlooked": "Mostly connected already: several Chinese brokers (Guosen outperform, Kaiyuan buy, CSC) cover it and write the data center and grid upgrade narrative, but the share price fell from a 52-week high of [withheld] to [withheld] (2026-11-11), so there is no current run-up. Evidence: https://m.gelonghui.com/news/5354621 and https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf (hypothesis)."
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "evidence_strength": "weak",
+   "situation": "promising, needs research",
+   "problems": [
+    "No primary document was opened. Revenue, net income, segment split, margins, global share, exports and all 2026 figures come from search snippets, broker notes or mirrors. Nothing meets the 'verified' bar for financials, and the SEC tools cannot reach SZSE filers. Core evidence is secondary, so the rating is weak.",
+    "Two items in the 'verified' list were only read as search-result text (the annual report mirror and the dividend notice). Under the stated rules they are hypothesis until the PDF is read.",
+    "shares_outstanding 896,225,431 is labelled verified, but it is the dividend base excluding the buyback account, taken from a snippet. Total shares are therefore higher, and the 2026 equity incentive may add more. The market cap cross-check ([withheld] x [withheld]) is circular: it only reproduces the broker's own figure, so it is not independent confirmation.",
+    "Arithmetic error in the EV basis: it says dividends of about [withheld]/yr suggest net cash. The financing section's own figure is RMB 2.10 per 10 shares x 896m = about [withheld]. That is a 10x error in one place. The net-cash inference is unsupported either way, because no balance sheet was read.",
+    "Relevant revenue share is internally inconsistent. The 96.7% figure includes CNC equipment and is flagged as overstated. The broker's ~80% for tap changers is hypothesis. The 9M 2026 'power equipment' revenue of RMB 1.743bn is 86.9% of the RMB 2.006bn total (calculated). The company's real exposure to the constrained product (OLTC) is therefore unknown within roughly 80-97%. The 59.6% gross margin is broker-only.",
+    "Export figures mix definitions. The FY2025 overseas share is 19.7% (RMB 479m, third-party) while 9M 2026 'direct and indirect' exports are 40.7% of power equipment revenue. These cannot be compared, and the +45.9% export growth is a single broker number. The bull case rests on this metric.",
+    "The AI data center link is not established. OLTCs are grid and transformer components, and management says UHV will not contribute much in the short term. No data-center order, customer qualification or named supply agreement was found, and the engine itself says this is a broker narrative. The constraint is 'plausible' rather than shown: no primary source for lead times, shortage or qualified-maker count. The 65-90 week vacuum OLTC lead time comes from one third-party estimate and conflicts with MR's 10-16 weeks. The 82.5% top-3 share and 17.9% global share are broker or prospectus-derived.",
+    "Earnings momentum is weaker than the narrative. The 9M 2026 parent net income grew only 6.45% against revenue growth of 10.5%, which means margin compression. The base case assumes net margin rises to 30% from 29.3%, and a 10.5% CAGR over five years rests on a single year's growth rate. The 2030 base net income of RMB 1.2bn is below Guosen's own 2028 figure of RMB 1.27bn, so the base case is conservative against the broker but is not supported by any evidence of its own.",
+    "Scenario arithmetic is internally consistent (2.8bn x 24% = 0.67bn; 4.0bn x 30% = 1.2bn; 5.0bn x 31% = 1.55bn; the CAGRs check out). Dilution is only lightly counted: shares are held at 0.90-0.91bn without sizing the incentive plan or the buyback. USD conversion is entirely missing, so no scenario or market-cap value is comparable with the rest of the engine's output.",
+    "Market cap and valuation are about 3 weeks old (2026-11-11), from a broker. Neither EV, cash, debt nor FX is sourced. Exit P/E of [withheld] is unsupported hypothesis.",
+    "Overlooked is only half true. Chinese brokers (Guosen, Kaiyuan, CSC) already cover the name and push the data center narrative. The stock is down about [withheld] from its 52-week high, which looks like a de-rating after an earlier run-up, not an unnoticed supplier. It is a domestic grid-equipment trade more than an AI supply-chain trade. Cheapness is also unproven, since a forward P/E of [withheld] on 2026 broker earnings is not low for a business growing near [withheld]."
+   ],
+   "corrections": [
+    {
+     "field": "enterprise_value_usd.basis / financing dividend reference",
+     "was": "Dividends of about [withheld]/yr suggest a net-cash position",
+     "should_be": "[withheld] per 10 shares x [withheld] shares = about [withheld] (calculated). The net-cash inference is unsupported until the 2026 Q3 balance sheet is read.",
+     "source": "evaluation's own financing basis and https://stock.stockstar.com/notice/SN2026022600035890.shtml (snippet)"
+    },
+    {
+     "field": "shares_outstanding.class",
+     "was": "verified",
+     "should_be": "hypothesis (snippet only, and a dividend base excluding the buyback account, not total shares). Upgrade to verified only after reading the annual report share capital note and the 2026 Q3 report.",
+     "source": "https://stock.stockstar.com/notice/SN2026022600035890.shtml"
+    },
+    {
+     "field": "evidence.verified (annual report mirror and dividend notice)",
+     "was": "verified",
+     "should_be": "hypothesis until the PDF or SZSE filing is opened",
+     "source": "https://stock.stockstar.com/notice/SN2026022600035889.shtml"
+    },
+    {
+     "field": "relevant_revenue.share_pct",
+     "was": "96.7 (calculated)",
+     "should_be": "null (unknown). Report the range of about 80% (broker, hypothesis) to 96.7% (includes CNC), and note 9M 2026 power equipment was 1.743 / 2.006 = 86.9% (calculated from broker inputs).",
+     "source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf"
+    },
+    {
+     "field": "assessment.overlooked",
+     "was": "Mostly connected already, but no current run-up",
+     "should_be": "Already covered and de-rated from [withheld] to [withheld]; this is a China grid-equipment trade, and the data-center link is unproven, so do not present it as an overlooked AI-supply-chain supplier.",
+     "source": "https://m.gelonghui.com/news/5354621"
+    },
+    {
+     "field": "scenarios.base.assumptions",
+     "was": "Net margin 30% (2025 was 29.3%)",
+     "should_be": "State that 9M 2026 parent net income grew 6.45% against revenue growth of 10.5%, implying margin compression, so a rising margin lacks support. 9M net margin is 618 / 2,006 = 30.8% (calculated from broker figures), but the trend is down.",
+     "source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf"
+    }
+   ],
+   "overlooked": "The evaluation itself suggests the company is a plausible, profitable (about 29% net margin) niche maker, and it was right to flag its own evidence gaps. It was still too generous in two places. First, it ran no check on the data center link, which only the broker narrative supports. Second, the cheap-with-a-moat framing needs the primary-source segment and balance-sheet data it does not have. I used no web searches and no SEC lookups, because SZSE filings are outside the SEC tools, so the points above come from inspecting the evaluation's own numbers. Not checked: the annual report PDF at disc.static.szse.cn, the Q3 2026 balance sheet, a sourced CNY/USD rate, and any named-customer or order evidence."
+  }
+ },
+ {
+  "input": {
+   "id": "veeco",
+   "name": "Veeco Instruments",
+   "exchange": "NASDAQ",
+   "ticker": "VECO",
+   "chains": [
+    "optical"
+   ],
+   "node_ids": [
+    "facet-coating",
+    "inp-etch-tools",
+    "mocvd-reactors"
+   ],
+   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/veeco.json"
+  },
+  "evaluation": {
+   "name": "Veeco Instruments",
+   "ticker": "VECO",
+   "exchange": "NASDAQ",
+   "country": "United States",
+   "parent": "Pending all-stock merger into Axcelis Technologies (ACLS); each VECO share converts to 0.3575 ACLS shares; close expected by end Q1 2027",
+   "listing_status": "Listed and trading on Nasdaq as of the 10-Q (filed 2026-11-04); pending merger, expected to cease trading as a separate stock on closing by end of Q1 2027 (Axcelis 8-K Ex 99.1, 2026-11-02). I could not confirm a December 2026 quote.",
+   "currency": "USD",
+   "financial_period": "9 months ended 2026-09-30 (10-Q); FY2025 full-year figures not retrieved",
+   "what_it_makes": "Lumina/Lumina+ MOCVD arsenide-phosphide batch platform for InP epitaxy, Spector ion beam deposition (laser-facet coatings, company says it is a market leader), WaferEtch/WaferStorm wet etch/clean/lift-off; also MBE. 10-Q 2026-09-30: https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm (verified).",
+   "total_revenue_usd": 561206000,
+   "net_income_usd": 25168000,
+   "market": {
+    "shares_outstanding": {
+     "value": 61140157,
+     "class": "verified",
+     "date": "2026-10-29",
+     "source": "10-Q cover https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm",
+     "basis": "stated on cover page"
+    },
+    "market_cap_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "2025-10-01",
+     "source": "Search result citing LSEG: Veeco about [withheld] at merger announcement (stale, over a year old; not usable as current)",
+     "basis": "No current share price found in 1 search; unknown stays null. Could be implied as [withheld] ACLS price but ACLS price not found."
+    },
+    "debt_usd": 230000000,
+    "cash_usd": 482505000,
+    "enterprise_value_usd": {
+     "value": null,
+     "class": "hypothesis",
+     "date": "",
+     "source": "",
+     "basis": "Needs current market cap. Debt [withheld] (2029 converts principal, verified, 10-Q 2026-09-30); cash [withheld] + short-term investments [withheld] = [withheld] (calculated). EV = market cap - [withheld] net cash."
+    },
+    "fx": {
+     "pair": "USD/USD",
+     "rate": 1,
+     "date": "2026-12-04"
+    }
+   },
+   "relevant_revenue": {
+    "amount_usd": 39800000,
+    "share_pct": 19,
+    "period": "Q3 2026 (compound semiconductor market, all applications incl. power, RF, solar; InP photonics is a subset)",
+    "class": "calculated",
+    "basis": "19% x Q3 net sales 209.384M = 39.8M; compound semi +268% y/y per 10-Q (verified). Photonics-only share not disclosed; this overstates the InP-laser exposure.",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm"
+    ]
+   },
+   "commitments": [
+    {
+     "counterparty": "Unnamed global optical laser maker(s)",
+     "kind": "purchase orders (Lumina, Spector, WaferEtch)",
+     "class": "hypothesis",
+     "value_usd": 250000000,
+     "term_years": null,
+     "binding": null,
+     "date": "2026-05-01",
+     "source": "Company release via https://www.laserfocusworld.com/directory/laser-sources/lasers-solid-state/press-release/55375730/veeco-instruments-inc-veeco-announces-250-million-in-equipment-orders-for-manufacturing-indium-phosphide-lasers ; not found in any SEC 8-K by verifier; customers unnamed"
+    },
+    {
+     "counterparty": "Unnamed InP optical component maker",
+     "kind": "multi-system Lumina and Spector orders",
+     "class": "hypothesis",
+     "value_usd": null,
+     "term_years": null,
+     "binding": null,
+     "date": "2026-03-02",
+     "source": "https://www.barchart.com/story/news/509982/veeco-books-multi-system-lumina-and-spector-orders-for-manufacturing-indium-phosphide-inp-based-optical-components"
+    }
+   ],
+   "incremental": {
+    "revenue_usd_2030": 250000000,
+    "operating_profit_usd_2030": 50000000,
+    "class": "hypothesis",
+    "basis": "Assume the $250M order flow recurs at roughly that level as annual InP laser tool revenue by 2030 (orders are one-off, so this is generous) at a 20% operating margin, versus 9M 2026 operating margin of 4% (calculated 23.3/561.2). No management 2030 target retrieved."
+   },
+   "capacity_expansion": {
+    "class": "verified",
+    "capex_usd": 13142000,
+    "capacity_added": "Not disclosed; asset-light tool maker",
+    "timing": "9M 2026 capex",
+    "funded_by": "Operating cash flow and balance sheet; purchase commitments 411.0M at 2026-09-30 nearly all due within one year; inventory build 46.6M in 9M",
+    "source": "10-Q https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm"
+   },
+   "financing": {
+    "class": "verified",
+    "needs": "Low capex need; 482.5M cash and investments (calculated) vs 230M converts due 2029. 10-Q says company intends to refinance 2029 Notes via revolver capacity.",
+    "instruments": [
+     "2.875% convertible senior notes due 2029, [withheld], principal cash-settled, excess in cash or shares"
+    ],
+    "dilution_risk": "low",
+    "basis": "Standalone dilution is low; the real dilution is the merger: Veeco holders end up with about 42% of combined Axcelis (search result, hypothesis)"
+   },
+   "scenarios": {
+    "bear": {
+     "revenue_2030_usd": 800000000,
+     "net_margin_2030": 0.06,
+     "net_income_2030_usd": 48000000,
+     "shares_2030": 63000000,
+     "class": "hypothesis",
+     "assumptions": "Standalone equivalent. Laser order wave peaks 2027 then fades; margins stay near 2026 levels (9M net margin 4.5%, calculated). Revenue base is a guess (9M 2026 annualized about 750M)."
+    },
+    "base": {
+     "revenue_2030_usd": 1000000000,
+     "net_margin_2030": 0.12,
+     "net_income_2030_usd": 120000000,
+     "shares_2030": 64000000,
+     "class": "hypothesis",
+     "assumptions": "Compound semi sustains about 20% of sales plus semi-cycle growth; operating leverage lifts net margin from 4.5% to 12%. No management 2030 target retrieved."
+    },
+    "bull": {
+     "revenue_2030_usd": 1300000000,
+     "net_margin_2030": 0.16,
+     "net_income_2030_usd": 208000000,
+     "shares_2030": 64000000,
+     "class": "hypothesis",
+     "assumptions": "Reactor scarcity and MOCVD share gains in InP plus facet coating pull-through; orders recur. Merger synergies ignored; holders actually own 0.3575 ACLS per share so these must be converted."
+    }
+   },
+   "exit_pe": {
+    "low": 12,
+    "mid": 18,
+    "high": 25,
+    "basis": "Hypothesis from general semi-equipment cycle multiples; no peer data pulled."
+   },
+   "constraint": {
+    "node": "mocvd-reactors / facet-coating / inp-etch-tools",
+    "class": "hypothesis",
+    "qualified_makers": "About two Western production InP MOCVD makers (Veeco, Aixtron), possibly more in China; Veeco about 20% of InP MOCVD (Chinese trade press); Spector is a leader in laser-facet IBD (company self-description)",
+    "evidence": "10-Q (verified): AI demand via silicon photonics and InP lasers; 'gaining momentum in the InP market as leading optical customers add capacity'. Aixtron lead times of about 12 months imply scarcity (hypothesis). Veeco is the challenger in MOCVD, so the constraint benefit is partial."
+   },
+   "assessment": {
+    "situation": "promising, needs research",
+    "summary": "Real verified exposure: compound semiconductor revenue +268% y/y in Q3 and 19% of sales, with InP laser tools named in the 10-Q. But 9M net income is only 25.2M (down from 34.3M), the $250M order claim is unverified in SEC filings, and the stock is being absorbed into Axcelis at 0.3575 ACLS per share, so the investable instrument is ACLS, where the optical angle is diluted by ion implant. Current price and market cap not found.",
+    "overlooked": "Partly connected. Analyst coverage and any 2026 run-up were not checked; the search found only Oct 2025 merger-announcement pricing (Veeco about [withheld], TipRanks Hold, [withheld] target, date unclear), so I cannot show an AI narrative premium. Merger-arb pricing likely dominates the quote."
+   },
+   "risks": [
+    "Merger closing, regulatory, or ratio dependence on ACLS price",
+    "Orders unnamed, binding status unknown",
+    "Laser capex cycle reversal after 2027",
+    "9M operating margin only 4%, gross margin fell from 41% to 38%",
+    "69% of Q3 sales outside US; China/export exposure",
+    "Inventory build and 411M purchase commitments"
+   ],
+   "falsifiers": [
+    "Filings show InP laser orders cancelled or pushed out",
+    "Compound semi share of sales falls back below 15% in Q4 2026/Q1 2027",
+    "Aixtron or Chinese MOCVD makers win the large InP orders, showing Veeco is not scarce",
+    "Merger terminated"
+   ],
+   "open_questions": [
+    "Current VECO and ACLS share prices (market cap/EV)",
+    "FY2025 revenue and net income",
+    "Whether the $250M orders appear in an SEC filing and their binding status",
+    "Photonics-only revenue, backlog and 2027 delivery schedule",
+    "Analyst coverage and any 2026 price run-up"
+   ],
+   "evidence": {
+    "verified": [
+     "Merger ratio 0.3575 ACLS per VECO share - https://www.sec.gov/Archives/edgar/data/1113232/000110465926120939/tm2628711d1_ex99-1.htm (2026-11-02)",
+     "Q3 net sales 209.384M vs 165.881M; 9M net sales 561.206M vs 499.277M; 9M net income 25.168M vs 34.276M; 9M operating income 23.294M - https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm (2026-11-04)",
+     "Compound semiconductor revenue +268% in Q3, 19% of revenue; InP laser and silicon photonics demand; Spector facet coating; MOCVD momentum in InP - same 10-Q (2026-11-04)",
+     "Cash [withheld], short-term investments [withheld], [withheld] 2.875% converts due 2029, purchase commitments 411.0M, 9M capex 13.142M, 61,140,157 shares at 2026-10-29 - same 10-Q"
+    ],
+    "calculated": [
+     "Cash plus short-term investments = 205.321 + 277.184 = [withheld] - 10-Q (2026-09-30)",
+     "Q3 compound semi revenue about 0.19 x 209.384M = 39.8M - 10-Q (2026-11-04)",
+     "9M operating margin 23.294/561.206 = 4.2%; net margin 25.168/561.206 = 4.5% - 10-Q",
+     "Net cash 482.5 - 230.0 = [withheld] - 10-Q (2026-09-30)"
+    ],
+    "management_projections": [
+     "Merger close by end Q1 2027 - https://www.sec.gov/Archives/edgar/data/1113232/000110465926120939/tm2628711d1_ex99-1.htm (2026-11-02)"
+    ],
+    "hypotheses": [
+     "$250M+ InP laser equipment orders - https://www.laserfocusworld.com/directory/laser-sources/lasers-solid-state/press-release/55375730/veeco-instruments-inc-veeco-announces-250-million-in-equipment-orders-for-manufacturing-indium-phosphide-lasers (2026-05), not found in SEC filings",
+     "Deliveries peak 2027 - earlier discovery lead, no primary source (2026)",
+     "Veeco about 20% of InP MOCVD - Chinese trade press via discovery file (2026)",
+     "Market cap about [withheld], price about [withheld] at announcement, Veeco holders about [withheld] of combined - https://finance.yahoo.com/news/axcelis-veeco-4-4bn-merger-101535529.html (2025-10-01), stale",
+     "TipRanks Hold, [withheld] target, undated - https://www.tipranks.com/news/company-announcements/veeco-announces-merger-with-axcelis-technologies",
+     "All 2030 scenarios, exit P/E and incremental 2030 revenue are my hypotheses"
+    ]
+   }
+  },
+  "review": {
+   "verdict": "weak",
+   "problems": [
+    "Core constraint and customer claims are secondary: the $250M InP laser order, the ~20% InP MOCVD share, Aixtron 12-month lead times and 'deliveries peak 2027' are press, trade press or an earlier discovery lead. I could not find any InP order in SEC 8-Ks (an 8-K search for 'Veeco indium phosphide orders' returned 0 hits). The only verified constraint evidence is generic 10-Q language that AI demand via Silicon Photonics/InP lasers is a tailwind and MOCVD is 'gaining momentum'. No named customer qualification, shortage, lead-time or pricing evidence.",
+    "Relevant revenue is mislabelled: the 10-Q table gives Q3 Compound Semiconductor revenue of $40.202M (19%) versus $10.912M a year earlier, so the analyst's 'calculated' $39.8M is an unnecessary back-calculation from a rounded 19%. The segment covers photonics, power, RF and solar, so photonics-only (InP laser) revenue is undisclosed and could be well under $40M. Absolute increment is about $29.3M in one quarter, small against 9M operating income of $23.3M.",
+    "Earnings relevance is weak: 9M operating margin is about 4.2% and net income fell from $34.3M to $25.2M while revenue rose. The AI/InP boom has not yet shown up in profit. Scenario margin jumps (4.5% to 12-16%) have no primary-source basis.",
+    "Scenarios: arithmetic is internally consistent (800M x 6% = 48M; 1.0B x 12% = 120M; 1.3B x 16% = 208M; 250M x 20% = 50M). But the base case assumes the one-off $250M order wave recurs annually through 2030 (the analyst admits orders are one-off) and a 2.7x margin expansion, with no management target. Base revenue of $1.0B is about 34% above the 9M annualized ~$748M (561.2 x 4/3). Exit P/E multiples are unsourced, and the scenarios are standalone EPS for a stock that will be converted into ACLS at [withheld]. Merger dilution (Veeco holders about [withheld], unverified) is ignored in the valuation, and no per-share values or price-implied return are computed.",
+    "Market cap and EV are null, so valuation cannot be assessed. The 61,140,157 shares (10-Q cover, 2026-10-29) is verified. No current price exists. Under the merger it can be implied from ACLS price x 0.3575, which was not pulled. The [withheld] figure is Oct 2025 and stale.",
+    "Merger is the dominant fact: VECO will not exist as a standalone stock after close (expected by end Q1 2027; Axcelis 8-K Ex 99.1, 2026-11-02, verified). The ratio 0.3575 is verified. The investable thesis is therefore an ACLS thesis where optical is a minor, diluted slice of ion-implant-heavy revenue. Standalone dilution is reasonably low (converts principal cash-settled), but the commitments labelled 'hypothesis' are correctly labelled and must not feed the base case.",
+    "Overlooked question unanswered: no analyst coverage, price history or 2026 run-up checked. AI-photonics equipment names (Aixtron, Coherent, Lumentum supply chain) are widely followed, and Veeco's 268% compound growth and the Axcelis merger are public, so 'overlooked' is not supported. The 'purchase commitments $411M' is Veeco's own supply obligations, not customer demand, and should not be read as backlog.",
+    "Minor: 'about two Western InP MOCVD makers' and 'Veeco challenger' framing undermines scarcity-benefit; if Aixtron is the incumbent and Chinese tools compete, Veeco is not a binding constraint holder."
+   ],
+   "evidence_strength": "weak",
+   "situation": "cheap but no moat",
+   "corrections": [
+    {
+     "field": "relevant_revenue.amount_usd",
+     "was": "39800000 (calculated 19% x 209.384M)",
+     "should_be": "40202000 verified: Compound Semiconductor Q3 2026 revenue $40.202M, 19% of $209.384M; prior-year $10.912M; +$29.290M, +268%. Photonics-only share null.",
+     "source": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm"
+    },
+    {
+     "field": "relevant_revenue.class",
+     "was": "calculated",
+     "should_be": "verified (segment total, disclosed in 10-Q revenue table); photonics-only subset remains unknown/null",
+     "source": "same 10-Q"
+    },
+    {
+     "field": "assessment.situation",
+     "was": "promising, needs research",
+     "should_be": "cheap but no moat is too strong given no price; use 'pass' or 'promising, needs research' only after ACLS price, photonics-only revenue and an SEC-filed order are found. Reviewer label: cheap but no moat (merger-absorbed, small profit contribution)",
+     "source": "Review of evaluation vs 10-Q and Axcelis 8-K Ex 99.1 (2026-11-02)"
+    },
+    {
+     "field": "scenarios.base",
+     "was": "$1.0B revenue, 12% net margin, recurring order wave, no dilution",
+     "should_be": "Treat as hypothesis not supportable; base should not exceed ~9M-annualized ~$748M x modest growth with margin near the observed 4.5% unless a primary source shows orders and backlog. Convert to ACLS shares at 0.3575 and include merger dilution.",
+     "source": "10-Q 9M figures; calculated 561.206 x 4/3 = 748.3M"
+    },
+    {
+     "field": "commitments[0].value_usd",
+     "was": "250000000 as order commitment",
+     "should_be": "Keep hypothesis, binding null; not usable in base case. No SEC 8-K confirmation found.",
+     "source": "8-K search returned 0 hits"
+    }
+   ],
+   "overlooked": "Missed that the 10-Q's own revenue table gives the exact compound semiconductor figure ($40.202M). Also missed that a merger-pending stock trades off ACLS, so a standalone VECO price is not meaningful. Neither the ACLS price nor ACLS's own 10-Q/proxy (S-4) disclosures on combined ownership and Veeco's optical share were checked, and an S-4 or merger proxy would be the primary source for the ~42% ownership and likely lists Veeco's customer concentration and backlog."
+  }
+ }
+]
