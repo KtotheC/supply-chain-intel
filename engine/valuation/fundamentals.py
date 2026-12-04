@@ -1,0 +1,112 @@
+"""Growth, cash burn, dilution and committed revenue from XBRL company facts.
+
+Everything here comes from the filer's own tagged statements (data.sec.gov companyfacts):
+  revenue_ttm, revenue_ttm_prior, revenue_growth_ttm   trailing twelve months and the year before
+  revenue_q, revenue_q_yoy                             latest quarter and its change from a year earlier
+  revenue_ytd, revenue_ytd_yoy                         year to date against the same months a year earlier
+  revenue_restated                                     a recent figure was later changed (e.g. a business sold):
+                                                       TTM is then None rather than a sum of two bases
+  gross_margin_ttm, net_income_ttm
+  ocf_ttm, capex_ttm, fcf_ttm                          operating cash flow, capital spending, free cash flow
+  runway_years                                         cash / annual free-cash-flow burn (None if FCF >= 0)
+  shares, shares_yoy                                   change in shares outstanding over about a year (dilution)
+  rpo, rpo_date, rpo_to_revenue                        remaining performance obligations: revenue contracted, not yet
+                                                       recognised. The clearest "committed but not yet in the
+                                                       income statement" number a filer reports.
+Each value is None when the filer does not tag what it needs. TTM = latest annual + current YTD - prior YTD.
+"""
+import datetime
+
+D = datetime.date.fromisoformat
+REV_TAGS = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
+            "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueGoodsNet"]
+
+def _rows(f, tags, unit="USD", ns="us-gaap"):
+    """Duration rows of the best tag (the one reported most recently), deduplicated by period."""
+    best = None
+    for t in tags:
+        rows = [r for u, rs in f.get(ns, {}).get(t, {}).get("units", {}).items() if u == unit for r in rs if r.get("start")]
+        if rows and (best is None or max(r["end"] for r in rows) > max(r["end"] for r in best)): best = rows
+    out, seen = {}, {}
+    for r in best or []:
+        k = (r["start"], r["end"])
+        seen.setdefault(k, []).append(r["val"])
+        if k not in out or r.get("filed", "") > out[k].get("filed", ""): out[k] = r
+    for k, vals in seen.items():   # a later filing changed the figure: discontinued operations, restatement
+        if min(vals) > 0 and max(vals) / min(vals) > 1.03: out[k] = dict(out[k], restated=True)
+    return list(out.values())
+
+def _days(r): return (D(r["end"]) - D(r["start"])).days
+def _near(a, b, tol=12): return abs((D(a) - D(b)).days) <= tol
+def _year_before(d): return (D(d) - datetime.timedelta(days=365)).isoformat()
+
+def ttm(rows, shift=0):
+    """Trailing twelve months ending at the latest period (shift=1: the twelve months a year earlier)."""
+    if not rows: return None
+    annual = sorted((r for r in rows if 330 <= _days(r) <= 400), key=lambda r: r["end"])
+    end = max(r["end"] for r in rows)
+    for _ in range(shift): end = _year_before(end)
+    a = next((r for r in annual if _near(r["end"], end)), None)
+    if a: return dict(val=a["val"], end=a["end"])
+    a = next((r for r in reversed(annual) if r["end"] < end), None)
+    if not a: return None
+    ytd = next((r for r in rows if _near(r["end"], end) and _near(r["start"], (D(a["end"]) + datetime.timedelta(days=1)).isoformat(), 7)), None)
+    prev = ytd and next((r for r in rows if _near(r["end"], _year_before(end)) and _days(r) and abs(_days(r) - _days(ytd)) <= 10), None)
+    if not ytd or not prev: return None
+    if prev.get("restated") and prev.get("filed", "") > a.get("filed", ""):
+        return None   # the annual figure predates the restatement: the sum would mix two bases
+    return dict(val=a["val"] + ytd["val"] - prev["val"], end=end)
+
+def ytd_yoy(rows):
+    """Year-to-date versus the same period a year earlier, both as last reported (one comparable basis)."""
+    cur = max((r for r in rows if _days(r) < 330), key=lambda r: (r["end"], _days(r)), default=None)
+    if not cur: return None, None
+    prev = next((r for r in rows if _near(r["end"], _year_before(cur["end"])) and abs(_days(r) - _days(cur)) <= 10), None)
+    return cur, prev
+
+def quarter(rows):
+    qs = sorted((r for r in rows if 80 <= _days(r) <= 100), key=lambda r: r["end"])
+    if not qs: return None, None
+    q = qs[-1]
+    p = next((r for r in qs if _near(r["end"], _year_before(q["end"]))), None)
+    return q, p
+
+def _instants(f, tag, unit, ns="us-gaap"):
+    rows = [r for u, rs in f.get(ns, {}).get(tag, {}).get("units", {}).items() if u == unit for r in rs]
+    return sorted(rows, key=lambda r: (r["end"], r.get("filed", "")))
+
+def fundamentals(f, cash=None):
+    out = {}
+    rev = _rows(f, REV_TAGS) or _rows(f, ["Revenue"], ns="ifrs-full")
+    t0, t1 = ttm(rev), ttm(rev, 1)
+    out["revenue_ttm"] = t0 and t0["val"]; out["revenue_ttm_end"] = t0 and t0["end"]
+    out["revenue_ttm_prior"] = t1 and t1["val"]
+    out["revenue_growth_ttm"] = (t0["val"] / t1["val"] - 1) if t0 and t1 and t1["val"] > 0 else None
+    y, yp = ytd_yoy(rev)
+    out["revenue_ytd"], out["revenue_ytd_end"] = (y["val"], y["end"]) if y else (None, None)
+    out["revenue_ytd_yoy"] = (y["val"] / yp["val"] - 1) if y and yp and yp["val"] > 0 else None
+    out["revenue_restated"] = any(r.get("restated") for r in rev if r["end"] >= _year_before(_year_before(max(r["end"] for r in rev))))
+    q, p = quarter(rev)
+    out["revenue_q"], out["revenue_q_end"] = (q["val"], q["end"]) if q else (None, None)
+    out["revenue_q_yoy"] = (q["val"] / p["val"] - 1) if q and p and p["val"] > 0 else None
+    gp = ttm(_rows(f, ["GrossProfit"]))
+    out["gross_margin_ttm"] = gp["val"] / t0["val"] if gp and t0 and t0["val"] and gp["end"] == t0["end"] else None
+    ni = ttm(_rows(f, ["NetIncomeLoss"]) or _rows(f, ["ProfitLoss"], ns="ifrs-full"))
+    out["net_income_ttm"] = ni and ni["val"]
+    ocf = ttm(_rows(f, ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]))
+    capex = ttm(_rows(f, ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"]))
+    out["ocf_ttm"] = ocf and ocf["val"]; out["capex_ttm"] = capex and capex["val"]
+    out["fcf_ttm"] = (ocf["val"] - (capex["val"] if capex else 0)) if ocf else None
+    c = cash.get("val") if isinstance(cash, dict) else cash
+    out["runway_years"] = (c / -out["fcf_ttm"]) if c is not None and out["fcf_ttm"] is not None and out["fcf_ttm"] < 0 else None
+    sh = _instants(f, "EntityCommonStockSharesOutstanding", "shares", ns="dei")
+    if sh:
+        last = sh[-1]; target = D(_year_before(last["end"]))
+        old = min((r for r in sh if 300 <= (D(last["end"]) - D(r["end"])).days <= 430), key=lambda r: abs((D(r["end"]) - target).days), default=None)
+        out["shares"], out["shares_date"] = last["val"], last["end"]
+        out["shares_yoy"] = (last["val"] / old["val"] - 1) if old and old["val"] else None
+    rpo = _instants(f, "RevenueRemainingPerformanceObligation", "USD")
+    if rpo and t0 and rpo[-1]["end"] >= _year_before(t0["end"]) or rpo and not t0 and out.get("revenue_q_end") and rpo[-1]["end"] >= _year_before(out["revenue_q_end"]):
+        out["rpo"], out["rpo_date"] = rpo[-1]["val"], rpo[-1]["end"]
+        out["rpo_to_revenue"] = rpo[-1]["val"] / t0["val"] if t0 and t0["val"] else None
+    return out

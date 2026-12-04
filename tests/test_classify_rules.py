@@ -101,3 +101,50 @@ class TestSecondPass(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestCommitment(unittest.TestCase):
+    """Corrections from the research review of the small-company list (Dec 2026)."""
+    def test_prospective_customer_is_not_confirmed(self):
+        c = classify("Although we view industrial robotics manufacturers and system integrators such as Fanuc, Honeywell and "
+                     "Rockwell Automation as potential target customers and/or channel partners, we also recognize that these "
+                     "companies may emerge as competitors.", "Honeywell")
+        self.assertNotEqual(c["confidence"], "high")
+        self.assertIn(c["confidence"], ("low",))
+
+    def test_third_party_deal(self):
+        c = classify("Microsoft most prominently signed an agreement with Constellation Energy to restart a reactor.", "Microsoft")
+        self.assertEqual(c["confidence"], "low")
+        self.assertIn("context:third_party", c["signals"])
+
+    def test_segment_share_is_not_revenue_share(self):
+        c = classify("For the year ended December 31, 2024, Samsung Display represented 14.7% of net sales from our "
+                     "standard products business.", "Samsung Display")
+        self.assertEqual(c["type"], "supplies")
+        self.assertEqual(c.get("exposure_basis"), "segment")
+        self.assertNotEqual(c.get("commitment"), "material_customer")
+
+    def test_levels(self):
+        cases = [
+            ("Supplier agrees to reserve the Product capacity listed in Table A for Lumentum.", "Lumentum", "capacity_reservation"),
+            ("We entered into a Master Development and Supply Agreement with Coherent for an initial term of three (3) years.", "Coherent", "supply_agreement"),
+            ("Sales to GE Vernova represented 23% of our consolidated revenues for the year.", "GE Vernova", "material_customer"),
+            ("We signed a global partnership agreement with Vertiv for the sale and distribution of our products.", "Vertiv", "distribution"),
+            ("We expect to make investments to support contracted demand from CoreWeave and other customers.", "CoreWeave", "prospective"),
+        ]
+        cases += [("We expect to make investments to support contracted demand from CoreWeave and other neocloud customers.", "CoreWeave", "contracted")]
+        cases = [c for c in cases if c[2] != "prospective"] + [
+            ("We signed a non-binding memorandum of understanding with Oklo to supply fuel.", "Oklo", "prospective"),
+            ("The Vertiv Agreement also provides the basis for the negotiation of a definitive supply agreement between us and Vertiv.", "Vertiv", "prospective"),
+            ("We agreed to provide Vertiv with reasonable discounts for purchases of significant volumes of our chillers, and Vertiv agreed to use commercially reasonable efforts to assist us.", "Vertiv", "distribution")]
+        for text, name, level in cases:
+            with self.subTest(name=name):
+                c = classify(text, name)
+                self.assertNotEqual(c["confidence"], "low", (c, text))
+                self.assertEqual(c.get("commitment"), level, (c, text))
+
+    def test_buyer_named_in_contract(self):
+        c = classify("WHEREAS, Supplier supplies indium phosphide substrates which Lumentum would like to purchase.", "Lumentum")
+        self.assertEqual(c["type"], "supplies")
+        c = classify("Supplier agrees to reserve the Product capacity listed in Table A for Lumentum.", "Lumentum")
+        self.assertEqual((c["type"], c.get("commitment")), ("supplies", "capacity_reservation"))
