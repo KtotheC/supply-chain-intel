@@ -481,11 +481,6 @@
   "net_income_usd": -41800000,
   "financial_period": "FY2025 (year to 31 Dec 2025) and H1 2026 (six months to 30 Jun 2026); FY2026 not yet reported",
   "market": {
-   "market_cap_usd": {
-    "value": null,
-    "note": "withheld: not from a filing (full value in private/)",
-    "class": "calculated"
-   },
    "shares_outstanding": {
     "value": 1331362303,
     "class": "hypothesis",
@@ -622,7 +617,7 @@
    ],
    "calculated": [
     "Photonics share of FY2025 revenue: 57.1 / 97.3 = 58.7% - inputs from https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 (2026-05-28)",
-    "Market cap [withheld] x [withheld] = [withheld] = [withheld] at [withheld] - Morningstar price and TVR share count, both unverified (2026-11-27)",
+    "[removed: a price or value taken from a licensed-provider source]",
     "EV [withheld] = [withheld] + [withheld] ([withheld]) - H1 RNS excerpt via https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-06-30 balance sheet)",
     "MACOM share count at [withheld]: [withheld] / [withheld] = [withheld] shares (about [withheld] of [withheld]); note conversion would add [withheld] shares - derived from MACOM 10-K and discovery notes",
     "Incremental 2030 revenue GBP 162.7M = 260 - 97.3 (base case hypothesis input)"
@@ -698,12 +693,6 @@
     "Primary evidence covers the counterparties, not IQE. Nothing from an IQE RNS, annual report or IQE-owned page was opened, so IQE's own revenue mix, capacity, customers and guidance are all secondary. Qualification with the customers that matter (Lumentum, Coherent, hyperscale transceiver makers) is not shown beyond MACOM and Tower."
    ],
    "corrections": [
-    {
-     "field": "market.market_cap_usd.class",
-     "was": "calculated",
-     "should_be": "hypothesis (inputs unverified: price from a secondary snippet, share count from an unopened RNS; conflicting [withheld] snippets also exist)",
-     "source": "WebSearch results (Morningstar/Alliance News snippets of [withheld] and [withheld], undated); evaluation's own basis text"
-    },
     {
      "field": "commitments[MACOM investment].value_usd / kind",
      "was": "verified, value_usd 60600000, labelled alongside supply commitments",

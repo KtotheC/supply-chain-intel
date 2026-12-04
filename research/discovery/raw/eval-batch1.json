@@ -506,13 +506,8 @@
    "parent": "None (MACOM holds about 11-12% and two board seats)",
    "listing_status": "Listed and trading on AIM. Trading updates of 21 Jul 2026 and 17 Nov 2026 and a director share purchase on 23 Nov 2026 indicate it is live (search results; LSE RNS pages could not be opened). The MACOM 10-K dated 2026-11-12 describes the investee as a current counterparty.",
    "financial_period": "FY2025 (year to 31 Dec 2025) and H1 2026 (six months to 30 Jun 2026); FY2026 not yet reported",
-   "what_it_makes": "IQE is a merchant (contract) epitaxy house. It grows compound-semiconductor epitaxial wafers, including InP epiwafers for lasers and photodiodes used in datacom and telecom transceivers (Cardiff and Newport sites), plus GaAs VCSEL and wireless (RF) epi. Photonics was \u00a357.1M of FY2025 revenue (company results, via search excerpts). The InP share of Photonics is not disclosed, and Photonics also includes GaAs VCSEL and infrared work for defence and sensing. Tower's 6-K of 2026-06-15 confirms an InP epiwafer supply agreement for 200G/lane transceivers, 400G/lane modulators and optical circuit switches (https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm). The product list is a lead from discovery and was not confirmed from a primary IQE page.",
+   "what_it_makes": "IQE is a merchant (contract) epitaxy house. It grows compound-semiconductor epitaxial wafers, including InP epiwafers for lasers and photodiodes used in datacom and telecom transceivers (Cardiff and Newport sites), plus GaAs VCSEL and wireless (RF) epi. Photonics was £57.1M of FY2025 revenue (company results, via search excerpts). The InP share of Photonics is not disclosed, and Photonics also includes GaAs VCSEL and infrared work for defence and sensing. Tower's 6-K of 2026-06-15 confirms an InP epiwafer supply agreement for 200G/lane transceivers, 400G/lane modulators and optical circuit switches (https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm). The product list is a lead from discovery and was not confirmed from a primary IQE page.",
    "market": {
-    "market_cap_usd": {
-     "value": null,
-     "note": "withheld: not from a filing (full value in private/)",
-     "class": "calculated"
-    },
     "shares_outstanding": {
      "value": 1331362303,
      "class": "hypothesis",
@@ -675,7 +670,7 @@
     ],
     "calculated": [
      "Photonics share of FY2025 revenue: 57.1 / 97.3 = 58.7% - inputs from https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 (2026-05-28)",
-     "Market cap [withheld] x [withheld] = [withheld] = [withheld] at [withheld] - Morningstar price and TVR share count, both unverified (2026-11-27)",
+     "[removed: a price or value taken from a licensed-provider source]",
      "EV [withheld] = [withheld] + [withheld] ([withheld]) - H1 RNS excerpt via https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-06-30 balance sheet)",
      "MACOM share count at [withheld]: [withheld] / [withheld] = [withheld] shares (about [withheld] of [withheld]); note conversion would add [withheld] shares - derived from MACOM 10-K and discovery notes",
      "Incremental 2030 revenue GBP 162.7M = 260 - 97.3 (base case hypothesis input)"
@@ -718,12 +713,6 @@
     "Primary evidence covers the counterparties, not IQE. Nothing from an IQE RNS, annual report or IQE-owned page was opened, so IQE's own revenue mix, capacity, customers and guidance are all secondary. Qualification with the customers that matter (Lumentum, Coherent, hyperscale transceiver makers) is not shown beyond MACOM and Tower."
    ],
    "corrections": [
-    {
-     "field": "market.market_cap_usd.class",
-     "was": "calculated",
-     "should_be": "hypothesis (inputs unverified: price from a secondary snippet, share count from an unopened RNS; conflicting [withheld] snippets also exist)",
-     "source": "WebSearch results (Morningstar/Alliance News snippets of [withheld] and [withheld], undated); evaluation's own basis text"
-    },
     {
      "field": "commitments[MACOM investment].value_usd / kind",
      "was": "verified, value_usd 60600000, labelled alongside supply commitments",
@@ -785,7 +774,7 @@
    "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/magnetic-valley.json"
   },
   "evaluation": {
-   "name": "Magnetic Valley Technology (Nanjing Cigu Technology, \u78c1\u8c37\u79d1\u6280)",
+   "name": "Magnetic Valley Technology (Nanjing Cigu Technology, 磁谷科技)",
    "ticker": "688448",
    "exchange": "SSE STAR Market",
    "country": "China",
@@ -815,7 +804,7 @@
      "value": 97518940,
      "class": "hypothesis",
      "date": "2026-11",
-     "source": "sina/cfi quote page snippet ([withheld]\u80a1). Consistent with [withheld] shares (cnstock, 2026-05) x [withheld] = [withheld] after the proposed [withheld]-for-10 capital-reserve bonus issue (calculated)",
+     "source": "sina/cfi quote page snippet ([withheld]股). Consistent with [withheld] shares (cnstock, 2026-05) x [withheld] = [withheld] after the proposed [withheld]-for-10 capital-reserve bonus issue (calculated)",
      "basis": "Bonus issue appears to have been completed; no dilution of value."
     },
     "cash_usd": null,
@@ -989,7 +978,7 @@
     "Product exposure is not established: about 84% of FY2025 revenue is maglev air blowers (wastewater), and special-medium (refrigerant) revenue fell 35%. Data-center share is unknown and likely very small today, so the company is not making the constrained product at a scale that matters to earnings.",
     "The constraint is not real: the evaluation itself finds many qualified makers (Danfoss Turbocor, Daikin, JCI, Carrier, Trane, Gree, Midea) and no verified shortage, lead time or pricing power. Qualification with hyperscalers or chiller OEMs is not shown.",
     "Market cap is stale and uses an unsourced FX rate. The price is from 2026-10-15 and USD/[withheld] is assumed. The share count is a snippet. The [withheld] / [withheld] figure should stay hypothesis or rough-calculated, not 'calculated'. EV is null, with no cash or debt.",
-    "Commitments are weak. The Bitzer JV and Epic Data (\u6613\u666e\u96c6) JV appear only in a broker report and news; the broker report (Eastmoney AP202607311827529777) states them, but no announcement was found, so binding status, equity share and value are unknown. The RMB 700m / 305m plant is a government investment agreement and company capex plan, not a customer order. It should not be read as demand.",
+    "Commitments are weak. The Bitzer JV and Epic Data (易普集) JV appear only in a broker report and news; the broker report (Eastmoney AP202607311827529777) states them, but no announcement was found, so binding status, equity share and value are unknown. The RMB 700m / 305m plant is a government investment agreement and company capex plan, not a customer order. It should not be read as demand.",
     "The incremental revenue case rests on an assumed unit price of RMB 150-250k per compressor, which is unsourced. The scenario table is also internally inconsistent. Base: RMB 900m x 12% = [withheld], but USD 15.2m x 7.1 = [withheld], which does match. Bear: USD 63m x 3% = USD 1.9m, which matches. Bull: USD 225m x 18% = USD 40.5m, which matches. The 'incremental' block (USD 56m revenue, USD 7m operating profit by 2030) conflicts with the base case (RMB 900m, about +RMB 530m over FY2025), and the base case's 40-50% data-center mix has no evidence behind it.",
     "Dilution is underweighted. Capex of RMB 305m (RMB 700m total) against FY2025 net income of RMB 10m and 9M2026 losses implies external financing. Treating about 3% (base) to 8% (bull) dilution as medium risk is arbitrary. Cash and IPO proceeds are unchecked.",
     "Exit P/E multiples of [withheld] are unsourced, and no explicit return or implied-price calculation is shown.",
@@ -999,7 +988,7 @@
     {
      "field": "commitments[Bitzer JV, Epic Data JV]",
      "was": "unverified, no announcement found",
-     "should_be": "Mention is corroborated by a broker report and a news article, but still no exchange announcement. Keep as hypothesis. The Epic Data JV (\u6613\u666e\u96c6, modular prefab data centers) is Nanjing Magpro (\u5357\u4eac\u78c1\u666e\u79d1\u6280), air-cooled maglev chillers for water-scarce AI data centers, which received US AHRI certification (10jqka 2026-10-21). That is a data-center link but not a binding order.",
+     "should_be": "Mention is corroborated by a broker report and a news article, but still no exchange announcement. Keep as hypothesis. The Epic Data JV (易普集, modular prefab data centers) is Nanjing Magpro (南京磁普科技), air-cooled maglev chillers for water-scarce AI data centers, which received US AHRI certification (10jqka 2026-10-21). That is a data-center link but not a binding order.",
      "source": "https://data.eastmoney.com/report/info/AP202607311827529777.html; https://stock.10jqka.com.cn/20261021/c680925919.shtml"
     },
     {
@@ -1497,7 +1486,7 @@
    "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/shanghai-huaming.json"
   },
   "evaluation": {
-   "name": "Shanghai Huaming Power Equipment (\u534e\u660e\u88c5\u5907)",
+   "name": "Shanghai Huaming Power Equipment (华明装备)",
    "ticker": "002270",
    "exchange": "SZSE",
    "country": "China",
