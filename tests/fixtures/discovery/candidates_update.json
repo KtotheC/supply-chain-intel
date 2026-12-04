@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Alpha Photonics Inc",
+  "exchange": "NASDAQ",
+  "ticker": "APHO",
+  "market": {
+   "market_cap_usd": {
+    "value": 500000000.0,
+    "date": "2026-12-03",
+    "source": "https://example.com/mc2",
+    "class": "verified"
+   }
+  },
+  "commitments": [
+   {
+    "counterparty": "Example Systems Inc",
+    "kind": "supply_agreement",
+    "value_usd": 220000000.0,
+    "term_years": 5,
+    "binding": true,
+    "date": "2026-06-01",
+    "class": "verified",
+    "source": "https://example.com/a2"
+   },
+   {
+    "counterparty": "Second Customer Ltd",
+    "kind": "purchase_order",
+    "value_usd": 10000000.0,
+    "term_years": 1,
+    "binding": false,
+    "date": "2026-11-20",
+    "class": "management_projection",
+    "source": "https://example.com/a3"
+   }
+  ],
+  "risks": [
+   "Customer concentration",
+   "Equity funding"
+  ],
+  "evidence": {
+   "verified": [
+    "10-Q: backlog up"
+   ]
+  },
+  "review": {
+   "verdict": "pass",
+   "problems": []
+  }
+ }
+]

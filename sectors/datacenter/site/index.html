@@ -74,6 +74,7 @@ details.m li{margin:4px 0;max-width:84ch}
 .sccols h4{margin:0 0 6px;font-size:14px}.sccols .nd{display:block;width:100%;text-align:left;border-radius:10px;min-height:0;padding:7px 10px;margin:0 0 6px;font-weight:600;font-size:13px;line-height:1.3}
 .sccols .nd small{display:block;font-weight:400;color:var(--mute)}.sccols .nd.high{border-color:var(--l2)}.sccols .nd[aria-pressed=true] small{color:inherit}
 .hyp{border:1.5px solid var(--rule);border-radius:12px;padding:12px 14px;margin:0 0 12px}.hyp p{margin:6px 0;max-width:90ch}.hyp .st{font-weight:600}
+.attrs{margin:4px 0 10px;padding-inline-start:20px;font-size:13px;max-width:110ch}.attrs li{margin:3px 0}.badge.cl-verified{background:light-dark(#dff5e9,#11301f);color:light-dark(#0b6b3b,#7ee0a8)}.badge.cl-calculated{background:light-dark(#e1ecfa,#142a45);color:light-dark(#1a4f93,#8fb8f0)}.badge.cl-management_projection{background:light-dark(#fdf0d5,#3a2d0c);color:light-dark(#8a5a00,#f0c870)}.badge.cl-hypothesis,.badge.cl-unknown{background:var(--soft);color:var(--mute)}
 .sk{font-size:13px;margin-top:6px}.sk.bad{color:light-dark(#a3241a,#ff8a80)}.sk.ok{color:light-dark(#0b6b3b,#7ee0a8)}
 .rv{margin-top:18px;padding:16px;border:1px solid var(--line,#ccc);border-radius:10px}.rv h3{margin:0 0 6px}.rv label{display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0;font-size:14px}.rv input,.rv select{font:inherit;width:6.5em}.rv .out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:12px 0}.rv .out div{background:var(--soft);border-radius:8px;padding:8px 10px}.rv .out b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.rv ul{margin:6px 0 0;padding-left:18px}tr.on td{background:var(--hl)}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
@@ -118,6 +119,9 @@ details.m li{margin:4px 0;max-width:84ch}
   <div id="scDemand"></div>
   <div class="scroll"><div id="scCols" class="sccols"></div></div>
   <div id="scNode"></div>
+  <h3 id="scCandH" hidden>Candidates for a full evaluation</h3>
+  <p class="note" id="scCandN" hidden>Ranked by evidence strength, then by the lowest P/E at which the base case reaches 3x today's market cap. Net income and the revenue needed are computed from the record's own bear, base and bull inputs; an unknown input leaves the figure unknown. Market caps are dated and from free public sources.</p>
+  <div id="scCand"></div>
   <h3 id="scHypH">Bottleneck hypotheses</h3>
   <div id="scHyp"></div>
 </div></section>
@@ -352,6 +356,10 @@ function rv(){
 }
 let CH=null,chSel=null,ndSel=null;
 const lvName=['End demand','Equipment','Components','Materials','Manufacturing enablers'];
+// evidence class tags: the class name is a fixed CSS class when it is one of these, plain escaped text otherwise
+const CLS=['verified','calculated','management_projection','hypothesis','unknown'];
+const clsTag=c=>c?`<span class="badge${CLS.includes(c)?' cl-'+c:''}">${esc(String(c).replace(/_/g,' '))}</span>`:'';
+const cm=v=>Number.isFinite(v)?fmt(v):'<span class="note">unknown</span>';
 // chain fields come from research-agent JSON built from web pages: priority is a fixed class, everything else is escaped
 const PRI=['high','medium','low'],priCls=p=>PRI.includes(p)?p:'';
 function chains(){
@@ -361,19 +369,30 @@ function chains(){
   $('#scBtns').innerHTML=CH.chains.map(c=>`<button data-ch="${esc(c.chain)}" aria-pressed="${c.chain===chSel}">${esc(c.short||c.chain)}</button>`).join('');
   const c=CH.chains.find(x=>x.chain===chSel);
   $('#scDemand').innerHTML=c.end_demand&&c.end_demand.length?`<details class="m"><summary>Level 0: end demand (${c.end_demand.length} figures)</summary><ul>${c.end_demand.map(d=>`<li><b>${esc(d.metric)}</b>: ${esc(d.value)}${d.period?' ('+esc(d.period)+')':''} <span class="note">${esc(d.source||'')}</span></li>`).join('')}</ul></details>`:'';
-  const cols=[1,2,3,4].map(l=>`<div><h4>L${l} ${lvName[l]}</h4>${c.nodes.filter(n=>n.level===l).sort((a,b)=>(a.priority!=='high')-(b.priority!=='high')).map(n=>`<button class="nd ${priCls(n.priority)}" data-nd="${esc(n.id)}" aria-pressed="${n.id===ndSel}">${esc(n.name)}<small>${[n.priority?esc(n.priority):'priority unknown',esc(n.makers)+' makers',n.small?esc(n.small)+' small listed':'',n.unknown_cap?esc(n.unknown_cap)+' listed, size unknown':''].filter(Boolean).join(' · ')}</small></button>`).join('')}</div>`).join('');
+  const nl=Math.max(4,...c.nodes.map(n=>Number.isInteger(n.level)&&n.level<=12?n.level:0)),lvls=Array.from({length:nl},(_,i)=>i+1);
+  $('#scCols').style.gridTemplateColumns=`repeat(${nl},minmax(220px,1fr))`;
+  const cols=lvls.map(l=>`<div><h4>L${l} ${lvName[l]||'Further inputs'}</h4>${c.nodes.filter(n=>n.level===l).sort((a,b)=>(a.priority!=='high')-(b.priority!=='high')).map(n=>`<button class="nd ${priCls(n.priority)}" data-nd="${esc(n.id)}" aria-pressed="${n.id===ndSel}">${esc(n.name)}<small>${[n.priority?esc(n.priority):'priority unknown',esc(n.makers)+' makers',n.small?esc(n.small)+' small listed':'',n.unknown_cap?esc(n.unknown_cap)+' listed, size unknown':''].filter(Boolean).join(' · ')}</small></button>`).join('')}</div>`).join('');
   $('#scCols').innerHTML=cols;
   const n=c.nodes.find(x=>x.id===ndSel);
   $('#scNode').innerHTML=n?`<div class="rv"><h3>${esc(n.name)}</h3><p class="note">${[n.content_per_parent&&'Per parent unit: '+n.content_per_parent,n.constraint&&'Constraint: '+n.constraint,n.qualified_count&&'Qualified makers: '+n.qualified_count].filter(Boolean).map(esc).join('<br>')}</p>
     ${n.substitution?'<p class="note">Substitution: '+esc(n.substitution)+'</p>':''}
+    ${n.researched?`<p class="note">Claims by evidence class: ${Object.entries(n.class_counts||{}).filter(([,v])=>v).map(([k,v])=>clsTag(k)+' '+esc(v)).join(' ')||'none'}${n.terminal&&n.terminal.is_terminal?' · terminal: '+esc(n.terminal.reason||'yes'):''}</p>`:''}
+    ${n.attrs&&n.attrs.length?`<h4>The ten attributes</h4><ol class="attrs">${n.attrs.map(a=>`<li><b>${esc(a.label)}</b>: ${(a.items||[]).map(i=>esc(i.text)+' '+clsTag(i.cls)+(safeUrl(i.url)?' '+ext(i.url,'source'):'')).join('; ')}</li>`).join('')}</ol>`:''}
+    ${(n.children&&n.children.length)||(n.unexplored&&n.unexplored.length)?`<h4>Upstream of this node</h4><ul class="attrs">${(n.children||[]).map(x=>`<li>${c.nodes.some(y=>y.id===x.id)?`<button class="lk" data-nd="${esc(x.id)}">${esc(x.name)}</button>`:esc(x.name)} <span class="note">${[x.kind&&esc(x.kind),x.researched?'researched':'not researched',x.terminal?'terminal: '+esc(x.terminal_reason||'yes'):''].filter(Boolean).join(' · ')}</span></li>`).join('')}${(n.unexplored||[]).map(x=>`<li>${esc(x.name)} <span class="note">not followed: ${esc(x.reason)}</span></li>`).join('')}</ul>`:''}
     ${n.known_makers&&n.known_makers.length?'<p class="note">Named in the chain map (not yet verified): '+esc(n.known_makers.join('; '))+'</p>':''}
     ${c.makers.some(m=>m.node_id===n.id)?'':'<p class="note">No verified makers yet.</p>'}<div class="scroll" ${c.makers.some(m=>m.node_id===n.id)?'':'hidden'}><table><thead><tr><th>Maker</th><th>Listing</th><th class="r">Market cap</th><th>Check</th><th>Makes</th><th>Agreements</th></tr></thead><tbody>${c.makers.filter(m=>m.node_id===n.id).map(m=>`<tr><td>${esc(m.name)}<div class="note">${esc(m.country||'')}</div></td><td>${esc(m.listing)}</td><td class="r">${m.market_cap_usd?fmt(m.market_cap_usd)+'<div class="note">'+esc(m.market_cap_date||'')+'</div>':'<span class="note">unknown</span>'}</td><td>${esc((m.verdict||'').replace('keep_flagged','flagged').replace('sec_candidate','candidate').replace('not_checked','not re-checked'))}</td><td><span class="note">${esc((m.makes||'').slice(0,160))}</span>${safeUrl(m.url)?' '+ext(m.url,'source'):''}</td><td><span class="note">${esc(m.agreements||'')}</span></td></tr>`).join('')}</tbody></table></div></div>`:'<p class="note">Select a node to see who makes it.</p>';
+  cands();
   const H=c.hypotheses||[];
   $('#scHypH').hidden=!H.length;
   $('#scHyp').innerHTML=H.map(h=>{const r=h.review;return `<div class="hyp"><div class="note">#${esc(h.rank)} · evidence ${esc(h.evidence_quality)} · ${esc((h.chain_path||[]).join(' → '))}</div><p class="st">${esc(h.statement)}</p>
     ${h.profit_impact?`<p class="note">Profit impact: ${esc(h.profit_impact)}</p>`:''}${h.unknowns&&h.unknowns.length?`<p class="note">Unknown: ${esc(h.unknowns.join('; '))}</p>`:''}
     ${r?`<div class="sk ${r.refuted?'bad':'ok'}">Skeptic: ${r.refuted?'refuted':'survived'}, confidence ${esc(r.revised_confidence)}. ${esc((r.problems||[]).slice(0,3).join(' '))}</div>`:'<div class="sk">Not reviewed by a skeptic.</div>'}</div>`}).join('');
 }
+function cands(){
+  const R=(CH&&Array.isArray(CH.candidates)?CH.candidates:[]);
+  $('#scCandH').hidden=$('#scCandN').hidden=!R.length;
+  const nm=id=>{for(const ch of CH.chains){const x=ch.nodes.find(n=>n.id===id);if(x)return x.name}return id};
+  $('#scCand').innerHTML=R.length?`<div class="scroll"><table class="stack" id="cands"><thead><tr><th>Company</th><th>Listing</th><th class="r">Market cap</th><th>Node</th><th>Evidence</th><th class="r">Base-case net income 2030</th><th class="r">Revenue needed for 3x</th></tr></thead><tbody>${R.map(r=>`<tr><td><b>${esc(r.name)}</b>${r.new_to_engine?' <span class="badge">new to the engine</span>':''}<div class="note">${esc(r.country||'')}${r.review?' · review: '+esc(r.review):''}</div></td><td>${esc(r.listing)}</td><td class="r">${cm(r.market_cap_usd)}${r.market_cap_date?'<div class="note">'+esc(r.market_cap_date)+'</div>':''}${safeUrl(r.market_cap_source)?'<div class="note">'+ext(r.market_cap_source,'source')+'</div>':''}</td><td>${(r.node_ids||[]).map(i=>esc(nm(i))).join(', ')}</td><td><span class="badge${['strong','moderate','weak'].includes(r.strength)?' '+(r.strength==='strong'?'cl-verified':r.strength==='moderate'?'cl-calculated':'cl-hypothesis'):''}">${esc(r.strength)}</span><div class="note">${esc(r.strength_basis||'')}</div></td><td class="r">${cm(r.base_net_income_2030_usd)}</td><td class="r">${cm(r.revenue_needed_3x_usd)}<div class="note">${esc(r.rev3_basis||'')}</div></td></tr>`).join('')}</tbody></table></div>`:''}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-rv]');if(b){pSel=b.dataset.rv;prio();$('#rv').scrollIntoView({behavior:'smooth',block:'nearest'})}
   const p=e.target.closest('[data-p]');if(p){pSet=p.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===p));prio()}
   const ch=e.target.closest('[data-ch]');if(ch){chSel=ch.dataset.ch;ndSel=null;chains()}
