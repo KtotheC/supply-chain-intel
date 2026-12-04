@@ -41,6 +41,18 @@ Evidence confidence         How much of this do we actually know?
   product and supply-chain specificity 15  confirmed maker of a named node in a chain file
   data freshness ................. 10   age of the oldest reported figure the scores use, and of the market cap
 
+Valuation and the history percentile: when the company has a price history (engine.valuation.history), the
+valuation criterion is 80% the earnings multiple above and 20% where today's EV/revenue and EV/EBITDA sit in the
+company's own history, scored over the comparable window only (since its latest structural break: a business
+bought or sold, bankruptcy, an unconfirmed split; engine.valuation.structural), cheapest 20% = 30 points. The
+reason names every structural break and any possible one whose size is unknown. With less than two years of
+comparable history, or fewer than four quarters, the percentile part is unknown and not scored: the criterion is
+the earnings multiple alone, and the reason says why. Without a price history there is no percentile part.
+
+Licensing: points derived from licensed provider prices stay (a coarse score is not the data) but the reason text
+with the prices and multiples is withheld from tracked files ("price data private"); --private writes the full
+files under private/ (research/scores/, private/sectors/<sector>/site/ with the page files for a private dashboard).
+
 Rules: points are whole numbers from fixed steps. A criterion with no input is unknown, not zero
 and not half marks: each score reports points earned, points assessed, and the range it could
 still reach (earned .. earned + unassessed). Evidence criteria are never unknown: the absence of
@@ -58,7 +70,7 @@ capacity points cannot stand in for a price.
   insufficient data .................... fewer than 60 business points assessed
 A research priority, not a recommendation.
 
-Run: python -m engine.scoring.score --sector datacenter [--tickers BWEN,TGEN]
+Run: python -m engine.scoring.score --sector datacenter [--tickers BWEN,TGEN] [--private]
 In:  discovered.json, relationships.json, contracts.json (engine.valuation.contracts), chains/*.json,
      research/scores/judgments.json; when the fundamentals do not carry the pre-tax breakdown
      (pretax_income_ttm, one_off_items), it is read from XBRL company facts in the local SEC cache
@@ -67,6 +79,7 @@ Out: research/scores/<sector>.json, research/scores/<sector>.md, sectors/<sector
 """
 import datetime, gzip, hashlib, json, os, re, sys
 from engine import config
+from engine.ingestion.market_data import licensing
 from engine.extraction.classify_rules import COMMITMENT as COMMITMENT_RULES
 from engine.valuation.fundamentals import _rows, ttm
 
@@ -363,20 +376,19 @@ def unsized_contracts(k):
     names = list(dict.fromkeys(str(x) for x in names)) or ([f"{n} contract(s)"] if n else ["a contract value given as a minimum"] if lower else [])
     return names, lower
 
-def valuation(ctx):
+def _valuation_core(ctx):
     m = ctx["m"]
     mc = m.get("fd_market_cap") or m.get("market_cap")
     if not mc: return None, "no current market cap (market data not refreshed)"
     basis = "fully diluted market cap" if m.get("fd_market_cap") else "market cap"
     e, note = future_earnings(ctx)
+    ctx["_earnings_note"] = note
     if e is None: return None, note
     hist = ""
     v = ctx.get("v") or {}
     if v.get("ev_ebitda") is not None or v.get("ev_revenue") is not None:
-        bits = [f"EV/revenue {v['ev_revenue']:.1f}" + (f" ({v['ev_revenue_pct']}th percentile of its 5-year history)" if v.get("ev_revenue_pct") is not None else "")
-                if v.get("ev_revenue") is not None else "",
-                f"EV/EBITDA {v['ev_ebitda']:.1f}" + (f" ({v['ev_ebitda_pct']}th pct)" if v.get("ev_ebitda_pct") is not None else "")
-                if v.get("ev_ebitda") is not None else ""]
+        bits = [f"EV/revenue {v['ev_revenue']:.1f}" if v.get("ev_revenue") is not None else "",
+                f"EV/EBITDA {v['ev_ebitda']:.1f}" if v.get("ev_ebitda") is not None else ""]
         hist = "; " + ", ".join(b for b in bits if b)
     if e <= 0:
         with_k = " even with contracts" if ((ctx["contracts"] or {}).get("totals") or {}).get("incremental_annual_usd") else ""
@@ -395,6 +407,51 @@ def valuation(ctx):
                       "the multiple is an upper bound" if e > 0 else "earnings with all contracts could be positive")
             return None, why + f"; but contracted incremental revenue is only a lower bound (not sized: {who}), so {effect} and sizing them could change the points"
         why += f"; contracts not sized ({who}) cannot change the points"
+    return pts, why
+
+PCT_STEPS = [(-20, 30), (-40, 24), (-60, 18), (-80, 10), (-95, 4)]   # cheapest fifth of its own history = 30
+PCT_WEIGHT = 0.2
+
+def history_part(ctx):
+    """(percentile or None, text, public text): the history percentile part of the valuation criterion and what to say
+    about structural breaks. Percentiles are over the comparable window (engine.valuation.history.apply_window)."""
+    v = ctx.get("v") or {}
+    pw, st = v.get("pct_window"), v.get("structural") or {}
+    notes, pub = [], []
+    if st.get("breaks"):
+        t = "structural break: " + "; ".join(st["breaks"]) + (f"; history before {st['comparable_since']} is not comparable" if st.get("comparable_since") else "")
+        notes.append(t); pub.append(t)
+    if st.get("possible_breaks"):
+        t = "possible structural break, size unknown: " + "; ".join(st["possible_breaks"])
+        notes.append(t); pub.append(t)
+    pcts = [v[k] for k in ("ev_revenue_pct", "ev_ebitda_pct") if v.get(k) is not None]
+    mean = sum(pcts) / len(pcts) if pcts else None
+    if pw is None:
+        return None, "", ""
+    if mean is not None:
+        since = pw.get("start") or "the start of its history"
+        notes.append(f"{'/'.join(str(x) for x in pcts)}th percentile (EV/revenue, EV/EBITDA) of its comparable history since {since}")
+    else:
+        t = "percentile part not scored: " + (pw.get("reason") or "no percentile available")
+        notes.append(t); pub.append(t)
+    full = [v[k] for k in ("ev_revenue_pct_full", "ev_ebitda_pct_full") if v.get(k) is not None]
+    if full and pw.get("full_window_comparable") is False:
+        notes.append(f"full-window percentile {'/'.join(str(x) for x in full)}th shown for reference, not comparable ({pw.get('full_window_reason')})")
+    if pw.get("structural_checked") is False:
+        t = "structural changes not checked"
+        notes.append(t); pub.append(t)
+    return mean, "; ".join(notes), "; ".join(pub)
+
+def valuation(ctx):
+    pts, why = _valuation_core(ctx)
+    if not (ctx["m"].get("fd_market_cap") or ctx["m"].get("market_cap")): return pts, why
+    mean, text, pub = history_part(ctx)
+    if pts is not None and mean is not None:
+        pts = int(round((1 - PCT_WEIGHT) * pts + PCT_WEIGHT * steps(-mean, PCT_STEPS)))
+    if text: why += "; " + text
+    # the same reason without the prices and multiples, for tracked files when the price is licensed
+    ctx["_public_why"] = dict(valuation="valuation from price data (private)" + (f"; {ctx['_earnings_note']}" if ctx.get("_earnings_note") else "")
+                              + (f"; {pub}" if pub else ""))
     return pts, why
 
 def incremental_profitability(ctx):
@@ -599,7 +656,7 @@ def chain_makers(sector):
                                                                   agreements=m.get("agreements")))
     return out
 
-def main(sector, tickers=None):
+def main(sector, tickers=None, private=False):
     today = datetime.date.today()
     d = config.data_dir(sector)
     D = json.load(open(f"{d}/discovered.json"))["companies"]
@@ -609,7 +666,8 @@ def main(sector, tickers=None):
     J = json.load(open(jf)) if os.path.exists(jf) else {}
     CM = chain_makers(sector)
     vf = f"{d}/valuation.json"
-    V = json.load(open(vf)) if os.path.exists(vf) else {}
+    pf = licensing.private_twin(vf, create=False)   # the full file (prices and what comes from them) when this machine has it
+    V = json.load(open(pf if os.path.exists(pf) else vf)) if os.path.exists(pf) or os.path.exists(vf) else {}
     by_subj = {}
     for r in rels: by_subj.setdefault(r["subject"], []).append(r)
     has_rel = {s for s, rs in by_subj.items() if any(r["confidence"] == "high" and r["type"] in ("supplies", "purchases_from", "contract_with", "licenses_to") for r in rs)}
@@ -627,7 +685,7 @@ def main(sector, tickers=None):
         if v and v.get("market_cap") and (v.get("date") or "") >= (m.get("price_date") or ""):
             # price history beats a one-off quote: market cap, EV and fully diluted values computed from SEC filings
             m.update(market_cap=v["market_cap"], fd_market_cap=v.get("fd_market_cap"), enterprise_value=v.get("ev"), price_date=v["date"],
-                     market_source=V[t].get("source"))
+                     market_source=V[t].get("source"), market_cap_licensed="market_cap" in (v.get("licensed") or []))
         f = dict(c.get("fundamentals") or {})
         if "pretax_income_ttm" not in f:   # fundamentals built without the pre-tax breakdown: take it from cached company facts
             facts = cached_companyfacts(cik)
@@ -640,52 +698,72 @@ def main(sector, tickers=None):
                 p, why = FUNCS[k](ctx)
                 if p is not None: p = int(max(0, min(mx, p)))
                 parts[k] = dict(points=p, max=mx, why=why, group=group)
+                if k == "valuation" and ctx["m"].get("market_cap_licensed") and ctx.get("_public_why"):
+                    licensing.tag(parts[k], ["why"]); parts[k]["why_public"] = ctx["_public_why"]["valuation"]
         s = {g: tally(parts, g) for g in SCORES}
-        rows.append(dict(ticker=t, cik=cik, name=c.get("name"), scores=s, situation=situation(s, parts), parts=parts,
+        row = dict(ticker=t, cik=cik, name=c.get("name"), scores=s, situation=situation(s, parts), parts=parts,
                          market_cap=ctx["m"].get("market_cap"), market_cap_date=ctx["m"].get("price_date"), market_source=ctx["m"].get("market_source"),
                          public_float=ctx["m"].get("public_float"), public_float_date=ctx["m"].get("public_float_date"),
                          fundamentals=ctx["f"], judged_by=ctx["j"].get("by"), theme=ctx["j"].get("theme"), user_rank=ctx["j"].get("user_rank"),
-                         chains=sorted({m["chain"] for m in ctx["makers"]})))
+                         chains=sorted({m["chain"] for m in ctx["makers"]}))
+        if ctx["m"].get("market_cap_licensed"): licensing.tag(row, ["market_cap"])   # a typed quote (quotes.csv) is not licensed
+        rows.append(row)
     rows.sort(key=lambda r: (-(r["scores"]["business"]["earned"] + r["scores"]["investment"]["earned"]), -r["scores"]["evidence"]["earned"]))
-    write(sector, rows, K)
+    write(sector, rows, K, private)
     return rows
 
 def fmt(s):
     return f"{s['earned']}/{s['assessed']}" + (f" ({s['low']}-{s['high']})" if s["assessed"] < 100 else "")
 
-def write(sector, rows, K):
-    out = os.path.join(config.ROOT, "research", "scores")
-    json.dump(dict(sector=sector, scores=SCORES, companies=rows), open(f"{out}/{sector}.json", "w"), indent=1)
-    with open(f"{out}/{sector}.md", "w") as fh:
-        fh.write(f"# Three scores: {sector}\n\nGenerated by `engine.scoring.score`. Each score is points earned / points assessed, "
-                 "with the range it could still reach in brackets when some criteria are unknown. Unknown is never counted as zero or half. "
-                 "A research priority, not a recommendation.\n\n"
-                 "| Ticker | Business | Investment | Evidence | Situation | Unknown | Market cap |\n|---|---|---|---|---|---|---|\n")
-        for r in rows:
-            s = r["scores"]
-            unk = ", ".join(s["business"]["unknown"] + s["investment"]["unknown"])
-            mc = f'${r["market_cap"]/1e6:,.0f}M ({r["market_cap_date"]})' if r["market_cap"] else "not refreshed"
-            fh.write(f'| {r["ticker"]} | {fmt(s["business"])} | {fmt(s["investment"])} | {s["evidence"]["earned"]} | {r["situation"]} | {unk} | {mc} |\n')
-        fh.write("\n## Why\n\n")
-        for r in rows[:120]:
-            fh.write(f'### {r["ticker"]} {r["name"]}\n\n')
-            for g in SCORES:
-                fh.write(f"- **{g}** {fmt(r['scores'][g])}: " + "; ".join(
-                    f'{k} {"?" if p["points"] is None else p["points"]}/{p["max"]} ({p["why"]})' for k, p in r["parts"].items() if p["group"] == g) + "\n")
-            fh.write("\n")
+def md_text(sector, rows):
+    """The scores page for rows as given: pass public_view(rows) for the tracked file."""
+    out = [f"# Three scores: {sector}\n\nGenerated by `engine.scoring.score`. Each score is points earned / points assessed, "
+           "with the range it could still reach in brackets when some criteria are unknown. Unknown is never counted as zero or half. "
+           "A research priority, not a recommendation.\n\n"
+           "| Ticker | Business | Investment | Evidence | Situation | Unknown | Market cap |\n|---|---|---|---|---|---|---|\n"]
+    for r in rows:
+        s = r["scores"]
+        unk = ", ".join(s["business"]["unknown"] + s["investment"]["unknown"])
+        mc = f'${r["market_cap"]/1e6:,.0f}M ({r["market_cap_date"]})' if r.get("market_cap") else (licensing.NOTE if r.get("withheld") else "not refreshed")
+        out.append(f'| {r["ticker"]} | {fmt(s["business"])} | {fmt(s["investment"])} | {s["evidence"]["earned"]} | {r["situation"]} | {unk} | {mc} |\n')
+    out.append("\n## Why\n\n")
+    for r in rows[:120]:
+        out.append(f'### {r["ticker"]} {r["name"]}\n\n')
+        for g in SCORES:
+            out.append(f"- **{g}** {fmt(r['scores'][g])}: " + "; ".join(
+                f'{k} {"?" if p["points"] is None else p["points"]}/{p["max"]} ({p["why"]})' for k, p in r["parts"].items() if p["group"] == g) + "\n")
+        out.append("\n")
+    return "".join(out)
+
+def site_rows(rows, K):
     keepf = ("revenue_ttm", "revenue_q", "revenue_q_end", "revenue_q_yoy", "revenue_ytd_yoy", "revenue_restated", "gross_margin_ttm",
              "net_income_ttm", "fcf_ttm", "runway_years", "shares_yoy", "rpo", "rpo_date", "rpo_to_revenue")
-    site = [dict({k: r[k] for k in ("ticker", "name", "scores", "situation", "market_cap", "market_cap_date", "market_source", "public_float",
-                                    "public_float_date", "theme", "judged_by", "user_rank", "chains")},
+    return [dict({k: r.get(k) for k in ("ticker", "name", "scores", "situation", "market_cap", "market_cap_date", "market_source", "public_float",
+                                       "public_float_date", "theme", "judged_by", "user_rank", "chains") + (("withheld",) if r.get("withheld") else ())},
                  cik="cik:" + r["cik"], parts={k: {kk: v[kk] for kk in ("points", "max", "why", "group")} for k, v in r["parts"].items()},
                  f={k: r["fundamentals"].get(k) for k in keepf},
                  contracts=(lambda k: k and dict(totals=k["totals"], contracts=[{x: c[x] for x in ("id", "counterparty", "kind", "status", "total_value_usd", "value_qualifier", "term_years", "term_years_range", "annual_usd", "annual_qualifier", "annual_basis", "incremental_annual_usd", "conditions")} for c in k["contracts"]],
-                                                 aggregates=[{x: c[x] for x in ("id", "kind", "total_value_usd", "as_of")} for c in k["aggregates"]],
+                                                 aggregates=[{x: c[x] for x in ("id", "kind", "total_value_usd", "as_of") } for c in k["aggregates"]],
                                                  excluded=[{x: c.get(x) for x in ("id", "counterparty", "total_value_usd", "excluded_reason")} for c in k["excluded"]],
                                                  investments=k["customer_investments"]))(K.get(r["ticker"])))
             for r in rows]
-    json.dump(dict(scores=SCORES, generated=datetime.date.today().isoformat(), companies=site),
-              open(os.path.join(config.sector_dir(sector), "site", "scores.json"), "w"), separators=(",", ":"))
+
+def write(sector, rows, K, private=False):
+    """Tracked files get licensing.public_view(rows): licensed values dropped, "price data private" kept. private: the full
+    files too, under private/ (research/scores/<sector>.json and .md, sectors/<sector>/site/ with the page files)."""
+    out = os.path.join(config.ROOT, "research", "scores")
+    pub = licensing.public_view(rows)
+    jp = f"{out}/{sector}.json"
+    licensing.write_text(jp, json.dumps(dict(sector=sector, scores=SCORES, companies=pub), indent=1))
+    licensing.write_text(f"{out}/{sector}.md", md_text(sector, pub))
+    gen = datetime.date.today().isoformat()
+    sp = os.path.join(config.sector_dir(sector), "site", "scores.json")
+    licensing.write_text(sp, json.dumps(dict(scores=SCORES, generated=gen, companies=site_rows(pub, K)), separators=(",", ":")))
+    if private:
+        licensing.write_text(licensing.private_twin(jp), json.dumps(dict(sector=sector, scores=SCORES, companies=rows), indent=1))
+        licensing.write_text(licensing.private_twin(f"{out}/{sector}.md"), md_text(sector, rows))
+        dst = licensing.copy_site(sector, {"scores.json": dict(scores=SCORES, generated=gen, companies=site_rows(rows, K))})
+        print(f"private copies -> {os.path.relpath(dst, config.ROOT)}, private/research/scores/", file=sys.stderr)
     print(f"{len(rows)} companies scored -> research/scores/{sector}.md, site/scores.json", file=sys.stderr)
 
 if __name__ == "__main__":
@@ -693,5 +771,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--sector", required=True)
     ap.add_argument("--tickers")
+    ap.add_argument("--private", action="store_true", help="also write the full files (licensed values included) under private/")
     a = ap.parse_args()
-    main(a.sector, a.tickers.split(",") if a.tickers else None)
+    main(a.sector, a.tickers.split(",") if a.tickers else None, a.private)

@@ -1,0 +1,600 @@
+{
+ "chain": "fixture-chain",
+ "title": "Fixture photonic laser chain",
+ "new_chain": true,
+ "start": "Example Systems Inc",
+ "map": {
+  "end_demand": [
+   {
+    "metric": "Example AI cluster GW",
+    "value": "10 GW by 2030",
+    "period": "2030",
+    "source": "https://example.com/d1",
+    "class": "management_projection",
+    "note": "company plan"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "xcvr",
+    "level": 1,
+    "parents": [
+     "L0"
+    ],
+    "name": "Optical transceivers",
+    "what": "modules linking servers",
+    "content_per_parent": "4 per GPU",
+    "constraint": "laser supply",
+    "substitution": "copper short reach",
+    "known_makers": [
+     "Alpha Photonics Inc"
+    ],
+    "phrases": [
+     "optical transceivers"
+    ],
+    "priority": "high",
+    "sources": [
+     "https://example.com/n1"
+    ]
+   },
+   {
+    "id": "laser-chips",
+    "level": 2,
+    "parents": [
+     "xcvr"
+    ],
+    "name": "Laser chips",
+    "what": "light source",
+    "priority": "high"
+   },
+   {
+    "id": "dsp",
+    "level": 2,
+    "parents": [
+     "xcvr"
+    ],
+    "name": "DSP chips",
+    "priority": "low"
+   }
+  ],
+  "notes": "map note"
+ },
+ "targets": [
+  {
+   "id": "laser-chips",
+   "name": "Indium phosphide laser chips",
+   "parents": [
+    "xcvr"
+   ]
+  }
+ ],
+ "node_research": [
+  {
+   "node": {
+    "id": "laser-chips",
+    "name": "Indium phosphide laser chips",
+    "kind": "component",
+    "parents": [
+     "xcvr"
+    ],
+    "product": "InP EML and CW laser chips, 100G/lane, 1310 nm, die form",
+    "content_per_parent": "1 to 8 lasers per transceiver",
+    "demand_growth_2030": {
+     "value": "About 3x unit demand 2025 to 2030",
+     "basis": "company guidance",
+     "class": "management_projection",
+     "sources": [
+      {
+       "url": "https://example.com/g1",
+       "source_type": "company_release",
+       "date": "2026-10-01",
+       "says": "Guides to 3x lane demand",
+       "class": "management_projection"
+      }
+     ]
+    },
+    "capacity": {
+     "value": "Estimated 40M chips a year across qualified makers",
+     "basis": "industry report snippet",
+     "class": "hypothesis",
+     "sources": [
+      {
+       "url": "https://example.com/c1",
+       "source_type": "industry_report",
+       "date": "2026-10-01",
+       "says": "40M chips a year",
+       "class": "hypothesis"
+      }
+     ]
+    },
+    "expansions": [
+     {
+      "company": "Alpha Photonics Inc",
+      "what": "New 6-inch InP line",
+      "capacity_added": "+30% wafer starts",
+      "capex": "$120M",
+      "timing": "H2 2027",
+      "status": "under_construction",
+      "class": "verified",
+      "source": {
+       "url": "https://example.com/e1",
+       "source_type": "company_release",
+       "date": "2026-10-01",
+       "says": "Board approved $120M line",
+       "class": "verified"
+      }
+     }
+    ],
+    "qualification": {
+     "requirements": "Customer reliability qualification, 12 months",
+     "lead_time": "12-18 months",
+     "class": "verified",
+     "sources": [
+      {
+       "url": "https://example.com/q1",
+       "source_type": "company_release",
+       "date": "2026-10-01",
+       "says": "Qualification takes 12 months",
+       "class": "verified"
+      }
+     ]
+    },
+    "substitutes": [
+     {
+      "what": "Silicon photonics with external CW laser",
+      "feasibility": "partial: still needs a CW laser",
+      "class": "hypothesis"
+     },
+     {
+      "what": "Copper links",
+      "feasibility": "short reach only",
+      "class": "rumour"
+     }
+    ],
+    "shortage_evidence": [
+     {
+      "claim": "Lead times of 40 weeks quoted",
+      "date": "2026-09-15",
+      "source": {
+       "url": "https://example.com/s1",
+       "source_type": "company_release",
+       "date": "2026-10-01",
+       "says": "Lead time 40 weeks",
+       "class": "verified"
+      }
+     }
+    ],
+    "pricing_power": [
+     {
+      "claim": "Price increase of 10% announced",
+      "date": "2026-08-01",
+      "class": "management_projection",
+      "source": {
+       "url": "https://example.com/p1",
+       "source_type": "company_release",
+       "date": "2026-10-01",
+       "says": "Raising prices 10%",
+       "class": "management_projection"
+      }
+     }
+    ],
+    "terminal": {
+     "is_terminal": false
+    },
+    "phrases": [
+     "indium phosphide laser",
+     "EML chips"
+    ],
+    "priority": "high"
+   },
+   "makers": [
+    {
+     "name": "Alpha Photonics Inc",
+     "country": "US",
+     "status": "public",
+     "exchange": "NASDAQ",
+     "ticker": "APHO",
+     "cik": "1234567",
+     "sec_filer": true,
+     "makes": "InP EML chips",
+     "position": "top 3",
+     "qualified_with": [
+      "Example Systems Inc"
+     ],
+     "capacity": "10M chips a year",
+     "agreements": [
+      {
+       "counterparty": "Example Systems Inc",
+       "date": "2026-06-01",
+       "kind": "supply_agreement",
+       "value": "$200M",
+       "term": "5 years",
+       "binding": "yes",
+       "url": "https://example.com/a1",
+       "class": "verified"
+      }
+     ],
+     "market_cap_usd": null,
+     "product_revenue_share": "about 40% of revenue (10-K segment note)",
+     "new_to_engine": true,
+     "mentions_ai": "no",
+     "evidence": [
+      {
+       "url": "https://example.com/m1",
+       "source_type": "sec_filing",
+       "date": "2026-10-01",
+       "says": "We manufacture InP laser chips",
+       "class": "verified"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "name": "Beta Lasers KK",
+     "country": "Japan",
+     "status": "public",
+     "exchange": "TSE",
+     "ticker": "9999",
+     "parent": "",
+     "makes": "InP DFB lasers",
+     "position": "niche",
+     "evidence": [
+      {
+       "url": "https://example.com/m2",
+       "source_type": "web_snippet",
+       "date": "2026-10-01",
+       "says": "Distributor of lasers",
+       "class": "hypothesis"
+      }
+     ],
+     "confidence": "low",
+     "new_to_engine": true,
+     "mentions_ai": "unknown"
+    },
+    {
+     "name": "Gamma Optics GmbH",
+     "country": "Germany",
+     "status": "private",
+     "parent": "Delta Holding SE",
+     "makes": "InP laser bars",
+     "evidence": [
+      {
+       "url": "https://example.com/m3",
+       "source_type": "trade_press",
+       "date": "2026-10-01",
+       "says": "Private maker per trade press",
+       "class": "hypothesis"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "qualified_count": "about 5",
+   "concentration": "top 3 hold most of the supply",
+   "children": [
+    {
+     "id": "inp-substrates",
+     "name": "Indium phosphide substrates",
+     "kind": "material",
+     "relation": "input",
+     "why": "wafers the chips are grown on",
+     "constrained": "yes",
+     "constraint_basis": "few makers of 6-inch",
+     "terminal": false,
+     "known_makers": [
+      "Example Wafer Co"
+     ],
+     "recurse": true
+    },
+    {
+     "id": "ion-implanter",
+     "name": "Ion implanters for InP",
+     "kind": "equipment",
+     "relation": "expansion_equipment",
+     "why": "needed to add wafer lines",
+     "constrained": "unknown",
+     "terminal": false,
+     "recurse": true
+    },
+    {
+     "id": "process-gas",
+     "name": "Process gases",
+     "kind": "chemical",
+     "relation": "input",
+     "why": "epitaxy gases",
+     "constrained": "no",
+     "terminal": true,
+     "terminal_reason": "commodity gas",
+     "recurse": false
+    }
+   ],
+   "customer_investments": [
+    {
+     "supplier": "Alpha Photonics Inc",
+     "customer": "Example Systems Inc",
+     "date": "2026-06-01",
+     "instrument": "prepayment",
+     "value": "$40M",
+     "terms": "deposit against supply",
+     "url": "https://example.com/a1"
+    }
+   ],
+   "not_checked": [
+    "Korean makers"
+   ],
+   "web_searches_used": 3,
+   "depth": 0,
+   "target": "laser-chips"
+  },
+  {
+   "node": {
+    "id": "inp-substrates",
+    "name": "Indium phosphide substrates",
+    "kind": "material",
+    "parents": [
+     "laser-chips"
+    ],
+    "product": "6-inch InP wafers, semi-insulating and n-type",
+    "content_per_parent": "1 wafer per roughly 5,000 chips",
+    "demand_growth_2030": {
+     "value": "unknown",
+     "basis": "no source found",
+     "class": "unknown",
+     "sources": []
+    },
+    "capacity": {
+     "value": "Few makers worldwide",
+     "basis": "own 10-K",
+     "class": "verified",
+     "sources": [
+      {
+       "url": "https://example.com/c2",
+       "source_type": "sec_filing",
+       "date": "2026-10-01",
+       "says": "We are one of few makers",
+       "class": "verified"
+      }
+     ]
+    },
+    "expansions": [],
+    "qualification": {
+     "requirements": "Wafer qualification by chip makers",
+     "class": "hypothesis"
+    },
+    "substitutes": [],
+    "shortage_evidence": [],
+    "pricing_power": [],
+    "terminal": {
+     "is_terminal": false
+    },
+    "phrases": [
+     "indium phosphide substrates"
+    ],
+    "priority": "medium"
+   },
+   "makers": [
+    {
+     "name": "Example Wafer Co",
+     "country": "US",
+     "status": "public",
+     "exchange": "NASDAQ",
+     "ticker": "EXWF",
+     "cik": "7654321",
+     "makes": "InP substrates",
+     "evidence": [
+      {
+       "url": "https://example.com/m4",
+       "source_type": "sec_filing",
+       "date": "2026-10-01",
+       "says": "We make InP substrates",
+       "class": "verified"
+      }
+     ],
+     "confidence": "high",
+     "new_to_engine": false,
+     "mentions_ai": "yes"
+    }
+   ],
+   "children": [
+    {
+     "id": "inp-ingots",
+     "name": "InP ingots",
+     "kind": "material",
+     "relation": "input",
+     "why": "crystal growth",
+     "constrained": "yes",
+     "terminal": false,
+     "recurse": true
+    },
+    {
+     "id": "wafer-polish",
+     "name": "Wafer polishing slurry",
+     "kind": "chemical",
+     "relation": "input",
+     "why": "finishing",
+     "constrained": "unknown",
+     "terminal": false,
+     "recurse": false
+    }
+   ],
+   "customer_investments": [],
+   "depth": 1,
+   "target": "laser-chips"
+  },
+  {
+   "node": {
+    "id": "inp-ingots",
+    "name": "InP ingots",
+    "kind": "material",
+    "parents": [
+     "inp-substrates"
+    ],
+    "product": "Single-crystal InP, 6-inch boules",
+    "demand_growth_2030": {
+     "value": "unknown",
+     "basis": "",
+     "class": "unknown",
+     "sources": []
+    },
+    "capacity": {
+     "value": "unknown",
+     "basis": "",
+     "class": "unknown",
+     "sources": []
+    },
+    "qualification": {
+     "requirements": "Crystal quality specs"
+    },
+    "substitutes": [],
+    "terminal": {
+     "is_terminal": false
+    },
+    "priority": "medium"
+   },
+   "makers": [],
+   "children": [
+    {
+     "id": "indium-ore",
+     "name": "Indium from zinc smelting",
+     "kind": "raw_material",
+     "relation": "input",
+     "why": "byproduct of zinc smelting",
+     "constrained": "yes",
+     "terminal": true,
+     "terminal_reason": "mined byproduct; cannot be decomposed",
+     "recurse": false
+    }
+   ],
+   "customer_investments": [],
+   "depth": 2,
+   "target": "laser-chips"
+  }
+ ],
+ "verify": [
+  {
+   "target": "laser-chips",
+   "checks": [
+    {
+     "node_id": "laser-chips",
+     "name": "Alpha Photonics Inc",
+     "verdict": "keep",
+     "product": "confirmed",
+     "product_evidence": {
+      "url": "https://example.com/v1",
+      "source_type": "sec_filing",
+      "date": "2026-10-01",
+      "says": "10-K lists InP laser chips",
+      "class": "verified"
+     },
+     "listing": "NASDAQ: APHO, still listed",
+     "market_cap_usd": 450000000,
+     "market_cap_date": "2026-12-01",
+     "market_cap_source": "https://example.com/mc1",
+     "agreements": [
+      {
+       "counterparty": "Example Systems Inc",
+       "status": "confirmed",
+       "note": "8-K confirms",
+       "url": "https://example.com/a1"
+      }
+     ],
+     "class_corrections": [
+      "Capacity claim is an industry report, not verified"
+     ],
+     "corrections": "Capacity was overstated"
+    },
+    {
+     "node_id": "laser-chips",
+     "name": "Beta Lasers KK",
+     "verdict": "drop",
+     "product": "refuted",
+     "product_evidence": {
+      "url": "https://example.com/v2",
+      "source_type": "company_release",
+      "date": "2026-10-01",
+      "says": "Distributor, not a maker",
+      "class": "verified"
+     },
+     "listing": "TSE 9999",
+     "corrections": "Trader of lasers"
+    },
+    {
+     "node_id": "inp-substrates",
+     "name": "Example Wafer Co",
+     "verdict": "keep_flagged",
+     "product": "unverified",
+     "listing": "NASDAQ: EXWF",
+     "market_cap_usd": null
+    }
+   ]
+  }
+ ],
+ "shortlist": {
+  "candidates": [
+   {
+    "name": "Alpha Photonics Inc",
+    "exchange": "NASDAQ",
+    "ticker": "APHO",
+    "country": "US",
+    "parent": "",
+    "node_ids": [
+     "laser-chips"
+    ],
+    "new_to_engine": true,
+    "why": "40% of revenue is the constrained chip; 5-year supply agreement",
+    "constraint_evidence": "40 week lead times",
+    "primary_sources": [
+     "https://example.com/m1"
+    ],
+    "market_cap_usd": 450000000,
+    "market_cap_date": "2026-12-01",
+    "market_cap_source": "https://example.com/mc1",
+    "evidence_strength": "strong",
+    "open_questions": [
+     "Margin on the new line"
+    ]
+   },
+   {
+    "name": "Example Wafer Co",
+    "exchange": "NASDAQ",
+    "ticker": "EXWF",
+    "node_ids": [
+     "inp-substrates"
+    ],
+    "why": "few 6-inch makers",
+    "evidence_strength": "moderate"
+   }
+  ],
+  "private_watch": [
+   {
+    "name": "Gamma Optics GmbH",
+    "owner": "Delta Holding SE",
+    "why": "private InP bar maker"
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Beta Lasers KK",
+    "why": "distributor"
+   }
+  ],
+  "chain_findings": [
+   "The bottleneck is InP wafers, not module assembly"
+  ]
+ },
+ "unexplored": [
+  {
+   "id": "ion-implanter",
+   "name": "Ion implanters for InP",
+   "parent": "laser-chips",
+   "reason": "breadth limit"
+  },
+  {
+   "id": "wet-bench-tools",
+   "name": "Wet bench tools",
+   "parent": "inp-substrates",
+   "reason": "depth limit"
+  }
+ ],
+ "node_agents": 3
+}

@@ -27,6 +27,7 @@ node is searched once per run.
 
 Usage:
   python -m engine.discovery.recursive import datacenter optical research/chains/optical.json
+  python -m engine.discovery.recursive discovery datacenter optical research/chains/raw/discovery-optical.json
   python -m engine.discovery.recursive sec datacenter optical [--nodes id,id] [--limit 8]
   python -m engine.discovery.recursive expand datacenter optical
   python -m engine.discovery.recursive report datacenter optical
@@ -256,6 +257,284 @@ def import_research(sector, chain, path):
     c["runs"].append(dict(kind="research", date=TODAY, source=os.path.relpath(path, config.ROOT)))
     save(sector, c)
     return c
+
+# ---------------------------------------------------------------- discovery import (richer workflow output)
+CLASSES = ("verified", "calculated", "management_projection", "hypothesis", "unknown")
+STOP = {"the", "and", "for", "with", "from", "chain", "supply", "that", "into", "under", "data", "center", "centers", "centre"}
+
+def norm_class(v, warn=None, where=""):
+    """An evidence class from CLASSES. An unknown or missing class becomes 'hypothesis' (the least trusted
+    class that still counts as a claim) and says so in warn."""
+    s = str(v).strip().lower() if v is not None else ""
+    if s in CLASSES: return s
+    if warn is not None: warn.append(f"{where}: class {v!r} is not one of {', '.join(CLASSES)}; treated as hypothesis" if s else f"{where}: no class; treated as hypothesis")
+    return "hypothesis"
+
+def _cls_in(o, warn, where, need=True):
+    """Normalize 'class' keys in a claim dict or list of dicts (and the evidence rows inside them), in place."""
+    if isinstance(o, list):
+        for i, x in enumerate(o): _cls_in(x, warn, f"{where}[{i}]", need)
+    elif isinstance(o, dict):
+        s = o.get("source")
+        if "class" not in o and isinstance(s, dict) and s.get("class") in CLASSES: o["class"] = s["class"]   # shortage and pricing rows carry it on the source
+        if "class" in o or need: o["class"] = norm_class(o.get("class"), warn, where)
+        for k in ("sources", "source"):
+            v = o.get(k)
+            if isinstance(v, (dict, list)): _cls_in(v, warn, f"{where}.{k}", need=False)
+    return o
+
+CLAIM_KEYS = ("demand_growth_2030", "capacity", "expansions", "qualification", "substitutes", "shortage_evidence", "pricing_power")
+
+def count_classes(n):
+    """Evidence classes of the claims on a node: {class: count}."""
+    cnt = {k: 0 for k in CLASSES}
+    def one(o):
+        if isinstance(o, dict):
+            if o.get("class") in cnt: cnt[o["class"]] += 1
+    for k in CLAIM_KEYS:
+        v = n.get(k)
+        for o in (v if isinstance(v, list) else [v] if v else []): one(o)
+    return cnt
+
+def _words(title):
+    out = []
+    for w in re.split(r"[^a-z0-9]+", (title or "").lower()):
+        if len(w) >= 4 and w not in STOP and w not in out: out.append(w)
+    return out
+
+def _level_from(c, parents):
+    for p in parents:
+        if p == "L0": return 1
+        pn = node(c, p)
+        if pn is not None and pn.get("level") is not None: return pn["level"] + 1
+    return None
+
+def _kid_card(k):
+    return {x: k.get(x) for x in ("id", "name", "kind", "why", "constrained", "constraint_basis", "terminal", "terminal_reason", "known_makers", "recurse") if k.get(x) not in (None, "")}
+
+def _union(old, new, key="id"):
+    out = {x.get(key): x for x in old or []}
+    for x in new: out[x.get(key)] = x
+    return list(out.values())
+
+def _merge_researched(c, rec, W):
+    nd = json.loads(json.dumps(rec.get("node") or {}))
+    nid = nd.get("id")
+    if not nid: W.append("a node_research record has no node id; skipped"); return None
+    warn = []
+    for k in CLAIM_KEYS: 
+        if nd.get(k): _cls_in(nd[k], warn, f"{nid}.{k}")
+    for mk in rec.get("makers") or []:
+        _cls_in(mk.get("evidence") or [], warn, f"{nid}.maker {mk.get('name')}.evidence", need=False)
+        _cls_in(mk.get("agreements") or [], warn, f"{nid}.maker {mk.get('name')}.agreements", need=False)
+    parents = [p for p in _as_list(nd.get("parents") or []) if p]
+    old = node(c, nid)
+    lvl = (old or {}).get("level")
+    if lvl is None: lvl = _level_from(c, parents)
+    if lvl is None:
+        lvl = (rec.get("depth") or 0) + 1
+        warn.append(f"{nid}: parent level unknown; level set to depth + 1")
+    n = old if old is not None else add_node(c, dict(id=nid, level=lvl, parents=[], name=nd.get("name") or nid, added_by="discovery"))
+    if n.get("level") is None: n["level"] = lvl
+    for p in parents:
+        if p not in n["parents"]: n["parents"].append(p)
+    for k in ("kind", "product", "content_per_parent", "demand_growth_2030", "capacity", "expansions", "qualification",
+              "substitutes", "shortage_evidence", "pricing_power", "terminal", "phrases", "priority"):
+        v = nd.get(k)
+        if v not in (None, "", [], {}): n[k] = v
+    if nd.get("product") and not n.get("what"): n["what"] = nd["product"]
+    subs = [s for s in nd.get("substitutes") or [] if isinstance(s, dict)]
+    if subs and not n.get("substitution"):
+        n["substitution"] = "; ".join(f"{s.get('what')} ({s.get('feasibility')})" for s in subs)
+    kids = rec.get("children") or []
+    n["suppliers"] = _union(n.get("suppliers"), [_kid_card(k) for k in kids if k.get("relation") != "expansion_equipment"])
+    n["expansion_equipment"] = _union(n.get("expansion_equipment"), [_kid_card(k) for k in kids if k.get("relation") == "expansion_equipment"])
+    for k in ("qualified_count", "concentration"):
+        if rec.get(k): n[k] = rec[k]
+    n["researched"] = True
+    n["depth"] = rec.get("depth")
+    if rec.get("target"): n["target"] = rec["target"]
+    n["class_counts"] = count_classes(n)
+    n["warnings"] = warn
+    W.extend(warn)
+    for mk in rec.get("makers") or []:
+        mk = dict(mk, node_id=nid, found_by="research")
+        mk.setdefault("verdict", "not_checked")
+        add_maker(c, resolve(mk))
+    return n
+
+def _merge_children(c, rec, W):
+    pid = (rec.get("node") or {}).get("id")
+    p = node(c, pid)
+    if p is None: return
+    for k in rec.get("children") or []:
+        kid = k.get("id")
+        if not kid: continue
+        if kid == pid: W.append(f"{pid}: lists itself as a child; ignored"); continue
+        ch = node(c, kid)
+        if ch is None:
+            ch = add_node(c, dict(id=kid, level=(p.get("level") or 0) + 1, parents=[pid], name=k.get("name") or kid, kind=k.get("kind"),
+                                  what=k.get("why") or "", constraint=k.get("constraint_basis") or "", known_makers=list(k.get("known_makers") or []),
+                                  constrained=k.get("constrained"), researched=False, added_by="discovery",
+                                  **({"priority": "high"} if k.get("recurse") and k.get("constrained") == "yes" else {})))
+        else:
+            if ch.get("level") is not None and p.get("level") is not None and ch["level"] <= p["level"]:
+                W.append(f"{kid} is at level {ch['level']}, not below {pid} (level {p['level']}); parent link not added"); continue
+            if pid not in ch["parents"]: ch["parents"].append(pid)
+            for f, v in (("kind", k.get("kind")), ("what", k.get("why")), ("constraint", k.get("constraint_basis")), ("constrained", k.get("constrained"))):
+                if v and not ch.get(f): ch[f] = v
+            if not ch.get("known_makers") and k.get("known_makers"): ch["known_makers"] = list(k["known_makers"])
+        if k.get("terminal") and not ch.get("researched"):
+            ch["terminal"] = {"is_terminal": True, "reason": k.get("terminal_reason") or ""}
+        if k.get("recurse") is not None and not ch.get("researched"): ch["recurse"] = bool(k["recurse"])
+
+def _find_maker(c, nid, name):
+    n = norm(name)
+    ms = [m for m in c["makers"] if m.get("node_id") == nid]
+    for m in ms:
+        if norm(m.get("name")) == n: return m
+    for m in ms:
+        a = norm(m.get("name"))
+        if a and n and min(len(a), len(n)) >= 6 and (a.startswith(n) or n.startswith(a)): return m
+    return None
+
+def apply_checks(c, checks, W):
+    """Apply adversarial verifier checks (by node and company name): drop list, verdict, product check,
+    listing, dated market cap, agreement checks, class corrections."""
+    for ck in checks:
+        nid, name = ck.get("node_id"), ck.get("name")
+        m = _find_maker(c, nid, name)
+        if m is None:
+            W.append(f"verifier check for {name} at {nid} matched no maker")
+            m = {"node_id": nid, "name": name, "status": "public", "found_by": ["verifier"]}
+            if ck.get("verdict") != "drop": continue
+        warn = []
+        if ck.get("product"): m["product_check"] = ck["product"]
+        if isinstance(ck.get("product_evidence"), dict):
+            m["product_evidence"] = _cls_in(dict(ck["product_evidence"]), warn, f"{nid}.{name}.product_evidence", need=False)
+        if ck.get("listing"): m["listing_check"] = ck["listing"]
+        if ck.get("corrections"): m["corrections"] = ck["corrections"]
+        if ck.get("class_corrections"):
+            m["class_corrections"] = sorted(set(_as_list(m.get("class_corrections")) + list(ck["class_corrections"])))
+        if ck.get("agreements"):
+            have = {norm(a.get("counterparty")): a for a in m.get("agreement_checks") or []}
+            for a in ck["agreements"]: have[norm(a.get("counterparty"))] = a
+            m["agreement_checks"] = list(have.values())
+        if ck.get("market_cap_usd") is not None:
+            d = (ck.get("market_cap_date") or "")[:10]
+            if not d: warn.append(f"{nid}.{name}: market cap {ck['market_cap_usd']} has no date")
+            if not m.get("market_cap_usd") or d >= (m.get("market_cap_date") or ""):
+                m.update(market_cap_usd=ck["market_cap_usd"], market_cap_date=d or None, market_cap_source=ck.get("market_cap_source"))
+        W.extend(warn)
+        v = ck.get("verdict")
+        if v == "drop":
+            d = dict(m, verdict="drop")
+            for i, x in enumerate(c["dropped"]):
+                if x.get("node_id") == nid and norm(x.get("name")) == norm(name): c["dropped"][i] = d; break
+            else: c["dropped"].append(d)
+            m["verdict"] = "drop"
+        elif v in ("keep", "keep_flagged") and m.get("verdict") != "drop":
+            m["verdict"] = v
+
+def _merge_shortlist(c, s, path):
+    old = c.get("shortlist") or {}
+    out = dict(old)
+    def by_name(a, b):
+        d = {norm(x.get("name")): dict(x) for x in a or []}
+        for x in b or []:
+            k = norm(x.get("name")); cur = d.get(k)
+            if cur is None: d[k] = dict(x); continue
+            ids = list(cur.get("node_ids") or [])
+            cur.update({f: v for f, v in x.items() if v not in (None, "", [])})
+            if ids or x.get("node_ids"): cur["node_ids"] = ids + [i for i in x.get("node_ids") or [] if i not in ids]
+        return list(d.values())
+    out["candidates"] = by_name(old.get("candidates"), s.get("candidates"))
+    out["private_watch"] = by_name(old.get("private_watch"), s.get("private_watch"))
+    out["rejected"] = by_name(old.get("rejected"), s.get("rejected"))
+    fnd = list(old.get("chain_findings") or [])
+    out["chain_findings"] = fnd + [x for x in s.get("chain_findings") or [] if x not in fnd]
+    out["source"] = path
+    for cd in out["candidates"]:
+        cd["verifier_dropped"] = any(is_dropped(c, dict(name=cd.get("name"), node_id=i)) for i in cd.get("node_ids") or [])
+    c["shortlist"] = out
+
+def _add_investments(c, items):
+    for ci in items:
+        if not any(norm(x.get("supplier")) == norm(ci.get("supplier")) and norm(x.get("customer")) == norm(ci.get("customer"))
+                   and (x.get("date") or "") == (ci.get("date") or "") for x in c["customer_investments"]):
+            c["customer_investments"].append(ci)
+
+def import_discovery(sector, chain, path):
+    """Merge the output of the recursive-discovery workflow into the chain file, creating it when missing.
+    Idempotent: importing the same file again changes nothing. Returns the chain; warnings are in the run record."""
+    import hashlib
+    with open(path, "rb") as f: raw = f.read()
+    r = json.loads(raw)
+    digest = hashlib.sha1(raw).hexdigest()[:12]
+    c = load(sector, chain)
+    new = not os.path.exists(chain_path(sector, chain))
+    W = []
+    c["title"] = r.get("title") or c["title"]
+    if not c.get("context"): c["context"] = _words(c["title"])
+    for k, v in (("shortlist", {}), ("unexplored", []), ("targets", [])): c.setdefault(k, v)
+    m = r.get("map") or {}
+    if m.get("end_demand"): c["end_demand"] = m["end_demand"]
+    if m.get("notes"): c["map_notes"] = m["notes"]
+    for n in m.get("nodes", []):
+        add_node(c, dict(n, added_by=n.get("added_by") or "research"))
+    for t in r.get("targets") or []:
+        if t.get("id") and not any(x.get("id") == t["id"] for x in c["targets"]): c["targets"].append({k: t.get(k) for k in ("id", "name") if t.get(k)})
+    recs = sorted(r.get("node_research") or [], key=lambda x: x.get("depth") or 0)
+    done = [x for x in recs if _merge_researched(c, x, W) is not None]
+    for x in done:
+        _merge_children(c, x, W)
+        _add_investments(c, x.get("customer_investments") or [])
+    for v in r.get("verify") or []:
+        apply_checks(c, v.get("checks") or [], W)
+    apply_drops(c)
+    for u in r.get("unexplored") or []:
+        k = u.get("id")
+        if k and not (node(c, k) or {}).get("researched"):
+            c["unexplored"] = [x for x in c["unexplored"] if x.get("id") != k] + [u]
+    c["unexplored"] = [u for u in c["unexplored"] if not (node(c, u.get("id")) or {}).get("researched")]
+    if r.get("shortlist"): _merge_shortlist(c, r["shortlist"], os.path.relpath(path, config.ROOT))
+    src = os.path.relpath(path, config.ROOT)
+    if not any(x.get("kind") == "discovery" and x.get("digest") == digest for x in c["runs"]):
+        c["runs"].append(dict(kind="discovery", date=TODAY, source=src, digest=digest, new_chain=new, start=r.get("start"),
+                              node_agents=r.get("node_agents"), nodes=len(done), warnings=W))
+    save(sector, c)
+    return c
+
+def node_attrs(c, n):
+    """The ten attributes of a researched node as [{n, label, items: [{text, cls, url}]}]; cls is an evidence class or ''."""
+    def claim(o):
+        if not isinstance(o, dict) or not o.get("value"): return []
+        src = (o.get("sources") or [{}])[0] or {}
+        return [dict(text=str(o["value"]) + (f" ({o['basis']})" if o.get("basis") else ""), cls=o.get("class") or "unknown", url=src.get("url"))]
+    def src_of(o):
+        s = o.get("source") if isinstance(o.get("source"), dict) else {}
+        return s.get("url")
+    ex = [dict(text="; ".join(str(x) for x in (e.get("company"), e.get("what"), e.get("capacity_added") and "adds " + e["capacity_added"], e.get("capex") and "capex " + e["capex"],
+                                                e.get("timing"), e.get("status")) if x), cls=e.get("class") or (e.get("source") or {}).get("class") or "unknown", url=src_of(e))
+          for e in n.get("expansions") or []]
+    q = n.get("qualification") or {}
+    qual = [dict(text="; ".join(x for x in (q.get("requirements"), q.get("lead_time") and "lead time " + q["lead_time"]) if x), cls=q.get("class") or "unknown",
+                 url=((q.get("sources") or [{}])[0] or {}).get("url"))] if q.get("requirements") or q.get("lead_time") else []
+    subs = [dict(text=f"{s.get('what')}: {s.get('feasibility')}", cls=s.get("class") or "unknown", url=None) for s in n.get("substitutes") or []]
+    ev = [dict(text=("Shortage: " if k == "shortage_evidence" else "Pricing: ") + str(s.get("claim")) + (f" ({s['date']})" if s.get("date") else ""),
+               cls=s.get("class") or (s.get("source") or {}).get("class") or "unknown", url=src_of(s)) for k in ("shortage_evidence", "pricing_power") for s in n.get(k) or []]
+    mk = [m for m in c["makers"] if m.get("node_id") == n["id"] and m.get("verdict") != "drop"]
+    tally = {}
+    for m in mk: tally[m.get("verdict") or "unverified"] = tally.get(m.get("verdict") or "unverified", 0) + 1
+    pub = [f"{m['name']} ({listing(m)})" for m in mk if m.get("status") in ("public", "subsidiary")][:6]
+    makers = [dict(text=f"{len(mk)} makers" + (": " + ", ".join(f"{v} {k}" for k, v in sorted(tally.items())) if tally else "") + ("; listed: " + ", ".join(pub) if pub else ""), cls="", url=None)] if mk else []
+    def kids(lst):
+        return [dict(text=f"{k.get('name')} ({k.get('kind') or 'kind unknown'}; constrained: {k.get('constrained') or 'unknown'}"
+                          + (f"; terminal: {k.get('terminal_reason') or 'yes'}" if k.get("terminal") else "") + ")", cls="", url=None) for k in lst or []]
+    rows = [("Product", [dict(text=n["product"], cls="", url=None)] if n.get("product") else []), ("Demand growth to 2030", claim(n.get("demand_growth_2030"))),
+            ("Makers", makers), ("Capacity", claim(n.get("capacity"))), ("Capacity expansions", ex), ("Qualification and lead times", qual), ("Substitutes", subs),
+            ("Shortage and pricing evidence", ev), ("Inputs (suppliers to the makers)", kids(n.get("suppliers"))), ("Expansion equipment", kids(n.get("expansion_equipment")))]
+    return [dict(n=i + 1, label=lab, items=items or [dict(text="unknown", cls="unknown", url=None)]) for i, (lab, items) in enumerate(rows)]
 
 # ---------------------------------------------------------------- sentence tests
 FIRST = r"\b(?:we|our|the company|the company's|its)\b"
@@ -723,6 +1002,62 @@ def small_caps(c, cap=2e9):
             out.append(m)
     return sorted(out, key=lambda m: (m.get("verdict") != "keep", m.get("market_cap_usd") or 9e18))
 
+def _tag(cls): return f" [{cls}]" if cls else ""
+
+def _discovery_sections(c):
+    """Report sections for researched nodes: ten attributes with class tags, the upstream tree, the shortlist."""
+    L = []
+    rn = [n for n in c["nodes"] if n.get("researched")]
+    if not rn: return L
+    L += ["## Researched nodes: ten attributes", "",
+          "Tags give the evidence class of each claim: verified (a fact from a primary source read), calculated (arithmetic on verified inputs), "
+          "management_projection (the company's own target), hypothesis (anything else), unknown (not found).", ""]
+    for n in sorted(rn, key=lambda n: (n.get("level", 9), n["id"])):
+        cc = n.get("class_counts") or {}
+        L += [f"### L{n.get('level')} {n['name']} (`{n['id']}`)", "",
+              "Claims by class: " + (", ".join(f"{k} {v}" for k, v in cc.items() if v) or "none") + (" | terminal: " + (n["terminal"].get("reason") or "yes") if (n.get("terminal") or {}).get("is_terminal") else "") +
+              (f" | priority {n['priority']}" if n.get("priority") else ""), ""]
+        for a in node_attrs(c, n):
+            L.append(f"{a['n']}. **{a['label']}**: " + " ".join(f"{i['text']}{_tag(i['cls'])}" + (f" <{i['url']}>" if i.get("url") else "") + ";" for i in a["items"]).rstrip(";"))
+        for w in n.get("warnings") or []: L.append(f"- Import warning: {w}")
+        L.append("")
+    L += ["## Upstream tree", "", "Every node from end demand down; researched nodes are marked, terminal ones give the reason, and branches the run did not follow say why.", ""]
+    kids, seen = {}, set()
+    for n in c["nodes"]:
+        for p in n.get("parents") or ["L0"]: kids.setdefault(p, []).append(n)
+    unx = {}
+    ux = {u.get("id"): u for u in c.get("unexplored") or []}
+    for u in c.get("unexplored") or []: unx.setdefault(u.get("parent"), []).append(u)
+    def walk(pid, depth):
+        for n in sorted(kids.get(pid, []), key=lambda n: (n.get("level", 9), n["name"])):
+            t = n.get("terminal") or {}
+            tag = "researched" if n.get("researched") else "not researched"
+            if t.get("is_terminal"): tag += f"; terminal: {t.get('reason') or 'no reason given'}"
+            if n.get("constrained"): tag += f"; constrained: {n['constrained']}"
+            if n["id"] in ux: tag += f"; not followed: {ux[n['id']].get('reason')}"
+            L.append(f"{'  ' * depth}- L{n.get('level', '?')} {n['name']} `{n['id']}` ({tag})" + (" (seen above)" if n["id"] in seen else ""))
+            if n["id"] in seen: continue
+            seen.add(n["id"])
+            walk(n["id"], depth + 1)
+            for u in unx.get(n["id"], []):
+                if not node(c, u.get("id")): L.append(f"{'  ' * (depth + 1)}- unexplored: {u.get('name')} `{u.get('id')}` ({u.get('reason')})")
+    walk("L0", 0)
+    L.append("")
+    s = c.get("shortlist") or {}
+    if s.get("candidates"):
+        L += ["## Shortlist: public suppliers worth a full evaluation", "", "| Company | Listing | Market cap (date) | Evidence strength | Nodes | Why | Open questions |", "|---|---|---|---|---|---|---|"]
+        rank = {"strong": 0, "moderate": 1, "weak": 2}
+        for cd in sorted(s["candidates"], key=lambda x: (rank.get(x.get("evidence_strength"), 3), x.get("name") or "")):
+            lst = ":".join(x for x in (cd.get("exchange"), cd.get("ticker")) if x) or "unknown"
+            L.append(f"| {cd.get('name')}{' (dropped by a verifier)' if cd.get('verifier_dropped') else ''}{' (new to the engine)' if cd.get('new_to_engine') else ''} | {lst} | "
+                     f"{money(cd.get('market_cap_usd'))} ({cd.get('market_cap_date') or '-'}) | {cd.get('evidence_strength')} | {', '.join(cd.get('node_ids') or [])} | "
+                     f"{(cd.get('why') or '')[:300]} | {'; '.join(cd.get('open_questions') or [])[:200]} |")
+        L.append("")
+    for k, lab in (("private_watch", "Private makers to watch"), ("rejected", "Rejected")):
+        if s.get(k): L += [f"### {lab}", ""] + [f"- {x.get('name')}" + (f" ({x['owner']})" if x.get("owner") else "") + f": {x.get('why')}" for x in s[k]] + [""]
+    if s.get("chain_findings"): L += ["### Chain findings", ""] + [f"- {x}" for x in s["chain_findings"]] + [""]
+    return L
+
 def report(sector, chain):
     c = load(sector, chain)
     L = [f"# {c['title']}", "", f"Chain file `sectors/{sector}/chains/{chain}.json`, updated {c['updated']}. "
@@ -769,6 +1104,7 @@ def report(sector, chain):
                 L.append(f"| {m['name']} | {m.get('country') or ''} | {listing(m)} | {money(m.get('market_cap_usd'))} | {m.get('verdict')} | "
                          f"{(m.get('position') or '')[:80]} | {ag[:160]} |")
         L.append("")
+    L += _discovery_sections(c)
     hs, H = _hypotheses(c)
     if hs:
         L += ["## Bottleneck hypotheses", "", "Written in the form: demand in units, content per unit, number of qualified makers, then one candidate "
@@ -906,6 +1242,12 @@ def export_site(sector):
                               content_per_parent=n.get("content_per_parent"), constraint=n.get("constraint"), substitution=n.get("substitution"),
                               known_makers=[re.sub(r"\s*\[src\]", "", k) for k in n.get("known_makers") or []],
                               qualified_count=n.get("qualified_count"), makers=len(ms),
+                              researched=bool(n.get("researched")), kind=n.get("kind"), terminal=n.get("terminal"), class_counts=n.get("class_counts"),
+                              attrs=node_attrs(c, n) if n.get("researched") else [],
+                              children=[dict(id=k["id"], name=k["name"], kind=k.get("kind"), terminal=bool((k.get("terminal") or {}).get("is_terminal")),
+                                             terminal_reason=(k.get("terminal") or {}).get("reason"), researched=bool(k.get("researched")))
+                                        for k in c["nodes"] if n["id"] in (k.get("parents") or [])],
+                              unexplored=[dict(name=u.get("name"), reason=u.get("reason")) for u in c.get("unexplored") or [] if u.get("parent") == n["id"] and not node(c, u.get("id"))],
                               # an unknown market cap is not small: it is counted apart
                               small=sum(1 for m in ms if m.get("status") == "public" and m.get("market_cap_usd") is not None and m["market_cap_usd"] < 2e9),
                               unknown_cap=sum(1 for m in ms if m.get("status") == "public" and m.get("market_cap_usd") is None)))
@@ -930,12 +1272,13 @@ def export_site(sector):
                         cheap_no_moat=(H.get("cheap_no_moat") if isinstance(H, dict) else None),
                         gaps=c.get("gaps"), customer_investments=c.get("customer_investments")))
     p = os.path.join(config.sector_dir(sector), "site", "chains.json")
-    json.dump(dict(generated=TODAY, chains=out), open(p, "w"), indent=1, ensure_ascii=False)
+    from engine.discovery import candidates as CD      # imported here: candidates imports this module
+    json.dump(dict(generated=TODAY, chains=out, candidates=CD.site_rows()), open(p, "w"), indent=1, ensure_ascii=False)
     return p
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Recursive supply-chain discovery")
-    ap.add_argument("cmd", choices=["import", "sec", "expand", "report", "grow", "site", "verified"])
+    ap.add_argument("cmd", choices=["import", "discovery", "sec", "expand", "report", "grow", "site", "verified"])
     ap.add_argument("sector"); ap.add_argument("chain", nargs="?"); ap.add_argument("path", nargs="?")
     ap.add_argument("--nodes", default="")
     ap.add_argument("--limit", type=int, default=8)
@@ -946,6 +1289,7 @@ def main(argv=None):
     if a.cmd == "verified":      # here the second positional argument is the verification file
         apply_verified(a.sector, a.chain); print(export_site(a.sector)); return
     if a.cmd == "import": import_research(a.sector, a.chain, a.path)
+    elif a.cmd == "discovery": import_discovery(a.sector, a.chain, a.path)
     elif a.cmd == "sec": discover_sec(a.sector, a.chain, ids, a.limit)
     elif a.cmd == "expand": expand(a.sector, a.chain)
     elif a.cmd == "grow":

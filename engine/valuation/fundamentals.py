@@ -18,6 +18,11 @@ Everything here comes from the filer's own tagged statements (data.sec.gov compa
                                                        recognised. The clearest "committed but not yet in the
                                                        income statement" number a filer reports.
 Each value is None when the filer does not tag what it needs. TTM = latest annual + current YTD - prior YTD.
+
+Point in time: fundamentals_as_of(f, date) is the same set as known on `date`: only facts with filed <= date
+(so a restatement or recast filed later, a business sold and re-presented as discontinued, is not seen), and the
+share count from the latest cover page filed on or before it. A backtest calls it with the date it is standing on.
+Share classes: cover_counts() sums the classes a cover page reports for one date and filing.
 """
 import datetime
 
@@ -84,6 +89,33 @@ def _instants(f, tag, unit, ns="us-gaap", as_of=None):
     rows = [r for u, rs in f.get(ns, {}).get(tag, {}).get("units", {}).items() if u == unit for r in rs if _known(r, as_of)]
     return sorted(rows, key=lambda r: (r["end"], r.get("filed", "")))
 
+def cover_counts(f, as_of=None):
+    """Cover-page share counts (dei:EntityCommonStockSharesOutstanding), one per (count date, filing) with the share
+    classes of that filing summed: [{end, filed, accn, val, classes}], oldest first. as_of: only filed by then."""
+    g = {}
+    for r in _instants(f, "EntityCommonStockSharesOutstanding", "shares", ns="dei", as_of=as_of):
+        if not r.get("val") or as_of is not None and not r.get("filed"): continue
+        c = g.setdefault((r["end"], r.get("accn") or r.get("filed", "")), dict(end=r["end"], filed=r.get("filed", ""), accn=r.get("accn"), val=0, classes=0))
+        c["val"] += r["val"]; c["classes"] += 1
+    return sorted(g.values(), key=lambda c: (c["end"], c["filed"]))
+
+def facts_as_of(f, date):
+    """Company facts reduced to the rows filed on or before date (a row with no filing date is not known)."""
+    return {ns: {t: {**tv, "units": {u: [r for r in rs if r.get("filed") and r["filed"] <= date] for u, rs in tv.get("units", {}).items()}}
+                 for t, tv in tags.items()} for ns, tags in f.items()}
+
+def fundamentals_as_of(f, date, cash=None):
+    """fundamentals() as known on `date`: nothing filed later is used (restatements, recasts, later cover pages)."""
+    g = facts_as_of(f, date)
+    out = fundamentals(g, cash)
+    cc = cover_counts(g, as_of=date)
+    last = cc[-1] if cc else None
+    out["shares"], out["shares_date"] = (last["val"], last["end"]) if last else (None, None)
+    out["shares_filed"], out["share_classes"] = (last["filed"], last["classes"]) if last else (None, None)
+    out["as_of"] = date
+    out["latest_filing_seen"] = max((r["filed"] for tags in g.values() for tv in tags.values() for rs in tv["units"].values() for r in rs), default=None)
+    return out
+
 def fundamentals(f, cash=None):
     out = {}
     rev = _rows(f, REV_TAGS) or _rows(f, ["Revenue"], ns="ifrs-full")
@@ -112,7 +144,7 @@ def fundamentals(f, cash=None):
     out["fcf_ttm"] = (ocf["val"] - capex["val"]) if ocf and capex else None
     c = cash.get("val") if isinstance(cash, dict) else cash
     out["runway_years"] = (c / -out["fcf_ttm"]) if c is not None and out["fcf_ttm"] is not None and out["fcf_ttm"] < 0 else None
-    sh = _instants(f, "EntityCommonStockSharesOutstanding", "shares", ns="dei")
+    sh = cover_counts(f)
     if sh:
         last = sh[-1]; target = D(_year_before(last["end"]))
         old = min((r for r in sh if 300 <= (D(last["end"]) - D(r["end"])).days <= 430), key=lambda r: abs((D(r["end"]) - target).days), default=None)
