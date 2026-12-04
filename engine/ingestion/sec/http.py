@@ -2,8 +2,12 @@
 
 The address is read from $SEC_CONTACT or ~/.config/dc-supply-chain/sec_contact
 (set it yourself; it is never written into code or output).
+
+Filed documents are cached for good; endpoints that change when a company files
+(submissions, XBRL companyfacts, company_tickers.json, full-text search) are fetched
+again once the cached copy is a day old. SEC_CACHE_ONLY=1 uses cached copies of any age.
 """
-import fcntl, gzip, hashlib, os, threading, time, urllib.request
+import fcntl, gzip, hashlib, os, re, threading, time, urllib.request
 from engine import config
 
 def _contact():
@@ -53,13 +57,41 @@ def _cache_read(fn):
     except (OSError, EOFError):
         return None          # missing, or a partial file from an interrupted run
 
-def fetch(url, min_interval=0.13):
+DAY = 86400
+# A filed document (an accession folder's files, or the full submission .txt) never changes.
+_IMMUTABLE = re.compile(r"^https?://www\.sec\.gov/Archives/edgar/data/\d+/(?:\d{18}/[^/?#]+|\d{10}-\d{2}-\d{6}\.txt)$")
+
+def default_max_age(url):
+    """Seconds a cached copy of url stays current; None means forever.
+    Filed documents never change. Everything else (data.sec.gov submissions and XBRL
+    companyfacts, www.sec.gov/files/company_tickers.json, full-text search, folder
+    listings) changes when a company files, so it is fetched again after a day."""
+    return None if _IMMUTABLE.match(url) else DAY
+
+def _cache_only():
+    """SEC_CACHE_ONLY=1 uses cached copies whatever their age (offline runs, reproducing
+    a past run). It is an explicit choice: stale data is never used silently."""
+    return os.environ.get("SEC_CACHE_ONLY", "").strip().lower() in ("1", "true", "yes")
+
+_DEFAULT = object()
+
+def fetch(url, min_interval=0.13, max_age=_DEFAULT):
     """Return bytes for url, cached gzip on disk. About 7 requests/second across all
-    threads and processes on this machine."""
+    threads and processes on this machine.
+
+    max_age: seconds a cached copy stays current (None = forever, 0 = always refetch);
+    by default default_max_age(url). An expired copy is fetched again; if that fails the
+    error is raised rather than the old copy returned (unless SEC_CACHE_ONLY=1)."""
     fn = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".gz")
+    if max_age is _DEFAULT: max_age = default_max_age(url)
     if os.path.exists(fn):
-        b = _cache_read(fn)
-        if b is not None: return b
+        fresh = max_age is None or _cache_only()
+        if not fresh:
+            try: fresh = time.time() - os.path.getmtime(fn) < max_age
+            except OSError: fresh = False
+        if fresh:
+            b = _cache_read(fn)
+            if b is not None: return b
     for i in range(5):
         _wait_turn(min_interval)
         try:
@@ -78,7 +110,9 @@ def fetch(url, min_interval=0.13):
             time.sleep(3 * (i + 1))
         except Exception:
             time.sleep(3 * (i + 1))
-    raise RuntimeError(("failed " + url) + ("\n" + SETUP if "://www.sec.gov/" in url else ""))
+    stale = ("\nA cached copy exists but is past max_age (or unreadable), so it is not used. Set SEC_CACHE_ONLY=1 "
+             "to use cached SEC data whatever its age." if os.path.exists(fn) else "")
+    raise RuntimeError(("failed " + url) + ("\n" + SETUP if "://www.sec.gov/" in url else "") + stale)
 
 def check():
     """One uncached request to www.sec.gov; True if it serves content, not the block page."""

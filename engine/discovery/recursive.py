@@ -14,6 +14,7 @@ boundary: a chain grows three ways.
              candidate maker only when one of its own sentences pairs the product
              with a first-person maker verb ("we manufacture ... indium phosphide").
              Filers that say they buy the product are recorded as buyers instead.
+             A company a verifier dropped from a node is never re-added to it.
 3. expand    The recursion. Read the latest annual report of each SEC-filing maker
              and pull out the inputs it buys (raw materials, sole- and single-source
              items) and the suppliers it names. An input that matches an existing
@@ -62,9 +63,12 @@ def chains(sector):
     d = chain_dir(sector)
     return [json.load(open(os.path.join(d, f))) for f in sorted(os.listdir(d)) if f.endswith(".json")]
 
+LEGAL = r"\b(incorporated|inc|corp|corporation|co|ltd|limited|plc|ag|sa|nv|se|kk|llc|holdings?|group|company|the)\b"
+
 def norm(s):
     s = (s or "").lower()
-    s = re.sub(r"\b(incorporated|inc|corp|corporation|co|ltd|limited|plc|ag|sa|nv|se|kk|llc|holdings?|group|company|the)\b", " ", s)
+    s = re.sub(r"\s+/[a-z]{2,3}/?\s*$", "", s)      # SEC state-of-incorporation tag: "CORNING INC /NY"
+    s = re.sub(LEGAL, " ", s)
     return re.sub(r"[^a-z0-9]", "", s)
 
 def maker_key(m):
@@ -83,13 +87,26 @@ def add_node(c, n):
     c["nodes"].append(n)
     return n
 
+# A verifier's drop outranks everything and is never overwritten by a later record.
+RANK = {"drop": 9, "keep": 4, "keep_flagged": 3, "sec_candidate": 2, "not_checked": 1, "named_supplier": 1, None: 0}
+RESEARCH_VERDICTS = ("keep", "keep_flagged", "not_checked", "drop")
+
+def _is_research(m):
+    return "research" in _as_list(m.get("found_by")) or m.get("verdict") in RESEARCH_VERDICTS
+
 def add_maker(c, m):
-    """Merge a maker record; research verdicts outrank automatic ones."""
-    rank = {"keep": 4, "keep_flagged": 3, "sec_candidate": 2, "not_checked": 1, "named_supplier": 1, None: 0}
+    """Merge a maker record. A research record's fields (name, makes, status, listing) are never
+    overwritten by an automatic one (SEC search, named supplier): the automatic record only fills
+    missing fields and adds evidence. The verdict is the higher-ranked of the two, so a not_checked
+    research maker whose own filing pairs the product with a maker verb becomes sec_candidate, and a
+    drop stays a drop."""
     k = maker_key(m)
     for old in c["makers"]:
         if maker_key(old) == k or (old.get("node_id") == m.get("node_id") and norm(old.get("name")) == norm(m.get("name"))):
-            if rank.get(m.get("verdict"), 0) > rank.get(old.get("verdict"), 0):
+            found = sorted(set(_as_list(old.get("found_by")) + _as_list(m.get("found_by"))))
+            ro, rn = _is_research(old), _is_research(m)
+            vo, vn = old.get("verdict"), m.get("verdict")
+            if (rn and not ro) or (rn == ro and RANK.get(vn, 0) > RANK.get(vo, 0)):
                 keep_ev = old.get("evidence", [])
                 old.update({k2: v for k2, v in m.items() if v not in (None, "", [])})
                 old["evidence"] = _dedupe_ev(m.get("evidence", []) + keep_ev)
@@ -97,11 +114,28 @@ def add_maker(c, m):
                 for k2, v in m.items():
                     if v not in (None, "", []) and not old.get(k2): old[k2] = v
                 old["evidence"] = _dedupe_ev(old.get("evidence", []) + m.get("evidence", []))
-            old["found_by"] = sorted(set(_as_list(old.get("found_by")) + _as_list(m.get("found_by"))))
+            old["verdict"] = vn if RANK.get(vn, 0) > RANK.get(vo, 0) else vo
+            old["found_by"] = found
             return old
     m["found_by"] = _as_list(m.get("found_by"))
     c["makers"].append(m)
     return m
+
+def is_dropped(c, m):
+    """True when a verifier dropped this company for this node (match on CIK or normalized name)."""
+    cik = str(m["cik"]).zfill(10) if m.get("cik") else None
+    nm = norm(m.get("name"))
+    for d in c.get("dropped") or []:
+        if d.get("node_id") and d.get("node_id") != m.get("node_id"): continue
+        if cik and d.get("cik") and str(d["cik"]).zfill(10) == cik: return True
+        if nm and norm(d.get("name")) == nm: return True
+    return False
+
+def apply_drops(c):
+    """Give every maker that matches an entry in c['dropped'] the verdict 'drop'."""
+    for m in c["makers"]:
+        if m.get("verdict") != "drop" and is_dropped(c, m):
+            m["verdict"] = "drop"
 
 def _as_list(x):
     return [] if x is None else (list(x) if isinstance(x, (list, tuple, set)) else [x])
@@ -128,6 +162,45 @@ def sec_tickers():
         _TICKERS = (by_t, by_n)
     return _TICKERS
 
+US_EXCHANGES = {"NASDAQ", "NYSE", "NYSE AMERICAN", "NYSEAMERICAN", "NYSE ARCA", "NYSE MKT", "AMEX", "OTC", "OTCQX", "OTCQB", "OTC MARKETS"}
+
+def _parts(s):
+    s = re.sub(r"\([^)]*\)", " ", s or "")
+    return [p.strip().upper() for p in re.split(r"[/,;&]|\band\b", s) if p.strip()]
+
+def _us_listing(m):
+    """Whether a US ticker lookup is allowed: an explicit US exchange, or no exchange and no
+    non-US country. A foreign listing whose ticker root matches a US symbol must not borrow its CIK."""
+    ex = _parts(m.get("exchange"))
+    if ex:
+        return any(p in US_EXCHANGES or re.fullmatch(r"(?:NASDAQ|NYSE)(?:\s+(?:GLOBAL\s+SELECT|GLOBAL|CAPITAL))?(?:\s+MARKET)?", p) for p in ex)
+    co = _parts(m.get("country"))
+    return not co or any(re.match(r"(?:US|USA|U\.S\.(?:A\.)?|UNITED STATES)\b", p) for p in co)
+
+def _ticker_candidates(t):
+    out = []
+    for x in re.split(r"[\s/,;]+", (t or "").upper()):
+        x = x.strip("()")
+        if not re.search(r"[A-Z]", x): continue
+        if "." in x:       # SEC writes share classes as BRK-B; exchange suffixes (ASM.AS, IQE.L) never match
+            root, suf = x.rsplit(".", 1); x = f"{root}-{suf}"
+        out.append(x)
+    return out
+
+def _tokens(s):
+    s = re.sub(r"\([^)]*\)", " ", (s or "").lower())
+    return [w for w in re.split(r"[^a-z0-9]+", re.sub(LEGAL, " ", s)) if w]
+
+def _same_company(name, title):
+    """Loose check that a research name and an SEC title are the same company."""
+    a, b = _tokens(name), _tokens(title)
+    if not a or not b: return False
+    if a[0] == b[0]: return True
+    na, nb = "".join(a), "".join(b)
+    if na.startswith(nb) or nb.startswith(na): return True
+    initials = "".join(w[0] for w in re.split(r"[^a-z0-9]+", (title or "").lower()) if w)
+    return len(na) >= 3 and len(a) == 1 and initials.startswith(na)
+
 def resolve(m):
     """Fill cik for a maker listed in the US, by ticker or exact normalized name."""
     if m.get("cik"): m["cik"] = str(m["cik"]).zfill(10); return m
@@ -135,12 +208,15 @@ def resolve(m):
         by_t, by_n = sec_tickers()
     except Exception:
         return m
-    t = (m.get("ticker") or "").upper().split(".")[0]
-    us = (m.get("exchange") or "").upper() in ("NASDAQ", "NYSE", "NYSE AMERICAN", "NYSEAMERICAN", "AMEX", "OTC", "OTCQX", "OTCQB", "OTC MARKETS", "")
-    if t and us and t in by_t:
-        m["cik"] = by_t[t][0]; m["sec_filer"] = True
-    elif norm(m.get("name")) in by_n:
-        m["cik"], tk = by_n[norm(m["name"])]; m["sec_filer"] = True
+    if _us_listing(m):
+        for t in _ticker_candidates(m.get("ticker")):
+            hit = by_t.get(t)
+            if hit and _same_company(m.get("name"), hit[1]):
+                m["cik"] = hit[0]; m["sec_filer"] = True
+                return m
+    n = norm(m.get("name"))
+    if len(n) >= 4 and n in by_n:
+        m["cik"], tk = by_n[n]; m["sec_filer"] = True
         m.setdefault("ticker", tk)
     return m
 
@@ -166,12 +242,16 @@ def import_research(sector, chain, path):
     for d in r.get("dropped", []):
         if not any(norm(x.get("name")) == norm(d.get("name")) and x.get("node_id") == d.get("node_id") for x in c["dropped"]):
             c["dropped"].append(d)
+    apply_drops(c)        # a maker kept by an earlier run and dropped now is no longer published or expanded
     for ci in r.get("customer_investments", []):
         if not any(norm(x.get("supplier")) == norm(ci.get("supplier")) and norm(x.get("customer")) == norm(ci.get("customer"))
                    and (x.get("date") or "") == (ci.get("date") or "") for x in c["customer_investments"]):
             c["customer_investments"].append(ci)
-    if r.get("hypotheses"): c["hypotheses"] = r["hypotheses"]
-    if r.get("reviews"): c["reviews"] = r["reviews"]
+    if r.get("hypotheses"):
+        c["hypotheses"] = r["hypotheses"]
+        c["reviews"] = r.get("reviews") or []     # old reviews belong to the old hypotheses
+    elif r.get("reviews"):
+        c["reviews"] = r["reviews"]
     if r.get("gaps"): c["gaps"] = r["gaps"]
     c["runs"].append(dict(kind="research", date=TODAY, source=os.path.relpath(path, config.ROOT)))
     save(sector, c)
@@ -179,11 +259,77 @@ def import_research(sector, chain, path):
 
 # ---------------------------------------------------------------- sentence tests
 FIRST = r"\b(?:we|our|the company|the company's|its)\b"
-MAKE_VERB = (r"\b(?:manufactur\w*|produc(?:e|es|ed|ing|tion)|make|makes|fabricat\w*|grow|grows|cast|casts|forge|forges|"
-             r"supply|supplies|sell|sells|offer|offers|design and manufacture|coat|coats|machine|machines|refine|refines)\b")
-BUY = re.compile(r"\b(?:purchas\w*|buy|buys|bought|procur\w*|sourc\w*|raw materials?|suppliers?|vendors?|obtain\w*|depend\w* on)\b", re.I)
-NOT_OURS = re.compile(r"\b(?:competitors?|customers? (?:such as|including|like)|formerly|previously|sold (?:our|its|the)|divest\w*|discontinu\w*|"
+# "we provide repair services for X" is not a maker: 'for' is a block cue (below)
+MAKE_VERB = (r"\b(?:manufactur(?:e|es|ed|ing)|produc(?:e|es|ed|ing|tion)|make|makes|fabricat(?:e|es|ed|ing|ion)|grow|grows|cast|casts|"
+             r"forge|forges|supply|supplies|sell|sells|offer|offers|provide|provides|design and manufacture|coat|coats|machine|machines|"
+             r"refine|refines)\b")
+BUY = re.compile(r"\b(?:purchas\w*|buy|buys|bought|procur\w*|sourc\w*|raw materials?|suppliers?|vendors?|obtain\w*|depend\w* on|rel(?:y|ies|ied|ying) on)\b", re.I)
+NOT_OURS = re.compile(r"\b(?:competitors?|compet(?:e|es|ing)\s+(?:with|against)|customers? (?:such as|including|like)|formerly|previously|sold (?:our|its|the)|divest\w*|discontinu\w*|"
                       r"former|director|officer|served as|prior to joining|experience)\b", re.I)
+# Cues before the phrase; the one nearest the phrase governs it. Order matters where two start at
+# the same word ("source of" is a noun cue, "source" a purchase verb).
+CUE = re.compile(
+    r"(?P<own>\bour own\b|\bin[- ]house\b|\binternally[- ](?:developed|designed|produced|manufactured|made|grown)\b|\bour proprietary\b)"
+    r"|(?P<noun>\b(?:supplier|manufacturer|producer|provider|maker|source|vendor|developer|fabricator)s?\s+(?:of|for)\b)"
+    # A preposition between a verb and the phrase means the verb governs something else ("we manufacture
+    # coatings for turbine blades", "tools to repair X"). "used in the production of X" is one block, so the
+    # make word inside it cannot win as the nearest cue.
+    r"|(?P<block>\b(?:(?:for|(?:used|employed|utilized)\s+(?:in|for|to))\s+(?:the\s+)?(?:manufactur|produc|fabricat|process|growth|packaging|testing|mak)\w*"
+    r"|(?:used|employed|utilized)\s+(?:in|for|to|by|as|at)|for\s+use|for(?!\s+(?:us|ourselves|our\s+own)\b)|"
+    r"to|on|by(?!\s+(?:us|ourselves|the company)\b)|at(?!\s+(?:our|its)\b)|within|across|through|via|against|onto|"
+    r"with|from|into|(?:that|which)(?!\s+(?:include|includes|included|consists?|comprises?|are|is|we|the company)\b))\b)"
+    r"|(?P<buy>\b(?:secur(?:e|es|ed|ing)\s+(?:\w+\s+)?supply|purchas(?:e|es|ed|ing)|buy|buys|buying|bought|procur(?:e|es|ed|ing|ement)|"
+    r"sourc(?:e|es|ed|ing)|obtain(?:s|ed|ing)?|rel(?:y|ies|ied|ying)\s+(?:up)?on|depend(?:s|ed|ing|ent)?\s+(?:up)?on|use|uses|using|"
+    r"utiliz\w*|incorporat\w*|contain(?:s|ed|ing)?|integrat(?:e|es|ed|ing)|built\s+(?:with|on|around|using)|based\s+on|"
+    r"consum(?:e|es|ed|ing)|licens(?:e|es|ed)\s+from)\b)"
+    r"|(?P<make>" + MAKE_VERB + r")", re.I)
+# "our manufacturing processes, including X", "alternator production, ... lasers": a make word used as an adjective
+# or a bare noun is not a cue; "the production of X" and "our supply of X" (a purchase) are handled in classify_sentence
+MAKE_ADJ = re.compile(r"\s+(?:process\w*|facilit\w*|capacit\w*|lines?|operations?|sites?|plants?|equipment|costs?|yields?|capabilit\w*|"
+                      r"footprint|network|partners?|services?|technolog\w*|methods?|steps?|tools?|systems?|volumes?|schedules?|issues?|problems?)\b", re.I)
+SUBJ_US = re.compile(r"\b(?:we|the company|(?:our|its|the company's)\s+(?:(?!customers?\b|competitors?\b|suppliers?\b|vendors?\b|partners?\b)[\w\-]+\s+){0,3}?"
+                     r"(?:company|subsidiar(?:y|ies)|business(?:es)?|segments?|divisions?|operations|fabs?|facilit(?:y|ies)|plants?|foundr(?:y|ies)|team))\b", re.I)
+SUBJ_OTHER = re.compile(r"\b(?P<role>customers?|competitors?|suppliers?|vendors?|partners?|licensees?|distributors?|contract manufacturers?|"
+                        r"third[- ]part(?:y|ies)|oems?)\b", re.I)
+# an other party governs the cue only when the cue follows it directly ("our customers manufacture", "suppliers who make")
+ADJ = re.compile(r"\s*,?\s*(?:(?:who|that|which)\s+)?(?:(?:also|currently|generally|typically|may|can|will|could|would|must|often|in turn|then|to)\s+)*", re.I)
+NEG = re.compile(r"\b(?:not(?!\s+only\b)|no longer|never|cannot|can't|don't|doesn't|ceased|stopped|exited)\b", re.I)
+# Who governs a make verb (see _governor).
+# "we purchase substrates from AXT and manufacture X": coordinated verbs share the earlier verb's subject
+COORD = re.compile(r"(?:,\s*|\s)(?:and|but(?:\s+also)?|as well as|or)\s+(?:(?:also|then|currently|further|subsequently|now)\s+)*$", re.I)
+# "... to manufacture X": the infinitive's subject is whoever the governing verb names
+INF = re.compile(r"\bto\s+(?:(?:also|then|further|jointly|help)\s+)*$", re.I)
+ENGAGE = re.compile(r"^.*\b(?P<v>rel(?:y|ies|ied|ying)\s+(?:up)?on|depend\w*\s+(?:up)?on|contract\w*\s+with|engag\w*|outsourc\w*(?:\s+to)?|"
+                    r"retain\w*|hir(?:e|es|ed|ing)|licens\w*|partner\w*\s+with|work\w*\s+with|collaborat\w*\s+with|enabl\w*|allow\w*|"
+                    r"permit\w*|help\w*|assist\w*|ask\w*|authoriz\w*|"
+                    r"us(?:e|es|ed|ing)|utiliz\w*|employ\w*|leverag\w*)\s+(?P<np>(?:[\w\-&.']+,?\s+){0,12}?)$", re.I)
+OUTSOURCE = re.compile(r"^(?:rel|depend|contract|engag|outsourc|retain|hir|licens)", re.I)
+USE_VERB = re.compile(r"^(?:us|utiliz|employ|leverag)", re.I)
+PARTY = re.compile(r"\b(?:foundr(?:y|ies)|manufacturers?|subcontractors?|companies|firms|fabs|assemblers?|providers?)\b", re.I)
+REL = re.compile(r"(?:^|(?<=[\s,]))(?:that|which|who|whom)\b(?!\s+(?:we|the company|our|its)\b)", re.I)
+USED = re.compile(r"\b(?:used|employed|utilized)\s+(?:in|to|for|by|as|at)\b", re.I)
+# an other party after a preposition is an object, not a subject ("we sell to customers and manufacture X")
+PREP_BEFORE = re.compile(r"\b(?:to|with|for|by|from|among|serving|between|into|through|via|on|at|in)\s+"
+                         r"(?:(?:our|the|its|their|these|those|such|other|many|some|certain|all|major|leading|large|key|third[- ]party)\s+){0,3}$", re.I)
+SELF_COPULA = re.compile(r"\b(?:we|the company)\s+(?:(?:also|currently|now|still|today|have|has|will|would|continue to)\s+){0,2}?(?:is|are|be|become|became|remain|remains)\s+(?:a|an|the|one)\b(?:\s+[\w\-]+){0,4}?\s+$", re.I)
+GERUND_OBJ = re.compile(r"\b(?:for|to|by|with|from|among|serving)\s+(?:[\w\-&.']+\s+){1,4}$", re.I)
+# a relative clause whose antecedent is the filer: "we are a company that manufactures", "we have a subsidiary which produces"
+REL_SELF = re.compile(
+    r"(?:\b(?:we|the company)\s+(?:(?:also|currently|now|still|today|have|has|will|would|continue to)\s+){0,2}?(?:is|are|be|become|became|remain|remains)\s+(?:a|an|the|one)\b"
+    r"(?:\s+(?!(?:to|for|with|from|by|serving|selling|supplying|customers?|competitors?|suppliers?|buyers?|purchasers?|distributors?|resellers?)\b)[\w\-]+){0,7}"
+    r"|\((?=[^()]*\b(?:we|the company)\b)[^()]*\)\s*(?:is|are)\s+(?:a|an|the|one)\b"
+    r"(?:\s+(?!(?:to|for|with|from|by|serving|selling|supplying|customers?|competitors?|suppliers?|buyers?|purchasers?|distributors?|resellers?)\b)[\w\-,]+){0,7}"
+    r"|\b(?:we|the company)\s+(?:also\s+)?(?:have|has|own|owns|operate|operates)\s+(?:a|an|two|three|several|multiple)\s+(?:[\w\-]+\s+){0,3}?"
+    r"(?:subsidiar(?:y|ies)|fabs?|facilit(?:y|ies)|plants?|foundr(?:y|ies)|business(?:es)?|divisions?|segments?))\s*$", re.I)
+_FILL = r"(?:(?!\b(?:using|with|from|into|uses?|contain\w*|incorporat\w*|based|includ\w*)\b)[^;]){0,50}?"
+POST_BUY = re.compile(r"^" + _FILL + r"\b(?:(?:that|which|who)\s+(?:we|the company)\s+(?:\w+\s+){0,2}?(?:purchas\w*|buy|bought|sourc\w*|procur\w*|obtain\w*|licens\w*|acquir\w*)"
+                      r"|(?:purchased|sourced|bought|procured|obtained|licensed|acquired)\s+from|(?:supplied|provided|made|manufactured|produced|fabricated|developed|grown)\s+(?:for us\s+)?by"
+                      r"(?!\s+(?:us|ourselves|the company|our|its)\b))\b", re.I)
+POST_MAKE = re.compile(r"^" + _FILL + r"\b(?:(?:that|which)\s+(?:we|the company)\s+(?:\w+\s+){0,2}?" + MAKE_VERB +
+                       r"|(?:are|is|were|was)\s+(?:\w+\s+){0,2}?(?:manufactured|produced|fabricated|made|grown|cast|forged)\s+(?:in|at)\s+(?:our|its|the company's)\b"
+                       r"|(?:manufactured|produced|fabricated|made|grown)\s+(?:by us|by the company|in[- ]house|internally|in our|at our)\b)", re.I)
+SELF_NOUN = re.compile(r"\b(?:we|the company)\s+(?:[\w\-]+\s+){0,3}?(?:is|are|be|become|became|remain|remains)\s+(?:[\w\-]+\s+){0,4}?"
+                       r"(?:supplier|source|vendor|provider|manufacturer|producer)s?\s+(?:of|for|to)\b", re.I)
 
 def sentences(text):
     return re.split(r"(?<=[.!?])\s+(?=[A-Z(])", text)
@@ -192,15 +338,143 @@ def phrase_re(phrase):
     words = [w for w in re.findall(r"[A-Za-z0-9\-]+", phrase) if len(w) > 1]
     return re.compile(r"\b" + r"[\s\-]+".join(re.escape(w) for w in words) + r"s?\b", re.I) if words else None
 
-def classify_sentence(s, phrase):
-    """'maker', 'buyer' or None for a sentence that contains the phrase."""
-    if NOT_OURS.search(s): return None
-    first = re.search(FIRST, s, re.I)
-    if not first: return None
-    if BUY.search(s) and not re.search(FIRST + r"[^.]{0,60}" + MAKE_VERB + r"[^.]{0,120}" + phrase_re(phrase).pattern, s, re.I):
-        return "buyer"
-    if re.search(FIRST + r"[^.]{0,80}" + MAKE_VERB, s, re.I): return "maker"
+def _subject(text):
+    """Who governs a cue that starts at the end of text: ('us'|'supplier'|'other'|None, match)."""
+    others = [m for m in SUBJ_OTHER.finditer(text) if ADJ.fullmatch(text[m.end():])]
+    if others:
+        m = others[-1]
+        return ("supplier" if re.match(r"suppliers?|vendors?|contract", m.group("role"), re.I) else "other"), m
+    us = list(SUBJ_US.finditer(text))
+    return ("us", us[-1]) if us else (None, None)
+
+def _role(m):
+    return "supplier" if re.match(r"suppliers?|vendors?|contract", m.group("role"), re.I) else "other"
+
+def _antecedent(text):
+    """Role of the noun a relative pronoun refers to: the end of text."""
+    text = text.rstrip(" ,")
+    if re.search(r"(?:" + SUBJ_US.pattern + r")\s*$", text, re.I) or REL_SELF.search(text): return "us"
+    m = re.search(r"(?:" + SUBJ_OTHER.pattern + r")\s*$", text, re.I)
+    return _role(m) if m else "other"
+
+def _governor(head, gerund=False):
+    """Who governs a make verb that starts at the end of head: ('us'|'supplier'|'other'|None, anchor match).
+    Unlike _subject this follows the verb to its real subject: a relative clause ("companies that
+    manufacture X", "PCC, which manufactures X"), an infinitive ("we rely on Lumentum to supply X",
+    "that our customers use to produce X"), a participle ("equipment used by laser makers to produce X")
+    or a gerund after an object ("we sell to companies producing X") names someone else."""
+    co = COORD.search(head)
+    if co:      # drop the coordinator and the prior conjunct's last word, then look again
+        return _governor(re.sub(r"[\w\-']+$", "", head[:co.start()].rstrip(" ,")))
+    inf = INF.search(head)
+    if inf:
+        e = ENGAGE.search(head[:inf.start()])
+        if e and not re.search(r"\b(?:we|the company)\b", e.group("np"), re.I):     # a 'we' starts a new clause
+            v, np, vs = e.group("v"), e.group("np").strip(" ,"), e.start("v")
+            if re.fullmatch(r"used|utilized|employed|leveraged", v, re.I) and not re.search(r"\b(?:have|has|had)\s+(?:\w+\s+)?$", head[:vs], re.I):
+                return "other", e                # passive: "equipment used by laser makers to produce X"
+            if re.match(r"(?:us|ourselves)\b", np, re.I): return "us", e     # "allows us to produce", "enables us to remain competitive and to provide"
+            ours = re.match(r"(?:our|its|the company's)\b", np, re.I)
+            if USE_VERB.match(v) and np and not ours and (SUBJ_OTHER.search(np) or PARTY.search(np)):
+                return "supplier", e             # "we use outside foundries to fabricate X"
+            if USE_VERB.match(v) or not np:      # the user of a thing is the one who produces with it
+                return _governor(head[:vs])
+            r = SUBJ_OTHER.search(np)
+            if r:       # "we rely on third-party foundries to manufacture X" names a supplier
+                if OUTSOURCE.match(v) and (_role(r) == "supplier" or re.match(r"third|oems?", r.group("role"), re.I)): return "supplier", e
+                return _role(r), e
+            if ours: return "us", e              # "rely on our own fab to produce"
+            return ("supplier" if OUTSOURCE.match(v) else "other"), e
+    if gerund:
+        g = GERUND_OBJ.search(head)
+        if g: return "other", g
+    anchors = [(m.end(), "us", m) for m in SUBJ_US.finditer(head)]
+    for m in SUBJ_OTHER.finditer(head):
+        if SELF_COPULA.search(head[:m.start()]): anchors.append((m.end(), "us", m))    # "we are a leading supplier to ..."
+        elif not PREP_BEFORE.search(head[:m.start()]): anchors.append((m.end(), _role(m), m))
+    anchors += [(m.end(), _antecedent(head[:m.start()]), m) for m in REL.finditer(head)]
+    anchors += [(m.end(), "other", m) for m in USED.finditer(head)]
+    if not anchors: return None, None
+    _, role, m = max(anchors, key=lambda a: a[0])
+    return role, m
+
+def _noun_role(gap):
+    """'We are a leading supplier of X' is a maker; 'we rely on a few suppliers of X' a buyer."""
+    g = re.sub(r"\b(?:have|has)\s+(?:become|been|grown into|emerged as)\b", " is ", gap, flags=re.I)
+    if re.search(r"\b(?:to|for|serving)\s+(?:[\w\-]+\s+){0,3}$", g, re.I): return None    # "a supplier to manufacturers of X"
+    strong = re.search(r"\b(?:rel(?:y|ies|ied|ying)|depend\w*|purchas\w*|buy|bought|procur\w*|obtain\w*|have|has|had|use|uses|using|"
+                       r"engag\w*|with|from|identify|identified|find|replace)\b", g, re.I)
+    if strong: return "buyer"
+    if re.search(r"\b(?:is|are|was|were|be|been|become|became|remain|remains|serves? as|acts? as|operates? as|positioned as|as)\b", g, re.I):
+        return "maker"
+    if re.search(r"\b(?:number of|few|alternative|additional|other|second|multiple|several)\b", g, re.I): return "buyer"
     return None
+
+def _make_word_as_noun(m, pre):
+    """A make cue used as an adjective ("our manufacturing processes") or a bare noun ("alternator production,")."""
+    if m.lastgroup != "make": return False
+    w, after = m.group(0).lower(), pre[m.end():]
+    if w.endswith("ing") and MAKE_ADJ.match(after): return True
+    return w.endswith("ion") and not re.match(r"(?:\s*,?\s*(?:and\s+)?[\w\-]+){0,3}?\s+of\b|\s+and\b|\s*$", after, re.I)
+
+def classify_sentence(s, phrase):
+    """'maker', 'buyer' or None for a sentence that contains the phrase. The verb or noun nearest
+    before the phrase decides: 'we manufacture X' and 'we are a leading supplier of X' are makers;
+    'we manufacture transceivers using X', 'modules that incorporate X', 'X that we purchase from'
+    and 'X made by Lumentum' are buyers; 'our customers manufacture X' is neither. A make verb counts
+    only when it governs the phrase with the filer as subject: a preposition in between ('coatings for
+    X', 'tools used in the production of X'), a relative clause or infinitive naming someone else
+    ('companies that manufacture X', 'that our customers use to produce X') or an outsourcing verb
+    ('we rely on Lumentum to supply X', a buyer) take it away."""
+    if NOT_OURS.search(s): return None
+    if not re.search(FIRST, s, re.I): return None
+    pr = phrase_re(phrase)
+    pm = pr.search(s) if pr else None
+    if not pm: return None
+    pre, post = s[:pm.start()], s[pm.end():]
+    pre = pre[pre.rfind(";") + 1:]
+    post_buy, post_make = POST_BUY.search(post), POST_MAKE.search(post)
+    cues = [m for m in CUE.finditer(pre) if len(pre) - m.end() <= 150 and not _make_word_as_noun(m, pre)]
+    cue = cues[-1] if cues else None
+    if cue is None:
+        if post_buy: return "buyer"
+        if post_make: return "maker"
+    else:
+        kind = cue.lastgroup
+        head = pre[:cue.start()]
+        if kind == "make" and re.fullmatch(r"suppl(?:y|ies)", cue.group(0), re.I) and \
+                (re.match(r"\s+of\b", pre[cue.end():], re.I) or re.search(r"\b(?:our|its|the|a|an|reliable|adequate|sufficient|stable)\s+$", head, re.I)):
+            kind = "buy"          # "a single foundry for 100% of our supply of X": supply as a noun is a purchase
+        if kind in ("make", "noun", "own"):
+            subj, sm = _governor(head, gerund=kind == "make" and cue.group(0).lower().endswith("ing"))
+        else:
+            subj, sm = _subject(head)
+        if kind == "own":
+            # "our own X" is ours; "in-house X" only when the filer governs it, not "our customers may develop in-house X"
+            if not re.match(r"our\b", cue.group(0), re.I) and subj != "us" and not re.search(r"\b(?:our|its)\s+$", head, re.I):
+                return None
+            return "buyer" if post_buy else "maker"
+        if kind == "buy":
+            return None if subj in ("other", "supplier") else "buyer"
+        if kind == "block":
+            if post_buy: return "buyer"
+            if post_make and subj == "us": return "maker"
+            # "we depend on Lumentum for X": a purchase verb, its object, then 'for'
+            prev = cues[-2] if len(cues) > 1 else None
+            if (re.fullmatch(r"for", cue.group(0), re.I) and prev is not None and prev.lastgroup == "buy"
+                    and not re.search(r"[,;]|\b(?:and|but)\b", pre[prev.end():cue.start()])
+                    and _subject(pre[:prev.start()])[0] not in ("other", "supplier")):
+                return "buyer"
+            return None
+        if subj == "other": return None
+        if subj == "supplier": return "buyer"
+        if subj == "us" and not NEG.search(pre[sm.end():cue.start()]):
+            role = _noun_role(pre[sm.end():cue.start()]) if kind == "noun" else "maker"
+            if role == "maker" and post_buy: return "buyer"
+            if role: return role
+        elif subj is None and kind == "noun" and re.match(r"\W*(?:as|being)\s+(?:a|an|the|one)\b", pre, re.I):
+            return "buyer" if post_buy else "maker"
+    return "buyer" if BUY.search(SELF_NOUN.sub(" ", s)) else None
 
 def read_doc(url):
     return ps.text_of(fetch(url))
@@ -242,7 +516,9 @@ def discover_sec(sector, chain, node_ids=None, limit=8, phrases_per_node=3):
                 base = dict(node_id=n["id"], name=f["name"], cik=f["cik"], ticker=(f["tickers"] or [None])[0],
                             exchange=None, status="public" if f["tickers"] else "unknown", sec_filer=True, country=None,
                             sic=f.get("sic"), location=f.get("location"))
-                if ev["maker"]:
+                if ev["maker"] and is_dropped(c, base):
+                    print(f"  {n['id']}: {f['name']} was dropped by a verifier; not re-added", file=sys.stderr)
+                elif ev["maker"]:
                     add_maker(c, dict(base, makes=f"says it makes or sells {ph}", evidence=ev["maker"], confidence="medium",
                                       verdict="sec_candidate", found_by="sec_search", phrase=ph)); added += 1
                 elif ev["buyer"]:
@@ -250,6 +526,7 @@ def discover_sec(sector, chain, node_ids=None, limit=8, phrases_per_node=3):
                         c["buyers"].append(dict(base, phrase=ph, evidence=ev["buyer"]))
         n["sec_searched"] = TODAY
         print(f"{n['id']}: searched", file=sys.stderr)
+    apply_drops(c)
     c["runs"].append(dict(kind="sec", date=TODAY, nodes=[n["id"] for n in todo], added=added))
     save(sector, c)
     return c
@@ -270,7 +547,7 @@ SKIP_SENT = re.compile(r"\b(?:inventor(?:y|ies)|employees|gross margin|foreign e
 GENERIC = set("""products product materials material components component parts part supplies supply equipment raw items
 goods services inputs commodities commodity others other various certain these those such the our its which that
 finished work-in-process overhead labor development research facilities competitors subsidiaries companies""".split())
-STOP_ITEM = re.compile(r"^(?:including|from|for|on|in|with|by|to|at|as|managed|located|currently|classified|accounted|engaged|selling|"
+STOP_ITEM = re.compile(r"^(?:which|that|each|neither|none|any|including|from|for|on|in|with|by|to|at|as|managed|located|currently|classified|accounted|engaged|selling|"
                        r"increase|decrease|purchase|cease|incurs|divert|may|not|be|being|our|their|third|several|many|most|"
                        r"asia|europe|china|united|japan|korea|taiwan|germany|used|of|respectively|critical|important|manufactured|parts for|generally|"
                        r"predictability|limited|single|sole|precious)\b|^\d+(?!n\b)", re.I)
@@ -280,6 +557,17 @@ COMMODITY = re.compile(r"^(?:steel|carbon steel|copper|aluminum|aluminium|electr
                        r"packaging|paper|cardboard|plastic|plastics|resin|resins|lumber|wood|walnut|birch|beech|maple|freight|labor|chemicals|gases|"
                        r"metals?|metal alloys|fasteners|electronic components|semiconductors?|processors|ics|asics|"
                        r"field-programmable gate arrays|direct labor|manufacturing overhead|wax)$", re.I)
+# boilerplate predicates that a bare "are|is" list used to propose as inputs ("raw materials are readily available")
+PREDICATE = re.compile(r"\b(?:available|availability|adequate|adequately|sufficient|sufficiently|plentiful|abundant|obtainable|readily|"
+                       r"subject|volatile|volatility|shortages?|purchased|sourced|obtained|procured|bought|supplied)\b", re.I)
+# "X from AXT and Sumitomo": the input ends at from/by, the capitalised rest are supplier names
+SUPPLIED_BY = re.compile(r"\s+(?:(?:purchased|sourced|bought|obtained|supplied|provided|made|manufactured|produced)\s+)?(?:from|by)\s+(.*)$", re.I)
+# "from suppliers such as Coherent", "from a limited number of suppliers, including AXT": what follows are supplier names
+SUPPLIER_LEAD = re.compile(r"^(?:(?:a|an|the|our|various|several|multiple|numerous|certain|other|few|limited number of|number of|small number of|"
+                           r"third[- ]party|outside|independent|key|major|leading|qualified|approved|domestic|foreign|international|global)\s+)*"
+                           r"(?:suppliers?|vendors?|companies|manufacturers?|sources?|providers?|producers?)\b(?:\s*,?\s*(?:such as|including|like|e\.g\.,?)\s+)?", re.I)
+NOT_NAME = re.compile(r"^(?:the\s+)?(?:US|U\.S\.|USA|United States|China|Japan|Korea|South Korea|Taiwan|Germany|Asia|Europe|India|Mexico|"
+                      r"Canada|Russia|Ukraine|EU|UK|PRC|GAAP|IFRS|SEC|FASB|ASC|EPA|DOE|DOD|IRS|NYSE|NASDAQ)$|^(?:We|Our|The|These|This|Item|Note|Section|Part)\b")
 NAMED = re.compile(r"\b(?:from|including|such as|by|with)\s+((?:[A-Z][A-Za-z0-9&\-]+\.?\s?){1,5}?)(?=[,;.)]|\s+(?:and|or|for|in|to|which)\b)")
 
 def latest_annual(cik):
@@ -291,17 +579,40 @@ def latest_annual(cik):
                         url=f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{r['accessionNumber'][i].replace('-', '')}/{r['primaryDocument'][i]}")
     return None
 
-def _items(chunk):
+def _is_name(s):
+    w = s.split()
+    return 1 <= len(w) <= 5 and all(x[:1].isupper() or x[:1].isdigit() or x in ("&", "of", "de") for x in w) and not NOT_NAME.match(s)
+
+def _items(chunk, names=None):
+    """List items of an input-cue clause, lowercased. Supplier names cut off the items
+    ("substrates from AXT and Sumitomo") are appended to names when a list is given."""
     chunk = re.sub(r"\([^)]*\)", " ", chunk)
+    after_from = False
     for it in re.split(r",|;|\band\b|\bor\b|\bas well as\b|\betc\b", chunk):
         it = re.sub(r"^\s*(?:such as|including|includes|include|e\.g\.|for example|namely)\s+", "", it.strip(), flags=re.I)
-        it = re.sub(r"^\s*(?:the|certain|various|other|some|all|our|its|such|key|primary|principal|specialty)\s+", "", it.strip(), flags=re.I)
+        # 'specialty' is kept: it is what makes 'specialty steel' a non-commodity input
+        it = re.sub(r"^\s*(?:the|certain|various|other|some|all|our|its|such|key|primary|principal|both|either)\s+", "", it.strip(), flags=re.I)
+        it = re.sub(r"^\s*(?:primarily|mainly|principally|largely|mostly|typically|predominantly)\s+", "", it, flags=re.I)
+        cut = SUPPLIED_BY.search(it)
+        if cut:
+            rest = cut.group(1).strip(" .:-")
+            it = it[:cut.start()]
+            lead = SUPPLIER_LEAD.match(rest)
+            if lead: rest = rest[lead.end():].strip(" .:-")
+            after_from = _is_name(rest) or bool(lead and not rest)
+            if rest and _is_name(rest) and names is not None: names.append(rest)
+        elif after_from and _is_name(it.strip(" .:-")):
+            if names is not None: names.append(it.strip(" .:-"))
+            continue
+        else:
+            after_from = False
         it = re.sub(r"\s+(?:used|which|that|for use|in our|to produce|for the).*$", "", it, flags=re.I)
         it = re.sub(r"\s+", " ", it).strip(" .:-\u201c\u201d\"'\u25cf")
         words = it.split()
         if not 1 <= len(words) <= 5 or not re.search(r"[a-z]", it) or STOP_ITEM.match(it): continue
         if all(w.lower() in GENERIC for w in words) or words[-1].lower() in ("costs", "cost", "value", "period", "quantities"): continue
         if re.search(r"\b(?:we|us|they|is|are|was|were|be|been|has|have|will|may|could)\b", it, re.I): continue
+        if PREDICATE.search(it) or words[-1].lower() == "of": continue      # "steel and aluminum, both of which are ..."
         yield it.lower()
 
 def inputs_in(text, vocab):
@@ -316,13 +627,17 @@ def inputs_in(text, vocab):
                 hits.setdefault(("node", nid), []).append(s.strip()[:500])
         for m in CUE_LIST.finditer(s):
             chunk = next(g for g in m.groups() if g)
-            for it in _items(chunk):
+            names = []
+            for it in _items(chunk, names):
                 if COMMODITY.match(it) and not SPECIALTY.search(it): continue
-                if any(it == ph or it in ph for ph in vocab): continue
+                if any(it == ph or re.search(r"\b" + re.escape(it) + r"\b", ph) for ph in vocab): continue
                 hits.setdefault(("new", it), []).append(s.strip()[:500])
+            for nm in names:
+                named.add((nm, s.strip()[:500]))
         for m in NAMED.finditer(s):
             nm = m.group(1).strip()
-            if len(nm) > 3 and nm.split()[0] not in ("We", "Our", "The", "In", "As", "Such", "These", "This", "Section", "Item", "Note"):
+            if (len(nm) > 3 or nm.isupper()) and nm.split()[0] not in ("We", "Our", "The", "In", "As", "Such", "These", "This", "Section", "Item", "Note") \
+                    and not NOT_NAME.match(nm):      # short all-caps names count: "from AXT and"
                 named.add((nm, s.strip()[:500]))
     return hits, named
 
@@ -367,18 +682,25 @@ def expand(sector, chain, min_level=1):
                                                  evidence=dict(url=doc["url"], form=doc["form"], date=doc["date"], says=s)))
         print(f"{m['name']}: {len(hits)} inputs, {len(named)} named", file=sys.stderr)
     # an input proposed by two or more makers of a node is promoted to a node
+    # (a person's rejection is not counted, so it is not undone on the next run); an input that is
+    # already a node lower in the tree gets this parent as a second parent
     by = {}
     for p in c["proposals"]:
+        if p.get("status") == "rejected": continue
         by.setdefault((p["parent"], p["input"]), set()).add(p["from_cik"])
     for (parent, inp), who in by.items():
-        if len(who) >= 2:
-            nid = re.sub(r"[^a-z0-9]+", "-", inp).strip("-")
-            if not node(c, nid):
-                lvl = min(FLOOR, node(c, parent).get("level", 1) + 1)
-                add_node(c, dict(id=nid, level=lvl, parents=[parent], name=inp, phrases=[inp], priority="medium",
-                                 added_by="expand", what=f"input named by {len(who)} makers of {parent}"))
-                for p in c["proposals"]:
-                    if p["parent"] == parent and p["input"] == inp: p["status"] = "promoted"
+        if len(who) < 2 or PREDICATE.search(inp): continue
+        nid = re.sub(r"[^a-z0-9]+", "-", inp).strip("-")
+        plvl = (node(c, parent) or {}).get("level", 1)
+        child = node(c, nid)
+        if not child:
+            add_node(c, dict(id=nid, level=min(FLOOR, plvl + 1), parents=[parent], name=inp, phrases=[inp], priority="medium",
+                             added_by="expand", what=f"input named by {len(who)} makers of {parent}"))
+        elif parent not in child["parents"]:
+            if nid == parent or child.get("level", 0) <= plvl: continue
+            child["parents"].append(parent)
+        for p in c["proposals"]:
+            if p["parent"] == parent and p["input"] == inp and p.get("status") == "proposed": p["status"] = "promoted"
     c["runs"].append(dict(kind="expand", date=TODAY))
     save(sector, c)
     return c
@@ -447,6 +769,45 @@ def report(sector, chain):
                 L.append(f"| {m['name']} | {m.get('country') or ''} | {listing(m)} | {money(m.get('market_cap_usd'))} | {m.get('verdict')} | "
                          f"{(m.get('position') or '')[:80]} | {ag[:160]} |")
         L.append("")
+    hs, H = _hypotheses(c)
+    if hs:
+        L += ["## Bottleneck hypotheses", "", "Written in the form: demand in units, content per unit, number of qualified makers, then one candidate "
+              "with its market cap, capacity and agreements. The top three by rank were each given to a skeptic told to refute them. "
+              "A refuted hypothesis is kept as a record of what does not hold.", ""]
+        for h in hs:
+            rv = h.get("review")
+            tag = "not reviewed" if rv is None else (f"refuted by skeptic (confidence {rv.get('revised_confidence')})" if rv.get("refuted")
+                                                      else f"survived skeptic (confidence {rv.get('revised_confidence')})")
+            L += [f"### {h.get('rank')}. {h.get('id')}: {tag}; evidence {h.get('evidence_quality')}", "", h.get("statement", ""), ""]
+            L.append(f"- Path: {' > '.join(h.get('chain_path') or [])}")
+            for k, lab in (("demand", "Demand"), ("content", "Content per unit")):
+                d = h.get(k) or {}
+                if d: L.append(f"- {lab}: {d.get('text', '')} ({d.get('source', '')[:300]})")
+            q = h.get("qualified") or {}
+            if q: L.append(f"- Qualified makers: {q.get('count')}: {', '.join(q.get('names') or [])}")
+            cd = h.get("candidate") or {}
+            if cd:
+                mk = _cand_maker(c, cd)
+                cap = (mk or {}).get("market_cap_usd") or cd.get("market_cap_usd")
+                when = (mk or {}).get("market_cap_date") if (mk or {}).get("market_cap_usd") else cd.get("market_cap_date")
+                chk = (mk or {}).get("market_cap_checked")
+                L.append(f"- Candidate: {cd.get('name')} ({cd.get('exchange') or ''}:{cd.get('ticker') or ''}), market cap {money(cap)}"
+                         + (f" ({when})" if when else "") + ("" if cap is None else (" [source re-opened]" if chk else " [source not re-opened]")))
+                if cd.get("capacity"): L.append(f"  - Capacity: {cd['capacity']}")
+                if cd.get("agreements"): L.append(f"  - Agreements: {cd['agreements']}")
+                for vc in (mk or {}).get("verified_claims") or []:
+                    L.append(f"  - Check ({vc['verdict']}): {vc['claim']}: {vc['finding'][:400]}")
+            if h.get("profit_impact"): L.append(f"- Profit impact: {h['profit_impact']}")
+            if h.get("unknowns"): L.append(f"- Unknown: {'; '.join(h['unknowns'])}")
+            if h.get("falsifiers"): L.append(f"- Would be disproved by: {'; '.join(h['falsifiers'])}")
+            if rv:
+                for pr in (rv.get("problems") or [])[:4]: L.append(f"- Skeptic: {pr[:600]}")
+            L.append("")
+        for k, lab in (("fully_priced", "Real bottleneck, but priced in"), ("cheap_no_moat", "Cheap, but no moat")):
+            if H.get(k):
+                L += [f"### {lab}", ""] + [f"- {x.get('name')}: {x.get('why')}" for x in H[k]] + [""]
+        if H.get("evidence_gaps"):
+            L += ["### Evidence gaps", ""] + [f"- {g}" for g in H["evidence_gaps"]] + [""]
     if c["customer_investments"]:
         L += ["## Customer investments in suppliers", "", "| Supplier | Customer | Date | Instrument | Value | Terms | Source |", "|---|---|---|---|---|---|---|"]
         for ci in c["customer_investments"]:
@@ -468,6 +829,63 @@ def report(sector, chain):
     open(p, "w").write("\n".join(L) + "\n")
     return p
 
+# ---------------------------------------------------------------- verified facts
+def _symbol(t):
+    """'NYSE:DPC' -> 'DPC'; 'TPEx:3081' -> '3081'; 'TXSE:CECO (was NASDAQ:CECO ...)' -> 'CECO'."""
+    t = (t or "").split("(")[0].strip()
+    t = t.split(":")[-1].strip()
+    return re.sub(r"\..*$", "", t).upper()
+
+def _matches(m, v):
+    sym = _symbol(v.get("ticker"))
+    mt = re.sub(r"\..*$", "", (m.get("ticker") or "")).upper()
+    if sym and mt and sym == mt: return True
+    a, b = norm(m.get("name")), norm(v.get("name"))
+    return bool(a and b and (a == b or (min(len(a), len(b)) >= 6 and (a.startswith(b) or b.startswith(a)))))
+
+def apply_verified(sector, path):
+    """Merge a verification record (research/chains/verified_claims.json) into every chain's makers:
+    dated market cap with its method and whether a second agent could re-open the source, and claim checks."""
+    V = json.load(open(path))
+    comps = V.get("companies") or []
+    for c in chains(sector):
+        n = 0
+        for m in c["makers"]:
+            for v in comps:
+                if not _matches(m, v): continue
+                mc = v.get("market_cap") or {}
+                rc = (v.get("recheck") or {}).get("checks") or []
+                held = [x["holds"] for x in rc if "market" in (x.get("item") or "").lower()]
+                if mc.get("value_usd") and (not m.get("market_cap_date") or (mc.get("date") or "") >= m["market_cap_date"]):
+                    m.update(market_cap_usd=mc["value_usd"], market_cap_date=(mc.get("date") or "")[:10],
+                             market_cap_source=((mc.get("source") or {}).get("url")), market_cap_method=mc.get("method"),
+                             market_cap_checked=bool(held) and all(held))
+                if v.get("listed") is False: m["status"] = m.get("status") if m.get("status") in ("private", "subsidiary") else "private"
+                m["verified_claims"] = [dict(claim=x["claim"], verdict=x["verdict"], finding=x["finding"],
+                                             url=(x.get("source") or {}).get("url")) for x in v.get("claims") or []]
+                m["verified_on"] = V.get("generated")
+                n += 1
+                break
+        c["runs"].append(dict(kind="verified", date=TODAY, source=os.path.relpath(path, config.ROOT), makers=n))
+        save(sector, c)
+
+def _hypotheses(c):
+    H = c.get("hypotheses") or {}
+    hs = sorted((H.get("hypotheses") if isinstance(H, dict) else H) or [], key=lambda h: h.get("rank", 99))
+    revs = [r for r in c.get("reviews") or [] if isinstance(r, dict)]
+    by_id = {str(r["id"]): r for r in revs if r.get("id") is not None}
+    out = []
+    for i, h in enumerate(hs):
+        h = dict(h)
+        rv = by_id.get(str(h.get("id"))) if by_id else (revs[i] if i < len(revs) else None)
+        if rv is not None: h["review"] = rv
+        out.append(h)
+    return out, (H if isinstance(H, dict) else {})
+
+def _cand_maker(c, cand):
+    if not cand: return None
+    return next((m for m in c["makers"] if _matches(m, dict(name=cand.get("name"), ticker=cand.get("ticker")))), None)
+
 SHORT = {"optical": "Optical interconnect", "gas-turbines": "Gas turbines"}
 
 def _agreements(m):
@@ -488,20 +906,23 @@ def export_site(sector):
                               content_per_parent=n.get("content_per_parent"), constraint=n.get("constraint"), substitution=n.get("substitution"),
                               known_makers=[re.sub(r"\s*\[src\]", "", k) for k in n.get("known_makers") or []],
                               qualified_count=n.get("qualified_count"), makers=len(ms),
-                              small=sum(1 for m in ms if m.get("status") == "public" and (m.get("market_cap_usd") or 0) < 2e9)))
+                              # an unknown market cap is not small: it is counted apart
+                              small=sum(1 for m in ms if m.get("status") == "public" and m.get("market_cap_usd") is not None and m["market_cap_usd"] < 2e9),
+                              unknown_cap=sum(1 for m in ms if m.get("status") == "public" and m.get("market_cap_usd") is None)))
         makers = []
         for m in mk:
             ev = m.get("product_evidence") or (m.get("evidence") or [{}])[0] or {}
             makers.append(dict(node_id=m.get("node_id"), name=m.get("name"), country=m.get("country"), listing=listing(m),
                                status=m.get("status"), market_cap_usd=m.get("market_cap_usd"), market_cap_date=m.get("market_cap_date"),
+                               market_cap_checked=m.get("market_cap_checked"), verified=len(m.get("verified_claims") or []),
                                verdict=m.get("verdict"), makes=m.get("makes") or m.get("position"), url=ev.get("url"), agreements=_agreements(m)))
-        H = c.get("hypotheses") or {}
-        hs = sorted((H.get("hypotheses") if isinstance(H, dict) else H) or [], key=lambda h: h.get("rank", 99))
-        revs = c.get("reviews") or []
-        for i, h in enumerate(hs):
-            h = dict(h)
-            if i < len(revs): h["review"] = revs[i]          # skeptics reviewed the top hypotheses, in rank order
-            hs[i] = h
+        hs, H = _hypotheses(c)
+        for h in hs:
+            mk = _cand_maker(c, h.get("candidate"))
+            if mk and mk.get("market_cap_usd"):
+                h["candidate"] = dict(h["candidate"], market_cap_usd=mk["market_cap_usd"], market_cap_date=mk.get("market_cap_date"),
+                                      market_cap_checked=mk.get("market_cap_checked"))
+            if mk and mk.get("verified_claims"): h["verified_claims"] = mk["verified_claims"]
         out.append(dict(chain=c["chain"], short=SHORT.get(c["chain"], c["title"]), title=c["title"], updated=c["updated"],
                         end_demand=c.get("end_demand") or [], nodes=nodes, makers=makers, hypotheses=hs,
                         start_company=(H.get("start_company") if isinstance(H, dict) else None),
@@ -514,7 +935,7 @@ def export_site(sector):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Recursive supply-chain discovery")
-    ap.add_argument("cmd", choices=["import", "sec", "expand", "report", "grow", "site"])
+    ap.add_argument("cmd", choices=["import", "sec", "expand", "report", "grow", "site", "verified"])
     ap.add_argument("sector"); ap.add_argument("chain", nargs="?"); ap.add_argument("path", nargs="?")
     ap.add_argument("--nodes", default="")
     ap.add_argument("--limit", type=int, default=8)
@@ -522,6 +943,8 @@ def main(argv=None):
     ids = [x for x in a.nodes.split(",") if x] or None
     if a.cmd == "site":
         print(export_site(a.sector)); return
+    if a.cmd == "verified":      # here the second positional argument is the verification file
+        apply_verified(a.sector, a.chain); print(export_site(a.sector)); return
     if a.cmd == "import": import_research(a.sector, a.chain, a.path)
     elif a.cmd == "sec": discover_sec(a.sector, a.chain, ids, a.limit)
     elif a.cmd == "expand": expand(a.sector, a.chain)

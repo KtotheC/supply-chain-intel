@@ -1,0 +1,288 @@
+// Regression checks for sectors/datacenter/site/index.html (findings on commit 316de4c, area "page").
+// Usage: NODE_PATH=$(npm root -g) node tests/page/page_test.js sectors/datacenter/site
+// Serves the site with python -m http.server on a free port, loads it in chromium, and checks:
+//  real data: no page errors; table and panel behaviours for each finding
+//  hostile data (served through route interception): no script runs and no javascript: links
+const { chromium } = require('playwright');
+const { spawn } = require('child_process');
+const net = require('net');
+const fs = require('fs');
+const path = require('path');
+
+const SITE = path.resolve(process.argv[2] || '.');
+let failures = 0, passes = 0;
+function check(name, cond, detail) {
+  if (cond) { passes++; console.log('ok   ' + name); }
+  else { failures++; console.log('FAIL ' + name + (detail !== undefined ? '\n     ' + String(detail).slice(0, 600) : '')); }
+}
+const freePort = () => new Promise(r => { const s = net.createServer(); s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => r(p)); }); });
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+async function waitUp(url) {
+  for (let i = 0; i < 100; i++) {
+    try { const r = await fetch(url); if (r.ok) return; } catch (e) {}
+    await wait(100);
+  }
+  throw new Error('server did not start');
+}
+
+async function openPage(browser, base, routes) {
+  const page = await browser.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push('pageerror: ' + e.message));
+  page.on('console', m => { if (m.type() === 'error' && !/fonts\.(googleapis|gstatic)/.test(m.text()) && !/ERR_|Failed to load resource/.test(m.text())) errors.push('console: ' + m.text()); });
+  page.on('dialog', d => { errors.push('dialog: ' + d.message()); d.dismiss(); });
+  // no network outside the local server (fonts)
+  await page.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+  for (const [file, body] of Object.entries(routes || {}))
+    await page.route(base + '/' + file, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) }));
+  await page.goto(base + '/index.html');
+  await page.waitForFunction(() => document.querySelector('#prio tbody tr') || document.querySelector('#prio-sec').hidden, null, { timeout: 15000 });
+  return { page, errors };
+}
+
+const rowText = (page, t) => page.evaluate(t => { const b = document.querySelector(`#prio [data-rv="${t}"]`); return b ? b.closest('tr').innerText : null; }, t);
+const cellHTML = (page, t, i) => page.evaluate(([t, i]) => { const b = document.querySelector(`#prio [data-rv="${t}"]`); return b ? b.closest('tr').cells[i].innerText : null; }, [t, i]);
+async function openRv(page, t) {
+  await page.click(`#prio [data-rv="${t}"]`);
+  return page.evaluate(() => document.querySelector('#rv').innerText);
+}
+
+(async () => {
+  const port = await freePort();
+  const srv = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1', '--directory', SITE], { stdio: 'ignore' });
+  const base = `http://127.0.0.1:${port}`;
+  const browser = await chromium.launch();
+  try {
+    await waitUp(base + '/index.html');
+    const scores = JSON.parse(fs.readFileSync(path.join(SITE, 'scores.json')));
+    const byT = Object.fromEntries(scores.companies.map(c => [c.ticker, c]));
+
+    // ---------------------------------------------------------------- real data
+    {
+      const { page, errors } = await openPage(browser, base);
+      await page.click('[data-p="all"]');
+      check('real data: page loads, prio table filled', await page.$$eval('#prio tbody tr', r => r.length) > 10);
+
+      // finding 7: customer-investment column lists every investment, warrants by shares and dilution, non-customers marked
+      if (byT.AXTI) {
+        const t = await cellHTML(page, 'AXTI', 6);
+        check('F7 AXTI column lists Lumentum and Coherent', /Lumentum/.test(t) && /Coherent/.test(t) && /capacity prepayment/.test(t), t);
+      }
+      if (byT.BLZE) {
+        const t = await cellHTML(page, 'BLZE', 6);
+        check('F7 BLZE warrant shows shares and dilution, not a dash', /4,194,876 shares/.test(t) && /up to 6\.6% dilution/.test(t) && !/warrants\s*–/.test(t), t);
+      }
+      if (byT.NLST) {
+        const t = await cellHTML(page, 'NLST', 6);
+        check('F7 NLST non-customer purchase is marked', /not as a customer/.test(t), t);
+        const rv = await openRv(page, 'NLST');
+        check('F7 NLST panel does not call it a customer investment', /Investment, not as a customer/.test(rv) && !/Customer investment: Micron/.test(rv), rv);
+      }
+
+      // finding 2: a dilutive investment with unknown dilution says so; debt and liability both shown
+      if (byT.SVCO) {
+        const rv = await openRv(page, 'SVCO');
+        check('F2 SVCO convertible note: debt and potential dilution unknown', /adds debt \$10(\.0)?M; potential dilution unknown \(/.test(rv), rv);
+      }
+      if (byT.AXTI) {
+        const rv = await openRv(page, 'AXTI');
+        check('F2 AXTI deposits: liability, no dilution clause', /Lumentum capacity reservation deposits \$87M[^\n]*adds a liability \$4[34](\.5)?M\./.test(rv) && !/Lumentum[^\n]*dilution/.test(rv), rv);
+      }
+
+      // finding 3: committed total split by status, no "Active individual contracts"
+      if (byT.DUOT && byT.DUOT.contracts) {
+        const rv = await openRv(page, 'DUOT');
+        check('F3 DUOT summary is not labelled active', !/Active individual contracts/.test(rv), rv);
+        // the anchor contract's year is "more than $6.5M a month" x 12: "at least" once score.py exports annual_qualifier,
+        // until then the page cannot tell and must not show it as exact
+        const anchorQ = byT.DUOT.contracts.contracts.some(x => 'annual_qualifier' in x);
+        check('F3 DUOT summary splits active and signed-not-billing', (anchorQ ? /active at least \$78M; signed, not yet billing at least \$162M/ : /active \$78M \(may be a minimum or an estimate\); signed, not yet billing at least \$162M/).test(rv), rv.match(/Signed contracts[^\n]*/));
+        check('F3 only not-yet-billing contracts are said to depend on conditions', /Contracts not yet billing depend on the conditions in the table\./.test(rv) && !/Only active contracts are billing/.test(rv), rv.match(/Signed contracts[^\n]*/));
+        const anchor = rv.match(/DUOT-COLUMBUS-ANCHOR-HOSTING-5MW[\s\S]{0,160}/);
+        check('F4 DUOT anchor year is qualified (> when exported, else flagged)', anchorQ ? /DUOT-COLUMBUS-ANCHOR-HOSTING-5MW[\s\S]{0,120}> \$78M/.test(rv) : /DUOT-COLUMBUS-ANCHOR-HOSTING-5MW[\s\S]{0,120}\$78M\s+may be a minimum or an estimate/.test(rv), anchor);
+        // finding 4: qualifiers on per-year values derived from a "more than" total
+        check('F4 DUOT Axe row: > on total and on a year', /> \$500M\s+5 y\s+> \$100M\s+> \$100M/.test(rv), rv.match(/Axe Compute[^\n]*\n[^\n]*\n?[^\n]*/));
+      }
+      // finding 4: estimated total gets ~
+      if (byT.BLZE) {
+        const rv = await openRv(page, 'BLZE');
+        check('F4 BLZE estimated total shows ~', /~\$335M/.test(rv), rv);
+        const bz = byT.BLZE.contracts.contracts[0];
+        if (Array.isArray(bz.term_years_range)) check('F4 BLZE term shows the 5–7 y range', /~\$335M\s+5–7 y/.test(rv), rv.match(/~\$335M[^\n]*\n?[^\n]*/));
+        else check('F4 BLZE unknown term reads unknown, not a dash', /~\$335M\s+unknown/.test(rv), rv.match(/~\$335M[^\n]*\n?[^\n]*/));
+        if ('annual_qualifier' in bz) check('F4 BLZE year is a minimum (≥)', /≥ \$48M/.test(rv), rv.match(/~\$335M[^\n]*\n?[^\n]*\n?[^\n]*/));
+        else check('F4 BLZE year without exported qualifier is flagged, not shown as exact', /\$48M\s+may be a minimum or an estimate/.test(rv), rv.match(/~\$335M[^\n]*\n?[^\n]*\n?[^\n]*/));
+      }
+
+      // finding 6: group heading reads unknown when nothing is assessed, range when partial
+      const pso = scores.companies.find(c => c.scores.business.assessed === 0 && c.scores.investment.assessed > 0 && c.scores.investment.assessed < 100);
+      if (pso) {
+        await page.click('[data-p="all"]');
+        const rv = await openRv(page, pso.ticker);
+        check(`F6 ${pso.ticker} heading: Business unknown, not 0/0`, /Business unknown/.test(rv) && !/Business 0\/0/.test(rv), rv.match(/Business[^\n]*/));
+        const i = pso.scores.investment;
+        check(`F6 ${pso.ticker} partial heading shows the range`, rv.includes(`Investment ${i.earned}/${i.assessed} (${i.low}–${i.high})`), rv.match(/Investment[^\n]*/));
+      }
+
+      // finding 5: calculator labels TTM and quarter x4 separately; empty margin is not 0
+      if (byT.AXTI && byT.AXTI.market_cap) {
+        await page.click('[data-p="all"]');
+        await openRv(page, 'AXTI');
+        const out = await page.evaluate(() => document.querySelector('#rv-out').innerText);
+        check('F5 AXTI multiple vs trailing 12 months labelled as such', /Versus trailing 12-month revenue\s*36\.6×\s*trailing 12 months \$171M/.test(out), out);
+        check('F5 AXTI multiple vs latest quarter x4 shown', /Versus latest quarter × 4\s*21\.3×\s*run rate \$294M/.test(out), out);
+        check('F5 no "current run rate" label', !/current run rate/.test(out), out);
+        await page.fill('#rv-mg', '');
+        const out2 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
+        check('F5 cleared margin: no Infinity, asks for a valid input', !/Infinity/.test(out2) && /Enter a valid net margin/.test(out2), out2);
+        await page.fill('#rv-mg', '0');
+        const out3 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
+        check('F5 zero margin: no Infinity', !/Infinity/.test(out3) && /–/.test(out3), out3);
+        await page.fill('#rv-mg', '10'); await page.fill('#rv-dl', '');
+        const out4 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
+        check('F5 cleared dilution is not 0', /Enter a valid dilution/.test(out4), out4);
+        await page.fill('#rv-dl', '0');
+        const out5 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
+        check('F5 valid inputs compute again', /Required revenue\s*\$/.test(out5) && !/Infinity|NaN/.test(out5), out5);
+      }
+      // restated revenue: TTM not used, quarter x4 used
+      const rest = scores.companies.find(c => c.market_cap && c.f.revenue_ttm == null && c.f.revenue_q > 0);
+      if (rest) {
+        await page.click('[data-p="all"]');
+        await openRv(page, rest.ticker);
+        const out = await page.evaluate(() => document.querySelector('#rv-out').innerText);
+        check(`F5 ${rest.ticker} without TTM: TTM multiple is a dash, quarter x4 computed`, /Versus trailing 12-month revenue\s*–/.test(out) && /Versus latest quarter × 4\s*[\d.]+×/.test(out), out);
+      }
+      // chains section draws with real data
+      check('real data: chain section renders nodes', await page.$$eval('#scCols .nd', n => n.length) > 0);
+      await page.click('#scCols .nd');
+      check('real data: node detail renders', /Select a node|No verified makers|Maker/.test(await page.evaluate(() => document.querySelector('#scNode').innerText)));
+      check('real data: no page errors', errors.length === 0, errors.join('\n'));
+      await page.close();
+    }
+
+    // ---------------------------------------------------------------- engine fields the page uses when exported (findings 2, 3, 4)
+    {
+      const mk = (ticker, contracts, investments, totals) => ({
+        ticker, name: ticker + ' test', situation: 'mixed', market_cap: null, public_float: null, user_rank: 1, judged_by: 'x', chains: [],
+        scores: { business: { earned: 0, assessed: 0, low: 0, high: 100 }, investment: { earned: 0, assessed: 0, low: 0, high: 100 }, evidence: { earned: 10, assessed: 100, low: 10, high: 10 } },
+        parts: {}, f: {}, contracts: { totals, contracts, aggregates: [], excluded: [], investments } });
+      const base_c = { kind: 'k', conditions: '', value_qualifier: null, term_years: null, incremental_annual_usd: null };
+      const sc = { scores: scores.scores, generated: 'x', companies: [
+        mk('ZZA', [
+          Object.assign({}, base_c, { id: 'A1', counterparty: 'Range Co', status: 'active', total_value_usd: 335e6, value_qualifier: 'estimated', term_years_range: [5, 7], annual_usd: 335e6 / 7, annual_qualifier: 'at_least', annual_basis: 'total / 7 years (longest of the 5-7 year terms; up to 67M a year)' }),
+          Object.assign({}, base_c, { id: 'A2', counterparty: 'Monthly Co', status: 'ramping', total_value_usd: null, term_years: 5, annual_usd: 78e6, annual_qualifier: 'more_than', incremental_annual_usd: 78e6 }),
+          Object.assign({}, base_c, { id: 'A3', counterparty: 'Unsized Co', status: 'signed_not_billing', total_value_usd: null, annual_usd: null, annual_qualifier: null }),
+        ], [
+          { investor: 'Holder', instrument: 'common stock', principal_usd: 5e6, date: '2026-01-01', debt_usd: 0, liability_usd: 0, issued_shares: 1000000, issued_shares_in_share_count: true, dilution_at_current_price: 0, investor_is_customer: true, evidence: [{ url: 'https://example.com/x' }] },
+          { investor: 'Both', instrument: 'prepaid convertible note', principal_usd: 20e6, date: '2026-02-01', debt_usd: 12e6, liability_usd: 8e6, dilutive: true, dilution_at_current_price: null, investor_is_customer: true, evidence: [] },
+          { investor: 'NotDil', instrument: 'share-settled prepayment', principal_usd: 3e6, date: '2026-03-01', debt_usd: 0, liability_usd: 3e6, dilutive: false, dilution_at_current_price: null, investor_is_customer: true, evidence: [] },
+          { investor: 'Nulls', instrument: 'deposit', principal_usd: null, date: null, debt_usd: null, liability_usd: null, dilution_at_current_price: null, investor_is_customer: true, evidence: [] },
+          { investor: 'NoteNull', instrument: 'convertible note', principal_usd: 5e6, date: '2026-04-01', debt_usd: null, liability_usd: 0, dilutive: true, dilution_at_current_price: null, investor_is_customer: true, evidence: [] },
+          { investor: 'DepNull', instrument: 'customer deposit', principal_usd: 4e6, date: '2026-05-01', debt_usd: 0, liability_usd: null, dilutive: false, dilution_at_current_price: null, investor_is_customer: true, evidence: [] },
+        ], { committed_annual_usd: 335e6 / 7 + 78e6, committed_qualifier: 'at least', committed_unknown: 1, incremental_annual_usd: 78e6, incremental_qualifier: 'at least', incremental_unknown: 2, gross_margin_known: false }),
+        mk('ZZB', [Object.assign({}, base_c, { id: 'B1', counterparty: 'Unknown Co', status: 'active', total_value_usd: null, annual_usd: null })], [],
+           { committed_annual_usd: null, committed_qualifier: null, incremental_annual_usd: null, incremental_unknown: 1, gross_margin_known: false }),
+        // second pass, F3 regression: amended and ramping contracts are billing (ramping partly), not "depend on conditions"
+        mk('ZZD', [
+          Object.assign({}, base_c, { id: 'D1', counterparty: 'Act Co', status: 'active', total_value_usd: 100e6, term_years: 5, annual_usd: 20e6, annual_qualifier: null }),
+          Object.assign({}, base_c, { id: 'D2', counterparty: 'Amd Co', status: 'amended', total_value_usd: 50e6, term_years: 5, annual_usd: 10e6, annual_qualifier: null }),
+          Object.assign({}, base_c, { id: 'D3', counterparty: 'Rmp Co', status: 'ramping', total_value_usd: 30e6, term_years: 3, annual_usd: 10e6, annual_qualifier: null }),
+        ], [], { committed_annual_usd: 40e6, committed_qualifier: null, committed_unknown: 0, status_unknown: 0, incremental_annual_usd: null, incremental_unknown: 3, gross_margin_known: false }),
+        // second pass, F4: rows as exported before score.py sends annual_qualifier (no such key)
+        mk('ZZC', [
+          Object.assign({}, base_c, { id: 'C1', counterparty: 'Est Co', status: 'active', total_value_usd: 335.1e6, value_qualifier: 'estimated', annual_usd: 335.1e6 / 7 }),
+          Object.assign({}, base_c, { id: 'C2', counterparty: 'Exact Co', status: 'amended', total_value_usd: 600e6, term_years: 5, annual_usd: 120e6 }),
+          Object.assign({}, base_c, { id: 'C3', counterparty: 'Mo Co', status: 'signed_not_billing', total_value_usd: null, term_years: 5, annual_usd: 78e6, incremental_annual_usd: 78e6 }),
+        ], [], { committed_annual_usd: 335.1e6 / 7 + 120e6 + 78e6, committed_qualifier: 'at least', committed_unknown: 0, status_unknown: 0, incremental_annual_usd: 78e6, incremental_qualifier: 'at least', incremental_unknown: 2, gross_margin_known: false }),
+        // second pass, F5: calculator revenue bases
+        Object.assign(mk('ZZE', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: { revenue_ttm: 100e6, revenue_restated: true, revenue_q: 30e6, revenue_q_end: '2026-09-30' } }),
+        Object.assign(mk('ZZF', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: { revenue_ttm: 0, revenue_q: 0 } }),
+        Object.assign(mk('ZZG', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: { revenue_ttm: 50e6, revenue_q: null } }),
+        Object.assign(mk('ZZH', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: {} }),
+      ] };
+      const { page, errors } = await openPage(browser, base, { 'scores.json': sc });
+      let rv = await openRv(page, 'ZZA');
+      check('F4 term range shown as 5–7 y with ≥ on a year', /~\$335M\s+5–7 y\s+≥ \$48M/.test(rv), rv.match(/Range Co[^\n]*\n[^\n]*/));
+      check('F4 monthly "more than" year shows >', /unknown\s+5 y\s+> \$78M\s+> \$78M/.test(rv), rv.match(/Monthly Co[^\n]*\n[^\n]*/));
+      check('F3 split: active ≥, ramping >, unsized signed contract unknown', /active at least \$48M; ramping, partly billing at least \$78M; signed, not yet billing unknown \(1 contract\(s\) with value or term not disclosed\)\. Contracts not yet billing depend on the conditions in the table\./.test(rv), rv.match(/Signed contracts[^\n]*/));
+      check('F3 incremental qualifier used', /Of this, at least \$78M is not yet in reported revenue \(for 2 contract/.test(rv), rv.match(/Of this[^\n]*/));
+      check('F2 shares already counted: no further dilution', /the 1,000,000 shares issued are already in the reported share count, so no further dilution/.test(rv), rv);
+      check('F2 debt and liability both shown, dilution unknown', /adds debt \$12M; adds a liability \$8\.0M; potential dilution unknown/.test(rv), rv.match(/Both[^\n]*/));
+      check('F2 engine dilutive=false wins over the instrument name', /NotDil share-settled prepayment \$3\.0M on 2026-03-01\. Not revenue; adds a liability \$3\.0M\.(?! potential)/.test(rv) && !/NotDil[^\n]*dilution/.test(rv), rv.match(/NotDil[^\n]*/));
+      check('F2 unsized deposit says so', /Nulls deposit \(amount unknown\) on \?\. Not revenue; debt and liability not sized\./.test(rv), rv.match(/Nulls[^\n]*/));
+      check('F2 note with debt unknown and no liability says debt not sized', /NoteNull convertible note \$5\.0M on 2026-04-01\. Not revenue; debt not sized; potential dilution unknown \(/.test(rv), rv.match(/NoteNull[^\n]*/));
+      check('F2 deposit with no debt and liability unknown says liability not sized', /DepNull customer deposit \$4\.0M on 2026-05-01\. Not revenue; liability not sized\./.test(rv), rv.match(/DepNull[^\n]*/));
+      check('F4 basis note from the engine shown under a year', /longest of the 5-7 year terms; up to 67M a year/.test(rv), rv.match(/Range Co[^\n]*\n[^\n]*/));
+      check('F2 a missing evidence url renders no link', await page.$$eval('#rv a', as => as.length) === 1);
+      rv = await openRv(page, 'ZZB');
+      check('F3 no sized contract: committed value unknown, stated', /committed annual value is unknown/.test(rv), rv);
+      await page.click('[data-p="all"]');
+      rv = await openRv(page, 'ZZD');
+      check('F3 amended and ramping described as billing', /add up to \$40M a year: active \$20M; amended, billing \$10M; ramping, partly billing \$10M\./.test(rv), rv.match(/Signed contracts[^\n]*/));
+      check('F3 no "only active are billing" or "depend on conditions" without a not-yet-billing contract', !/Only active contracts are billing/.test(rv) && !/depend on the conditions/.test(rv), rv.match(/Signed contracts[^\n]*/));
+      rv = await openRv(page, 'ZZC');
+      check('F4 old export: unverifiable year flagged, not exact', /~\$335M\s+unknown\s+\$48M\s+may be a minimum or an estimate/.test(rv), rv.match(/Est Co[\s\S]{0,200}/));
+      check('F4 old export: year that is exactly total / term carries the total qualifier, no flag', /\$600M\s+5 y\s+\$120M\s+unknown/.test(rv) && !/\$120M\s+may be/.test(rv), rv.match(/Exact Co[\s\S]{0,200}/));
+      check('F4 old export: not-yet-in-revenue figure flagged too', /\$78M\s+may be a minimum or an estimate\s+\$78M\s+may be a minimum or an estimate/.test(rv), rv.match(/Mo Co[\s\S]{0,200}/));
+      check('F4 old export: status split flags an unverifiable sum', /active \$48M \(may be a minimum or an estimate\); amended, billing \$120M; signed, not yet billing \$78M \(may be a minimum or an estimate\)\. Contracts not yet billing depend on the conditions in the table\./.test(rv), rv.match(/Signed contracts[^\n]*/));
+      const calcOut = async t => { await openRv(page, t); return page.evaluate(() => document.querySelector('#rv-out').innerText); };
+      let out = await calcOut('ZZE');
+      check('F5 restated revenue: TTM not used, quarter x4 is', /Versus trailing 12-month revenue\s*–\s*not used: revenue restated/.test(out) && /Versus latest quarter × 4\s*[\d.]+×\s*run rate \$120M/.test(out), out);
+      out = await calcOut('ZZF');
+      check('F5 known zero revenue reads as no revenue, not unknown', /Versus trailing 12-month revenue\s*–\s*no trailing revenue/.test(out) && /Versus latest quarter × 4\s*–\s*no revenue in the latest quarter/.test(out) && !/Infinity|NaN/.test(out), out);
+      out = await calcOut('ZZG');
+      check('F5 TTM used when not restated; missing quarter unknown', /Versus trailing 12-month revenue\s*[\d.]+×\s*trailing 12 months \$50M/.test(out) && /Versus latest quarter × 4\s*–\s*unknown/.test(out), out);
+      out = await calcOut('ZZH');
+      check('F5 missing revenue reads unknown', /Versus trailing 12-month revenue\s*–\s*unknown/.test(out) && /Versus latest quarter × 4\s*–\s*unknown/.test(out), out);
+      check('engine fields: no page errors', errors.length === 0, errors.join('\n'));
+      await page.close();
+    }
+
+    // ---------------------------------------------------------------- hostile data (finding 1)
+    {
+      const ch = JSON.parse(fs.readFileSync(path.join(SITE, 'chains.json')));
+      const c0 = JSON.parse(JSON.stringify(ch.chains[0]));
+      const n0 = c0.nodes.find(n => n.level === 1);
+      n0.priority = 'high"><img src=x onerror="window.__xss=1">';
+      n0.id = 'n-xss';
+      c0.makers = [{ node_id: 'n-xss', name: 'Evil maker', listing: 'X', market_cap_usd: null, verdict: 'keep', makes: 'stuff', url: 'javascript:window.__xss=3', agreements: '' },
+                   { node_id: 'n-xss', name: 'Good maker', listing: 'Y', market_cap_usd: 1e9, verdict: 'keep', makes: 'stuff', url: 'https://example.com/a', agreements: '' },
+                   { node_id: 'n-xss', name: 'Spaced maker', listing: 'Z', market_cap_usd: null, verdict: 'keep', makes: 'stuff', url: '  JaVaScRiPt:window.__xss=4', agreements: '' }];
+      c0.hypotheses = [{ rank: '<svg onload="window.__xss=2">', evidence_quality: 'low', chain_path: ['a', 'b'], statement: 'test', unknowns: [] }];
+      const hostileChains = { generated: ch.generated, chains: [c0] };
+      const sc = JSON.parse(JSON.stringify(scores));
+      const tgt = sc.companies.find(c => c.contracts && c.contracts.investments && c.contracts.investments.length);
+      for (const a of tgt.contracts.investments) a.evidence = [{ url: 'javascript:window.__xss=5' }];
+      tgt.user_rank = '<img src=x onerror="window.__xss=6">';
+      tgt.contracts.contracts.forEach(x => { x.term_years = '<img src=x onerror="window.__xss=7">'; });
+      const { page, errors } = await openPage(browser, base, { 'chains.json': hostileChains, 'scores.json': sc });
+      await page.click('[data-p="all"]');
+      check('F1 hostile priority: no injected img in chain columns', await page.$$eval('#scCols img', x => x.length) === 0, await page.evaluate(() => document.querySelector('#scCols').innerHTML.slice(0, 400)));
+      check('F1 hostile priority: class is not the payload', await page.$eval('[data-nd="n-xss"]', b => b.className.trim()) === 'nd', await page.$eval('[data-nd="n-xss"]', b => b.className));
+      check('F1 hostile priority shown as text', /onerror/.test(await page.$eval('[data-nd="n-xss"]', b => b.innerText)));
+      check('F1 hostile rank: no svg in hypotheses', await page.$$eval('#scHyp svg', x => x.length) === 0);
+      check('F1 hostile rank shown as text', (await page.$eval('#scHyp', e => e.innerText)).includes('#<svg onload'));
+      await page.click('[data-nd="n-xss"]');
+      const hrefs = await page.$$eval('#scNode a', as => as.map(a => a.getAttribute('href')));
+      check('F1 maker javascript: url is not a link; https url still is', hrefs.length === 1 && hrefs[0] === 'https://example.com/a', JSON.stringify(hrefs));
+      await openRv(page, tgt.ticker);
+      check('F1 investment javascript: evidence url is not a link', await page.$$eval('#rv a', as => as.filter(a => /^\s*javascript:/i.test(a.getAttribute('href') || '')).length) === 0);
+      check('F1 contract term and user rank are escaped', await page.$$eval('#rv img, #prio img', x => x.length) === 0);
+      // click every link that remains, to be sure none runs script
+      check('F1 no javascript: link anywhere on the page', await page.$$eval('a', as => as.filter(a => /^\s*javascript:/i.test(a.getAttribute('href') || '')).length) === 0);
+      await wait(300);
+      check('F1 no injected script ran', await page.evaluate(() => window.__xss) === undefined, await page.evaluate(() => window.__xss));
+      check('hostile data: no page errors', errors.length === 0, errors.join('\n'));
+      await page.close();
+    }
+  } catch (e) {
+    failures++; console.log('FAIL exception: ' + (e.stack || e));
+  } finally {
+    await browser.close();
+    srv.kill();
+  }
+  console.log(`\n${passes} passed, ${failures} failed`);
+  process.exit(failures ? 1 : 0);
+})();
