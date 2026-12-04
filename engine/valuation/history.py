@@ -450,9 +450,10 @@ def market_cap_series(f, prices, customer=None, splits_given=None, start=None):
         cw = cust = 0.0
         for ci in ci_list:
             if ci["date"][:10] > d: continue
-            frac = contracts.dilution(ci, market_cap=px * sh, shares=sh, date=ci["date"], shares_date=c["end"])
+            ki = sp.k(ci["date"][:10], d)   # split factors since the issue: the filing's raw warrant / issued share counts are on the issue date's basis
+            frac = contracts.dilution(ci, market_cap=px * sh, shares=sh / ki, date=ci["date"], shares_date=c["end"])
             if frac: cust += frac * sh
-            cw += (ci.get("warrant_shares") or 0) * sp.k(ci["date"][:10], d)
+            cw += (ci.get("warrant_shares") or 0) * ki
         xw = _first(war, d)
         if cw and xw and xw["val"] * sp.k(xw["end"], d) >= cw:   # the customer's warrants are inside the filer's own count
             cust -= min(cw, cust); row["flags"].append("customer_warrants_in_filing_count")
@@ -490,10 +491,10 @@ def apply_window(now, hist, events, today, notes=()):
     for h in hist: h["comparable"] = start is None or h["date"] >= start
     comp = [h for h in hist if h["comparable"]]
     since = hist[0]["date"] if hist else None
-    base = start or since
+    base = max(start, since) if start and since else (start or since)   # a break older than the history does not lengthen it
     years = (D(today) - D(base)).days / 365.25 if base else 0.0
     ok = len(comp) >= 4 and (D(today) - D(base)).days >= MIN_COMPARABLE_DAYS if base else False
-    full_ok = start is None
+    full_ok = start is None or (since is not None and start <= since)
     brk = [e for e in events if structural.is_break(e) and since and e["date"] >= since]
     why = None
     if not ok:
@@ -592,7 +593,8 @@ def main(argv=None):
     start = (datetime.date.today() - datetime.timedelta(days=5 * 365 + 30)).isoformat()
     out_p = f"{d}/valuation.json"
     priv_p = licensing.private_twin(out_p, create=False)
-    out = _read(priv_p) or _read(out_p, {})   # the full file when there is one: a partial run keeps the other companies
+    out = licensing.read_full(out_p)   # the full records where they are current: a partial run keeps the other companies
+    valued = []   # tickers valued in this run (refresh.py records state from them)
     try:
         for c in D_:
             t = (c.get("tickers") or [""])[0]
@@ -626,15 +628,16 @@ def main(argv=None):
                     cc = crosscheck(prov, t, v["now"], start, st)
                     if cc:
                         v["now"]["crosscheck"], v["now"]["crosscheck_flag"] = cc, cc["flag"]
-                        licensing.tag(v["now"], ["crosscheck"])
+                        licensing.tag(v["now"], ["crosscheck", "crosscheck_flag"])
                 if st: v["provider_status"] = st
-                out[t] = v
+                out[t] = v; valued.append(t)
                 n = v["now"]
                 print(f"{t}: {n['date']} mcap {(n.get('market_cap') or 0)/1e6:,.0f}M  EV/rev {n.get('ev_revenue') or 0:.1f} (pct {n.get('ev_revenue_pct')})"
                       + ("  crosscheck FLAG" if n.get("crosscheck_flag") else ""), file=sys.stderr)
     finally:   # companies already done are kept even if the run stops part way
         licensing.write_json(out_p, out, private=a.private)
     print(f"{len(out)} companies -> {out_p}" + (f" and {priv_p}" if a.private else ""))
+    return valued
 
 if __name__ == "__main__":
     main()

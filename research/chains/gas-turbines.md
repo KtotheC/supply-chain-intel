@@ -34,8 +34,17 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
       - **L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** `thermal-spray-equipment` (medium, 9 makers)
     - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 3 makers) (seen above)
     - **L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings** `sx-ds-eq-castings` (high, 8 makers)
-      - **L3 Ceramic cores and investment shell systems** `ceramic-cores-shell` (high, 4 makers)
+      - **L3 Ceramic cores and investment shell systems** `ceramic-cores-shell` (high, 9 makers)
+        - **L4 Ceramic additive printers and slurries** `core-3d-printers` (medium, 0 makers)
         - **L4 Ceramic core injection tooling and additive core printers** `core-tooling-am` (medium, 6 makers)
+        - **L4 High-temperature core firing furnaces and leaching autoclaves** `core-firing-kilns` (medium, 0 makers)
+        - **L4 Precision core injection dies and presses** `core-injection-tooling` (low, 3 makers)
+          - **L5 Hardened tool steel (H13-class) die blocks** `hardened-tool-steel` (medium, 0 makers)
+          - **L5 High-precision 5-axis milling, EDM and jig-grinding machines for die cutting** `core-die-machining-equipment` (medium, 0 makers)
+        - **L4 Zircon sand/flour and fused silica flour** `calcined-zircon-flour` (medium, 9 makers)
+          - **L5 Calcining kilns, micronizing mills and classifiers for zircon flour** `zircon-calcining-milling-equipment` (medium, 0 makers)
+          - **L5 High-purity fused silica grain and flour** `fused-silica-flour-feed` (medium, 0 makers)
+          - **L5 Zircon-bearing heavy mineral sands concentrate and primary zircon** `heavy-mineral-sands-zircon-concentrate` (medium, 0 makers)
       - **L3 Superalloy master alloy / VIM remelt ingot (cast and wrought grades)** `superalloy-master-alloy` (high, 5 makers)
         - **L3 Cobalt (superalloy grade)** `cobalt` (medium, 8 makers) (seen above)
         - **L3 Hafnium** `hafnium` (medium, 4 makers)
@@ -43,16 +52,51 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
         - **L3 Rhenium (metal pellets, ammonium perrhenate)** `rhenium` (high, 3 makers)
         - **L3 Tantalum metal (superalloy grade)** `tantalum` (medium, 0 makers)
         - **L3 Tungsten (APT, tungsten metal powder) for superalloy melting** `tungsten` (medium, 1 makers)
-        - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 3 makers)
+        - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 7 makers)
+          - **L5 High-vacuum pumps and gate valves** `high-vacuum-pumps-valves` (medium, 0 makers)
+          - **L5 Isostatic graphite heaters and molybdenum/tungsten hot zone parts** `high-purity-graphite-hot-zones` (medium, 9 makers)
+            - **L6 Cold isostatic presses and Acheson/LWG graphitisation furnaces** `cip-graphitization-furnaces` (low, 7 makers)
+              - **L7 Graphitising furnace power supply, resistor cores and electrodes** `graphitisation-furnace-power-electrodes` (medium, 0 makers)
+              - **L7 Large high-pressure vessel forgings and wire-winding for CIP frames** `large-pressure-vessel-forgings` (medium, 0 makers)
+            - **L6 High-temperature halogen purification and CVD SiC coating for graphite** `cvd-sic-coating-and-purification` (medium, 0 makers)
+            - **L6 Molybdenum and tungsten powder, sintering and rolling capacity** `mo-w-powder-sintering-capacity` (medium, 0 makers)
+            - **L6 Premium petroleum/coal-tar coke and binder pitch for isostatic graphite** `needle-coke-pitch-isographite` (low, 4 makers)
+              - **L7 Decant oil (FCC slurry oil) and coal tar feedstock** `decant-oil-coal-tar-feedstock` (medium, 0 makers)
+              - **L7 Delayed coking and rotary calcining equipment for premium coke** `delayed-coker-calciner-equipment` (medium, 0 makers)
+          - **L5 Large water-cooled vacuum chambers, high-power induction power supplies and furnace control software** `large-vacuum-chambers-controls` (medium, 7 makers)
+            - **L6 Furnace process control software, thermal control and precision weighing/load cells** `furnace-control-software-weighing` (low, 3 makers)
+              - **L7 High-purity graphite heaters, insulation and baffles for DS/SX hot zones** `furnace-hot-zone-graphite-heaters` (medium, 7 makers)
+                - **L8 Calcined petroleum/pitch coke and coal-tar pitch binder** `needle-pitch-coke-binder` (medium, 0 makers)
+                - **L8 Graphite felt insulation and carbon-carbon composite baffles** `graphite-felt-cc-composites` (medium, 0 makers)
+                - **L8 Graphitisation furnaces, large cold isostatic presses and large-format graphite machining** `graphite-graphitisation-furnaces-cip-presses` (medium, 0 makers)
+                - **L8 Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification)** `isostatic-graphite-blocks-purification` (medium, 0 makers)
+              - **L7 High-temperature thermocouples (W-Re, B/S-type) and pyrometers for mold and melt temperature** `high-temp-thermocouples-pyrometers` (medium, 0 makers)
+              - **L7 PLC, SCADA and multi-zone power/temperature controllers** `plc-scada-industrial-controllers` (medium, 0 makers)
+              - **L7 Strain-gage load cells for charge/melt weighing** `load-cells-strain-gauges` (medium, 0 makers)
+            - **L6 Graphite heaters, insulation and ceramic crucibles** `graphite-heaters-insulation` (medium, 0 makers)
+            - **L6 High-power medium-frequency induction power supplies (IGBT/SiC inverters)** `mf-induction-power-supplies` (low, 6 makers)
+              - **L7 High-current IGBT and SiC MOSFET power modules (1200V and above)** `sic-igbt-power-modules` (low, 10 makers)
+                - **L8 200 mm silicon wafer fab capacity for IGBT dies** `8-inch-silicon-wafer-foundry` (high, 0 makers)
+                - **L8 4H-SiC substrates (150/200 mm)** `sic-substrates` (medium, 0 makers)
+                - **L8 Copper baseplates, silicone gel and gate-driver ICs** `cu-baseplate-gate-driver-ics` (medium, 0 makers)
+                - **L8 Module assembly and test equipment (die attach, sintering, wire/ribbon bond, power-cycling test)** `module-packaging-equipment` (medium, 0 makers)
+                - **L8 Silicon nitride AMB and alumina/AlN DBC ceramic substrates** `amb-dbc-ceramic-substrates` (medium, 0 makers)
+              - **L7 High-power load test benches and cooling-water skids for power supply production** `power-supply-test-equipment` (medium, 0 makers)
+              - **L7 Water-cooled medium-frequency resonant (tank) capacitors and busbar/coil leads** `resonant-capacitors-water-cooled` (medium, 0 makers)
+            - **L6 Large water-cooled stainless vacuum chambers and pumping** `water-cooled-vacuum-chambers` (medium, 0 makers)
+          - **L5 Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths** `ceramic-crucibles-and-liquid-metal-bath` (medium, 0 makers)
       - **L4 Hot isostatic pressing (HIP) presses and services** `hip-services` (medium, 6 makers)
       - **L4 NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection** `ndt-ct-inspection` (low, 0 makers)
       - **L4 Vacuum heat-treatment, solutioning and brazing furnaces** `vacuum-heat-treat-braze` (medium, 10 makers)
-      - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 3 makers) (seen above)
+      - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 7 makers) (seen above)
     - **L3 Solid-solution nickel/cobalt alloy sheet for combustors (Hastelloy X, Haynes 230/282, Nimonic 263)** `combustor-sheet-alloys` (medium, 2 makers)
       - **L3 High-purity (vacuum-grade aluminothermic or electrolytic) chromium metal** `chromium-metal-vacuum-grade` (medium, 0 makers) (seen above)
-    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 3 makers)
+    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 5 makers)
       - **L4 EB-PVD thermal barrier coating systems** `eb-pvd-coaters` (high, 5 makers)
+      - **L4 Heavy rare earth separation (yttrium oxide 99.9%+)** `heavy-rare-earth-separation-yttrium` (high, 0 makers)
+      - **L4 Spray-drying, sintering and plasma densification equipment for YSZ powder** `plasma-spray-powder-agglomeration` (medium, 0 makers)
       - **L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** `thermal-spray-equipment` (medium, 9 makers) (seen above)
+      - **L4 Zircon / zirconium oxychloride and zirconia powder** `zirconia-zircon-feedstock` (medium, 0 makers)
     - **L4 Hot-gas-path repair, refurbishment and rotor life extension shops** `hot-gas-path-repair` (medium, 9 makers)
     - **L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** `thermal-spray-equipment` (medium, 9 makers) (seen above)
   - **L2 Compressor blades and vanes** `compressor-airfoils` (medium, 2 makers)
@@ -63,7 +107,12 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
     - **L3 Ceramic matrix composites (SiC/SiC) for hot-section parts** `cmc-components` (low, 0 makers) (seen above)
     - **L3 MCrAlY bond coat powders and diffusion aluminide / platinum-aluminide coatings** `mcraly-bond-coats` (medium, 9 makers) (seen above)
     - **L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings** `sx-ds-eq-castings` (high, 8 makers) (seen above)
-    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 3 makers) (seen above)
+    - **L3 Specialty coatings for hot-section parts: thermal barrier coatings, MCrAlY and platinum-aluminide bond coats, environmental barrier coatings** `tbc-specialty-coatings` (high, 12 makers)
+      - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 5 makers) (seen above)
+      - **L4 EB-PVD thermal barrier coating systems** `eb-pvd-coaters` (high, 5 makers) (seen above)
+      - **L4 Platinum for PtAl bond coats** `platinum-group-metal-pt` (medium, 0 makers)
+      - **L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** `thermal-spray-equipment` (medium, 9 makers) (seen above)
+    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 5 makers) (seen above)
     - **L4 Airfoil machining: creep-feed grinding, cooling-hole EDM/laser drilling, ECM, 5-axis blade milling** `airfoil-machining` (medium, 10 makers) (seen above)
     - **L4 EB-PVD thermal barrier coating systems** `eb-pvd-coaters` (high, 5 makers) (seen above)
     - **L4 Hot-gas-path repair, refurbishment and rotor life extension shops** `hot-gas-path-repair` (medium, 9 makers) (seen above)
@@ -77,7 +126,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
       - **L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines** `forging-presses-ring-mills` (medium, 8 makers) (seen above)
       - **L4 Hot isostatic pressing (HIP) presses and services** `hip-services` (medium, 6 makers) (seen above)
       - **L4 NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection** `ndt-ct-inspection` (low, 0 makers) (seen above)
-      - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 3 makers) (seen above)
+      - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 7 makers) (seen above)
     - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 3 makers) (seen above)
     - **L3 Superalloy master alloy / VIM remelt ingot (cast and wrought grades)** `superalloy-master-alloy` (high, 5 makers) (seen above)
     - **L4 Hot-gas-path repair, refurbishment and rotor life extension shops** `hot-gas-path-repair` (medium, 9 makers) (seen above)
@@ -121,13 +170,20 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 | SIFCO Industries | NYSE American:SIF | unknown (-) | large-forgings | keep | Forgings and machined components for aircraft and industrial gas turbine engines, plus steam turbine blades (smaller par | https://www.sec.gov/Archives/edgar/data/90168/000009016826000025/sif-20260630.htm |
 | Howmet Aerospace (rolled rings) | NYSE:HWM | unknown (-) | large-forgings | keep | Seamless rolled superalloy rings for aircraft engines and gas turbines. These are adjacent to wheels and discs, not whee | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm |
 | Molymet (Molibdenos y Metales) | Santiago:MOLYMET | unknown (-) | rhenium | keep | Rhenium metal pellets and ammonium perrhenate from molybdenite roasting | https://www.argusmedia.com/ja/news-and-insights/latest-market-news/2781413-molymet-maritime-house-sign-re-recycling-mou-update |
-| Howmet Aerospace (captive cores) | NYSE:HWM | unknown (-) | ceramic-cores-shell | keep | Captive ceramic cores for its own IGT and aero castings (Morristown TN, Whitehall MI) | https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394 |
 | Woodward, Inc. | NASDAQ:WWD | unknown (-) | combustion-hardware | keep | Fuel, combustion-control and fluid systems for industrial gas turbines (fuel metering, valves, actuators, combustion con | https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm |
 | Howmet Aerospace Inc. | NYSE:HWM | unknown (-) | seamless-rolled-rings | keep | Seamless rolled rings (mostly nickel superalloy) for jet engines and gas turbines | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm |
 | Glencore | LSE:GLEN | unknown (-) | cobalt | keep | Cobalt hydroxide (DRC: KCC, Mutanda) and refined cobalt metal (cathode at Nikkelverk, Norway; briquettes at Murrin Murri | https://www.sec.gov/Archives/edgar/data/1907184/000117184326001993/elbm20251231_20f.htm |
 | Howmet Aerospace | NYSE:HWM | unknown (-) | mcraly-bond-coats | keep | In-house advanced coatings on its own cast IGT airfoils (captive, not sold separately) | https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm |
 | Sulzer | SIX:SUN | unknown (-) | hot-gas-path-repair | keep | Gas turbine component repair and recoating (HICoat XTR TBC for F-class buckets) | https://www.sulzer.com/-/media/files/services/rotating-equipment-services/gas-turbine-services/product-information/hicoat_xtr_houston_e10309_en_web.pdf |
 | GE Vernova | NYSE:GEV | unknown (-) | hot-gas-path-repair | keep | OEM repair centers for hot-gas-path parts (Greenville, Singapore) | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm |
+| Chemours Co (calcined zircon) | NYSE:CC | unknown (-) | ceramic-cores-shell | keep | Calcined zircon for the precision investment casting industry (shell/core filler input) | https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm |
+| Howmet Aerospace | NYSE:HWM | unknown (-) | tbc-specialty-coatings | keep | In-house advanced coatings on its airfoils, including for heavy-duty and small/mid-size industrial gas turbines | https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm |
+| Saint-Gobain | EPA:SGO | unknown (-) | tbc-specialty-coatings | keep | YSZ thermal spray powders (per existing chain map) | https://www.coatingsolutions.saint-gobain.com/products/thermal-spray/plasma-spray/powders/zirconia-based |
+| SECO/WARWICK S.A. (includes Retech Systems) | WSE:SWG | unknown (-) | large-vacuum-chambers-controls | keep | Vector vacuum furnaces, VIM JetCaster (25 kg) furnaces for DS and single crystal castings, VIM equiaxed casting furnaces | https://www.secowarwick.com/en/news/secowarwick-signs-a-new-contract-in-the-chinese-aviation-sector/ |
+| The Chemours Company | NYSE:CC | unknown (-) | calcined-zircon-flour | keep | Calcined zircon for precision investment casting, foundry, ceramics (mined at Starke, Florida and Offerman, Georgia per  | https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm |
+| Koppers Holdings Inc. | NYSE:KOP | [withheld] (2026-08-05) | needle-coke-pitch-isographite | keep_flagged | Coal tar pitch (carbon pitch) via CMC segment; used for aluminum anodes and steel/graphite electrodes; binder pitch for  | https://www.sec.gov/Archives/edgar/data/1315257/000131525726000058/kop-20260930.htm |
+| Vishay Precision Group, Inc. | NYSE:VPG | [withheld] (2026-08) | furnace-control-software-weighing | not_checked | Strain-gage load cells and force measurement (Stress-Tek, KELK) and foil strain gauges used in precision weighing; no ev | https://www.sec.gov/Archives/edgar/data/1487952/000143774926005982/vpg20251231_10k.htm |
+| Oerlikon (Metco) | SIX:OERL | [withheld] (2026-08) | tbc-specialty-coatings | keep_flagged | YSZ, MCrAlY and other thermal spray powders and spray equipment; HOSP YSZ is its largest TBC material line | https://www.edisongroup.com/spark/oerlikon-six-oerl-materials-strength-drives-fy26-guidance-upgrade/ |
 | Azad Engineering | NSE/BSE:AZAD | unknown (-) | hot-section-airfoils | keep_flagged | Precision-machined and finished hot-section nozzle vane segments and turbine airfoils for MHI gas turbines. It also make | https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html |
 | PTC Industries / Aerolloy Technologies | NSE:PTCIL | unknown (-) | sx-ds-eq-castings | keep_flagged | VIM superalloy and titanium investment castings (subsidiary Aerolloy), including for industrial gas turbine applications | https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/ |
 | PTC Industries / Aerolloy Technologies | NSE:PTCIL | unknown (-) | superalloy-master-alloy | keep_flagged | VIM superalloy ingots (and castings) | https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/ |
@@ -135,8 +191,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 | PTC Industries / Aerolloy | NSE:PTCIL | unknown (-) | large-forgings | keep_flagged | Open-die forgings on a new 4,500/5,100 t press (aero focus; IGT wheels not confirmed) | https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system |
 | Centerra Gold (Langeloth Metallurgical Facility) | TSX / NYSE:CG / CGAU | unknown (-) | rhenium | keep_flagged | Ammonium perrhenate and rhenium metal pellets, recovered as by-products of roasting molybdenum concentrate at Langeloth, | https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_ex99-1.htm |
 | Oerlikon Metco (OC Oerlikon) | SIX:OERL | unknown (-) | yttria-ysz-powder | keep_flagged | YSZ thermal spray powders for TBC; recycling yttrium | https://www.mining.com/web/rare-earth-shortages-worsen-in-us-aerospace-chips-despite-trade-truce/ |
-| USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) | NASDAQ:USAR | unknown (-) | yttria-ysz-powder | keep_flagged | Yttrium-bearing heavy mixed rare earth carbonate (MREC) from Serra Verde's Pela Ema mine in Brazil, with sales from Nov  | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) | NASDAQ:USAR | unknown (-) | yttria-ysz-powder | keep_flagged | Yttrium-bearing heavy mixed rare earth carbonate (MREC) from Serra Verde's Pela Ema mine in Brazil, with sales from Nov  | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm |
 | Morgan Advanced Materials (Technical Ceramics / Certech) | LSE:MGAM | unknown (-) | ceramic-cores-shell | keep_flagged | Merchant silica/alumina ceramic cores for investment-cast turbine blades (aero-led, IGT share unknown) | https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights |
+| Howmet Aerospace (captive cores) | NYSE:HWM | unknown (-) | ceramic-cores-shell | keep_flagged | Captive ceramic cores for its own IGT and aero castings (Morristown TN, Whitehall MI) | https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394 |
 | Azad Engineering Ltd | NSE/BSE:AZAD | unknown (-) | combustion-hardware | keep_flagged | Precision-machined combustion commodities, blades and vanes for Siemens Energy gas turbines. Prior-run notes, not re-ver | https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ |
 | Parker Hannifin Corp | NYSE:PH | unknown (-) | combustion-hardware | keep_flagged | Fuel nozzles for turbine engines, supplied through a joint venture with GE Aerospace (aero). Its role in IGT combustion  | https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm |
 | Azad Engineering Ltd | NSE/BSE:AZAD | unknown (-) | compressor-airfoils | keep_flagged | Rotating and stationary compressor and turbine airfoils for advanced gas turbines (GE Vernova); stator vanes and rotor b | https://upstox.com/news/market-news/stocks/azad-engineering-share-price-jumps-10-on-960-crore-order-from-ge-vernova-international/article-140628 |
@@ -167,6 +224,53 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 | KEPCO KPS | KRX:051600 | unknown (-) | hot-gas-path-repair | keep_flagged | Power plant maintenance, including gas turbine overhaul and hot-part repair (prior knowledge, unverified) | https://www.sec.gov/Archives/edgar/data/887225/000119312526190113/d86100d20f.htm |
 | Siemens Energy and Mitsubishi Heavy Industries service networks | XETRA / TSE:ENR / 7011 | unknown (-) | hot-gas-path-repair | keep_flagged | OEM hot-gas-path repair and life-extension services for their own fleets | https://www.powermag.com/gas-turbine-supply-chain-bottlenecks-could-reshape-the-generation-mix-in-2030-and-beyond/ |
 | Almonty Industries Inc. | NASDAQ:ALM | unknown (-) | tungsten | keep_flagged | Tungsten (WO3) concentrate from the Sangdong mine (South Korea), which reached commercial operation in 2026 and is rampi | https://www.sec.gov/Archives/edgar/data/1670061/000149315226052705/ex99-1.htm |
+| PVA TePla AG | Xetra:TPE | unknown (-) | vacuum-melting-casting-furnaces | keep_flagged | Vacuum and crystal-growing systems, including some metallurgical vacuum furnaces; turbine DS link unconfirmed. | https://www.secowarwick.com/en/ |
+| ULVAC Inc. | Tokyo:6728 | unknown (-) | vacuum-melting-casting-furnaces | keep_flagged | Vacuum induction melting and sintering furnaces (named as a supplier in EMAT 10-Q for rare earth work); DS/SX casting no | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| Morgan Advanced Materials (Certech) | LSE:MGAM | unknown (-) | ceramic-cores-shell | keep_flagged | Merchant injection-molded ceramic cores (P-52 material) for investment casting of turbine blades, made at Certech sites  | https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/half-year-2026-financial-results/ |
+| Noritake Co., Limited | TSE:5331 | unknown (-) | ceramic-cores-shell | keep_flagged | Ceramic cores for precision casting (hollow turbine blades); researching 3D-printed cores | https://www.noritake.co.jp/eng/products/ceramic/middles/detail/113/ |
+| Bodycote | LSE:BOY | unknown (-) | tbc-specialty-coatings | keep_flagged | Heat treatment and HIP for aerospace and IGT; also offers coatings (not verified for hot-section TBC) | https://www.bodycote.com/?p=83324 |
+| Sulzer | SIX:SUN | unknown (-) | tbc-specialty-coatings | keep_flagged | HICoat and TBC coating services for F-class buckets (per existing chain map) |  |
+| Tocalo | TYO:3433 | unknown (-) | tbc-specialty-coatings | keep_flagged | Thermal spray coating services; gas turbine exposure unverified |  |
+| Tosoh Corp | TYO:4042 | unknown (-) | tbc-specialty-coatings | keep_flagged | Zirconia powders (yttria-stabilized); coating-grade link unverified |  |
+| Daiichi Kigenso Kagaku Kogyo (DKKK) | TYO:4082 | unknown (-) | tbc-specialty-coatings | keep_flagged | Zirconium chemicals and zirconia; turbine coating grade unverified | https://dempa-digital.com/?p=698828 |
+| Sandvik (Osprey) | STO:SAND | unknown (-) | tbc-specialty-coatings | keep_flagged | Gas-atomized MCrAlY and alloy powders |  |
+| Park-Ohio Holdings (Ajax Tocco Magnethermic) | NASDAQ:PKOH | unknown (-) | large-vacuum-chambers-controls | not_checked | Induction heating and melting systems, power supplies, transformers, inverters; built to customer specification | https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm |
+| PVA TePla AG | Xetra:TPE | unknown (-) | large-vacuum-chambers-controls | not_checked | Vacuum and crystal-growing furnaces (semiconductor focus); DS casting relevance not established | https://stock3.com/news/pva-tepla-reitet-auf-der-ki-welle-auftragseingang-164-17061611 |
+| Toyo Tanso Co., Ltd. | TSE:5310 | unknown (-) | high-purity-graphite-hot-zones | keep_flagged | Isostatic graphite (Kagawa; CIP grades), machined graphite and carbon-carbon parts; semiconductor and furnace hot-zone u | https://newswitch.jp/p/41808 |
+| Mersen S.A. | Euronext Paris:MRN | unknown (-) | high-purity-graphite-hot-zones | keep_flagged | Isostatic and extruded graphite, graphite felt/insulation, CFC parts for high-temperature furnaces. | https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026 |
+| SGL Carbon SE | Xetra:SGL | unknown (-) | high-purity-graphite-hot-zones | keep_flagged | Isostatic and fine-grain graphite, rigid and soft graphite felt insulation, CFC and SiC-coated parts for high-temperatur | https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026 |
+| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | high-purity-graphite-hot-zones | keep_flagged | Isostatic fine-grain graphite plus graphite electrodes (Japanese headline indicates restructuring of electrode business) | https://www.nikkan.co.jp/articles/view/00628563 |
+| Ibiden Co., Ltd. | TSE:4062 | unknown (-) | high-purity-graphite-hot-zones | keep_flagged | Isostatic (fine-grain special) graphite, a minor business versus IC substrates and ceramics | none |
+| Entegris (POCO Graphite) | NASDAQ:ENTG | unknown (-) | high-purity-graphite-hot-zones | not_checked | POCO specialty fine-grain graphite, mainly semiconductor and EDM |  |
+| Tronox Holdings plc | NYSE:TROX | unknown (-) | calcined-zircon-flour | keep_flagged | Zircon sand co-product of mineral sands (Namakwa, KZN, Cooljarloo); foundry molding sand use named in 10-K; investment-c | https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm |
+| Iluka Resources | ASX:ILU | unknown (-) | calcined-zircon-flour | keep_flagged | Zircon sand and concentrate from Western Australian and Murray Basin mines; casting-grade flour not verified | https://announcements.asx.com.au/asxpdf/20260728/pdf/0723lrry1qs81t.pdf |
+| Kenmare Resources plc | LSE/Euronext Dublin:KMR | unknown (-) | calcined-zircon-flour | keep_flagged | Primary zircon and zircon concentrate from Moma, Mozambique | https://www.miningweekly.com/article/ilmenite-market-conditions-remained-challenging-zircon-market-continued-to-tighten-in-q3-kenmare-2026-10-15 |
+| Rio Tinto (Richards Bay Minerals, QMM Madagascar) | LSE/ASX/NYSE:RIO | unknown (-) | calcined-zircon-flour | keep_flagged | Zircon (RBM) and zirsil (QMM) as co-products | https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm |
+| 3M Company (fused silica for investment casting) | NYSE:MMM | unknown (-) | calcined-zircon-flour | keep_flagged | Fused silica grains, flours and advanced shell systems for investment casting | https://multimedia.3m.com/mws/media/1048978O/3m-fused-silica-advanced-shell-systems-gm2.pdf |
+| Imerys (investment casting line; zircon sourcing unverified) | Euronext Paris:NK | unknown (-) | calcined-zircon-flour | keep_flagged | Minerals for investment casting (page exists; products not read) | https://imerys.com/da/node/1828 |
+| Oerlikon Metco (Oerlikon Surface Solutions) | SIX:OERL | unknown (-) | yttria-ysz-powder | keep_flagged | YSZ thermal spray powders (from existing node knowledge, not re-verified) |  |
+| SECO/WARWICK S.A. (Retech Systems) | WSE:SWG | unknown (-) | furnace-control-software-weighing | not_checked | DS/SC and VIM furnaces with in-house PLC/PC control and closed-loop temperature and withdrawal control. | https://www.secowarwick.com/wp-content/uploads/2016/03/Vacuum-Induction-Melting-Furnaces-VIM.pdf |
+| Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) | NASDAQ:PKOH | unknown (-) | mf-induction-power-supplies | not_checked | Induction heating and melting systems, including power supplies, from the Engineered Products segment (Ajax Tocco Magnet | https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm |
+| GrafTech International Ltd | NYSE:EAF | unknown (-) | needle-coke-pitch-isographite | keep_flagged | Petroleum needle coke at Seadrift (Port Lavaca, Texas), mostly consumed internally for graphite electrodes; also says it | https://www.sec.gov/Archives/edgar/data/931148/000093114826000017/gti-20251231.htm |
+| Phillips 66 | NYSE:PSX | unknown (-) | needle-coke-pitch-isographite | keep_flagged | Petroleum needle coke (specialty), named by GrafTech and Novonix as a producer/supplier | https://www.sec.gov/Archives/edgar/data/1859795/000119312526072814/nvx-20251231.htm |
+| Kobe Steel (Kobelco) Machinery - Isostatic Pressing | TSE:5406 | unknown (-) | cip-graphitization-furnaces | not_checked | Wet-bag and dry-bag CIPs for carbon, refractories, ceramics | https://www.kobelco.co.jp/english/products/machinery/ip/cip/ |
+| SECO/WARWICK | WSE:SWG | unknown (-) | cip-graphitization-furnaces | not_checked | Graphitization furnace (chamber/hydrogen/graphite) listed | https://www.directindustry.com/prod/seco-warwick/product-16223-2659007.html |
+| Toyo Tanso, Tokai Carbon, SGL, Mersen, Ibiden, Fangda (graphite makers) | public | unknown (-) | cip-graphitization-furnaces | not_checked | Mostly build/specify own Acheson/LWG furnaces; they are customers of this node, not merchant suppliers (unconfirmed) | https://www.toyotanso.co.jp/Brand/index_en.html |
+| Toyo Tanso Co., Ltd. | TSE:5310 | unknown (-) | furnace-hot-zone-graphite-heaters | keep_flagged | Isotropic graphite, C/C composites, machined furnace parts; strongest in SiC semiconductor and furnace uses | https://edinetdb.jp/company/E01223/text?fy=2025 |
+| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | furnace-hot-zone-graphite-heaters | keep_flagged | Fine carbon (isotropic graphite) and graphite electrodes; casting hot-zone supply not verified | https://www.sec.gov/Archives/edgar/data/931148/000093114826000017/gti-20251231.htm |
+| SGL Carbon SE | Xetra:SGL | unknown (-) | furnace-hot-zone-graphite-heaters | keep_flagged | Isostatic and extruded graphite, graphite felt, C/C composites for high-temperature furnaces (general knowledge, unsourc | https://www.sec.gov/Archives/edgar/data/1315257/000095017024052678/kop-20240331.htm |
+| Mersen SA | Euronext Paris:MRN | unknown (-) | furnace-hot-zone-graphite-heaters | keep_flagged | Isostatic graphite, graphite felt and C/C parts for high-temperature furnaces (general knowledge, unsourced) | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Entegris, Inc. (POCO Graphite) | NASDAQ:ENTG | unknown (-) | furnace-hot-zone-graphite-heaters | not_checked | POCO premium graphite for EDM electrodes, glass contact, aerospace, optical; graphite synthesis. Hot-zone supply to cast | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Morgan Advanced Materials | LSE:MGAM | unknown (-) | furnace-hot-zone-graphite-heaters | not_checked | Thermal ceramics, carbon and graphite products, furnace insulation (general knowledge) | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Infineon Technologies | XETRA/Frankfurt:IFX | unknown (-) | sic-igbt-power-modules | not_checked | IGBT and SiC modules (EconoDUAL, PrimePACK, XHP, 62 mm) - market leader in IGBT modules | https://www.cls.cn/detail/2369925 |
+| Mitsubishi Electric | TSE:6503 | unknown (-) | sic-igbt-power-modules | not_checked | IGBT (HVIGBT, LV100), SiC MOSFET modules; Yole 2025 rank 4 in power semiconductors | https://eetimes.itmedia.co.jp/ee/spv/2604/16/news070.html |
+| Fuji Electric | TSE:6504 | unknown (-) | sic-igbt-power-modules | keep_flagged | IGBT modules (X series, 7th gen), SiC hybrid/full-SiC modules for industrial drives | https://eetimes.itmedia.co.jp/ee/spv/2607/10/news072_2.html |
+| Wolfspeed | NYSE:WOLF | unknown (-) | sic-igbt-power-modules | keep_flagged | SiC MOSFET dies and power modules; SiC substrates/wafers | https://www.businesswire.com/news/home/20260204660401/en/Wolfspeed-Reports-Financial-Results-for-the-Second-Quarter-of-Fiscal-2026 |
+| StarPower Semiconductor (斯达半导体) | SSE:603290 | unknown (-) | sic-igbt-power-modules | keep_flagged | IGBT modules (1200V-1700V) for industrial, new energy, EV; SiC modules; 2025 revenue RMB4.012bn (+18.3%) | https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html |
+| Macmic Science & Technology (宏微科技) | SSE STAR:688711 | unknown (-) | sic-igbt-power-modules | keep_flagged | IGBT and fast-recovery diode modules, SiC modules | https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html |
+| Vishay Intertechnology | NYSE:VSH | unknown (-) | sic-igbt-power-modules | keep_flagged | IGBT and MOSFET power modules for solar inverters and HEV/EV (low-to-mid volume, inside Diodes business) | https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm |
+| Littelfuse (IXYS) | NASDAQ:LFUS | unknown (-) | sic-igbt-power-modules | keep_flagged | IGBT and SiC power semiconductors and modules (IXYS heritage); SEC search flags Littelfuse as IGBT maker (10 hits) | https://www.sec.gov/Archives/edgar/data/889331/000162828026067807/lfus-20260926.htm |
+| STMicroelectronics | NYSE/Euronext Paris/Borsa Italiana:STM | unknown (-) | sic-igbt-power-modules | not_checked | SiC MOSFET and IGBT devices and modules (ACEPACK) | https://www.cls.cn/detail/2369925 |
 
 ## Makers by node
 
@@ -323,14 +427,20 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 - Content per parent: At least one core per cooled casting, consumed (leached out) every time. Core yield losses multiply demand. Estimate.
 - Constraint: Complex IGT cores are large and fragile and need precision injection tooling with long lead times. Foundries are adding core plants (Howmet Morristown and Whitehall, Doncasters Bochum large-core hall by end-2026). Merchant core makers are few. Shell and wax materials are much less constrained.
 - Substitution: Hard: core design sets cooling performance. 3D-printed cores (Lithoz) are emerging for low-volume and new designs.
-- Qualified makers: Most complex IGT cores are made captive by the big three foundries (Howmet, PCC, Doncasters). Merchant core makers are few, about 2-4 (Morgan Advanced Materials/Certech, CoorsTek, Chromalloy, plus printed-core entrants such as Lithoz). Concentration is very high for large IGT cores. Shell and wax materials (Remet, Ransom & Randolph, Paramelt, Blayson) are less constrained.
+- Qualified makers: unknown
+- Concentration: Captive-dominated: Howmet, PCC, Doncasters and Chromalloy make most cores in-house; merchant cores come from a handful (Morgan/Certech, CoorsTek, Noritake, Avignon, Chinese makers). Not quantified.
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | DPC Holdings (Doncasters, captive cores) | UK/Germany | NYSE:DPC | [withheld] | not_checked | Captive |  |
 | Morgan Advanced Materials (Technical Ceramics / Certech) | UK | LSE:MGAM | unknown | keep_flagged | Leader among merchant core makers (estimate). Small/mid cap; market cap not foun |  |
-| Howmet Aerospace (captive cores) | US | NYSE:HWM | unknown | keep | Captive leader |  |
+| Howmet Aerospace (captive cores) | US | NYSE:HWM | unknown | keep_flagged | Captive leader |  |
 | PCC Airfoils (captive) | US | subsidiary | unknown | not_checked | Captive |  |
+| Morgan Advanced Materials (Certech) | United Kingdom | LSE:MGAM | unknown | keep_flagged |  |  |
+| Noritake Co., Limited | Japan | TSE:5331 | unknown | keep_flagged |  |  |
+| Precision Castparts (PCC) |  | subsidiary | unknown | keep_flagged |  |  |
+| Chemours Co (calcined zircon) | US | NYSE:CC | unknown | keep |  |  |
+| Lithoz / Prodways / Tethon 3D |  | private | unknown | not_checked |  |  |
 
 ### L3 High-purity (vacuum-grade aluminothermic or electrolytic) chromium metal (`chromium-metal-vacuum-grade`)
 
@@ -500,6 +610,27 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 - Constraint: Mine supply is concentrated in central Africa (DRC and Rwanda, under conflict-mineral rules), with by-product output in Brazil and Australia. PCC (Berkshire 10-K) says tantalum is among metals 'found in only a few parts of the world'. RTX says it is 'largely dependent upon foreign sources' for tantalum. No 2026 tantalum shortage specific to superalloys was quantified this run.
 - Substitution: None inside a qualified SX alloy. Some IGT DS/EQ alloys use less Ta.
 
+### L3 Specialty coatings for hot-section parts: thermal barrier coatings, MCrAlY and platinum-aluminide bond coats, environmental barrier coatings (`tbc-specialty-coatings`)
+
+- Substitution: Zirconia stabilized with magnesium or calcium instead of yttria, plus yttrium recycling (Under test by aerospace suppliers (Kitco/Reuters, 2026-09-21). Not qualified; durability at turbine temperatures is unproven and each part needs requalification. Low near-term feasibility.); Gadolinium zirconate or other rare-earth zirconate topcoats (Used for higher temperatures, but gadolinium is also a Chinese-controlled rare earth, so it is no escape.); Uncoated or ceramic matrix composite (CMC) parts (CMCs need EBCs, which usually contain yttrium or ytterbium silicates; no relief.)
+- Qualified makers: unknown
+- Concentration: Not quantified; qualified hot-section coating capacity sits with OEMs and a few independents (Howmet in-house, Chromalloy, Linde, Oerlikon, Sulzer).
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Oerlikon (Metco) | Switzerland | SIX:OERL | [withheld] | keep_flagged |  |  |
+| Howmet Aerospace | US | NYSE:HWM | unknown | keep | Vertically integrated airfoil maker with captive coatings |  |
+| Chromalloy |  | private | unknown | not_checked | Largest independent coater and repairer; goal to double the business in 3-5 year |  |
+| Linde Advanced Material Technologies (Praxair Surface Technologies) |  | subsidiary | unknown | keep_flagged | One of the two largest merchant powder-plus-coating suppliers |  |
+| Bodycote | UK | LSE:BOY | unknown | keep_flagged |  |  |
+| Sulzer | Switzerland | SIX:SUN | unknown | keep_flagged |  |  |
+| Tocalo | Japan | TYO:3433 | unknown | keep_flagged |  |  |
+| Tosoh Corp | Japan | TYO:4042 | unknown | keep_flagged |  |  |
+| Daiichi Kigenso Kagaku Kogyo (DKKK) | Japan | TYO:4082 | unknown | keep_flagged |  |  |
+| Saint-Gobain | France | EPA:SGO | unknown | keep |  |  |
+| Hoganas |  | private | unknown | not_checked |  |  |
+| Sandvik (Osprey) | Sweden | STO:SAND | unknown | keep_flagged |  |  |
+
 ### L3 Tungsten (APT, tungsten metal powder) for superalloy melting (`tungsten`)
 
 - Content per parent: Roughly 2-10 wt% W in common IGT casting and SX alloys (IN-738 ~2.6%, GTD-111 ~3.8%, CMSX-4 ~6%, Mar-M247 ~10%). Typical compositions, estimate.
@@ -515,13 +646,19 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 - Content per parent: About 7-8 wt% Y2O3 in YSZ. TBC is 0.2-1 mm thick on IGT hot parts. Estimate.
 - Constraint: China controls nearly all yttrium and has restricted exports since Apr 2025. Y oxide exports to the US fell to 0 t in May-Jun 2026. European prices are up ~4,400% and ex-China prices are ~$1,150/kg vs ~$9 in China. Two North American coating firms paused production, and GE Vernova said yttrium is a 'daily focus'. Lynas yttrium output is not due until 2028.
 - Substitution: Hard: alternatives (gadolinium zirconate, ceria) perform worse or need requalification. Recycling of overspray helps at the margin.
-- Qualified makers: Yttrium oxide feed is almost entirely Chinese and export-restricted (China's Y oxide exports to the US were 0 t in May-Jun 2026). Ex-China separated yttrium in 2026 is close to zero; ReElement (~200 t/yr from Dec 2026), USAR/LCM and Lynas (2028) are ramping. Qualified YSZ TBC powder makers are about 4-6 (Oerlikon Metco, Saint-Gobain, Höganäs, Treibacher, Linde/Praxair, plus Japanese and Chinese makers; most unverified here). The bottleneck is the Y oxide feed, not powder processing.
+- Qualified makers: unknown
+- Concentration: China dominates yttrium oxide separation; non-China supply is pre-commercial.
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Oerlikon Metco (OC Oerlikon) | Switzerland | SIX:OERL | unknown | keep_flagged | Leader in thermal spray materials |  |
 | ReElement Technologies | US | private | unknown | not_checked | Entrant, ex-China |  |
 | USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) | United States (mine in Brazil, metals plant in UK) | NASDAQ:USAR | unknown | keep_flagged | Upgrade of an existing not_checked entry. It is one of the first ex-China source | supply_agreement US SIIE, LLC 2026-11 |
+| Oerlikon Metco (Oerlikon Surface Solutions) |  | SIX:OERL | unknown | keep_flagged |  |  |
+| Saint-Gobain, Tosoh, Daiichi Kigenso (existing node makers) |  | unknown | unknown | not_checked |  |  |
+| Energy Fuels Inc. |  | NYSE American / TSX:UUUU | unknown | drop |  |  |
+| IperionX Ltd |  | NASDAQ / ASX:IPX | unknown | drop |  |  |
+| IMC Rare Earths Ltd |  | ASX / SEC filer (6-K):IMC | unknown | drop |  |  |
 
 ### L4 Airfoil machining: creep-feed grinding, cooling-hole EDM/laser drilling, ECM, 5-axis blade milling (`airfoil-machining`)
 
@@ -544,6 +681,41 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 | TRUMPF | Germany | private | unknown | not_checked | Challenger |  |
 | EMAG (PEMTec) | Germany | private | unknown | not_checked | Niche |  |
 
+### L4 Zircon sand/flour and fused silica flour (`calcined-zircon-flour`)
+
+- Substitution: Fused silica flour/grain (3M, Chinese suppliers) replacing part of zircon flour in backup/shell layers (Partial. Common for backup coats; prime coats against reactive superalloys (Hf, Ti, Al, Y) generally still use zircon or yttria/alumina. A Chinese seller claims partial replacement is possible (unverified).); Alumina, yttria or cobalt-aluminate facecoats (Used for reactive alloys but costlier; not found in sourced evidence here.)
+- Qualified makers: unknown
+- Concentration: Few non-Chinese producers; Chemours is the only verified North American calcined casting-grade source; global primary zircon is dominated by Iluka, Tronox, Rio Tinto, Kenmare plus Chinese output (share figures not verified).
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| The Chemours Company | US | NYSE:CC | unknown | keep | Major North American calcined zircon supplier |  |
+| Tronox Holdings plc | UK/US (mines in South Africa, Australia, Brazil) | NYSE:TROX | unknown | keep_flagged | One of the largest zircon producers globally |  |
+| Iluka Resources | Australia | ASX:ILU | unknown | keep_flagged | Largest zircon producer outside China by common accounts (not verified here) |  |
+| Kenmare Resources plc | Ireland / Mozambique (Moma) | LSE/Euronext Dublin:KMR | unknown | keep_flagged | Mid-size producer; supply constrained |  |
+| Rio Tinto (Richards Bay Minerals, QMM Madagascar) | UK/Australia | LSE/ASX/NYSE:RIO | unknown | keep_flagged | Large producer; zircon immaterial to group |  |
+| 3M Company (fused silica for investment casting) | US | NYSE:MMM | unknown | keep_flagged | Substitute-side supplier (fused silica) |  |
+| Remet Corporation (private; owner not confirmed) | US/UK | private | unknown | not_checked | Shell-materials processor |  |
+| Imerys (investment casting line; zircon sourcing unverified) | France | Euronext Paris:NK | unknown | keep_flagged | Unknown |  |
+| Chinese zircon flour and fused silica traders/processors (e.g. Lianyungang Chemsize) | China | unknown | unknown | not_checked | Low-cost fringe supply; aerospace qualification unlikely |  |
+| Energy Fuels Inc (Base Resources Toliara/Kwale, Donald JV) | US | NYSE American / TSX:UUUU | unknown | drop | Emerging; zircon as co-product |  |
+
+### L4 Precision core injection dies and presses (`core-injection-tooling`)
+
+- Substitution: Ceramic 3D printing of cores (3DCeram/Sinto, Avignon Ceramic partnership) removes the injection die for prototypes and complex cores (Growing for prototypes and low volume; not shown at production volume for turbine airfoils); Additively manufactured die inserts with conformal thermal control (Gardner with Material Solutions and Invest Tech) improve die performance but still need dies (Already used; reduces die iteration, does not remove the die)
+- Qualified makers: unknown; likely a handful of specialist toolmakers plus captive tool rooms
+- Concentration: Largely captive within the three or four big airfoil casters and core makers; external toolmakers are few and opaque.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Gardner Aerospace (Gardner Group, Derby UK) | UK | private | unknown | not_checked | specialist toolmaker |  |
+| Mayo Engineering | UK | private | unknown | not_checked |  |  |
+| Laxminarayan Technologies (Kolhapur) | India | private | unknown | not_checked |  |  |
+| Howmet Aerospace (captive tool rooms, ceramics) |  | NYSE:HWM | unknown | drop |  |  |
+| PCC Airfoils / Howmet-type captives (Berkshire Hathaway) |  | subsidiary | unknown | drop |  |  |
+| Sinto Group | Japan | TSE:6339 | unknown | drop |  |  |
+| Morgan Advanced Materials (Certech) | UK | LSE:MGAM | unknown | drop |  |  |
+
 ### L4 Ceramic core injection tooling and additive core printers (`core-tooling-am`)
 
 - Content per parent: One die set per core design per cavity. AM is economic below ~1,900 cores per design (MIT thesis).
@@ -564,7 +736,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 ### L4 EB-PVD thermal barrier coating systems (`eb-pvd-coaters`)
 
 - Content per parent: An ALD XXL coater handles up to 200,000 blades/yr. A few coaters serve each major foundry or coater. Vendor figure.
-- Constraint: Effectively two Western builders (ALD and Von Ardenne). Systems are custom and long-lead. AMG cites strong turbine blade coating furnace orders. Middle East project delays show supply-chain fragility for long-lead packages.
+- Constraint: Per the existing node, effectively two Western builders (ALD, Von Ardenne) with custom long-lead systems; Chromalloy commissioned a new line in 2025.
 - Substitution: Hard for rotating blades. APS TBC is an alternative for vanes and combustors.
 - Qualified makers: Two production-scale Western builders found: ALD Vacuum Technologies (AMG) and VON ARDENNE. The E.O. Paton institute in Ukraine is a historical designer of EB-PVD units, but its current commercial supply is unknown. Consarc (Inductotherm group) built at least one custom R&D unit. No named Chinese, Japanese, Korean or Indian builder of production coaters was found; their EB-PVD work appears as captive or institute use (AECC BIAM in China, ARCI/DMRL in India, TUBITAK MAM in Turkey).
 - Concentration: Very high: effectively a duopoly (ALD, VON ARDENNE) for production coaters. ALD calls itself the global leader in EB technology for turbine blade coating (company claim). Coaters are run captively by coating houses and OEMs. Honeywell Greer SC added 2 EBPVD coaters in 2019 plus a third by mid-2020 for about $50M (https://www.honeywellaerospace.com/us/en/about-us/press-release/2019/06/honeywell-expands-capabilities-for-growing-coatings-business). Linde AMT (PG Technologies) sells EB-PVD TBC services (https://linde-amt.com/about-us/pg-technologies/services-and-capabilities). Research units exist at DLR (150 kW), UCSB (Consarc-built), ARCI Hyderabad, AECC BIAM and TUBITAK MAM. Substitute: Oerlikon Metco positions suspension plasma spray as a lower-capital alternative to EB-PVD for vanes and blades.
@@ -642,7 +814,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 ### L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS) (`thermal-spray-equipment`)
 
 - Content per parent: Every hot-section and combustion part is coated, and recoated at each repair. Estimate.
-- Constraint: OEM-approved coating shops are limited. Coating materials (yttria) are the acute constraint more than the guns themselves.
+- Constraint: Not shown to be scarce; the existing node says materials are the acute constraint.
 - Substitution: Moderate: several equipment makers. Shop approvals are per OEM.
 - Qualified makers: Equipment: about 6-9 makers of production plasma, HVOF and LPPS systems used on IGT parts. Oerlikon Metco and Linde AMT/Praxair dominate. GTV, Progressive Surface, Metallisation, Flame Spray Technologies, Northwest Mettech and Kermetico are smaller. OEM-approved IGT coating shops are the OEMs' in-house lines plus an estimated 10-20 independent shops worldwide (Chromalloy, Linde AMT, Sulzer, Castolin, EthosEnergy, Liburdi, Turbocoating, Curtiss-Wright Surface Technologies). Estimate.
 - Concentration: Equipment is a duopoly at the top (Oerlikon Metco, Praxair/Linde AMT). Shop approvals are per OEM and per part, which limits capacity more than the guns do. Coating materials, especially yttria, are the acute constraint. SEC full-text search found almost no filers using 'thermal spray', so most of this capacity is private or non-US.
@@ -685,13 +857,560 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-04. Re
 - Content per parent: Each foundry casting line needs several DS/SX furnaces. Throughput per furnace is a handful of molds per shift (estimate).
 - Constraint: Very few qualified builders. Howmet says new capacity committed now arrives ~2 years later because of equipment lead times. Builder backlogs are elevated (AMG Engineering $370M).
 - Substitution: Hard: process recipes are qualified to specific furnace designs.
-- Qualified makers: About 4-6 builders are qualified for DS/SX casting, VIM, VAR and ESR furnaces: ALD (AMG) is the leader in DS/SX and EB-PVD coaters; Retech (SECO/WARWICK), Consarc (Inductotherm), INTECO (ESR/VAR) and Centorr serve niches; Chinese domestic builders serve China. Concentration is high; builder backlogs are elevated (AMG Engineering $370M), and equipment lead times put ~2 years between commitment and capacity.
+- Qualified makers: At least 3 Western builders (ALD, Consarc, Retech); exact qualified count unknown.
+- Concentration: Few qualified Western DS/SX builders: ALD (AMG), Consarc (Inductotherm), Retech (SECO/WARWICK), plus small Centorr; China relies on imports for some furnace types.
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Retech Systems (SECO/WARWICK) | US (parent Poland) | subsidiary | [withheld] | keep | Challenger | purchase_order Unnamed customer serving the power generation turbine industry |
+| Retech Systems (SECO/WARWICK) | US (parent Poland) | Warsaw Stock Exchange:SWG | [withheld] | keep | Challenger | purchase_order Unnamed customer serving the power generation turbine industry |
 | ALD Vacuum Technologies (AMG Critical Materials) | Germany | subsidiary | unknown | keep | Leader | purchase_order Various (unnamed) turbine blade casting and coating customers 2025 $317M intake (2025) |
 | Centorr Vacuum Industries | US | private | unknown | not_checked | Niche |  |
+| ALD Vacuum Technologies GmbH | Germany (US site in Rolla/Hanau group) | Euronext Amsterdam:AMG | unknown | keep_flagged | Leading Western builder |  |
+| PVA TePla AG |  | Xetra:TPE | unknown | keep_flagged | Unconfirmed |  |
+| Shenyang Vacuum Technology Institute and other Chinese builders | China | unknown | unknown | not_checked |  |  |
+| ULVAC Inc. | Japan | Tokyo:6728 | unknown | keep_flagged |  |  |
+| Consarc Corporation | USA (Rancocas NJ) | subsidiary | unknown | drop | Major Western builder |  |
+
+### L5 Isostatic graphite heaters and molybdenum/tungsten hot zone parts (`high-purity-graphite-hot-zones`)
+
+- Constraint: Not researched in this run.
+- Substitution: Carbon-fibre composite (CFC) / carbon felt heaters and shields, or extruded/moulded (non-isostatic) graphite (Partial for non-critical zones (insulation, shields); isostatic fine-grain graphite preferred for heaters and large-section parts. Inference, unverified.); Molybdenum / tungsten metal hot zones (all-metal) (Established alternative for clean carbon-free hot zones; costlier, heavier, and a redesign for an installed LMC/Bridgman furnace. Inference, unverified.)
+- Qualified makers: unknown; casting-specific qualified count not found
+- Concentration: Isostatic graphite appears concentrated in a few Japanese and Western makers (Toyo Tanso, Tokai Carbon, Ibiden, SGL, Mersen, Entegris/POCO, Schunk) plus a growing Chinese tier; unverified, from background knowledge.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Toyo Tanso Co., Ltd. | Japan | TSE:5310 | unknown | keep_flagged | Global leader in isostatic graphite (background knowledge; not verified this run |  |
+| Mersen S.A. | France | Euronext Paris:MRN | unknown | keep_flagged | Large Western graphite specialist |  |
+| SGL Carbon SE | Germany | Xetra:SGL | unknown | keep_flagged | Major Western maker |  |
+| Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | keep_flagged | Secondary to Toyo Tanso in isostatic graphite (background knowledge) |  |
+| Ibiden Co., Ltd. | Japan | TSE:4062 | unknown | keep_flagged | Niche (background knowledge, unverified) |  |
+| Entegris (POCO Graphite) | United States | NASDAQ:ENTG | unknown | not_checked | US specialty graphite; large cap |  |
+| Plansee Group (incl. Global Tungsten & Powders) | Austria / US | private | unknown | not_checked | Leading refractory-metal hot zone maker (background knowledge) |  |
+| Schunk Carbon Technology | Germany | private | unknown | not_checked |  |  |
+| Chinese isostatic graphite makers (e.g. Fangda Carbon, others) | China | unknown | unknown | not_checked |  |  |
+| H.C. Starck Solutions (Masan High-Tech Materials) | Germany / Vietnam | HOSE:MSR | unknown | drop | Refractory metal specialist (background knowledge) |  |
+
+### L5 Large water-cooled vacuum chambers, high-power induction power supplies and furnace control software (`large-vacuum-chambers-controls`)
+
+- Constraint: Chinese sources cite control software and precision weighing as the gap; no Western supplier data found.
+- Substitution: Buy blades from existing casters rather than build new furnaces (Short-term only; casters are the same constrained base); Additive manufacturing of airfoils / equiaxed or DS instead of SX for industrial turbines (Partial; heavy-duty turbine first-stage blades still need DS/SX); Domestic Chinese furnace builders (Chinese sources cite control software and precision weighing as the gap) (Chinese buyers still import from SECO/WARWICK, indicating gap persists; no Chinese builder named in searches)
+- Concentration: Few qualified DS/SX furnace builders (SECO/WARWICK, ALD/AMG, Consarc and a few Chinese in-house or domestic builders). Sub-assembly supplier data is not publicly disclosed.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| SECO/WARWICK S.A. (includes Retech Systems) | Poland | WSE:SWG | unknown | keep |  | purchase_order Chinese aviation/gas turbine manufacturers (unnamed) 2025-09 to 2025-11 |
+| ALD Vacuum Technologies GmbH | Germany | Euronext Amsterdam:AMG | unknown | not_checked |  |  |
+| Park-Ohio Holdings (Ajax Tocco Magnethermic) | US | NASDAQ:PKOH | unknown | not_checked |  |  |
+| Consarc Corporation |  | private | unknown | not_checked |  |  |
+| Inductotherm Group / Pillar Induction |  | private | unknown | not_checked |  |  |
+| Ipsen |  | private | unknown | not_checked |  |  |
+| PVA TePla AG | Germany | Xetra:TPE | unknown | not_checked |  |  |
+
+### L6 Cold isostatic presses and Acheson/LWG graphitisation furnaces (`cip-graphitization-furnaces`)
+
+- Constraint: Not researched; large CIP vessels and baking/graphitising furnaces plausibly gate capacity.
+- Substitution: Extruded or vibration-moulded graphite (coarser grain) instead of isostatic (Poor for SC/DS furnace heaters needing fine grain/high strength/purity; fine for some other parts); Carbon-carbon composite heaters and insulation instead of isostatic graphite (Partial, already widely used in vacuum furnace hot zones); LWG vs Acheson furnace (process choice) (Interchangeable routes; LWG has lower energy use and shorter cycle per a supplier-directory source)
+- Qualified makers: unknown
+- Concentration: Large-vessel CIP supply appears concentrated in a handful of makers (Quintus, Kobelco, Chinese domestic firms); graphitisation furnaces are largely in-house at graphite makers. Evidence thin.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Quintus Technologies (Avure lineage) | Sweden | private | unknown | not_checked | Leading Western large-CIP maker |  |
+| Kobe Steel (Kobelco) Machinery - Isostatic Pressing | Japan | TSE:5406 | unknown | not_checked |  |  |
+| Avure Technologies (historic) / Mersen in-house press |  | unknown | unknown | not_checked |  |  |
+| TPY / Chinese CIP makers (Chinasun, Pacific Machine) | China | private | unknown | not_checked |  |  |
+| Ajax TOCCO Magnethermic | USA | subsidiary | unknown | keep_flagged |  |  |
+| SECO/WARWICK | Poland | WSE:SWG | unknown | not_checked |  |  |
+| Toyo Tanso, Tokai Carbon, SGL, Mersen, Ibiden, Fangda (graphite makers) |  | public | unknown | not_checked |  |  |
+
+### L6 Furnace process control software, thermal control and precision weighing/load cells (`furnace-control-software-weighing`)
+
+- Constraint: Chinese sources cited by the context file name control software and precision weighing as the gap; my Chinese search found no direct furnace-level confirmation.
+- Substitution: Off-the-shelf PLC/SCADA and temperature controllers (Siemens, Eurotherm-type) integrated by the builder (High for hardware; the recipe-specific control tuning and thermal model is the proprietary part and is hard to substitute without years of casting data.); Chinese in-house developed continuous temperature measurement and interface control (CAS Institute of Metal Research) (Medium; research-level, reported by IMR award notice.)
+- Concentration: Control stack is builder in-house at SECO/WARWICK (Retech) and ALD; component layer (load cells, PLCs) is fragmented. Low-priority node: no evidence of a stand-alone bottleneck.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Vishay Precision Group, Inc. | US | NYSE:VPG | unknown | not_checked | Component maker (generic weighing); furnace link unconfirmed |  |
+| SECO/WARWICK S.A. (Retech Systems) | Poland | WSE:SWG | unknown | not_checked | Builder with in-house controls |  |
+| ALD Vacuum Technologies (AMG Critical Materials) | Germany | Euronext Amsterdam:AMG | unknown | not_checked | Builder; control stack in-house is unconfirmed |  |
+
+### L6 High-power medium-frequency induction power supplies (IGBT/SiC inverters) (`mf-induction-power-supplies`)
+
+- Constraint: Few builders (Inductotherm, Ajax Tocco, Pillar); no shortage data found.
+- Substitution: Older SCR/thyristor and motor-generator medium-frequency supplies (Feasible but lower efficiency and controllability. Still installed in the field.); SiC MOSFET modules in place of IGBT (Already being adopted (Trumpf TruHeat MF G3 is SiC-based; SiCtech and Wolfspeed sell SiC induction modules). Not a substitute for the supply, but a technology shift that moves the bottleneck to the semiconductor.); In-house power supplies built by the furnace maker (ALD and Consarc-type builders typically integrate third-party supplies. Not verified.)
+- Qualified makers: unknown
+- Concentration: Few named Western builders (Inductotherm, Ajax Tocco, Pillar, Trumpf, Ultraflex). I found no verified share data and no shortage evidence. The Chinese, Japanese, Korean and Indian induction vendors were not researched.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) | US | NASDAQ:PKOH | unknown | not_checked | One of the main Western builders. Its induction business serves ferrous and non- |  |
+| Inductotherm Group (Inductotherm Corp; includes Consarc, Inductoheat, Radyne) | US | private | unknown | not_checked | The largest Western induction vendor. |  |
+| TRUMPF Huettinger (TruHeat MF G3) | Germany | private | unknown | not_checked | Specialist in SiC-based generators, but its range tops out at 300 kW per unit, b |  |
+| Pillar Induction | US | private | unknown | not_checked | Named maker only; no new evidence. |  |
+| SiCtech Induction |  | unknown | unknown | not_checked | Module vendor, not a finished-supply maker. |  |
+| Ultraflex Power Technologies | US | private | unknown | not_checked | Small private builder. |  |
+
+### L6 Premium petroleum/coal-tar coke and binder pitch for isostatic graphite (`needle-coke-pitch-isographite`)
+
+- Constraint: Needle coke is tight in electrode segment (GrafTech 10-K: pitch needle coke is made from coal tar pitch). Isostatic grades use finer isotropic cokes; supply tightness not verified.
+- Substitution: Pitch-derived mesophase or coal-tar-based coke instead of petroleum isotropic coke (Already used by some producers; grade-specific, needs requalification); Carbon-carbon composite or CFC hot zones replacing isostatic graphite heaters (Partial; used in some furnace hot zones, does not remove the coke and pitch dependency (pitch/PAN based)); Molybdenum or tungsten heaters (Possible in some vacuum furnaces; casting furnaces for SX/DS commonly use graphite, so limited)
+- Qualified makers: unknown
+- Concentration: Ex-China needle coke is concentrated in four producers per GrafTech 10-K; isotropic-grade coke and binder pitch concentration not established.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Koppers Holdings Inc. | US (operations incl. Denmark, Australia, China, UK) | NYSE:KOP | unknown | keep_flagged | Coal tar pitch supplier, listed small cap |  |
+| GrafTech International Ltd | US | NYSE:EAF | unknown | keep_flagged | One of four ex-China needle coke producers |  |
+| Phillips 66 | US | NYSE:PSX | unknown | keep_flagged | Large cap, one line only |  |
+| Chinese needle/pitch coke makers (various) | China | unknown | unknown | not_checked |  |  |
+| Petrocokes Japan Ltd. | Japan | subsidiary | unknown | drop |  |  |
+| Rain Carbon Inc. | US/India/Europe | subsidiary | unknown | drop |  |  |
+
+### L7 High-purity graphite heaters, insulation and baffles for DS/SX hot zones (`furnace-hot-zone-graphite-heaters`)
+
+- Constraint: Not researched here; hot-zone thermal design sets the gradient. Worth a dedicated check (isostatic graphite and C/C suppliers).
+- Substitution: C/C composite heaters, baffles and fasteners instead of monolithic graphite (Already used; higher cost, same carbon supplier base.); Refractory metal (Mo, W, Ta) heaters and shields (Feasible for shields; low for main heaters in large induction or Bridgman hot zones.)
+- Qualified makers: Unknown
+- Concentration: Not established from sources. Likely a handful of non-Chinese isostatic and felt producers plus Chinese suppliers (hypothesis).
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Toyo Tanso Co., Ltd. | Japan | TSE:5310 | unknown | keep_flagged | Among the largest isostatic graphite producers (general knowledge, unsourced) |  |
+| Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | keep_flagged | Major Japanese graphite player |  |
+| SGL Carbon SE | Germany | Xetra:SGL | unknown | keep_flagged | Leading European furnace graphite and felt supplier |  |
+| Mersen SA | France | Euronext Paris:MRN | unknown | keep_flagged | Major isostatic graphite and furnace felt supplier |  |
+| Entegris, Inc. (POCO Graphite) | United States | NASDAQ:ENTG | unknown | not_checked | Fine-grain specialty graphite, small part of a semiconductor materials group |  |
+| Morgan Advanced Materials | United Kingdom | LSE:MGAM | unknown | not_checked | Already in engine; link to this node is hypothesis |  |
+| Schunk Carbon Technology | Germany | private | unknown | not_checked |  |  |
+
+### L7 High-current IGBT and SiC MOSFET power modules (1200V and above) (`sic-igbt-power-modules`)
+
+- Constraint: No shortage data found for these modules in induction use. Large-module suppliers are concentrated (Infineon, Mitsubishi Electric, Fuji Electric, Semikron Danfoss, Wolfspeed for SiC). That list is from my own knowledge and not verified here, apart from Wolfspeed marketing SiC for induction heating (search snippet).
+- Substitution: Switch between Si IGBT and SiC MOSFET modules (Partial: needs gate-drive and resonant-tank redesign; SiC allows higher frequency and is already marketed for induction heating (Wolfspeed). Both draw on tight supply.); Second-source module from another maker in same footprint (Infineon, Mitsubishi, Fuji, Semikron Danfoss, Chinese makers such as StarPower, Macmic) (Good for standard footprints; Chinese IGBT makers are the likeliest price-down source when the shortage eases (Futurum). Qualification is the cost.); Discrete IGBTs in parallel instead of modules, or thyristor/older topology induction supplies (Possible at lower power/frequency; thyristor-based supplies are a legacy option but inferior in control. Furnace OEMs mostly use modules.)
+- Qualified makers: At least 8 credible module makers for 1200V+ (Infineon, Mitsubishi, Fuji, Semikron Danfoss, Wolfspeed, StarPower, Macmic, Littelfuse and others); standard footprints are multi-sourced.
+- Concentration: Large-module supply concentrated in about five or six firms (Infineon, Mitsubishi Electric, Fuji Electric, Semikron Danfoss, onsemi/ST, plus Chinese StarPower and Macmic); roughly based on press rankings (Omdia, Yole), unverified. Furnace OEMs are minor buyers.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Infineon Technologies | Germany | XETRA/Frankfurt:IFX | unknown | not_checked | Largest power module maker; large cap, one line |  |
+| Mitsubishi Electric | Japan | TSE:6503 | unknown | not_checked | Top-4 global; new Fukuoka plant Oct 2026; Mar 2026 basic agreement to integrate  |  |
+| Fuji Electric | Japan | TSE:6504 | unknown | keep_flagged | Top-5 Japanese power semiconductor maker (Yole 2025) |  |
+| Semikron Danfoss | Germany | private | unknown | not_checked | Module specialist (not a wafer-fab giant) |  |
+| Wolfspeed | US | NYSE:WOLF | unknown | keep_flagged | SiC specialist; exited Chapter 11 29 Sep 2025; marketed for induction heating (p |  |
+| StarPower Semiconductor (斯达半导体) | China | SSE:603290 | unknown | keep_flagged | Largest Chinese IGBT module maker; RMB1.5bn convertible approved for SiC/GaN mod |  |
+| Macmic Science & Technology (宏微科技) | China | SSE STAR:688711 | unknown | keep_flagged | Small-cap Chinese IGBT module maker; raised some IGBT prices [withheld] in 2026 |  |
+| Vishay Intertechnology | US | NYSE:VSH | unknown | keep_flagged | Minor module player; diversified |  |
+| Littelfuse (IXYS) | US | NASDAQ:LFUS | unknown | keep_flagged | Mid-cap; power modules a minority of revenue |  |
+| STMicroelectronics | Switzerland/France/Italy | NYSE/Euronext Paris/Borsa Italiana:STM | unknown | not_checked | Top-4 power semiconductor firm per Omdia (via CLS); large cap, one line |  |
+| Alpha & Omega Semiconductor | US | NASDAQ:AOSL | unknown | drop | Marginal for this node |  |
+| Toshiba / Rohm (planned power semiconductor integration) | Japan | TSE:6502 (Toshiba delisted 2023, private under JIP) / 6963 (Rohm) | unknown | drop | Rohm is TSE-listed; Toshiba is private (JIP-owned); March 2026 basic agreement w |  |
+
+## Researched nodes: ten attributes
+
+Tags give the evidence class of each claim: verified (a fact from a primary source read), calculated (arithmetic on verified inputs), management_projection (the company's own target), hypothesis (anything else), unknown (not found).
+
+### L3 Ceramic cores and investment shell systems (`ceramic-cores-shell`)
+
+Claims by class: hypothesis 8, unknown 1 | priority high
+
+1. **Product**: Leachable ceramic cores (silica-based with zircon/cristobalite fillers, or alumina-based for reactive alloys) injection-molded or 3D-printed, fired, and leached out to form internal cooling passages in single-crystal/DS cast blades and vanes; plus multi-layer ceramic shell (fused silica/zircon/alumina flours and colloidal silica or ethyl-silicate binders) over wax patterns. Large IGT cores are long, thin and fragile.
+2. **Demand growth to 2030**: GE Aerospace expects airfoil (blade and vane) demand to grow roughly 30% by 2030; gas turbine OEM backlogs (GE Vernova 122 GW incl. reservations; Siemens Energy 104 GW commitments) imply sustained rising cooled-airfoil and core demand. No core-specific unit forecast found. (Trade press summary of GE Aerospace statement; core volume tracks cooled airfoil casting volume.) [hypothesis] <https://leehamnews.com/2026/09/09/ge-aerospace-moves-to-secure-critical-engine-casting-capacity/>
+3. **Makers**: 9 makers: 1 keep, 5 keep_flagged, 3 not_checked; listed: Morgan Advanced Materials (Technical Ceramics / Certech) (LSE:MGAM), Howmet Aerospace (captive cores) (NYSE:HWM), DPC Holdings (Doncasters, captive cores) (NYSE:DPC), PCC Airfoils (captive) (subsidiary), Morgan Advanced Materials (Certech) (LSE:MGAM), Noritake Co., Limited (TSE:5331)
+4. **Capacity**: unknown (No maker publishes core capacity; most capacity is captive (Howmet, PCC, Doncasters, Chromalloy).) [unknown]
+5. **Capacity expansions**: Howmet Aerospace (NYSE:HWM); Whitehall, Michigan casting plant expansion completed April 2026 enabling ceramic core production for jet engines and gas turbines; April 2026; completed [hypothesis] <https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394>; Doncasters; Three-year program adding DS furnace capacity and large coremaking capability (Bochum); 2025-2027; under_construction [hypothesis] <https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings>
+6. **Qualification and lead times**: Core material/geometry is qualified within the airfoil casting part (OEM and foundry process specifications, dimensional and yield qualification per part number). Injection tooling for new core designs takes months; printing cuts it from 1-2 months (die) to 1-2 weeks per Noritake-cited comparison.; lead time Core die tooling ~1-2 months for new designs (Noritake research, hypothesis); full part qualification multi-year (not sourced). [hypothesis] <https://mono.ipros.com/product/detail/2000613867>
+7. **Substitutes**: 3D-printed (Lithoz, Prodways, Tethon) ceramic cores/molds: Growing for prototypes and low-volume; Honeywell used Prodways printing for ceramic molds. Not yet shown at IGT production volume. [hypothesis]; Refractory-metal (Mo/Pt) or integrated cores: Niche; not a drop-in substitute [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Aviation Week opinion describes supply-demand imbalance in castings: rising prices, extended lead times, constrained capacity (snippet only; no core-specific shortage figure). [hypothesis] <https://aviationweek.com/aerospace/manufacturing-supply-chain/opinion-why-ge-aerospaces-cpp-acquisition-could-be>; Shortage: GE Aerospace moving to secure critical casting capacity (CPP acquisition). [hypothesis] <https://leehamnews.com/2026/09/09/ge-aerospace-moves-to-secure-critical-engine-casting-capacity/>
+9. **Inputs (suppliers to the makers)**: Zircon sand/flour and fused silica flour (raw_material; constrained: unknown)
+10. **Expansion equipment**: Precision core injection dies and presses (equipment; constrained: unknown); Ceramic additive printers and slurries (equipment; constrained: no); High-temperature core firing furnaces and leaching autoclaves (equipment; constrained: unknown; terminal: Generic industrial furnaces; makers not researched)
+
+### L3 Specialty coatings for hot-section parts: thermal barrier coatings, MCrAlY and platinum-aluminide bond coats, environmental barrier coatings (`tbc-specialty-coatings`)
+
+Claims by class: verified 1, hypothesis 12, unknown 1 | priority high
+
+1. **Product**: Applied coating systems on turbine blades, vanes and combustor parts. Bond coat: MCrAlY (CoNiCrAlY/NiCoCrAlY, applied by LPPS/VPS, HVOF or cathodic arc) or diffusion aluminide / platinum-aluminide. Ceramic topcoat: 6-8 wt% yttria-stabilized zirconia (YSZ), applied by air plasma spray (APS) or EB-PVD, with gadolinium zirconate as a newer option. Environmental barrier coatings (EBC) are for CMC parts. Delivered as an OEM-qualified coating service or in-house line, plus the powders and ingot that feed it.
+2. **Demand growth to 2030**: Unknown as a coating-specific figure. It scales with new and refurbished hot-section parts, since every airfoil and combustor part is coated (Howmet says 2031 capacity is sold out). (Derived from the parent node (hot-section airfoils); no primary-source coating volume found. A market-research page (Market Intelo) was seen in search but not opened, so its figures are not used.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm>
+3. **Makers**: 12 makers: 2 keep, 8 keep_flagged, 2 not_checked; listed: Howmet Aerospace (NYSE:HWM), Linde Advanced Material Technologies (Praxair Surface Technologies) (subsidiary), Oerlikon (Metco) (SIX:OERL), Bodycote (LSE:BOY), Sulzer (SIX:SUN), Tocalo (TYO:3433)
+4. **Capacity**: Unknown in total. Qualified capacity is set by OEM-approved coating lines, not by powder. (No aggregate figure found. Oerlikon Metco added about 100 t/yr of advanced ceramics capacity in a 2014 release (old, not opened).) [unknown]
+5. **Capacity expansions**: Chromalloy (private, Veritas); New Oldsmar, Florida facility with a new EB-PVD thermal barrier coating system for HPT blades and vanes; over $50M capital equipment investment; capex over $50M (company statement via search snippet); commissioned Aug 2025; completed [hypothesis] <https://www.americanmachinist.com/news/chromalloy-expands-coating-precision-machining-airfoil-components>; Oerlikon (SIX:OERL); Michigan metal powder plant enlargement being evaluated for 2028. This is metal (additive) powder, not YSZ. No YSZ expansion found.; 2028 evaluation; announced [hypothesis] <https://www.metal-am.com/oerlikon-plans-michigan-facility-expansion-to-meet-future-am-demand/>; Bodycote (LSE:BOY); New vacuum furnace at Roselle NJ and HIP and heat-treatment capacity at Greenville SC for aerospace, defence and IGT. Heat treat and HIP, not coatings.; July 2026; completed [hypothesis] <https://www.bodycote.com/?p=83324>; ReElement Technologies (private) / USA Rare Earth (NASDAQ:USAR); Non-China yttrium oxide supply planned (see yttria-ysz-powder node): ReElement about 200 t/yr from Dec 2026; USAR yttrium metal from Apr 2026; 2026-2028; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/exhibit105-svdowofftakeagr.htm>
+6. **Qualification and lead times**: OEM approval of the coating process and shop (GE, Siemens Energy, MHI specifications), plus Nadcap-type accreditation. Powder chemistry and morphology are locked into the part qualification, so changing the YSZ supplier or stabilizer needs requalification. The parent node puts part qualification at 1-3 years.; lead time EB-PVD coater systems are custom and long-lead (see eb-pvd-coaters). Part qualification 1-3 years (parent node figure). [hypothesis]
+7. **Substitutes**: Zirconia stabilized with magnesium or calcium instead of yttria, plus yttrium recycling: Under test by aerospace suppliers (Kitco/Reuters, 2026-09-21). Not qualified; durability at turbine temperatures is unproven and each part needs requalification. Low near-term feasibility. [hypothesis]; Gadolinium zirconate or other rare-earth zirconate topcoats: Used for higher temperatures, but gadolinium is also a Chinese-controlled rare earth, so it is no escape. [hypothesis]; Uncoated or ceramic matrix composite (CMC) parts: CMCs need EBCs, which usually contain yttrium or ytterbium silicates; no relief. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Reuters (Feb 2026): two North American firms that buy yttrium for coatings temporarily paused production; a third ran out and stopped selling yttrium-oxide products. Yttrium shipments to the US were down about 75% in 2026 vs 2025. (2026-02-26) [hypothesis] <https://www.kitco.com/news/off-the-wire/2026-02-26/rare-earth-shortages-worsen-us-aerospace-chips-despite-trade-truce>; Shortage: Some aerospace sources said engine production has not yet been disrupted, so the shortage is real in the input but not confirmed at the part level. (2026-09-21) [hypothesis] <https://www.kitco.com/news/off-the-wire/2026-09-21/aerospace-suppliers-test-rare-earth-alternatives-ease-reliance-china>; Shortage: Yttrium offtake terms are being written into rare-earth contracts (USA Rare Earth - Dow offtake agreement, April 2026, priced against a yttrium-oxide index). (2026-04-20) [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/exhibit105-svdowofftakeagr.htm>; Pricing: Coating shops are sellers of qualified capacity. Chromalloy said it invested over $50M in equipment and aims to double the business in 3-5 years, which implies strong demand. No price increase found. [hypothesis] <https://www.chromalloy.com/chromalloy-celebrates-belac-strategic-expansion/>
+9. **Inputs (suppliers to the makers)**: Yttrium oxide and YSZ powder (material; constrained: yes); MCrAlY powders and aluminide/platinum-aluminide (material; constrained: unknown); Platinum for PtAl bond coats (raw_material; constrained: unknown; terminal: Commodity precious metal.)
+10. **Expansion equipment**: EB-PVD coating systems (equipment; constrained: yes); APS, HVOF and LPPS thermal spray systems (equipment; constrained: no)
+
+### L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot (`yttria-ysz-powder`)
+
+Claims by class: verified 2, hypothesis 6, unknown 1 | priority high
+
+1. **Product**: Y2O3 oxide (typically 99.9-99.99% purity, separated from heavy rare earths by solvent extraction) used to make yttria-stabilized zirconia (YSZ, usually 6-8 wt% Y2O3 in ZrO2) spray powder: agglomerated/sintered or fused-and-crushed, plasma-spray grade particle size, for air-plasma-spray TBC topcoats; also EB-PVD ingots and suspension precursors.
+2. **Demand growth to 2030**: Unknown for YSZ powder specifically. Qualitative: demand rising with gas turbine and aeroengine build-out (GE Vernova gas backlog plus slot reservations 122 GW, Q3 2026), but no quantified tonnage forecast to 2030 found. (No primary-source tonnage forecast found; YSZ-specific forecast not searched.) [unknown]
+3. **Makers**: 5 makers: 3 keep_flagged, 2 not_checked; listed: Oerlikon Metco (OC Oerlikon) (SIX:OERL), USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) (NASDAQ:USAR), Oerlikon Metco (Oerlikon Surface Solutions) (SIX:OERL)
+4. **Capacity**: Unknown. Non-China separated yttrium oxide capacity is tiny and pre-commercial; China dominates. China exported 934 t yttrium oxide Jan-Sep 2026 (-26% y/y) per a search summary. (Search-summary figure, not opened. No maker-level YSZ powder capacity found.) [hypothesis] <https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-yttrium.pdf>
+5. **Capacity expansions**: USA Rare Earth; First commercial-grade yttrium oxide samples delivered to a major customer from the Wheat Ridge, CO solvent extraction demonstration plant; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm>; Energy Fuels; Heavy rare earth separation including yttrium; acquiring Australian Strategic Materials; Donald project with yttria and zirconia content; announced [verified] <https://www.sec.gov/Archives/edgar/data/1385849/000106299326001182/exhibit99-2.htm>
+6. **Qualification and lead times**: Coating shops and turbine OEMs qualify spray powder by specification: chemistry (SiO2, TiO2, Fe2O3, HfO2 limits), non-transformable t' phase, particle size distribution and flowability, then coating tests and engine/rig approval. Changing powder source usually means requalifying the coating process. Specific lead times not found. [hypothesis]
+7. **Substitutes**: Gadolinium zirconate / rare-earth zirconate TBCs (still need heavy rare earths, so not an escape from China supply): Low to medium; in development, requalification needed [hypothesis]; Scandia- or ceria-stabilized zirconia, or hafnia-based stabilizers: Low; not qualified at scale [hypothesis]; Recycled or reclaimed YSZ powder and coating scrap: Partial; unverified [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Yttrium oxide priced far higher outside China; one source cites about 125x Europe vs China, and the existing chain map cites a 75% drop in US yttrium shipments and coating firms pausing production (Reuters via Kitco, 2026-02-26). (2026-09) [hypothesis] <https://www.miningweekly.com/article/how-obscure-yttrium-became-a-global-flashpoint---reuters-column-2026-09-14>
+9. **Inputs (suppliers to the makers)**: Heavy rare earth separation (yttrium oxide 99.9%+) (process; constrained: yes); Zircon / zirconium oxychloride and zirconia powder (raw_material; constrained: no; terminal: Mined mineral sands and commodity chemicals)
+10. **Expansion equipment**: Spray-drying, sintering and plasma densification equipment for YSZ powder (equipment; constrained: unknown)
+
+### L4 Zircon sand/flour and fused silica flour (`calcined-zircon-flour`)
+
+Claims by class: hypothesis 4, unknown 1 | priority medium
+
+1. **Product**: Investment-casting grade zircon: calcined, low-radioactivity zircon (ZrSiO4) sand (about 80-120 mesh stucco) and micronized flour (roughly 5-45 micron, density about 4.5-4.7 g/cm3) for prime-coat slurry and facings; plus fused silica flour/grain for backup slurries and shells. Chinese trade listings give the flour size and density figures (unverified marketplace sources). Zircon is used in the prime slurry and/or stucco by most investment casting foundries (Springer paper, older; hypothesis).
+2. **Demand growth to 2030**: unknown (no sourced zircon-for-casting tonnage forecast found) (Only qualitative signals found: a May 2026 ChemAnalyst item says aerospace and industrial casting customers lifted zircon flour intake (hypothesis, aggregator). Supply-side evidence (Iluka, Kenmare) shows tightening outside China, which is the binding factor rather than casting demand.) [unknown] <https://www.chemanalyst.com/NewsAndDeals/NewsDetails/will-zircon-sand-prices-continue-to-rise-amid-tightening-supply-43929>
+3. **Makers**: 9 makers: 1 keep, 6 keep_flagged, 2 not_checked; listed: The Chemours Company (NYSE:CC), Tronox Holdings plc (NYSE:TROX), Iluka Resources (ASX:ILU), Kenmare Resources plc (LSE/Euronext Dublin:KMR), Rio Tinto (Richards Bay Minerals, QMM Madagascar) (LSE/ASX/NYSE:RIO), 3M Company (fused silica for investment casting) (NYSE:MMM)
+4. **Capacity**: Iluka guides roughly 180 kt zircon in 2026 (all grades); Kenmare primary zircon only 9.7 kt in H1 2026. Casting-grade calcined/milled flour capacity by maker is unknown. (Figures from search-result summaries of Iluka (ASX) and Kenmare (RNS) reports, which I could not open. Total world flour capacity not found. Investment casting is a small slice of zircon use versus ceramics (Tronox 10-K lists ceramics glazes, zirconium chemicals, refractories, foundry molding sand).) [hypothesis] <https://www.iluka.com/media/4dpeod0c/iluka-resources-limited-2026-half-year-results-teleconference-transcript.pdf>
+5. **Capacity expansions**: unknown [unknown]
+6. **Qualification and lead times**: Casting foundries and shell makers (e.g. Remet) qualify zircon by particle size, chemistry and radioactivity/impurity limits in prime coats; changing flour source in aerospace-turbine cores/shells is a controlled process change. Specific qualification durations not found.; lead time unknown [hypothesis] <https://www.remet.com/us/?p=10697>
+7. **Substitutes**: Fused silica flour/grain (3M, Chinese suppliers) replacing part of zircon flour in backup/shell layers: Partial. Common for backup coats; prime coats against reactive superalloys (Hf, Ti, Al, Y) generally still use zircon or yttria/alumina. A Chinese seller claims partial replacement is possible (unverified). [hypothesis]; Alumina, yttria or cobalt-aluminate facecoats: Used for reactive alloys but costlier; not found in sourced evidence here. [hypothesis]
+8. **Shortage and pricing evidence**: unknown [unknown]
+9. **Inputs (suppliers to the makers)**: Zircon-bearing heavy mineral sands concentrate and primary zircon (raw_material; constrained: yes; terminal: Mined mineral; cannot be decomposed meaningfully further); High-purity fused silica grain and flour (material; constrained: no)
+10. **Expansion equipment**: Calcining kilns, micronizing mills and classifiers for zircon flour (equipment; constrained: unknown)
+
+### L4 Precision core injection dies and presses (`core-injection-tooling`)
+
+Claims by class: hypothesis 5, unknown 2 | priority low
+
+1. **Product**: Hardened tool-steel (often H13 or similar) mating die halves precision machined (5-axis milling, wire/sinker EDM, jig grinding) to micron tolerances to inject ceramic core slurry (silica or alumina) for cooled turbine airfoils, plus low/medium-pressure ceramic injection presses (roughly 6 to 400 t clamp). Each new airfoil design needs its own die set. Specification detail beyond this was not found in primary sources.
+2. **Demand growth to 2030**: unknown (no sourced figure for core dies or presses) (Derived demand: GE Vernova gas backlog plus slot reservations of 122 GW (Q3 2026) and Siemens Energy gas orders imply more airfoil and core programs, but no tooling-specific number was found. Context file source: GE Vernova Q3 2026 release (hypothesis for this node).) [unknown]
+3. **Makers**: 3 makers: 3 not_checked
+4. **Capacity**: unknown (No public figure for global die or press output. Dies are mostly built in captive tool rooms and by a few specialist toolmakers; none disclose capacity.) [unknown]
+5. **Capacity expansions**: Doncasters (private); Bochum plant being expanded as centre of excellence for core manufacturing; Groton shell line commissioned July 2025; 2025; completed [hypothesis] <https://www.doncasters.com/news/groton-expansion-reaches-major-milestone>
+6. **Qualification and lead times**: Dies must hold core dimensional tolerance after shrinkage on firing and match the OEM airfoil design; the toolmaker needs OEM or core-maker approval and design-data access. Typical die lead time not found; the node description says tooling lead time gates new programs (unverified).; lead time unknown [hypothesis] <https://patents.google.com/patent/US11541452>
+7. **Substitutes**: Ceramic 3D printing of cores (3DCeram/Sinto, Avignon Ceramic partnership) removes the injection die for prototypes and complex cores: Growing for prototypes and low volume; not shown at production volume for turbine airfoils [hypothesis]; Additively manufactured die inserts with conformal thermal control (Gardner with Material Solutions and Invest Tech) improve die performance but still need dies: Already used; reduces die iteration, does not remove the die [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: No primary-source evidence of a core-die or core-press shortage, price rise, allocation or prepayment found. SEC full-text searches for core injection, ceramic core, core dies and investment casting dies returned no relevant filer hits. [hypothesis] <https://www.sec.gov/cgi-bin/srch-edgar>
+9. **Inputs (suppliers to the makers)**: Hardened tool steel (H13-class) die blocks (material; constrained: no; terminal: Commodity specialty steel)
+10. **Expansion equipment**: High-precision 5-axis milling, EDM and jig-grinding machines for die cutting (equipment; constrained: unknown)
+
+### L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces (`vacuum-melting-casting-furnaces`)
+
+Claims by class: hypothesis 10, unknown 2 | priority high
+
+1. **Product**: Batch or semi-continuous vacuum induction melt and mold-withdrawal furnaces for nickel superalloy investment casting: Bridgman (radiant-heated, water-cooled chill) and liquid-metal-cooling (LMC, Sn or Al bath) DS/SX furnaces, plus VIM EQ/DS casting systems. Typically a melt chamber plus a mold chamber at about 1e-3 to 1e-4 mbar, multi-zone graphite heaters, controlled withdrawal. Sized for large IGT airfoils (up to roughly 0.5 m and longer). Custom, built to order.
+2. **Demand growth to 2030**: Unknown as a unit figure. Qualitative: furnace builders report record bookings tied to turbine casting; GE Vernova gas equipment backlog plus reservations of 122 GW (Q3 2026) implies casters must add furnace capacity for 2028-2031 deliveries. No source found giving DS/SX furnace units to 2030. (No primary figure for furnace units. Demand inferred from turbine backlog in the chain context file (hypothesis).) [unknown] <https://www.secowarwick.com/en/news/two-vim-casting-systems-for-advanced-turbine-manufacturing/>
+3. **Makers**: 7 makers: 2 keep, 3 keep_flagged, 2 not_checked; listed: ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), Retech Systems (SECO/WARWICK) (Warsaw Stock Exchange:SWG), ALD Vacuum Technologies GmbH (Euronext Amsterdam:AMG), PVA TePla AG (Xetra:TPE), ULVAC Inc. (Tokyo:6728)
+4. **Capacity**: Unknown. No builder discloses annual DS/SX furnace output; the global installed base is estimated as a few hundred units at most (hypothesis, no source). (Not found in filings or releases. ALD is expanding its Hanau site (third expansion, completion Q2 2027), and AMG Engineering is in site selection for a US expansion, which indicates builder capacity is the constraint.) [unknown] <https://www.metal-am.com/ald-vacuum-technologies-to-expand-hanau-manufacturing-facility/>
+5. **Capacity expansions**: ALD Vacuum Technologies (AMG); Third expansion of Hanau manufacturing facility; adds unknown; capex unknown; completion Q2 2027; under_construction [hypothesis] <https://www.metal-am.com/ald-vacuum-technologies-to-expand-hanau-manufacturing-facility/>; AMG Engineering; US expansion site selection, citing US aerospace demand; adds unknown; capex unknown; unknown; announced [hypothesis] <https://quartr.com/events/amg-critical-materials-n-v-amg-q3-2026_3gG9wchz>
+6. **Qualification and lead times**: Furnace itself is qualified through the caster's process: thermal-gradient mapping, grain-defect (freckle, stray grain, low-angle boundary) yield and OEM process approval (GE, Siemens Energy, MHI, Doosan, Safran, RTX) per airfoil part number. Casters add furnaces under an existing approved process; a new furnace type or new site needs OEM re-approval.; lead time Equipment lead time about 2 years from order to production use per the Howmet statement in the engine context (builders' own lead times not disclosed); OEM part qualification 1-3 years. [hypothesis] <https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm>
+7. **Substitutes**: Additive manufacturing (SLM/EBM) of airfoils and cooled inserts: Low for single-crystal hot-section airfoils at volume; not qualified for SX creep properties; partial for combustor parts. [hypothesis]; Equiaxed or conventionally cast blades (less capable, lower efficiency) using standard VIM furnaces: Medium for cooler stages and older frames; not for F/H/J-class first-stage blades. [hypothesis]; Used or refurbished furnaces and in-house builds (Chinese, Russian designs): Medium, China indigenizing; Western OEM qualification unlikely near-term. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Centorr reported one of the largest backlogs in its 72-year history (first-half 2026 revenue $18M). [hypothesis] <https://www.metal-am.com/?p=117489>; Shortage: SECO/WARWICK Q1 2026 backlog about PLN 713.8M, new orders +56% y/y to PLN 206M; vacuum segment sales +52% y/y (group-level, not turbine-only). [hypothesis] <https://quartr.com/events/seco-warwick-sa-seco-warwick-q1-2026_FViRJwfi>; Shortage: Chinese industry research says domestic builders lag in control software and precision weighing for VAR, so Chinese casters import from ALD (Germany) or Consarc (US); implies few qualified suppliers. [hypothesis] <https://cj.sina.com.cn/articles/view/7426890874/1baad5c7a001014vmx>; Pricing: No price increases, prepayments or long-term agreements found for DS/SX furnaces. [hypothesis] <https://www.heattreattoday.com/?p=70266>
+9. **Inputs (suppliers to the makers)**: Isostatic graphite heaters and molybdenum/tungsten hot zone parts (material; constrained: unknown); High-vacuum pumps and gate valves (component; constrained: no); Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths (material; constrained: unknown)
+10. **Expansion equipment**: Large water-cooled vacuum chambers, high-power induction power supplies and furnace control software (component; constrained: unknown)
+
+### L5 Isostatic graphite heaters and molybdenum/tungsten hot zone parts (`high-purity-graphite-hot-zones`)
+
+Claims by class: hypothesis 7, unknown 1 | priority medium
+
+1. **Product**: Hot-zone consumables for Bridgman and liquid-metal-cooling DS/SX furnaces: (a) isostatic (cold isostatically pressed) fine-grain, high-density, high-purity graphite (heaters, susceptors, baffles/radiation shields, crucible supports, mold-chill plates), machined to drawing, often purified and sometimes SiC/pyrolytic-carbon coated; (b) rigid graphite or carbon-fibre felt insulation and CFC parts; (c) refractory-metal hot zones: molybdenum and tungsten heating elements, sheet radiation shields, TZM/Mo-La hardware. Grade-level specification (grain size, density, ash ppm, thermal-shock behaviour) is customer/furnace-OEM specific and was not found in a primary source this run.
+2. **Demand growth to 2030**: unknown. No primary-source figure found for isostatic graphite or Mo/W hot-zone demand from casting furnaces. Indirect driver only: furnace builders report elevated backlogs (see parent node) and Howmet says new casting capacity is gated by ~2-year equipment lead times; hot-zone consumables follow furnace installed base and run-hours. (Isostatic graphite demand is dominated by semiconductor/SiC/silicon crystal-growth, EDM, nuclear and metallurgy uses; DS/SX casting is a small niche of it. Market-report CAGRs seen only as search-result titles (not opened) so not recorded.) [unknown]
+3. **Makers**: 9 makers: 5 keep_flagged, 4 not_checked; listed: Toyo Tanso Co., Ltd. (TSE:5310), Mersen S.A. (Euronext Paris:MRN), SGL Carbon SE (Xetra:SGL), Tokai Carbon Co., Ltd. (TSE:5301), Ibiden Co., Ltd. (TSE:4062), Entegris (POCO Graphite) (NASDAQ:ENTG)
+4. **Capacity**: unknown. Only a Toyo Tanso statement (via Japanese trade press snippet) that it was raising isostatic graphite base-material capacity ~30% during 2024 at its Kagawa plant. (Search snippet of newswitch.jp (Nikkan Kogyo group) summarised by the search tool; article not opened. No worldwide tonnage total or by-maker split found.) [hypothesis] <https://newswitch.jp/p/41808>
+5. **Capacity expansions**: Toyo Tanso (TYO:5310); Isostatic graphite base-material capacity increase at Kagawa plant (~+30%); capex plan FY24-28 reported JPY76.5bn; adds ~30% of isostatic graphite base-material capacity; capex JPY76.5bn over FY24-28 (as summarised by search tool); 2024 (capacity); FY2024-28 (capex); unknown [hypothesis] <https://newswitch.jp/p/41808>
+6. **Qualification and lead times**: Hot-zone parts are qualified at the furnace-OEM / casting-house level: purity (low ash, no contaminants that poison nickel superalloy melts), dimensional stability, thermal-shock and oxidation/erosion life, no particle shedding into mould. Furnace OEMs typically specify the graphite grade in the furnace design, so switching is a design change, not a purchase swap (inference, unverified).; lead time unknown (not found in primary sources) [hypothesis]
+7. **Substitutes**: Carbon-fibre composite (CFC) / carbon felt heaters and shields, or extruded/moulded (non-isostatic) graphite: Partial for non-critical zones (insulation, shields); isostatic fine-grain graphite preferred for heaters and large-section parts. Inference, unverified. [hypothesis]; Molybdenum / tungsten metal hot zones (all-metal): Established alternative for clean carbon-free hot zones; costlier, heavier, and a redesign for an installed LMC/Bridgman furnace. Inference, unverified. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Adjacent, NOT isostatic: GrafTech (EAF graphite electrodes) announced closure of its Monterrey Mexico plant (capacity after closure [withheld] kt/yr); press reports electrode price rises of [withheld]/t (March 2026) and at least [withheld] (Sept 2026). Shows synthetic-graphite tightness in the electrode segment only; no direct evidence for isostatic grades. (2026-10-23) [hypothesis] <https://www.sec.gov/Archives/edgar/data/931148/000093114826000085/a2026-3qearningspressrelea.htm>; Pricing: No primary-source evidence of isostatic graphite or Mo/W hot-zone price increases, allocation or LTAs found. Not established. [hypothesis] <https://www.nasdaq.com/press-release/graftech-announces-graphite-electrode-price-increase-2026-03-26>
+9. **Inputs (suppliers to the makers)**: Premium petroleum/coal-tar coke and binder pitch for isostatic graphite (raw_material; constrained: unknown); Molybdenum and tungsten powder, sintering and rolling capacity (material; constrained: unknown)
+10. **Expansion equipment**: Cold isostatic presses and Acheson/LWG graphitisation furnaces (equipment; constrained: unknown); High-temperature halogen purification and CVD SiC coating for graphite (process; constrained: unknown)
+- Import warning: high-purity-graphite-hot-zones.shortage_evidence[0]: class 'verified (closure, capacity); price rises are hypothesis (press)' is not one of verified, calculated, management_projection, hypothesis, unknown; treated as hypothesis
+
+### L5 Large water-cooled vacuum chambers, high-power induction power supplies and furnace control software (`large-vacuum-chambers-controls`)
+
+Claims by class: hypothesis 7, unknown 2 | priority medium
+
+1. **Product**: Sub-assemblies of VIM/DS/SX casting furnaces: water-cooled stainless vacuum chambers (typically 25-200+ kg melt class, up to 1700C+ nickel and cobalt melts), medium-frequency solid-state induction power supplies (hundreds of kW to MW class), vacuum pumping, withdrawal/mold-heater (Bridgman or LMC) mechanics, and PLC/thermal control and weighing software. Built to order per furnace.
+2. **Demand growth to 2030**: unknown (no unit-level forecast found); proxy: turbine OEM slot reservations 122 GW at GE Vernova (Q3 2026) and SECO/WARWICK China DS/SX furnace orders in 2025 (No furnace-unit demand series found. Proxies only: GEV backlog+reservations 122 GW; AMG Engineering backlog $366M at 30 Sep 2026 (down from $402M a year earlier). A market-report snippet cites 18-24 month lead times for DS furnaces (hypothesis, unopened).) [unknown] <https://www.secowarwick.com/en/news/secowarwick-signs-a-new-contract-in-the-chinese-aviation-sector/>
+3. **Makers**: 7 makers: 1 keep, 6 not_checked; listed: SECO/WARWICK S.A. (includes Retech Systems) (WSE:SWG), ALD Vacuum Technologies GmbH (Euronext Amsterdam:AMG), Park-Ohio Holdings (Ajax Tocco Magnethermic) (NASDAQ:PKOH), PVA TePla AG (Xetra:TPE)
+4. **Capacity**: unknown; a handful of qualified builders worldwide, each producing a limited number of DS/SX furnaces per year (No unit capacity disclosed by any builder. Context file notes elevated builder backlogs (AMG Engineering $370M).) [unknown]
+5. **Capacity expansions**: AMG Engineering (ALD); US site selection for expansion given US aerospace demand; 2026; announced [hypothesis] <https://www.trivano.com/persbericht/772836-772836.html>
+6. **Qualification and lead times**: Furnace builder must prove thermal-gradient control, withdrawal-speed repeatability, mold-heater and chiller uniformity and weighing/melt control to the casting house; castings house then requalifies furnace per OEM (GE, Siemens, MHI, Safran etc) specs. Control software is part of that qualification.; lead time Report snippet: 18-24 months for DS furnaces (hypothesis); SECO/WARWICK notes DS/SX furnace orders are shipped within ~1 year in its releases (not confirmed) [hypothesis] <https://markwideresearch.com/gas-turbine-blades-and-vanes-market>
+7. **Substitutes**: Buy blades from existing casters rather than build new furnaces: Short-term only; casters are the same constrained base [hypothesis]; Additive manufacturing of airfoils / equiaxed or DS instead of SX for industrial turbines: Partial; heavy-duty turbine first-stage blades still need DS/SX [hypothesis]; Domestic Chinese furnace builders (Chinese sources cite control software and precision weighing as the gap): Chinese buyers still import from SECO/WARWICK, indicating gap persists; no Chinese builder named in searches [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: AMG Engineering (ALD Vacuum) order backlog $366M at Q3 2026 vs $402M a year before; 'very strong' quarter, US expansion site selection under way [hypothesis] <https://www.trivano.com/persbericht/772836-772836.html>; Shortage: AMG Q3 2025: strong sales of turbine blade coating furnaces; Engineering orders $87M driven by induction furnaces [hypothesis] <https://live.euronext.com/en/products/equities/company-news/2025-11-05-amg-reports-strong-third-quarter-2025-results>
+9. **Inputs (suppliers to the makers)**: Furnace process control software, thermal control and precision weighing/load cells (component; constrained: unknown); High-power medium-frequency induction power supplies (IGBT/SiC inverters) (component; constrained: unknown); Large water-cooled stainless vacuum chambers and pumping (component; constrained: unknown); Graphite heaters, insulation and ceramic crucibles (material; constrained: unknown)
+10. **Expansion equipment**: unknown [unknown]
+
+### L6 Cold isostatic presses and Acheson/LWG graphitisation furnaces (`cip-graphitization-furnaces`)
+
+Claims by class: hypothesis 9, unknown 1 | priority low
+
+1. **Product**: (a) Large-vessel cold isostatic presses (wet-bag/dry-bag, up to ~150-200 MPa, work zones up to 2.4 m dia x 4.5 m) used to mould isotropic (isostatic) graphite blocks; (b) Acheson batch and lengthwise (LWG) graphitisation furnaces running ~2,800-3,000C for graphitising baked carbon; plus baking furnaces and purification furnaces. Mostly custom-engineered capital equipment; graphitisers often design their own furnaces.
+2. **Demand growth to 2030**: unknown (No equipment-order data found. Proxy only: China special-graphite output (CCIA members) rose from 55,935 t (2020) to 121,339 t (2024), roughly 21% CAGR (calculated 121339/55935 = 2.17x over 4 yrs), but this is driven by PV/semiconductor/EDM, not turbine casting.) [unknown] <https://www.chyxx.com/industry/1224709.html>
+3. **Makers**: 7 makers: 1 keep_flagged, 6 not_checked; listed: Kobe Steel (Kobelco) Machinery - Isostatic Pressing (TSE:5406), Ajax TOCCO Magnethermic (subsidiary), SECO/WARWICK (WSE:SWG), Toyo Tanso, Tokai Carbon, SGL, Mersen, Ibiden, Fangda (graphite makers) (public)
+4. **Capacity**: Unknown. Only data point: Quintus built a CIP with 2400 mm x 4500 mm vessel for Henan Lingchuang Special Material (Sept 2023), described as world's largest. Number of installed large graphite CIPs worldwide not found. (Search snippet of Quintus release; not opened) [hypothesis] <https://quintustechnologies.com/news/lingchuang>
+5. **Capacity expansions**: Toyo Tanso; Capex JPY 9,812m with construction in progress JPY 7,595m at March 2026, tied to capacity expansion (profile source; secondary); medium-term plan FY2029 sales JPY82bn; under_construction [hypothesis] <https://www2.jpx.co.jp/disc/53100/140120250221580014.pdf>; Mersen; Isostatic graphite production started in Columbia, Tennessee (semiconductor focus); completed [hypothesis] <https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies>; Henan Lingchuang Special Material; Largest-vessel CIP purchased from Quintus for isostatic graphite; completed [hypothesis] <https://quintustechnologies.com/news/lingchuang>
+6. **Qualification and lead times**: Equipment is qualified by the graphite maker, not the end user: vessel pressure certification (pressure-vessel codes), wire-wound/yoke design for large diameters, uniform pressure and temperature control. The real gate is graphite process know-how (pitch/coke blend, mesophase fines, multiple impregnation and re-bake cycles, 6-12 month total cycle) rather than the machine. Lead times for large CIPs and graphitising furnaces not found.; lead time unknown [hypothesis]
+7. **Substitutes**: Extruded or vibration-moulded graphite (coarser grain) instead of isostatic: Poor for SC/DS furnace heaters needing fine grain/high strength/purity; fine for some other parts [hypothesis]; Carbon-carbon composite heaters and insulation instead of isostatic graphite: Partial, already widely used in vacuum furnace hot zones [hypothesis]; LWG vs Acheson furnace (process choice): Interchangeable routes; LWG has lower energy use and shorter cycle per a supplier-directory source [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: No evidence found of shortage, lead-time stretch or price increase for CIPs or graphitisation furnaces themselves. Constraint is plausible only for very large vessels (very few suppliers) and is unproven. [hypothesis] <https://quintustechnologies.com/products/material-densification/cold-isostatic-presses/large-cip-systems/>
+9. **Inputs (suppliers to the makers)**: Large high-pressure vessel forgings and wire-winding for CIP frames (component; constrained: unknown); Graphitising furnace power supply, resistor cores and electrodes (component; constrained: no; terminal: Generic electrical and carbon commodities)
+10. **Expansion equipment**: unknown [unknown]
+
+### L6 Furnace process control software, thermal control and precision weighing/load cells (`furnace-control-software-weighing`)
+
+Claims by class: hypothesis 4, unknown 2 | priority low
+
+1. **Product**: Closed-loop DS/SX solidification control stack inside Bridgman/LMC vacuum casting furnaces: PLC/PC process control with data acquisition, multi-zone heater power control, withdrawal-position control, thermocouple/pyrometer temperature feedback, and strain-gauge load cells for melt/charge weighing. Form: embedded software, controllers and sensors integrated by the furnace builder. Specific grade not published.
+2. **Demand growth to 2030**: unknown (no stand-alone market figure found; demand derives from number of DS/SX furnaces ordered) (Furnace orders are elevated (SECO/WARWICK two VIM EQ/DS systems for a power-generation turbine customer; AMG Engineering backlog $370M per chain context) but no unit forecast for the control layer was found.) [unknown]
+3. **Makers**: 3 makers: 3 not_checked; listed: Vishay Precision Group, Inc. (NYSE:VPG), SECO/WARWICK S.A. (Retech Systems) (WSE:SWG), ALD Vacuum Technologies (AMG Critical Materials) (Euronext Amsterdam:AMG)
+4. **Capacity**: unknown (Control software is builder in-house; load cells and controllers are commodity-scale products. No capacity data found.) [unknown]
+5. **Capacity expansions**: unknown [unknown]
+6. **Qualification and lead times**: Repeatable temperature gradient and withdrawal control validated through turbine OEM (e.g. Siemens Energy) casting trials. Retech DS/SC models advertise closed-loop control of temperature and withdrawal position. Control stack is qualified as part of the whole furnace and casting process, not stand-alone.; lead time unknown [hypothesis] <https://www.secowarwick.com/wp-content/uploads/2016/03/Vacuum-Induction-Melting-Furnaces-VIM.pdf>
+7. **Substitutes**: Off-the-shelf PLC/SCADA and temperature controllers (Siemens, Eurotherm-type) integrated by the builder: High for hardware; the recipe-specific control tuning and thermal model is the proprietary part and is hard to substitute without years of casting data. [hypothesis]; Chinese in-house developed continuous temperature measurement and interface control (CAS Institute of Metal Research): Medium; research-level, reported by IMR award notice. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: No evidence of a shortage of control software, thermal controllers or load cells. Chain context says Chinese sources name control software and precision weighing as a gap for domestic furnaces, but my Chinese search found no furnace-level confirmation. Constraint is likely a builder know-how issue, not a component shortage. [hypothesis] <https://imr.cas.cn/xwzx/tzgg/202306/P020230606342871927214.pdf>
+9. **Inputs (suppliers to the makers)**: High-purity graphite heaters, insulation and baffles for DS/SX hot zones (component; constrained: unknown); High-temperature thermocouples (W-Re, B/S-type) and pyrometers for mold and melt temperature (component; constrained: unknown); Strain-gage load cells for charge/melt weighing (component; constrained: no); PLC, SCADA and multi-zone power/temperature controllers (component; constrained: no; terminal: yes)
+10. **Expansion equipment**: unknown [unknown]
+
+### L6 High-power medium-frequency induction power supplies (IGBT/SiC inverters) (`mf-induction-power-supplies`)
+
+Claims by class: verified 1, hypothesis 4, unknown 2 | priority low
+
+1. **Product**: Solid-state medium-frequency (about 0.5-10 kHz) induction power supplies, hundreds of kW to multi-MW, built on IGBT or SiC MOSFET inverters. They feed the melting and mold-heating coils in vacuum induction melting and Bridgman casting furnaces. Needs: water-cooled, output tuned to a resonant load, constant-power control, vacuum-compatible coil leads.
+2. **Demand growth to 2030**: unknown (No sourced unit or dollar forecast found. The only market report surfaced was a paywalled GII listing (100Hz-10kHz induction furnace), whose figures I could not open. Demand is derived from casting-furnace builds and is dwarfed by steel, foundry and forging induction demand.) [unknown] <https://www.giiresearch.com/report/qyr1963151-global-100hz-10khz-induction-furnace-if-industry.html>
+3. **Makers**: 6 makers: 6 not_checked; listed: Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) (NASDAQ:PKOH)
+4. **Capacity**: unknown (No capacity data for any maker found. Inductotherm reportedly commissioned a 14 MW IGBT unit (trade press snippet only).) [unknown]
+5. **Capacity expansions**: unknown [unknown]
+6. **Qualification and lead times**: Power supplies are qualified as part of the furnace and the casting process (blade-casting parameters: melt superheat, withdrawal rate, thermal gradient). Qualification effort sits mostly with the furnace builder and the airfoil caster, not the power supply. No lead-time data found. [hypothesis]
+7. **Substitutes**: Older SCR/thyristor and motor-generator medium-frequency supplies: Feasible but lower efficiency and controllability. Still installed in the field. [hypothesis]; SiC MOSFET modules in place of IGBT: Already being adopted (Trumpf TruHeat MF G3 is SiC-based; SiCtech and Wolfspeed sell SiC induction modules). Not a substitute for the supply, but a technology shift that moves the bottleneck to the semiconductor. [hypothesis]; In-house power supplies built by the furnace maker: ALD and Consarc-type builders typically integrate third-party supplies. Not verified. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: No shortage, allocation, price increase or lead-time evidence found for induction power supplies in SEC filings or in the single web search. [verified] <https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm>
+9. **Inputs (suppliers to the makers)**: High-current IGBT and SiC MOSFET power modules (1200V and above) (component; constrained: unknown); Water-cooled medium-frequency resonant (tank) capacitors and busbar/coil leads (component; constrained: unknown)
+10. **Expansion equipment**: High-power load test benches and cooling-water skids for power supply production (equipment; constrained: no; terminal: Generic industrial equipment)
+
+### L6 Premium petroleum/coal-tar coke and binder pitch for isostatic graphite (`needle-coke-pitch-isographite`)
+
+Claims by class: verified 4, hypothesis 6 | priority low
+
+1. **Product**: Fine-grained isotropic/premium coke (calcined, milled to micron-scale flour) plus coal-tar binder pitch (and impregnation pitch), used as filler and binder in cold-isostatic-pressed (CIP) graphite blocks for hot-zone heaters, insulation and crucibles. Needle coke (anisotropic, low CTE) is the electrode/anode grade; isostatic grades use isotropic or mesophase-derived cokes with low ash/metal content. Exact grade specs were not found in primary sources.
+2. **Demand growth to 2030**: unknown for isostatic-grade coke and pitch; only third-party generic needle coke volume figures (about 2.2-2.7 Mt in 2025 to 2.6-3.2 Mt in 2026, mutually inconsistent) (Market-research summaries only; they disagree by about 20%. Isostatic graphite demand drivers (semiconductor, SiC and PV hot zones, vacuum furnaces) are not specific to gas-turbine casting, a tiny share of demand.) [hypothesis] <https://www.giiresearch.com/report/moi1910478-needle-coke-market-share-analysis-industry-trends.html>
+3. **Makers**: 4 makers: 3 keep_flagged, 1 not_checked; listed: Koppers Holdings Inc. (NYSE:KOP), GrafTech International Ltd (NYSE:EAF), Phillips 66 (NYSE:PSX)
+4. **Capacity**: Not found for isotropic coke or binder pitch. Ex-China needle coke is highly concentrated in four producers (Phillips 66, GrafTech via Seadrift, Petrocokes Japan Ltd., and one more name cut off in the extract). (GrafTech 10-K quote shown is truncated after Petrocokes Japan Ltd.; fourth producer not read. Capacity by maker not found.) [verified] <https://www.sec.gov/Archives/edgar/data/931148/000093114826000017/gti-20251231.htm>
+5. **Capacity expansions**: Koppers; Discontinued distillation at a US site in October 2026 and shifted production to Nyborg, Denmark coal tar distillation facility (consolidation, a reduction of US pitch capacity rather than expansion); October 2026; completed [verified] <https://www.sec.gov/Archives/edgar/data/1315257/000131525726000058/kop-20260930.htm>; Toyo Tanso; Raise isotropic graphite material capacity for semiconductor use by about 30% vs 2019 within 2024 (press report; this is downstream graphite, not coke); 2024; unknown [hypothesis] <https://newswitch.jp/p/41808>
+6. **Qualification and lead times**: Isostatic graphite makers qualify cokes by ash, CTE, particle shape and batch consistency; the multi-month bake and graphitisation cycle makes each qualification trial slow. Specific qualification times were not found; this is inference.; lead time unknown (secondary report claims about 18 months for isostatic graphite itself, unverified) [hypothesis] <https://www.mordorintelligence.com/industry-reports/special-graphite-market>
+7. **Substitutes**: Pitch-derived mesophase or coal-tar-based coke instead of petroleum isotropic coke: Already used by some producers; grade-specific, needs requalification [hypothesis]; Carbon-carbon composite or CFC hot zones replacing isostatic graphite heaters: Partial; used in some furnace hot zones, does not remove the coke and pitch dependency (pitch/PAN based) [hypothesis]; Molybdenum or tungsten heaters: Possible in some vacuum furnaces; casting furnaces for SX/DS commonly use graphite, so limited [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Petroleum needle coke open-market supply is concentrated and GrafTech states its Seadrift coke is superior to what peers can buy, and that coal tar pitch and decant oil have had significant price fluctuations. This is electrode-segment evidence, not isostatic-grade evidence. (2026-02-13) [verified] <https://www.sec.gov/Archives/edgar/data/931148/000093114826000017/gti-20251231.htm>; Shortage: Novonix says it may source specialty petroleum needle coke from Phillips 66 or a select few other suppliers (concentrated supplier base). (2026-02-26) [verified] <https://www.sec.gov/Archives/edgar/data/1859795/000119312526072814/nvx-20251231.htm>
+9. **Inputs (suppliers to the makers)**: Decant oil (FCC slurry oil) and coal tar feedstock (raw_material; constrained: unknown; terminal: Refinery and coke-oven by-product commodity)
+10. **Expansion equipment**: Delayed coking and rotary calcining equipment for premium coke (equipment; constrained: unknown)
+
+### L7 High-purity graphite heaters, insulation and baffles for DS/SX hot zones (`furnace-hot-zone-graphite-heaters`)
+
+Claims by class: verified 1, hypothesis 6, unknown 2 | priority medium
+
+1. **Product**: Machined, purified fine-grain isostatic or extruded graphite for resistance heaters, susceptors, heat shields, baffles, crucible supports and moulds; plus rigid or soft graphite felt insulation and carbon-carbon (C/C) composite sheets, bolts and baffles. Parts are large and hold tolerance above ~1500 C in vacuum, and are wear items. No source I could open states a DS/SX hot-zone spec, so grade and purity detail is hypothesis.
+2. **Demand growth to 2030**: Unknown. No source sizes DS/SX hot-zone graphite demand. It scales with new vacuum casting furnaces in the parent node plus replacement cadence. (Nothing found. Toyo Tanso's plan targets company sales rising from 46.1bn JPY (FY2025) to 74bn JPY by 2030, driven by SiC semiconductors, not casting.) [unknown] <https://edinetdb.jp/company/E01223/midterm-plans/>
+3. **Makers**: 7 makers: 4 keep_flagged, 3 not_checked; listed: Toyo Tanso Co., Ltd. (TSE:5310), Tokai Carbon Co., Ltd. (TSE:5301), SGL Carbon SE (Xetra:SGL), Mersen SA (Euronext Paris:MRN), Entegris, Inc. (POCO Graphite) (NASDAQ:ENTG), Morgan Advanced Materials (LSE:MGAM)
+4. **Capacity**: Unknown for the DS/SX segment. Toyo Tanso planned material capacity about 30% above 2019 by end-2024 (older plan). (No global isostatic graphite or hot-zone-part capacity figure found.) [unknown] <https://newswitch.jp/p/41808>
+5. **Capacity expansions**: Toyo Tanso (TSE 5310); Capacity build-out for isostatic graphite and SiC-coated graphite; later plan says capex will be selective; adds About 30% above 2019 by 2024 (older plan); capex About 76.5bn JPY over the older plan period (snippet); 2024-2028 plan; revised 2026-2030 plan; unknown [hypothesis] <https://newswitch.jp/p/41808>
+6. **Qualification and lead times**: Parts are built to furnace OEM or foundry drawings and validated by casting trials; a graphite grade or purity change can alter gradient and carbon pickup, so foundries re-qualify via casting yield and metallurgy. Not documented in any source I opened.; lead time Unknown. Large isostatic blocks need long bake and graphitisation cycles (unsourced). [hypothesis]
+7. **Substitutes**: C/C composite heaters, baffles and fasteners instead of monolithic graphite: Already used; higher cost, same carbon supplier base. [hypothesis]; Refractory metal (Mo, W, Ta) heaters and shields: Feasible for shields; low for main heaters in large induction or Bridgman hot zones. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: ATI 10-K says graphite electrodes and helium/argon used in melting are at times limited and subject to price inflation. Adjacent product (melting electrodes), not hot-zone graphite. (2026-02-20) [verified] <https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm>; Shortage: English and Japanese searches found no isostatic graphite allocation or lead-time stress. A Nasdaq/Benchmark piece describes graphite oversupply in 2025, and Toyo Tanso expects limited FY2026 recovery. This node is probably not a hard bottleneck today. (2026) [hypothesis] <https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026>; Pricing: No hot-zone-specific price increase found. Adjacent: GrafTech raised graphite electrode prices (minimum 30% reported, Sept 2026); electrodes are a different grade. (2026-09) [hypothesis] <https://www.morningstar.com/news/business-wire/20260904871949/graftech-announces-graphite-electrode-price-increase>
+9. **Inputs (suppliers to the makers)**: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) (material; constrained: unknown); Graphite felt insulation and carbon-carbon composite baffles (component; constrained: unknown); Calcined petroleum/pitch coke and coal-tar pitch binder (raw_material; constrained: no; terminal: Refinery and coke-oven by-products)
+10. **Expansion equipment**: Graphitisation furnaces, large cold isostatic presses and large-format graphite machining (equipment; constrained: unknown)
+
+### L7 High-current IGBT and SiC MOSFET power modules (1200V and above) (`sic-igbt-power-modules`)
+
+Claims by class: hypothesis 14 | priority low
+
+1. **Product**: Isolated power modules, 1200V to 3300V class, 300 A to >1,000 A per module (62 mm, EconoDUAL/PrimePACK/XHP-type, or custom half-bridge/full-bridge/IPM), silicon IGBT with FWD or SiC MOSFET dies on DBC or AMB ceramic substrates with Cu baseplate, used as the switching element of 100-1000 kW class medium-frequency (1-10 kHz or higher with SiC) induction furnace inverters. Industrial grade, not automotive-qualified.
+2. **Demand growth to 2030**: Unknown for induction-furnace use specifically. Broader power-semiconductor demand is rising on AI data centers (Infineon CEO reportedly expects ~EUR2.5bn AI data center revenue in FY2027). Induction furnace inverters are a tiny share of total module demand. (Only press-level (CLS / TMTPost) figures for AI data centers; nothing found for induction heating or vacuum casting furnaces. Their buying volume is negligible next to EV and data center demand; they compete for the same modules.) [hypothesis] <https://www.cls.cn/detail/2369925>
+3. **Makers**: 10 makers: 6 keep_flagged, 4 not_checked; listed: Infineon Technologies (XETRA/Frankfurt:IFX), Mitsubishi Electric (TSE:6503), Fuji Electric (TSE:6504), Wolfspeed (NYSE:WOLF), StarPower Semiconductor (斯达半导体) (SSE:603290), Macmic Science & Technology (宏微科技) (SSE STAR:688711)
+4. **Capacity**: No total capacity figure found. The binding constraint is 8-inch (200 mm) silicon wafer capacity: TrendForce forecasts global 8-inch capacity down ~2.4% in 2026, with contraction through at least 1H27; new capacity takes 2-3 years to ramp. (Chinese press summaries (Eastmoney/10jqka) of TrendForce; not read at primary level. Mitsubishi Electric earlier planned to double power semiconductor capacity over 5 years (JPY130bn, 2021 plan) with a 12-inch fab; not verified in a filing here.) [hypothesis] <https://finance.eastmoney.com/a/202602273656950791.html>
+5. **Capacity expansions**: Mitsubishi Electric; New power semiconductor plant in Fukuoka (design-to-production), full operation planned Oct 2026; 8-inch SiC wafer fab under construction in Kikuchi, Kumamoto (prototyping); capex unknown (earlier plan JPY130bn/5 years from 2021); Full operation Oct 2026; under_construction [hypothesis] <https://eetimes.itmedia.co.jp/ee/spv/2604/16/news070.html>; Infineon; EUR5bn Dresden Smart Power Fab (200/300 mm) start-up planned summer 2026; extra EUR500m to accelerate AI power capacity; capex EUR5bn (fab) + EUR500m; Summer 2026; under_construction [hypothesis] <https://futurumgroup.com/insights/infineons-5-billion-dresden-fab-reshapes-the-global-power-semiconductor-supply-chain/>; StarPower (603290.SH); Convertible bond up to RMB1.5bn approved, mainly for automotive-grade SiC MOSFET module and GaN module capacity; capex up to RMB1.5bn; unknown; announced [hypothesis] <https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html>; Wolfspeed; Exited Chapter 11 on 29 Sep 2025 with $3.7bn debt relief; Durham 150mm fab shut, production moved to 200mm Mohawk Valley fab; capex cut 90% y/y; capex capex down 90% y/y (Q2 FY26); FY2026; completed [hypothesis] <https://www.businesswire.com/news/home/20260204660401/en/Wolfspeed-Reports-Financial-Results-for-the-Second-Quarter-of-Fiscal-2026>
+6. **Qualification and lead times**: Furnace OEMs qualify modules per inverter platform: thermal cycling, short-circuit ruggedness, gate-driver and busbar compatibility, EMI/dv-dt. Industrial redesign to a different module footprint typically takes months to a couple of years. Drop-in footprints (62 mm, EconoDUAL) are multi-sourced, so second-sourcing is easier than for custom IPMs. Not verified by a source.; lead time Reports of 30-52 weeks for some power semiconductor devices in 2026 (sources disagree: ~40 weeks early 2026, up to 52 weeks, up to 30 weeks for some IDMs). Wafer fab ramp 2-3 years. [hypothesis] <https://www.773grp.com/blogs/news/tagged/ev>
+7. **Substitutes**: Switch between Si IGBT and SiC MOSFET modules: Partial: needs gate-drive and resonant-tank redesign; SiC allows higher frequency and is already marketed for induction heating (Wolfspeed). Both draw on tight supply. [hypothesis]; Second-source module from another maker in same footprint (Infineon, Mitsubishi, Fuji, Semikron Danfoss, Chinese makers such as StarPower, Macmic): Good for standard footprints; Chinese IGBT makers are the likeliest price-down source when the shortage eases (Futurum). Qualification is the cost. [hypothesis]; Discrete IGBTs in parallel instead of modules, or thyristor/older topology induction supplies: Possible at lower power/frequency; thyristor-based supplies are a legacy option but inferior in control. Furnace OEMs mostly use modules. [hypothesis]
+8. **Shortage and pricing evidence**: Shortage: Infineon issued second 2026 price notice (26 May, effective 1 July) citing AI data center deployment causing supply shortages of several power switches and ICs; first adjustment in April. Price rises of [withheld] reported across power semiconductors; automotive-grade Si IGBT [withheld] (TrendForce analyst). (2026-05) [hypothesis] <https://www.cls.cn/detail/2369925>; Shortage: Macmic (688711.SH) said it raised prices on some IGBTs by ~10%; many Chinese makers absorbed costs rather than follow. (2026) [hypothesis] <https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html>; Shortage: Tom's Hardware reports Infineon allegedly hiking prices on power switches amid AI boom. (2026) [hypothesis] <https://www.tomshardware.com/pc-components/power-supplies/infineon-allegedly-hikes-prices-of-power-switches-and-ics-amid-ai-boom-knock-on-pricing-could-impact-virtually-all-electronic-devices>; Pricing: Infineon able to push two price rounds in 2026; but Chinese domestic makers partly absorbing, limiting pricing power for the sector (2026-02-25) [hypothesis] <https://finance.eastmoney.com/a/202602253653831114.html>
+9. **Inputs (suppliers to the makers)**: Silicon nitride AMB and alumina/AlN DBC ceramic substrates (component; constrained: unknown); 4H-SiC substrates (150/200 mm) (material; constrained: unknown); 200 mm silicon wafer fab capacity for IGBT dies (process; constrained: yes); Copper baseplates, silicone gel and gate-driver ICs (component; constrained: no; terminal: Commodity metals, polymers and standard driver ICs)
+10. **Expansion equipment**: Module assembly and test equipment (die attach, sintering, wire/ribbon bond, power-cycling test) (equipment; constrained: unknown)
+
+## Upstream tree
+
+Every node from end demand down; researched nodes are marked, terminal ones give the reason, and branches the run did not follow say why.
+
+- L1 Aeroderivative gas turbines (on-site / behind-the-meter power) `gt-aeroderivative` (not researched)
+  - L2 Casings, exhaust frames and structural rings `casings-frames` (not researched)
+    - L3 Seamless rolled rings (superalloy, titanium, steel) `seamless-rolled-rings` (not researched)
+      - L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines `forging-presses-ring-mills` (not researched)
+  - L2 Combustion hardware: liners, transition pieces, fuel nozzles (DLN) `combustion-hardware` (not researched)
+    - L3 Ceramic matrix composites (SiC/SiC) for hot-section parts `cmc-components` (not researched)
+    - L3 MCrAlY bond coat powders and diffusion aluminide / platinum-aluminide coatings `mcraly-bond-coats` (not researched)
+      - L3 Cobalt (superalloy grade) `cobalt` (not researched)
+      - L3 High-purity (vacuum-grade aluminothermic or electrolytic) chromium metal `chromium-metal-vacuum-grade` (not researched)
+      - L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS) `thermal-spray-equipment` (not researched; constrained: no)
+    - L3 Seamless rolled rings (superalloy, titanium, steel) `seamless-rolled-rings` (not researched) (seen above)
+    - L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings `sx-ds-eq-castings` (not researched)
+      - L3 Ceramic cores and investment shell systems `ceramic-cores-shell` (researched)
+        - L4 Ceramic additive printers and slurries `core-3d-printers` (not researched; constrained: no)
+        - L4 Ceramic core injection tooling and additive core printers `core-tooling-am` (not researched)
+        - L4 High-temperature core firing furnaces and leaching autoclaves `core-firing-kilns` (not researched; terminal: Generic industrial furnaces; makers not researched; constrained: unknown)
+        - L4 Precision core injection dies and presses `core-injection-tooling` (researched; constrained: unknown)
+          - L5 Hardened tool steel (H13-class) die blocks `hardened-tool-steel` (not researched; terminal: Commodity specialty steel; constrained: no)
+          - L5 High-precision 5-axis milling, EDM and jig-grinding machines for die cutting `core-die-machining-equipment` (not researched; constrained: unknown)
+        - L4 Zircon sand/flour and fused silica flour `calcined-zircon-flour` (researched; constrained: unknown)
+          - L5 Calcining kilns, micronizing mills and classifiers for zircon flour `zircon-calcining-milling-equipment` (not researched; constrained: unknown)
+          - L5 High-purity fused silica grain and flour `fused-silica-flour-feed` (not researched; constrained: no)
+          - L5 Zircon-bearing heavy mineral sands concentrate and primary zircon `heavy-mineral-sands-zircon-concentrate` (not researched; terminal: Mined mineral; cannot be decomposed meaningfully further; constrained: yes)
+      - L3 Superalloy master alloy / VIM remelt ingot (cast and wrought grades) `superalloy-master-alloy` (not researched)
+        - L3 Cobalt (superalloy grade) `cobalt` (not researched) (seen above)
+        - L3 Hafnium `hafnium` (not researched)
+        - L3 High-purity (vacuum-grade aluminothermic or electrolytic) chromium metal `chromium-metal-vacuum-grade` (not researched) (seen above)
+        - L3 Rhenium (metal pellets, ammonium perrhenate) `rhenium` (not researched)
+        - L3 Tantalum metal (superalloy grade) `tantalum` (not researched)
+        - L3 Tungsten (APT, tungsten metal powder) for superalloy melting `tungsten` (not researched)
+        - L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces `vacuum-melting-casting-furnaces` (researched)
+          - L5 High-vacuum pumps and gate valves `high-vacuum-pumps-valves` (not researched; constrained: no)
+          - L5 Isostatic graphite heaters and molybdenum/tungsten hot zone parts `high-purity-graphite-hot-zones` (researched; constrained: unknown)
+            - L6 Cold isostatic presses and Acheson/LWG graphitisation furnaces `cip-graphitization-furnaces` (researched; constrained: unknown)
+              - L7 Graphitising furnace power supply, resistor cores and electrodes `graphitisation-furnace-power-electrodes` (not researched; terminal: Generic electrical and carbon commodities; constrained: no)
+              - L7 Large high-pressure vessel forgings and wire-winding for CIP frames `large-pressure-vessel-forgings` (not researched; constrained: unknown)
+            - L6 High-temperature halogen purification and CVD SiC coating for graphite `cvd-sic-coating-and-purification` (not researched; constrained: unknown)
+            - L6 Molybdenum and tungsten powder, sintering and rolling capacity `mo-w-powder-sintering-capacity` (not researched; constrained: unknown)
+            - L6 Premium petroleum/coal-tar coke and binder pitch for isostatic graphite `needle-coke-pitch-isographite` (researched; constrained: unknown)
+              - L7 Decant oil (FCC slurry oil) and coal tar feedstock `decant-oil-coal-tar-feedstock` (not researched; terminal: Refinery and coke-oven by-product commodity; constrained: unknown)
+              - L7 Delayed coking and rotary calcining equipment for premium coke `delayed-coker-calciner-equipment` (not researched; constrained: unknown)
+          - L5 Large water-cooled vacuum chambers, high-power induction power supplies and furnace control software `large-vacuum-chambers-controls` (researched; constrained: unknown)
+            - L6 Furnace process control software, thermal control and precision weighing/load cells `furnace-control-software-weighing` (researched; constrained: unknown)
+              - L7 High-purity graphite heaters, insulation and baffles for DS/SX hot zones `furnace-hot-zone-graphite-heaters` (researched; constrained: unknown)
+                - L8 Calcined petroleum/pitch coke and coal-tar pitch binder `needle-pitch-coke-binder` (not researched; terminal: Refinery and coke-oven by-products; constrained: no)
+                - L8 Graphite felt insulation and carbon-carbon composite baffles `graphite-felt-cc-composites` (not researched; constrained: unknown)
+                - L8 Graphitisation furnaces, large cold isostatic presses and large-format graphite machining `graphite-graphitisation-furnaces-cip-presses` (not researched; constrained: unknown)
+                - L8 Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) `isostatic-graphite-blocks-purification` (not researched; constrained: unknown; not followed: depth limit)
+              - L7 High-temperature thermocouples (W-Re, B/S-type) and pyrometers for mold and melt temperature `high-temp-thermocouples-pyrometers` (not researched; constrained: unknown)
+              - L7 PLC, SCADA and multi-zone power/temperature controllers `plc-scada-industrial-controllers` (not researched; terminal: no reason given; constrained: no)
+              - L7 Strain-gage load cells for charge/melt weighing `load-cells-strain-gauges` (not researched; constrained: no)
+            - L6 Graphite heaters, insulation and ceramic crucibles `graphite-heaters-insulation` (not researched; constrained: unknown)
+            - L6 High-power medium-frequency induction power supplies (IGBT/SiC inverters) `mf-induction-power-supplies` (researched; constrained: unknown)
+              - L7 High-current IGBT and SiC MOSFET power modules (1200V and above) `sic-igbt-power-modules` (researched; constrained: unknown)
+                - L8 200 mm silicon wafer fab capacity for IGBT dies `8-inch-silicon-wafer-foundry` (not researched; constrained: yes; not followed: depth limit)
+                - L8 4H-SiC substrates (150/200 mm) `sic-substrates` (not researched; constrained: unknown)
+                - L8 Copper baseplates, silicone gel and gate-driver ICs `cu-baseplate-gate-driver-ics` (not researched; terminal: Commodity metals, polymers and standard driver ICs; constrained: no)
+                - L8 Module assembly and test equipment (die attach, sintering, wire/ribbon bond, power-cycling test) `module-packaging-equipment` (not researched; constrained: unknown)
+                - L8 Silicon nitride AMB and alumina/AlN DBC ceramic substrates `amb-dbc-ceramic-substrates` (not researched; constrained: unknown; not followed: depth limit)
+              - L7 High-power load test benches and cooling-water skids for power supply production `power-supply-test-equipment` (not researched; terminal: Generic industrial equipment; constrained: no)
+              - L7 Water-cooled medium-frequency resonant (tank) capacitors and busbar/coil leads `resonant-capacitors-water-cooled` (not researched; constrained: unknown)
+            - L6 Large water-cooled stainless vacuum chambers and pumping `water-cooled-vacuum-chambers` (not researched; constrained: unknown)
+          - L5 Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths `ceramic-crucibles-and-liquid-metal-bath` (not researched; constrained: unknown)
+      - L4 Hot isostatic pressing (HIP) presses and services `hip-services` (not researched)
+      - L4 NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection `ndt-ct-inspection` (not researched)
+      - L4 Vacuum heat-treatment, solutioning and brazing furnaces `vacuum-heat-treat-braze` (not researched)
+      - L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces `vacuum-melting-casting-furnaces` (researched) (seen above)
+    - L3 Solid-solution nickel/cobalt alloy sheet for combustors (Hastelloy X, Haynes 230/282, Nimonic 263) `combustor-sheet-alloys` (not researched)
+      - L3 High-purity (vacuum-grade aluminothermic or electrolytic) chromium metal `chromium-metal-vacuum-grade` (not researched) (seen above)
+    - L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot `yttria-ysz-powder` (researched)
+      - L4 EB-PVD thermal barrier coating systems `eb-pvd-coaters` (not researched; constrained: yes)
+      - L4 Heavy rare earth separation (yttrium oxide 99.9%+) `heavy-rare-earth-separation-yttrium` (not researched; constrained: yes; not followed: agent cap for this run)
+      - L4 Spray-drying, sintering and plasma densification equipment for YSZ powder `plasma-spray-powder-agglomeration` (not researched; constrained: unknown)
+      - L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS) `thermal-spray-equipment` (not researched; constrained: no) (seen above)
+      - L4 Zircon / zirconium oxychloride and zirconia powder `zirconia-zircon-feedstock` (not researched; terminal: Mined mineral sands and commodity chemicals; constrained: no)
+    - L4 Hot-gas-path repair, refurbishment and rotor life extension shops `hot-gas-path-repair` (not researched)
+    - L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS) `thermal-spray-equipment` (not researched; constrained: no) (seen above)
+  - L2 Compressor blades and vanes `compressor-airfoils` (not researched)
+    - L4 Airfoil machining: creep-feed grinding, cooling-hole EDM/laser drilling, ECM, 5-axis blade milling `airfoil-machining` (not researched)
+    - L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines `forging-presses-ring-mills` (not researched) (seen above)
+  - L2 Gas turbine package content: supply chain kitting, piping, light fabrication `gt-package-kitting` (not researched)
+  - L2 Hot-section turbine blades (buckets) and vanes (nozzles), finished `hot-section-airfoils` (not researched)
+    - L3 Ceramic matrix composites (SiC/SiC) for hot-section parts `cmc-components` (not researched) (seen above)
+    - L3 MCrAlY bond coat powders and diffusion aluminide / platinum-aluminide coatings `mcraly-bond-coats` (not researched) (seen above)
+    - L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings `sx-ds-eq-castings` (not researched) (seen above)
+    - L3 Specialty coatings for hot-section parts: thermal barrier coatings, MCrAlY and platinum-aluminide bond coats, environmental barrier coatings `tbc-specialty-coatings` (researched)
+      - L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot `yttria-ysz-powder` (researched) (seen above)
+      - L4 EB-PVD thermal barrier coating systems `eb-pvd-coaters` (not researched; constrained: yes) (seen above)
+      - L4 Platinum for PtAl bond coats `platinum-group-metal-pt` (not researched; terminal: Commodity precious metal.; constrained: unknown)
+      - L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS) `thermal-spray-equipment` (not researched; constrained: no) (seen above)
+    - L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot `yttria-ysz-powder` (researched) (seen above)
+    - L4 Airfoil machining: creep-feed grinding, cooling-hole EDM/laser drilling, ECM, 5-axis blade milling `airfoil-machining` (not researched) (seen above)
+    - L4 EB-PVD thermal barrier coating systems `eb-pvd-coaters` (not researched; constrained: yes) (seen above)
+    - L4 Hot-gas-path repair, refurbishment and rotor life extension shops `hot-gas-path-repair` (not researched) (seen above)
+    - L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS) `thermal-spray-equipment` (not researched; constrained: no) (seen above)
+    - L4 Vacuum heat-treatment, solutioning and brazing furnaces `vacuum-heat-treat-braze` (not researched) (seen above)
+  - L2 Hydrodynamic bearings and sealing systems `bearings-seals` (not researched)
+  - L2 Inlet filtration, exhaust systems, silencers and SCR/CO emissions control `inlet-exhaust-emissions` (not researched)
+  - L2 Load gearboxes and high-speed precision reduction gearing `precision-gearing` (not researched)
+  - L2 Rotor wheels, discs, spacers and shafts (finished) `rotor-wheels-discs-shafts` (not researched)
+    - L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors) `large-forgings` (not researched)
+      - L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines `forging-presses-ring-mills` (not researched) (seen above)
+      - L4 Hot isostatic pressing (HIP) presses and services `hip-services` (not researched) (seen above)
+      - L4 NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection `ndt-ct-inspection` (not researched) (seen above)
+      - L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces `vacuum-melting-casting-furnaces` (researched) (seen above)
+    - L3 Seamless rolled rings (superalloy, titanium, steel) `seamless-rolled-rings` (not researched) (seen above)
+    - L3 Superalloy master alloy / VIM remelt ingot (cast and wrought grades) `superalloy-master-alloy` (not researched) (seen above)
+    - L4 Hot-gas-path repair, refurbishment and rotor life extension shops `hot-gas-path-repair` (not researched) (seen above)
+    - L4 NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection `ndt-ct-inspection` (not researched) (seen above)
+    - L4 Vacuum heat-treatment, solutioning and brazing furnaces `vacuum-heat-treat-braze` (not researched) (seen above)
+- L1 Gas reciprocating engine power plants and gensets `recip-gas-gensets` (not researched)
+- L1 Heat recovery steam generators (HRSG) and bottoming cycle `hrsg` (not researched)
+  - L2 Inlet filtration, exhaust systems, silencers and SCR/CO emissions control `inlet-exhaust-emissions` (not researched) (seen above)
+- L1 Heavy-duty frame gas turbines (F/H class, simple and combined cycle) `gt-heavy-duty` (not researched)
+  - L2 Casings, exhaust frames and structural rings `casings-frames` (not researched) (seen above)
+  - L2 Combustion hardware: liners, transition pieces, fuel nozzles (DLN) `combustion-hardware` (not researched) (seen above)
+  - L2 Compressor blades and vanes `compressor-airfoils` (not researched) (seen above)
+  - L2 Gas turbine package content: supply chain kitting, piping, light fabrication `gt-package-kitting` (not researched) (seen above)
+  - L2 Hot-section turbine blades (buckets) and vanes (nozzles), finished `hot-section-airfoils` (not researched) (seen above)
+  - L2 Hydrodynamic bearings and sealing systems `bearings-seals` (not researched) (seen above)
+  - L2 Inlet filtration, exhaust systems, silencers and SCR/CO emissions control `inlet-exhaust-emissions` (not researched) (seen above)
+  - L2 Rotor wheels, discs, spacers and shafts (finished) `rotor-wheels-discs-shafts` (not researched) (seen above)
+- L1 Small and medium industrial gas turbines and gensets `gt-industrial-midsize` (not researched)
+  - L2 Casings, exhaust frames and structural rings `casings-frames` (not researched) (seen above)
+  - L2 Combustion hardware: liners, transition pieces, fuel nozzles (DLN) `combustion-hardware` (not researched) (seen above)
+  - L2 Compressor blades and vanes `compressor-airfoils` (not researched) (seen above)
+  - L2 Hot-section turbine blades (buckets) and vanes (nozzles), finished `hot-section-airfoils` (not researched) (seen above)
+  - L2 Hydrodynamic bearings and sealing systems `bearings-seals` (not researched) (seen above)
+  - L2 Inlet filtration, exhaust systems, silencers and SCR/CO emissions control `inlet-exhaust-emissions` (not researched) (seen above)
+  - L2 Load gearboxes and high-speed precision reduction gearing `precision-gearing` (not researched) (seen above)
+  - L2 Rotor wheels, discs, spacers and shafts (finished) `rotor-wheels-discs-shafts` (not researched) (seen above)
+- L1 Steam turbines and steam turbine generators for combined-cycle bottoming `steam-turbine-bottoming` (not researched)
+- L1 Turbogenerators (air- and hydrogen-cooled) for gas and steam turbines `turbogenerator` (not researched)
+  - L3 Generator retaining rings (18Mn18Cr non-magnetic steel) and generator rotor forgings `generator-retaining-rings` (not researched)
+  - L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors) `large-forgings` (not researched) (seen above)
+
+## Shortlist: public suppliers worth a full evaluation
+
+| Company | Listing | Market cap (date) | Evidence strength | Nodes | Why | Open questions |
+|---|---|---|---|---|---|---|
+| SECO/WARWICK S.A. (owner of Retech Systems) | Warsaw Stock Exchange:SWG | unknown (unknown) | moderate | vacuum-melting-casting-furnaces, large-vacuum-chambers-controls | Builds vacuum induction melt (VIM) casting systems for equiaxed and directionally solidified casting of nickel turbine components, and JetCaster DS/SC furnaces. It is the only listed pure-play maker with company-release evidence of turbine casting furnace orders. Constraint: DS/SX furnaces are custo | Market capitalization unknown. It is a small-cap WSE name and probably inside the target size range, but that is not confirmed.; Turbine DS/SX share of the [withheld] backlog and the order values are  |
+| AMG Critical Materials N.V. (ALD Vacuum Technologies) (new to the engine) | Euronext Amsterdam:AMG | unknown (unknown) | weak | vacuum-melting-casting-furnaces, large-vacuum-chambers-controls | ALD is the AMG Engineering division. It makes turbine blade coating and crystallization furnaces and VIM/VAR systems, and it is one of the few Western builders (ALD, Consarc, Retech). AMG Engineering is a minority of group revenue, which is mostly lithium, vanadium, antimony and other critical-mater | Not an SEC filer, so no filing was read.; DS/SX furnace share of Engineering revenue.; Why the backlog declined y/y despite a 'very strong' quarter.; Market cap not found.; Whether AMG's lithium and v |
+| Morgan Advanced Materials plc (Certech) | LSE:MGAM | unknown (unknown) | weak | ceramic-cores-shell, furnace-hot-zone-graphite-heaters | Makes ceramic cores for cooled turbine airfoils through its Certech business, and also sells thermal-ceramic and graphite products into hot zones. Constraint: cores and shells gate cooled-airfoil output. The Aviation Week opinion piece (snippet) describes casting-chain imbalance with rising prices a | Core revenue and capacity.; Whether Morgan has an offer pending or any change in status.; Market cap not found; probably small-cap.; Qualified core makers beyond Certech and the casters' captive core  |
+| PVA TePla AG | Xetra:TPE | unknown (unknown) | weak | vacuum-melting-casting-furnaces | A listed vacuum furnace and crystal growing company named as a possible DS/SX furnace builder. It is worth a check only because it is a small-cap listed vacuum furnace maker. Earnings are driven mostly by semiconductor and crystal growing equipment, not turbine casting. | Does PVA TePla build DS/SX or Bridgman furnaces for turbine casters at all?; Market cap and turbine share of orders. |
+| Toyo Tanso Co., Ltd. (new to the engine) | TSE:5310 | unknown (unknown) | weak | high-purity-graphite-hot-zones, furnace-hot-zone-graphite-heaters | A specialist isostatic graphite maker with sales of [withheld] in FY2025 (aggregator figure, hypothesis). Isostatic graphite is the material for hot-zone heaters and baffles in DS/SX furnaces, but this is a hot-zone input that follows the furnace installed base, not equipment. A Nasdaq/Benchmark pie | Share of sales going to casting and vacuum furnaces.; Market cap not found.; A Japanese securities report (yuho) would settle the product and segment facts. |
+
+### Private makers to watch
+
+- Consarc Corporation (Inductotherm Group (private, Rudolph family)): One of 3 Western DS/SX and VIM furnace builders. Only a Chinese web snippet as evidence; competes with ALD and Retech for caster furnace orders.
+- Centorr Vacuum Industries (private): Reported one of the largest backlogs in its 72-year history, first-half 2026 revenue $18M (hypothesis, company statement not read).
+- Chromalloy (Veritas Capital): Invested over $50M in coating equipment and aims to double the business in 3-5 years, signalling coating-capacity demand. Not independently verified.
+- Plansee Group (incl. Global Tungsten & Powders) (Plansee family): Molybdenum and tungsten hot-zone parts for DS/SX furnaces.
+- Schunk Carbon Technology (Schunk Group (family)): Graphite heaters and insulation for vacuum furnaces.
+- Quintus Technologies (Kobe Steel per a Kobelco page snippet (unverified)): Built the world's largest cold isostatic press (Sept 2023), the only supplier data point for graphite block pressing.
+- Gardner Aerospace, Mayo Engineering, Laxminarayan Technologies (private): Possible core-die toolmakers. No shortage evidence found.
+- Lithoz, Prodways, Tethon 3D (private): 3D-printed ceramic cores, a possible route around core tooling limits.
+- Remet Corporation (owner not confirmed): Investment-casting shell materials (zircon and fused silica flours).
+- Shenyang Vacuum Technology Institute and other Chinese furnace builders (unknown): Domestic Chinese alternatives to ALD and Consarc, reportedly behind on control software and weighing.
+
+### Rejected
+
+- Consarc Corporation: Verifier dropped it. Private (Inductotherm Group), and the only evidence was a Chinese web snippet. Kept on the private watch list instead.
+- H.C. Starck Solutions (Masan High-Tech Materials): Verifier dropped it. It makes molybdenum and tungsten products, not graphite. No evidence supplied, and ownership may have changed.
+- Petrocokes Japan Ltd.: Verifier dropped it. Unlisted entity, parent not verified.
+- Rain Carbon Inc.: Verifier dropped it. Pitch and calcined coke, no isotropic graphite evidence.
+- Energy Fuels, IperionX, IMC Rare Earths: Verifier dropped them. None makes YSZ-grade yttria or casting zircon. The sources only list oxide abbreviations, state a positioning plan, or describe exploration.
+- Alpha & Omega Semiconductor, Toshiba/Rohm integration: Verifier dropped them. AOSL makes appliance IGBT modules only. Toshiba is not listed, so the 6502 ticker is wrong, and the integration deal is trade press with binding status unverified.
+- Howmet captive tooling, PCC/Howmet-type captives, Sinto Group, Morgan as tooling supplier: Verifier dropped them. Unsourced duplicates, no evidence of Sinto core tooling, and Morgan is a core maker rather than a tooling supplier.
+- Howmet Aerospace (HWM): Confirmed as a captive caster and coater, but a large cap and not a merchant supplier. It is the buyer whose statements show the constraint, so it is evidence rather than a candidate.
+- Chemours (CC): Calcined zircon product confirmed, but zircon co-products are under 5% of Titanium Technologies net sales. Would not move earnings materially.
+- Saint-Gobain, Linde, Oerlikon, Tosoh, DKKK, Tocalo, Sulzer, Sandvik, Bodycote: Large or diversified caps where the coating or powder product is immaterial. The verifier found the cited URL irrelevant for Tosoh, Sulzer, Tocalo and Sandvik. Saint-Gobain YSZ powder confirmed from a company page but immaterial to the group. Oerlikon market cap is aggregator-only.
+- Vishay Precision Group, Park-Ohio, Wolfspeed, StarPower, Macmic, Infineon and other power-module and induction names: Off-product relative to DS/SX equipment. Power modules are multi-sourced, and induction is a small part of Park-Ohio's Engineered Products segment. No shortage evidence for induction supplies or control software.
+- GrafTech, Phillips 66, Koppers: Evidence is electrode-grade coke. Koppers isostatic binder use is unconfirmed and its [withheld] market cap was nulled by the verifier.
+- Tronox, Iluka, Kenmare, Rio Tinto, 3M, Imerys: Raw-material producers with no casting-grade evidence, or immaterial to the group. Kenmare has a non-binding takeover proposal (delisting risk).
+- Noritake Co., Limited: Verifier kept as flagged with a snippet only and the ticker unconfirmed. Needs a securities report before a full evaluation.
+- USA Rare Earth (USAR): First yttrium oxide samples (Q3 2026 release, 2026-11-09) are sample scale, not commercial. A feedstock watch item, not a turbine-chain supplier.
+
+### Chain findings
+
+- The real bottleneck is single-crystal/DS casting capacity and the 2-year equipment lead time to add it (Howmet statement in the engine context), more than any one input. The only builder-side evidence is order flow: SECO/WARWICK vacuum sales +52% y/y, Centorr's record backlog (private), and the 18 Mar 2026 Retech turbine VIM order. No builder discloses lead times, prices or prepayments.
+- Only 3 Western DS/SX furnace builders were identified: ALD (listed via AMG), Retech (listed via SECO/WARWICK) and Consarc (private). Only SECO/WARWICK is a near pure-play with a company release on turbine casting. Chinese casters reportedly import from ALD or Consarc, but that is Chinese industry research and hypothesis.
+- Sub-assembly nodes show no evidence of constraint: no shortage or price rise for induction power supplies, control software or load cells; none for core injection dies or presses; and graphite hot-zone supply looks oversupplied (Benchmark/Nasdaq piece; Toyo Tanso expects limited FY2026 recovery). GrafTech electrode price rises ([withheld] or more, Sept 2026) are a different grade and should not be read across.
+- Yttrium is a real input constraint (Reuters Feb 2026: US yttrium shipments down about 75% in 2026 versus 2025; two coating firms paused production, a third stopped selling yttrium oxide), but it is not confirmed at the part level. USA Rare Earth has only sample-scale yttrium oxide; the USAR-Dow offtake of April 2026 is the one verified contract term.
+- Power modules (IGBT/SiC) are tight, with Infineon price notices in 2026 citing AI data center demand, but the driver is 8-inch wafer capacity in the broad market, not induction furnaces. They are multi-sourced and off the turbine bottleneck.
+- Evidence in this run is thin. Most claims stay hypothesis because the verifier could not open pages, and my SEC full-text searches for vacuum induction furnaces and DS/SX casting returned no useful filer hits. I did not use the web search budget. The list is therefore short on purpose: 5 names, one moderate and four weak. No market cap could be verified, so every market cap is null. Treat the list as a screen for follow-up, not a conclusion.
 
 ## Bottleneck hypotheses
 
@@ -729,12 +1448,9 @@ Global IGT casting capacity is expected to increase. Howmet is adding a ~$70M Wi
 - Demand: Foundry capex is rising across the merchant base. Howmet: 'Capital expenditures are expected to remain elevated, with additional investments in capacity expansions to support aerospace and gas turbines market growth' (10-Q Q3'26), including a ~$70M Wichita Falls superalloy foundry for gas turbine blades and vanes. DPC: elevated capex through 2027-28, Bochum ~80% customer-funded. AMG Engineering cites 'exceptionally strong orders of turbine blade coating and induction furnaces' in 2025 ($317M intake). Ipsen USA booked more than $52M of vacuum furnaces in Q1'26 on energy and aerospace demand. (sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | 'additional investments in capacity expansions to support aerospace and gas turbines market growth'; news | https://www.areadevelopment.com/newsItems/9-29-2026/howmet-aerospace-wichita-falls-texas.shtml |)
 - Content per unit: Several DS/SX/VIM furnaces per casting line. Each furnace pours a handful of molds per shift, and every casting gets HIP plus several vacuum solution, age and braze cycles (estimate from the tree; no per-line furnace count sourced). Howmet: capacity committed in Aug 2026 arrives ~Aug 2028 because of equipment lead times. (company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | capacity committed Aug 2026 arrives ~Aug 2028 (per brief); estimate for furnaces per line)
 - Qualified makers: about 4-6 for VIM/DS/SX casting furnaces; about 8-10 Western builders of large high-vacuum heat-treat furnaces (estimates): ALD Vacuum Technologies (AMG), Retech Systems (SECO/WARWICK), Consarc (Inductotherm), INTECO, Centorr Vacuum Industries, Ipsen, SECO/WARWICK Vector, TAV, Solar Manufacturing, PVA TePla, Chugai Ro
-- Candidate: SECO/WARWICK S.A. (incl. Retech Systems) (Warsaw Stock Exchange:SWG), market cap [withheld] (2026-11-07 (approx.)) [source not re-opened]
+- Candidate: SECO/WARWICK S.A. (incl. Retech Systems) (Warsaw Stock Exchange:SWG), market cap unknown
   - Capacity: unknown; no backlog or utilization figure retrieved
   - Agreements: Purchase orders only, with no values and no counterparties named. A 10th Vector vacuum furnace for a partner 'producing high-performance gas turbine components' (company release 2026-08-26). A Vector furnace for blades and turbine parts for a Japanese customer (2026-06-24). Two customized VIM EQ and DS casting systems at Retech for a customer serving the power-generation turbine industry (trade press, undated). No multiyear agreement or customer investment.
-  - Check (partly): latest revenue, order backlog and net profit: Two aggregators agree on [withheld] 2026 revenue of [withheld] ([withheld] YoY), taken from the QS 3/2026 report published 2026-11-12. Quartr's summary gives the 30-Sep-2026 order backlog as PLN 823.6m. It gives 9M 2026 net income as PLN 12.247m against PLN 21.618m (the 2025 figure includes a PLN 2.632m loss from discontinued operations), and the parent-attributable figure as PLN 11.852m (-44% YoY). Q3 2026 al
-  - Check (unverified): share of orders from aerospace/energy or gas turbine customers: None of the sources I found break down orders or backlog by end market (aerospace, energy or gas turbines). The May 2026 Q1 investor presentation names aerospace & defence, modern energy and rare-earth processing as technology development areas, but gives no percentages. Recent order news is mostly aerospace: an aluminium solution-heat-treat line for an Indian aerospace producer (Oct 2026), a forg
-  - Check (confirmed): Retech VIM EQ/DS casting system orders for power-generation turbine customers: A SECO/WARWICK release dated 18 March 2026 announces that Retech sold two customized VIM casting systems to a long-standing overseas partner in power-generation turbine manufacturing. Trade coverage says the systems support both equiaxed (EQ) and directionally solidified (DS) casting of nickel-based turbine components. The customer and the order value are not disclosed, and the release does not me
 - Profit impact: This is a very small market cap (~[withheld]) against a capex wave at Howmet, DPC, CPP/GE and new captive foundries. A few custom VIM/DS casting systems or a run of Vector furnaces could be material to orders. SECO/WARWICK revenue, margins and energy share were not retrieved, so the size of the effect is unknown. Furnace builders sell one-off capital goods with project-margin risk; the recurring stream is service and spares, not contracted volume.
 - Unknown: SECO/WARWICK revenue and order backlog; Furnace lead times in months; Names of the gas turbine component customers; Whether Retech's VIM EQ/DS systems are IGT-qualified at a major OEM supplier
 - Would be disproved by: SECO/WARWICK quarterly reports show flat or falling order backlog through 2026-27, or energy/aerospace is a small share of orders; Foundry expansions are fed mainly by ALD (AMG) and captive or Chinese furnace builders, not Retech; Howmet's 2-year lead time turns out to be driven by tooling, cores or labor rather than furnaces; Margin dilution on custom systems (fixed-price project losses)
@@ -903,18 +1619,31 @@ Global gas turbine package output is expected to increase: GE Vernova sold 86 ga
 | Baker Hughes Energy Services LLC (manufactured by GE Vernova as subcontractor) | Venture Global LNG, Inc. | 2026-03-05 | Reservation of dedicated manufacturing capacity | Redacted | Fifth Amended and Restated Letter of Agreement dated 5 Mar 2026. Baker Hughes 'shall cause to be reserved for VGLNG dedicated manufacturing  | https://www.sec.gov/Archives/edgar/data/2007855/000200785526000040/exhibit105-q12026.htm |
 | Siemens Energy, Inc. | FirstEnergy (Mon Power and Potomac Edison) | 2026-10-28 | Gas turbine reservation agreement | Not disclosed; the plant is a 1,200 MW combined-cycle project with ~$2.7bn estimated capital investment | Reservation 'to support the proposed Maidsville Energy Center project schedule'. A CPCN was filed 13 Feb 2026. Data center agreements using  | https://www.sec.gov/Archives/edgar/data/1031296/000103129626000144/fe-20260930.htm |
 
-## Dropped by verifiers (12)
+## Dropped by verifiers (25)
 
 - HD Hyundai Marine Engine (sx-ds-eq-castings): R&D and MOU stage. It does not make gas turbine castings commercially today. Revisit if a supply contract or qualification appears.
 - Doosan Enerbility (sx-ds-eq-castings): Doosan is a gas turbine OEM and a buyer of castings, not a confirmed caster. Belongs at the OEM node, not this one.
 - Crawford United (Komtek Forge) (large-forgings): CRAWA no longer exists as a listed company. Komtek Forge (IGT forgings) and CAD Enterprises were most likely part of the non-core businesses SPX sold on 2026-03-27 for $60M to an undisclosed buyer. Th
 - Realloys (yttria-ysz-powder): Yttria is only an aspiration under evaluation. It is not produced.
 - Lynas Rare Earths (yttria-ysz-powder): Not producing separated yttria today; a future ex-China source. Revisit in 2028. Also large cap.
-- Energy Fuels (yttria-ysz-powder): No current or planned separated yttria production is disclosed. The EDGAR 'yttrium oxide' hit does not support yttria production.
+- Energy Fuels Inc. (yttria-ysz-powder): The cited exhibit is a technical report for the Donald project that only lists Y2O3 and ZrO2 as abbreviations and uses yttrium in resource estimation; it does not say Energy Fuels sells yttria or YSZ 
 - Crawford United Corp (Komtek Forge LLC) (compressor-airfoils): Wrong listing. CRAWA was acquired in February 2026. Komtek Forge belonged to the aerospace/industrial non-core businesses that SPX sold on 2026-03-27 to an undisclosed buyer, so it is no longer in a p
 - US Strategic Metals (USSM) (cobalt): Pre-commercial and private, so it makes no product today. Keep only as a lead.
 - Chilean Cobalt Corp. (cobalt): The exchange is OTCQB. There is no product, so this is a lead only.
 - Electra Battery Materials (cobalt): There is no production today, and the planned product is battery sulfate rather than alloy-grade metal.
 - Sulzer (thermal-spray-equipment): Sulzer does not make thermal-spray equipment; it sold Sulzer Metco to Oerlikon in 2014 (prior knowledge). Keep it in the hot-gas-path-repair node instead.
 - Amaero Inc. (hip-services): The PM-HIP products are confirmed, but Amaero sells no HIP service for castings and has no IGT link. It does not fit this node.
+- H.C. Starck Solutions (Masan High-Tech Materials) (high-purity-graphite-hot-zones): Makes Mo/W products, not graphite; no evidence supplied; ownership may have changed.
+- Petrocokes Japan Ltd. (needle-coke-pitch-isographite): GrafTech 10-K names it as a producer, but no listing and parent unverified.
+- Rain Carbon Inc. (needle-coke-pitch-isographite): Pitch and calcined coke, no isotropic graphite evidence; only an industry-report mention.
+- Alpha & Omega Semiconductor (sic-igbt-power-modules): Appliance IGBT modules only; not relevant to induction or casting equipment.
+- Toshiba / Rohm (planned power semiconductor integration) (sic-igbt-power-modules): Toshiba is not listed, so the 6502 entry is wrong; the integration agreement is from trade press and its binding status is unverified.
+- Consarc Corporation (vacuum-melting-casting-furnaces): Private, no listed parent; only a Chinese web snippet.
+- Energy Fuels Inc (Base Resources Toliara/Kwale, Donald JV) (calcined-zircon-flour): Primary business is uranium/rare earths; HMS projects are development or co-product, no investment-casting zircon supply shown. Not a maker of this product.
+- Howmet Aerospace (captive tool rooms, ceramics) (core-injection-tooling): Captive tooling claim rests on a node description, no source; duplicates the Howmet cores listing.
+- PCC Airfoils / Howmet-type captives (Berkshire Hathaway) (core-injection-tooling): Duplicate of PCC; tooling not evidenced; the 'Howmet-type' label is not a company.
+- Sinto Group (core-injection-tooling): No evidence Sinto makes core injection tooling; the partnership may be via a 3DCeram subsidiary.
+- Morgan Advanced Materials (Certech) (core-injection-tooling): It is a core maker (see ceramic-cores-shell), not a tooling supplier.
+- IperionX Ltd (yttria-ysz-powder): Not a maker, as the finder itself says. Feasibility study sentence: project 'can pair zircon production with yttrium supply for YSZ applications'. It is a titanium powder company; this is a management
+- IMC Rare Earths Ltd (yttria-ysz-powder): Explorer with drill core; no production. Its 6-K (2026-12-03) merely says yttrium is essential to YSZ thermal barrier coatings, which is a general statement.
 

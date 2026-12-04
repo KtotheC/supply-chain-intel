@@ -95,23 +95,31 @@ def doc_text(fetch_doc, url, limit=80000):
     t = html.unescape(re.sub(r"<[^>]+>", " ", t))
     return re.sub(r"\s+", " ", t)[:limit]
 
+NOT_A_HEADING = ("this", "under", "in", "to", "of", "see", "with", "and", "the", "by", "pursuant", "into", "from", "for")
+
 def item_text(text, item, n=2500):
+    """The text of an 8-K item up to the next item heading ("Item 2.03 Creation of ..."); a reference such as
+    "Item 1.01(a)" or "into this Item 2.01." is not a heading."""
     m = re.search(r"Item\s*" + re.escape(item).replace(r"\.", r"\.") + r"\b\.?", text, re.I)
     if not m: return ""
     s = text[m.end():m.end() + n]
-    nxt = re.search(r"Item\s*\d\.\d\d\b", s[40:], re.I)
-    return s[:40 + nxt.start()] if nxt else s
+    for h in re.finditer(r"([\w.;:)]+)\s+Item\s*\d\.\d\d\b\.?\s+[A-Z]", s[40:]):
+        if h.group(1).lower() not in NOT_A_HEADING: return s[:40 + h.start()]
+    return s
 
 SELL = [r"\b(sold|sale of|sell|divest\w*|dispos(?:ed|al) of)\b"]
 BUY = [r"\b(acquired|acquisition|acquire|merger|merged)\b", r"\bpurchased\b"]
 STRONG_SELL = r"\b(the company|we|registrant)\b[^.]{0,80}\b(sold|divested|disposed|to sell|would sell)\b"
 STRONG_BUY = r"\b(the company|we|registrant)\b[^.]{0,80}\b(acquired|completed the acquisition|completed its acquisition)\b"
 
+OWN_BUSINESS = r"\bsubsidiary of (the company|the registrant)\b|\b(the company|the registrant|we)(?:'s|\u2019s| own)\s+(?:wholly[- ]owned\s+)?(subsidiary|business|segment|division)\b"
+
 def direction(text):
     """'divestiture', 'acquisition' or None (cues in the text; the standard item heading is ignored)."""
     t = HEADING.sub(" ", text)
     s = sum(len(re.findall(p, t, re.I)) for p in SELL) + 3 * len(re.findall(STRONG_SELL, t, re.I))
     b = sum(len(re.findall(p, t, re.I)) for p in BUY) + 3 * len(re.findall(STRONG_BUY, t, re.I))
+    if not re.search(STRONG_BUY, t, re.I) and re.search(OWN_BUSINESS, t, re.I): s += 3   # a buyer's verb on the Company's own subsidiary or business: the Company sold it
     if s > b and s - b >= 1 and b == 0 or s >= b + 2: return "divestiture"
     if b > s and s == 0 or b >= s + 2: return "acquisition"
     return None
@@ -161,10 +169,10 @@ def filing_events(f, fl, cik, fetch_doc, since):
             d = direction(sec) or direction(read())
             amt = amount(sec) or amount(read())
             assets = total_assets(f, x["date"]) if amt else None
-            mat = amt / assets if amt and assets else None
+            mat = amt / assets if amt and assets and d != "divestiture" else None   # a sale price is not the size of the business sold
             kind = d or "acquisition_or_divestiture"
             out.append(_event(date, kind, decide(mat) if d else "unknown", "8-K item 2.01", x["date"], url, mat, "consideration / total assets" if mat is not None else None,
-                              None if mat is not None else "no consideration stated in the filing" if not amt else "total assets not on file",
+                              None if mat is not None else "the price paid is not the size of the business sold: revenue or assets sold are not in the 8-K (the discontinued-operations recast sizes it)" if d == "divestiture" else "no consideration stated in the filing" if not amt else "total assets not on file",
                               detail=("consideration $%.1fM" % (amt / 1e6) if amt else None) if d else "the filing does not say whether the company bought or sold"))
         if "1.03" in items:
             out.append(_event(date, "bankruptcy", "all", "8-K item 1.03", x["date"], url, reason="the whole company enters bankruptcy"))
@@ -173,7 +181,8 @@ def filing_events(f, fl, cik, fetch_doc, since):
         if "3.03" in items or "5.03" in items:
             t = item_text(read(), "3.03") + " " + item_text(read(), "5.03") if (item_text(read(), "3.03") or item_text(read(), "5.03")) else read()
             m = re.search(r"\b(reverse|forward)\s+(?:stock\s+)?split\b|\b(?:stock|share)\s+split\b", t, re.I)
-            if m:
+            # a split is an event when the document gives a ratio or says it is effected; "adjustment in the event of a stock split" is boilerplate
+            if m and (split_ratio(t) or re.search(r"\b(effect(?:ed|ive)?|implement\w*|will (?:be|become))\b[^.]{0,100}\bsplit\b|\bsplit\b[^.]{0,80}\b(effective|effected|became effective)\b", t, re.I)):
                 rev = (m.group(1) or "").lower() == "reverse"
                 r = split_ratio(t)
                 out.append(_event(date, "reverse_split" if rev else "split", "per_share", "8-K item " + ("3.03" if "3.03" in items else "5.03"), x["date"], url,
@@ -406,6 +415,11 @@ def build(f, submissions=None, cik=None, prices=(), splits_given=False, since=No
     evs += share_events(f, cik or 0, prices, splits_given, since, today)
     if not f: notes.append("no XBRL company facts: only the 8-K and form checks ran")
     evs = _merge_splits(_link_sizes(evs))
+    if splits_given:   # the provider lists every split: one that no provider factor confirms is not a split
+        dropped = [e for e in evs if e["kind"] in ("split", "reverse_split") and not e.get("confirmed")]
+        if dropped:
+            evs = [e for e in evs if e not in dropped]
+            notes.append(f"{len(dropped)} split mention(s) in filings dropped: the provider lists every split and none matches ({', '.join(e['date'] for e in dropped)})")
     evs.sort(key=lambda e: (e["date"], e["kind"]))
     return dict(events=evs, checked=dict(submissions=bool(submissions and cik), xbrl=bool(f), provider_splits=bool(splits_given), since=since), notes=notes)
 
