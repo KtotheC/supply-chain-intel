@@ -1,0 +1,2043 @@
+{
+ "generated": "2026-12-04",
+ "chains": [
+  {
+   "chain": "optical",
+   "short": "Optical interconnect",
+   "title": "Optical interconnect: transceivers, lasers, indium phosphide",
+   "updated": "2026-12-04",
+   "end_demand": [
+    {
+     "metric": "Big-4 hyperscaler capex (Google, Amazon, Microsoft, Meta)",
+     "value": "about $725B in 2026, up 77% from $410B in 2025",
+     "period": "CY2026 guidance as of Q1 2026 earnings",
+     "source": "news | https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html | FT compilation: four companies plan $725bn capex in 2026, +77% vs $410bn",
+     "note": "Later reports differ by company. Microsoft CY2026 is $175-190B depending on source; Alphabet $180-190B. No consolidated 2027 total was found, though Alphabet says 2027 capex will rise 'significantly'."
+    },
+    {
+     "metric": "AI optical transceiver market value",
+     "value": "$16.5B (2025) to $26B (2026)",
+     "period": "2025-2026",
+     "source": "industry_report | https://www.trendforce.com/presscenter/news/20260420-13017.html | TrendForce: AI optical transceiver market from $16.5bn in 2025 to $26bn in 2026; component shortages are the main bottleneck to capacity expansion"
+    },
+    {
+     "metric": "Ethernet optical transceiver sales growth",
+     "value": "+120% in 2026, +76% in 2027, slowing to 20% by 2031",
+     "period": "2026-2031 (LightCounting 'Soft Landing' scenario)",
+     "source": "industry_report | https://www.lightwaveonline.com/home/news/55410716/ethernet-optical-transceiver-set-to-grow-120-in-2026 | LightCounting forecasts 120% growth for 2026, 76% for 2027 and 20% by 2031"
+    },
+    {
+     "metric": "Transceiver demand vs supply gap",
+     "value": "demand about 30% above supply",
+     "period": "April 2026",
+     "source": "news | https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory | LightCounting April 2026: demand ~30% above supply, easing by end of 2026; Lumentum CEO: EML and pump-laser gap >30%",
+     "note": "Forecasters disagree. LightCounting expects the shortage to ease by end-2026. Yole and TrendForce expect laser and InP constraints to last through 2027 or beyond."
+    },
+    {
+     "metric": "800G-and-above transceiver units",
+     "value": "about 150 million units",
+     "period": "2026 and 2027 (wording ambiguous; may be cumulative)",
+     "source": "industry_report | https://www.yolegroup.com/strategy-insights/opinion-optical-transceivers-at-the-chokepoint-of-ai-growth-and-supply-chain-constraints/ | Yole expects ~150M 800G-and-above transceivers in 2026 and 2027; lasers are a significant upstream bottleneck"
+    },
+    {
+     "metric": "1.6T module units",
+     "value": ">10 million units in 2026; 800G shipments more than double",
+     "period": "2026",
+     "source": "industry_report | https://www.lightwaveonline.com/home/article/55387778/cignal-ai-says-hyperscaler-investment-is-radically-reshaping-the-optical-components-market?es_id=5a3cfd2411 | Cignal AI: 1.6TbE module market on track to surpass 10M units in 2026",
+     "note": "Another search summary attributes the >10M 1.6T figure to Yole. A Chinese analysis (https://hao.cnyes.com/post/271963) puts 1.6T demand near 30M units against 15-20M deliverable. These are analyst estimates and need checking."
+    },
+    {
+     "metric": "Optical transceivers per GPU (scale-out plus front-end, no spares)",
+     "value": "~4 per GPU (GB300, all 800G); ~5 per GPU (Vera Rubin, 800G NIC side with 1.6T switch side); roughly double that if Rubin uses all-800G pluggables",
+     "period": "2026-2027 platforms (modeled)",
+     "source": "company_site | https://www.naddod.com/ai-insights/vera-rubin-vs-gb300-how-does-the-architecture-upgrade-change-demand-for-switches-and-optical-transceivers | NADDOD model: Rubin has 2x ConnectX-9 per GPU (1.6 Tb/s), so transceivers per GPU go from ~4 to ~5",
+     "note": "This is a vendor's model, not shipment data. NVLink scale-up within the NVL72 rack is still copper."
+    },
+    {
+     "metric": "1.6T DSP supply gap",
+     "value": "2026 demand >20M against 16-17M shipped (gap 3-4M); 2027 gap >20M; 1.6T DSP LTA price $120-150",
+     "period": "2026-2027",
+     "source": "web_snippet | https://hao.cnyes.com/post/269604 | Nomura expert call (Sept 22, 2026) as reported by cnyes: 1.6T supply is the main bottleneck, with the gap lasting at least to 2H27 because of TSMC 3nm",
+     "note": "Single expert call reported second-hand."
+    },
+    {
+     "metric": "EML plus CW-DFB laser capacity",
+     "value": "about 50.7M units per month in 2026, roughly double 2025",
+     "period": "2026",
+     "source": "industry_report | https://www.trendforce.com/presscenter/news/20260603-13077.html | TrendForce: combined monthly EML and CW-DFB LD capacity reaches ~50.7M units in 2026. Top-3 EML vendors (Lumentum, Broadcom, Mitsubishi Electric) hold 72%; top CW-DFB vendors hold ~74%"
+    },
+    {
+     "metric": "InP substrate demand vs effective capacity (China industry estimates)",
+     "value": "2.6-3.0M wafers/yr demand in 2026 vs ~0.75M effective capacity; lead times 24-40 weeks",
+     "period": "2026",
+     "source": "web_snippet | https://www.huxiu.com/article/4883468.html | Chinese industry reports: global InP demand 2.6-3.0M wafers/yr against ~750k effective capacity; customers wait 24-40 weeks",
+     "note": "Wafer-size basis is not stated, and the industry is cautious about the '>70% gap' claim. Treat as directional."
+    },
+    {
+     "metric": "Nvidia strategic optics investments",
+     "value": "$2B each in Lumentum and Coherent ($4B total), with multibillion-dollar purchase commitments and capacity access rights",
+     "period": "announced 2026-03-02",
+     "source": "company_release | https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology | NVIDIA strategic partnership with Lumentum: investment plus multibillion purchase commitment and future capacity access rights for advanced laser components"
+    },
+    {
+     "metric": "Lumentum revenue and OCS revenue",
+     "value": "FQ1'27 revenue $1.26B (+137% y/y); OCS revenue >$108.0M in the quarter; FQ2'27 guidance $1.575-1.625B",
+     "period": "quarter ended 2026-09-26",
+     "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm | 'continued the ramp of optical circuit switch shipments, which contributed more than $108.0 million of revenue during the three months ended September 26, 2026'",
+     "note": "Revenue and guidance come from https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx. Reuters, via miningweekly, reports Lumentum is sold out through 2028."
+    },
+    {
+     "metric": "AXT InP substrate revenue",
+     "value": "Q3 2026 InP revenue ~$54.3M vs $13.1M a year earlier; total revenue $73.4M; GAAP gross margin 56.0%",
+     "period": "Q3 2026",
+     "source": "trade_press | https://semiconductor-today.com/news_items/2026/nov/axt-161126.shtml | InP revenue $54.3m, more than four times the $13.1m of a year earlier and +77% q/q, driven by optical connectivity for AI data centers"
+    },
+    {
+     "metric": "MOCVD order intake (Aixtron)",
+     "value": "Q3 2026 orders EUR274.9M (+122% y/y), ~68% optoelectronics; equipment backlog EUR549.4M; FY2026 revenue guidance ~EUR560M",
+     "period": "Q3 2026",
+     "source": "trade_press | https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml | Demand for InP-based optical components continues to exceed expectations; backlog gives visibility into 2027"
+    },
+    {
+     "metric": "Silicon photonics foundry commitments (Tower)",
+     "value": "$1.3B of 2027 SiPho revenue under contract; $290M customer prepayments for capacity reservation; Japan capacity to reach ~40x 2025 levels by 2029",
+     "period": "announced May 2026",
+     "source": "trade_press | https://www.semiconductor-today.com/news_items/2026/may/tower-140526.shtml | Tower SiPho contracts for 2027 revenue and capacity-reservation prepayments"
+    },
+    {
+     "metric": "Photonics-SOI wafer revenue (Soitec)",
+     "value": "FY27 (to Mar-2027) photonics-SOI revenue [withheld] FY26 (~[withheld]); a later report says >[withheld]",
+     "period": "FY2027",
+     "source": "company_release | https://www.nasdaq.com/press-release/soitec-trading-update-2026-09-02 | Soitec trading update: photonics-SOI revenue 2.5-3x the FY26 level",
+     "note": "The >$300M figure comes from https://finance.technews.tw/2026/11/20/soitec-reports-second-quarter-revenue-and-halfyear-results-of-fiscal-year-2027/ and has not been checked against Soitec's own release."
+    },
+    {
+     "metric": "Optical fiber shortage",
+     "value": "180M fiber-km shortfall in 2026; plant utilization 92%; inventory down to 1 month; bend-insensitive fiber spot price >5x 2025; tight through 2028",
+     "period": "2026-2028",
+     "source": "industry_report | https://www.trendforce.com/presscenter/news/20261019-13275.html | TrendForce (Oct 19, 2026): fiber shortage from AI data centers; finished-fiber prices 2.8x to >5x 2025 levels; operators moving to LTAs",
+     "note": "Preform capacity takes 18-24 months to expand (https://atmarkit.itmedia.co.jp/ait/articles/2610/22/news030.html)."
+    },
+    {
+     "metric": "CPO switch ramp",
+     "value": "Nvidia Spectrum-X CPO switch shipping to select partners and Broadcom 51.2T Bailly CPO entering volume manufacturing (mid-2026); volume ramp expected 2027-2028",
+     "period": "2026-2028",
+     "source": "industry_report | https://www.trendforce.com/presscenter/news/20260727-13151.html | TrendForce: CPO switches in early shipment. Bottlenecks are optical engine yield, silicon photonics supply and advanced packaging capacity"
+    }
+   ],
+   "nodes": [
+    {
+     "id": "pluggable-transceivers",
+     "name": "800G/1.6T pluggable optical transceivers (DR/FR/SR, incl. LPO/LRO and AOC variants)",
+     "level": 1,
+     "priority": "medium",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "About 4 transceivers per GPU (GB300, all 800G) and about 5 per GPU (Rubin, mixed 800G/1.6T), excluding spares (NADDOD estimate)",
+     "constraint": "Module assembly scales in months (AOI went from [withheld] to a target of [withheld] units/month within 2026). The binding constraints are upstream: InP lasers, 3nm DSPs, Faraday rotators and InP substrates. Lumentum is reportedly sold out through 2028.",
+     "substitution": "CPO and NPO replace switch-side pluggables from 2027-28. Copper (AEC/DAC) works only within a rack or row. LPO removes the DSP but not the lasers.",
+     "known_makers": [
+      "Innolight (300308.SZ) [unverified]",
+      "Eoptolink (300502.SZ) [unverified]",
+      "Coherent (COHR)",
+      "Lumentum (LITE)",
+      "Applied Optoelectronics (AAOI)",
+      "Fabrinet (FN), contract manufacturer [unverified]",
+      "Accelink (002281.SZ) [unverified]",
+      "Hisense Broadband [unverified]",
+      "Source Photonics (private) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "cpo-optical-engines",
+     "name": "Co-packaged / near-packaged optics engines and external laser source (ELS) modules",
+     "level": 1,
+     "priority": "high",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "Quantum-X switch: 144 ports at 800G (115 Tb/s). Spectrum-X SN6810: 128 ports and SN6800: 512 ports at 800G. Many optical engines and FAUs per switch (exact count unknown). A CPO module may need more than 100 active-alignment steps.",
+     "constraint": "Optical engine yield, SiPh supply and CoWoS-class advanced packaging, which competes with AI accelerators (TrendForce). Equipment and qualified component lead times are 3-4 months, and Taiwan tool suppliers are adding shifts.",
+     "substitution": "High-density pluggables (1.6T/3.2T) and NPO. Adoption is gated by serviceability and yield.",
+     "known_makers": [
+      "Nvidia (with TSMC COUPE)",
+      "Broadcom (Bailly 51.2T CPO)",
+      "TSMC (COUPE packaging) [src: TrendForce report title]",
+      "T&S Communications / TFC (300394.SZ), FAU and ELS for CPO",
+      "Lumentum (NPO/CPO lasers)",
+      "Coherent (CPO)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "optical-circuit-switches",
+     "name": "Optical circuit switches (OCS)",
+     "level": 1,
+     "priority": "high",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "An NxN MEMS switch needs 2N mirrors (about 600 for a 300x300 R300, by calculation). Each OCS also needs OCS-optimized transceivers with extra loss budget.",
+     "constraint": "Few qualified vendors and specialized MEMS fabrication and packaging. Lumentum reports a backlog above $400M (Feb 2026) and says it is expanding manufacturing over coming quarters.",
+     "substitution": "Electrical packet switches with more optics. Liquid-crystal and piezo alternatives exist from few vendors.",
+     "known_makers": [
+      "Lumentum (LITE) R300/R64",
+      "Coherent (COHR) liquid-crystal OCS",
+      "HUBER+SUHNER Polatis (HUBN.SW)",
+      "DiCon Fiberoptics (private) [src: market report]",
+      "Accelink (002281.SZ) 320x320 at OFC 2026 [src: market report]",
+      "Google (in-house designs) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "fiber-cabling-connectivity",
+     "name": "Data center fiber cabling and multifiber connectivity (high-fiber-count trunks, MPO/MMC, TMT/MT ferrules)",
+     "level": 1,
+     "priority": "medium",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "Unknown per GPU. Thousands of fibers per row; bend-insensitive fiber is used inside buildings.",
+     "constraint": "Fiber supply short by 180M fiber-km in 2026, prices up 2.8x to >5x, shortage through 2028. New ferrule formats have few makers, and second-source agreements were only signed in Feb 2026.",
+     "substitution": "Multicore and hollow-core fiber are emerging. Connector formats can be swapped but the fiber cannot.",
+     "known_makers": [
+      "Corning (GLW) MMC with PRIZM TMT",
+      "US Conec (private)",
+      "Hakusan (private), TMT ferrule second source",
+      "Sanwa Technologies (private)",
+      "Senko (private) [unverified]",
+      "Fujikura (5803.T) [unverified]",
+      "Sumitomo Electric (5802.T) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "eml-lasers",
+     "name": "InP electro-absorption modulated lasers (EML), 100G/200G per lane",
+     "level": 2,
+     "priority": "high",
+     "parents": [
+      "pluggable-transceivers"
+     ],
+     "content_per_parent": "4 EMLs per 800G (4x200G); 8 per 800G DR8 (8x100G) or 1.6T DR8 (8x200G). Mitsubishi: four 200G EMLs make 800G, eight make 1.6T.",
+     "constraint": "Three vendors hold 72% of supply. Nvidia has locked capacity, pushing lead times beyond 2027. Lumentum CEO says the EML gap exceeds 30%. New InP fab lines take 2-3 years, and Lumentum's new US 6-inch fab is not in mass production until mid-2028. Each wafer needs regrowth, e-beam or DTL gratings, facet coating and burn-in.",
+     "substitution": "Partly: SiPh modulators with CW lasers, which moves the bottleneck to CW lasers. VCSELs only for short reach. TFLN for 400G/lane later.",
+     "known_makers": [
+      "Lumentum (LITE)",
+      "Broadcom (AVGO)",
+      "Mitsubishi Electric (6503.T)",
+      "Coherent (COHR)",
+      "Sumitomo Electric (5802.T) [unverified]",
+      "Yuanjie Semiconductor (688498.SS): 100G EML validated, 200G EML in customer validation"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "cw-dfb-lasers",
+     "name": "High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source)",
+     "level": 2,
+     "priority": "high",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "Estimate: 1-2 per 800G SiPh DR8 (one CW split across 4 lanes), 2-4 per 1.6T; several to 16 per CPO ELS module (estimate).",
+     "constraint": "TrendForce: long equipment lead times plus labor-intensive die-cutting and aging (burn-in) tests, much of it outsourced; 'the CW ecosystem is approaching a capacity crunch'. Top CW-DFB vendors hold ~74% of capacity. Uses the same InP substrate and epi supply as EMLs.",
+     "substitution": "Low: every SiPh design needs an InP or III-V laser. Quantum-dot lasers and heterogeneous InP-on-Si are in development.",
+     "known_makers": [
+      "Broadcom (AVGO)",
+      "Sumitomo Electric (5802.T)",
+      "Coherent (COHR)",
+      "LandMark Optoelectronics / LuxNet (3081.TWO)",
+      "Lumentum (LITE)",
+      "Applied Optoelectronics (AAOI), in-house InP fab",
+      "Yuanjie Semiconductor (688498.SS)",
+      "GCS Holdings (4991.TWO)",
+      "Mitsubishi Electric (6503.T) [unverified]",
+      "MACOM (MTSI) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "vcsels",
+     "name": "GaAs VCSELs (100G/200G per lane, multimode SR links and AOCs)",
+     "level": 2,
+     "priority": "low",
+     "parents": [
+      "pluggable-transceivers"
+     ],
+     "content_per_parent": "8 per 800G SR8 (estimate, one per lane)",
+     "constraint": "Lower than InP. GaAs supply is broader, but 200G VCSELs are still in development and China requires export permits for GaAs wafers too.",
+     "substitution": "Single-mode SiPh or EML links are replacing multimode at 200G/lane.",
+     "known_makers": [
+      "Coherent (COHR), 6-inch GaAs VCSEL fabs",
+      "Broadcom [unverified]",
+      "Lumentum [unverified]",
+      "Trumpf Photonic Components (private) [unverified]",
+      "WIN Semiconductors (3105.TWO) foundry [unverified]",
+      "IntelliEPI (4971.TWO), 200G VCSEL epi in development"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "photodetectors",
+     "name": "InP PIN/APD photodetectors (100G/200G per lane) and Ge-on-Si PDs",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "One per lane: 4-8 per module (estimate)",
+     "constraint": "Shares InP epi and fab capacity with lasers, and 200G PDs need new qualification. Less acute than lasers.",
+     "substitution": "Ge-on-Si PDs inside SiPh receivers.",
+     "known_makers": [
+      "Coherent",
+      "MACOM (MTSI)",
+      "Broadcom",
+      "Lumentum",
+      "Mitsubishi Electric (6503.T), 200G PIN-PD",
+      "GCS Holdings (4991.TWO)",
+      "Hamamatsu Photonics (6965.T) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "siph-pics",
+     "name": "Silicon photonics PICs and foundry capacity",
+     "level": 2,
+     "priority": "high",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "1 PIC per SiPh pluggable; one or more per CPO optical engine (estimate)",
+     "constraint": "Few volume foundries. Tower has $1.3B of 2027 SiPho revenue contracted, $290M of prepayments, and its new 300mm Japan capacity is not ready until Q4 2027. Yole cites SiPh foundry yield and known-good-die testing as bottlenecks.",
+     "substitution": "EML-based designs (also constrained); TFLN or InP PICs for 400G/lane.",
+     "known_makers": [
+      "Tower Semiconductor (TSEM)",
+      "GlobalFoundries (GFS), including AMF Singapore",
+      "TSMC (2330.TW) COUPE [src: TrendForce report title]",
+      "Intel [unverified]",
+      "Designers: Broadcom, Nvidia, Marvell, Coherent, Lumentum, Innolight [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "optical-dsps",
+     "name": "PAM4 optical DSPs (3nm, 200G/lane for 1.6T)",
+     "level": 2,
+     "priority": "high",
+     "parents": [
+      "pluggable-transceivers"
+     ],
+     "content_per_parent": "1 per pluggable module; 0 for LPO",
+     "constraint": "Broadcom/Marvell duopoly, TSMC 3nm capacity and yield, and about 2 years of customer qualification for new entrants. Reported 2026 gap of 3-4M units, widening to >20M in 2027.",
+     "substitution": "LPO/LRO (no DSP or half DSP) and CPO (DSP-less engines next to the switch ASIC).",
+     "known_makers": [
+      "Broadcom (AVGO) Taurus BCM83640",
+      "Marvell (MRVL) Ara",
+      "Credo (CRDO) [unverified]",
+      "MaxLinear (MXL) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "tia-drivers",
+     "name": "TIAs and laser/modulator drivers",
+     "level": 2,
+     "priority": "low",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "Roughly 1-2 multi-channel TIAs plus 1-2 drivers per module (estimate)",
+     "constraint": "Moderate. Depends on SiGe BiCMOS foundry capacity (Tower and GF are also filling SiPh), and 200G/lane parts need requalification.",
+     "substitution": "Integration into DSP or CMOS for LPO and CPO.",
+     "known_makers": [
+      "Semtech (SMTC) [unverified]",
+      "MACOM (MTSI) [unverified]",
+      "Marvell (MRVL) [unverified]",
+      "Broadcom [unverified]",
+      "Analog Devices (ADI) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "optical-isolators",
+     "name": "Free-space optical isolators",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "Estimate: 1-2 per single-mode module, or 1 per laser path or array",
+     "constraint": "Isolators are reported as a bottleneck for 800G/1.6T capacity because Faraday rotators are short. Isolator makers prepay to lock rotator capacity for 2026-27, and prices are up about 50%.",
+     "substitution": "Hard: on-chip isolators are not production-ready. Some SiPh designs reduce the count.",
+     "known_makers": [
+      "Coherent (COHR)",
+      "Henan Xinyu Guangke (private, China)",
+      "Fujian Castech (002222.SZ)",
+      "Shin-Etsu Chemical (4063.T) [src, older article]",
+      "Kyocera (6971.T) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "micro-optics-lenses",
+     "name": "Micro-optics: silicon lenses, glass-molded aspheric lenses, lens arrays, WLO",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "Estimate: 2-8 lens elements or arrays per module",
+     "constraint": "Chinese press lists silicon lenses among upstream bottlenecks. One analysis says capacity is limited by cleanrooms, imported equipment and optical-grade silicon, with a gap above 40% (source unclear). New suppliers need 3-6 months of qualification to meet consistency specs.",
+     "substitution": "Moderate: glass molded lenses vs silicon lenses vs WLO, but each change needs requalification.",
+     "known_makers": [
+      "Lante Optics (688127.SS)",
+      "Union Optech (300790.SZ), sampling to O-Net",
+      "Himax (HIMX) WLO with FOCI for CPO",
+      "LightPath (LPTH): makes molded glass aspheres but its 10-Q shows no datacom exposure"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "fiber-arrays-fau",
+     "name": "Fiber array units (FAU), CPO fiber attach and shuffles, MT ferrule assemblies",
+     "level": 2,
+     "priority": "high",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines",
+      "fiber-cabling-connectivity"
+     ],
+     "content_per_parent": "About 1 FAU per SiPh pluggable (estimate); many per CPO switch, one or more per optical engine (estimate)",
+     "constraint": "Sub-micron coupling tolerance, customer-specific qualification, and fast-rising CPO demand. TFC said 1.6T engine output was below plan in April 2026 because of individual material shortages.",
+     "substitution": "Low within a design. Vendors can be second-sourced over months.",
+     "known_makers": [
+      "T&S Communications / TFC (300394.SZ)",
+      "Advanced Fiber Resources (300620.SZ) via Agix",
+      "Hengdong Light (private, China)",
+      "FOCI Fiber Optic Communications (3363.TWO)",
+      "US Conec (private)",
+      "Hakusan (private)",
+      "Senko (private)",
+      "Corning (GLW)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "thermoelectric-coolers",
+     "name": "Micro thermoelectric coolers (TEC)",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "About 1 per EML-based module; SiPh CW designs vary (estimate)",
+     "constraint": "Moderate. Few volume micro-TEC makers. Ferrotec reports transceiver TEC demand above plan and is adding and automating capacity; a Chinese vendor cites single-point supply risk.",
+     "substitution": "Uncooled lasers in some SiPh designs.",
+     "known_makers": [
+      "Ferrotec (6890.T)",
+      "KELK (Komatsu subsidiary)",
+      "Coherent (COHR)",
+      "Phononic (private)",
+      "Tark Thermal Solutions (private)",
+      "Sheetak (private)",
+      "Guangdong Fuxin Technology (688662.SS) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "ocs-mems-mirror-arrays",
+     "name": "OCS MEMS mirror arrays and 2D fiber collimator arrays",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "optical-circuit-switches"
+     ],
+     "content_per_parent": "2N mirrors per NxN switch (e.g. about 600 for a 300x300); 2 collimator arrays per switch (estimate)",
+     "constraint": "Specialized MEMS fabrication and hermetic packaging, mostly in-house at Lumentum and Google. External suppliers not identified.",
+     "substitution": "Liquid-crystal (Coherent) or piezo (Polatis) switching engines.",
+     "known_makers": [
+      "Lumentum (in-house MEMS)",
+      "Google (in-house) [unverified]",
+      "DiCon Fiberoptics (private) [unverified as MEMS supplier]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "tfln-modulators",
+     "name": "Thin-film lithium niobate (TFLN) modulators/PICs for 400G per lane",
+     "level": 2,
+     "priority": "low",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "Estimate: 1 modulator array per 400G/lane module (from 2027+)",
+     "constraint": "Foundry readiness and LNOI wafer supply chain maturity; few volume fabs.",
+     "substitution": "SiPh MZMs at 400G/lane, InP EMLs, or plasmonic and polymer modulators.",
+     "known_makers": [
+      "HyperLight (private)",
+      "Quantum Computing Inc (QUBT), TFLN foundry",
+      "Sumitomo Osaka Cement (5232.T) [unverified]",
+      "Fujitsu Optical Components / 1Finity [unverified]",
+      "Advanced Fiber Resources (300620.SZ) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "inp-substrates",
+     "name": "Indium phosphide (InP) substrates, 2- to 6-inch",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "eml-lasers",
+      "cw-dfb-lasers",
+      "photodetectors",
+      "inp-epiwafers"
+     ],
+     "content_per_parent": "Estimate: a 3-inch wafer yields thousands of laser dies before yield. Coherent says 6-inch gives more than 4x the devices of 3-inch at less than half the cost.",
+     "constraint": "Three makers hold about 80-90% of supply (Sumitomo, AXT, JX). China has required export permits since Feb 2025, and AXT calls permits its biggest challenge. Lead times are 24-40 weeks and 6-inch prices are up sharply. New crystal-growth capacity takes 18 months to several years: JX's new capacity arrives after 2028, and Yunnan Xinyao's project reaches full output in 2H27.",
+     "substitution": "None for InP lasers. Heterogeneous InP-on-Si and 6-inch migration reduce substrate area per device.",
+     "known_makers": [
+      "Sumitomo Electric (5802.T)",
+      "JX Advanced Metals (5016.T)",
+      "AXT / Beijing Tongmei (AXTI)",
+      "Freiberger Compound Materials (private)",
+      "Yunnan Germanium / Yunnan Xinyao (002428.SZ)",
+      "Wuhan Tianyuan / Zhongxun Semiconductor (entering, no revenue as of 1H26)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "inp-epiwafers",
+     "name": "InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures)",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "eml-lasers",
+      "cw-dfb-lasers",
+      "photodetectors"
+     ],
+     "content_per_parent": "1 epi wafer per device wafer; EMLs need extra butt-joint and regrowth steps",
+     "constraint": "MOCVD tool backlogs, substrate allocation, and long qualification (over 2 years for InP foundry capacity, per a sponsored DCF article). IntelliEPI says substrate shortages cut its InP epi output in 2H25.",
+     "substitution": "In-house epi at large laser makers; merchant epi is hard to switch once qualified.",
+     "known_makers": [
+      "IQE (IQE.L)",
+      "LandMark Optoelectronics (3081.TWO)",
+      "IntelliEPI (4971.TWO)",
+      "Sumitomo Chemical (4005.T)",
+      "Visual Photonics Epitaxy (2455.TW) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "indium-and-inp-polycrystal",
+     "name": "High-purity indium (6N-7N) and InP polycrystalline feedstock",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "inp-substrates",
+      "mocvd-precursors"
+     ],
+     "content_per_parent": "Estimate: about 10 g of indium in a polished 3-inch, 600-um InP wafer (InP is ~79% In by mass), several times that before growth and slicing losses",
+     "constraint": "Indium is a by-product of zinc refining and cannot be scaled on its own. China makes about 70% of world output, and customs scrutiny of indium exports tightened in June 2026. 6N indium rose from ~$388/kg (Dec 2025) to ~$600/kg (Feb 2026).",
+     "substitution": "Recycling of InP scrap and ITO; no substitute element.",
+     "known_makers": [
+      "Indium Corporation (private)",
+      "AXT raw-material subsidiaries (InP starting material)",
+      "Feinan Resources (4N7 refined indium)",
+      "Korea Zinc (010130.KS) [unverified]",
+      "Dowa (5714.T) [unverified]",
+      "Umicore (UMI.BR) [unverified]",
+      "Nyrstar [unverified]",
+      "Shaanxi Yinjie (private, InP polycrystal) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "gaas-substrates",
+     "name": "GaAs substrates (6-inch, for VCSELs)",
+     "level": 3,
+     "priority": "low",
+     "parents": [
+      "vcsels"
+     ],
+     "content_per_parent": "Unknown; a 6-inch wafer carries tens of thousands of VCSEL dies (estimate)",
+     "constraint": "Moderate. GaAs from China also needs export permits (AXT's three product families). Non-China supply is broader.",
+     "substitution": "Low for VCSELs; SiPh or EML displace multimode links.",
+     "known_makers": [
+      "Freiberger Compound Materials (private) [unverified]",
+      "Sumitomo Electric (5802.T) [unverified]",
+      "AXT (AXTI)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "high-purity-gallium",
+     "name": "High-purity gallium (6N-7N)",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "gaas-substrates",
+      "mocvd-precursors"
+     ],
+     "content_per_parent": "Unknown per wafer",
+     "constraint": "China makes about 99% of refined gallium. The ban on exports to the US is suspended only to Jan 27, 2027, and licensing still applies. Western refinery projects start 2027-28.",
+     "substitution": "Recycling. No substitute element in III-V epi.",
+     "known_makers": [
+      "AXT subsidiary (6N/7N Ga)",
+      "DOWA (5714.T) [src, aggregator]",
+      "5N Plus (VNP.TO) [src, aggregator]",
+      "Indium Corporation (private) [src, aggregator]",
+      "Nichia (private) [src, aggregator]",
+      "Metlen (MTLN), planned Greek plant",
+      "Rio Tinto / Indium Corp pilot in Quebec (2027)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "mocvd-precursors",
+     "name": "Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn)",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "inp-epiwafers"
+     ],
+     "content_per_parent": "Unknown grams per epi run",
+     "constraint": "Few qualified electronic-grade makers, and requalification is slow for laser epi. Indium cost passes through: JX raised TMIn/TEIn prices in June 2026. Nata's high-purity TMIn capacity is reportedly ~2 t/yr out of 5 t total.",
+     "substitution": "Low once qualified.",
+     "known_makers": [
+      "Nouryon (private) TMIn SSG",
+      "Jiangsu Nata Opto-electronic (300346.SZ)",
+      "JX Advanced Metals (5016.T)",
+      "Merck / EMD Electronics [unverified]",
+      "Dockweiler Chemicals (private) [unverified]",
+      "UP Chemical (Yoke Technology) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "hydride-gases",
+     "name": "MOCVD-grade phosphine and arsine",
+     "level": 3,
+     "priority": "low",
+     "parents": [
+      "inp-epiwafers"
+     ],
+     "content_per_parent": "Unknown per run",
+     "constraint": "Low to moderate. Several qualified industrial-gas makers; purity drives InP mobility and laser yield.",
+     "substitution": "TBP and TBAs liquid precursors (niche).",
+     "known_makers": [
+      "Merck / EMD Electronics",
+      "Matheson (Nippon Sanso)",
+      "Jiangsu Nata (300346.SZ), ~140 t phosphine",
+      "Linde [unverified]",
+      "Air Liquide [unverified]",
+      "Nippon Chemical Industrial (4092.T) [unverified]",
+      "Entegris (ENTG) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "pbn-crucibles",
+     "name": "Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "inp-substrates",
+      "gaas-substrates"
+     ],
+     "content_per_parent": "1 crucible per growth run; crucible life is limited, and patent literature cites about 10-15 uses before delamination",
+     "constraint": "A consumable that scales directly with InP and GaAs ingot runs. Few high-purity CVD pBN makers, and AXT supplies its own growth plus the open market from a Chinese subsidiary (so export risk applies).",
+     "substitution": "Quartz or graphite only for some processes; pBN is standard for VGF InP.",
+     "known_makers": [
+      "AXT consolidated subsidiary (China)",
+      "Shin-Etsu Chemical / Shin-Etsu MicroSi (4063.T)",
+      "Xiamen Innovacera (private)",
+      "CG Material (private)",
+      "Momentive Technologies (private) [unverified]",
+      "Denka (4061.T) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "photonics-soi-wafers",
+     "name": "Photonics-SOI wafers (200/300mm)",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "siph-pics"
+     ],
+     "content_per_parent": "A small fraction of a 300mm wafer per PIC (hundreds of PICs per wafer, estimate)",
+     "constraint": "Soitec holds about 95% share (UBS). Customers sign multi-year capacity reservations with deposits. Only France and Singapore are qualified; no new plant is needed until ~2029.",
+     "substitution": "Bulk-Si SiPh processes and SiN platforms for some functions; other SOI makers would need long requalification.",
+     "known_makers": [
+      "Soitec (SOI.PA)",
+      "Shin-Etsu Handotai (4063.T) [unverified]",
+      "GlobalWafers (6488.TWO) [unverified]",
+      "Okmetic (private) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "faraday-rotator-garnet",
+     "name": "Faraday rotator crystals (Bi-substituted rare-earth iron garnet LPE films on SGGG substrates)",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "optical-isolators"
+     ],
+     "content_per_parent": "1 rotator chip per isolator",
+     "constraint": "Concentrated: Coherent and Granopt dominate, and Coherent reportedly stopped direct external sales in 2025. Rare earths for SGGG come almost entirely from China, which caused Granopt production cuts from Jan 2026. A furnace restart takes about 6 months. Rotator prices are up about 50%. New capacity arrives in 2H FY2026-27 (Oxide) and by FY2027 (Granopt 3x).",
+     "substitution": "Very low in the near term.",
+     "known_makers": [
+      "Granopt (Sumitomo Metal Mining 51% / Mitsubishi Gas Chemical 49%)",
+      "Coherent (COHR), largely captive",
+      "Oxide Corporation (6521.T)",
+      "Fujian Castech (002222.SZ)",
+      "Senyi Quantum (private, Xiamen)",
+      "Shin-Etsu Chemical (4063.T) [src, older]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "optical-fiber-preform",
+     "name": "Optical fiber and fiber preform (incl. bend-insensitive single-mode)",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "fiber-cabling-connectivity",
+      "fiber-arrays-fau"
+     ],
+     "content_per_parent": "Unknown per GPU; the 2026 shortfall is 180M fiber-km",
+     "constraint": "Utilization 92%, inventory down to 1 month, preform expansion takes 18-24 months, and the shortage lasts through 2028.",
+     "substitution": "None for fiber. Multicore fiber raises density per strand.",
+     "known_makers": [
+      "Corning (GLW) [unverified]",
+      "Fujikura (5803.T) [unverified]",
+      "Sumitomo Electric (5802.T) [unverified]",
+      "Furukawa Electric / OFS (5801.T) [unverified]",
+      "YOFC (6869.HK) [unverified]",
+      "Hengtong Optic-Electric (600487.SS) [unverified]",
+      "Prysmian (PRY.MI) [unverified]",
+      "Shin-Etsu Chemical (preform) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "germanium-tetrachloride",
+     "name": "Germanium tetrachloride (GeCl4), fiber-optic grade",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "optical-fiber-preform"
+     ],
+     "content_per_parent": "Unknown per km. Fiber preform making consumes about 30-35% of global germanium.",
+     "constraint": "China controls about 60-68% of germanium supply and requires licenses; Chinese exports were reportedly near zero in April 2026. Ge prices outside China are $2,500-6,500/kg. Tetrachloride-specific trade data is thin.",
+     "substitution": "Pure-silica-core fiber (fluorine-doped cladding) for some types; recycling.",
+     "known_makers": [
+      "Umicore (UMI.BR) [unverified]",
+      "Yunnan Germanium (002428.SZ) [unverified]",
+      "AXT subsidiaries (germanium, germanium dioxide)",
+      "Teck Resources (germanium) [unverified]",
+      "5N Plus (VNP.TO) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "mocvd-reactors",
+     "name": "MOCVD reactors for InP/GaAs photonics (As/P-capable)",
+     "level": 4,
+     "priority": "high",
+     "parents": [
+      "inp-epiwafers"
+     ],
+     "content_per_parent": "Unknown wafers per tool per month",
+     "constraint": "Essentially two Western vendors. Aixtron's equipment backlog is EUR549M with visibility into 2027, and Veeco took >$250M of InP-laser orders in one release. Tool install plus process qualification takes many months.",
+     "substitution": "MBE for some structures; low otherwise.",
+     "known_makers": [
+      "Aixtron (AIXA.DE)",
+      "Veeco Instruments (VECO), pending merger with Axcelis",
+      "AMEC (688012.SS) [unverified]",
+      "Taiyo Nippon Sanso (4091.T) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "vgf-crystal-growth-furnaces",
+     "name": "VGF/VB crystal growth furnaces for InP and GaAs",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "inp-substrates",
+      "gaas-substrates"
+     ],
+     "content_per_parent": "Unknown ingots per furnace-year. One Chinese project plans 300 InP growth furnaces for 250k wafers/yr (company unnamed).",
+     "constraint": "Specialized and often built in-house (AXT, Sumitomo). 6-inch InP growth recipes take years to qualify. Few merchant vendors.",
+     "substitution": "LEC or VB methods (also specialized).",
+     "known_makers": [
+      "PVA TePla (TPE.DE) Kronos VGF",
+      "Kobelco (vertical Bridgman)",
+      "In-house builds at AXT and Sumitomo Electric [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "grating-lithography",
+     "name": "DFB grating lithography: e-beam lithography and displacement Talbot lithography",
+     "level": 4,
+     "priority": "high",
+     "parents": [
+      "eml-lasers",
+      "cw-dfb-lasers"
+     ],
+     "content_per_parent": "Every DFB/EML wafer needs one grating write step (estimate)",
+     "constraint": "E-beam throughput is low: one customer said the alternative was buying 'tens of e-beam tools'. Eulitha's backlog fills its capacity until mid-2028, with new capacity from Q1 2027. Vendors are few and mostly private.",
+     "substitution": "Holographic or interference lithography (lower flexibility) and nanoimprint (unverified for volume).",
+     "known_makers": [
+      "Eulitha (private, Switzerland)",
+      "JEOL (6951.T)",
+      "Raith (private) [unverified]",
+      "Elionix (private) [unverified]",
+      "Vistec Electron Beam (private) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "inp-etch-tools",
+     "name": "InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch)",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "eml-lasers",
+      "cw-dfb-lasers",
+      "photodetectors"
+     ],
+     "content_per_parent": "Multiple etch steps per laser wafer",
+     "constraint": "Moderate. Specialty vendors; Samco reports record orders and a backlog more than doubled, driven by data-center optical devices.",
+     "substitution": "Between qualified vendors, with requalification.",
+     "known_makers": [
+      "Samco (6387.T)",
+      "Oxford Instruments (OXIG.L)",
+      "Veeco WaferEtch (wet)",
+      "SPTS (KLA) [unverified]",
+      "Plasma-Therm (private) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "facet-coating",
+     "name": "Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "eml-lasers",
+      "cw-dfb-lasers"
+     ],
+     "content_per_parent": "Every laser bar or die is coated",
+     "constraint": "Specialized tools (Veeco Spector IBD is named tool of record) and bar-handling throughput. The labor-intensive die-cutting step is a known CW bottleneck.",
+     "substitution": "Moderate. ECR sputtering or IAD e-beam, with requalification.",
+     "known_makers": [
+      "Veeco Instruments (VECO) Spector IBD",
+      "Oxford Instruments [unverified]",
+      "Optorun (6235.T) [unverified]",
+      "Shincron (private) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "laser-burn-in-test",
+     "name": "Laser burn-in, reliability and wafer-level burn-in systems",
+     "level": 4,
+     "priority": "high",
+     "parents": [
+      "eml-lasers",
+      "cw-dfb-lasers",
+      "siph-pics"
+     ],
+     "content_per_parent": "All laser dies go through burn-in (hours to days); SiPh wafers increasingly get wafer-level burn-in",
+     "constraint": "Burn-in time limits throughput. TrendForce flags aging tests as a CW bottleneck. Aehr's lead SiPh customer keeps placing follow-on orders, and OpenLight placed its first production order in Dec 2026.",
+     "substitution": "More racks (capital) or wafer-level burn-in instead of die-level.",
+     "known_makers": [
+      "Chroma ATE (2360.TW)",
+      "Aehr Test Systems (AEHR) FOX-XP",
+      "Yelo (private, UK)",
+      "MKS / Newport (MKSI)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "die-bonders-active-alignment",
+     "name": "Precision die bonders and active-alignment / fiber-coupling equipment",
+     "level": 4,
+     "priority": "high",
+     "parents": [
+      "pluggable-transceivers",
+      "cpo-optical-engines",
+      "fiber-arrays-fau"
+     ],
+     "content_per_parent": "Several bonding steps per module; more than 100 active-alignment steps per CPO module",
+     "constraint": "CPO tool suppliers are adding shifts, and component delivery times are 3-4 months. TrendForce says the bottleneck is shifting from alignment accuracy to test speed. Few qualified high-volume vendors.",
+     "substitution": "Passive alignment and self-aligned connectors (long term).",
+     "known_makers": [
+      "MRSI Systems / Mycronic (MYCR.ST)",
+      "ficonTEC, owned by RoboTechnik (300757.SZ)",
+      "Suruga Seiki",
+      "TOYO Automation",
+      "GMT Global",
+      "Allring Tech",
+      "FitTech",
+      "Aerotech (private) / Santec (6777.T) / Senko PICAlign",
+      "ASMPT (0522.HK) [unverified]",
+      "Palomar Technologies (private) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "siph-wafer-test",
+     "name": "Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD)",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "siph-pics",
+      "cpo-optical-engines"
+     ],
+     "content_per_parent": "Every PIC wafer is tested; KGD screening before CPO assembly",
+     "constraint": "Moderate. Few integrated optical-electrical probe platforms. FormFactor's 2026 CPO revenue is running well above plan.",
+     "substitution": "Between vendors.",
+     "known_makers": [
+      "FormFactor (FORM)",
+      "Advantest (6857.T)",
+      "Teradyne (TER) via Quantifi Photonics",
+      "Chroma ATE (2360.TW) CPO test",
+      "MPI Corporation (6223.TWO) [unverified]"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    }
+   ],
+   "makers": [],
+   "hypotheses": [],
+   "start_company": null,
+   "fully_priced": null,
+   "cheap_no_moat": null,
+   "gaps": null,
+   "customer_investments": []
+  },
+  {
+   "chain": "gas-turbines",
+   "short": "Gas turbines",
+   "title": "Gas turbines for data center power",
+   "updated": "2026-12-04",
+   "end_demand": [
+    {
+     "metric": "GE Vernova gas equipment backlog plus slot reservation agreements",
+     "value": "122 GW (64 GW firm backlog + 58 GW slot reservations), up from 116 GW in Q2; target at least 130 GW by end-2026",
+     "period": "Q3 2026 (reported 2026-10-28)",
+     "source": "trade_press | https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition | 'combined gas equipment backlog and slot reservations grew from 116 to 122 GW'; also GEV 8-K press release https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm",
+     "note": "Q3 activity: 11 GW signed (8 GW slot reservations + 3 GW orders), 13 GW of reservations converted to orders, 5 GW shipped. Utility Dive notes the Q3 increase (6 GW) was much slower than double-digit quarterly adds in 1H26. Earlier company guidance was at least 110-125 GW, so the 130 GW figure supersedes it."
+    },
+    {
+     "metric": "GE Vernova gas turbine shipments",
+     "value": "5 GW shipped in one quarter (~20 GW/yr run-rate); heavy-duty output planned at 70-80 units/yr from 2026 vs 55 previously",
+     "period": "Q3 2026; capacity plan 2026",
+     "source": "trade_press | https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition ; news | https://oilprice.com/Energy/Energy-General/US-Power-Boom-Triggers-Global-Gas-Turbine-Shortage.amp.html (70-80 heavy-duty turbines/yr vs 55)",
+     "note": "Shipments (~5 GW/qtr) are far below what is being signed, so the queue keeps getting longer. GEV is selling 2030-2031 slots."
+    },
+    {
+     "metric": "GE Vernova aeroderivative gas turbine unit orders",
+     "value": "57 units in Q3 2026 vs 9 in Q3 2025; 127 units in 9M 2026 vs 45",
+     "period": "Q3 2026 / 9M 2026",
+     "source": "web_snippet | https://fourweekmba.com/ai-ge-vernova-filing-buyers-ordered-57-jet-turbines-up-from-9/ | summary of GEV 10-Q unit order table",
+     "note": "Secondary write-up of the 10-Q; the 10-Q does not say how many units are for data centers. Crusoe alone ordered 29 LM2500XPRESS units (~1 GW) in 2024-2025."
+    },
+    {
+     "metric": "Data center share of GE Vernova gas contracts",
+     "value": "~20% of 100 GW under contract explicitly tied to data center load",
+     "period": "Q1 2026",
+     "source": "trade_press | https://www.power-eng.com/gas/turbines/data-centers-drive-record-surge-in-ge-vernova-power-equipment-orders-as-turbine-slots-tighten-through-2030/ | ~80% utility/IPP/industrial, ~20% tied to data center load",
+     "note": "Much of the utility and IPP demand is itself driven by data center load growth, so 20% understates AI-linked demand."
+    },
+    {
+     "metric": "Siemens Energy gas turbine orders and commitments",
+     "value": "Record 42 GW of gas turbine unit orders; 104 GW of year-end commitments including 39 GW slot reservations; Gas Services orders EUR32.8bn (+45.9%); Gas Services backlog EUR74bn (+35%)",
+     "period": "FY2026 (ended 2026-09-30), reported 2026-11",
+     "source": "trade_press | https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders | 'record 42 GW gas turbine unit orders and 104 GW in year-end commitments'; news | https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/",
+     "note": "Roughly EUR15bn of group backlog is from data center customers. A reported CEO remark that data centers are under 10% of backlog is unconfirmed. Medium gas turbine capacity rose from ~50 to ~80 units/yr, with large-turbine capacity added from FY2027. Management expects order pace to hold through 2030, possibly 2035."
+    },
+    {
+     "metric": "Mitsubishi Heavy Industries large-frame gas turbine orders",
+     "value": "8 GW in 1H FY2026 vs 16 GW in all of FY2025; GT backlog above JPY5 trillion at 2026-03-31; capacity to double vs FY2024 by FY2030",
+     "period": "1H FY2026 (Apr-Sep 2026)",
+     "source": "news | https://www.utilitydive.com/news/data-centers-mitsubishi-gas-turbines-earnings/875146/ ; trade_press | https://newswitch.jp/p/50699 (Nikkan Kogyo, 2026-11-02: backlog > [withheld], Japan+US capacity [withheld] FY2024 level by FY2030+)",
+     "note": "Utilities and IPPs were 94% of MHI new GT orders in 2024-2025. MHI is being selective about new orders."
+    },
+    {
+     "metric": "Global gas turbine orders vs manufacturing capacity",
+     "value": "~103 GW of gas turbine orders in 2025 (+72% YoY); capacity of ~60-70 GW/yr against ~110 GW ordered",
+     "period": "2025",
+     "source": "industry_report | https://www.ornl.gov/organization-news/ornl-workshop-tackles-gas-turbine-supply-chain-crisis | 'Global gas turbine orders reached about 103 gigawatts in 2025, a 72 percent increase'; trade_press | https://www.ecmag.com/magazine/articles/article-detail/meeting-the-moment--turbine-makers-face-balancing-act-in-meeting-today-s-booming-market (110 GW orders vs 60-70 GW/yr capacity)",
+     "note": "Rystad counts gas turbine plus reciprocating engine orders at a record 100 GW in 2025, ~30% above what OEMs could deliver (https://www.powermag.com/gas-turbine-supply-chain-bottlenecks-could-reshape-the-generation-mix-in-2030-and-beyond/). Some backlog may be double-booked across OEMs."
+    },
+    {
+     "metric": "OEM capacity additions",
+     "value": "GE Vernova + Siemens Energy + MHI adding ~28 GW of annual capacity over 2025-2030, ~80% of global additions",
+     "period": "2025-2030",
+     "source": "industry_report | https://pdf.dfcfw.com/pdf/H3_AP202611181831814095_1.pdf | Guosen Securities report: GE Vernova, Siemens Energy and MHI together add 28 GW of capacity 2025-2030, ~80% of global adds; constraints are single-crystal blades, vanes, structural forgings and specialty alloys",
+     "note": "Chinese broker report (Nov 2026)."
+    },
+    {
+     "metric": "Lead time for new combined-cycle plants",
+     "value": "~5 years in 2025 vs ~3.5 years in 2023; up to ~7 years for some heavy-duty frames",
+     "period": "2025-2026",
+     "source": "news | https://oilprice.com/Energy/Energy-General/US-Power-Boom-Triggers-Global-Gas-Turbine-Shortage.amp.html | BNEF data cited",
+     "note": "Turbine prices are reported up ~195% by 2027 (WoodMac via https://www.utilitydive.com/news/gas-turbine-supply-crunch-set-to-raise-prices-195-by-2027-woodmac/816904/)."
+    },
+    {
+     "metric": "Hot-section casting revenue at the merchant foundries",
+     "value": "Howmet gas turbine revenue $349M in Q3 2026 (+45% YoY); Doncasters IGT revenue $144.3M in Q3 2026 vs $100.9M (+43%)",
+     "period": "Q3 2026",
+     "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | end-market table 'Gas Turbines 348 1 ... 349'; sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'IGT 144.3 100.9'",
+     "note": "Howmet's CEO says customers' 2031 IGT casting capacity is sold out, with 2032 close behind (Zacks/Finimize summaries of the Q3 call)."
+    },
+    {
+     "metric": "Doosan Enerbility 380 MW-class gas turbine orders from US big tech",
+     "value": "12 units contracted (Oct 2025-Mar 2026); first unit shipped to the US 2026-10-06",
+     "period": "2025-2026",
+     "source": "trade_press | https://www.turbomachinerymag.com/view/doosan-enerbility-ships-first-380-mw-gas-turbine-to-u-s-for-spacexai-project ; news | https://www.asiae.co.kr/en/article/2026030618332449654",
+     "note": "The customer is presumed to be xAI/SpaceX (Musk confirmed buying 5 units), but Doosan has not named it. This shows hyperscalers are buying from new-entrant OEMs to get slots."
+    },
+    {
+     "metric": "Reciprocating engine and industrial turbine demand for data centers",
+     "value": "Wartsila >1.6 GW of US data center engines (incl. 790 MW Texas plant with 42 x 50SG); Caterpillar record $78bn backlog with turbine orders running into 2030",
+     "period": "2026 (Wartsila Apr 2026; Caterpillar Q3 2026)",
+     "source": "company_release | https://www.wartsila.com/dnk/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599 ; trade_press | https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines",
+     "note": "Caterpillar also has 2 GW of gensets for a West Virginia campus and 4 GW for Joule in Utah. INNIO-Rehlko signed a 1.25 GW Jenbacher framework (https://www.powermag.com/engine-power-plants-surge-as-data-centers-drive-unprecedented-demand/)."
+    },
+    {
+     "metric": "US data center capacity additions (load driver)",
+     "value": "13.6 GW in 2026 and 36.3 GW in 2027",
+     "period": "2026-2027 forecast",
+     "source": "news | https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.amp.html | Goldman Sachs forecast cited",
+     "note": "Forecast, not actuals."
+    }
+   ],
+   "nodes": [
+    {
+     "id": "gt-heavy-duty",
+     "name": "Heavy-duty frame gas turbines (F/H class, simple and combined cycle)",
+     "level": 1,
+     "priority": "high",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "Per GW of load: ~1.5-2.5 H-class units (a 7HA.03 is ~430 MW simple cycle; Doosan DGT6 is 380 MW). Estimate.",
+     "constraint": "Three OEMs hold ~80% of capacity additions. Slots are sold into 2030-2031. Expansion is limited by hot-section castings, rotor forgings and specialty alloys, not by final assembly.",
+     "substitution": "Hard: aeroderivatives, recips and fuel cells fill smaller blocks at higher $/kW. New entrants (Doosan, Chinese OEMs) take years to qualify.",
+     "known_makers": [
+      "GE Vernova (NYSE:GEV) - confirmed, 122 GW backlog+reservations",
+      "Siemens Energy (ETR:ENR) - confirmed",
+      "Mitsubishi Heavy Industries (TYO:7011) - confirmed",
+      "Doosan Enerbility (KRX:034020) - confirmed, 380 MW DGT6 to US",
+      "Ansaldo Energia (private, CDP-owned)",
+      "Harbin Electric, Dongfang Electric (SHA:600875), Shanghai Electric (SHA:601727) - domestic China",
+      "BHEL (NSE:BHEL) - licensed"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "gt-aeroderivative",
+     "name": "Aeroderivative gas turbines (on-site / behind-the-meter power)",
+     "level": 1,
+     "priority": "high",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "Crusoe's 29 LM2500XPRESS units = 'nearly 1 GW' (~34 MW each), so ~30 units per GW. 50 MW-class (LM6000/PE6000): ~20 per GW. Estimate based on sourced unit sizes.",
+     "constraint": "The hot section shares SX/DS castings, coatings and disc forgings with commercial jet engines, which are also at record build rates. GEV aero orders jumped 6x YoY in Q3 2026. Lead times are reported at 24+ months.",
+     "substitution": "Moderate: recip gensets and industrial turbines compete for 10-60 MW blocks. Refurbished cores (ProEnergy) stretch supply.",
+     "known_makers": [
+      "GE Vernova (NYSE:GEV) - confirmed",
+      "Siemens Energy (ETR:ENR)",
+      "Mitsubishi Power Aero (MHI)",
+      "ProEnergy (private) - PE6000 on LM6000 cores",
+      "Baker Hughes (NASDAQ:BKR) - LM2500/LM6000 packager",
+      "Boom Supersonic (private) - Superpower 42 MW, entrant"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "gt-industrial-midsize",
+     "name": "Small and medium industrial gas turbines and gensets",
+     "level": 1,
+     "priority": "medium",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "Titan 130 is ~16.5 MW and Titan 350 ~38 MW, so ~25-60 units per GW. Estimate.",
+     "constraint": "Caterpillar is taking turbine orders into 2030 with no slack. Siemens Energy is lifting medium GT capacity from ~50 to ~80 units/yr. These units use the same castings and forgings base as larger machines.",
+     "substitution": "Moderate: recips and aeroderivatives compete. OEM qualification of hot-section suppliers takes years.",
+     "known_makers": [
+      "Solar Turbines (Caterpillar, NYSE:CAT) - confirmed",
+      "Siemens Energy (ETR:ENR) - SGT-800",
+      "Baker Hughes (NASDAQ:BKR) - NovaLT",
+      "Kawasaki Heavy Industries (TYO:7012)",
+      "MAN Energy Solutions / Everllence (VW group)",
+      "Bharat Forge (NSE:BHARATFORG) - entering with 1.25 MW marine GTGs"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "recip-gas-gensets",
+     "name": "Gas reciprocating engine power plants and gensets",
+     "level": 1,
+     "priority": "medium",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "Wartsila's 790 MW Texas plant uses 42 x 50SG engines (~19 MW each), so ~53 engines per GW. Arithmetic from the source.",
+     "constraint": "Record backlogs, with Caterpillar booking large recips out to 2029. Uses large crankshaft/block castings and forgings but little superalloy. It is relevant mainly as a substitute that relieves turbine demand.",
+     "substitution": "Substitutes for turbines in 10-50 MW blocks. Not a superalloy bottleneck.",
+     "known_makers": [
+      "Wartsila (HEL:WRT1V) - confirmed >1.6 GW US data center",
+      "Caterpillar (NYSE:CAT) - confirmed",
+      "INNIO Jenbacher (private)",
+      "Rolls-Royce Power Systems mtu (LSE:RR.)",
+      "Cummins (NYSE:CMI)",
+      "Rehlko (private) - packager",
+      "HD Hyundai Heavy Industries (KRX:329180)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "hrsg",
+     "name": "Heat recovery steam generators (HRSG) and bottoming cycle",
+     "level": 1,
+     "priority": "medium",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "1 HRSG per gas turbine in combined cycle; none in simple cycle.",
+     "constraint": "Steam turbine orders for combined cycle doubled in 2025. The few qualified HRSG fabricators (Korea, US, Europe) face shop-space and welder limits. No hard HRSG lead-time data was found.",
+     "substitution": "Not needed in simple-cycle and aeroderivative plants, which is one reason those are growing.",
+     "known_makers": [
+      "NEM Energy (Siemens Energy-affiliated, unverified)",
+      "Nooter/Eriksen (private)",
+      "Vogt Power (private)",
+      "BHI Co (KOSDAQ:083650) - HRSG maker, supplied Calpine",
+      "SNT Energy (KRX:100840) - confirmed KRW128.2bn HRSG contract",
+      "Doosan Enerbility",
+      "John Cockerill (private)",
+      "Thermax (NSE:THERMAX)",
+      "Hangzhou Boiler / Xizi Clean Energy (SZ:002534)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "turbogenerator",
+     "name": "Turbogenerators (air- and hydrogen-cooled) for gas and steam turbines",
+     "level": 1,
+     "priority": "medium",
+     "parents": [
+      "L0"
+     ],
+     "content_per_parent": "1 per gas turbine, plus 1 per steam turbine in combined cycle.",
+     "constraint": "Generator rotor shafts and retaining rings come from the same small set of heavy forgemasters as turbine rotors. No 2026 generator-specific lead-time data was found, so the constraint is unverified.",
+     "substitution": "OEM-integrated. Independent makers (Brush, Toshiba, BHEL) are alternatives for some frames.",
+     "known_makers": [
+      "GE Vernova (NYSE:GEV)",
+      "Siemens Energy (ETR:ENR)",
+      "Mitsubishi Electric / MHI",
+      "Toshiba (private since 2023)",
+      "Brush (private)",
+      "BHEL (NSE:BHEL)",
+      "Harbin Electric, Dongfang Electric"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "hot-section-airfoils",
+     "name": "Hot-section turbine blades (buckets) and vanes (nozzles), finished",
+     "level": 2,
+     "priority": "high",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-aeroderivative",
+      "gt-industrial-midsize"
+     ],
+     "content_per_parent": "Several hundred cast airfoils per heavy-duty unit across ~4 stages (estimate). They are replaced at each hot-gas-path interval, so the aftermarket adds roughly as much demand again (estimate).",
+     "constraint": "EPRI names hot-section blades and rotor forgings the primary bottlenecks. Howmet says customers' 2031 capacity is sold out and new commitments take ~2 years to become capacity because of equipment lead times. OEM part qualification takes 1-3 years.",
+     "substitution": "Very hard: each design is OEM-specific and qualified part by part. Repair and refurbishment stretch supply. SpaceX and Boom are trying to vertically integrate, but analysts see SpaceX product ~4 years away.",
+     "known_makers": [
+      "Howmet Aerospace (NYSE:HWM) - confirmed, >50% IGT blade share per CEO",
+      "PCC Airfoils (Berkshire Hathaway) - confirmed IGT products",
+      "Doncasters / DPC Holdings (NYSE:DPC) - confirmed IGT",
+      "Consolidated Precision Products (private; GE Aerospace acquiring)",
+      "Chromalloy (private, Veritas)",
+      "Kocel? no - see L3",
+      "Jiangsu/Anhui Yingliu Electromechanical (SHA:603308) - confirmed sole China supplier of Siemens Energy F/H-class turbine blades",
+      "Azad Engineering (NSE:AZAD) - confirmed MHI single-source hot-section nozzle vane segments (8-yr LTA)",
+      "MHI in-house; Doosan in-house development",
+      "SpaceX (Bastrop TX foundry, entrant)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "combustion-hardware",
+     "name": "Combustion hardware: liners, transition pieces, fuel nozzles (DLN)",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-aeroderivative",
+      "gt-industrial-midsize"
+     ],
+     "content_per_parent": "Heavy-duty frames have ~12-18 can combustors, each with a liner, transition piece and fuel nozzle set. Aero and industrial units use annular combustors. Estimate.",
+     "constraint": "Fabrication needs certified welders and brazers (reported shortage) and coated superalloy sheet from a concentrated supply base. Fuel nozzles are OEM-specific and partly additively made.",
+     "substitution": "Moderate: several aftermarket fabricators exist, but OEM qualification is required for new units.",
+     "known_makers": [
+      "OEM in-house (GE Vernova, Siemens Energy, MHI)",
+      "Woodward (NASDAQ:WWD) - gas turbine fuel systems, confirmed power gen sales +22% FY25",
+      "Azad Engineering (NSE:AZAD) - Siemens Energy contract incl. combustion commodities",
+      "Doncasters (NYSE:DPC)",
+      "PSM (Hanwha Aerospace)",
+      "Chromalloy (private)",
+      "EthosEnergy (private)",
+      "Sulzer (SIX:SUN)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "rotor-wheels-discs-shafts",
+     "name": "Rotor wheels, discs, spacers and shafts (finished)",
+     "level": 2,
+     "priority": "high",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-industrial-midsize",
+      "gt-aeroderivative"
+     ],
+     "content_per_parent": "Heavy-duty rotor: ~4 turbine wheels plus ~15-18 compressor discs/wheels and spacers (estimate). Large discs/spacers weigh 7,500-24,000 lb each (patent).",
+     "constraint": "Wheel forgings take 2-3 years. Only a limited number of facilities worldwide make superalloy turbine-wheel forgings, and they also serve aerospace and defense. The 7FA fleet hitting rotor life limits adds replacement demand.",
+     "substitution": "Very hard: alloy, ingot size and forging route are certified per design. Rotor life extension (MD&A, EthosEnergy) is the only near-term relief.",
+     "known_makers": [
+      "OEM in-house machining (GE Vernova, Siemens Energy, MHI, Doosan)",
+      "MD&A (private) - alternative 7FA/7EA rotors",
+      "EthosEnergy (private)",
+      "Forgings from: ATI (NYSE:ATI), PCC Wyman-Gordon (Berkshire), Aubert & Duval (private), Saarschmiede (private), Japan Steel Works (TYO:5631), Doosan Enerbility - see L3"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "compressor-airfoils",
+     "name": "Compressor blades and vanes",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-industrial-midsize",
+      "gt-aeroderivative"
+     ],
+     "content_per_parent": "Roughly 1,000-2,000 compressor airfoils per heavy-duty unit. Estimate.",
+     "constraint": "Not superalloy castings, so less acute. Still needs precision forging, 5-axis milling and OEM qualification. Low-cost-country suppliers (India) are taking share under long-term agreements.",
+     "substitution": "Moderate: several qualified forgers and machiners per OEM.",
+     "known_makers": [
+      "Azad Engineering (NSE:AZAD) - confirmed GE Vernova LTA for rotating and stationary airfoils; BHEL rate contract",
+      "Leistritz Turbinentechnik (private)",
+      "Blades Technology (private, Israel)",
+      "Doncasters (NYSE:DPC)",
+      "SIFCO Industries (NYSE American:SIF) - confirmed IGT and steam turbine forged components",
+      "Hanwha Aerospace",
+      "PCC (Berkshire)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "casings-frames",
+     "name": "Casings, exhaust frames and structural rings",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-industrial-midsize",
+      "gt-aeroderivative"
+     ],
+     "content_per_parent": "One set per unit, tens of tonnes for heavy-duty frames. Estimate.",
+     "constraint": "Trade press says turbine plant capacity is constrained by large castings and forgings from a very limited global supplier base. No casing-specific lead time was found.",
+     "substitution": "Moderate: fabrication can replace some castings, with OEM redesign.",
+     "known_makers": [
+      "Howmet Aerospace (NYSE:HWM) - seamless rolled rings for gas turbines, confirmed",
+      "Wuxi Paike New Materials (SHA:605123) - rings, unverified for GT",
+      "Guizhou Hangyu Technology (SHA:688239) - rings/forgings, GT LTAs confirmed",
+      "Doosan Enerbility",
+      "Japan Casting & Forging (Nippon Steel group)",
+      "Sheffield Forgemasters (UK gov)",
+      "Frisa (private, Mexico)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "bearings-seals",
+     "name": "Hydrodynamic bearings and sealing systems",
+     "level": 2,
+     "priority": "low",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-industrial-midsize",
+      "gt-aeroderivative"
+     ],
+     "content_per_parent": "2-3 journal bearings and 1 thrust bearing per rotor, plus many seal segments. Estimate.",
+     "constraint": "No evidence of an acute constraint was found. Several qualified makers exist. Not researched in depth.",
+     "substitution": "Moderate to easy across qualified vendors.",
+     "known_makers": [
+      "Waukesha Bearings (Dover, NYSE:DOV)",
+      "Kingsbury (private)",
+      "Miba (private)",
+      "John Crane (Smiths Group, LSE:SMIN)",
+      "Technetics Group (Enpro, NYSE:NPO)",
+      "Cross Manufacturing (private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "precision-gearing",
+     "name": "Load gearboxes and high-speed precision reduction gearing",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "gt-industrial-midsize",
+      "gt-aeroderivative"
+     ],
+     "content_per_parent": "1 load gearbox per mid-size or aero GT genset where speeds differ. Estimate.",
+     "constraint": "Requires precision grinding and balancing capacity and OEM qualification. Demand is up with midsize turbine orders. Lead time is moderate and alternatives exist.",
+     "substitution": "Moderate: several qualified gear houses globally.",
+     "known_makers": [
+      "Broadwind / Brad Foote Gearing (NASDAQ:BWEN) - confirmed precision machined gearing components for midsized natural gas turbines for an unnamed leading OEM",
+      "RENK (ETR:R3NK)",
+      "Flender (private, Carlyle)",
+      "Allen Gears (Langley, private)",
+      "Philadelphia Gear (Timken, NYSE:TKR)",
+      "Voith BHS (private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "gt-package-kitting",
+     "name": "Gas turbine package content: supply chain kitting, piping, light fabrication",
+     "level": 2,
+     "priority": "low",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-aeroderivative"
+     ],
+     "content_per_parent": "One kit set per gas turbine package. Estimate.",
+     "constraint": "Low: many fabricators and distributors can do this work. Demand rises with OEM shipments. Value is logistics and inventory management, not scarce capability.",
+     "substitution": "Easy: OEMs can in-source or switch kitters.",
+     "known_makers": [
+      "Broadwind Industrial Solutions (NASDAQ:BWEN) - confirmed kitting and assembly mainly for the combined-cycle gas turbine market; GE Vernova >10% of revenue",
+      "OEM in-house",
+      "Regional fabricators and distributors (many, private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "inlet-exhaust-emissions",
+     "name": "Inlet filtration, exhaust systems, silencers and SCR/CO emissions control",
+     "level": 2,
+     "priority": "medium",
+     "parents": [
+      "gt-heavy-duty",
+      "gt-aeroderivative",
+      "gt-industrial-midsize",
+      "hrsg"
+     ],
+     "content_per_parent": "One inlet system, one exhaust system and (where required) one SCR/CO system per unit.",
+     "constraint": "Order surges at specialists and catalyst lead times. Permitting pressure is rising: the Memphis xAI turbines operated without pollution controls. The constraint is medium, mostly fabrication shop capacity.",
+     "substitution": "Moderate: several fabricators and catalyst makers.",
+     "known_makers": [
+      "CECO Environmental (NASDAQ:CECO) - confirmed record natural gas power generation orders (product mix unconfirmed)",
+      "Donaldson (NYSE:DCI)",
+      "Camfil (private)",
+      "Cormetech (private) - SCR catalysts",
+      "Johnson Matthey (LSE:JMAT)",
+      "Parker Hannifin (NYSE:PH)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "sx-ds-eq-castings",
+     "name": "Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "hot-section-airfoils",
+      "combustion-hardware"
+     ],
+     "content_per_parent": "One casting per airfoil or vane segment. Pour weight is several times finished weight. Yields on large SX IGT blades are low (estimate).",
+     "constraint": "Very few qualified foundries; Howmet holds >50% of IGT blades. New furnace capacity takes 2+ years. OEM part qualification takes 1-3 years. Aerospace competes for the same foundries. GE Aerospace is buying CPP ($11.75bn) to secure airfoils. SpaceX and Boom are building captive foundries.",
+     "substitution": "Very hard: process and alloy are qualified per part number. Chinese and Indian foundries (Yingliu, PTC/Aerolloy) are the main new sources.",
+     "known_makers": [
+      "Howmet Aerospace (NYSE:HWM) - confirmed; $70M Wichita Falls TX superalloy foundry expansion for GT blades/vanes",
+      "PCC Airfoils (Berkshire Hathaway) - confirmed IGT",
+      "Doncasters / DPC Holdings (NYSE:DPC) - confirmed IGT; IPO June 2026",
+      "Consolidated Precision Products (private; GE Aerospace acquiring, close est. 2H27)",
+      "Chromalloy (private, Veritas)",
+      "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld] on 2026-09-09",
+      "PTC Industries / Aerolloy (NSE:PTCIL) - VIM superalloy investment castings incl. IGT applications",
+      "Wanze (SZ:000534), Tunan (SZ:300855), Gaona (SZ:300034) - China, GT exposure unverified",
+      "HD Hyundai Marine Engine (KRX:071970) - casting development MOU with Doosan",
+      "MHI captive; SpaceX Bastrop (entrant); Boom Supersonic (entrant)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "superalloy-master-alloy",
+     "name": "Superalloy master alloy / VIM remelt ingot (cast and wrought grades)",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "sx-ds-eq-castings",
+      "rotor-wheels-discs-shafts"
+     ],
+     "content_per_parent": "Casting master alloy: several kg per kg of finished blade (gates, risers, scrap). Revert is recycled. Estimate.",
+     "constraint": "Few qualified melters. New VIM/VAR capacity arrives late 2027-2030 (Argus). A market report claims fewer than a dozen qualified VAR facilities and >52-week lead times for popular grades (low-confidence). Inputs include Re, Hf, Co and Ta with concentrated supply.",
+     "substitution": "Hard: alloy chemistry is qualified per part. Melters cannot switch customers between grades quickly.",
+     "known_makers": [
+      "Cannon-Muskegon / PCC Special Metals (Berkshire)",
+      "ATI (NYSE:ATI) - adding 5th VIM furnace at Monroe NC",
+      "Doncasters / DPC (NYSE:DPC) - in-house superalloys; greenfield Auburn AL plant (~$50M) under construction",
+      "Carpenter Technology (NYSE:CRS)",
+      "Haynes International / VDM Metals (Acerinox, BME:ACX)",
+      "Aubert & Duval (private)",
+      "PTC Industries / Aerolloy (NSE:PTCIL)",
+      "Gaona (SZ:300034), Western Superconducting (SHA:688122) - China",
+      "Proterial, Daido Steel (TYO:5471) - Japan"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "large-forgings",
+     "name": "Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "rotor-wheels-discs-shafts",
+      "turbogenerator"
+     ],
+     "content_per_parent": "Large discs/spacers 7,500-24,000 lb each (patent). Aubert & Duval cites a 9,000 kg IN706 spacer.",
+     "constraint": "Few forgemasters worldwide can make these, and the same houses serve aerospace and defense. Lead time for 7FA wheel replacements is 2-3 years. Heavy presses and remelt furnaces take years to add.",
+     "substitution": "Very hard: Alloy 706 was adopted because 718 cannot be made in large enough ingots without segregation.",
+     "known_makers": [
+      "ATI (NYSE:ATI) / ATI Ladish",
+      "PCC Wyman-Gordon (Berkshire)",
+      "Aubert & Duval (private)",
+      "Saarschmiede (private, Germany)",
+      "Japan Steel Works (TYO:5631) - expanding Muroran forging capacity (manipulator, remelting)",
+      "Japan Casting & Forging (Nippon Steel group)",
+      "Kobe Steel (TYO:5406)",
+      "Doosan Enerbility (KRX:034020)",
+      "Bohler / Buderus Edelstahl (voestalpine, VIE:VOE)",
+      "Crawford United / Komtek Forge (OTC:CRAWA) - IGT forgings, smaller parts; mkt cap [withheld] (2026-02-05)",
+      "SIFCO Industries (NYSE American:SIF) - IGT and steam turbine forgings",
+      "PTC Industries (NSE:PTCIL) - 4,500/5,100 t open-die press commissioned 2026"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "seamless-rolled-rings",
+     "name": "Seamless rolled rings (superalloy, titanium, steel)",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "casings-frames",
+      "combustion-hardware",
+      "rotor-wheels-discs-shafts"
+     ],
+     "content_per_parent": "Multiple rings per unit. Estimate.",
+     "constraint": "Large superalloy rings need ring mills and heat-treat capacity shared with jet engines. Chinese ring forgers report gas turbine LTAs driving backlog growth.",
+     "substitution": "Moderate: more makers than for wheel forgings, but OEM qualification is still needed.",
+     "known_makers": [
+      "Howmet Aerospace (NYSE:HWM) - confirmed for gas turbine applications",
+      "Guizhou Hangyu Technology (SHA:688239) - backlog RMB8.876bn (+48.7%) mid-2026, new LTAs mainly gas turbine",
+      "Wuxi Paike New Materials (SHA:605123) - unverified",
+      "Carlton Forge Works (PCC, Berkshire)",
+      "Frisa (private)",
+      "Rotek (private)",
+      "Taewoong (KOSDAQ:044490) - unverified GT exposure"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "combustor-sheet-alloys",
+     "name": "Solid-solution nickel/cobalt alloy sheet for combustors (Hastelloy X, Haynes 230/282, Nimonic 263)",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "combustion-hardware"
+     ],
+     "content_per_parent": "Tens to hundreds of kg of sheet per combustor set. Estimate.",
+     "constraint": "Supply is concentrated: one low-authority source calls Haynes the originator and primary producer of Hastelloy X. No 2026 shortage reports were found.",
+     "substitution": "Moderate: VDM, Special Metals and ATI make equivalent grades, though OEM drawings call out specific alloys.",
+     "known_makers": [
+      "Haynes International (Acerinox, BME:ACX; ownership not re-verified this run)",
+      "VDM Metals (Acerinox)",
+      "Special Metals (PCC, Berkshire)",
+      "ATI (NYSE:ATI)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "rhenium",
+     "name": "Rhenium (metal pellets, ammonium perrhenate)",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "superalloy-master-alloy"
+     ],
+     "content_per_parent": "About 3 wt% in 2nd-generation SX alloys (CMSX-4, Rene N5, PWA1484) and ~6% in 3rd generation. Many IGT DS/EQ alloys are Re-free. Typical composition, estimate.",
+     "constraint": "Pure by-product, so supply cannot respond to price. Molymet (~40 t/yr nameplate) dominates primary output. Prices rose ~90% in 2025. Recycling of blade scrap is the main swing source.",
+     "substitution": "Hard in SX alloys. Re-lean alloys exist but need requalification.",
+     "known_makers": [
+      "Molymet (Santiago:MOLYMET) - largest primary producer, 40 t/yr nameplate",
+      "Freeport-McMoRan (NYSE:FCX) - by-product",
+      "KGHM (WSE:KGH)",
+      "Maritime House (private, Canada) - recycling MOU with Molymet",
+      "Heraeus, H.C. Starck (private) - recycling",
+      "Rhenium Alloys (private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "hafnium",
+     "name": "Hafnium",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "superalloy-master-alloy"
+     ],
+     "content_per_parent": "About 0.1-1.5 wt% in DS/EQ casting alloys. Estimate.",
+     "constraint": "Global output is only 70-75 t/yr from four countries. China has effectively stopped export licences since Oct 2024. Overseas prices reached ~$13,115/kg in Apr 2026 (+140%). GE Vernova cites reliance on a single or small number of suppliers.",
+     "substitution": "Moderate for IGT: Argus says IGT users have more room to substitute than aerospace.",
+     "known_makers": [
+      "Framatome (France, EDF)",
+      "ATI (NYSE:ATI) - produces hafnium",
+      "Westinghouse (Brookfield/Cameco)",
+      "Chepetsky Mechanical Plant (Russia)",
+      "China producers (export-restricted)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "cobalt",
+     "name": "Cobalt (superalloy grade)",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "superalloy-master-alloy",
+      "mcraly-bond-coats"
+     ],
+     "content_per_parent": "About 8-10 wt% in many Ni superalloys and ~50% in cobalt-base vane alloys. Estimate.",
+     "constraint": "DRC export quota (2026 quota ~96,600 t, under half of prior output) pushed prices up. Over half of cobalt in North America goes to superalloys, which cannot easily substitute. The market is large relative to IGT demand, so this is a price risk more than an availability bottleneck.",
+     "substitution": "Hard in vane alloys and bond coats.",
+     "known_makers": [
+      "Glencore (LSE:GLEN)",
+      "CMOC (HKG:3993)",
+      "ERG (private)",
+      "Umicore (EBR:UMI) - refining",
+      "Sumitomo Metal Mining (TYO:5713)",
+      "Indonesian HPAL producers"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "yttria-ysz-powder",
+     "name": "Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "hot-section-airfoils",
+      "combustion-hardware"
+     ],
+     "content_per_parent": "About 7-8 wt% Y2O3 in YSZ. TBC is 0.2-1 mm thick on IGT hot parts. Estimate.",
+     "constraint": "China controls nearly all yttrium and has restricted exports since Apr 2025. Y oxide exports to the US fell to 0 t in May-Jun 2026. European prices are up ~4,400% and ex-China prices are ~$1,150/kg vs ~$9 in China. Two North American coating firms paused production, and GE Vernova said yttrium is a 'daily focus'. Lynas yttrium output is not due until 2028.",
+     "substitution": "Hard: alternatives (gadolinium zirconate, ceria) perform worse or need requalification. Recycling of overspray helps at the margin.",
+     "known_makers": [
+      "Chinese separators (export-restricted)",
+      "Oerlikon Metco (SIX:OERL) - YSZ powders; recycling yttrium",
+      "Saint-Gobain (EPA:SGO) - YSZ powders",
+      "Tosoh (TYO:4042), Daiichi Kigenso Kagaku Kogyo (TYO:4082) - zirconia, GT link unverified",
+      "Linde AMT (NYSE:LIN) - powders and coating",
+      "ReElement Technologies (private) - ~200 t/yr Y oxide planned from Dec 2026",
+      "USA Rare Earth (NASDAQ:USAR) - first yttrium metal via LCM Apr 2026",
+      "Lynas (ASX:LYC) - yttrium from 2028",
+      "Realloys (NASDAQ:ALOY) - evaluating Y oxide production",
+      "Energy Fuels (NYSE American:UUUU) - REE separation, Y unverified"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "mcraly-bond-coats",
+     "name": "MCrAlY bond coat powders and diffusion aluminide / platinum-aluminide coatings",
+     "level": 3,
+     "priority": "medium",
+     "parents": [
+      "hot-section-airfoils",
+      "combustion-hardware"
+     ],
+     "content_per_parent": "0.1-0.3 mm bond coat per coated airfoil. Estimate.",
+     "constraint": "Powder atomization capacity is adequate. The bottleneck is OEM-qualified coating lines and the Co and Y content. Medium constraint.",
+     "substitution": "Moderate: several qualified powder makers. Coating processes are qualified per part.",
+     "known_makers": [
+      "Oerlikon Metco (SIX:OERL)",
+      "Linde AMT / Praxair Surface Technologies (NYSE:LIN)",
+      "Hoganas (private)",
+      "Sandvik Osprey (STO:SAND)",
+      "Chromalloy (private) - aluminide coating lines",
+      "Howmet (in-house coatings)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "ceramic-cores-shell",
+     "name": "Ceramic cores and investment shell systems",
+     "level": 3,
+     "priority": "high",
+     "parents": [
+      "sx-ds-eq-castings"
+     ],
+     "content_per_parent": "At least one core per cooled casting, consumed (leached out) every time. Core yield losses multiply demand. Estimate.",
+     "constraint": "Complex IGT cores are large and fragile and need precision injection tooling with long lead times. Foundries are adding core plants (Howmet Morristown and Whitehall, Doncasters Bochum large-core hall by end-2026). Merchant core makers are few. Shell and wax materials are much less constrained.",
+     "substitution": "Hard: core design sets cooling performance. 3D-printed cores (Lithoz) are emerging for low-volume and new designs.",
+     "known_makers": [
+      "Howmet (captive, NYSE:HWM)",
+      "PCC Airfoils (captive)",
+      "Doncasters (captive, NYSE:DPC)",
+      "Morgan Advanced Materials Technical Ceramics / Certech (LSE:MGAM) - ceramic cores, aero-led",
+      "CoorsTek (private)",
+      "Chromalloy (captive/private)",
+      "Lithoz (private) - printed cores",
+      "Remet, Ransom & Randolph, Paramelt, Blayson (shell/wax, private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "cmc-components",
+     "name": "Ceramic matrix composites (SiC/SiC) for hot-section parts",
+     "level": 3,
+     "priority": "low",
+     "parents": [
+      "hot-section-airfoils",
+      "combustion-hardware"
+     ],
+     "content_per_parent": "Not yet in volume heavy-duty IGT. A DOE-backed GE project targets cooled CMC nozzles. Estimate.",
+     "constraint": "Fiber (Hi-Nicalon) and CVI capacity is captive to aerospace. Not a current IGT bottleneck, but a future pull on the same suppliers.",
+     "substitution": "N/A today: superalloys are the incumbent.",
+     "known_makers": [
+      "GE Aerospace (NYSE:GE) - captive",
+      "Safran (EPA:SAF)",
+      "Rolls-Royce (LSE:RR.)",
+      "NGS Advanced Fibers (Nippon Carbon / Safran)",
+      "CVD Equipment (NASDAQ:CVV) - CVI/CVD furnaces, GT link unverified"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "vacuum-melting-casting-furnaces",
+     "name": "Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces",
+     "level": 4,
+     "priority": "high",
+     "parents": [
+      "sx-ds-eq-castings",
+      "superalloy-master-alloy",
+      "large-forgings"
+     ],
+     "content_per_parent": "Each foundry casting line needs several DS/SX furnaces. Throughput per furnace is a handful of molds per shift (estimate).",
+     "constraint": "Very few qualified builders. Howmet says new capacity committed now arrives ~2 years later because of equipment lead times. Builder backlogs are elevated (AMG Engineering $370M).",
+     "substitution": "Hard: process recipes are qualified to specific furnace designs.",
+     "known_makers": [
+      "ALD Vacuum Technologies (AMG Critical Materials, AMS:AMG) - confirmed strong turbine blade coating and induction furnace orders",
+      "Retech Systems (SECO/WARWICK, WSE:SWG) - confirmed two VIM EQ/DS casting systems for a power generation turbine customer; SWG mkt cap [withheld] (~2026-11-07)",
+      "Consarc (Inductotherm, private)",
+      "Centorr Vacuum Industries (private) - multiple VIM orders 1H26",
+      "PVA TePla (ETR:TPE) - vacuum systems, turbine link unconfirmed; mkt cap [withheld] (May 2026)",
+      "INTECO (private) - ESR/VAR",
+      "Shenyang Vacuum Technology (China)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "vacuum-heat-treat-braze",
+     "name": "Vacuum heat-treatment, solutioning and brazing furnaces",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "hot-section-airfoils",
+      "sx-ds-eq-castings",
+      "rotor-wheels-discs-shafts"
+     ],
+     "content_per_parent": "Every casting and coated part passes through several vacuum thermal cycles. Estimate.",
+     "constraint": "Builders report record shipments and bookings for energy and aerospace. Large-format furnaces for IGT parts have longer lead times (not quantified).",
+     "substitution": "Moderate: several qualified builders.",
+     "known_makers": [
+      "SECO/WARWICK (WSE:SWG) - confirmed 10th Vector furnace to a global energy technology leader for gas turbine components",
+      "Ipsen (private) - Q1'26 vacuum furnace bookings >$52M",
+      "ALD Vacuum Technologies (AMG)",
+      "TAV Vacuum Furnaces (private)",
+      "Solar Manufacturing (private)",
+      "ECM Technologies (private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "eb-pvd-coaters",
+     "name": "EB-PVD thermal barrier coating systems",
+     "level": 4,
+     "priority": "high",
+     "parents": [
+      "yttria-ysz-powder",
+      "hot-section-airfoils"
+     ],
+     "content_per_parent": "An ALD XXL coater handles up to 200,000 blades/yr. A few coaters serve each major foundry or coater. Vendor figure.",
+     "constraint": "Effectively two Western builders (ALD and Von Ardenne). Systems are custom and long-lead. AMG cites strong turbine blade coating furnace orders. Middle East project delays show supply-chain fragility for long-lead packages.",
+     "substitution": "Hard for rotating blades. APS TBC is an alternative for vanes and combustors.",
+     "known_makers": [
+      "ALD Vacuum Technologies (AMG Critical Materials, AMS:AMG) - confirmed",
+      "VON ARDENNE (private)",
+      "Paton / Chinese domestic builders"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "thermal-spray-equipment",
+     "name": "Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "yttria-ysz-powder",
+      "mcraly-bond-coats",
+      "hot-section-airfoils",
+      "combustion-hardware"
+     ],
+     "content_per_parent": "Every hot-section and combustion part is coated, and recoated at each repair. Estimate.",
+     "constraint": "OEM-approved coating shops are limited. Coating materials (yttria) are the acute constraint more than the guns themselves.",
+     "substitution": "Moderate: several equipment makers. Shop approvals are per OEM.",
+     "known_makers": [
+      "Oerlikon Metco (SIX:OERL)",
+      "Linde AMT / Praxair Surface Technologies (NYSE:LIN)",
+      "Progressive Surface (private)",
+      "GTV Verschleissschutz (private)",
+      "Sulzer (SIX:SUN) - HICoat coating services for F-class buckets",
+      "Castolin Eutectic (private) - TBC shop approved for IGT",
+      "Tocalo (TYO:3433) - thermal spray services, GT exposure unverified"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "core-tooling-am",
+     "name": "Ceramic core injection tooling and additive core printers",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "ceramic-cores-shell"
+     ],
+     "content_per_parent": "One die set per core design per cavity. AM is economic below ~1,900 cores per design (MIT thesis).",
+     "constraint": "Specialist die makers have long lead times on new designs. Printing shortens new-design lead time and is being adopted by entrants (Boom) and Safran.",
+     "substitution": "Moderate: AM substitutes for tooling at low volumes.",
+     "known_makers": [
+      "Lithoz (private, Austria) - CeraFab S65",
+      "Tethon 3D (private)",
+      "Prodways (EPA:PWG)",
+      "Captive tool rooms at Howmet/PCC/Doncasters"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "airfoil-machining",
+     "name": "Airfoil machining: creep-feed grinding, cooling-hole EDM/laser drilling, ECM, 5-axis blade milling",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "hot-section-airfoils",
+      "compressor-airfoils"
+     ],
+     "content_per_parent": "Hundreds of cooling holes per hot-section blade. Each blade passes several grinding and drilling ops. Estimate.",
+     "constraint": "Machine builders are specialized (Swiss, German, Japanese). No 2026 lead-time data was found. Moderate constraint, with labor and programming time as factors.",
+     "substitution": "Moderate: machining centers with grinding heads replace some creep-feed grinders.",
+     "known_makers": [
+      "United Grinding (Blohm, Magerle; private)",
+      "Makino (TYO:6135)",
+      "Danobat (private)",
+      "Elb-Schliff (private)",
+      "Okamoto Machine Tool (TYO:6125)",
+      "Starrag (SIX:STGN)",
+      "GF Machining Solutions (Georg Fischer, SIX:GF)",
+      "Sodick (TYO:6143)",
+      "TRUMPF (private)",
+      "EMAG / PEMTec (private) - ECM"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "ndt-ct-inspection",
+     "name": "NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection",
+     "level": 4,
+     "priority": "low",
+     "parents": [
+      "sx-ds-eq-castings",
+      "large-forgings",
+      "rotor-wheels-discs-shafts"
+     ],
+     "content_per_parent": "100% inspection of rotating parts and castings. Estimate.",
+     "constraint": "Low: equipment makers report soft industrial demand (Comet X-ray systems -4.4% in 2025). The constraint is certified inspectors, not equipment.",
+     "substitution": "Easy to moderate.",
+     "known_makers": [
+      "Waygate Technologies (Baker Hughes, NASDAQ:BKR)",
+      "Comet Yxlon (SIX:COTN)",
+      "Nikon Metrology (TYO:7731)",
+      "North Star Imaging (ITW, NYSE:ITW)",
+      "Varex Imaging (NASDAQ:VREX) - X-ray tubes/detectors",
+      "Mistras Group (NYSE:MG) - NDT services",
+      "Magnaflux (ITW) - penetrants",
+      "Evident/Olympus, Zetec/Eddyfi (private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "forging-presses-ring-mills",
+     "name": "Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "large-forgings",
+      "seamless-rolled-rings",
+      "compressor-airfoils"
+     ],
+     "content_per_parent": "Each wheel or shaft forging needs press time on a large press. Few presses can make the largest frame-turbine wheels. Estimate.",
+     "constraint": "Multi-year build and commissioning. Very few heavy presses worldwide. Expansions are underway (JSW manipulator and remelting at Muroran, PTC 4,500/5,100 t press, P&W $200M forging in Georgia).",
+     "substitution": "Very hard for the largest parts.",
+     "known_makers": [
+      "SMS group (private)",
+      "Siempelkamp (private)",
+      "Schuler (Andritz, VIE:ANDR)",
+      "Lasco (private)",
+      "Kobe Steel (TYO:5406) - built 10,000 t press",
+      "China National Erzhong (SZ:000338 parent, unverified)",
+      "Wagner Banning (SMS) - ring mills"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "hip-services",
+     "name": "Hot isostatic pressing (HIP) presses and services",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "sx-ds-eq-castings",
+      "large-forgings"
+     ],
+     "content_per_parent": "Most hot-section castings are HIPed once. Estimate.",
+     "constraint": "Large vessels take long to build. Service capacity is being added for IGT (Bodycote Magny-Cours, Haag-Winden, London OH, Greenville SC). Medium constraint.",
+     "substitution": "Moderate: captive HIP at large foundries.",
+     "known_makers": [
+      "Bodycote (LSE:BOY) - >50 HIP vessels; IGT capacity additions; agreed acquisition by Veritas Capital GBP1.65bn reported Sep 2026",
+      "Quintus Technologies (private, Sweden) - HIP presses",
+      "Kobe Steel (TYO:5406) - HIP presses",
+      "EPSI (private)",
+      "American Isostatic Presses (private)",
+      "Kittyhawk (private)"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    },
+    {
+     "id": "hot-gas-path-repair",
+     "name": "Hot-gas-path repair, refurbishment and rotor life extension shops",
+     "level": 4,
+     "priority": "medium",
+     "parents": [
+      "hot-section-airfoils",
+      "combustion-hardware",
+      "rotor-wheels-discs-shafts"
+     ],
+     "content_per_parent": "Each repair cycle avoids a new set of airfoils. Repair intervals are ~24-32k hours. Estimate.",
+     "constraint": "OEM-licensed repair capacity, certified welders and coating lines are short. Operators face compressed outage windows. Delays in new blade deliveries push operators toward repair.",
+     "substitution": "It is itself the substitute for new parts. OEM-proprietary repairs limit independent shops on H-class.",
+     "known_makers": [
+      "GE Vernova repair centers (Greenville, Singapore)",
+      "Chromalloy (private, Veritas) - targeting doubling in 3-5 years",
+      "Sulzer (SIX:SUN)",
+      "EthosEnergy (private)",
+      "PSM (Hanwha Aerospace, KRX:012450)",
+      "MD&A (private)",
+      "Liburdi (private)",
+      "Siemens Energy and MHI service networks"
+     ],
+     "qualified_count": null,
+     "makers": 0,
+     "small": 0
+    }
+   ],
+   "makers": [],
+   "hypotheses": [],
+   "start_company": null,
+   "fully_priced": null,
+   "cheap_no_moat": null,
+   "gaps": null,
+   "customer_investments": []
+  }
+ ]
+}

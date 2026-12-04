@@ -1,0 +1,1328 @@
+{
+ "generated": "2026-12-04",
+ "since": "2024-06-17",
+ "method": "Method: EDGAR full-text search over 8-K, 10-Q and 10-K for each (large buyer,\ninstrument phrase) pair; then a sentence in the hit document must name the buyer\nnext to the instrument with the filer as the recipient (\"we entered into a\nConvertible Note Purchase Agreement with Micron\"). Filings by the buyer itself,\nblank-check companies and financial filers are skipped.",
+ "candidates": [
+  {
+   "cik": "0000897723",
+   "name": "SANMINA CORP",
+   "tickers": [
+    "SANM"
+   ],
+   "sic": "3672",
+   "buyer": "AMD",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2026-01-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000004/ex_991xauditedconsolidated.htm",
+     "evidence": [
+      {
+       "instrument": "prepayment",
+       "amount_usd": 18000000.0,
+       "says": "The following table summarizes the carrying amounts of Design Business assets and liabilities transferred to AMD (in thousands): Cash $ 18,895 Prepaid expenses and other assets 41,801 Property and equipment, net 22,877 Accounts payable, accrued expenses and other liabilities (47,125) Net liabilities transferred to AMD $ 36,448 On April 14, 2025, the Company paid $18 million of dividends to AMD in cash."
+      }
+     ]
+    }
+   ],
+   "instrument": "prepayment",
+   "first_seen": "2026-01-12",
+   "last_seen": "2026-01-12",
+   "amounts_seen": [
+    18000000.0
+   ],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "Dividend paid to AMD in Sanmina's purchase of ZT Systems manufacturing; AMD is the seller, not an investor."
+  },
+  {
+   "cik": "0001158114",
+   "name": "APPLIED OPTOELECTRONICS, INC.",
+   "tickers": [
+    "AAOI"
+   ],
+   "sic": "3674",
+   "buyer": "Amazon",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2025-03-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1158114/000168316825001580/appliedopto_8k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Description 4.1* Warrant to Purchase Common Stock of Applied Optoelectronics, Inc. by and between Applied Optoelectronics, Inc. and Amazon.com NV Investment Holdings LLC, dated as of March 13, 2025 10.1* Transaction Agreement, by and between Applied Optoelectronics, Inc. and Amazon.com, Inc., dated as of March 13, 2025 104 Cover Page Interactive Data File (embedded with the Inline XBRL document) * Certain portions of this document that constitute confidential information have been redacted in accordance with Item 601(b)(10) of Regulation S-K. 2 SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf"
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2025-03-13",
+   "last_seen": "2025-03-13",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Amazon warrant tied to a transaction agreement (2025-03-13). Terms in the exhibits; not yet extracted. AAOI is outside the current universe."
+  },
+  {
+   "cik": "0000894081",
+   "name": "Air Transport Services Group, Inc.",
+   "tickers": [
+    "ATSG"
+   ],
+   "sic": "4513",
+   "buyer": "Amazon",
+   "documents": [
+    {
+     "form": "EX-2.1",
+     "date": "2024-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/894081/000095010324015854/dp220297_ex0201.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "(f) The Company shall timely provide, in accordance with the provisions of the Convertible Notes Warrants and Amazon Warrants, any notices required to be provided in connection with the Merger prior to the Effective Time."
+      }
+     ]
+    }
+   ],
+   "instrument": "convertible_note",
+   "first_seen": "2024-11-04",
+   "last_seen": "2024-11-04",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "other",
+   "review": "Amazon warrants from air-cargo leasing (2016 onward); not data center."
+  },
+  {
+   "cik": "0001736297",
+   "name": "Astera Labs, Inc.",
+   "tickers": [
+    "ALAB"
+   ],
+   "sic": "3674",
+   "buyer": "Amazon",
+   "documents": [
+    {
+     "form": "EX-10.1",
+     "date": "2026-02-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1736297/000110465926012606/tm265461d1_ex10-1.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "(collectively, the “ Commercial Arrangements ”); WHEREAS , in connection with the transactions contemplated hereby, and subject to the terms and conditions hereof, the Company desires to issue to Amazon.com NV Investment Holdings LLC, a wholly owned subsidiary of Amazon (“ Warrantholder ”) and Warrantholder desires to acquire from the Company, at the Closing, a warrant to purchase a specified number of shares of the Company’s common stock, $0.0001 par value per share (the “ Common Stock ”); and WHEREAS , each of the parties wishes to set forth in this Agreement certain terms and conditions regarding, among other things, Warrantholder’s ownership of the Warrant and Warrant Shares, as applicab"
+      }
+     ]
+    },
+    {
+     "form": "8-K",
+     "date": "2026-02-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1736297/000110465926012606/tm265461d1_8k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "(“Parent”) entered into a Transaction Agreement (the “Transaction Agreement”) and the Company entered into a Warrant Agreement with Amazon.com NV Investment Holdings LLC (“Warrantholder”), to acquire up to an aggregate of 3,262,299 shares of common stock, par value $0.0001 per share (the “Common Stock”), of the Company (the “Warrant Shares”) at an exercise price of $142.82 per share (the “Warrant”)."
+      },
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Description 4.1 Warrant Agreement with Amazon.com NV Investment Holdings, LLC, dated February 5, 2026* 10.1 Transaction Agreement, dated as of February 5, 2026, by and between the Company and Amazon, Inc.* 104 Cover Page Interactive Data File (formatted as Inline XBRL) * Portions of this document have been redacted pursuant to Item 601(b)(10)(iv) of Regulation S-K."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-02-10",
+   "last_seen": "2026-02-10",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Recorded: ALAB-AMAZON-WARRANT-2026."
+  },
+  {
+   "cik": "0001835632",
+   "name": "Marvell Technology, Inc.",
+   "tickers": [
+    "MRVL"
+   ],
+   "sic": "3674",
+   "buyer": "Amazon",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2025-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525305271/d81371d8k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "(“Amazon”, including its affiliates) and related Warrant, under which the Company issued to Amazon a warrant (the “Warrant”) to acquire up to 1,045,171 shares (the “Warrant Shares”) of Company common stock (the “Common Stock”)."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2025-12-02",
+   "last_seen": "2025-12-02",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Amazon warrant for 1,045,171 shares (2025-12). Large cap."
+  },
+  {
+   "cik": "0000804328",
+   "name": "QUALCOMM INC/DE",
+   "tickers": [
+    "QCOM"
+   ],
+   "sic": "3663",
+   "buyer": "Amazon",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-09-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "On September 3, 2026, in connection with a strategic collaboration between QUALCOMM Incorporated (the “Company”), and Qualcomm Technologies, Inc., a subsidiary of the Company, and certain of its affiliates (collectively, “QTI”), and Amazon Data Services, Inc. and certain of its affiliates (collectively, “Amazon”) related to the purchase of certain QTI server chip products, technology, systems and manufacturing services by Amazon, the Company issued a warrant (the “Warrant”) to Amazon.com NV Investment Holdings LLC, an affiliate of Amazon (the “Warrantholder”) to acquire up to an aggregate of 25,000,000 shares (the “Warrant Shares”) of the Company’s common stock at an exercise price of $161.2"
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-09-08",
+   "last_seen": "2026-09-08",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Recorded: QCOM-AMAZON-WARRANT-2026."
+  },
+  {
+   "cik": "0001874178",
+   "name": "Rivian Automotive, Inc. / DE",
+   "tickers": [
+    "RIVN"
+   ],
+   "sic": "3711",
+   "buyer": "Amazon",
+   "documents": [
+    {
+     "form": "EX-99.2",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9923q26rivianearnings.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "All rights reserved. 10 Strategic Investments & Partnerships Highlights extensibility of our technology and vehicle programs to drive value Momentum in our Commercial Business with Amazon Amazon continues to expand their fleet of Rivian Electric Delivery Vans across North America."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-10-29",
+   "last_seen": "2026-10-29",
+   "amounts_seen": [],
+   "status": "rejected",
+   "relevance": "other",
+   "review": "Sentence is about Amazon buying vans, not an investment in this filing."
+  },
+  {
+   "cik": "0001177394",
+   "name": "TD SYNNEX CORP",
+   "tickers": [
+    "SNX"
+   ],
+   "sic": "5045",
+   "buyer": "Amazon",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-06-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177394/000119312526255599/d126897d8k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "On May 30, 2026, TD SYNNEX Corporation (the “Company”) issued a warrant (the “Warrant”) to Amazon.com NV Investment Holdings LLC (“Warrantholder”) to acquire up to 3,238,066 shares of the Company’s common stock, par value $0.001 per share, (the “Warrant Shares”)."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-06-03",
+   "last_seen": "2026-06-03",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Recorded: SNX-AMAZON-WARRANT-2026."
+  },
+  {
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "tickers": [
+    "MP"
+   ],
+   "sic": "1000",
+   "buyer": "Apple",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2025-07-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312525159093/d904727d8k.htm",
+     "evidence": [
+      {
+       "instrument": "prepayment",
+       "amount_usd": 200000000.0,
+       "says": "In connection with the agreement, Apple has agreed to make a prepayment of $200 million for the purchase of magnets from the Company."
+      }
+     ]
+    }
+   ],
+   "instrument": "prepayment",
+   "first_seen": "2025-07-15",
+   "last_seen": "2025-07-15",
+   "amounts_seen": [
+    200000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "other",
+   "review": "Apple $200M prepayment for magnets (2025-07); a clean example of the pattern outside data centers."
+  },
+  {
+   "cik": "0001824502",
+   "name": "Archer Aviation Inc.",
+   "tickers": [
+    "ACHR"
+   ],
+   "sic": "3721",
+   "buyer": "Boeing",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/tm2630902d1_8k.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "As consideration for the Acquisition, on the Closing Date the Company issued to Boeing: (i) 155,306,835 shares (the “Consideration Shares”) of Class A common stock, $0.0001 par value per share (“Class A common stock”), of the Company; (ii) a warrant (the “First Warrant”) to purchase 32,266,391 shares of Class A common stock, at an exercise price of $13.00 per share, exercisable during the period from December 1, 2027 (the “Initial Exercise Date”) to December 1, 2029; and (iii) a warrant (the “Second Warrant,” and together with the First Warrant, the “Warrants”) to purchase 32,266,391 shares of Class A common stock, at an exercise price of $17.88 per share, exercisable during the period from "
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "amounts_seen": [],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "Shares and warrants are acquisition consideration paid to Boeing as seller."
+  },
+  {
+   "cik": "0001051627",
+   "name": "AXT INC",
+   "tickers": [
+    "AXTI"
+   ],
+   "sic": "3674",
+   "buyer": "Coherent",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-07-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926022557/axti20260630_8k.htm",
+     "evidence": [
+      {
+       "instrument": "prepayment",
+       "amount_usd": 22288500.0,
+       "says": "Under the Agreement, AXT has agreed to increase its manufacturing capacity of the Products at its Beijing, China facility in 2026 through 2028 and has committed to the delivery of an agreed upon Product capacity to Coherent (the “Capacity Commitment”) for a prepayment of US$22,288,500 (the “Prepayment”) from Coherent to AXT."
+      }
+     ]
+    }
+   ],
+   "instrument": "prepayment",
+   "first_seen": "2026-07-02",
+   "last_seen": "2026-07-02",
+   "amounts_seen": [
+    22288500.0
+   ],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Already recorded: AXTI-COHERENT-PREPAYMENT."
+  },
+  {
+   "cik": "0001144879",
+   "name": "Applied Digital Corp.",
+   "tickers": [
+    "APLD"
+   ],
+   "sic": "7374",
+   "buyer": "CoreWeave",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2025-08-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225012458/form8-k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Warrants On August 28, 2025, in connection with the entry into the Building 4 Lease, the Company issued to CoreWeave a warrant (the “Building 4 Warrant”) to acquire up to 8,393,611 shares (the “Building 4 Warrant Shares”) of the Company’s common stock, par value $0.001 per share (“Common Stock”) at an exercise price of $10.75 per share, subject to adjustment in accordance with the terms and conditions set forth in the Building 4 Warrant."
+      }
+     ]
+    },
+    {
+     "form": "EX-10.4",
+     "date": "2025-06-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/ex10-4.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "This Letter Agreement sets forth certain terms and conditions regarding the issuance by Applied Digital Corporation, a Nevada corporation and indirect parent entity of the Landlord (the “ Company ”), of warrants to purchase shares of common stock, par value $0.001 per share, of the Company (the “ Common Stock ”) to CoreWeave. 1."
+      },
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "On the date hereof, the Company shall issue to CoreWeave a warrant to purchase 13,062,521 shares of Common Stock, in form and substance attached hereto as Exhibit A (the “ Initial Warrant ”). 2."
+      }
+     ]
+    },
+    {
+     "form": "8-K",
+     "date": "2025-06-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/form8-k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Warrants On May 28, 2025, in connection with the entry into the Datacenter Leases, the Company issued to CoreWeave a warrant (the “Initial Warrant”) to acquire up to 13,062,521 shares (the “Initial Warrant Shares”) of the Company’s common stock, par value $0.001 per share (“Common Stock”) at an exercise price of $7.19 per share (the “Exercise Price”), subject to adjustment in accordance with the terms and conditions set forth in the Initial Warrant."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2025-06-02",
+   "last_seen": "2025-08-29",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "CoreWeave warrants issued with Polaris Forge leases (2025). APLD is outside the current universe."
+  },
+  {
+   "cik": "0001462056",
+   "name": "Backblaze, Inc.",
+   "tickers": [
+    "BLZE"
+   ],
+   "sic": "7372",
+   "buyer": "CoreWeave",
+   "documents": [
+    {
+     "form": "EX-4.2",
+     "date": "2026-06-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026044804/a42additionalwarrant.htm",
+     "evidence": [
+      {
+       "instrument": "prepayment",
+       "amount_usd": null,
+       "says": "All notices referred to herein shall be in writing and, unless otherwise specified herein, all notices hereunder shall be deemed to have been given upon the earlier of receipt thereof or three (3) Business Days after the mailing thereof if sent by registered or certified mail with postage prepaid, or by private courier service addressed: (i) if to the Company, to its office at 2261 Market St., Suite 81006, San Franciso, CA 94114 (Attention: Head of Legal & Compliance), (ii) if to CoreWeave, Inc. at any such time CoreWeave, Inc. is the Holder, to its office at 290 W Mt."
+      }
+     ]
+    },
+    {
+     "form": "EX-4.1",
+     "date": "2026-06-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026044804/a41initialwarrant.htm",
+     "evidence": [
+      {
+       "instrument": "prepayment",
+       "amount_usd": null,
+       "says": "All notices referred to herein shall be in writing and, unless otherwise specified herein, all notices hereunder shall be deemed to have been given upon the earlier of receipt thereof or three (3) Business Days after the mailing thereof if sent by registered or certified mail with postage prepaid, or by private courier service addressed: (i) if to the Company, to its office at 2261 Market St., Suite 81006, San Franciso, CA 94114 (Attention: Head of Legal & Compliance), (ii) if to CoreWeave, Inc. at any such time CoreWeave, Inc. is the Holder, to its office at 290 W Mt."
+      }
+     ]
+    }
+   ],
+   "instrument": "prepayment",
+   "first_seen": "2026-06-23",
+   "last_seen": "2026-06-23",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Recorded: BLZE-COREWEAVE-WARRANTS-2026 (4,194,876 shares at $7.60)."
+  },
+  {
+   "cik": "0001831096",
+   "name": "Great Elm Group, Inc.",
+   "tickers": [
+    "GEG",
+    "GEGGL"
+   ],
+   "sic": "7372",
+   "buyer": "CoreWeave",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1831096/000119312526447549/geg-ex99_1.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": 8600000.0,
+       "says": "During the quarter, we received approximately $0.7 million in distributions from our CoreWeave-related equity investment, bringing cumulative distributions to approximately $8.6 million against our original $5.0 million investment, with additional upside potential."
+      },
+      {
+       "instrument": "equity",
+       "amount_usd": 8600000.0,
+       "says": "Investments • Great Elm received $0.7 million of distributions from its CoreWeave-related equity investment during the first quarter. o Cumulative distributions since inception totaled approximately $8.6 million, or approximately $3.6 million in excess of the original $5.0 million investment. • Net realized and unrealized losses on the Company’s investments in GECC common stock and SPVs related to GECC common stock totaled $(0.5) million for the first quarter."
+      }
+     ]
+    },
+    {
+     "form": "EX-99.1",
+     "date": "2026-08-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1831096/000119312526368715/geg-ex99_1.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "Our CoreWeave-related equity investment also continued to generate significant value."
+      },
+      {
+       "instrument": "equity",
+       "amount_usd": 40000000.0,
+       "says": "Investments • Great Elm recorded a net gain of $2.1 million from its CoreWeave-related equity investment during the fiscal fourth quarter of 2026, driven by market-based valuation changes. o Cumulative distributions to date since inception totaled approximately $8.6 million, or approximately $3.6 million in excess of the original $5.0 million investment. • Unrealized losses on the Company’s investments in GECC common stock and SPVs related to GECC common stock totaled $(6.5) million and $(12.6) million respectively, for fiscal 2026. 3 Stock Repurchase Program In the fiscal fourth quarter of 2026, GEG’s Board of Directors approved a $15 million increase to the Company’s stock repurchase progr"
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-08-26",
+   "last_seen": "2026-11-04",
+   "amounts_seen": [
+    8600000.0,
+    40000000.0
+   ],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "Outbound: Great Elm invested in a CoreWeave-related vehicle."
+  },
+  {
+   "cik": "0001947016",
+   "name": "Starfighters Space, Inc.",
+   "tickers": [
+    "FJET"
+   ],
+   "sic": "4512",
+   "buyer": "GE Aerospace",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2026-07-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1947016/000106299326003826/exhibit99-1.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": 17500000.0,
+       "says": "The Company completed wind tunnel testing for its STARLAUNCH program, advanced the program into Critical Design Review with GE Aerospace, expanded operations in Midland, Texas, secured a $17.5 million strategic investment, and joined the Russell 3000® Index."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-07-24",
+   "last_seen": "2026-07-24",
+   "amounts_seen": [
+    17500000.0
+   ],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "The $17.5M investor is not GE; GE is a design-review partner."
+  },
+  {
+   "cik": "0001855474",
+   "name": "AirJoule Technologies Corp.",
+   "tickers": [
+    "AIRJ",
+    "AIRJW"
+   ],
+   "sic": "3585",
+   "buyer": "GE Vernova",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2025-04-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855474/000121390025034821/ea023936001ex99-1_airjoule.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": 15000000.0,
+       "says": "GE Vernova Anchors $15 Million Equity Investment GE Vernova, along with new and existing AIRJ investors, has agreed to purchase newly issued shares of the Company’s common stock for an aggregate purchase price of approximately $15 million."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2025-04-24",
+   "last_seen": "2025-04-24",
+   "amounts_seen": [
+    15000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "adjacent",
+   "review": "GE Vernova Ventures anchored a ~$15M PIPE (2025-04); GE Vernova is a JV partner, not a customer. Not recorded as a customer investment."
+  },
+  {
+   "cik": "0001780312",
+   "name": "AST SpaceMobile, Inc.",
+   "tickers": [
+    "ASTS",
+    "ASTSW"
+   ],
+   "sic": "4899",
+   "buyer": "Google",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2024-06-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315224025017/ex99-1.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "The company recently secured strategic investment from AT&T, Verizon, Google and Vodafone, as well as a contract award with the United States Government through a prime contractor."
+      }
+     ]
+    },
+    {
+     "form": "EX-99.1",
+     "date": "2024-06-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315224025123/ex99-1.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "The company recently secured strategic investment from AT&T, Verizon, Google and Vodafone, as well as a new contract award with the United States Government through a prime contractor."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2024-06-25",
+   "last_seen": "2024-06-25",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "other",
+   "review": "Google strategic investment (2024); satellites, not data center."
+  },
+  {
+   "cik": "0001835632",
+   "name": "Marvell Technology, Inc.",
+   "tickers": [
+    "MRVL"
+   ],
+   "sic": "3674",
+   "buyer": "Google",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-08-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "In connection with this collaboration, on August 18, 2026, the Company issued to Google a warrant (the “Warrant”) to purchase up to an aggregate of 58,970,907 shares of common stock of the Company (the “Warrant Shares”) at an exercise price of $206.58 per share. 1,360,867 of the Warrant Shares (the “Time-Based Warrant Shares”) vest in equal quarterly installments during the first year following the execution of the commercial agreement and the Warrant."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-08-19",
+   "last_seen": "2026-08-19",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Google warrant for up to 58,970,907 shares at $206.58 (2026-08-18). Large cap."
+  },
+  {
+   "cik": "0001819438",
+   "name": "ESS Tech, Inc.",
+   "tickers": [
+    "GWH",
+    "GWH-WT"
+   ],
+   "sic": "3690",
+   "buyer": "Honeywell",
+   "documents": [
+    {
+     "form": "EX-99.2",
+     "date": "2026-06-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819438/000181943826000053/updatedriskfactors2026sodi.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": 300000000.0,
+       "says": "(“Honeywell”), pursuant to which UOP may purchase equipment supplied by us, and we agreed to issue additional warrants to purchase common stock to UOP, consisting of (i) an initial Performance Warrant to issue up to 51,717 shares of common stock, issued on September 21, 2023 in exchange for a prepayment of equipment by UOP in the amount of $15 million, and (ii) additional Performance Warrants (not to exceed an aggregate value of $15 million based on target purchase amounts of up to $300 million by 2030) to be issued on an annual basis for the five-year period beginning in 2026, based on UOP’s purchase of additional equipment after execution of the Supply Agreement."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-06-23",
+   "last_seen": "2026-06-23",
+   "amounts_seen": [
+    300000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "adjacent",
+   "review": "Honeywell UOP $15M equipment prepayment plus performance warrants (2023); flow batteries."
+  },
+  {
+   "cik": "0001835512",
+   "name": "Terran Orbital Corp",
+   "tickers": [
+    "LLAP",
+    "LLAPW"
+   ],
+   "sic": "3760",
+   "buyer": "Lockheed Martin",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2024-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024115945/llap-20241021.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "Jefferies previously advised the Company on other matters, including the issuance of the Convertible Notes to Lockheed Martin in October 2022."
+      },
+      {
+       "instrument": "convertible_note",
+       "amount_usd": 2000000.0,
+       "says": "During the approximate two years prior to October 4, 2024, Jefferies received fees in the aggregate amount of approximately $2.0 million from the Company in connection with Jefferies’ role in connection with the issuance of the Convertible Notes and warrants to Lockheed Martin in October 2022."
+      }
+     ]
+    },
+    {
+     "form": "EX-10.5",
+     "date": "2024-08-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024099534/llap-ex10_5.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "Any “Event of Default” under and as defined in the NPA , the Bridge Note Purchase Agreement or the Lockheed Martin Convertible Note Purchase Agreement shall occur. 90 US-DOCS\\ 136735424.9 153072643.5 9.02 Remedies Upon Event of Default ."
+      }
+     ]
+    },
+    {
+     "form": "8-K",
+     "date": "2024-07-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024085734/llap-20240723.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "Notwithstanding the foregoing, pursuant to that certain convertible note and warrant purchase agreement dated October 31, 2022 (the “CNWPA”) between the Company and Lockheed Martin Corporation (“Lockheed Martin”), the Company is limited to selling 26,362,513 shares of its common stock pursuant to the Prospectus unless the Company obtains Lockheed Martin’s consent to sell more shares of common stock."
+      }
+     ]
+    },
+    {
+     "form": "EX-10.1",
+     "date": "2024-07-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024085734/llap-ex10_1.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "Prior to the Company’s issuance of more than 26,362,513 shares of Common Stock hereunder, the Company shall have delivered to the Manager the written consent of Lockheed Martin Corporation under the Convertible Note and Warrant Purchase Agreement, dated October 31, 2022, by and between the Company and Lockheed Martin Corporation, which consent shall be in form satisfactory to the Manager in its sole discretion."
+      }
+     ]
+    }
+   ],
+   "instrument": "convertible_note",
+   "first_seen": "2024-07-23",
+   "last_seen": "2024-10-21",
+   "amounts_seen": [
+    2000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "other",
+   "review": "Lockheed convertible notes (2022); company later acquired by Lockheed."
+  },
+  {
+   "cik": "0001835632",
+   "name": "Marvell Technology, Inc.",
+   "tickers": [
+    "MRVL"
+   ],
+   "sic": "3674",
+   "buyer": "Lumentum",
+   "documents": [
+    {
+     "form": "EX-2.1",
+     "date": "2026-11-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474dex21.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "Bank Trust Company, National Association governing the Company Convertible Notes, in each case, as amended or supplemented from time to time; (r) “ Company Equity Plans ” means, collectively, (a) the Lumentum Holdings Inc. 2025 Equity Incentive Plan, (b) the Lumentum Holdings Inc."
+      }
+     ]
+    }
+   ],
+   "instrument": "convertible_note",
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-11-02",
+   "amounts_seen": [],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "Not an investment: an Agreement and Plan of Merger between Marvell and Lumentum dated 2026-11-01. Material for the optical chain (Lumentum is AXT's largest InP customer)."
+  },
+  {
+   "cik": "0000002488",
+   "name": "ADVANCED MICRO DEVICES INC",
+   "tickers": [
+    "AMD"
+   ],
+   "sic": "3674",
+   "buyer": "Meta",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Description 4.1† Warrant to Purchase Shares of Common Stock, dated February 23, 2026, between Advanced Micro Devices, Inc. and Meta Platforms, Inc. 10.1 Registration Rights Agreement, dated February 23, 2026, between Advanced Micro Devices, Inc. and Meta Platforms, Inc. 99.1 Press Release of Advanced Micro Devices, Inc. dated February 24, 2026 104 Inline XBRL for the cover page of this Current Report on Form 8-K † Certain information in this exhibit (indicated by asterisks) has been redacted because it is both (i) not material and (ii) information that the registrant treats as private or confidential."
+      }
+     ]
+    },
+    {
+     "form": "EX-4.1",
+     "date": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/a41commonstockwarrantagree.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Warrant to Purchase Shares of Common Stock Advanced Micro Devices, Inc., a Delaware corporation (“ AMD ” or the “ Company ”), for value received, hereby certifies that Meta Platforms, Inc. or its registered permitted assigns (“ Meta ” or the “ Warrantholder ”), is entitled, subject to the terms and conditions set forth herein, to purchase from the Company 160,000,000 shares of Common Stock, par value $0.01 per share (the “ Common Stock ”), of the Company (such number of shares, as adjusted pursuant to the terms hereof, the “ Warrant Shares ”) at a purchase price per share of $0.01 (such purchase price, as adjusted pursuant to the terms hereof, the “ Warrant Price ”)."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-02-24",
+   "last_seen": "2026-02-24",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Meta warrant for 160M AMD shares (2026-02-23). Large cap."
+  },
+  {
+   "cik": "0001282631",
+   "name": "NETLIST INC",
+   "tickers": [
+    "NLST"
+   ],
+   "sic": "3674",
+   "buyer": "Micron",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1282631/000110465926113897/tm2626949d1_8k.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "Securities Purchase and Lock-up and Release Agreements On October 5, 2026, the Company entered into a Securities Purchase Agreement and a Lock-Up and Release Agreement with Micron."
+      },
+      {
+       "instrument": "equity",
+       "amount_usd": 1000000.0,
+       "says": "Pursuant to the Securities Purchase Agreement, Micron purchased 10 million shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), for an aggregate cash purchase price of $1 million."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-10-06",
+   "last_seen": "2026-10-06",
+   "amounts_seen": [
+    1000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Settlement, not a supply investment: Micron bought 10M shares for $1M with a $600M five-year patent licence. Recorded as NLST-MICRON-LICENSE-2026 (contract) and NLST-MICRON-SHARES-2026."
+  },
+  {
+   "cik": "0001943289",
+   "name": "Silvaco Group, Inc.",
+   "tickers": [
+    "SVCO"
+   ],
+   "sic": "7372",
+   "buyer": "Micron",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1943289/000162828026054383/svco-20260806.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "On August 5, 2026 (the “Agreement Date”), Silvaco Group, Inc., a Delaware corporation (the “Company”), entered into a Convertible Note Purchase Agreement (the “Purchase Agreement”) with Micron Technology, Inc., a Delaware corporation (“Micron”) and a customer of the Company."
+      },
+      {
+       "instrument": "convertible_note",
+       "amount_usd": 10000000.0,
+       "says": "Pursuant to the Purchase Agreement, the Company agreed to issue and sell to Micron, and Micron agreed to purchase from the Company, a Senior Convertible Promissory Note in a principal amount of $10.0 million (the “Note”)."
+      }
+     ]
+    }
+   ],
+   "instrument": "convertible_note",
+   "first_seen": "2026-08-06",
+   "last_seen": "2026-08-06",
+   "amounts_seen": [
+    10000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Already recorded: SVCO-MICRON-NOTE-2026."
+  },
+  {
+   "cik": "0001580808",
+   "name": "A10 Networks, Inc.",
+   "tickers": [
+    "ATEN"
+   ],
+   "sic": "3576",
+   "buyer": "Microsoft",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000041/aten-20260803.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "(the \"Company\") issued a warrant (the \"Warrant\") to Microsoft Corporation (\"Microsoft\") pursuant to which Microsoft may purchase up to 800,000 shares of the Company's common stock, par value $0.00001 per share (the \"Warrant Shares\"), at an exercise price of $0.01 per share, subject to the terms and conditions of the Warrant."
+      }
+     ]
+    },
+    {
+     "form": "EX-4.1",
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000041/a10networks-ex41warrant.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Warrant to Purchase Shares of Common Stock A10 Networks, Inc., a Delaware corporation (“A10” or the “Company”), for value received, hereby certifies that Microsoft Corporation or its registered permitted assigns (“Microsoft” or the “Warrantholder”), is entitled, subject to the terms and conditions set forth herein, to purchase from the Company up to 800,000 shares of Common Stock, par value $0.00001 per share (the “Common Stock”), of the Company (such number of shares, as adjusted pursuant to the terms hereof and subject to vesting as set forth herein, the “Warrant Shares”) at a purchase price per share of $0.01 (such purchase price, as adjusted pursuant to the terms hereof, the “Warrant Pri"
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-08-05",
+   "last_seen": "2026-08-05",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Recorded: ATEN-MICROSOFT-WARRANT-2026."
+  },
+  {
+   "cik": "0001823878",
+   "name": "PLAYSTUDIOS, Inc.",
+   "tickers": [
+    "MYPS",
+    "MYPSW"
+   ],
+   "sic": "7372",
+   "buyer": "Microsoft",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2024-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387824000032/myps-q22024xex991.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": 105000000.0,
+       "says": "Despite the share purchase and the acquisition of Pixode, our balance sheet remains very strong with over $105 million in cash and no borrowings.” Recent Business Highlights • Purchased 11.7 million shares of Class A common stock from Microsoft, or roughly 9% of our outstanding stock."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2024-08-05",
+   "last_seen": "2024-08-05",
+   "amounts_seen": [
+    105000000.0
+   ],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "Outbound: PLAYSTUDIOS bought back shares from Microsoft."
+  },
+  {
+   "cik": "0001653909",
+   "name": "Allbirds, Inc.",
+   "tickers": [
+    "BIRD"
+   ],
+   "sic": "2300",
+   "buyer": "NVIDIA",
+   "documents": [
+    {
+     "form": "8-K/A",
+     "date": "2026-04-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1653909/000119312526174460/d101195d8ka.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "GPU Lease Using proceeds from the initial tranche of the Convertible Notes, the Company, through its wholly owned subsidiary (the “Lessor”), escrowed funds for Lessor’s initial purchase of server equipment utilizing current-generation NVIDIA Blackwell GPUs (the “Purchased GPU Assets”)."
+      }
+     ]
+    },
+    {
+     "form": "8-K",
+     "date": "2026-04-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1653909/000119312526164338/d34261d8k.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": null,
+       "says": "GPU Lease Using proceeds from the initial tranche of the Convertible Notes, the Company, through its wholly owned subsidiary (the “Lessor”), escrowed funds for Lessor’s initial purchase of server equipment utilizing current-generation NVIDIA Blackwell GPUs (the “Purchased GPU Assets”)."
+      }
+     ]
+    }
+   ],
+   "instrument": "convertible_note",
+   "first_seen": "2026-04-20",
+   "last_seen": "2026-04-24",
+   "amounts_seen": [],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "Allbirds buys NVIDIA GPUs with its own convertible-note proceeds."
+  },
+  {
+   "cik": "0001144879",
+   "name": "Applied Digital Corp.",
+   "tickers": [
+    "APLD"
+   ],
+   "sic": "7374",
+   "buyer": "NVIDIA",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2025-01-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000005/apldq225earningsrelease.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "Our strategy has been further validated over the past year by securing strategic investments from CIM Group, NVIDIA, and now Macquarie Asset Management, a division of one of the world’s largest infrastructure investors."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2025-01-14",
+   "last_seen": "2025-01-14",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "NVIDIA named as a strategic investor in APLD (press release, 2025-01). Terms not in this document."
+  },
+  {
+   "cik": "0000820318",
+   "name": "COHERENT CORP.",
+   "tickers": [
+    "COHR"
+   ],
+   "sic": "3827",
+   "buyer": "NVIDIA",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-03-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526084366/d42735d8k.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": 2000000000.0,
+       "says": "(“Coherent” or the “Company”) entered into a Securities Purchase Agreement (the “Purchase Agreement”) with NVIDIA Corporation (“NVIDIA”), and Coherent completed the issuance and sale of 7,788,161 shares of the Company’s common stock, no par value (the “Shares”), pursuant to the Purchase Agreement, at a price of $256.80 per share for an aggregate purchase price of $2 billion in cash."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-03-02",
+   "last_seen": "2026-03-02",
+   "amounts_seen": [
+    2000000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "NVIDIA bought $2B of Coherent stock at $256.80 (2026-03-02)."
+  },
+  {
+   "cik": "0000024741",
+   "name": "CORNING INC /NY",
+   "tickers": [
+    "GLW"
+   ],
+   "sic": "3357",
+   "buyer": "NVIDIA",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-05-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": 500000000.0,
+       "says": "On May 6, 2026, in connection with the long-term partnership with NVIDIA Corporation (“NVIDIA”) described in Item 7.01 below, Corning Incorporated (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with NVIDIA pursuant to which the Company issued and sold to NVIDIA (i) a warrant (the “Traditional Warrant”) to purchase up to 15 million shares of common stock of the Company, par value $0.50 per share (the “Common Stock”), at an exercise price of $180.00 per share, and (ii) a pre-funded warrant (the “Pre-Funded Warrant” and, together with the Traditional Warrant, the “Warrants”) to purchase up to 3 million shares of Common Stock at an exercise price of $0.00"
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-05-06",
+   "last_seen": "2026-05-06",
+   "amounts_seen": [
+    500000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "NVIDIA warrants on up to 15M+ Corning shares with a long-term partnership (2026-05-06)."
+  },
+  {
+   "cik": "0000050863",
+   "name": "INTEL CORP",
+   "tickers": [
+    "INTC"
+   ],
+   "sic": "3674",
+   "buyer": "NVIDIA",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2025-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000204/intc-20251226.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "The issuance and sale were undertaken pursuant to a Securities Purchase Agreement (the “Purchase Agreement”), dated September 15, 2025, between the Company and NVIDIA, in a private placement relying upon the exemption provided by Section 4(a)(2) of the Securities Act of 1933 as a transaction not involving a public offering, as previously disclosed by the Company in a Current Report on Form 8-K filed with the U.S."
+      }
+     ]
+    },
+    {
+     "form": "8-K",
+     "date": "2025-09-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000155/intc-20250915.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": 5000000000.0,
+       "says": "On September 15, 2025, Intel Corporation (the “Company”) entered into a Securities Purchase Agreement (the “Purchase Agreement”) with NVIDIA Corporation (“NVIDIA”) pursuant to which NVIDIA agreed to purchase 214,776,632 shares of the Company’s common stock, par value $0.001 per share (the “Shares”), at $23.28 per share, representing an aggregate purchase price in cash of $5.0 billion."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2025-09-18",
+   "last_seen": "2025-12-29",
+   "amounts_seen": [
+    5000000000.0
+   ],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "NVIDIA bought $5.0B of Intel stock at $23.28 (2025-09-15)."
+  },
+  {
+   "cik": "0001633978",
+   "name": "Lumentum Holdings Inc.",
+   "tickers": [
+    "LITE"
+   ],
+   "sic": "3669",
+   "buyer": "NVIDIA",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-03-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526085412/d41019d8k.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "(the “Company”) completed the issuance and sale of 2,876,415 shares of the Company’s Series A Convertible Preferred Stock, par value $0.001 per share (the “Series A Preferred Stock”) to NVIDIA Corporation (“NVIDIA”), pursuant to a Securities Purchase Agreement between the parties (the “Purchase Agreement”), dated as of March 2, 2026."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-03-02",
+   "last_seen": "2026-03-02",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "NVIDIA bought Lumentum Series A convertible preferred (2026-03-02)."
+  },
+  {
+   "cik": "0001835632",
+   "name": "Marvell Technology, Inc.",
+   "tickers": [
+    "MRVL"
+   ],
+   "sic": "3674",
+   "buyer": "NVIDIA",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-03-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526134462/d113606d8k.htm",
+     "evidence": [
+      {
+       "instrument": "equity",
+       "amount_usd": null,
+       "says": "(the “Company”) completed the issuance and sale of 2,000,000 shares of the Company’s Series A Convertible Preferred Stock, par value $0.002 per share (the “Series A Preferred Stock”), to NVIDIA Corporation (“NVIDIA”), pursuant to a Securities Purchase Agreement, dated as of March 31, 2026 (the “Purchase Agreement”), between NVIDIA and the Company."
+      }
+     ]
+    }
+   ],
+   "instrument": "equity",
+   "first_seen": "2026-03-31",
+   "last_seen": "2026-03-31",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "NVIDIA bought Marvell Series A convertible preferred (2026-03-31)."
+  },
+  {
+   "cik": "0000002488",
+   "name": "ADVANCED MICRO DEVICES INC",
+   "tickers": [
+    "AMD"
+   ],
+   "sic": "3674",
+   "buyer": "OpenAI",
+   "documents": [
+    {
+     "form": "EX-4.1",
+     "date": "2025-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189dex41.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Warrant to Purchase Shares of Common Stock Advanced Micro Devices, Inc., a Delaware corporation (“ AMD ” or the “ Company ”), for value received, hereby certifies that OpenAI OpCo, LLC, or its registered permitted assigns (“ OpenAI ” or “ Warrantholder ”), is entitled, subject to the terms and conditions set forth herein, to purchase from the Company 160,000,000 shares of Common Stock, par value $0.01 per share (the “ Common Stock ”), of the Company (such number of shares, as adjusted pursuant to the terms hereof, the “ Warrant Shares ”) at a purchase price per share of $0.01 (such purchase price, as adjusted pursuant to the terms hereof, the “ Warrant Price ”)."
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2025-10-06",
+   "last_seen": "2025-10-06",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "OpenAI warrant for 160M AMD shares (2025-10). Large cap."
+  },
+  {
+   "cik": "0001664703",
+   "name": "Bloom Energy Corp",
+   "tickers": [
+    "BE"
+   ],
+   "sic": "3620",
+   "buyer": "Oracle",
+   "documents": [
+    {
+     "form": "8-K",
+     "date": "2026-04-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026024896/be-20260413.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Description 4.1 Warrant to Purchase Shares of Class A Common Stock, dated April 9, 2026, between Bloom Energy Corporation and Oracle Corporation 104 Cover page interactive data file (embedded within the inline XBRL document) SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized."
+      }
+     ]
+    },
+    {
+     "form": "EX-4.1",
+     "date": "2026-04-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026024896/bloom_energyx-xclassxaxc.htm",
+     "evidence": [
+      {
+       "instrument": "warrant",
+       "amount_usd": null,
+       "says": "Date of Issuance: April 9, 2026 (the “Issuance Date”) Bloom Energy Corporation Warrant to Purchase Shares of Class A Common Stock Bloom Energy Corporation, a Delaware corporation (the “Company”), for value received, hereby certifies that Oracle Corporation, or its registered permitted assigns (the “Warrantholder”), is entitled, subject to the terms and conditions set forth herein, to purchase from the Company 3,531,073 shares of Class A Common Stock, par value $0.0001 per share (the “Class A Common Stock”), of the Company (such number of shares, as adjusted pursuant to the terms hereof, the “Warrant Shares”) at a purchase price per share of $113.28 (as adjusted pursuant to the terms hereof, "
+      }
+     ]
+    }
+   ],
+   "instrument": "warrant",
+   "first_seen": "2026-04-13",
+   "last_seen": "2026-04-13",
+   "amounts_seen": [],
+   "status": "confirmed",
+   "relevance": "datacenter",
+   "review": "Oracle warrant for about 3.53M Bloom Energy shares (2026-04-09). Fuel cells for data center power."
+  },
+  {
+   "cik": "0001469367",
+   "name": "Sunrun Inc.",
+   "tickers": [
+    "RUN"
+   ],
+   "sic": "3690",
+   "buyer": "Tesla",
+   "documents": [
+    {
+     "form": "EX-99.1",
+     "date": "2025-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000146936725000147/exhibit991q225.htm",
+     "evidence": [
+      {
+       "instrument": "convertible_note",
+       "amount_usd": 5500000.0,
+       "says": "Aside from the $5.5 million outstanding of our 2026 Convertible Notes, we have no recourse debt maturities until March 2027. • Sunrun and Tesla Electric Partner to Provide Home Energy Plan for Texans: The Tesla Electric + Sunrun Flex plan is exclusively available for Sunrun Flex customers in Texas."
+      }
+     ]
+    }
+   ],
+   "instrument": "convertible_note",
+   "first_seen": "2025-08-06",
+   "last_seen": "2025-08-06",
+   "amounts_seen": [
+    5500000.0
+   ],
+   "status": "rejected",
+   "relevance": "-",
+   "review": "The convertible notes are Sunrun's own; Tesla is a marketing partner."
+  }
+ ],
+ "reviewed": "2026-12-04 from the quoted sentence and, where recorded, the primary 8-K"
+}

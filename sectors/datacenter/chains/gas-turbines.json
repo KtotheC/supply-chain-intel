@@ -1,0 +1,1445 @@
+{
+ "chain": "gas-turbines",
+ "title": "Gas turbines for data center power",
+ "updated": "2026-12-04",
+ "end_demand": [
+  {
+   "metric": "GE Vernova gas equipment backlog plus slot reservation agreements",
+   "value": "122 GW (64 GW firm backlog + 58 GW slot reservations), up from 116 GW in Q2; target at least 130 GW by end-2026",
+   "period": "Q3 2026 (reported 2026-10-28)",
+   "source": "trade_press | https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition | 'combined gas equipment backlog and slot reservations grew from 116 to 122 GW'; also GEV 8-K press release https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm",
+   "note": "Q3 activity: 11 GW signed (8 GW slot reservations + 3 GW orders), 13 GW of reservations converted to orders, 5 GW shipped. Utility Dive notes the Q3 increase (6 GW) was much slower than double-digit quarterly adds in 1H26. Earlier company guidance was at least 110-125 GW, so the 130 GW figure supersedes it."
+  },
+  {
+   "metric": "GE Vernova gas turbine shipments",
+   "value": "5 GW shipped in one quarter (~20 GW/yr run-rate); heavy-duty output planned at 70-80 units/yr from 2026 vs 55 previously",
+   "period": "Q3 2026; capacity plan 2026",
+   "source": "trade_press | https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition ; news | https://oilprice.com/Energy/Energy-General/US-Power-Boom-Triggers-Global-Gas-Turbine-Shortage.amp.html (70-80 heavy-duty turbines/yr vs 55)",
+   "note": "Shipments (~5 GW/qtr) are far below what is being signed, so the queue keeps getting longer. GEV is selling 2030-2031 slots."
+  },
+  {
+   "metric": "GE Vernova aeroderivative gas turbine unit orders",
+   "value": "57 units in Q3 2026 vs 9 in Q3 2025; 127 units in 9M 2026 vs 45",
+   "period": "Q3 2026 / 9M 2026",
+   "source": "web_snippet | https://fourweekmba.com/ai-ge-vernova-filing-buyers-ordered-57-jet-turbines-up-from-9/ | summary of GEV 10-Q unit order table",
+   "note": "Secondary write-up of the 10-Q; the 10-Q does not say how many units are for data centers. Crusoe alone ordered 29 LM2500XPRESS units (~1 GW) in 2024-2025."
+  },
+  {
+   "metric": "Data center share of GE Vernova gas contracts",
+   "value": "~20% of 100 GW under contract explicitly tied to data center load",
+   "period": "Q1 2026",
+   "source": "trade_press | https://www.power-eng.com/gas/turbines/data-centers-drive-record-surge-in-ge-vernova-power-equipment-orders-as-turbine-slots-tighten-through-2030/ | ~80% utility/IPP/industrial, ~20% tied to data center load",
+   "note": "Much of the utility and IPP demand is itself driven by data center load growth, so 20% understates AI-linked demand."
+  },
+  {
+   "metric": "Siemens Energy gas turbine orders and commitments",
+   "value": "Record 42 GW of gas turbine unit orders; 104 GW of year-end commitments including 39 GW slot reservations; Gas Services orders EUR32.8bn (+45.9%); Gas Services backlog EUR74bn (+35%)",
+   "period": "FY2026 (ended 2026-09-30), reported 2026-11",
+   "source": "trade_press | https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders | 'record 42 GW gas turbine unit orders and 104 GW in year-end commitments'; news | https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/",
+   "note": "Roughly EUR15bn of group backlog is from data center customers. A reported CEO remark that data centers are under 10% of backlog is unconfirmed. Medium gas turbine capacity rose from ~50 to ~80 units/yr, with large-turbine capacity added from FY2027. Management expects order pace to hold through 2030, possibly 2035."
+  },
+  {
+   "metric": "Mitsubishi Heavy Industries large-frame gas turbine orders",
+   "value": "8 GW in 1H FY2026 vs 16 GW in all of FY2025; GT backlog above JPY5 trillion at 2026-03-31; capacity to double vs FY2024 by FY2030",
+   "period": "1H FY2026 (Apr-Sep 2026)",
+   "source": "news | https://www.utilitydive.com/news/data-centers-mitsubishi-gas-turbines-earnings/875146/ ; trade_press | https://newswitch.jp/p/50699 (Nikkan Kogyo, 2026-11-02: backlog > [withheld], Japan+US capacity [withheld] FY2024 level by FY2030+)",
+   "note": "Utilities and IPPs were 94% of MHI new GT orders in 2024-2025. MHI is being selective about new orders."
+  },
+  {
+   "metric": "Global gas turbine orders vs manufacturing capacity",
+   "value": "~103 GW of gas turbine orders in 2025 (+72% YoY); capacity of ~60-70 GW/yr against ~110 GW ordered",
+   "period": "2025",
+   "source": "industry_report | https://www.ornl.gov/organization-news/ornl-workshop-tackles-gas-turbine-supply-chain-crisis | 'Global gas turbine orders reached about 103 gigawatts in 2025, a 72 percent increase'; trade_press | https://www.ecmag.com/magazine/articles/article-detail/meeting-the-moment--turbine-makers-face-balancing-act-in-meeting-today-s-booming-market (110 GW orders vs 60-70 GW/yr capacity)",
+   "note": "Rystad counts gas turbine plus reciprocating engine orders at a record 100 GW in 2025, ~30% above what OEMs could deliver (https://www.powermag.com/gas-turbine-supply-chain-bottlenecks-could-reshape-the-generation-mix-in-2030-and-beyond/). Some backlog may be double-booked across OEMs."
+  },
+  {
+   "metric": "OEM capacity additions",
+   "value": "GE Vernova + Siemens Energy + MHI adding ~28 GW of annual capacity over 2025-2030, ~80% of global additions",
+   "period": "2025-2030",
+   "source": "industry_report | https://pdf.dfcfw.com/pdf/H3_AP202611181831814095_1.pdf | Guosen Securities report: GE Vernova, Siemens Energy and MHI together add 28 GW of capacity 2025-2030, ~80% of global adds; constraints are single-crystal blades, vanes, structural forgings and specialty alloys",
+   "note": "Chinese broker report (Nov 2026)."
+  },
+  {
+   "metric": "Lead time for new combined-cycle plants",
+   "value": "~5 years in 2025 vs ~3.5 years in 2023; up to ~7 years for some heavy-duty frames",
+   "period": "2025-2026",
+   "source": "news | https://oilprice.com/Energy/Energy-General/US-Power-Boom-Triggers-Global-Gas-Turbine-Shortage.amp.html | BNEF data cited",
+   "note": "Turbine prices are reported up ~195% by 2027 (WoodMac via https://www.utilitydive.com/news/gas-turbine-supply-crunch-set-to-raise-prices-195-by-2027-woodmac/816904/)."
+  },
+  {
+   "metric": "Hot-section casting revenue at the merchant foundries",
+   "value": "Howmet gas turbine revenue $349M in Q3 2026 (+45% YoY); Doncasters IGT revenue $144.3M in Q3 2026 vs $100.9M (+43%)",
+   "period": "Q3 2026",
+   "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | end-market table 'Gas Turbines 348 1 ... 349'; sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'IGT 144.3 100.9'",
+   "note": "Howmet's CEO says customers' 2031 IGT casting capacity is sold out, with 2032 close behind (Zacks/Finimize summaries of the Q3 call)."
+  },
+  {
+   "metric": "Doosan Enerbility 380 MW-class gas turbine orders from US big tech",
+   "value": "12 units contracted (Oct 2025-Mar 2026); first unit shipped to the US 2026-10-06",
+   "period": "2025-2026",
+   "source": "trade_press | https://www.turbomachinerymag.com/view/doosan-enerbility-ships-first-380-mw-gas-turbine-to-u-s-for-spacexai-project ; news | https://www.asiae.co.kr/en/article/2026030618332449654",
+   "note": "The customer is presumed to be xAI/SpaceX (Musk confirmed buying 5 units), but Doosan has not named it. This shows hyperscalers are buying from new-entrant OEMs to get slots."
+  },
+  {
+   "metric": "Reciprocating engine and industrial turbine demand for data centers",
+   "value": "Wartsila >1.6 GW of US data center engines (incl. 790 MW Texas plant with 42 x 50SG); Caterpillar record $78bn backlog with turbine orders running into 2030",
+   "period": "2026 (Wartsila Apr 2026; Caterpillar Q3 2026)",
+   "source": "company_release | https://www.wartsila.com/dnk/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599 ; trade_press | https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines",
+   "note": "Caterpillar also has 2 GW of gensets for a West Virginia campus and 4 GW for Joule in Utah. INNIO-Rehlko signed a 1.25 GW Jenbacher framework (https://www.powermag.com/engine-power-plants-surge-as-data-centers-drive-unprecedented-demand/)."
+  },
+  {
+   "metric": "US data center capacity additions (load driver)",
+   "value": "13.6 GW in 2026 and 36.3 GW in 2027",
+   "period": "2026-2027 forecast",
+   "source": "news | https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.amp.html | Goldman Sachs forecast cited",
+   "note": "Forecast, not actuals."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "gt-heavy-duty",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Heavy-duty frame gas turbines (F/H class, simple and combined cycle)",
+   "what": "Large 50/60 Hz frame turbines (GE Vernova 7HA/9HA/7F, Siemens Energy SGT6/SGT5-9000HL, MHI M501JAC, Doosan DGT6-300H, Ansaldo GT36). They are the main grid and large on-site generators for data center load.",
+   "content_per_parent": "Per GW of load: ~1.5-2.5 H-class units (a 7HA.03 is ~430 MW simple cycle; Doosan DGT6 is 380 MW). Estimate.",
+   "constraint": "Three OEMs hold ~80% of capacity additions. Slots are sold into 2030-2031. Expansion is limited by hot-section castings, rotor forgings and specialty alloys, not by final assembly.",
+   "substitution": "Hard: aeroderivatives, recips and fuel cells fill smaller blocks at higher $/kW. New entrants (Doosan, Chinese OEMs) take years to qualify.",
+   "known_makers": [
+    "GE Vernova (NYSE:GEV) - confirmed, 122 GW backlog+reservations",
+    "Siemens Energy (ETR:ENR) - confirmed",
+    "Mitsubishi Heavy Industries (TYO:7011) - confirmed",
+    "Doosan Enerbility (KRX:034020) - confirmed, 380 MW DGT6 to US",
+    "Ansaldo Energia (private, CDP-owned)",
+    "Harbin Electric, Dongfang Electric (SHA:600875), Shanghai Electric (SHA:601727) - domestic China",
+    "BHEL (NSE:BHEL) - licensed"
+   ],
+   "phrases": [
+    "heavy-duty gas turbines",
+    "H-class gas turbine",
+    "combined cycle power plant",
+    "slot reservation agreements",
+    "gas power equipment backlog"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition | 122 GW backlog + slot reservations at Q3 2026",
+    "trade_press | https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders | record 42 GW GT unit orders FY2026",
+    "news | https://www.utilitydive.com/news/data-centers-mitsubishi-gas-turbines-earnings/875146/ | MHI 8 GW large-frame orders 1H FY2026; doubling capacity",
+    "trade_press | https://www.turbomachinerymag.com/view/doosan-enerbility-ships-first-380-mw-gas-turbine-to-u-s-for-spacexai-project | first 380 MW unit shipped to US 2026-10-06",
+    "industry_report | https://pdf.dfcfw.com/pdf/H3_AP202611181831814095_1.pdf | GEV+SE+MHI add 28 GW capacity 2025-2030, constrained by SX blades, vanes, structural forgings, special alloys"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "gt-aeroderivative",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Aeroderivative gas turbines (on-site / behind-the-meter power)",
+   "what": "Jet-engine-derived 30-60 MW units (GE Vernova LM2500XPRESS/LM6000/TM2500, Siemens Energy SGT-A35/A45, Mitsubishi Power Aero FT8/FT4000, ProEnergy PE6000 on LM6000 cores, Boom Supersonic Superpower 42 MW). They are fast to deploy and used for bridging and on-site data center power.",
+   "content_per_parent": "Crusoe's 29 LM2500XPRESS units = 'nearly 1 GW' (~34 MW each), so ~30 units per GW. 50 MW-class (LM6000/PE6000): ~20 per GW. Estimate based on sourced unit sizes.",
+   "constraint": "The hot section shares SX/DS castings, coatings and disc forgings with commercial jet engines, which are also at record build rates. GEV aero orders jumped 6x YoY in Q3 2026. Lead times are reported at 24+ months.",
+   "substitution": "Moderate: recip gensets and industrial turbines compete for 10-60 MW blocks. Refurbished cores (ProEnergy) stretch supply.",
+   "known_makers": [
+    "GE Vernova (NYSE:GEV) - confirmed",
+    "Siemens Energy (ETR:ENR)",
+    "Mitsubishi Power Aero (MHI)",
+    "ProEnergy (private) - PE6000 on LM6000 cores",
+    "Baker Hughes (NASDAQ:BKR) - LM2500/LM6000 packager",
+    "Boom Supersonic (private) - Superpower 42 MW, entrant"
+   ],
+   "phrases": [
+    "aeroderivative gas turbines",
+    "trailer-mounted gas turbine",
+    "LM2500XPRESS",
+    "fast-start power generation",
+    "behind-the-meter power"
+   ],
+   "priority": "high",
+   "sources": [
+    "web_snippet | https://fourweekmba.com/ai-ge-vernova-filing-buyers-ordered-57-jet-turbines-up-from-9/ | aeroderivative orders 57 in Q3 2026 vs 9; 127 in 9M26 vs 45",
+    "company_release | https://www.gevernova.com/news/press-releases/ge-vernova-crusoe-announce-major-29-unit-aeroderivative-gas-turbine-deliver-ai-data-centers | Crusoe's 29 LM2500XPRESS units, combined nearly 1 GW",
+    "trade_press | https://3dprinting.com/news/boom-supersonic-buys-three-lithoz-cerafab-s65-printers-to-3d-print-ceramic-casting-cores-with-lcm-technology/ | Boom Superpower 42 MW turbine for AI data centers; in-house SX blade cores (2026-11-16)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "gt-industrial-midsize",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Small and medium industrial gas turbines and gensets",
+   "what": "5-60 MW industrial turbines (Solar Turbines Titan 130/250/350, Siemens Energy SGT-800/SGT-400, Baker Hughes NovaLT, Kawasaki, MAN) packaged as generator sets for on-site and microgrid data center power.",
+   "content_per_parent": "Titan 130 is ~16.5 MW and Titan 350 ~38 MW, so ~25-60 units per GW. Estimate.",
+   "constraint": "Caterpillar is taking turbine orders into 2030 with no slack. Siemens Energy is lifting medium GT capacity from ~50 to ~80 units/yr. These units use the same castings and forgings base as larger machines.",
+   "substitution": "Moderate: recips and aeroderivatives compete. OEM qualification of hot-section suppliers takes years.",
+   "known_makers": [
+    "Solar Turbines (Caterpillar, NYSE:CAT) - confirmed",
+    "Siemens Energy (ETR:ENR) - SGT-800",
+    "Baker Hughes (NASDAQ:BKR) - NovaLT",
+    "Kawasaki Heavy Industries (TYO:7012)",
+    "MAN Energy Solutions / Everllence (VW group)",
+    "Bharat Forge (NSE:BHARATFORG) - entering with 1.25 MW marine GTGs"
+   ],
+   "phrases": [
+    "industrial gas turbines",
+    "gas turbine generator sets",
+    "Titan 130",
+    "mechanical drive and power generation",
+    "medium gas turbines"
+   ],
+   "priority": "medium",
+   "sources": [
+    "trade_press | https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines | Caterpillar taking turbine orders into 2030; record $78bn backlog",
+    "company_release | https://www.businesswire.com/news/home/20260804219412/en/ | Stella Power order for PGM130 packages powered by Titan 130 (Aug 2026)",
+    "news | https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/ | Siemens Energy medium GT capacity ~50 to ~80 units/yr"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "recip-gas-gensets",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Gas reciprocating engine power plants and gensets",
+   "what": "Medium/high-speed gas engines (Wartsila 50SG/34SG, Caterpillar G3520/CG260, INNIO Jenbacher, Rolls-Royce mtu, Cummins, HD Hyundai HiMSEN). They are an alternative and complement to turbines for on-site data center power.",
+   "content_per_parent": "Wartsila's 790 MW Texas plant uses 42 x 50SG engines (~19 MW each), so ~53 engines per GW. Arithmetic from the source.",
+   "constraint": "Record backlogs, with Caterpillar booking large recips out to 2029. Uses large crankshaft/block castings and forgings but little superalloy. It is relevant mainly as a substitute that relieves turbine demand.",
+   "substitution": "Substitutes for turbines in 10-50 MW blocks. Not a superalloy bottleneck.",
+   "known_makers": [
+    "Wartsila (HEL:WRT1V) - confirmed >1.6 GW US data center",
+    "Caterpillar (NYSE:CAT) - confirmed",
+    "INNIO Jenbacher (private)",
+    "Rolls-Royce Power Systems mtu (LSE:RR.)",
+    "Cummins (NYSE:CMI)",
+    "Rehlko (private) - packager",
+    "HD Hyundai Heavy Industries (KRX:329180)"
+   ],
+   "phrases": [
+    "gas engine power plant",
+    "reciprocating engines",
+    "natural gas gensets",
+    "50SG engines",
+    "fast-response natural gas generators"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_release | https://www.wartsila.com/dnk/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599 | 790 MW with 42 Wartsila 50SG engines",
+    "trade_press | https://www.powermag.com/engine-power-plants-surge-as-data-centers-drive-unprecedented-demand/ | Caterpillar 2 GW WV campus; INNIO-Rehlko 1.25 GW framework"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "hrsg",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Heat recovery steam generators (HRSG) and bottoming cycle",
+   "what": "Boilers that recover gas turbine exhaust heat to drive a steam turbine in combined-cycle plants.",
+   "content_per_parent": "1 HRSG per gas turbine in combined cycle; none in simple cycle.",
+   "constraint": "Steam turbine orders for combined cycle doubled in 2025. The few qualified HRSG fabricators (Korea, US, Europe) face shop-space and welder limits. No hard HRSG lead-time data was found.",
+   "substitution": "Not needed in simple-cycle and aeroderivative plants, which is one reason those are growing.",
+   "known_makers": [
+    "NEM Energy (Siemens Energy-affiliated, unverified)",
+    "Nooter/Eriksen (private)",
+    "Vogt Power (private)",
+    "BHI Co (KOSDAQ:083650) - HRSG maker, supplied Calpine",
+    "SNT Energy (KRX:100840) - confirmed KRW128.2bn HRSG contract",
+    "Doosan Enerbility",
+    "John Cockerill (private)",
+    "Thermax (NSE:THERMAX)",
+    "Hangzhou Boiler / Xizi Clean Energy (SZ:002534)"
+   ],
+   "phrases": [
+    "heat recovery steam generators",
+    "HRSG",
+    "combined cycle power plant equipment",
+    "once-through steam generator",
+    "bottoming cycle"
+   ],
+   "priority": "medium",
+   "sources": [
+    "news | https://view.asiae.co.kr/en/article/2026090209501726699 | SNT Energy KRW128.2bn LNG combined-cycle equipment (HRSG) contract, Sep 2026",
+    "news | https://en.edaily.co.kr/news/eda202609105169 | Brokers see BHI benefiting from US combined-cycle build; potential 8-10 HRSG orders, KRW400-500bn (analyst estimate, not a contract)",
+    "trade_press | https://www.turbomachinerymag.com/view/steam-turbines-gas-turbine-bottleneck-siemens-energy | steam turbine orders for combined cycle doubled in 2025"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "turbogenerator",
+   "level": 1,
+   "parents": [
+    "L0"
+   ],
+   "name": "Turbogenerators (air- and hydrogen-cooled) for gas and steam turbines",
+   "what": "Synchronous generators coupled to each gas or steam turbine: rotor forging, retaining rings, stator bars and insulation, excitation.",
+   "content_per_parent": "1 per gas turbine, plus 1 per steam turbine in combined cycle.",
+   "constraint": "Generator rotor shafts and retaining rings come from the same small set of heavy forgemasters as turbine rotors. No 2026 generator-specific lead-time data was found, so the constraint is unverified.",
+   "substitution": "OEM-integrated. Independent makers (Brush, Toshiba, BHEL) are alternatives for some frames.",
+   "known_makers": [
+    "GE Vernova (NYSE:GEV)",
+    "Siemens Energy (ETR:ENR)",
+    "Mitsubishi Electric / MHI",
+    "Toshiba (private since 2023)",
+    "Brush (private)",
+    "BHEL (NSE:BHEL)",
+    "Harbin Electric, Dongfang Electric"
+   ],
+   "phrases": [
+    "turbogenerators",
+    "air-cooled generator",
+    "hydrogen-cooled generator",
+    "generator rotor forgings",
+    "stator bars"
+   ],
+   "priority": "medium",
+   "sources": [],
+   "added_by": "research"
+  },
+  {
+   "id": "hot-section-airfoils",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-aeroderivative",
+    "gt-industrial-midsize"
+   ],
+   "name": "Hot-section turbine blades (buckets) and vanes (nozzles), finished",
+   "what": "Cooled, coated turbine airfoils for the first 3-4 turbine stages: cast (L3), then machined, cooling holes drilled, brazed, and given bond coat plus TBC. They are the hardest-to-supply consumable in a gas turbine.",
+   "content_per_parent": "Several hundred cast airfoils per heavy-duty unit across ~4 stages (estimate). They are replaced at each hot-gas-path interval, so the aftermarket adds roughly as much demand again (estimate).",
+   "constraint": "EPRI names hot-section blades and rotor forgings the primary bottlenecks. Howmet says customers' 2031 capacity is sold out and new commitments take ~2 years to become capacity because of equipment lead times. OEM part qualification takes 1-3 years.",
+   "substitution": "Very hard: each design is OEM-specific and qualified part by part. Repair and refurbishment stretch supply. SpaceX and Boom are trying to vertically integrate, but analysts see SpaceX product ~4 years away.",
+   "known_makers": [
+    "Howmet Aerospace (NYSE:HWM) - confirmed, >50% IGT blade share per CEO",
+    "PCC Airfoils (Berkshire Hathaway) - confirmed IGT products",
+    "Doncasters / DPC Holdings (NYSE:DPC) - confirmed IGT",
+    "Consolidated Precision Products (private; GE Aerospace acquiring)",
+    "Chromalloy (private, Veritas)",
+    "Kocel? no - see L3",
+    "Jiangsu/Anhui Yingliu Electromechanical (SHA:603308) - confirmed sole China supplier of Siemens Energy F/H-class turbine blades",
+    "Azad Engineering (NSE:AZAD) - confirmed MHI single-source hot-section nozzle vane segments (8-yr LTA)",
+    "MHI in-house; Doosan in-house development",
+    "SpaceX (Bastrop TX foundry, entrant)"
+   ],
+   "phrases": [
+    "turbine blades and vanes",
+    "hot section components",
+    "turbine buckets",
+    "nozzle segments",
+    "airfoils for industrial gas turbines"
+   ],
+   "priority": "high",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | Engine Products produces investment castings, including airfoils... for aircraft engines and gas turbine applications; Gas Turbines Q3'26 revenue $349M",
+    "company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | Howmet CEO: >50% IGT blade share; expanding in Japan, Europe, Virginia; capacity committed Aug 2026 arrives ~Aug 2028",
+    "trade_press | https://www.powermag.com/gas-turbine-supply-chain-bottlenecks-could-reshape-the-generation-mix-in-2030-and-beyond/ | EPRI: rotor forgings and hot-section blades are the primary bottlenecks",
+    "news | https://news.qq.com/rain/a/20260424A07FAD00 | Yingliu is Siemens Energy's sole China supplier of F/H-class turbine blades; two-engine orders >RMB2bn in 2025",
+    "news | https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html | Azad order from MHI; separate report: 8-yr single-source contract for hot-section nozzle vane segments",
+    "news | https://www.tomshardware.com/tech-industry/data-centers/spacex-starts-in-house-turbine-blade-manufacturing-to-boost-gas-powered-generator-output-for-elons-ai-data-centers-new-manufacturing-strategy-cuts-generator-delays-by-18-months | SpaceX in-house blade/vane foundry; Jefferies sees product ~4 years away"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "combustion-hardware",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-aeroderivative",
+    "gt-industrial-midsize"
+   ],
+   "name": "Combustion hardware: liners, transition pieces, fuel nozzles (DLN)",
+   "what": "Fabricated nickel/cobalt sheet combustor liners and transition ducts, cast and machined fuel nozzles, and dry-low-NOx premixers. These are replaced at combustion inspections.",
+   "content_per_parent": "Heavy-duty frames have ~12-18 can combustors, each with a liner, transition piece and fuel nozzle set. Aero and industrial units use annular combustors. Estimate.",
+   "constraint": "Fabrication needs certified welders and brazers (reported shortage) and coated superalloy sheet from a concentrated supply base. Fuel nozzles are OEM-specific and partly additively made.",
+   "substitution": "Moderate: several aftermarket fabricators exist, but OEM qualification is required for new units.",
+   "known_makers": [
+    "OEM in-house (GE Vernova, Siemens Energy, MHI)",
+    "Woodward (NASDAQ:WWD) - gas turbine fuel systems, confirmed power gen sales +22% FY25",
+    "Azad Engineering (NSE:AZAD) - Siemens Energy contract incl. combustion commodities",
+    "Doncasters (NYSE:DPC)",
+    "PSM (Hanwha Aerospace)",
+    "Chromalloy (private)",
+    "EthosEnergy (private)",
+    "Sulzer (SIX:SUN)"
+   ],
+   "phrases": [
+    "combustion liners",
+    "transition pieces",
+    "fuel nozzles",
+    "combustion components",
+    "dry low NOx combustion"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://haynesintl.com/wp-content/uploads/2026/05/haynes-igt-alloys.pdf | HASTELLOY X is the 'workhorse alloy for combustion parts' in IGTs: combustion cans, transition ducts",
+    "news | https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ | EUR90.1M six-year Siemens Energy contract covering combustion commodities, blades and vanes",
+    "company_release | https://www.fool.com/earnings/call-transcripts/2025/11/24/woodward-wwd-q4-2025-earnings-call-transcript/ | Woodward power generation sales rose 22% on gas turbine systems demand",
+    "web_snippet | https://storage.googleapis.com/unspsc_code/reports/31341503.html | persistent shortage of certified welders limits combustor fabricator capacity (low-authority source)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "rotor-wheels-discs-shafts",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-industrial-midsize",
+    "gt-aeroderivative"
+   ],
+   "name": "Rotor wheels, discs, spacers and shafts (finished)",
+   "what": "Machined turbine and compressor wheels/discs (Alloy 706/718 for large frames, NiCrMoV/12Cr steels), spacers, tie bolts and shafts that make up the rotor.",
+   "content_per_parent": "Heavy-duty rotor: ~4 turbine wheels plus ~15-18 compressor discs/wheels and spacers (estimate). Large discs/spacers weigh 7,500-24,000 lb each (patent).",
+   "constraint": "Wheel forgings take 2-3 years. Only a limited number of facilities worldwide make superalloy turbine-wheel forgings, and they also serve aerospace and defense. The 7FA fleet hitting rotor life limits adds replacement demand.",
+   "substitution": "Very hard: alloy, ingot size and forging route are certified per design. Rotor life extension (MD&A, EthosEnergy) is the only near-term relief.",
+   "known_makers": [
+    "OEM in-house machining (GE Vernova, Siemens Energy, MHI, Doosan)",
+    "MD&A (private) - alternative 7FA/7EA rotors",
+    "EthosEnergy (private)",
+    "Forgings from: ATI (NYSE:ATI), PCC Wyman-Gordon (Berkshire), Aubert & Duval (private), Saarschmiede (private), Japan Steel Works (TYO:5631), Doosan Enerbility - see L3"
+   ],
+   "phrases": [
+    "turbine wheels",
+    "compressor wheels",
+    "rotor components",
+    "turbine discs and spacers",
+    "rotor life extension"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://www.powermag.com/the-clock-is-ticking-on-7fa-gas-turbine-rotors/ | MD&A: 2-3 years to manufacture wheels; limited number of facilities make superalloy turbine-wheel forgings, also serving aerospace, military",
+    "industry_report | https://www.ornl.gov/organization-news/ornl-workshop-tackles-gas-turbine-supply-chain-crisis | EPRI: rotor forgings and hot-section blades primary bottlenecks; few global suppliers of large forgings serve multiple OEMs",
+    "web_snippet | https://patents.google.com/patent/US5374323 | large turbine discs or spacers weighing 7,500 to 24,000 pounds"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "compressor-airfoils",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-industrial-midsize",
+    "gt-aeroderivative"
+   ],
+   "name": "Compressor blades and vanes",
+   "what": "Forged or bar-machined stainless/titanium compressor airfoils (rotating blades and stationary vanes) across 14-18 stages.",
+   "content_per_parent": "Roughly 1,000-2,000 compressor airfoils per heavy-duty unit. Estimate.",
+   "constraint": "Not superalloy castings, so less acute. Still needs precision forging, 5-axis milling and OEM qualification. Low-cost-country suppliers (India) are taking share under long-term agreements.",
+   "substitution": "Moderate: several qualified forgers and machiners per OEM.",
+   "known_makers": [
+    "Azad Engineering (NSE:AZAD) - confirmed GE Vernova LTA for rotating and stationary airfoils; BHEL rate contract",
+    "Leistritz Turbinentechnik (private)",
+    "Blades Technology (private, Israel)",
+    "Doncasters (NYSE:DPC)",
+    "SIFCO Industries (NYSE American:SIF) - confirmed IGT and steam turbine forged components",
+    "Hanwha Aerospace",
+    "PCC (Berkshire)"
+   ],
+   "phrases": [
+    "compressor blades",
+    "compressor vanes",
+    "precision forged blades",
+    "rotating and stationary airfoils",
+    "stator vanes and rotor blades"
+   ],
+   "priority": "medium",
+   "sources": [
+    "news | https://upstox.com/news/market-news/stocks/azad-engineering-share-price-jumps-10-on-960-crore-order-from-ge-vernova-international/article-140628 | Rs960 crore GE Vernova long-term supply agreement for rotating and stationary airfoils for advanced gas turbines",
+    "news | https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components | Rs52.68 crore BHEL rate contract for stator vanes and rotor blades, Oct 2026",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/90168/000162828025058405/sif-20250930.htm | SIFCO: 'OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades'"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "casings-frames",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-industrial-midsize",
+    "gt-aeroderivative"
+   ],
+   "name": "Casings, exhaust frames and structural rings",
+   "what": "Compressor and turbine casings, combustion wrappers and exhaust frames, made from large steel/ductile-iron castings, fabrications and seamless rolled rings.",
+   "content_per_parent": "One set per unit, tens of tonnes for heavy-duty frames. Estimate.",
+   "constraint": "Trade press says turbine plant capacity is constrained by large castings and forgings from a very limited global supplier base. No casing-specific lead time was found.",
+   "substitution": "Moderate: fabrication can replace some castings, with OEM redesign.",
+   "known_makers": [
+    "Howmet Aerospace (NYSE:HWM) - seamless rolled rings for gas turbines, confirmed",
+    "Wuxi Paike New Materials (SHA:605123) - rings, unverified for GT",
+    "Guizhou Hangyu Technology (SHA:688239) - rings/forgings, GT LTAs confirmed",
+    "Doosan Enerbility",
+    "Japan Casting & Forging (Nippon Steel group)",
+    "Sheffield Forgemasters (UK gov)",
+    "Frisa (private, Mexico)"
+   ],
+   "phrases": [
+    "compressor casings",
+    "exhaust frames",
+    "turbine casings",
+    "large steel castings",
+    "fabricated casings"
+   ],
+   "priority": "medium",
+   "sources": [
+    "trade_press | https://www.industrialsage.com/gas-turbine-manufacturing-capacity-bottleneck/ | turbine plant capacity constrained by large castings and forgings from a very limited global supplier base",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | seamless rolled rings primarily for aircraft engines and gas turbine applications"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "bearings-seals",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-industrial-midsize",
+    "gt-aeroderivative"
+   ],
+   "name": "Hydrodynamic bearings and sealing systems",
+   "what": "Tilting-pad journal and thrust bearings, brush seals, abradable and honeycomb seals, and dry gas seals.",
+   "content_per_parent": "2-3 journal bearings and 1 thrust bearing per rotor, plus many seal segments. Estimate.",
+   "constraint": "No evidence of an acute constraint was found. Several qualified makers exist. Not researched in depth.",
+   "substitution": "Moderate to easy across qualified vendors.",
+   "known_makers": [
+    "Waukesha Bearings (Dover, NYSE:DOV)",
+    "Kingsbury (private)",
+    "Miba (private)",
+    "John Crane (Smiths Group, LSE:SMIN)",
+    "Technetics Group (Enpro, NYSE:NPO)",
+    "Cross Manufacturing (private)"
+   ],
+   "phrases": [
+    "tilting pad journal bearings",
+    "brush seals",
+    "abradable seals",
+    "honeycomb seals",
+    "thrust bearings"
+   ],
+   "priority": "low",
+   "sources": [],
+   "added_by": "research"
+  },
+  {
+   "id": "precision-gearing",
+   "level": 2,
+   "parents": [
+    "gt-industrial-midsize",
+    "gt-aeroderivative"
+   ],
+   "name": "Load gearboxes and high-speed precision reduction gearing",
+   "what": "Epicyclic and parallel-shaft reduction gearboxes and precision-ground gear sets between high-speed turbine output and the 1,500/1,800 rpm generator in small and mid-size turbine gensets. Heavy-duty 50/60 Hz frames are direct drive.",
+   "content_per_parent": "1 load gearbox per mid-size or aero GT genset where speeds differ. Estimate.",
+   "constraint": "Requires precision grinding and balancing capacity and OEM qualification. Demand is up with midsize turbine orders. Lead time is moderate and alternatives exist.",
+   "substitution": "Moderate: several qualified gear houses globally.",
+   "known_makers": [
+    "Broadwind / Brad Foote Gearing (NASDAQ:BWEN) - confirmed precision machined gearing components for midsized natural gas turbines for an unnamed leading OEM",
+    "RENK (ETR:R3NK)",
+    "Flender (private, Carlyle)",
+    "Allen Gears (Langley, private)",
+    "Philadelphia Gear (Timken, NYSE:TKR)",
+    "Voith BHS (private)"
+   ],
+   "phrases": [
+    "load gearboxes",
+    "high-speed reduction gearing",
+    "epicyclic gearbox",
+    "precision machined gearing components",
+    "turbo gearboxes"
+   ],
+   "priority": "medium",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm | Gearing orders -38% 'primarily due to the absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period'",
+    "company_release | https://finviz.com/news/111411/broadwind-announces-6-million-follow-on-order-for-precision-machined-gearing-products | $6.0M follow-on order for precision machined gearing components used in midsized natural gas turbines powering data centers (2026)",
+    "news | https://ng.investing.com/news/company-news/broadwind-secures-6-million-followon-order-for-gas-turbine-components-93CH-2019803 | July 2025: >$6M follow-on, minimum first-year commitment of a two-year agreement, fulfillment 2026-2027"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "gt-package-kitting",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-aeroderivative"
+   ],
+   "name": "Gas turbine package content: supply chain kitting, piping, light fabrication",
+   "what": "Kits of piping, fittings, valves, fasteners and light fabrications assembled for OEM gas turbine packages and combined-cycle balance of plant.",
+   "content_per_parent": "One kit set per gas turbine package. Estimate.",
+   "constraint": "Low: many fabricators and distributors can do this work. Demand rises with OEM shipments. Value is logistics and inventory management, not scarce capability.",
+   "substitution": "Easy: OEMs can in-source or switch kitters.",
+   "known_makers": [
+    "Broadwind Industrial Solutions (NASDAQ:BWEN) - confirmed kitting and assembly mainly for the combined-cycle gas turbine market; GE Vernova >10% of revenue",
+    "OEM in-house",
+    "Regional fabricators and distributors (many, private)"
+   ],
+   "phrases": [
+    "kitting and assembly services",
+    "supply chain solutions",
+    "gas turbine content",
+    "light fabrication",
+    "inventory management"
+   ],
+   "priority": "low",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm | 'provides supply chain solutions, light fabrication, inventory management and kitting and assembly services, primarily serving the combined cycle natural gas turbine market'",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926007742/bwen20251231_10k.htm | GE Vernova >10% of consolidated revenues; five largest customers 80%",
+    "company_release | https://www.morningstar.com/news/globe-newswire/9875868/broadwind-announces-third-quarter-2026-results | Q3'26 revenue $22.3M (+48%); Industrial Solutions orders and backlog at record on natural gas turbine content"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "inlet-exhaust-emissions",
+   "level": 2,
+   "parents": [
+    "gt-heavy-duty",
+    "gt-aeroderivative",
+    "gt-industrial-midsize",
+    "hrsg"
+   ],
+   "name": "Inlet filtration, exhaust systems, silencers and SCR/CO emissions control",
+   "what": "Inlet filter houses, exhaust stacks and diffusers, silencers, and SCR/oxidation catalyst systems needed to permit gas turbines.",
+   "content_per_parent": "One inlet system, one exhaust system and (where required) one SCR/CO system per unit.",
+   "constraint": "Order surges at specialists and catalyst lead times. Permitting pressure is rising: the Memphis xAI turbines operated without pollution controls. The constraint is medium, mostly fabrication shop capacity.",
+   "substitution": "Moderate: several fabricators and catalyst makers.",
+   "known_makers": [
+    "CECO Environmental (NASDAQ:CECO) - confirmed record natural gas power generation orders (product mix unconfirmed)",
+    "Donaldson (NYSE:DCI)",
+    "Camfil (private)",
+    "Cormetech (private) - SCR catalysts",
+    "Johnson Matthey (LSE:JMAT)",
+    "Parker Hannifin (NYSE:PH)"
+   ],
+   "phrases": [
+    "gas turbine inlet filtration",
+    "exhaust systems",
+    "SCR systems",
+    "silencers",
+    "emissions control for gas turbines"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_release | https://www.barchart.com/story/news/3752312/ceco-environmental-reports-second-quarter-2026-results | Q2'26 orders $798.5M (+191%), backlog $1,819.1M (+164%)",
+    "company_release | https://www.financialcontent.com/article/gnwcq-2026-4-28-ceco-environmental-reports-first-quarter-2026-results | Q1'26 included largest single order in company history, ~$300M, for natural gas power generation solutions",
+    "news | https://techcrunch.com/2026/08/30/musks-faster-path-to-more-gas-turbines-comes-with-pollution-problem/ | turbines run without required pollution controls; NAACP complaints"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "sx-ds-eq-castings",
+   "level": 3,
+   "parents": [
+    "hot-section-airfoils",
+    "combustion-hardware"
+   ],
+   "name": "Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings",
+   "what": "Vacuum investment castings of turbine blades, vanes and segments (SX for H-class first stages and aero, DS/EQ for later stages and most IGT vanes), poured from master alloy into ceramic shells around ceramic cores.",
+   "content_per_parent": "One casting per airfoil or vane segment. Pour weight is several times finished weight. Yields on large SX IGT blades are low (estimate).",
+   "constraint": "Very few qualified foundries; Howmet holds >50% of IGT blades. New furnace capacity takes 2+ years. OEM part qualification takes 1-3 years. Aerospace competes for the same foundries. GE Aerospace is buying CPP ($11.75bn) to secure airfoils. SpaceX and Boom are building captive foundries.",
+   "substitution": "Very hard: process and alloy are qualified per part number. Chinese and Indian foundries (Yingliu, PTC/Aerolloy) are the main new sources.",
+   "known_makers": [
+    "Howmet Aerospace (NYSE:HWM) - confirmed; $70M Wichita Falls TX superalloy foundry expansion for GT blades/vanes",
+    "PCC Airfoils (Berkshire Hathaway) - confirmed IGT",
+    "Doncasters / DPC Holdings (NYSE:DPC) - confirmed IGT; IPO June 2026",
+    "Consolidated Precision Products (private; GE Aerospace acquiring, close est. 2H27)",
+    "Chromalloy (private, Veritas)",
+    "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld] on 2026-09-09",
+    "PTC Industries / Aerolloy (NSE:PTCIL) - VIM superalloy investment castings incl. IGT applications",
+    "Wanze (SZ:000534), Tunan (SZ:300855), Gaona (SZ:300034) - China, GT exposure unverified",
+    "HD Hyundai Marine Engine (KRX:071970) - casting development MOU with Doosan",
+    "MHI captive; SpaceX Bastrop (entrant); Boom Supersonic (entrant)"
+   ],
+   "phrases": [
+    "single crystal castings",
+    "directionally solidified castings",
+    "investment castings for industrial gas turbines",
+    "vacuum investment castings",
+    "IGT airfoils"
+   ],
+   "priority": "high",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | Doncasters segment 'manufactures complex, highly engineered precision cast components and superalloys which are primarily used in the IGT end market'; IGT revenue $144.3M Q3'26 vs $100.9M",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm | PCC increases 'driven by increased sales of aerospace and industrial gas turbine products for power applications'",
+    "company_release | https://www.geaerospace.com/news/investor-relations/ir-updates/ge-aerospace-acquire-consolidated-precision-products | GE Aerospace to acquire CPP for $11.75bn (2026-09-08)",
+    "news | https://www.areadevelopment.com/newsItems/9-29-2026/howmet-aerospace-wichita-falls-texas.shtml | ~$70M Wichita Falls superalloy foundry expansion for gas turbine blades, airfoils, vanes",
+    "news | https://www.asiae.co.kr/en/article/2025042413382816541 | Doosan-HD Hyundai Marine Engine MOU for gas turbine precision casting and blade material prototypes",
+    "trade_press | https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/ | Aerolloy VIM facility for superalloy ingots and investment castings incl. industrial gas turbine applications",
+    "news | https://stock.10jqka.com.cn/20260909/c679742777.shtml | Yingliu closed [withheld], total market cap ~[withheld] (2026-09-09)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "superalloy-master-alloy",
+   "level": 3,
+   "parents": [
+    "sx-ds-eq-castings",
+    "rotor-wheels-discs-shafts"
+   ],
+   "name": "Superalloy master alloy / VIM remelt ingot (cast and wrought grades)",
+   "what": "Vacuum-induction-melted nickel superalloy bar stock for casting (CMSX-4, Rene N5, GTD-111, IN738, IN939, MAR-M247) and VIM/VAR/ESR ingot for wrought discs (Alloy 718/706).",
+   "content_per_parent": "Casting master alloy: several kg per kg of finished blade (gates, risers, scrap). Revert is recycled. Estimate.",
+   "constraint": "Few qualified melters. New VIM/VAR capacity arrives late 2027-2030 (Argus). A market report claims fewer than a dozen qualified VAR facilities and >52-week lead times for popular grades (low-confidence). Inputs include Re, Hf, Co and Ta with concentrated supply.",
+   "substitution": "Hard: alloy chemistry is qualified per part. Melters cannot switch customers between grades quickly.",
+   "known_makers": [
+    "Cannon-Muskegon / PCC Special Metals (Berkshire)",
+    "ATI (NYSE:ATI) - adding 5th VIM furnace at Monroe NC",
+    "Doncasters / DPC (NYSE:DPC) - in-house superalloys; greenfield Auburn AL plant (~$50M) under construction",
+    "Carpenter Technology (NYSE:CRS)",
+    "Haynes International / VDM Metals (Acerinox, BME:ACX)",
+    "Aubert & Duval (private)",
+    "PTC Industries / Aerolloy (NSE:PTCIL)",
+    "Gaona (SZ:300034), Western Superconducting (SHA:688122) - China",
+    "Proterial, Daido Steel (TYO:5471) - Japan"
+   ],
+   "phrases": [
+    "vacuum induction melted master alloy",
+    "superalloy remelt stock",
+    "nickel-based superalloy ingot",
+    "cast superalloys",
+    "vacuum arc remelting"
+   ],
+   "priority": "high",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'greenfield superalloy facility in Auburn, Alabama, which is under construction'; superalloys 'sold externally to other casting manufacturers operating principally in the Aerospace and IGT end markets'",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm | ATI melting in Monroe and Bakers NC, Richland WA (VIM, VAR, ESR, plasma, EB)",
+    "trade_press | https://www.argusmedia.com/en/news-and-insights/latest-market-news/2899089-ati-lifts-outlook-on-engine-specialties-demand | ATI adding fifth VIM furnace; alloy producers ramp new capacity late 2027-30",
+    "web_snippet | https://www.futuremarketinsights.com/reports/superalloys-market | fewer than a dozen VAR facilities can produce aerospace-qualified ingot; lead times >52 weeks (low-confidence market report)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "large-forgings",
+   "level": 3,
+   "parents": [
+    "rotor-wheels-discs-shafts",
+    "turbogenerator"
+   ],
+   "name": "Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)",
+   "what": "Open- and closed-die forgings of Alloy 706/718 wheels and spacers and NiCrMoV/12Cr rotor and generator shafts, made from multi-tonne ESR/VAR ingots on heavy presses.",
+   "content_per_parent": "Large discs/spacers 7,500-24,000 lb each (patent). Aubert & Duval cites a 9,000 kg IN706 spacer.",
+   "constraint": "Few forgemasters worldwide can make these, and the same houses serve aerospace and defense. Lead time for 7FA wheel replacements is 2-3 years. Heavy presses and remelt furnaces take years to add.",
+   "substitution": "Very hard: Alloy 706 was adopted because 718 cannot be made in large enough ingots without segregation.",
+   "known_makers": [
+    "ATI (NYSE:ATI) / ATI Ladish",
+    "PCC Wyman-Gordon (Berkshire)",
+    "Aubert & Duval (private)",
+    "Saarschmiede (private, Germany)",
+    "Japan Steel Works (TYO:5631) - expanding Muroran forging capacity (manipulator, remelting)",
+    "Japan Casting & Forging (Nippon Steel group)",
+    "Kobe Steel (TYO:5406)",
+    "Doosan Enerbility (KRX:034020)",
+    "Bohler / Buderus Edelstahl (voestalpine, VIE:VOE)",
+    "Crawford United / Komtek Forge (OTC:CRAWA) - IGT forgings, smaller parts; mkt cap [withheld] (2026-02-05)",
+    "SIFCO Industries (NYSE American:SIF) - IGT and steam turbine forgings",
+    "PTC Industries (NSE:PTCIL) - 4,500/5,100 t open-die press commissioned 2026"
+   ],
+   "phrases": [
+    "turbine disc forgings",
+    "gas turbine wheels",
+    "superalloy forgings",
+    "rotor forgings",
+    "large closed-die forgings"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://www.powermag.com/the-clock-is-ticking-on-7fa-gas-turbine-rotors/ | wheels take 2-3 years; limited facilities make superalloy wheel forgings",
+    "trade_press | https://static.asminternational.org/amp/202607/27/ | segregation limited Alloy 718 ingot size, so large frame turbines use Alloy 706 for wheels, spacers, shafts",
+    "company_site | https://aubertduval.com/wp-content/uploads/2024/12/Brochure-Turbines-terrestres.pdf | closed-die superalloy forgings up to 2 m; IN706 turbine spacer 9,000 kg",
+    "exchange_filing | https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf | JSW July 2026: expanding steel forging capacity at Muroran incl. forging manipulator and remelting equipment (turbine use not stated)",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/crawa20250930_10q.htm | 'Komtek Forge LLC is a supplier of highly engineered forgings for the aerospace, industrial gas turbine...'",
+    "news | https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system | Aerolloy new forging system (4,500/5,100 t open die, trials 2026-03-31)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "seamless-rolled-rings",
+   "level": 3,
+   "parents": [
+    "casings-frames",
+    "combustion-hardware",
+    "rotor-wheels-discs-shafts"
+   ],
+   "name": "Seamless rolled rings (superalloy, titanium, steel)",
+   "what": "Ring-rolled and contoured forgings for casing flanges, combustor and turbine rings, seal carriers and spacers.",
+   "content_per_parent": "Multiple rings per unit. Estimate.",
+   "constraint": "Large superalloy rings need ring mills and heat-treat capacity shared with jet engines. Chinese ring forgers report gas turbine LTAs driving backlog growth.",
+   "substitution": "Moderate: more makers than for wheel forgings, but OEM qualification is still needed.",
+   "known_makers": [
+    "Howmet Aerospace (NYSE:HWM) - confirmed for gas turbine applications",
+    "Guizhou Hangyu Technology (SHA:688239) - backlog RMB8.876bn (+48.7%) mid-2026, new LTAs mainly gas turbine",
+    "Wuxi Paike New Materials (SHA:605123) - unverified",
+    "Carlton Forge Works (PCC, Berkshire)",
+    "Frisa (private)",
+    "Rotek (private)",
+    "Taewoong (KOSDAQ:044490) - unverified GT exposure"
+   ],
+   "phrases": [
+    "seamless rolled rings",
+    "ring rolling",
+    "rolled rings for gas turbines",
+    "contoured rings",
+    "flash-welded rings"
+   ],
+   "priority": "medium",
+   "sources": [
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | investment castings ... and seamless rolled rings primarily for aircraft engines and gas turbine applications",
+    "news | https://wap.eastmoney.com/a/202610203901579850.html | Hangyu backlog RMB8.876bn at 1H26 (+48.73%); new LTAs mainly from gas turbine business; Shawen plant for aero and gas turbine forgings by end-2026"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "combustor-sheet-alloys",
+   "level": 3,
+   "parents": [
+    "combustion-hardware"
+   ],
+   "name": "Solid-solution nickel/cobalt alloy sheet for combustors (Hastelloy X, Haynes 230/282, Nimonic 263)",
+   "what": "Cold-rolled high-temperature alloy sheet and plate formed and welded into liners and transition pieces.",
+   "content_per_parent": "Tens to hundreds of kg of sheet per combustor set. Estimate.",
+   "constraint": "Supply is concentrated: one low-authority source calls Haynes the originator and primary producer of Hastelloy X. No 2026 shortage reports were found.",
+   "substitution": "Moderate: VDM, Special Metals and ATI make equivalent grades, though OEM drawings call out specific alloys.",
+   "known_makers": [
+    "Haynes International (Acerinox, BME:ACX; ownership not re-verified this run)",
+    "VDM Metals (Acerinox)",
+    "Special Metals (PCC, Berkshire)",
+    "ATI (NYSE:ATI)"
+   ],
+   "phrases": [
+    "HASTELLOY X",
+    "HAYNES 230",
+    "nickel alloy sheet",
+    "solid-solution strengthened alloys",
+    "combustion cans and transition ducts"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://haynesintl.com/wp-content/uploads/2026/05/haynes-igt-alloys.pdf | HASTELLOY X 'workhorse alloy for combustion parts in industrial gas turbine applications'; HAYNES 230 'premium solid-solution, turbine hot gas path alloy'",
+    "web_snippet | https://storage.googleapis.com/unspsc_code/reports/31341503.html | Haynes is originator and primary global producer of Hastelloy X (low-authority)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "rhenium",
+   "level": 3,
+   "parents": [
+    "superalloy-master-alloy"
+   ],
+   "name": "Rhenium (metal pellets, ammonium perrhenate)",
+   "what": "By-product of molybdenite roasting from porphyry copper. Essential in 2nd/3rd-generation single-crystal superalloys for creep strength.",
+   "content_per_parent": "About 3 wt% in 2nd-generation SX alloys (CMSX-4, Rene N5, PWA1484) and ~6% in 3rd generation. Many IGT DS/EQ alloys are Re-free. Typical composition, estimate.",
+   "constraint": "Pure by-product, so supply cannot respond to price. Molymet (~40 t/yr nameplate) dominates primary output. Prices rose ~90% in 2025. Recycling of blade scrap is the main swing source.",
+   "substitution": "Hard in SX alloys. Re-lean alloys exist but need requalification.",
+   "known_makers": [
+    "Molymet (Santiago:MOLYMET) - largest primary producer, 40 t/yr nameplate",
+    "Freeport-McMoRan (NYSE:FCX) - by-product",
+    "KGHM (WSE:KGH)",
+    "Maritime House (private, Canada) - recycling MOU with Molymet",
+    "Heraeus, H.C. Starck (private) - recycling",
+    "Rhenium Alloys (private)"
+   ],
+   "phrases": [
+    "rhenium metal pellets",
+    "ammonium perrhenate",
+    "rhenium recovery",
+    "superalloy scrap recycling",
+    "molybdenum and rhenium"
+   ],
+   "priority": "high",
+   "sources": [
+    "industry_report | https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf | 2025 rhenium pellet price ~$2,600/kg (+90%); APR ~$2,300/kg (+78%); superalloy scrap recycled hydrometallurgically",
+    "trade_press | https://www.argusmedia.com/ja/news-and-insights/latest-market-news/2781413-molymet-maritime-house-sign-re-recycling-mou-update | Molymet is the largest primary producer (~40 t/yr nameplate); recycling MOU with Maritime House",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm | PCC raw materials incl. cobalt, tantalum, hafnium, rhenium 'found in only a few parts of the world'"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "hafnium",
+   "level": 3,
+   "parents": [
+    "superalloy-master-alloy"
+   ],
+   "name": "Hafnium",
+   "what": "By-product of nuclear-grade zirconium purification. Added to DS/EQ and some SX superalloys for grain-boundary strength and castability. Also used in semiconductor high-k precursors, which compete for supply.",
+   "content_per_parent": "About 0.1-1.5 wt% in DS/EQ casting alloys. Estimate.",
+   "constraint": "Global output is only 70-75 t/yr from four countries. China has effectively stopped export licences since Oct 2024. Overseas prices reached ~$13,115/kg in Apr 2026 (+140%). GE Vernova cites reliance on a single or small number of suppliers.",
+   "substitution": "Moderate for IGT: Argus says IGT users have more room to substitute than aerospace.",
+   "known_makers": [
+    "Framatome (France, EDF)",
+    "ATI (NYSE:ATI) - produces hafnium",
+    "Westinghouse (Brookfield/Cameco)",
+    "Chepetsky Mechanical Plant (Russia)",
+    "China producers (export-restricted)"
+   ],
+   "phrases": [
+    "hafnium crystal bar",
+    "hafnium sponge",
+    "zirconium and hafnium",
+    "hafnium metal"
+   ],
+   "priority": "medium",
+   "sources": [
+    "trade_press | https://www.argusmedia.com/en/news-and-insights/latest-market-news/2740115-hafnium-approaches-two-year-high-on-fresh-demand | 70-75 t/yr from France, US, China, Russia; turbine order surge; IGT more room to substitute",
+    "news | https://news.metal.com/newscontent/103938701 | overseas hafnium rose from ~$5,000/kg to $13,114.75/kg by Apr 2026",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1996810/000199681025000011/gev-20241231.htm | GE Vernova relies on a single or small number of suppliers for cobalt, certain steel, hafnium and other rare earth metals",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm | ATI produces zirconium, hafnium, niobium"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "cobalt",
+   "level": 3,
+   "parents": [
+    "superalloy-master-alloy",
+    "mcraly-bond-coats"
+   ],
+   "name": "Cobalt (superalloy grade)",
+   "what": "Alloying element in nickel superalloys and the base of cobalt-base vane alloys (FSX-414, X-40) and of MCrAlY bond coats.",
+   "content_per_parent": "About 8-10 wt% in many Ni superalloys and ~50% in cobalt-base vane alloys. Estimate.",
+   "constraint": "DRC export quota (2026 quota ~96,600 t, under half of prior output) pushed prices up. Over half of cobalt in North America goes to superalloys, which cannot easily substitute. The market is large relative to IGT demand, so this is a price risk more than an availability bottleneck.",
+   "substitution": "Hard in vane alloys and bond coats.",
+   "known_makers": [
+    "Glencore (LSE:GLEN)",
+    "CMOC (HKG:3993)",
+    "ERG (private)",
+    "Umicore (EBR:UMI) - refining",
+    "Sumitomo Metal Mining (TYO:5713)",
+    "Indonesian HPAL producers"
+   ],
+   "phrases": [
+    "cobalt metal",
+    "cobalt-based superalloys",
+    "electrolytic cobalt",
+    "cobalt cathode"
+   ],
+   "priority": "medium",
+   "sources": [
+    "industry_report | https://www.cobaltinstitute.org/wp-content/uploads/2026/05/Cobalt-Market-Report-2025.pdf | 2025 cobalt hydroxide price increases >300% from supply constraints",
+    "news | https://www.mining.com/web/cobalt-shortages-driven-by-congo-curbs-seen-lasting-through-2030 | Congo curbs seen causing shortages through 2030",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1996810/000199681025000011/gev-20241231.htm | GE Vernova relies on few suppliers for cobalt"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "yttria-ysz-powder",
+   "level": 3,
+   "parents": [
+    "hot-section-airfoils",
+    "combustion-hardware"
+   ],
+   "name": "Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot",
+   "what": "7-8% Y2O3-stabilized ZrO2 powders (for plasma spray) and ingots (for EB-PVD) that form the ceramic TBC topcoat on blades, vanes and combustors.",
+   "content_per_parent": "About 7-8 wt% Y2O3 in YSZ. TBC is 0.2-1 mm thick on IGT hot parts. Estimate.",
+   "constraint": "China controls nearly all yttrium and has restricted exports since Apr 2025. Y oxide exports to the US fell to 0 t in May-Jun 2026. European prices are up ~4,400% and ex-China prices are ~$1,150/kg vs ~$9 in China. Two North American coating firms paused production, and GE Vernova said yttrium is a 'daily focus'. Lynas yttrium output is not due until 2028.",
+   "substitution": "Hard: alternatives (gadolinium zirconate, ceria) perform worse or need requalification. Recycling of overspray helps at the margin.",
+   "known_makers": [
+    "Chinese separators (export-restricted)",
+    "Oerlikon Metco (SIX:OERL) - YSZ powders; recycling yttrium",
+    "Saint-Gobain (EPA:SGO) - YSZ powders",
+    "Tosoh (TYO:4042), Daiichi Kigenso Kagaku Kogyo (TYO:4082) - zirconia, GT link unverified",
+    "Linde AMT (NYSE:LIN) - powders and coating",
+    "ReElement Technologies (private) - ~200 t/yr Y oxide planned from Dec 2026",
+    "USA Rare Earth (NASDAQ:USAR) - first yttrium metal via LCM Apr 2026",
+    "Lynas (ASX:LYC) - yttrium from 2028",
+    "Realloys (NASDAQ:ALOY) - evaluating Y oxide production",
+    "Energy Fuels (NYSE American:UUUU) - REE separation, Y unverified"
+   ],
+   "phrases": [
+    "yttria-stabilized zirconia",
+    "YSZ powder",
+    "yttrium oxide",
+    "thermal spray powders",
+    "thermal barrier coating materials"
+   ],
+   "priority": "high",
+   "sources": [
+    "news | https://www.mining.com/web/rare-earth-shortages-worsen-in-us-aerospace-chips-despite-trade-truce/ | Reuters: coatings makers rationing; GE Vernova had inventory into 2026 and yttrium is a daily focus; Oerlikon recycling",
+    "news | https://www.aol.com/articles/exclusive-rare-earth-crisis-brewing-145246419.html | Reuters: European yttrium oxide $270/kg, +4,400% since January; two North American coating firms paused production; ReElement ~200 t/yr from December",
+    "news | https://oilprice.com/Metals/Commodities/Yttriums-125-Fold-Price-Gap-Looms-Over-Trump-Xi-Talks-in-Shenzhen.amp.html | ex-China yttrium oxide ~$1,150/kg vs ~$9/kg domestic; Lynas not producing yttrium until 2028",
+    "industry_report | https://www.spglobal.com/content/dam/spglobal/global-assets/en/special-reports/critical-mineral-market-reports/Market%20Report%20-%20Y%20-%20Oct26.pdf | China dominates Y oxide; China Y oxide exports to US 60 t Mar, 10 t Apr, 0 May-Jun 2026",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm | Realloys 'evaluating opportunities to produce yttrium, samarium and gadolinium oxides'"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "mcraly-bond-coats",
+   "level": 3,
+   "parents": [
+    "hot-section-airfoils",
+    "combustion-hardware"
+   ],
+   "name": "MCrAlY bond coat powders and diffusion aluminide / platinum-aluminide coatings",
+   "what": "Metallic oxidation-resistant bond coats (NiCoCrAlY powders by LPPS/HVOF) and diffusion aluminide/Pt-aluminide coatings (pack/CVD) under the TBC or used alone.",
+   "content_per_parent": "0.1-0.3 mm bond coat per coated airfoil. Estimate.",
+   "constraint": "Powder atomization capacity is adequate. The bottleneck is OEM-qualified coating lines and the Co and Y content. Medium constraint.",
+   "substitution": "Moderate: several qualified powder makers. Coating processes are qualified per part.",
+   "known_makers": [
+    "Oerlikon Metco (SIX:OERL)",
+    "Linde AMT / Praxair Surface Technologies (NYSE:LIN)",
+    "Hoganas (private)",
+    "Sandvik Osprey (STO:SAND)",
+    "Chromalloy (private) - aluminide coating lines",
+    "Howmet (in-house coatings)"
+   ],
+   "phrases": [
+    "MCrAlY powders",
+    "platinum aluminide coating",
+    "diffusion aluminide",
+    "bond coat",
+    "HVOF coatings"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://castolin.com/en-GB/product/thermal-barrier-coatings | TBC is typically a YSZ ceramic topcoat over an oxidation-resistant metallic MCrAlY bond coat",
+    "company_site | https://linde-amt.com/about-us/pg-technologies/services-and-capabilities | Linde AMT PG Technologies coating services",
+    "company_site | https://www.chromalloy.com/blog/ | Tilburg facility added aluminum diffusion coating line for turbine components"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "ceramic-cores-shell",
+   "level": 3,
+   "parents": [
+    "sx-ds-eq-castings"
+   ],
+   "name": "Ceramic cores and investment shell systems",
+   "what": "Leachable silica/alumina cores that form internal cooling passages in hollow blades and vanes, plus slurry/stucco shell materials and pattern wax.",
+   "content_per_parent": "At least one core per cooled casting, consumed (leached out) every time. Core yield losses multiply demand. Estimate.",
+   "constraint": "Complex IGT cores are large and fragile and need precision injection tooling with long lead times. Foundries are adding core plants (Howmet Morristown and Whitehall, Doncasters Bochum large-core hall by end-2026). Merchant core makers are few. Shell and wax materials are much less constrained.",
+   "substitution": "Hard: core design sets cooling performance. 3D-printed cores (Lithoz) are emerging for low-volume and new designs.",
+   "known_makers": [
+    "Howmet (captive, NYSE:HWM)",
+    "PCC Airfoils (captive)",
+    "Doncasters (captive, NYSE:DPC)",
+    "Morgan Advanced Materials Technical Ceramics / Certech (LSE:MGAM) - ceramic cores, aero-led",
+    "CoorsTek (private)",
+    "Chromalloy (captive/private)",
+    "Lithoz (private) - printed cores",
+    "Remet, Ransom & Randolph, Paramelt, Blayson (shell/wax, private)"
+   ],
+   "phrases": [
+    "ceramic cores",
+    "cores for investment casting",
+    "silica-based ceramic cores",
+    "core tooling",
+    "investment casting shell materials"
+   ],
+   "priority": "high",
+   "sources": [
+    "news | https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394 | Howmet expanding ceramic cores plant in Morristown TN; Whitehall MI expansion to produce cores for jet engines and gas turbines",
+    "trade_press | https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings | Doncasters Bochum new 3,000 m2 hall by end-2026 for large core manufacturing; automated shell line mid-2027",
+    "news | https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights | Morgan Technical Ceramics H1'26 revenue +7.8% cc led by ceramic cores for turbine blades; investing in capacity"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "cmc-components",
+   "level": 3,
+   "parents": [
+    "hot-section-airfoils",
+    "combustion-hardware"
+   ],
+   "name": "Ceramic matrix composites (SiC/SiC) for hot-section parts",
+   "what": "Melt-infiltrated or CVI SiC/SiC shrouds, nozzles and liners that run hotter with less cooling air.",
+   "content_per_parent": "Not yet in volume heavy-duty IGT. A DOE-backed GE project targets cooled CMC nozzles. Estimate.",
+   "constraint": "Fiber (Hi-Nicalon) and CVI capacity is captive to aerospace. Not a current IGT bottleneck, but a future pull on the same suppliers.",
+   "substitution": "N/A today: superalloys are the incumbent.",
+   "known_makers": [
+    "GE Aerospace (NYSE:GE) - captive",
+    "Safran (EPA:SAF)",
+    "Rolls-Royce (LSE:RR.)",
+    "NGS Advanced Fibers (Nippon Carbon / Safran)",
+    "CVD Equipment (NASDAQ:CVV) - CVI/CVD furnaces, GT link unverified"
+   ],
+   "phrases": [
+    "ceramic matrix composites",
+    "SiC/SiC",
+    "chemical vapor infiltration",
+    "CMC shrouds",
+    "melt infiltration"
+   ],
+   "priority": "low",
+   "sources": [
+    "industry_report | https://www.osti.gov/servlets/purl/1837448 | DOE/GE project to develop cooled CMC nozzles for industrial gas turbine hot gas path"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "vacuum-melting-casting-furnaces",
+   "level": 4,
+   "parents": [
+    "sx-ds-eq-castings",
+    "superalloy-master-alloy",
+    "large-forgings"
+   ],
+   "name": "Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces",
+   "what": "VIM furnaces for master alloy, Bridgman-type DS/SX casting furnaces for airfoils, and VAR/ESR remelt furnaces for forging ingot.",
+   "content_per_parent": "Each foundry casting line needs several DS/SX furnaces. Throughput per furnace is a handful of molds per shift (estimate).",
+   "constraint": "Very few qualified builders. Howmet says new capacity committed now arrives ~2 years later because of equipment lead times. Builder backlogs are elevated (AMG Engineering $370M).",
+   "substitution": "Hard: process recipes are qualified to specific furnace designs.",
+   "known_makers": [
+    "ALD Vacuum Technologies (AMG Critical Materials, AMS:AMG) - confirmed strong turbine blade coating and induction furnace orders",
+    "Retech Systems (SECO/WARWICK, WSE:SWG) - confirmed two VIM EQ/DS casting systems for a power generation turbine customer; SWG mkt cap [withheld] (~2026-11-07)",
+    "Consarc (Inductotherm, private)",
+    "Centorr Vacuum Industries (private) - multiple VIM orders 1H26",
+    "PVA TePla (ETR:TPE) - vacuum systems, turbine link unconfirmed; mkt cap [withheld] (May 2026)",
+    "INTECO (private) - ESR/VAR",
+    "Shenyang Vacuum Technology (China)"
+   ],
+   "phrases": [
+    "vacuum induction melting",
+    "directional solidification furnace",
+    "single crystal casting furnace",
+    "vacuum arc remelting",
+    "electroslag remelting"
+   ],
+   "priority": "high",
+   "sources": [
+    "trade_press | https://themachinemaker.com/news/retech-secures-order-for-two-custom-vim-casting-systems-for-turbine-manufacturing/ | Retech to supply two customized VIM casting systems (EQ and DS) to a customer serving the power generation turbine industry",
+    "exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results | AMG Engineering backlog $370M at 2026-03-31; 2025 intake $317M on 'exceptionally strong orders of turbine blade coating and induction furnaces'",
+    "company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | Howmet: commitments made Aug 2026 produce capacity ~Aug 2028 because of equipment lead times",
+    "trade_press | https://www.metal-am.com/?p=117489 | Centorr 1H26 revenue $18M; orders for multiple VIM furnaces",
+    "web_snippet | https://stockanalysis.com/quote/wse/SWG/market-cap/ | Seco/Warwick market cap [withheld] (page dated ~Nov 7, 2026)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "vacuum-heat-treat-braze",
+   "level": 4,
+   "parents": [
+    "hot-section-airfoils",
+    "sx-ds-eq-castings",
+    "rotor-wheels-discs-shafts"
+   ],
+   "name": "Vacuum heat-treatment, solutioning and brazing furnaces",
+   "what": "High-vacuum furnaces with high-pressure gas quench for solution and age treatment of SX/DS castings, braze repair and coating diffusion.",
+   "content_per_parent": "Every casting and coated part passes through several vacuum thermal cycles. Estimate.",
+   "constraint": "Builders report record shipments and bookings for energy and aerospace. Large-format furnaces for IGT parts have longer lead times (not quantified).",
+   "substitution": "Moderate: several qualified builders.",
+   "known_makers": [
+    "SECO/WARWICK (WSE:SWG) - confirmed 10th Vector furnace to a global energy technology leader for gas turbine components",
+    "Ipsen (private) - Q1'26 vacuum furnace bookings >$52M",
+    "ALD Vacuum Technologies (AMG)",
+    "TAV Vacuum Furnaces (private)",
+    "Solar Manufacturing (private)",
+    "ECM Technologies (private)"
+   ],
+   "phrases": [
+    "vacuum heat treatment",
+    "vacuum brazing",
+    "high-pressure gas quenching",
+    "solution heat treatment of single crystal castings",
+    "vacuum furnaces"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_release | https://www.secowarwick.com/en/?p=198693 | SECO/WARWICK supplying tenth Vector vacuum furnace to a partner producing high-performance gas turbine components (2026-08-26)",
+    "company_release | https://www.secowarwick.com/en/?p=195572 | Vector furnace for Japan's high-tech sector for blades and turbine parts (2026-06-24)",
+    "trade_press | https://www.metal-am.com/ipsen-ships-record-number-of-vacuum-furnaces/ | Ipsen USA Q1'26 vacuum furnace bookings >$52M; energy and aerospace demand"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "eb-pvd-coaters",
+   "level": 4,
+   "parents": [
+    "yttria-ysz-powder",
+    "hot-section-airfoils"
+   ],
+   "name": "EB-PVD thermal barrier coating systems",
+   "what": "Electron-beam physical vapor deposition coaters that deposit strain-tolerant columnar YSZ on rotating blades (the standard for aero and increasingly for H-class first-stage blades).",
+   "content_per_parent": "An ALD XXL coater handles up to 200,000 blades/yr. A few coaters serve each major foundry or coater. Vendor figure.",
+   "constraint": "Effectively two Western builders (ALD and Von Ardenne). Systems are custom and long-lead. AMG cites strong turbine blade coating furnace orders. Middle East project delays show supply-chain fragility for long-lead packages.",
+   "substitution": "Hard for rotating blades. APS TBC is an alternative for vanes and combustors.",
+   "known_makers": [
+    "ALD Vacuum Technologies (AMG Critical Materials, AMS:AMG) - confirmed",
+    "VON ARDENNE (private)",
+    "Paton / Chinese domestic builders"
+   ],
+   "phrases": [
+    "EB-PVD coater",
+    "electron beam physical vapor deposition",
+    "thermal barrier coating systems",
+    "turbine blade coating",
+    "columnar TBC"
+   ],
+   "priority": "high",
+   "sources": [
+    "company_site | https://www.ald-vt.com/?p=1509 | ALD XXL series high-volume EB-PVD coaters; throughput up to 200,000 turbine blades p.a.",
+    "company_site | https://www.vonardenne.biz/fileadmin/user_upload/brochures/SPA_TUBA/SPA_TUBA_eng.pdf | TUBA EB-PVD system for aero engines and stationary gas turbines; YSZ rate ~7.5 um/min",
+    "exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-02-25-amg-reports-solid-set-full-year-2025-results | AMG Engineering 2025 intake driven by turbine blade coating and induction furnaces; Hanau TBC business for aerospace turbine blades"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "thermal-spray-equipment",
+   "level": 4,
+   "parents": [
+    "yttria-ysz-powder",
+    "mcraly-bond-coats",
+    "hot-section-airfoils",
+    "combustion-hardware"
+   ],
+   "name": "Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)",
+   "what": "Plasma and HVOF spray systems, robotic cells and qualified coating shops that apply MCrAlY bond coats and APS YSZ TBCs on IGT blades, vanes and combustors.",
+   "content_per_parent": "Every hot-section and combustion part is coated, and recoated at each repair. Estimate.",
+   "constraint": "OEM-approved coating shops are limited. Coating materials (yttria) are the acute constraint more than the guns themselves.",
+   "substitution": "Moderate: several equipment makers. Shop approvals are per OEM.",
+   "known_makers": [
+    "Oerlikon Metco (SIX:OERL)",
+    "Linde AMT / Praxair Surface Technologies (NYSE:LIN)",
+    "Progressive Surface (private)",
+    "GTV Verschleissschutz (private)",
+    "Sulzer (SIX:SUN) - HICoat coating services for F-class buckets",
+    "Castolin Eutectic (private) - TBC shop approved for IGT",
+    "Tocalo (TYO:3433) - thermal spray services, GT exposure unverified"
+   ],
+   "phrases": [
+    "atmospheric plasma spray",
+    "HVOF",
+    "low pressure plasma spray",
+    "thermal spray equipment",
+    "thermal barrier coating services"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://www.sulzer.com/-/media/files/services/rotating-equipment-services/gas-turbine-services/product-information/hicoat_xtr_houston_e10309_en_web.pdf | Sulzer HICoat XTR TBC for 1st and 2nd stage F-class buckets",
+    "company_site | https://castolin.com/en-GB/product/thermal-barrier-coatings | Newcastle workshop approved to apply TBC bond and top coats for aerospace and industrial gas turbines"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "core-tooling-am",
+   "level": 4,
+   "parents": [
+    "ceramic-cores-shell"
+   ],
+   "name": "Ceramic core injection tooling and additive core printers",
+   "what": "Precision steel dies for ceramic core injection molding, and lithography-based ceramic 3D printers that make cores without tooling.",
+   "content_per_parent": "One die set per core design per cavity. AM is economic below ~1,900 cores per design (MIT thesis).",
+   "constraint": "Specialist die makers have long lead times on new designs. Printing shortens new-design lead time and is being adopted by entrants (Boom) and Safran.",
+   "substitution": "Moderate: AM substitutes for tooling at low volumes.",
+   "known_makers": [
+    "Lithoz (private, Austria) - CeraFab S65",
+    "Tethon 3D (private)",
+    "Prodways (EPA:PWG)",
+    "Captive tool rooms at Howmet/PCC/Doncasters"
+   ],
+   "phrases": [
+    "3D printed ceramic cores",
+    "lithography-based ceramic manufacturing",
+    "core injection tooling",
+    "casting cores",
+    "ceramic core dies"
+   ],
+   "priority": "medium",
+   "sources": [
+    "trade_press | https://3dprinting.com/news/boom-supersonic-buys-three-lithoz-cerafab-s65-printers-to-3d-print-ceramic-casting-cores-with-lcm-technology/ | Boom bought three Lithoz CeraFab S65 printers for SX blade cores for its 42 MW Superpower turbine",
+    "company_site | https://www.lithoz.com/wp-content/uploads/2026/03/Whitepaper-Casting-Core-V-1.0_Digital.pdf | Lithoz casting core whitepaper (2026)",
+    "web_snippet | https://dspace.mit.edu/handle/1721.1/151689 | AM cores economical below ~1,900 cores per design"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "airfoil-machining",
+   "level": 4,
+   "parents": [
+    "hot-section-airfoils",
+    "compressor-airfoils"
+   ],
+   "name": "Airfoil machining: creep-feed grinding, cooling-hole EDM/laser drilling, ECM, 5-axis blade milling",
+   "what": "Machines that grind fir-tree roots and platforms, drill film-cooling holes (EDM, laser, STEM), and mill or ECM compressor airfoils.",
+   "content_per_parent": "Hundreds of cooling holes per hot-section blade. Each blade passes several grinding and drilling ops. Estimate.",
+   "constraint": "Machine builders are specialized (Swiss, German, Japanese). No 2026 lead-time data was found. Moderate constraint, with labor and programming time as factors.",
+   "substitution": "Moderate: machining centers with grinding heads replace some creep-feed grinders.",
+   "known_makers": [
+    "United Grinding (Blohm, Magerle; private)",
+    "Makino (TYO:6135)",
+    "Danobat (private)",
+    "Elb-Schliff (private)",
+    "Okamoto Machine Tool (TYO:6125)",
+    "Starrag (SIX:STGN)",
+    "GF Machining Solutions (Georg Fischer, SIX:GF)",
+    "Sodick (TYO:6143)",
+    "TRUMPF (private)",
+    "EMAG / PEMTec (private) - ECM"
+   ],
+   "phrases": [
+    "creep feed grinding",
+    "EDM hole drilling",
+    "laser drilling of cooling holes",
+    "airfoil machining",
+    "electrochemical machining"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://www.grinding.ch/en/united-grinding/motion/motion-blog/article/news/methods-for-grinding-engine-components/ | United Grinding methods for grinding engine blades and vanes",
+    "trade_press | https://mmsonline.com/articles/blade-grindings-need-for-speed | speed-stroke CBN grinding vs creep-feed for nickel blades; Makino machining centers replaced creep-feed grinders at Rolls-Royce Derby"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "ndt-ct-inspection",
+   "level": 4,
+   "parents": [
+    "sx-ds-eq-castings",
+    "large-forgings",
+    "rotor-wheels-discs-shafts"
+   ],
+   "name": "NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection",
+   "what": "Digital radiography and CT for castings and cooling passages, immersion ultrasonics for disc forgings, fluorescent penetrant, and X-ray diffraction checks of single-crystal orientation.",
+   "content_per_parent": "100% inspection of rotating parts and castings. Estimate.",
+   "constraint": "Low: equipment makers report soft industrial demand (Comet X-ray systems -4.4% in 2025). The constraint is certified inspectors, not equipment.",
+   "substitution": "Easy to moderate.",
+   "known_makers": [
+    "Waygate Technologies (Baker Hughes, NASDAQ:BKR)",
+    "Comet Yxlon (SIX:COTN)",
+    "Nikon Metrology (TYO:7731)",
+    "North Star Imaging (ITW, NYSE:ITW)",
+    "Varex Imaging (NASDAQ:VREX) - X-ray tubes/detectors",
+    "Mistras Group (NYSE:MG) - NDT services",
+    "Magnaflux (ITW) - penetrants",
+    "Evident/Olympus, Zetec/Eddyfi (private)"
+   ],
+   "phrases": [
+    "industrial computed tomography",
+    "digital radiography",
+    "fluorescent penetrant inspection",
+    "ultrasonic inspection of forgings",
+    "X-ray inspection of castings"
+   ],
+   "priority": "low",
+   "sources": [
+    "industry_report | https://markwideresearch.com/industrial-x-ray-non-destructive-testing-market | Comet X-Ray Systems sales -4.4% in 2025 on weak automotive/industrial demand (secondary)",
+    "sec_filing | https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm | Varex uses rhenium, tungsten etc. for X-ray tubes and industrial products"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "forging-presses-ring-mills",
+   "level": 4,
+   "parents": [
+    "large-forgings",
+    "seamless-rolled-rings",
+    "compressor-airfoils"
+   ],
+   "name": "Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines",
+   "what": "Open- and closed-die hydraulic presses (10,000-50,000+ t), forging manipulators and radial-axial ring mills that set the size limit for turbine wheels, shafts and rings.",
+   "content_per_parent": "Each wheel or shaft forging needs press time on a large press. Few presses can make the largest frame-turbine wheels. Estimate.",
+   "constraint": "Multi-year build and commissioning. Very few heavy presses worldwide. Expansions are underway (JSW manipulator and remelting at Muroran, PTC 4,500/5,100 t press, P&W $200M forging in Georgia).",
+   "substitution": "Very hard for the largest parts.",
+   "known_makers": [
+    "SMS group (private)",
+    "Siempelkamp (private)",
+    "Schuler (Andritz, VIE:ANDR)",
+    "Lasco (private)",
+    "Kobe Steel (TYO:5406) - built 10,000 t press",
+    "China National Erzhong (SZ:000338 parent, unverified)",
+    "Wagner Banning (SMS) - ring mills"
+   ],
+   "phrases": [
+    "open-die forging press",
+    "closed-die forging press",
+    "ring rolling mill",
+    "forging manipulator",
+    "isothermal forging"
+   ],
+   "priority": "medium",
+   "sources": [
+    "exchange_filing | https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf | JSW July 2026: forging capacity expansion at Muroran incl. forging manipulator and remelting equipment",
+    "news | https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system | Aerolloy new open-die forging system",
+    "trade_press | https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article | P&W $200M to expand forging capacity in Georgia (aero competition for forging)"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "hip-services",
+   "level": 4,
+   "parents": [
+    "sx-ds-eq-castings",
+    "large-forgings"
+   ],
+   "name": "Hot isostatic pressing (HIP) presses and services",
+   "what": "High-pressure, high-temperature vessels that close porosity in superalloy castings and PM parts. Usually required for rotating IGT and aero castings.",
+   "content_per_parent": "Most hot-section castings are HIPed once. Estimate.",
+   "constraint": "Large vessels take long to build. Service capacity is being added for IGT (Bodycote Magny-Cours, Haag-Winden, London OH, Greenville SC). Medium constraint.",
+   "substitution": "Moderate: captive HIP at large foundries.",
+   "known_makers": [
+    "Bodycote (LSE:BOY) - >50 HIP vessels; IGT capacity additions; agreed acquisition by Veritas Capital GBP1.65bn reported Sep 2026",
+    "Quintus Technologies (private, Sweden) - HIP presses",
+    "Kobe Steel (TYO:5406) - HIP presses",
+    "EPSI (private)",
+    "American Isostatic Presses (private)",
+    "Kittyhawk (private)"
+   ],
+   "phrases": [
+    "hot isostatic pressing",
+    "HIP services",
+    "HIP of castings",
+    "densification of castings"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_site | https://www.bodycote.com/?p=83316 | Magny-Cours HIP units fully operational by end-2026 to support aerospace, industrial gas turbine and defence ramp",
+    "trade_press | https://www.metal-am.com/bodycote-expands-us-hip-and-heat-treatment-capacity/ | Bodycote US HIP expansion (London OH ~$20M vessel)",
+    "trade_press | https://www.metal-am.com/bodycote-agrees-1-65b-acquisition-by-veritas-capital/ | Bodycote agrees GBP1.65bn acquisition by Veritas Capital"
+   ],
+   "added_by": "research"
+  },
+  {
+   "id": "hot-gas-path-repair",
+   "level": 4,
+   "parents": [
+    "hot-section-airfoils",
+    "combustion-hardware",
+    "rotor-wheels-discs-shafts"
+   ],
+   "name": "Hot-gas-path repair, refurbishment and rotor life extension shops",
+   "what": "Strip, weld/braze repair, recoat, and rotor life-extension services that return blades, vanes, combustors and rotors to service. This stretches the scarce supply of new castings and forgings.",
+   "content_per_parent": "Each repair cycle avoids a new set of airfoils. Repair intervals are ~24-32k hours. Estimate.",
+   "constraint": "OEM-licensed repair capacity, certified welders and coating lines are short. Operators face compressed outage windows. Delays in new blade deliveries push operators toward repair.",
+   "substitution": "It is itself the substitute for new parts. OEM-proprietary repairs limit independent shops on H-class.",
+   "known_makers": [
+    "GE Vernova repair centers (Greenville, Singapore)",
+    "Chromalloy (private, Veritas) - targeting doubling in 3-5 years",
+    "Sulzer (SIX:SUN)",
+    "EthosEnergy (private)",
+    "PSM (Hanwha Aerospace, KRX:012450)",
+    "MD&A (private)",
+    "Liburdi (private)",
+    "Siemens Energy and MHI service networks"
+   ],
+   "phrases": [
+    "hot gas path repair",
+    "gas turbine component repair",
+    "blade refurbishment",
+    "rotor life extension",
+    "recoating"
+   ],
+   "priority": "medium",
+   "sources": [
+    "company_release | https://www.edb.gov.sg/en/news-and-insights/ge-expands-repair-solutions-singapore-center-scope-to-boost-ha-gas-turbines-services-globally | GE Singapore repaired its 100th set of HA hot gas path components",
+    "industry_report | https://insights.frost.com/hubfs/TGL/TGL_A&D_Chromalloy.pdf | Chromalloy aims to roughly double in 3-5 years; ~$1bn business across aviation, IGT, defense",
+    "company_site | https://blog.psm.com/blog/spring-2026-outage-season-why-this-year-is-different | compressed 2026 outage planning windows",
+    "trade_press | https://www.powermag.com/gas-turbine-supply-chain-bottlenecks-could-reshape-the-generation-mix-in-2030-and-beyond/ | new hot-section blade delays push operators to reuse, remanufacture, repair"
+   ],
+   "added_by": "research"
+  }
+ ],
+ "makers": [],
+ "buyers": [],
+ "proposals": [],
+ "dropped": [],
+ "customer_investments": [],
+ "hypotheses": null,
+ "reviews": [],
+ "runs": [
+  {
+   "kind": "research",
+   "date": "2026-12-04",
+   "source": "../../../tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/gas-turbines_map.json"
+  }
+ ]
+}

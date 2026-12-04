@@ -1,0 +1,731 @@
+{
+ "note": "Entered 2026-12-04 from the filings cited; not independently audited. Values are as the company states them.",
+ "rules": [
+  "Each record is one unique contract; mentions in later filings are attached to it, never added again.",
+  "Aggregates (backlog, RPO, ACV) are never added to individual contracts or to each other.",
+  "Divested, cancelled and prospective (MOU/LOI) contracts are kept but excluded from committed totals.",
+  "Customer investments are not revenue: notes count as debt and potential dilution, deposits and prepayments as liabilities, warrants as potential dilution. A purchase cap in a warrant is the most the customer may buy, not a commitment."
+ ],
+ "contracts": [
+  {
+   "id": "DUOT-AXE-HOSTING-55MW",
+   "ticker": "DUOT",
+   "cik": "0001396536",
+   "counterparty": "Axe Compute, Inc.",
+   "counterparty_listing": "Nasdaq:AGPU",
+   "counterparty_named": true,
+   "kind": "hosting",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-08-17",
+   "term_years": 5,
+   "capacity_mw": 55,
+   "total_value_usd": 500000000.0,
+   "value_qualifier": "more_than",
+   "value_basis": "aggregate contractual base payments over the initial five-year terms of two hosting service orders, including annual escalators, excluding electricity and usage charges",
+   "guaranteed_minimum_usd": null,
+   "guaranteed_minimum_note": "not disclosed",
+   "revenue_start": null,
+   "revenue_start_note": "not disclosed; billing for each deployment starts only after ready-for-service testing and Axe Compute's written acceptance",
+   "revenue_recognized_usd": 0,
+   "revenue_recognized_note": "no revenue under these orders reported through 2026-09-30",
+   "deployment_conditions": "Duos must complete each deployment; billing starts after ready-for-service testing and Axe Compute's written acceptance",
+   "incremental_capex_usd": null,
+   "capex_note": "Duos builds the 55 MW of modular capacity; capital required not disclosed",
+   "est_gross_margin": null,
+   "counterparty_credit": "Axe Compute: young neocloud, small listed company; it also owes Duos $42.9M for the GPUaaS entity (monthly $715K, balance due by 2027-09-30). Concentration risk.",
+   "status": "signed_not_billing",
+   "status_history": [
+    {
+     "date": "2026-08-17",
+     "status": "signed",
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335026000118/ex99x1.htm"
+    }
+   ],
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335026000118/ex99x1.htm",
+     "form": "8-K EX-99.1",
+     "date": "2026-08-17",
+     "says": "two of its project entities have executed five-year hosting service orders with Axe Compute ... valued at over $500 million, representing aggregate contractual base payments over their initial five-year terms, including annual escalators and excluding electricity and other usage-based charges. Billing under each agreement is subject to successful completion, ready-for-service testing, and Axe Compute's written acceptance of the applicable deployment."
+    }
+   ]
+  },
+  {
+   "id": "DUOT-HYPERSCALER-10MW-COLUMBUS",
+   "ticker": "DUOT",
+   "cik": "0001396536",
+   "counterparty": "unnamed investment-grade hyperscaler",
+   "counterparty_named": false,
+   "kind": "colocation",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-07-16",
+   "term_years": 5,
+   "capacity_mw": 10,
+   "total_value_usd": 111000000.0,
+   "value_qualifier": "more_than",
+   "value_basis": "company-stated contract value",
+   "guaranteed_minimum_usd": null,
+   "guaranteed_minimum_note": "not disclosed",
+   "revenue_start": "2027-01",
+   "revenue_start_note": "capacity availability expected early 2027 (Nov 18 2026 presentation; earlier Q4 2026)",
+   "revenue_recognized_usd": 0,
+   "deployment_conditions": "capacity must be delivered at the Columbus, GA campus",
+   "incremental_capex_usd": null,
+   "capex_note": "not disclosed",
+   "est_gross_margin": null,
+   "counterparty_credit": "company describes it as an investment-grade hyperscaler; may be the same company as the Columbus anchor customer (not disclosed)",
+   "status": "signed_not_billing",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001150/ex99x1.htm",
+     "form": "8-K EX-99.1",
+     "date": "2026-08-19",
+     "says": "agreed to terms on a new $111 million, 10 MW contract with an investment-grade hyperscaler to provide critical IT-load capacity"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000140025326000032/ex99x1.htm",
+     "form": "8-K EX-99.1",
+     "date": "2026-11-18",
+     "says": "A five-year, 10 MW hyperscaler agreement (>$111M) is announced (Jul 16) ... Availability of the 10 MW hyperscaler capacity expected in early 2027."
+    }
+   ]
+  },
+  {
+   "id": "DUOT-CSP-20MW-COLO",
+   "ticker": "DUOT",
+   "cik": "0001396536",
+   "counterparty": "unnamed mature, publicly traded cloud service provider",
+   "counterparty_named": false,
+   "kind": "colocation",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-10",
+   "term_years": 10,
+   "capacity_mw": 20,
+   "total_value_usd": 400000000.0,
+   "value_qualifier": "more_than",
+   "value_basis": "total contract value as stated",
+   "guaranteed_minimum_usd": null,
+   "guaranteed_minimum_note": "not disclosed",
+   "revenue_start": "2027-04",
+   "revenue_start_note": "deployment expected to commence in Q2 2027",
+   "revenue_recognized_usd": 0,
+   "deployment_conditions": "site, power and build completion; deployment from Q2 2027",
+   "incremental_capex_usd": null,
+   "capex_note": "Duos plans up to 100 MW of additional powered capacity; capital for this site not disclosed",
+   "est_gross_margin": null,
+   "counterparty_credit": "public CSP, name and rating not disclosed",
+   "status": "signed_not_billing",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001549/ex99x1.htm",
+     "form": "8-K EX-99.1",
+     "date": "2026-11-17",
+     "says": "Secured a 10-year, 20 MW colocation agreement from a mature, publicly traded Cloud Service Provider (CSP). The agreement is valued at more than $400 million in total contract value, and deployment is expected to commence in Q2 2027."
+    }
+   ]
+  },
+  {
+   "id": "DUOT-COLUMBUS-ANCHOR-HOSTING-5MW",
+   "ticker": "DUOT",
+   "cik": "0001396536",
+   "counterparty": "unnamed hyperscale anchor customer (Columbus, GA)",
+   "counterparty_named": false,
+   "kind": "hosting",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-10-05",
+   "term_years": 5,
+   "capacity_mw": 5,
+   "total_value_usd": null,
+   "value_qualifier": null,
+   "monthly_revenue_usd": 6500000.0,
+   "monthly_qualifier": "more_than",
+   "value_basis": "no total disclosed; Q4 2026 hosting revenue guided at more than $6.5M per month, including GPUs rented from Axe Compute",
+   "guaranteed_minimum_usd": null,
+   "revenue_start": "2026-10-01",
+   "revenue_recognized_usd": 0,
+   "revenue_recognized_note": "began 2026-10-01, after the latest reported period (2026-09-30)",
+   "deployment_conditions": "in service since the start of Q4 2026",
+   "incremental_capex_usd": 0,
+   "capex_note": "GPUs are leased from Axe Compute (operating cost), not bought",
+   "est_gross_margin": null,
+   "margin_note": "company: higher operating costs than colocation because of the GPU rental; called a one-time arrangement not to be used for per-MW estimates",
+   "counterparty_credit": "hyperscaler (unnamed)",
+   "status": "active",
+   "attributable": true,
+   "replaces": "DUOT-GPUAAS-176M",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001557/ex99x1.htm",
+     "form": "8-K EX-99.1",
+     "date": "2026-11-24",
+     "says": "a full quarter of revenue from the 5 MW of hosting capacity that came online at the beginning of the fourth quarter ... this 5 MW hosting arrangement is expected to generate in excess of $6.5 million per month ... carries higher operating costs than a typical colocation site. This one-time hosting arrangement should not be used to estimate per-megawatt revenue"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+     "form": "10-Q",
+     "date": "2026-11-16",
+     "says": "Concurrently with the sale, the Company entered into an agreement to purchase GPU computing and storage capacity from Axe to fulfill its obligations under a revised five-year agreement with its existing end customer."
+    }
+   ]
+  },
+  {
+   "id": "DUOT-GPUAAS-176M",
+   "ticker": "DUOT",
+   "cik": "0001396536",
+   "counterparty": "Hydra Host, for a leading global technology company",
+   "counterparty_named": true,
+   "kind": "gpuaas",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-03",
+   "term_years": 3,
+   "total_value_usd": 176000000.0,
+   "value_qualifier": "approximately",
+   "value_basis": "expected revenue over a 36-month term; $15-18M customer prepayment",
+   "status": "divested",
+   "status_history": [
+    {
+     "date": "2026-03-17",
+     "status": "signed",
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000317/duot_ex99z1.htm"
+    },
+    {
+     "date": "2026-09-30",
+     "status": "divested",
+     "note": "GPUaaS entity sold to Axe Compute; service continues under a revised five-year agreement (DUOT-COLUMBUS-ANCHOR-HOSTING-5MW)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001318/ex99x1.htm"
+    }
+   ],
+   "attributable": false,
+   "excluded_reason": "the contract went with the GPUaaS entity sold to Axe Compute on 2026-09-30",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000696/ex99x1.htm",
+     "form": "8-K EX-99.1",
+     "date": "2026-05-19",
+     "says": "Secured $176 million GPUaaS contract in March 2026 with Hydra Host to deploy a high-density NVIDIA B300 GPU cluster for a leading global technology company. The agreement covers a 36-month term, including an initial $15 million customer pre-payment"
+    }
+   ]
+  },
+  {
+   "id": "AXTI-LUMENTUM-CAPACITY-2026",
+   "ticker": "AXTI",
+   "cik": "0001051627",
+   "counterparty": "Lumentum Operations LLC",
+   "counterparty_listing": "Nasdaq:LITE",
+   "counterparty_named": true,
+   "kind": "capacity_reservation",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-07-26",
+   "term_years": 5.4,
+   "end": "2031-12-31",
+   "total_value_usd": null,
+   "value_basis": "minimum annual commitment redacted; deposits of $43.5M (2026) and $43.5M (timing set in 2028) are applied as shipment credits",
+   "guaranteed_minimum_usd": null,
+   "guaranteed_minimum_note": "a minimum annual commitment exists but the quantity is redacted",
+   "revenue_start": "2026-08",
+   "revenue_recognized_usd": null,
+   "deployment_conditions": "AXT reserves capacity and supports additional capacity; supply is from China and needs export licences",
+   "incremental_capex_usd": null,
+   "capex_note": "AXT is expanding capacity; financed partly by deposits and Tongmei equity raises",
+   "est_gross_margin": null,
+   "counterparty_credit": "Lumentum: large listed optical component maker",
+   "status": "active",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926027677/axti20260630_10q.htm",
+     "form": "10-Q",
+     "date": "2026-08-13",
+     "says": "On July 26, 2026, we entered into a Capacity Reservation Agreement with Lumentum ... reserve a minimum annual commitment ... for a six (6) year period ... initial deposit of $43,500,000 ... second deposit of $43,500,000 ... applied as shipment credits"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/ex_1017241.htm",
+     "form": "10-Q EX-10.1",
+     "date": "2026-11-12",
+     "says": "Capacity Reservation Agreement for [***] InP substrates between Lumentum Operations LLC and AXT, Inc."
+    }
+   ]
+  },
+  {
+   "id": "AXTI-COHERENT-6IN-CAPACITY-2026",
+   "ticker": "AXTI",
+   "cik": "0001051627",
+   "counterparty": "Coherent Corp.",
+   "counterparty_listing": "NYSE:COHR",
+   "counterparty_named": true,
+   "kind": "capacity_reservation",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-06-30",
+   "term_years": null,
+   "end": "2028",
+   "total_value_usd": null,
+   "value_basis": "committed 6-inch InP capacity per a redacted forecast table; $22.3M prepayment",
+   "guaranteed_minimum_usd": null,
+   "revenue_start": null,
+   "revenue_recognized_usd": null,
+   "deployment_conditions": "6-inch InP program is in development/pilot production; AXT acknowledges risk in reaching the target capacity",
+   "incremental_capex_usd": null,
+   "capex_note": "new 6-inch crystal growth furnaces and substrate lines in Beijing, 2026-2028",
+   "est_gross_margin": null,
+   "counterparty_credit": "Coherent: large listed photonics company",
+   "status": "ramping",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926022557/axti20260630_8k.htm",
+     "form": "8-K",
+     "date": "2026-07-02",
+     "says": "AXT has agreed to increase its manufacturing capacity ... at its Beijing, China facility in 2026 through 2028 and has committed to the delivery of an agreed upon Product capacity to Coherent for a prepayment of US$22,288,500"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926027677/ex_996841.htm",
+     "form": "10-Q EX-10.3",
+     "date": "2026-08-13",
+     "says": "AXT's 6-inch InP program covered by this Agreement is in the development/pilot production phase, and as such agrees there are risks in development of additional capacity"
+    }
+   ]
+  },
+  {
+   "id": "BLZE-COREWEAVE-2026",
+   "ticker": "BLZE",
+   "cik": "0001462056",
+   "counterparty": "CoreWeave, Inc.",
+   "counterparty_listing": "Nasdaq:CRWV",
+   "counterparty_named": true,
+   "kind": "storage_services",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-07",
+   "term_years": null,
+   "term_note": "two order forms, five and seven years",
+   "total_value_usd": 335100000.0,
+   "value_qualifier": "estimated",
+   "value_basis": "aggregate estimated total contract value of two initial order forms",
+   "guaranteed_minimum_usd": null,
+   "revenue_start": null,
+   "revenue_recognized_usd": null,
+   "included_in": "BLZE-RPO",
+   "deployment_conditions": "multi-exabyte storage capacity must be deployed",
+   "incremental_capex_usd": null,
+   "capex_note": "storage hardware for multiple exabytes; capital not disclosed",
+   "est_gross_margin": null,
+   "counterparty_credit": "CoreWeave: highly leveraged neocloud",
+   "status": "active",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026068869/blze-20260930.htm",
+     "form": "10-Q",
+     "date": "2026-11-02",
+     "says": "The two initial order forms under the agreement have terms of five and seven years, respectively, and an aggregate estimated total contract value of approximately $335.1 million"
+    }
+   ],
+   "term_years_range": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "BWEN-BACKLOG",
+   "ticker": "BWEN",
+   "cik": "0001120370",
+   "counterparty": "all customers",
+   "kind": "backlog",
+   "aggregate": true,
+   "as_of": "2026-09-30",
+   "total_value_usd": 96677000.0,
+   "value_basis": "order backlog, continuing operations (Industrial Solutions about $56.7M, Gearing about $37.8M)",
+   "status": "active",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/",
+     "form": "10-Q",
+     "date": "2026-11-12",
+     "says": "Backlog at end of period $96,677 (Sep 30, 2026); includes $0 from discontinued operations"
+    }
+   ]
+  },
+  {
+   "id": "AIP-ACV",
+   "ticker": "AIP",
+   "cik": "0001667011",
+   "counterparty": "all customers",
+   "kind": "acv",
+   "aggregate": true,
+   "as_of": "2025-12-31",
+   "total_value_usd": 77000000.0,
+   "value_basis": "annual contract value: total fixed fees under customer agreements, annualized",
+   "status": "active",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1667011/000162828026007726/aip-20251231.htm",
+     "form": "10-K",
+     "date": "2026-02-12",
+     "says": "As of December 31, 2025, we had Annual Contract Value (ACV) ... $77.0 million"
+    }
+   ]
+  },
+  {
+   "id": "TGEN-VERTIV-2025",
+   "ticker": "TGEN",
+   "cik": "0001537435",
+   "counterparty": "Vertiv",
+   "counterparty_named": true,
+   "kind": "distribution",
+   "aggregate": false,
+   "binding": "no",
+   "total_value_usd": null,
+   "value_basis": "no value; global partnership for sale and distribution, basis for negotiating a definitive supply agreement",
+   "status": "prospective",
+   "attributable": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000013/tgen-20251231.htm",
+     "form": "10-K",
+     "date": "2026-03-19",
+     "says": "The Vertiv Agreement also provides the basis for the negotiation of a definitive supply agreement between us and Vertiv."
+    }
+   ]
+  },
+  {
+   "id": "NLST-MICRON-LICENSE-2026",
+   "ticker": "NLST",
+   "cik": "0001282631",
+   "counterparty": "Micron Technology, Inc.",
+   "counterparty_named": true,
+   "kind": "patent_license",
+   "aggregate": false,
+   "binding": "yes",
+   "signed": "2026-10-05",
+   "term_years": 5,
+   "total_value_usd": 600000000.0,
+   "value_qualifier": null,
+   "value_basis": "fixed quarterly license fees: $30M for each of 20 calendar quarters, Q4 2026 to Q3 2031",
+   "guaranteed_minimum_usd": 600000000.0,
+   "guaranteed_minimum_note": "fees are fixed, not usage based (per the 8-K)",
+   "revenue_start": "2026-10",
+   "revenue_recognized_usd": 0,
+   "deployment_conditions": "none stated; part of a settlement and mutual release of all pending litigation with Micron",
+   "incremental_capex_usd": 0,
+   "capex_note": "licence income needs no capacity",
+   "est_gross_margin": null,
+   "counterparty_credit": "Micron, investment grade",
+   "status": "active",
+   "attributable": true,
+   "note": "Litigation settlement, not a supply relationship. Accounting (revenue vs other income, any allocation to past use) not yet disclosed.",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1282631/000110465926113897/tm2626949d1_8k.htm",
+     "form": "8-K",
+     "date": "2026-10-06",
+     "says": "Micron will pay the Company quarterly license fees of $30 million for each of the twenty calendar quarters from the fourth calendar quarter of 2026 through the third calendar quarter of 2031, for a total value of $600 million"
+    }
+   ]
+  }
+ ],
+ "customer_investments": [
+  {
+   "id": "SVCO-MICRON-NOTE-2026",
+   "ticker": "SVCO",
+   "cik": "0001943289",
+   "investor": "Micron Technology, Inc.",
+   "investor_is_customer": true,
+   "instrument": "senior unsecured convertible promissory note",
+   "principal_usd": 10000000.0,
+   "rate": 0.08,
+   "date": "2026-08-06",
+   "agreement_date": "2026-08-05",
+   "conversion": "automatic on 2028-08-07 (or a change of control): principal plus 8% simple interest converts at the lower of 90% of fair market value on the conversion date and 115% of the 2026-08-05 closing price; Nasdaq 20% cap, any excess settled in cash",
+   "repayable": "only with Micron's consent",
+   "stated_purpose": "accelerate global adoption of Fab Technology Co-Optimization (FTCO)",
+   "covenants": "while outstanding, consolidated borrowed-money debt limited to about $50M",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 10000000.0,
+    "liability_usd": 0,
+    "converts_on": "2028-08-07",
+    "conversion_amount_usd": 11600000,
+    "dilutive": true
+   },
+   "prior": [
+    {
+     "date": "2024-04-16",
+     "principal_usd": 5000000.0,
+     "note": "Micron Note: $5.0M 8% senior subordinated convertible note, converted into 294,217 shares at the May 2024 IPO"
+    }
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1943289/000162828026054383/svco-20260806.htm",
+     "form": "8-K",
+     "date": "2026-08-06",
+     "says": "entered into a Convertible Note Purchase Agreement with Micron Technology, Inc. ... a customer of the Company ... Senior Convertible Promissory Note in a principal amount of $10.0 million ... unsecured and bears simple interest at a rate of 8.0% per annum"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1943289/000162828026054291/a991earningsreleasedatedau.htm",
+     "form": "8-K EX-99.1",
+     "date": "2026-08-06",
+     "says": "deepened relationship with Micron Technologies with a $10 million convertible note, to accelerate Fab Technology Co-Optimization (FTCO) adoption globally"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1943289/000162828026017378/svco-20251231.htm",
+     "form": "10-K",
+     "date": "2026-03-12",
+     "says": "On April 16, 2024, we entered into a note purchase agreement with Micron, a customer of the Company ... the Micron Note was converted into 294,217 shares of our common stock in connection with the completion of the IPO"
+    }
+   ]
+  },
+  {
+   "id": "AXTI-LUMENTUM-DEPOSITS",
+   "ticker": "AXTI",
+   "cik": "0001051627",
+   "investor": "Lumentum",
+   "investor_is_customer": true,
+   "instrument": "capacity reservation deposits",
+   "principal_usd": 87000000.0,
+   "date": "2026-07-26",
+   "schedule": "$43.5M within 30 business days of signing; $43.5M on terms set in 2028",
+   "conversion": null,
+   "repayable": "applied as shipment credits against purchases",
+   "stated_purpose": "reserve InP substrate capacity through 2031",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 43500000.0,
+    "note": "customer deposit: cash now, recognized as revenue only as product ships; second deposit not yet received",
+    "dilutive": false
+   },
+   "contract": "AXTI-LUMENTUM-CAPACITY-2026",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926027677/axti20260630_10q.htm",
+     "form": "10-Q",
+     "date": "2026-08-13",
+     "says": "Lumentum agreed to pay us (i) an initial deposit of $43,500,000 ... and (ii) a second deposit of $43,500,000 ... The deposits will be applied as shipment credits"
+    }
+   ]
+  },
+  {
+   "id": "AXTI-COHERENT-PREPAYMENT",
+   "ticker": "AXTI",
+   "cik": "0001051627",
+   "investor": "Coherent",
+   "investor_is_customer": true,
+   "instrument": "capacity prepayment",
+   "principal_usd": 22288500.0,
+   "date": "2026-06-30",
+   "repayable": "applied against committed 6-inch capacity",
+   "stated_purpose": "fund 6-inch InP capacity in Beijing for Coherent",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 22288500.0,
+    "dilutive": false
+   },
+   "contract": "AXTI-COHERENT-6IN-CAPACITY-2026",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926022557/axti20260630_8k.htm",
+     "form": "8-K",
+     "date": "2026-07-02",
+     "says": "committed to the delivery of an agreed upon Product capacity to Coherent for a prepayment of US$22,288,500"
+    }
+   ]
+  },
+  {
+   "id": "BLZE-COREWEAVE-WARRANTS-2026",
+   "ticker": "BLZE",
+   "cik": "0001462056",
+   "investor": "CoreWeave, Inc.",
+   "investor_is_customer": true,
+   "instrument": "common stock purchase warrants",
+   "principal_usd": null,
+   "date": "2026-06-16",
+   "linked_contract": "BLZE-COREWEAVE-2026",
+   "stated_purpose": "issued with the Master Strategic Agreement for B2 storage and managed storage in CoreWeave data centers",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 0,
+    "dilutive": true,
+    "warrant_shares": 4194876,
+    "strike_usd": 7.6,
+    "vesting": "Initial 3,053,314 shares: 5% a quarter over five years while the MSA is in effect. Additional 1,141,562 shares: tranches on contracted storage capacity. Unvested shares vest on a change of control.",
+    "expires": "2032-06-16 / 2035-06-16"
+   },
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026044804/blze-20260616.htm",
+     "form": "8-K",
+     "date": "2026-06-23",
+     "says": "issued to CoreWeave (1) a Common Stock Purchase Warrant to purchase up to 3,053,314 shares ... and (2) ... up to 1,141,562 shares ... exercise price per share of $7.60"
+    }
+   ]
+  },
+  {
+   "id": "ATEN-MICROSOFT-WARRANT-2026",
+   "ticker": "ATEN",
+   "cik": "0001580808",
+   "investor": "Microsoft Corporation",
+   "investor_is_customer": true,
+   "instrument": "warrant (vests on purchases)",
+   "principal_usd": null,
+   "date": "2026-08-03",
+   "stated_purpose": "commercial arrangements; vesting tied to purchases by Microsoft of A10 products and services",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 0,
+    "dilutive": true,
+    "warrant_shares": 800000,
+    "strike_usd": 0.01,
+    "vesting": "two tranches of up to 400,000 shares on purchase thresholds in periods ending 2027-06-30 and 2028-06-30; unmet tranches expire",
+    "purchase_cap_usd": null,
+    "expires": "2036-08-03"
+   },
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000041/aten-20260803.htm",
+     "form": "8-K",
+     "date": "2026-08-05",
+     "says": "issued a warrant to Microsoft ... up to 800,000 shares ... at an exercise price of $0.01 per share ... vesting tied to purchases by Microsoft and its affiliates of the Company's products and services"
+    }
+   ]
+  },
+  {
+   "id": "ALAB-AMAZON-WARRANT-2026",
+   "ticker": "ALAB",
+   "cik": "0001736297",
+   "investor": "Amazon.com, Inc.",
+   "investor_is_customer": true,
+   "instrument": "warrant (vests on purchases)",
+   "principal_usd": null,
+   "date": "2026-02-05",
+   "stated_purpose": "vests with Amazon payments for up to $6.5B of smart fabric switch, signal conditioning and optical engine products",
+   "prior": [
+    {
+     "date": "2022-10",
+     "note": "earlier Amazon warrant issued October 2022, amended October 2023"
+    }
+   ],
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 0,
+    "dilutive": true,
+    "warrant_shares": 3262299,
+    "strike_usd": 142.82,
+    "vesting": "tranches of payments by Amazon for purchases up to $6.5B",
+    "purchase_cap_usd": 6500000000.0,
+    "expires": "2033-02-05"
+   },
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1736297/000110465926012606/tm265461d1_8k.htm",
+     "form": "8-K",
+     "date": "2026-02-10",
+     "says": "Warrant Shares vest upon ... specified tranches of payments ... by or on behalf of the Parent ... for the purchase up to a total of $6.5 billion, of our smart fabric switch products, signal conditioning products and optical engine products"
+    }
+   ]
+  },
+  {
+   "id": "QCOM-AMAZON-WARRANT-2026",
+   "ticker": "QCOM",
+   "cik": "0000804328",
+   "investor": "Amazon.com, Inc.",
+   "investor_is_customer": true,
+   "instrument": "warrant (vests on purchases)",
+   "principal_usd": null,
+   "date": "2026-09-03",
+   "stated_purpose": "strategic collaboration for Amazon purchases of Qualcomm server chips, systems and manufacturing services",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 0,
+    "dilutive": true,
+    "warrant_shares": 25000000,
+    "strike_usd": 161.26,
+    "vesting": "3,750,000 vested at issue on initial purchase commitments; the rest on commercial arrangements, binding purchase orders and purchases up to $60B of payments",
+    "purchase_cap_usd": 60000000000.0,
+    "expires": "2036-09-03"
+   },
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm",
+     "form": "8-K",
+     "date": "2026-09-08",
+     "says": "warrant ... to acquire up to an aggregate of 25,000,000 shares ... at an exercise price of $161.26 ... up to a maximum amount of $60 billion in payments, with 3,750,000 shares being vested upon issuance ... based on initial purchase commitments"
+    }
+   ]
+  },
+  {
+   "id": "SNX-AMAZON-WARRANT-2026",
+   "ticker": "SNX",
+   "cik": "0001177394",
+   "investor": "Amazon.com, Inc.",
+   "investor_is_customer": true,
+   "instrument": "warrant (vests on payments)",
+   "principal_usd": null,
+   "date": "2026-05-30",
+   "stated_purpose": "multi-year collaboration; vesting on aggregate payments by Amazon under commercial arrangements",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 0,
+    "dilutive": true,
+    "warrant_shares": 3238066,
+    "strike_usd": 191.1,
+    "vesting": "215,871 shares vested at issue at $0.01; 3,022,195 at $191.10 vest on payment thresholds",
+    "purchase_cap_usd": null,
+    "expires": "2033-05-30"
+   },
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1177394/000119312526255599/d126897d8k.htm",
+     "form": "8-K",
+     "date": "2026-06-03",
+     "says": "issued a warrant to Amazon ... up to 3,238,066 shares ... 215,871 vest immediately at $0.01 ... remaining 3,022,195 ... at $191.10 ... upon the attainment of specified payment thresholds"
+    }
+   ]
+  },
+  {
+   "id": "NLST-MICRON-SHARES-2026",
+   "ticker": "NLST",
+   "cik": "0001282631",
+   "investor": "Micron Technology, Inc.",
+   "investor_is_customer": false,
+   "instrument": "common stock (part of a litigation settlement)",
+   "principal_usd": 1000000.0,
+   "date": "2026-10-05",
+   "linked_contract": "NLST-MICRON-LICENSE-2026",
+   "stated_purpose": "bought with the settlement and patent licence; [withheld] shares for [withheld], locked up and released [withheld] a year; not a supply investment",
+   "treatment": {
+    "revenue": false,
+    "debt_usd": 0,
+    "liability_usd": 0,
+    "dilutive": true,
+    "issued_shares": 10000000
+   },
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1282631/000110465926113897/tm2626949d1_8k.htm",
+     "form": "8-K",
+     "date": "2026-10-06",
+     "says": "Micron purchased 10 million shares ... for an aggregate cash purchase price of $1 million"
+    }
+   ]
+  }
+ ]
+}

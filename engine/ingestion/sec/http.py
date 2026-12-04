@@ -3,7 +3,7 @@
 The address is read from $SEC_CONTACT or ~/.config/dc-supply-chain/sec_contact
 (set it yourself; it is never written into code or output).
 """
-import gzip, hashlib, os, threading, time, urllib.request
+import fcntl, gzip, hashlib, os, threading, time, urllib.request
 from engine import config
 
 def _contact():
@@ -29,18 +29,39 @@ def headers(url):
     return GENERIC
 CACHE = os.path.join(config.CACHE, "docs")
 os.makedirs(CACHE, exist_ok=True)
-_lock, _last = threading.Lock(), [0.0]
+_lock = threading.Lock()
+# One timestamp file shared by every process on this machine, so parallel research
+# agents together stay under SEC's 10 requests/second.
+_STAMP = os.path.join(config.CACHE, "sec_rate.lock")
+
+def _wait_turn(min_interval):
+    with _lock, open(_STAMP, "a+") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try:
+            f.seek(0)
+            try: last = float(f.read().strip() or 0)
+            except ValueError: last = 0.0
+            wait = min_interval - (time.time() - last)
+            if wait > 0: time.sleep(wait)
+            f.seek(0); f.truncate(); f.write(repr(time.time())); f.flush()
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
+
+def _cache_read(fn):
+    try:
+        return gzip.open(fn).read()
+    except (OSError, EOFError):
+        return None          # missing, or a partial file from an interrupted run
 
 def fetch(url, min_interval=0.13):
-    """Return bytes for url, cached gzip on disk. ~7 requests/second across threads."""
+    """Return bytes for url, cached gzip on disk. About 7 requests/second across all
+    threads and processes on this machine."""
     fn = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".gz")
     if os.path.exists(fn):
-        return gzip.open(fn).read()
+        b = _cache_read(fn)
+        if b is not None: return b
     for i in range(5):
-        with _lock:
-            wait = min_interval - (time.time() - _last[0])
-            if wait > 0: time.sleep(wait)
-            _last[0] = time.time()
+        _wait_turn(min_interval)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=headers(url)), timeout=90) as r:
                 b = r.read()
@@ -48,7 +69,9 @@ def fetch(url, min_interval=0.13):
                     b = gzip.decompress(b)
             if b"Request Rate Threshold Exceeded" in b[:3000] or b"Undeclared Automated Tool" in b[:3000]:
                 raise IOError("SEC rate limit page")
-            with gzip.open(fn, "wb") as f: f.write(b)
+            tmp = f"{fn}.{os.getpid()}.{threading.get_ident()}.tmp"
+            with gzip.open(tmp, "wb") as f: f.write(b)
+            os.replace(tmp, fn)
             return b
         except urllib.error.HTTPError as e:
             if e.code == 404: return b""
