@@ -46,15 +46,18 @@ def main(sector):
         conf = {3: "high", 2: "medium", 1: "low"}[best]
         if conf == "medium" and sum(p["confidence"] == "medium" for p in ps) >= 3 and len({p["accession"] for p in ps}) >= 2:
             conf = "high"  # repeated medium evidence across separate filings
-        exp = sorted(((p["filing_date"], p["exposure_pct"]) for p in ps if p.get("exposure_pct") is not None), reverse=True)
+        # latest disclosed share; an exact figure beats a "more than" floor from the same filing date
+        exp = sorted(((p["filing_date"], "exposure_qualifier" not in p, p["exposure_pct"], p.get("exposure_qualifier")) for p in ps if p.get("exposure_pct") is not None), reverse=True)
+        comb = max((p["combined_exposure_pct"] for p in ps if p.get("combined_exposure_pct")), default=None)
         pur = sorted(((p["filing_date"], p["purchase_share_pct"]) for p in ps if p.get("purchase_share_pct") is not None), reverse=True)
         val = max((p["contract_value_usd"] for p in ps if p.get("contract_value_usd")), default=None)
         rels[(a, b, t)] = dict(subject=a, object=b, type=t, confidence=conf, corroborated=False,
-            exposure_pct=exp[0][1] if exp else None, exposure_date=exp[0][0] if exp else None,
+            exposure_pct=exp[0][2] if exp else None, exposure_date=exp[0][0] if exp else None,
+            exposure_qualifier=exp[0][3] if exp else None, combined_exposure_pct=comb,
             purchase_share_pct=pur[0][1] if pur else None, contract_value_usd=val,
             passages=len(ps), filings=len({p["accession"] for p in ps}),
             first_seen=min(p["filing_date"] for p in ps), last_seen=max(p["filing_date"] for p in ps),
-            evidence=[{k: p.get(k) for k in ("passage", "form", "filing_date", "accession", "url", "confidence", "signals", "exposure_pct", "contract_value_usd", "llm")} for p in ps[:EVIDENCE_PER_REL]])
+            evidence=[{k: p.get(k) for k in ("passage", "form", "filing_date", "accession", "url", "confidence", "signals", "exposure_pct", "exposure_qualifier", "combined_exposure_pct", "contract_value_usd", "llm")} for p in ps[:EVIDENCE_PER_REL]])
     # corroboration: B's filing states the mirror relationship
     for (a, b, t), r in rels.items():
         if t in OPPOSITE:
