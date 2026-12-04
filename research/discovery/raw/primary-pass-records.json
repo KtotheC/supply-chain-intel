@@ -222,17 +222,26 @@
   ],
   "new_to_engine": true,
   "review": {
-   "verdict": "improved",
+   "verdict": "pass",
    "problems": [
-    "Share price and market cap still not from a primary/exchange source",
-    "Lumentum order value undisclosed",
-    "InP-only revenue not separable from optoelectronics",
-    "Scenarios remain hypothesis with margins anchored to guidance/Q3 actuals"
+    "All primary figures re-verified against the PDFs/HTML (orders 274.9/660.9, backlog 549.4, 61%/19%/18% of EUR270.3M equipment revenue, advance payments 309.0 vs 44.5, cash 944.8, conv liability 353.9, net fin. assets 590.9, issued capital 112,851k, guidance 560+/-30/42%/17-20%, conv EUR450M/50.375/38.75/101.26%/7.9%, Lumentum 'multiple orders', no value). Arithmetic checks (46%, USD conversions, EV, Q4 implied, 8.93M shares) all correct.",
+    "Net cash/EV is overstated as 'net cash': EUR944.8M includes ~EUR309M customer advance payments (unearned contract liabilities that fund tool builds). Excess net cash ex-advances is ~EUR186M at convertible face (EUR494.8M-309.0M), not EUR495-591M; EV of USD3.35B is therefore too low (~USD3.7B+).",
+    "Base-case comparison mixes bases: FY2025 optoelectronics 23% is of systems revenue (EUR101.4M = 18% of total revenue) while 9M2026 46% is of total revenue; the 'doubling' narrative is not like-for-like (like-for-like 9M26 is 61% of equipment revenue). AR optoelectronics also includes solar/telecom, Q3 includes 3D sensing.",
+    "Base net margin 20% is anchored in text to FY26 EBIT guidance 17-20%, but 20% net at Q3-like ~32% tax rate (16.8/52.2) needs EBIT ~27-29%, above guidance and FY2025 (18% EBIT/15% net). Bear 10% net equals the 9M2026 actual (9%): not a real bear. Bear revenue EUR600M is only 7% above 2026 guidance midpoint.",
+    "Exit-PE comparison: 2030 earnings x PE vs today's market cap is undiscounted, so 'roughly fair' is actually unattractive on a 4-year horizon at 10-12% required return.",
+    "capex_usd 25.57M uses 1.17 (9M avg) whereas the rest uses 1.15; unstated. Convertible debt at nominal EUR450M ignores accreted 101.26% redemption (EUR455.7M). Share price/market cap remain unsourced hypothesis (correctly labelled); ~EUR30 vs EUR38.75 placement price is an unverified 22% drawdown. 'AR p.~63' page ref is approximate; the Lumentum release also was not shown to be 'binding'."
    ],
-   "corrections": [],
+   "corrections": [
+    "Report excess net cash after customer advances (~EUR186M) alongside EUR495M/591M; flag EV as lower-bound.",
+    "Restate optoelectronics share like-for-like (share of equipment revenue 9M26 61% vs FY25 23%+ of systems) or note the denominator difference; say FY25 optoelectronics was 18% of total revenue.",
+    "Reword base-margin rationale: 20% net needs ~27%+ EBIT, a peak-like assumption; add a bear with ~6-8% net margin and EUR500-550M revenue.",
+    "Discount 2030 value to today before calling base 'roughly fair'.",
+    "Note capex FX 1.17; show redemption amount EUR455.7M."
+   ],
    "evidence_strength": "moderate",
-   "situation": "promising, needs price check",
-   "overlooked": "Customer filings and competitor checks remain undone."
+   "situation": "promising, needs research",
+   "overlooked": "Customer-side and constraint checks: whether the binding limit is InP substrate/fab capacity or MOCVD tools; Lumentum/Coherent 10-Q capex and any MOCVD supplier diversification (Veeco, Chinese vendors); backlog cancellation terms vs 50% advances; true dated price (stock apparently below the EUR38.75 placement) and whether AI-optical coverage (15 analysts) already prices the surge.",
+   "basis": "Adversarial re-read of the primary documents, 2026-12-04"
   }
  },
  {
@@ -255,9 +264,10 @@
    "shares_outstanding": {
     "value": 65600000,
     "class": "hypothesis",
-    "date": "2026-11",
+    "date": null,
     "basis": "Implied by market cap/price: 64.6M (Screener, Investing.com implied) to 66.6M (Tickertape implied). Midpoint used. Unreconciled; no filing read.",
-    "source": "https://www.tickertape.in/stocks/azad-engineering-AZA"
+    "source": "https://www.tickertape.in/stocks/azad-engineering-AZA",
+    "date_note": "2026-11"
    },
    "debt_usd": 51600000,
    "cash_usd": 20800000,
@@ -271,8 +281,9 @@
    "fx": {
     "pair": "INR/USD",
     "rate": 88.6,
-    "date": "2025-09-27 (implied; no sourced Nov-2026 rate found)",
-    "class": "hypothesis"
+    "date": "2025-09-27",
+    "class": "hypothesis",
+    "date_note": "2025-09-27 (implied; no sourced Nov-2026 rate found)"
    },
    "debt_cash_note": "Gross borrowings about Rs457 crore (USD51.6M at 88.6) and treasury about Rs184 crore (USD20.8M); earlier values were scaled 10x too low. Hypothesis, from secondary summary; FX unsourced."
   },
@@ -322,11 +333,12 @@
     "counterparty": "GE Steam Power GmbH",
     "kind": "six-year agreement",
     "class": "hypothesis",
-    "date": "2025-05",
+    "date": null,
     "term_years": 6,
     "value_usd": null,
     "binding": null,
-    "source": "Rs452.48 crore reported in secondary coverage only, unsourced in recheck; USD value withheld (implied FX inconsistent)"
+    "source": "Rs452.48 crore reported in secondary coverage only, unsourced in recheck; USD value withheld (implied FX inconsistent)",
+    "date_note": "2025-05"
    },
    {
     "counterparty": "Siemens Energy Global GmbH",
@@ -342,11 +354,12 @@
     "counterparty": "BHEL",
     "kind": "rate contract (stator vanes, rotor blades)",
     "class": "hypothesis",
-    "date": "2026-10",
+    "date": null,
     "term_years": null,
     "value_usd": 5900000,
     "binding": null,
-    "source": "https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components (Rs52.68 crore; rate contracts usually not minimum-volume)"
+    "source": "https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components (Rs52.68 crore; rate contracts usually not minimum-volume)",
+    "date_note": "2026-10"
    }
   ],
   "incremental": {
@@ -844,13 +857,14 @@
    "fx": {
     "pair": "CNY/USD",
     "rate": 7.1,
-    "date": "2026-12-04 (assumed approximate; no filing states a rate; class hypothesis)",
-    "class": "hypothesis"
+    "date": "2026-12-04",
+    "class": "hypothesis",
+    "date_note": "2026-12-04 (assumed approximate; no filing states a rate; class hypothesis)"
    }
   },
   "relevant_revenue": {
    "amount_usd": null,
-   "class": "verified",
+   "class": "hypothesis",
    "period": "FY2025",
    "share_pct": null,
    "basis": "TMIn revenue is NOT disclosed in the FY2025 annual report, H1 2026 report or Q3 2026 report; MO sources are not split from ALD/CVD precursors. Verified: 'precursor materials (incl. MO sources)' revenue CNY 713,846,189.87 = 27.61% of CNY 2,585,462,641.18 total (+23.46% y/y; gross margin 50.88%; sales volume 489,791.72 kg; capacity 534,900 kg, output 392,526 kg, utilisation 73%) (annual report s.3 revenue table). That line is an UPPER BOUND on all MO sources (TMGa, TMIn, TMAl, TEGa etc., mostly LED) and TMIn is a subset. Hypothesis-class bound: subsidiary 南大光电半导体材料 (ALD/CVD precursor subsidiary) booked revenue CNY 507.8m (annual report s.3 subsidiary table), leaving at most about CNY 206m (about 8% of group revenue) for everything else in the line incl. MO sources, if that subsidiary books only ALD/CVD precursors (not confirmed). Average precursor-line price = 713.85m/489,792 kg = CNY 1,457/kg (calculated), far below any 6N+ TMIn price, so the volume is dominated by lower-value ALD/CVD precursors. H1 2026: precursor line CNY 403.5m (+18.12%, GM 60.13%, volume 308,580 kg +43%, capacity 252,825 kg, 70,000 kg under construction, utilisation 95%) (H1 2026 report, MD&A revenue table). Management text: MO source business faces LED price decline and profit decline (FY2025 MD&A). Conclusion: TMIn share of group revenue is not disclosed and probably low single digits; the thesis cannot be sized from filings.",
@@ -995,7 +1009,28 @@
   "node_ids": [
    "mocvd-precursors"
   ],
-  "new_to_engine": true
+  "new_to_engine": true,
+  "review": {
+   "verdict": "pass",
+   "problems": [
+    "relevant_revenue.class is 'verified' while amount_usd and share_pct are null; the verified item is the 713.8m line, not TMIn revenue. Should read hypothesis/not_disclosed for the TMIn quantity.",
+    "Subsidiary bound (MO <= ~CNY 206m) is weak: the same AR subsidiary table lists Quanjiao Nata (optoelectronic/microelectronic materials) with revenue CNY 701.8m and operating profit CNY 259.7m, and the AR does not say which subsidiary makes MO sources vs gases. The 507.8m ALD/CVD attribution is unconfirmed; correctly labelled hypothesis but the 'probably low single digits' conclusion is judgement, not evidence.",
+    "'Far below any 6N+ TMIn price' (CNY 1,457/kg) is an unsourced price comparison; the average is a blend, so it only shows ALD/CVD volume dominates by kg, not that MO value is small.",
+    "'Full series TMGa/TMIn/TMAl' is a paraphrase: AR says MO series is 10+ products, mainly four (TMGa, TMIn, TEGa, TMAl) and >=6N; fine but the quote should be literal.",
+    "Q3 note on CNY 288.5m FX term deposits not re-checked by me (excluded from cash anyway).",
+    "Engine grade set to moderate (reviewer graded the verified figures strong): every reported figure reproduces, but TMIn revenue, volume and customers are NOT disclosed, so the InP-precursor thesis itself is unsized."
+   ],
+   "corrections": [
+    "Set relevant_revenue.class to hypothesis (or add a not_disclosed marker) and keep the 713.8m line as a separate verified sub-fact.",
+    "Add Quanjiao Nata revenue 701.8m / op profit 259.7m to the subsidiary discussion and soften the 206m bound to 'no reliable bound'.",
+    "Q4 2025 profit 18.97m and 9M25 profit 300.79m confirmed; no change needed to arithmetic."
+   ],
+   "evidence_strength": "moderate",
+   "situation": "promising, needs research",
+   "overlooked": "I re-opened all four cninfo PDFs and every verified number reproduces: revenue 2,585,462,641.18; precursor line 713,846,189.87 (27.61%, +23.46%, GM 50.88%); 489,791.72 kg; capacity 534,900 / output 392,526 / 73%; top-5 820.89m = 31.75%; shares 691,156,903 and the 575,964,086 bonus-conversion history; cash 563.27m, trading financial assets 1,439.36m, ST borrowings 5.20m, current non-current liabilities 71.57m, LT nil; H1 precursor 403.5m, 308,580 kg, 252,825 kg capacity; buyback 20-35m at 61.70 (324,150-567,260 shares). The claim that TMIn is not disclosed holds (only the product table names it; no TMIn grep hits in H1/Q3). MD&A quotes (LED price/profit decline; bulk supply to semiconductor customers) are accurate. Calculated items (net cash 1,926m, 68x P/E, scenario USD conversions) check out. The record's 'primary data weakens thesis' framing is slightly one-sided: MO share is undisclosed, not shown small; the AR itself says MO is shifting to compound-semiconductor/VCSEL/laser uses. Situation 'promising, needs research' is retained only as the thesis is unsizable; economically it is closer to 'exceptional but probably priced in' at ~68x trailing.",
+   "basis": "Adversarial re-read of the primary documents, 2026-12-04",
+   "reviewer_grade": "strong"
+  }
  },
  {
   "id": "jx-advanced-metals",
@@ -1085,10 +1120,10 @@
    }
   ],
   "incremental": {
-   "basis": "HYPOTHESIS. Capacity is guided to 7-10x FY2025 level, in stages from 2H FY3/2027. If InP revenue reaches about JPY 80bn by 2030 (about 5x my JPY 15bn estimate for the present, i.e. roughly 55-70% utilisation of the new capacity at flat prices and an assumed JPY 100-150bn capacity-equivalent) at a 30% operating margin (thin-film segment 1H margin was 36%; 30% allows for ramp costs and depreciation of the JPY 150bn programme), incremental revenue vs today is about JPY 65bn and operating profit about JPY 20bn. Both depend on the undisclosed present InP revenue, utilisation and prices.",
+   "basis": "HYPOTHESIS. Capacity is guided to 7-10x FY2025 level, in stages from 2H FY3/2027. If InP revenue reaches about JPY 80bn by 2030 (about 5x my JPY 15bn estimate for the present, i.e. roughly 55-70% utilisation of the new capacity at flat prices and an assumed JPY 100-150bn capacity-equivalent) at a 30% operating margin (thin-film segment 1H margin was 36%; 30% allows for ramp costs and depreciation of the JPY 150bn programme), incremental revenue vs today is about JPY 65bn and operating profit about JPY 20bn. Both depend on the undisclosed present InP revenue, utilisation and prices. Fields hold the incremental JPY 65bn / JPY 20bn converted at the same hypothesis rate (~JPY 157/USD) as the other USD fields (reviewer correction: they previously held the 80bn / 24bn totals).",
    "class": "hypothesis",
-   "revenue_usd_2030": 509554140,
-   "operating_profit_usd_2030": 152866242
+   "revenue_usd_2030": 414012739,
+   "operating_profit_usd_2030": 127388535
   },
   "capacity_expansion": {
    "capex_usd": 955414013,
@@ -1143,9 +1178,9 @@
   },
   "constraint": {
    "node": "inp-substrates",
-   "class": "verified",
+   "class": "hypothesis",
    "qualified_makers": "JX estimates its own global InP substrate share at about 40% (deck p.25 and p.28, company estimate); other makers (e.g. Sumitomo Electric, AXT, Chinese suppliers) were not examined in this pass.",
-   "evidence": "JX is raising InP capacity to 7-10x FY2025 over four years, at up to JPY 120bn (deck, Jun 2026) to 150bn (Oxide release, Nov 2026) of investment, because data-centre optical demand is outrunning supply (deck p.31: 'selling well for data centres'). The scale of the response is itself evidence of a constraint. JX does not publish InP prices, order books or customers."
+   "evidence": "JX is raising InP capacity to 7-10x FY2025 over four years, at up to JPY 120bn (deck, Jun 2026) to 150bn (Oxide release, Nov 2026) of investment, because data-centre optical demand is outrunning supply (deck p.31: 'selling well for data centres'). The scale of the response is itself evidence of a constraint. JX does not publish InP prices, order books or customers. Reviewer note: the 120bn (June deck) and 150bn (Oxide release) figures are consistent: the deck's capex ladder sums to about JPY 145bn (1.5+3.3+20+120)."
   },
   "evidence": {
    "verified": [
@@ -1196,7 +1231,6 @@
   ],
   "open_questions": [
    "InP substrate revenue and operating profit (not disclosed in the tanshin or deck; the securities report or IR meeting Q&A may break out crystal materials)",
-   "Why the Oxide release says up to JPY 150bn over four years while the June 2026 deck says up to JPY 120bn",
    "Current JX share price and market cap from a primary exchange source",
    "Size of the 2029/2031 convertible bonds (not in the documents read)",
    "InP customers and any supply agreements; competitors' capacity",
@@ -1298,7 +1332,8 @@
    "needs": "Group capex is running ahead of cash generation: H1 FCF (operating CF - investing CF - dividends) JPY -1,236m (stated in tanshin p.3). Interest-bearing debt up in H1: short-term borrowings JPY 11,150m (+875m), long-term JPY 3,062m (-1,062m). Buyback authorised JPY 500m / 110,000 shares (2026-07-30 to 2027-03-31), JPY 330.3m done by 2026-10-31. Dividend raised: interim JPY 120 (vs 60), FY forecast JPY 240 (vs 120).",
    "basis": "Cash and deposits JPY 6,169m (CCE JPY 5,847m); borrowings JPY 11,150m + 3,062m = JPY 14,212m (excl. lease obligations, current portion of long-term debt presumably within short-term line - not itemised); net debt ~JPY 8,043m vs deposits (calculated). Equity ratio 65.5%. No convertibles, warrants or issuance; company is buying back shares.",
    "instruments": [],
-   "dilution_risk": "low (net buyback; treasury shares rose 246,024 -> 271,741 in H1)"
+   "dilution_risk": "low",
+   "dilution_note": "low (net buyback; treasury shares rose 246,024 -> 271,741 in H1)"
   },
   "scenarios": {
    "bear": {
@@ -1739,8 +1774,9 @@
     "what": "initial equipment for InP crystal production (Q1 2026 orders in Material Solutions; parts to be recognized as revenue in following fiscal year due to long lead times)",
     "value_eur": null,
     "class": "verified",
-    "date": "2026-05",
-    "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Interim_Statement_Q1_2026.pdf"
+    "date": null,
+    "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Interim_Statement_Q1_2026.pdf",
+    "date_note": "2026-05"
    },
    {
     "counterparty": "undisclosed second InP customer",
@@ -1978,7 +2014,8 @@
     "bank loans (guaranteed and pledged)",
     "share buyback RMB 150-250m (2026-10-08)"
    ],
-   "dilution_risk": "moderate: an H-share issue is pending (size unknown, typically up to 10-15% of enlarged capital for HK secondary listings - hypothesis); employee share plans use buybacks rather than new shares"
+   "dilution_risk": "medium",
+   "dilution_note": "moderate: an H-share issue is pending (size unknown, typically up to 10-15% of enlarged capital for HK secondary listings - hypothesis); employee share plans use buybacks rather than new shares"
   },
   "scenarios": {
    "bear": {

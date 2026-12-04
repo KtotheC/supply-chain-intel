@@ -86,10 +86,10 @@
   }
  ],
  "incremental": {
-  "basis": "HYPOTHESIS. Capacity is guided to 7-10x FY2025 level, in stages from 2H FY3/2027. If InP revenue reaches about JPY 80bn by 2030 (about 5x my JPY 15bn estimate for the present, i.e. roughly 55-70% utilisation of the new capacity at flat prices and an assumed JPY 100-150bn capacity-equivalent) at a 30% operating margin (thin-film segment 1H margin was 36%; 30% allows for ramp costs and depreciation of the JPY 150bn programme), incremental revenue vs today is about JPY 65bn and operating profit about JPY 20bn. Both depend on the undisclosed present InP revenue, utilisation and prices.",
+  "basis": "HYPOTHESIS. Capacity is guided to 7-10x FY2025 level, in stages from 2H FY3/2027. If InP revenue reaches about JPY 80bn by 2030 (about 5x my JPY 15bn estimate for the present, i.e. roughly 55-70% utilisation of the new capacity at flat prices and an assumed JPY 100-150bn capacity-equivalent) at a 30% operating margin (thin-film segment 1H margin was 36%; 30% allows for ramp costs and depreciation of the JPY 150bn programme), incremental revenue vs today is about JPY 65bn and operating profit about JPY 20bn. Both depend on the undisclosed present InP revenue, utilisation and prices. Fields hold the incremental JPY 65bn / JPY 20bn converted at the same hypothesis rate (~JPY 157/USD) as the other USD fields (reviewer correction: they previously held the 80bn / 24bn totals).",
   "class": "hypothesis",
-  "revenue_usd_2030": 509554140,
-  "operating_profit_usd_2030": 152866242
+  "revenue_usd_2030": 414012739,
+  "operating_profit_usd_2030": 127388535
  },
  "capacity_expansion": {
   "capex_usd": 955414013,
@@ -144,9 +144,9 @@
  },
  "constraint": {
   "node": "inp-substrates",
-  "class": "verified",
+  "class": "hypothesis",
   "qualified_makers": "JX estimates its own global InP substrate share at about 40% (deck p.25 and p.28, company estimate); other makers (e.g. Sumitomo Electric, AXT, Chinese suppliers) were not examined in this pass.",
-  "evidence": "JX is raising InP capacity to 7-10x FY2025 over four years, at up to JPY 120bn (deck, Jun 2026) to 150bn (Oxide release, Nov 2026) of investment, because data-centre optical demand is outrunning supply (deck p.31: 'selling well for data centres'). The scale of the response is itself evidence of a constraint. JX does not publish InP prices, order books or customers."
+  "evidence": "JX is raising InP capacity to 7-10x FY2025 over four years, at up to JPY 120bn (deck, Jun 2026) to 150bn (Oxide release, Nov 2026) of investment, because data-centre optical demand is outrunning supply (deck p.31: 'selling well for data centres'). The scale of the response is itself evidence of a constraint. JX does not publish InP prices, order books or customers. Reviewer note: the 120bn (June deck) and 150bn (Oxide release) figures are consistent: the deck's capex ladder sums to about JPY 145bn (1.5+3.3+20+120)."
  },
  "evidence": {
   "verified": [
@@ -197,7 +197,6 @@
  ],
  "open_questions": [
   "InP substrate revenue and operating profit (not disclosed in the tanshin or deck; the securities report or IR meeting Q&A may break out crystal materials)",
-  "Why the Oxide release says up to JPY 150bn over four years while the June 2026 deck says up to JPY 120bn",
   "Current JX share price and market cap from a primary exchange source",
   "Size of the 2029/2031 convertible bonds (not in the documents read)",
   "InP customers and any supply agreements; competitors' capacity",
