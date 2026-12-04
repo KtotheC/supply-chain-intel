@@ -51,6 +51,8 @@ def profile(cik):
     out["float"] = latest_fact(f, "dei", ["EntityPublicFloat"], annual=False)
     out["shares"] = latest_fact(f, "dei", ["EntityCommonStockSharesOutstanding"], unit="shares", annual=False)
     out.update(balance_sheet(f))
+    from engine.valuation.fundamentals import fundamentals
+    out["fundamentals"] = fundamentals(f, out.get("cash"))
     return out
 
 # Balance-sheet inputs for enterprise value. Instants, latest filing (10-K or 10-Q).

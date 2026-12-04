@@ -48,6 +48,7 @@ PATTERNS = [
     ("supplies", 2, _rx(rf"\b(we|the company|it)\s+(sell|sells|sold|supply|supplies|supplied|deliver|delivers|delivered|ship|ships|shipped|provide|provides|provided|lease|leases|leased)\b{W}\bto\b\s+{B}")),
     ("supplies", 2, _rx(rf"{B}[^.;:%]{{0,40}}?\b(purchased|purchases|ordered|orders|awarded us|selected us|selected the company|leased|signed|committed to (purchase|lease|buy))\b")),
     ("supplies", 2, _rx(rf"\b(purchase orders?|orders?|awards?|backlog)\s+(from|with|for)\s+{B}")),
+    ("supplies", 2, _rx(rf"{B}{W}\b(agrees|agreed|shall|will|would like|wishes|intends)\s+(to\s+)?(purchase|buy|order|procure)\b|\bcontracted (demand|revenue|capacity|volumes?)\s+(from|with)\s+{B}|\breserv\w*\s[^.;]{{0,60}}\bcapacity\b[^.;]{{0,60}}\bfor\s+{B}")),
     ("supplies", 2, _rx(rf"\b(lease|colocation|capacity|power purchase|offtake)\s+agreements?\s+(with|for)\s+{B}")),
     ("supplies", 1, _rx(r"\b(customers?|clients?|tenants?|accounted for|% of (our )?(total |net )?(revenue|sales)|backlog|offtake|hyperscal\w*)\b")),
     # competition
@@ -70,11 +71,12 @@ CONTEXT = [
     ("litigation", _rx(r"\b(complaint|lawsuit|litigation|infring\w*|plaintiffs?|defendants?|patent suit|ITC|USITC|arbitration|filed suit|sued)\b")),
     ("biography", _rx(r"\b(he|she)\s+(served|was|held|joined|led|built|managed|oversaw|worked)\b|\b(he|she)\s+has\s+(over\s+|more than\s+|nearly\s+)?\d+\s+years\b|\b(prior to joining|while at|previously served|was employed by|served as|years at|years of (business|industry|leadership|experience))\b")),
     ("transaction", _rx(r"\b(sold|divested|divestiture of|acquired|acquisition of|merger with|to acquire)\b[^.;]{0,80}\b(business|segment|division|company|assets|stake)\b")),
-    ("third_party", _rx(r"\b(our|its)\s+(competitors|customers|peers)\s+(rely|relies|depend|depends|use|uses|purchase|source)\b|\bmost of our competitors\b")),
+    ("third_party", _rx(r"\b(our|its)\s+(competitors|customers|peers)\s+(rely|relies|depend|depends|use|uses|purchase|source)\b|\bmost of our competitors\b"
+                        r"|<B>[^.;]{0,40}\b(signed|entered into|announced|struck|inked)\b[^.;]{0,60}\b(agreements?|deals?|contracts?|ppas?)\s+with\s+(?!us\b|the company\b)[A-Z]")),
     ("competition", _rx(r"\b(competitive landscape|we compete|compete with|competitors? (include|such as|are)|primary competitors|principal competitors)\b")),
     ("membership", _rx(r"\b(founding members?|consortium|members include|industry group|standards body|signed on as)\b")),
 ]
-PROSPECTIVE = _rx(r"\b(prospective|potential|possible|future|target(ed)?)\s+(customers?|clients?|tenants?|offtakers?)\b|\bnon-binding\b|\bletters? of intent\b")
+PROSPECTIVE = _rx(r"\b(prospective|potential|possible|future|target(ed)?)\s+(target\s+)?(customers?|clients?|tenants?|offtakers?)\b|\bnon-binding\b|\bletters? of intent\b")
 PCT = _rx(r"(\d{1,2}(?:\.\d{1,2})?)\s?%")
 QUALIFIER = _rx(r"\b(more than|greater than|over|in excess of|at least|exceeding|exceeded)\s+(?:approximately\s+)?$")
 COMBINED = _rx(r"\b(combined|together|collectively|in the aggregate|aggregate of|in total)\b")
@@ -113,6 +115,7 @@ def revenue_share(t, share_rx=None):
     return float(m.group(1)), qual
 
 PCT_REV = _rx(r"(\d{1,2}(?:\.\d{1,2})?)\s?%\s+(?:and\s+\d{1,2}(?:\.\d{1,2})?\s?%\s+)?of\s+(?:our\s+|the\s+company.s\s+|its\s+)?(?:total\s+|net\s+|consolidated\s+)*(?:revenues?|sales|net sales)(?!\s+backlog)")
+SEGMENT_BASIS = _rx(r"%\s+of\s+[^.;%]{0,30}?\b(sales|revenues?)\s+(from|of|in|for)\s+(our|the|its|that)\s+[\w\s&-]{0,40}?\b(business|segment|division|unit|product line)s?\b")
 PCT_PURCH = _rx(r"(\d{1,2}(?:\.\d{1,2})?)\s?%[^.;]{0,60}?\bof\s+(?:our\s+|the\s+company.s\s+|its\s+)?(?:total\s+)?(?:product\s+)?(?:purchases|inventory purchases|cost of (?:revenue|sales|goods sold)|raw materials?)")
 MONEY = _rx(r"\$\s?(\d{1,3}(?:,\d{3})*(?:\.\d+)?|\d+(?:\.\d+)?)\s*(billion|million|thousand|bn|mm|m)\b")
 SCALE = {"billion": 1e9, "bn": 1e9, "million": 1e6, "mm": 1e6, "m": 1e6, "thousand": 1e3}
@@ -120,6 +123,31 @@ DIRECTIONAL = {"supplies", "purchases_from", "licenses_to", "licenses_from"}
 OPPOSITE = {"supplies": "purchases_from", "purchases_from": "supplies", "licenses_to": "licenses_from", "licenses_from": "licenses_to"}
 # Tie-break order when two anchored patterns match equally often: the more specific relationship wins.
 PRIORITY = ["licenses_to", "licenses_from", "supplies", "purchases_from", "competes_with", "contract_with", "partner"]
+
+# How firmly B is committed to buying from A, strongest first. Read from A's passage.
+COMMITMENT = [
+    ("capacity_reservation", 5, _rx(r"\bcapacity reservation\b|\breserv(e|es|ed|ing)\s+(production\s+|manufacturing\s+|the product\s+)?capacity\b|\breserved capacity\b")),
+    ("purchase_commitment", 5, _rx(r"\btake[- ]or[- ]pay\b|\bminimum (purchase|order)s?\s*(quantit(y|ies)|commitments?|obligations?|volumes?)?\b|\b(annual\s+)?purchase commitments?\b|\bcommitted to (purchase|buy|lease)\b|\bprepa(id|y|yment)s?\b[^.;]{0,40}\b(capacity|supply|wafers?|units?)\b")),
+    ("supply_agreement", 4, _rx(r"\b(long[- ]term|multi[- ]?year|master|global)?\s*(development and\s+)?supply agreements?\b|\bsupply agreements?\b[^.;]{0,80}\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*(\(\d+\)\s*)?[- ]?years?\b")),
+    ("material_contract", 4, _rx(r"\$\s?\d[\d,.]*\s*(billion|million)\b[^.;]{0,80}\b(agreement|contract|orders?|award|backlog|commitment)\b|\b(agreement|contract|orders?|award)\b[^.;]{0,80}\$\s?\d[\d,.]*\s*(billion|million)\b")),
+    ("contracted", 4, _rx(r"\bcontracted (demand|revenue|capacity|volumes?)\b|\bunder (a |an )?(long-term |multi-?year )?(contract|agreement)\b")),
+    ("distribution", 2, _rx(r"\b(distribution|distributor|reseller|resale|sales and marketing|marketing|channel partner|referral)\s+(agreement|partnership|arrangement|rights)\b|\bfor the sale and distribution of\b|\bcommercially reasonable efforts\b|\bdiscounts? for purchases\b")),
+    ("strategic_investment", 2, _rx(r"\b(note purchase agreement|convertible (promissory )?note|securities purchase agreement|equity investment|strategic investment|invested\s+\$)\b")),
+    ("prospective", 0, _rx(r"\bmemorandum of understanding\b|\bmou\b|\bletters? of intent\b|\bnon-binding\b|\bno definitive agreements?\b|\bnegotiat\w+ (of )?(a |the )?(definitive|final|long-term)\b|\bbasis for (the )?negotiation\b|\b(intend|intends|expect|expects) to enter into\b")),
+]
+COMMIT_RANK = {k: r for k, r, _ in COMMITMENT} | {"material_customer": 3, "customer": 1}
+
+def commitment(t, out):
+    """Strongest commitment the passage states, or None.
+
+    For supplies it is B's commitment to buy from A; for purchases_from, A's commitment to B;
+    for contract_with the direction is not stated and the reader must check it."""
+    if out["type"] not in ("supplies", "purchases_from", "contract_with") or out["confidence"] == "low": return None
+    found = [(r, k) for k, r, rx in COMMITMENT if rx.search(t)]
+    if (out.get("exposure_pct") or 0) >= 10 and not out.get("exposure_basis"): found.append((3, "material_customer"))
+    if not found: return "customer" if out["type"] == "supplies" else None
+    if any(k == "prospective" for _, k in found): return "prospective"   # an MOU or LOI commits no one
+    return max(found)[1]
 
 def anonymize(text, name):
     """Replace every occurrence of B's matched name with <B>."""
@@ -152,8 +180,8 @@ def classify(passage, name):
         if name == "competition" and out["type"] not in DIRECTIONAL: continue
         if out["type"] != "mentions" and rx.search(t):
             out["confidence"] = "low"; out["signals"].append(f"context:{name}")
-    if out["type"] == "supplies" and out["confidence"] == "high" and PROSPECTIVE.search(t):
-        out["confidence"] = "medium"; out["signals"].append("context:prospective")
+    if out["type"] == "supplies" and out["confidence"] != "low" and PROSPECTIVE.search(t):
+        out["confidence"] = "low"; out["signals"].append("context:prospective")
     share = revenue_share(t) if out["type"] == "supplies" else None
     if share:
         pct, qual = share
@@ -162,9 +190,12 @@ def classify(passage, name):
         else:
             out["exposure_pct"] = pct             # B's share of A's revenue
             if qual: out["exposure_qualifier"] = qual
+            if SEGMENT_BASIS.search(t): out["exposure_basis"] = "segment"   # share of one business line only
     share = revenue_share(t, PCT_PURCH) if out["type"] == "purchases_from" else None
     if share and share[1] != "combined":
         out["purchase_share_pct"] = share[0]   # B's share of A's purchases
+    c = commitment(t, out)
+    if c: out["commitment"] = c
     m = MONEY.search(t)
     if m and out["type"] in DIRECTIONAL | {"contract_with"}:
         out["contract_value_usd"] = float(m.group(1).replace(",", "")) * SCALE[m.group(2).lower()]

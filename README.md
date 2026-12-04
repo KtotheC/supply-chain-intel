@@ -14,10 +14,10 @@ hypotheses; the engine does discovery, extraction, classification, verification 
 | Phase | Deliverable | State |
 |---|---|---|
 | 1 | SEC ingestion and company discovery | done for datacenter: 157 tracked companies, 942 discovered filers |
-| 2 | Verified supplier relationship extraction | built and unit-tested; first full run waits on the SEC contact file |
+| 2 | Verified supplier relationship extraction | running on 1,941+ filings; small-company passages hand-reviewed; commitment levels per relationship |
 | 3 | Persistent knowledge graph | schema in `database/migrations/001_core.sql`; pipeline writes matching JSON |
 | 4 | Autonomous recursive research | not started |
-| 5 | Financial screening and valuation | SEC fundamentals done; price, market cap, EV and liquidity wait on a market-data source |
+| 5 | Financial screening and valuation | XBRL growth, cash runway, dilution, RPO; 100-point research score; reverse valuation; market caps from a dated CSV until a price source is connected |
 | 6 | News and bottleneck discovery | not started |
 | 7 | Sector expansion | aviation starter universe; energy and water stubs |
 | 8 | Historical backtesting | not started; research records are the first test cases |
@@ -38,6 +38,9 @@ Each step is `python -m <module> --sector datacenter` and writes to `sectors/dat
 | LLM review of unsettled passages | `engine.extraction.llm_classify` | `llm_labels.json` |
 | Re-run roll-up to apply LLM labels | `engine.verification.relationships` | `relationships.json` |
 | Build the page's graph | `engine.orchestration.build_graph` | `site/chain.json` |
+| Fetch the last year of 8-K press releases | `engine.ingestion.sec.evidence_docs --recent-8k 365 --tickers ...` | `docs.json.gz` |
+| Dollar commitments in a company's own filings, named customer or not | `engine.extraction.commitments` | `commitments.json` |
+| Research-priority score (moat, valuation, commitments, growth, health, capacity) | `engine.scoring.score` | `research/scores/<sector>.md`, `site/scores.json` |
 
 Permit map: `sectors/datacenter/permits/fetch_echo.py`, `attribute_operators.py`, then
 `node sectors/datacenter/site/build_map.mjs`.
@@ -60,6 +63,23 @@ Each relationship keeps its passages (exact text, form, filing date, accession, 
 corroboration (B's own filing states the mirror relationship), and any disclosed revenue share,
 purchase share or contract value. Rules label every passage
 (`engine/extraction/classify_rules.py`); the LLM sees only passages the rules could not settle.
+
+### Commitment levels
+
+A `supplies` relationship also records how firmly the customer is committed, strongest first:
+`capacity_reservation` / `purchase_commitment` (reserved capacity, take-or-pay, minimum purchases) →
+`supply_agreement` / `material_contract` / `contracted` (signed agreement, a dollar contract) →
+`material_customer` (≥10% of total revenue) → `distribution` / `strategic_investment` → `customer` → `prospective`
+(MOU, letter of intent, "potential customers"; never confirmed). A share of one segment's sales is kept as
+`exposure_basis: segment`, not as a share of revenue, and a relationship the filer's newer annual report no
+longer mentions is `stale`.
+
+### Research score
+
+`engine.scoring.score` scores companies out of 100: moat 25, valuation 20, committed demand 20, growth 15,
+financial health and dilution 10, capacity 10. Moat and capacity are judgments in `research/scores/judgments.json`;
+the rest are computed. A part with no input is left out of the denominator rather than scored zero.
+`engine.valuation.reverse` works backward from a target return to the profit and revenue it requires.
 
 ### Size metrics are separate
 
