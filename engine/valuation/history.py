@@ -45,8 +45,9 @@ D = datetime.date.fromisoformat
 CASH = ["CashAndCashEquivalentsAtCarryingValue", "Cash", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
 STI = ["ShortTermInvestments", "MarketableSecuritiesCurrent", "AvailableForSaleSecuritiesDebtSecuritiesCurrent"]
 # Debt tags. Filers report totals next to their own parts (DebtCurrent = current maturities of long-term debt +
-# short-term borrowings; ConvertibleNotesPayable includes ConvertibleNotesPayableCurrent) and tag one amount under
-# two names, so debt_at takes one figure per slot and never sums a total with its parts.
+# short-term borrowings; LongTermDebt = noncurrent + current maturities; ConvertibleNotesPayable includes
+# ConvertibleNotesPayableCurrent) and tag one amount under two names, in one slot or across slots, so debt_at
+# takes one figure per slot, checks the slots against each other (see debt_at) and counts an amount once.
 LTD_NONCURRENT = ["LongTermDebtNoncurrent", "LongTermDebtAndCapitalLeaseObligations"]
 LTD_CURRENT = ["LongTermDebtCurrent", "LongTermDebtAndCapitalLeaseObligationsCurrent"]
 LTD_TOTAL = ["LongTermDebt", "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities"]
