@@ -217,17 +217,26 @@
   ],
   "new_to_engine": true,
   "review": {
-   "verdict": "improved",
+   "verdict": "pass",
    "problems": [
-    "Share price and market cap still not from a primary/exchange source",
-    "Lumentum order value undisclosed",
-    "InP-only revenue not separable from optoelectronics",
-    "Scenarios remain hypothesis with margins anchored to guidance/Q3 actuals"
+    "All primary figures re-verified against the PDFs/HTML (orders 274.9/660.9, backlog 549.4, 61%/19%/18% of EUR270.3M equipment revenue, advance payments 309.0 vs 44.5, cash 944.8, conv liability 353.9, net fin. assets 590.9, issued capital [withheld], guidance 560+/-30/42%/17-20%, conv [withheld]/50.375/38.75/101.26%/7.9%, Lumentum 'multiple orders', no value). Arithmetic checks (46%, USD conversions, EV, Q4 implied, 8.93M shares) all correct.",
+    "Net cash/EV is overstated as 'net cash': [withheld] includes ~EUR309M customer advance payments (unearned contract liabilities that fund tool builds). Excess net cash ex-advances is ~EUR186M at convertible face (EUR494.8M-309.0M), not EUR495-591M; EV of [withheld] is therefore too low (~[withheld]+).",
+    "Base-case comparison mixes bases: FY2025 optoelectronics 23% is of systems revenue (EUR101.4M = 18% of total revenue) while 9M2026 46% is of total revenue; the 'doubling' narrative is not like-for-like (like-for-like 9M26 is 61% of equipment revenue). AR optoelectronics also includes solar/telecom, Q3 includes 3D sensing.",
+    "Base net margin 20% is anchored in text to FY26 EBIT guidance 17-20%, but 20% net at Q3-like ~32% tax rate (16.8/52.2) needs EBIT ~27-29%, above guidance and FY2025 (18% EBIT/15% net). Bear 10% net equals the 9M2026 actual (9%): not a real bear. Bear revenue EUR600M is only 7% above 2026 guidance midpoint.",
+    "Exit-PE comparison: 2030 earnings x PE vs today's market cap is undiscounted, so 'roughly fair' is actually unattractive on a 4-year horizon at [withheld] required return.",
+    "capex_usd 25.57M uses 1.17 (9M avg) whereas the rest uses 1.15; unstated. Convertible debt at nominal [withheld] ignores accreted 101.26% redemption (EUR455.7M). Share price/market cap remain unsourced hypothesis (correctly labelled); ~[withheld] vs [withheld] placement price is an unverified [withheld] drawdown. 'AR p.~63' page ref is approximate; the Lumentum release also was not shown to be 'binding'."
    ],
-   "corrections": [],
+   "corrections": [
+    "Report excess net cash after customer advances (~EUR186M) alongside EUR495M/591M; flag EV as lower-bound.",
+    "Restate optoelectronics share like-for-like (share of equipment revenue 9M26 61% vs FY25 23%+ of systems) or note the denominator difference; say FY25 optoelectronics was 18% of total revenue.",
+    "Reword base-margin rationale: 20% net needs ~27%+ EBIT, a peak-like assumption; add a bear with ~6-8% net margin and EUR500-550M revenue.",
+    "Discount 2030 value to today before calling base 'roughly fair'.",
+    "Note capex FX 1.17; show redemption amount EUR455.7M."
+   ],
    "evidence_strength": "moderate",
-   "situation": "promising, needs price check",
-   "overlooked": "Customer filings and competitor checks remain undone."
+   "situation": "promising, needs research",
+   "overlooked": "Customer-side and constraint checks: whether the binding limit is InP substrate/fab capacity or MOCVD tools; Lumentum/Coherent 10-Q capex and any MOCVD supplier diversification (Veeco, Chinese vendors); backlog cancellation terms vs [withheld] advances; true dated price (stock apparently below the [withheld] placement) and whether AI-optical coverage (15 analysts) already prices the surge.",
+   "basis": "Adversarial re-read of the primary documents, 2026-12-04"
   }
  },
  {
@@ -248,9 +257,10 @@
    "shares_outstanding": {
     "value": 65600000,
     "class": "hypothesis",
-    "date": "2026-11",
+    "date": null,
     "basis": "Implied by market cap/price: [withheld] (Screener, Investing.com implied) to [withheld] (Tickertape implied). Midpoint used. Unreconciled; no filing read.",
-    "source": "https://www.tickertape.in/stocks/azad-engineering-AZA"
+    "source": "https://www.tickertape.in/stocks/azad-engineering-AZA",
+    "date_note": "2026-11"
    },
    "debt_usd": 51600000,
    "cash_usd": 20800000,
@@ -264,8 +274,9 @@
    "fx": {
     "pair": "INR/USD",
     "rate": 88.6,
-    "date": "2025-09-27 (implied; no sourced Nov-2026 rate found)",
-    "class": "hypothesis"
+    "date": "2025-09-27",
+    "class": "hypothesis",
+    "date_note": "2025-09-27 (implied; no sourced Nov-2026 rate found)"
    },
    "debt_cash_note": "Gross borrowings about [withheld] ([withheld] at [withheld]) and treasury about [withheld] ([withheld]); earlier values were scaled [withheld] too low. Hypothesis, from secondary summary; FX unsourced."
   },
@@ -315,11 +326,12 @@
     "counterparty": "GE Steam Power GmbH",
     "kind": "six-year agreement",
     "class": "hypothesis",
-    "date": "2025-05",
+    "date": null,
     "term_years": 6,
     "value_usd": null,
     "binding": null,
-    "source": "Rs452.48 crore reported in secondary coverage only, unsourced in recheck; USD value withheld (implied FX inconsistent)"
+    "source": "Rs452.48 crore reported in secondary coverage only, unsourced in recheck; USD value withheld (implied FX inconsistent)",
+    "date_note": "2025-05"
    },
    {
     "counterparty": "Siemens Energy Global GmbH",
@@ -335,11 +347,12 @@
     "counterparty": "BHEL",
     "kind": "rate contract (stator vanes, rotor blades)",
     "class": "hypothesis",
-    "date": "2026-10",
+    "date": null,
     "term_years": null,
     "value_usd": 5900000,
     "binding": null,
-    "source": "https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components (Rs52.68 crore; rate contracts usually not minimum-volume)"
+    "source": "https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components (Rs52.68 crore; rate contracts usually not minimum-volume)",
+    "date_note": "2026-10"
    }
   ],
   "incremental": {
@@ -830,13 +843,14 @@
    "fx": {
     "pair": "CNY/USD",
     "rate": 7.1,
-    "date": "2026-12-04 (assumed approximate; no filing states a rate; class hypothesis)",
-    "class": "hypothesis"
+    "date": "2026-12-04",
+    "class": "hypothesis",
+    "date_note": "2026-12-04 (assumed approximate; no filing states a rate; class hypothesis)"
    }
   },
   "relevant_revenue": {
    "amount_usd": null,
-   "class": "verified",
+   "class": "hypothesis",
    "period": "FY2025",
    "share_pct": null,
    "basis": "TMIn revenue is NOT disclosed in the FY2025 annual report, H1 2026 report or Q3 2026 report; MO sources are not split from ALD/CVD precursors. Verified: 'precursor materials (incl. MO sources)' revenue CNY 713,846,189.87 = 27.61% of CNY 2,585,462,641.18 total (+23.46% y/y; gross margin 50.88%; sales volume 489,791.72 kg; capacity 534,900 kg, output 392,526 kg, utilisation 73%) (annual report s.3 revenue table). That line is an UPPER BOUND on all MO sources (TMGa, TMIn, TMAl, TEGa etc., mostly LED) and TMIn is a subset. Hypothesis-class bound: subsidiary 南大光电半导体材料 (ALD/CVD precursor subsidiary) booked revenue CNY 507.8m (annual report s.3 subsidiary table), leaving at most about CNY 206m (about 8% of group revenue) for everything else in the line incl. MO sources, if that subsidiary books only ALD/CVD precursors (not confirmed). Average precursor-line price = 713.85m/489,792 kg = CNY 1,457/kg (calculated), far below any 6N+ TMIn price, so the volume is dominated by lower-value ALD/CVD precursors. H1 2026: precursor line CNY 403.5m (+18.12%, GM 60.13%, volume 308,580 kg +43%, capacity 252,825 kg, 70,000 kg under construction, utilisation 95%) (H1 2026 report, MD&A revenue table). Management text: MO source business faces LED price decline and profit decline (FY2025 MD&A). Conclusion: TMIn share of group revenue is not disclosed and probably low single digits; the thesis cannot be sized from filings.",
@@ -922,7 +936,7 @@
    "calculated": [
     "Net margin FY2025 = 319.76/2585.46 = 12.37%; 9M 2026 = 359.26/2131.56 = 16.85%; Q4 2025 margin = 18.97/701.18 = 2.7% (Q4 2025 profit CNY 18.97m verified in annual report quarterly table; Q4 ex-items profit was CNY 25.0m)",
     "Average precursor-line price FY2025 = 713,846,190/489,791.72 kg = CNY 1,457/kg; H1 2026 = 403,525,120/308,579.61 = CNY 1,308/kg (both inputs verified)",
-    "Net cash 2026-09-30 = (563.27+1,439.36) - (5.20+71.57) = CNY 1,926m (about USD 271m at assumed 7.1)",
+    "Net cash 2026-09-30 = (563.27+1,439.36) - (5.20+71.57) = [withheld] (about USD 271m at assumed 7.1)",
     "LTM attributable profit = [withheld] + [withheld] = [withheld]; trailing P/E about [withheld] at hypothesis market cap [withheld]"
    ],
    "management_projections": [],
@@ -981,7 +995,28 @@
   "node_ids": [
    "mocvd-precursors"
   ],
-  "new_to_engine": true
+  "new_to_engine": true,
+  "review": {
+   "verdict": "pass",
+   "problems": [
+    "relevant_revenue.class is 'verified' while amount_usd and share_pct are null; the verified item is the 713.8m line, not TMIn revenue. Should read hypothesis/not_disclosed for the TMIn quantity.",
+    "Subsidiary bound (MO <= ~CNY 206m) is weak: the same AR subsidiary table lists Quanjiao Nata (optoelectronic/microelectronic materials) with revenue CNY 701.8m and operating profit CNY 259.7m, and the AR does not say which subsidiary makes MO sources vs gases. The 507.8m ALD/CVD attribution is unconfirmed; correctly labelled hypothesis but the 'probably low single digits' conclusion is judgement, not evidence.",
+    "'Far below any 6N+ TMIn price' (CNY 1,457/kg) is an unsourced price comparison; the average is a blend, so it only shows ALD/CVD volume dominates by kg, not that MO value is small.",
+    "'Full series TMGa/TMIn/TMAl' is a paraphrase: AR says MO series is 10+ products, mainly four (TMGa, TMIn, TEGa, TMAl) and >=6N; fine but the quote should be literal.",
+    "Q3 note on [withheld] FX term deposits not re-checked by me (excluded from cash anyway).",
+    "Engine grade set to moderate (reviewer graded the verified figures strong): every reported figure reproduces, but TMIn revenue, volume and customers are NOT disclosed, so the InP-precursor thesis itself is unsized."
+   ],
+   "corrections": [
+    "Set relevant_revenue.class to hypothesis (or add a not_disclosed marker) and keep the 713.8m line as a separate verified sub-fact.",
+    "Add Quanjiao Nata revenue 701.8m / op profit 259.7m to the subsidiary discussion and soften the 206m bound to 'no reliable bound'.",
+    "Q4 2025 profit 18.97m and 9M25 profit [withheld] confirmed; no change needed to arithmetic."
+   ],
+   "evidence_strength": "moderate",
+   "situation": "promising, needs research",
+   "overlooked": "I re-opened all four cninfo PDFs and every verified number reproduces: revenue 2,585,462,641.18; precursor line 713,846,189.87 (27.61%, +23.46%, GM 50.88%); 489,791.72 kg; capacity 534,900 / output 392,526 / 73%; top-5 820.89m = 31.75%; shares 691,156,903 and the 575,964,086 bonus-conversion history; cash [withheld], trading financial assets [withheld], ST borrowings [withheld], current non-current liabilities [withheld], LT nil; H1 precursor 403.5m, 308,580 kg, 252,825 kg capacity; buyback 20-35m at 61.70 (324,150-567,260 shares). The claim that TMIn is not disclosed holds (only the product table names it; no TMIn grep hits in H1/Q3). MD&A quotes (LED price/profit decline; bulk supply to semiconductor customers) are accurate. Calculated items (net cash [withheld], [withheld] P/E, scenario USD conversions) check out. The record's 'primary data weakens thesis' framing is slightly one-sided: MO share is undisclosed, not shown small; the AR itself says MO is shifting to compound-semiconductor/VCSEL/laser uses. Situation 'promising, needs research' is retained only as the thesis is unsizable; economically it is closer to 'exceptional but probably priced in' at [withheld] trailing.",
+   "basis": "Adversarial re-read of the primary documents, 2026-12-04",
+   "reviewer_grade": "strong"
+  }
  },
  {
   "id": "jx-advanced-metals",
@@ -1036,7 +1071,7 @@
    "share_pct": 1.4,
    "period": "FY3/2027 (estimate on guidance)",
    "class": "hypothesis",
-   "basis": "InP substrate revenue is NOT disclosed. Verified bounds: thin-film materials (sputtering targets, magnetic targets, InP and CdZnTe substrates, CVD/ALD materials) is guided at JPY 200.0bn of JPY 1,050.0bn consolidated revenue for FY3/2027 = 19.0%, and 1H sales were JPY 93.5bn (deck p.12, p.19). Within that, InP is a minor line (InP volume +13% in FY3/2027, deck p.5). Estimate: about JPY 15bn (range 10-20bn), about 1.4% of consolidated revenue. This is inferred from capex intensity: ~JPY 20bn bought ~3x capacity (Feb 2026) and the full programme is up to JPY 120-[withheld] for 7-[withheld], i.e. roughly JPY 10-20bn of capex per 1x of today's capacity, and a substrate line plausibly turns over about 1x its capex. The estimate has no filing behind it and could be off by 2x either way. Operating profit view: thin-film materials 1H operating profit was JPY 33.5bn of JPY 150.8bn consolidated (22%), but InP is a fraction of that. Honest conclusion: today InP is a low-single-digit-percent exposure of a large, copper-price-driven group; the exposure is to the 2027-2030 expansion, not to current revenue.",
+   "basis": "InP substrate revenue is NOT disclosed. Verified bounds: thin-film materials (sputtering targets, magnetic targets, InP and CdZnTe substrates, CVD/ALD materials) is guided at JPY 200.0bn of JPY 1,050.0bn consolidated revenue for FY3/2027 = 19.0%, and 1H sales were JPY 93.5bn (deck p.12, p.19). Within that, InP is a minor line (InP volume +13% in FY3/2027, deck p.5). Estimate: about JPY 15bn (range 10-20bn), about 1.4% of consolidated revenue. This is inferred from capex intensity: ~JPY 20bn bought ~3x capacity (Feb 2026) and the full programme is up to JPY 120-150bn for 7-[withheld], i.e. roughly JPY 10-20bn of capex per 1x of today's capacity, and a substrate line plausibly turns over about 1x its capex. The estimate has no filing behind it and could be off by 2x either way. Operating profit view: thin-film materials 1H operating profit was JPY 33.5bn of JPY 150.8bn consolidated (22%), but InP is a fraction of that. Honest conclusion: today InP is a low-single-digit-percent exposure of a large, copper-price-driven group; the exposure is to the 2027-2030 expansion, not to current revenue.",
    "sources": [
     "https://www.release.tdnet.info/inbs/140120261109568753.pdf (pp.12, 19: thin-film sales and operating profit)",
     "https://www.release.tdnet.info/inbs/140120261109568753.pdf (p.5, p.31: InP volume +13%, capacity ladder)",
@@ -1066,22 +1101,22 @@
    }
   ],
   "incremental": {
-   "basis": "HYPOTHESIS. Capacity is guided to [withheld] FY2025 level, in stages from 2H FY3/2027. If InP revenue reaches about JPY 80bn by 2030 (about 5x my JPY 15bn estimate for the present, i.e. roughly 55-70% utilisation of the new capacity at flat prices and an assumed JPY 100-[withheld] capacity-equivalent) at a 30% operating margin (thin-film segment 1H margin was 36%; 30% allows for ramp costs and depreciation of the [withheld] programme), incremental revenue vs today is about JPY 65bn and operating profit about JPY 20bn. Both depend on the undisclosed present InP revenue, utilisation and prices.",
+   "basis": "HYPOTHESIS. Capacity is guided to [withheld] FY2025 level, in stages from 2H FY3/2027. If InP revenue reaches about JPY 80bn by 2030 (about 5x my JPY 15bn estimate for the present, i.e. roughly 55-70% utilisation of the new capacity at flat prices and an assumed JPY 100-150bn capacity-equivalent) at a 30% operating margin (thin-film segment 1H margin was 36%; 30% allows for ramp costs and depreciation of the JPY 150bn programme), incremental revenue vs today is about JPY 65bn and operating profit about JPY 20bn. Both depend on the undisclosed present InP revenue, utilisation and prices. Fields hold the incremental JPY 65bn / JPY 20bn converted at the same hypothesis rate (~JPY 157/USD) as the other USD fields (reviewer correction: they previously held the 80bn / 24bn totals).",
    "class": "hypothesis",
-   "revenue_usd_2030": 509554140,
-   "operating_profit_usd_2030": 152866242
+   "revenue_usd_2030": 414012739,
+   "operating_profit_usd_2030": 127388535
   },
   "capacity_expansion": {
    "capex_usd": 955414013,
-   "capacity_added": "InP substrates: capacity ladder vs FY2025 (deck p.31): Jul 2025 +20% (~JPY 1.5bn), Oct 2025 ~+50% (~JPY 3.3bn), Feb 2026 ~3x with sequential start from FY2027 (~JPY 20bn), Jun 2026 7-[withheld] with investment 'up to [withheld]'. The 2026-11-09 Oxide release states InP capacity expansion 'of up to [withheld] over four years' (a larger figure than the [withheld] in the deck; the two documents differ, the later one is used). Existing-line yield improvements continue (deck p.5). Company estimates ~40% global InP substrate share (deck p.25, company estimate).",
+   "capacity_added": "InP substrates: capacity ladder vs FY2025 (deck p.31): Jul 2025 +20% (~JPY 1.5bn), Oct 2025 ~+50% (~JPY 3.3bn), Feb 2026 ~3x with sequential start from FY2027 (~JPY 20bn), Jun 2026 7-[withheld] with investment 'up to [withheld]'. The 2026-11-09 Oxide release states InP capacity expansion 'of up to JPY 150bn over four years' (a larger figure than the [withheld] in the deck; the two documents differ, the later one is used). Existing-line yield improvements continue (deck p.5). Company estimates ~40% global InP substrate share (deck p.25, company estimate).",
    "timing": "Sequential start-up from 2H FY3/2027 (Oct 2026-Mar 2027) for the 7-[withheld] programme (deck p.7); ~3x step from FY2027 onward; programme spans four years per the Oxide release.",
    "funded_by": "Internal cash flow (FY3/2027 operating cash flow guided JPY 160bn, investing -JPY 95bn), plus convertible bonds (2029 and 2031 yen-denominated CBs, conversion price JPY 4,847.1) that lifted interest-bearing debt by JPY 124.6bn in 1H. In the same half JX spent JPY 194.9bn on buybacks, so capital allocation is buyback-heavy, not constrained.",
    "class": "verified",
-   "source": "https://www.release.tdnet.info/inbs/140120261109568785.pdf (section 1: 'maximum [withheld] scale ... over four years'); https://www.release.tdnet.info/inbs/140120261109568753.pdf (pp.7, 22, 31)"
+   "source": "https://www.release.tdnet.info/inbs/140120261109568785.pdf (section 1: 'maximum JPY 150bn scale ... over four years'); https://www.release.tdnet.info/inbs/140120261109568753.pdf (pp.7, 22, 31)"
   },
   "financing": {
    "class": "verified",
-   "needs": "No external financing need tied to InP: the up-to-[withheld] programme over four years compares with FY3/2027 guided operating cash flow of JPY 160bn and investing cash flow of -JPY 95bn (all projects), and JX chose to spend JPY 194.9bn on buybacks in the same half. Net debt rose by JPY 111.9bn in 1H, mainly from the buyback financed by convertible bonds.",
+   "needs": "No external financing need tied to InP: the up-to-JPY 150bn programme over four years compares with FY3/2027 guided operating cash flow of JPY 160bn and investing cash flow of -JPY 95bn (all projects), and JX chose to spend JPY 194.9bn on buybacks in the same half. Net debt rose by JPY 111.9bn in 1H, mainly from the buyback financed by convertible bonds.",
    "instruments": [
     "2029 and 2031 yen-denominated convertible bonds, conversion price JPY 4,847.1 each after a 2026-11-09 dividend adjustment (from JPY 4,860.0)",
     "Buyback of JPY 194.9bn in 1H FY3/2027 (deck p.22 says total FY buyback JPY 194.9bn; total shareholder return ~133%)"
@@ -1091,7 +1126,7 @@
   },
   "scenarios": {
    "bear": {
-    "assumptions": "InP is overbuilt (JPY 120-[withheld] programme ahead of demand; price pressure; Chinese/other substrate entrants) and copper falls from record highs; AI-driven targets and titanium-copper growth cools. Revenue JPY 950bn, attributable net margin 9% (FY3/2026 actual 11.8%), 894.0M shares flat. Converted at JPY 157/USD.",
+    "assumptions": "InP is overbuilt (JPY 120-150bn programme ahead of demand; price pressure; Chinese/other substrate entrants) and copper falls from record highs; AI-driven targets and titanium-copper growth cools. Revenue JPY 950bn, attributable net margin 9% (FY3/2026 actual 11.8%), 894.0M shares flat. Converted at JPY 157/USD.",
     "class": "hypothesis",
     "revenue_2030_usd": 6050955414,
     "net_margin_2030": 0.09,
@@ -1107,7 +1142,7 @@
     "shares_2030": 894041007
    },
    "bull": {
-    "assumptions": "Full 7-[withheld] InP capacity is sold at good prices (InP revenue [withheld]+ at 35% margin), optical use spreads inside the server, targets and titanium-copper stay tight; copper stays high. Revenue JPY 1,500bn, net margin 15%, shares 894.0M. JPY 157/USD.",
+    "assumptions": "Full 7-[withheld] InP capacity is sold at good prices (InP revenue JPY 150bn+ at 35% margin), optical use spreads inside the server, targets and titanium-copper stay tight; copper stays high. Revenue JPY 1,500bn, net margin 15%, shares 894.0M. JPY 157/USD.",
     "class": "hypothesis",
     "revenue_2030_usd": 9554140127,
     "net_margin_2030": 0.15,
@@ -1124,9 +1159,9 @@
   },
   "constraint": {
    "node": "inp-substrates",
-   "class": "verified",
+   "class": "hypothesis",
    "qualified_makers": "JX estimates its own global InP substrate share at about 40% (deck p.25 and p.28, company estimate); other makers (e.g. Sumitomo Electric, AXT, Chinese suppliers) were not examined in this pass.",
-   "evidence": "JX is raising InP capacity to [withheld] FY2025 over four years, at up to [withheld] (deck, Jun 2026) to [withheld] (Oxide release, Nov 2026) of investment, because data-centre optical demand is outrunning supply (deck p.31: 'selling well for data centres'). The scale of the response is itself evidence of a constraint. JX does not publish InP prices, order books or customers."
+   "evidence": "JX is raising InP capacity to [withheld] FY2025 over four years, at up to [withheld] (deck, Jun 2026) to [withheld] (Oxide release, Nov 2026) of investment, because data-centre optical demand is outrunning supply (deck p.31: 'selling well for data centres'). The scale of the response is itself evidence of a constraint. JX does not publish InP prices, order books or customers. Reviewer note: the [withheld] (June deck) and 150bn (Oxide release) figures are consistent: the deck's capex ladder sums to about JPY 145bn (1.5+3.3+20+120)."
   },
   "evidence": {
    "verified": [
@@ -1136,7 +1171,7 @@
     "Semiconductor materials segment 1H: external sales JPY 110,332M, operating profit JPY 36,069M; information and communication materials JPY 186,711M / 26,074M; basic materials JPY 232,370M / 95,512M - tanshin p.11 (segment note)",
     "Thin-film materials sub-segment: 1H sales JPY 93.5bn, operating profit JPY 33.5bn; FY3/2027 guidance sales JPY 200.0bn, operating profit JPY 67.0bn (the sub-segment includes sputtering targets, InP and other substrates) - https://www.release.tdnet.info/inbs/140120261109568753.pdf pp.12 and 19",
     "InP substrate capacity ladder, volume +13% for 1H and FY3/2027, 7-[withheld] capacity 'from 2H FY2026', investment up to [withheld] - https://www.release.tdnet.info/inbs/140120261109568753.pdf pp.5, 7, 31 ('生産能力 7~10倍 ... 投資額 最大1,200億円')",
-    "InP expansion of up to [withheld] over four years: '4か年で最大1,500億円規模の生産能力増強を進めています' - https://www.release.tdnet.info/inbs/140120261109568785.pdf section 1",
+    "InP expansion of up to JPY 150bn over four years: '4か年で最大1,500億円規模の生産能力増強を進めています' - https://www.release.tdnet.info/inbs/140120261109568785.pdf section 1",
     "Balance sheet 2026-09-30: cash JPY 79,025M; borrowings 46,954M current and 401,866M non-current; interest-bearing debt [withheld]; net debt [withheld] - tanshin pp.3-5",
     "Treasury share purchase [withheld] in 1H; convertible bonds equity component JPY 35,376M - tanshin p.9",
     "Oxide placement JPY 2,748M, 7.12% - https://www.release.tdnet.info/inbs/140120261109568785.pdf; payment completed 2026-11-25 per Oxide notice https://www.release.tdnet.info/inbs/140120261125585663.pdf",
@@ -1177,7 +1212,6 @@
   ],
   "open_questions": [
    "InP substrate revenue and operating profit (not disclosed in the tanshin or deck; the securities report or IR meeting Q&A may break out crystal materials)",
-   "Why the Oxide release says up to [withheld] over four years while the June 2026 deck says up to [withheld]",
    "Current JX share price and market cap from a primary exchange source",
    "Size of the 2029/2031 convertible bonds (not in the documents read)",
    "InP customers and any supply agreements; competitors' capacity",
@@ -1185,7 +1219,7 @@
   ],
   "assessment": {
    "situation": "real constraint exposure, but diluted and probably already followed",
-   "summary": "JX is the largest identified listed InP substrate maker (about 40% global share by its own estimate) and is spending up to JPY 120-[withheld] to lift capacity 7-[withheld], far more than the JPY 20bn mentioned in the lead: the JPY 20bn was the Feb 2026 step for about 3x. That scale confirms real demand for InP substrates. But the exposure is thin: the whole thin-film materials line is 19% of guided revenue and InP is a minor part of it (my estimate is 1-2% of revenue today, a hypothesis). A JPY 3.3tn group (price proxy) is valued mainly on copper, sputtering targets and its other AI-linked products. So it is a cleaner pure InP read than Aixtron's mixed order book only in the sense of owning substrates directly; as an investment it dilutes the InP effect by about 50-70x. Upside needs the InP programme to reach about [withheld] revenue (bull).",
+   "summary": "JX is the largest identified listed InP substrate maker (about 40% global share by its own estimate) and is spending up to JPY 120-150bn to lift capacity 7-[withheld], far more than the JPY 20bn mentioned in the lead: the JPY 20bn was the Feb 2026 step for about 3x. That scale confirms real demand for InP substrates. But the exposure is thin: the whole thin-film materials line is 19% of guided revenue and InP is a minor part of it (my estimate is 1-2% of revenue today, a hypothesis). A JPY 3.3tn group (price proxy) is valued mainly on copper, sputtering targets and its other AI-linked products. So it is a cleaner pure InP read than Aixtron's mixed order book only in the sense of owning substrates directly; as an investment it dilutes the InP effect by about 50-70x. Upside needs the InP programme to reach about JPY 150bn revenue (bull).",
    "overlooked": "No for the group (large, widely held, buyback of JPY 195bn, analyst coverage cited in the deck); partly yes for the InP expansion, which the group discloses only as capex and capacity, not revenue."
   },
   "review": {
@@ -1193,20 +1227,20 @@
    "problems": [
     "Market-cap proxy is internally unsafe: tanshin equity statement shows treasury-share cancellation of [withheld] and issued shares rising [withheld] -> [withheld] (+[withheld], share capital unchanged at [withheld], unexplained). Net treasury delta (52.8M) therefore understates shares actually bought, so the [withheld] 'average buyback price' is overstated; [withheld] market cap and [withheld] P/E are unreliable (already hypothesis, but EV and exit_pe reasoning lean on it).",
     "incremental block is inconsistent with its own text: text says incremental ~JPY 65bn revenue / ~JPY 20bn op profit, but revenue_usd_2030 (509.6M = JPY 80bn) and operating_profit_usd_2030 (152.9M = JPY 24bn) are the TOTAL 2030 InP figures, not incremental. Also '80bn is about 5x my 15bn' is 5.3x only roughly (5x = 75bn).",
-    "[withheld] vs [withheld] is probably not a discrepancy: deck p.31 ladder 15 + 33 + 200 + 1,200 = JPY 1,448M-equivalent ~ JPY 145bn, i.e. cumulative ~ 'up to [withheld] over four years'. Record treats them as conflicting and 'uses the later one', and open_questions asks to reconcile; the reconciliation is available in the deck itself. capex_usd ([withheld]) is the cumulative, fine, but the 'larger figure' framing is misleading.",
+    "[withheld] vs 150bn is probably not a discrepancy: deck p.31 ladder 15 + 33 + 200 + 1,200 = JPY 1,448M-equivalent ~ JPY 145bn, i.e. cumulative ~ 'up to JPY 150bn over four years'. Record treats them as conflicting and 'uses the later one', and open_questions asks to reconcile; the reconciliation is available in the deck itself. capex_usd (JPY 150bn) is the cumulative, fine, but the 'larger figure' framing is misleading.",
     "InP revenue ~JPY 15bn (1.4%) rests on 'a substrate line turns over ~1x its capex' - unsupported; it is correctly labelled hypothesis and described as having no filing behind it. But primary_pass/summary repeat '1.4%' and '50-70x dilution' as headline numbers; they should always carry the hypothesis tag. 'volume +13% for 1H' is wrong or unclear: deck p.5 table shows +11% / +13% / +13% (1H vs FY Aug vs FY Nov columns), so 1H appears to be +11%.",
     "capacity_expansion.class and constraint.class are 'verified' but 'timing: ~3x from FY2027' and the 40% share are company estimates from the deck (the 40% is labelled so) - ok; the 'constraint' conclusion (scale of response is evidence) is inference and should be management_projection/hypothesis rather than verified."
    ],
    "corrections": [
     "Fix incremental.revenue_usd_2030/operating_profit_usd_2030 to match the stated JPY 65bn / JPY 20bn (JPY 65bn/157 = 414.0M; JPY 20bn/157 = 127.4M) or relabel as total InP 2030 and state both.",
-    "Reword the [withheld] vs [withheld] point: deck ladder items sum to ~JPY 145bn, consistent with Oxide release 'up to [withheld] over four years'; remove it from open_questions.",
+    "Reword the [withheld] vs 150bn point: deck ladder items sum to ~JPY 145bn, consistent with Oxide release 'up to JPY 150bn over four years'; remove it from open_questions.",
     "Add to market_cap basis: shares cancelled during 1H are unknown and the +[withheld] increase in issued shares is unexplained, so the buyback-price proxy is upward-biased; weighted-average shares [withheld] (tanshin p.1) is a cross-check available. Consider dropping the proxy.",
     "Change InP volume wording to 1H +11% (verify column), FY3/2027 +13%.",
     "Reclassify constraint.class to hypothesis (inference from capex scale)."
    ],
    "evidence_strength": "moderate",
    "situation": "pass",
-   "overlooked": "Not overlooked at all as a group (JPY ~3tn, widely followed); the InP lever is a 1-2% (hypothetical) slice, so the vehicle is not a clean InP constraint play. Worth keeping the facts (7-[withheld] ramp, ~JPY 145-[withheld] cumulative capex, ~40% share) as a signal about InP substrate tightness for other names (Sumitomo Electric, AXT).",
+   "overlooked": "Not overlooked at all as a group (JPY ~3tn, widely followed); the InP lever is a 1-2% (hypothetical) slice, so the vehicle is not a clean InP constraint play. Worth keeping the facts (7-[withheld] ramp, ~JPY 145-150bn cumulative capex, ~40% share) as a signal about InP substrate tightness for other names (Sumitomo Electric, AXT).",
    "basis": "Adversarial re-read of the primary documents, 2026-12-04"
   }
  },
@@ -1279,7 +1313,8 @@
    "needs": "Group capex is running ahead of cash generation: H1 FCF (operating CF - investing CF - dividends) JPY -1,236m (stated in tanshin p.3). Interest-bearing debt up in H1: short-term borrowings JPY 11,150m (+875m), long-term JPY 3,062m (-1,062m). Buyback authorised JPY 500m / 110,000 shares (2026-07-30 to 2027-03-31), JPY 330.3m done by 2026-10-31. Dividend raised: interim JPY 120 (vs 60), FY forecast JPY 240 (vs 120).",
    "basis": "Cash and deposits JPY 6,169m (CCE JPY 5,847m); borrowings JPY 11,150m + 3,062m = JPY 14,212m (excl. lease obligations, current portion of long-term debt presumably within short-term line - not itemised); net debt ~JPY 8,043m vs deposits (calculated). Equity ratio 65.5%. No convertibles, warrants or issuance; company is buying back shares.",
    "instruments": [],
-   "dilution_risk": "low (net buyback; treasury shares rose [withheld] -> [withheld] in H1)"
+   "dilution_risk": "low",
+   "dilution_note": "low (net buyback; treasury shares rose [withheld] -> [withheld] in H1)"
   },
   "scenarios": {
    "bear": {
@@ -1720,8 +1755,9 @@
     "what": "initial equipment for InP crystal production (Q1 2026 orders in Material Solutions; parts to be recognized as revenue in following fiscal year due to long lead times)",
     "value_eur": null,
     "class": "verified",
-    "date": "2026-05",
-    "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Interim_Statement_Q1_2026.pdf"
+    "date": null,
+    "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Interim_Statement_Q1_2026.pdf",
+    "date_note": "2026-05"
    },
    {
     "counterparty": "undisclosed second InP customer",
@@ -1959,7 +1995,8 @@
     "bank loans (guaranteed and pledged)",
     "share buyback RMB 150-[withheld] (2026-10-08)"
    ],
-   "dilution_risk": "moderate: an H-share issue is pending (size unknown, typically up to 10-15% of enlarged capital for HK secondary listings - hypothesis); employee share plans use buybacks rather than new shares"
+   "dilution_risk": "medium",
+   "dilution_note": "moderate: an H-share issue is pending (size unknown, typically up to 10-15% of enlarged capital for HK secondary listings - hypothesis); employee share plans use buybacks rather than new shares"
   },
   "scenarios": {
    "bear": {

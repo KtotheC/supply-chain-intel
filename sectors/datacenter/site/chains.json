@@ -32706,6 +32706,30 @@
  ],
  "candidates": [
   {
+   "id": "iqe",
+   "name": "IQE plc",
+   "listing": "LSE AIM:IQE",
+   "country": "United Kingdom",
+   "chain": "optical",
+   "node_ids": [
+    "inp-epiwafers"
+   ],
+   "market_cap_usd": null,
+   "market_cap_date": null,
+   "market_cap_class": "hypothesis",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
+   "strength": "moderate",
+   "strength_basis": "verified 3x2 + calculated 2 + projection 1 + market cap 1 + binding commitment 1 = 11; capped at moderate by the reviewer's evidence grade (computed strong)",
+   "base_net_income_2030_usd": 34500000,
+   "pe_needed_3x": null,
+   "revenue_needed_3x_usd": null,
+   "rev3_basis": null,
+   "review": "pass",
+   "situation": "promising, needs research",
+   "what_it_makes": "IQE is a merchant epitaxy house (compound-semiconductor wafers). Reports two segments: Wireless and Photonics (plus a nil CMOS++ tail). Material systems per H1 2026 RNS: InP (AI/datacentre, defence, comms), GaAs (VCSEL, optical interconnect), GaN (power, microLED, RF), GaSb/InSb (defence infrared). Photonics (GBP 57.1M FY2025) mixes InP datacom/telecom, GaAs VCSEL 3D-sensing, defence IR and GaSb. Revenue by wafer type (InP vs GaAs vs GaN) is NOT disclosed in the RNS or the 2025 annual report (note 4.3 splits only by segment and timing). Tower InP epiwafer agreement verified at https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-tower-semiconductor-inp-supply-agreement/9617032",
+   "new_to_engine": true
+  },
+  {
    "id": "modine",
    "name": "Modine Manufacturing",
    "listing": "NYSE:MOD",
@@ -32728,6 +32752,54 @@
    "situation": "exceptional but probably priced in",
    "what_it_makes": "For the cooling chain Modine makes data center cooling systems (chillers, precision air handlers, CRAC/CRAH, fan walls, rear-door heat exchangers, CDUs, immersion, modular data centers) in the Data Centers segment (10-Q). It also makes heat exchanger coils and coatings, which the 10-K describes as primarily round-tube plate-fin and sold to HVAC&R and data center markets. Microchannel brazed aluminium coil manufacture is NOT confirmed by a primary source, so the microchannel-coils node tag is weak. The real exposure is chillers and air-side cooling (the Airedale brand per press), not microchannel coils. Sources: 10-Q https://www.sec.gov/Archives/edgar/data/67347/000110465926122523/mod-20260930x10q.htm; 10-K https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm",
    "new_to_engine": false
+  },
+  {
+   "id": "aixtron",
+   "name": "Aixtron",
+   "listing": "XETRA:AIXA",
+   "country": "Germany",
+   "chain": "optical",
+   "node_ids": [
+    "mocvd-reactors"
+   ],
+   "market_cap_usd": null,
+   "market_cap_date": null,
+   "market_cap_class": "hypothesis",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
+   "strength": "moderate",
+   "strength_basis": "verified 3x2 + calculated 2 + projection 1 + market cap 1 + binding commitment 0 = 10; capped at moderate by the reviewer's evidence grade (computed strong)",
+   "base_net_income_2030_usd": 207000000,
+   "pe_needed_3x": null,
+   "revenue_needed_3x_usd": null,
+   "rev3_basis": null,
+   "review": "pass",
+   "situation": "promising, needs research",
+   "what_it_makes": "Planetary MOCVD reactors. The G10-AsP system is for InP/GaAs lasers and photodetectors (optical interconnect epi). Also GaN/SiC power MOCVD and LED/Micro LED systems. Verified (Lumentum release, 2026-05-19): 'Lumentum ... has placed multiple orders for the G10-AsP platform'; the G10-AsP handles 6-inch InP wafers.",
+   "new_to_engine": true
+  },
+  {
+   "id": "jx-advanced-metals",
+   "name": "JX Advanced Metals",
+   "listing": "TSE:5016",
+   "country": "Japan",
+   "chain": "optical",
+   "node_ids": [
+    "inp-substrates"
+   ],
+   "market_cap_usd": null,
+   "market_cap_date": null,
+   "market_cap_class": "hypothesis",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
+   "strength": "moderate",
+   "strength_basis": "verified 3x2 + calculated 2 + projection 1 + market cap 1 + binding commitment 1 = 11; capped at moderate by the reviewer's evidence grade (computed strong)",
+   "base_net_income_2030_usd": 995222930,
+   "pe_needed_3x": null,
+   "revenue_needed_3x_usd": null,
+   "rev3_basis": null,
+   "review": "weak",
+   "situation": "pass",
+   "what_it_makes": "Diversified advanced-materials and metals group. Semiconductor materials segment (thin-film materials: semiconductor sputtering targets ~65% global share, magnetic-media targets, indium phosphide (InP) substrates ~40% global share by company estimate, CdZnTe substrates, CVD/ALD materials; plus tantalum/niobium powders), information and communication materials (rolled copper foil, titanium-copper, plus Toho Titanium and Tatsuta Electric Wire), and basic materials (copper mining interests, smelting/recycling, precious metals). InP substrates are the optical-transceiver laser/photodiode substrate for AI data centres. Source: TDnet results presentation 2026-11-09, pp. 25 and 27-28 and 31.",
+   "new_to_engine": true
   },
   {
    "id": "dpc",
@@ -32756,27 +32828,75 @@
    "new_to_engine": true
   },
   {
-   "id": "iqe",
-   "name": "IQE plc",
-   "listing": "LSE AIM:IQE",
-   "country": "United Kingdom",
+   "id": "jiangsu-nata",
+   "name": "Jiangsu Nata Opto-electronic Material",
+   "listing": "SZSE:300346",
+   "country": "China",
    "chain": "optical",
    "node_ids": [
-    "inp-epiwafers"
+    "mocvd-precursors"
    ],
    "market_cap_usd": null,
    "market_cap_date": null,
-   "market_cap_class": null,
-   "market_cap_source": null,
+   "market_cap_class": "hypothesis",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
    "strength": "moderate",
-   "strength_basis": "verified 3x2 + calculated 2 + projection 1 + market cap 0 + binding commitment 1 = 10; capped at moderate by the reviewer's evidence grade (computed strong)",
-   "base_net_income_2030_usd": 34500000,
+   "strength_basis": "verified 3x2 + calculated 2 + projection 0 + market cap 1 + binding commitment 0 = 9; capped at moderate by the reviewer's evidence grade (computed strong)",
+   "base_net_income_2030_usd": 82000000,
+   "pe_needed_3x": null,
+   "revenue_needed_3x_usd": null,
+   "rev3_basis": null,
+   "review": "pass",
+   "situation": "promising, needs research",
+   "what_it_makes": "Three segments per the FY2025 annual report: advanced precursors (ALD/CVD precursors for wafer fabs, silicon/metal/high-K/low-K, PLUS MO sources, reported as one line 'precursor materials incl. MO sources'), electronic specialty gases (hydrogen-type: phosphine, arsine, safety sources; fluorine-type: NF3) and ArF photoresists/ancillaries. Verified: MO source products are >=6N, 'full series' of TMGa/TMIn/TMAl etc. (annual report s.3 business description); MD&A states the MO source business 'faces LED market price decline and profit decline' and has 'begun bulk supply to semiconductor customers' (MD&A s.3 para 2). The report never discloses TMIn revenue, volume, price or customers. Interactive-platform capacity claims (TMIn 5 t/yr, ~2 t/yr high purity) remain unverified hypothesis.",
+   "new_to_engine": true
+  },
+  {
+   "id": "oxide-corp",
+   "name": "Oxide Corporation",
+   "listing": "TSE:6521",
+   "country": "Japan",
+   "chain": "optical",
+   "node_ids": [
+    "faraday-rotator-garnet"
+   ],
+   "market_cap_usd": null,
+   "market_cap_date": "2026-11-09",
+   "market_cap_class": "hypothesis",
+   "market_cap_source": "https://www.release.tdnet.info/inbs/140120261109568806.pdf",
+   "strength": "moderate",
+   "strength_basis": "verified 3x2 + calculated 2 + projection 1 + market cap 0 + binding commitment 0 = 9; capped at moderate by the reviewer's evidence grade (computed strong)",
+   "base_net_income_2030_usd": null,
    "pe_needed_3x": null,
    "revenue_needed_3x_usd": null,
    "rev3_basis": "no market cap: nothing to work back from",
-   "review": "weak",
+   "review": "pass",
    "situation": "promising, needs research",
-   "what_it_makes": "IQE is a merchant (contract) epitaxy house. It grows compound-semiconductor epitaxial wafers, including InP epiwafers for lasers and photodiodes used in datacom and telecom transceivers (Cardiff and Newport sites), plus GaAs VCSEL and wireless (RF) epi. Photonics was £57.1M of FY2025 revenue (company results, via search excerpts). The InP share of Photonics is not disclosed, and Photonics also includes GaAs VCSEL and infrared work for defence and sensing. Tower's 6-K of 2026-06-15 confirms an InP epiwafer supply agreement for 200G/lane transceivers, 400G/lane modulators and optical circuit switches (https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm). The product list is a lead from discovery and was not confirmed from a primary IQE page.",
+   "what_it_makes": "Optical single crystals (core technology) for semiconductor, healthcare and new-field businesses; per the 2026-11-09 TDnet notice it is increasing Faraday rotator production capacity for optical isolators used in AI data-center transceivers, and is starting quantum-related R&D capex (wavelength conversion devices). Source: https://www.release.tdnet.info/inbs/140120261109568806.pdf (section 3(2)). Segment revenue split not read (tanshin outside TDnet window).",
+   "new_to_engine": true
+  },
+  {
+   "id": "shanghai-huaming",
+   "name": "Shanghai Huaming Power Equipment",
+   "listing": "SZSE:002270",
+   "country": "China",
+   "chain": "electrical-distribution",
+   "node_ids": [
+    "oltc"
+   ],
+   "market_cap_usd": null,
+   "market_cap_date": "2026-11-11",
+   "market_cap_class": "hypothesis",
+   "market_cap_source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
+   "strength": "moderate",
+   "strength_basis": "verified 3x2 + calculated 2 + projection 1 + market cap 0 + binding commitment 0 = 9; capped at moderate by the reviewer's evidence grade (computed strong)",
+   "base_net_income_2030_usd": null,
+   "pe_needed_3x": null,
+   "revenue_needed_3x_usd": null,
+   "rev3_basis": "no market cap: nothing to work back from",
+   "review": "pass",
+   "situation": "promising, needs research",
+   "what_it_makes": "Core business is on-load and de-energized transformer tap changers, other transmission equipment and lifecycle maintenance ('power equipment'), plus CNC equipment, and a power-engineering segment being wound down. OLTC lines include oil-immersed, embedded vacuum (embedded vacuum OLTC) and external vacuum OLTC (HWFV, HWDK, HWV) types. Source: https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (annual report section 3, product table). 2025 was the first year of batch UHV tap-changer operation (section on strategy).",
    "new_to_engine": true
   },
   {
@@ -32852,9 +32972,9 @@
    "pe_needed_3x": null,
    "revenue_needed_3x_usd": null,
    "rev3_basis": null,
-   "review": "weak",
+   "review": "pass",
    "situation": "promising, needs research",
-   "what_it_makes": "Merchant VGF crystal growth systems (Kronos) for GaAs/InP, InP special version to 40 bar, and first InP synthesis systems in order book as of Q1 2026; also SiC/Si crystal growers, graphite purification and CVD furnaces, plus metrology. All product claims rest on company-site search listings and Edison snippets that were not opened, so class hypothesis (pvatepla.com VGF page; edisongroup.com bm-3035). No SEC or customer filing names PVA TePla as a furnace supplier.",
+   "what_it_makes": "Material Solutions segment (from 2026): crystal growth systems for silicon, SiC, CaF2, and compound semiconductors including indium phosphide (InP), synthesis systems, vacuum brazing furnaces, CMC/graphite equipment; Metrology segment: scanning acoustic microscopy (SAM) and other inspection tools. Q1 2026 statement: 'initial equipment for the production of indium phosphide crystals'; Q3 2026 presentation: 'first tool orders from a second customer for crystal growing equipment for indium phosphide'. VGF/40 bar/Kronos product specifics remain website/Edison-only (hypothesis).",
    "new_to_engine": true
   },
   {
@@ -32882,30 +33002,6 @@
    "new_to_engine": false
   },
   {
-   "id": "aixtron",
-   "name": "Aixtron",
-   "listing": "XETRA:AIXA",
-   "country": "Germany",
-   "chain": "optical",
-   "node_ids": [
-    "mocvd-reactors"
-   ],
-   "market_cap_usd": null,
-   "market_cap_date": null,
-   "market_cap_class": "hypothesis",
-   "market_cap_source": "withheld: not from a filing (full value in private/)",
-   "strength": "weak",
-   "strength_basis": "verified 0x2 + calculated 2 + projection 1 + market cap 1 + binding commitment 0 = 4; capped at weak by the reviewer's evidence grade (computed moderate)",
-   "base_net_income_2030_usd": 156600000,
-   "pe_needed_3x": null,
-   "revenue_needed_3x_usd": null,
-   "rev3_basis": null,
-   "review": "weak",
-   "situation": "promising, needs research",
-   "what_it_makes": "Planetary MOCVD reactors. The G10-AsP system is for InP/GaAs lasers and photodetectors (the optical interconnect epi step). Aixtron also makes GaN/SiC power MOCVD. Company release 19 May 2026 (via Deutsche Boerse): Lumentum placed multiple G10-AsP orders for InP lasers and detectors. The release was seen only as a search result and not opened here, so this is partly hypothesis.",
-   "new_to_engine": true
-  },
-  {
    "id": "baoguang",
    "name": "Shaanxi Baoguang Vacuum Electric Device",
    "listing": "SSE:600379",
@@ -32929,56 +33025,6 @@
    "review": "weak",
    "situation": "pass",
    "what_it_makes": "Vacuum interrupters for medium-voltage switchgear; 126 kV and 252 kV are in development. It also makes metallized alumina ceramic envelopes, mainly for its own interrupters and extending to X-ray tube, medical and semiconductor ceramics. The company says it is vertically integrated; in-house CuCr contacts are not confirmed. The sources are the FY2025 annual report summary as relayed by Jiemian and 10jqka, and Dongwu and other broker notes (hypothesis; no primary document was opened). SEC filings are not applicable because it is a China A-share company.",
-   "new_to_engine": true
-  },
-  {
-   "id": "jiangsu-nata",
-   "name": "Jiangsu Nata Opto-electronic Material",
-   "listing": "SZSE:300346",
-   "country": "China",
-   "chain": "optical",
-   "node_ids": [
-    "mocvd-precursors"
-   ],
-   "market_cap_usd": null,
-   "market_cap_date": null,
-   "market_cap_class": "hypothesis",
-   "market_cap_source": "withheld: not from a filing (full value in private/)",
-   "strength": "weak",
-   "strength_basis": "verified 1x2 + calculated 2 + projection 0 + market cap 1 + binding commitment 0 = 5; capped at weak by the reviewer's evidence grade (computed moderate)",
-   "base_net_income_2030_usd": 82000000,
-   "pe_needed_3x": null,
-   "revenue_needed_3x_usd": null,
-   "rev3_basis": null,
-   "review": "weak",
-   "situation": "promising, needs research",
-   "what_it_makes": "Advanced precursors including MO sources (TMIn, TMGa, TMAl, TEGa), electronic specialty gases (the largest segment by revenue, incl. phosphine via Feiyuan Gas), and ArF photoresists (revenue just over CNY 20m). Company interactive-platform reply (2026-07-25/08-07): TMIn 5 t/yr total, high-purity (InP-grade) about 2 t/yr. A third-party article claims about 1.5 t/yr of 7N, full, booked to 2027. All of this is hypothesis: no annual-report MD&A, no primary document opened.",
-   "new_to_engine": true
-  },
-  {
-   "id": "azad-engineering",
-   "name": "Azad Engineering",
-   "listing": "NSE:AZAD",
-   "country": "India",
-   "chain": "gas-turbines",
-   "node_ids": [
-    "combustion-hardware",
-    "compressor-airfoils",
-    "hot-section-airfoils"
-   ],
-   "market_cap_usd": null,
-   "market_cap_date": null,
-   "market_cap_class": "hypothesis",
-   "market_cap_source": "withheld: not from a filing (full value in private/)",
-   "strength": "weak",
-   "strength_basis": "verified 0x2 + calculated 2 + projection 1 + market cap 1 + binding commitment 0 = 4; capped at weak by the reviewer's evidence grade (computed moderate)",
-   "base_net_income_2030_usd": 36500000,
-   "pe_needed_3x": null,
-   "revenue_needed_3x_usd": null,
-   "rev3_basis": null,
-   "review": "weak",
-   "situation": "promising, needs research",
-   "what_it_makes": "Forged and precision-machined gas and steam turbine airfoils (rotating blades, stationary vanes), combustion commodities and hot-section nozzle vane segments for MHI, GE Vernova/GE Steam Power, Siemens Energy and BHEL; also aerospace/oil and gas parts. It forges and machines; casting appears to be bought in and thermal-barrier coating is undisclosed (single analyst blog, hypothesis). Sources: powerline.net.in (2025-01-31), business-standard.com (2025-01-16, 2025-09-27), investorsstack.substack.com (2026-08). None are primary filings.",
    "new_to_engine": true
   },
   {
@@ -33027,6 +33073,32 @@
    "review": "weak",
    "situation": "pass",
    "what_it_makes": "Production and R&D molecular beam epitaxy (MBE) systems (MBE 6000, ROSIE platform), effusion cells and services, used for III-V/InP photonic and laser chips. MBE is an alternative to MOCVD for some InP laser structures, so exposure to the optical epitaxy node is niche and partial, not the MOCVD bottleneck (Aixtron/Veeco). Source: Semiconductor Today 2025-12-29 order release (trade press, hypothesis); no Riber filing opened; SEC full-text search returned 0 hits.",
+   "new_to_engine": true
+  },
+  {
+   "id": "azad-engineering",
+   "name": "Azad Engineering",
+   "listing": "NSE:AZAD",
+   "country": "India",
+   "chain": "gas-turbines",
+   "node_ids": [
+    "combustion-hardware",
+    "compressor-airfoils",
+    "hot-section-airfoils"
+   ],
+   "market_cap_usd": null,
+   "market_cap_date": null,
+   "market_cap_class": "hypothesis",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
+   "strength": "weak",
+   "strength_basis": "verified 0x2 + calculated 2 + projection 1 + market cap 1 + binding commitment 0 = 4; capped at weak by the reviewer's evidence grade (computed moderate)",
+   "base_net_income_2030_usd": 28220000,
+   "pe_needed_3x": null,
+   "revenue_needed_3x_usd": null,
+   "rev3_basis": null,
+   "review": "weak",
+   "situation": "exceptional but probably priced in",
+   "what_it_makes": "Forged and precision-machined gas and steam turbine airfoils (rotating blades, stationary vanes), combustion commodities and hot-section nozzle vane segments for MHI, GE Vernova/GE Steam Power, Siemens Energy and BHEL; also aerospace/oil and gas parts. It forges and machines; casting appears to be bought in and thermal-barrier coating is undisclosed (single analyst blog, hypothesis). Sources: powerline.net.in (2025-01-31), business-standard.com (2025-01-16, 2025-09-27), investorsstack.substack.com (2026-08). None are primary filings.",
    "new_to_engine": true
   },
   {
@@ -33139,11 +33211,11 @@
     "mocvd-precursors"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-09-15",
+   "market_cap_date": "2026-10-31",
    "market_cap_class": "hypothesis",
-   "market_cap_source": "https://scouter.monex.co.jp/report/zaimu/4092",
+   "market_cap_source": "https://www.release.tdnet.info/inbs/140120261106566768.pdf",
    "strength": "weak",
-   "strength_basis": "verified 0x2 + calculated 2 + projection 1 + market cap 0 + binding commitment 0 = 3",
+   "strength_basis": "verified 3x2 + calculated 2 + projection 1 + market cap 0 + binding commitment 0 = 9; capped at weak by the reviewer's evidence grade (computed strong)",
    "base_net_income_2030_usd": null,
    "pe_needed_3x": null,
    "revenue_needed_3x_usd": null,
@@ -33151,30 +33223,6 @@
    "review": "weak",
    "situation": "promising, needs research",
    "what_it_makes": "6N high-purity red phosphorus at Fukushima plants, used as dopant material and as feed for InP compound semiconductors for optical devices. It is a raw-material feed, not phosphine or an epitaxy precursor. Source: trade press on the 2026-08-10 announcement (hypothesis); company TDnet release not opened.",
-   "new_to_engine": true
-  },
-  {
-   "id": "oxide-corp",
-   "name": "Oxide Corporation",
-   "listing": "TSE:6521",
-   "country": "Japan",
-   "chain": "optical",
-   "node_ids": [
-    "faraday-rotator-garnet"
-   ],
-   "market_cap_usd": null,
-   "market_cap_date": "2026-11-13",
-   "market_cap_class": "hypothesis",
-   "market_cap_source": "https://finance.yahoo.co.jp/quote/6521.T/history (snippet only)",
-   "strength": "weak",
-   "strength_basis": "verified 0x2 + calculated 2 + projection 1 + market cap 0 + binding commitment 0 = 3",
-   "base_net_income_2030_usd": null,
-   "pe_needed_3x": null,
-   "revenue_needed_3x_usd": null,
-   "rev3_basis": "no market cap: nothing to work back from",
-   "review": "weak",
-   "situation": "promising, needs research",
-   "what_it_makes": "Bismuth-substituted rare-earth iron garnet (Bi:RIG), the Faraday rotator material at the core of optical isolators in optical transceivers; expansion at Factory 6, Hokuto, Yamanashi, starting 2H FY2/2027. Source: dempa-digital.com/?p=730156 and semiconductor-today.com (2026-11), secondary press quoting TDnet filings; TDnet PDFs not opened by me. Oxide also makes other crystals and laser/semiconductor-related products; the semiconductor segment is about 66% of sales.",
    "new_to_engine": true
   },
   {
@@ -33224,30 +33272,6 @@
    "review": "weak",
    "situation": "cheap but no moat",
    "what_it_makes": "Custom vacuum induction melting (VIM) casting systems for equiaxed and directionally solidified casting of nickel turbine components (through Retech), JetCaster DS/SC furnaces, Vector vacuum gas-quench furnaces, and controlled-atmosphere brazing (CAB) lines for aluminium heat exchangers and cold plates. Source: company release 2026-03-18 https://www.secowarwick.com/en/news/two-vim-casting-systems-for-advanced-turbine-manufacturing/ (verified as a company statement; page seen only via search text). The Feb 2026 CAB release was not re-opened.",
-   "new_to_engine": true
-  },
-  {
-   "id": "shanghai-huaming",
-   "name": "Shanghai Huaming Power Equipment",
-   "listing": "SZSE:002270",
-   "country": "China",
-   "chain": "electrical-distribution",
-   "node_ids": [
-    "oltc"
-   ],
-   "market_cap_usd": null,
-   "market_cap_date": "2026-11-11",
-   "market_cap_class": "hypothesis",
-   "market_cap_source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
-   "strength": "weak",
-   "strength_basis": "verified 2x2 + calculated 2 + projection 0 + market cap 0 + binding commitment 0 = 6; capped at weak by the reviewer's evidence grade (computed moderate)",
-   "base_net_income_2030_usd": null,
-   "pe_needed_3x": null,
-   "revenue_needed_3x_usd": null,
-   "rev3_basis": "no market cap: nothing to work back from",
-   "review": "weak",
-   "situation": "promising, needs research",
-   "what_it_makes": "On-load tap changers (OLTC, including vacuum OLTCs), de-energized tap changers, and transformer accessories and lifecycle maintenance. It also has CNC equipment and a loss-making power engineering segment. Source: the 2025 annual report mirror at https://stock.stockstar.com/notice/SN2026022600035889.shtml (2026-02-26), read only as search-result text. The PDF was not opened.",
    "new_to_engine": true
   },
   {
