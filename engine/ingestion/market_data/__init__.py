@@ -9,10 +9,13 @@ computed only when a provider has supplied one. Providers return quotes:
 
 Providers also return daily history for valuation percentiles:
   history(ticker, start) -> [{"date": "2026-11-28", "close": 4.12, "volume": 581000}, ...]
+Closes are as traded (not split-adjusted). A row may carry "split": the split factor that took
+effect that day (5.0 for a 5-for-1 split, 0.1 for a 1-for-10 reverse split; absent when none), so
+share counts reported before or after a split can be put on the same basis as the close.
 
 Built in:
   csv     research/market_data/quotes.csv (latest) and research/market_data/prices/<TICKER>.csv
-          (date,close,volume history), exported from any price source.
+          (date,close,volume[,split] history), exported from any price source.
   tiingo  read-only daily prices from api.tiingo.com. Authentication is a header,
           "Authorization: Token <key>". In a cloud session the network proxy adds the key
           (saved as a network secret for api.tiingo.com); elsewhere set TIINGO_TOKEN. The key is
@@ -67,7 +70,10 @@ class CSVProvider(Provider):
         with open(p, newline="") as f:
             for r in csv.DictReader(f):
                 if (r.get("date") or "") >= start and r.get("close"):
-                    out.append(dict(date=r["date"][:10], close=float(r["close"]), volume=float(r["volume"]) if r.get("volume") else None))
+                    row = dict(date=r["date"][:10], close=float(r["close"]), volume=float(r["volume"]) if r.get("volume") else None)
+                    s = r.get("split") or r.get("splitFactor")
+                    if s and float(s) not in (0.0, 1.0): row["split"] = float(s)
+                    out.append(row)
         return sorted(out, key=lambda x: x["date"])
 
 class TiingoProvider(Provider):
@@ -85,7 +91,12 @@ class TiingoProvider(Provider):
             return json.load(r)
     def history(self, ticker, start):
         rows = self._get(f"{ticker.lower()}/prices", startDate=start, resampleFreq="daily")
-        return [dict(date=r["date"][:10], close=r["close"], volume=r.get("volume")) for r in rows]
+        out = []
+        for r in rows:
+            row = dict(date=r["date"][:10], close=r["close"], volume=r.get("volume"))
+            if r.get("splitFactor") not in (None, 0, 1, 1.0): row["split"] = r["splitFactor"]   # close is unadjusted
+            out.append(row)
+        return out
     def quotes(self, tickers):
         out = {}
         start = (datetime.date.today() - datetime.timedelta(days=60)).isoformat()

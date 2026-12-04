@@ -68,9 +68,10 @@ class TestContracts(unittest.TestCase):
     def test_warrant_dilution_uses_share_count(self):
         inv = [dict(id="W", investor="CoreWeave", instrument="warrants", investor_is_customer=True,
                     treatment=dict(debt_usd=0, liability_usd=0, dilutive=True, warrant_shares=4194876, strike_usd=7.6, purchase_cap_usd=None)),
-               dict(id="S", investor="Micron", instrument="shares (settlement)", investor_is_customer=False,
+               dict(id="S", investor="Micron", instrument="shares (settlement)", investor_is_customer=False, date="2026-10-05",
                     treatment=dict(dilutive=True, issued_shares=1e6))]
-        out = K.summarize([], inv, {}, market_cap=541e6, shares=63.2e6)
+        # issued after the share count date, so not yet in it (see tests/test_fix_contracts.py for the other cases)
+        out = K.summarize([], inv, dict(shares_date="2026-09-30"), market_cap=541e6, shares=63.2e6)
         self.assertAlmostEqual(out["totals"]["customer_investment_dilution"], (4194876 + 1e6) / 63.2e6)
         self.assertIsNone(out["totals"]["committed_annual_usd"])          # a warrant is never revenue
         self.assertIsNone(out["totals"]["customer_investment_debt_usd"])
@@ -115,24 +116,32 @@ class TestScores(unittest.TestCase):
         self.assertEqual(S.commitments(self.ctx(rels=rels))[0], None)
 
     def test_situations(self):
+        # price verdicts read the valuation criterion itself (updated after the review of 316de4c:
+        # 'priced in' and 'candidate' used to come from the investment total alone, and 'cheap, no moat'
+        # was unreachable; see tests/test_fix_scores.py)
         mk = lambda e, a: dict(earned=e, assessed=a, pct=round(100 * e / a))
-        self.assertEqual(S.situation(dict(business=mk(80, 100), investment=mk(30, 100), evidence=mk(90, 100))), "exceptional business, priced in")
+        val = lambda p: dict(valuation=dict(points=p))
+        self.assertEqual(S.situation(dict(business=mk(80, 100), investment=mk(30, 100), evidence=mk(90, 100)), val(0)), "exceptional business, priced in")
         self.assertEqual(S.situation(dict(business=mk(30, 100), investment=mk(80, 100), evidence=mk(90, 100))), "pass")
+        self.assertEqual(S.situation(dict(business=mk(30, 100), investment=mk(80, 100), evidence=mk(90, 100)), val(30)), "cheap, no moat")
         self.assertEqual(S.situation(dict(business=mk(70, 100), investment=mk(70, 100), evidence=mk(40, 100))), "promising, needs research")
-        self.assertEqual(S.situation(dict(business=mk(70, 100), investment=mk(70, 100), evidence=mk(70, 100))), "candidate")
+        self.assertEqual(S.situation(dict(business=mk(70, 100), investment=mk(70, 100), evidence=mk(70, 100)), val(24)), "candidate")
         self.assertEqual(S.situation(dict(business=mk(30, 50), investment=mk(70, 100), evidence=mk(70, 100))), "insufficient data")
 
 class TestValuationHistory(unittest.TestCase):
     def facts(self):
-        rows, inst, sh = [], [], []
+        rows, inst, sh, dil = [], [], [], []
         for y in (2024, 2025, 2026):
             for q, (s, e) in enumerate([("01-01", "03-31"), ("04-01", "06-30"), ("07-01", "09-30"), ("10-01", "12-31")]):
                 if f"{y}-{e}" > "2026-09-30": continue
                 rows.append(dict(start=f"{y}-01-01", end=f"{y}-{e}", val=25e6 * (q + 1), filed=f"{y}-{e}"))
                 inst.append(dict(end=f"{y}-{e}", val=50e6, filed=f"{y}-{e}"))
                 sh.append(dict(end=f"{y}-{e}", val=10e6, filed=f"{y}-{e}"))
+                # quarterly diluted count: without one, fully diluted values and EV are unknown (review of 316de4c)
+                dil.append(dict(start=f"{y}-{s}", end=f"{y}-{e}", val=10e6, filed=f"{y}-{e}"))
         dur = lambda rs: {"units": {"USD": rs}}
-        return {"us-gaap": {"Revenues": dur(rows), "OperatingIncomeLoss": dur([dict(r, val=r["val"] / 5) for r in rows]),
+        return {"us-gaap": {"Revenues": dur(rows), "WeightedAverageNumberOfDilutedSharesOutstanding": {"units": {"shares": dil}},
+                            "OperatingIncomeLoss": dur([dict(r, val=r["val"] / 5) for r in rows]),
                             "DepreciationAndAmortization": dur([dict(r, val=r["val"] / 25) for r in rows]),
                             "NetCashProvidedByUsedInOperatingActivities": dur([dict(r, val=r["val"] / 10) for r in rows]),
                             "CashAndCashEquivalentsAtCarryingValue": {"units": {"USD": inst}}, "LongTermDebt": {"units": {"USD": [dict(i, val=20e6) for i in inst]}}},

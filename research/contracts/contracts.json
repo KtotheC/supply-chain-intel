@@ -457,6 +457,8 @@
     "liability_usd": 0,
     "converts_on": "2028-08-07",
     "conversion_amount_usd": 11600000,
+    "conversion_price_max_vs_market": 0.9,
+    "conversion_cap_vs_shares": 0.2,
     "dilutive": true
    },
    "prior": [

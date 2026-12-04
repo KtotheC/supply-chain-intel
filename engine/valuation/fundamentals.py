@@ -8,6 +8,10 @@ Everything here comes from the filer's own tagged statements (data.sec.gov compa
                                                        TTM is then None rather than a sum of two bases
   gross_margin_ttm, net_income_ttm
   ocf_ttm, capex_ttm, fcf_ttm                          operating cash flow, capital spending, free cash flow
+                                                       (capex_ttm and fcf_ttm are None when capex is not reported for
+                                                       the same twelve months as operating cash flow, or revenue when
+                                                       there is no operating cash flow: unknown capex is not zero, and
+                                                       an old figure is not a current one)
   runway_years                                         cash / annual free-cash-flow burn (None if FCF >= 0)
   shares, shares_yoy                                   change in shares outstanding over about a year (dilution)
   rpo, rpo_date, rpo_to_revenue                        remaining performance obligations: revenue contracted, not yet
@@ -21,11 +25,16 @@ D = datetime.date.fromisoformat
 REV_TAGS = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
             "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueGoodsNet"]
 
-def _rows(f, tags, unit="USD", ns="us-gaap"):
-    """Duration rows of the best tag (the one reported most recently), deduplicated by period."""
+def _known(r, as_of):
+    """The row had been filed by as_of (None: everything filed to date)."""
+    return as_of is None or r.get("filed", "") <= as_of
+
+def _rows(f, tags, unit="USD", ns="us-gaap", as_of=None):
+    """Duration rows of the best tag (the one reported most recently), deduplicated by period.
+    as_of: only what had been filed by that date, so a past point is not built from later restatements."""
     best = None
     for t in tags:
-        rows = [r for u, rs in f.get(ns, {}).get(t, {}).get("units", {}).items() if u == unit for r in rs if r.get("start")]
+        rows = [r for u, rs in f.get(ns, {}).get(t, {}).get("units", {}).items() if u == unit for r in rs if r.get("start") and _known(r, as_of)]
         if rows and (best is None or max(r["end"] for r in rows) > max(r["end"] for r in best)): best = rows
     out, seen = {}, {}
     for r in best or []:
@@ -53,7 +62,7 @@ def ttm(rows, shift=0):
     ytd = next((r for r in rows if _near(r["end"], end) and _near(r["start"], (D(a["end"]) + datetime.timedelta(days=1)).isoformat(), 7)), None)
     prev = ytd and next((r for r in rows if _near(r["end"], _year_before(end)) and _days(r) and abs(_days(r) - _days(ytd)) <= 10), None)
     if not ytd or not prev: return None
-    if prev.get("restated") and prev.get("filed", "") > a.get("filed", ""):
+    if any(r.get("restated") and r.get("filed", "") > a.get("filed", "") for r in (ytd, prev)):
         return None   # the annual figure predates the restatement: the sum would mix two bases
     return dict(val=a["val"] + ytd["val"] - prev["val"], end=end)
 
@@ -71,8 +80,8 @@ def quarter(rows):
     p = next((r for r in qs if _near(r["end"], _year_before(q["end"]))), None)
     return q, p
 
-def _instants(f, tag, unit, ns="us-gaap"):
-    rows = [r for u, rs in f.get(ns, {}).get(tag, {}).get("units", {}).items() if u == unit for r in rs]
+def _instants(f, tag, unit, ns="us-gaap", as_of=None):
+    rows = [r for u, rs in f.get(ns, {}).get(tag, {}).get("units", {}).items() if u == unit for r in rs if _known(r, as_of)]
     return sorted(rows, key=lambda r: (r["end"], r.get("filed", "")))
 
 def fundamentals(f, cash=None):
@@ -95,8 +104,12 @@ def fundamentals(f, cash=None):
     out["net_income_ttm"] = ni and ni["val"]
     ocf = ttm(_rows(f, ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]))
     capex = ttm(_rows(f, ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"]))
-    out["ocf_ttm"] = ocf and ocf["val"]; out["capex_ttm"] = capex and capex["val"]
-    out["fcf_ttm"] = (ocf["val"] - (capex["val"] if capex else 0)) if ocf else None
+    # capex that is not reported, or only for other months (a tag the filer stopped using: STM's ends in 2010),
+    # is unknown, not zero and not current: the reference is the operating cash flow's twelve months (else revenue's)
+    ref = ocf["end"] if ocf else t0 and t0["end"]
+    if capex and ref and not _near(capex["end"], ref): capex = None
+    out["ocf_ttm"] = ocf and ocf["val"]; out["capex_ttm"] = capex["val"] if capex else None
+    out["fcf_ttm"] = (ocf["val"] - capex["val"]) if ocf and capex else None
     c = cash.get("val") if isinstance(cash, dict) else cash
     out["runway_years"] = (c / -out["fcf_ttm"]) if c is not None and out["fcf_ttm"] is not None and out["fcf_ttm"] < 0 else None
     sh = _instants(f, "EntityCommonStockSharesOutstanding", "shares", ns="dei")
