@@ -920,6 +920,240 @@
    "withheld": "price data private"
   },
   {
+   "ticker": "AP",
+   "name": "Ampco-Pittsburgh Corporation",
+   "cik": "6176",
+   "date": "2026-12-11",
+   "parts": [
+    {
+     "chain": "cooling",
+     "node_id": "fin-tube-coils",
+     "part": "Copper-tube aluminium-fin and chilled-water coils",
+     "level": "filing"
+    }
+   ],
+   "screen": "watch",
+   "screen_flags": [
+    "cancellable",
+    "customer_concentration",
+    "stale_float"
+   ],
+   "backlog_check": {
+    "measure": "backlog (consolidated, total)",
+    "scope": "Consolidated. 73% is expected to be released after 2026, so about 27% is expected in the remaining months of 2026, which is less than 12 months from Sep 30. The 12-month share is not stated.",
+    "value": 379533000,
+    "as_of": "2026-09-30",
+    "prior_value": 344640000,
+    "prior_as_of": "2025-09-30",
+    "prior_quote": "Backlog equaled $344,640 as of September 30, 2025",
+    "prior_url": "https://www.sec.gov/Archives/edgar/data/6176/000119312525277803/ap-20250930.htm",
+    "growth": 0.1012,
+    "growth_basis": "379,533 / 344,640 - 1 = +10.1%, same measure (total backlog), same scope, 12 months apart, taken from the Q3 2026 and Q3 2025 10-Qs. ALP segment: 155,629 / 138,795 = +12.1%. FCEP: 223,904 / 205,845 = +8.8%. Caveat: backlog fell [withheld] from Dec 2024 ([withheld]) to Dec 2025 ([withheld]), so the 2026 growth is a rebound, and total backlog is roughly flat versus Dec 2024.",
+    "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+    "quote": "Backlog equaled $379,533 as of September 30, 2026 versus $328,937 as of December 31, 2025.",
+    "matches_record": true,
+    "corrections": "Record is right on value, date and +10.1% growth. Two refinements. The prior-year value is not in the cited quote and comes from the Q3 2025 10-Q. The 79% 'ship after 2026' figure is ALP-only (the consolidated figure is 73%). The Q3 10-Q also says about 69% of one segment's (apparently FCEP) backlog ships after 2026, which I did not check against its heading. I also saw no 'approximately 79%' wording that is itself a consolidated figure. Coil-only backlog is not disclosed.",
+    "acquisition_effect": "None. No acquisition adds backlog. The UES-UK (UK roll plant) closure and the AUP closure remove capacity, not backlog.",
+    "next12m_share": 0.27
+   },
+   "part_relevance": {
+    "relevance": "minor",
+    "segment": "Air and Liquid Processing (ALP): Aerofin heat exchange coils, Buffalo Air Handling, Buffalo Pumps",
+    "segment_revenue_share": 0.359,
+    "segment_backlog": 155629000,
+    "summary": "The mapped part (finned-tube heat exchange coils) is made by Aerofin inside ALP. ALP is 35.9% of 9M-2026 sales (115,918 of 322,944) and 41% of backlog (155,629 of 379,533). Heat exchange coils alone are only about 11.8% of sales (38,197 of 322,944), and the coil backlog level is not disclosed. The larger part of the company (FCEP, 59% of backlog) is steel mill rolls, which are not mapped parts. ALP backlog growth since Dec 2025 came mostly from pumps (+26,400, Navy and power generation), with coils +8,500. Data center demand is cited for the ALP segment in general, but coil-specific data center backlog is not quantified. Relevance is minor to partial, with a real but small coil exposure.",
+    "evidence": [
+     {
+      "quote": "Heat exchange coils 12,574 12,483 38,197 35,307",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "Heat exchange coils increased approximately $8,500 primarily due to strong order intake for commercial OEMs",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "Centrifugal pumps increased approximately $26,400 primarily due to strong order activity in the U.S. Navy and power generation markets",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "ALP share of 9M sales 115,918/322,944 = 35.9%; coils 38,197/322,944 = 11.8%; ALP backlog 155,629/379,533 = 41%",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "class": "calculated"
+     }
+    ]
+   },
+   "capacity": {
+    "bottleneck_view": "Aerofin looks capacity-constrained in a modest way. Management says it is adding capacity, raising prices, and has a long ship horizon on power-generation orders. But the part is a small share of a mostly steel-roll company, and there is no sold-out, allocation or multi-year-contract disclosure for coils. It is a minor beneficiary of the cooling and power build-out, not a bottleneck owner.",
+    "signals": [
+     {
+      "kind": "capacity_expansion",
+      "quote": "the segment has successfully increased its market share and is actively increasing capacity to support this growth ... the focus for this segment is to add to its manufacturing capacity with the commissioning of new equipment expected by the end of 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "date": "2026-11-10",
+      "class": "verified"
+     },
+     {
+      "kind": "price_increase",
+      "quote": "the segment has mitigated these effects through strategic price increases",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "date": "2026-11-10",
+      "class": "verified"
+     },
+     {
+      "kind": "lead_time",
+      "quote": "receiving approximately $31,000 of orders, including $21,000 of orders for heat exchange products from the power generation market, which are expected to ship within 18-24 months",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "date": "2026-11-10",
+      "class": "verified"
+     },
+     {
+      "kind": "backlog_conversion",
+      "quote": "At September 30, 2026, approximately 79% of the segment's backlog is expected to ship after 2026.",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "date": "2026-11-10",
+      "class": "verified"
+     },
+     {
+      "kind": "capex",
+      "quote": "capital expenditures approximated $7,100, which is expected to be spent over the next 12-18 months",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "date": "2026-11-10",
+      "class": "management_projection"
+     },
+     {
+      "kind": "capacity_effect",
+      "quote": "Higher net sales of air handling units primarily due to improved manufacturing efficiencies which has increased production capacity",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "date": "2026-11-10",
+      "class": "verified"
+     },
+     {
+      "kind": "inference",
+      "quote": "Long ship horizons (18-24 months) plus price increases and capacity adds suggest tight coil supply in power generation and data center HVAC, but the filing does not say coils are sold out.",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
+      "date": "2026-12-11",
+      "class": "hypothesis"
+     }
+    ]
+   },
+   "fundamentals": {
+    "revenue_ttm": 431732000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_growth_ttm": 0.0127,
+    "gross_margin_ttm": null,
+    "operating_income_ttm": -44124000,
+    "ebitda_ttm": null,
+    "net_income_ttm": -56583000,
+    "fcf_ttm": 11850000,
+    "cash": 9320000,
+    "total_debt": 120315000,
+    "balance_date": "2026-09-30",
+    "shares": 20658703,
+    "shares_date": "2026-11-05",
+    "notes": "Revenue TTM and net income, OCF 26.43M, capex 14.58M and FCF 11.85M are from fin.py. Gross margin is not tagged by the filer, so null. Operating income TTM is calculated as FY2025 (-54,479) + 9M 2026 (12,250) - 9M 2025 (1,895) = -44,124. It is distorted by a large Q4 2025 charge (UES-UK deconsolidation and exit costs) whose size I did not extract. 9M 2026 operating income was +12,250 (Q3 +4,616 versus +1,123 a year earlier), so the run-rate is positive and improving. A TTM EBITDA is not built because of that distortion. 9M 2026 EBITDA is 12,250 + 12,614 D&A = 24,864 (not TTM). Total debt of 120,315 is the 'Outstanding borrowings' in Note 8 at 2026-09-30 (revolver 42,000, sale-leaseback financing 46,827, equipment financing 12,895, term notes 8,452, IRBs 9,191, finance leases 950). The fin.py current debt tag is stale (2018) and was ignored. Revolver availability is 31,473. Asbestos liabilities and pension are not in this figure.",
+    "split_or_dilution_note": "Shares 20,658,703 at 2026-11-05, +1.6% YoY. This is mild dilution (stock compensation and warrant exercises), not a split."
+   },
+   "risks": [
+    {
+     "kind": "part_relevance",
+     "text": "The mapped part (coils) is about 12% of sales and the coil backlog is not disclosed. The headline backlog is 59% steel mill rolls.",
+     "quote": "Heat exchange coils 12,574 12,483 38,197 35,307",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+    },
+    {
+     "kind": "backlog_quality",
+     "text": "Backlog fell 13% in 2025 and then rebounded; the latest gain is mostly pumps (Navy and power generation). About 73% of backlog is not expected to ship until after 2026, and orders can be rescheduled or cancelled.",
+     "quote": "Approximately 73% of the backlog is expected to be released after 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+    },
+    {
+     "kind": "cancellable",
+     "text": "Government programs can be terminated.",
+     "quote": "the U.S. Navy's decision to terminate production of the Constellation Frigate program, which resulted in $7.1 million of orders being removed from backlog",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526108598/ap-20251231.htm"
+    },
+    {
+     "kind": "customer_concentration",
+     "text": "One customer is a meaningful share of ALP sales; Navy and power generation exposure.",
+     "quote": "one customer accounted for approximately 12% of the net sales of the ALP segment",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526108598/ap-20251231.htm"
+    },
+    {
+     "kind": "leverage",
+     "text": "Debt of 120.3M versus cash of 9.3M, secured by substantially all receivables and inventory. Includes 46.8M of sale-leaseback financing. Revolver availability is 31.5M.",
+     "quote": "Outstanding borrowings 120,315 133,626",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+    },
+    {
+     "kind": "cyclicality",
+     "text": "The larger FCEP business is exposed to steel industry cycles and excess global steel capacity.",
+     "quote": "global steel manufacturing capacity continues to exceed global steel product consumption",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+    },
+    {
+     "kind": "execution_losses",
+     "text": "TTM net loss of 56.6M driven by restructuring (UES-UK insolvency, AUP closure). Asbestos-related payments continue. The company is small and thinly held.",
+     "quote": "Asbestos-related payments are expected to continue in the foreseeable future.",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+    },
+    {
+     "kind": "china_exposure",
+     "text": "FCEP holds equity interests in two joint ventures in China.",
+     "quote": "an equity interest in two joint venture companies in China",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+    },
+    {
+     "kind": "dilution",
+     "text": "Shares are up 1.6% year on year through stock compensation and warrants.",
+     "quote": "Shareholder exercise of warrants",
+     "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+    }
+   ],
+   "thesis": "Ampco-Pittsburgh is mainly a maker of steel mill rolls, with a smaller Air and Liquid unit that makes finned heat exchange coils, air handlers and pumps. Total order backlog is $379.5 million, up about 10% from a year earlier, but that follows a 13% fall during 2025. The cooling coils the map cares about are only about 12% of sales, and the biggest recent backlog gain was in pumps for the Navy and power plants. Management says it is adding capacity and raising prices in the Air and Liquid unit, and operating profit has improved this year after restructuring. The company is still loss-making over the last twelve months and carries meaningful debt, so it is a small, modest exposure to the cooling theme, not a clear bottleneck owner.",
+   "open_questions": [
+    "What is the coil-only (Aerofin) backlog, and how much of it is for data centers versus commercial buildings and power?",
+    "Size of the Q4 2025 one-off charges, to build a clean TTM operating income and EBITDA.",
+    "Gross margin is not tagged in XBRL; it needs to be taken from the income statement.",
+    "How much of the 73% post-2026 backlog is FCEP rolls versus ALP, and what share ships in the next 12 months."
+   ],
+   "review": {
+    "status": "confirmed",
+    "backlog_ok": true,
+    "backlog_issue": "Headline is right. The 10-Q says \"Backlog equaled $379,533 as of September 30, 2026 versus $328,937 as of December 31, 2025\". The Q3 2025 10-Q says \"Backlog equaled $344,640 as of September 30, 2025 versus $378,884 as of December 31, 2024\". Growth is +10.1% on the same total-backlog measure. No acquisition effect found. One labelling issue: next12m_share = 0.27 is only the share expected to ship in the rest of 2026 (about 3 months), not a next-12-month share. The true 12-month share is higher and undisclosed, so the field should not be used as a 12-month figure. FX also cut backlog by about 6,200 since Dec 2025, and the segment backlog split by FCEP and ALP was not rechecked.",
+    "relevance_ok": true,
+    "relevance_issue": "Coils are 38,197 of 322,944 of 9M sales, about 11.8%, inside ALP. \"Minor\" is fair. The 8,500 coil backlog increase is cited as commercial OEM order intake, not data centers. The October 2026 power-generation heat exchange orders (21,000, 18-24 month ship) are the only concrete data-center-adjacent signal, and they fall after the quarter end.",
+    "fundamentals_ok": true,
+    "fundamentals_issue": "",
+    "corrections": [
+     {
+      "field": "backlog_check.next12m_share",
+      "was": "0.27 (labelled next 12 months)",
+      "should_be": "null; 27% is only the remainder of 2026 (about 3 months from Sep 30). The 12-month share is not disclosed.",
+      "quote": "Approximately 73% of the backlog is expected to be released after 2026.",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+     },
+     {
+      "field": "fundamentals.operating_income_ttm",
+      "was": "-44,124 with Q4 2025 charge size unknown",
+      "should_be": "Q4 2025 operating loss is implied at about -56,374 (FY2025 -54,479 less 9M 2025 +1,895), so almost all of the TTM loss is one fourth-quarter event. The 9M 2026 run-rate (+12,250) is the better indicator.",
+      "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm"
+     }
+    ],
+    "missed_risks": [
+     "Debt is floating-rate (revolver at SOFR plus 2.0 to 2.5%, about 6.6% average), and the IRBs are classed as current because of remarketing risk. Current debt is about 14.6M.",
+     "Heavy reliance on a single Q4 2025 charge and FX swings, which cut backlog by about 6,200 in 9M 2026.",
+     "Backlog growth since Dec 2025 is concentrated in Navy and power-generation pumps, which are lumpy and cancellable, as the Constellation frigate removal showed."
+    ],
+    "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
+    "withheld": "price data private"
+   },
+   "withheld_count": 6,
+   "withheld": "price data private"
+  },
+  {
    "ticker": "ASYS",
    "name": "Amtech Systems Inc",
    "cik": "720500",
@@ -1664,6 +1898,231 @@
     "withheld": "price data private"
    },
    "withheld_count": 7,
+   "withheld": "price data private"
+  },
+  {
+   "ticker": "CODI",
+   "name": "Compass Diversified Holdings (owner of Arnold Magnetic Technologies)",
+   "cik": "1345126",
+   "date": "2026-12-11",
+   "parts": [
+    {
+     "chain": "cooling",
+     "node_id": "ndfeb-magnets",
+     "part": "Sintered NdFeB permanent magnets and rare earths",
+     "level": "filing"
+    },
+    {
+     "chain": "cooling",
+     "node_id": "samarium-cobalt",
+     "part": "Samarium and cobalt for SmCo",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "smco-magnets",
+     "part": "Samarium-cobalt magnets for defense, aerospace and high-temperature motors (samarium metal, cobalt)",
+     "level": "filing"
+    }
+   ],
+   "screen": "watch",
+   "screen_flags": [
+    "stale",
+    "stale_float"
+   ],
+   "backlog_check": {
+    "measure": "firm_backlog",
+    "scope": "Arnold (AMTAC Holdings) segment only; CODI reports no consolidated backlog",
+    "value": 113900000,
+    "as_of": "2025-12-31",
+    "growth": 0.4184,
+    "growth_basis": "113.9 / 80.3 - 1 = +41.8%, same measure and scope (Arnold firm backlog), 12/31/2025 vs 12/31/2024, both from the FY2025 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm",
+    "quote": "Arnold had firm backlog orders totaling approximately $113.9 million and $80.3 million, respectively, at December 31, 2025 and 2024",
+    "matches_record": true,
+    "corrections": "Record confirmed. Caveats: figure is 11 months old; the 9/30/2026 10-Q gives no backlog number, only the remark in the goodwill note that 'Arnold's backlog continued to grow' (referring to the 2025 interim test). No acquisition adds backlog. No 12-month conversion share is stated.",
+    "prior_value": 80300000,
+    "prior_as_of": "2024-12-31",
+    "prior_quote": "Arnold had firm backlog orders totaling approximately $113.9 million and $80.3 million, respectively, at December 31, 2025 and 2024",
+    "prior_url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm",
+    "next12m_share": null,
+    "acquisition_effect": "None cited."
+   },
+   "part_relevance": {
+    "relevance": "significant",
+    "segment": "Arnold Magnetic Technologies (SmCo, NdFeB, AlNiCo magnets, assemblies, Ramco motors)",
+    "segment_revenue_share": 0.113,
+    "segment_backlog": 113900000,
+    "summary": "Arnold is one of eight CODI segments, about 11% of Q3 2026 revenue ($47.7m of $422.9m, calculated). It holds the largest disclosed segment backlog (about 70% of the roughly $157m of firm backlog listed for Arnold, 5.11, PrimaLoft, Sterno and Velocity; BOA's figure was not captured, so this is approximate). Arnold's backlog is directly for the mapped magnet parts, but its end markets are mixed (aerospace/defense, motorsport, oil and gas, medical, industrial, energy), and CODI as a whole is mostly consumer and industrial brands, so magnet exposure is diluted.",
+    "evidence": [
+     {
+      "quote": "Arnold is one of two domestic producers to optimize, engineer and manufacture rare earth magn",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "The increase in net sales was primarily attributable to growing demand for non-China sourced permanent magnets, partially offset by material and production constraints.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "Sales to Arnold's top ten customers were 28% for the year ended December 31, 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm",
+      "class": "verified"
+     }
+    ]
+   },
+   "capacity": {
+    "bottleneck_view": "Arnold's constraint is supply of rare-earth material and its own production transitions, not sold-out capacity. China export licensing limits input supply, while demand for non-China magnets is rising. No lead times, capex plans, price increases or long-term agreements for Arnold were found in the filings read.",
+    "signals": [
+     {
+      "kind": "supply_constraint",
+      "quote": "The uncertain geopolitical climate and heightened licensing requirements to export certain rare earth and strategic minerals out of China are causing significant supply chain disruptions.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "date": "2026-11-04",
+      "class": "verified"
+     },
+     {
+      "kind": "demand",
+      "quote": "Arnold is seeing increased demand from customers seeking more predictable and sustainable, non-China sourced magnet materials.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "date": "2026-11-04",
+      "class": "verified"
+     },
+     {
+      "kind": "production",
+      "quote": "Arnold was negatively impacted by both production delays related to facility transitions, and supply chain constraints caused by export controls and disruption in the market for rare earth minerals",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "date": "2026-11-04",
+      "class": "verified"
+     },
+     {
+      "kind": "sales_trend",
+      "quote": "Net sales for the three months ended September 30, 2026 were approximately $47.7 million, an increase of $10.0 million compared to net sales of $37.7 million",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "date": "2026-11-04",
+      "class": "calculated"
+     },
+     {
+      "kind": "margin",
+      "quote": "Segment operating margin 13.3% vs 3.3% prior year (Q3 2026 vs Q3 2025), segment operating income $6,324k vs $1,229k",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "date": "2026-11-04",
+      "class": "verified"
+     },
+     {
+      "kind": "inference",
+      "quote": "Sales up 26.5% year on year while materials and production are described as constraints suggests output is limited by supply rather than demand.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "date": "2026-11-04",
+      "class": "hypothesis"
+     }
+    ]
+   },
+   "fundamentals": {
+    "revenue_ttm": 1742000000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_growth_ttm": -0.048,
+    "gross_margin_ttm": 0.446,
+    "operating_income_ttm": 115246000,
+    "ebitda_ttm": 249000000,
+    "fcf_ttm": 79620000,
+    "net_income_ttm": 64800000,
+    "cash": 127167000,
+    "total_debt": 1561272000,
+    "balance_date": "2026-09-30",
+    "shares": 75236000,
+    "shares_date": "2026-09-30",
+    "notes": "fin.py's own TTM ends 2026-06-30: revenue $1,792.0m (-4.8% yoy), gross margin 44.6%, FCF $79.6m (OCF 111.3m less capex 31.7m). I rolled operating income to 9/30/2026: FY2025 $11.1m + 9M 2026 $69.3m - 9M 2025 -$34.9m = $115.2m (calculated; includes $20.5m PrimaLoft impairment and a $10.2m sale-leaseback gain). TTM revenue to 9/30 ($1,742m) is my approximation from restated fin.py values: the Sterno food service sale (May 2026) and Lugano deconsolidation distort comparisons; Q3 2026 revenue was $422.9m vs $472.6m. EBITDA ~ $249m = operating income + D&A, where D&A is annualized from 9M 2026 (depreciation 32.6 + amortization 68.2 = 100.7m; x4/3 = ~134m); rough. Net income TTM ~$64.8m (FY2025 -226.4m + 9M 2026 76.3m - 9M 2025 -214.9m) is total net income incl. discontinued ops, gains (Sterno sale) and before preferred distributions; not a clean earnings measure. Total debt is the 10-Q balance-sheet figure net of issuance costs (current 75.0m + long-term 1,486.3m). Debt fell from $1,877m at 12/31/2025 after >$280m of Sterno proceeds were applied. Cash rose from $68.0m to $127.2m. Cumulative preferred shares (book ~$366m for Series B and C and others) are not in debt.",
+    "split_or_dilution_note": "No split. Shares unchanged at 75.236m (76.135m issued less treasury); the ATM program is suspended, so no dilution.",
+    "revenue_growth_ttm_note": "from fin.py to 2026-06-30"
+   },
+   "risks": [
+    {
+     "kind": "dilution_of_exposure",
+     "text": "Arnold is about 11% of revenue; most of CODI is consumer and industrial brands with softer trends (Sterno sold, Rimports and Altor revenue down).",
+     "quote": "Total segment operating income (loss)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm"
+    },
+    {
+     "kind": "leverage",
+     "text": "Total debt of $1.56bn against about $249m rough EBITDA, plus preferred equity. Term loans must be repaid by 12/31/2026 or a $4.0m milestone fee applies; credit facility was amended again in August 2026 (Sixth Amendment).",
+     "quote": "if the term loans under the 2022 Credit Facility have not been repaid on or before December 31, 2026, we will be required to pay a $4.0 million milestone fee",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm"
+    },
+    {
+     "kind": "governance_accounting",
+     "text": "Lugano fraud investigation and bankruptcy (deconsolidated Nov 2025), restatements, and a misstatement correction in 2026; losses of $226m in FY2025; management fee structure paid to external manager.",
+     "quote": "as a result of the commencement of the Lugano Investigation and related events",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm"
+    },
+    {
+     "kind": "supply_constraint",
+     "text": "Arnold depends on rare-earth inputs subject to Chinese export licensing; production delays from facility transitions already hurt 2025 results and triggered a goodwill impairment test ($24.9m accumulated Arnold impairment).",
+     "quote": "Arnold was negatively impacted by both production delays related to facility transitions, and supply chain constraints caused by export controls",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm"
+    },
+    {
+     "kind": "data_staleness",
+     "text": "Latest Arnold backlog figure is from 12/31/2025; no current number disclosed. Backlog is firm orders and could include cancellable terms; not verified.",
+     "quote": "",
+     "url": ""
+    },
+    {
+     "kind": "competition_china",
+     "text": "Competition from Chinese magnet makers and from new Western entrants; benefits from non-China demand could be competed away or depend on policy.",
+     "quote": "",
+     "url": ""
+    },
+    {
+     "kind": "customer_concentration",
+     "text": "Low: top ten Arnold customers were 28% of Arnold sales and none exceeded 10%.",
+     "quote": "In 2025, 2024 and 2023, no individual customer represented more than 10% of Arnold's net revenues.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm"
+    }
+   ],
+   "thesis": "Compass Diversified is a holding company, and only one of its eight businesses, Arnold Magnetic Technologies, makes the specialty magnets the map cares about. Arnold's firm order backlog grew 42% to $113.9 million in 2025, and its sales rose 26.5% in the third quarter of 2026 as customers looked for magnets made outside China, with its profit margin rising from 3% to 13%. But Arnold is only about 11% of group revenue, and the group carries heavy debt, preferred shares and a history of accounting and fraud problems at a former subsidiary. Investors buying CODI get a small, improving magnet business inside a leveraged, mixed portfolio. The backlog number is 11 months old and no newer one is disclosed.",
+   "open_questions": [
+    "What is Arnold's backlog at 9/30/2026 or 12/31/2026 (FY2026 10-K due ~Feb 2027)?",
+    "Are Arnold's firm backlog orders cancellable, and what share converts within 12 months?",
+    "How will the 12/31/2026 term loan deadline and preferred obligations be handled?",
+    "Does Arnold have capacity expansion or non-China rare-earth supply agreements (not found in filings read)?"
+   ],
+   "review": {
+    "status": "confirmed",
+    "backlog_ok": true,
+    "backlog_issue": "Confirmed in the FY2025 10-K: Arnold firm backlog about $113.9m at 12/31/2025 vs $80.3m at 12/31/2024, so +41.8% on the same measure and scope. No acquisition cited. The figure is 11 months old and is for one of eight segments, not CODI as a whole.",
+    "relevance_ok": true,
+    "relevance_issue": "Arnold does make SmCo/NdFeB/AlNiCo magnets, so the mapping holds. Q3 2026 segment share is 47.7/422.9 = 11.3%. Arnold's share of disclosed firm backlog is 113.9 of about 156.6 across Arnold, 5.11, PrimaLoft, Sterno and Velocity, or about 73%. The dive said about 70% and about $157m, so it is consistent. Exposure is diluted by the other segments; 'significant' is generous for a group where Arnold is about 11% of sales.",
+    "fundamentals_ok": true,
+    "fundamentals_issue": "",
+    "corrections": [
+     {
+      "field": "fundamentals.notes (preferred)",
+      "was": "Cumulative preferred book about $366m for Series B and C and others",
+      "should_be": "Total preferred book is $477.8m. Series A is non-cumulative, discretionary and redeemable; B and C are cumulative (about $5.1m of accumulated unpaid distributions at 9/30/2026).",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "quote": "accumulated and unpaid distributions were approximately $ 2.5 million on the Series B Preferred Shares and approximately $ 2.6 million on the Series C Preferred Shares"
+     },
+     {
+      "field": "fundamentals.net_income_ttm",
+      "was": "64.8m presented as TTM net income",
+      "should_be": "Label it as including gains and discontinued operations, before preferred distributions and noncontrolling interest. fin.py's own TTM to 6/30/2026 is -$94.9m, and the dive's figure should not be read as an earnings measure.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
+      "quote": "Basic and diluted income (loss) per common share attributable to Holdings"
+     }
+    ],
+    "missed_risks": [
+     "Cumulative Series B and C preferred (7.875%) rank ahead of common, and common distributions are blocked if their distributions are missed.",
+     "Common distributions have been suspended since 2025, so there is no yield support.",
+     "Term loan maturities: $177m in 2028 and $1.03bn of 2029 notes at 5.25%, which refinance at higher rates after the Lugano problems.",
+     "Backlog may include orders subject to cancellation, and Arnold's growth is limited by rare-earth input supply and facility transitions.",
+     "Arnold's growth depends on policy: non-China sourcing demand could fade if export controls ease or if Western magnet makers add capacity."
+    ],
+    "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
+    "withheld": "price data private"
+   },
+   "withheld_count": 5,
    "withheld": "price data private"
   },
   {
@@ -3200,6 +3659,203 @@
    "withheld": "price data private"
   },
   {
+   "ticker": "MTRN",
+   "name": "Materion Corp",
+   "cik": "1104657",
+   "date": "2026-12-11",
+   "parts": [
+    {
+     "chain": "ai-chips",
+     "node_id": "deposition-precursors-targets",
+     "part": "Deposition precursors and sputter targets (tungsten, cobalt, ruthenium, hafnium, tantalum, copper and high-k precursors)",
+     "level": "filing"
+    }
+   ],
+   "screen": "watch",
+   "screen_flags": [
+    "cancellable",
+    "growth_basis_mismatch",
+    "jump_suspect",
+    "stale_float"
+   ],
+   "backlog_check": {
+    "measure": "rpo (non-cancelable orders and contracts over one year); separate unshipped-order backlog only reported annually in the 10-K",
+    "value": 119600000,
+    "as_of": "2026-10-02",
+    "growth": 4.5628,
+    "growth_basis": "RPO 119.6M (2026-10-02) vs 21.5M (2025-09-26, Q3 2025 10-Q) = +456%, same measure and scope; but it is a tiny base and RPO is not total backlog. Unshipped-order backlog (the better headline): 579.0M (2025-12-31) vs 537.6M (2024-12-31) = +7.7%, no 2026 update disclosed. RPO was 21.9M at 2025-12-31, so the whole jump occurred in 2026 (cause not explained in the 10-Q).",
+    "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+    "quote": "the aggregate amount of the transaction price allocated to remaining performance obligations was approximately $ 119.6 million and $ 21.9 million, respectively.",
+    "matches_record": false,
+    "corrections": "Record's headline is RPO with +456% growth, which is misleading: RPO excludes contracts of one year or less and is only about 5% of revenue. The like-for-like growth on the total-backlog measure is +7.7% (to Dec 2025, stale). The record's 'capacity_expansion 2026-11-04' is actually Note B about the July 2025 $19.5M Korean tantalum asset purchase, not a new expansion (the prior check already caught this). Record's 'yoy_growth 0.077' pairs backlog with a different measure than the RPO headline.",
+    "prior_as_of": "2025-09-26",
+    "prior_value": 21500000,
+    "prior_quote": "the aggregate amount of the transaction price allocated to remaining performance obligations was approximately $ 21.5 million and $ 39.9 million, respectively.",
+    "prior_url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000011/mtrn-20251231.htm",
+    "scope": "total company, all segments",
+    "next12m_share": null,
+    "acquisition_effect": "The only acquisition is the July 2025 Dangjin, South Korea tantalum assets from Konasol ($19.5M cash); too small to explain the RPO jump and not stated to add backlog. 10-K says substantially all of the 12/31/2025 backlog is expected to ship within 18 months (management_projection)."
+   },
+   "part_relevance": {
+    "relevance": "significant",
+    "segment": "Electronic Materials",
+    "segment_revenue_share": 0.62,
+    "segment_backlog": null,
+    "summary": "Electronic Materials (deposition targets and precursors, plus precious-metal products) was $1,075.2M of $1,731.0M nine-month net sales (about 62%; 59% in Q3), but a large part of its sales growth is precious-metal pass-through ($284.5M of the 9M increase), so value-added sales ($282.5M, +21%) is the better gauge. Semiconductor volume rose 40% in Q3 and 26% over nine months. Backlog is not split by segment and also covers aerospace/defense, industrial and other, so how much of it is for the mapped sputter-target parts is unknown; tungsten, cobalt, ruthenium and hafnium specifically are not named in the quoted passages.",
+    "evidence": [
+     {
+      "quote": "Net sales from the Electronic Materials segment of $336.6 million in the third quarter of 2026 were 36% higher than net sales of $246.8 million in the third quarter of 2025.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "Volume increases in the aerospace and defense (42%), and semiconductor (40%) end markets were partially offset by a decrease in the automotive (30%) end market.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "Electronic Materials 9M net sales $1,075,154 vs $696,059 (+54%); value-added sales $282,455 vs $233,562 (+21%); EBITDA $86,497 vs $49,604 (+74%)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "class": "calculated"
+     }
+    ]
+   },
+   "capacity": {
+    "bottleneck_view": "No evidence of sold-out capacity, lead times or allocation in the 10-Q. Materion is a materials processor with growth driven by volume and metal pass-through, not a supply-constrained bottleneck supplier. Capex is modest.",
+    "signals": [
+     {
+      "kind": "capex_guidance",
+      "quote": "For the full year 2026, the Company expects payments for property, plant, and equipment to be approximately $75 million.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "class": "management_projection",
+      "date": "2026-11-04"
+     },
+     {
+      "kind": "backlog_conversion",
+      "quote": "We expect that substantially all of our backlog of orders at December 31, 2025 will be filled over the next 18 months.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000011/mtrn-20251231.htm",
+      "class": "management_projection",
+      "date": "2026-02-12"
+     },
+     {
+      "kind": "acquisition_capacity",
+      "quote": "This strategic investment expands the Company\u2019s global footprint with a facility in Asia to better serve semiconductor customers in that region.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "class": "verified",
+      "date": "2025-07-09"
+     },
+     {
+      "kind": "order_terms",
+      "quote": "Backlog is generally represented by purchase orders that may be terminated under certain conditions.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000011/mtrn-20251231.htm",
+      "class": "verified",
+      "date": "2026-02-12"
+     },
+     {
+      "kind": "demand",
+      "quote": "Value-added sales to telecommunications and data center applications, which are included within the other end market, increased 71% compared to the prior-year period.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "class": "verified",
+      "date": "2026-11-04"
+     }
+    ]
+   },
+   "fundamentals": {
+    "revenue_ttm": 2220775000,
+    "revenue_ttm_end": "2026-10-02",
+    "revenue_growth_ttm": 0.281,
+    "gross_margin_ttm": 0.1592,
+    "operating_income_ttm": 141131000,
+    "ebitda_ttm": 215987000,
+    "net_income_ttm": 103037000,
+    "fcf_ttm": null,
+    "cash": 15404000,
+    "total_debt": 398589000,
+    "balance_date": "2026-10-02",
+    "shares": 20860517,
+    "shares_date": "2026-10-02",
+    "split_or_dilution_note": "Shares +0.6% year on year: no split, minimal dilution.",
+    "notes": "Operating income TTM = FY2025 109.796M + 9M 2026 130.292M - 9M 2025 98.957M = 141.1M. D&A TTM = 69.074M + 57.333M - 51.551M = 74.9M; EBITDA = 216.0M (unadjusted). OCF TTM 162.2M; capex not tagged for the TTM, FY2026 capex guided to about 75M, so FCF is roughly 87M (calculated, rough) but left null. Total debt 398.6M is total debt outstanding per Note Q (current 19.6M plus long-term; net of fees 397.0M). Gross margin is depressed because revenue includes precious-metal pass-through; value-added sales Q3 was 313.7M (+19%). Q3 net income 38.3M, EPS 1.81."
+   },
+   "risks": [
+    {
+     "kind": "cancellable_orders",
+     "text": "Backlog is made of purchase orders that can be terminated; RPO only covers non-cancelable contracts over a year.",
+     "quote": "Backlog is generally represented by purchase orders that may be terminated under certain conditions.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000011/mtrn-20251231.htm"
+    },
+    {
+     "kind": "stale_backlog_data",
+     "text": "Latest unshipped-order backlog is Dec 2025; no 2026 update, and RPO jump of 456% is unexplained."
+    },
+    {
+     "kind": "pass_through_distortion",
+     "text": "Revenue growth and low gross margin are driven by precious-metal pass-through pricing ($284.5M of the 9M sales increase), so reported growth overstates volume growth.",
+     "quote": "The increase in the Electronic Materials segment was primarily due to higher precious metal pass through costs, increasing net sales by approximately $284.5 million",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm"
+    },
+    {
+     "kind": "leverage",
+     "text": "Total debt about 398.6M vs cash 15.4M; secured credit facility with leverage and coverage covenants; floating-rate exposure partly hedged by a 320M swap."
+    },
+    {
+     "kind": "cyclicality_mix",
+     "text": "Automotive and consumer electronics volumes are falling (automotive -30% in Q3); mapped semiconductor demand is cyclical and the segment also serves energy and precious-metal products."
+    },
+    {
+     "kind": "part_mapping",
+     "text": "Backlog is not split by segment, so exposure to the mapped sputter-target materials cannot be verified."
+    }
+   ],
+   "thesis": "Withheld from the public copy: this text mentions market values (price data is private).",
+   "open_questions": [
+    "What drove RPO from 21.9M (Dec 2025) to 119.6M (Oct 2026): a few large long-term supply agreements, and for which customers/parts?",
+    "What is the 2026 unshipped-order backlog (Q3 earnings release or call may disclose it)?",
+    "How much of Electronic Materials sales are the mapped deposition targets (tungsten, cobalt, ruthenium, hafnium, tantalum) versus precious-metal and other products?"
+   ],
+   "review": {
+    "status": "corrected",
+    "backlog_ok": false,
+    "backlog_issue": "RPO 119.6M at 2026-10-02 vs 21.9M at 2025-12-31 and 21.5M at 2025-09-26 is correctly quoted. But it is not a backlog measure. It covers only non-cancelable contracts longer than one year and is about 5% of TTM revenue. The +456% headline is not usable as backlog growth. The like-for-like unshipped-order backlog (579.0M, +7.7%) is stale, as of Dec 2025. The jump is unexplained. A plausible source is the customer supply and prepayment agreement in Note J, where 34.5M of prepayments remain in unearned income until commercial purchase orders are placed. I did not confirm this.",
+    "relevance_ok": true,
+    "relevance_issue": "Electronic Materials (about 62% of 9M sales) does make vapor deposition targets and specialty metal products, so \"significant\" is fair. The 10-Q passage I reviewed does not name tungsten, cobalt, ruthenium, hafnium or tantalum, and backlog is not split by segment. The segment's large precious-metal and pass-through content makes mapping to the specific parts unverifiable.",
+    "fundamentals_ok": true,
+    "fundamentals_issue": "",
+    "corrections": [
+     {
+      "field": "backlog_check.growth",
+      "was": "4.5628 (+456%) as headline",
+      "should_be": "Do not headline RPO growth. Use +7.7% unshipped-order backlog (579.0M vs 537.6M at 12/31/2025, stale) and flag that the +456% RPO jump from 21.9M (12/31/2025) to 119.6M (10/2/2026) is unexplained, as it is a minor measure at about 5% of TTM revenue.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "quote": "the aggregate amount of the transaction price allocated to remaining performance obligations was approximately $ 119.6 million and $ 21.9 million, respectively."
+     },
+     {
+      "field": "capacity.signals[acquisition_capacity]",
+      "was": "Listed as a capacity expansion signal dated 2026-11-04 / 2025-07-09",
+      "should_be": "This is the July 2025 Korean tantalum asset purchase, already in the base. It is not a new 2026 expansion and not evidence of capacity tightness.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm",
+      "quote": "This strategic investment expands the Company\u2019s global footprint with a facility in Asia to better serve semiconductor customers in that region."
+     },
+     {
+      "field": "fundamentals.fcf_ttm",
+      "was": "null (rough about 87M noted)",
+      "should_be": "Withheld from the public copy: this text mentions market values (price data is private).",
+      "withheld": "price data private"
+     }
+    ],
+    "missed_risks": [
+     "Earnings quality: TTM EBITDA and net income benefit from a 6.8M discrete tax benefit in 9M 2026 and from the IRA Advanced Manufacturing Production Credit, which reduces cost of goods sold and carries policy risk.",
+     "Customer concentration and prepayment dependence: Note J describes a master supply and investment agreement with one customer, with 34.5M of prepayments still held as unearned income until commercial purchase orders are placed. This customer is a candidate explanation for RPO, and it creates concentration risk.",
+     "Aerospace and defense is the other growth leg (volume +42% in Q3), so the chip-demand thesis is partial. Automotive volume fell 30% in Q3.",
+     "Term debt is variable-rate and secured with covenants. The 320M swap hedges part of it, but a 15M cash balance leaves little liquidity beyond the revolver."
+    ],
+    "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
+    "withheld": "price data private"
+   },
+   "withheld_count": 8,
+   "withheld": "price data private"
+  },
+  {
    "ticker": "NVT",
    "name": "nVent Electric plc",
    "cik": "1720635",
@@ -3674,6 +4330,218 @@
     "withheld": "price data private"
    },
    "withheld_count": 3,
+   "withheld": "price data private"
+  },
+  {
+   "ticker": "PLPC",
+   "name": "Preformed Line Products",
+   "cik": "80035",
+   "date": "2026-12-11",
+   "parts": [
+    {
+     "chain": "electrical-distribution",
+     "node_id": "ceramic-porcelain",
+     "part": "High-voltage porcelain, alumina ceramic and silicone-rubber housings",
+     "level": "filing"
+    }
+   ],
+   "screen": "watch",
+   "screen_flags": [
+    "acquisition_driven",
+    "stale",
+    "stale_float"
+   ],
+   "backlog_check": {
+    "measure": "backlog",
+    "scope": "total company order backlog (all firm orders; substantially all to ship within 12 months); no segment split",
+    "value": 232800000,
+    "as_of": "2025-12-31",
+    "prior_as_of": "2024-12-31",
+    "prior_value": 191000000,
+    "growth": 0.21884816753926706,
+    "growth_basis": "232.8 / 191.0 - 1 = +21.9%, same measure and scope (annual 10-K pair; MD&A says 'approximately 22%')",
+    "next12m_share": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+    "quote": "Order backlog was approximately $232.8 million at the end of 2025 and $191.0 million at the end of 2024. All customer orders entered are firm at the time of entry. Substantially all of the backlog existing at December 31, 2025 is expected to be shipped to customers in 2026.",
+    "prior_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+    "prior_quote": "Order backlog was approximately $232.8 million at the end of 2025 and $191.0 million at the end of 2024.",
+    "matches_record": true,
+    "corrections": "Figure and growth confirmed. Scope correction: the record's screen text calls it a 'segment backlog', but it is company-wide total backlog. Still stale: the Sep 2026 10-Q and Q3 release (searched with the backlog regex) give no backlog figure, so the newest number is a year old and 2026 backlog (including Delta Star) is unknown. Backlog is the 'ship in 2026' figure, so it is largely already converted to sales; it is not a multi-year RPO.",
+    "acquisition_effect": "JAP Telecom (May 2025, Brazil telecom connectivity) had about $4.6M annual sales (2024) and contributed $3.7M of 2025 sales, so its contribution to year-end backlog is small and unquantified; it does not explain a $41.8M backlog rise. Delta Star (May 2026, about $8.0M annual sales, Brazil substation connectors) came after the Dec 2025 figure and would add to any later backlog."
+   },
+   "part_relevance": {
+    "relevance": "minor",
+    "segment": "Energy products (about 71% of 2025 revenue); mapped part is a sub-product within it",
+    "segment_revenue_share": 0.71,
+    "segment_backlog": null,
+    "summary": "The map node is high-voltage porcelain, alumina ceramic and silicone-rubber housings. PLPC's Energy line is mostly helical formed wire, string hardware, connectors, closures and substation fittings, and only mentions 'polymer insulators' as one of the 'additional' offerings. Porcelain and ceramic housings are not mentioned in the 10-K. The backlog is not split by segment or product, so how much of it is for the mapped part is unknown. Energy products are about 71% of revenue, but the mapped part is a small slice of that. Relevance is minor and the company is a broad line-hardware supplier, not a constrained-part maker.",
+    "evidence": [
+     {
+      "quote": "Additional energy product offerings include a wide array of string hardware products, polymer insulators, wildlife protection, substation fittings and motion control devices like spacer dampers. Energy products were approximately 71%, 71%, and 64% of the Company's revenues in 2025, 2024 and 2023, respectively.",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "class": "verified"
+     },
+     {
+      "quote": "Order backlog was approximately $232.8 million at the end of 2025 and $191.0 million at the end of 2024.",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "class": "verified"
+     }
+    ]
+   },
+   "capacity": {
+    "bottleneck_view": "No sold-out capacity, lead-time extension, allocation or price-increase language was found in the 10-K or Q3 10-Q (regex search for lead times and capacity). PLPC is adding capacity in anticipation of growth, which is a modest positive. It is not a visible bottleneck owner for the mapped part.",
+    "signals": [
+     {
+      "kind": "capacity_expansion (Canada facility)",
+      "quote": "The newly acquired facility will replace PLP Canada's existing facility and is intended to expand PLP Canada's manufacturing capacity and support future growth initiatives. [purchase price approximately $16.7 million]",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "date": "2026-10-29",
+      "class": "verified"
+     },
+     {
+      "kind": "capex (Poland plant, Spain facility)",
+      "quote": "In 2025, we used cash of $40.1 million for capital expenditures, of which $24.8 million relates to the construction of the new Poland facility and purchase of the new Spain facility.",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "date": "2026-03-05",
+      "class": "verified"
+     },
+     {
+      "kind": "backlog conversion",
+      "quote": "Substantially all of the backlog existing at December 31, 2025 is expected to be shipped to customers in 2026.",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "date": "2026-03-05",
+      "class": "management_projection"
+     },
+     {
+      "kind": "customer advances",
+      "quote": "As of September 30, 2026 and December 31, 2025, the Company has included $ 11.6 million and $ 4.7 million, respectively of advance payments by customers for future projects",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "date": "2026-10-29",
+      "class": "verified"
+     },
+     {
+      "kind": "TTM capex (calculated)",
+      "quote": "fin.py: capex TTM $53.8M vs OCF TTM $90.0M (period ending 2026-09-30)",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "date": "2026-09-30",
+      "class": "calculated"
+     },
+     {
+      "kind": "pricing / mix",
+      "quote": "Q3 2026 gross profit of $70.0 million for 2026 increased $17.2 million, or 32%, compared to 2025 on sales up 17.6% (gross margin about 33.4% vs 29.7%)",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "date": "2026-10-29",
+      "class": "calculated"
+     },
+     {
+      "kind": "hypothesis",
+      "quote": "Margin expansion with volume growth and rising customer advances suggests strong utility transmission/substation demand and some pricing power; not stated as a capacity shortage.",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "date": "2026-12-11",
+      "class": "hypothesis"
+     }
+    ]
+   },
+   "fundamentals": {
+    "revenue_ttm": 771569000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_growth_ttm": 0.16314713588383745,
+    "gross_margin_ttm": 0.3238258665135587,
+    "operating_income_ttm": 78264000,
+    "ebitda_ttm": 103384000,
+    "net_income_ttm": 58503000,
+    "fcf_ttm": 36231000,
+    "cash": 99269000,
+    "total_debt": 55900000,
+    "balance_date": "2026-09-30",
+    "shares": 4880691,
+    "shares_date": "2026-10-16",
+    "split_or_dilution_note": "Withheld from the public copy: this text mentions market values (price data is private).",
+    "notes": "Operating income TTM = FY2025 55.135M + 9M 2026 66.515M - 9M 2025 43.386M = 78.264M (note 2025 includes an $11.7M pension termination charge below operating line? it is in other income, so not in operating income). D&A TTM = 23.030 + 18.979 - 16.889 = 25.120M. EBITDA = 103.4M. Debt: fin.py gives LT 53.559M + current 6.136M = 59.7M; the 10-Q states total debt incl. notes payable of $55.9M at 2026-09-30, which I used (bank debt/equity 10.9%). Cash 99.3M includes restricted cash. FCF = OCF 90.0M - capex 53.8M. 9M 2026 sales $598.5M, +20.6% YoY; Q3 sales $209.5M, +17.6%, of which Delta Star added about $3.8M since May and FX about $3.1M, so organic growth is roughly 15 to 16% in Q3.",
+    "withheld": "price data private"
+   },
+   "risks": [
+    {
+     "kind": "stale backlog",
+     "text": "The latest backlog figure is from Dec 2025. The Q3 2026 10-Q and release give none, so current order momentum cannot be verified. Management stopped disclosing it in interim filings (as far as the regex search found).",
+     "quote": "Order backlog was approximately $232.8 million at the end of 2025 and $191.0 million at the end of 2024.",
+     "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm"
+    },
+    {
+     "kind": "weak part relevance",
+     "text": "Mapped part (porcelain/ceramic/silicone housings) is not a named product. The company mainly sells formed wire, hardware, connectors and closures. Backlog not split by segment.",
+     "quote": "Additional energy product offerings include a wide array of string hardware products, polymer insulators, wildlife protection, substation fittings and motion control devices like spacer dampers.",
+     "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm"
+    },
+    {
+     "kind": "customer concentration",
+     "text": "One customer is 10.7% of revenue; otherwise diversified.",
+     "quote": "The Company has one customer accounting for 10.7% of the Company's consolidated revenues.",
+     "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm"
+    },
+    {
+     "kind": "acquisitions",
+     "text": "Small Brazil acquisitions (JAP Telecom, Delta Star, about $5.8M and $11.1M) add a few points of growth and integration risk; goodwill $36.1M.",
+     "quote": "From the acquisition date through September 30, 2026, the Company's consolidated financial statements included Delta Star sales of approximately $ 3.8 million",
+     "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm"
+    },
+    {
+     "kind": "cyclicality / end markets",
+     "text": "Sales depend on utility and telecom capital spending, which is cyclical; 2023 sales ($669.7M) were as high as 2025, then growth slowed in 2024.",
+     "quote": "Demand for products to these industries depends primarily on capital spending by customers for constructing, rebuilding, maintaining or upgrading their systems.",
+     "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm"
+    },
+    {
+     "kind": "tariffs / costs",
+     "text": "Tariffs and commodity costs press on margin; the company relies on price adjustments that may hurt demand.",
+     "quote": "price adjustments to maintain profit margin and any price increases may have a negative effect on demand",
+     "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm"
+    },
+    {
+     "kind": "international / execution",
+     "text": "Large share of sales and cash is outside the US (China, Brazil, Poland, Spain, etc.), with new plants in Poland, Spain and Canada under way, and capex of $53.8M TTM absorbing most operating cash flow."
+    }
+   ],
+   "thesis": "Preformed Line Products makes hardware that holds, connects and protects power lines and telecom cables. Sales are growing about 16% over the last twelve months and gross margin is expanding. Its reported order backlog was $232.8M at the end of 2025, up 22% in a year, with nearly all due to ship in 2026, but it has not been updated since. The specific part the map tracks (ceramic or porcelain high-voltage housings) is at most a small piece of the product range, so this is not a constrained-part play. It is a solid, cyclical utility and telecom supplier, with no clear evidence yet that the market is missing something.",
+   "open_questions": [
+    "What is the current backlog and book-to-bill (not in the Q3 10-Q or press release)? Check the Q4 2026 10-K (March 2027).",
+    "Does PLPC sell porcelain or ceramic insulators at all, or only polymer? How much of the backlog and Energy sales is insulators?",
+    "Does Q3 gross margin of 33% reflect lasting pricing or temporary mix and volume?"
+   ],
+   "review": {
+    "status": "confirmed",
+    "backlog_ok": true,
+    "backlog_issue": "Figures confirmed in the FY2025 10-K: $232.8M at 12/31/2025 and $191.0M at 12/31/2024, which is +21.9%. It is a company-wide total, not a segment backlog. The newest figure is a year old, and the Q3 2026 10-Q has no backlog hit.",
+    "relevance_ok": true,
+    "relevance_issue": "The dive's call of \"minor\" is fair. The mapped porcelain/ceramic housings are not a named PLPC product, and the 10-K lists only polymer insulators. Backlog has no product split.",
+    "fundamentals_ok": true,
+    "fundamentals_issue": "",
+    "corrections": [
+     {
+      "field": "backlog_check.scope",
+      "was": "record screen text says 'segment backlog'",
+      "should_be": "Total company backlog, as the dive already says.",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "quote": "Order backlog was approximately $232.8 million at the end of 2025 and $191.0 million at the end of 2024."
+     },
+     {
+      "field": "fundamentals.notes (debt)",
+      "was": "'fin.py gives LT 53.559M + current 6.136M = 59.7M'",
+      "should_be": "That sum double-counts. The LongTermDebt tag of 53.559M already includes the current portion, and adding notes payable of 2.39M gives about 55.9M. The $55.9M used for total debt is correct.",
+      "url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "quote": "Total debt, including notes payable, at September 30, 2026 was $ 55.9 million"
+     }
+    ],
+    "missed_risks": [
+     "TTM margins and gross margin (about 32%) are at a cyclical high. If tariff pricing or mix reverses, earnings are overstated relative to normalized levels.",
+     "FCF is only about 5% of revenue because of heavy capex on Poland, Spain and Canada plants. These have execution and underutilization risk if utility demand softens.",
+     "Customer advances rose to $11.6M from $4.7M. This may signal demand strength but also flatters operating cash flow.",
+     "The board change in Oct 2026 (director retirement) and family and insider control are possible governance considerations."
+    ],
+    "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
+    "withheld": "price data private"
+   },
+   "withheld_count": 7,
    "withheld": "price data private"
   },
   {
