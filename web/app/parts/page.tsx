@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getPartsDatasets, getChains, getCapLookup, normName, money, fx, safeUrl, chainColor } from "@/lib/data";
 import type { Supplier } from "@/lib/data";
 import PartsExplorer from "@/components/PartsExplorer";
@@ -21,7 +22,6 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
         <p className="mt-2">For example <code>python -m engine.discovery.parts build datacenter optical</code>. Then refresh this page.</p></Empty></div>);
   const asked = sp.chain && sets.find((s) => s.chain === sp.chain);
   const d = asked || sets.find((x) => x.chain === "ai-chips") || sets[0];   // the AI chips dataset is the starting point when it exists
-  const missing = chains.filter((c) => !sets.some((s) => s.chain === c.chain));
   const lookup = getCapLookup();
   const nameOf = new Map(d.parts.map((p) => [p.node_id, p.name]));
   const research = new Map<string, number>();
@@ -68,9 +68,9 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
   return (
     <div>
       <PageHeader title={<>Parts explorer: {cn[d.chain] || d.chain}</>} lede="Which companies the SEC filings say make or supply each part of a product, and what each is worth. This is where to look for value.">
-        <div className="mb-2 text-[0.9375rem] font-medium text-muted" id="pick">Choose a product</div>
-        <PillTabs label="Product" items={sets.map((x) => ({ label: cn[x.chain] || x.chain, href: `/parts?chain=${x.chain}`, active: x.chain === d.chain, color: chainColor(chains, x.chain) }))} />
-        {missing.length > 0 && <p className="mt-3 text-[0.9375rem] text-muted">Not built yet: {missing.map((c) => c.short).join(", ")}.</p>}
+        <div className="mb-2 text-base font-semibold text-ink" id="pick">Choose a product</div>
+        <PillTabs label="Product" items={chains.map((x) => ({ label: x.short, href: `/parts?chain=${x.chain}`, active: x.chain === d.chain, color: chainColor(chains, x.chain), disabled: !sets.some((st) => st.chain === x.chain), note: "No parts data built for this product yet" }))} />
+        <p className="mt-4"><Link className="lnk tap-link text-base" href={`/chains/${d.chain}`}>View the {cn[d.chain] || d.chain} supply chain map</Link></p>
       </PageHeader>
       {sp.chain && !asked && (
         <div className="mb-6"><Callout tone="warn">There is no parts data for &quot;{sp.chain}&quot; yet, so this shows {cn[d.chain] || d.chain} instead. Build it with <code>python -m engine.discovery.parts build {chains.find((c) => c.chain === sp.chain)?.sector || "<sector>"} {sp.chain}</code>.</Callout></div>)}
@@ -80,7 +80,10 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
         <StatTile color={chainColor(chains, d.chain)} label="With tickers" value={withTk} note="can be bought on an exchange" />
         <StatTile color={chainColor(chains, d.chain)} label="Named in SEC filings" value={edgarNamed} note="rest: our research only" />
       </StatGrid>
-      <p className="prose-measure -mt-4 mb-10 text-[0.9375rem] text-muted">Built {d.generated || "date unknown"}{d.window.length === 2 && `, filings from ${d.window[0]} to ${d.window[1]}`}. Refresh with <code>python -m engine.discovery.parts build {d.sector} {d.chain}</code>.</p>
+      <details className="-mt-4 mb-10 text-[0.9375rem] text-ink-2">
+        <summary className="tap cursor-pointer py-1 font-medium text-ink">Built {d.generated || "date unknown"}{d.window.length === 2 && `, filings from ${d.window[0]} to ${d.window[1]}`}. How to rebuild</summary>
+        <p className="prose-measure mt-1">Refresh with <code>python -m engine.discovery.parts build {d.sector} {d.chain}</code>.</p>
+      </details>
       <PartsExplorer partRows={partRows} companyRows={companyRows} capsKnown={capsKnown} />
     </div>
   );

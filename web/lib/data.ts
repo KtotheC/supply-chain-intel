@@ -87,6 +87,8 @@ export type Connections = {
 export type ChainsData = { generated: string; chains: Chain[]; candidates: ChainCandidate[]; connections: Connections };
 
 const str = (v: unknown): string => (typeof v === "string" ? v : "");
+/** The engine stores terminal as a boolean or as {is_terminal, reason}: only an explicit true means "end of the chain". */
+const isTerminal = (t: unknown): boolean => t === true || (!!t && typeof t === "object" && (t as { is_terminal?: unknown }).is_terminal === true);
 const arr = <T = unknown>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : []);
 const textList = (v: unknown): string[] =>
   arr<unknown>(v).map((x) => (typeof x === "string" ? x : x && typeof x === "object" ? str((x as Record<string, unknown>).text) || str((x as Record<string, unknown>).title) : "")).filter(Boolean);
@@ -131,7 +133,7 @@ export function getChains(): ChainsData {
         makers: arr<Maker>(c.makers),
         nodes: arr<any>(c.nodes).map((n) => ({
           id: str(n.id), name: str(n.name), level: Number(n.level) || 0, priority: n.priority ?? null, parents: arr<string>(n.parents), kind: n.kind ?? null,
-          terminal: n.terminal ?? null, explain: n.explain ?? null, constraint: n.constraint ?? null, substitution: n.substitution ?? null,
+          terminal: isTerminal(n.terminal), explain: n.explain ?? null, constraint: n.constraint ?? null, substitution: n.substitution ?? null,
           known_makers: arr<string>(n.known_makers), qualified_count: n.qualified_count ?? null,
           makers: typeof n.makers === "number" ? n.makers : arr(n.makers).length, researched: !!n.researched,
           attrs: arr<any>(n.attrs).map((a) => ({ n: Number(a.n) || 0, label: str(a.label), items: arr<Item>(a.items) })),

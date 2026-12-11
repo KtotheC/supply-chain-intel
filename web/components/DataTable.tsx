@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Flag } from "./ui";
 
 export type Cell = { v: number | string | null; t?: string; href?: string; title?: string; sub?: string; flag?: string };
@@ -11,6 +11,17 @@ export type Filter = { id: string; label: string; type: "bool"; field: string } 
 const MUTED = new Set(["n/a", "not loaded", "nothing found", "unknown"]);
 function safeHref(h?: string) { return h && (h.startsWith("/") || /^https?:\/\//i.test(h)) ? h : undefined; }
 
+const WEAK_HELP = "The filing mentions this part but does not say the company sells it to others (it may be internal use, a plan, or a mitigation). Read the quote.";
+function CellText({ cell, c }: { cell?: Cell; c: Col }) {
+  const t = cell?.t ?? (cell?.v == null ? "" : String(cell.v)); const h = safeHref(cell?.href);
+  if (!h) return <>{t}</>;
+  return h.startsWith("/") ? <Link href={h} className="lnk">{t}</Link> : <a className="lnk" href={h} target="_blank" rel="noopener noreferrer">{t}</a>;
+}
+function Quote({ cell, weak }: { cell: Cell; weak: boolean }) {
+  if (!cell.sub) return null;
+  return <div className={`mt-2 whitespace-normal rounded-lg border-l-[3px] px-3 py-2 text-base font-normal leading-relaxed ${weak ? "border-[var(--warn-bd)] bg-[var(--warn-bg)] text-[var(--warn-fg)]" : "border-line-strong bg-surface-2 text-ink-2"}`}>{cell.sub}</div>;
+}
+
 export default function DataTable({ cols, rows, filters = [], searchKeys, defaultSort, defaultDesc = true, empty = "No rows." }: {
   cols: Col[]; rows: Row[]; filters?: Filter[]; searchKeys?: string[]; defaultSort?: string; defaultDesc?: boolean; empty?: string;
 }) {
@@ -20,6 +31,10 @@ export default function DataTable({ cols, rows, filters = [], searchKeys, defaul
   const [on, setOn] = useState<Record<string, boolean>>({});
   const [max, setMax] = useState<Record<string, string>>({});
   const [limit, setLimit] = useState(200);
+  const wrap = useRef<HTMLDivElement>(null);
+  const [more, setMore] = useState(false);
+  const check = useCallback(() => { const el = wrap.current; if (el) setMore(el.scrollLeft + el.clientWidth < el.scrollWidth - 8); }, []);
+  useEffect(() => { check(); const el = wrap.current; if (!el) return; const ro = new ResizeObserver(check); ro.observe(el); if (el.firstElementChild) ro.observe(el.firstElementChild); return () => ro.disconnect(); }, [check, rows]);
 
   const shown = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -66,24 +81,54 @@ export default function DataTable({ cols, rows, filters = [], searchKeys, defaul
         ) : (
           <label key={f.id} className="flex flex-wrap items-center gap-2 text-[0.9375rem] font-medium text-ink-2">{f.label}
             <span className="flex items-center gap-1.5">
-              <input value={max[f.id] || ""} onChange={(e) => setMax({ ...max, [f.id]: e.target.value })} inputMode="decimal" placeholder="any" className={`${field} !w-24 text-right`} />
+              <input value={max[f.id] || ""} onChange={(e) => setMax({ ...max, [f.id]: e.target.value })} inputMode="decimal" placeholder="No limit" className={`${field} !w-28`} />
               <span className="text-muted">{f.unit}</span></span>
             {f.note && <span className="text-sm font-normal text-muted">{f.note}</span>}
           </label>
         ))}
-        <span className="ml-auto text-[0.9375rem] tabular-nums text-muted" aria-live="polite">{shown.length} of {rows.length}</span>
+        <span className="text-[0.9375rem] font-medium tabular-nums text-ink-2 sm:ml-auto" aria-live="polite">Showing {shown.length} of {rows.length}</span>
       </div>
-      <p className="mb-2 text-sm text-muted sm:hidden">Swipe sideways to see more columns. The first column stays in place.</p>
-      <div className="scroll-x max-h-[min(78vh,1000px)] overflow-auto rounded-xl border border-line bg-surface shadow-card">
+      <div className="mb-3 flex items-center gap-2 sm:hidden">
+        <label className="flex flex-1 items-center gap-2 text-[0.9375rem] font-medium text-ink-2">Sort by
+          <select className={`${field} flex-1`} value={sort} onChange={(e) => { const c = cols.find((x) => x.key === e.target.value); setSort(e.target.value); setDesc(!!c?.num); }}>
+            {!sort && <option value="">(default)</option>}{cols.map((c) => <option key={c.key} value={c.key}>{c.label}</option>)}
+          </select></label>
+        <button type="button" className="tap rounded-lg border border-line-strong bg-surface px-3 text-[0.9375rem] font-medium text-ink" onClick={() => setDesc(!desc)} aria-label={desc ? "Sorted high to low, tap to reverse" : "Sorted low to high, tap to reverse"}>{desc ? "High to low" : "Low to high"}</button>
+      </div>
+      <ul className="space-y-3 sm:hidden">
+        {shown.slice(0, limit).map((r) => {
+          const first = cols[0], second = cols[1] && !cols[1].num && !cols[1].wide ? cols[1] : undefined;
+          const wide = cols.find((c) => c.wide);
+          const rest = cols.filter((c) => c !== first && c !== second && c !== wide);
+          const small = rest.filter((c) => !c.clip), long = rest.filter((c) => c.clip);
+          const wc = wide ? r.cells[wide.key] : undefined;
+          return (
+            <li key={r.id} className="rounded-xl border border-line bg-surface p-4 shadow-card">
+              <div className="flex flex-wrap items-baseline gap-x-2 text-lg font-semibold leading-snug text-ink"><span className="[overflow-wrap:anywhere]"><CellText cell={r.cells[first.key]} c={first} /></span>
+                {second && r.cells[second.key]?.v ? <span className="text-base font-medium text-ink-2">{r.cells[second.key]?.t ?? r.cells[second.key]?.v}</span> : null}</div>
+              {wide && wc && <div className="mt-2 text-[0.9375rem]">
+                {wc.flag && <div className="mb-1">{wc.flag === "weak match" ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{wc.flag}</Flag>}</div>}
+                <div className="text-ink-2"><CellText cell={wc} c={wide} /></div><Quote cell={wc} weak={wc.flag === "weak match"} /></div>}
+              <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 border-t border-line pt-3 text-[0.9375rem]">
+                {small.map((c) => { const cell = r.cells[c.key]; const t = cell?.t ?? (cell?.v == null ? "" : String(cell.v)); const muted = !t || MUTED.has(t.toLowerCase());
+                  return <div key={c.key}><dt className="text-sm text-muted">{c.label}</dt><dd className={`tabular-nums [overflow-wrap:anywhere] ${muted ? "text-muted" : "font-medium text-ink"}`}>{t || "n/a"}</dd></div>; })}
+              </dl>
+              {long.map((c) => { const cell = r.cells[c.key]; return cell?.v ? <p key={c.key} className="mt-2 text-sm text-muted"><span className="font-medium text-ink-2">{c.label}: </span>{cell.v}</p> : null; })}
+            </li>);
+        })}
+        {!shown.length && <li className="rounded-xl border border-dashed border-line-strong p-6 text-center text-muted">{empty}</li>}
+      </ul>
+      <div className="relative hidden sm:block">
+      <div ref={wrap} onScroll={check} className={`scroll-x overflow-x-auto rounded-xl border border-line bg-surface shadow-card ${shown.length > 25 ? "max-h-[80vh] overflow-y-auto" : ""}`}>
         <table className="min-w-full border-separate border-spacing-0 text-[0.9375rem] leading-snug">
           <thead>
             <tr>{cols.map((c, ci) => {
               const active = sort === c.key;
               return (
                 <th key={c.key} scope="col" title={c.hint} aria-sort={active ? (desc ? "descending" : "ascending") : "none"}
-                  className={`sticky top-0 border-b border-line-strong bg-surface-2 p-0 text-[0.8125rem] font-semibold uppercase tracking-wide text-ink-2 ${c.num ? "text-right" : "text-left"} ${ci === 0 ? "left-0 z-30" : "z-20"}`}>
+                  className={`sticky top-0 border-b border-line-strong bg-surface-2 p-0 align-bottom ${c.num ? "min-w-[6.5rem]" : ""} text-[0.8125rem] font-semibold uppercase tracking-wide text-ink-2 ${c.num ? "text-right" : "text-left"} ${ci === 0 ? "left-0 z-30" : "z-20"}`}>
                   <button type="button" onClick={() => { if (sort === c.key) setDesc(!desc); else { setSort(c.key); setDesc(!!c.num); } }}
-                    className={`tap flex w-full items-center gap-1.5 whitespace-nowrap px-3.5 py-3 uppercase tracking-wide hover:text-ink ${c.num ? "justify-end" : "justify-start"} ${active ? "text-ink" : ""}`}>
+                    className={`tap flex w-full items-center gap-1.5 px-3.5 py-3 text-left leading-tight uppercase tracking-wide hover:text-ink ${c.num ? "justify-end" : "justify-start"} ${active ? "text-ink" : ""}`}>
                     {c.label}
                     <svg aria-hidden viewBox="0 0 10 14" width="9" height="12" className={active ? "text-accent" : "text-line-strong"} fill="currentColor">
                       <path d="M5 0 9.5 5.5h-9Z" opacity={active && !desc ? 1 : 0.35} /><path d="M5 14 .5 8.5h9Z" opacity={active && desc ? 1 : 0.35} />
@@ -96,21 +141,23 @@ export default function DataTable({ cols, rows, filters = [], searchKeys, defaul
             {shown.slice(0, limit).map((r) => (
               <tr key={r.id} className="group align-top">
                 {cols.map((c, ci) => {
-                  const cell = r.cells[c.key]; const t = cell?.t ?? (cell?.v == null ? "" : String(cell.v)); const h = safeHref(cell?.href);
+                  const cell = r.cells[c.key]; const t = cell?.t ?? (cell?.v == null ? "" : String(cell.v));
                   const muted = MUTED.has(t.toLowerCase());
                   const first = ci === 0;
+                  const weak = cell?.flag === "weak match";
                   return <td key={c.key} title={cell?.title ?? (c.clip ? String(cell?.v ?? "") : undefined)}
-                    className={`border-b border-line px-3.5 py-3 group-hover:bg-surface-2 ${c.num ? "text-right tabular-nums whitespace-nowrap" : ""} ${first ? "sticky left-0 z-10 min-w-[9rem] max-w-[10rem] bg-surface font-medium text-ink sm:max-w-[18rem]" : "bg-surface"} ${c.clip ? "max-w-[16rem] truncate" : ""} ${c.wide ? "min-w-[22rem]" : ""} ${muted ? "!text-muted font-normal" : ""}`}>
-                    {h ? (h.startsWith("/") ? <Link href={h} className="lnk">{t}</Link> : <a className="lnk" href={h} target="_blank" rel="noopener noreferrer">{t}</a>) : t}
-                    {cell?.flag && <span className="ml-1.5 inline-block align-middle">{cell.flag === "weak match" ? <Flag title="The filing mentions this part but does not say the company sells it to others (it may be internal use, a plan, or a mitigation). Read the quote.">Weak match</Flag> : <Flag>{cell.flag}</Flag>}</span>}
-                    {cell?.sub && (cell.sub.length > 60
-                      ? <div className="mt-2 max-w-[26rem] whitespace-normal border-l-[3px] border-line-strong pl-3 text-[0.9375rem] font-normal leading-relaxed text-ink-2">{cell.sub}</div>
-                      : <div className="text-sm font-normal text-muted">{cell.sub}</div>)}</td>;
+                    className={`border-b border-line px-3.5 py-3.5 group-hover:bg-surface-2 ${c.num ? "text-right tabular-nums whitespace-nowrap" : ""} ${first ? "sticky left-0 z-10 min-w-[9rem] max-w-[10rem] bg-surface font-medium text-ink sm:max-w-[16rem]" : "bg-surface"} ${c.clip ? "max-w-[14rem] truncate" : ""} ${c.wide ? "min-w-[24rem] max-w-[34rem]" : ""} ${muted ? "!text-muted font-normal" : ""}`}>
+                    {c.wide && cell?.flag && <div className="mb-1">{weak ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{cell.flag}</Flag>}</div>}
+                    <CellText cell={cell} c={c} />
+                    {!c.wide && cell?.flag && <span className="ml-1.5 inline-block align-middle">{weak ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{cell.flag}</Flag>}</span>}
+                    {cell?.sub && (c.wide ? <Quote cell={cell} weak={weak} /> : <div className="text-sm font-normal text-muted">{cell.sub}</div>)}</td>;
                 })}
               </tr>))}
             {!shown.length && <tr><td colSpan={cols.length} className="px-4 py-10 text-center text-muted">{empty}</td></tr>}
           </tbody>
         </table>
+      </div>
+      {more && <div aria-hidden className="pointer-events-none absolute inset-y-0 right-0 flex w-20 items-end justify-end rounded-r-xl bg-gradient-to-l from-[var(--surface)] to-transparent pb-3 pr-2 text-sm font-medium text-muted"><span className="rounded-md bg-surface px-1.5 py-0.5 shadow-card">more &rarr;</span></div>}
       </div>
       {shown.length > limit && <button className="tap mt-3 rounded-lg border border-line-strong bg-surface px-4 py-2 text-[0.9375rem] font-medium text-ink hover:border-accent" onClick={() => setLimit(limit + 300)}>Show more ({shown.length - limit} left)</button>}
     </div>
