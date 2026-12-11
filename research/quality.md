@@ -2,27 +2,26 @@
 
 How well is each claim backed? Every "company X makes part Y" entry is scored by the strongest evidence behind it. Rejected (dropped) claims are not counted.
 
-## The four confidence levels
+## The three confidence levels
 
 | Level | Meaning |
 |---|---|
 | filing | The company's own SEC filing says it makes or supplies the part (or a verified product check rests on an SEC filing). Strongest. |
 | company | The product was confirmed from a primary source with a real link (company site or release, exchange filing, patent, government), or a verifier kept it with a verified source that has a real link. |
-| plausible | An adversarial verifier reviewed the claim and kept it, but no primary source confirms the product. |
-| unconfirmed | Never checked, or only data-aggregator pages (stockanalysis, Wikipedia, LinkedIn and similar), or no source. |
+| unconfirmed | Not yet confirmed: a research lead (whether or not a verifier looked at it), only data-aggregator pages (stockanalysis, Wikipedia, LinkedIn and similar), or no source. |
 
 ## Makers by confidence, per chain
 
-| Chain | Makers | filing | company | plausible | unconfirmed | Public: filing | company | plausible | unconfirmed | Conflicts |
-|---|---|---|---|---|---|---|---|---|---|---|
-| aero-engines | 653 | 66 | 8 | 304 | 275 | 66 | 8 | 304 | 68 | 5 |
-| ai-chips | 943 | 133 | 20 | 405 | 385 | 133 | 20 | 405 | 193 | 8 |
-| cooling | 454 | 60 | 4 | 196 | 194 | 60 | 4 | 196 | 67 | 10 |
-| electrical-distribution | 506 | 43 | 6 | 220 | 237 | 43 | 6 | 220 | 77 | 1 |
-| gas-turbines | 819 | 70 | 17 | 363 | 369 | 70 | 14 | 362 | 120 | 5 |
-| optical | 677 | 76 | 12 | 370 | 219 | 76 | 12 | 368 | 52 | 4 |
-| rare-earth-magnets | 242 | 25 | 15 | 105 | 97 | 25 | 15 | 105 | 23 | 4 |
-| **All** | 4294 | 473 | 82 | 1963 | 1776 | 473 | 79 | 1960 | 600 | 37 |
+| Chain | Makers | filing | company | unconfirmed | Public: filing | company | unconfirmed | Conflicts |
+|---|---|---|---|---|---|---|---|---|
+| aero-engines | 653 | 66 | 8 | 579 | 66 | 8 | 372 | 5 |
+| ai-chips | 943 | 133 | 20 | 790 | 133 | 20 | 598 | 8 |
+| cooling | 454 | 60 | 4 | 390 | 60 | 4 | 263 | 10 |
+| electrical-distribution | 506 | 43 | 6 | 457 | 43 | 6 | 297 | 1 |
+| gas-turbines | 819 | 70 | 17 | 732 | 70 | 14 | 482 | 5 |
+| optical | 677 | 76 | 12 | 589 | 76 | 12 | 420 | 4 |
+| rare-earth-magnets | 242 | 25 | 15 | 202 | 25 | 15 | 128 | 4 |
+| **All** | 4294 | 473 | 82 | 3739 | 473 | 79 | 2560 | 37 |
 
 Public means a listed company or a subsidiary of one. A conflict means the SEC filing suggests the company buys the part rather than making it, or the verifier found the product claim false. Companies listed in the parts dataset only as buyers (no triage) count as buyers.
 
@@ -106,7 +105,47 @@ These parts were researched and have listed makers, but no maker reaches the fil
 
 ## Audit results
 
-No audit has been recorded yet (research/quality/audit.json is missing), so no accuracy numbers are given.
+Spot check dated 2026-12-11. Independent agents re-checked a stratified random sample (330 items: 180 maker claims, 90 links between parts, 60 SEC filing judgements) against company sites, filings and patents. For makers, 'correct' means the company makes the exact part named; 'partly' means it makes a closely related product but not the exact grade, size or part (the most common problem); 'wrong' means it does not make it. For links, 'partly' means the link is loose or indirect. For filing judgements, 'wrong' means the quoted sentence does not show what the label claims. Many 'correct' verdicts rest on the auditor's own knowledge rather than a quoted primary source (see audit-details.json).
+
+| Kind | Group | Chain | Checked | Correct | Partly | Wrong | Cannot tell | Correct share (95% interval) |
+|---|---|---|---|---|---|---|---|---|
+| maker | confirmed | all | 43 | 36 | 6 | 0 | 1 | 84% (70% to 92%) |
+| maker | not yet confirmed | all | 137 | 77 | 53 | 4 | 3 | 56% (48% to 64%) |
+| edge | all | all | 90 | 82 | 7 | 1 | 0 | 91% (83% to 95%) |
+| triage | filing match only | all | 43 | 19 | 0 | 18 | 6 | 44% (30% to 59%) |
+| triage | backed by research | all | 17 | 16 | 0 | 0 | 1 | 94% (73% to 99%) |
+| maker | all | aero-engines | 30 | 19 | 9 | 1 | 1 | 63% (46% to 78%) |
+| maker | all | ai-chips | 30 | 20 | 10 | 0 | 0 | 67% (49% to 81%) |
+| maker | all | cooling | 30 | 20 | 10 | 0 | 0 | 67% (49% to 81%) |
+| maker | all | electrical-distribution | 30 | 19 | 9 | 1 | 1 | 63% (46% to 78%) |
+| maker | all | gas-turbines | 30 | 18 | 11 | 0 | 1 | 60% (42% to 75%) |
+| maker | all | optical | 30 | 17 | 10 | 2 | 1 | 57% (39% to 73%) |
+| edge | all | aero-engines | 15 | 14 | 1 | 0 | 0 | 93% (70% to 99%) |
+| edge | all | ai-chips | 15 | 14 | 1 | 0 | 0 | 93% (70% to 99%) |
+| edge | all | cooling | 15 | 13 | 2 | 0 | 0 | 87% (62% to 96%) |
+| edge | all | electrical-distribution | 15 | 13 | 1 | 1 | 0 | 87% (62% to 96%) |
+| edge | all | gas-turbines | 15 | 13 | 2 | 0 | 0 | 87% (62% to 96%) |
+| edge | all | optical | 15 | 15 | 0 | 0 | 0 | 100% (80% to 100%) |
+
+In plain words:
+
+- All chains: Of 43 company-makes-part claims (confirmed), 36 were right (84%; the true rate is probably between 70% and 92%), 6 named a closely related product rather than the exact part, 1 could not be told.
+- All chains: Of 137 company-makes-part claims (not yet confirmed), 77 were right (56%; the true rate is probably between 48% and 64%), 53 named a closely related product rather than the exact part, 4 were wrong, 3 could not be told.
+- All chains: Of 90 links between parts, 82 were right (91%; the true rate is probably between 83% and 95%), 7 were loose or indirect, 1 were wrong.
+- All chains: Of 43 SEC filing judgements (filing match only), 19 were right (44%; the true rate is probably between 30% and 59%), 18 did not show what the label claimed, 6 could not be told.
+- All chains: Of 17 SEC filing judgements (backed by research), 16 were right (94%; the true rate is probably between 73% and 99%), 1 could not be told.
+- aero-engines: Of 30 company-makes-part claims, 19 were right (63%; the true rate is probably between 46% and 78%), 9 named a closely related product rather than the exact part, 1 were wrong, 1 could not be told.
+- ai-chips: Of 30 company-makes-part claims, 20 were right (67%; the true rate is probably between 49% and 81%), 10 named a closely related product rather than the exact part.
+- cooling: Of 30 company-makes-part claims, 20 were right (67%; the true rate is probably between 49% and 81%), 10 named a closely related product rather than the exact part.
+- electrical-distribution: Of 30 company-makes-part claims, 19 were right (63%; the true rate is probably between 46% and 78%), 9 named a closely related product rather than the exact part, 1 were wrong, 1 could not be told.
+- gas-turbines: Of 30 company-makes-part claims, 18 were right (60%; the true rate is probably between 42% and 75%), 11 named a closely related product rather than the exact part, 1 could not be told.
+- optical: Of 30 company-makes-part claims, 17 were right (57%; the true rate is probably between 39% and 73%), 10 named a closely related product rather than the exact part, 2 were wrong, 1 could not be told.
+- aero-engines: Of 15 links between parts, 14 were right (93%; the true rate is probably between 70% and 99%), 1 were loose or indirect.
+- ai-chips: Of 15 links between parts, 14 were right (93%; the true rate is probably between 70% and 99%), 1 were loose or indirect.
+- cooling: Of 15 links between parts, 13 were right (87%; the true rate is probably between 62% and 96%), 2 were loose or indirect.
+- electrical-distribution: Of 15 links between parts, 13 were right (87%; the true rate is probably between 62% and 96%), 1 were loose or indirect, 1 were wrong.
+- gas-turbines: Of 15 links between parts, 13 were right (87%; the true rate is probably between 62% and 96%), 2 were loose or indirect.
+- optical: Of 15 links between parts, 15 were right (100%; the true rate is probably between 80% and 100%).
 
 ## How to read this
 

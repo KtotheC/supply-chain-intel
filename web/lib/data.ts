@@ -74,17 +74,36 @@ export type Maker = {
   confidence: Confidence; confidence_basis?: string | null; confidence_url?: string | null; confidence_quote?: string | null; conflict?: string | null;
 };
 /** How well a "company X makes part Y" claim is backed (see engine/discovery/quality.py). "Unconfirmed" means nobody has shown it yet, not that it is wrong. */
-export type Confidence = "filing" | "company" | "plausible" | "unconfirmed";
-export const CONFIDENCE_LEVELS: Confidence[] = ["filing", "company", "plausible", "unconfirmed"];
+export type Confidence = "filing" | "company" | "unconfirmed";
+export const CONFIDENCE_LEVELS: Confidence[] = ["filing", "company", "unconfirmed"];
 const CONF_LABEL: Record<Confidence, string> = {
-  filing: "Confirmed in an SEC filing", company: "Confirmed from a primary source", plausible: "Plausible, not yet confirmed", unconfirmed: "Unconfirmed lead",
+  filing: "Confirmed in an SEC filing", company: "Confirmed from a primary source", unconfirmed: "Not yet confirmed",
 };
 export const asConfidence = (v: unknown): Confidence => (CONFIDENCE_LEVELS as string[]).includes(v as string) ? (v as Confidence) : "unconfirmed";
 export const confidenceLabel = (level: Confidence | string | null | undefined): string => CONF_LABEL[asConfidence(level)];
-/** Sort rank: 0 is the best (filing) and 3 the weakest. */
+/** Sort rank: 0 is the best (filing) and 2 the weakest. Older exports may still say "plausible"; it reads as unconfirmed. */
 export const confidenceRank = (level: Confidence | string | null | undefined): number => CONFIDENCE_LEVELS.indexOf(asConfidence(level));
 export const isConfirmed = (level: Confidence | string | null | undefined): boolean => confidenceRank(level) <= 1;
 export type AuditRow = { kind?: string; stratum?: string; chain?: string; n: number; correct: number; partly: number; wrong: number; cannot_tell: number };
+/** One audit row in plain words, e.g. "Across all chains, 36 of 43 sampled confirmed maker claims were exactly right; 6 named a related product". */
+export function auditSentence(r: AuditRow, chainLabel = "this chain"): string {
+  const scope = !r.chain || r.chain === "all" ? "Across all chains" : `In ${chainLabel}`;
+  const st = r.stratum && r.stratum !== "all" ? `${r.stratum} ` : "";
+  const parts: string[] = [];
+  if (r.kind === "edge") {
+    parts.push(`${r.correct} of ${r.n} sampled links between parts were right`);
+    if (r.partly) parts.push(`${r.partly} loose or indirect`);
+  } else if (r.kind === "triage") {
+    parts.push(`${r.correct} of ${r.n} sampled SEC filing matches (${r.stratum || "all"}) held up`);
+    if (r.wrong) parts.push(`in ${r.wrong} the filing did not show the company makes the part`);
+  } else {
+    parts.push(`${r.correct} of ${r.n} sampled ${st}maker claims were exactly right`);
+    if (r.partly) parts.push(`${r.partly} named a closely related product rather than the exact part`);
+  }
+  if (r.kind !== "triage" && r.wrong) parts.push(`${r.wrong} ${r.wrong === 1 ? "was" : "were"} wrong`);
+  if (r.cannot_tell) parts.push(`${r.cannot_tell} could not be told`);
+  return `${scope}, ${parts.join("; ")}.`;
+}
 export type ChainQuality = { makers: number; makers_by_level: Record<Confidence, number>; public_by_level: Record<Confidence, number>; conflicts: number; researched_nodes_without_confirmed_maker: number; audit: AuditRow[] };
 export type EndDemandItem = { metric: string; value: string; period?: string; source?: string; url?: string | null; note?: string };
 export type EndDemand = string | EndDemandItem[] | null;
@@ -130,7 +149,7 @@ function shortName(short: string, id: string): string {
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
 
-const levelCounts = (v: unknown): Record<Confidence, number> => { const o = isObj(v) ? v : {}; return { filing: Number(o.filing) || 0, company: Number(o.company) || 0, plausible: Number(o.plausible) || 0, unconfirmed: Number(o.unconfirmed) || 0 }; };
+const levelCounts = (v: unknown): Record<Confidence, number> => { const o = isObj(v) ? v : {}; return { filing: Number(o.filing) || 0, company: Number(o.company) || 0, unconfirmed: (Number(o.unconfirmed) || 0) + (Number(o.plausible) || 0) }; };
 function cleanQuality(q: Json): ChainQuality {
   const o = isObj(q) ? q : {};
   return {

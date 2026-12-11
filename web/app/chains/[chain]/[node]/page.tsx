@@ -117,7 +117,7 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
       {parts.length > 0 && <Section title="Other companies found in SEC filings">
         {parts.length ? parts.map(({ d, p }) => (
           <div key={d.sector + d.chain} className="space-y-5">
-            <p className="prose-measure text-[0.9375rem] text-muted">From the parts dataset built {d.generated}. Companies already in the table above are not repeated. A &quot;sentence&quot; is a filing sentence that mentions this part with the company; it counts mentions, not strength.</p>
+            <p className="prose-measure text-[0.9375rem] text-muted">From the parts dataset built {d.generated}. Companies already in the table above are not repeated. A &quot;sentence&quot; is a filing sentence that mentions this part with the company; it counts mentions, not strength. These are keyword matches read by an automated step, not confirmed makers: in a spot check, fewer than half held up when our own research did not also name the company.</p>
             {p!.suppliers.filter((s) => !matched.has(s)).length ? <div className="grid gap-3 lg:grid-cols-2">{p!.suppliers.filter((s) => !matched.has(s)).map((s, i) => (
               <Card key={i} className="!p-4"><div className="flex flex-wrap items-baseline gap-x-2"><b className="text-lg">{s.name}</b>{s.tickers.length > 0 && <span className="font-medium text-ink-2">{s.tickers.join(", ")}</span>}
                 {s.source === "research" && <Badge>research only</Badge>}</div>

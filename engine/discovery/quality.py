@@ -5,10 +5,10 @@ Confidence levels for a maker claim, highest first:
               on the same part, matched by CIK or ticker), or a verified product check that rests on an SEC filing.
   company     the product was confirmed from a primary source with a real link (company site or release, exchange filing, patent,
               government), or a keep verdict with a verified-class source that has a real link.
-  plausible   an adversarial verifier reviewed it and kept it (keep or keep_flagged), but nothing confirms the product.
-  unconfirmed a lead from research that no verifier has checked (whatever its sources), aggregator-only, refuted or unsourced.
-  unconfirmed never checked, aggregator pages only, or no source at all.
-"Unconfirmed" does not mean wrong. It means nobody has shown it yet.
+  unconfirmed everything else: a research lead (checked by a verifier or not), aggregator-only sources, refuted or unsourced.
+"Unconfirmed" does not mean wrong. It means nobody has shown it yet. A separate "plausible" level (verifier kept it, nothing
+confirms it) was dropped after the December 2026 audit: those claims were exactly right 58% of the time against 55% for
+unchecked leads, so the label promised a difference that was not there. The verifier's view stays in the basis text.
 
 Usage:
   python -m engine.discovery.quality report [--json]     writes research/quality.md, prints its path (or the JSON)
@@ -20,7 +20,7 @@ import argparse, json, math, os, re, sys
 from engine import config
 from engine.discovery import recursive as R
 
-LEVELS = ("filing", "company", "plausible", "unconfirmed")
+LEVELS = ("filing", "company", "unconfirmed")
 AGGREGATORS = ("stockanalysis", "marketscreener", "simplywall.st", "yahoo", "macrotrends", "companiesmarketcap", "wikipedia",
                "zoominfo", "crunchbase", "dnb.com", "pitchbook", "linkedin", "mordorintelligence", "marketsandmarkets",
                "grandviewresearch", "researchandmarkets", "globaldata")
@@ -122,7 +122,7 @@ def confidence(m, filing_index=None):
     e = next((e for e in ([pe] if pe else []) + ev if _good_url(e.get("url"))), {})
     if (confirmed and e) or m.get("verdict") in ("keep", "keep_flagged"):    # a confirmation with no usable source is not one
         why = "the verifier confirmed it from a secondary source only" if confirmed else f"the verifier marked it {m['verdict'].replace('_', ' ')}"
-        return out("plausible", f"{why}; no primary source confirms the product", e.get("url"), e.get("says"))
+        return out("unconfirmed", f"{why}; no primary source confirms the product", e.get("url"), e.get("says"))
     e = next((e for e in ([pe] if pe else []) + ev if _good_url(e.get("url"))), None)
     if e: return out("unconfirmed", "a lead from research that no verifier has checked yet", e.get("url"), e.get("says"))
     has_url = any(isinstance(x, dict) and x.get("url") for x in ([pe] if pe else []) + ev)
@@ -213,7 +213,9 @@ def load_audit():
     return d if isinstance(d, dict) else None
 
 def audit_rows_for(audit, chain):
-    return [r for r in (audit or {}).get("rows") or [] if r.get("chain") == chain]
+    """Rows measured across all chains (chain "all") first, then this chain's own rows."""
+    rows = [r for r in (audit or {}).get("rows") or [] if isinstance(r, dict)]
+    return [r for r in rows if r.get("chain") == "all"] + [r for r in rows if r.get("chain") == chain]
 
 # ---------------------------------------------------------------- report
 def compute():
@@ -228,23 +230,27 @@ def _pct(x): return "n/a" if x is None else f"{100 * x:.0f}%"
 def _plain(r):
     n = r.get("n") or 0
     if not n: return "No items were checked."
-    lo, hi = wilson(r.get("correct") or 0, n)
-    what = dict(maker="company-makes-part claims", edge="links between parts", triage="filing judgements").get(r.get("kind"), "items")
-    return (f"Of {n} {what} checked ({r.get('stratum') or 'all'}), {r.get('correct') or 0} were right "
-            f"({_pct((r.get('correct') or 0) / n)}; the true rate is probably between {_pct(lo)} and {_pct(hi)}), "
-            f"{r.get('partly') or 0} partly right, {r.get('wrong') or 0} wrong, {r.get('cannot_tell') or 0} could not be told.")
+    k = r.get("correct") or 0; lo, hi = wilson(k, n)
+    kind = r.get("kind"); st = r.get("stratum") or "all"
+    what = dict(maker="company-makes-part claims", edge="links between parts", triage="SEC filing judgements").get(kind, "items")
+    if st != "all": what += f" ({st})"
+    partly = dict(maker="named a closely related product rather than the exact part", edge="were loose or indirect").get(kind, "were partly right")
+    wrong = dict(triage="did not show what the label claimed").get(kind, "were wrong")
+    return (f"Of {n} {what}, {k} were right ({_pct(k / n)}; the true rate is probably between {_pct(lo)} and {_pct(hi)})"
+            + (f", {r.get('partly')} {partly}" if r.get("partly") else "")
+            + (f", {r.get('wrong')} {wrong}" if r.get("wrong") else "")
+            + (f", {r.get('cannot_tell')} could not be told" if r.get("cannot_tell") else "") + ".")
 
 def render(d):
     L = ["# Data quality", "",
          "How well is each claim backed? Every \"company X makes part Y\" entry is scored by the strongest evidence behind it. Rejected (dropped) claims are not counted.", "",
-         "## The four confidence levels", "",
+         "## The three confidence levels", "",
          "| Level | Meaning |", "|---|---|",
          "| filing | The company's own SEC filing says it makes or supplies the part (or a verified product check rests on an SEC filing). Strongest. |",
          "| company | The product was confirmed from a primary source with a real link (company site or release, exchange filing, patent, government), or a verifier kept it with a verified source that has a real link. |",
-         "| plausible | An adversarial verifier reviewed the claim and kept it, but no primary source confirms the product. |",
-         "| unconfirmed | Never checked, or only data-aggregator pages (stockanalysis, Wikipedia, LinkedIn and similar), or no source. |", "",
+         "| unconfirmed | Not yet confirmed: a research lead (whether or not a verifier looked at it), only data-aggregator pages (stockanalysis, Wikipedia, LinkedIn and similar), or no source. |", "",
          "## Makers by confidence, per chain", "",
-         "| Chain | Makers | filing | company | plausible | unconfirmed | Public: filing | company | plausible | unconfirmed | Conflicts |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+         "| Chain | Makers | filing | company | unconfirmed | Public: filing | company | unconfirmed | Conflicts |", "|---|---|---|---|---|---|---|---|---|"]
     tot = dict.fromkeys(LEVELS, 0); totp = dict.fromkeys(LEVELS, 0); tm = tc = 0
     for c in d["chains"]:
         b, p = c["makers_by_level"], c["public_by_level"]
@@ -287,7 +293,7 @@ def render(d):
             L.append(f"| {r.get('kind')} | {r.get('stratum') or ''} | {r.get('chain') or ''} | {n} | {r.get('correct') or 0} | {r.get('partly') or 0} | {r.get('wrong') or 0} | {r.get('cannot_tell') or 0} | "
                      + (f"{_pct((r.get('correct') or 0) / n)} ({_pct(lo)} to {_pct(hi)})" if n else "n/a") + " |")
         L += ["", "In plain words:", ""]
-        for r in a["rows"]: L.append(f"- {r.get('kind')} / {r.get('chain') or 'all'}: {_plain(r)}")
+        for r in a["rows"]: L.append(f"- {'All chains' if r.get('chain') in (None, '', 'all') else r['chain']}: {_plain(r)}")
     L += ["", "## How to read this", "",
           "Unconfirmed is not the same as wrong. It means nobody has yet shown, from a source we trust, that the company makes the part. "
           "Many unconfirmed makers are real; they just have not been checked. A conflict is a warning to look again, not a verdict. "
