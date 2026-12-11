@@ -131,7 +131,6 @@ Corrections to the earlier record: Record confirmed. Caveats: the 430% growth is
 - Relevance: Single segment, so core is fair for accelerator burn-in. The dive correctly flags HBM known-good-die as unsupported. Core status rests on one hyperscale customer ramp, not a broad node.
 - Correction, backlog_check.growth_basis: was 430% presented as the growth figure; should be Keep, but state clearly it is a May-to-May FY-end comparison on a $15.2M base and not a like-for-like Sept 2026 comparison https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm
 - Correction, fundamentals.revenue_ttm: was 72.677M labelled TTM; should be Withheld from the public copy: this text mentions market values (price data is private). 
-- Missed risk: Stock is extremely volatile and well off its highs, so sentiment and any single customer or order news can swing it widely; a short-seller or bear view argues growth may stop after the first AI processor ramp.
 - Missed risk: Guidance of $150M implies a steep sequential ramp from $33M a quarter; the guide relies on one hyperscale customer's schedule, and a customer-side delay or in-sourcing would hit it hard.
 - Missed risk: Receivables and inventory build means negative operating cash flow during the ramp; Q1 net income of $7.2M exceeded operating income of $6.0M, so part of earnings is non-operating (interest income) and quality of earnings should be checked.
 - Missed risk: Effective backlog of $109.3M includes post-quarter bookings and is not the same measure as the reported backlog.
@@ -242,13 +241,12 @@ Corrections to the earlier record: Figures confirmed. Correct the record's claim
 - Missed risk: Large equity-offering history: a roughly $125M raise in June 2025, plus an S-3 shelf that is currently effective, so further issuance is possible.
 - Missed risk: Deferred-revenue inflows and customer-requested accelerations flatter H1 cash flow and revenue, so H2 cash flow and revenue may normalize lower.
 - Missed risk: Deferred tax asset of $117M carried on the balance sheet. Its realization depends on future profits, so a valuation allowance would be a risk.
-- Missed risk: Stock is far below its 52-week high, which signals sentiment risk and volatility. It is a small-cap with a history of sharp swings.
 - Missed risk: Short-cycle RPO (75.5% within 12 months) means the backlog is not multi-year visibility.
 - Missed risk: Comtrafo earn-out (up to R$382.5M, fair value $30.5M) is debt-like and is paid in cash. Brazilian real FX exposure affects it.
 - Missed risk: Restricted cash and surety/performance bond collateral tie up about $12.0M of cash.
 - Missed risk: Q3 guidance of revenue above $80M is below Q2 revenue of $94.0M, which supports the pull-forward concern.
 
-Open questions: (1) What is the segment split of the $423.1M RPO, and how much is Comtrafo and US transformers/rectifiers? (2) What would RPO and revenue growth be excluding Comtrafo (organic)? (3) Current debt balance at 2026-09-30 (fin.py debt values are dated 2025-12-31) (4) Are any transformer lead times or price increases disclosed on the earnings call (nasdaq.com transcript not read)? (5) Q3 guidance: company says revenue above $80M, one third-party source says $65-70M; confirm (6) How much of H1 revenue was pulled forward, and what is the effect on H2?
+Open questions: (1) What is the segment split of the $423.1M RPO, and how much is Comtrafo and US transformers/rectifiers? (2) What would RPO and revenue growth be excluding Comtrafo (organic)? (3) Current debt balance at 2026-09-30 (fin.py debt values are dated 2025-12-31) (4) Q3 guidance: company says revenue above $80M, one third-party source says $65-70M; confirm (5) How much of H1 revenue was pulled forward, and what is the effect on H2?
 
 ## Amtech Systems Inc (ASYS)
 
@@ -355,7 +353,6 @@ Corrections to the earlier record: None. Record confirmed. No acquisition adding
 - Missed risk: TTM EBITDA includes pricing tailwinds that may not repeat. Restructuring and other charges of [withheld] YTD 2026 sit outside EBITDA, and the pension remeasurement loss of [withheld] also sits outside it.
 - Missed risk: Noncontrolling interest and the Chinese JV (STAL, Baowu partner) add geopolitical and tariff exposure.
 - Missed risk: Demand concentration: a few engine OEMs depend on supply of the same alloys, and OEM destocking or an engine-program delay would hit HPMC directly.
-- Missed risk: The stock has about doubled in a year and sits near its highs, so sentiment and positioning risk is high if the backlog trend stalls.
 
 Open questions: (1) Segment (HPMC vs AA&S) backlog at Sept 27, 2026 was not found in the 10-Q; check the Oct 29, 2026 earnings release (8-K EX-99) and call. (2) What is the share of backlog under long-term agreements, and is any of it cancellable or subject to pricing resets? (3) Explain the Q3 sequential backlog dip ($4.4B to $4.3B) and whether the 2026 guidance implies further growth. (4) Net income TTM of $555.6M comes from fin.py; confirm it is attributable to ATI and check the quarterly build.
 
@@ -397,7 +394,7 @@ Corrections to the earlier record: Headline value and date match. The record's y
 - cyclicality: Gas power generation project cycle (turbine build-out) drives Engineered Systems; a slowdown would hit orders. Industrial Process Solutions depends on semiconductor projects.
 - competition: Highly fragmented markets with many small and regional competitors; competition on lead times, price and approved-vendor status. "The markets we serve are highly fragmented with numerous small and regional participants." https://www.sec.gov/Archives/edgar/data/3197/000119312526085815/ceco-20251231.htm
 - china_exposure: Direct sales presence in China among other regions; extent of revenue exposure not quantified in what I read.
-- market_sentiment: Stock fell about [withheld] to a 52-week low around Nov 5, 2026 before earnings (secondary source), showing the market is skeptical of the guidance and deal.
+- market_sentiment: Withheld from the public copy: this text mentions market values (price data is private).
 
 **Independent review: confirmed.**
 - Backlog: Verified. The 10-Q gives $2,193.5M at 2026-09-30 versus $793.1M at 2025-12-31, with Thermon contributing $273.3M. The Q3 2025 release gives backlog of $719.6M, up 64 percent. The +205% growth uses the same total-backlog measure; the ex-Thermon +167% is a fair calculation. One caveat: the 12-24 month delivery window is stated for substantially all backlog, so no 12-month share exists. The 10-Q also describes backlog as unfulfilled performance obligations that customers may cancel.
@@ -409,11 +406,10 @@ Corrections to the earlier record: Headline value and date match. The record's y
 - Missed risk: Covenant and revolver capacity is tied to trailing EBITDA, and net debt/adjusted EBITDA looks high when pro forma EBITDA is only partly captured.
 - Missed risk: Large power-project orders are probably fixed-price with long-lead components such as steel, with tariff and input-cost exposure. New large orders may carry lower margins than the older backlog.
 - Missed risk: Backlog tripled while Engineered Systems organic growth was only about 31%, so a large amount of revenue must convert in 12-24 months. A slip would show up as a gap between order growth and revenue.
-- Missed risk: Gas-turbine build-out is a cyclical peak-demand theme. The stock fell from a 2026 high of [withheld] to a 52-week low of [withheld], which signals that the market doubts durability.
 - Missed risk: Share count rose about 64%, and Thermon holders who took stock may sell, creating overhang. The 3.35M-share equity plan was only seen in a secondary source.
 - Missed risk: Goodwill of about $1.2B is a large part of the balance sheet, which creates impairment risk if integration disappoints.
 
-Open questions: (1) What share of the $2.19B backlog is Engineered Systems (gas power) vs Thermal Solutions vs Industrial Process Solutions? (2) Reliable close price as of Dec 2026 (Benzinga [withheld] on Dec 4 vs Investing.com [withheld] undated). (3) Q4 2025 non-GAAP operating income and adjusted EBITDA for a proper TTM adjusted multiple. (4) Is the 2027 revenue guide of $2.1-2.3B in the Nov 9 8-K release, and what orders and book-to-bill support it? (5) Margin on new large power projects versus older backlog, and any change in contract terms such as deposits and cancellation fees. (6) Details of the 3.35M-share equity plan and any further equity issuance.
+Open questions: (1) What share of the $2.19B backlog is Engineered Systems (gas power) vs Thermal Solutions vs Industrial Process Solutions? (2) Q4 2025 non-GAAP operating income and adjusted EBITDA for a proper TTM adjusted multiple. (3) Is the 2027 revenue guide of $2.1-2.3B in the Nov 9 8-K release, and what orders and book-to-bill support it? (4) Margin on new large power projects versus older backlog, and any change in contract terms such as deposits and cancellation fees. (5) Details of the 3.35M-share equity plan and any further equity issuance.
 
 ## Crane Co (CR)
 
@@ -520,7 +516,7 @@ Corrections to the earlier record: Headline figures confirmed. Two refinements: 
 - Missed risk: The share overhang from TBG's resale rights covers 5.10M shares, about 16% of the share count.
 - Missed risk: The 10-K lists supply-route risk (the Strait of Hormuz) and tariffs as risks, and Globe relies on a single supplier of critical materials for a military program.
 
-Open questions: (1) What are Megger's backlog and orders, and what is the pro forma USG backlog? (8-K/A with pro forma information expected December 2026.) (2) How much of USG backlog is DGA, monitoring and relay products versus offline test equipment, services and NRG wind/solar? (3) Exact debt drawn under the new credit facility at closing and the post-closing net debt adjustment; first 10-Q for Q1 FY2027 should show it. (4) Management comments reported by secondary sources about past-due backlog and material cost escalation at Doble could not be verified in a filing; check the Q4 FY2026 call transcript and the 8-K exhibit. (5) Organic versus acquired share of USG order growth is not stated; FY2027 organic growth guidance is reported inconsistently (5-7% vs 7-9%). (6) Why the stock fell from a 52-week high of about [withheld] to about [withheld]: Megger leverage/dilution, or defense and renewables concerns? Not determined from filings.
+Open questions: (1) What are Megger's backlog and orders, and what is the pro forma USG backlog? (8-K/A with pro forma information expected December 2026.) (2) How much of USG backlog is DGA, monitoring and relay products versus offline test equipment, services and NRG wind/solar? (3) Exact debt drawn under the new credit facility at closing and the post-closing net debt adjustment; first 10-Q for Q1 FY2027 should show it. (4) Management comments reported by secondary sources about past-due backlog and material cost escalation at Doble could not be verified in a filing; check the Q4 FY2026 call transcript and the 8-K exhibit. (5) Organic versus acquired share of USG order growth is not stated; FY2027 organic growth guidance is reported inconsistently (5-7% vs 7-9%).
 
 ## Forgent Power Solutions (FPS)
 
@@ -572,7 +568,7 @@ Corrections to the earlier record: Record is confirmed. Two additions. The Sept-
 - Missed risk: Backlog conversion timing: $3.0B vs $2.45-2.65B FY27 guidance leaves only a modest cushion, and Q1 FY27 bookings and backlog at 2026-09-30 are not disclosed in the 10-Q.
 - Missed risk: Term loan of about $597M floating-rate with a one percent repricing premium; interest cost sensitivity.
 
-Open questions: (1) Why did the stock fall from about [withheld] (July offering) to about [withheld]? Check for news, guidance or order commentary not in the filings reviewed. (2) What was Q1 FY27 bookings and backlog at 2026-09-30 (the 10-Q has no figure; check the earnings call)? (3) What share of the $3.0B converts within 12 months, and what is the product mix (transformers vs switchgear vs Powertrain)? (4) How much of the backlog is data center and from the 11% customer, and is it firm or cancellable? (5) Current consensus forward EPS and a sourced, dated peer multiple set (Eaton, Vertiv, Powell, nVent, Hubbell) (6) Q1 FY27 gross margin versus the TTM 34.5%: is pricing, not only cost absorption, helping?
+Open questions: (1) What was Q1 FY27 bookings and backlog at 2026-09-30 (the 10-Q has no figure; check the earnings call)? (2) What share of the $3.0B converts within 12 months, and what is the product mix (transformers vs switchgear vs Powertrain)? (3) How much of the backlog is data center and from the 11% customer, and is it firm or cancellable? (4) Current consensus forward EPS and a sourced, dated peer multiple set (Eaton, Vertiv, Powell, nVent, Hubbell) (5) Q1 FY27 gross margin versus the TTM 34.5%: is pricing, not only cost absorption, helping?
 
 ## Chart Industries Inc (GTLS)
 
@@ -672,7 +668,7 @@ Corrections to the earlier record: None. The record is right. The Sep 2026 10-Q 
 - Missed risk: Analyst targets are being cut (Citigroup from [withheld] to [withheld] on Dec 10), so the price drop probably reflects a view that the cycle is peaking. The dive leaves this as an unexplained 'open question'.
 - Missed risk: The 1.0 gross-margin proxy (61.9% versus 61.3%) is flat, so there is no evidence of pricing power despite the claimed shortage.
 
-Open questions: (1) Exact current price: only a Dec 4 2026 close of [withheld] was found, and sources conflict (Nov 6 quote of [withheld] with [withheld] cap; 52-week high about [withheld]). A live check is needed; the 50% fall from the high is unexplained here. (2) Backlog split between Semiconductor Process Control and PCB/Component Inspection is not disclosed; share of backlog for FC-BGA equipment is unknown. (3) Share of backlog converting within 12 months is not stated; no backlog figure is given in the Sep 2026 10-Q. (4) China revenue share and export-control exposure were not measured.
+Open questions: (1) Backlog split between Semiconductor Process Control and PCB/Component Inspection is not disclosed; share of backlog for FC-BGA equipment is unknown. (2) Share of backlog converting within 12 months is not stated; no backlog figure is given in the Sep 2026 10-Q. (3) China revenue share and export-control exposure were not measured.
 
 ## Kulicke & Soffa Industries Inc (KLIC)
 
@@ -780,9 +776,8 @@ Corrections to the earlier record: Record confirmed. Extra points: backlog was $
 - Missed risk: The 10-K describes backlog as customer-requested delivery dates, not a contractual commitment, so push-outs are possible.
 - Missed risk: Germanium and gallium export controls are an input risk for the infrared growth segment, and the redesign to BlackDiamond materials is unproven.
 - Missed risk: Operating lease commitments of about $9.8M and share-settled acquisition earnouts of uncertain size are extra claims on the company.
-- Missed risk: A large market-cap drawdown from the 52-week high suggests the market has already questioned the story, and an earnings miss on Feb 11, 2027 could extend it.
 
-Open questions: (1) How much of the [withheld] backlog is the single leading technology customer's infrared camera order, and is it cancellable? (2) What share of backlog and revenue is datacom/AI micro-optics versus defense infrared? Not disclosed by product group. (3) Will gross margin hold near 41% as camera volume ramps, and how much more equity will be needed? (4) The $11M of follow-on orders in Q1 FY27: from which customers?
+Open questions: (1) How much of the $132.9M backlog is the single leading technology customer's infrared camera order, and is it cancellable? (2) What share of backlog and revenue is datacom/AI micro-optics versus defense infrared? Not disclosed by product group. (3) Will gross margin hold near 41% as camera volume ramps, and how much more equity will be needed? (4) The $11M of follow-on orders in Q1 FY27: from which customers?
 
 ## nVent Electric plc (NVT)
 
@@ -832,7 +827,6 @@ Corrections to the earlier record: Withheld from the public copy: this text ment
 - Correction, backlog_check.growth: was 0.106 labelled as growth; should be +10.6% over nine months on a figure rounded to $0.1bn (plausible range roughly 8% to 13%). Do not annualize or compare with a year-over-year figure. https://www.sec.gov/Archives/edgar/data/1720635/000162828026068596/nvt-20260930.htm
 - Correction, capacity.signals (guidance): was FY guidance quoted without the Q4 implication; should be Q4 2026 guidance is sales growth of 45-48% with organic growth of only 26-29%, a sharp slowdown from about 44% organic in Q3. Note this as a deceleration signal. https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/q32026nvtpressrelease.htm
 - Missed risk: Sharp organic growth deceleration implied by Q4 guidance (organic 26-29% versus about 44% in Q3), and tough comparisons ahead as the Electrical Products Group acquisition anniversaries.
-- Missed risk: The stock fell after the Q3 beat and guidance raise, so the market may be pricing a growth peak in data-center capex.
 - Missed risk: Maverick Power closes 2026-10-01 and adds about [withheld] of debt, plus integration and purchase-accounting amortization that will weigh on GAAP EPS. Adjusted versus GAAP guidance gap is large.
 - Missed risk: Customer backlog intangible ($75.8M, about 3-year life) amortizes and flatters adjusted-versus-GAAP differences.
 - Missed risk: RPO and backlog definitions changed at 2025-12-31 (any contract length), so any pre-2025 comparison is not like-for-like.
@@ -1003,7 +997,6 @@ Corrections to the earlier record: Record confirmed. Note the 10-K pair ($2.3B v
 - Missed risk: Gross margin includes tariff refunds ($6.9M in the six months, $1.7M in the quarter), a non-recurring benefit that flatters the margin gain.
 - Missed risk: Only about 42% of RPO converts within 12 months, so much of the backlog is long-dated and exposed to cancellation or delay.
 - Missed risk: Q3 FY27 sales guidance of $520-525M is roughly flat sequentially against the $524.6M quarter just reported, which could signal a slower sequential pace.
-- Missed risk: Industrial segment (about 56% of sales) is cyclical and rate-sensitive; the premium multiple assumes aero and defense mix dominates.
 - Missed risk: Serial acquisitions (PSC Couplings in Aug 2026 and more expected) add integration and goodwill risk.
 
 Open questions: (1) How much of the $2.4B backlog is commercial aero-engine bearings (main shaft) versus marine, defense and industrial? Segment backlog is not disclosed. (2) Prior-year RPO at 2025-09-27 was not read, so RPO growth on the same measure is unconfirmed. (3) Exact capex needed to meet defense orders and whether engine OEM programs (GE, RTX, Rolls-Royce) are customers for main-shaft bearings.

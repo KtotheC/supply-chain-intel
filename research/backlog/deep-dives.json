@@ -232,10 +232,10 @@
      "Commodity exposure: copper and aluminum rose about 8% and 18% year to date and fixed-price project contracts may lag; the filing hedges only 6 to 18 months.",
      "Lumpiness: a single $119M liquid cooling order drove Q3 growth, so Q3 growth of 84% is not a run rate, and the flat backlog since Dec 2025 implies slower growth ahead."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 1,
    "withheld": "price data private"
   },
   {
@@ -471,10 +471,10 @@
      "Fiscal calendar change (May to June year-end) plus a loss-making one-month stub complicates all trailing comparisons.",
      "Non-GAAP net income guidance of at least 20% of revenue excludes stock compensation and acquisition items; GAAP earnings will be lower and dilution continues."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Backlog record, relevance and fundamentals mostly check out; no split mistaken for dilution (shares +9.3% is real issuance), and no stale debt value affects the result (debt taken as 0, consistent with the filings). Main fixes are price staleness and labelling the 13-month trailing sum and the +430% base effect. The fair verdict holds: strong, filing-supported growth against a thin, cancellable, single-customer-driven backlog and guidance-only forward earnings. I did not locate the Aug 2025 backlog figure for a like-for-like comparison.",
     "withheld": "price data private"
    },
+   "withheld_count": 6,
    "withheld": "price data private"
   },
   {
@@ -679,10 +679,10 @@
      "Leverage covenant (max 3.75x) is far from binding at about 2.1x gross, so covenant risk is low; the dive's wording on this risk is slightly overstated.",
      "Data-center power-quality exposure could be project-lumpy and tied to few customers; a [withheld] one-day price drop on 2026-12-10 suggests the market is already skittish."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -913,10 +913,10 @@
      "Restricted cash and surety/performance bond collateral tie up about $12.0M of cash.",
      "Q3 guidance of revenue above $80M is below Q2 revenue of $94.0M, which supports the pull-forward concern."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 7,
    "withheld": "price data private"
   },
   {
@@ -1165,10 +1165,10 @@
      "Export-control or tariff exposure on China and Taiwan sales (24% and 14% of revenue) with the main plant in Shanghai, and a customer concentration at an Asian OSAT whose AI capex plans are not visible.",
      "Formic-acid fluxless reflow was launched only in August 2026 and no orders are attributed to it, so that mapped-node link is a launch claim, not demonstrated demand."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -1431,10 +1431,10 @@
      "Noncontrolling interest and the Chinese JV (STAL, Baowu partner) add geopolitical and tariff exposure.",
      "Demand concentration: a few engine OEMs depend on supply of the same alloys, and OEM destocking or an engine-program delay would hit HPMC directly."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 6,
    "withheld": "price data private"
   },
   {
@@ -1660,10 +1660,10 @@
      "Share count rose about 64%, and Thermon holders who took stock may sell, creating overhang. The 3.35M-share equity plan was only seen in a secondary source.",
      "Goodwill of about $1.2B is a large part of the balance sheet, which creates impairment risk if integration disappoints."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 7,
    "withheld": "price data private"
   },
   {
@@ -1883,10 +1883,10 @@
      "Tariff refunds were a one-off benefit to cost of sales (5.5M in AAT in 9M, about 20M company-wide per the dive). Underlying margins are lower.",
      "Operating margin is guided down for 2026 on Druck dilution. Process Flow margin fell to 19.7% from 22.2% in Q3."
     ],
-    "missed_risks_withheld": 1,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -2118,10 +2118,10 @@
      "The share overhang from TBG's resale rights covers 5.10M shares, about 16% of the share count.",
      "The 10-K lists supply-route risk (the Strait of Hormuz) and tariffs as risks, and Globe relies on a single supplier of critical materials for a military program."
     ],
-    "missed_risks_withheld": 2,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 6,
    "withheld": "price data private"
   },
   {
@@ -2341,10 +2341,10 @@
      "Backlog conversion timing: $3.0B vs $2.45-2.65B FY27 guidance leaves only a modest cushion, and Q1 FY27 bookings and backlog at 2026-09-30 are not disclosed in the 10-Q.",
      "Term loan of about $597M floating-rate with a one percent repricing premium; interest cost sensitivity."
     ],
-    "missed_risks_withheld": 2,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 5,
    "withheld": "price data private"
   },
   {
@@ -2525,9 +2525,9 @@
      "TTM EBITDA of $545m is unadjusted. The company's own adjusted figures would likely be higher (deal costs, restructuring), which would lower the implied multiple.",
      "Backlog is now reported inside Baker Hughes' new Industrial segment, and Chart is no longer separately investable. Any map exposure should be tracked through Baker Hughes."
     ],
-    "missed_risks_withheld": 0,
     "notes": "The dive's numbers reconcile to the filing and to fin.py (revenue TTM $4,147.3m, cash $267.9m, debt $3,786.8m, shares 47,869,076). The verdict of cannot_tell is right, because there is no tradable price. The only change I would make is to soften the relevance rating, since the mapped EC fan part is a small undisclosed piece of Heat Transfer Systems. Backlog growth of 22% against a sales decline of 11.7% and lower orders is correctly read as slow conversion."
    },
+   "withheld_count": 1,
    "withheld": "price data private"
   },
   {
@@ -2734,9 +2734,9 @@
      "Analyst targets are being cut (Citigroup from [withheld] to [withheld] on Dec 10), so the price drop probably reflects a view that the cycle is peaking. The dive leaves this as an unexplained 'open question'.",
      "The 1.0 gross-margin proxy (61.9% versus 61.3%) is flat, so there is no evidence of pricing power despite the claimed shortage."
     ],
-    "missed_risks_withheld": 0,
     "notes": "The backlog figures, prior-year comparison and split-versus-dilution call all check out against the filings. The 10-for-1 split on June 11, 2026 explains the +892% share change. TTM revenue of $14.51bn, shares of 1.303bn, cash of $1.53bn and long-term debt of $5.72bn match fin.py and the 10-Q balance sheet. The main gap is the unmeasured China exposure, which the 10-Q puts at roughly a third of revenue and rising fast. The 'fair' verdict is defensible, but it rests on stale peer data and an unexplained drop of more than 50% from the high, so conviction should be low."
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -2972,10 +2972,10 @@
      "Ball bonding is a mature product, and the AI/data-center capacity buildout may be a one-off wave. Backlog and bookings at a peak often precede a steep decline in this industry.",
      "Dividends and buybacks were cut sharply in FY2026 (dividends $32M vs $54M), a sign of caution about working capital needs."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -3193,10 +3193,10 @@
      "Germanium and gallium export controls are an input risk for the infrared growth segment, and the redesign to BlackDiamond materials is unproven.",
      "Operating lease commitments of about $9.8M and share-settled acquisition earnouts of uncertain size are extra claims on the company."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 4,
    "withheld": "price data private"
   },
   {
@@ -3427,10 +3427,10 @@
      "Margin dilution risk: gross margin down 1.6 points while sales surge, signalling a mix and capacity-ramp cost.",
      "Rounded RPO disclosure ($0.1bn) makes quarter-to-quarter backlog trends hard to read."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Verified in the 10-Q that RPO is $2.6bn at 2026-09-30 and that most converts within 12 months. Revenue TTM (5,294.9M, +48.0%), gross margin 36.55%, FCF 642.6M, cash 1,121.8M, debt 2,195.2M and shares 161.6M all tie to fin.py. Share count change +0.15% is not a split and is not dilution. The dive handled both the acquisition inflation and the stale price caveat well. The main fixes are the missing depreciation in EBITDA, the Q4 organic deceleration implied by guidance, and a more current price anchor. Verdict 'fair' is acceptable and not overstated. Two items I did not check independently: the Q3 organic growth of 44% and the 2025-12-31 segment backlog table.",
     "withheld": "price data private"
    },
+   "withheld_count": 5,
    "withheld": "price data private"
   },
   {
@@ -3670,10 +3670,10 @@
      "Tulsa plant capex is unquantified in the filings reviewed; the new facility could consume a large share of the cash raised, and ramp costs would hit margins before revenue.",
      "Tariff refunds to customers reduced sales in the period; policy reversals could swing sales and margins both ways."
     ],
-    "missed_risks_withheld": 2,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -3911,10 +3911,10 @@
      "Delivery-date and liquidated-damages risk is stated in the filing, because capacity and labor are strained.",
      "Backlog does not include service contracts, and Powell's method may not be comparable to peers."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -4128,10 +4128,10 @@
      "Q3 FY27 sales guidance of $520-525M is roughly flat sequentially against the $524.6M quarter just reported, which could signal a slower sequential pace.",
      "Serial acquisitions (PSC Couplings in Aug 2026 and more expected) add integration and goodwill risk."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Independent fin.py re-run matches the dive: TTM revenue $2,023.7M (+17.4%), cash $89.3M, debt $711.2M ($710.5M long-term plus $0.7M current), shares 31.66M (+0.16% YoY, no split), RPO $1,375.1M, net income $354.4M, gross margin 45.5%. Capex and FCF come from the dive's own calculation (OCF $485.5M less capex $86.3M gives about $399M), and fin.py does not tag them. The backlog quote matches the 10-Q verbatim. Capacity and sole-source claims are supported by filing text, and the dive correctly labels the gross-margin explanation as hypothesis. The 'fair' verdict holds but is soft. The business quality is real, but the multiple already pays for it, the backlog link to the mapped part is weak, and forward estimates are missing. Price context: a [withheld] one-day drop on Dec 10 suggests recent volatility.",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -4357,10 +4357,10 @@
      "FY2026 revenue growth rests on lumpy timing: V-22/Bell 412/CH-47 rotorcraft orders and munitions orders. Reversal in FY2027 is possible.",
      "Commercial space sales are falling because a customer is scaling back to manage excess inventory."
     ],
-    "missed_risks_withheld": 1,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 4,
    "withheld": "price data private"
   },
   {
@@ -4571,10 +4571,10 @@
      "E&H is shrinking and Federal Industries is gone, so TTM revenue growth of 8% is partly mix-driven and the ex-gain operating margin is about 16%.",
      "Part mapping risk: the screen maps SXI to HV transformer bushings, but disclosed grid products are LV/MV instrument transformers and current sensors; the thesis link is unsupported."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -4772,10 +4772,10 @@
      "Large share of RPO is likely defense/government, with no segment split disclosed, so commercial machine-vision demand is not visible.",
      "Goodwill and intangibles from FLIR and other acquisitions are large relative to equity. FLIR is the reporting unit with thinner impairment headroom."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -4971,10 +4971,10 @@
      "Tariff refunds passed through to customers cut reported revenue by 2.3M in Q3, so revenue is distorted by trade-policy items",
      "The Q3 report on 2026-11-04 was followed by analyst target cuts, so the price reaction may already reflect the margin disappointment"
     ],
-    "missed_risks_withheld": 1,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 4,
    "withheld": "price data private"
   },
   {
@@ -5192,10 +5192,10 @@
      "Contingent-consideration expense and goodwill and intangibles from serial acquisitions (UIG just closed) raise integration and impairment risk",
      "Heavy 2026 capex raises the risk of excess capacity if demand plateaus"
     ],
-    "missed_risks_withheld": 1,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 5,
    "withheld": "price data private"
   },
   {
@@ -5398,10 +5398,10 @@
      "Post-offering cash of $1.14bn could be used for acquisitions (the 10-Q says there are no current plans). The Stockholder Return Policy was not used for repurchases in 2026.",
      "Metals and materials costs (for example tantalum and palladium) are noted as higher in the 10-Q, and these can compress the gross margin gains."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 3,
    "withheld": "price data private"
   },
   {
@@ -5649,10 +5649,10 @@
      "Commercial services was a large part of Aerospace sales, so part of the demand is aftermarket and cyclical with flight hours.",
      "Customer cancellation and rescheduling rights and U.S. government termination clauses apply to the firm-order figure."
     ],
-    "missed_risks_withheld": 0,
     "notes": "Withheld from the public copy: this text mentions market values (price data is private).",
     "withheld": "price data private"
    },
+   "withheld_count": 5,
    "withheld": "price data private"
   }
  ]
