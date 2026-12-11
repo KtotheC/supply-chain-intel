@@ -22,15 +22,13 @@ The traction motor is the electric motor that turns the wheels of an electric or
 - ALLIENT INC (ALNT) 6 hits, also in our research, 10-K filed 2026-03-05 [buys it]
   > ​ We use various raw materials, such as copper, steel, zinc and rare earth magnets, in our manufacturing operations.
   https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm
-- USA Rare Earth, Inc. (USAR) 4 hits, 10-Q filed 2026-05-14 [supplies inputs or tools]
-  Checked: NdFeB magnets, rare earth metals and alloys
+- USA Rare Earth, Inc. (USAR) 4 hits, 10-Q filed 2026-05-14 [only mentions it]
   > We believe this agreement strengthens the domestic supply chain for mission-critical applications by expanding availability of U.S.-manufactured rare earth magnets.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
 - GREENPOWER MOTOR Co INC. (GP) 3 hits, 20-F filed 2026-08-18 [buys it]
   > The EV250 features a Siemens traction motor, a 260-kWh battery capacity, and a range of up to 160 miles on a single charge.
   https://www.sec.gov/Archives/edgar/data/1584547/000106299326004458/form20f.htm
-- REALLOYS INC. (ALOY) 3 hits, 10-Q filed 2026-11-13 [supplies inputs or tools]
-  Checked: rare earth metals/alloys, planned NdFeB magnets
+- REALLOYS INC. (ALOY) 3 hits, 10-Q filed 2026-11-13 [only mentions it]
   > In recent years, China expanded export controls and licensing requirements on rare earths, rare earth magnets and downstream products, including products containing even trace amounts of Chinese‑origin material.
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm
 - REGAL REXNORD CORP (RRX) 3 hits, 10-K filed 2026-02-20 [buys it]
@@ -113,12 +111,10 @@ The generator is the part at the top of a wind turbine that turns the spinning r
 - ENERGY FUELS INC (UUUU) 4 hits, 10-K filed 2026-02-26 [only mentions it]
   > Monazite is a rich source of REEs prized for their use in REPMs, used in EV and hybrid EV traction motors, advanced robotics, defense technologies and direct drive wind turbines.
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm
-- USA Rare Earth, Inc. (USAR) 4 hits, 10-Q filed 2026-05-14 [supplies inputs or tools]
-  Checked: NdFeB magnets, rare earth metals and alloys
+- USA Rare Earth, Inc. (USAR) 4 hits, 10-Q filed 2026-05-14 [only mentions it]
   > We believe this agreement strengthens the domestic supply chain for mission-critical applications by expanding availability of U.S.-manufactured rare earth magnets.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
-- REALLOYS INC. (ALOY) 3 hits, 10-Q filed 2026-11-13 [supplies inputs or tools]
-  Checked: rare earth metals/alloys, planned NdFeB magnets
+- REALLOYS INC. (ALOY) 3 hits, 10-Q filed 2026-11-13 [only mentions it]
   > In recent years, China expanded export controls and licensing requirements on rare earths, rare earth magnets and downstream products, including products containing even trace amounts of Chinese‑origin material.
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm
 - REGAL REXNORD CORP (RRX) 3 hits, 10-K filed 2026-02-20 [buys it]
@@ -162,12 +158,10 @@ A servo motor is the muscle of a robot arm, machine tool or factory machine: it 
   Checked: brushless servo motors
   > ​ We use various raw materials, such as copper, steel, zinc and rare earth magnets, in our manufacturing operations.
   https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm
-- USA Rare Earth, Inc. (USAR) 4 hits, 10-Q filed 2026-05-14 [supplies inputs or tools]
-  Checked: NdFeB magnets, rare earth metals and alloys
+- USA Rare Earth, Inc. (USAR) 4 hits, 10-Q filed 2026-05-14 [only mentions it]
   > We believe this agreement strengthens the domestic supply chain for mission-critical applications by expanding availability of U.S.-manufactured rare earth magnets.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
-- REALLOYS INC. (ALOY) 3 hits, 10-Q filed 2026-11-13 [supplies inputs or tools]
-  Checked: rare earth metals/alloys, planned NdFeB magnets
+- REALLOYS INC. (ALOY) 3 hits, 10-Q filed 2026-11-13 [only mentions it]
   > In recent years, China expanded export controls and licensing requirements on rare earths, rare earth magnets and downstream products, including products containing even trace amounts of Chinese‑origin material.
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm
 - REGAL REXNORD CORP (RRX) 3 hits, also in our research, 10-K filed 2026-02-20 [makes it]
@@ -394,8 +388,7 @@ A sintered neodymium-iron-boron (NdFeB) magnet is the strongest commercial perma
   Checked: sintered NdFeB magnets
   > We also began trial production of automotive-grade, sintered NdFeB magnets at our new product introduction facility within the Independence Facility and recently commenced manufacturing NdFeB magnets on the industrial scale equipment.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
-- USA Rare Earth, Inc. (USAR) 3 hits, also in our research, 10-Q filed 2026-05-14 [makes it]
-  Checked: sintered NdFeB magnets
+- USA Rare Earth, Inc. (USAR) 3 hits, also in our research, 10-Q filed 2026-05-14 [only mentions it]
   > Our primary near-term uses of cash include: • Stillwater Facility development – completing the installation and qualification of sintered NdFeB permanent magnet production lines, procuring feedstock, and ramping toward initial commercial production; • Less Common Metals expansion – expanding the current manufacturing site in Cheshire, United Kingdom and expanding the Less Common Metals – Europe manufacturing site in Lacq, France.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
 - REALLOYS INC. (ALOY) 1 hits, 10-Q filed 2026-11-13 [supplies inputs or tools]
@@ -558,8 +551,7 @@ Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
 
 Dysprosium (Dy) and terbium (Tb) are two 'heavy' rare earth elements. A plain neodymium magnet loses strength when hot, which is a problem inside an EV motor, wind generator or missile actuator. Adding a few percent of Dy or Tb, usually diffused into the grain boundaries of a sintered magnet, keeps it strong at 150-200 C. The elements are found in useful concentrations almost only in ionic clays in southern China and Myanmar (a Ramaco technical report says Myanmar's Kachin State supplies about 70% of China's heavy rare earth feed), with smaller amounts in xenotime and some monazite. Clay is leached with salt solutions; the dissolved rare earths are then separated from each other by hundreds of solvent-extraction stages (shaking water and organic liquids) into 99.5-99.99% oxides, which are fluorinated and reduced with calcium in vacuum furnaces to metal. China dominates every step, and its April 2025 export licensing of Dy and Tb split prices in two: Benchmark Minerals (search snippet, not opened) reports Europe CIF dysprosium oxide near USD 3,500/kg in September 2026, about 16 times the Chinese domestic price. Outside China only Lynas (Malaysia) has made separated Dy/Tb oxide at scale; Energy Fuels, MP Materials, Iluka, USA Rare Earth/Serra Verde, Solvay and Carester are starting up or building. The tonnage is small, so a handful of plants decide whether non-Chinese magnet makers can sell high-temperature grades.
 
-- MP Materials Corp. / DE (MP) 12 hits, 10-Q filed 2026-11-06 [makes it]
-  Checked: separated dysprosium and terbium (planned by end of 2026) and a mixed heavy rare earth product
+- MP Materials Corp. / DE (MP) 12 hits, 10-Q filed 2026-11-06 [only mentions it]
   > Other revenue for the three and nine months ended September 30, 2026, was primarily generated from a $ 31.6 million bill-and-hold sale of a mixed heavy rare earth product containing samarium, europium, gadolinium and other heavy rare earths to a U.S.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
 - NIOCORP DEVELOPMENTS LTD (NB, NIOBW) 7 hits, 10-K filed 2026-09-25 [only mentions it]
@@ -574,8 +566,7 @@ Dysprosium (Dy) and terbium (Tb) are two 'heavy' rare earth elements. A plain ne
 - Critical Metals Corp. (CRML, CRMLW, CRTMF) 4 hits, also in our research, 20-F filed 2026-09-25 [only mentions it]
   > Eudialyte is the primary rare earth bearing mineral and the key carrier of both light and heavy rare earths, together with zirconium, niobium and tantalum.
   https://www.sec.gov/Archives/edgar/data/1951089/000121390026103607/ea0302128-20f_critical.htm
-- ENERGY FUELS INC (UUUU) 2 hits, 10-Q filed 2026-11-04 [makes it]
-  Checked: separated Dy and Tb oxides (pilot and scale-up at the White Mesa Mill)
+- ENERGY FUELS INC (UUUU) 2 hits, 10-Q filed 2026-11-04 [only mentions it]
   > Tb and Dy are heavy rare earths added to most high-end rare earth permanent magnets (“ REPMs ”) to increase coercivity (resistance to demagnetization) and high-temperature performance, and to enable smaller, lighter, and more powerful electric motors.
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm
 - Ramaco Resources, Inc. (METC, METCB, METCI, METCZ) 2 hits, 10-K/A filed 2026-07-24 [only mentions it]
@@ -618,8 +609,7 @@ Dysprosium (Dy) and terbium (Tb) are two 'heavy' rare earth elements. A plain ne
 
 Rare-earth ore is mined as a mixture of 15 or so chemically near-identical elements. Magnet makers need only a few of them (neodymium and praseodymium, plus small amounts of dysprosium and terbium, and samarium for samarium-cobalt magnets), each pure to 99.5% or better. Separation is the step that pulls them apart. The concentrate is dissolved in acid, then pushed through hundreds of mixer-settler tanks in a row, where an oily organic liquid (the extractant) pulls one element slightly more than its neighbour at every stage. After the last stage the pure elements are precipitated as oxalate and baked into oxide powder. The chemistry is textbook, but building a plant that runs stably takes years of tuning, large volumes of acid and extractant, and permits to handle low-level radioactive residues (thorium and uranium in monazite). China does the large majority of the world's separation, helped by cheap operating cost and decades of accumulated know-how. Outside China the commercial-scale separators are few: Lynas (Malaysia), MP Materials (California), Neo Performance's Silmet plant (Estonia), Solvay's La Rochelle plant (France) and a small number of others. Energy Fuels (Utah) is a small-scale NdPr separator. Only Lynas has produced separated heavy rare earths (Dy, Tb) outside China at commercial pace, and its volume is small, about 23 tonnes of Dy plus Tb in the September 2026 quarter. China's controls on Dy and Tb export and on separation technology make this the tightest step in the magnet chain.
 
-- MP Materials Corp. / DE (MP) 21 hits, also in our research, 10-Q filed 2026-11-06 [makes it]
-  Checked: separated NdPr oxide and, planned, heavy rare earth separation
+- MP Materials Corp. / DE (MP) 21 hits, also in our research, 10-Q filed 2026-11-06 [only mentions it]
   > (NASDAQ: AAPL) (“Apple”), we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
 - ENERGY FUELS INC (UUUU) 16 hits, also in our research, 10-Q filed 2026-05-06 [makes it]
@@ -648,8 +638,7 @@ Buyers (they say they purchase it): BIOHARVEST SCIENCES INC. (BHST); AMERICAN BA
 
 Samarium is one of the 17 rare-earth elements. In a samarium-cobalt (SmCo) magnet it is the rare-earth half of the alloy (roughly one part samarium to five or to 2:17 parts cobalt, plus iron, copper and zirconium), and it is what lets the magnet keep working at 300 C and above, where ordinary neodymium magnets fail. That makes SmCo the choice for missile fins and seekers, aircraft actuators, sensors and traveling-wave tubes. Samarium is found in small amounts (typically a few percent) in the same ores as neodymium and in ionic clays; it must be split from its chemically near-identical neighbours by hundreds of solvent-extraction stages to give samarium oxide (a powder of 99.5 to 99.9 percent purity). The oxide is then reduced to metal, usually by heating with lanthanum or calcium metal under vacuum so the volatile samarium vapour distils off, because it cannot be made by the molten-salt electrolysis used for neodymium. Magnet makers buy metal (or oxide for a reduction-diffusion route) and alloy it with cobalt. China separates and reduces nearly all of it. Samarium is on China's April 2025 export-control list, and an October 2026 S&P Global report says exports of Sm and Gd products to the US and Japan are effectively halted. Outside China only Lynas (first commercial oxide, March 2026), MP Materials (funded build), ReElement and a few small players are starting oxide output, and non-Chinese metal reduction is thin (Less Common Metals in the UK, plus Japanese and US niche producers). Volumes are tiny, so there is little commercial incentive but a large defense risk.
 
-- MP Materials Corp. / DE (MP) 16 hits, 10-Q filed 2026-11-06 [makes it]
-  Checked: samarium oxide (planned separation at Mountain Pass)
+- MP Materials Corp. / DE (MP) 16 hits, 10-Q filed 2026-11-06 [only mentions it]
   > As part of our partnership with the United States Department of War (the “DoW”), we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
 - China Northern Rare Earth (Group) High-Tech (600111) [research]
@@ -832,8 +821,7 @@ Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
 
 This node is the second source and do-without side of the rare-earth magnet chain. Recycling takes two kinds of scrap: swarf (grinding sludge and offcuts from magnet factories) and end-of-life magnets pulled out of hard drives, motors and wind turbines. The scrap is either reprocessed back into new magnet alloy by a hydrogen route (HPMS, no dissolving) or dissolved and separated back into rare-earth oxides that re-enter the separation step. Alternatives reduce or remove the need for rare earths: ferrite (cheap iron-oxide ceramic, weak), iron nitride (a new iron-and-nitrogen magnet, the strongest rare-earth-free option but only at pilot to first-plant scale), and designs that use less or no heavy rare earths (Dy/Tb), such as grain-boundary diffusion, hot-deformed magnets and lanthanum/cerium-substituted grades. Everything here is small: recycling is measured in hundreds of tonnes and most announced plants are not yet at proven output. Difficulty: collecting and sorting scrap (magnets are glued into assemblies and dispersed), consistent quality for automotive and defense customers, and economics that swing with NdPr prices. Dominance: swarf recycling is mostly done in-house by Chinese magnet makers; new Western recycling is led by HyProMag (Mkango), Cyclic Materials, MP Materials (with Apple) and Carester, and Niron (US) leads iron nitride.
 
-- MP Materials Corp. / DE (MP) 2 hits, also in our research, 10-K filed 2026-02-26 [makes it]
-  Checked: magnets from recycled end-of-life and post-industrial magnet feedstock (planned recycling line at Mountain Pass)
+- MP Materials Corp. / DE (MP) 2 hits, also in our research, 10-K filed 2026-02-26 [only mentions it]
   > This includes the construction of a commercial-scale, dedicated recycling line that will enable the production of rare earth magnets using recycled rare earth feedstock, processed at Mountain Pass and sourced from post-industrial and end-of-life magnets.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
 - Carester SAS (Caremag) (no ticker) [research]
@@ -1345,8 +1333,7 @@ Rare-earth magnets need small amounts of dysprosium (Dy) and terbium (Tb), the '
 
 Monazite, one of the main rare-earth ores, contains naturally radioactive thorium and uranium. When the ore is cracked with acid and the rare earths are pulled out one by one, the thorium and uranium end up in leftover solids and liquids that cannot be dumped like ordinary waste. A plant therefore needs a radioactive-materials licence, a licensed place to store or dispose of the residue, and a route for the recovered uranium. This is a permitting and compliance capability more than a product. The licence holder decides who can process monazite. In the US the standout asset is Energy Fuels' White Mesa Mill in Utah, an already-licensed uranium mill that also runs rare-earth separation circuits and takes byproduct disposal from other uranium plants. Lynas in Malaysia and Iluka in Australia face the same issue under their own regulators. It is hard because licences take years, local opposition is common (Energy Fuels reports a tribal appeal against a licence amendment), and a new site must win approval for permanent residue storage. Bastnaesite ore, as at Mountain Pass, carries far less thorium, which is why monazite is the harder feedstock. Web search was unavailable in this pass, so non-SEC makers are unconfirmed.
 
-- ENERGY FUELS INC (UUUU) 11 hits, also in our research, 10-Q filed 2026-05-06 [makes it]
-  Checked: licensed processing of monazite with uranium and thorium handling at its White Mesa mill
+- ENERGY FUELS INC (UUUU) 11 hits, also in our research, 10-Q filed 2026-05-06 [only mentions it]
   > Monazite Concentrates Monazite concentrates are an excellent source of REEs, uranium and thorium, and particularly the magnetic REEs (NdPr, Sm, Tb and Dy) when compared to other REE-bearing minerals.
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm
 - US NUCLEAR CORP. (UCLE) 10 hits, 10-Q filed 2026-10-13 [only mentions it]
@@ -1660,8 +1647,7 @@ A hot zone is the heated core of a vacuum furnace: a box-like chamber made of he
 - COMMERCIAL METALS Co (CMC) 6 hits, 10-K filed 2026-10-16 [buys it]
   > We depend on ferrous scrap, the primary raw material used by our steel mills, and other inputs such as graphite electrodes and alloys for our steel mill operations.
   https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm
-- ENTEGRIS INC (ENTG) 6 hits, also in our research, 10-K filed 2026-02-11 [supplies inputs or tools]
-  Checked: premium POCO graphite materials (a possible hot-zone graphite grade)
+- ENTEGRIS INC (ENTG) 6 hits, also in our research, 10-K filed 2026-02-11 [only mentions it]
   > AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications, including aerospace, optical, medical devices, air bearings and printing.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
 - Enpro Inc. (NPO) 6 hits, 10-K filed 2026-02-19 [buys it]
@@ -2207,14 +2193,13 @@ When data centres and companies retire computers, specialist recyclers (called I
 - CELESTICA INC (CLS) 8 hits, 10-K filed 2026-02-27 [only mentions it]
   > ...tomers. Customers in our ATS segment include OEMs in a range of diversified markets that we serve. We offer a comprehensive range of products and services that cover the entire technology product lifecycle, including hardware design and development, new product introduction, engineering services, supply chain management and logistics, electronics manufacturing and assembly, complex mechanical assembly, precision machining, systems integration, testing, product licensing, software enablement solutions, and services, including asset management and disposition (ITAM/ITAD) services...................
   https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm
-- Hewlett Packard Enterprise Co (HPE, HPE-PC) 6 hits, 10-K filed 2025-12-18 [supplies inputs or tools]
-  Checked: IT asset disposition services
+- Hewlett Packard Enterprise Co (HPE, HPE-PC) 6 hits, 10-K filed 2025-12-18 [only mentions it]
   > Our primary IT Asset Disposition (“ITAD”) 10 Table of Content competitors are ERI, Ingram Micro, Sage Sustainable Electronics, and Sims Recycling Solutions.
   https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm
 - Sibanye Stillwater Ltd (SBSW, SBYSF) 3 hits, 20-F filed 2026-04-24 [buys it]
   > The US region also includes the Reldan Group of Companies (Reldan) (see note 16.2 ) which is a precious metals recycling group with facilities in Pennsylvania, USA, as well as Mexico and India, processing primarily e-scrap to produce both green precious and base metals.
   https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm
-- Envela Corp (ELA) 2 hits, 10-Q filed 2025-05-07 [supplies inputs or tools]
+- Envela Corp (ELA) 2 hits, 10-Q filed 2025-05-07 [makes it]
   Checked: de-manufacturing of end-of-life electronics and ITAD
   > Commercial Segment Our commercial segment specializes in the de-manufacturing of end-of-life electronic assets to reclaim commodities and other materials, while also engaging in the Information Technology (“IT”) asset disposition (“ITAD”) industry.
   https://www.sec.gov/Archives/edgar/data/701719/000070171925000020/ela-20250331x10q.htm
@@ -2222,8 +2207,7 @@ When data centres and companies retire computers, specialist recyclers (called I
   Checked: ITAD and electronics recycling services
   > In addition, our IT Asset Disposition (“ITAD”) and Reverse Logistics and Repairs businesses play an important role in advancing environmental sustainability and bridging the digital divide through electronic device reverse logistics, refurbishment, recycling, reuse and resale for organizations, including the world’s largest mobile telecommunication providers. By helping to enable a circular economy, we help our customers in achieving their sustainability goals and enable consumers to access high-quality, affordable smartphones, computers and other devices. We categorize our product and service...
   https://www.sec.gov/Archives/edgar/data/1897762/000162828025010298/ingm-20241228.htm
-- EPLUS INC (PLUS) 1 hits, 10-K filed 2025-05-22 [supplies inputs or tools]
-  Checked: IT asset disposition, data destruction and end-of-life recycling services
+- EPLUS INC (PLUS) 1 hits, 10-K filed 2025-05-22 [only mentions it]
   > o Asset Lifecycle Management Services provides the real-time visibility customers need to manage, measure, and govern their IT assets as well as IT asset disposition/management, data destruction, and end-of-life recycling.
   https://www.sec.gov/Archives/edgar/data/1022408/000114036125020204/ef20047615_10k.htm
 - Marwynn Holdings, Inc. (MWYN) 1 hits, 10-K filed 2026-07-30 [supplies inputs or tools]
@@ -2439,7 +2423,7 @@ Buyers (they say they purchase it): Block, Inc. (BSQKZ, XYZ); J.Jill, Inc. (JILL
 
 A vacuum pump train is a set of pumps connected in series that removes air from the sealed chamber where rare-earth alloy is melted and cast into thin flakes (strip casting), and later from sintering furnaces. Rare-earth metals such as neodymium oxidise instantly in air, so the chamber must be pumped down to a very low pressure and then refilled with argon. A typical train has a backing pump (dry screw or oil-sealed rotary-vane) that does the first rough pumping, plus a Roots booster (two figure-eight rotors spinning without touching) that multiplies pumping speed at low pressure. These are made by precision casting and machining of rotors and housings, balancing, and helium leak testing. The market is led by Atlas Copco (Edwards, Leybold), Busch (including Pfeiffer), Ebara and ULVAC, with Ingersoll Rand (Gardner Denver, Elmo Rietschle) in industrial pumps. The product is mature and sold in much larger volumes to semiconductor fabs, so it is hard only in the sense of qualification for hydrogen and rare-earth powder service, not scarce. I found no evidence of a shortage. Everything about magnet-plant sizing is my own knowledge (hypothesis).
 
-- Ingersoll Rand Inc. (IR) 2 hits, also in our research, 10-K filed 2025-02-19 [supplies inputs or tools]
+- Ingersoll Rand Inc. (IR) 2 hits, also in our research, 10-K filed 2025-02-19 [makes it]
   Checked: industrial vacuum pumps (rotary vane, screw, claw, liquid ring and others) and blowers
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric a...
   https://www.sec.gov/Archives/edgar/data/1699150/000162828025006391/iri-20241231.htm
@@ -2688,8 +2672,7 @@ Inverter driving the motor
   Checked: SiC power modules
   > ...( 5.7 ) Restructuring and other expenses 14.3 20.4 Total operating expense 78.8 84.3 Operating loss ( 112.8 ) ( 161.4 ) Reorganization items, net — 503.8 Interest expense, net 40.0 0.7 Non-operating income, net ( 9.1 ) ( 22.4 ) Loss before income taxes ( 143.7 ) ( 643.5 ) Income tax expense 0.1 0.1 Net loss ($ 143.8 ) ($ 643.6 ) Basic and diluted loss per share Net loss ($ 2.61 ) ($ 4.12 ) Weighted average shares (in thousands) Basic and diluted 55,000 156,185 The accompanying notes are an integral part of the consolidated financial statements 5 Table of Contents WOLFSPEED, INC...................
   https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm
-- AMTECH SYSTEMS INC (ASYS) 17 hits, 10-K filed 2026-12-09 [supplies inputs or tools]
-  Checked: SiC/Si power-device fabrication equipment
+- AMTECH SYSTEMS INC (ASYS) 17 hits, 10-K filed 2026-12-09 [only mentions it]
   > ROU Right-of-use RSU Restricted stock unit SEC Securities and Exchange Commission Securities Act Securities Act of 1933, as amended SG&A Selling, general and administrative expenses Si Silicon SiC Silicon carbide SSP Standalone selling price Subsidiaries Subsidiaries of Amtech Systems, Inc.
   https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
 - ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 15 hits, 10-Q filed 2026-11-06 [makes it]
@@ -2714,12 +2697,10 @@ Inverter driving the motor
   Checked: IGBT/SiC gate drivers
   > We also offer high-voltage gate drivers—either standalone ICs or circuit boards containing ICs, electrical isolation components and other circuitry—used to operate high-voltage switches such as insulated-gate bipolar transistors (“IGBTs”) and silicon-carbide (“SiC”) MOSFETs.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- VEECO INSTRUMENTS INC (VECO) 9 hits, 10-K filed 2026-02-25 [supplies inputs or tools]
-  Checked: SiC CVD deposition equipment
+- VEECO INSTRUMENTS INC (VECO) 9 hits, 10-K filed 2026-02-25 [only mentions it]
   > ​ ● Gallium Nitride (“GaN”) MOCVD ​ ● Arsenides/ Phosphides (“As/P”) MOCVD ​ ● Wet Processing ​ ● MBE ​ ● ALD ​ ● IBE ​ ● SiC Chemical Vapor Deposition (“CVD”) ​ ​ Data Storage ​ Data Storage refers to the Hard Disk Drives (“HDD”) market which provides significant value for mass storage and is an important part of large capacity storage applications such as Data Centers.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm
-- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [supplies inputs or tools]
-  Checked: inspection/process control for SiC power devices
+- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [only mentions it]
   > Our products are also used for process control in a number of other specialty device manufacturing markets, including light emitting diodes (“LED”), vertical-cavity surface-emitting lasers (“VCSEL”), micro-electromechanical systems (“MEMS”), CMOS image sensors (“CIS”), silicon and compound semiconductor (SiC and GaN) power devices, analog devices, RF filters, data storage, and certain industrial and scientific applications.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
 - VISHAY INTERTECHNOLOGY INC (VSH) 8 hits, 10-K filed 2026-02-13 [makes it]
@@ -2767,8 +2748,7 @@ Stator core
   Checked: electrical steel (NGO)
   > The Mini Mill segment produces hot-rolled, cold-rolled, coated sheets and electrical steels.
   https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm
-- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [makes it]
-  Checked: electrical steel
+- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [only mentions it]
   > Pipeline construction and management 25.04 25.04 Myanmar GLOBAL KOMSCO Daewoo LLC Cotton celluloid manufacturing and sales 35.00 35.00 Uzbekistan POSCO-Poggenamp Electrical Steel Pvt.
   https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm
 - M2i Global, Inc. (MTWO) 1 hits, 10-K filed 2025-02-27 [only mentions it]
@@ -2804,8 +2784,7 @@ No suppliers found.
 
 Drive electronics.
 
-- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [supplies inputs or tools]
-  Checked: SiC substrate processing equipment
+- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [only mentions it]
   > In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.
   https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm
 - ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 6 hits, 10-K filed 2026-08-27 [makes it]
@@ -2848,14 +2827,14 @@ No suppliers found.
 
 Stator cores for high-frequency motors.
 
-- CLEVELAND-CLIFFS INC. (CLF) 24 hits, 10-Q filed 2026-10-20 [makes it]
+- CLEVELAND-CLIFFS INC. (CLF) 24 hits, 10-Q filed 2026-10-20 [supplies inputs or tools]
   Checked: grain- and non-oriented electrical steel
   > Environmental Protection Agency EPS Earnings per share Exchange Act Securities Exchange Act of 1934, as amended FASB Financial Accounting Standards Board GAAP Accounting principles generally accepted in the United States GHG Greenhouse gas GOES Grain oriented electrical steel HBI Hot briquetted iron HRC Hot-rolled coil steel IAM International Association of Machinists and Aerospace Workers Long ton (lt) 2,240 pounds Metric ton (mt) 2,205 pounds MMBtu Million British Thermal Units Net ton (nt) 2,000 pounds NOES Non-oriented electrical steel N/M Not meaningful OPEB Other postretirement benefits....
   https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm
 - Forgent Power Solutions, Inc. (FPS) 8 hits, 10-Q filed 2026-11-12 [buys it]
   > Cost of Raw Material and Labor Inputs Our largest expenses for purchases of key raw materials are electrical steel, carbon steel, copper, aluminum, and other key raw materials used to manufacture our products.
   https://www.sec.gov/Archives/edgar/data/2080126/000208012626000046/fps-20260930.htm
-- ArcelorMittal (AMSYF, ARCXF, MT) 6 hits, 20-F filed 2026-03-06 [makes it]
+- ArcelorMittal (AMSYF, ARCXF, MT) 6 hits, 20-F filed 2026-03-06 [supplies inputs or tools]
   Checked: electrical steel (NOES/GOES)
   > Sustainable development highlights • On February 6, 2025, ArcelorMittal announced that it is proceeding with plans to construct an advanced manufacturing facility in Calvert, Alabama that could deliver up to 150,000 tonnes of domestic production capacity of non-grain-oriented electrical steel ("NOES") annually, depending on the product mix.
   https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm
@@ -2863,12 +2842,11 @@ Stator cores for high-frequency motors.
   Checked: electrical steel laminations
   > We are a value-added processor of carbon flat-rolled steel and a producer of laser welded solutions and electrical steel laminations.
   https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm
-- UNITED STATES STEEL CORP (X) 4 hits, 10-K filed 2025-01-31 [makes it]
+- UNITED STATES STEEL CORP (X) 4 hits, 10-K filed 2025-01-31 [supplies inputs or tools]
   Checked: electrical steel (NGO)
   > The Mini Mill segment produces hot-rolled, cold-rolled, coated sheets and electrical steels.
   https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm
-- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [makes it]
-  Checked: electrical steel
+- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [only mentions it]
   > Pipeline construction and management 25.04 25.04 Myanmar GLOBAL KOMSCO Daewoo LLC Cotton celluloid manufacturing and sales 35.00 35.00 Uzbekistan POSCO-Poggenamp Electrical Steel Pvt.
   https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm
 - M2i Global, Inc. (MTWO) 1 hits, 10-K filed 2025-02-27 [only mentions it]
@@ -3037,10 +3015,6 @@ HF is the fluorine source for NdF3 and LiF. Orbia/Koura, Dongyue and Sinochem ar
 - HONEYWELL INTERNATIONAL INC (HON) 4 hits, 10-K filed 2025-02-14 [buys it]
   > The cost of raw materials is a key element in the cost of our products, particularly in Energy and Sustainability Solutions (copper, fluorspar, tungsten salts, ethylene, aluminum, and molybdenum) and in Aerospace Technologies (nickel, steel, titanium, and other metals).
   https://www.sec.gov/Archives/edgar/data/773840/000077384025000010/hon-20241231.htm
-- ESGL Holdings Ltd (OIO, OIOWW) 3 hits, 20-F filed 2026-04-30 [makes it]
-  Checked: fluorspar (calcium fluoride) recovered from industrial waste
-  > ...A’s business operations where it utilizes renewable energy and by-products produced from ESA’s waste treatment process to reduce its own operating costs. In line with this mindset, ESA’s primary business focus is the conversion and processing of industrial waste (that would otherwise be unused in the waste recycling process) into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium fluoride), and chemicals such as hydrochloric acid, sulfuric acid, and calcium chloride...................
-  https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm
 - Snow Lake Resources Ltd. (FNUC) 3 hits, 20-F/A filed 2026-05-04 [only mentions it]
   > ...to contribute to Kadmos an aggregate of US$8,000,000 over time in, at our sole option and discretion, either cash or our shares. We also hold investments in a number of companies with critical mineral assets. From July 1, 2024 to date, we have made the following investments in other companies: (i) An amount of C$1.1 million (approximately US$806,000), in the form of a secured convertible note, in Commerce Resources Corp, a Canadian junior mineral resource company focused on the exploration and development of the Ashram Rare Earth and Fluorspar Deposit located in Quebec, Canada...................
   https://www.sec.gov/Archives/edgar/data/1769697/000175392626000763/g085703_20f.htm
@@ -3441,8 +3415,7 @@ Core XRF parts; makers hypothesis only.
 
 Existing node in other chains; not researched here.
 
-- DPC Holdings PLC (DPC) 2 hits, 10-Q filed 2026-11-12 [supplies inputs or tools]
-  Checked: precision cast components and superalloys (for gas turbines/aerospace, not pump housings)
+- DPC Holdings PLC (DPC) 2 hits, 10-Q filed 2026-11-12 [only mentions it]
   > The segment manufactures complex, highly engineered precision cast components and superalloys which are primarily used in the IGT end market with some elements of Aerospace.
   https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm
 
@@ -3556,10 +3529,10 @@ Gating equipment for new alloy plants
 
 | Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
 |---|---|---|---|---|---|---|---|
-| MP Materials Corp. / DE | MP | 45 | 18 | 442 | $224.4M | n/a | no |
-| ENERGY FUELS INC | UUUU | 32 | 8 | 165 | $65.9M | n/a | no |
-| USA Rare Earth, Inc. | USAR | 26 | 9 | 53 | $1.6M | n/a | no |
-| REALLOYS INC. | ALOY | 18 | 5 | 48 | $2.4M | n/a | no |
+| MP Materials Corp. / DE | MP | 45 | 14 | 442 | $224.4M | n/a | no |
+| ENERGY FUELS INC | UUUU | 32 | 6 | 165 | $65.9M | n/a | no |
+| USA Rare Earth, Inc. | USAR | 26 | 5 | 53 | $1.6M | n/a | no |
+| REALLOYS INC. | ALOY | 18 | 2 | 48 | $2.4M | n/a | no |
 | ULVAC, Inc. | 6728 | 18 | 0 | 0 | n/a | n/a | no |
 | Compass Diversified Holdings | CODI, CODI-PA, CODI-PB, CODI-PC | 12 | 9 | 208 | $1.9B | n/a | no |
 | SECO/WARWICK S.A. | SWG | 11 | 0 | 0 | n/a | n/a | no |
@@ -3581,7 +3554,7 @@ Gating equipment for new alloy plants
 | Ingersoll Rand Inc. | IR | 5 | 4 | 32 | $7.7B | n/a | no |
 | REGAL REXNORD CORP | RRX | 5 | 2 | 18 | $5.9B | n/a | no |
 | ATI INC | ATI | 5 | 0 | 19 | $4.6B | n/a | yes |
-| ENTEGRIS INC | ENTG | 5 | 1 | 18 | $3.2B | n/a | no |
+| ENTEGRIS INC | ENTG | 5 | 0 | 18 | $3.2B | n/a | no |
 | ALLIENT INC | ALNT | 5 | 1 | 24 | $554.5M | n/a | no |
 | ALD Vacuum Technologies GmbH (owned by AMG Critical Materials) | AMG | 5 | 0 | 0 | n/a | n/a | no |
 | DENISON MINES CORP. | DNN | 5 | 0 | 13 | n/a | n/a | yes |
@@ -3605,7 +3578,7 @@ Gating equipment for new alloy plants
 | ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 4 | 4 | 33 | $678.9M | n/a | yes |
 | POWER INTEGRATIONS INC | POWI | 4 | 1 | 26 | $443.5M | n/a | yes |
 | inTEST Corp (Ambrell) | INTT | 4 | 0 | 0 | $113.8M | n/a | no |
-| AMTECH SYSTEMS INC | ASYS | 4 | 3 | 44 | $85.7M | n/a | yes |
+| AMTECH SYSTEMS INC | ASYS | 4 | 1 | 44 | $85.7M | n/a | yes |
 | Aclara Resources Inc. | ARA | 4 | 0 | 0 | n/a | n/a | no |
 | Arnold Magnetic Technologies | - | 4 | 0 | 0 | n/a | n/a | no |
 | Busch Group (incl. Pfeiffer Vacuum Technology) | - | 4 | 0 | 0 | n/a | n/a | no |
@@ -3677,14 +3650,13 @@ Gating equipment for new alloy plants
 | DIODES INC /DEL/ | DIOD | 2 | 1 | 17 | $1.5B | n/a | yes |
 | Forgent Power Solutions, Inc. | FPS | 2 | 0 | 16 | $1.4B | n/a | yes |
 | LivaNova PLC | LIVN | 2 | 0 | 2 | $1.4B | n/a | yes |
-| VEECO INSTRUMENTS INC | VECO | 2 | 1 | 25 | $664.3M | n/a | yes |
+| VEECO INSTRUMENTS INC | VECO | 2 | 0 | 25 | $664.3M | n/a | yes |
 | CTS CORP | CTS | 2 | 0 | 20 | $541.3M | n/a | yes |
 | Ramaco Resources, Inc. | METC, METCB, METCI, METCZ | 2 | 0 | 2 | $536.6M | n/a | no |
 | AMERICAN SUPERCONDUCTOR CORP /DE/ | AMSC | 2 | 2 | 12 | $299.2M | n/a | yes |
 | Piedmont Lithium Inc. | PLL, PLLTL | 2 | 0 | 7 | $99.9M | n/a | yes |
 | GEOSPACE TECHNOLOGIES CORP | GEOS | 2 | 0 | 18 | $80.7M | n/a | yes |
 | Polar Power, Inc. | POLA | 2 | 0 | 30 | $6.3M | n/a | yes |
-| ESGL Holdings Ltd | OIO, OIOWW | 2 | 1 | 6 | $6.1M | n/a | yes |
 | ATLAS CRITICAL MINERALS Corp | ATCX | 2 | 0 | 2 | $92,491 | n/a | yes |
 | 5E Advanced Materials, Inc. | FEAM, FEAV | 2 | 0 | 18 | n/a | n/a | yes |
 | AMG Critical Materials (ALD Vacuum Technologies) | AMG | 2 | 0 | 0 | n/a | n/a | no |
@@ -3715,7 +3687,7 @@ Gating equipment for new alloy plants
 | MinebeaMitsumi | 6479 | 2 | 0 | 0 | n/a | n/a | no |
 | Mkango Rare Earths (via Crown PropTech SPAC, pending) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Nouveau Monde Graphite Inc. | NMG | 2 | 0 | 3 | n/a | n/a | yes |
-| POSCO HOLDINGS INC. | PKX | 2 | 2 | 6 | n/a | n/a | yes |
+| POSCO HOLDINGS INC. | PKX | 2 | 0 | 6 | n/a | n/a | yes |
 | SCANDIUM INTERNATIONAL MINING CORP. | SCYYF | 2 | 0 | 6 | n/a | n/a | yes |
 | Shenghe Resources Holding | 600392 | 2 | 0 | 0 | n/a | n/a | no |
 | Shenzhen Inovance Technology (Inovance Automotive) | 300124 | 2 | 0 | 0 | n/a | n/a | no |
@@ -3739,7 +3711,7 @@ Gating equipment for new alloy plants
 | Ingram Micro Holding Corp | INGM | 1 | 1 | 2 | $52.6B | n/a | yes |
 | Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic) | DOW, OLN, WLK | 1 | 0 | 0 | $40.0B | n/a | no |
 | GE Vernova (wind segment) | GEV | 1 | 0 | 0 | $38.1B | n/a | no |
-| Hewlett Packard Enterprise Co | HPE, HPE-PC | 1 | 1 | 6 | $34.3B | n/a | yes |
+| Hewlett Packard Enterprise Co | HPE, HPE-PC | 1 | 0 | 6 | $34.3B | n/a | yes |
 | Eaton Corp plc | ETN | 1 | 0 | 0 | $27.4B | n/a | no |
 | Parker-Hannifin Corp | PH | 1 | 0 | 0 | $21.5B | n/a | no |
 | BorgWarner Inc. | BWA | 1 | 0 | 0 | $14.3B | n/a | no |
@@ -3762,7 +3734,7 @@ Gating equipment for new alloy plants
 | CARPENTER TECHNOLOGY CORP | CRS | 1 | 0 | 12 | $3.1B | n/a | yes |
 | TTM TECHNOLOGIES INC | TTMI | 1 | 0 | 6 | $2.9B | n/a | yes |
 | Element Solutions Inc | ESI | 1 | 0 | 24 | $2.6B | n/a | yes |
-| EPLUS INC | PLUS | 1 | 1 | 1 | $2.4B | n/a | yes |
+| EPLUS INC | PLUS | 1 | 0 | 1 | $2.4B | n/a | yes |
 | KENNAMETAL INC | KMT | 1 | 0 | 12 | $2.4B | n/a | yes |
 | ALLIANCE RESOURCE PARTNERS LP | ARLP | 1 | 0 | 12 | $2.2B | n/a | yes |
 | ELDORADO GOLD CORP /FI | EGO | 1 | 0 | 9 | $1.8B | n/a | yes |
@@ -3771,7 +3743,7 @@ Gating equipment for new alloy plants
 | Metallus Inc. | MTUS | 1 | 0 | 6 | $1.2B | n/a | yes |
 | BUENAVENTURA MINING CO INC | BVN | 1 | 0 | 4 | $1.2B | n/a | yes |
 | Enpro Inc. | NPO | 1 | 0 | 6 | $1.1B | n/a | yes |
-| ONTO INNOVATION INC. | ONTO | 1 | 1 | 8 | $1.0B | n/a | yes |
+| ONTO INNOVATION INC. | ONTO | 1 | 0 | 8 | $1.0B | n/a | yes |
 | Astronics Corp | ATRO | 1 | 0 | 0 | $862.1M | n/a | no |
 | Ducommun Inc | DCO | 1 | 0 | 0 | $824.7M | n/a | no |
 | DMC Global Inc. | BOOM | 1 | 0 | 1 | $609.8M | n/a | yes |
@@ -3805,6 +3777,7 @@ Gating equipment for new alloy plants
 | Unusual Machines, Inc. | UMAC | 1 | 1 | 7 | $11.2M | n/a | yes |
 | BIOLARGO, INC. | BLGO | 1 | 0 | 3 | $7.8M | n/a | yes |
 | Chijet Motor Company, Inc. | DCX | 1 | 0 | 3 | $6.9M | n/a | yes |
+| ESGL Holdings Ltd | OIO, OIOWW | 1 | 0 | 3 | $6.1M | n/a | yes |
 | Envirotech Vehicles, Inc. | AZIO | 1 | 0 | 2 | $5.9M | n/a | yes |
 | Marwynn Holdings, Inc. | MWYN | 1 | 1 | 1 | $4.2M | n/a | yes |
 | US NUCLEAR CORP. | UCLE | 1 | 0 | 10 | $2.2M | n/a | yes |
@@ -3856,7 +3829,7 @@ Gating equipment for new alloy plants
 | Consarc / Inductotherm Group (incl. Pillar, Inductoheat) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Consarc Engineering (Inductotherm Group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Cyclic Materials; HyProMag (Mkango-linked); AMP Robotics | - | 1 | 0 | 0 | n/a | n/a | no |
-| DPC Holdings PLC | DPC | 1 | 1 | 2 | n/a | n/a | yes |
+| DPC Holdings PLC | DPC | 1 | 0 | 2 | n/a | n/a | yes |
 | Daido Steel / Daido Electronics | 5471 | 1 | 0 | 0 | n/a | n/a | no |
 | Daihen Corp | 6622 | 1 | 0 | 0 | n/a | n/a | no |
 | Danfoss Turbocor (Danfoss A/S) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3992,7 +3965,7 @@ Gating equipment for new alloy plants
 
 ## Judged unrelated
 
-563 filings used the part's words with another meaning and are left out above:
+564 filings used the part's words with another meaning and are left out above:
 
 - AUTOLIV INC, EV and hybrid traction motors (permanent-magnet synchronous): Only match is a director biography in an exhibit mentioning USA Rare Earth
 - HURCO COMPANIES INC, Direct-drive and medium-speed wind turbine generators: Machine tool spindle; direct drive means something else
@@ -4456,6 +4429,7 @@ Gating equipment for new alloy plants
 - Sibanye Stillwater Ltd, Leach, thickener, filter and mixer-settler equipment for clay and monazite plants: Gold carbon-in-leach plant at its own mine.
 - Sintx Technologies, Inc., Isostatic presses and high-temperature kilns for oxide ceramics: Silicon nitride spine implants; 'oxide ceramics' is a competing implant material.
 - MATERION Corp, Isostatic presses and high-temperature kilns for oxide ceramics: Sells beryllium oxide ceramic parts, not presses or kilns.
+- ESGL Holdings Ltd, Fluorspar and anhydrous hydrofluoric acid: Second check 2026-12-11: ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing.
 - AngloGold Ashanti PLC, Fluorspar and anhydrous hydrofluoric acid: Place name Fluorspar Canyon.
 - Ballard Power Systems Inc., High-current IGBT and SiC power modules: Fuel cell power modules, not semiconductor modules.
 - Eaton Corp plc, High-current IGBT and SiC power modules: Data-center power modules (NordicEPOD), not semiconductor modules.

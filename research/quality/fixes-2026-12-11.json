@@ -1268,6 +1268,270 @@
     "samarium-oxide-metal"
    ],
    "why": "Solvent extraction separates individual rare earths after the concentrate is made, so it is downstream of mining and concentrate rather than an input to it. The explanation itself is accurate."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ev-traction-motors",
+   "company": "USA Rare Earth, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote is a plan; the 10-Q says the Stillwater facility has not begun commercial production or sales of NdFeB magnets, so it does not yet make the input in evidenced commercial terms."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ev-traction-motors",
+   "company": "REALLOYS INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "REalloys describes itself as a development-stage company 'building' a magnet materials supply chain; the quote shows no current production of the input."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "wind-turbine-generators",
+   "company": "USA Rare Earth, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote is a plan, and the 10-Q says commercial magnet production and sales have not started, so no current supply of the input is shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "wind-turbine-generators",
+   "company": "REALLOYS INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "REalloys is a development-stage company 'building' a supply chain; the filing excerpt shows no current production of magnets or wind-generator inputs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "industrial-servo-robot-motors",
+   "company": "USA Rare Earth, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote is a plan, and the 10-Q says magnet commercial production has not commenced, so supplying inputs to servo motors is not shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "industrial-servo-robot-motors",
+   "company": "REALLOYS INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "REalloys is development-stage and only 'building' a magnet materials chain; no evidence it currently supplies servo-motor inputs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "USA Rare Earth, Inc.",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote says the Stillwater facility is commissioned but has not started commercial production or sales of sintered NdFeB magnets, and the company has no magnet-making history. It is a planned maker, not a current one."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "MP only says it expects to begin producing separated Tb and Dy by end of 2026, a plan not current production; the mixed heavy product sold is not separated Dy/Tb."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "ENERGY FUELS INC",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote only describes what Tb and Dy are used for; it does not say Energy Fuels makes them, though it has pilot work elsewhere in the filing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote is about planned recycling-linked separation capacity under an Apple partnership; MP does produce separated NdPr oxide at Mountain Pass, but this sentence does not show it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "MP only says it has committed to extend refining to include samarium oxide separation, which is a future plan and not production."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-recycling-alternatives",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "The sentence describes a recycling line under construction (will enable), so it is planned capacity and not current production of magnets from recycled feedstock."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-radioactive-residue-management",
+   "company": "ENERGY FUELS INC",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote describes REE solvent-extraction separation, not thorium or uranium residue handling or waste permits. The filing does say monazite contains uranium and thorium, but I did not find a sentence about residue management."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "furnace-hot-zones-graphite-moly",
+   "company": "ENTEGRIS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Entegris makes POCO graphite for EDM electrodes, glass contact and similar uses. I found no mention of vacuum-furnace hot zones, so the supplies_input link to this part is unsupported."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "Hewlett Packard Enterprise Co",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote only names HPE's ITAD competitors, which implies HPE offers ITAD services. It says nothing about hard-drive shredding or pre-sorting for magnet recovery, so supplies_input is a stretch."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "Envela Corp",
+   "before": "supplies_input",
+   "after": "maker",
+   "why": "The quote says Envela de-manufactures end-of-life electronics and does ITAD, which is the e-scrap processing step itself, so it is a maker of the node rather than a supplier of an input. I judged from the quote only and did not read further in the filing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "EPLUS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "ePlus lists ITAD, data destruction and recycling among its lifecycle services. The sentence does not show it does the shredding itself rather than reselling a partner's service, and supplies_input does not fit."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "dry-roots-vacuum-pump-trains",
+   "company": "Ingersoll Rand Inc.",
+   "before": "supplies_input",
+   "after": "maker",
+   "why": "Ingersoll Rand states it makes screw, claw, rotary vane and liquid ring vacuum pumps and rotary lobe blowers. That is direct manufacture of the pump types in the node, not an input to them. The quote does not name rare-earth casting use."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "AMTECH SYSTEMS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Amtech makes equipment used to fabricate SiC devices. That is tooling for semiconductor makers, not an input to inverter modules, so supplies_input is a stretch."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "VEECO INSTRUMENTS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Veeco sells SiC CVD deposition tools to device makers. That is process equipment, not an input to the inverter modules, and the sentence is only a product-market list."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "ONTO INNOVATION INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Onto sells process-control and inspection tools for many device markets, SiC power devices among them. It does not make an input to inverter modules."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "generator-core-electrical-steel",
+   "company": "POSCO HOLDINGS INC.",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote is only a subsidiary or JV name in an affiliate table (POSCO-Poggenamp Electrical Steel, India). It does not state that POSCO makes electrical steel."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "power-semiconductors-drives",
+   "company": "AMTECH SYSTEMS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Amtech makes equipment for processing SiC substrates. The sentence links that activity to power-module demand but does not say Amtech supplies an input to the modules."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "CLEVELAND-CLIFFS INC.",
+   "before": "maker",
+   "after": "supplies_input",
+   "why": "Cliffs produces electrical steel (the feedstock), not stator laminations; the part is laminations, so steel is an input."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "ArcelorMittal",
+   "before": "maker",
+   "after": "supplies_input",
+   "why": "ArcelorMittal markets electrical steel for traction motors; that is the steel input, not stamped stator laminations."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "UNITED STATES STEEL CORP",
+   "before": "maker",
+   "after": "supplies_input",
+   "why": "US Steel produces electrical steel sheet, which is feedstock for laminations rather than the laminations themselves."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "POSCO HOLDINGS INC.",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quoted text is only a joint-venture name in a subsidiary/affiliate table and does not say POSCO makes electrical steel or laminations."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "fluorspar-hydrofluoric-acid",
+   "company": "ESGL Holdings Ltd",
+   "before": "maker",
+   "after": "unrelated",
+   "why": "ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "pump-rotor-housing-castings",
+   "company": "DPC Holdings PLC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "DPC makes precision cast components and superalloys for gas turbines and aerospace. Nothing in the quote connects them to pump housings or rotors, so supplies_input is not supported."
   }
+ ],
+ "notes": [
+  "rare-earth-magnets triage: a second agent re-checked all 131 maker/supplies_input verdicts against the filings; 94 were upheld as labelled (72%) and 29 were changed (triage_second_check)."
  ]
 }

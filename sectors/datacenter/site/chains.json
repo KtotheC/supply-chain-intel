@@ -39288,18 +39288,18 @@
       "kind": "triage",
       "stratum": "filing match only",
       "chain": "all",
-      "n": 43,
-      "correct": 19,
+      "n": 52,
+      "correct": 27,
       "partly": 0,
       "wrong": 18,
-      "cannot_tell": 6
+      "cannot_tell": 7
      },
      {
       "kind": "triage",
       "stratum": "backed by research",
       "chain": "all",
-      "n": 17,
-      "correct": 16,
+      "n": 18,
+      "correct": 17,
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1
@@ -85522,18 +85522,18 @@
       "kind": "triage",
       "stratum": "filing match only",
       "chain": "all",
-      "n": 43,
-      "correct": 19,
+      "n": 52,
+      "correct": 27,
       "partly": 0,
       "wrong": 18,
-      "cannot_tell": 6
+      "cannot_tell": 7
      },
      {
       "kind": "triage",
       "stratum": "backed by research",
       "chain": "all",
-      "n": 17,
-      "correct": 16,
+      "n": 18,
+      "correct": 17,
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1
@@ -113202,18 +113202,18 @@
       "kind": "triage",
       "stratum": "filing match only",
       "chain": "all",
-      "n": 43,
-      "correct": 19,
+      "n": 52,
+      "correct": 27,
       "partly": 0,
       "wrong": 18,
-      "cannot_tell": 6
+      "cannot_tell": 7
      },
      {
       "kind": "triage",
       "stratum": "backed by research",
       "chain": "all",
-      "n": 17,
-      "correct": 16,
+      "n": 18,
+      "correct": 17,
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1
@@ -138567,18 +138567,18 @@
       "kind": "triage",
       "stratum": "filing match only",
       "chain": "all",
-      "n": 43,
-      "correct": 19,
+      "n": 52,
+      "correct": 27,
       "partly": 0,
       "wrong": 18,
-      "cannot_tell": 6
+      "cannot_tell": 7
      },
      {
       "kind": "triage",
       "stratum": "backed by research",
       "chain": "all",
-      "n": 17,
-      "correct": 16,
+      "n": 18,
+      "correct": 17,
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1
@@ -187373,18 +187373,18 @@
       "kind": "triage",
       "stratum": "filing match only",
       "chain": "all",
-      "n": 43,
-      "correct": 19,
+      "n": 52,
+      "correct": 27,
       "partly": 0,
       "wrong": 18,
-      "cannot_tell": 6
+      "cannot_tell": 7
      },
      {
       "kind": "triage",
       "stratum": "backed by research",
       "chain": "all",
-      "n": 17,
-      "correct": 16,
+      "n": 18,
+      "correct": 17,
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1
@@ -229573,18 +229573,18 @@
       "kind": "triage",
       "stratum": "filing match only",
       "chain": "all",
-      "n": 43,
-      "correct": 19,
+      "n": 52,
+      "correct": 27,
       "partly": 0,
       "wrong": 18,
-      "cannot_tell": 6
+      "cannot_tell": 7
      },
      {
       "kind": "triage",
       "stratum": "backed by research",
       "chain": "all",
-      "n": 17,
-      "correct": 16,
+      "n": 18,
+      "correct": 17,
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1
@@ -241156,7 +241156,7 @@
      ],
      "qualified_count": "1 confirmed (Energy Fuels White Mesa); Lynas medium, Iluka planned only",
      "makers": 2,
-     "makers_confirmed": 1,
+     "makers_confirmed": 0,
      "researched": true,
      "kind": "service",
      "terminal": {
@@ -244552,7 +244552,7 @@
      ],
      "qualified_count": null,
      "makers": 7,
-     "makers_confirmed": 1,
+     "makers_confirmed": 0,
      "researched": true,
      "kind": "component",
      "terminal": {
@@ -256960,10 +256960,10 @@
      "agreements": "supply_agreement US Department of War 2025-07; supply_agreement General Motors"
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-05-14)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-     "confidence_quote": "Our magnet manufacturing facility in Stillwater, Oklahoma (“Stillwater Facility”) has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (“NdFeB”) permanent magnets",
+     "confidence": "company",
+     "confidence_basis": "product confirmed from a primary source",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm",
+     "confidence_quote": "'In September 2026, the Company sold the first NdFeB magnets produced at its 600 tpa magnet manufacturing facility in Stillwater, OK.' It also says it broke ground on a metals and magnets facility in Blacksburg, South Carolina in September 2026.",
      "conflict": null,
      "spot_check": null,
      "node_id": "sintered-ndfeb-magnets",
@@ -257506,10 +257506,10 @@
      "agreements": "supply_agreement Japanese partner (unnamed in summary) 2026-04-21"
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-11-06)",
+     "confidence": "company",
+     "confidence_basis": "product confirmed from a primary source",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-     "confidence_quote": "we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.",
+     "confidence_quote": "Mountain Pass is a fully integrated mining and refining facility producing refined rare earth oxides; PPA price floor for NdPr products to 31 Dec 2035; agreed to extend HREE refining capability at Mountain Pass",
      "conflict": null,
      "spot_check": null,
      "node_id": "rare-earth-separation",
@@ -258241,10 +258241,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-02-26)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
-     "confidence_quote": "This includes the construction of a commercial-scale, dedicated recycling line that will enable the production of rare earth magnets using recycled rare earth feedstock, processed at Mountain Pass and sourced from post-industrial and end-of-life magnets.",
+     "confidence": "company",
+     "confidence_basis": "product confirmed from a primary source",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+     "confidence_quote": "Under the Apple agreement MP will develop and install scaled magnet recycling capabilities at Mountain Pass for post-industrial and post-consumer recycled feedstocks; Independence magnets supplied to Apple.",
      "conflict": null,
      "spot_check": null,
      "node_id": "magnet-recycling-alternatives",
@@ -264961,10 +264961,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-05-06)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm",
-     "confidence_quote": "After removal of the uranium, this solution is cleaned of any remaining deleterious elements (including remaining radioactive elements) and sent to SX circuits that have the primary role to separate the REEs into separate individual REEs by extraction, scrubbing stripping and washing.",
+     "confidence": "unconfirmed",
+     "confidence_basis": "the verifier marked it keep flagged; no primary source confirms the product",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+     "confidence_quote": "White Mesa Mill in Utah can process uranium, vanadium, REE products; Phase 1 circuit commissioned 2024 for NdPr separation (per submitter quote; same filing as above)",
      "conflict": null,
      "spot_check": null,
      "node_id": "rare-earth-radioactive-residue-management",
@@ -266137,10 +266137,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2026-02-11)",
+     "confidence": "unconfirmed",
+     "confidence_basis": "the verifier marked it keep flagged; no primary source confirms the product",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
-     "confidence_quote": "AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications",
+     "confidence_quote": "AMM includes POCO premium graphite for EDM electrodes, hot glass contact materials and other industrial uses. Verified graphite maker, but furnace hot-zone supply for magnet furnaces is not stated.",
      "conflict": null,
      "spot_check": null,
      "node_id": "furnace-hot-zones-graphite-moly",
@@ -268469,7 +268469,7 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2025-02-19)",
+     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2025-02-19)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828025006391/iri-20241231.htm",
      "confidence_quote": "Our vacuum products and blowers also cover the full technology spectrum; vacuum technologies include side channel, liquid ring, claw vacuum, screw, turbo and rotary vane vacuum pumps among others, while blower technologies include rotary lobe, screw, claw and vane, side channel and radial blowers.",
      "conflict": null,
@@ -268876,17 +268876,17 @@
     "dangling_cross_links": 0,
     "makers": 569,
     "makers_by_level": {
-     "filing": 65,
-     "company": 11,
-     "unconfirmed": 493
+     "filing": 60,
+     "company": 14,
+     "unconfirmed": 495
     },
     "public_by_level": {
-     "filing": 65,
-     "company": 11,
-     "unconfirmed": 313
+     "filing": 60,
+     "company": 14,
+     "unconfirmed": 315
     },
     "conflicts": 12,
-    "researched_nodes_without_confirmed_maker": 49,
+    "researched_nodes_without_confirmed_maker": 51,
     "audit": [
      {
       "kind": "maker",
@@ -268922,18 +268922,18 @@
       "kind": "triage",
       "stratum": "filing match only",
       "chain": "all",
-      "n": 43,
-      "correct": 19,
+      "n": 52,
+      "correct": 27,
       "partly": 0,
       "wrong": 18,
-      "cannot_tell": 6
+      "cannot_tell": 7
      },
      {
       "kind": "triage",
       "stratum": "backed by research",
       "chain": "all",
-      "n": 17,
-      "correct": 16,
+      "n": 18,
+      "correct": 17,
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1

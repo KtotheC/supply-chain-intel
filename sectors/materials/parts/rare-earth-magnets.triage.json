@@ -52,19 +52,6 @@
   },
   {
    "node_id": "ev-traction-motors",
-   "cik": "0001970622",
-   "name": "USA Rare Earth, Inc.",
-   "verdict": "supplies_input",
-   "what": "NdFeB magnets, rare earth metals and alloys",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-    "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
-    "class": "hypothesis"
-   },
-   "note": "Building neo magnet production and owns metals/alloys business; not yet commercial"
-  },
-  {
-   "node_id": "ev-traction-motors",
    "cik": "0001034670",
    "name": "AUTOLIV INC",
    "verdict": "unrelated",
@@ -80,19 +67,6 @@
    "what": "",
    "evidence": null,
    "note": "Buses use a Siemens traction motor; buys rather than makes"
-  },
-  {
-   "node_id": "ev-traction-motors",
-   "cik": "0001567900",
-   "name": "REALLOYS INC.",
-   "verdict": "supplies_input",
-   "what": "rare earth metals/alloys, planned NdFeB magnets",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
-    "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
-    "class": "hypothesis"
-   },
-   "note": "Development-stage maker of rare earth magnet materials, magnets planned"
   },
   {
    "node_id": "ev-traction-motors",
@@ -243,19 +217,6 @@
   },
   {
    "node_id": "wind-turbine-generators",
-   "cik": "0001970622",
-   "name": "USA Rare Earth, Inc.",
-   "verdict": "supplies_input",
-   "what": "NdFeB magnets, rare earth metals and alloys",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-    "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
-    "class": "hypothesis"
-   },
-   "note": "Building neo magnet production and owns metals/alloys business; not yet commercial"
-  },
-  {
-   "node_id": "wind-turbine-generators",
    "cik": "0001034670",
    "name": "AUTOLIV INC",
    "verdict": "unrelated",
@@ -271,19 +232,6 @@
    "what": "",
    "evidence": null,
    "note": "Consumer product feature named Direct Drive"
-  },
-  {
-   "node_id": "wind-turbine-generators",
-   "cik": "0001567900",
-   "name": "REALLOYS INC.",
-   "verdict": "supplies_input",
-   "what": "rare earth metals/alloys, planned NdFeB magnets",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
-    "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
-    "class": "hypothesis"
-   },
-   "note": "Development-stage maker of rare earth magnet materials, magnets planned"
   },
   {
    "node_id": "wind-turbine-generators",
@@ -353,19 +301,6 @@
   },
   {
    "node_id": "industrial-servo-robot-motors",
-   "cik": "0001970622",
-   "name": "USA Rare Earth, Inc.",
-   "verdict": "supplies_input",
-   "what": "NdFeB magnets, rare earth metals and alloys",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-    "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
-    "class": "hypothesis"
-   },
-   "note": "Building neo magnet production and owns metals/alloys business; not yet commercial"
-  },
-  {
-   "node_id": "industrial-servo-robot-motors",
    "cik": "0001034670",
    "name": "AUTOLIV INC",
    "verdict": "unrelated",
@@ -381,19 +316,6 @@
    "what": "",
    "evidence": null,
    "note": "Executive biography naming a former employer"
-  },
-  {
-   "node_id": "industrial-servo-robot-motors",
-   "cik": "0001567900",
-   "name": "REALLOYS INC.",
-   "verdict": "supplies_input",
-   "what": "rare earth metals/alloys, planned NdFeB magnets",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
-    "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
-    "class": "hypothesis"
-   },
-   "note": "Development-stage maker of rare earth magnet materials, magnets planned"
   },
   {
    "node_id": "industrial-servo-robot-motors",
@@ -815,19 +737,6 @@
   },
   {
    "node_id": "sintered-ndfeb-magnets",
-   "cik": "0001970622",
-   "name": "USA Rare Earth, Inc.",
-   "verdict": "maker",
-   "what": "sintered NdFeB magnets",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-    "says": "Our magnet manufacturing facility in Stillwater, Oklahoma (“Stillwater Facility”) has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (“NdFeB”) permanent magnets",
-    "class": "hypothesis"
-   },
-   "note": "Stillwater sintered NdFeB plant commissioned but not yet in commercial production"
-  },
-  {
-   "node_id": "sintered-ndfeb-magnets",
    "cik": "0001567900",
    "name": "REALLOYS INC.",
    "verdict": "supplies_input",
@@ -1076,19 +985,6 @@
   },
   {
    "node_id": "heavy-rare-earths-dy-tb",
-   "cik": "0001801368",
-   "name": "MP Materials Corp. / DE",
-   "verdict": "maker",
-   "what": "separated dysprosium and terbium (planned by end of 2026) and a mixed heavy rare earth product",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-    "says": "In the third quarter of 2026, we began further refining our SEG+ production stream, and we expect to begin producing separated terbium and dysprosium by the end of 2026.",
-    "class": "hypothesis"
-   },
-   "note": "It sold a mixed heavy rare earth product and says it expects to produce separated Dy and Tb by end of 2026, so this is inferred."
-  },
-  {
-   "node_id": "heavy-rare-earths-dy-tb",
    "cik": "0001512228",
    "name": "NIOCORP DEVELOPMENTS LTD",
    "verdict": "mention",
@@ -1134,19 +1030,6 @@
   },
   {
    "node_id": "heavy-rare-earths-dy-tb",
-   "cik": "0001385849",
-   "name": "ENERGY FUELS INC",
-   "verdict": "maker",
-   "what": "separated Dy and Tb oxides (pilot and scale-up at the White Mesa Mill)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
-    "says": "Tb and Dy are heavy rare earths added to most high-end rare earth permanent magnets (“ REPMs ”) to increase coercivity (resistance to demagnetization) and high-temperature performance, and to enable smaller, lighter, and more powerful electric motors.",
-    "class": "hypothesis"
-   },
-   "note": "It describes Tb and Dy as its target products at the mill; inferred, since the quote is a description only."
-  },
-  {
-   "node_id": "heavy-rare-earths-dy-tb",
    "cik": "0001687187",
    "name": "Ramaco Resources, Inc.",
    "verdict": "mention",
@@ -1189,19 +1072,6 @@
    "what": "",
    "evidence": null,
    "note": "Holds an interest in an exploration project; no product."
-  },
-  {
-   "node_id": "rare-earth-separation",
-   "cik": "0001801368",
-   "name": "MP Materials Corp. / DE",
-   "verdict": "maker",
-   "what": "separated NdPr oxide and, planned, heavy rare earth separation",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-    "says": "we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.",
-    "class": "hypothesis"
-   },
-   "note": "It describes its own separation circuits and expansion at Mountain Pass; the quote is about a planned build, so inferred."
   },
   {
    "node_id": "rare-earth-separation",
@@ -1386,19 +1256,6 @@
    "what": "",
    "evidence": null,
    "note": "Biotech; phrase noise."
-  },
-  {
-   "node_id": "samarium-oxide-metal",
-   "cik": "0001801368",
-   "name": "MP Materials Corp. / DE",
-   "verdict": "maker",
-   "what": "samarium oxide (planned separation at Mountain Pass)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-    "says": "we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.",
-    "class": "hypothesis"
-   },
-   "note": "It is committed to extend HREE refining to samarium oxide separation, so this is planned and inferred; it also sold a mixed heavy rare earth product containing samarium."
   },
   {
    "node_id": "samarium-oxide-metal",
@@ -1802,19 +1659,6 @@
    "what": "",
    "evidence": null,
    "note": "The hit came from XBRL and cover-page text; no magnet recycling text found in the filing, and a targeted search returned nothing."
-  },
-  {
-   "node_id": "magnet-recycling-alternatives",
-   "cik": "0001801368",
-   "name": "MP Materials Corp. / DE",
-   "verdict": "maker",
-   "what": "magnets from recycled end-of-life and post-industrial magnet feedstock (planned recycling line at Mountain Pass)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
-    "says": "This includes the construction of a commercial-scale, dedicated recycling line that will enable the production of rare earth magnets using recycled rare earth feedstock, processed at Mountain Pass and sourced from post-industrial and end-of-life magnets.",
-    "class": "hypothesis"
-   },
-   "note": "The filing describes a dedicated recycling line to make magnets from recycled feedstock, but it is still under construction."
   },
   {
    "node_id": "magnet-recycling-alternatives",
@@ -2856,19 +2700,6 @@
   },
   {
    "node_id": "rare-earth-radioactive-residue-management",
-   "cik": "0001385849",
-   "name": "ENERGY FUELS INC",
-   "verdict": "maker",
-   "what": "licensed processing of monazite with uranium and thorium handling at its White Mesa mill",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm",
-    "says": "After removal of the uranium, this solution is cleaned of any remaining deleterious elements (including remaining radioactive elements) and sent to SX circuits that have the primary role to separate the REEs into separate individual REEs by extraction, scrubbing stripping and washing.",
-    "class": "hypothesis"
-   },
-   "note": "Operates a Utah radioactive-materials-licensed mill that processes monazite; inferred as residue-handling capability."
-  },
-  {
-   "node_id": "rare-earth-radioactive-residue-management",
    "cik": "0001543623",
    "name": "US NUCLEAR CORP.",
    "verdict": "mention",
@@ -3662,19 +3493,6 @@
    "what": "",
    "evidence": null,
    "note": "Steel mill that buys graphite electrodes for arc furnaces; not hot zones."
-  },
-  {
-   "node_id": "furnace-hot-zones-graphite-moly",
-   "cik": "0001101302",
-   "name": "ENTEGRIS INC",
-   "verdict": "supplies_input",
-   "what": "premium POCO graphite materials (a possible hot-zone graphite grade)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
-    "says": "AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications",
-    "class": "hypothesis"
-   },
-   "note": "Makes specialty graphite; the filing does not name vacuum-furnace hot zones, so that use is inferred."
   },
   {
    "node_id": "furnace-hot-zones-graphite-moly",
@@ -5037,38 +4855,12 @@
   },
   {
    "node_id": "ewaste-hdd-shredding-presorting",
-   "cik": "0001645590",
-   "name": "Hewlett Packard Enterprise Co",
-   "verdict": "supplies_input",
-   "what": "IT asset disposition services",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1645590/hpe-20251031.htm",
-    "says": "Our primary IT Asset Disposition (\"ITAD\") competitors are ERI, Ingram Micro, Sage Sustainable Electronics, and Sims Recycling Solutions.",
-    "class": "hypothesis"
-   },
-   "note": "It names ITAD competitors, which implies it offers ITAD itself; the sentence does not say so outright."
-  },
-  {
-   "node_id": "ewaste-hdd-shredding-presorting",
    "cik": "0001786909",
    "name": "Sibanye Stillwater Ltd",
    "verdict": "buyer",
    "what": "",
    "evidence": null,
    "note": "Its Reldan unit processes e-scrap into metals, so it consumes the e-scrap rather than pre-sorting it."
-  },
-  {
-   "node_id": "ewaste-hdd-shredding-presorting",
-   "cik": "0000701719",
-   "name": "Envela Corp",
-   "verdict": "supplies_input",
-   "what": "de-manufacturing of end-of-life electronics and ITAD",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/701719/ela-20250331x10q.htm",
-    "says": "Our commercial segment specializes in the de-manufacturing of end-of-life electronic assets to reclaim commodities and other materials, while also engaging in the Information Technology (\"IT\") asset disposition (\"ITAD\") industry.",
-    "class": "verified"
-   },
-   "note": "Its filing says it de-manufactures end-of-life electronic assets and does ITAD."
   },
   {
    "node_id": "ewaste-hdd-shredding-presorting",
@@ -5082,19 +4874,6 @@
     "class": "verified"
    },
    "note": "Its filing describes its own ITAD and recycling businesses."
-  },
-  {
-   "node_id": "ewaste-hdd-shredding-presorting",
-   "cik": "0001022408",
-   "name": "EPLUS INC",
-   "verdict": "supplies_input",
-   "what": "IT asset disposition, data destruction and end-of-life recycling services",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1022408/ef20047615_10k.htm",
-    "says": "Asset Lifecycle Management Services provides the real-time visibility customers need to manage, measure, and govern their IT assets as well as IT asset disposition/management, data destruction, and end-of-life recycling.",
-    "class": "verified"
-   },
-   "note": "Its filing lists these as its own services."
   },
   {
    "node_id": "ewaste-hdd-shredding-presorting",
@@ -5819,19 +5598,6 @@
    "what": "",
    "evidence": null,
    "note": "Medical liposuction procedure buying a vacuum pump from other manufacturers."
-  },
-  {
-   "node_id": "dry-roots-vacuum-pump-trains",
-   "cik": "0001699150",
-   "name": "Ingersoll Rand Inc.",
-   "verdict": "supplies_input",
-   "what": "industrial vacuum pumps (rotary vane, screw, claw, liquid ring and others) and blowers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828025006391/iri-20241231.htm",
-    "says": "Our vacuum products and blowers also cover the full technology spectrum; vacuum technologies include side channel, liquid ring, claw vacuum, screw, turbo and rotary vane vacuum pumps among others, while blower technologies include rotary lobe, screw, claw and vane, side channel and radial blowers.",
-    "class": "hypothesis"
-   },
-   "note": "Own filing says its vacuum products include rotary vane vacuum pumps and blowers; no Roots or dry-pump train for magnet furnaces is named, so the fit is inferred."
   },
   {
    "node_id": "dry-roots-vacuum-pump-trains",
@@ -6620,19 +6386,6 @@
   },
   {
    "node_id": "igbt-sic-power-modules-inverters",
-   "cik": "0000720500",
-   "name": "AMTECH SYSTEMS INC",
-   "verdict": "supplies_input",
-   "what": "SiC/Si power-device fabrication equipment",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
-    "says": "Our products are used to fabricate and package semiconductor devices, such as graphic processing units (GPUs) used in artificial intelligence (AI) applications, silicon carbide (SiC) and silicon (Si) power devices and other optical, analog and digital devices.",
-    "class": "verified"
-   },
-   "note": "Makes equipment used to process SiC power devices."
-  },
-  {
-   "node_id": "igbt-sic-power-modules-inverters",
    "cik": "0001387467",
    "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
    "verdict": "maker",
@@ -6700,32 +6453,6 @@
     "class": "verified"
    },
    "note": "Sells gate drivers used to operate IGBT and SiC switches in inverters."
-  },
-  {
-   "node_id": "igbt-sic-power-modules-inverters",
-   "cik": "0000103145",
-   "name": "VEECO INSTRUMENTS INC",
-   "verdict": "supplies_input",
-   "what": "SiC CVD deposition equipment",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm",
-    "says": "SiC Chemical Vapor Deposition (“CVD”)",
-    "class": "hypothesis"
-   },
-   "note": "Makes SiC CVD equipment for SiC wafer making."
-  },
-  {
-   "node_id": "igbt-sic-power-modules-inverters",
-   "cik": "0000704532",
-   "name": "ONTO INNOVATION INC.",
-   "verdict": "supplies_input",
-   "what": "inspection/process control for SiC power devices",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
-    "says": "Our products are also used for process control in a number of other specialty device manufacturing markets, including ... silicon and compound semiconductor (SiC and GaN) power devices",
-    "class": "hypothesis"
-   },
-   "note": "Makes process-control/inspection tools for SiC power device manufacturing."
   },
   {
    "node_id": "igbt-sic-power-modules-inverters",
@@ -6853,19 +6580,6 @@
    "what": "",
    "evidence": null,
    "note": "LED display maker; \"electrical, steel\" are separate words in a contractor sentence."
-  },
-  {
-   "node_id": "generator-core-electrical-steel",
-   "cik": "0000889132",
-   "name": "POSCO HOLDINGS INC.",
-   "verdict": "maker",
-   "what": "electrical steel",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
-    "says": "POSCO-Poggenamp Electrical Steel Pvt.",
-    "class": "hypothesis"
-   },
-   "note": "POSCO makes electrical steel; filing only lists an electrical steel JV (inferred)."
   },
   {
    "node_id": "generator-core-electrical-steel",
@@ -7031,19 +6745,6 @@
   },
   {
    "node_id": "power-semiconductors-drives",
-   "cik": "0000720500",
-   "name": "AMTECH SYSTEMS INC",
-   "verdict": "supplies_input",
-   "what": "SiC substrate processing equipment",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm",
-    "says": "In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.",
-    "class": "hypothesis"
-   },
-   "note": "Makes equipment for processing SiC substrates for power modules."
-  },
-  {
-   "node_id": "power-semiconductors-drives",
    "cik": "0001453015",
    "name": "Ballard Power Systems Inc.",
    "verdict": "unrelated",
@@ -7190,38 +6891,12 @@
   },
   {
    "node_id": "thin-gauge-electrical-steel",
-   "cik": "0000764065",
-   "name": "CLEVELAND-CLIFFS INC.",
-   "verdict": "maker",
-   "what": "grain- and non-oriented electrical steel",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm",
-    "says": "We are a leading producer of electrical steels in the U.S., which we believe will be critical for the modernization of the electrical grid.",
-    "class": "verified"
-   },
-   "note": "Produces electrical steels (GOES/NOES)."
-  },
-  {
-   "node_id": "thin-gauge-electrical-steel",
    "cik": "0002080126",
    "name": "Forgent Power Solutions, Inc.",
    "verdict": "buyer",
    "what": "",
    "evidence": null,
    "note": "Buys electrical steel to make transformers and switchgear; not a steel or lamination maker."
-  },
-  {
-   "node_id": "thin-gauge-electrical-steel",
-   "cik": "0001243429",
-   "name": "ArcelorMittal",
-   "verdict": "maker",
-   "what": "electrical steel (NOES/GOES)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
-    "says": "ArcelorMittal's iCARe range of electrical steels for e- mobility enables OEMs to design compact, light-weight, efficient and power-dense traction motors with unmatched range",
-    "class": "verified"
-   },
-   "note": "Makes electrical steels used for generators and traction motors."
   },
   {
    "node_id": "thin-gauge-electrical-steel",
@@ -7238,38 +6913,12 @@
   },
   {
    "node_id": "thin-gauge-electrical-steel",
-   "cik": "0001163302",
-   "name": "UNITED STATES STEEL CORP",
-   "verdict": "maker",
-   "what": "electrical steel (NGO)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm",
-    "says": "USSE produces and sells slabs, hot-rolled, cold-rolled, hot-dip galvanized, and color-coated coils, electrical steel, strip mill plate, sheet, tin mill products and spiral welded pipe.",
-    "class": "verified"
-   },
-   "note": "Produces electrical steel at its mini mill and USSE."
-  },
-  {
-   "node_id": "thin-gauge-electrical-steel",
    "cik": "0000915779",
    "name": "DAKTRONICS INC /SD/",
    "verdict": "unrelated",
    "what": "",
    "evidence": null,
    "note": "LED display maker; \"electrical, steel\" are separate words in a contractor sentence."
-  },
-  {
-   "node_id": "thin-gauge-electrical-steel",
-   "cik": "0000889132",
-   "name": "POSCO HOLDINGS INC.",
-   "verdict": "maker",
-   "what": "electrical steel",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
-    "says": "POSCO-Poggenamp Electrical Steel Pvt.",
-    "class": "hypothesis"
-   },
-   "note": "POSCO makes electrical steel; filing only lists an electrical steel JV (inferred)."
   },
   {
    "node_id": "thin-gauge-electrical-steel",
@@ -7695,19 +7344,6 @@
    "what": "",
    "evidence": null,
    "note": "Lists fluorspar as a raw material cost."
-  },
-  {
-   "node_id": "fluorspar-hydrofluoric-acid",
-   "cik": "0001957538",
-   "name": "ESGL Holdings Ltd",
-   "verdict": "maker",
-   "what": "fluorspar (calcium fluoride) recovered from industrial waste",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
-    "says": "ESA’s primary business focus is the conversion and processing of industrial waste ... into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium",
-    "class": "hypothesis"
-   },
-   "note": "Inferred from list of circular products; grade and scale unknown."
   },
   {
    "node_id": "fluorspar-hydrofluoric-acid",
@@ -9312,19 +8948,6 @@
   },
   {
    "node_id": "pump-rotor-housing-castings",
-   "cik": "0002107018",
-   "name": "DPC Holdings PLC",
-   "verdict": "supplies_input",
-   "what": "precision cast components and superalloys (for gas turbines/aerospace, not pump housings)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
-    "says": "The segment manufactures complex, highly engineered precision cast components and superalloys which are primarily used in the IGT end market with some elements of Aerospace.",
-    "class": "hypothesis"
-   },
-   "note": "Makes precision cast components generally, but quote does not mention pump housings or rotors."
-  },
-  {
-   "node_id": "pump-rotor-housing-castings",
    "cik": "0001141240",
    "name": "LIQUIDMETAL TECHNOLOGIES INC",
    "verdict": "unrelated",
@@ -9651,6 +9274,383 @@
    "what": "",
    "evidence": null,
    "note": "Makes NdFeB magnet alloy in Korea and plans more; no sign it makes VIM furnaces, it is a user of this equipment."
+  },
+  {
+   "node_id": "ev-traction-motors",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
+    "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote is a plan; the 10-Q says the Stillwater facility has not begun commercial production or sales of NdFeB magnets, so it does not yet make the input in evidenced commercial terms."
+  },
+  {
+   "node_id": "ev-traction-motors",
+   "cik": "0001567900",
+   "name": "REALLOYS INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
+    "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: REalloys describes itself as a development-stage company 'building' a magnet materials supply chain; the quote shows no current production of the input."
+  },
+  {
+   "node_id": "wind-turbine-generators",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
+    "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote is a plan, and the 10-Q says commercial magnet production and sales have not started, so no current supply of the input is shown."
+  },
+  {
+   "node_id": "wind-turbine-generators",
+   "cik": "0001567900",
+   "name": "REALLOYS INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
+    "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: REalloys is a development-stage company 'building' a supply chain; the filing excerpt shows no current production of magnets or wind-generator inputs."
+  },
+  {
+   "node_id": "industrial-servo-robot-motors",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
+    "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote is a plan, and the 10-Q says magnet commercial production has not commenced, so supplying inputs to servo motors is not shown."
+  },
+  {
+   "node_id": "industrial-servo-robot-motors",
+   "cik": "0001567900",
+   "name": "REALLOYS INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
+    "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: REalloys is development-stage and only 'building' a magnet materials chain; no evidence it currently supplies servo-motor inputs."
+  },
+  {
+   "node_id": "sintered-ndfeb-magnets",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
+    "says": "we have not commenced commercial production and selling sintered neodymium-iron-boron (NdFeB) permanent magnets",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-11: The quote says the Stillwater facility is commissioned but has not started commercial production or sales of sintered NdFeB magnets, and the company has no magnet-making history. It is a planned maker, not a current one."
+  },
+  {
+   "node_id": "heavy-rare-earths-dy-tb",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+    "says": "In the third quarter of 2026, we began further refining our SEG+ production stream, and we expect to begin producing separated terbium and dysprosium by the end of 2026.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: MP only says it expects to begin producing separated Tb and Dy by end of 2026, a plan not current production; the mixed heavy product sold is not separated Dy/Tb."
+  },
+  {
+   "node_id": "heavy-rare-earths-dy-tb",
+   "cik": "0001385849",
+   "name": "ENERGY FUELS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+    "says": "Tb and Dy are heavy rare earths added to most high-end rare earth permanent magnets (“ REPMs ”) to increase coercivity (resistance to demagnetization) and high-temperature performance, and to enable smaller, lighter, and more powerful electric motors.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote only describes what Tb and Dy are used for; it does not say Energy Fuels makes them, though it has pilot work elsewhere in the filing."
+  },
+  {
+   "node_id": "rare-earth-separation",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+    "says": "we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote is about planned recycling-linked separation capacity under an Apple partnership; MP does produce separated NdPr oxide at Mountain Pass, but this sentence does not show it."
+  },
+  {
+   "node_id": "samarium-oxide-metal",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+    "says": "we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: MP only says it has committed to extend refining to include samarium oxide separation, which is a future plan and not production."
+  },
+  {
+   "node_id": "magnet-recycling-alternatives",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
+    "says": "This includes the construction of a commercial-scale, dedicated recycling line that will enable the production of rare earth magnets using recycled rare earth feedstock, processed at Mountain Pass and sourced from post-industrial and end-of-life magnets.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The sentence describes a recycling line under construction (will enable), so it is planned capacity and not current production of magnets from recycled feedstock."
+  },
+  {
+   "node_id": "rare-earth-radioactive-residue-management",
+   "cik": "0001385849",
+   "name": "ENERGY FUELS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm",
+    "says": "After removal of the uranium, this solution is cleaned of any remaining deleterious elements (including remaining radioactive elements) and sent to SX circuits that have the primary role to separate the REEs into separate individual REEs by extraction, scrubbing stripping and washing.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote describes REE solvent-extraction separation, not thorium or uranium residue handling or waste permits. The filing does say monazite contains uranium and thorium, but I did not find a sentence about residue management."
+  },
+  {
+   "node_id": "furnace-hot-zones-graphite-moly",
+   "cik": "0001101302",
+   "name": "ENTEGRIS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+    "says": "AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: Entegris makes POCO graphite for EDM electrodes, glass contact and similar uses. I found no mention of vacuum-furnace hot zones, so the supplies_input link to this part is unsupported."
+  },
+  {
+   "node_id": "ewaste-hdd-shredding-presorting",
+   "cik": "0001645590",
+   "name": "Hewlett Packard Enterprise Co",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/hpe-20251031.htm",
+    "says": "Our primary IT Asset Disposition (\"ITAD\") competitors are ERI, Ingram Micro, Sage Sustainable Electronics, and Sims Recycling Solutions.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote only names HPE's ITAD competitors, which implies HPE offers ITAD services. It says nothing about hard-drive shredding or pre-sorting for magnet recovery, so supplies_input is a stretch."
+  },
+  {
+   "node_id": "ewaste-hdd-shredding-presorting",
+   "cik": "0000701719",
+   "name": "Envela Corp",
+   "verdict": "maker",
+   "what": "de-manufacturing of end-of-life electronics and ITAD",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/701719/ela-20250331x10q.htm",
+    "says": "Our commercial segment specializes in the de-manufacturing of end-of-life electronic assets to reclaim commodities and other materials, while also engaging in the Information Technology (\"IT\") asset disposition (\"ITAD\") industry.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-11: The quote says Envela de-manufactures end-of-life electronics and does ITAD, which is the e-scrap processing step itself, so it is a maker of the node rather than a supplier of an input. I judged from the quote only and did not read further in the filing."
+  },
+  {
+   "node_id": "ewaste-hdd-shredding-presorting",
+   "cik": "0001022408",
+   "name": "EPLUS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1022408/ef20047615_10k.htm",
+    "says": "Asset Lifecycle Management Services provides the real-time visibility customers need to manage, measure, and govern their IT assets as well as IT asset disposition/management, data destruction, and end-of-life recycling.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-11: ePlus lists ITAD, data destruction and recycling among its lifecycle services. The sentence does not show it does the shredding itself rather than reselling a partner's service, and supplies_input does not fit."
+  },
+  {
+   "node_id": "dry-roots-vacuum-pump-trains",
+   "cik": "0001699150",
+   "name": "Ingersoll Rand Inc.",
+   "verdict": "maker",
+   "what": "industrial vacuum pumps (rotary vane, screw, claw, liquid ring and others) and blowers",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828025006391/iri-20241231.htm",
+    "says": "Our vacuum products and blowers also cover the full technology spectrum; vacuum technologies include side channel, liquid ring, claw vacuum, screw, turbo and rotary vane vacuum pumps among others, while blower technologies include rotary lobe, screw, claw and vane, side channel and radial blowers.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: Ingersoll Rand states it makes screw, claw, rotary vane and liquid ring vacuum pumps and rotary lobe blowers. That is direct manufacture of the pump types in the node, not an input to them. The quote does not name rare-earth casting use."
+  },
+  {
+   "node_id": "igbt-sic-power-modules-inverters",
+   "cik": "0000720500",
+   "name": "AMTECH SYSTEMS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
+    "says": "Our products are used to fabricate and package semiconductor devices, such as graphic processing units (GPUs) used in artificial intelligence (AI) applications, silicon carbide (SiC) and silicon (Si) power devices and other optical, analog and digital devices.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-11: Amtech makes equipment used to fabricate SiC devices. That is tooling for semiconductor makers, not an input to inverter modules, so supplies_input is a stretch."
+  },
+  {
+   "node_id": "igbt-sic-power-modules-inverters",
+   "cik": "0000103145",
+   "name": "VEECO INSTRUMENTS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm",
+    "says": "SiC Chemical Vapor Deposition (“CVD”)",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: Veeco sells SiC CVD deposition tools to device makers. That is process equipment, not an input to the inverter modules, and the sentence is only a product-market list."
+  },
+  {
+   "node_id": "igbt-sic-power-modules-inverters",
+   "cik": "0000704532",
+   "name": "ONTO INNOVATION INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
+    "says": "Our products are also used for process control in a number of other specialty device manufacturing markets, including ... silicon and compound semiconductor (SiC and GaN) power devices",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: Onto sells process-control and inspection tools for many device markets, SiC power devices among them. It does not make an input to inverter modules."
+  },
+  {
+   "node_id": "generator-core-electrical-steel",
+   "cik": "0000889132",
+   "name": "POSCO HOLDINGS INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+    "says": "POSCO-Poggenamp Electrical Steel Pvt.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quote is only a subsidiary or JV name in an affiliate table (POSCO-Poggenamp Electrical Steel, India). It does not state that POSCO makes electrical steel."
+  },
+  {
+   "node_id": "power-semiconductors-drives",
+   "cik": "0000720500",
+   "name": "AMTECH SYSTEMS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm",
+    "says": "In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: Amtech makes equipment for processing SiC substrates. The sentence links that activity to power-module demand but does not say Amtech supplies an input to the modules."
+  },
+  {
+   "node_id": "thin-gauge-electrical-steel",
+   "cik": "0000764065",
+   "name": "CLEVELAND-CLIFFS INC.",
+   "verdict": "supplies_input",
+   "what": "grain- and non-oriented electrical steel",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm",
+    "says": "We are a leading producer of electrical steels in the U.S., which we believe will be critical for the modernization of the electrical grid.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-11: Cliffs produces electrical steel (the feedstock), not stator laminations; the part is laminations, so steel is an input."
+  },
+  {
+   "node_id": "thin-gauge-electrical-steel",
+   "cik": "0001243429",
+   "name": "ArcelorMittal",
+   "verdict": "supplies_input",
+   "what": "electrical steel (NOES/GOES)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+    "says": "ArcelorMittal's iCARe range of electrical steels for e- mobility enables OEMs to design compact, light-weight, efficient and power-dense traction motors with unmatched range",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-11: ArcelorMittal markets electrical steel for traction motors; that is the steel input, not stamped stator laminations."
+  },
+  {
+   "node_id": "thin-gauge-electrical-steel",
+   "cik": "0001163302",
+   "name": "UNITED STATES STEEL CORP",
+   "verdict": "supplies_input",
+   "what": "electrical steel (NGO)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm",
+    "says": "USSE produces and sells slabs, hot-rolled, cold-rolled, hot-dip galvanized, and color-coated coils, electrical steel, strip mill plate, sheet, tin mill products and spiral welded pipe.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-11: US Steel produces electrical steel sheet, which is feedstock for laminations rather than the laminations themselves."
+  },
+  {
+   "node_id": "thin-gauge-electrical-steel",
+   "cik": "0000889132",
+   "name": "POSCO HOLDINGS INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+    "says": "POSCO-Poggenamp Electrical Steel Pvt.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: The quoted text is only a joint-venture name in a subsidiary/affiliate table and does not say POSCO makes electrical steel or laminations."
+  },
+  {
+   "node_id": "fluorspar-hydrofluoric-acid",
+   "cik": "0001957538",
+   "name": "ESGL Holdings Ltd",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
+    "says": "ESA’s primary business focus is the conversion and processing of industrial waste ... into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing."
+  },
+  {
+   "node_id": "pump-rotor-housing-castings",
+   "cik": "0002107018",
+   "name": "DPC Holdings PLC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
+    "says": "The segment manufactures complex, highly engineered precision cast components and superalloys which are primarily used in the IGT end market with some elements of Aerospace.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-11: DPC makes precision cast components and superalloys for gas turbines and aerospace. Nothing in the quote connects them to pump housings or rotors, so supplies_input is not supported."
   }
  ]
 }
