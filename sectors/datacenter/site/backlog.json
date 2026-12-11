@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11",
- "note": "Research output, not investment advice. 176 of 176 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.",
+ "note": "Research output, not investment advice. 183 of 183 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.",
  "criteria": {
   "min_growth": 0.15,
   "min_cover": 0.5,
@@ -16,8 +16,8 @@
  },
  "counts": {
   "pass": 12,
-  "watch": 57,
-  "fail": 107
+  "watch": 58,
+  "fail": 113
  },
  "records_date": "2026-12-11",
  "companies": [
@@ -6219,6 +6219,106 @@
    ]
   },
   {
+   "cik": "21535",
+   "name": "Cohu",
+   "tickers": [
+    "COHU"
+   ],
+   "parts": [
+    {
+     "chain": "ai-chips",
+     "node_id": "accelerator-final-test",
+     "part": "Accelerator wafer sort, final test, burn-in and system-level test",
+     "level": "filing"
+    }
+   ],
+   "backlog": {
+    "measure": "unfilled_orders",
+    "scope": "total (backlog of unfilled orders for products)",
+    "value": 165100000,
+    "currency": "USD",
+    "as_of": "2025-12-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+    "quote": "Our backlog of unfilled orders for products was $165.1 million at December 27, 2025 and $138.0 million at December 28, 2024."
+   },
+   "trend": "growing",
+   "yoy_growth": 0.19637681159420284,
+   "yoy_basis": "headline unfilled orders, total (backlog of unfilled orders for products): 2024-12-28 to 2025-12-27 (value / prior value - 1)",
+   "yoy_stated": 0.196,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 569307000,
+   "revenue_ttm_end": "2026-09-26",
+   "revenue_growth_ttm": 0.3400251384024404,
+   "gross_margin_ttm": null,
+   "fcf_ttm": 55854000,
+   "shares_yoy": 0.013994353754042121,
+   "public_float": 879400000,
+   "public_float_date": "2025-06-27",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [],
+   "risks": [
+    {
+     "kind": "cancellable",
+     "date": "2026-02-17",
+     "quote": "many orders are subject to cancellation or rescheduling by the customer with limited or no penalty.",
+     "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm"
+    }
+   ],
+   "flags": [
+    "cancellable",
+    "stale",
+    "stale_float"
+   ],
+   "check_status": "corrected",
+   "check_note": "The 10-K quote is present verbatim: 'Our backlog of unfilled orders for products was $165.1 million at December 27, 2025 and $138.0 million at December 28, 2024.' The $ millions unit, dates and total scope are correct. The ship-within-12-months sentence and the cancellation sentence are also present in the 10-K. The Q3 2026 8-K EX-99.1 (ex_1031381.htm, dated 2026-10-28) confirms 'Bookings increased 126% year-over-year' and 'Annual AI-driven compute opportunity pipeline grew 18% sequentially to ~ $1.0 billion'. Both 2026 10-Qs have no backlog text (grep returned no matches), so the backlog is 11+ months old. Bookings growth is not a backlog balance.",
+   "summary": "Cohu sells chip test handlers and thermal test systems to outside customers. Its product backlog grew from $138.0M to $165.1M over fiscal 2025 (about +20%), and the latest press release says Q3 2026 bookings were up 126% year over year, driven by AI computing test demand. The company discloses backlog only once a year, and its orders can be cancelled.",
+   "measures": [
+    {
+     "measure": "unfilled_orders",
+     "scope": "total (backlog of unfilled orders for products)",
+     "value": 165100000,
+     "currency": "USD",
+     "unit_check": "$165.1 million",
+     "as_of": "2025-12-27",
+     "prior_value": 138000000,
+     "prior_as_of": "2024-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+     "quote": "Our backlog of unfilled orders for products was $165.1 million at December 27, 2025 and $138.0 million at December 28, 2024.",
+     "class": "verified",
+     "next12m_share": 1
+    }
+   ],
+   "guidance": [
+    {
+     "kind": "backlog_conversion",
+     "date": "2026-02-17",
+     "quote": "Backlog is generally expected to ship within the next twelve months.",
+     "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm"
+    },
+    {
+     "kind": "pipeline",
+     "date": "2026-10-28",
+     "quote": "Annual AI-driven compute opportunity pipeline grew 18% sequentially to ~ $1.0 billion",
+     "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926033788/ex_1031381.htm"
+    }
+   ],
+   "screen": "watch",
+   "screen_reasons": [
+    "Only a segment backlog is disclosed, so no ratio to company revenue was computed.",
+    "The backlog date is more than nine months old.",
+    "Only a segment backlog (total (backlog of unfilled orders for products)) is disclosed, not a company total.",
+    "Backlog grew 20% over the year.",
+    "The public float is more than 15 months old, so no backlog-to-float ratio is shown.",
+    "Orders may be rescheduled or cancelled."
+   ]
+  },
+  {
    "cik": "808439",
    "name": "TAT TECHNOLOGIES LTD",
    "tickers": [
@@ -12151,6 +12251,56 @@
    ]
   },
   {
+   "cik": "1722482",
+   "name": "Avantor",
+   "tickers": [
+    "AVTR"
+   ],
+   "parts": [
+    {
+     "chain": "ai-chips",
+     "node_id": "semi-grade-acids-solvents-wet-chem",
+     "part": "Semiconductor-grade acids, solvents (PGMEA), hydrogen peroxide, ammonia, HF, TMAH",
+     "level": "company"
+    }
+   ],
+   "backlog": null,
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "No backlog, RPO or orders figure found in the 10-Q for Sept 30, 2026 or the 10-K for 2025; no pair available.",
+   "yoy_stated": null,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 6635600000,
+   "revenue_ttm_end": "2026-09-30",
+   "revenue_growth_ttm": 0.00918603236403448,
+   "gross_margin_ttm": 0.3159322442582434,
+   "fcf_ttm": 439200000,
+   "shares_yoy": -0.0061586953475297745,
+   "public_float": 9173395483,
+   "public_float_date": "2025-06-30",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [],
+   "risks": [],
+   "flags": [
+    "stale_float"
+   ],
+   "check_status": "ok",
+   "check_note": "Backlog, RPO, book-to-bill, unfilled-orders and orders searches of the Q3 2026 10-Q and FY2025 10-K found no order-book figure. The hits were buyback, liquidity, goodwill and risk-factor text. Avantor is a distributor, so not_disclosed is supported.",
+   "summary": "Avantor does not report a backlog or order book in its filings. The semiconductor chemicals are a small part of a large lab-supplies and bioprocess business, so there is no backlog signal to screen on.",
+   "measures": [],
+   "guidance": [],
+   "screen": "fail",
+   "screen_reasons": [
+    "The company does not disclose a usable backlog figure."
+   ]
+  },
+  {
    "cik": "1067983",
    "name": "Berkshire Hathaway (PCC)",
    "tickers": [
@@ -12213,6 +12363,64 @@
    "check_status": "ok",
    "check_note": "Confirmed no backlog or order figure for PCC in the 10-K or Q3 10-Q. The only RPO table is Electricity and natural gas ($23,962M total at 2026-09-30) plus Other sales and service contracts ($11,508M). Other backlog mentions are for unrelated units (Clayton homes, W&W|AFCO). The termination quote is in the 10-K. No usable signal for the parts.",
    "summary": "Berkshire does not disclose a backlog or order figure for PCC. The only remaining-performance-obligation table is for regulated utilities, so it says nothing about turbine, engine or forging parts. Berkshire is too large and diversified to serve as a backlog-growth signal for these parts.",
+   "measures": [],
+   "guidance": [],
+   "screen": "fail",
+   "screen_reasons": [
+    "The company does not disclose a usable backlog figure."
+   ]
+  },
+  {
+   "cik": "908255",
+   "name": "BorgWarner Inc.",
+   "tickers": [
+    "BWA"
+   ],
+   "parts": [
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "ev-traction-motors",
+     "part": "EV and hybrid traction motors (permanent-magnet synchronous)",
+     "level": "filing"
+    }
+   ],
+   "backlog": null,
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "No backlog, booked-business or new-business-backlog dollar figure in the Q3 2026 10-Q, the Q2 2026 10-Q, the FY2025 10-K or the Q3 2026 earnings release; only unquantified award announcements.",
+   "yoy_stated": null,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 14240000000,
+   "revenue_ttm_end": "2026-09-30",
+   "revenue_growth_ttm": 0.0040188958612423775,
+   "gross_margin_ttm": 0.19599719101123594,
+   "fcf_ttm": null,
+   "shares_yoy": -0.0613012050576186,
+   "public_float": 7200000000,
+   "public_float_date": "2025-06-30",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [],
+   "risks": [
+    {
+     "kind": "customer_concentration",
+     "date": "2026-02-11",
+     "quote": "Our worldwide sales in 2025 to Volkswagen and Ford constituted approximately 13% and 12% of our 2025 consolidated net sales, respectively.",
+     "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm"
+    }
+   ],
+   "flags": [
+    "customer_concentration",
+    "stale_float"
+   ],
+   "check_status": "ok",
+   "check_note": "The FY2025 10-K has the quote 'Our worldwide sales in 2025 to Volkswagen and Ford constituted approximately 13% and 12% of our 2025 consolidated net sales, respectively.' Searches of the 10-K and the Q3 2026 10-Q found no backlog or booked-business dollar figure. The only RPO mention is capitalized customer incentives of $26M and $2M, which is not a backlog. The extractor's claim of PowerDrive +21% in Q3 2026 was not re-checked; it does not affect the not_disclosed result.",
+   "summary": "BorgWarner sells EV traction motors to outside automakers through its PowerDrive Systems segment, but its filings do not disclose any backlog or booked-business total. Only unquantified new-business award announcements exist, so no backlog growth can be computed.",
    "measures": [],
    "guidance": [],
    "screen": "fail",
@@ -13289,6 +13497,78 @@
      "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
     }
    ],
+   "screen": "fail",
+   "screen_reasons": [
+    "The company does not disclose a usable backlog figure."
+   ]
+  },
+  {
+   "cik": "1062231",
+   "name": "Dauch Corp (formerly American Axle and Manufacturing)",
+   "tickers": [
+    "AXL"
+   ],
+   "parts": [
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "ev-traction-motors",
+     "part": "EV and hybrid traction motors (permanent-magnet synchronous)",
+     "level": "filing"
+    }
+   ],
+   "backlog": null,
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "The 10-Q (2026-09-30), 10-K (2025) and Q3 2026 press release mention a 'new and incremental business backlog' only in risk-factor and forward-looking language, with no dollar figure found.",
+   "yoy_stated": null,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 9627000000,
+   "revenue_ttm_end": "2026-09-30",
+   "revenue_growth_ttm": 0.6502674163466813,
+   "gross_margin_ttm": 0.10249298846992833,
+   "fcf_ttm": -49400000,
+   "shares_yoy": 1.0020213836102103,
+   "public_float": 470800000,
+   "public_float_date": "2025-06-30",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [],
+   "risks": [
+    {
+     "kind": "customer_concentration",
+     "quote": "Sales to GM were approximately 30% of our consolidated net sales for the first nine months of 2026, and 44% for both the first nine months of 2025 and the full year 2025.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000154/dch-20260930.htm",
+     "date": "2026-11-06"
+    },
+    {
+     "kind": "acquisition_driven",
+     "quote": "On February 3, 2026, we completed our acquisition of Dowlais for a total purchase price of approximately $1.7 billion",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000154/dch-20260930.htm",
+     "date": "2026-11-06"
+    },
+    {
+     "kind": "execution",
+     "quote": "Our company may not realize all of the revenue expected, or we may experience delays in realizing the expected revenue, from our new and incremental business.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm",
+     "date": "2026-02-13"
+    }
+   ],
+   "flags": [
+    "acquisition_driven",
+    "customer_concentration",
+    "dilution",
+    "stale_float"
+   ],
+   "check_status": "ok",
+   "check_note": "Searched the Q3 2026 10-Q and FY2025 10-K. 'New and incremental business backlog' appears only in forward-looking and risk-factor language, with no dollar amount. The quotes check out: GM was about 30% of sales for 9M 2026 and 44% for 9M 2025 and FY2025; the Dowlais acquisition closed 2026-02-03 at about $1.7B; and the 'may not realize all of the revenue expected' risk language is present. Dowlais distorts year-over-year comparisons. The Q3 press release was not re-opened; the extractor reported no figure there, and the 10-Q grep for 'new business', 'awarded' and 'booking' found nothing. No segment backlog was found.",
+   "summary": "Dauch sells driveline and e-drive products to automakers, but its filings give no dollar backlog; the 'new and incremental business backlog' is mentioned only as a risk. Results are inflated by the February 2026 Dowlais acquisition, and GM, Ford and Stellantis account for most sales.",
+   "measures": [],
+   "guidance": [],
    "screen": "fail",
    "screen_reasons": [
     "The company does not disclose a usable backlog figure."
@@ -15278,6 +15558,84 @@
    ]
   },
   {
+   "cik": "1811210",
+   "name": "Lucid Group",
+   "tickers": [
+    "LCID"
+   ],
+   "parts": [
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "ev-traction-motors",
+     "part": "EV and hybrid traction motors (permanent-magnet synchronous)",
+     "level": "filing"
+    }
+   ],
+   "backlog": null,
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "No backlog, RPO or order figure found in the latest 10-Q (2026-09-30) or 10-K (2025).",
+   "yoy_stated": null,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 1560861000,
+   "revenue_ttm_end": "2026-09-30",
+   "revenue_growth_ttm": 0.4648640633373158,
+   "gross_margin_ttm": null,
+   "fcf_ttm": -5196442000,
+   "shares_yoy": 0.22236701765218325,
+   "public_float": 2700000000,
+   "public_float_date": "2025-06-30",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [
+    {
+     "kind": "supply_constraint",
+     "quote": "We have been affected by ongoing, industry-wide challenges in logistics and supply chains, such as increased supplier lead times, limited availability of reliable third-party suppliers, and ongoing constraints in the supply of semiconductors",
+     "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026011053/lcid-20251231.htm",
+     "date": "2026-02-24"
+    }
+   ],
+   "risks": [
+    {
+     "kind": "dilution",
+     "quote": "Weighted-average shares outstanding, basic 394,598,004 312,166,297 368,570,326 307,177,163",
+     "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm",
+     "date": "2026-11-09"
+    },
+    {
+     "kind": "cancellable",
+     "quote": "no assurance can be given that the purchase process will be completed, orders will not be cancelled, and orders will ultimately result in the final purchase, delivery and sale or lease of vehicles.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026011053/lcid-20251231.htm",
+     "date": "2026-02-24"
+    },
+    {
+     "kind": "execution",
+     "quote": "Over the longer term, the Company expects that it will require additional capital to support its operations, planned capital expenditures and strategic initiatives.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm",
+     "date": "2026-11-09"
+    }
+   ],
+   "flags": [
+    "cancellable",
+    "dilution",
+    "stale_float"
+   ],
+   "check_status": "ok",
+   "check_note": "Searched the Q3 2026 10-Q and FY2025 10-K for backlog and RPO. The only hits are 'backlog' in manufacturing-delay risk language and the order-cancellation risk. There is no order or RPO figure, so empty measures is correct. The risk quotes are verbatim: weighted shares 394,598,004 vs 312,166,297, the cancelled-orders language, and the additional-capital language. The supply-constraint quote is also verbatim (it appears in the 10-K). Lucid's drive units are captive, so this is not a supplier backlog signal.",
+   "summary": "Lucid does not disclose a backlog or order book in its filings; order cancellation is only mentioned as a risk. It is a captive motor user with large losses and a stated need for more financing, so it is not a useful supplier backlog signal.",
+   "measures": [],
+   "guidance": [],
+   "screen": "fail",
+   "screen_reasons": [
+    "The company does not disclose a usable backlog figure."
+   ]
+  },
+  {
    "cik": "1633978",
    "name": "Lumentum",
    "tickers": [
@@ -17031,6 +17389,63 @@
    ]
   },
   {
+   "cik": "897723",
+   "name": "Sanmina",
+   "tickers": [
+    "SANM"
+   ],
+   "parts": [
+    {
+     "chain": "cooling",
+     "node_id": "cdu",
+     "part": "Coolant distribution units (liquid-to-liquid and liquid-to-air, in-rack and row)",
+     "level": "filing"
+    }
+   ],
+   "backlog": null,
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "No backlog or RPO figure disclosed; the 10-K says RPO under one year is not disclosed.",
+   "yoy_stated": null,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 14525002000,
+   "revenue_ttm_end": "2026-10-03",
+   "revenue_growth_ttm": 0.7869487433046332,
+   "gross_margin_ttm": 0.09602532240615182,
+   "fcf_ttm": 540402000,
+   "shares_yoy": -0.03264402699169877,
+   "public_float": 3700000000,
+   "public_float_date": "2026-03-28",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [],
+   "risks": [
+    {
+     "kind": "cancellable",
+     "date": "2026-11-17",
+     "quote": "customers may cancel or postpone scheduled deliveries, in some cases without significant penalty.",
+     "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm"
+    }
+   ],
+   "flags": [
+    "cancellable"
+   ],
+   "check_status": "ok",
+   "check_note": "The FY2026 10-K (filed 2026-11-17) says: 'we do not believe the backlog of expected product sales covered by firm orders is a meaningful measure of future sales.' Customers do not make firm orders more than 30-90 days ahead and may cancel or postpone 'in some cases without significant penalty'. The cancellable risk quote and its date are correct. The notes say the company elected not to disclose RPO with original durations of one year or less, 'substantially all' of its RPO. No backlog figure is disclosed.",
+   "summary": "Sanmina makes liquid-cooling and coolant distribution units for AI data centers inside its electronics manufacturing segment, but says outright that backlog is not a meaningful measure and does not disclose one. Customers give only 30 to 90 days of firm orders and can cancel.",
+   "measures": [],
+   "guidance": [],
+   "screen": "fail",
+   "screen_reasons": [
+    "The company does not disclose a usable backlog figure."
+   ]
+  },
+  {
    "cik": "1306965",
    "name": "Shell plc",
    "tickers": [
@@ -17393,6 +17808,102 @@
    "check_note": "The 20-F confirms 'We do not typically operate with any significant backlog' and that backlog may not be a reliable indicator. It also confirms SiPho customer capacity reservations through 2028 in exchange for prepayments, and the $920M capex plan. The 2026-11-02 6-K press release (exhibit 99.1) contains no backlog or prepayment amounts. It mentions SiPho customer prepayments for minimum capacity commitments only as a risk factor. The 2026-11-03 6-K had no matches for backlog or prepayment, but it was not searched in depth. No quantified commitment value was found, so not_disclosed stands.",
    "summary": "Tower gives no backlog figure; its 20-F says it usually has little backlog. The notable signal is that it signed customer capacity reservations for silicon photonics through 2028 against prepayments, and is spending $920M to expand SiPho/SiGe capacity. That points to strong demand, but the size of the commitments is not quantified in what I read.",
    "measures": [],
+   "guidance": [],
+   "screen": "fail",
+   "screen_reasons": [
+    "The company does not disclose a usable backlog figure."
+   ]
+  },
+  {
+   "cik": "1318605",
+   "name": "Tesla, Inc.",
+   "tickers": [
+    "TSLA"
+   ],
+   "parts": [
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "ev-traction-motors",
+     "part": "EV and hybrid traction motors (permanent-magnet synchronous)",
+     "level": "filing"
+    }
+   ],
+   "backlog": {
+    "measure": "rpo",
+    "scope": "Energy generation and storage (contracts over one year)",
+    "value": 10730000000,
+    "currency": "USD",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "quote": "As of September 30, 2026, total transaction price allocated to performance obligations that were unsatisfied or partially unsatisfied for contracts with an original expected length of more than one year was $ 10.73 billion."
+   },
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "No like-for-like pair about 12 months apart was available (only the latest 10-Q and 10-K were used). Year-end to Q3 comparison: energy RPO 10.42B to 10.73B (about +3%, 9 months); regulatory-credit RPO 841M to 384M (falling). Neither relates to vehicle or motor orders, so no yoy_growth is computed.",
+   "yoy_stated": null,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 103570000000,
+   "revenue_ttm_end": "2026-09-30",
+   "revenue_growth_ttm": 0.0829943638702122,
+   "gross_margin_ttm": 0.19285507386308776,
+   "fcf_ttm": 3303000000,
+   "shares_yoy": 0.18850657462700227,
+   "public_float": 892930000000,
+   "public_float_date": "2025-06-30",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [],
+   "risks": [
+    {
+     "kind": "cancellable",
+     "quote": "Customer deposits also include prepayments on contracts that can be cancelled without significant penalties, such as vehicle maintenance plans.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+     "date": "2026-01-29"
+    }
+   ],
+   "flags": [
+    "cancellable",
+    "dilution",
+    "stale_float"
+   ],
+   "check_status": "ok",
+   "check_note": "Reopened the Q3 2026 10-Q and the FY2025 10-K. Both RPO quotes are verbatim in the 10-Q. The energy generation and storage RPO is $10.73B, with $4.80B due in 12 months (0.447). The regulatory-credit RPO is $384M, with $201M due in 12 months (0.523). Prior values match the 10-K: $10.42B and $841M as of 2025-12-31. Units and dates are right. The comparison is year-end to Q3 (9 months), not a like-for-like year-over-year pair, so yoy_growth stays null. The headline RPO is Energy Megapack contracts plus regulatory credits, not motors or magnets, and Tesla's motors are captive. Nothing here is a supplier backlog for the target parts. The RPO is not service-heavy (it is mostly Megapack products), so no services_heavy flag is needed. I found no segment backlog the extractor missed. The 10-Q also shows $648M of SpaceX Megapack deferred revenue, which is a customer deposit, not a backlog.",
+   "summary": "Tesla does not disclose a vehicle order backlog. Its only disclosed RPO is $10.73B of energy generation and storage contracts (up slightly from $10.42B at year-end 2025) plus a small and shrinking $384M of regulatory-credit contracts. Motors are captive, so none of this is a supplier backlog for magnets or motors.",
+   "measures": [
+    {
+     "measure": "rpo",
+     "scope": "Energy generation and storage (contracts over one year)",
+     "value": 10730000000,
+     "currency": "USD",
+     "unit_check": "$ 10.73 billion",
+     "as_of": "2026-09-30",
+     "prior_as_of": "2025-12-31",
+     "prior_value": 10420000000,
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+     "quote": "As of September 30, 2026, total transaction price allocated to performance obligations that were unsatisfied or partially unsatisfied for contracts with an original expected length of more than one year was $ 10.73 billion.",
+     "class": "verified",
+     "next12m_share": 0.447
+    },
+    {
+     "measure": "rpo",
+     "scope": "Automotive regulatory credits (contracts over one year)",
+     "value": 384000000,
+     "currency": "USD",
+     "unit_check": "$ 384 million",
+     "as_of": "2026-09-30",
+     "prior_as_of": "2025-12-31",
+     "prior_value": 841000000,
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+     "quote": "As of September 30, 2026, total transaction price allocated to performance obligations that were unsatisfied or partially unsatisfied for contracts with an original expected length of more than one year was $ 384 million.",
+     "class": "verified",
+     "next12m_share": 0.523
+    }
+   ],
    "guidance": [],
    "screen": "fail",
    "screen_reasons": [
