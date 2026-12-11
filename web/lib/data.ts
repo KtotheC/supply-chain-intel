@@ -201,6 +201,17 @@ export type PartsCompany = {
 export type PartsDataset = { chain: string; sector: string; title: string; generated: string; window: string[]; parts: Part[]; companies: PartsCompany[]; stats: Record<string, number> };
 
 const num = (v: unknown): number | null => (typeof v === "number" && isFinite(v) ? v : null);
+const cap = (v: unknown, n: number): string | null => { const t = typeof v === "string" ? v : ""; return t ? (t.length > n ? t.slice(0, n) : t) : null; };
+/** A supplier row from disk with every free-text and triage field forced to a string (or null), so a stale or hand-edited file cannot break the page. */
+function cleanSupplier(s: any): Supplier {
+  const ev = s && s.triage_evidence && typeof s.triage_evidence === "object" ? s.triage_evidence : null;
+  return {
+    ...s, tickers: arr<string>(s.tickers), hits: Number(s.hits) || 0,
+    quote: cap(s.quote, 2000), form: cap(s.form, 40), filed: cap(s.filed, 40), doc_url: typeof s.doc_url === "string" ? s.doc_url : null,
+    triage: typeof s.triage === "string" ? s.triage : null, triage_what: cap(s.triage_what, 300), triage_note: cap(s.triage_note, 300),
+    triage_evidence: ev && typeof ev.url === "string" ? { url: ev.url, says: cap(ev.says, 2000) || "", class: typeof ev.class === "string" ? ev.class : undefined } : null,
+  };
+}
 
 export function getPartsDatasets(): PartsDataset[] {
   const out: PartsDataset[] = [];
@@ -216,8 +227,8 @@ export function getPartsDatasets(): PartsDataset[] {
         chain: str(raw.chain) || f.replace(/\.json$/, ""), sector: str(raw.sector) || sector, title: str(raw.title), generated: str(raw.generated), window: arr<string>(raw.window),
         parts: arr<any>(raw.parts).map((p) => ({
           node_id: str(p.node_id), name: str(p.name), level: Number(p.level) || 0, kind: p.kind ?? null, explain: p.explain ?? null, phrases: arr<string>(p.phrases),
-          suppliers: arr<any>(p.suppliers).filter((s) => s.cue !== "buy" && s.triage !== "unrelated").map((s) => ({ ...s, tickers: arr<string>(s.tickers), hits: Number(s.hits) || 0 })),
-          rejected: [...arr<any>(p.rejected), ...arr<any>(p.suppliers).filter((s) => s.triage === "unrelated")].map((s) => ({ ...s, tickers: arr<string>(s.tickers), hits: Number(s.hits) || 0 })),
+          suppliers: arr<any>(p.suppliers).filter((s) => s.cue !== "buy" && s.triage !== "unrelated").map(cleanSupplier),
+          rejected: [...arr<any>(p.rejected), ...arr<any>(p.suppliers).filter((s) => s.triage === "unrelated")].map(cleanSupplier),
           buyers: arr<any>(p.buyers).map((b) => ({ ...b, tickers: arr<string>(b.tickers), hits: Number(b.hits) || 0 })),
         })),
         companies: arr<any>(raw.companies).map((c) => ({

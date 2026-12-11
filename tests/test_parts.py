@@ -305,8 +305,26 @@ class T(unittest.TestCase):
         self.assertFalse(ok("We sell hip implants and joints.", "investment castings"))
         self.assertTrue(ok("We supply ABF film to substrate makers.", "ABF"))        # short phrase: must appear whole
         self.assertFalse(ok("The abfraction rate rose.", "ABF"))
+        self.assertTrue(ok("We sell ABFs to substrate makers.", "ABF")); self.assertTrue(ok("We make GPUs.", "GPU"))
         d = self.build()
         self.assertTrue(all(s["quote_ok"] for s in self.part(d)["suppliers"] if s["source"] == "edgar"))
+
+    def test_name_only_verdict_replaces_cik_verdict(self):
+        old = [dict(node_id="a", cik="0000000001", name="Acme Inc", verdict="maker", what="", evidence=None, note="")]
+        new = [dict(node_id="a", cik=None, name="Acme Inc", verdict="unrelated", what="", evidence=None, note="x"),
+               dict(node_id="b", cik="0000000009", name="Acme Inc", verdict="maker", what="", evidence=None, note="")]
+        m = P.merge_verdicts(old, new)
+        self.assertEqual([(v["node_id"], v["verdict"]) for v in m], [("a", "unrelated"), ("b", "maker")])
+
+    def test_apply_keeps_identity_from_remaining_rows(self):
+        def row(src, tk, ex): return dict(cik="0000000001" if src == "edgar" else None, name="Acme Inc", tickers=tk, exchange=ex, source=src, hits=1, quote="", form=None, filed=None, also_research_maker=False)
+        d = dict(parts=[dict(node_id="a", name="A", suppliers=[row("edgar", ["ABC"], "NASDAQ")]), dict(node_id="b", name="B", suppliers=[row("research", [], None)])],
+                 companies=[dict(key="0000000001", cik="0000000001", name="Acme Inc", tickers=["ABC"], exchange="NASDAQ", source="edgar", parts=["a", "b"], hits=2)], stats={})
+        d["parts"][1]["suppliers"][0]["cik"] = "0000000001"
+        t = dict(verdicts=[dict(node_id="a", cik="0000000001", name="Acme Inc", verdict="unrelated", what="", evidence=None, note="n")])
+        o = P.apply_triage(d, t)
+        self.assertEqual(o["companies"][0]["source"], "research"); self.assertEqual(o["companies"][0]["tickers"], [])
+        self.assertEqual(P.apply_triage(o, dict(verdicts=[]))["companies"][0]["tickers"], ["ABC"])
 
     def test_list(self):
         P.write(self.build()); self.assertIn("s/toy", P.list_parts()[0])
