@@ -138,6 +138,12 @@ class Scrub(unittest.TestCase):
                 "| # | Company | Base net income 2030 | Revenue for 3x | Review |\n|---|---|---|---|---|\n| 1 | Acme | $42.0M | [withheld] | weak |",
             "- Reviewer corrections: {'field': 'enterprise_value_usd', 'was': '~$11.0B', 'should_be': 'Lower bound only'}": "- Reviewer corrections: {'field': 'enterprise_value_usd', 'was': '~[withheld]', 'should_be': 'Lower bound only'}",
             "Adds potential dilution about 3.1% at today's price.": "Adds potential dilution about [withheld] at today's price.",
+            # a multiple of sales next to backlog is still a valuation when the sentence talks about the market
+            "With backlog up 30%, shares trade at 1.5x revenue.": "With backlog up [withheld], shares trade at [withheld] revenue.",
+            "Backlog is 1.1x revenue; the market values it at 3x sales.": "Backlog is [withheld] revenue; the market values it at [withheld] sales.",
+            "Orders rose 40% while the company sits at 0.9x sales.": "Orders rose [withheld] while the company sits at [withheld] sales.",
+            "Backlog grew 25% and at 2x sales the stock looks cheap.": "Backlog grew [withheld] and at [withheld] sales the stock looks cheap.",
+            "Analysts note orders, at 1.4x sales.": "Analysts note orders, at [withheld] sales.",
             "Acme rose about 38% from July to October 2026.": "Acme rose about [withheld] from July to October 2026.",
             "A tiny builder (cap about PLN 210-240M) with real orders.": "A tiny builder (cap about [withheld]) with real orders.",
             "Net income of about $95M at 28x gives roughly $2.7bn, below the current cap.": "Net income of about [withheld] at [withheld] gives roughly [withheld], below the current cap.",
@@ -176,7 +182,13 @@ class Scrub(unittest.TestCase):
                   "A $26M valuation allowance on deferred tax assets.",
                   "Drawdown of $50M on the revolver in Q3.", "NdPr oxide price in China was about $80/kg.",
                   "Revenue fell 10% from its 2022 peak.", "Orders rose 22% y/y to $310M.", "Revenue rose 12% from Q1 to Q2.",
-                  "A liability cap of $5M applies."):
+                  "A liability cap of $5M applies.",
+                  # backlog coverage ratios, including a backlog named on the line before
+                  "Reported: revenue $31.2M; funded backlog\n$84.2M (+12%), 2.40x annual revenue; program 22% of revenue;",
+                  "Backlog is 0.52x TTM revenue and about 1.9x Q3 revenue ($18.1m), so it covers roughly 6 months.",
+                  "so backlog is about 1.3x trailing nine-month sales annualised math: 690.2/ (410/0.75=547) = 1.3x annual sales",
+                  "backlog > JPY3tn, Japan+US capacity 2x FY2023 level by FY2029+",
+                  "Against that, backlog is only 0.41x revenue, 55% sits with one customer."):
             self.assertEqual(L.redact_text(s), s)
 
     def test_filing_quotes_are_kept(self):

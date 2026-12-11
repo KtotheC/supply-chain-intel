@@ -42,7 +42,7 @@
     "metric": "Mitsubishi Heavy Industries large-frame gas turbine orders",
     "value": "8 GW in 1H FY2026 vs 16 GW in all of FY2025; GT backlog above JPY5 trillion at 2026-03-31; capacity to double vs FY2024 by FY2030",
     "period": "1H FY2026 (Apr-Sep 2026)",
-    "source": "news | https://www.utilitydive.com/news/data-centers-mitsubishi-gas-turbines-earnings/875146/ ; trade_press | https://newswitch.jp/p/50699 (Nikkan Kogyo, 2026-11-02: backlog > [withheld], Japan+US capacity [withheld] FY2024 level by FY2030+)",
+    "source": "news | https://www.utilitydive.com/news/data-centers-mitsubishi-gas-turbines-earnings/875146/ ; trade_press | https://newswitch.jp/p/50699 (Nikkan Kogyo, 2026-11-02: backlog > JPY5tn, Japan+US capacity 2x FY2024 level by FY2030+)",
     "note": "Utilities and IPPs were 94% of MHI new GT orders in 2024-2025. MHI is being selective about new orders."
    },
    {

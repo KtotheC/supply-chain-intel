@@ -951,7 +951,7 @@
     "No SEC filings name Nata as a supplier (product_search returned 0 hits)",
     "Market cap input (close [withheld] on 2026-11-25) is aggregator-sourced - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html (not opened)",
     "Subsidiary-based upper bound on MO sources: Nata Semiconductor Materials subsidiary revenue CNY 507.8m in annual report subsidiary table vs line CNY 713.8m leaves about CNY 206m for other items incl. MO; attribution not confirmed, treat as loose bound",
-    "Pre-announced net profit CNY 653-[withheld] (Feb 2026 article): not in the annual report; annual report shows [withheld]. Treated as noise (hypothesis, not found in any filing I opened)"
+    "Pre-announced net profit CNY [withheld] (Feb 2026 article): not in the annual report; annual report shows [withheld]. Treated as noise (hypothesis, not found in any filing I opened)"
    ]
   },
   "risks": [
@@ -1071,7 +1071,7 @@
    "share_pct": 1.4,
    "period": "FY3/2027 (estimate on guidance)",
    "class": "hypothesis",
-   "basis": "InP substrate revenue is NOT disclosed. Verified bounds: thin-film materials (sputtering targets, magnetic targets, InP and CdZnTe substrates, CVD/ALD materials) is guided at JPY 200.0bn of JPY 1,050.0bn consolidated revenue for FY3/2027 = 19.0%, and 1H sales were JPY 93.5bn (deck p.12, p.19). Within that, InP is a minor line (InP volume +13% in FY3/2027, deck p.5). Estimate: about JPY 15bn (range 10-20bn), about 1.4% of consolidated revenue. This is inferred from capex intensity: ~JPY 20bn bought ~3x capacity (Feb 2026) and the full programme is up to JPY 120-150bn for 7-[withheld], i.e. roughly JPY 10-20bn of capex per 1x of today's capacity, and a substrate line plausibly turns over about 1x its capex. The estimate has no filing behind it and could be off by 2x either way. Operating profit view: thin-film materials 1H operating profit was JPY 33.5bn of JPY 150.8bn consolidated (22%), but InP is a fraction of that. Honest conclusion: today InP is a low-single-digit-percent exposure of a large, copper-price-driven group; the exposure is to the 2027-2030 expansion, not to current revenue.",
+   "basis": "InP substrate revenue is NOT disclosed. Verified bounds: thin-film materials (sputtering targets, magnetic targets, InP and CdZnTe substrates, CVD/ALD materials) is guided at JPY 200.0bn of JPY 1,050.0bn consolidated revenue for FY3/2027 = 19.0%, and 1H sales were JPY 93.5bn (deck p.12, p.19). Within that, InP is a minor line (InP volume +13% in FY3/2027, deck p.5). Estimate: about JPY 15bn (range 10-20bn), about 1.4% of consolidated revenue. This is inferred from capex intensity: ~JPY 20bn bought ~3x capacity (Feb 2026) and the full programme is up to JPY 120-150bn for [withheld], i.e. roughly JPY 10-20bn of capex per 1x of today's capacity, and a substrate line plausibly turns over about 1x its capex. The estimate has no filing behind it and could be off by 2x either way. Operating profit view: thin-film materials 1H operating profit was JPY 33.5bn of JPY 150.8bn consolidated (22%), but InP is a fraction of that. Honest conclusion: today InP is a low-single-digit-percent exposure of a large, copper-price-driven group; the exposure is to the 2027-2030 expansion, not to current revenue.",
    "sources": [
     "https://www.release.tdnet.info/inbs/140120261109568753.pdf (pp.12, 19: thin-film sales and operating profit)",
     "https://www.release.tdnet.info/inbs/140120261109568753.pdf (p.5, p.31: InP volume +13%, capacity ladder)",
@@ -1108,8 +1108,8 @@
   },
   "capacity_expansion": {
    "capex_usd": 955414013,
-   "capacity_added": "InP substrates: capacity ladder vs FY2025 (deck p.31): Jul 2025 +20% (~JPY 1.5bn), Oct 2025 ~+50% (~JPY 3.3bn), Feb 2026 ~3x with sequential start from FY2027 (~JPY 20bn), Jun 2026 7-[withheld] with investment 'up to [withheld]'. The 2026-11-09 Oxide release states InP capacity expansion 'of up to JPY 150bn over four years' (a larger figure than the [withheld] in the deck; the two documents differ, the later one is used). Existing-line yield improvements continue (deck p.5). Company estimates ~40% global InP substrate share (deck p.25, company estimate).",
-   "timing": "Sequential start-up from 2H FY3/2027 (Oct 2026-Mar 2027) for the 7-[withheld] programme (deck p.7); ~3x step from FY2027 onward; programme spans four years per the Oxide release.",
+   "capacity_added": "InP substrates: capacity ladder vs FY2025 (deck p.31): Jul 2025 +20% (~JPY 1.5bn), Oct 2025 ~+50% (~JPY 3.3bn), Feb 2026 ~3x with sequential start from FY2027 (~JPY 20bn), Jun 2026 [withheld] with investment 'up to [withheld]'. The 2026-11-09 Oxide release states InP capacity expansion 'of up to JPY 150bn over four years' (a larger figure than the [withheld] in the deck; the two documents differ, the later one is used). Existing-line yield improvements continue (deck p.5). Company estimates ~40% global InP substrate share (deck p.25, company estimate).",
+   "timing": "Sequential start-up from 2H FY3/2027 (Oct 2026-Mar 2027) for the [withheld] programme (deck p.7); ~3x step from FY2027 onward; programme spans four years per the Oxide release.",
    "funded_by": "Internal cash flow (FY3/2027 operating cash flow guided JPY 160bn, investing -JPY 95bn), plus convertible bonds (2029 and 2031 yen-denominated CBs, conversion price JPY 4,847.1) that lifted interest-bearing debt by JPY 124.6bn in 1H. In the same half JX spent JPY 194.9bn on buybacks, so capital allocation is buyback-heavy, not constrained.",
    "class": "verified",
    "source": "https://www.release.tdnet.info/inbs/140120261109568785.pdf (section 1: 'maximum JPY 150bn scale ... over four years'); https://www.release.tdnet.info/inbs/140120261109568753.pdf (pp.7, 22, 31)"
@@ -1142,7 +1142,7 @@
     "shares_2030": 894041007
    },
    "bull": {
-    "assumptions": "Full 7-[withheld] InP capacity is sold at good prices (InP revenue JPY 150bn+ at 35% margin), optical use spreads inside the server, targets and titanium-copper stay tight; copper stays high. Revenue JPY 1,500bn, net margin 15%, shares 894.0M. JPY 157/USD.",
+    "assumptions": "Full [withheld] InP capacity is sold at good prices (InP revenue JPY 150bn+ at 35% margin), optical use spreads inside the server, targets and titanium-copper stay tight; copper stays high. Revenue JPY 1,500bn, net margin 15%, shares 894.0M. JPY 157/USD.",
     "class": "hypothesis",
     "revenue_2030_usd": 9554140127,
     "net_margin_2030": 0.15,
@@ -1170,7 +1170,7 @@
     "FY3/2027 guidance revised up: revenue JPY 1,050,000M, operating profit JPY 255,000M, attributable net income JPY 160,000M, EPS JPY 176.74 (vs Aug: JPY 1,025,000M / 232,000M / 141,000M) - https://www.release.tdnet.info/inbs/140120261106567246.pdf and tanshin p.3",
     "Semiconductor materials segment 1H: external sales JPY 110,332M, operating profit JPY 36,069M; information and communication materials JPY 186,711M / 26,074M; basic materials JPY 232,370M / 95,512M - tanshin p.11 (segment note)",
     "Thin-film materials sub-segment: 1H sales JPY 93.5bn, operating profit JPY 33.5bn; FY3/2027 guidance sales JPY 200.0bn, operating profit JPY 67.0bn (the sub-segment includes sputtering targets, InP and other substrates) - https://www.release.tdnet.info/inbs/140120261109568753.pdf pp.12 and 19",
-    "InP substrate capacity ladder, volume +13% for 1H and FY3/2027, 7-[withheld] capacity 'from 2H FY2026', investment up to [withheld] - https://www.release.tdnet.info/inbs/140120261109568753.pdf pp.5, 7, 31 ('生産能力 7~10倍 ... 投資額 最大1,200億円')",
+    "InP substrate capacity ladder, volume +13% for 1H and FY3/2027, [withheld] capacity 'from 2H FY2026', investment up to [withheld] - https://www.release.tdnet.info/inbs/140120261109568753.pdf pp.5, 7, 31 ('生産能力 7~10倍 ... 投資額 最大1,200億円')",
     "InP expansion of up to JPY 150bn over four years: '4か年で最大1,500億円規模の生産能力増強を進めています' - https://www.release.tdnet.info/inbs/140120261109568785.pdf section 1",
     "Balance sheet 2026-09-30: cash JPY 79,025M; borrowings 46,954M current and 401,866M non-current; interest-bearing debt [withheld]; net debt [withheld] - tanshin pp.3-5",
     "Treasury share purchase [withheld] in 1H; convertible bonds equity component JPY 35,376M - tanshin p.9",
@@ -1198,7 +1198,7 @@
   },
   "risks": [
    "InP is a small share of a copper-price-driven group: group profit moves far more with LME copper (+10c/lb = JPY 2.5bn operating profit) and JPY/USD (5 yen = JPY 5bn) than with InP",
-   "Capacity of 7-[withheld] within about four years could outrun demand; prices could fall as other makers (Chinese, Sumitomo Electric, AXT) add supply",
+   "Capacity of [withheld] within about four years could outrun demand; prices could fall as other makers (Chinese, Sumitomo Electric, AXT) add supply",
    "1H FY3/2027 includes a JPY 19bn one-off gain from selling part of the Caserones copper interest; basic-materials profit (JPY 95.5bn of 150.8bn) includes record copper",
    "Chilean mine output cuts (weather) already lowered guidance by JPY 9.5bn; mining interests are a swing factor",
    "Capital allocation: JPY 194.9bn buyback funded partly by convertible bonds raised net debt by JPY 111.9bn",
@@ -1219,7 +1219,7 @@
   ],
   "assessment": {
    "situation": "real constraint exposure, but diluted and probably already followed",
-   "summary": "JX is the largest identified listed InP substrate maker (about 40% global share by its own estimate) and is spending up to JPY 120-150bn to lift capacity 7-[withheld], far more than the JPY 20bn mentioned in the lead: the JPY 20bn was the Feb 2026 step for about 3x. That scale confirms real demand for InP substrates. But the exposure is thin: the whole thin-film materials line is 19% of guided revenue and InP is a minor part of it (my estimate is 1-2% of revenue today, a hypothesis). A JPY 3.3tn group (price proxy) is valued mainly on copper, sputtering targets and its other AI-linked products. So it is a cleaner pure InP read than Aixtron's mixed order book only in the sense of owning substrates directly; as an investment it dilutes the InP effect by about 50-70x. Upside needs the InP programme to reach about JPY 150bn revenue (bull).",
+   "summary": "JX is the largest identified listed InP substrate maker (about 40% global share by its own estimate) and is spending up to JPY 120-150bn to lift capacity [withheld], far more than the JPY 20bn mentioned in the lead: the JPY 20bn was the Feb 2026 step for about 3x. That scale confirms real demand for InP substrates. But the exposure is thin: the whole thin-film materials line is 19% of guided revenue and InP is a minor part of it (my estimate is 1-2% of revenue today, a hypothesis). A JPY 3.3tn group (price proxy) is valued mainly on copper, sputtering targets and its other AI-linked products. So it is a cleaner pure InP read than Aixtron's mixed order book only in the sense of owning substrates directly; as an investment it dilutes the InP effect by about 50-70x. Upside needs the InP programme to reach about JPY 150bn revenue (bull).",
    "overlooked": "No for the group (large, widely held, buyback of JPY 195bn, analyst coverage cited in the deck); partly yes for the InP expansion, which the group discloses only as capex and capacity, not revenue."
   },
   "review": {
@@ -1240,7 +1240,7 @@
    ],
    "evidence_strength": "moderate",
    "situation": "pass",
-   "overlooked": "Not overlooked at all as a group (JPY ~3tn, widely followed); the InP lever is a 1-2% (hypothetical) slice, so the vehicle is not a clean InP constraint play. Worth keeping the facts (7-[withheld] ramp, ~JPY 145-150bn cumulative capex, ~40% share) as a signal about InP substrate tightness for other names (Sumitomo Electric, AXT).",
+   "overlooked": "Not overlooked at all as a group (JPY ~3tn, widely followed); the InP lever is a 1-2% (hypothetical) slice, so the vehicle is not a clean InP constraint play. Worth keeping the facts ([withheld] ramp, ~JPY 145-150bn cumulative capex, ~40% share) as a signal about InP substrate tightness for other names (Sumitomo Electric, AXT).",
    "basis": "Adversarial re-read of the primary documents, 2026-12-04"
   }
  },
@@ -1326,7 +1326,7 @@
     "shares_2030": 8700000
    },
    "base": {
-    "assumptions": "FY2027-03 guidance (management_projection, tanshin p.1): sales JPY 40,800m (+1.5%), operating profit 2,800m (+15.9%), ordinary 2,700m (+13.7%), net income 4,500m (+55.5%, EPS 518.63) - net income inflated by the JPY 1,498m one-off securities gain booked in H1. Underlying run-rate NI is ~JPY 3bn. Revenue ~JPY 45-[withheld] by 2030 and ~7.5% net margin remain unsupported hypothesis; USD left null (no FX).",
+    "assumptions": "FY2027-03 guidance (management_projection, tanshin p.1): sales JPY 40,800m (+1.5%), operating profit 2,800m (+15.9%), ordinary 2,700m (+13.7%), net income 4,500m (+55.5%, EPS 518.63) - net income inflated by the JPY 1,498m one-off securities gain booked in H1. Underlying run-rate NI is ~JPY 3bn. Revenue ~JPY [withheld] by 2030 and ~7.5% net margin remain unsupported hypothesis; USD left null (no FX).",
     "class": "hypothesis",
     "revenue_2030_usd": null,
     "net_income_2030_usd": null,
@@ -1993,7 +1993,7 @@
    "instruments": [
     "H-share issuance (planned, application filed 2026-03-06, not completed)",
     "bank loans (guaranteed and pledged)",
-    "share buyback RMB 150-[withheld] (2026-10-08)"
+    "share buyback RMB [withheld] (2026-10-08)"
    ],
    "dilution_risk": "medium",
    "dilution_note": "moderate: an H-share issue is pending (size unknown, typically up to 10-15% of enlarged capital for HK secondary listings - hypothesis); employee share plans use buybacks rather than new shares"

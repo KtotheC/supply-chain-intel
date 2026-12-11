@@ -287,17 +287,39 @@ def _redact_all(v):
     return _redact_amounts(v)
 
 # "backlog is 2.95x annual revenue" is a coverage ratio, not a multiple of the share price
-BACKLOG_CTX = re.compile(r"backlog|order\s*book|orders|\bRPO\b|bookings|remaining\s+performance|book-to-bill|coverage", re.I)
-SALES_MULT = re.compile(r"\d(?:\.\d+)?\s*(?:[x×]|times)\s*(?:(?:trailing|current|run-?rate|annuali[sz]ed|annual|FY\s?\d+|20\d\d|TTM|LTM|its|the|of)\s+)*(?:sales|revenues?)\b", re.I)
+# "backlog is 1.1x trailing nine-month sales", "funded backlog $84M, 2.4x annual revenue", "capacity 2x FY2024 level": a
+# multiple of sales right after backlog, orders or capacity is a coverage ratio, not a valuation, unless a market word
+# (stock, shares, valued, trades, cheap ...) sits between them or in the rest of its clause ("backlog grew, and at 2x
+# sales the stock looks cheap")
+BACKLOG_CTX = re.compile(r"backlog|order\s*book|orders|\bRPO\b|bookings|remaining\s+performance|book-to-bill|capacity", re.I)
+SALES_MULT = re.compile(r"\d(?:\.\d+)?\s*(?:[x×]|times)\s*(?:(?:trailing|current|run-?rate|annuali[sz]ed|annual|FY\s?\d+|20\d\d|TTM|LTM|its|the|of|"
+                        r"Q[1-4](?:\s?\d+)?|[12]H(?:\s?\d+)?|H[12]|9M|nine-month|twelve-month|quarterly|half-year|first-half|second-half)\s+)*"
+                        r"(?:sales|revenues?|levels?|output)\b", re.I)
+_COV_NOT = re.compile(r"\b(?:stocks?|shares?|market|valu\w*|trad\w*|pric\w*|cheap\w*|expensive|compan\w*|firm|sits?|EV|multiples?|"
+                      r"investors?|analysts?|re-?rat\w*|P/S)\b", re.I)
+_CLAUSE = re.compile(r"[^,;.)\n]{0,40}")
+# and never in a sentence that talks about the market at all ("Analysts note orders, at 1.4x sales")
+_COV_NEVER = re.compile(r"\b(?:stocks?|shares?|market|valu\w*|trad(?:es|ed|ing)|cheap\w*|expensive|multiples?|investors?|analysts?|re-?rat\w*|P/S|EV)\b", re.I)
+
+def _coverage_free(seg, pre=""):
+    """seg with its backlog-coverage multiples blanked out (see BACKLOG_CTX); pre is the text just before seg."""
+    if _COV_NEVER.search(seg): return seg
+    text, n = pre + seg, len(pre)
+    def blank(m):
+        a, b = m.start(), m.end()
+        if a < n: return m.group(0)
+        ctx = list(BACKLOG_CTX.finditer(text, max(0, a - 160), a))
+        if not ctx or _COV_NOT.search(text, ctx[-1].end(), a) or _COV_NOT.search(_CLAUSE.match(text, b).group(0)): return m.group(0)
+        return " " * (b - a)
+    return SALES_MULT.sub(blank, text)[n:]
 
 # "share price", "closing price": a market sentence only when it also holds a price-like figure (a contract that converts
 # "at 90% of the closing price" keeps its terms)
 PRICE_SENT = re.compile(r"(?:share|stock|closing|last|quoted|current|trading)\s+price\b|price\s+(?:per\s+share|of\s+the\s+(?:stock|shares))", re.I)
 _HASFIG = re.compile(FIG.pattern + r"|" + _LOCAL_CUR.pattern + r"|\d[\d,]*\.\d+(?!\s?%)|\d{1,3}(?:,\d{3})+(?!\s?%)|\d+(?:\.\d+)?p\b", re.I)
 
-def _market_sentence(seg):
-    seg = URL.sub(" ", seg)
-    if BACKLOG_CTX.search(seg): seg = SALES_MULT.sub(" ", seg)
+def _market_sentence(seg, pre=""):
+    seg = _coverage_free(URL.sub(" ", seg), URL.sub(" ", pre))
     if MKT_SENT.search(seg): return True
     if PRICE_SENT.search(seg) and _HASFIG.search(seg): return True
     return bool(CAPWORDS.search(NOCAP.sub(" ", seg))) and not NONAFF.search(seg)
@@ -352,7 +374,7 @@ def redact_text(s):
     out, carry, changed = [], False, False
     for a, b in zip(cuts, cuts[1:]):
         seg = s[a:b]
-        if _market_sentence(seg): new = _redact_all(seg); nxt = bool(CAPWORDS.search(NOCAP.sub(" ", URL.sub(" ", seg))))
+        if _market_sentence(seg, s[max(0, a - 100):a]): new = _redact_all(seg); nxt = bool(CAPWORDS.search(NOCAP.sub(" ", URL.sub(" ", seg))))
         else:
             new = _weak_price(seg); nxt = False
             if carry: new = FIG.sub(WITHHELD, _SUFFIX_CUR.sub(WITHHELD, new))
@@ -414,7 +436,7 @@ def _cut_everywhere(o, cut):
     if isinstance(o, str):
         for c in cut:
             base = re.sub(r"[A-Za-z×]+$", "", c); num, suf = re.escape(base), c[len(base):]     # "4.123bn" -> "4.123", "bn"
-            o = re.sub(r"(?<![\d.,])(?:US\$|NT\$|HK\$|\$|€|£|¥|₹|(?:USD|EUR|GBP|JPY|CNY|RMB|INR|PLN|TWD|KRW)\s?)?~?" + num + r"\s?" + re.escape(suf) + r"(?![A-Za-z0-9])", WITHHELD, o)
+            o = re.sub(r"(?<![\d.,])(?:\d+(?:\.\d+)?\s?[-–]\s?)?(?:US\$|NT\$|HK\$|\$|€|£|¥|₹|(?:USD|EUR|GBP|JPY|CNY|RMB|INR|PLN|TWD|KRW)\s?)?~?" + num + r"\s?" + re.escape(suf) + r"(?![A-Za-z0-9])", WITHHELD, o)
         return o
     if isinstance(o, dict): return {k: _cut_everywhere(v, cut) for k, v in o.items()}
     if isinstance(o, list): return [_cut_everywhere(v, cut) for v in o]

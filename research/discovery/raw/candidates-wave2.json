@@ -822,7 +822,7 @@
   ],
   "incremental": {
    "class": "hypothesis",
-   "basis": "Phase 1 plant (3,000 units/yr, in use Dec 2028) is the capacity lever. At an assumed RMB 150-250k per refrigerant compressor unit, full utilisation would be RMB 450-[withheld] of revenue, mostly after 2028; ramp by 2030 maybe 50-70%. Incremental revenue vs FY2025 base of RMB 368m ~ RMB 300-500m by 2030, at 10-15% operating margin. Unit price is my assumption, not sourced.",
+   "basis": "Phase 1 plant (3,000 units/yr, in use Dec 2028) is the capacity lever. At an assumed RMB 150-250k per refrigerant compressor unit, full utilisation would be RMB [withheld] of revenue, mostly after 2028; ramp by 2030 maybe 50-70%. Incremental revenue vs FY2025 base of RMB 368m ~ RMB 300-500m by 2030, at 10-15% operating margin. Unit price is my assumption, not sourced.",
    "revenue_usd_2030": 56000000,
    "operating_profit_usd_2030": 7000000
   },
@@ -1071,7 +1071,7 @@
     "shares_2030": 8700000
    },
    "base": {
-    "assumptions": "Revenue ~JPY 45-[withheld] (hypothesis: growth from MLCC and InP materials). Net margin ~7-8%, about JPY 3.5bn. Company FY2027-03 ordinary profit guidance [withheld] ([withheld]) is management_projection from the Monex summary. Revenue USD left null because no FX source.",
+    "assumptions": "Revenue ~JPY [withheld] (hypothesis: growth from MLCC and InP materials). Net margin ~7-8%, about JPY 3.5bn. Company FY2027-03 ordinary profit guidance [withheld] ([withheld]) is management_projection from the Monex summary. Revenue USD left null because no FX source.",
     "class": "hypothesis",
     "revenue_2030_usd": null,
     "net_income_2030_usd": null,
@@ -1168,7 +1168,7 @@
     "Market cap is stale and wrong. Evaluation uses [withheld] (Aug-Sep). Search of aggregator pages (kabutan, Google Finance; hypothesis, not opened) shows [withheld] on 2026-11-20, market cap about [withheld]; [withheld] / [withheld] around 2026-11-13; [withheld] / [withheld] on 2026-09-25; [withheld] / [withheld] on 2026-04-28. The [withheld] P/E claim is therefore out of date: at ~[withheld] it is about [withheld] FY2026 net income ([withheld]/2.894), and the stock is about [withheld] book (equity [withheld]).",
     "Shares: evaluation says ~8.7m (calculated from weighted EPS). Kabutan snippet states [withheld] issued shares (aggregator, hypothesis), consistent with 3,[withheld] [withheld] = [withheld]. Weighted average is not period-end count; treasury shares unchecked. No FX rate given, so no USD figures at all (EV, cash, debt, revenue all null); the evaluation is not usable in USD terms.",
     "Net income [withheld] exceeds ordinary profit JPY 2,375m (+13.1% NI vs -25.8% ordinary profit), implying large extraordinary gains or tax effects. The evaluation uses NI for P/E and scenario margins without examining this; earnings quality is unexamined and the [withheld]/[withheld] multiple is flattered by non-operating items.",
-    "Scenarios are not internally consistent and are almost entirely assumption. Base revenue JPY 45-[withheld] x 7.5% net margin = 3.4-3.6bn (ok arithmetically), but bull 52bn x 10% = 5.2bn and bear is only 'roughly flat' with 6% margin on an unstated revenue; all USD fields null. Net margin of 7.5-10% exceeds FY2026 net margin (2.894/40.18 = 7.2% only because of the non-operating boost; operating margin 6.0%). Nothing links the red phosphorus expansion to the scenario uplift. Base case assumes growth the evidence does not support. Dilution is stated 'low' with no evidence beyond equity ratio.",
+    "Scenarios are not internally consistent and are almost entirely assumption. Base revenue JPY [withheld] x 7.5% net margin = 3.4-3.6bn (ok arithmetically), but bull 52bn x 10% = 5.2bn and bear is only 'roughly flat' with 6% margin on an unstated revenue; all USD fields null. Net margin of 7.5-10% exceeds FY2026 net margin (2.894/40.18 = 7.2% only because of the non-operating boost; operating margin 6.0%). Nothing links the red phosphorus expansion to the scenario uplift. Base case assumes growth the evidence does not support. Dilution is stated 'low' with no evidence beyond equity ratio.",
     "Overlooked claim is unsupported and probably wrong. The stock moved from [withheld] (Apr) to [withheld] (Sep 25), [withheld], then fell to [withheld] (Nov 20, [withheld] in one day), roughly [withheld] from peak. That is a volatile AI/InP-themed small-cap move, with trade press and Chinese broker coverage tying it to AI optics; the evaluation's 'no sign of a run-up' and 'market cap fell from early Aug' missed this. The current post-spike drawdown may mean the theme is partly priced out rather than uncovered. Not checked: analyst coverage (kabuyoho has an analyst page).",
     "Sources are cited for URLs the analyst did not open (Monoist, Logi-Today, NewsSwitch, Monex). Management projection label for the +60% expansion is relayed through trade press, so should be hypothesis until the company release is read."
    ],

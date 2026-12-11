@@ -431,7 +431,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026073820/accv-20260930.htm"
     }
    ],
-   "thesis": "Accelevation builds factory-made power distribution and structural systems for hyperscale and colocation data centers, and its order book has grown very fast. Backlog was about [withheld] at Sep 30 2026, up [withheld] in a year, while quarterly orders ran [withheld] times quarterly revenue. This is real, mostly organic growth, and the company guides to roughly doubling revenue in 2026. However, it is an installer and integrator of data-center power and white-space systems rather than the maker of a scarce single part, and only a portion of the backlog is the narrow power-distribution products on the map. The order book includes letters of intent, a few customers account for over half of sales, and gross margin has fallen as it adds factories and labor, so the backlog is less firm and less profitable than the headline suggests. It is also newly public with a short track record, so the signal is positive but not yet proven.",
+   "thesis": "Accelevation builds factory-made power distribution and structural systems for hyperscale and colocation data centers, and its order book has grown very fast. Backlog was about $1.68 billion at Sep 30 2026, up 329% in a year, while quarterly orders ran 3.8 times quarterly revenue. This is real, mostly organic growth, and the company guides to roughly doubling revenue in 2026. However, it is an installer and integrator of data-center power and white-space systems rather than the maker of a scarce single part, and only a portion of the backlog is the narrow power-distribution products on the map. The order book includes letters of intent, a few customers account for over half of sales, and gross margin has fallen as it adds factories and labor, so the backlog is less firm and less profitable than the headline suggests. It is also newly public with a short track record, so the signal is positive but not yet proven.",
    "open_questions": [
     "Backlog split by product (power distribution vs structure/mechanical vs modular) and by customer is not disclosed; how much is the mapped power parts?",
     "What share of the $1.68B backlog is letters of intent or notices to proceed, and how much converts within 12 months?",
@@ -1623,7 +1623,7 @@
      {
       "field": "capacity.signals (FY2027 outlook)",
       "was": "Backlog of $41.2m is above the Q4 run-rate, implying roughly 5 to 6 months of revenue shipping from backlog (hypothesis)",
-      "should_be": "Backlog is [withheld] TTM revenue and about [withheld] Q4 revenue ([withheld]), so it covers roughly 5 months. This is a hypothesis, not a guided figure. The $4.9m SiC furnace order is excluded from FY2027 shipments, so the backlog may include orders that will not ship within 12 months. The 'next12m_share' = 1 should be flagged as the company's expectation only.",
+      "should_be": "Backlog is 0.48x TTM revenue and about 1.7x Q4 revenue ($23.9m), so it covers roughly 5 months. This is a hypothesis, not a guided figure. The $4.9m SiC furnace order is excluded from FY2027 shipments, so the backlog may include orders that will not ship within 12 months. The 'next12m_share' = 1 should be flagged as the company's expectation only.",
       "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
       "quote": "a $4.9 million furnace order from one of our customers was delayed and we currently do not expect the order to ship in fiscal 2027"
      }
