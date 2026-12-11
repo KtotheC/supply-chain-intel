@@ -211,14 +211,14 @@ BOILER = re.compile(r"(?i)xbrl|false\s*fy|identification\s+no|address\s+of\s+pri
 
 def quote_ok(quote, phrase):
     """False when the quote is empty, looks like XBRL or cover-page boilerplate, or has no word (4+ letters) of the phrase that found it.
-    A phrase with no such word (for example "ABF") must appear whole, as a word, instead."""
+    A phrase with no such word (for example "ABF") must appear instead, as a word, a plural "s" allowed."""
     q = (quote or "").strip()
     if not q or BOILER.search(q): return False
     low, ph = q.lower(), (phrase or "").strip().strip('"').lower()
     if not ph: return True
     words = [w for w in re.findall(r"\w+", ph) if len(w) >= 4]
     if words: return any(w in low for w in words)
-    return re.search(r"(?<!\w)" + re.escape(ph) + r"(?!\w)", low) is not None
+    return re.search(r"(?<!\w)" + re.escape(ph) + r"s?(?!\w)", low) is not None
 
 def row_key(s):
     return s["cik"] or "name:" + norm(s["name"])
@@ -401,7 +401,10 @@ def merge_verdicts(old, new):
     replaces a name-only record of the same company in the same part."""
     out = {verdict_key(v): v for v in old}
     for v in new:
-        if v["cik"]: out.pop((v["node_id"], "name:" + norm(v["name"])), None)
+        nm = norm(v["name"])
+        if v["cik"]: out.pop((v["node_id"], "name:" + nm), None)
+        elif nm:      # a name-only record also replaces an earlier record of the same company that has a cik
+            for k in [k for k, o in out.items() if k[0] == v["node_id"] and norm(o["name"]) == nm]: out.pop(k)
         out.pop(verdict_key(v), None)           # re-insert so the order follows the latest write
         out[verdict_key(v)] = v
     return list(out.values())
@@ -478,6 +481,8 @@ def _apply(d, triage):
         c["parts"] = sorted({nid for nid, _ in rows})
         c["hits"] = sum(s["hits"] for _, s in rows)
         c["source"] = "edgar" if any(s["source"] == "edgar" for _, s in rows) else "research"
+        ident = next((s for _, s in rows if s["source"] == "edgar"), rows[0][1])     # as rows_from_parts does
+        c["tickers"], c["exchange"] = ident["tickers"], ident["exchange"]
         c["confirmed_parts"] = sorted({nid for nid, s in rows if s["triage"] in CONFIRMED})
         c["triage_counts"] = dict(sorted(counts.items()))
         companies.append(c)

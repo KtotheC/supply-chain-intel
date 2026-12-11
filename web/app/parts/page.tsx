@@ -58,7 +58,7 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
     return {
       id: c.key, f: { ticker: c.tickers.length > 0, isNew: c.new_to_engine, cap, edgar, confirmed: confirmed.length > 0 },
       cells: {
-        name: { v: c.name, what: best?.triage_what || undefined, says: ev?.says ? ev.says.slice(0, 240) : undefined, saysHref: evUrl }, tickers: { v: c.tickers.join(", ") },
+        name: { v: c.name, what: best?.triage_what || undefined, says: typeof ev?.says === "string" && ev.says ? ev.says.slice(0, 240) : undefined, saysHref: evUrl }, tickers: { v: c.tickers.join(", ") },
         cap: cap != null ? { v: cap, t: money(cap) + (known?.date ? ` (${known.date})` : ""), title: known?.note } : { v: null, t: "not loaded", title: noCap },
         evrev: c.ev_revenue != null ? { v: c.ev_revenue, t: fx(c.ev_revenue, 1, "x") } : { v: null, t: "not loaded", title: noCap },
         pe: c.pe != null ? { v: c.pe, t: fx(c.pe, 1) } : { v: null, t: "n/a", title: "Needs a market cap and positive profit" },
