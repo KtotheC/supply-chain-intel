@@ -136,8 +136,8 @@
      "phrase": "rare earth magnets",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "NdFeB magnets, rare earth metals and alloys",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
       "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
@@ -182,8 +182,8 @@
      "phrase": "rare earth magnets",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "rare earth metals/alloys, planned NdFeB magnets",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
       "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
@@ -885,8 +885,8 @@
      "phrase": "rare earth magnets",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "NdFeB magnets, rare earth metals and alloys",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
       "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
@@ -910,8 +910,8 @@
      "phrase": "rare earth magnets",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "rare earth metals/alloys, planned NdFeB magnets",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
       "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
@@ -1479,8 +1479,8 @@
      "phrase": "rare earth magnets",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "NdFeB magnets, rare earth metals and alloys",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
       "says": "The Company’s plan is to build an integrated platform to encompass the entire rare earth value chain: extraction and separation of rare earth oxides; conversion of oxides into metals, alloys and strip-cast; and production of sintered neodymium-iron-boron (“NdFeB”) permanent magnets, which the Company refers to as neo magnets.",
@@ -1504,8 +1504,8 @@
      "phrase": "rare earth magnets",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "rare earth metals/alloys, planned NdFeB magnets",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
       "says": "(the “Company” or “REalloys”) is a development-stage company building a North American integrated rare earth to high-performance neodymium iron boron (“NdFeB”) magnet materials and magnet supply chain",
@@ -3487,12 +3487,12 @@
      "phrase": "sintered NdFeB",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "sintered NdFeB magnets",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-      "says": "Our magnet manufacturing facility in Stillwater, Oklahoma (“Stillwater Facility”) has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (“NdFeB”) permanent magnets",
-      "class": "hypothesis"
+      "says": "we have not commenced commercial production and selling sintered neodymium-iron-boron (NdFeB) permanent magnets",
+      "class": "verified"
      }
     },
     {
@@ -5086,8 +5086,8 @@
      "phrase": "heavy rare earths",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "separated dysprosium and terbium (planned by end of 2026) and a mixed heavy rare earth product",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
       "says": "In the third quarter of 2026, we began further refining our SEG+ production stream, and we expect to begin producing separated terbium and dysprosium by the end of 2026.",
@@ -5198,8 +5198,8 @@
      "phrase": "heavy rare earths",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "separated Dy and Tb oxides (pilot and scale-up at the White Mesa Mill)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
       "says": "Tb and Dy are heavy rare earths added to most high-end rare earth permanent magnets (“ REPMs ”) to increase coercivity (resistance to demagnetization) and high-temperature performance, and to enable smaller, lighter, and more powerful electric motors.",
@@ -5557,8 +5557,8 @@
      "phrase": "rare earth separation",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "separated NdPr oxide and, planned, heavy rare earth separation",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
       "says": "we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.",
@@ -6180,8 +6180,8 @@
      "phrase": "samarium oxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "samarium oxide (planned separation at Mountain Pass)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
       "says": "we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.",
@@ -8404,8 +8404,8 @@
      "phrase": "end-of-life magnets",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "magnets from recycled end-of-life and post-industrial magnet feedstock (planned recycling line at Mountain Pass)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
       "says": "This includes the construction of a commercial-scale, dedicated recycling line that will enable the production of rare earth magnets using recycled rare earth feedstock, processed at Mountain Pass and sourced from post-industrial and end-of-life magnets.",
@@ -14449,8 +14449,8 @@
      "phrase": "Thorium",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "licensed processing of monazite with uranium and thorium handling at its White Mesa mill",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm",
       "says": "After removal of the uranium, this solution is cleaned of any remaining deleterious elements (including remaining radioactive elements) and sent to SX circuits that have the primary role to separate the REEs into separate individual REEs by extraction, scrubbing stripping and washing.",
@@ -18017,8 +18017,8 @@
      "phrase": "Graphite",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "supplies_input",
-     "triage_what": "premium POCO graphite materials (a possible hot-zone graphite grade)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
       "says": "AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications",
@@ -24719,8 +24719,8 @@
      "phrase": "IT asset disposition",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "IT asset disposition services",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1645590/hpe-20251031.htm",
       "says": "Our primary IT Asset Disposition (\"ITAD\") competitors are ERI, Ingram Micro, Sage Sustainable Electronics, and Sims Recycling Solutions.",
@@ -24766,7 +24766,7 @@
      "phrase": "IT asset disposition",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "de-manufacturing of end-of-life electronics and ITAD",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/701719/ela-20250331x10q.htm",
@@ -24816,8 +24816,8 @@
      "phrase": "IT asset disposition",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "IT asset disposition, data destruction and end-of-life recycling services",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1022408/ef20047615_10k.htm",
       "says": "Asset Lifecycle Management Services provides the real-time visibility customers need to manage, measure, and govern their IT assets as well as IT asset disposition/management, data destruction, and end-of-life recycling.",
@@ -28479,7 +28479,7 @@
      "phrase": "vacuum pump",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "industrial vacuum pumps (rotary vane, screw, claw, liquid ring and others) and blowers",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828025006391/iri-20241231.htm",
@@ -31568,8 +31568,8 @@
      "phrase": "SiC",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "SiC/Si power-device fabrication equipment",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
       "says": "Our products are used to fabricate and package semiconductor devices, such as graphic processing units (GPUs) used in artificial intelligence (AI) applications, silicon carbide (SiC) and silicon (Si) power devices and other optical, analog and digital devices.",
@@ -31735,8 +31735,8 @@
      "phrase": "SiC",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "SiC CVD deposition equipment",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm",
       "says": "SiC Chemical Vapor Deposition (“CVD”)",
@@ -31760,8 +31760,8 @@
      "phrase": "SiC",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "inspection/process control for SiC power devices",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
       "says": "Our products are also used for process control in a number of other specialty device manufacturing markets, including ... silicon and compound semiconductor (SiC and GaN) power devices",
@@ -32211,8 +32211,8 @@
      "phrase": "Electrical steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "electrical steel",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
       "says": "POSCO-Poggenamp Electrical Steel Pvt.",
@@ -32912,8 +32912,8 @@
      "phrase": "power modules",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "SiC substrate processing equipment",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm",
       "says": "In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.",
@@ -33342,7 +33342,7 @@
      "phrase": "Electrical steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
+     "triage": "supplies_input",
      "triage_what": "grain- and non-oriented electrical steel",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm",
@@ -33390,7 +33390,7 @@
      "phrase": "Electrical steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
+     "triage": "supplies_input",
      "triage_what": "electrical steel (NOES/GOES)",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
@@ -33440,7 +33440,7 @@
      "phrase": "Electrical steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
+     "triage": "supplies_input",
      "triage_what": "electrical steel (NGO)",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm",
@@ -33465,8 +33465,8 @@
      "phrase": "Electrical steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "electrical steel",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
       "says": "POSCO-Poggenamp Electrical Steel Pvt.",
@@ -35002,32 +35002,6 @@
      "triage_evidence": null
     },
     {
-     "cik": "0001957538",
-     "name": "ESGL Holdings Ltd",
-     "tickers": [
-      "OIO",
-      "OIOWW"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 3,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
-     "form": "20-F",
-     "filed": "2026-04-30",
-     "quote": "...A’s business operations where it utilizes renewable energy and by-products produced from ESA’s waste treatment process to reduce its own operating costs. In line with this mindset, ESA’s primary business focus is the conversion and processing of industrial waste (that would otherwise be unused in the waste recycling process) into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium fluoride), and chemicals such as hydrochloric acid, sulfuric acid, and calcium chloride...................",
-     "phrase": "Fluorspar",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "fluorspar (calcium fluoride) recovered from industrial waste",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
-      "says": "ESA’s primary business focus is the conversion and processing of industrial waste ... into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium",
-      "class": "hypothesis"
-     }
-    },
-    {
      "cik": "0001769697",
      "name": "Snow Lake Resources Ltd.",
      "tickers": [
@@ -35157,6 +35131,33 @@
     }
    ],
    "rejected": [
+    {
+     "cik": "0001957538",
+     "name": "ESGL Holdings Ltd",
+     "tickers": [
+      "OIO",
+      "OIOWW"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 3,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
+     "form": "20-F",
+     "filed": "2026-04-30",
+     "quote": "...A’s business operations where it utilizes renewable energy and by-products produced from ESA’s waste treatment process to reduce its own operating costs. In line with this mindset, ESA’s primary business focus is the conversion and processing of industrial waste (that would otherwise be unused in the waste recycling process) into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium fluoride), and chemicals such as hydrochloric acid, sulfuric acid, and calcium chloride...................",
+     "phrase": "Fluorspar",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
+      "says": "ESA’s primary business focus is the conversion and processing of industrial waste ... into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-11: ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing."
+    },
     {
      "cik": "0001973832",
      "name": "AngloGold Ashanti PLC",
@@ -40380,8 +40381,8 @@
      "phrase": "Precision cast",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "precision cast components and superalloys (for gas turbines/aerospace, not pump housings)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
       "says": "The segment manufactures complex, highly engineered precision cast components and superalloys which are primarily used in the IGT end market with some elements of Aerospace.",
@@ -41487,24 +41488,20 @@
     "ev-traction-motors",
     "hdd-motors",
     "heavy-rare-earth-separation-ex-china",
-    "heavy-rare-earths-dy-tb",
     "industrial-servo-robot-motors",
     "magnet-finishing-coating-machining",
-    "magnet-recycling-alternatives",
     "ndfeb-magnet-blanks",
     "ndpr-metal-alloy",
     "neodymium-praseodymium-oxide",
     "rare-earth-mining-concentrate",
-    "rare-earth-separation",
     "samarium-metal",
-    "samarium-oxide-metal",
     "sintered-ndfeb-magnets",
     "wind-turbine-generators"
    ],
    "triage_counts": {
     "buyer": 14,
-    "maker": 11,
-    "mention": 7,
+    "maker": 7,
+    "mention": 11,
     "supplies_input": 7,
     "unchecked": 6
    }
@@ -41566,19 +41563,17 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "heavy-rare-earths-dy-tb",
     "heavy-ree-feedstock-ionic-clay-monazite",
     "licensed-residue-storage-cells",
     "ndpr-metal-alloy",
     "neodymium-praseodymium-oxide",
-    "rare-earth-radioactive-residue-management",
     "rare-earth-separation",
     "reo-metallization-furnaces"
    ],
    "triage_counts": {
     "buyer": 13,
-    "maker": 8,
-    "mention": 7,
+    "maker": 6,
+    "mention": 9,
     "unchecked": 4
    }
   },
@@ -41634,20 +41629,16 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "defense-aerospace-actuators",
-    "ev-traction-motors",
-    "industrial-servo-robot-motors",
     "ndfeb-magnet-blanks",
     "ndpr-metal-alloy",
     "samarium-reduction-distillation",
-    "sintered-ndfeb-magnets",
-    "smco-magnets",
-    "wind-turbine-generators"
+    "smco-magnets"
    ],
    "triage_counts": {
     "buyer": 9,
-    "maker": 3,
-    "mention": 5,
-    "supplies_input": 6,
+    "maker": 2,
+    "mention": 9,
+    "supplies_input": 3,
     "unchecked": 3
    }
   },
@@ -41695,15 +41686,12 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "defense-aerospace-actuators",
-    "ev-traction-motors",
-    "industrial-servo-robot-motors",
-    "sintered-ndfeb-magnets",
-    "wind-turbine-generators"
+    "sintered-ndfeb-magnets"
    ],
    "triage_counts": {
     "buyer": 6,
-    "mention": 5,
-    "supplies_input": 5,
+    "mention": 8,
+    "supplies_input": 2,
     "unchecked": 1,
     "unclear": 1
    }
@@ -42320,8 +42308,9 @@
     "thin-gauge-electrical-steel"
    ],
    "triage_counts": {
-    "maker": 2,
-    "mention": 3
+    "maker": 1,
+    "mention": 3,
+    "supplies_input": 1
    }
   },
   {
@@ -42434,8 +42423,7 @@
     "vacuum-pumps-and-exhaust-scrubbers"
    ],
    "triage_counts": {
-    "maker": 3,
-    "supplies_input": 1,
+    "maker": 4,
     "unchecked": 1
    }
   },
@@ -42541,12 +42529,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "furnace-hot-zones-graphite-moly"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 2,
-    "supplies_input": 1,
+    "mention": 3,
     "unchecked": 2
    }
   },
@@ -43064,13 +43049,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "igbt-sic-power-modules-inverters",
-    "power-semiconductors-drives",
     "sic-igbt-power-modules"
    ],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 3
+    "mention": 3,
+    "supplies_input": 1
    }
   },
   {
@@ -45214,12 +45197,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "igbt-sic-power-modules-inverters"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 1
+    "mention": 2
    }
   },
   {
@@ -45548,7 +45528,8 @@
     "thin-gauge-electrical-steel"
    ],
    "triage_counts": {
-    "maker": 2
+    "maker": 1,
+    "supplies_input": 1
    }
   },
   {
@@ -45740,7 +45721,8 @@
     "thin-gauge-electrical-steel"
    ],
    "triage_counts": {
-    "maker": 2
+    "maker": 1,
+    "supplies_input": 1
    }
   },
   {
@@ -45804,41 +45786,6 @@
    "confirmed_parts": [],
    "triage_counts": {
     "buyer": 2
-   }
-  },
-  {
-   "key": "0001957538",
-   "cik": "0001957538",
-   "name": "ESGL Holdings Ltd",
-   "tickers": [
-    "OIO",
-    "OIOWW"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "fluorspar-hydrofluoric-acid",
-    "oxalate-filter-presses-candle-filters"
-   ],
-   "hits": 6,
-   "sic": "4953",
-   "sic_desc": "Refuse Systems",
-   "revenue_usd": 6099777,
-   "net_income_usd": -633257,
-   "public_float_usd": null,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2024-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "fluorspar-hydrofluoric-acid"
-   ],
-   "triage_counts": {
-    "buyer": 1,
-    "maker": 1
    }
   },
   {
@@ -45930,12 +45877,9 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "generator-core-electrical-steel",
-    "thin-gauge-electrical-steel"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 2
+    "mention": 2
    }
   },
   {
@@ -48203,11 +48147,9 @@
    "fiscal_end": "2026-01-03",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "igbt-sic-power-modules-inverters"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -48510,11 +48452,9 @@
    "fiscal_end": "2025-10-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "ewaste-hdd-shredding-presorting"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -49121,6 +49061,37 @@
    }
   },
   {
+   "key": "0001957538",
+   "cik": "0001957538",
+   "name": "ESGL Holdings Ltd",
+   "tickers": [
+    "OIO",
+    "OIOWW"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "oxalate-filter-presses-candle-filters"
+   ],
+   "hits": 3,
+   "sic": "4953",
+   "sic_desc": "Refuse Systems",
+   "revenue_usd": 6099777,
+   "net_income_usd": -633257,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2024-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [],
+   "triage_counts": {
+    "buyer": 1
+   }
+  },
+  {
    "key": "0000037785",
    "cik": "0000037785",
    "name": "FMC CORP",
@@ -49388,11 +49359,9 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "pump-rotor-housing-castings"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -49424,7 +49393,7 @@
     "ewaste-hdd-shredding-presorting"
    ],
    "triage_counts": {
-    "supplies_input": 1
+    "maker": 1
    }
   },
   {
@@ -49665,11 +49634,9 @@
    "fiscal_end": "2026-03-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "ewaste-hdd-shredding-presorting"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -55004,8 +54971,8 @@
   "companies": 433,
   "with_tickers": 311,
   "triaged": 1013,
-  "makers_confirmed": 131,
-  "rejected": 563
+  "makers_confirmed": 107,
+  "rejected": 564
  },
  "rejected_companies": [
   {

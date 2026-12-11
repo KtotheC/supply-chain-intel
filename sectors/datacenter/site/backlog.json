@@ -13773,12 +13773,6 @@
     },
     {
      "chain": "rare-earth-magnets",
-     "node_id": "rare-earth-radioactive-residue-management",
-     "part": "Thorium and uranium residue handling and radioactive waste permits for monazite processing",
-     "level": "filing"
-    },
-    {
-     "chain": "rare-earth-magnets",
      "node_id": "reo-metallization-furnaces",
      "part": "Dy/Tb oxide-to-metal and alloy metallization (downstream, not an input)",
      "level": "filing"
@@ -13913,12 +13907,6 @@
      "chain": "optical",
      "node_id": "mo-cylinders-valves-purifiers",
      "part": "Electropolished stainless bubblers, cylinders, VCR valves; point-of-use gas purifiers",
-     "level": "filing"
-    },
-    {
-     "chain": "rare-earth-magnets",
-     "node_id": "furnace-hot-zones-graphite-moly",
-     "part": "Graphite and molybdenum hot zones, insulation and heating elements",
      "level": "filing"
     }
    ],
@@ -15521,7 +15509,7 @@
      "chain": "rare-earth-magnets",
      "node_id": "sintered-ndfeb-magnets",
      "part": "Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors",
-     "level": "filing"
+     "level": "company"
     },
     {
      "chain": "rare-earth-magnets",
@@ -16224,7 +16212,7 @@
      "chain": "rare-earth-magnets",
      "node_id": "rare-earth-separation",
      "part": "Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides)",
-     "level": "filing"
+     "level": "company"
     },
     {
      "chain": "rare-earth-magnets",
@@ -16236,7 +16224,7 @@
      "chain": "rare-earth-magnets",
      "node_id": "magnet-recycling-alternatives",
      "part": "Magnet recycling (swarf and end-of-life) and rare-earth-free alternatives (iron nitride, ferrite, reduced-dysprosium designs)",
-     "level": "filing"
+     "level": "company"
     },
     {
      "chain": "rare-earth-magnets",

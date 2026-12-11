@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "note": "Independent agents re-checked a stratified random sample from 7 chains (375 items: 210 maker claims, 105 links between parts, 60 SEC filing judgements) against company sites, filings and patents. For makers, 'correct' means the company makes the exact part named; 'partly' means it makes a closely related product but not the exact grade, size or part (the most common problem); 'wrong' means it does not make it. For links, 'partly' means the link is loose or indirect. For filing judgements, 'wrong' means the quoted sentence does not show what the label claims. Many 'correct' verdicts rest on the auditor's own knowledge rather than a quoted primary source (see audit-details.json).",
+ "note": "Independent agents re-checked a stratified random sample from 7 chains (385 items: 210 maker claims, 105 links between parts, 70 SEC filing judgements) against company sites, filings and patents. For makers, 'correct' means the company makes the exact part named; 'partly' means it makes a closely related product but not the exact grade, size or part (the most common problem); 'wrong' means it does not make it. For links, 'partly' means the link is loose or indirect. For filing judgements, 'wrong' means the quoted sentence does not show what the label claims. Many 'correct' verdicts rest on the auditor's own knowledge rather than a quoted primary source (see audit-details.json).",
  "rows": [
   {
    "kind": "maker",
@@ -36,18 +36,18 @@
    "kind": "triage",
    "stratum": "filing match only",
    "chain": "all",
-   "n": 43,
-   "correct": 19,
+   "n": 52,
+   "correct": 27,
    "partly": 0,
    "wrong": 18,
-   "cannot_tell": 6
+   "cannot_tell": 7
   },
   {
    "kind": "triage",
    "stratum": "backed by research",
    "chain": "all",
-   "n": 17,
-   "correct": 16,
+   "n": 18,
+   "correct": 17,
    "partly": 0,
    "wrong": 0,
    "cannot_tell": 1
