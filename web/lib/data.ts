@@ -239,12 +239,13 @@ export function safeUrl(u: unknown): string | null {
 }
 export function money(v: number | null | undefined): string {
   if (v == null || !isFinite(v)) return "n/a";
-  const a = Math.abs(v), s = v < 0 ? "-" : "";
-  if (a >= 1e12) return `${s}$${(a / 1e12).toFixed(2)}T`;
-  if (a >= 1e9) return `${s}$${(a / 1e9).toFixed(2)}B`;
-  if (a >= 1e6) return `${s}$${(a / 1e6).toFixed(1)}M`;
-  if (a >= 1e3) return `${s}$${(a / 1e3).toFixed(0)}K`;
-  return `${s}$${a.toFixed(0)}`;
+  const a = Math.abs(v), sg = v < 0 ? "-" : "";
+  const fmt = (x: number, u: string) => `${sg}$${(x < 100 ? x.toFixed(1).replace(/\.0$/, "") : x.toFixed(0))}${u}`;
+  if (a >= 1e12) return fmt(a / 1e12, "T");
+  if (a >= 1e9) return fmt(a / 1e9, "B");
+  if (a >= 1e6) return fmt(a / 1e6, "M");
+  if (a >= 1e3) return fmt(a / 1e3, "K");
+  return `${sg}$${a.toFixed(0)}`;
 }
 export function fx(v: number | null | undefined, d = 1, suffix = ""): string {
   return v == null || !isFinite(v) ? "n/a" : v.toFixed(d) + suffix;
@@ -255,11 +256,23 @@ export const RELATIONS: Record<string, string> = {
 };
 export const relationText = (r: string) => RELATIONS[r] || r.replace(/_/g, " ");
 export function chainName(chains: Chain[], id: string) { return chains.find((c) => c.chain === id)?.short || id; }
-export const CHAIN_COLORS = ["#2563eb", "#dc2626", "#059669", "#d97706", "#7c3aed", "#0891b2", "#db2777", "#65a30d"];
-export function chainColor(chains: Chain[], id: string) {
-  const i = chains.findIndex((c) => c.chain === id);
-  return CHAIN_COLORS[(i < 0 ? 0 : i) % CHAIN_COLORS.length];
+/** Eight fixed chain colours live in globals.css as --chain-1 .. --chain-8 (light and dark variants). Known chains keep one slot for good;
+ *  any other chain takes the next free slot in the order it appears, so adding chains never recolours the existing ones. */
+export const CHAIN_SLOTS: Record<string, number> = {
+  "ai-chips": 1, "aero-engines": 2, optical: 3, power: 4, "gas-turbines": 5, cooling: 6, "electrical-distribution": 7,
+};
+export const CHAIN_COLORS = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `var(--chain-${n})`);
+export function chainSlot(chains: { chain: string }[], id: string): number {
+  if (CHAIN_SLOTS[id]) return CHAIN_SLOTS[id];
+  const present = new Set(chains.map((c) => c.chain));
+  const reserved = new Set(Object.keys(CHAIN_SLOTS).map((k) => CHAIN_SLOTS[k]));
+  const spare = [1, 2, 3, 4, 5, 6, 7, 8].filter((n) => !reserved.has(n));   // never used by a named chain: always safe
+  const lent = Object.keys(CHAIN_SLOTS).filter((k) => !present.has(k)).map((k) => CHAIN_SLOTS[k]);   // slots of named chains not loaded
+  const pool = [...spare, ...lent];
+  const others = chains.map((c) => c.chain).filter((k) => !CHAIN_SLOTS[k]);
+  return pool[Math.max(0, others.indexOf(id)) % pool.length];
 }
+export function chainColor(chains: { chain: string }[], id: string) { return `var(--chain-${chainSlot(chains, id)})`; }
 
 /* ---------- market caps already known elsewhere on the site ---------- */
 export type CapInfo = { cap: number; date?: string; note: string };
