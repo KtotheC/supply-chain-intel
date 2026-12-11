@@ -15,6 +15,10 @@ def wr(p, o):
 def meas(value=1e9, as_of="2026-09-30", measure="backlog", scope="total", currency="USD", **kw):
     return dict(dict(measure=measure, scope=scope, value=value, currency=currency, as_of=as_of, url="http://sec/x", quote="q", next12m_share=None), **kw)
 
+def paired(value=1e9, growth=0.4, **kw):
+    """A headline with its own figure a year earlier, so its growth is measured on itself."""
+    return meas(value, prior_value=value / (1 + growth), prior_as_of="2025-09-30", **kw)
+
 def rec(cik="100", measures=None, trend="growing", yoy=0.4, risks=(), check="ok", disclosed="yes", **kw):
     return dict(dict(cik=cik, name="Acme", disclosed=disclosed, trend=trend, yoy_growth=yoy, yoy_basis="9/2026 vs 9/2025",
                      measures=[meas()] if measures is None else measures, book_to_bill=[], capacity_signals=[],
@@ -92,17 +96,17 @@ class TestScopeAndFloat(unittest.TestCase):
         for k in ("backlog_to_revenue", "next12m_coverage", "backlog_to_float"): self.assertIsNone(c[k])
         self.assertEqual(c["screen"], "watch")
     def test_old_float_gives_no_ratio(self):
-        c = run(rec(), fu=dict(FU, public_float_date="2025-06-30"))
+        c = run(rec(measures=[paired()]), fu=dict(FU, public_float_date="2025-06-30"))
         self.assertIsNone(c["backlog_to_float"]); self.assertIn("stale_float", c["flags"]); self.assertEqual(c["screen"], "pass")
 
 class TestScreen(unittest.TestCase):
     def test_pass(self):
-        c = run(rec())
+        c = run(rec(measures=[paired()]))
         self.assertEqual(c["screen"], "pass"); self.assertTrue(any("grew 40%" in r for r in c["screen_reasons"]))
     def test_pass_on_next12m_cover(self):
         c = run(rec(measures=[meas(4e8, next12m_share=1.0)]), fu=dict(FU, revenue_ttm=1e9))
         self.assertEqual(c["screen"], "watch")      # 0.4 < 0.5
-        self.assertEqual(run(rec(measures=[meas(6e8, next12m_share=1.0)]))["screen"], "pass")
+        self.assertEqual(run(rec(measures=[paired(6e8, next12m_share=1.0)]))["screen"], "pass")
     def test_watch_cases(self):
         for r in (rec(yoy=0.05), rec(yoy=None), rec(yoy=2.5), rec(risks=("going_concern",)), rec(risks=("acquisition_driven",)),
                   rec(risks=("services_heavy",)), rec(check="unchecked"), rec(measures=[meas(as_of="2025-12-31")]),
@@ -112,7 +116,10 @@ class TestScreen(unittest.TestCase):
         for r in (rec(check="rejected"), rec(disclosed="no", trend="not_disclosed", measures=[]), rec(trend="flat"), rec(trend="shrinking"), rec(trend="mixed")):
             self.assertEqual(run(r)["screen"], "fail", r)
     def test_corrected_still_passes(self):
-        self.assertEqual(run(rec(check="corrected"))["screen"], "pass")
+        self.assertEqual(run(rec(check="corrected", measures=[paired()]))["screen"], "pass")
+    def test_stated_growth_without_headline_pair_is_watch(self):
+        c = run(rec())
+        self.assertIn("growth_other_measure", c["flags"]); self.assertEqual(c["screen"], "watch")
 
 class TestImport(unittest.TestCase):
     def setUp(self):
@@ -197,6 +204,20 @@ class TestConfirmed(unittest.TestCase):
         res = lambda m: dict(m, cik={"A": "0000000100", "B": "0000000200", "C": "0000000300"}[m["name"]])
         out = B.confirmed_suppliers([chain], filing_index=lambda c: {}, resolve=res)
         self.assertEqual(list(out), ["100"]); self.assertEqual(out["100"]["parts"][0]["part"], "Part (x)"); self.assertEqual(out["100"]["tickers"], ["AAA"])
+
+class TestHeadlineEdgeCases(unittest.TestCase):
+    def test_zero_rpo_is_never_the_headline(self):
+        ms = [dict(measure="backlog", scope="total", value=684.2e6, currency="USD", as_of="2026-07-31"),
+              dict(measure="rpo", scope="total", value=0, currency="USD", as_of="2026-10-31")]
+        hm, seg = B.headline(ms)
+        self.assertEqual(hm["value"], 684.2e6); self.assertFalse(seg)
+
+    def test_growth_from_another_measure_is_flagged(self):
+        hm = dict(measure="firm_backlog", scope="total", value=78.1e9, currency="USD", as_of="2026-09-30", prior_value=51.2e9, prior_as_of="2025-12-31")
+        rec = dict(cik="18230", measures=[hm], trend="growing", yoy_growth=1.2, yoy_basis="RPO", disclosed="yes", check=dict(status="ok"))
+        c = B.analyse(rec, dict(name="X", tickers=["X"], parts=[]), dict(revenue_ttm=70e9), None, datetime.date(2026, 12, 11))
+        self.assertIn("growth_other_measure", c["flags"])
+
 
 if __name__ == "__main__":
     unittest.main()
