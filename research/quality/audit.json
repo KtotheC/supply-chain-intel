@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-11",
+ "note": "Independent agents re-checked a stratified random sample (330 items: 180 maker claims, 90 links between parts, 60 SEC filing judgements) against company sites, filings and patents. For makers, 'correct' means the company makes the exact part named; 'partly' means it makes a closely related product but not the exact grade, size or part (the most common problem); 'wrong' means it does not make it. For links, 'partly' means the link is loose or indirect. For filing judgements, 'wrong' means the quoted sentence does not show what the label claims. Many 'correct' verdicts rest on the auditor's own knowledge rather than a quoted primary source (see audit-details.json).",
+ "rows": [
+  {
+   "kind": "maker",
+   "stratum": "confirmed",
+   "chain": "all",
+   "n": 43,
+   "correct": 36,
+   "partly": 6,
+   "wrong": 0,
+   "cannot_tell": 1
+  },
+  {
+   "kind": "maker",
+   "stratum": "not yet confirmed",
+   "chain": "all",
+   "n": 137,
+   "correct": 77,
+   "partly": 53,
+   "wrong": 4,
+   "cannot_tell": 3
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "all",
+   "n": 90,
+   "correct": 82,
+   "partly": 7,
+   "wrong": 1,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "triage",
+   "stratum": "filing match only",
+   "chain": "all",
+   "n": 43,
+   "correct": 19,
+   "partly": 0,
+   "wrong": 18,
+   "cannot_tell": 6
+  },
+  {
+   "kind": "triage",
+   "stratum": "backed by research",
+   "chain": "all",
+   "n": 17,
+   "correct": 16,
+   "partly": 0,
+   "wrong": 0,
+   "cannot_tell": 1
+  },
+  {
+   "kind": "maker",
+   "stratum": "all",
+   "chain": "aero-engines",
+   "n": 30,
+   "correct": 19,
+   "partly": 9,
+   "wrong": 1,
+   "cannot_tell": 1
+  },
+  {
+   "kind": "maker",
+   "stratum": "all",
+   "chain": "ai-chips",
+   "n": 30,
+   "correct": 20,
+   "partly": 10,
+   "wrong": 0,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "maker",
+   "stratum": "all",
+   "chain": "cooling",
+   "n": 30,
+   "correct": 20,
+   "partly": 10,
+   "wrong": 0,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "maker",
+   "stratum": "all",
+   "chain": "electrical-distribution",
+   "n": 30,
+   "correct": 19,
+   "partly": 9,
+   "wrong": 1,
+   "cannot_tell": 1
+  },
+  {
+   "kind": "maker",
+   "stratum": "all",
+   "chain": "gas-turbines",
+   "n": 30,
+   "correct": 18,
+   "partly": 11,
+   "wrong": 0,
+   "cannot_tell": 1
+  },
+  {
+   "kind": "maker",
+   "stratum": "all",
+   "chain": "optical",
+   "n": 30,
+   "correct": 17,
+   "partly": 10,
+   "wrong": 2,
+   "cannot_tell": 1
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "aero-engines",
+   "n": 15,
+   "correct": 14,
+   "partly": 1,
+   "wrong": 0,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "ai-chips",
+   "n": 15,
+   "correct": 14,
+   "partly": 1,
+   "wrong": 0,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "cooling",
+   "n": 15,
+   "correct": 13,
+   "partly": 2,
+   "wrong": 0,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "electrical-distribution",
+   "n": 15,
+   "correct": 13,
+   "partly": 1,
+   "wrong": 1,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "gas-turbines",
+   "n": 15,
+   "correct": 13,
+   "partly": 2,
+   "wrong": 0,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "optical",
+   "n": 15,
+   "correct": 15,
+   "partly": 0,
+   "wrong": 0,
+   "cannot_tell": 0
+  }
+ ]
+}

@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 type M = { key: string; name: string; tickers: Set<string>; chains: Set<string>; parts: Set<string>; best: number; cap: number | null; capDate?: string; sc: Record<string, number | null>; situation?: string; sources: Set<string> };
 const norm = (s: string) => s.toLowerCase().replace(/\b(inc|corp|corporation|plc|ltd|limited|co|company|holdings?|group|ag|sa|nv|the)\b/g, "").replace(/[^a-z0-9]/g, "");
 
-const CONF = ["filing", "company", "plausible", "unconfirmed"] as const;
+const CONF = ["filing", "company", "unconfirmed"] as const;
 
 export default function Companies() {
   const { chains } = getChains(); const { companies: scored } = getScores(); const sets = getPartsDatasets();
@@ -44,7 +44,7 @@ export default function Companies() {
     cells: { name: { v: m.name }, tickers: { v: [...m.tickers].join(", ") }, chains: { v: [...m.chains].map(cn).join(", ") },
       parts: { v: [...m.parts].join("; "), t: [...m.parts].slice(0, 3).join("; ") + (m.parts.size > 3 ? ` (+${m.parts.size - 3})` : "") },
       cap: { v: m.cap, t: m.cap != null ? money(m.cap) + (m.capDate ? ` (${m.capDate})` : "") : "" },
-      conf: m.best < 9 ? { v: 4 - m.best, t: confidenceLabel(CONF[m.best]), badge: confidenceLabel(CONF[m.best]) } : { v: null, t: "" },
+      conf: m.best < 9 ? { v: 3 - m.best, t: confidenceLabel(CONF[m.best]), badge: confidenceLabel(CONF[m.best]) } : { v: null, t: "" },
       business: pct(m.sc.business), investment: pct(m.sc.investment), evidence: pct(m.sc.evidence), situation: { v: m.situation || "" }, src: { v: [...m.sources].join(", ") } },
   }));
   const cols: Col[] = [{ key: "name", label: "Company", sticky: true }, { key: "tickers", label: "Ticker" }, { key: "chains", label: "Chains" }, { key: "parts", label: "Parts" }, { key: "cap", label: "Market cap", num: true },

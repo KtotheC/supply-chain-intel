@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getChain, chainName, getChains, chainColor, tickerOf, CONFIDENCE_LEVELS, confidenceLabel } from "@/lib/data";
+import { getChain, chainName, getChains, chainColor, tickerOf, CONFIDENCE_LEVELS, confidenceLabel, auditSentence } from "@/lib/data";
 import { Badge, Card, ChainDot, Ext, PageHeader, PriorityBadge, Section, StatGrid, StatTile, safeDecode } from "@/components/ui";
 import Lanes from "@/components/Lanes";
 
@@ -35,13 +35,14 @@ export default async function ChainPage({ params }: { params: Promise<{ chain: s
 
       <Section title="How sure are we?" lede="Each maker claim is rated by the best evidence behind it. Unconfirmed does not mean wrong; it means no one has shown it yet.">
         <Card>
-          <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-3">
             {CONFIDENCE_LEVELS.map((lv) => (
               <div key={lv} className="rounded-lg border border-line bg-surface-2 p-3"><dt className="text-[0.9375rem] text-ink-2">{confidenceLabel(lv)}</dt><dd className="mt-1 text-2xl font-bold tabular-nums text-ink">{c.quality.makers_by_level[lv]}</dd></div>))}
           </dl>
           {c.quality.conflicts > 0 && <p className="mt-3 text-[0.9375rem] text-muted">{c.quality.conflicts} {c.quality.conflicts === 1 ? "claim conflicts" : "claims conflict"} with what an SEC filing says; they are noted on the part pages.</p>}
-          {c.quality.audit.length > 0 && <ul className="mt-3 space-y-1 text-base text-ink-2">{c.quality.audit.map((r, i) => (
-            <li key={i}>Independent spot check: {r.correct} of {r.n} sampled {r.stratum ? `${r.stratum} ` : ""}{r.kind === "edge" ? "links" : r.kind === "triage" ? "filing judgements" : "claims"} held up{r.partly > 0 ? `, ${r.partly} partly` : ""}.</li>))}</ul>}
+          {c.quality.audit.length > 0 && <div className="mt-4 border-t border-line pt-3"><h3 className="text-base font-semibold text-ink">What an independent spot check found</h3>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-base text-ink-2">{c.quality.audit.filter((r) => r.kind !== "triage").map((r, i) => <li key={i}>{auditSentence(r, chainName(all, c.chain))}</li>)}</ul>
+            <p className="mt-2 text-[0.9375rem] text-muted">Agents re-checked a random sample against company sites, filings and patents. The usual problem is a near miss: the company makes a related grade or product, not the exact part named.</p></div>}
         </Card>
       </Section>
 

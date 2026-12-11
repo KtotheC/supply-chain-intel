@@ -37,9 +37,11 @@ class TestConfidence(unittest.TestCase):
         self.assertEqual(Q.confidence(m, {})["level"], "company")
         m = mk(verdict="keep", evidence=[dict(url="http://a.com", **{"class": "verified"})])
         self.assertEqual(Q.confidence(m, {})["level"], "company")
-    def test_plausible(self):
-        self.assertEqual(Q.confidence(mk(verdict="keep"), {})["level"], "plausible")
-        self.assertEqual(Q.confidence(mk(verdict="keep_flagged"), {})["level"], "plausible")
+    def test_verifier_kept_without_confirmation_is_unconfirmed(self):
+        # the audit found verifier-kept claims no more accurate than unchecked leads, so they share a level
+        for v in ("keep", "keep_flagged"):
+            r = Q.confidence(mk(verdict=v), {})
+            self.assertEqual(r["level"], "unconfirmed"); self.assertIn("verifier marked it", r["basis"])
         # a research source alone is a lead, not a reviewed claim
         self.assertEqual(Q.confidence(mk(evidence=[dict(url="http://acme.com/p")]), {})["level"], "unconfirmed")
     def test_unconfirmed_and_aggregator(self):
@@ -57,9 +59,9 @@ class TestConfidence(unittest.TestCase):
         self.assertEqual(r["level"], "unconfirmed"); self.assertIn("false", r["conflict"]); self.assertEqual(r["quote"], "does not make it")
     def test_company_needs_primary_source_and_url(self):
         pe = lambda **k: dict(dict(url="http://x.com/p", source_type="company_site", **{"class": "verified"}), **k)
-        self.assertEqual(Q.confidence(mk(product_check="confirmed", product_evidence=pe(source_type="news")), {})["level"], "plausible")
+        self.assertEqual(Q.confidence(mk(product_check="confirmed", product_evidence=pe(source_type="news")), {})["level"], "unconfirmed")
         self.assertEqual(Q.confidence(mk(product_check="confirmed", product_evidence=pe(url="")), {})["level"], "unconfirmed")
-        self.assertEqual(Q.confidence(mk(verdict="keep", evidence=[dict(url="https://stockanalysis.com/x", **{"class": "verified"})]), {})["level"], "plausible")
+        self.assertEqual(Q.confidence(mk(verdict="keep", evidence=[dict(url="https://stockanalysis.com/x", **{"class": "verified"})]), {})["level"], "unconfirmed")
     def test_cik_mismatch_blocks_ticker_and_composite_names(self):
         self.assertEqual(Q.confidence(mk(cik="555", ticker="ACM"), idx(row()))["level"], "unconfirmed")
         self.assertEqual(Q.confidence(mk(name="Acme / Other", ticker="ACM"), idx(row()))["level"], "unconfirmed")
@@ -104,7 +106,7 @@ class TestMetrics(Temp):
         self.assertEqual(m["unreachable"], ["c", "d"])
         self.assertEqual(len(m["duplicate_node_names"]), 1)
         self.assertEqual(m["unloaded_cross_links"], ["a -> zz/q"]); self.assertEqual(m["dangling_cross_links"], [])
-        self.assertEqual(m["makers_by_level"], dict(filing=1, company=0, plausible=0, unconfirmed=1))
+        self.assertEqual(m["makers_by_level"], dict(filing=1, company=0, unconfirmed=1))
         self.assertEqual(m["public_by_level"]["filing"], 1)
         self.assertEqual(m["researched_nodes_without_confirmed_maker"], ["a"])
     def test_unconfirmed_researched_node(self):
@@ -149,6 +151,19 @@ class TestExport(Temp):
         self.assertEqual({n["id"]: n["makers_confirmed"] for n in c["nodes"]}["b"], 1)
         self.assertEqual(c["quality"]["makers"], 2); self.assertEqual(c["quality"]["unreachable"], 2)
         self.assertEqual(c["quality"]["audit"][0]["n"], 1)
+
+
+
+class AuditRowsTest(unittest.TestCase):
+    def test_all_chain_rows_first_then_own(self):
+        a = dict(rows=[dict(kind="maker", chain="optical", n=3), dict(kind="maker", chain="all", n=9), dict(kind="maker", chain="cooling", n=2)])
+        self.assertEqual([r["chain"] for r in Q.audit_rows_for(a, "optical")], ["all", "optical"])
+        self.assertEqual(Q.audit_rows_for(None, "optical"), [])
+
+    def test_plain_words(self):
+        t = Q._plain(dict(kind="maker", stratum="confirmed", n=10, correct=8, partly=2, wrong=0, cannot_tell=0))
+        self.assertIn("8 were right", t); self.assertIn("closely related product", t); self.assertNotIn("wrong", t)
+
 
 if __name__ == "__main__":
     unittest.main()
