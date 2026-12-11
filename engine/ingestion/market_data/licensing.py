@@ -179,13 +179,24 @@ def _cells(line):
     if t.endswith("|"): t = t[:-1]
     return t.split("|")
 
+# a reverse-valuation table: rows "2x", "3x" ... of today's market cap under an "Outcome" or "Target" column
+_REV_HEAD = re.compile(r"^\s*(?:outcome|target|multiple\s+of\s+today)\b", re.I)
+_REV_ROW = re.compile(r"^\s*\d+(?:\.\d+)?\s*[x×]\s*$")
+
 def _redact_tables(s):
-    if "|" not in s or not MKT_COL.search(s): return s
+    if "|" not in s or not (MKT_COL.search(s) or re.search(r"\|\s*(?:outcome|target)\s*\|", s, re.I)): return s
     lines = s.split("\n")
     i, changed = 0, False
     while i < len(lines) - 1:
         if "|" in lines[i] and _RULE.match(lines[i + 1]):
-            cols = [k for k, c in enumerate(_cells(lines[i])) if MKT_COL.search(c)]
+            head = _cells(lines[i])
+            cols = [k for k, c in enumerate(head) if MKT_COL.search(c)]
+            if head and _REV_HEAD.match(head[0]):
+                rows = []
+                for l in lines[i + 2:i + 5]:
+                    if not l.lstrip().startswith("|"): break
+                    rows.append(_cells(l))
+                if rows and all(_REV_ROW.match(r[0]) for r in rows): cols = list(range(1, len(head)))
             j = i + 2
             while j < len(lines) and lines[j].lstrip().startswith("|"):
                 if cols:
