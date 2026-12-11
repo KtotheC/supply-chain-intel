@@ -2,7 +2,7 @@
 
 Built 2026-12-11 from SEC EDGAR filings made 2023-12-12 to 2026-12-11. A filer is listed when its reports use the part's name near wording such as "we manufacture" or "we supply". "Hits" counts matching filings: more hits means the company talks about the part more often, not that it is bigger. Companies marked [research] come from our own research, which also covers firms that do not file with the SEC. Companies that only say they buy the part are listed separately as buyers.
 
-236 parts searched, 165 with at least one SEC filer, 478 companies, 427 with a ticker.
+236 parts searched, 140 with at least one SEC filer, 312 companies, 266 with a ticker.
 
 ## Leading-edge logic wafer fabrication (the GPU and ASIC compute die, TSMC N4/N3 class, N2 coming)
 
@@ -1904,27 +1904,25 @@ No suppliers found.
 
 ## Multilayer EUV mirrors and Schwarzschild-type imaging optics
 
-- COHERENT CORP. (COHR) 2 hits, 10-K filed 2024-08-16 [not checked yet] [weak match]
+- COHERENT CORP. (COHR) 2 hits, 10-K filed 2024-08-16 [supplies inputs or tools]
+  Checked: cooled SiC mirrors, patterned reticles and CVD diamond windows for lithography tools
   > iivi-20240630 FALSE 2024 FY 0000820318 http://fasb.org/us-gaap/2024#AccountingStandardsUpdate202006Member http://fasb.org/us-gaap/2024#CostsAndExpenses http://fasb.org/us-gaap/2024#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2024#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2024#OtherAccruedLiabilitiesCurrent http://fasb.org/us-gaap/2024#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2024#OtherAssetsNoncurrent http://fasb.org/us-gaap/2024#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2024#OtherAssetsNoncurrent http://fasb.org/us-gaap/2024#PrepaidExpen...
   https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [not checked yet]
-  > As original equipment manufacturers (OEM) demand waned for such crystals the Company transitioned to a vertically integrated photonics manufacturer focused in three main categories: Ultraviolet (UV) to Infrared (IR) Optical Components, X-ray Imaging Optics, and Metal Substrate Optics.
-  https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
-- LIGHTPATH TECHNOLOGIES INC (LPTH) 2 hits, 10-Q filed 2024-05-09 [not checked yet]
-  > Our capabilities include precision molded optics, thermal imaging optics, custom designed optics, and the design and manufacturing of optical assemblies and subsystems.
-  https://www.sec.gov/Archives/edgar/data/889971/000165495424005881/lpth_10q.htm
 
 ## CMP polishing tools with integrated post-CMP clean
 
 Duopoly-like market (Applied, Ebara) with Chinese entrants; needed to add hybrid-bond prep capacity.
 
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [not checked yet] [weak match]
+- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [supplies inputs or tools]
+  Checked: CMP slurries, polishing pads, post-CMP cleaning chemistries, filtration and slurry monitoring
   > Our offerings include: • CMP slurries for polishing semiconductor materials, including tungsten, dielectric materials, copper, tantalum (commonly referred to as “barrier”), molybdenum, aluminum, silicon carbide (“SiC”) and gallium nitride (“GaN”); • CMP polishing pads used with slurries across a range of polishing tools, wafers, technology nodes and applications, including tungsten, copper, and dielectrics; • Formulated cleaning chemistries that remove residues from wafer surfaces after the CMP process; 2 Table of Contents • Filtration and purification solutions that remove select particles an...
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
-- AMTECH SYSTEMS INC (ASYS) 3 hits, 10-K filed 2026-12-09 [not checked yet]
+- AMTECH SYSTEMS INC (ASYS) 3 hits, 10-K filed 2026-12-09 [supplies inputs or tools]
+  Checked: CMP slurries, consumables and CMP head testers/services
   > The Entrepix Entegrity Head Tester evaluates CMP polishing-head zones for leakage, cross talk, and performance.
   https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
-- Qnity Electronics, Inc. (Q) 1 hits, 10-K filed 2026-02-26 [not checked yet]
+- Qnity Electronics, Inc. (Q) 1 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
+  Checked: CMP slurries and post-CMP cleaning chemistries
   > Our advanced formulations enable effective CMP polishing, wafer cleaning, surface preparation, cleaning and selective etching.
   https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm
 
@@ -1932,16 +1930,13 @@ Duopoly-like market (Applied, Ebara) with Chinese entrants; needed to add hybrid
 
 Activation sets bond energy; mostly built into bonder platforms.
 
-- TOWER SEMICONDUCTOR LTD (TSEM) 4 hits, 20-F filed 2026-04-30 [not checked yet]
+- TOWER SEMICONDUCTOR LTD (TSEM) 4 hits, 20-F filed 2026-04-30 [only mentions it]
   > Numerous emerging applications require 3D integration, in particular, high precision wafer bonding.
   https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm
-- Butterfly Network, Inc. (BFLY) 3 hits, 10-K filed 2026-02-27 [not checked yet]
-  > Pursuant to the Stanford Agreement, Stanford granted us a co-exclusive, worldwide license to make, have made, use, import, offer to sell, and sell products covered by patent rights to Stanford’s wafer bonding technology.
-  https://www.sec.gov/Archives/edgar/data/1804176/000180417626000009/bfly-20251231.htm
-- SkyWater Technology, Inc (SKYT) 3 hits, 10-K filed 2026-03-11 [not checked yet]
+- SkyWater Technology, Inc (SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
   > This facility supports development and manufacturing of advanced packaging solutions, including fan-out wafer-level packaging, silicon interposers and hybrid wafer bonding.
   https://www.sec.gov/Archives/edgar/data/1819974/000181997426000009/skyt-20251228.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2026-02-25 [not checked yet]
+- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2026-02-25 [only mentions it]
   > Wafer bonding Wafer bonding is a rising trend in chip manufacturing that enables the fusion of separate wafers – such as Logic and Memory (see box ) – into a single, high -performance stack.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 
@@ -1951,7 +1946,7 @@ Buyers (they say they purchase it): MICRON TECHNOLOGY INC (MU); Cavitation Techn
 
 Core of the tool; believed made in-house by Veeco (hypothesis)
 
-- INTEVAC INC (IVAC) 2 hits, 10-K filed 2025-02-14 [not checked yet]
+- INTEVAC INC (IVAC) 2 hits, 10-K filed 2025-02-14 [only mentions it]
   > Other competitors are Kaufmann and Robinson, Inc., who are known for their technical expertise on ion sources, radio frequency (RF) discharges, and power supplies, and Techleader Tooling, Inc.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
 
@@ -1959,16 +1954,16 @@ Core of the tool; believed made in-house by Veeco (hypothesis)
 
 Consumed by IBD; suppliers unverified (hypothesis)
 
-- SCI Engineered Materials, Inc. (SCIA) 6 hits, 10-K filed 2026-02-17 [not checked yet]
+- SCI Engineered Materials, Inc. (SCIA) 6 hits, 10-K filed 2026-02-17 [unclear]
   > Over the years we expanded our product line by adding other High T c Powders, sintered shapes, single crystal substrates, and non-superconducting sputtering targets.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926015820/scia-20251231x10k.htm
-- Solstice Advanced Materials Inc. (SOLS) 6 hits, 10-Q filed 2026-11-04 [not checked yet]
+- Solstice Advanced Materials Inc. (SOLS) 6 hits, 10-Q filed 2026-11-04 [unclear]
   > ESM products include, among others, sputtering targets, lightweight high-strength fibers and high-purity life science solutions.
   https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm
-- UNITED MICROELECTRONICS CORP (UMC) 6 hits, 20-F filed 2026-04-30 [not checked yet]
+- UNITED MICROELECTRONICS CORP (UMC) 6 hits, 20-F filed 2026-04-30 [buys it]
   > Raw Materials Our manufacturing processes use many raw materials, primarily silicon wafers, chemicals, gases and various types of precious sputtering targets.
   https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm
-- SkyWater Technology, Inc (SKYT) 3 hits, 10-K filed 2026-03-11 [not checked yet]
+- SkyWater Technology, Inc (SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
   > (metal sputtering targets) 12 • JX Metals USA, Inc.
   https://www.sec.gov/Archives/edgar/data/1819974/000181997426000009/skyt-20251228.htm
 
@@ -1990,9 +1985,8 @@ No suppliers found.
 
 Image quality and throughput.
 
-- VEECO INSTRUMENTS INC (VECO) 1 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > Our IBD technology is a key enabler of 26 Table of Contents the multilayer mirrors used in EUV mask blanks, and our product roadmap is well positioned to support evolving High-NA requirements and the industry’s development of larger-format masks.
-  https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
+No suppliers found.
+
 
 ## Ultra-high-vacuum chambers, nanometre stages and EUV-compatible mask handling
 
@@ -2012,47 +2006,36 @@ No suppliers found.
 
 Needed to scale TRUMPF output; makers not identified.
 
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [not checked yet]
+- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [buys it]
   > The need to maintain precision alignment typically represents a challenge for optical systems intended for use in production environments, but we have developed proprietary active and automated alignment technology that solves this challenge and streamlines laser assembly and leads to robust and reliable performance in the field.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
-- BENCHMARK ELECTRONICS INC (BHE) 2 hits, 10-K filed 2026-02-24 [not checked yet] [weak match]
-  > 10-K true 0000863436 false FY http://fasb.org/us-gaap/2025#UsefulLifeShorterOfTermOfLeaseOrAssetUtilityMember http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#LongTermDebtAndCapitalLeaseObligationsCurrent http://fasb.org/us-gaap/2025#LongTermDebtAndCapitalLeaseObligationsCurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent 0 http://fasb.org/srt/2025...
-  https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm
-- PRECISION OPTICS CORPORATION, INC. (POCI) 2 hits, 10-K filed 2026-09-28 [not checked yet]
-  > Optical Communication Terminals used in emerging satellite constellations require compact, lightweight and high-performance optical assemblies, creating a strong fit with our Microprecision™ optics, opto-mechanical design, precision alignment and scalable manufacturing capabilities.
-  https://www.sec.gov/Archives/edgar/data/867840/000168316826007462/poci_i10k-063026.htm
-- RxSight, Inc. (RXST) 2 hits, 10-K filed 2025-02-25 [not checked yet]
-  > The optics are bonded into their mounts using epoxies, which are then oven cured, assembled into the main optical housing and optimized on a proprietary precision alignment station.
-  https://www.sec.gov/Archives/edgar/data/1111485/000095017025026681/rxst-20241231.htm
 
 ## Collector substrate (large cooled mirror body, material not confirmed)
 
 The substrate must be polished, cooled and withstand kilowatt-level heat loads; supplier unconfirmed.
 
-- Amprius Technologies, Inc. (AMPX, AMPX-WT) 3 hits, 10-K filed 2025-03-20 [not checked yet]
-  > The dominant raw materials for our silicon anode include silane gas, which is used in making the silicon anodes, and nickel foil, which is used for the anode current collector substrate.
-  https://www.sec.gov/Archives/edgar/data/1899287/000189928725000012/ampx-20241231.htm
+No suppliers found.
+
 
 ## Glass furnace refractories and furnace engineering (e.g. Saint-Gobain, AGC Ceramics)
 
-- 5E Advanced Materials, Inc. (FEAM, FEAV) 1 hits, 10-Q filed 2026-02-17 [not checked yet]
-  > During October 2025, we shipped an additional 20 tons of boric acid produced from our SSF to a potential customer for a large-scale specialty glass trial, and during December of 2025 we were notified that the boric acid had been dispatched into the glass furnace.
-  https://www.sec.gov/Archives/edgar/data/1888654/000119312526054543/feam-20251231.htm
-- GENESIS ENERGY LP (GEL) 1 hits, 10-K filed 2024-02-23 [not checked yet]
-  > Soda ash is highly valued by manufacturers of flat and container glass because it lowers the temperature of the batch in a glass furnace.
-  https://www.sec.gov/Archives/edgar/data/1022321/000102232124000018/gel-20231231.htm
+No suppliers found.
+
 
 ## Neodymium-iron-boron permanent magnets for servo motors
 
 Motor magnet tracks
 
-- 5E Advanced Materials, Inc. (FEAM, FEAV) 2 hits, 10-Q filed 2026-05-12 [not checked yet]
+- 5E Advanced Materials, Inc. (FEAM, FEAV) 2 hits, 10-Q filed 2026-05-12 [supplies inputs or tools]
+  Checked: ferroboron (boron source for NdFeB magnets), still in R&D
   > Highlights for the Three Months Ended March 31, 2026 Operational Highlights Ferroboron Supply Chain Initiative We are advancing research and development to produce ferroboron, an iron-boron alloy used in specialty steel and as a boron source in neodymium-iron-boron permanent magnet manufacturing.
   https://www.sec.gov/Archives/edgar/data/1888654/000119312526219331/feam-20260331.htm
-- MP Materials Corp. / DE (MP) 2 hits, 10-K filed 2026-02-26 [not checked yet]
+- MP Materials Corp. / DE (MP) 2 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
+  Checked: neodymium/NdPr oxide feedstock for NdFeB magnets
   > SEC 2025 Technical Report Summary Update– Mountain Pass Mine Page 50 In 1989, Old Molycorp began production of dysprosium oxide and increased its output of neodymium to satisfy the demand created by the growing neodymium-iron-boron permanent magnet industry.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm
-- USA Rare Earth, Inc. (USAR) 2 hits, 10-Q filed 2026-05-14 [not checked yet]
+- USA Rare Earth, Inc. (USAR) 2 hits, 10-Q filed 2026-05-14 [makes it]
+  Checked: sintered NdFeB permanent magnets
   > Commissioning of Phase 1a should enable us to begin fulfilling customer orders for sintered neodymium-iron-boron permanent magnets in the second quarter of 2026.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
 
@@ -2063,62 +2046,50 @@ No suppliers found.
 
 ## IGBT/SiC power modules and microcontrollers for servo drives
 
-- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [not checked yet]
+- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [supplies inputs or tools]
+  Checked: diffusion and high-temp furnaces and SiC substrate processing equipment used to make power semiconductors and power modules
   > In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.
   https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm
-- Ballard Power Systems Inc. (BLDP) 8 hits, 40-F filed 2026-03-12 [not checked yet]
-  > The Weichai-Ballard JV’s business is to manufacture Ballard’s FCgen ® -LCS fuel cell bipolar plates, stacks and power modules for bus, commercial truck and forklift applications with certain exclusive rights in China.
-  https://www.sec.gov/Archives/edgar/data/1453015/000162828026017045/ballard993123125annualinfo.htm
-- Eaton Corp plc (ETN) 8 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Acquisition of a 49 % stake in NordicEPOD AS On May 31, 2024, Eaton acquired a 49 percent stake in NordicEPOD AS, which designs and assembles standardized power modules for data centers in the Nordic region.
-  https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm
-- Nikola Corp (NKLA) 7 hits, 10-K filed 2025-10-09 [not checked yet] [weak match]
-  > nkla-20241231 0001731289 2024 FY false 0.03333 0.03333 0.03333 0.03333 1 1 1 http://fasb.org/us-gaap/2024#AssetImpairmentCharges 1 1 http://fasb.org/us-gaap/2024#OtherNonoperatingIncomeExpense http://fasb.org/us-gaap/2024#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2024#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2024#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2024#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-ga...
-  https://www.sec.gov/Archives/edgar/data/1731289/000173128925000065/nkla-20241231.htm
-- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 6 hits, 10-K filed 2026-08-27 [not checked yet]
+- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 6 hits, 10-K filed 2026-08-27 [makes it]
+  Checked: IGBTs and integrated power modules (home appliance/industrial motor control)
   > We also developed new technologies and products designed to penetrate into markets beyond our MOSFET computing base, including the consumer, communications and industrial markets, Insulated Gate Bipolar Transistors, or IGBTs and integrated power modules for the home appliance market, as well as power integrated circuits (“ICs”) for personal computing (“PC”), advanced computing and gaming applications.
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026059261/aosl-20260630.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [not checked yet]
+- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
+  Checked: outsourced packaging and assembly of multi-die SiC/GaN power modules
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
-- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [not checked yet] [weak match]
-  > hei-20251031 0000046619 false FY 2025 http://fasb.org/us-gaap/2025#StraightLineDepreciationMethodMember http://www.heico.com/20251031#ElectronicTechnologiesGroupMember http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense 1 year, 1 day 1 1 year, 1 day http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabil...
-  https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [not checked yet]
+- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [makes it]
+  Checked: IGBTs, SiC MOSFETs and power modules
   > We combine a full range of packaging options with innovative die bonding technologies, utilizing both 36 silicon and wide bandgap materials Our portfolio includes silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules as well as a wide range of power bipolar transistors.
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
-- VICOR CORP (VICR) 6 hits, 10-K filed 2026-03-02 [not checked yet]
+- VICOR CORP (VICR) 6 hits, 10-K filed 2026-03-02 [only mentions it]
   > We believe our Advanced Products generally compete with power modules and power ICs developed and manufactured by IDMs and other fabless vendors of power semiconductors.
   https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm
-- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [not checked yet]
+- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [makes it]
+  Checked: thyristors/SCRs and power modules (plus rectifiers and diodes)
   > The products that comprise our Diodes business represent our broadest product line and include rectifiers, small signal diodes, protection diodes, thyristors/SCRs and power modules.
   https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm
-- WOLFSPEED, INC. (WOLF) 6 hits, 10-K filed 2026-08-20 [not checked yet]
+- WOLFSPEED, INC. (WOLF) 6 hits, 10-K filed 2026-08-20 [makes it]
+  Checked: SiC MOSFETs, Schottky diodes and power modules
   > Power Devices Our power device products consist of silicon carbide Schottky diodes, metal oxide semiconductor field effect transistors ("MOSFETs") and power modules.
   https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm
-- Wallbox N.V. (WBX) 6 hits, 20-F filed 2026-04-09 [not checked yet]
+- Wallbox N.V. (WBX) 6 hits, 20-F filed 2026-04-09 [buys it]
   > Supernova offers an internal design, with six independent power modules, makes it reliable, light and easy to install and service.
   https://www.sec.gov/Archives/edgar/data/1866501/000119312526149722/wbx-20251231.htm
-- POWER INTEGRATIONS INC (POWI) 5 hits, 10-K filed 2026-02-06 [not checked yet]
+- POWER INTEGRATIONS INC (POWI) 5 hits, 10-K filed 2026-02-06 [only mentions it]
   > Our motor-driver ICs compete with power modules from such companies as ON Semiconductor, Infineon, STMicroelectronics, Mitsubishi and Sanken as well as discrete designs from a wide range of other suppliers.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 4 hits, 20-F filed 2025-05-12 [not checked yet]
+- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 4 hits, 20-F filed 2025-05-12 [buys it]
   > Raw Materials and Suppliers ADSE sources primarily in European Union and Asia a number of key raw materials, parts and supplies for the assembly of its products including but not limited to semiconductors, power modules, battery cells, HVAC components, mechanical systems, electrical components, and electronic components, such as conductors, switches, fuses and DC-meters.
   https://www.sec.gov/Archives/edgar/data/1879248/000121390025041631/ea0239649-20f_adstec.htm
-- Capstone Green Energy Holdings, Inc. (CEPL) 4 hits, 10-K filed 2025-06-27 [not checked yet]
-  > By packaging the C200 microturbine power modules into single enclosures which are available in multiple sizes and are built in similar dimensions to a standard shipping container, we have created an upgradable family of microturbine offerings from 400 kW up to 1000 kW, or 1 MW, in a compact footprint engineered to function as a single source of power.
-  https://www.sec.gov/Archives/edgar/data/1009759/000155837025008930/cgeh-20250331x10k.htm
 
 Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
 
 ## Stator winding and magnet-assembly machinery
 
-- Lucid Group, Inc. (LCID) 3 hits, 10-K filed 2026-02-24 [not checked yet]
+- Lucid Group, Inc. (LCID) 3 hits, 10-K filed 2026-02-24 [buys it]
   > The motor also features an innovative patented cooling system that more effectively removes heat from the stator winding, reducing losses and boosting efficiency.
   https://www.sec.gov/Archives/edgar/data/1811210/000162828026011053/lcid-20251231.htm
-- CENTRAL PUERTO S.A. (CEPU) 2 hits, 20-F filed 2026-04-22 [not checked yet]
-  > Cogeneration Units TG26 experienced a stator winding damage.
-  https://www.sec.gov/Archives/edgar/data/1717161/000129281426002446/cepuform20f_2025.htm
 
 ## Diamond grinding wheels, back-grind tapes
 
@@ -2131,28 +2102,33 @@ No suppliers found.
 
 Inputs to laser debond tools
 
-- Nuburu, Inc. (BURU, BURUW) 14 hits, 10-Q filed 2026-11-23 [not checked yet]
+- Nuburu, Inc. (BURU, BURUW) 14 hits, 10-Q filed 2026-11-23 [makes it]
+  Checked: laser sources and laser platforms (via Lyocon subsidiary)
   > Lyocon Acquisition On January 15, 2026 (the “Lyocon Closing Date”), the Company consummated the acquisition of all of the ownership interests in Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms (the “Lyocon Acquisition”).
   https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm
-- NOVANTA INC (NOVT, NOVTU) 8 hits, 10-Q filed 2026-11-09 [not checked yet]
+- NOVANTA INC (NOVT, NOVTU) 8 hits, 10-Q filed 2026-11-09 [makes it]
+  Checked: laser sources and bearing spindles, precision motion
   > Automation Enabling Technologies The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.
   https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm
-- Lumentum Holdings Inc. (LITE) 6 hits, 10-K filed 2026-08-17 [not checked yet]
+- Lumentum Holdings Inc. (LITE) 6 hits, 10-K filed 2026-08-17 [makes it]
+  Checked: high-power laser sources and laser arrays
   > Beyond standard offerings, we deliver customized solutions tailored to specific customer needs, such as high-power laser sources, compact laser arrays, and advanced packaging schemes enabling co-packaged optics and integrated photonics assemblies.
   https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm
-- APPLIED ENERGETICS, INC. (AERG, AERGP) 5 hits, 10-Q filed 2024-11-14 [not checked yet]
+- APPLIED ENERGETICS, INC. (AERG, AERGP) 5 hits, 10-Q filed 2024-11-14 [only mentions it]
   > Harrison is an experienced professional in the area of laser sources including design, manufacturing, program management and business development, with an emphasis on semiconductor and solid-state lasers.
   https://www.sec.gov/Archives/edgar/data/879911/000121390024097856/ea0219100-10q_applied.htm
-- COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [not checked yet]
+- COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [makes it]
+  Checked: ultrafast pulsed laser sources, excimer lasers
   > Our products include CW lasers for microscopy, advanced ultrafast-pulsed laser sources, and high-energy pulsed excimer gas lasers.
   https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
-- IPG PHOTONICS CORP (IPGP) 4 hits, 10-K filed 2026-02-23 [not checked yet]
+- IPG PHOTONICS CORP (IPGP) 4 hits, 10-K filed 2026-02-23 [makes it]
+  Checked: fiber laser sources
   > Systems In addition to selling laser sources, we also offer a range of integrated and custom-developed laser systems designed to meet specific customer manufacturing requirements.
   https://www.sec.gov/Archives/edgar/data/1111928/000111192826000040/ipgp-20251231.htm
-- Innoviz Technologies Ltd. (INVZ) 2 hits, 20-F filed 2026-03-04 [not checked yet]
+- Innoviz Technologies Ltd. (INVZ) 2 hits, 20-F filed 2026-03-04 [buys it]
   > While ~1550nm systems can send stronger light pulses within eye-safety limits, they generally require more expensive laser sources and indium gallium arsenide (“InGaAs”) detectors (as silicon detectors cannot efficiently detect ~1550nm light), consume more electrical power, generate more heat, and result in larger form factors.
   https://www.sec.gov/Archives/edgar/data/1835654/000117891326000724/zk2634434.htm
-- META MATERIALS INC. (MMATQ) 1 hits, 10-K filed 2024-03-28 [not checked yet]
+- META MATERIALS INC. (MMATQ) 1 hits, 10-K filed 2024-03-28 [buys it]
   > Our tunable laser sources allow us to write holographic gratings efficiently and with great flexibility while avoiding compromises on the optical function.
   https://www.sec.gov/Archives/edgar/data/1431959/000095017024038010/mmat-20231231.htm
 
@@ -2162,7 +2138,7 @@ Buyers (they say they purchase it): POET TECHNOLOGIES INC. (POET)
 
 Powder purity sets thermal conductivity of the heater.
 
-- Sintx Technologies, Inc. (SINT) 6 hits, 10-K filed 2026-03-20 [not checked yet]
+- Sintx Technologies, Inc. (SINT) 6 hits, 10-K filed 2026-03-20 [only mentions it]
   > ● Silicon Nitride Powder.
   https://www.sec.gov/Archives/edgar/data/1269026/000149315226011924/form10-k.htm
 
@@ -2177,51 +2153,10 @@ No suppliers found.
 
 Position feedback
 
-- PRECISION OPTICS CORPORATION, INC. (POCI) 25 hits, 10-Q filed 2026-11-16 [not checked yet] [weak match]
-  > PRECISION OPTICS CORPORATION, INC. 10-Q false 2027 Q1 --06-30 0000867840 1 0000867840 2026-07-01 2026-09-30 0000867840 2026-11-12 0000867840 2026-09-30 0000867840 2026-06-30 0000867840 2025-07-01 2025-09-30 0000867840 us-gaap:CommonStockMember 2026-06-30 0000867840 us-gaap:AdditionalPaidInCapitalMember 2026-06-30 0000867840 us-gaap:RetainedEarningsMember 2026-06-30 0000867840 us-gaap:CommonStockMember 2025-06-30 0000867840 us-gaap:AdditionalPaidInCapitalMember 2025-06-30 0000867840 us-gaap:RetainedEarningsMember 2025-06-30 0000867840 2025-06-30 0000867840 us-gaap:CommonStockMember 2026-07-01 2...
-  https://www.sec.gov/Archives/edgar/data/867840/000168316826008853/poci_i10q-093026.htm
-- LIGHTPATH TECHNOLOGIES INC (LPTH) 22 hits, 10-Q filed 2026-11-10 [not checked yet]
-  > Revenue Product Revenue We are a manufacturer of infrared imaging cameras, optical assemblies, optical components and infrared materials.
-  https://www.sec.gov/Archives/edgar/data/889971/000143774926036178/lpth20260922_10q.htm
-- Optex Systems Holdings Inc (OPXS) 20 hits, 10-Q filed 2026-08-11 [not checked yet]
-  > (together with its subsidiaries, the “Company,” “Optex Systems Holdings,” “we,” “us,” and “our”) manufactures optical sighting systems and assemblies for the United States (“U.S.”) Department of Defense, foreign military applications and commercial markets.
-  https://www.sec.gov/Archives/edgar/data/1397016/000149315226037119/form10-q.htm
-- PFIZER INC (PFE) 20 hits, 10-Q filed 2026-11-03 [not checked yet]
-  > In addition, between 1967 and 1982, Warner-Lambert owned American Optical Corporation (American Optical), which manufactured and sold respiratory protective devices and asbestos safety clothing.
-  https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm
-- OPTICAL CABLE CORP (OCC) 18 hits, 10-Q filed 2026-09-09 [not checked yet] [weak match]
-  > occ20260731_10q.htm Q3 2026 --10-31 false 0001000230 1 1 1 1 1 http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#AccountsPayableAndAccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#AccountsPayableAndAccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#AccountsPayableAndAccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#AccountsPayabl...
-  https://www.sec.gov/Archives/edgar/data/1000230/000143774926029950/occ20260731_10q.htm
-- AMTECH SYSTEMS INC (ASYS) 17 hits, 10-K filed 2026-12-09 [not checked yet]
-  > Long-Term Growth Drivers We believe the following long-term trends support demand across our served markets: • Artificial Intelligence and Advanced Computing - Investment in Artificial Intelligence (AI) infrastructure, high-performance computing, advanced packaging, and emerging optical interconnect technologies is increasing packaging complexity and manufacturing requirements.
-  https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
-- VEECO INSTRUMENTS INC (VECO) 16 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > ​ Scientific & Other ​ Scientific & Other refers to advanced materials research and a range of manufacturing applications including optical coatings (laser mirrors, optical filters, and anti-reflective coatings).
-  https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- ALLIENT INC (ALNT) 15 hits, 10-Q filed 2026-11-04 [not checked yet]
+- ALLIENT INC (ALNT) 15 hits, 10-Q filed 2026-11-04 [makes it]
+  Checked: incremental and absolute optical encoders (type, linear vs rotary, not stated)
   > The Company’s products include brushed and brushless DC motors, brushless servo and torque motors, coreless DC motors, integrated brushless motor-drives, gearmotors, gearing, modular digital servo drives, motion controllers, incremental and absolute optical encoders, active and passive filters for power quality and harmonic issues, transformers, and other controlled motion-related products.
   https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm
-- APPLIED OPTOELECTRONICS, INC. (AAOI) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > The Company designs and manufactures a wide range of optical communications products at varying levels of integration, from components, subassemblies and modules to complete turn-key equipment.
-  https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm
-- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [not checked yet]
-  > Data centers use InP devices for high-speed optical data transmission.
-  https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- Cytek Biosciences, Inc. (CTKB) 15 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > Key components in our products that are supplied by sole or single source suppliers include certain lasers and semiconductors that are used in our optical, electrical and fluidic subassemblies.
-  https://www.sec.gov/Archives/edgar/data/1831915/000162828026070259/ctkb-20260930.htm
-- GEOSPACE TECHNOLOGIES CORP (GEOS) 15 hits, 10-K filed 2026-11-20 [not checked yet]
-  > The product, known as Insight by OptoSeis offers a passive, all-optical downhole sensor network - no electronics downhole - resulting in years long operational lifetime at 150°C.
-  https://www.sec.gov/Archives/edgar/data/1001115/000143774926037884/geos20260930_10k.htm
-- IPG PHOTONICS CORP (IPGP) 15 hits, 10-Q filed 2026-11-03 [not checked yet]
-  > SEGMENT REPORTING The Company operates in one segment which involves the design, development, production and distribution of fiber lasers, laser and non-laser systems, fiber amplifiers, and related optical components.
-  https://www.sec.gov/Archives/edgar/data/1111928/000111192826000182/ipgp-20260930.htm
-- RAND CAPITAL CORP (RAND) 15 hits, 10-Q filed 2026-05-06 [not checked yet]
-  > 12/31/21 12 % 1,720,830 1,720,830 3.4 % imaged optical components and calibration Warrant for 1,167 shares.
-  https://www.sec.gov/Archives/edgar/data/81955/000119312526207688/rand-20260331.htm
-- Lumentum Holdings Inc. (LITE) 14 hits, 10-K filed 2026-08-17 [not checked yet]
-  > (“we,” “us,” “our”, “Lumentum” or the “Company”) is a global leader in optical and photonic technologies and an industry-leading provider of optical and photonic products based on revenue and market share.
-  https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm
 
 Buyers (they say they purchase it): 908 Devices Inc. (MASS); CALIX, INC (CALX); IMAGING DIAGNOSTIC SYSTEMS INC /FL/ (no ticker); L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX); NCR Atleos Corp (NATL); SYNOPSYS INC (SNPS); 3M CO (MMM); Energous Corp (WATT)
 
@@ -2229,24 +2164,16 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS); CALIX, INC (CALX); 
 
 Needed to expand stage output
 
-- 3M CO (MMM) 2 hits, 10-Q filed 2026-10-20 [not checked yet]
+- 3M CO (MMM) 2 hits, 10-Q filed 2026-10-20 [only mentions it]
   > Divestitures: In the second quarter of 2026, 3M completed the sale of its precision grinding and finishing business, formerly within the Safety and Industrial business.
   https://www.sec.gov/Archives/edgar/data/66740/000006674026000311/mmm-20260930.htm
-- AVIENT CORP (AVNT) 2 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
-  > Business Director, from March 2017 to May 2018; Regional Business Leader, Precision Grinding & Finishing, from January 2016 to March 2017; Global Business Leader, from February 2014 to December 2015; Global Business manager, from September 2012 to February 2014; Global Market Development Manager, from February 2011 to August 2012; Global Marketing Manager, from July 2010 to January 2011; Marketing Supervisor, from December 2008 to June 2010; and other positions beginning in November 2002 including Lean Six Sigma Black Belt. 15 AVIENT CORPORATION Woon Keat Moh : Senior Vice President and Presid...
-  https://www.sec.gov/Archives/edgar/data/1122976/000112297626000039/avnt-20251231.htm
-- Semilux International Ltd. (SELX) 2 hits, 20-F filed 2025-11-10 [not checked yet]
-  > Grinding: This initial phase of the manufacturing process involves precision grinding of raw materials.
-  https://www.sec.gov/Archives/edgar/data/1990950/000121390025108334/ea0262667-20f_semilux.htm
-- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [not checked yet]
-  > Our finishing capabilities include precision grinding, slicing, wire electrical discharge machining (“EDM”), and surface treatment including nickel, zinc, and epoxy coating lines.
-  https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 
 ## Large-field projection lenses and optics for i-line/KrF
 
 Core of the stepper; sets field size and resolution.
 
-- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [not checked yet]
+- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [supplies inputs or tools]
+  Checked: precision optical components sold to customers who use them in projection lenses (not stepper-grade i-line/KrF lenses)
   > Our customers primarily utilize our products for defense and security, optical diagnosis and imaging and projection lenses and heads-up displays.
   https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm
 
@@ -2254,7 +2181,8 @@ Core of the stepper; sets field size and resolution.
 
 Sets overlay accuracy for stitching.
 
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [not checked yet] [weak match]
+- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [makes it]
+  Checked: lithography systems (TWINSCAN) with built-in dual wafer stages
   > asml-20251231 0000937966 2025 FY FALSE TRUE FALSE FALSE FALSE http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#AccountsPayableCurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsNoncurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsNoncurrent ht...
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 
@@ -2262,7 +2190,7 @@ Sets overlay accuracy for stitching.
 
 Light source of the tool.
 
-- SemiLEDs Corp (LEDS) 3 hits, 10-K filed 2026-11-27 [not checked yet] [weak match]
+- SemiLEDs Corp (LEDS) 3 hits, 10-K filed 2026-11-27 [only mentions it]
   > Additional factors that may limit the adoption of UVLEDs for mercury lamps include, among others: • a significant reduction in or discontinuation of government regulations and economic incentives to promote the development of the UVLED industry or government regulations that discourage the use of mercury; • changes in economic and market conditions that affect the use of mercury, for example declining environmental awareness of the damage caused by mercury; and • capital expenditures for new and replacement systems by end-users of UVLED products, which may decline during economic downturns. Ou...
   https://www.sec.gov/Archives/edgar/data/1333822/000119312526479479/leds-20260831.htm
 
@@ -2270,13 +2198,15 @@ Light source of the tool.
 
 Co-reactant for all glycidyl epoxy resins
 
-- OLIN Corp (OLN) 15 hits, 10-Q filed 2026-10-30 [not checked yet]
+- OLIN Corp (OLN) 15 hits, 10-Q filed 2026-10-30 [makes it]
+  Checked: epichlorohydrin, allyl chloride, phenol and acetone precursors, epoxy resins
   > The Epoxy segment produces and sells a full range of epoxy materials and precursors, including aromatics (acetone and phenol), allyl chloride, epichlorohydrin, liquid epoxy resins, solid epoxy resins and formulated solutions products such as converted epoxy resins and additives.
   https://www.sec.gov/Archives/edgar/data/74303/000007430326000093/oln-20260930.htm
-- WESTLAKE CORP (WLK) 12 hits, 10-K filed 2026-02-26 [not checked yet]
+- WESTLAKE CORP (WLK) 12 hits, 10-K filed 2026-02-26 [makes it]
+  Checked: epichlorohydrin (ECH), bisphenol A, allyl chloride and epoxy resins
   > Closure of Pernis Facilities In the second and third quarter of 2025, due to the sustained deterioration of Westlake Epoxy sales volumes and prices in recent years, we permanently ceased operations of the allyl chloride (AC), epichlorohydrin (ECH), bisphenol A (BPA), liquid epoxy resin (LER) and solid epoxy resin (SER) units at our site in Pernis, the Netherlands.
   https://www.sec.gov/Archives/edgar/data/1262823/000126282326000016/wlk-20251231.htm
-- Huntsman CORP (HUN) 6 hits, 10-K filed 2026-02-18 [not checked yet] [weak match]
+- Huntsman CORP (HUN) 6 hits, 10-K filed 2026-02-18 [buys it]
   > ABB, BMW, Bodo Moeller, Boeing, Bosch, GMZ, Isola, Motic (Xiamen), Schneider, Siemens, Speed Fair and TTM BLR, epichlorohydrin, amines, polyols, isocyanates, acrylic materials, hardeners, fillers, butadiene and acrylonitrile 3M, Henkel, Westlake and Xiongrun High performance thermoset resins, curing and toughening agents and carbon nanotubes additives High performance chemical building blocks sold to formulators who develop formulations for aerospace, automotive, oil and gas, coatings, construction, electronics and electrical insulation applications. 3M, Azelis, Azko, Henkel, Hexcel, Hilti, Om...
   https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm
 
@@ -2298,7 +2228,7 @@ No suppliers found.
 
 Needed to expand filler capacity
 
-- TANTECH HOLDINGS LTD (TANH) 6 hits, 20-F filed 2026-05-14 [not checked yet]
+- TANTECH HOLDINGS LTD (TANH) 6 hits, 20-F filed 2026-05-14 [buys it]
   > Such equipment includes furnaces, boilers, mixers, kilns/ovens, jet mills, pulverizers, chemical analytic equipment, generators, briquette hydraulic powder molding machines, carbon activation and pickling tanks, belt dryers, air compressors, bamboo vinegar refining equipment, container production lines, hot acid/water washing equipment and automatic packing machines.
   https://www.sec.gov/Archives/edgar/data/1588084/000147793226003132/tanh_20f.htm
 
@@ -2320,21 +2250,15 @@ No suppliers found.
 
 Core of Schottky and cold-field tips
 
-- Arlo Technologies, Inc. (ARLO) 6 hits, 10-K filed 2026-02-27 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1736946/000173694626000031/arlo-20251231.htm
-- GRUPO SIMEC, S.A.B. de C.V. (SIM) 6 hits, 20-F filed 2026-07-31 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/887153/000121390026083889/ea0299895-20f_grupo.htm
-- Ternium S.A. (TX) 6 hits, 20-F filed 2026-03-31 [not checked yet] [weak match]
-  > tx-20251231 0001342874 2025 FY FALSE xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure tx:group tx:member tx:vicePresident iso4217:BRL xbrli:shares tx:officer utr:D tx:installment tx:plan tx:method tx:segment tx:employee utr:MW utr:T utr:km iso4217:EUR iso4217:MXN iso4217:GTQ tx:justice iso4217:BRL tx:decision tx:claim utr:m3 utr:MMBTU tx:letter_of_credit tx:distributor tx:vote 0001342874 2025-01-01 2025-12-31 0001342874 dei:BusinessContactMember 2025-01-01 2025-12-31 0001342874 tx:AmericanDepositorySharesMember 2025-01-01 2025-12-31 0001342874 ifrs-full:OrdinarySharesMember 2025-01...
-  https://www.sec.gov/Archives/edgar/data/1342874/000134287426000020/tx-20251231.htm
+No suppliers found.
+
 
 ## Electropolishing, UHV test and welding equipment for emitter tips
 
 Needed to scale emitter output
 
-- JE Cleantech Holdings Ltd (JCSE) 3 hits, 20-F filed 2026-05-08 [not checked yet]
-  > Certain modules and components will also undergo electropolishing prior to assembly to provide additional protection to their stainless steel surface.
-  https://www.sec.gov/Archives/edgar/data/1905511/000149315226021923/form20-f.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): RELIANCE, INC. (RS)
 
@@ -2342,51 +2266,52 @@ Buyers (they say they purchase it): RELIANCE, INC. (RS)
 
 Plates and chips are etched silicon MEMS.
 
-- KLA CORP (KLAC) 21 hits, 10-Q filed 2026-10-29 [not checked yet]
+- KLA CORP (KLAC) 21 hits, 10-Q filed 2026-10-29 [supplies inputs or tools]
+  Checked: vacuum deposition and etch process tools used by MEMS manufacturers
   > Specialty Semiconductor Process The Specialty Semiconductor Process segment develops and sells advanced vacuum deposition and etching process tools, which are used by a broad range of specialty semiconductor customers, including manufacturers of microelectromechanical systems (“MEMS”), radio frequency (“RF”) communication chips and power semiconductors for automotive and industrial applications.
   https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm
-- Knowles Corp (KN) 15 hits, 10-Q filed 2026-10-27 [not checked yet] [weak match]
+- Knowles Corp (KN) 15 hits, 10-Q filed 2026-10-27 [unclear]
   > kn-20260930 0001587523 12/31 2026 Q3 false http://fasb.org/us-gaap/2026#OtherAffiliatesMember http://fasb.org/us-gaap/2026#OtherAffiliatesMember http://fasb.org/us-gaap/2026#OtherAffiliatesMember http://fasb.org/us-gaap/2026#OtherAffiliatesMember http://fasb.org/us-gaap/2026#OtherAffiliatesMember http://fasb.org/us-gaap/2026#OtherAffiliatesMember http://www.knowles.com/20260930#CostofGoodsSoldRestructuringCharges http://www.knowles.com/20260930#CostofGoodsSoldRestructuringCharges http://www.knowles.com/20260930#OperatingExpensesRestructuring http://www.knowles.com/20260930#OperatingExpensesRes...
   https://www.sec.gov/Archives/edgar/data/1587523/000158752326000035/kn-20260930.htm
-- SITIME Corp (SITM) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
+- SITIME Corp (SITM) 15 hits, 10-Q filed 2026-11-05 [buys it]
   > In addition, the Company has a multi-year agreement to purchase minimum quantities of micro-electro-mechanical systems ("MEMS") wafers and is responsible for research and development, tooling, and samples cost under the agreement.
   https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm
-- MICROVISION, INC. (MVIS) 12 hits, 10-K filed 2026-03-04 [not checked yet]
+- MICROVISION, INC. (MVIS) 12 hits, 10-K filed 2026-03-04 [buys it]
   > is a pioneer in laser beam scanning, or LBS technology, which is based on our patented technology in micro-electromechanical systems, or MEMS, laser diodes, opto-mechanics, electronics, algorithms and software and how those elements are packaged into a small form factor.
   https://www.sec.gov/Archives/edgar/data/65770/000149315226008898/form10-k.htm
-- COHU INC (COHU) 10 hits, 10-K filed 2026-02-17 [not checked yet]
+- COHU INC (COHU) 10 hits, 10-K filed 2026-02-17 [only mentions it]
   > EQT provides test interface products including high performance thermal, MEMS, Infrared, Coaxial and Kelvin Contactors that expands our interface products in mid- to high-power contactors.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
-- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [not checked yet]
+- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [supplies inputs or tools]
+  Checked: process control and inspection tools for MEMS manufacturing
   > Our products are also used for process control in a number of other specialty device manufacturing markets, including light emitting diodes (“LED”), vertical-cavity surface-emitting lasers (“VCSEL”), micro-electromechanical systems (“MEMS”), CMOS image sensors (“CIS”), silicon and compound semiconductor (SiC and GaN) power devices, analog devices, RF filters, data storage, and certain industrial and scientific applications.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- Qorvo, Inc. (QRVO) 8 hits, 10-K filed 2026-05-08 [not checked yet] [weak match]
+- Qorvo, Inc. (QRVO) 8 hits, 10-K filed 2026-05-08 [unclear]
   > rfmd-20260328 Qorvo, Inc. 0001604778 10-K false 2026 FY 7,873,633,809 88,013,673 FY 301 309 0.0001 0.0001 5,000 5,000 — — — — 0.0001 0.0001 405,000 405,000 87,741 92,920 87,741 92,920 P1Y http://fasb.org/us-gaap/2026#GoodwillAndIntangibleAssetImpairment http://fasb.org/us-gaap/2026#GoodwillAndIntangibleAssetImpairment P10Y http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb...
   https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm
-- TELEDYNE TECHNOLOGIES INC (TDY) 8 hits, 10-K filed 2026-02-20 [not checked yet]
+- TELEDYNE TECHNOLOGIES INC (TDY) 8 hits, 10-K filed 2026-02-20 [makes it]
+  Checked: MEMS manufacturing services (foundry)
   > We also produce and provide manufacturing services for micro electromechanical systems (“MEMS”) and high-performance, high-reliability semiconductors, including analog-to-digital and digital-to-analog converters, as well as unmanned aerial and ground systems.
   https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm
-- Akoustis Technologies, Inc. (AKTS) 7 hits, 10-Q filed 2024-11-14 [not checked yet]
+- Akoustis Technologies, Inc. (AKTS) 7 hits, 10-Q filed 2024-11-14 [unclear]
   > To construct the resonator devices that are the building blocks for its RF filters, the Company has developed a family of novel, high purity acoustic piezoelectric materials as well as a unique microelectromechanical system (“MEMS”) wafer semiconductor process, collectively referred to as XBAW® technology.
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024097800/ea0218907-10q_akoustis.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [not checked yet]
+- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [only mentions it]
   > Mainstream Products Our Mainstream Products use wirebond interconnect technology to connect a die to a leadframe or substrate package carrier and include leadframe packages, substrate-based wirebond packages and micro-electro-mechanical systems (“MEMS”) packages.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
-- ANALOG DEVICES INC (ADI) 6 hits, 10-K filed 2026-11-24 [not checked yet]
+- ANALOG DEVICES INC (ADI) 6 hits, 10-K filed 2026-11-24 [only mentions it]
   > • Sensors & Actuators —Our analog technology portfolio is comprised of sensor and actuator products, including products based on micro-electro-mechanical systems (MEMS) technology.
   https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm
-- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [not checked yet]
+- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [only mentions it]
   > High-frequency integrated circuits such as wireless communications products, computers servers, personal computer peripherals, and MEMS sensors.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [not checked yet]
+- CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [supplies inputs or tools]
+  Checked: wafer inspection systems used for MEMS and other wafers
   > Camtek’s systems inspect wafers for the most demanding semiconductor market segments, including Advanced Packaging, Chiplets, HBM, Compound Semiconductors, Memory, CMOS Image Sensors, Power, RF and MEMS, serving the industry’s leading global IDMs, OSATs, and foundries.
   https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm
-- FORMFACTOR INC (FORM) 6 hits, 10-K filed 2026-02-20 [not checked yet]
+- FORMFACTOR INC (FORM) 6 hits, 10-K filed 2026-02-20 [only mentions it]
   > Our probe cards utilize a variety of technologies and product architectures, including micro-electromechanical systems (MEMS) technologies.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
-- Ferrari N.V. (RACE) 6 hits, 20-F filed 2026-02-19 [not checked yet]
-  > Before joining Ferrari, he was President of STMicroelectronics’, Analog, MEMS and Sensors Group, since January 2016 and also a member of ST’s Executive Committee from May 31, 2018.
-  https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm
 
 Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); M-tron Industries, Inc. (MPTI); OOMA INC (OOMA); GB SCIENCES INC (GBLX); ioneer Ltd (GSCCF, IONR); NIOCORP DEVELOPMENTS LTD (NB, NIOBW)
 
@@ -2394,61 +2319,40 @@ Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); M-tron Indu
 
 Etching micron-scale hole arrays.
 
-- LAM RESEARCH CORP (LRCX) 3 hits, 10-K filed 2026-08-07 [not checked yet] [weak match]
+- LAM RESEARCH CORP (LRCX) 3 hits, 10-K filed 2026-08-07 [makes it]
+  Checked: deep silicon etch (DRIE) equipment, Syndion family
   > lrcx-20260628 false 2026 FY 0000707549 P3Y P3Y P1Y P2Y http://xbrl.sec.gov/country/2026#US http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent 367 350 iso4217:USD xbrli:shares iso4217:USD xbrli:shares lrcx:segment lrcx:primary_market xbrli:pure lrcx:day lrcx:purchase_date lrcx:financial_institution lrcx:region lrcx:employee 00...
   https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm
 
 ## High-purity silicon tetrachloride and titanium tetrachloride glass precursors
 
-- Ferroglobe PLC (GSM) 6 hits, 20-F filed 2026-03-26 [not checked yet] [weak match]
+- Ferroglobe PLC (GSM) 6 hits, 20-F filed 2026-03-26 [supplies inputs or tools]
+  Checked: high-purity silicon metal, a feedstock for chlorination to silicon tetrachloride
   > Ferroglobe PLC_December 31, 2025 0001639877 2025 FY false true true true true true true false 1 1.000 P4Y P10Y P2Y 0.03 0.02 0.023 4691000 26727000 P14Y7M6D P14Y1M6D P11Y10M6D P12Y4M13D P10Y 5785000 P8Y6M P1Y P3Y 0.1 8038000 5165000 0.1 22706000 P3Y 0001639877 ifrs-full:DefinedBenefitPlansOtherThanMultiemployerPlansStatePlansAndPlansThatShareRisksBetweenEntitiesUnderCommonControlMember ifrs-full:WhollyUnfundedDefinedBenefitPlansMember country:FR 2025-01-01 2025-12-31 0001639877 ifrs-full:DefinedBenefitPlansOtherThanMultiemployerPlansStatePlansAndPlansThatShareRisksBetweenEntitiesUnderCommonCon...
   https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm
-- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [not checked yet]
+- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [buys it]
   > Silicon wafers are manufactured from high-purity silicon, a metalloid.
   https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm
-- Canadian Solar Inc. (CSIQ) 5 hits, 20-F filed 2026-04-10 [not checked yet] [weak match]
+- Canadian Solar Inc. (CSIQ) 5 hits, 20-F filed 2026-04-10 [buys it]
   > CANADIAN SOLAR INC._December 31, 2025 0001375877 2025 FY false http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/srt/2025#AffiliatedEntityMember http://fasb.org/srt/2025#AffiliatedEntityMember http://fasb.org/us-gaap/2025#RevenueFromContractWithCustomerIncludingAssessedTax http://fasb.org/us-gaap/2025#RevenueFromContractWithCustomerIncludingAssessedTax http://fasb.org/us-gaap/2025#RevenueFromContractWithCustomerIncludingAssessedTax Unlimited Unlimited P5Y http://...
   https://www.sec.gov/Archives/edgar/data/1375877/000110465926041976/csiq-20251231x20f.htm
-- DAQO NEW ENERGY CORP. (DQ) 2 hits, 20-F filed 2025-04-29 [not checked yet] [weak match]
+- DAQO NEW ENERGY CORP. (DQ) 2 hits, 20-F filed 2025-04-29 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm
-- DMC Global Inc. (BOOM) 1 hits, 10-K filed 2026-02-23 [not checked yet]
+- DMC Global Inc. (BOOM) 1 hits, 10-K filed 2026-02-23 [only mentions it]
   > Processes for manufacturing high-purity silicon utilize a broad range of highly corrosion-resistant clad alloys.
   https://www.sec.gov/Archives/edgar/data/34067/000003406726000009/boom-20251231.htm
 
 ## Ultra-flat polishing and interferometry equipment for glass blanks
 
-- MICRON TECHNOLOGY INC (MU) 12 hits, 10-K filed 2026-10-09 [not checked yet]
-  > The availability of materials or components, such as chemicals, silicon wafers, gases, photoresists, semiconductors, substrates, lead frames, printed circuit boards, targets, and reticle glass blanks is impacted by various factors.
-  https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm
+No suppliers found.
+
 
 ## Warping and sizing machines for glass yarn
 
 Prepares warp beams before weaving; Karl Mayer was named in a textile trade piece on AI-boom textile technology.
 
-- TREX CO INC (TREX) 4 hits, 10-K filed 2026-02-25 [not checked yet]
-  > Trex products offer a number of significant aesthetic advantages over wood while eliminating many of wood’s major functional disadvantages, which include warping, splitting, and other damage from moisture.
-  https://www.sec.gov/Archives/edgar/data/1069878/000119312526068732/trex-20251231.htm
-- URANIUM ENERGY CORP (UEC) 3 hits, 10-K filed 2026-09-29 [not checked yet]
-  > Subsequent erosion of the Granite Mountain highlands coupled with the down-warping of adjacent basins, such as the Wind River and Powder River Basins, combined to accumulate thousands of feet of sedimentary deposits.
-  https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm
-- ARMSTRONG WORLD INDUSTRIES INC (AWI) 2 hits, 10-K filed 2025-02-25 [not checked yet]
-  > We provide limited warranties for defects in materials or factory workmanship, sagging and warping, and certain other manufacturing defects.
-  https://www.sec.gov/Archives/edgar/data/7431/000095017025026060/awi-20241231.htm
-- AZEK Co Inc. (AZEK) 1 hits, 10-K filed 2024-11-20 [not checked yet]
-  > These products are primarily manufactured using capped wood composites and PVC technology that are aesthetically similar, yet functionally superior, to finished wood, as they require less maintenance, do not rot, are resistant to water, warping, insects, stains, moisture, mold, mildew, scuffs and scratching, and generally do not require painting or staining for protection.
-  https://www.sec.gov/Archives/edgar/data/1782754/000162828024048629/azek-20240930.htm
-- Himax Technologies, Inc. (HIMX) 1 hits, 20-F filed 2026-03-27 [not checked yet]
-  > For automotive TCONs, Himax has a dominant market share and offers a comprehensive product offerings featuring local dimming functionality, image enhancement, HDR, OSD, de-warping, to meet customers’ various needs of automotive displays We also provide gaming TCON for the new FHD 1000Hz, QHD 480Hz and UHD 240Hz gaming monitor and notebook.
-  https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm
-- James Hardie Industries plc (JHIUF, JHX) 1 hits, 10-K filed 2026-05-19 [not checked yet]
-  > Compared with traditional materials such as wood, our railing products are designed to reduce ongoing maintenance requirements by minimizing issues such as warping, corrosion and deterioration over time.
-  https://www.sec.gov/Archives/edgar/data/1159152/000115915226000045/jhx-20260331.htm
-- Namliong SkyCosmos, Inc. (NLSC) 1 hits, 10-K filed 2024-04-29 [not checked yet]
-  > It has higher weather resistance and solves problems such as cracking and warping of plastic wood.
-  https://www.sec.gov/Archives/edgar/data/1342219/000168316824002763/namliong_i10k-123123.htm
-- UNITED STATES LIME & MINERALS INC (USLM) 1 hits, 10-K filed 2024-02-29 [not checked yet]
-  > At the same time, there was a structural down warping to the south, which tilted the existing lower rocks to the south.
-  https://www.sec.gov/Archives/edgar/data/82020/000155837024002201/uslm-20231231xex96d4.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): AMBARELLA INC (AMBA); WORTHINGTON ENTERPRISES, INC. (WOR)
 
@@ -2456,10 +2360,10 @@ Buyers (they say they purchase it): AMBARELLA INC (AMBA); WORTHINGTON ENTERPRISE
 
 Burns off sizing and applies coupling agent; needed with every added weaving line.
 
-- CORE MOLDING TECHNOLOGIES INC (CMT) 6 hits, 10-K filed 2026-03-10 [not checked yet]
+- CORE MOLDING TECHNOLOGIES INC (CMT) 6 hits, 10-K filed 2026-03-10 [buys it]
   > Hand Lay-Up is a process that utilizes a shell mold, typically the cavity, where glass cloth, either chopped strand or continuous strand glass mat, is introduced into the cavity.
   https://www.sec.gov/Archives/edgar/data/1026655/000102665526000009/cmt-20251231.htm
-- TTM TECHNOLOGIES INC (TTMI) 6 hits, 10-Q filed 2024-08-06 [not checked yet]
+- TTM TECHNOLOGIES INC (TTMI) 6 hits, 10-Q filed 2024-08-06 [only mentions it]
   > Copper clad laminates (CCLs), a key raw material for the manufacture of PCBs, are made from epoxy resin, glass cloth, and copper foil.
   https://www.sec.gov/Archives/edgar/data/1116942/000095017024091772/ttmi-20240701.htm
 
@@ -2474,7 +2378,8 @@ No suppliers found.
 
 Light engines in direct imagers use UV LEDs and micromirror chips
 
-- SemiLEDs Corp (LEDS) 3 hits, 10-K filed 2026-11-27 [not checked yet]
+- SemiLEDs Corp (LEDS) 3 hits, 10-K filed 2026-11-27 [makes it]
+  Checked: vertical LED chips, including for UV curing applications
   > After the subsequent addition of a copper alloy layer and finally the removal of the sapphire substrate, we further process this multiple‑layered material to create individual vertical LED chips.
   https://www.sec.gov/Archives/edgar/data/1333822/000119312526479479/leds-20260831.htm
 
@@ -2482,22 +2387,19 @@ Light engines in direct imagers use UV LEDs and micromirror chips
 
 Needed to build CO2 and UV lasers and f-theta lenses
 
-- Fabrinet (FN) 12 hits, 10-Q filed 2026-11-03 [not checked yet]
+- Fabrinet (FN) 12 hits, 10-Q filed 2026-11-03 [makes it]
+  Checked: customized optics (crystals, lenses, laser components) and fused silica glass products
   > We also design and fabricate application-specific crystals, lenses, prisms, mirrors, laser components, and substrates (collectively referred to as “customized optics”) and other custom and standard borosilicate, clear fused quartz, and synthetic fused silica glass products (collectively referred to as “customized glass”).
   https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/fn-20260925.htm
-- CORNING INC /NY (GLW) 6 hits, 10-K filed 2026-02-12 [not checked yet]
+- CORNING INC /NY (GLW) 6 hits, 10-K filed 2026-02-12 [makes it]
+  Checked: fused silica optical material (HPFS) and optics for semiconductor
   > Our semiconductor optics include high-performance optical materials including Corning® HPFS® Fused Silica and Corning® ULE® Ultra-Low Expansion Glass, optical-based metrology instruments and custom optical assemblies for applications in the global semiconductor industry.
   https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm
-- Mirion Technologies, Inc. (MIR) 4 hits, 10-K filed 2026-02-19 [not checked yet]
+- Mirion Technologies, Inc. (MIR) 4 hits, 10-K filed 2026-02-19 [buys it]
   > The key non-metal materials used in our manufacturing processes include amorphous and crystalline scintillator materials, ceramics, epoxies, silicon and fused silica, polyethylene, polyurethane and injection molded plastic parts and components such as lenses, monitors, sensors, dosimeters, electronic boards, detectors and cables.
   https://www.sec.gov/Archives/edgar/data/1809987/000162828026009869/mir-20251231.htm
-- Pacira BioSciences, Inc. (PCRX) 3 hits, 10-K filed 2026-02-26 [not checked yet]
-  > For example, several of our earliest filed patents cover the structural aspects of a handheld cryogenic device with single needle and needle arrays, tissue-penetrating needle probes that may be detachable, fused silica tubing fluid delivery paths, methods of applying cryotherapy using the cryogenic device and methods for using replaceable needle probes.
-  https://www.sec.gov/Archives/edgar/data/1396814/000162828026012297/pcrx-20251231.htm
-- Akoustis Technologies, Inc. (AKTS) 2 hits, 10-K filed 2024-10-08 [not checked yet]
-  > Its services process multiple materials including silicon, silicon carbide, silicon germanium, fused silica, quartz, alumina, ceramics, MEMS, optical filers and components, gallium nitride and PZT.
-  https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [not checked yet]
+- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [makes it]
+  Checked: optical components from fused silica, germanium, zinc selenide and synthetic crystals
   > Planar, prismatic, and spherical components are fabricated from glass and synthetic crystals, including fused silica, germanium, quartz, silicon, zinc selenide, zinc sulfide, and other optical glasses.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -2507,7 +2409,8 @@ Buyers (they say they purchase it): 3M CO (MMM)
 
 Galvo scanners and the host machines depend on them
 
-- REGAL REXNORD CORP (RRX) 6 hits, 10-K filed 2026-02-20 [not checked yet]
+- REGAL REXNORD CORP (RRX) 6 hits, 10-K filed 2026-02-20 [makes it]
+  Checked: high-precision servo motors and miniature servo motors
   > Revenue Recognition The Company recognizes revenue from the sale of premium-efficiency electric motors and air moving subsystems, highly engineered industrial power transmission components and subsystems, and a portfolio of discrete automation products that include controls, actuators, drives, and high-precision servo motors.
   https://www.sec.gov/Archives/edgar/data/82811/000008281126000054/rbc-20251231.htm
 
@@ -2515,7 +2418,7 @@ Galvo scanners and the host machines depend on them
 
 Feed to the chlorination step; makers Ferroglobe (NASDAQ:GSM), Elkem (OSE:ELK), Hoshine (SZSE:603260), Wacker (in-house)
 
-- DAQO NEW ENERGY CORP. (DQ) 3 hits, 20-F filed 2026-04-20 [not checked yet] [weak match]
+- DAQO NEW ENERGY CORP. (DQ) 3 hits, 20-F filed 2026-04-20 [buys it]
   https://www.sec.gov/Archives/edgar/data/1477641/000110465926045134/dq-20251231x20f.htm
 
 Buyers (they say they purchase it): Comstock Inc. (LODE)
@@ -2531,65 +2434,15 @@ No suppliers found.
 
 Starting materials for PAG anions and ArF monomers
 
-- UNIVERSAL DISPLAY CORP \PA\ (OLED) 15 hits, 10-Q filed 2026-10-28 [not checked yet]
-  > These services range from intermediates for structure-activity relationship studies, reference agents and building blocks for combinatorial synthesis, re-synthesis of key intermediates, specialty organic chemistry needs, and selective toll manufacturing.
-  https://www.sec.gov/Archives/edgar/data/1005284/000119312526436148/oled-20260930.htm
-- ECOLAB INC. (ECL) 6 hits, 10-K filed 2026-02-23 [not checked yet]
-  > Specialty organic sales increased 5% in 2025 driven by new business wins and continued value pricing, which more than offset the impact from non-strategic, low margin business exits.
-  https://www.sec.gov/Archives/edgar/data/31462/000110465926018357/ecl-20251231x10k.htm
-- EASTMAN CHEMICAL CO (EMN) 1 hits, 10-K filed 2024-02-14 [not checked yet]
-  > Key raw materials include propane, propylene, paraxylene, methanol, cellulosic biopolymers, fatty alcohol, polyvinyl alcohol, and a wide variety of precursors for specialty organic chemicals.
-  https://www.sec.gov/Archives/edgar/data/915389/000091538924000016/emn-20231231.htm
+No suppliers found.
+
 
 ## Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers
 
 Equipment needed to expand output; not researched.
 
-- MSC INCOME FUND, INC. (MSIF) 26 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
-  > msif-20260930 0001535778 12-31 2026 Q3 false 1 P3Y P5Y P3Y P5Y xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure msif:company msif:segment msif:decimal msif:entity msif:investmentManager msif:lender msif:extensionOption msif:component 0001535778 2026-01-01 2026-09-30 0001535778 2026-11-05 0001535778 us-gaap:InvestmentAffiliatedIssuerControlledMember 2026-09-30 0001535778 us-gaap:InvestmentAffiliatedIssuerControlledMember 2025-12-31 0001535778 us-gaap:InvestmentAffiliatedIssuerNoncontrolledMember 2026-09-30 0001535778 us-gaap:InvestmentAffiliatedIssuerNoncontrolledMember 2025-12-31 0...
-  https://www.sec.gov/Archives/edgar/data/1535778/000153577826000109/msif-20260930.htm
-- Main Street Capital CORP (MAIN) 24 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
-  > main-20260930 0001396440 12-31 2026 Q3 false one one P5Y P3Y P3Y P5Y xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure main:company main:investment main:segment main:entity main:investmentManager main:lender main:plan 0001396440 2026-01-01 2026-09-30 0001396440 2026-11-05 0001396440 us-gaap:InvestmentAffiliatedIssuerControlledMember 2026-09-30 0001396440 us-gaap:InvestmentAffiliatedIssuerControlledMember 2025-12-31 0001396440 us-gaap:InvestmentAffiliatedIssuerNoncontrolledMember 2026-09-30 0001396440 us-gaap:InvestmentAffiliatedIssuerNoncontrolledMember 2025-12-31 0001396440 us-gaap...
-  https://www.sec.gov/Archives/edgar/data/1396440/000139644026000159/main-20260930.htm
-- GULF RESOURCES, INC. (GURE) 19 hits, 10-Q/A filed 2026-11-19 [not checked yet]
-  > Bromine is commonly used in brominated flame retardants, fumigants, water purification compounds, dyes, medicines and disinfectants.
-  https://www.sec.gov/Archives/edgar/data/885462/000149315226053288/form10-qa.htm
-- Enovix Corp (ENVX, ENVXW) 14 hits, 10-Q filed 2026-11-13 [not checked yet]
-  > 48 Table of Contents Lithium-ion battery modules in the marketplace have been observed to catch fire or vent smoke and flame, and such events have raised concerns over the use of such batteries.
-  https://www.sec.gov/Archives/edgar/data/1828318/000182831826000072/envx-20261004.htm
-- Lucid Group, Inc. (LCID) 12 hits, 10-Q filed 2026-11-09 [not checked yet]
-  > Our vehicles make use of lithium-ion battery cells, which, if not appropriately managed and controlled, have been observed to catch fire or vent smoke and flame.
-  https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm
-- Xos, Inc. (XOS) 12 hits, 10-Q filed 2026-11-12 [not checked yet]
-  > • Our battery packs use lithium-ion battery cells, a class of batteries which have been observed to catch fire or vent smoke and flame.
-  https://www.sec.gov/Archives/edgar/data/1819493/000181949326000061/xos-20260930.htm
-- UNIFIRST CORP (UNF) 9 hits, 10-K filed 2026-10-28 [not checked yet]
-  > Our uniform products include shirts, pants, jackets, coveralls, lab coats, smocks, aprons and specialized protective wear, such as flame resistant and high visibility garments.
-  https://www.sec.gov/Archives/edgar/data/717954/000162828026067689/unf-20260829.htm
-- Compass Diversified Holdings (CODI, CODI-PA, CODI-PB, CODI-PC) 8 hits, 10-K filed 2026-02-27 [not checked yet]
-  > Rimports also sells flameless candles, lanterns, and outdoor lighting.
-  https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm
-- Expion360 Inc. (XPON) 8 hits, 10-Q filed 2026-11-17 [not checked yet]
-  > 37 Lithium-ion battery cells have been observed to catch fire or release smoke and flame, and safety incidents or quality problems involving our battery products could harm our reputation and result in significant liabilities.
-  https://www.sec.gov/Archives/edgar/data/1894954/000190359626000436/xpon_10q.htm
-- Solidion Technology Inc. (STI) 8 hits, 10-K filed 2026-04-15 [not checked yet]
-  > 2 ● Electrolytes (flame-retardant polymer or hybrid electrolytes for solid-state batteries) Solidion has developed a range of fire-retardant, quasi-solid, and hybrid solid electrolytes designed for scalability and compatibility with existing lithium-ion battery manufacturing processes and facilities.
-  https://www.sec.gov/Archives/edgar/data/1881551/000121390026044126/ea0276988-10k_solidion.htm
-- Trinseo PLC (TSEOQ) 8 hits, 10-K filed 2026-03-13 [not checked yet]
-  > Materials such as acrylonitrile, ethylbenzene, styrene, butadiene, bisphenol-A (“BPA”), MMA, UV-stabilizers, and halogenated flame retardant and others are used in the manufacturing of our products and have come under scrutiny due 29 Table of Contents to potentially significant or perceived health and safety concerns.
-  https://www.sec.gov/Archives/edgar/data/1519061/000110465926027518/tse-20251231x10k.htm
-- Tungray Technologies Inc (TRSG) 8 hits, 20-F filed 2026-04-23 [not checked yet]
-  > The company initially focused on the R&D of automatic flame-type welding equipment but has recently started to also offer automatic induction welding equipment.
-  https://www.sec.gov/Archives/edgar/data/1943444/000109690626000600/trsg-20251231_20f.htm
-- HECLA MINING CO/DE/ (HL, HL-PB) 7 hits, 10-Q filed 2026-11-04 [not checked yet] [weak match]
-  > These challenges include: Flame and Moth infrastructure (power availability); workforce availability and retention in a remote location; execution of infrastructure projects; limited camp capacity; and incremental demands on site infrastructure and resources associated with the ramp‑up of our subsidiary’s environmental remediation services activities at the Keno Hill site. In addition, deliveries of certain equipment, including haul trucks, a bolter, a scissor deck, and a generator, were delayed during the first quarter. These delays affected capital development activities and, in the future,...
-  https://www.sec.gov/Archives/edgar/data/719413/000119312526445748/hl-20260930.htm
-- Intrepid Potash, Inc. (IPI) 7 hits, 10-K filed 2026-03-05 [not checked yet]
-  > The site laboratory has the capability to conduct X‐ray Diffraction ("XRD"), Total Organic Carbon, and flame photometry laboratory techniques.
-  https://www.sec.gov/Archives/edgar/data/1421461/000142146126000008/ipi-20251231.htm
-- SunCoke Energy, Inc. (SXC) 7 hits, 10-Q filed 2026-10-27 [not checked yet] [weak match]
-  > sxc-20260930 0001514705 false 2026 Q3 December 31 2.25 3 xbrli:shares iso4217:USD iso4217:USD xbrli:shares sxc:segment xbrli:pure utr:T 0001514705 2026-01-01 2026-09-30 0001514705 2026-10-23 0001514705 2026-07-01 2026-09-30 0001514705 2025-07-01 2025-09-30 0001514705 2025-01-01 2025-09-30 0001514705 2026-09-30 0001514705 2025-12-31 0001514705 2024-12-31 0001514705 2025-09-30 0001514705 us-gaap:CommonStockMember 2026-06-30 0001514705 us-gaap:TreasuryStockCommonMember 2026-06-30 0001514705 us-gaap:AdditionalPaidInCapitalMember 2026-06-30 0001514705 us-gaap:AccumulatedOtherComprehensiveIncomeMemb...
-  https://www.sec.gov/Archives/edgar/data/1514705/000151470526000049/sxc-20260930.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): Vestis Corp (VSTS); CINTAS CORP (CTAS); New Horizon Aircraft Ltd. (HOVR, HOVRW); Avalo Therapeutics, Inc. (AVTX); BT Brands, Inc. (BTBD); Boot Barn Holdings, Inc. (BOOT); FERRELLGAS PARTNERS L P (FGPR); SRIVARU Holding Ltd (SVMH, SVMHW)
 
@@ -2597,80 +2450,33 @@ Buyers (they say they purchase it): Vestis Corp (VSTS); CINTAS CORP (CTAS); New 
 
 Transparent rigid support
 
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [not checked yet] [weak match]
-  > entg-20251231 false 2025 FY 0001101302 --12-31 337 http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#OtherAssetsCurrent http://fasb.org/us-gaap/2025#OtherAssetsCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#ResearchAndDevelopmentExpense htt...
-  https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
-- AMTECH SYSTEMS INC (ASYS) 5 hits, 10-K filed 2026-12-09 [not checked yet]
-  > Our CMP wafer carriers face price competition from foreign manufacturers.
-  https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
+No suppliers found.
+
 
 ## RF power, vacuum pumps, ceramics and valves for etch/plating tools
 
 Shared fab-equipment subsystem supply chain
 
-- VEECO INSTRUMENTS INC (VECO) 16 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > ​ Compound Semiconductor ​ The Compound Semiconductor market includes Photonics, Power Electronics, RF Filters and Amplifiers, and Solar applications.
-  https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- ULTRALIFE CORP (ULBI) 10 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > Recent Business Developments In connection with the importation of certain raw materials and components used in the manufacture of its products, the Company previously paid tariffs imposed pursuant to the International Emergency Economic Powers Act ("IEEPA").
-  https://www.sec.gov/Archives/edgar/data/875657/000143774926035323/ulbi20260930_10q.htm
-- WOLFSPEED, INC. (WOLF) 8 hits, 10-K filed 2026-08-20 [not checked yet] [weak match]
-  > wolf-20260628 0000895419 2026 FY FALSE P1Y 0.25 http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.or...
-  https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm
-- NXP Semiconductors N.V. (NXPI) 6 hits, 10-K filed 2026-02-19 [not checked yet]
-  > We provide leading solutions that leverage our combined portfolio of intellectual property, deep application knowledge, process technology and manufacturing expertise in the domains of embedded processing, mixed-signal analog-digital (mixed A/D), power management, digital signal processing, cryptography-security, high-speed interface, radio frequency (RF), and embedded system design.
-  https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm
-- COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [not checked yet]
-  > • We contract with a number of large end-user service providers and product companies that have considerable bargaining power, which may require us to agree to terms and conditions that could have an adverse effect on our 3 Table of Contents business or ability to recognize revenues.
-  https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
-- GILAT SATELLITE NETWORKS LTD (GILT) 4 hits, 20-F filed 2026-03-16 [not checked yet]
-  > We design and manufacture ground-based satellite communications equipment and provide comprehensive secure end-to-end solutions, end-to-end services for mission-critical operations, powered by our innovative technology.
-  https://www.sec.gov/Archives/edgar/data/897322/000117891326000929/zk2634518.htm
-- GLOBALFOUNDRIES Inc. (GFS) 4 hits, 20-F filed 2026-02-27 [not checked yet]
-  > • Aging infrastructure and power grids and risks to the supply of natural gas, electricity or fresh water could interrupt production.
-  https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm
-- TOWER SEMICONDUCTOR LTD (TSEM) 4 hits, 20-F filed 2026-04-30 [not checked yet]
-  > During the last two years, we have initiated plans to invest an aggregate of $920 million in capital expenditures (primarily machinery and facilities), mainly to expand our silicon photonics (SiPho) and silicon germanium (SiGe) capacity and capabilities, as well as to enhance our power, next-generation and other capacity.
-  https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm
-- TTM TECHNOLOGIES INC (TTMI) 4 hits, 10-K filed 2025-02-21 [not checked yet]
-  > Examples of 3 RF components offered are: Hybrid and Directional Couplers, Baluns, Power Dividers, and RF Resistors.
-  https://www.sec.gov/Archives/edgar/data/1116942/000095017025024839/ttmi-20241230.htm
-- UNITED MICROELECTRONICS CORP (UMC) 4 hits, 20-F filed 2025-04-24 [not checked yet]
-  > An integrated circuit and one of the most important components for power management integration circuits.
-  https://www.sec.gov/Archives/edgar/data/1033767/000119312525092142/d846836d20f.htm
-- MACOM Technology Solutions Holdings, Inc. (MTSI) 3 hits, 10-K filed 2026-11-12 [not checked yet] [weak match]
-  > mtsi-20261002 false 2026 FY 0001493594 P2Y P2Y http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent P4Y P3Y P3Y http://xbrl.sec.gov/country/2025#US 507 iso4217:USD xbrli:shares iso4217:USD xbrli:shares mtsi:segmen...
-  https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm
-- SEQUANS COMMUNICATIONS (SQNS) 3 hits, 20-F filed 2026-05-11 [not checked yet]
-  > We may lack the purchasing power to acquire at competitive prices certain components required to produce modules, and we do not expect to be able to command selling prices for those modules that allow us to maintain traditional semiconductor-only margins for the full module.
-  https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm
-- Akoustis Technologies, Inc. (AKTS) 2 hits, 10-K filed 2024-10-08 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 10-K (Mark One) ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended June 30 , 2024 or ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from ____________________ to ____________________ Commission file number: 001-38029 AKOUSTIS TECHNOLOGIES, INC. (Exact name of registrant as specified in its charter) Delaware 33-1229046 (State or other jurisdiction of incorporation or organization) (IRS Empl...
-  https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
-- ELECTRONIC SYSTEMS TECHNOLOGY INC (ELST) 1 hits, 10-K filed 2024-03-08 [not checked yet] [weak match]
-  > ESTeem Model Type Frequency (MHz) RF Power (Watts) RF Data Rate LOS Range (Miles) Interface 210M Narrow Band Licensed 150 to 174 2 64.8 Kbps 15 Ethernet/RS-232 195M Narrow Band Licensed 150 to 174 4 12.5 Kbps 15 Ethernet/RS-232/422/485 195C Narrow Band Licensed 450 to 470 4 12.5 Kbps 15 Ethernet/RS-232/422/485 195H Narrow Band Licensed 217 to 220 2 50 Kbps 15 Ethernet/RS-232/422/485 Horizon900 Unlicensed 900 1 72.2 Mbps 10 Ethernet/ RS-232 Horizon2.4MIMO Unlicensed 2400 .5 (Dual Stream) 300 Mbps 5-7 Ethernet/ RS-232 Horizon4.9 Licensed 4900 1 72.2 Mbps 5-7 Ethernet/ RS-232 Horizon5.8 Unlicense...
-  https://www.sec.gov/Archives/edgar/data/752294/000107997324000344/elst_10k.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (VERO)
 
 ## High-purity SiCl4 or silane feed for synthetic fused silica
 
-- Fabrinet (FN) 12 hits, 10-Q filed 2026-11-03 [not checked yet]
+- Fabrinet (FN) 12 hits, 10-Q filed 2026-11-03 [buys it]
   > We also design and fabricate application-specific crystals, lenses, prisms, mirrors, laser components, and substrates (collectively referred to as “customized optics”) and other custom and standard borosilicate, clear fused quartz, and synthetic fused silica glass products (collectively referred to as “customized glass”).
   https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/fn-20260925.htm
-- CORNING INC /NY (GLW) 6 hits, 10-K filed 2026-02-12 [not checked yet]
+- CORNING INC /NY (GLW) 6 hits, 10-K filed 2026-02-12 [buys it]
   > Our semiconductor optics include high-performance optical materials including Corning® HPFS® Fused Silica and Corning® ULE® Ultra-Low Expansion Glass, optical-based metrology instruments and custom optical assemblies for applications in the global semiconductor industry.
   https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm
-- Mirion Technologies, Inc. (MIR) 4 hits, 10-K filed 2026-02-19 [not checked yet]
+- Mirion Technologies, Inc. (MIR) 4 hits, 10-K filed 2026-02-19 [buys it]
   > The key non-metal materials used in our manufacturing processes include amorphous and crystalline scintillator materials, ceramics, epoxies, silicon and fused silica, polyethylene, polyurethane and injection molded plastic parts and components such as lenses, monitors, sensors, dosimeters, electronic boards, detectors and cables.
   https://www.sec.gov/Archives/edgar/data/1809987/000162828026009869/mir-20251231.htm
-- Pacira BioSciences, Inc. (PCRX) 3 hits, 10-K filed 2026-02-26 [not checked yet]
-  > For example, several of our earliest filed patents cover the structural aspects of a handheld cryogenic device with single needle and needle arrays, tissue-penetrating needle probes that may be detachable, fused silica tubing fluid delivery paths, methods of applying cryotherapy using the cryogenic device and methods for using replaceable needle probes.
-  https://www.sec.gov/Archives/edgar/data/1396814/000162828026012297/pcrx-20251231.htm
-- Akoustis Technologies, Inc. (AKTS) 2 hits, 10-K filed 2024-10-08 [not checked yet]
+- Akoustis Technologies, Inc. (AKTS) 2 hits, 10-K filed 2024-10-08 [buys it]
   > Its services process multiple materials including silicon, silicon carbide, silicon germanium, fused silica, quartz, alumina, ceramics, MEMS, optical filers and components, gallium nitride and PZT.
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [not checked yet]
+- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [buys it]
   > Planar, prismatic, and spherical components are fabricated from glass and synthetic crystals, including fused silica, germanium, quartz, silicon, zinc selenide, zinc sulfide, and other optical glasses.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -2678,9 +2484,8 @@ Buyers (they say they purchase it): 3M CO (MMM)
 
 ## Vacuum Bridgman-Stockbarger crystal growth furnaces and precision annealing ovens
 
-- Stevanato Group S.p.A. (STVN) 6 hits, 20-F filed 2026-03-04 [not checked yet]
-  > To cover all steps of production, we also manufacture glass tube loaders, after forming lines and annealing ovens.
-  https://www.sec.gov/Archives/edgar/data/1849853/000119312526091540/stvn-20251231.htm
+No suppliers found.
+
 
 ## Precision polishing and interferometric metrology for blanks
 
@@ -2696,15 +2501,8 @@ No suppliers found.
 
 Feed for flame-hydrolysis synthetic silica.
 
-- RAND CAPITAL CORP (RAND) 26 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > Stocking distributor of controlled expansion alloys, electronic grade nickels, refractory grade metals and alloys, and soft magnetic alloys.
-  https://www.sec.gov/Archives/edgar/data/81955/000119312526446291/rand-20260930.htm
-- PHOTRONICS INC (PLAB) 6 hits, 10-K filed 2025-12-17 [not checked yet]
-  > Resources Raw materials used by Photronics generally include: high precision quartz substrates (including large area substrates for FPD), which are used as photomask starting blanks and are primarily obtained from Japanese and South Korean suppliers; pellicles and electronic grade chemicals, which are used in the manufacturing process; and compacts, which are durable plastic containers in which photomasks are shipped.
-  https://www.sec.gov/Archives/edgar/data/810136/000114036125045801/ef20057458_10k.htm
-- SmartKem, Inc. (SMTK) 6 hits, 10-K filed 2026-04-08 [not checked yet]
-  > Our TRUFLEX® inks typically comprise from 1.2% up to 25% by weight of solids, with the remainder being made up of electronic grade solvents.
-  https://www.sec.gov/Archives/edgar/data/1817760/000110465926040562/smtk-20251231x10k.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): EASTMAN CHEMICAL CO (EMN)
 
@@ -2719,49 +2517,25 @@ No suppliers found.
 
 Core tester used for final test
 
-- INTEST CORP (INTT) 26 hits, 10-Q filed 2026-11-06 [not checked yet]
+- INTEST CORP (INTT) 26 hits, 10-Q filed 2026-11-06 [supplies inputs or tools]
+  Checked: ATE interface and test-cell products sold to ATE manufacturers
   > The Semi market, which includes both the broader semiconductor market, as well as the more specialized automated test equipment (“ ATE ”) and wafer production sectors within the broader semiconductor market, has historically been the largest single market in which we operate.
   https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 18 hits, 10-Q filed 2026-10-27 [not checked yet]
+- AMKOR TECHNOLOGY, INC. (AMKR) 18 hits, 10-Q filed 2026-10-27 [buys it]
   > Our spending was primarily focused on investments in advanced packaging and test equipment and the Arizona Facility.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm
-- BUTLER NATIONAL CORP (BUKS) 15 hits, 10-Q filed 2026-09-11 [not checked yet]
-  > These products include: • Cabling • Electronic control systems • Gun Control Units for Apache and Blackhawk helicopters • HangFire Override Modules • Test equipment • Gun Control Units for land and sea based military vehicles Professional Services.
-  https://www.sec.gov/Archives/edgar/data/15847/000001584726000042/buks-20260731.htm
-- CareView Communications Inc (CRVW) 15 hits, 10-Q filed 2026-11-12 [not checked yet] [weak match]
-  > AND SUBSIDIARIES NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS NOTE 6 – PROPERTY AND EQUIPMENT Property and equipment consist of the following: September 30, December 31, 2026 2025 Network equipment $ 8,205,511 $ 8,460,494 Office equipment 137,146 167,594 Vehicles 121,942 133,616 Test equipment 134,660 136,100 Furniture 92,097 92,097 Warehouse equipment 17,409 17,409 Leasehold improvements 16,280 5,121 8,725,045 9,012,431 Less: accumulated depreciation ( 8,633,722 ) ( 8,910,419 ) TOTAL PROPERTY AND EQUIPMENT, NET $ 91,323 $ 102,012 Depreciation expense for the three and nine m...
-  https://www.sec.gov/Archives/edgar/data/1377149/000143774926036611/crvw20260930_10q.htm
-- VICOR CORP (VICR) 15 hits, 10-Q filed 2026-10-26 [not checked yet]
+- VICOR CORP (VICR) 15 hits, 10-Q filed 2026-10-26 [only mentions it]
   > We also serve applications in aerospace and aviation, defense electronics, satellites, factory automation, instrumentation, test equipment, transportation, telecommunications and networking infrastructure, and vehicles (notably in the autonomous driving, electric vehicle, and hybrid vehicle niches of the vehicle segment).
   https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm
-- AEHR TEST SYSTEMS (AEHR) 12 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
+- AEHR TEST SYSTEMS (AEHR) 12 hits, 10-Q filed 2026-11-06 [makes it]
+  Checked: wafer-level and packaged-part parallel test and burn-in systems (FOX-XP/NP/CP)
   > aehr_10q.htm 0001040470 false --12-31 Q1 2027 0.01 0.01 10000000 10000000 0 0 0 0 0 0 0.01 0.01 75000000 75000000 32663000 32491000 32480000 0 false false false false 200000 200000 400000 300000 400000 400000 0001040470 2026-06-27 2026-09-25 0001040470 country:US 2026-05-29 0001040470 aehr:InternationalMember 2026-05-29 0001040470 aehr:InternationalMember 2026-06-26 0001040470 aehr:InternationalMember 2026-09-25 0001040470 country:US 2026-06-26 0001040470 country:US 2026-09-25 0001040470 aehr:NonvestedRSUActivtyMember 2026-09-25 0001040470 aehr:NonvestedRSUActivtyMember 2026-06-27 2026-09-25 0...
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm
-- MCGRATH RENTCORP (MGRC) 12 hits, 10-Q filed 2026-10-28 [not checked yet] [weak match]
-  > 10-Q Q3 false 0000752714 --12-31 http://fasb.org/srt/2026#ChiefExecutiveOfficerMember 18 0000752714 mgrc:NonLeaseRentalRelatedServicesMember 2025-07-01 2025-09-30 0000752714 us-gaap:ProductAndServiceOtherMember us-gaap:OperatingSegmentsMember 2025-01-01 2025-09-30 0000752714 us-gaap:TransferredAtPointInTimeMember 2026-07-01 2026-09-30 0000752714 us-gaap:RetainedEarningsMember 2025-12-31 0000752714 mgrc:MobileModularMember 2025-07-01 2025-09-30 0000752714 us-gaap:CustomerRelationshipsMember 2025-12-31 0000752714 mgrc:PortableStorageMember mgrc:LeasingMember 2025-01-01 2025-09-30 0000752714 us-g...
-  https://www.sec.gov/Archives/edgar/data/752714/000119312526436106/mgrc-20260930.htm
-- Pure Storage, Inc. (P) 12 hits, 10-Q filed 2026-09-04 [not checked yet]
-  > We also lease certain engineering test equipment under financing agreements.
-  https://www.sec.gov/Archives/edgar/data/1474432/000147443226000088/pstg-20260802.htm
-- TEL INSTRUMENT ELECTRONICS CORP (TIKK) 12 hits, 10-K filed 2026-06-30 [not checked yet]
-  > The Company has become a major manufacturer and supplier of Identification Friend or Foe (“IFF”) flight line test equipment over the last two decades.
-  https://www.sec.gov/Archives/edgar/data/96885/000118518526002742/tikk10k033125.htm
-- TRIO-TECH INTERNATIONAL (TRT) 12 hits, 10-Q filed 2026-11-12 [not checked yet]
+- TRIO-TECH INTERNATIONAL (TRT) 12 hits, 10-Q filed 2026-11-12 [unclear]
   > The Company has traditionally been a provider of reliability test equipment and services to the semiconductor and other industries.
   https://www.sec.gov/Archives/edgar/data/732026/000143774926036465/trt20260930_10q.htm
-- Ultra Clean Holdings, Inc. (UCTT) 12 hits, 10-Q filed 2026-10-28 [not checked yet] [weak match]
-  > uctt-20260925 FALSE 2026 Q3 0001275014 01/01 0.0118 P30D xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure iso4217:EUR uctt:day uctt:segment 0001275014 2025-12-27 2026-09-25 0001275014 2026-10-21 0001275014 2026-09-25 0001275014 2025-12-26 0001275014 us-gaap:ProductMember 2026-06-27 2026-09-25 0001275014 us-gaap:ProductMember 2025-06-28 2025-09-26 0001275014 us-gaap:ProductMember 2025-12-27 2026-09-25 0001275014 us-gaap:ProductMember 2024-12-28 2025-09-26 0001275014 us-gaap:ServiceMember 2026-06-27 2026-09-25 0001275014 us-gaap:ServiceMember 2025-06-28 2025-09-26 0001275014 us-gaap:...
-  https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/uctt-20260925.htm
-- INTEVAC INC (IVAC) 10 hits, 10-K filed 2025-02-14 [not checked yet]
-  > Capital expenditures for fiscal 2025 are projected to be approximately $1.4 million related to network infrastructure and security, and laboratory and test equipment to support our R&D programs.
-  https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
-- ONE STOP SYSTEMS, INC. (OSS) 9 hits, 10-K filed 2026-03-18 [not checked yet]
-  > This change is attributable to a decrease in the number of short-term investments redeemed in the current year as compared to the prior year and to cash expenditures related to patent filing costs, partially offset by lower capital expenditures for demonstration assets and test equipment.
-  https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/oss-20251231.htm
-- PHINIA INC. (PHIN) 9 hits, 10-K filed 2026-02-12 [not checked yet]
-  > Its product portfolio includes a wide range of products as well as maintenance, test equipment and vehicle diagnostics solutions.
-  https://www.sec.gov/Archives/edgar/data/1968915/000196891526000023/phin-20251231.htm
-- COHU INC (COHU) 8 hits, 10-K filed 2026-02-17 [not checked yet]
+- COHU INC (COHU) 8 hits, 10-K filed 2026-02-17 [makes it]
+  Checked: semiconductor test equipment, test handlers and interface solutions
   > Our Products and Services Cohu is a leading supplier of semiconductor test automation and interface solutions, and a growing provider of semiconductor test equipment, inspection and metrology solutions, and software analytics to optimize semiconductor manufacturing yield and productivity.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
 
@@ -2771,31 +2545,34 @@ Buyers (they say they purchase it): CALIX, INC (CALX); Ballard Power Systems Inc
 
 Wafer sort contact
 
-- Ambiq Micro, Inc. (AMBQ) 9 hits, 10-Q filed 2026-11-10 [not checked yet] [weak match]
+- Ambiq Micro, Inc. (AMBQ) 9 hits, 10-Q filed 2026-11-10 [buys it]
   > Property, Equipment and Software Property, equipment and software consisted of the following as of September 30, 2026, and December 31, 2025: September 30, 2026 December 31, 2025 (in thousands) Probe cards and photomasks $ 13,000 $ 12,512 Equipment 5,725 4,713 Software 374 352 Leasehold improvements 1,019 903 Furniture and fixtures 293 289 Total 20,411 18,769 Less: Accumulated depreciation and amortization ( 15,914 ) ( 14,632 ) Property, equipment and software, net $ 4,497 $ 4,137 Depreciation and amortization expense is allocated to cost of sales, selling, general and administrative and resea...
   https://www.sec.gov/Archives/edgar/data/1500412/000119312526455152/ambq-20260930.htm
-- FORMFACTOR INC (FORM) 9 hits, 10-K filed 2026-02-20 [not checked yet]
+- FORMFACTOR INC (FORM) 9 hits, 10-K filed 2026-02-20 [makes it]
+  Checked: probe cards, probe stations
   > We provide a broad range of high-performance probe cards, analytical probes, probe stations, thermal systems, and cryogenic systems to both semiconductor companies and scientific institutions.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
-- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [not checked yet]
+- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [buys it]
   > Process of designing individualized testing apparatuses such as test load boards, sockets, handler change kits, and probe cards for unique semiconductor devices and packages.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [not checked yet]
+- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [supplies inputs or tools]
+  Checked: probe card and test socket cleaning consumables
   > We develop and manufacture high-performance consumable products for cleaning advanced probe cards and test sockets at semiconductor manufacturing facilities and innovative polymer products for semiconductor fabs that improve front-end tool uptime and reduce operating costs.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
-- TERADYNE, INC (TER) 4 hits, 10-Q filed 2024-11-01 [not checked yet]
+- TERADYNE, INC (TER) 4 hits, 10-Q filed 2024-11-01 [only mentions it]
   > On November 7, 2023, we and Technoprobe S.p.A, (“Technoprobe”), a leader in the design and production of probe cards, announced the establishment of a strategic partnership that will seek to accelerate growth for both companies and enable higher performance semiconductor test interfaces for customers worldwide.
   https://www.sec.gov/Archives/edgar/data/97210/000095017024119923/ter-20240929.htm
-- AEHR TEST SYSTEMS (AEHR) 3 hits, 10-K filed 2026-07-27 [not checked yet]
+- AEHR TEST SYSTEMS (AEHR) 3 hits, 10-K filed 2026-07-27 [only mentions it]
   > Traditional probe cards often are only able to contact a portion of the wafer, requiring multiple touchdowns to test the entire wafer.
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm
-- COHU INC (COHU) 2 hits, 10-K filed 2026-02-17 [not checked yet]
+- COHU INC (COHU) 2 hits, 10-K filed 2026-02-17 [makes it]
+  Checked: test contactors and power probe cards
   > Interface Solutions : Interface products consist of a full suite of test contactors and power probe cards that provide the electrical interface between the semiconductor test equipment and the semiconductor device presented by the test automation; optimizing signal performance via an array of consumable probe pins.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
-- SEALSQ Corp (LAES) 2 hits, 20-F filed 2026-03-31 [not checked yet]
+- SEALSQ Corp (LAES) 2 hits, 20-F filed 2026-03-31 [buys it]
   > The useful economic life of property plant and equipment is as follows: ​ ​ ​ ​ · Production tools 8 to 10 years · Office equipment and furniture: 2 to 5 years · Production masks 5 years · Probe cards 5 years · Licenses 3 years · Software 1 year ​ ​ F-26 Table of Contents ​ ​ ​ SEALSQ Corp Consolidated Financial Statements as at December 31, 2025 ​ Note 16.
   https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm
-- Wisekey International Holding S.A. (WQEY, WSKEF) 2 hits, 20-F filed 2026-04-30 [not checked yet]
+- Wisekey International Holding S.A. (WQEY, WSKEF) 2 hits, 20-F filed 2026-04-30 [buys it]
   > The useful economic life of property plant and equipment is as follows: ​ ​ ● Production tools 8 to 10 years ● Office equipment and furniture 2 to 5 years ● Production masks 5 years ● Probe cards 5 years ● Licenses 3 years ● Software 1 year ​ ​ F-27 Table of Contents WISeKey International Holding Ltd Consolidated Financial Statements as at December 31, 2025 ​ Note 16.
   https://www.sec.gov/Archives/edgar/data/1738699/000110465926053033/tmb-20251231x20f.htm
 
@@ -2805,7 +2582,8 @@ Buyers (they say they purchase it): Block, Inc. (BSQKZ, XYZ); CAMTEK LTD (CAMT)
 
 Needed for package-level test capacity
 
-- COHU INC (COHU) 9 hits, 10-K filed 2026-02-17 [not checked yet]
+- COHU INC (COHU) 9 hits, 10-K filed 2026-02-17 [makes it]
+  Checked: semiconductor test handlers
   > Previously, he was Vice President and General Manager for Digital Test Handlers from January 2017 until October 2018 and served as Vice President Sales and Service, Americas from May 2016 to January 2017.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
 
@@ -2813,62 +2591,22 @@ Needed for package-level test capacity
 
 Process chambers need dry pumps.
 
-- CLEAN HARBORS INC (CLH) 6 hits, 10-K filed 2026-02-18 [not checked yet]
-  > These services include liquid and dry vacuum services, hydro-blasting, dewatering and materials processing, leak detection and repair, tank cleaning, specialty mechanical services, vapor control, water and chemical hauling, foam cleaning, steam cleaning, ultrasonic cleaning technology and temporary housing services.
-  https://www.sec.gov/Archives/edgar/data/822818/000082281826000009/clh-20251231.htm
-- Viomi Technology Co., Ltd (VIOT) 2 hits, 20-F filed 2024-04-25 [not checked yet]
-  > We also expanded our cleanliness product category by introducing the Cyber series of our smart wet/dry vacuum cleaner and mop in the second half of 2021.
-  https://www.sec.gov/Archives/edgar/data/1742770/000110465924051949/viot-20231231x20f.htm
+No suppliers found.
+
 
 ## Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads)
 
 Consumable high-purity parts inside every etch and CVD chamber.
 
-- ASHLAND INC. (ASH) 15 hits, 10-K filed 2026-11-20 [not checked yet]
-  > Products include rheology modifiers (cellulosic and associative thickeners), foam control agents, surfactants and wetting agents, pH neutralizers and environmental filters, ingredients that aid the manufacturing process of ceramic capacitors, advanced ceramics used in catalytic converters, plasma display panels and solar cells, ingredients for textile printing, thermoplastic metals and alloys for welding.
-  https://www.sec.gov/Archives/edgar/data/1674862/000119312526469716/ash-20260930.htm
-- FGI Industries Ltd. (FGI, FGIWW) 15 hits, 10-Q filed 2026-11-13 [not checked yet] [weak match]
-  > fgi-20260930 0001864943 12-31 2026 Q3 false 0.2 0.2 http://fasb.org/us-gaap/2026#UsefulLifeShorterOfTermOfLeaseOrAssetUtilityMember P3Y 0.2 0.2 0.2 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure iso4217:CNY iso4217:USD iso4217:CAD iso4217:USD iso4217:EUR iso4217:USD iso4217:INR iso4217:USD iso4217:CAD iso4217:EUR iso4217:INR fgi:segment 0001864943 2026-01-01 2026-09-30 0001864943 us-gaap:CommonStockMember 2026-01-01 2026-09-30 0001864943 us-gaap:WarrantMember 2026-01-01 2026-09-30 0001864943 2026-11-09 0001864943 2026-09-30 0001864943 2025-12-31 0001864943 us-gaap:NonrelatedParty...
-  https://www.sec.gov/Archives/edgar/data/1864943/000162828026073849/fgi-20260930.htm
-- MOHAWK INDUSTRIES INC (MHK) 15 hits, 10-Q filed 2026-10-30 [not checked yet] [weak match]
-  > mhk-20261003 0000851968 12/31 2026 Q3 FALSE http://fasb.org/us-gaap/2026#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2026#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2026#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2026#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2026#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2026#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2026#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2026#SellingGeneralAndAdministrativeExpense xbrli:shares iso4217:USD iso4217:USD xbrli:shares mhk:segment xbrli:pure mhk:plainti...
-  https://www.sec.gov/Archives/edgar/data/851968/000085196826000041/mhk-20261003.htm
-- SITIME Corp (SITM) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > (“Daishinku”), UTAC, Hana Semiconductor (Ayutthaya) Co., Ltd, and ASE for ceramic packaging for some of our products.
-  https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm
-- Sintx Technologies, Inc. (SINT) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
+- Sintx Technologies, Inc. (SINT) 15 hits, 10-Q filed 2026-11-05 [unclear]
   > (TA&T) through its disposition on February 19, 2025 (see Note 2), which are collectively referred to as “we” or the “Company.” SINTX Technologies is an advanced ceramics company formed in December 1996 that develops and commercializes materials, components, and technologies for medical, industrial, and agribiotech applications.
   https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/form10-q.htm
-- CPS TECHNOLOGIES CORP/DE/ (CPSH) 12 hits, 10-Q filed 2026-11-10 [not checked yet]
+- CPS TECHNOLOGIES CORP/DE/ (CPSH) 12 hits, 10-Q filed 2026-11-10 [unclear]
   > The Company’s primary advanced material solution is metal-matrix composites (“MMC”) which are a combination of metal and ceramic.
   https://www.sec.gov/Archives/edgar/data/814676/000143774926036016/cpsh20260926_10q.htm
-- Compass Diversified Holdings (CODI, CODI-PA, CODI-PB, CODI-PC) 12 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > Rimports offers unique lines of wickless candle products including ceramic wax warmers, scented wax cubes, fragrance oils, essential oils, and diffusers.
-  https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm
-- KENNAMETAL INC (KMT) 12 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > INFRASTRUCTURE Our Infrastructure segment produces engineered tungsten carbide and ceramic components, earth-cutting tools, and advanced metallurgical powders, primarily for the Aerospace & Defense, Energy, Earthworks and General Engineering end markets.
-  https://www.sec.gov/Archives/edgar/data/55242/000162828026069995/kmt-20260930.htm
-- Knowles Corp (KN) 12 hits, 10-Q filed 2026-10-27 [not checked yet]
-  > This increase was primarily due to higher shipping volumes, non-recurruing inventory adjustments, higher factory costs, unfavorable product mix, and increased production transfer costs in our ceramic capacitor business.
-  https://www.sec.gov/Archives/edgar/data/1587523/000158752326000035/kn-20260930.htm
-- AMTECH SYSTEMS INC (ASYS) 11 hits, 10-K filed 2026-12-09 [not checked yet]
-  > Our Tensor, Vector, and Challenge product families serve semiconductor devices and wafers, precision optics, ophthalmic lenses, advanced displays, technical ceramics, and flat glass.
-  https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
-- ENERGY FUELS INC (UUUU) 11 hits, 10-Q filed 2026-05-06 [not checked yet]
-  > Zirconium is used for fuel rod cladding and reactor components for nuclear power plants, high-temperature parts in jet engines and spacecraft, metal alloys, ceramics, and abrasives and other uses in the medical field and chemical industry.
-  https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm
-- ROGERS CORP (ROG) 10 hits, 10-K filed 2026-02-19 [not checked yet] [weak match]
-  > 4 Operating Segments Advanced Electronics Solutions Our AES operating segment designs, develops, manufactures and sells circuit materials, ceramic substrate materials, busbars and cooling solutions for applications in EV/HEV, automotive (e.g., ADAS), aerospace and defense (e.g., antenna systems, communication systems and phased array radar systems), renewable energy (e.g., wind and solar), wireless infrastructure (e.g., power amplifiers, antennas and small cells), mass transit, industrial (e.g., variable frequency drives), connected devices (e.g., mobile internet devices and thermal solutions)...
-  https://www.sec.gov/Archives/edgar/data/84748/000008474826000007/rog-20251231.htm
-- PATRICK INDUSTRIES INC (PATK) 9 hits, 10-K filed 2026-02-19 [not checked yet] [weak match]
-  > patk-20251231 0000076605 2025 FY false 0.0149831 http://xbrl.sec.gov/country/2025#US http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent iso4217:USD xbrli:shares iso4217:USD xbrli:shares patk:plant patk:facility patk:state patk:segment xbrli:pure patk:acquisition patk:day patk:tranche 0000076605 2025-01-01 2025-12-31 0000076605 2025-06-27 0000076605 2026-02-13 0000076605 2025-09-29 2025-12-31 0000076605 2024-01-01 2024-12-31 0000076605 2023-01-01 2023-12-31 0000076605 2025-12-31 0...
-  https://www.sec.gov/Archives/edgar/data/76605/000007660526000013/patk-20251231.htm
-- SCI Engineered Materials, Inc. (SCIA) 9 hits, 10-K filed 2026-02-17 [not checked yet]
+- SCI Engineered Materials, Inc. (SCIA) 9 hits, 10-K filed 2026-02-17 [unclear]
   > We became a full-service manufacturer of high-performance thin film materials, providing a wide selection of metals, ceramics, and alloys for sputtering targets, evaporation sources, and other PVD applications.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926015820/scia-20251231x10k.htm
-- XPEL, Inc. (XPEL) 9 hits, 10-Q filed 2026-08-07 [not checked yet]
-  > SIGNIFICANT ACCOUNTING POLICIES Nature of Business - The Company is based in San Antonio, Texas and sells, distributes, and installs protective films and coatings, including automotive paint protection film, surface protection film, automotive and commercial/architectural window films and ceramic coatings.
-  https://www.sec.gov/Archives/edgar/data/1767258/000176725826000074/xpel-20260630.htm
 
 Buyers (they say they purchase it): QuantumScape Corp (QS); M-tron Industries, Inc. (MPTI); CDT Environmental Technology Investment Holdings Ltd (CDTG); 3M CO (MMM); ARM HOLDINGS PLC /UK (ARM); ARTESIAN RESOURCES CORP (ARTNA, ARTNB); Alphatec Holdings, Inc. (ATEC); COPART INC (CPRT)
 
@@ -2876,47 +2614,46 @@ Buyers (they say they purchase it): QuantumScape Corp (QS); M-tron Industries, I
 
 Large share of tool cost is outsourced subsystems.
 
-- ARES CAPITAL CORP (ARCC) 24 hits, 10-Q filed 2026-10-27 [not checked yet] [weak match]
-  > (4)(13) Manufacturer of precision machined components for defense and high-tech industrial platforms First lien senior secured loan 10.60 % PIK SOFR (S) 6.75 % 07/2025 07/2030 16.5 16.4 16.5 (2)(9) Class A-2 Units 07/2025 6,310 — 0.6 (2) 16.4 17.1 Allclear Commercial Inc., Allclear Military Inc., Allclear Space Inc., and Allclear Group LLC (13) Provider of military aircraft aftermarket parts and distribution, repair and logistics services First lien senior secured loan 10.01 % SOFR (S) 5.50 % 05/2025 05/2030 2.8 2.1 2.8 (2)(9) First lien senior secured loan 11.01 % ( 2.00 % PIK) SOFR (S) 6.50...
-  https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/arcc-20260930.htm
-- SANMINA CORP (SANM) 13 hits, 10-K filed 2026-11-17 [not checked yet]
+- SANMINA CORP (SANM) 13 hits, 10-K filed 2026-11-17 [makes it]
+  Checked: precision machined parts and fabricated metal parts as part of build-to-order system manufacturing
   > Components include advanced PCBs, backplanes and backplane assemblies, cable assemblies, fabricated metal parts, precision machined parts, and plastic injected molded parts.
   https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm
-- BROADWIND, INC. (BWEN) 12 hits, 10-Q filed 2026-11-12 [not checked yet]
+- BROADWIND, INC. (BWEN) 12 hits, 10-Q filed 2026-11-12 [makes it]
+  Checked: gearing and precision machined components for wind, mining and oil and gas
   > The Company’s segments and their product and service offerings are summarized below: Gearing The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.
   https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm
-- Sidus Space Inc. (SIDU) 11 hits, 10-Q filed 2026-08-13 [not checked yet]
+- Sidus Space Inc. (SIDU) 11 hits, 10-Q filed 2026-08-13 [makes it]
+  Checked: precision machined and electrical parts for launch and satellite ground systems
   > We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.
   https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm
-- HELIOS TECHNOLOGIES, INC. (HLIO) 6 hits, 10-K filed 2026-03-03 [not checked yet]
+- HELIOS TECHNOLOGIES, INC. (HLIO) 6 hits, 10-K filed 2026-03-03 [makes it]
+  Checked: precision machined components and assemblies (Schultes subsidiary), general industrial
   > Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.
   https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm
-- INTERLINK ELECTRONICS INC (LINK) 6 hits, 10-K filed 2026-03-26 [not checked yet] [weak match]
+- INTERLINK ELECTRONICS INC (LINK) 6 hits, 10-K filed 2026-03-26 [unclear]
   https://www.sec.gov/Archives/edgar/data/828146/000110465926035244/link-20251231x10k.htm
-- NUCOR CORP (NUE) 6 hits, 10-K filed 2026-02-25 [not checked yet]
+- NUCOR CORP (NUE) 6 hits, 10-K filed 2026-02-25 [supplies inputs or tools]
+  Checked: steel bar stock for precision machined applications
   > These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.
   https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm
-- BARNES GROUP INC (B) 5 hits, 10-Q filed 2024-10-29 [not checked yet]
+- BARNES GROUP INC (B) 5 hits, 10-Q filed 2024-10-29 [makes it]
+  Checked: precision machined components and assemblies for aircraft engines and structures
   > Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.
   https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm
-- Palladyne AI Corp. (PDYN) 5 hits, 10-Q filed 2026-11-10 [not checked yet]
+- Palladyne AI Corp. (PDYN) 5 hits, 10-Q filed 2026-11-10 [makes it]
+  Checked: precision machined and fabricated components and subassemblies for defense and commercial customers
   > Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.
   https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm
-- CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [not checked yet]
+- CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [makes it]
+  Checked: systems integration and precision machined components for semiconductor and display capital equipment customers
   > 10 Complex Mechanical Assembly We provide systems integration and precision machined components to our Capital Equipment customers.
   https://www.sec.gov/Archives/edgar/data/1030894/000103089425000014/cls-20241231.htm
-- INTEVAC INC (IVAC) 4 hits, 10-K filed 2025-02-14 [not checked yet]
-  > Valencia was Western Regional Sales Manager at Maine Machine, a manufacturer of high tolerance precision machined components and assemblies.
-  https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
-- AUTOLIV INC (ALV) 3 hits, 10-Q filed 2026-04-17 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1034670/000119312526160472/alv-ex4_7.htm
-- HEXCEL CORP /DE/ (HXL) 3 hits, 10-K filed 2026-02-11 [not checked yet]
-  > Engineered Products The Engineered Products segment manufactures and markets composite structures and precision machined honeycomb parts primarily for use in the aerospace industry.
-  https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm
-- ICHOR HOLDINGS, LTD. (ICHR) 3 hits, 10-K filed 2026-02-20 [not checked yet]
+- ICHOR HOLDINGS, LTD. (ICHR) 3 hits, 10-K filed 2026-02-20 [makes it]
+  Checked: precision machined products and fluid delivery subsystems for semiconductor process tools
   > Our precision machined products can be used in both wet and dry applications and include both small- and large‑format machining applications.
   https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm
-- PRO DEX INC (PDEX) 3 hits, 10-Q filed 2026-10-29 [not checked yet]
+- PRO DEX INC (PDEX) 3 hits, 10-Q filed 2026-10-29 [makes it]
+  Checked: precision machined parts and assemblies for aerospace and defense
   > Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (“APM”).
   https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm
 
@@ -2933,15 +2670,14 @@ No suppliers found.
 
 Needed to expand NF3/WF6 plants and delivery
 
-- ENTEGRIS INC (ENTG) 9 hits, 10-K filed 2026-02-11 [not checked yet]
+- ENTEGRIS INC (ENTG) 9 hits, 10-K filed 2026-02-11 [makes it]
+  Checked: GateKeeper gas purifiers and facility-wide gas purification systems for fabs
   > Our GateKeeper® gas purifiers and large, facility-wide gas purification systems provide continuous purified gas supply to customer fabs from the point of creation on the gas pads to the point-of-use at the wafer by chemically reacting and absorbing contaminants, effectively removing gaseous contaminants down to part-per-trillion levels.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
-- Arq, Inc. (ARQ) 6 hits, 10-K filed 2026-03-10 [not checked yet]
+- Arq, Inc. (ARQ) 6 hits, 10-K filed 2026-03-10 [supplies inputs or tools]
+  Checked: activated carbon, a sorbent used in industrial and renewable gas purification
   > Key markets for AC products include treatment of drinking and waste waters, industrial and renewable gas purification and odor removal, automotive gasoline emission control, soil and ground water remediation, food and beverage process and product purification and removal of pollutants from emissions produced by coal-fired electrical generation and other industrial processes.
   https://www.sec.gov/Archives/edgar/data/1515156/000151515626000021/arq-20251231.htm
-- LIQTECH INTERNATIONAL INC (LIQT) 4 hits, 10-K filed 2026-02-27 [not checked yet]
-  > Diesel Particulate Filters (DPFs) for Gas Purification We offer diesel particulate filters for exhaust emission control solutions to the verified retrofit and original equipment manufacturer (OEM) markets through our direct sales force and distributors specializing in sales to end users.
-  https://www.sec.gov/Archives/edgar/data/1307579/000143774926005983/liqt20251231_10k.htm
 
 Buyers (they say they purchase it): DONALDSON Co INC (DCI)
 
@@ -2949,49 +2685,25 @@ Buyers (they say they purchase it): DONALDSON Co INC (DCI)
 
 Reduces fab dependence on new supply
 
-- Aptiv PLC (APTV) 18 hits, 10-K filed 2026-02-06 [not checked yet]
+- Aptiv PLC (APTV) 18 hits, 10-K filed 2026-02-06 [only mentions it]
   > Ukraine and Russia are significant global producers of raw materials used in our supply chain, including copper, aluminum, palladium and neon gases.
   https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/aptv-20251231.htm
-- ONTO INNOVATION INC. (ONTO) 7 hits, 10-K filed 2026-02-24 [not checked yet]
+- ONTO INNOVATION INC. (ONTO) 7 hits, 10-K filed 2026-02-24 [only mentions it]
   > For example, the Ukraine–Russia geographic region is a major source of critical raw materials used for semiconductor manufacturing (such as neon and palladium), and any supply chain disruptions or shortages of such materials due to the ongoing conflict in that region could impact our customers in a manner that reduces demand for our products.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- ACTELIS NETWORKS INC (ASNS) 6 hits, 10-K filed 2026-03-18 [not checked yet]
+- ACTELIS NETWORKS INC (ASNS) 6 hits, 10-K filed 2026-03-18 [only mentions it]
   > Our operations would be particularly vulnerable to potential interruptions in the supply of certain critical materials and metals, such as neon gas and palladium, which are used in semiconductor manufacturing.
   https://www.sec.gov/Archives/edgar/data/1141284/000121390026030942/ea0280379-10k_actelis.htm
-- Corsair Gaming, Inc. (CRSR) 6 hits, 10-K filed 2026-02-25 [not checked yet] [weak match]
-  > 10-K false FY 0001743759 P2Y http://fasb.org/us-gaap/2025#AccountingStandardsUpdate202309Member P2M http://fasb.org/us-gaap/2025#OtherNonoperatingIncomeExpense http://fasb.org/us-gaap/2025#OtherNonoperatingIncomeExpense http://fasb.org/us-gaap/2025#OtherNonoperatingIncomeExpense http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025...
-  https://www.sec.gov/Archives/edgar/data/1743759/000119312526067833/crsr-20251231.htm
-- JABIL INC (JBL) 6 hits, 10-K filed 2026-10-23 [not checked yet]
+- JABIL INC (JBL) 6 hits, 10-K filed 2026-10-23 [only mentions it]
   > Although the impact of the Russia/Ukraine conflict on our supply chain has not been significant, some sub-tier suppliers providing raw materials such as palladium, neon gas, and high-grade aluminum are partially dependent on supply from the regions that may be impacted by the conflict.
   https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm
-- Kornit Digital Ltd. (KRNT) 6 hits, 20-F filed 2026-03-26 [not checked yet]
-  > This platform is also equipped with Neon applications and a proprietary consumable called ProGuard, which acts as a barrier between the fabric and print and promotes the inhibition of dye migration.
-  https://www.sec.gov/Archives/edgar/data/1625791/000121390026034707/ea0282980-20f_kornit.htm
-- Perfect Moment Ltd. (PMNT) 6 hits, 10-K filed 2026-06-29 [not checked yet]
-  > He is CEO of GORE Technologies AG and COO of Neon Equity AG.
-  https://www.sec.gov/Archives/edgar/data/1849221/000149315226030418/form10-k.htm
-- UNITED BREWERIES CO INC (CCU) 6 hits, 20-F filed 2026-04-29 [not checked yet]
-  > 2.26 Other expenses by function Other expenses by function mainly include advertising and promotion expenses, depreciation of assets sold, selling expenses, marketing costs (sets, signs, and neon signs at customer facilities) and marketing and sales staff remuneration and compensation.
-  https://www.sec.gov/Archives/edgar/data/888746/000129281426002680/ccuform20f_2025.htm
-- VEECO INSTRUMENTS INC (VECO) 6 hits, 10-K filed 2026-02-25 [not checked yet] [weak match]
-  > VEECO INSTRUMENTS INC_December 31, 2025 http://xbrl.sec.gov/country/2025#US http://xbrl.sec.gov/country/2025#US http://xbrl.sec.gov/country/2025#US P0D P1Y P1Y P10D P7Y 1 P1Y http://www.veeco.com/20251231#AccruedAndOtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OperatingLeaseLiabilityNoncurrent http://www.veeco.com/20251231#AccruedAndOtherLiabilitiesCurrent http://www.veeco.com/20251231#AccruedAndOtherLiabilitiesCurrent http://www.veeco.com/20251231#AccruedAndOtherLiabilitiesCurrent 0000103145 2025 FY false http://fasb.org/us-gaap/2025#FairValueInputsLevel2Member http://fasb.org/us-gaap/...
-  https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm
-- MICROCHIP TECHNOLOGY INC (MCHP, MCHPP) 5 hits, 10-K filed 2026-05-21 [not checked yet]
+- MICROCHIP TECHNOLOGY INC (MCHP, MCHPP) 5 hits, 10-K filed 2026-05-21 [only mentions it]
   > Although we do not purchase significant amounts of materials, components or equipment from Russia, Belarus, or Ukraine, the broader semiconductor industry relies on raw materials sourced from these regions - such as neon, palladium, cesium, rubidium, and nickel.
   https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm
-- Captivision Inc. (CAPT, CAPTW) 4 hits, 20-F/A filed 2024-05-24 [not checked yet]
-  > In the 1940s, second generation architectural lighting began in the form of neon lighting that could start to tell crude stories using pictograms.
-  https://www.sec.gov/Archives/edgar/data/1967478/000095017024064670/capt-20231231.htm
-- Interactive Strength, Inc. (TRNR) 4 hits, 10-K filed 2026-03-31 [not checked yet]
+- Interactive Strength, Inc. (TRNR) 4 hits, 10-K filed 2026-03-31 [only mentions it]
   > For example, as Russia and Ukraine produce a significant portion of certain key raw materials used in semiconductor manufacturing such as neon and palladium, Russia’s invasion of Ukraine could exacerbate the ongoing semiconductor supply chain issues.
   https://www.sec.gov/Archives/edgar/data/1785056/000119312526134836/trnr-20251231.htm
-- NWTN, Inc. (AIIO, AIIOW) 4 hits, 20-F filed 2026-04-30 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 20-F ☐ REGISTRATION STATEMENT PURSUANT TO SECTION 12(b) OR (g) OF THE SECURITIES EXCHANGE ACT OF 1934 OR ☒ ANNUAL REPORT PURSUANT TO SECTION 13 or 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the Fiscal Year Ended December 31 , 2025 OR ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from _________ to __________ OR ☐ SHELL COMPANY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of event requiring this shell compa...
-  https://www.sec.gov/Archives/edgar/data/1932737/000121390026050409/ea0287799-20f_roboaiinc.htm
-- Polyrizon Ltd. (PLRZ) 4 hits, 20-F filed 2026-03-25 [not checked yet]
-  > Ltd., Troikaa Pharmaceuticals Ltd., and Neon Laboratories Limited.
-  https://www.sec.gov/Archives/edgar/data/1893645/000121390026034198/ea0282602-20f_polyrizon.htm
-- SatixFy Communications Ltd. (SATX, STXYF) 4 hits, 20-F filed 2025-04-01 [not checked yet]
+- SatixFy Communications Ltd. (SATX, STXYF) 4 hits, 20-F filed 2025-04-01 [only mentions it]
   > Additionally, the Russia-Ukraine conflict has an adverse impact on the supply of certain commodities used in the fabrication of silicon chips (such as neon gas), of which Ukraine and Russia were significant producers.
   https://www.sec.gov/Archives/edgar/data/1915403/000117891325001156/zk2532913.htm
 
@@ -3001,15 +2713,16 @@ Buyers (they say they purchase it): XBP Global Holdings, Inc. (XBP, XBPEW); Firs
 
 Raw powder purity and particle size set plasma resistance and particle shedding.
 
-- SASOL LTD (SASOF, SSL) 4 hits, 20-F filed 2026-09-01 [not checked yet]
+- SASOL LTD (SASOF, SSL) 4 hits, 20-F filed 2026-09-01 [makes it]
+  Checked: high-purity alumina
   > Advanced Materials Advanced Materials specialises in developing high-purity alumina, a critical material with the ability to be engineered to meet precise physical and chemical requirements.
   https://www.sec.gov/Archives/edgar/data/314590/000110465926104048/ssl-20260630x20f.htm
-- Energy Recovery, Inc. (ERII) 3 hits, 10-K filed 2026-02-25 [not checked yet]
+- Energy Recovery, Inc. (ERII) 3 hits, 10-K filed 2026-02-25 [buys it]
   > Alumina ceramic components for our PX products are manufactured in-house from high-purity alumina to the final product.
   https://www.sec.gov/Archives/edgar/data/1421517/000142151726000022/erii-20251231.htm
-- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF) 3 hits, 10-K filed 2024-04-01 [not checked yet] [weak match]
+- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF) 3 hits, 10-K filed 2024-04-01 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1408146/000143774924010242/scy20231231_10k.htm
-- RIO TINTO PLC (RIO, RTPPF) 2 hits, 20-F filed 2025-02-20 [not checked yet]
+- RIO TINTO PLC (RIO, RTPPF) 2 hits, 20-F filed 2025-02-20 [only mentions it]
   > Providing the materials and minerals essential to the energy transition – In Australia, we advocated for the inclusion of copper, aluminium, alumina and bauxite into Australia’s revised Critical Minerals List as they are central to the clean energy transition (high-purity alumina was already on the list).
   https://www.sec.gov/Archives/edgar/data/863064/000162828025006642/rio-20241231.htm
 
@@ -3019,7 +2732,7 @@ Buyers (they say they purchase it): Welsbach Technology Metals Acquisition Corp.
 
 Plasma-resistant surface layer for chamber parts.
 
-- IPERIONX Ltd (IPX) 1 hits, 20-F filed 2026-09-29 [not checked yet]
+- IPERIONX Ltd (IPX) 1 hits, 20-F filed 2026-09-29 [only mentions it]
   > Zircon is also a vital domestic feedstock for zircon-based supply chains linked to nuclear and ultra-high-temperature alloys and emphasizing the Project’s ability to pair zircon production with yttrium supply for yttria-stabilized zirconia (YSZ) applications.
   https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/finalprojecttitantrsipx1.htm
 
@@ -3029,7 +2742,7 @@ Buyers (they say they purchase it): Scage Future (SCAG, SCAGW)
 
 Needed to add ESC and ceramic capacity (hypothesis).
 
-- SCI Engineered Materials, Inc. (SCIA) 14 hits, 10-Q filed 2026-07-30 [not checked yet]
+- SCI Engineered Materials, Inc. (SCIA) 14 hits, 10-Q filed 2026-07-30 [buys it]
   > New initiatives are being pursued that utilize our vacuum hot presses, cold isostatic press, and kilns for increased production and development projects, including specialty diffusion bonding processes.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926088472/scia-20260630x10q.htm
 
@@ -3037,49 +2750,44 @@ Needed to add ESC and ceramic capacity (hypothesis).
 
 DRAM capacitors need high-aspect-ratio etch and ALD high-k dielectric; Lam, Applied Materials, Tokyo Electron, Hitachi High-Tech, ASM International, Wonik IPS, Jusung supply.
 
-- KLA CORP (KLAC) 21 hits, 10-Q filed 2026-10-29 [not checked yet]
+- KLA CORP (KLAC) 21 hits, 10-Q filed 2026-10-29 [only mentions it]
   > Specialty Semiconductor Process The Specialty Semiconductor Process segment develops and sells advanced vacuum deposition and etching process tools, which are used by a broad range of specialty semiconductor customers, including manufacturers of microelectromechanical systems (“MEMS”), radio frequency (“RF”) communication chips and power semiconductors for automotive and industrial applications.
   https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm
-- ENTEGRIS INC (ENTG) 18 hits, 10-Q filed 2026-10-29 [not checked yet]
+- ENTEGRIS INC (ENTG) 18 hits, 10-Q filed 2026-10-29 [supplies inputs or tools]
+  Checked: chemical vapor and atomic layer deposition materials, CMP slurries and pads, and etch and clean materials
   > • The Materials Solutions segment, or MS, provides materials-based solutions, such as chemical vapor and atomic layer deposition materials, chemical mechanical planarization (“CMP”) slurries and pads, ion implantation specialty gases, formulated etch and clean materials, and other specialty materials that enable our customers to achieve better device performance and faster time to yield, while providing for lower total cost of ownership.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926.htm
-- SCI Engineered Materials, Inc. (SCIA) 17 hits, 10-Q filed 2026-10-29 [not checked yet]
+- SCI Engineered Materials, Inc. (SCIA) 17 hits, 10-Q filed 2026-10-29 [supplies inputs or tools]
+  Checked: materials (sputtering targets) for physical vapor deposition thin film applications
   > The Company operates in one segment as a global supplier and manufacturer of advanced materials for Physical Vapor Deposition (“PVD”) thin film applications.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926119901/scia-20260930x10q.htm
-- VEECO INSTRUMENTS INC (VECO) 16 hits, 10-Q filed 2026-11-04 [not checked yet]
+- VEECO INSTRUMENTS INC (VECO) 16 hits, 10-Q filed 2026-11-04 [makes it]
+  Checked: ion beam deposition systems
   > There are many different process steps in forming patterned wafers, such as deposition, etching, masking, and doping, where the microchips are created but remain on the silicon wafer.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- APPLIED MATERIALS INC /DE (AMAT) 15 hits, 10-Q filed 2026-08-20 [not checked yet]
+- APPLIED MATERIALS INC /DE (AMAT) 15 hits, 10-Q filed 2026-08-20 [makes it]
+  Checked: etch and deposition semiconductor capital equipment
   > The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation.
   https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm
-- APPLIED OPTOELECTRONICS, INC. (AAOI) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
+- APPLIED OPTOELECTRONICS, INC. (AAOI) 15 hits, 10-Q filed 2026-11-05 [buys it]
   > We design, manufacture and integrate our own analog and digital lasers using a proprietary Molecular Beam Epitaxy ("MBE"), and Metal Organic Chemical Vapor Deposition ("MOCVD") alternative processes for the fabrication of lasers.
   https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm
-- ASHLAND INC. (ASH) 15 hits, 10-K filed 2026-11-20 [not checked yet]
-  > Products help improve desired functional outcomes through rheology modification and control, water retention, workability, adhesive strength, binding power, film formation, deposition and suspension and emulsification.
-  https://www.sec.gov/Archives/edgar/data/1674862/000119312526469716/ash-20260930.htm
-- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [not checked yet] [weak match]
+- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [only mentions it]
   > axti20261101_10q.htm 0001051627 AXT INC false --12-31 Q3 2026 232 164 0.001 0.001 2,000 2,000 883 883 883 883 8,361 8,229 0.001 0.001 120,000 70,000 65,574 65,574 55,237 55,237 3 0 0 0 0 0 0 0 0 85.5 85.5 85.5 75.0 58.5 39 25 40 32,417 0 0 0 0 0 0 0 0 0 0 4 3 12 1 0 0 0 0 0 4 0 100 100 883,000 883,000 883,000 0.001 1 1 1 2 5 5 0 5 5 1 1 12 0 1 0.25 1 1 1 5 3 5 false false false false Certificates of deposit with original maturities of more than three months. As of September 30, 2026, Tongmei’s noncontrolling interests and redeemable noncontrolling interests totaled approximately 14.5%. AXT rem...
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- Clene Inc. (CLNN) 15 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > Many traditional methods of nanoparticle synthesis involve the unavoidable deposition of potentially toxic organic residues and stabilizing surfactants on the particle surfaces.
-  https://www.sec.gov/Archives/edgar/data/1822791/000143774926034776/clnn20260930_10q.htm
-- Dragonfly Energy Holdings Corp. (DFLI, DFLIW) 15 hits, 10-Q filed 2026-11-13 [not checked yet]
-  > Our patented dry deposition process is chemistry agnostic - meaning it can produce battery cells across a variety of chemistries - and is less capital intensive, uses less energy, and can produce cells in a smaller manufacturing footprint, leading to a lower total cost of manufacturing.
-  https://www.sec.gov/Archives/edgar/data/1847986/000149315226051865/form10-q.htm
-- ADVANCED ENERGY INDUSTRIES INC (AEIS) 12 hits, 10-Q filed 2026-11-02 [not checked yet]
+- ADVANCED ENERGY INDUSTRIES INC (AEIS) 12 hits, 10-Q filed 2026-11-02 [supplies inputs or tools]
+  Checked: plasma power products for dry etch and deposition tools
   > Our plasma power products enable innovation in complex semiconductor and thin film plasma processes such as dry etch and deposition.
   https://www.sec.gov/Archives/edgar/data/927003/000092700326000039/aeis-20260930x10q.htm
-- Amplify Energy Corp. (AMPY) 12 hits, 10-Q filed 2026-11-09 [not checked yet]
-  > When used to support proved reserves, analogous reservoir refers to a reservoir that shares all of the following characteristics with the reservoir of interest: (i) the same geological formation (but not necessarily in pressure communication with the reservoir of interest); (ii) the same environment of deposition; (iii) similar geologic structure; and (iv) the same drive mechanism.
-  https://www.sec.gov/Archives/edgar/data/1533924/000110465926124496/ampy-20260930x10q.htm
-- Amprius Technologies, Inc. (AMPX, AMPX-WT) 12 hits, 10-Q filed 2025-11-06 [not checked yet]
+- Amprius Technologies, Inc. (AMPX, AMPX-WT) 12 hits, 10-Q filed 2025-11-06 [buys it]
   > Some of the processes in the manufacturing of our silicon anodes require chemical vapor deposition, for which equipment is more costly than those involved in standard anode production techniques.
   https://www.sec.gov/Archives/edgar/data/1899287/000162828025050308/ampx-20250930.htm
-- Element Solutions Inc (ESI) 12 hits, 10-K filed 2026-02-18 [not checked yet]
+- Element Solutions Inc (ESI) 12 hits, 10-K filed 2026-02-18 [supplies inputs or tools]
+  Checked: electrochemical deposition chemistry (ViaForm)
   > ViaForm Distribution Rights The rights to sell the Company's ViaForm® electrochemical deposition products directly to customers.
   https://www.sec.gov/Archives/edgar/data/1590714/000159071426000018/esi-20251231.htm
-- LAM RESEARCH CORP (LRCX) 12 hits, 10-Q filed 2026-10-22 [not checked yet] [weak match]
+- LAM RESEARCH CORP (LRCX) 12 hits, 10-Q filed 2026-10-22 [makes it]
+  Checked: deposition, etch and clean semiconductor equipment
   > lrcx-20260927 false 2027 Q1 0000707549 June 27 P1Y P2Y xbrli:shares iso4217:USD iso4217:USD xbrli:shares lrcx:region lrcx:primary_market xbrli:pure lrcx:financial_institution lrcx:segment 0000707549 2026-06-29 2026-09-27 0000707549 2026-10-20 0000707549 2025-06-30 2025-09-28 0000707549 2026-09-27 0000707549 2026-06-28 0000707549 2025-06-29 0000707549 2025-09-28 0000707549 us-gaap:CommonStockMember 2026-06-28 0000707549 us-gaap:AdditionalPaidInCapitalMember 2026-06-28 0000707549 us-gaap:TreasuryStockCommonMember 2026-06-28 0000707549 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-06-28...
   https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm
 
@@ -3089,7 +2797,7 @@ Buyers (they say they purchase it): Dalrada Technology Group, Inc. (DHTI); EASTM
 
 Needle and ceramic substrate quality sets probe card performance.
 
-- FORMFACTOR INC (FORM) 6 hits, 10-K filed 2026-02-20 [not checked yet]
+- FORMFACTOR INC (FORM) 6 hits, 10-K filed 2026-02-20 [buys it]
   > The high capital investment and other costs associated with the development of MEMS probe cards and the time and high cost of the customer evaluation process represent significant barriers to entry for this type of technology.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
 
@@ -3097,51 +2805,18 @@ Needle and ceramic substrate quality sets probe card performance.
 
 Testers are needed to expand test capacity.
 
-- ASTRONICS CORP (ATRO, ATROB) 16 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Our products and services include advanced, high-performance electrical power generation, distribution and motion systems, lighting and safety systems, avionics products, systems certification, aircraft structures and automated test systems.
-  https://www.sec.gov/Archives/edgar/data/8063/000000806326000021/atro-20251231.htm
-- AEHR TEST SYSTEMS (AEHR) 12 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
+- AEHR TEST SYSTEMS (AEHR) 12 hits, 10-Q filed 2026-11-06 [makes it]
+  Checked: FOX wafer-level test and burn-in systems that test memory devices
   > aehr_10q.htm 0001040470 false --12-31 Q1 2027 0.01 0.01 10000000 10000000 0 0 0 0 0 0 0.01 0.01 75000000 75000000 32663000 32491000 32480000 0 false false false false 200000 200000 400000 300000 400000 400000 0001040470 2026-06-27 2026-09-25 0001040470 country:US 2026-05-29 0001040470 aehr:InternationalMember 2026-05-29 0001040470 aehr:InternationalMember 2026-06-26 0001040470 aehr:InternationalMember 2026-09-25 0001040470 country:US 2026-06-26 0001040470 country:US 2026-09-25 0001040470 aehr:NonvestedRSUActivtyMember 2026-09-25 0001040470 aehr:NonvestedRSUActivtyMember 2026-06-27 2026-09-25 0...
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm
-- ATS Corp /ATS (ATS) 12 hits, 40-F filed 2026-05-28 [not checked yet]
-  > On April 1, 2003, ATS was further amalgamated with Canadian Induction Processing Ltd., ATS Test Systems Inc., ATS Omex Inc.
-  https://www.sec.gov/Archives/edgar/data/1394832/000139483226000015/ats-annualinformationformx.htm
-- ZenaTech, Inc. (ZENA) 12 hits, 20-F/A filed 2026-05-04 [not checked yet]
-  > The Company’s drone test systems also have the potential to cause injury, death or property damage in the event that they are misused, malfunction or fail to operate properly due to unknown defects or errors.
-  https://www.sec.gov/Archives/edgar/data/1997403/000137647426000330/zena-20251231_20fz.htm
-- IMPINJ INC (PI) 10 hits, 10-Q filed 2026-04-29 [not checked yet]
-  > For example, in April 2023 we acquired Voyantic Oy, a global provider of RFID (primarily RAIN and NFC) inlay and label design, manufacturing and test systems.
-  https://www.sec.gov/Archives/edgar/data/1114995/000119312526191810/pi-20260331.htm
-- Kimball Electronics, Inc. (KE) 9 hits, 10-K filed 2026-08-19 [not checked yet]
-  > 49 Note 3 Sale of GES Following approval by our Board of Directors, on July 31, 2024, we entered into a definitive agreement and closed on the sale of 100% of the equity interests in GES to Averna Test Systems, Inc., resulting in cash proceeds after costs to sell of $ 18.5 million at the time of closing.
-  https://www.sec.gov/Archives/edgar/data/1606757/000160675726000032/ke-20260630.htm
-- DUCOMMUN INC /DE/ (DCO) 8 hits, 10-K/A filed 2026-05-08 [not checked yet]
-  > In response to customer needs and utilizing our in-depth engineering expertise, Electronic Systems is also considered a leading supplier of engineered products, including illuminated pushbutton switches and panels for aviation and test systems, microwave and millimeter switches and filters for radio frequency systems and test instrumentation, motors and resolvers for motion control, and lightning diversion systems.
-  https://www.sec.gov/Archives/edgar/data/30305/000162828026032536/dco-20251231.htm
-- LINCOLN ELECTRIC HOLDINGS INC (LECO) 8 hits, 10-K filed 2026-02-25 [not checked yet]
-  > RedViking specializes in the development and integration of state-of-the-art autonomous guided vehicles and mobile robots, custom assembly and dynamic test systems, and proprietary manufacturing execution system software.
-  https://www.sec.gov/Archives/edgar/data/59527/000005952726000006/leco-20251231x10k.htm
-- AXCELIS TECHNOLOGIES INC (ACLS) 6 hits, 10-K filed 2026-02-26 [not checked yet]
-  > ​ To test systems revenue recognition, we reconciled revenue recognized to the Company’s general ledger to test completeness and performed substantive test of details over significant transactions deemed to be key items and a representative sample of the remaining transactions.
-  https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm
-- BIO-RAD LABORATORIES, INC. (BIO, BIO-B) 6 hits, 10-K filed 2026-02-13 [not checked yet]
-  > Clinical Diagnostics Segment Our Clinical Diagnostics segment designs, manufactures, markets, and supports diagnostic test systems, informatics solutions, test kits, and specialized quality controls for clinical laboratories in the global diagnostics market.
-  https://www.sec.gov/Archives/edgar/data/12208/000001220826000010/bio-20251231.htm
-- BIODESIX INC (BDSX) 6 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Several of the components for certain of the Company's sample collection kits, test reagents, and test systems are obtained from single-source suppliers.
-  https://www.sec.gov/Archives/edgar/data/1439725/000119312526076547/bdsx-20251231.htm
-- CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (CRL) 6 hits, 10-K filed 2026-02-18 [not checked yet]
-  > We have expertise in the design and execution of development programs in support of a broad diversity of therapeutic modalities in numerous laboratory species and test systems.
-  https://www.sec.gov/Archives/edgar/data/1100682/000110068226000022/crl-20251227.htm
-- COHU INC (COHU) 6 hits, 10-K filed 2026-02-17 [not checked yet]
+- COHU INC (COHU) 6 hits, 10-K filed 2026-02-17 [supplies inputs or tools]
+  Checked: semiconductor test systems, handlers and interface solutions used in chip test, with HBM inspection; memory-specific ATE not stated
   > For example, we depend upon Jabil to manufacture most of our semiconductor test systems from its facility located in Malaysia.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
-- FORMFACTOR INC (FORM) 6 hits, 10-K filed 2026-02-20 [not checked yet]
+- FORMFACTOR INC (FORM) 6 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
+  Checked: probe cards plus probe stations used in wafer test (not memory ATE itself)
   > Our thermal subsystems include thermal chucks and other test systems used in probe stations and other applications where precise temperature management is required.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
-- HAWKINS INC (HWKN) 6 hits, 10-K filed 2026-05-13 [not checked yet] [weak match]
-  > Oldenkamp was with MTS Systems Corporation, a supplier of high-performance test systems and sensors, where he served as Chief Financial Officer from 2015 to May 2017 and as Vice President of Finance for the MTS Test business from 2014 to 2015, and with Nilfisk-Advance, Inc., a global manufacturer of professional cleaning equipment, where he served as Americas Operations Chief Financial Officer and Vice President from 2012 to 2014. 3 Drew M. Grahek has been our Vice President - Operations since September 2018. Prior to joining Hawkins, Mr. Grahek was Adjunct Faculty at the University of Minneso...
-  https://www.sec.gov/Archives/edgar/data/46250/000004625026000018/hwkn-20260329.htm
 
 Buyers (they say they purchase it): AT&T INC. (T, T-PA, T-PC, TBB); HEALTHEQUITY, INC. (HQY); Sleep Number Corp (SNBR); QUEST DIAGNOSTICS INC (DGX); Roblox Corp (RBLX); IMMUNIC, INC. (IMUX); NuCana plc (NCNA)
 
@@ -3149,13 +2824,15 @@ Buyers (they say they purchase it): AT&T INC. (T, T-PA, T-PC, TBB); HEALTHEQUITY
 
 Hold parts in ovens during burn-in.
 
-- TRIO-TECH INTERNATIONAL (TRT) 9 hits, 10-Q filed 2026-11-12 [not checked yet]
+- TRIO-TECH INTERNATIONAL (TRT) 9 hits, 10-Q filed 2026-11-12 [makes it]
+  Checked: burn-in systems and burn-in boards
   > Our equipment includes burn-in systems, burn-in boards and related equipment that is used in the testing of structural integrity of integrated circuits.
   https://www.sec.gov/Archives/edgar/data/732026/000143774926036465/trt20260930_10q.htm
-- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [not checked yet]
+- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [buys it]
   > However, we often design and outsource the manufacturing of test interface products such as load boards, probe cards, system level test boards, burn-in boards and required kits.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- AEHR TEST SYSTEMS (AEHR) 5 hits, 10-Q filed 2026-11-06 [not checked yet]
+- AEHR TEST SYSTEMS (AEHR) 5 hits, 10-Q filed 2026-11-06 [makes it]
+  Checked: package-level burn-in boards and modules, plus wafer-level contactors
   > Revenue from package level burn-in systems increased by $10.9 million, while revenue from wafer-level burn-in contactors and package level burn-in boards and modules increased by a combined $10.9 million.
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm
 
@@ -3170,51 +2847,8 @@ No suppliers found.
 
 Drive force without contact.
 
-- Graham Holdings Co (GHC) 24 hits, 10-Q filed 2026-10-29 [not checked yet] [weak match]
-  > ghc-20260930 false 2026 Q3 0000104889 12/31 51 xbrli:shares iso4217:USD iso4217:USD xbrli:shares ghc:televisionStation ghc:automotiveDealership ghc:schools ghc:country ghc:business xbrli:pure iso4217:GBP ghc:numberOfRetireesAndBeneficiaries ghc:company ghc:investment ghc:claim ghc:segment 0000104889 2026-01-01 2026-09-30 0000104889 us-gaap:CommonClassAMember 2026-10-23 0000104889 us-gaap:CommonClassBMember 2026-10-23 0000104889 us-gaap:ServiceMember 2026-07-01 2026-09-30 0000104889 us-gaap:ServiceMember 2025-07-01 2025-09-30 0000104889 us-gaap:ServiceMember 2026-01-01 2026-09-30 0000104889 us-...
-  https://www.sec.gov/Archives/edgar/data/104889/000162828026068026/ghc-20260930.htm
-- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [not checked yet]
-  > Business Overview Varex Imaging Corporation is a leading innovator, designer and manufacturer of X-ray imaging components including X-ray tubes, flat panel and photon counting detectors and accessories, linear accelerators, image software processing solutions, and stand-alone X-ray based systems for Industrial applications.
-  https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- Domtar CORP (no ticker) 21 hits, 10-Q filed 2026-10-28 [not checked yet] [weak match]
-  > 10-Q Q3 false --12-31 0001381531 true http://fasb.org/us-gaap/2026#RelatedPartyMember http://fasb.org/us-gaap/2026#RelatedPartyMember 0001381531 us-gaap:RetainedEarningsMember 2026-09-30 0001381531 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-06-30 0001381531 us-gaap:OtherComprehensiveIncomeLossNetOfTax 2025-01-01 2025-12-31 0001381531 ck0001381531:AntiDumpingDutiesMember 2022-08-09 2023-07-31 0001381531 ck0001381531:PaperAndPackagingMember 2025-12-31 0001381531 us-gaap:OperatingSegmentsMember ck0001381531:MarketPulpProductMember 2025-07-01 2025-09-30 0001381531 us-gaap:FairValueInpu...
-  https://www.sec.gov/Archives/edgar/data/1381531/000119312526435946/ck0001381531-20260930.htm
-- INTEST CORP (INTT) 18 hits, 10-Q filed 2026-11-06 [not checked yet]
-  > To estimate the fair value of the contingent consideration at the acquisition date, an option-based income approach using a Monte Carlo simulation model was utilized due to the non-linear payout structure.
-  https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm
-- KADANT INC (KAI) 18 hits, 10-Q filed 2026-11-10 [not checked yet]
-  > Actual adjusted EBITDA between 100 % and 115 % of the target adjusted EBITDA results in an adjustment using a straight-line linear scale between 100 % and 150 % of the target RSU amount.
-  https://www.sec.gov/Archives/edgar/data/886346/000088634626000064/kai-20261003.htm
-- QUANTUM CORP /DE/ (QMCO) 16 hits, 10-Q filed 2026-11-09 [not checked yet]
-  > Royalty Revenue We receive royalties from third parties that license our linear-tape open media patents through our membership in the linear-tape open consortium.
-  https://www.sec.gov/Archives/edgar/data/709283/000162828026072228/qtm-20260930.htm
-- VALMONT INDUSTRIES INC (VMI) 15 hits, 10-Q filed 2026-10-27 [not checked yet]
-  > Agriculture : This segment consists of the manufacture of center pivot and linear irrigation equipment components for agricultural markets, including aftermarket parts and tubular products, and advanced technology solutions for precision agriculture.
-  https://www.sec.gov/Archives/edgar/data/102729/000010272926000050/vmi-20260926x10q.htm
-- ACCURAY INC (ARAY) 14 hits, 10-Q filed 2026-11-06 [not checked yet]
-  > The Section 301 tariffs affect component parts including the linear accelerator for our CyberKnife platforms, which we manufacture in China and import into the U.S., as well as other components that we import into the U.S.
-  https://www.sec.gov/Archives/edgar/data/1138723/000143774926035560/aray20260930_10q.htm
-- Actinium Pharmaceuticals, Inc. (ATNM) 14 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > The DOE is also producing Ac-225 from a recently developed alternative route for Ac-225 production via a linear accelerator that is currently being evaluated by us.
-  https://www.sec.gov/Archives/edgar/data/1388320/000121390026120788/ea0308770-10q_actinium.htm
-- COMSCORE, INC. (SCOR) 12 hits, 10-Q filed 2026-11-16 [not checked yet] [weak match]
-  > scor-20260930 false 2026 Q3 0001158172 12/31 P3M P1Y P1Y xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure scor:segment scor:director 0001158172 2026-01-01 2026-09-30 0001158172 2026-11-05 0001158172 2026-09-30 0001158172 2025-12-31 0001158172 us-gaap:RelatedPartyMember 2026-09-30 0001158172 us-gaap:RelatedPartyMember 2025-12-31 0001158172 us-gaap:NonrelatedPartyMember 2026-09-30 0001158172 us-gaap:NonrelatedPartyMember 2025-12-31 0001158172 scor:SeriesCRedeemableConvertiblePreferredStockMember 2025-12-31 0001158172 scor:SeriesCRedeemableConvertiblePreferredStockMember 2026-09-30 00...
-  https://www.sec.gov/Archives/edgar/data/1158172/000115817226000083/scor-20260930.htm
-- Xerox Holdings Corp (XRX, XRXDW) 12 hits, 10-K filed 2026-03-17 [not checked yet]
-  > EX-10.(I)(5) 8 xrx-123125xex10i5xpsueltip.htm EX-10.(I)(5) Document PSU ELTIP 3 Year (0226) EXHIBIT 10(i)(5) ELTIP PERFORMANCE SHARE UNIT AWARD AGREEMENT PURSUANT TO XEROX HOLDINGS CORPORATION 2024 EQUITY AND PERFORMANCE INCENTIVE PLAN AGREEMENT, by Xerox Holdings Corporation, a New York corporation (the “Company”), dated ###GRANT_DATE###, (the “Grant Date”) in favor of ###PARTICIPANT_NAME### (“Employee”), who is an employee of the Company or of a subsidiary or affiliate thereof (collectively, the “Employer”). In accordance with the provisions of the Xerox Holdings Corporation 2024 Equity and...
-  https://www.sec.gov/Archives/edgar/data/1770450/000177045026000009/xrx-123125xex10i5xpsueltip.htm
-- DIODES INC /DEL/ (DIOD) 11 hits, 10-K filed 2026-02-10 [not checked yet] [weak match]
-  > 10-K false FY 0000029002 DIODES INC /DEL/ One May 31, 2028 http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/...
-  https://www.sec.gov/Archives/edgar/data/29002/000119312526044918/diod-20251231.htm
-- ELECTRONIC ARTS INC. (EA) 11 hits, 10-Q filed 2026-08-03 [not checked yet]
-  > Growth in live services net revenue, including extra content may not be linear due to the competitive landscape, consumer buying patterns, and other factors.
-  https://www.sec.gov/Archives/edgar/data/712515/000162828026051829/ea-20260630.htm
-- Mediaco Holding Inc. (MDIA) 11 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > Our portfolio includes the Estrella brands including the EstrellaTV network, its linear and digital video content business, and its digital channels, including eight free ad-supported television (“FAST”) channels: EstrellaTV, Estrella News, Cine EstrellaTV, Estrella Games, EstrellaTV Mexico, Curiosity Explora, Curiosity Motores, and Curiosity Animales.
-  https://www.sec.gov/Archives/edgar/data/1784254/000178425426000053/mdia-20260930.htm
-- TIMKEN CO (TKR) 11 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > • Timken’s Industrial Motion segment includes a diverse and growing portfolio of engineered products, including industrial drives, precision drives, automatic lubrication systems, linear motion products and systems, chains, couplings, filtration systems, seals, and industrial clutches and brakes that keep systems running efficiently.
-  https://www.sec.gov/Archives/edgar/data/98362/000009836226000059/tkr-20260930.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): BICYCLE THERAPEUTICS plc (BCYC); ChargePoint Holdings, Inc. (CHPT); Entrada Therapeutics, Inc. (TRDA); Nuvation Bio Inc. (NUVB); Regulus Therapeutics Inc. (RGLS); Altice USA, Inc. (OPTU); GH Research PLC (GHRS); Linear Minerals Corp (LINMF)
 
@@ -3222,13 +2856,16 @@ Buyers (they say they purchase it): BICYCLE THERAPEUTICS plc (BCYC); ChargePoint
 
 Nanometre position feedback.
 
-- ALLIENT INC (ALNT) 15 hits, 10-Q filed 2026-11-04 [not checked yet]
+- ALLIENT INC (ALNT) 15 hits, 10-Q filed 2026-11-04 [makes it]
+  Checked: incremental and absolute optical encoders
   > The Company’s products include brushed and brushless DC motors, brushless servo and torque motors, coreless DC motors, integrated brushless motor-drives, gearmotors, gearing, modular digital servo drives, motion controllers, incremental and absolute optical encoders, active and passive filters for power quality and harmonic issues, transformers, and other controlled motion-related products.
   https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm
-- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [not checked yet]
+- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [makes it]
+  Checked: optical encoders (optical sensors line)
   > Our optical sensors products include ambient light sensors, optical encoders, integrated photodiode and I/V amplifiers, proximity sensors, color sensors, and UV sensors.
   https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm
-- NOVANTA INC (NOVT, NOVTU) 2 hits, 10-K filed 2024-02-28 [not checked yet]
+- NOVANTA INC (NOVT, NOVTU) 2 hits, 10-K filed 2024-02-28 [makes it]
+  Checked: optical encoders (Celera Motion) for semiconductor and metrology motion control
   > The Robotics and Automation segment is comprised of the following seven product lines: Product Lines Key End Markets Brand Names Description Optical Encoders Advanced Industrial and Medical Celera Motion Optical encoders for precision motion control and sensing in semiconductor and electronics manufacturing, industrial and medical robotics, metrology, satellite communications, medical devices, and laboratory and diagnostics equipment.
   https://www.sec.gov/Archives/edgar/data/1076930/000095017024021689/novt-20231231.htm
 
@@ -3236,51 +2873,9 @@ Nanometre position feedback.
 
 Stiff, thermally stable stage bodies.
 
-- WOLFSPEED, INC. (WOLF) 19 hits, 10-Q filed 2026-11-05 [not checked yet] [weak match]
-  > wolf-20260927 0000895419 6/27 2027 Q1 FALSE 0.0496623 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure wolf:segment wolf:productLine wolf:lawsuit wolf:patent wolf:tranche 0000895419 2026-06-29 2026-09-27 0000895419 2026-10-30 0000895419 2026-09-27 0000895419 2026-06-28 0000895419 2025-06-30 2025-09-28 0000895419 us-gaap:CommonStockMember 2026-06-28 0000895419 us-gaap:AdditionalPaidInCapitalMember 2026-06-28 0000895419 us-gaap:RetainedEarningsMember 2026-06-28 0000895419 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-06-28 0000895419 us-gaap:RetainedEarningsMember 2026-06-29...
-  https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm
-- AMTECH SYSTEMS INC (ASYS) 17 hits, 10-K filed 2026-12-09 [not checked yet]
-  > ROU Right-of-use RSU Restricted stock unit SEC Securities and Exchange Commission Securities Act Securities Act of 1933, as amended SG&A Selling, general and administrative expenses Si Silicon SiC Silicon carbide SSP Standalone selling price Subsidiaries Subsidiaries of Amtech Systems, Inc.
-  https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
-- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 15 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
-  > aosl-20260930 0001387467 6/30 2026 Q1 false 500 501 xbrli:shares iso4217:USD iso4217:USD xbrli:shares iso4217:CNY xbrli:pure iso4217:EUR aosl:segment 0001387467 2026-07-01 2026-09-30 0001387467 2026-10-30 0001387467 2026-09-30 0001387467 2026-06-30 0001387467 us-gaap:NonrelatedPartyMember 2026-09-30 0001387467 us-gaap:NonrelatedPartyMember 2026-06-30 0001387467 us-gaap:RelatedPartyMember 2026-09-30 0001387467 us-gaap:RelatedPartyMember 2026-06-30 0001387467 2025-07-01 2025-09-30 0001387467 us-gaap:CommonStockMember 2025-06-30 0001387467 us-gaap:TreasuryStockCommonMember 2025-06-30 0001387467 u...
-  https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm
-- Navitas Semiconductor Corp (NVTS) 14 hits, 10-K/A filed 2026-04-30 [not checked yet] [weak match]
-  > Moxam holds graduate diplomas in Physics and Business Administration from Laurentian University in Canada and has participated in corporate executive programs with INSEAD, an international business school in France.
-  https://www.sec.gov/Archives/edgar/data/1821769/000110465926052971/nvts-20251231x10ka.htm
-- CPS TECHNOLOGIES CORP/DE/ (CPSH) 12 hits, 10-Q filed 2026-11-10 [not checked yet] [weak match]
+- CPS TECHNOLOGIES CORP/DE/ (CPSH) 12 hits, 10-Q filed 2026-11-10 [unclear]
   > cpsh20260926_10q.htm Q3 2026 --12-26 false 0000814676 false false false false 1 1 0 0 0 0 5 2 0000814676 2025-12-28 2026-09-26 thunderdome:item 0000814676 2026-06-28 2026-09-26 iso4217:USD 0000814676 cpsh:RothCapitalPartnersMember 2026-05-27 2026-05-29 iso4217:USD xbrli:shares 0000814676 cpsh:RothCapitalPartnersMember 2026-05-29 xbrli:shares 0000814676 2026-05-27 0000814676 2026-05-26 0000814676 2025-06-29 2025-09-27 0000814676 2024-12-29 2025-09-27 0000814676 cpsh:SingleReportableSegmentMember 2024-12-29 2025-09-27 0000814676 cpsh:SingleReportableSegmentMember 2025-12-28 2026-09-26 0000814676...
   https://www.sec.gov/Archives/edgar/data/814676/000143774926036016/cpsh20260926_10q.htm
-- Qorvo, Inc. (QRVO) 12 hits, 10-K filed 2026-05-08 [not checked yet] [weak match]
-  > rfmd-20260328 Qorvo, Inc. 0001604778 10-K false 2026 FY 7,873,633,809 88,013,673 FY 301 309 0.0001 0.0001 5,000 5,000 — — — — 0.0001 0.0001 405,000 405,000 87,741 92,920 87,741 92,920 P1Y http://fasb.org/us-gaap/2026#GoodwillAndIntangibleAssetImpairment http://fasb.org/us-gaap/2026#GoodwillAndIntangibleAssetImpairment P10Y http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb...
-  https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm
-- DIODES INC /DEL/ (DIOD) 11 hits, 10-K filed 2026-02-10 [not checked yet] [weak match]
-  > OUR PRODUCTS Our market focus is on high-growth, end-user applications in the following areas: Discrete semiconductor products, including: MOSFETs, and SiC MOSFETs; protection devices: data line protection, power line protection, thyristers, USB Type-C protection, and transient voltage suppressors; diodes; Schottky diodes, small signal switching diodes, Zener diodes, and SiC diodes; rectifiers: bridges, super barrier rectifiers, Schottky rectifiers, Schottky bridge rectifiers, and fast/ultra-fast rectifiers; and bipolar transistors: Avalanche transistors, gate driver transistors, and pre-bias...
-  https://www.sec.gov/Archives/edgar/data/29002/000119312526044918/diod-20251231.htm
-- POWER INTEGRATIONS INC (POWI) 11 hits, 10-K filed 2026-02-06 [not checked yet]
-  > We also offer high-voltage gate drivers—either standalone ICs or circuit boards containing ICs, electrical isolation components and other circuitry—used to operate high-voltage switches such as insulated-gate bipolar transistors (“IGBTs”) and silicon-carbide (“SiC”) MOSFETs.
-  https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- VEECO INSTRUMENTS INC (VECO) 9 hits, 10-K filed 2026-02-25 [not checked yet]
-  > ​ ● Gallium Nitride (“GaN”) MOCVD ​ ● Arsenides/ Phosphides (“As/P”) MOCVD ​ ● Wet Processing ​ ● MBE ​ ● ALD ​ ● IBE ​ ● SiC Chemical Vapor Deposition (“CVD”) ​ ​ Data Storage ​ Data Storage refers to the Hard Disk Drives (“HDD”) market which provides significant value for mass storage and is an important part of large capacity storage applications such as Data Centers.
-  https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm
-- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [not checked yet]
-  > Our products are also used for process control in a number of other specialty device manufacturing markets, including light emitting diodes (“LED”), vertical-cavity surface-emitting lasers (“VCSEL”), micro-electromechanical systems (“MEMS”), CMOS image sensors (“CIS”), silicon and compound semiconductor (SiC and GaN) power devices, analog devices, RF filters, data storage, and certain industrial and scientific applications.
-  https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- VISHAY INTERTECHNOLOGY INC (VSH) 8 hits, 10-K filed 2026-02-13 [not checked yet] [weak match]
-  > Resistors are basic components used in all forms of electronic circuitry to adjust and regulate levels of voltage and current.
-  https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm
-- CHARLES & COLVARD LTD (no ticker) 7 hits, 10-Q filed 2025-08-04 [not checked yet] [weak match]
-  > false 06-30 2025 Q1 0001015155 0.1 0001015155 2024-07-01 2024-09-30 0001015155 2025-07-30 0001015155 2024-09-30 0001015155 2024-06-30 0001015155 2023-07-01 2023-09-30 0001015155 us-gaap:RetainedEarningsMember 2024-06-30 0001015155 us-gaap:TreasuryStockCommonMember 2023-06-30 0001015155 us-gaap:AdditionalPaidInCapitalMember 2024-06-30 0001015155 2023-06-30 0001015155 us-gaap:AdditionalPaidInCapitalMember 2023-06-30 0001015155 us-gaap:CommonStockMember 2024-06-30 0001015155 us-gaap:TreasuryStockCommonMember 2024-06-30 0001015155 us-gaap:CommonStockMember 2023-06-30 0001015155 us-gaap:RetainedEar...
-  https://www.sec.gov/Archives/edgar/data/1015155/000114036125028619/ef20047787_10q.htm
-- ECOPETROL S.A. (EC) 7 hits, 20-F filed 2026-04-30 [not checked yet] [weak match]
-  > That the Distributor carries out the activity of commercialization and [generation] of electricity under the terms of Law 143 of 1994 and is registered as a marketer of electricity before the Administrator of the Commercial Exchange System (“ASIC”).
-  https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231xex4d40.htm
-- ALLEGRO MICROSYSTEMS, INC. (ALGM) 6 hits, 10-K filed 2026-05-21 [not checked yet]
-  > We continue to advance this technology to support high-voltage gallium nitride (“GaN”) and silicon carbide (“SiC”) solutions used in xEV power conversion systems.
-  https://www.sec.gov/Archives/edgar/data/866291/000119312526233537/algm-20260327.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [not checked yet]
-  > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
-  https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
 
 Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); Lottery.com Inc. (SEGG); Abivax S.A. (AAVXF, ABVX); Asana, Inc. (ASAN); BBB FOODS INC (TBBB); CHIPMOS TECHNOLOGIES INC (IMOS); CSG SYSTEMS INTERNATIONAL INC (CSGS); Controladora Vuela Compania de Aviacion, S.A.B. de C.V. (CTTRF, VLRS)
 
@@ -3288,31 +2883,28 @@ Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); Lottery.com Inc.
 
 Needed to finish air-bearing surfaces to micron flatness.
 
-- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [not checked yet]
+- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [only mentions it]
   > Our process control/metrology equipment is generally installed prior to the installation of the actual process equipment for that reason.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- KOPIN CORP (KOPN) 7 hits, 10-K filed 2026-04-13 [not checked yet]
-  > Industrial applications revenues represent customers who purchase our display products for use in headsets used for manufacturing, distribution, public safety, 3D metrology equipment and other industrial applications.
-  https://www.sec.gov/Archives/edgar/data/771266/000149315226016338/form10-k.htm
-- CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [not checked yet]
+- CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [only mentions it]
   > Our Business Camtek is a developer and manufacturer of high-end inspection and metrology equipment for the semiconductor industry.
   https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm
-- LIGHTPATH TECHNOLOGIES INC (LPTH) 6 hits, 10-K filed 2026-09-11 [not checked yet]
+- LIGHTPATH TECHNOLOGIES INC (LPTH) 6 hits, 10-K filed 2026-09-11 [buys it]
   > The Orlando and Zhenjiang Facilities include new product development laboratories and space that includes development and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm
-- NOVA LTD. (NVMI) 3 hits, 20-F filed 2026-02-17 [not checked yet]
+- NOVA LTD. (NVMI) 3 hits, 20-F filed 2026-02-17 [only mentions it]
   > While certain export regulations issued in some jurisdictions currently do not have a direct major effect on us, these may have an adverse effect on our supply chain, as well as the semiconductor manufacturing sector in China by reducing the demand for metrology equipment from this sector and therefore indirectly affect our sales.
   https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm
-- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [not checked yet]
+- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [only mentions it]
   > ● Semiconductor processing (+7%), driven by demand for optical processing and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [not checked yet]
+- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [only mentions it]
   > Metrology equipment and wafer processing equipment were installed and logistical wafer flow was tested.
   https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm
-- COHU INC (COHU) 2 hits, 10-K filed 2026-02-17 [not checked yet]
+- COHU INC (COHU) 2 hits, 10-K filed 2026-02-17 [only mentions it]
   > These cycles have consistently influenced the timing and magnitude of customer investments in semiconductor test, automation, inspection and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [not checked yet]
+- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [only mentions it]
   > These customers included three OEM manufacturers of process control and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -3322,76 +2914,28 @@ Buyers (they say they purchase it): Quantinuum Inc. (QNT)
 
 Core hardware of plasma option
 
-- Ultra Clean Holdings, Inc. (UCTT) 6 hits, 10-K filed 2026-02-23 [not checked yet] [weak match]
+- Ultra Clean Holdings, Inc. (UCTT) 6 hits, 10-K filed 2026-02-23 [buys it]
   https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm
-- ICHOR HOLDINGS, LTD. (ICHR) 3 hits, 10-K filed 2026-02-20 [not checked yet] [weak match]
+- ICHOR HOLDINGS, LTD. (ICHR) 3 hits, 10-K filed 2026-02-20 [makes it]
+  Checked: advanced flow controller (AFC), its own mass-flow technology replacing MFCs, plus gas delivery systems
   https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm
 
 ## Formic acid exhaust abatement and gas safety systems
 
 Needed for safe operation of formic modules
 
-- N2OFF, Inc. (NXTS) 2 hits, 10-K filed 2025-03-31 [not checked yet] [weak match]
-  > false FY 0001789192 P5Y http://fasb.org/us-gaap/2024#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2024#OtherLiabilitiesCurrent P5Y 0001789192 2024-01-01 2024-12-31 0001789192 2024-06-30 0001789192 2025-03-31 0001789192 2024-12-31 0001789192 2023-12-31 0001789192 2023-01-01 2023-12-31 0001789192 us-gaap:CommonStockMember 2022-12-31 0001789192 us-gaap:AdditionalPaidInCapitalMember 2022-12-31 0001789192 NITO:ForeignCurrencyTranslationAdjustmentsMember 2022-12-31 0001789192 us-gaap:RetainedEarningsMember 2022-12-31 0001789192 us-gaap:ParentMember 2022-12-31 0001789192 us-gaap:NoncontrollingInte...
-  https://www.sec.gov/Archives/edgar/data/1789192/000164117225001513/form10-k.htm
-- AMTECH SYSTEMS INC (ASYS) 1 hits, 10-K filed 2026-12-09 [not checked yet]
+- AMTECH SYSTEMS INC (ASYS) 1 hits, 10-K filed 2026-12-09 [only mentions it]
   > The process is designed to enable fluxless soldering by using targeted formic acid zones to remove oxides where needed, and is intended to address customer requirements for finer interconnects, thinner substrates and higher reliability.
   https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
-- KULICKE & SOFFA INDUSTRIES INC (KLIC) 1 hits, 10-K filed 2026-11-19 [not checked yet] [weak match]
+- KULICKE & SOFFA INDUSTRIES INC (KLIC) 1 hits, 10-K filed 2026-11-19 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm
-- UNITED STATES LIME & MINERALS INC (USLM) 1 hits, 10-K filed 2024-02-29 [not checked yet]
-  > Dolomite content by visual assessment of formic acid reaction.
-  https://www.sec.gov/Archives/edgar/data/82020/000155837024002201/uslm-20231231xex96d4.htm
 
 Buyers (they say they purchase it): Planet Green Holdings Corp. (PLAG)
 
 ## CMOS and InGaAs SWIR image sensors for vision cameras
 
-- EVERSPIN TECHNOLOGIES INC. (MRAM) 25 hits, 10-Q filed 2026-11-13 [not checked yet]
-  > We purchase industry-standard complementary metal-oxide semiconductor (CMOS) wafers from semiconductor foundries and perform back end of line (BEOL) processing that includes our magnetic-bit technology at our leased 200mm fabrication facility in Chandler, Arizona.
-  https://www.sec.gov/Archives/edgar/data/1438423/000162828026073823/mram-20260930.htm
-- ALNYLAM PHARMACEUTICALS, INC. (ALNY) 24 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > At the present time, we only have the capacity to manufacture limited quantities of clinical trial drug substance ourselves, and otherwise we continue to rely on third party contract manufacturing organizations, or CMOs, to manufacture additional drug substance, and we rely on third party CMOs for all of our drug product requirements for clinical and commercial use.
-  https://www.sec.gov/Archives/edgar/data/1178670/000117867026000076/alny-20260930.htm
-- ImmunityBio, Inc. (IBRX) 23 hits, 10-Q filed 2026-11-09 [not checked yet]
-  > In addition, we are also a party to various contracts with CROs and CMOs that generally provide for termination on notice, with the exact amounts in the event of termination to be based on the timing of the termination and the terms of the agreement.
-  https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm
-- Coherus BioSciences, Inc. (CHRS) 16 hits, 10-Q filed 2026-08-05 [not checked yet]
-  > Prepaid manufacturing of $ 3.2 million as of June 30, 2026 included prepayments to contract manufacturing organizations (“CMOs”) for research and development.
-  https://www.sec.gov/Archives/edgar/data/1512762/000110465926091262/chrs-20260630x10q.htm
-- Akebia Therapeutics, Inc. (AKBA) 15 hits, 10-Q filed 2026-05-07 [not checked yet]
-  > Cost of Product and Other Revenue Cost of product and other revenue includes costs closely correlated or directly related to the costs to manufacture commercial drug substance and drug product, including at our contract manufacturing organizations, or CMOs , as well as indirect costs.
-  https://www.sec.gov/Archives/edgar/data/1517022/000151702226000039/akba-20260331.htm
-- C4 Therapeutics, Inc. (CCCC) 15 hits, 10-Q filed 2026-11-05 [not checked yet] [weak match]
-  > cccc-20260930 0001662579 12-31 2026 Q3 FALSE http://fasb.org/us-gaap/2026#CollaborativeArrangementMember http://fasb.org/us-gaap/2026#CollaborativeArrangementMember http://fasb.org/us-gaap/2026#CollaborativeArrangementMember http://fasb.org/us-gaap/2026#CollaborativeArrangementMember P2D 413 xbrli:shares iso4217:USD iso4217:USD xbrli:shares cccc:target cccc:performanceObligation xbrli:pure cccc:protein cccc:tradingDay cccc:segment 0001662579 2026-01-01 2026-09-30 0001662579 2026-10-30 0001662579 2026-09-30 0001662579 2025-12-31 0001662579 2025-01-01 2025-09-30 0001662579 2025-07-01 2025-09-30...
-  https://www.sec.gov/Archives/edgar/data/1662579/000162828026070575/cccc-20260930.htm
-- Kyverna Therapeutics, Inc. (KYTX) 15 hits, 10-Q filed 2026-11-12 [not checked yet]
-  > Contractual Obligations and Commitments The Company enters into contracts in the normal course of business with clinical research organizations (“CROs”) for clinical trials, with contract manufacturing organizations (“CMOs”) for clinical and commercial manufacturing and with other vendors for preclinical studies, supplies and other products and services for operating purposes.
-  https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm
-- RHYTHM PHARMACEUTICALS, INC. (RYTM) 15 hits, 10-Q filed 2026-11-03 [not checked yet]
-  > The Company also has various contracts with CROs and CMOs that generally provide for termination on notice, with the exact amounts in the event of termination to be based on the timing of the termination and the terms of the agreement.
-  https://www.sec.gov/Archives/edgar/data/1649904/000162828026069485/rytm-20260930.htm
-- Lyra Therapeutics, Inc. (LYRA) 14 hits, 10-Q filed 2025-11-12 [not checked yet]
-  > In the future, we may engage third party contract manufacturers (“CMOs”) to manufacture our products.
-  https://www.sec.gov/Archives/edgar/data/1327273/000119312525277564/lyra-20250930.htm
-- PRECISION OPTICS CORPORATION, INC. (POCI) 14 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > Within our proprietary optical and imaging technology, our unique custom designs, expert manufacturing capabilities, and advanced engineering and development capabilities have generated traditional endoscopes and endocouplers, digital imaging endoscopes using CMOS sensor technology, some designed and manufactured for single-use, as well as other, more advanced, custom imaging and illumination products for our customers’ use in minimally invasive surgical procedures.
-  https://www.sec.gov/Archives/edgar/data/867840/000168316826008853/poci_i10q-093026.htm
-- GILEAD SCIENCES, INC. (GILD) 13 hits, 10-Q filed 2026-10-30 [not checked yet]
-  > Our products, which are manufactured and tested at our own facilities or by third-party contract manufacturing organizations (“CMOs”), third-party contract testing laboratories (“CTLs”) and corporate partners, are the result of complex, highly regulated manufacturing processes.
-  https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm
-- Korro Bio, Inc. (KRRO) 13 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > As a result, we or our CMOs may need to develop new or modified processes and analytical methods to manufacture and characterize our REOs and to identify and control impurities, and certain raw materials may be available only from a limited number of suppliers or may need to be custom synthesized.
-  https://www.sec.gov/Archives/edgar/data/1703647/000119312526448550/krro-20260930.htm
-- Liquidia Corp (LQDA) 13 hits, 10-Q filed 2026-11-10 [not checked yet] [weak match]
-  > LIQUIDIA CORPORATION_September 30, 2026 0001819576 --12-31 2026 Q3 false http://fasb.org/us-gaap/2025#MeasurementInputDiscountRateMember http://fasb.org/us-gaap/2025#MeasurementInputDiscountRateMember P30D 72700000 P30D http://fasb.org/us-gaap/2025#OperatingLeaseLeaseNotYetCommencedMember P30D 72700000 P30D 1 1 0001819576 lqda:EmployeeStockPurchasePlan2020Member 2025-01-01 2025-09-30 0001819576 us-gaap:RetainedEarningsMember 2026-09-30 0001819576 us-gaap:AdditionalPaidInCapitalMember 2026-09-30 0001819576 us-gaap:RetainedEarningsMember 2026-06-30 0001819576 us-gaap:AdditionalPaidInCapitalMembe...
-  https://www.sec.gov/Archives/edgar/data/1819576/000110465926124752/lqda-20260930x10q.htm
-- Atea Pharmaceuticals, Inc. (AVIR) 12 hits, 10-Q filed 2026-11-09 [not checked yet]
-  > 20 We plan to continue to use third-party service providers, including clinical research organizations (“CROs”) to carry out our preclinical and clinical development, and contract manufacturing organizations (“CMOs”) to manufacture and supply the materials used during the development of our product candidates.
-  https://www.sec.gov/Archives/edgar/data/1593899/000119312526453807/avir-20260930.htm
-- BioAtla, Inc. (BCAB) 12 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > • External expenses consist of: • Fees paid to third parties such as contractors, clinical research organizations (CROs) and consultants, and other costs related to preclinical and clinical trials; • Fees paid to third parties such as contract manufacturing organizations (CMOs) and other vendors for manufacturing research and clinical trial materials; and 22 • Expenses related to laboratory supplies and services.
-  https://www.sec.gov/Archives/edgar/data/1826892/000119312526462306/bcab-20260930.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): Zentalis Pharmaceuticals, Inc. (ZNTL); Forte Biosciences, Inc. (FBRX); ALUMIS INC. (ALMS); Nuvectis Pharma, Inc. (NVCT); Nurix Therapeutics, Inc. (NRIX); Stoke Therapeutics, Inc. (STOK); Ventyx Biosciences, Inc. (VTYX); ACHIEVE LIFE SCIENCES, INC. (QUIT)
 
@@ -3399,24 +2943,8 @@ Buyers (they say they purchase it): Zentalis Pharmaceuticals, Inc. (ZNTL); Forte
 
 Needed to deposit and count spheres on wafers.
 
-- MERCER INTERNATIONAL INC. (MERCQ) 5 hits, 10-K filed 2026-02-12 [not checked yet]
-  > However, there is competition among private certification systems along with efforts by supporters to further these systems by having customers of forest products require products to be certified to their preferred system.
-  https://www.sec.gov/Archives/edgar/data/1333274/000119312526048855/merc-20251231.htm
-- ESGL Holdings Ltd (OIO, OIOWW) 3 hits, 20-F filed 2026-04-30 [not checked yet]
-  > More recently, ESA’s business operations involved in the conversion of waste plastics into oil have complied with the requirements of the certification systems of ISCC Plus (International Sustainability and Carbon Certification).
-  https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm
-- Sylvamo Corp (SLVM) 3 hits, 10-K filed 2026-02-20 [not checked yet]
-  > Sylvamo follows these credible certification systems: Forest Stewardship Council® (FSC®); the Sustainable Forestry Initiative® (SFI®); and the Programme for the Endorsement of Forest Certification (PEFC).
-  https://www.sec.gov/Archives/edgar/data/1856485/000185648526000008/syl-20251231.htm
-- DIRTT ENVIRONMENTAL SOLUTIONS LTD (DRTTF) 2 hits, 10-K filed 2025-02-26 [not checked yet]
-  > Most DIRTT assemblies are certified through Science Certification Systems (SCS) Indoor Advantage Gold, recognizing their low-emitting properties.
-  https://www.sec.gov/Archives/edgar/data/1340476/000095017025027896/drttf-20241231.htm
-- ENERGY CO OF PARANA (ELPC) 1 hits, 20-F filed 2024-04-11 [not checked yet]
-  > This included ensuring a legal framework for the representation of customers with a load of less than 500 kW through retail agents and reinforcing the possibility of the Chamber's involvement in energy certification systems.
-  https://www.sec.gov/Archives/edgar/data/1041792/000129281424001329/elpform20f_2023.htm
-- RIO TINTO PLC (RIO, RTPPF) 1 hits, 20-F filed 2024-02-23 [not checked yet]
-  > – Participation in responsible mining certification systems.
-  https://www.sec.gov/Archives/edgar/data/863064/000162828024006512/rio-20231231.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): Haleon plc (HLN, HLNCF); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); TOYOTA MOTOR CORP/ (TM, TOYOF)
 
@@ -3424,12 +2952,9 @@ Buyers (they say they purchase it): Haleon plc (HLN, HLNCF); PERUSAHAAN PERSEROA
 
 Core slurry ingredient
 
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [not checked yet]
+- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [buys it]
   > However, certain raw materials and components—such as certain filtration membranes and polymer resins in our APS segment and certain engineered abrasive particles, specialty and commodity chemicals and petroleum coke in our MS segment—are obtained from a single source, a limited group of suppliers or from suppliers in a single country.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
-- ChampionX Corp (CHX) 4 hits, 10-K filed 2025-02-05 [not checked yet]
-  > These bearings have a high thermal conductivity to reduce localized temperature extremes that lead to bearing degradation, and they are very resistant to wear from abrasive particles in lubricants or process fluids.
-  https://www.sec.gov/Archives/edgar/data/1723089/000172308925000025/championx-20241231.htm
 
 Buyers (they say they purchase it): APEX Global Solutions Ltd (APEX)
 
@@ -3472,7 +2997,7 @@ No suppliers found.
 
 Make the resin photo-patternable
 
-- DuPont de Nemours, Inc. (DD) 2 hits, 10-K filed 2025-02-14 [not checked yet]
+- DuPont de Nemours, Inc. (DD) 2 hits, 10-K filed 2025-02-14 [buys it]
   > Key Raw Materials The major commodities, raw materials and supplies for the Electronics & Industrial segment include: p-acetoxystyrene, monomers, pigments and dyes, styrenic block copolymers, copper foil, diglycolamine, hydroxylamine, filler alumina, nickel silver, oxydianiline, palladium, photoactive compounds, polyester and other polymer films, polyethylene resins, polyurethane resins, polyvinyl chloride compounds, pyromellitic dianhydride and silicones.
   https://www.sec.gov/Archives/edgar/data/1666700/000166670025000005/dd-20241231.htm
 
@@ -3494,7 +3019,7 @@ No suppliers found.
 
 Core of the line; no evidence found of a bottleneck
 
-- SmartKem, Inc. (SMTK) 6 hits, 10-K filed 2026-04-08 [not checked yet]
+- SmartKem, Inc. (SMTK) 6 hits, 10-K filed 2026-04-08 [buys it]
   > ​ Development of Robust Commercial Manufacturing Processes ​ Our base layer, self-assembled monolayer, organic semiconductor, organic gate insulator, sputter resistant layer and PassiVation layer inks can be deposited using standard coating techniques such as spin-coating or slot-die coating which are widely used for the lithography processes used in TFT manufacturing.
   https://www.sec.gov/Archives/edgar/data/1817760/000110465926040562/smtk-20251231x10k.htm
 
@@ -3502,15 +3027,12 @@ Core of the line; no evidence found of a bottleneck
 
 Drying without curing is a core process step
 
-- Dragonfly Energy Holdings Corp. (DFLI, DFLIW) 9 hits, 10-K filed 2026-03-30 [not checked yet]
+- Dragonfly Energy Holdings Corp. (DFLI, DFLIW) 9 hits, 10-K filed 2026-03-30 [only mentions it]
   > Since our inception, we have built a comprehensive patent portfolio around our proprietary dry-electrode battery manufacturing process, which eliminates the use of harmful solvents and energy-intensive drying ovens compared to traditional methods.
   https://www.sec.gov/Archives/edgar/data/1847986/000149315226013635/form10-k.htm
-- HIGHWAY HOLDINGS LTD (HIHO) 4 hits, 20-F filed 2026-07-14 [not checked yet]
+- HIGHWAY HOLDINGS LTD (HIHO) 4 hits, 20-F filed 2026-07-14 [buys it]
   > After being painted, the parts are baked at high temperatures in drying ovens before final inspection and packaging.
   https://www.sec.gov/Archives/edgar/data/1026785/000121390026077959/ea0297190-20f_highway.htm
-- Sibanye Stillwater Ltd (SBSW, SBYSF) 1 hits, 20-F filed 2026-04-24 [not checked yet]
-  > The samples are then emptied into a drying pan and dried to a constant mass in drying ovens at 105°C.
-  https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/ssw_rustenburgxoperation.htm
 
 Buyers (they say they purchase it): Americas Gold & Silver Corp (USAS); VISTA GOLD CORP (VGZ)
 
@@ -3518,21 +3040,20 @@ Buyers (they say they purchase it): Americas Gold & Silver Corp (USAS); VISTA GO
 
 The membrane itself; 80%+ EUV transmission target.
 
-- CABOT CORP (CBT) 6 hits, 10-K filed 2026-11-20 [not checked yet]
+- CABOT CORP (CBT) 6 hits, 10-K filed 2026-11-20 [unclear]
   > Our conductive additives consist of conductive carbons, carbon nanotubes and carbon nano structures, and blends of these materials, each of which offers different levels of conductivity and formulation flexibility for battery manufacturers to address performance (energy density, cycle life, fast charging), cost and safety.
   https://www.sec.gov/Archives/edgar/data/16040/000119312526469897/cbt-20260930.htm
-- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [not checked yet]
+- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [supplies inputs or tools]
+  Checked: CVD and gas delivery equipment for carbon nanotube production
   > EV Battery Materials / Energy Storage We have experienced interest and demand for nanotechnology materials including carbon nanotubes (CNTs), graphene and silicon nanowires (Si-NWs) to support the development and manufacturing for battery materials used in electric vehicles.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
-- Huntsman CORP (HUN) 6 hits, 10-K filed 2026-02-18 [not checked yet] [weak match]
+- Huntsman CORP (HUN) 6 hits, 10-K filed 2026-02-18 [makes it]
+  Checked: MIRALON carbon nanotube materials (sheet and yarn, made by floating-catalyst CVD at Nanocomp)
   > hun20251231_10k.htm 0001307954 false --12-31 FY 2024 true true true false true true false false false false true true 8 8 281 233 0.01 0.01 1,200,000,000 1,200,000,000 263,229,465 262,751,907 172,622,337 172,144,779 90,607,128 90,607,128 0.95 1 0.8375 8 8 281 233 2,728 2,728 2,728 2,728 3 3 3 0 9 49 49 30 30 50 50 50 50 http://fasb.org/us-gaap/2025#AccountsPayableCurrent 1 1 40 40 http://www.huntsman.com/20251231#RestructuringSettlementAndImpairmentProvisionsCredits 750 744 400 398 350 346 December 31, 2028 0.85 July 31, 2027 1.45 118 59 3 316 315 0 0 2 0 1 1 2024 2025 2015 2016 2017 2018 2019...
   https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm
-- Solidion Technology Inc. (STI) 2 hits, 10-K filed 2026-04-15 [not checked yet]
+- Solidion Technology Inc. (STI) 2 hits, 10-K filed 2026-04-15 [only mentions it]
   > Army provided the third grant (the “Third Grant”) to develop an advanced fiber-based electronic battery system built on a coaxial carbon nanotube (“CNT”) yarn architecture.
   https://www.sec.gov/Archives/edgar/data/1881551/000121390026044126/ea0276988-10k_solidion.htm
-- Sunrise New Energy Co., Ltd. (EPOW) 1 hits, 20-F filed 2024-05-16 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 20-F ☐ REGISTRATION STATEMENT PURSUANT TO SECTION 12(b) OR (g) OF THE SECURITIES EXCHANGE ACT OF 1934 OR ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended December 31 , 2023 OR ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 OR ☐ SHELL COMPANY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of event requiring this shell company report: For the transition period from _________ to...
-  https://www.sec.gov/Archives/edgar/data/1780731/000121390024043843/ea0204158-20f_sunrisenew.htm
 
 ## CNT membrane CVD reactors (e.g. Canatu CNT100 SEMI)
 
@@ -3545,44 +3066,30 @@ No suppliers found.
 
 Polysilicon route used by ASML for lower-power EUV.
 
-- Pacira BioSciences, Inc. (PCRX) 1 hits, 10-K filed 2024-02-29 [not checked yet]
-  > ICS will provide accounts receivable management services in conformance with ICS’s standard operating procedures and the Company’s collection policies as they apply to: 2.1 Invoicing (prepare and send/mail Customer invoices) 2.2 Cash application 2.3 Reconciliation of daily lock box deposits 2.4 Credit hold/release processing 2.5 Change to Customer credit limits per the Company’s approval Credit reports: 2.5.1.
-  https://www.sec.gov/Archives/edgar/data/1396814/000139681424000030/exhibit1023-ics.htm
+No suppliers found.
+
 
 ## Pellicle frames (low-outgassing alloy/Si frames) and mounting equipment
 
 Frame carries the membrane onto the mask.
 
-- Ferrari N.V. (RACE) 6 hits, 20-F filed 2026-02-19 [not checked yet]
-  > Equipment may require substantial investment with the introduction of new models or to maintain state-of-the-art technology, particularly in the case of shell tools for the foundry, tools for machining, feature tools for body welding and special mounting equipment for the assembly.
-  https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm
+No suppliers found.
+
 
 ## EUV pellicle transmission, durability and EUV-exposure test tools
 
 Qualification gating step.
 
-- Fortive Corp (FTV) 10 hits, 10-Q filed 2025-07-30 [not checked yet]
-  > Our offerings include instrument sterilization solutions, instrument tracking, biomedical test tools, radiation detection and safety monitoring, and end-to-end clinical productivity software and solutions.
-  https://www.sec.gov/Archives/edgar/data/1659166/000165916625000120/ftv-20250627.htm
-- TELEDYNE TECHNOLOGIES INC (TDY) 6 hits, 10-K filed 2026-02-20 [not checked yet]
-  > We also produce protocol validation and test tools for high-performance solid-state storage devices used in both enterprise-grade data centers and in consumer computing applications.
-  https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm
+No suppliers found.
+
 
 ## High-purity graphite hot zones
 
 Heater and insulation parts inside pullers; existing node in chain.
 
-- Zentek Ltd. (ZTEKF) 4 hits, 40-F/A filed 2026-06-26 [not checked yet]
+- Zentek Ltd. (ZTEKF) 4 hits, 40-F/A filed 2026-06-26 [only mentions it]
   > This transformation leverages the Company's graphene coating expertise, pilot-scale manufacturing infrastructure, and strategic ultra-high-purity graphite asset (Albany) to serve partners across defense, energy, aviation, and industrial sectors through IP licensing and knowledge-intensive development services.
   https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-3.htm
-- Piedmont Lithium Inc. (PLL, PLLTL) 2 hits, 10-K filed 2024-02-29 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1728205/000172820524000034/pll-20231231.htm
-- Nouveau Monde Graphite Inc. (NMG) 1 hits, 40-F filed 2024-03-28 [not checked yet]
-  > Besides LiB, the Corporation’s high-purity graphite products will target high-growth markets such as fuel cells, and 5G heat dissipation foils.
-  https://www.sec.gov/Archives/edgar/data/1649752/000155837024004147/nmg-20231231xex99d1.htm
-- WESTWATER RESOURCES, INC. (WWR) 1 hits, 10-K filed 2026-03-19 [not checked yet]
-  > The Company believes its patented approach supports the production of high-purity graphite and provides a competitive advantage as customers increasingly consider tariff restrictions, ESG, permitting and domestic supply chain requirements.
-  https://www.sec.gov/Archives/edgar/data/839470/000110465926032111/wwr-20251231x10k.htm
 
 Buyers (they say they purchase it): ATLAS CRITICAL MINERALS Corp (ATCX); Graphene & Solar Technologies Ltd (GSTX)
 
@@ -3590,48 +3097,27 @@ Buyers (they say they purchase it): ATLAS CRITICAL MINERALS Corp (ATCX); Graphen
 
 Consumable in every pull; existing quartz node in map (id may differ).
 
-- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [not checked yet]
+- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [only mentions it]
   > By December 31, 2019, we had ceased all crystal growth for gallium arsenide in our original manufacturing facility in Beijing and transferred 100% of our ingot production to the new manufacturing facility of our PRC subsidiary, ChaoYang Tongmei Xtal Technology Co., Ltd., (“ChaoYang Tongmei”), in Kazuo, a city approximately 250 miles from Beijing.
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- Arcutis Biotherapeutics, Inc. (ARQT) 6 hits, 10-K filed 2026-02-25 [not checked yet]
-  > patents, with claims encompassing ZORYVE, directed to roflumilast formulations with reduced crystal growth and beneficial pharmacokinetic parameters and methods of treatment with a topical roflumilast formulation with an extended half-life and that decrease gastrointestinal side effects relative to oral roflumilast formulations are currently projected to expire in mid-2037.
-  https://www.sec.gov/Archives/edgar/data/1787306/000178730626000018/arqt-20251231.htm
-- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [not checked yet]
+- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [only mentions it]
   > 5 In October 2025, we received an order for two PVT150™ Physical Vapor Transport Systems (“PVT”) from Stony Brook University (“SBU”) for their new semiconductor research center - onsemi Silicon Carbide Crystal Growth Center.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
-- INTEST CORP (INTT) 6 hits, 10-K filed 2026-03-12 [not checked yet]
+- INTEST CORP (INTT) 6 hits, 10-K filed 2026-03-12 [only mentions it]
   > With our induction heating products, we serve the front-end of the semiconductor manufacturing process including silicon carbide crystal growth and epitaxial reactors.
   https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm
-- Canadian Solar Inc. (CSIQ) 5 hits, 20-F filed 2026-04-10 [not checked yet]
+- Canadian Solar Inc. (CSIQ) 5 hits, 20-F filed 2026-04-10 [buys it]
   > Additional R&D efforts focus on consuming less energy and materials in CZ pulling and diamond wire sawing, such as increasing pulling speed, lowering power consumption during crystal growth, improving the success rate of seeding and neck growth in CZ pulling, and reducing diamond wire diameter while improving the yield of diamond wire sawing.
   https://www.sec.gov/Archives/edgar/data/1375877/000110465926041976/csiq-20251231x20f.htm
-- Clene Inc. (CLNN) 4 hits, 10-K filed 2025-03-24 [not checked yet] [weak match]
-  > clnn20241231_10k.htm 0001822791 Clene Inc. false --12-31 FY 2024 true true true true true false 0.0001 0.0001 600,000,000 300,000,000 8,089,565 8,089,565 6,421,084 6,421,084 0 0 0 0 20 30 3 20 30 5 5 0 0 10 10 7 10 7 5 69 1,321 15,000 12 12 0 21.00 December 31, 2034 December 31, 2032 December 31, 2034 0 0 0 0 0 0 97.78 111.49 96.22 103.31 3.52 4.58 3.26 4.66 5.00 10.00 5.00 6.43 0 0.50 1.47 0.53 1.50 100.20 101.40 105.00 110.00 4.20 4.30 3.88 5.03 0.75 3.50 0.75 4.50 97.80 101.90 100.00 110.00 4.13 4.74 0.71 1.46 1.08 2.46 99.50 4.20 1.00 0.0001 1,000,000 0.0001 8,089,565 6,421,084 0 0 0 0 0.0...
-  https://www.sec.gov/Archives/edgar/data/1822791/000143774925008956/clnn20241231_10k.htm
-- IPG PHOTONICS CORP (IPGP) 4 hits, 10-K filed 2026-02-23 [not checked yet]
+- IPG PHOTONICS CORP (IPGP) 4 hits, 10-K filed 2026-02-23 [only mentions it]
   > In addition to our cladding-pumped specialty fiber platform, we have core competencies in high power multi-mode and single-mode semiconductor diodes, diode packaging, specialty active and passive optical fibers, high-performance optical components, crystal growth and processing, fiber gain blocks and fiber modules, thin film optical coatings, as well as splicing and combining techniques and high-stress test methods.
   https://www.sec.gov/Archives/edgar/data/1111928/000111192826000040/ipgp-20251231.htm
-- Fabrinet (FN) 3 hits, 10-K filed 2026-08-18 [not checked yet] [weak match]
-  > fn-20260626 FALSE 2026 FY 0001408710 P1Y http://xbrl.sec.gov/country/2026#TH http://xbrl.sec.gov/country/2026#TH http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2026#SellingGeneralAndAdministrativeExpense P3Y 1 1 iso4217:USD xbrli:shares iso4217:USD xbrli:shares fn:region xbrli:pure iso4217:TWD iso4217:CAD fn:contract iso4217:THB iso4217:CNY fn:seg...
-  https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm
-- CHARLES & COLVARD LTD (CTHR) 2 hits, 10-K filed 2025-04-03 [not checked yet]
-  > A lab grown diamond can only be distinguished from natural diamonds using specialized equipment that can detect the minor differences in trace elements and crystal growth.
-  https://www.sec.gov/Archives/edgar/data/1015155/000114036125012058/ef20029694_10k.htm
-- COHERENT CORP. (COHR) 2 hits, 10-K filed 2024-08-16 [not checked yet]
+- COHERENT CORP. (COHR) 2 hits, 10-K filed 2024-08-16 [only mentions it]
   > We have a strong core competency in bulk and epitaxial crystal growth.
   https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm
-- LIGHTPATH TECHNOLOGIES INC (LPTH) 2 hits, 10-K filed 2024-09-19 [not checked yet]
+- LIGHTPATH TECHNOLOGIES INC (LPTH) 2 hits, 10-K filed 2024-09-19 [only mentions it]
   > ISP Latvia’s Riga Facility consists of crystal growth, grinding, polishing, diamond turning, quality control departments and a mechanical shop to provide the departments with the necessary tooling.
   https://www.sec.gov/Archives/edgar/data/889971/000165495424012103/lpth_10k.htm
-- 5E Advanced Materials, Inc. (FEAM, FEAV) 1 hits, 10-K filed 2026-09-17 [not checked yet]
-  > This is a critical step in designing full-scale crystallizers, as it defines the temperature range required for crystal growth and enables calculation of the amount of boric acid that can be crystallized from solution—directly impacting plant throughput.
-  https://www.sec.gov/Archives/edgar/data/1888654/000119312526394541/feam-ex96_1.htm
-- Adamas One Corp. (JEWL) 1 hits, 10-K filed 2024-08-21 [not checked yet]
-  > In addition to our patents, we have acquired through processes and key individuals, a large body of know-how in the areas of diamond crystal growth, diamond recipes, diamond lasering, diamond annealing, gemstone production, and industrial diamond production.
-  https://www.sec.gov/Archives/edgar/data/1884072/000119983524000368/jewl-10k.htm
-- MOSAIC CO (MOS) 1 hits, 10-K filed 2026-02-27 [not checked yet]
-  > These units feature well-developed bed fluidization and slurry circulation to promote crystal growth and product recovery.
-  https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/a2025esterhazysk1300tech.htm
 
 Buyers (they say they purchase it): Alcoa Corp (AA); ioneer Ltd (GSCCF, IONR); CENTURY ALUMINUM CO (CENX)
 
@@ -3646,15 +3132,12 @@ No suppliers found.
 
 Consumable for wire saws.
 
-- Canadian Solar Inc. (CSIQ) 5 hits, 20-F filed 2026-04-10 [not checked yet] [weak match]
+- Canadian Solar Inc. (CSIQ) 5 hits, 20-F filed 2026-04-10 [buys it]
   > Our research and development activities include: ● developing Czochralski (“CZ”) mono pulling technologies compatible with 182 mm x 182 mm, 182 mm x 210 mm and 210 mm x 210 mm ingot size with a competitive cost structure; ● developing novel diamond wire sawing technology compatible with 182 mm x 182 mm, 182 mm x 210 mm and 210 mm x 210 mm mono ingots with thickness range from 110 μm to 140 μm; ● continuously improving the conversion efficiency of existing solar cells and reducing costs through process and material improvements and innovation; ● developing new N-type based cell structures and t...
   https://www.sec.gov/Archives/edgar/data/1375877/000110465926041976/csiq-20251231x20f.htm
-- JinkoSolar Holding Co., Ltd. (JKS) 2 hits, 20-F filed 2025-04-29 [not checked yet]
+- JinkoSolar Holding Co., Ltd. (JKS) 2 hits, 20-F filed 2025-04-29 [buys it]
   > Silicon Wafer Cutting We cut silicon ingots into silicon wafers with high-precision diamond wire saws carrying slurry to cut silicon wafers from the silicon ingot blocks.
   https://www.sec.gov/Archives/edgar/data/1481513/000141057825000970/jks-20241231x20f.htm
-- ATLAS CRITICAL MINERALS Corp (ATCX) 1 hits, 20-F filed 2026-02-20 [not checked yet]
-  > The processing was done by cutting the blocks with diamond wire.
-  https://www.sec.gov/Archives/edgar/data/1684688/000149315226007592/form20-f.htm
 
 ## YAG:Ce / YAP:Ce single-crystal scintillators and P47 phosphor
 
@@ -3667,7 +3150,7 @@ No suppliers found.
 
 Converts scintillator light into an electrical signal.
 
-- Cytek Biosciences, Inc. (CTKB) 6 hits, 10-K filed 2026-02-26 [not checked yet]
+- Cytek Biosciences, Inc. (CTKB) 6 hits, 10-K filed 2026-02-26 [buys it]
   > The DxP Athena system incorporates technology with efficient photomultiplier tubes to enable high sensitivity and high resolution and our proprietary QbSure software to ensure optimal daily instrument performance.
   https://www.sec.gov/Archives/edgar/data/1831915/000162828026012352/ctkb-20251231.htm
 
@@ -3675,33 +3158,15 @@ Converts scintillator light into an electrical signal.
 
 Needed to grow YAG/YAP boules and coat scintillators.
 
-- Dragonfly Energy Holdings Corp. (DFLI, DFLIW) 10 hits, 10-Q filed 2026-11-13 [not checked yet]
-  > We have since produced sample cells using PFAS-free binders and automotive-grade electrode loadings and C-rates, and are now working on the design and deployment of scaled-up coating equipment that can be applied to a GWh-scale factory, reflecting the shift in industry priorities from cell performance to cost-effective scalability.
-  https://www.sec.gov/Archives/edgar/data/1847986/000149315226051865/form10-q.htm
-- LIGHTPATH TECHNOLOGIES INC (LPTH) 6 hits, 10-K filed 2026-09-11 [not checked yet]
+- LIGHTPATH TECHNOLOGIES INC (LPTH) 6 hits, 10-K filed 2026-09-11 [buys it]
   > The Orlando and Zhenjiang Facilities have anti-reflective and infrared coating equipment to coat our lenses in-house.
   https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm
-- MATTHEWS INTERNATIONAL CORP (MATW) 6 hits, 10-K filed 2026-11-30 [not checked yet]
-  > The energy storage solutions business produces engineered calendering, laminating, and coating equipment used in the manufacturing of lithium-ion batteries and components of fuel cells.
-  https://www.sec.gov/Archives/edgar/data/63296/000006329626000154/matw-20260930.htm
-- Zentek Ltd. (ZTEKF) 4 hits, 40-F/A filed 2026-06-26 [not checked yet]
-  > The Company has also purchased coating equipment so the process of applying the ZenGUARD™ coating formulation to spunbond polypropylene for use in surgical masks, HVAC filter materials, other PPE equipment, and potentially other uses, can be completed by the Company on-site.
-  https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-3.htm
-- Enovix Corp (ENVX, ENVXW) 3 hits, 10-K filed 2026-02-25 [not checked yet]
+- Enovix Corp (ENVX, ENVXW) 3 hits, 10-K filed 2026-02-25 [buys it]
   > In South Korea, we integrated facilities and assets acquired during the second quarter of 2025, which expanded available floor space and increased coating equipment capacity.
   https://www.sec.gov/Archives/edgar/data/1828318/000182831826000006/envx-20251228.htm
-- SONO TEK CORP (SOTK) 3 hits, 10-K filed 2026-05-28 [not checked yet]
-  > We provide our customers a broad offering of ultrasonic spray coating equipment solutions custom suited for their requirements and we continually expand our offerings to address new applications.
-  https://www.sec.gov/Archives/edgar/data/806172/000117152026000113/eps12623_sotk.htm
-- INTEVAC INC (IVAC) 2 hits, 10-K filed 2024-02-15 [not checked yet]
+- INTEVAC INC (IVAC) 2 hits, 10-K filed 2024-02-15 [only mentions it]
   > TRIO leverages Intevac’s materials science and coating equipment technology to deposit SP and AR coatings with enhanced durability for all types of mobile consumer devices, as well as auto display glass.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312524037524/d727242d10k.htm
-- SURMODICS INC (SRDX) 2 hits, 10-K filed 2024-11-20 [not checked yet]
-  > Additionally, we develop coating processes and coating equipment to meet the device quality, manufacturing throughput, and cost requirements of our customers.
-  https://www.sec.gov/Archives/edgar/data/924717/000095017024129020/srdx-20240930.htm
-- Nouveau Monde Graphite Inc. (NMG) 1 hits, 40-F filed 2026-03-26 [not checked yet]
-  > d) The decrease of $1,754 for the year ended December 31, 2025, is mainly due to the end of the useful life of production equipment depreciation at the Purification Demonstration Plant, as well as a depreciation adjustment of $1,013 related to a grant receivable recorded against the coating equipment.
-  https://www.sec.gov/Archives/edgar/data/1649752/000110465926034697/nmg-20251231xex99d3.htm
 
 Buyers (they say they purchase it): Forge Nano Holdings, Inc. (NANO, NANOW)
 
@@ -3709,10 +3174,12 @@ Buyers (they say they purchase it): Forge Nano Holdings, Inc. (NANO, NANOW)
 
 Position drive and feedback for the stage
 
-- Tungray Technologies Inc (TRSG) 9 hits, 20-F filed 2026-04-23 [not checked yet]
+- Tungray Technologies Inc (TRSG) 9 hits, 20-F filed 2026-04-23 [makes it]
+  Checked: linear motors and control modules
   > We also offer compatible control modules for our linear motors to maximize its performance and precision.
   https://www.sec.gov/Archives/edgar/data/1943444/000109690626000600/trsg-20251231_20f.htm
-- ALLIENT INC (ALNT) 2 hits, 10-K filed 2024-03-05 [not checked yet]
+- ALLIENT INC (ALNT) 2 hits, 10-K filed 2024-03-05 [makes it]
+  Checked: linear motors, optical encoders, precision positioning
   > Airex combines its patented winding technology with robotic manufacturing to produce linear motors – ironless and iron core, rotary motors, voice coils, wound electromagnetic components and sub-components.
   https://www.sec.gov/Archives/edgar/data/46129/000155837024002487/alnt-20231231x10k.htm
 
@@ -3722,7 +3189,7 @@ Buyers (they say they purchase it): Hyliion Holdings Corp. (HYLN)
 
 Powers the electron gun and lenses
 
-- PDF SOLUTIONS INC (PDFS) 3 hits, 10-K filed 2026-02-24 [not checked yet]
+- PDF SOLUTIONS INC (PDFS) 3 hits, 10-K filed 2026-02-24 [buys it]
   > 7 Table of Contents ● eProbe Non-Contact E-Beam Tool – Our eProbe e-beam tools are designed for contactless measurement of product layout.
   https://www.sec.gov/Archives/edgar/data/1120914/000143774926005366/pdfs20251231d_10k.htm
 
@@ -3730,27 +3197,9 @@ Powers the electron gun and lenses
 
 Needed to build and test pumps
 
-- TRIO-TECH INTERNATIONAL (TRT) 12 hits, 10-Q filed 2026-11-12 [not checked yet]
+- TRIO-TECH INTERNATIONAL (TRT) 12 hits, 10-Q filed 2026-11-12 [only mentions it]
   > Our IE segment’s product offerings include environmental chambers, leak detectors, autoclaves, centrifuges, dynamic testers, HAST testers, temperature-controlled chucks, and more.
   https://www.sec.gov/Archives/edgar/data/732026/000143774926036465/trt20260930_10q.htm
-- Latch, Inc. (LTCH) 4 hits, 10-K filed 2026-03-31 [not checked yet] [weak match]
-  > lat-20251231 0001826000 2025 FY FALSE P3Y P1Y P1Y P2Y P5Y P10Y 1 http://fasb.org/us-gaap/2025#ImpairmentOfIntangibleAssetsExcludingGoodwill http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent P3Y P3Y P3Y P3Y P4Y P4Y P4Y P1Y iso4217:USD xbrli:shares iso4217:USD xbrli:shares lat:segment xbrli:pure lat:reporting_unit lat:period 0001826000 2025-01-01 2025-12-31 0001826000 us-gaap:CommonStockMember 2025-01-01 2025-12-31 0001826000 us-gaap:WarrantMember 2025-01-01 2025-12-31 0001826000 2025-06...
-  https://www.sec.gov/Archives/edgar/data/1826000/000182600026000030/lat-20251231.htm
-- Quarta-Rad, Inc. (QURT) 4 hits, 10-K filed 2026-03-31 [not checked yet]
-  > Quarta-Rad Russia is part of the International Scientific and Technical Park of Moscow Engineering and Physical Institute (“MIFI”) and which is a developer and manufacturer of radiometric, acoustical and pyrometric devices, radiation detecting indicators, Radon detecting indicators and acoustical leak detectors that are used by fuel-energy enterprises of Moscow and other cities of the Russian Federation.
-  https://www.sec.gov/Archives/edgar/data/1549631/000149315226014020/form10-k.htm
-- ARKO Corp. (ARKO) 3 hits, 10-K filed 2026-02-25 [not checked yet]
-  > • Payments for upgrading and installing corrosion protection for tank systems and installation of leak detectors and overfill/spill devices are capitalized and depreciated over the expected remaining useful life of the relevant equipment, UST or the lease period of the relevant site in which the UST is installed, whichever is shorter.
-  https://www.sec.gov/Archives/edgar/data/1823794/000119312526071464/arko-20251231.htm
-- ARKO Petroleum Corp. (APC) 2 hits, 10-K filed 2026-03-30 [not checked yet]
-  > • Payments for upgrading and installing corrosion protection for tank systems and installation of leak detectors and overfill/spill devices are capitalized and depreciated over the expected remaining useful life of the relevant equipment, UST or the lease period of the relevant site in which the UST is installed, whichever is shorter.
-  https://www.sec.gov/Archives/edgar/data/2080921/000119312526131747/apc_10k_12312025.htm
-- UNIVERSAL ELECTRONICS INC (UEIC) 1 hits, 10-K filed 2026-03-12 [not checked yet]
-  > By integrating interoperability with smart devices such as door locks and water leak detectors, Tide Touch offers a turnkey solution, delivering energy efficiency, convenience and remote management capabilities while reducing the risk of costly failures.
-  https://www.sec.gov/Archives/edgar/data/101984/000010198426000039/ueic-20251231.htm
-- VEEA INC. (VEEA, VEEAW) 1 hits, 10-K filed 2026-04-15 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON D.C. 20549 FORM 10-K ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the Fiscal Year Ended December 31 , 2025 OR ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from _______ to ________. Commission file number: 001-40218 VEEA INC. (Exact name of Registrant as specified in its charter) Delaware 98-1577353 (State or other jurisdiction of (I.R.S. Employer incorporation or organization) Identification No.) 164 E. 83rd Street New...
-  https://www.sec.gov/Archives/edgar/data/1840317/000121390026043667/ea0284771-10k_veeainc.htm
 
 ## Glass-lined reactors, wiped-film distillation and flaking lines for high-purity resin
 
@@ -3763,7 +3212,8 @@ No suppliers found.
 
 Wavelength reference for all interferometers
 
-- IPG PHOTONICS CORP (IPGP) 4 hits, 10-K filed 2026-02-23 [not checked yet]
+- IPG PHOTONICS CORP (IPGP) 4 hits, 10-K filed 2026-02-23 [makes it]
+  Checked: single-frequency fiber lasers
   > In addition, we offer high-energy pulsed lasers, multi-wavelength lasers, tunable lasers, single-polarization and single-frequency lasers, as well as other versions of our products.
   https://www.sec.gov/Archives/edgar/data/1111928/000111192826000040/ipgp-20251231.htm
 
@@ -3778,74 +3228,22 @@ No suppliers found.
 
 Needed to reach picometre repeatability
 
-- ITT INC. (ITT) 6 hits, 10-K filed 2026-02-09 [not checked yet]
-  > Control products for the aerospace and defense markets include actuators, valves, pumps and switches for flow control applications, rate controls, seat recline locks and elastomer isolators for aircraft interiors, elastomeric bearings for rotorcraft vibration isolation, heaters, hoses, and composite ducting for environmental control systems.
-  https://www.sec.gov/Archives/edgar/data/216228/000021622826000012/itt-20251231.htm
-- MKS INSTRUMENTS INC (MKSI) 6 hits, 10-K filed 2026-02-24 [not checked yet]
+- MKS INSTRUMENTS INC (MKSI) 6 hits, 10-K filed 2026-02-24 [supplies inputs or tools]
+  Checked: optical tables and vibration isolation systems (Newport) used in precision metrology setups
   > • Photonics Products, which include precision motion control, optical tables and vibration isolation systems, photonic instruments, high-performance optics and optical assemblies, opto-mechanical components, laser and LED measurement products, including laser power and energy meters and laser beam profilers and complex optical and photonic subsystems.
   https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm
-- Forza X1, Inc. (FRZA) 1 hits, 10-K filed 2024-03-27 [not checked yet]
-  > These packs must be mounted with careful engineering for vibration isolation, cooling systems and ease of access in order to have the proper working and successful service procedures.
-  https://www.sec.gov/Archives/edgar/data/1901305/000173112224000498/e5513_10k.htm
 
 ## Ion-beam figuring and magnetorheological polishing tools
 
 Consume metrology maps to correct mirrors
 
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [not checked yet] [weak match]
-  > Our offerings include: • CMP slurries for polishing semiconductor materials, including tungsten, dielectric materials, copper, tantalum (commonly referred to as “barrier”), molybdenum, aluminum, silicon carbide (“SiC”) and gallium nitride (“GaN”); • CMP polishing pads used with slurries across a range of polishing tools, wafers, technology nodes and applications, including tungsten, copper, and dielectrics; • Formulated cleaning chemistries that remove residues from wafer surfaces after the CMP process; 2 Table of Contents • Filtration and purification solutions that remove select particles an...
-  https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
-- AMTECH SYSTEMS INC (ASYS) 3 hits, 10-K filed 2024-12-12 [not checked yet]
-  > As of September 30, 2023, we identified a triggering event in our Semiconductor Fabrication Solutions segment primarily related to the prolonged downturn and general economic conditions in the semiconductor market, in addition to delays in the adoption of next-gen polishing tools, which reduced our cash flow projections.
-  https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm
+No suppliers found.
+
 
 ## Vacuum distillation and zone refining equipment for tin
 
-- GRAHAM CORP (GHM) 8 hits, 10-K filed 2025-06-09 [not checked yet]
-  > Navy programs related to the Columbia Class submarine and Ford Class carrier programs, a $9,100 vacuum distillation system for a refinery in India, and $22,000 related to a strategic investment by one of our larger Defense customers, and the follow-on orders.
-  https://www.sec.gov/Archives/edgar/data/716314/000095017025083450/ghm-20250331.htm
-- HF Sinclair Corp (DINO) 8 hits, 10-K filed 2026-02-27 [not checked yet]
-  > “ Vacuum distillation ” means the process of distilling vapor from liquid crudes, usually by heating, and condensing the vapor below atmospheric pressure turning it back to a liquid in order to purify, fractionate or form the desired products.
-  https://www.sec.gov/Archives/edgar/data/1915657/000191565726000016/dino-20251231.htm
-- Delek US Holdings, Inc. (DK) 6 hits, 10-K filed 2026-02-27 [not checked yet]
-  > Vacuum Distillation Unit - A refinery unit that distills heavy crude oils under deep vacuum to allow their separation without coking.
-  https://www.sec.gov/Archives/edgar/data/1694426/000162828026012664/dk-20251231.htm
-- Marathon Petroleum Corp (MPC) 6 hits, 10-K filed 2026-02-26 [not checked yet]
-  > 4 Table of Contents Our refineries include crude oil atmospheric and vacuum distillation, fluid catalytic cracking, hydrocracking, catalytic reforming, coking, desulfurization and sulfur recovery units.
-  https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm
-- YPF SOCIEDAD ANONIMA (YPF) 6 hits, 20-F filed 2026-03-26 [not checked yet] [weak match]
-  > It is a complex refinery with three distillation units, two vacuum distillation units, two fluid catalytic cracking units, two coking units, a coke naphtha hydrotreater unit, two platforming units, two diesel hydro finishing units, a gasoline hydrotreater, an isomerization unit, a fluid cracking catalyst (“FCC”) naphtha splitter and desulfuration unit, a lubricants complex, and a petrochemical complex that generates methyl tert-butyl ether (“MTBE”), polyisobutylene (“PIB”), linear alkyl benzene (“LAB”), linear alkyl sulfone (“LAS”), tert-amyl methyl ether (“TAME”) and aromatics compounds used...
-  https://www.sec.gov/Archives/edgar/data/904851/000119312526126363/d95578d20f.htm
-- MEXICAN PETROLEUM (no ticker) 5 hits, 20-F filed 2026-04-30 [not checked yet]
-  > • Vacuum distillation .
-  https://www.sec.gov/Archives/edgar/data/932782/000093278226000006/ck0000932782-20251231.htm
-- Calumet, Inc. /DE (CLMT) 4 hits, 10-K filed 2026-02-27 [not checked yet]
-  > The Princeton facility’s processing capabilities consist of atmospheric and vacuum distillation, hydrotreating, asphalt oxidation processing and clay/acid treating.
-  https://www.sec.gov/Archives/edgar/data/2013745/000201374526000007/clmt-20251231x10k.htm
-- IPERIONX Ltd (IPX) 4 hits, 20-F filed 2026-09-29 [not checked yet]
-  > The incumbent titanium supply chain is based on the Kroll process and generally requires chlorination, batch reduction, vacuum distillation, multiple melting and remelting steps, extensive hot working and machining.
-  https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm
-- Vertex Energy Inc. (VTNR) 4 hits, 10-Q filed 2024-08-08 [not checked yet]
-  > • “Re-Refined Base Oil” is the end product of used oil that is first cleansed of its contaminants, such as dirt, water, fuel, and used additives through vacuum distillation.
-  https://www.sec.gov/Archives/edgar/data/890447/000162828024035766/vtnr-20240630.htm
-- PAR PACIFIC HOLDINGS, INC. (PARR) 3 hits, 10-K filed 2026-02-25 [not checked yet]
-  > Our refineries consist of various units, including crude oil distillation, vacuum distillation, hydrocracking, catalytic reforming, naphtha hydrotreating, diesel hydrotreating, fluidized catalytic cracking, alkylation, and isomerizing units.
-  https://www.sec.gov/Archives/edgar/data/821483/000082148326000005/parr-20251231.htm
-- PBF Energy Inc. (PBF) 3 hits, 10-K filed 2026-02-12 [not checked yet] [weak match]
-  > Delaware City Refinery Units Nameplate Capacity Crude Distillation Unit 180,000 Vacuum Distillation Unit 105,000 Fluid Catalytic Cracking Unit 82,000 Hydrotreating Units 180,000 Hydrocracking Unit 24,000 Catalytic Reforming Unit 43,000 Benzene / Toluene Extraction Unit 15,000 Butane Isomerization Unit 6,000 Alkylation Unit 12,500 Polymerization Unit 16,000 Fluid Coking Unit 54,500 Paulsboro Refinery Units Nameplate Capacity Crude Distillation Units 155,000 Vacuum Distillation Units 86,000 Fluid Catalytic Cracking Unit Idled Hydrotreating Units 102,000 Catalytic Reforming Unit 29,000 Alkylation...
-  https://www.sec.gov/Archives/edgar/data/1534504/000153450426000010/pbf-20251231.htm
-- PBF Holding Co LLC (no ticker) 3 hits, 10-K filed 2026-02-23 [not checked yet] [weak match]
-  > Delaware City Refinery Units Nameplate Capacity Crude Distillation Unit 180,000 Vacuum Distillation Unit 105,000 Fluid Catalytic Cracking Unit 82,000 Hydrotreating Units 180,000 Hydrocracking Unit 24,000 Catalytic Reforming Unit 43,000 Benzene / Toluene Extraction Unit 15,000 Butane Isomerization Unit 6,000 Alkylation Unit 12,500 Polymerization Unit 16,000 Fluid Coking Unit 54,500 12 Paulsboro Refinery Units Nameplate Capacity Crude Distillation Units 155,000 Vacuum Distillation Units 86,000 Fluid Catalytic Cracking Unit Idled Hydrotreating Units 102,000 Catalytic Reforming Unit 29,000 Alkylat...
-  https://www.sec.gov/Archives/edgar/data/1566011/000156601126000003/pbfh-20251231.htm
-- Phillips 66 (PSX) 3 hits, 10-K filed 2026-02-20 [not checked yet]
-  > Refinery facilities include crude distilling, naphtha reforming, fluid catalytic cracking, alkylation, hydrodesulfurization, aromatics units, a vacuum distillation unit, and a delayed coking unit.
-  https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm
-- AirJoule Technologies Corp. (AIRJ, AIRJW) 2 hits, 10-K filed 2026-03-31 [not checked yet]
-  > Water Quality AirJoule’s process natively incorporates three purification steps: selective capture through advanced sorbent materials, vacuum distillation and UV filtration.
-  https://www.sec.gov/Archives/edgar/data/1855474/000119312526133335/airj-20251231.htm
-- Calumet Specialty Products Partners, L.P. (no ticker) 2 hits, 10-K filed 2024-02-29 [not checked yet]
-  > The Princeton facility’s processing capabilities consist of atmospheric and vacuum distillation, hydrotreating, asphalt oxidation processing and clay/acid treating.
-  https://www.sec.gov/Archives/edgar/data/1340122/000134012224000015/clmt-20231231x10k.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): ADURO CLEAN TECHNOLOGIES INC. (ADUR); Delixy Holdings Ltd (DLXY)
 
@@ -3858,15 +3256,9 @@ No suppliers found.
 
 Hypothesis, no evidence found
 
-- MATRIX SERVICE CO (MTRX) 10 hits, 10-Q filed 2026-05-07 [not checked yet]
-  > The decrease is primarily attributable to lower revenue volumes for thermal vacuum chambers, refinery work, and industrial facilities.
-  https://www.sec.gov/Archives/edgar/data/866273/000086627326000029/mtrx-20260331.htm
-- Sow Good Inc. (SOWG) 4 hits, 10-K filed 2025-03-27 [not checked yet]
+- Sow Good Inc. (SOWG) 4 hits, 10-K filed 2025-03-27 [buys it]
   > Freeze drying removes up to 99% of moisture from a product in its frozen state by applying a small amount of heat in an extremely low air pressure, near outer space-like environment, through the use of massive vacuum chambers, resulting in moisture being removed from the product at the speed of sound.
   https://www.sec.gov/Archives/edgar/data/1490161/000095017025045749/sowg-20241231.htm
-- IonQ, Inc. (IONQ) 3 hits, 10-K filed 2026-02-25 [not checked yet]
-  > The basic protocol for this photonic interconnect between ion traps in two different vacuum chambers was first realized in 2007.
-  https://www.sec.gov/Archives/edgar/data/1824920/000119312526071562/ionq-20251231.htm
 
 ## Precision slot-die coating heads and metering pumps
 
@@ -3881,7 +3273,7 @@ Buyers (they say they purchase it): ROPER TECHNOLOGIES INC (ROP); ioneer Ltd (GS
 
 Core of both figuring and deposition tools
 
-- INTEVAC INC (IVAC) 2 hits, 10-K filed 2025-02-14 [not checked yet]
+- INTEVAC INC (IVAC) 2 hits, 10-K filed 2025-02-14 [only mentions it]
   > Other competitors are Kaufmann and Robinson, Inc., who are known for their technical expertise on ion sources, radio frequency (RF) discharges, and power supplies, and Techleader Tooling, Inc.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
 
@@ -3896,9 +3288,8 @@ No suppliers found.
 
 Needed per substrate expansion; makers include MKS/Atotech, Uyemura, Schmid (Nasdaq:SHMD).
 
-- ELTEK LTD (ELTK) 2 hits, 20-F filed 2025-04-08 [not checked yet] [weak match]
-  > ELTEK LTD - 1024672 - 2025 Other segment items comprised of other cost items included with cost of sales, research and development, selling, general and administrative, tax expenses and finance income. false FY 0001024672 0001024672 2024-12-31 0001024672 2023-12-31 0001024672 2024-01-01 2024-12-31 0001024672 2023-01-01 2023-12-31 0001024672 2022-01-01 2022-12-31 0001024672 country:IL 2024-01-01 2024-12-31 0001024672 country:IL 2023-01-01 2023-12-31 0001024672 country:IL 2022-01-01 2022-12-31 0001024672 eltk:ForeignJurisdictionsMember 2024-01-01 2024-12-31 0001024672 eltk:ForeignJurisdictionsMe...
-  https://www.sec.gov/Archives/edgar/data/1024672/000117891325001230/zk2532968.htm
+No suppliers found.
+
 
 ## Fluoropolymer-lined/high-purity reactors, tanks and clean-room fit-out
 
@@ -3907,7 +3298,8 @@ No suppliers found.
 
 ## ASML scanner-track interface and inline metrology (KLA, Onto, Hitachi High-Tech)
 
-- KLA CORP (KLAC) 2 hits, 10-K filed 2026-08-06 [not checked yet]
+- KLA CORP (KLAC) 2 hits, 10-K filed 2026-08-06 [makes it]
+  Checked: inline wafer metrology and inspection systems (overlay, film thickness, layer-to-layer alignment)
   > In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Tech Corporation, Lasertec, Inc.
   https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm
 
@@ -3922,7 +3314,8 @@ No suppliers found.
 
 Needed to expand filter output.
 
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [not checked yet] [weak match]
+- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [makes it]
+  Checked: membrane filtration cartridges made with in-house membrane casting and cartridge assembly
   > entg-20251231 false 2025 FY 0001101302 --12-31 337 http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#OtherAssetsCurrent http://fasb.org/us-gaap/2025#OtherAssetsCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#ResearchAndDevelopmentExpense htt...
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
 
@@ -3937,48 +3330,21 @@ No suppliers found.
 
 Needed for generators and matching networks.
 
-- VEECO INSTRUMENTS INC (VECO) 16 hits, 10-Q filed 2026-11-04 [not checked yet]
+- VEECO INSTRUMENTS INC (VECO) 16 hits, 10-Q filed 2026-11-04 [only mentions it]
   > ​ Compound Semiconductor ​ The Compound Semiconductor market includes Photonics, Power Electronics, RF Filters and Amplifiers, and Solar applications.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- ULTRALIFE CORP (ULBI) 10 hits, 10-Q filed 2026-11-05 [not checked yet]
+- ULTRALIFE CORP (ULBI) 10 hits, 10-Q filed 2026-11-05 [only mentions it]
   > Recent Business Developments In connection with the importation of certain raw materials and components used in the manufacture of its products, the Company previously paid tariffs imposed pursuant to the International Emergency Economic Powers Act ("IEEPA").
   https://www.sec.gov/Archives/edgar/data/875657/000143774926035323/ulbi20260930_10q.htm
-- WOLFSPEED, INC. (WOLF) 8 hits, 10-K filed 2026-08-20 [not checked yet] [weak match]
-  > wolf-20260628 0000895419 2026 FY FALSE P1Y 0.25 http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.or...
-  https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm
-- NXP Semiconductors N.V. (NXPI) 6 hits, 10-K filed 2026-02-19 [not checked yet]
+- NXP Semiconductors N.V. (NXPI) 6 hits, 10-K filed 2026-02-19 [unclear]
   > We provide leading solutions that leverage our combined portfolio of intellectual property, deep application knowledge, process technology and manufacturing expertise in the domains of embedded processing, mixed-signal analog-digital (mixed A/D), power management, digital signal processing, cryptography-security, high-speed interface, radio frequency (RF), and embedded system design.
   https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm
-- COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [not checked yet]
-  > • We contract with a number of large end-user service providers and product companies that have considerable bargaining power, which may require us to agree to terms and conditions that could have an adverse effect on our 3 Table of Contents business or ability to recognize revenues.
-  https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
-- GILAT SATELLITE NETWORKS LTD (GILT) 4 hits, 20-F filed 2026-03-16 [not checked yet]
+- GILAT SATELLITE NETWORKS LTD (GILT) 4 hits, 20-F filed 2026-03-16 [only mentions it]
   > We design and manufacture ground-based satellite communications equipment and provide comprehensive secure end-to-end solutions, end-to-end services for mission-critical operations, powered by our innovative technology.
   https://www.sec.gov/Archives/edgar/data/897322/000117891326000929/zk2634518.htm
-- GLOBALFOUNDRIES Inc. (GFS) 4 hits, 20-F filed 2026-02-27 [not checked yet]
-  > • Aging infrastructure and power grids and risks to the supply of natural gas, electricity or fresh water could interrupt production.
-  https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm
-- TOWER SEMICONDUCTOR LTD (TSEM) 4 hits, 20-F filed 2026-04-30 [not checked yet]
-  > During the last two years, we have initiated plans to invest an aggregate of $920 million in capital expenditures (primarily machinery and facilities), mainly to expand our silicon photonics (SiPho) and silicon germanium (SiGe) capacity and capabilities, as well as to enhance our power, next-generation and other capacity.
-  https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm
-- TTM TECHNOLOGIES INC (TTMI) 4 hits, 10-K filed 2025-02-21 [not checked yet]
+- TTM TECHNOLOGIES INC (TTMI) 4 hits, 10-K filed 2025-02-21 [only mentions it]
   > Examples of 3 RF components offered are: Hybrid and Directional Couplers, Baluns, Power Dividers, and RF Resistors.
   https://www.sec.gov/Archives/edgar/data/1116942/000095017025024839/ttmi-20241230.htm
-- UNITED MICROELECTRONICS CORP (UMC) 4 hits, 20-F filed 2025-04-24 [not checked yet]
-  > An integrated circuit and one of the most important components for power management integration circuits.
-  https://www.sec.gov/Archives/edgar/data/1033767/000119312525092142/d846836d20f.htm
-- MACOM Technology Solutions Holdings, Inc. (MTSI) 3 hits, 10-K filed 2026-11-12 [not checked yet] [weak match]
-  > mtsi-20261002 false 2026 FY 0001493594 P2Y P2Y http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent P4Y P3Y P3Y http://xbrl.sec.gov/country/2025#US 507 iso4217:USD xbrli:shares iso4217:USD xbrli:shares mtsi:segmen...
-  https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm
-- SEQUANS COMMUNICATIONS (SQNS) 3 hits, 20-F filed 2026-05-11 [not checked yet]
-  > We may lack the purchasing power to acquire at competitive prices certain components required to produce modules, and we do not expect to be able to command selling prices for those modules that allow us to maintain traditional semiconductor-only margins for the full module.
-  https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm
-- Akoustis Technologies, Inc. (AKTS) 2 hits, 10-K filed 2024-10-08 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 10-K (Mark One) ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended June 30 , 2024 or ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from ____________________ to ____________________ Commission file number: 001-38029 AKOUSTIS TECHNOLOGIES, INC. (Exact name of registrant as specified in its charter) Delaware 33-1229046 (State or other jurisdiction of incorporation or organization) (IRS Empl...
-  https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
-- ELECTRONIC SYSTEMS TECHNOLOGY INC (ELST) 1 hits, 10-K filed 2024-03-08 [not checked yet] [weak match]
-  > ESTeem Model Type Frequency (MHz) RF Power (Watts) RF Data Rate LOS Range (Miles) Interface 210M Narrow Band Licensed 150 to 174 2 64.8 Kbps 15 Ethernet/RS-232 195M Narrow Band Licensed 150 to 174 4 12.5 Kbps 15 Ethernet/RS-232/422/485 195C Narrow Band Licensed 450 to 470 4 12.5 Kbps 15 Ethernet/RS-232/422/485 195H Narrow Band Licensed 217 to 220 2 50 Kbps 15 Ethernet/RS-232/422/485 Horizon900 Unlicensed 900 1 72.2 Mbps 10 Ethernet/ RS-232 Horizon2.4MIMO Unlicensed 2400 .5 (Dual Stream) 300 Mbps 5-7 Ethernet/ RS-232 Horizon4.9 Licensed 4900 1 72.2 Mbps 5-7 Ethernet/ RS-232 Horizon5.8 Unlicense...
-  https://www.sec.gov/Archives/edgar/data/752294/000107997324000344/elst_10k.htm
 
 Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (VERO)
 
@@ -3986,7 +3352,8 @@ Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Conce
 
 Used to expand gas panel capacity.
 
-- IPG PHOTONICS CORP (IPGP) 1 hits, 10-K filed 2024-02-21 [not checked yet]
+- IPG PHOTONICS CORP (IPGP) 1 hits, 10-K filed 2024-02-21 [makes it]
+  Checked: fiber laser systems for orbital welding
   > IPG also develops and sells specialized fiber laser systems for unique material processing applications as requested by customers desiring a complete laser-based solution, including orbital welding, pipe welding and remote welding.
   https://www.sec.gov/Archives/edgar/data/1111928/000111192824000019/ipgp-20231231.htm
 
@@ -3999,15 +3366,8 @@ No suppliers found.
 
 Base electrolyte of the plating bath
 
-- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF) 3 hits, 10-K filed 2024-04-01 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1408146/000143774924010242/scy20231231_10k.htm
-- Critical Metals Corp. (CRML, CRMLW, CRTMF) 2 hits, 20-F filed 2026-09-25 [not checked yet]
-  > INVENTORY, NET 30 June 2026 $ 30 June 2025 $ Copper 15,800,000 - 15,800,000 - On 21 November 2025, the Company entered into an Asset Sale Agreement (the ASA) with Swiss Commodity Re Limited and purchased 40kg of ultra-high-purity copper powder from the seller.
-  https://www.sec.gov/Archives/edgar/data/1951089/000121390026103607/ea0302128-20f_critical.htm
-- Ivanhoe Electric Inc. (IE) 1 hits, 10-K filed 2025-02-27 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1879016/000187901625000003/ie-20241231.htm
-- McEwen Inc. (MUX) 1 hits, 10-K filed 2026-03-17 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/314203/000110465926028705/mux-20251231x10k.htm
+No suppliers found.
+
 
 ## Proprietary plating organic additives (accelerator, suppressor, leveler)
 
@@ -4022,38 +3382,40 @@ Buyers (they say they purchase it): JBS S.A. (JBSAY)
 
 Needed to add coating capacity
 
-- VEECO INSTRUMENTS INC (VECO) 6 hits, 10-K filed 2026-02-25 [not checked yet] [weak match]
+- VEECO INSTRUMENTS INC (VECO) 6 hits, 10-K filed 2026-02-25 [makes it]
+  Checked: ion beam sputtering deposition systems
   https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm
 
 ## Ultra-precision polishing and surface metrology equipment
 
 Required for angstrom roughness
 
-- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [not checked yet]
+- ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [makes it]
+  Checked: process control/metrology equipment for semiconductors
   > Our process control/metrology equipment is generally installed prior to the installation of the actual process equipment for that reason.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- KOPIN CORP (KOPN) 7 hits, 10-K filed 2026-04-13 [not checked yet]
-  > Industrial applications revenues represent customers who purchase our display products for use in headsets used for manufacturing, distribution, public safety, 3D metrology equipment and other industrial applications.
-  https://www.sec.gov/Archives/edgar/data/771266/000149315226016338/form10-k.htm
-- CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [not checked yet]
+- CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [makes it]
+  Checked: inspection and metrology equipment for semiconductors
   > Our Business Camtek is a developer and manufacturer of high-end inspection and metrology equipment for the semiconductor industry.
   https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm
-- LIGHTPATH TECHNOLOGIES INC (LPTH) 6 hits, 10-K filed 2026-09-11 [not checked yet]
+- LIGHTPATH TECHNOLOGIES INC (LPTH) 6 hits, 10-K filed 2026-09-11 [buys it]
   > The Orlando and Zhenjiang Facilities include new product development laboratories and space that includes development and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm
-- NOVA LTD. (NVMI) 3 hits, 20-F filed 2026-02-17 [not checked yet]
+- NOVA LTD. (NVMI) 3 hits, 20-F filed 2026-02-17 [makes it]
+  Checked: optical metrology systems for semiconductor fabs
   > While certain export regulations issued in some jurisdictions currently do not have a direct major effect on us, these may have an adverse effect on our supply chain, as well as the semiconductor manufacturing sector in China by reducing the demand for metrology equipment from this sector and therefore indirectly affect our sales.
   https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm
-- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [not checked yet]
+- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [only mentions it]
   > ● Semiconductor processing (+7%), driven by demand for optical processing and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [not checked yet]
+- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [only mentions it]
   > Metrology equipment and wafer processing equipment were installed and logistical wafer flow was tested.
   https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm
-- COHU INC (COHU) 2 hits, 10-K filed 2026-02-17 [not checked yet]
+- COHU INC (COHU) 2 hits, 10-K filed 2026-02-17 [makes it]
+  Checked: inspection and metrology equipment for packaged devices
   > These cycles have consistently influenced the timing and magnitude of customer investments in semiconductor test, automation, inspection and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [not checked yet]
+- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [buys it]
   > These customers included three OEM manufacturers of process control and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -4063,7 +3425,8 @@ Buyers (they say they purchase it): Quantinuum Inc. (QNT)
 
 Diode chips are grown on GaAs wafers
 
-- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [not checked yet]
+- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [makes it]
+  Checked: GaAs substrates (wafers) and other compound semiconductor substrates
   > Semi-insulating GaAs substrates are used to create various high-speed microwave components, including power amplifier chips used in cell phones, satellite communications and broadcast television applications.
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
 
@@ -4071,7 +3434,8 @@ Diode chips are grown on GaAs wafers
 
 Veeco's 10-K cites laser diodes among its end markets
 
-- VEECO INSTRUMENTS INC (VECO) 1 hits, 10-Q filed 2026-08-05 [not checked yet]
+- VEECO INSTRUMENTS INC (VECO) 1 hits, 10-Q filed 2026-08-05 [makes it]
+  Checked: MOCVD epitaxy reactors (Lumina MOCVD platforms)
   > ​ First, the MOCVD epitaxy steps play a crucial role and we are continuing to penetrate the market with our Lumina MOCVD InP Platform as leading photonics customers expand capacity.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926091158/veco-20260630x10q.htm
 
@@ -4079,15 +3443,9 @@ Veeco's 10-K cites laser diodes among its end markets
 
 Core mechanical parts of dry pumps; suppliers not identified
 
-- DPC Holdings PLC (DPC) 2 hits, 10-Q filed 2026-11-12 [not checked yet]
+- DPC Holdings PLC (DPC) 2 hits, 10-Q filed 2026-11-12 [unclear]
   > The segment manufactures complex, highly engineered precision cast components and superalloys which are primarily used in the IGT end market with some elements of Aerospace.
   https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm
-- LIQUIDMETAL TECHNOLOGIES INC (LQMT) 2 hits, 10-K/A filed 2024-11-21 [not checked yet]
-  > 10.4 Common Stock Purchase Warrant, dated June 1, 2012, issued to Visser Precision Cast, LLC.
-  https://www.sec.gov/Archives/edgar/data/1141240/000143774924035959/lqmt20231231_10ka.htm
-- META MATERIALS INC. (MMATQ) 1 hits, 10-K filed 2024-03-28 [not checked yet]
-  > Additionally, our ARfusion ® technology (acquired in 2021 from Swiss company Interglass Technology) combines precision cast lens fabrication tools with functional metamaterials and volume holograms, to provide AR wearable developers with a platform for seamlessly integrating smart technologies into thin lightweight prescription glasses.
-  https://www.sec.gov/Archives/edgar/data/1431959/000095017024038010/mmat-20231231.htm
 
 Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP)
 
@@ -4095,51 +3453,27 @@ Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP)
 
 Abatement units depend on these
 
-- ASTEC INDUSTRIES INC (ASTE) 12 hits, 10-Q filed 2026-11-05 [not checked yet] [weak match]
-  > aste-20260930 0000792987 --12-31 false 2026 Q3 xbrli:shares iso4217:USD iso4217:USD xbrli:shares aste:segment xbrli:pure iso4217:BRL 0000792987 2026-01-01 2026-09-30 0000792987 2026-10-30 0000792987 2026-09-30 0000792987 2025-12-31 0000792987 2026-07-01 2026-09-30 0000792987 2025-07-01 2025-09-30 0000792987 2025-01-01 2025-09-30 0000792987 2024-12-31 0000792987 2025-09-30 0000792987 us-gaap:CommonStockMember 2025-12-31 0000792987 us-gaap:AdditionalPaidInCapitalMember 2025-12-31 0000792987 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-12-31 0000792987 us-gaap:DeferredCompensationShareB...
-  https://www.sec.gov/Archives/edgar/data/792987/000079298726000055/aste-20260930.htm
-- GRUPO SIMEC, S.A.B. de C.V. (SIM) 6 hits, 20-F filed 2026-07-31 [not checked yet]
+- GRUPO SIMEC, S.A.B. de C.V. (SIM) 6 hits, 20-F filed 2026-07-31 [buys it]
   > In the rolling mills, the billet is reheated in a walking beam furnace with preheating burners, passed through a rolling mill for size reduction and conformed into final sections and sizes.
   https://www.sec.gov/Archives/edgar/data/887153/000121390026083889/ea0299895-20f_grupo.htm
-- Graham Holdings Co (GHC) 6 hits, 10-K filed 2026-02-25 [not checked yet]
-  > 12 Forney Corporation Forney Corporation (Forney) is a global supplier of burners, igniters, dampers, and controls for combustion processes in electric utility and industrial applications.
-  https://www.sec.gov/Archives/edgar/data/104889/000162828026011405/ghc-20251231.htm
-- TENARIS SA (TNRSF, TS) 6 hits, 20-F filed 2026-03-31 [not checked yet]
+- TENARIS SA (TNRSF, TS) 6 hits, 20-F filed 2026-03-31 [buys it]
   > All revamped furnaces include low-NOx emission burners and new varnishing lines for pipes are using water-based products to minimize VOC emissions.
   https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm
-- YPF SOCIEDAD ANONIMA (YPF) 6 hits, 20-F filed 2026-03-26 [not checked yet]
+- YPF SOCIEDAD ANONIMA (YPF) 6 hits, 20-F filed 2026-03-26 [buys it]
   > The management of other atmospheric emissions is focused on minimizing them through monitoring and increasing the efficiency of the burners.
   https://www.sec.gov/Archives/edgar/data/904851/000119312526126363/d95578d20f.htm
-- BERKSHIRE HATHAWAY ENERGY CO (no ticker) 5 hits, 10-K filed 2025-02-24 [not checked yet]
+- BERKSHIRE HATHAWAY ENERGY CO (no ticker) 5 hits, 10-K filed 2025-02-24 [buys it]
   > The EPA's final action on the Wyoming SIP in 2014 approved the state's plan to have PacifiCorp install low-NO x burners at Naughton Units 1 and 2, SCR controls at Naughton Unit 3 by December 2014, SCR controls at Jim Bridger Units 1 through 4 between 2015 and 2022, and low-NO x burners at Dave Johnston Unit 4.
   https://www.sec.gov/Archives/edgar/data/1081316/000108131625000004/bhe-20241231.htm
-- ClearSign Technologies Corp (CLIR) 5 hits, 10-K filed 2026-03-31 [not checked yet]
-  > These current industry-standard air pollution control technologies include selective catalytic reduction devices (“SCRs”), low- and ultra-low NOx burners, external flue gas recirculation systems and other similar technologies.
-  https://www.sec.gov/Archives/edgar/data/1434524/000110465926037699/clir-20251231x10k.htm
-- EAGLE MATERIALS INC (EXP) 5 hits, 10-K filed 2026-05-19 [not checked yet]
+- EAGLE MATERIALS INC (EXP) 5 hits, 10-K filed 2026-05-19 [buys it]
   > We reached an agreement with the EPA in July 2024 to install additional NOx controls (low NOx burners) at our Nevada cement facility, which requires certain capital expenditures and may impact operating costs.
   https://www.sec.gov/Archives/edgar/data/918646/000119312526230979/exp-20260331.htm
-- MEXICAN PETROLEUM (no ticker) 5 hits, 20-F filed 2026-04-30 [not checked yet] [weak match]
-  > ck0000932782-20251231 International Financial Reporting Standards MX MX 0000932782 FY false P1Y P1Y P1Y iso4217:USD iso4217:MXN xbrli:pure iso4217:MXN iso4217:USD ck0000932782:segment ck0000932782:customer iso4217:USD ck0000932782:uSDPerBbl iso4217:MXN iso4217:EUR iso4217:MXN iso4217:GBP iso4217:MXN iso4217:JPY iso4217:CHF iso4217:MXN iso4217:CHF iso4217:USD iso4217:MXN iso4217:USD utr:bbl iso4217:USD utr:Mcf utr:bbl ck0000932782:millionsPerDay ck0000932782:serie ck0000932782:installment iso4217:EUR iso4217:JPY iso4217:MXN iso4217:MXV ck0000932782:agreement ck0000932782:derivativeInstrument ck...
-  https://www.sec.gov/Archives/edgar/data/932782/000093278226000006/ck0000932782-20251231.htm
-- CAMECO CORP (CCJ) 4 hits, 40-F filed 2026-03-19 [not checked yet]
+- CAMECO CORP (CCJ) 4 hits, 40-F filed 2026-03-19 [buys it]
   > During the winter, we heat the fresh air necessary to ventilate the underground workings using propane-fired burners.
   https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605dex991.htm
-- Li Bang International Corp Inc. (LBGJ) 4 hits, 20-F filed 2026-11-13 [not checked yet]
-  > Property, plants and equipment - Intellectual Property.” Raw Materials The raw materials of our products are mainly steel plates; some equipment such as meat grinders, vegetable cutters, etc., and some parts such as electric heaters, stove burners, etc., must be purchased externally.
-  https://www.sec.gov/Archives/edgar/data/1896425/000149315226051829/form20-f.htm
-- PROFIRE ENERGY INC (PFIE) 4 hits, 10-Q filed 2024-11-06 [not checked yet]
-  > In addition, without a burner-management system, burners often operate for longer durations, frequently with lower efficiency, resulting in increased equipment fatigue and greater expense related to fuel consumption.
-  https://www.sec.gov/Archives/edgar/data/1289636/000128963624000044/pfie-20240930.htm
-- TANTECH HOLDINGS LTD (TANH) 4 hits, 20-F filed 2025-05-15 [not checked yet]
-  > 46 Table of Contents BBQ Charcoal Products We sell pressed and formed charcoal briquettes for use in grills, incense burners, and other applications for which the primary purpose of the charcoal is burning for heat or fuel.
-  https://www.sec.gov/Archives/edgar/data/1588084/000147793225003802/tanh_20f.htm
-- UNITED STATES STEEL CORP (X) 4 hits, 10-K filed 2025-01-31 [not checked yet]
+- UNITED STATES STEEL CORP (X) 4 hits, 10-K filed 2025-01-31 [buys it]
   > Steel installed low NOx burners on three furnaces at Minntac and is currently obligated to install low NOx burners on the two other furnaces at Minntac pursuant to existing agreements and permits, the rule would require the installation of a low NOx burner on the one furnace at Keetac for which U.
   https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm
-- WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP (WAB) 4 hits, 10-K filed 2026-02-13 [not checked yet] [weak match]
-  > wab-20251231 0000943452 2025 FY FALSE http://fasb.org/us-gaap/2025#AccountsPayableCurrent http://fasb.org/us-gaap/2025#AccountsPayableCurrent http://fasb.org/us-gaap/2025#NonoperatingIncomeExpense http://fasb.org/us-gaap/2025#BaseRateMember http://fasb.org/us-gaap/2025#BaseRateMember http://fasb.org/us-gaap/2025#OtherAccruedLiabilitiesCurrent http://fasb.org/us-gaap/2025#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://...
-  https://www.sec.gov/Archives/edgar/data/943452/000162828026008067/wab-20251231.htm
 
 Buyers (they say they purchase it): Recon Technology, Ltd (RCON); Vistra Corp. (VST); ALBEMARLE CORP (ALB, ALB-PA); FIDUS INVESTMENT Corp (FDUS); NIOCORP DEVELOPMENTS LTD (NB, NIOBW); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); VISTA GOLD CORP (VGZ)
 
@@ -4147,19 +3481,20 @@ Buyers (they say they purchase it): Recon Technology, Ltd (RCON); Vistra Corp. (
 
 Needed to add pump capacity; makers not identified
 
-- HURCO COMPANIES INC (HURC) 12 hits, 10-Q filed 2026-09-04 [not checked yet]
+- HURCO COMPANIES INC (HURC) 12 hits, 10-Q filed 2026-09-04 [makes it]
+  Checked: CNC vertical machining centers and turning centers
   > ​ We design, manufacture, and sell computerized (i.e., Computer Numeric Control (“CNC”)) machine tools, consisting primarily of vertical machining centers (mills) and turning centers (lathes), to companies in the metal cutting industry through a worldwide sales, service, and distribution network.
   https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/hurc-20260731x10q.htm
-- TECHPRECISION CORP (TPCS) 7 hits, 10-K filed 2026-06-25 [not checked yet]
+- TECHPRECISION CORP (TPCS) 7 hits, 10-K filed 2026-06-25 [buys it]
   > Our capabilities include 100+ ton crane capacity, 35 feet under hook, weld positioners up to 50-ton, 400+ approved weld procedures, multiple weld cells, stress relief ovens, blast rooms, and multiple precision machining centers.
   https://www.sec.gov/Archives/edgar/data/1328792/000110465926077758/tpcs-20260331x10k.htm
-- Mingteng International Corp Inc. (MTEN) 6 hits, 20-F filed 2026-04-30 [not checked yet]
+- Mingteng International Corp Inc. (MTEN) 6 hits, 20-F filed 2026-04-30 [buys it]
   > The new facility is equipped with multiple high-precision computer numerical control (CNC) machining centers, advanced electrical discharge machining and wire-cutting equipment, a 50-ton overhead crane, and a large-tonnage clamping system for die-casting molds.
   https://www.sec.gov/Archives/edgar/data/1948099/000121390026050226/ea0287175-20f_mingteng.htm
-- GRAHAM CORP (GHM) 5 hits, 10-K filed 2026-06-08 [not checked yet]
+- GRAHAM CORP (GHM) 5 hits, 10-K filed 2026-06-08 [buys it]
   > • Investments in production capacity and capabilities at our Arvada, CO facility, including the addition of new CNC machining centers, a liquid nitrogen test stand, and supporting infrastructure to increase throughput and meet accelerating Space customer schedules.
   https://www.sec.gov/Archives/edgar/data/716314/000119312526260688/ghm-20260331.htm
-- Huachen AI Parking Management Technology Holding Co., Ltd (HCAI) 1 hits, 20-F filed 2025-05-15 [not checked yet]
+- Huachen AI Parking Management Technology Holding Co., Ltd (HCAI) 1 hits, 20-F filed 2025-05-15 [buys it]
   > 79 Manufacturing Facilities As of the date of this annual report, the Operating Subsidiaries own laser cutting machines, garage steel production lines, gantry machining centers, cranes, and computer numerical control lathe machines, which are used to produce structural steel components, structural components of cubic parking equipment, load carrying components, transmission components, etc.
   https://www.sec.gov/Archives/edgar/data/1958399/000121390025044209/ea0241476-20f_huachen.htm
 
@@ -4167,9 +3502,8 @@ Needed to add pump capacity; makers not identified
 
 Moulds and electrodes are machined from it; existing node in gas-turbines chain
 
-- Zentek Ltd. (ZTEKF) 2 hits, 40-F/A filed 2026-06-26 [not checked yet] [weak match]
-  > EX-99.1 2 exhibit99-1.htm EXHIBIT 99.1 Zentek Ltd.: Exhibit 99.1 - Filed by newsfilecorp.com Annual Information Form ZENTEK LTD. For the year ended March 31, 2026 Dated as of June 25, 2026 TABLE OF CONTENTS PRELIMINARY NOTES 1 FORWARD-LOOKING INFORMATION 1 CORPORATE STRUCTURE 2 Name, Address, and Incorporation 2 Inter-corporate Relationships 2 GENERAL DEVELOPMENT OF THE BUSINESS 3 Three Year History 3 Subsequent Events 18 Significant Acquisitions 20 DESCRIPTION OF THE BUSINESS 20 General 20 Other 22 RISK FACTORS 23 Negative Operating Cash Flow 23 Uncertainties Relating to the Company's Busines...
-  https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-1.htm
+No suppliers found.
+
 
 ## Graphitisation furnaces and cold isostatic presses
 
@@ -4182,13 +3516,13 @@ No suppliers found.
 
 Standard minerals equipment
 
-- REPUBLIC SERVICES, INC. (RSG) 3 hits, 10-K filed 2026-02-18 [not checked yet]
+- REPUBLIC SERVICES, INC. (RSG) 3 hits, 10-K filed 2026-02-18 [buys it]
   > For example, robotics and advanced sorting equipment, such as disk screens, magnets and optical sorters, identify and separate different kinds of paper, metals, plastics and other materials to increase efficiency and maximize our recycling efforts.
   https://www.sec.gov/Archives/edgar/data/1060391/000106039126000094/rsg-20251231.htm
-- Piedmont Lithium Inc. (PLL, PLLTL) 2 hits, 10-K filed 2025-02-26 [not checked yet]
+- Piedmont Lithium Inc. (PLL, PLLTL) 2 hits, 10-K filed 2025-02-26 [buys it]
   > The optical sorters will reject roughly 132,000 tpy of waste material.
   https://www.sec.gov/Archives/edgar/data/1728205/000172820525000047/ex963s-k1300nalproject.htm
-- GFL Environmental Inc. (GFL) 1 hits, 40-F filed 2024-02-23 [not checked yet]
+- GFL Environmental Inc. (GFL) 1 hits, 40-F filed 2024-02-23 [buys it]
   > Our Toronto recycling facility, located on a 27 acre site housing two MRFs and a commercial baling operation, includes 23 optical sorters, eight balers and three fully automated sorting robots.
   https://www.sec.gov/Archives/edgar/data/1780232/000110465924027091/gfl-20231231xex99d1.htm
 
@@ -4199,30 +3533,21 @@ No suppliers found.
 
 ## Vacuum pumps, high-voltage power supplies, magnets
 
-- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [not checked yet]
+- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [makes it]
+  Checked: vacuum pumps
   > Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.
   https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm
-- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
+- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [makes it]
+  Checked: vacuum pumps and compressors
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper, and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric...
   https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm
-- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [not checked yet]
+- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [makes it]
+  Checked: fractional-hp vacuum pumps (Gast)
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
-- UTAH MEDICAL PRODUCTS INC (UTMD) 6 hits, 10-K filed 2026-03-27 [not checked yet]
-  > UTMD’s VAD Systems include CMI™ soft silicone bell-shaped birthing cups and reusable hand-held vacuum pumps which are the safest products available for use in vacuum-assisted operative deliveries.
-  https://www.sec.gov/Archives/edgar/data/706698/000109690626000395/utmd-20251231_10k.htm
-- SMITH A O CORP (AOS) 4 hits, 10-K filed 2026-02-10 [not checked yet]
-  > Selby (57) Senior Vice President - Human Resources and Public Affairs 2024 to Present Chief Operating Officer - Board & Brush Creative Studio (painting workshops) 2015 to 2024 Chief Human Resource Officer - Gardner Denver (manufacturer of compressors, blowers and vacuum pumps) 2014 to 2015 Vice President of International Human Resources - Regal Beloit (manufacturer of electric motors) 2011 to 2014 Vice President of Global Human Resources - A.
-  https://www.sec.gov/Archives/edgar/data/91142/000009114226000008/aos-20251231.htm
-- Glass House Brands Inc. (GLAS) 3 hits, 40-F filed 2026-03-24 [not checked yet]
-  > • Post-processing/refinement lab : This room houses solvent reclamation equipment, hazardous/flammable material storage, vacuum ovens, vacuum pumps, small benchtop chillers, water heaters, heating mantels, distillation apparati, etc.
-  https://www.sec.gov/Archives/edgar/data/1848731/000184873126000015/glas-20251231xex993.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [not checked yet]
+- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
-- Sibanye Stillwater Ltd (SBSW, SBYSF) 1 hits, 20-F filed 2026-04-24 [not checked yet] [weak match]
-  > EX-96.2 9 ssw_marikanaxoperationsx.htm EX-96.2 ssw_marikanaxoperationsx Exhibit 96.2 TECHNICAL REPORT SUMMARY ON THE MARIKANA OPERATION Situated near Brits, North West, South Africa 31 December 2025 Prepared by: Qualified Persons from Sibanye-Stillwater, PGM Operations i Important Notices Mineral Resources and Mineral Reserves are declared as attributable to Sibanye-Stillwater Ltd (registrant). For transparency and because it is not possible to accurately separate the non- attributable interests in these models, the Life-of-Mine plan and associated financial analyses are provided for the full...
-  https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/ssw_marikanaxoperationsx.htm
 
 Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
@@ -4230,378 +3555,220 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
 | Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
 |---|---|---|---|---|---|---|---|
-| VEECO INSTRUMENTS INC | VECO | 23 | 8 | 263 | $664.3M | n/a | no |
-| ASML HOLDING NV | ASML, ASMLF | 20 | 5 | 106 | n/a | n/a | no |
-| ENTEGRIS INC | ENTG | 15 | 7 | 175 | $3.2B | n/a | no |
-| ONTO INNOVATION INC. | ONTO | 13 | 2 | 87 | $1.0B | n/a | no |
-| APPLIED MATERIALS INC /DE | AMAT | 12 | 4 | 80 | $28.4B | n/a | no |
+| ASML HOLDING NV | ASML, ASMLF | 20 | 6 | 106 | n/a | n/a | no |
+| VEECO INSTRUMENTS INC | VECO | 18 | 11 | 215 | $664.3M | n/a | no |
+| ENTEGRIS INC | ENTG | 13 | 12 | 163 | $3.2B | n/a | no |
+| APPLIED MATERIALS INC /DE | AMAT | 12 | 5 | 80 | $28.4B | n/a | no |
 | ASE Technology Holding Co., Ltd. | ASX | 12 | 4 | 100 | $20.6B | n/a | no |
-| COHERENT CORP. | COHR | 12 | 4 | 40 | $7.1B | n/a | no |
-| AMKOR TECHNOLOGY, INC. | AMKR | 12 | 2 | 89 | $6.7B | n/a | no |
-| CAMTEK LTD | CAMT | 12 | 3 | 66 | $496.1M | n/a | no |
-| UMC (United Microelectronics) | UMC | 11 | 3 | 56 | $7.1B | n/a | no |
-| AMTECH SYSTEMS INC | ASYS | 11 | 3 | 86 | $85.7M | n/a | no |
-| FORMFACTOR INC | FORM | 10 | 2 | 63 | $785.0M | n/a | no |
-| KLA CORP | KLAC | 9 | 3 | 107 | $13.6B | n/a | no |
-| IPG PHOTONICS CORP | IPGP | 9 | 2 | 44 | $1.0B | n/a | no |
-| LAM RESEARCH CORP | LRCX | 8 | 5 | 43 | $23.2B | n/a | no |
-| NOVA LTD. | NVMI | 8 | 1 | 16 | $880.6M | n/a | no |
-| LIGHTPATH TECHNOLOGIES INC | LPTH | 8 | 2 | 58 | $71.7M | n/a | yes |
-| Inrad Optics, Inc. | - | 8 | 2 | 16 | $12.9M | n/a | yes |
-| CORNING INC /NY | GLW | 7 | 3 | 42 | $15.6B | n/a | no |
-| TOWER SEMICONDUCTOR LTD | TSEM | 7 | 1 | 32 | $1.6B | n/a | no |
-| COHU INC | COHU | 7 | 0 | 39 | $453.0M | n/a | no |
-| Akoustis Technologies, Inc. | AKTS | 7 | 1 | 21 | $27.4M | n/a | yes |
-| MICRON TECHNOLOGY INC | MU | 6 | 2 | 69 | $133.2B | n/a | no |
-| GlobalFoundries | GFS | 6 | 1 | 24 | $6.8B | n/a | no |
-| Lumentum Holdings Inc. | LITE | 6 | 2 | 46 | $3.0B | n/a | no |
-| TTM TECHNOLOGIES INC | TTMI | 6 | 0 | 40 | $2.9B | n/a | no |
-| NOVANTA INC | NOVT, NOVTU | 6 | 3 | 45 | $980.6M | n/a | no |
-| ICHOR HOLDINGS, LTD. | ICHR | 6 | 4 | 23 | $947.7M | n/a | no |
-| AXT INC | AXTI | 6 | 2 | 90 | $88.3M | [withheld] | yes |
-| INTEVAC INC | IVAC | 6 | 0 | 32 | $64.0M | n/a | yes |
-| AEHR TEST SYSTEMS | AEHR | 6 | 2 | 55 | $50.0M | n/a | no |
-| SCI Engineered Materials, Inc. | SCIA | 6 | 1 | 63 | $19.6M | n/a | no |
+| ONTO INNOVATION INC. | ONTO | 12 | 4 | 79 | $1.0B | n/a | no |
+| CAMTEK LTD | CAMT | 12 | 5 | 66 | $496.1M | n/a | no |
+| AMKOR TECHNOLOGY, INC. | AMKR | 11 | 3 | 83 | $6.7B | n/a | no |
+| COHERENT CORP. | COHR | 10 | 6 | 30 | $7.1B | n/a | no |
+| FORMFACTOR INC | FORM | 10 | 4 | 63 | $785.0M | n/a | no |
+| KLA CORP | KLAC | 9 | 5 | 107 | $13.6B | n/a | no |
+| UMC (United Microelectronics) | UMC | 9 | 3 | 48 | $7.1B | n/a | no |
+| LAM RESEARCH CORP | LRCX | 8 | 7 | 43 | $23.2B | n/a | no |
+| IPG PHOTONICS CORP | IPGP | 8 | 5 | 29 | $1.0B | n/a | no |
+| NOVA LTD. | NVMI | 8 | 2 | 16 | $880.6M | n/a | no |
+| CORNING INC /NY | GLW | 7 | 4 | 42 | $15.6B | n/a | no |
+| COHU INC | COHU | 7 | 5 | 39 | $453.0M | n/a | no |
+| Inrad Optics, Inc. | - | 7 | 3 | 14 | $12.9M | n/a | yes |
+| NOVANTA INC | NOVT, NOVTU | 6 | 5 | 45 | $980.6M | n/a | no |
+| ICHOR HOLDINGS, LTD. | ICHR | 6 | 6 | 23 | $947.7M | n/a | no |
+| AMTECH SYSTEMS INC | ASYS | 6 | 5 | 33 | $85.7M | n/a | no |
+| LIGHTPATH TECHNOLOGIES INC | LPTH | 6 | 2 | 34 | $71.7M | n/a | yes |
+| AEHR TEST SYSTEMS | AEHR | 6 | 5 | 55 | $50.0M | n/a | no |
+| SCI Engineered Materials, Inc. | SCIA | 6 | 2 | 63 | $19.6M | n/a | no |
+| MICRON TECHNOLOGY INC | MU | 5 | 2 | 57 | $133.2B | n/a | no |
 | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | TSM, TSMWF | 5 | 2 | 24 | $88.3B | n/a | no |
-| Fabrinet | FN | 5 | 2 | 51 | $4.6B | n/a | no |
+| Lumentum Holdings Inc. | LITE | 5 | 3 | 32 | $3.0B | n/a | no |
+| TTM TECHNOLOGIES INC | TTMI | 5 | 0 | 36 | $2.9B | n/a | no |
+| TOWER SEMICONDUCTOR LTD | TSEM | 5 | 1 | 24 | $1.6B | n/a | no |
 | ACM Research, Inc. | ACMR | 5 | 3 | 39 | $901.3M | n/a | no |
-| AXCELIS TECHNOLOGIES INC | ACLS | 5 | 1 | 36 | $839.0M | n/a | no |
 | SkyWater Technology, Inc | SKYT | 5 | 0 | 13 | $442.1M | n/a | no |
-| TRIO-TECH INTERNATIONAL | TRT | 5 | 2 | 54 | $62.6M | n/a | yes |
-| Nuburu, Inc. | BURU, BURUW | 5 | 2 | 58 | $0 | n/a | yes |
+| AXT INC | AXTI | 5 | 3 | 75 | $88.3M | n/a | yes |
+| TRIO-TECH INTERNATIONAL | TRT | 5 | 3 | 54 | $62.6M | n/a | yes |
+| Nuburu, Inc. | BURU, BURUW | 5 | 3 | 58 | $0 | n/a | yes |
 | SCHMID Group N.V. | SHMD, SHMDW | 5 | 3 | 16 | n/a | n/a | no |
 | DuPont (Rohm and Haas Electronic Materials) | DD | 4 | 1 | 6 | $6.8B | n/a | no |
-| Huntsman CORP | HUN | 4 | 2 | 24 | $5.7B | n/a | no |
+| GlobalFoundries | GFS | 4 | 1 | 16 | $6.8B | n/a | no |
+| Huntsman CORP | HUN | 4 | 3 | 24 | $5.7B | n/a | no |
 | Canadian Solar Inc. | CSIQ | 4 | 0 | 20 | $5.6B | n/a | yes |
-| VISHAY INTERTECHNOLOGY INC | VSH | 4 | 0 | 26 | $3.1B | n/a | no |
-| Ultra Clean Holdings, Inc. | UCTT | 4 | 1 | 42 | $2.1B | n/a | no |
-| DIODES INC /DEL/ | DIOD | 4 | 0 | 39 | $1.5B | n/a | yes |
+| Fabrinet | FN | 4 | 3 | 48 | $4.6B | n/a | no |
 | KULICKE & SOFFA INDUSTRIES INC | KLIC | 4 | 2 | 13 | $1.2B | n/a | no |
-| WOLFSPEED, INC. | WOLF | 4 | 0 | 41 | $757.6M | n/a | no |
-| ALLIENT INC | ALNT | 4 | 1 | 34 | $554.5M | n/a | no |
-| PRECISION OPTICS CORPORATION, INC. | POCI | 4 | 1 | 65 | $31.5M | n/a | yes |
-| CVD EQUIPMENT CORP | CVV | 4 | 2 | 24 | $25.8M | n/a | no |
-| Tungray Technologies Inc | TRSG | 4 | 1 | 35 | $15.6M | n/a | no |
-| Sibanye Stillwater Ltd | SBSW, SBYSF | 4 | 1 | 14 | n/a | n/a | yes |
+| AXCELIS TECHNOLOGIES INC | ACLS | 4 | 1 | 30 | $839.0M | n/a | no |
+| ALLIENT INC | ALNT | 4 | 4 | 34 | $554.5M | n/a | no |
+| INTEVAC INC | IVAC | 4 | 0 | 18 | $64.0M | n/a | yes |
+| Akoustis Technologies, Inc. | AKTS | 4 | 1 | 15 | $27.4M | n/a | yes |
+| CVD EQUIPMENT CORP | CVV | 4 | 3 | 24 | $25.8M | n/a | no |
 | INTEL CORP | INTC | 3 | 1 | 8 | $52.9B | n/a | no |
-| NXP Semiconductors N.V. | NXPI | 3 | 1 | 18 | $12.3B | n/a | no |
-| STMicroelectronics N.V. | STM, STMEF | 3 | 0 | 18 | $11.8B | n/a | yes |
-| TELEDYNE TECHNOLOGIES INC | TDY | 3 | 1 | 20 | $6.1B | n/a | no |
-| MKS INSTRUMENTS INC | MKSI | 3 | 1 | 12 | $3.9B | n/a | no |
-| Element Solutions Inc | ESI | 3 | 2 | 60 | $2.6B | n/a | no |
+| STMicroelectronics N.V. | STM, STMEF | 3 | 1 | 18 | $11.8B | n/a | yes |
+| MKS INSTRUMENTS INC | MKSI | 3 | 2 | 12 | $3.9B | n/a | no |
+| VISHAY INTERTECHNOLOGY INC | VSH | 3 | 2 | 18 | $3.1B | n/a | no |
+| Element Solutions Inc | ESI | 3 | 3 | 60 | $2.6B | n/a | no |
+| Ultra Clean Holdings, Inc. | UCTT | 3 | 1 | 30 | $2.1B | n/a | no |
 | Mirion Technologies, Inc. | MIR | 3 | 0 | 12 | $925.4M | n/a | no |
-| Pacira BioSciences, Inc. | PCRX | 3 | 0 | 7 | $726.4M | n/a | yes |
-| ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 3 | 0 | 24 | $678.9M | [withheld] | yes |
 | DAQO NEW ENERGY CORP. | DQ | 3 | 1 | 11 | $665.4M | n/a | no |
-| APPLIED OPTOELECTRONICS, INC. | AAOI | 3 | 0 | 45 | $455.7M | n/a | no |
 | VICOR CORP | VICR | 3 | 0 | 27 | $452.7M | n/a | no |
-| INTEST CORP | INTT | 3 | 0 | 50 | $113.8M | n/a | no |
-| Dragonfly Energy Holdings Corp. | DFLI, DFLIW | 3 | 0 | 34 | $58.6M | n/a | yes |
-| SEQUANS COMMUNICATIONS | SQNS | 3 | 0 | 12 | $48.3M | n/a | yes |
 | CPS TECHNOLOGIES CORP/DE/ | CPSH | 3 | 0 | 33 | $32.6M | n/a | yes |
-| SYNTEC OPTICS HOLDINGS, INC. | OPTX, OPTXW | 3 | 0 | 9 | $28.1M | n/a | yes |
-| META MATERIALS INC. | MMATQ | 3 | 0 | 3 | $8.0M | n/a | yes |
-| Solidion Technology Inc. | STI | 3 | 0 | 12 | $13,350 | n/a | yes |
-| 5E Advanced Materials, Inc. | FEAM, FEAV | 3 | 0 | 4 | n/a | n/a | yes |
+| SYNTEC OPTICS HOLDINGS, INC. | OPTX, OPTXW | 3 | 1 | 9 | $28.1M | n/a | yes |
+| Tungray Technologies Inc | TRSG | 3 | 2 | 27 | $15.6M | n/a | no |
 | Lasertec Corporation | 6920 | 3 | 0 | 0 | n/a | n/a | no |
 | Samsung Electronics | 005930 | 3 | 0 | 0 | n/a | n/a | no |
-| Zentek Ltd. | ZTEKF | 3 | 0 | 10 | n/a | n/a | yes |
-| MEXICAN PETROLEUM | - | 2 | 0 | 10 | $82.5B | n/a | yes |
-| RIO TINTO PLC | RIO, RTPPF | 2 | 0 | 3 | $57.6B | n/a | yes |
 | JABIL INC | JBL | 2 | 0 | 12 | $36.0B | n/a | no |
 | Aptiv PLC | APTV | 2 | 0 | 36 | $20.4B | n/a | yes |
-| YPF SOCIEDAD ANONIMA | YPF | 2 | 0 | 12 | $18.4B | n/a | yes |
-| CELESTICA INC | CLS | 2 | 0 | 10 | $12.4B | n/a | no |
-| WESTLAKE CORP | WLK | 2 | 1 | 24 | $11.2B | n/a | no |
+| CELESTICA INC | CLS | 2 | 1 | 10 | $12.4B | n/a | no |
+| NXP Semiconductors N.V. | NXPI | 2 | 1 | 12 | $12.3B | n/a | no |
+| WESTLAKE CORP | WLK | 2 | 2 | 24 | $11.2B | n/a | no |
 | JinkoSolar Holding Co., Ltd. | JKS | 2 | 0 | 5 | $9.4B | n/a | yes |
-| AGILENT TECHNOLOGIES, INC. | A | 2 | 1 | 15 | $6.9B | n/a | no |
-| OLIN Corp | OLN | 2 | 1 | 30 | $6.8B | n/a | no |
-| REGAL REXNORD CORP | RRX | 2 | 1 | 12 | $5.9B | n/a | no |
-| Graham Holdings Co | GHC | 2 | 0 | 30 | $4.9B | n/a | yes |
-| Qnity Electronics, Inc. | Q | 2 | 1 | 4 | $4.8B | n/a | no |
+| AGILENT TECHNOLOGIES, INC. | A | 2 | 2 | 15 | $6.9B | n/a | no |
+| OLIN Corp | OLN | 2 | 2 | 30 | $6.8B | n/a | no |
+| TELEDYNE TECHNOLOGIES INC | TDY | 2 | 2 | 14 | $6.1B | n/a | no |
+| REGAL REXNORD CORP | RRX | 2 | 2 | 12 | $5.9B | n/a | no |
+| Qnity Electronics, Inc. | Q | 2 | 2 | 4 | $4.8B | n/a | no |
 | Solstice Advanced Materials Inc. | SOLS | 2 | 0 | 8 | $3.9B | n/a | no |
 | CABOT CORP | CBT | 2 | 1 | 12 | $3.7B | n/a | yes |
-| Qorvo, Inc. | QRVO | 2 | 0 | 20 | $3.7B | n/a | yes |
-| IDEX CORP /DE/ | IEX | 2 | 1 | 8 | $3.5B | n/a | no |
-| Compass Diversified Holdings | CODI, CODI-PA, CODI-PB, CODI-PC | 2 | 0 | 20 | $1.9B | n/a | yes |
-| ASHLAND INC. | ASH | 2 | 0 | 30 | $1.9B | n/a | yes |
-| ADVANCED ENERGY INDUSTRIES INC | AEIS | 2 | 1 | 13 | $1.8B | n/a | no |
-| Ferroglobe PLC | GSM | 2 | 0 | 12 | $1.7B | n/a | no |
-| Corsair Gaming, Inc. | CRSR | 2 | 0 | 19 | $1.5B | n/a | yes |
-| Lucid Group, Inc. | LCID | 2 | 0 | 15 | $1.4B | n/a | yes |
-| MACOM Technology Solutions Holdings, Inc. | MTSI | 2 | 0 | 6 | $1.3B | n/a | yes |
-| HAWKINS INC | HWKN | 2 | 1 | 12 | $1.1B | n/a | yes |
-| PHOTRONICS INC | PLAB | 2 | 1 | 25 | $849.3M | n/a | no |
-| ROGERS CORP | ROG | 2 | 0 | 16 | $810.8M | n/a | yes |
-| Himax Technologies, Inc. | HIMX | 2 | 1 | 4 | $685.2M | n/a | yes |
-| Knowles Corp | KN | 2 | 0 | 27 | $593.2M | n/a | yes |
-| GILAT SATELLITE NETWORKS LTD | GILT | 2 | 0 | 8 | $451.7M | n/a | yes |
-| POWER INTEGRATIONS INC | POWI | 2 | 0 | 16 | $443.5M | n/a | yes |
-| UNITED STATES LIME & MINERALS INC | USLM | 2 | 0 | 2 | $372.7M | n/a | yes |
-| SITIME Corp | SITM | 2 | 0 | 30 | $326.7M | n/a | yes |
-| GRAHAM CORP | GHM | 2 | 0 | 13 | $245.3M | n/a | yes |
+| IDEX CORP /DE/ | IEX | 2 | 2 | 8 | $3.5B | n/a | no |
+| ADVANCED ENERGY INDUSTRIES INC | AEIS | 2 | 2 | 13 | $1.8B | n/a | no |
+| Ferroglobe PLC | GSM | 2 | 1 | 12 | $1.7B | n/a | no |
+| DIODES INC /DEL/ | DIOD | 2 | 0 | 17 | $1.5B | n/a | yes |
+| ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 2 | 1 | 9 | $678.9M | n/a | yes |
+| APPLIED OPTOELECTRONICS, INC. | AAOI | 2 | 0 | 30 | $455.7M | n/a | no |
 | PDF SOLUTIONS INC | PDFS | 2 | 1 | 5 | $219.0M | n/a | yes |
-| Cytek Biosciences, Inc. | CTKB | 2 | 0 | 21 | $201.5M | n/a | yes |
-| ULTRALIFE CORP | ULBI | 2 | 0 | 20 | $191.2M | n/a | yes |
-| Piedmont Lithium Inc. | PLL, PLLTL | 2 | 0 | 4 | $99.9M | n/a | yes |
-| Amprius Technologies, Inc. | AMPX, AMPX-WT | 2 | 0 | 15 | $73.0M | n/a | yes |
+| INTEST CORP | INTT | 2 | 1 | 32 | $113.8M | n/a | no |
 | Innoviz Technologies Ltd. | INVZ | 2 | 0 | 4 | $55.1M | n/a | yes |
-| Navitas Semiconductor Corp | NVTS | 2 | 0 | 15 | $45.9M | n/a | yes |
-| Optex Systems Holdings Inc | OPXS | 2 | 0 | 26 | $41.3M | n/a | yes |
-| TANTECH HOLDINGS LTD | TANH | 2 | 0 | 10 | $38.4M | n/a | yes |
-| Enovix Corp | ENVX, ENVXW | 2 | 0 | 17 | $31.8M | n/a | yes |
-| CHARLES & COLVARD LTD | - | 2 | 0 | 9 | $22.0M | n/a | yes |
-| SONO TEK CORP | SOTK | 2 | 1 | 12 | $20.9M | n/a | yes |
-| SemiLEDs Corp | LEDS | 2 | 0 | 6 | $19.1M | n/a | yes |
+| SemiLEDs Corp | LEDS | 2 | 1 | 6 | $19.1M | n/a | yes |
+| META MATERIALS INC. | MMATQ | 2 | 0 | 2 | $8.0M | n/a | yes |
 | Nano Labs Ltd | NA | 2 | 0 | 8 | $3.8M | n/a | yes |
 | ACTELIS NETWORKS INC | ASNS | 2 | 0 | 12 | $3.7M | n/a | yes |
-| USA Rare Earth, Inc. | USAR | 2 | 0 | 3 | $1.6M | n/a | yes |
-| ELECTRONIC SYSTEMS TECHNOLOGY INC | ELST | 2 | 0 | 2 | $1.5M | n/a | yes |
-| KOPIN CORP | KOPN | 2 | 0 | 14 | $1.5M | n/a | yes |
 | Sintx Technologies, Inc. | SINT | 2 | 0 | 21 | $1.0M | n/a | yes |
-| SmartKem, Inc. | SMTK | 2 | 0 | 12 | $697,000 | n/a | yes |
 | APPLIED ENERGETICS, INC. | AERG, AERGP | 2 | 0 | 10 | $461,727 | n/a | yes |
-| Clene Inc. | CLNN | 2 | 0 | 19 | $200,000 | n/a | yes |
+| Solidion Technology Inc. | STI | 2 | 0 | 4 | $13,350 | n/a | yes |
 | AGC Inc. | 5201 | 2 | 0 | 0 | n/a | n/a | no |
 | Carl Zeiss (Zeiss SMT / Semiconductor Manufacturing Technology) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Carl Zeiss SMT GmbH (Carl Zeiss AG, foundation-owned) | - | 2 | 0 | 0 | n/a | n/a | no |
-| Ferrari N.V. | RACE | 2 | 0 | 12 | n/a | n/a | yes |
 | Ferrotec Holdings | 6890 | 2 | 0 | 0 | n/a | n/a | no |
-| GRUPO SIMEC, S.A.B. de C.V. | SIM | 2 | 0 | 12 | n/a | n/a | yes |
 | HOYA Corporation | 7741 | 2 | 0 | 0 | n/a | n/a | no |
 | Hitachi High-Tech Corporation | - | 2 | 0 | 0 | n/a | n/a | no |
-| IPERIONX Ltd | IPX | 2 | 0 | 5 | n/a | n/a | yes |
 | Mitsui Chemicals Inc. | 4183 | 2 | 0 | 0 | n/a | n/a | no |
 | Momentive Technologies | - | 2 | 0 | 0 | n/a | n/a | no |
-| Nouveau Monde Graphite Inc. | NMG | 2 | 0 | 2 | n/a | n/a | yes |
-| RAND CAPITAL CORP | RAND | 2 | 0 | 41 | n/a | n/a | yes |
 | Resonac Holdings Corporation | 4004 | 2 | 0 | 0 | n/a | n/a | no |
-| SCANDIUM INTERNATIONAL MINING CORP. | SCYYF | 2 | 0 | 6 | n/a | n/a | yes |
 | Shin-Etsu Chemical (Shin-Etsu MicroSi) | 4063 | 2 | 0 | 0 | n/a | n/a | no |
+| Sibanye Stillwater Ltd | SBSW, SBYSF | 2 | 1 | 12 | n/a | n/a | yes |
 | Ushio Inc | 6925 | 2 | 0 | 0 | n/a | n/a | no |
 | NVIDIA CORP | NVDA | 1 | 0 | 6 | $215.9B | n/a | no |
-| Marathon Petroleum Corp | MPC | 1 | 0 | 6 | $132.7B | n/a | yes |
-| Phillips 66 | PSX | 1 | 0 | 3 | $132.4B | n/a | yes |
 | CISCO SYSTEMS, INC. | CSCO | 1 | 0 | 6 | $63.3B | n/a | no |
-| PFIZER INC | PFE | 1 | 0 | 20 | $62.6B | n/a | yes |
+| RIO TINTO PLC | RIO, RTPPF | 1 | 0 | 2 | $57.6B | n/a | yes |
 | BHP Group Ltd | BHP, BHPLF | 1 | 0 | 12 | $51.3B | n/a | yes |
 | Thermo Fisher Scientific (FEI) | TMO | 1 | 0 | 0 | $44.6B | n/a | no |
 | ADVANCED MICRO DEVICES INC | AMD | 1 | 0 | 5 | $34.6B | n/a | no |
-| NUCOR CORP | NUE | 1 | 0 | 6 | $32.5B | n/a | no |
-| GILEAD SCIENCES, INC. | GILD | 1 | 0 | 13 | $29.4B | n/a | yes |
-| PBF Energy Inc. | PBF | 1 | 0 | 3 | $29.3B | n/a | yes |
-| PBF Holding Co LLC | - | 1 | 0 | 3 | $29.3B | n/a | yes |
-| Eaton Corp plc | ETN | 1 | 0 | 8 | $27.4B | n/a | no |
-| HF Sinclair Corp | DINO | 1 | 0 | 8 | $26.9B | n/a | yes |
+| NUCOR CORP | NUE | 1 | 1 | 6 | $32.5B | n/a | no |
 | BERKSHIRE HATHAWAY ENERGY CO | - | 1 | 0 | 5 | $26.2B | n/a | yes |
 | 3M CO | MMM | 1 | 0 | 2 | $24.9B | n/a | no |
 | REPUBLIC SERVICES, INC. | RSG | 1 | 0 | 3 | $19.0B | n/a | yes |
+| YPF SOCIEDAD ANONIMA | YPF | 1 | 0 | 6 | $18.4B | n/a | yes |
 | CNH Industrial N.V. | CNH | 1 | 0 | 6 | $18.1B | n/a | yes |
-| ECOLAB INC. | ECL | 1 | 0 | 6 | $16.1B | n/a | yes |
 | UNITED STATES STEEL CORP | X | 1 | 0 | 4 | $15.6B | n/a | yes |
-| Ternium S.A. | TX | 1 | 0 | 6 | $15.6B | n/a | yes |
 | ANALOG DEVICES INC | ADI | 1 | 0 | 6 | $15.2B | n/a | no |
-| SANMINA CORP | SANM | 1 | 0 | 13 | $14.5B | n/a | no |
+| SANMINA CORP | SANM | 1 | 1 | 13 | $14.5B | n/a | no |
 | Air Products & Chemicals, Inc. | APD | 1 | 1 | 6 | $13.0B | n/a | no |
-| MOSAIC CO | MOS | 1 | 0 | 1 | $12.1B | n/a | yes |
 | TENARIS SA | TNRSF, TS | 1 | 0 | 6 | $12.0B | n/a | yes |
-| WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP | WAB | 1 | 0 | 4 | $11.2B | n/a | yes |
-| AUTOLIV INC | ALV | 1 | 0 | 3 | $10.8B | n/a | yes |
-| MOHAWK INDUSTRIES INC | MHK | 1 | 0 | 15 | $10.8B | n/a | yes |
-| Delek US Holdings, Inc. | DK | 1 | 0 | 6 | $10.7B | n/a | yes |
-| EASTMAN CHEMICAL CO | EMN | 1 | 0 | 1 | $8.8B | n/a | yes |
 | Marvell Technology, Inc. | MRVL | 1 | 0 | 6 | $8.2B | n/a | no |
-| Ingersoll Rand Inc. | IR | 1 | 0 | 10 | $7.7B | n/a | yes |
-| ARKO Corp. | ARKO | 1 | 0 | 3 | $7.6B | n/a | yes |
-| ELECTRONIC ARTS INC. | EA | 1 | 0 | 11 | $7.5B | n/a | yes |
-| PAR PACIFIC HOLDINGS, INC. | PARR | 1 | 0 | 3 | $7.5B | n/a | yes |
-| Xerox Holdings Corp | XRX, XRXDW | 1 | 0 | 12 | $7.0B | n/a | yes |
-| Domtar CORP | - | 1 | 0 | 21 | $6.9B | n/a | yes |
+| Ingersoll Rand Inc. | IR | 1 | 1 | 10 | $7.7B | n/a | yes |
 | O-I Glass, Inc. /DE/ | OI | 1 | 0 | 4 | $6.4B | n/a | yes |
-| CLEAN HARBORS INC | CLH | 1 | 0 | 6 | $6.0B | n/a | yes |
 | Chemours Co | CC | 1 | 0 | 7 | $5.8B | n/a | no |
 | ZEBRA TECHNOLOGIES CORP | ZBRA | 1 | 1 | 6 | $5.4B | n/a | yes |
 | CADENCE DESIGN SYSTEMS INC | CDNS | 1 | 0 | 4 | $5.3B | n/a | yes |
-| James Hardie Industries plc | JHIUF, JHX | 1 | 0 | 1 | $4.8B | n/a | yes |
 | MICROCHIP TECHNOLOGY INC | MCHP, MCHPP | 1 | 0 | 5 | $4.7B | n/a | yes |
-| TIMKEN CO | TKR | 1 | 0 | 11 | $4.6B | n/a | yes |
-| HEICO CORP | HEI, HEI-A | 1 | 0 | 6 | $4.5B | n/a | no |
 | CHART INDUSTRIES INC | GTLS, GTLS-PB | 1 | 1 | 6 | $4.3B | n/a | yes |
-| LINCOLN ELECTRIC HOLDINGS INC | LECO | 1 | 0 | 8 | $4.2B | n/a | yes |
-| Calumet Specialty Products Partners, L.P. | - | 1 | 0 | 2 | $4.2B | n/a | yes |
-| Fortive Corp | FTV | 1 | 0 | 10 | $4.2B | n/a | yes |
-| Calumet, Inc. /DE | CLMT | 1 | 0 | 4 | $4.1B | n/a | yes |
-| VALMONT INDUSTRIES INC | VMI | 1 | 0 | 15 | $4.1B | n/a | yes |
-| CHARLES RIVER LABORATORIES INTERNATIONAL, INC. | CRL | 1 | 0 | 6 | $4.0B | n/a | yes |
-| PATRICK INDUSTRIES INC | PATK | 1 | 0 | 9 | $4.0B | n/a | yes |
-| ITT INC. | ITT | 1 | 0 | 6 | $3.9B | n/a | yes |
-| SMITH A O CORP | AOS | 1 | 0 | 4 | $3.8B | n/a | yes |
-| ALNYLAM PHARMACEUTICALS, INC. | ALNY | 1 | 0 | 24 | $3.7B | n/a | yes |
-| Pure Storage, Inc. | P | 1 | 0 | 12 | $3.7B | n/a | yes |
-| ChampionX Corp | CHX | 1 | 0 | 4 | $3.6B | n/a | yes |
-| PHINIA INC. | PHIN | 1 | 0 | 9 | $3.5B | n/a | yes |
+| Qorvo, Inc. | QRVO | 1 | 0 | 8 | $3.7B | n/a | yes |
 | BRUKER CORP | BRKR, BRKRP | 1 | 1 | 4 | $3.4B | n/a | no |
-| Sylvamo Corp | SLVM | 1 | 0 | 3 | $3.4B | n/a | yes |
-| AVIENT CORP | AVNT | 1 | 0 | 2 | $3.3B | n/a | yes |
 | TERADYNE, INC | TER | 1 | 0 | 4 | $3.2B | n/a | no |
-| Vertex Energy Inc. | VTNR | 1 | 0 | 4 | $3.2B | n/a | yes |
-| Trinseo PLC | TSEOQ | 1 | 0 | 8 | $3.0B | n/a | yes |
-| BENCHMARK ELECTRONICS INC | BHE | 1 | 0 | 2 | $2.7B | n/a | yes |
-| BIO-RAD LABORATORIES, INC. | BIO, BIO-B | 1 | 0 | 6 | $2.6B | n/a | yes |
-| UNIFIRST CORP | UNF | 1 | 0 | 9 | $2.5B | n/a | yes |
-| KENNAMETAL INC | KMT | 1 | 0 | 12 | $2.4B | n/a | yes |
 | EAGLE MATERIALS INC | EXP | 1 | 0 | 5 | $2.3B | n/a | yes |
-| HEXCEL CORP /DE/ | HXL | 1 | 0 | 3 | $1.9B | n/a | yes |
 | QUAKER CHEMICAL CORP | KWR | 1 | 1 | 16 | $1.9B | n/a | yes |
-| MERCER INTERNATIONAL INC. | MERCQ | 1 | 0 | 5 | $1.9B | n/a | yes |
-| SunCoke Energy, Inc. | SXC | 1 | 0 | 7 | $1.8B | n/a | yes |
-| GENESIS ENERGY LP | GEL | 1 | 0 | 1 | $1.6B | n/a | yes |
-| ARMSTRONG WORLD INDUSTRIES INC | AWI | 1 | 0 | 2 | $1.6B | n/a | yes |
 | AdvanSix Inc. | ASIX | 1 | 1 | 3 | $1.5B | n/a | yes |
 | VIAVI SOLUTIONS INC. | VIAV | 1 | 0 | 2 | $1.5B | n/a | yes |
-| BARNES GROUP INC | B | 1 | 0 | 5 | $1.5B | n/a | yes |
-| AZEK Co Inc. | AZEK | 1 | 0 | 1 | $1.4B | n/a | yes |
-| Kimball Electronics, Inc. | KE | 1 | 0 | 9 | $1.4B | n/a | yes |
-| HECLA MINING CO/DE/ | HL, HL-PB | 1 | 0 | 7 | $1.4B | n/a | yes |
-| ASTEC INDUSTRIES INC | ASTE | 1 | 0 | 12 | $1.4B | n/a | yes |
+| Corsair Gaming, Inc. | CRSR | 1 | 0 | 13 | $1.5B | n/a | yes |
+| BARNES GROUP INC | B | 1 | 1 | 5 | $1.5B | n/a | yes |
+| Lucid Group, Inc. | LCID | 1 | 0 | 3 | $1.4B | n/a | yes |
 | ESCO TECHNOLOGIES INC | ESE | 1 | 0 | 6 | $1.3B | n/a | yes |
-| TREX CO INC | TREX | 1 | 0 | 4 | $1.2B | n/a | yes |
 | Enpro Inc. | NPO | 1 | 1 | 4 | $1.1B | n/a | no |
-| KADANT INC | KAI | 1 | 0 | 18 | $1.1B | n/a | yes |
-| MATTHEWS INTERNATIONAL CORP | MATW | 1 | 0 | 6 | $1.0B | n/a | yes |
-| MCGRATH RENTCORP | MGRC | 1 | 0 | 12 | $944.2M | n/a | yes |
-| ALLEGRO MICROSYSTEMS, INC. | ALGM | 1 | 0 | 6 | $890.1M | n/a | yes |
+| HAWKINS INC | HWKN | 1 | 1 | 6 | $1.1B | n/a | yes |
 | Silicon Motion Technology CORP | SIMO | 1 | 0 | 1 | $885.6M | n/a | yes |
-| MATRIX SERVICE CO | MTRX | 1 | 0 | 10 | $873.6M | n/a | yes |
-| ASTRONICS CORP | ATRO, ATROB | 1 | 0 | 16 | $862.1M | n/a | yes |
-| Varex Imaging Corp | VREX | 1 | 0 | 24 | $856.1M | n/a | yes |
-| HELIOS TECHNOLOGIES, INC. | HLIO | 1 | 0 | 6 | $839.0M | n/a | yes |
-| DUCOMMUN INC /DE/ | DCO | 1 | 0 | 8 | $824.7M | n/a | yes |
+| PHOTRONICS INC | PLAB | 1 | 1 | 19 | $849.3M | n/a | no |
+| HELIOS TECHNOLOGIES, INC. | HLIO | 1 | 1 | 6 | $839.0M | n/a | yes |
+| ROGERS CORP | ROG | 1 | 0 | 6 | $810.8M | n/a | yes |
+| WOLFSPEED, INC. | WOLF | 1 | 1 | 6 | $757.6M | n/a | no |
+| Himax Technologies, Inc. | HIMX | 1 | 1 | 3 | $685.2M | n/a | yes |
 | GoPro, Inc. | GPRO | 1 | 0 | 3 | $651.5M | n/a | yes |
-| UNIVERSAL DISPLAY CORP \PA\ | OLED | 1 | 0 | 15 | $650.6M | n/a | yes |
 | DMC Global Inc. | BOOM | 1 | 0 | 1 | $609.8M | n/a | yes |
-| Arlo Technologies, Inc. | ARLO | 1 | 0 | 6 | $529.3M | n/a | yes |
-| XPEL, Inc. | XPEL | 1 | 0 | 9 | $476.2M | n/a | yes |
+| Knowles Corp | KN | 1 | 0 | 15 | $593.2M | n/a | yes |
+| GILAT SATELLITE NETWORKS LTD | GILT | 1 | 0 | 4 | $451.7M | n/a | yes |
+| POWER INTEGRATIONS INC | POWI | 1 | 0 | 5 | $443.5M | n/a | yes |
 | Adeia Inc. | ADEA | 1 | 0 | 3 | $443.4M | n/a | yes |
-| ACCURAY INC | ARAY | 1 | 0 | 14 | $401.9M | n/a | yes |
-| Arcutis Biotherapeutics, Inc. | ARQT | 1 | 0 | 6 | $376.1M | n/a | yes |
-| UNIVERSAL ELECTRONICS INC | UEIC | 1 | 0 | 1 | $368.3M | n/a | yes |
-| IMPINJ INC | PI | 1 | 0 | 10 | $361.1M | n/a | yes |
-| COMSCORE, INC. | SCOR | 1 | 0 | 12 | $357.5M | n/a | yes |
-| Atea Pharmaceuticals, Inc. | AVIR | 1 | 0 | 12 | $351.4M | n/a | yes |
-| Viomi Technology Co., Ltd | VIOT | 1 | 0 | 2 | $347.2M | n/a | yes |
-| Intrepid Potash, Inc. | IPI | 1 | 0 | 7 | $298.3M | n/a | yes |
-| QUANTUM CORP /DE/ | QMCO | 1 | 0 | 16 | $279.6M | n/a | yes |
+| SITIME Corp | SITM | 1 | 0 | 15 | $326.7M | n/a | yes |
 | CORE MOLDING TECHNOLOGIES INC | CMT | 1 | 0 | 6 | $273.8M | n/a | yes |
 | ASPEN AEROGELS INC | ASPN | 1 | 0 | 6 | $271.1M | n/a | yes |
-| Amplify Energy Corp. | AMPY | 1 | 0 | 12 | $263.4M | n/a | yes |
-| Akebia Therapeutics, Inc. | AKBA | 1 | 0 | 15 | $236.2M | n/a | yes |
-| MP Materials Corp. / DE | MP | 1 | 0 | 2 | $224.4M | n/a | no |
-| Kornit Digital Ltd. | KRNT | 1 | 0 | 6 | $208.2M | n/a | yes |
-| McEwen Inc. | MUX | 1 | 0 | 1 | $197.6M | n/a | yes |
-| RHYTHM PHARMACEUTICALS, INC. | RYTM | 1 | 0 | 15 | $189.8M | n/a | yes |
+| GRAHAM CORP | GHM | 1 | 0 | 5 | $245.3M | n/a | yes |
+| MP Materials Corp. / DE | MP | 1 | 1 | 2 | $224.4M | n/a | no |
+| Cytek Biosciences, Inc. | CTKB | 1 | 0 | 6 | $201.5M | n/a | yes |
+| ULTRALIFE CORP | ULBI | 1 | 0 | 10 | $191.2M | n/a | yes |
 | NETLIST INC | NLST | 1 | 0 | 7 | $188.6M | n/a | yes |
-| Glass House Brands Inc. | GLAS | 1 | 0 | 3 | $182.0M | n/a | yes |
-| HURCO COMPANIES INC | HURC | 1 | 0 | 12 | $178.6M | n/a | yes |
-| DIRTT ENVIRONMENTAL SOLUTIONS LTD | DRTTF | 1 | 0 | 2 | $168.9M | n/a | yes |
-| Liquidia Corp | LQDA | 1 | 0 | 13 | $158.3M | n/a | yes |
-| BROADWIND, INC. | BWEN | 1 | 0 | 12 | $158.1M | [withheld] | yes |
+| HURCO COMPANIES INC | HURC | 1 | 1 | 12 | $178.6M | n/a | yes |
+| BROADWIND, INC. | BWEN | 1 | 1 | 12 | $158.1M | n/a | yes |
 | Energy Recovery, Inc. | ERII | 1 | 0 | 3 | $135.0M | n/a | yes |
-| RxSight, Inc. | RXST | 1 | 0 | 2 | $134.5M | n/a | yes |
-| Mediaco Holding Inc. | MDIA | 1 | 0 | 11 | $133.3M | n/a | yes |
-| FGI Industries Ltd. | FGI, FGIWW | 1 | 0 | 15 | $130.5M | n/a | yes |
-| IonQ, Inc. | IONQ | 1 | 0 | 3 | $130.0M | n/a | yes |
-| SURMODICS INC | SRDX | 1 | 0 | 2 | $126.1M | n/a | yes |
-| Ballard Power Systems Inc. | BLDP | 1 | 0 | 8 | $121.3M | n/a | yes |
-| Arq, Inc. | ARQ | 1 | 0 | 6 | $120.3M | n/a | yes |
+| Arq, Inc. | ARQ | 1 | 1 | 6 | $120.3M | n/a | yes |
 | XINXU COPPER INDUSTRY TECHNOLOGY Ltd | XXC | 1 | 0 | 1 | $113.3M | n/a | yes |
-| ImmunityBio, Inc. | IBRX | 1 | 0 | 23 | $113.3M | n/a | yes |
-| Capstone Green Energy Holdings, Inc. | CEPL | 1 | 0 | 4 | $106.0M | n/a | yes |
-| BUTLER NATIONAL CORP | BUKS | 1 | 0 | 15 | $98.0M | n/a | yes |
-| Butterfly Network, Inc. | BFLY | 1 | 0 | 3 | $97.6M | n/a | yes |
-| BIODESIX INC | BDSX | 1 | 0 | 6 | $88.5M | n/a | yes |
-| GEOSPACE TECHNOLOGIES CORP | GEOS | 1 | 0 | 15 | $80.7M | n/a | yes |
-| PRO DEX INC | PDEX | 1 | 0 | 3 | $77.5M | n/a | yes |
-| OPTICAL CABLE CORP | OCC | 1 | 0 | 18 | $73.0M | n/a | yes |
+| Piedmont Lithium Inc. | PLL, PLLTL | 1 | 0 | 2 | $99.9M | n/a | yes |
+| PRO DEX INC | PDEX | 1 | 1 | 3 | $77.5M | n/a | yes |
+| Amprius Technologies, Inc. | AMPX, AMPX-WT | 1 | 0 | 12 | $73.0M | n/a | yes |
 | Ambiq Micro, Inc. | AMBQ | 1 | 0 | 9 | $72.5M | n/a | yes |
 | Techpoint, Inc. | THPTF | 1 | 0 | 4 | $70.6M | n/a | yes |
-| Latch, Inc. | LTCH | 1 | 0 | 4 | $70.1M | n/a | yes |
-| ENERGY FUELS INC | UUUU | 1 | 0 | 11 | $65.9M | n/a | yes |
-| PROFIRE ENERGY INC | PFIE | 1 | 0 | 4 | $58.2M | n/a | yes |
-| EVERSPIN TECHNOLOGIES INC. | MRAM | 1 | 0 | 25 | $55.2M | n/a | yes |
-| ELTEK LTD | ELTK | 1 | 0 | 2 | $51.8M | n/a | yes |
-| Nikola Corp | NKLA | 1 | 0 | 7 | $50.8M | n/a | yes |
-| Sunrise New Energy Co., Ltd. | EPOW | 1 | 0 | 1 | $46.4M | n/a | yes |
-| Xos, Inc. | XOS | 1 | 0 | 12 | $46.0M | n/a | yes |
-| Coherus BioSciences, Inc. | CHRS | 1 | 0 | 16 | $42.2M | n/a | yes |
-| UTAH MEDICAL PRODUCTS INC | UTMD | 1 | 0 | 6 | $38.5M | n/a | yes |
-| URANIUM ENERGY CORP | UEC | 1 | 0 | 3 | $37.2M | n/a | yes |
-| C4 Therapeutics, Inc. | CCCC | 1 | 0 | 15 | $35.9M | n/a | yes |
+| Dragonfly Energy Holdings Corp. | DFLI, DFLIW | 1 | 0 | 9 | $58.6M | n/a | yes |
+| SEQUANS COMMUNICATIONS | SQNS | 1 | 0 | 6 | $48.3M | n/a | yes |
+| Navitas Semiconductor Corp | NVTS | 1 | 0 | 1 | $45.9M | n/a | yes |
+| Optex Systems Holdings Inc | OPXS | 1 | 0 | 6 | $41.3M | n/a | yes |
+| TANTECH HOLDINGS LTD | TANH | 1 | 0 | 6 | $38.4M | n/a | yes |
 | OMNIQ Corp. | OMQS | 1 | 1 | 11 | $32.7M | n/a | yes |
-| ONE STOP SYSTEMS, INC. | OSS | 1 | 0 | 9 | $32.2M | n/a | yes |
+| Enovix Corp | ENVX, ENVXW | 1 | 0 | 3 | $31.8M | n/a | yes |
 | TECHPRECISION CORP | TPCS | 1 | 0 | 7 | $31.6M | n/a | yes |
 | Intchains Group Ltd | ICG | 1 | 0 | 3 | $31.6M | n/a | yes |
+| PRECISION OPTICS CORPORATION, INC. | POCI | 1 | 1 | 24 | $31.5M | n/a | yes |
 | DUOS TECHNOLOGIES GROUP, INC. | DUOT | 1 | 1 | 11 | $27.0M | n/a | yes |
-| GULF RESOURCES, INC. | GURE | 1 | 0 | 19 | $25.4M | n/a | yes |
 | GSI TECHNOLOGY INC | GSIT | 1 | 0 | 6 | $25.1M | n/a | yes |
 | ASP Isotopes Inc. | ASPI | 1 | 1 | 6 | $23.8M | n/a | yes |
-| Perfect Moment Ltd. | PMNT | 1 | 0 | 6 | $23.6M | n/a | yes |
 | HUHUTECH International Group Inc. | HUHU | 1 | 1 | 2 | $21.4M | n/a | yes |
+| SONO TEK CORP | SOTK | 1 | 1 | 9 | $20.9M | n/a | yes |
 | SatixFy Communications Ltd. | SATX, STXYF | 1 | 0 | 4 | $20.6M | n/a | yes |
 | SuperX AI Technology Ltd | SUPX | 1 | 0 | 4 | $20.3M | n/a | yes |
 | Wisekey International Holding S.A. | WQEY, WSKEF | 1 | 0 | 2 | $19.3M | n/a | yes |
 | SEALSQ Corp | LAES | 1 | 0 | 2 | $18.3M | n/a | yes |
 | Transphorm, Inc. | - | 1 | 0 | 1 | $16.5M | n/a | yes |
-| LIQTECH INTERNATIONAL INC | LIQT | 1 | 0 | 4 | $16.5M | n/a | yes |
-| JE Cleantech Holdings Ltd | JCSE | 1 | 0 | 3 | $15.8M | n/a | yes |
-| Captivision Inc. | CAPT, CAPTW | 1 | 0 | 4 | $14.6M | n/a | yes |
 | INTERLINK ELECTRONICS INC | LINK | 1 | 0 | 6 | $11.9M | n/a | yes |
 | Mingteng International Corp Inc. | MTEN | 1 | 0 | 6 | $11.7M | n/a | yes |
 | Interactive Strength, Inc. | TRNR | 1 | 0 | 4 | $11.5M | n/a | yes |
-| Expion360 Inc. | XPON | 1 | 0 | 8 | $9.7M | n/a | yes |
-| TEL INSTRUMENT ELECTRONICS CORP | TIKK | 1 | 0 | 12 | $9.3M | n/a | yes |
-| CareView Communications Inc | CRVW | 1 | 0 | 15 | $9.0M | n/a | yes |
 | Sacks Parente Golf, Inc. | NWTG | 1 | 0 | 6 | $8.1M | n/a | yes |
-| Li Bang International Corp Inc. | LBGJ | 1 | 0 | 4 | $7.7M | n/a | yes |
 | Huachen AI Parking Management Technology Holding Co., Ltd | HCAI | 1 | 0 | 1 | $6.6M | n/a | yes |
-| Korro Bio, Inc. | KRRO | 1 | 0 | 13 | $6.4M | n/a | yes |
-| ESGL Holdings Ltd | OIO, OIOWW | 1 | 0 | 3 | $6.1M | n/a | yes |
-| Palladyne AI Corp. | PDYN | 1 | 0 | 5 | $5.2M | n/a | yes |
-| ClearSign Technologies Corp | CLIR | 1 | 0 | 5 | $5.2M | n/a | yes |
+| Palladyne AI Corp. | PDYN | 1 | 1 | 5 | $5.2M | n/a | yes |
 | RICHTECH ROBOTICS INC. | RR | 1 | 0 | 10 | $5.0M | n/a | yes |
 | HIGHWAY HOLDINGS LTD | HIHO | 1 | 0 | 4 | $4.8M | n/a | yes |
 | Aeluma, Inc. | ALMU | 1 | 0 | 3 | $4.5M | n/a | yes |
-| Semilux International Ltd. | SELX | 1 | 0 | 2 | $3.7M | n/a | yes |
-| Sidus Space Inc. | SIDU | 1 | 0 | 11 | $3.4M | n/a | yes |
-| Ivanhoe Electric Inc. | IE | 1 | 0 | 1 | $3.2M | n/a | yes |
+| Sidus Space Inc. | SIDU | 1 | 1 | 11 | $3.4M | n/a | yes |
+| USA Rare Earth, Inc. | USAR | 1 | 1 | 2 | $1.6M | n/a | yes |
 | MICROVISION, INC. | MVIS | 1 | 0 | 12 | $1.2M | n/a | yes |
 | POET TECHNOLOGIES INC. | POET | 1 | 0 | 2 | $1.1M | n/a | yes |
-| Adamas One Corp. | JEWL | 1 | 0 | 1 | $1.0M | n/a | yes |
-| NWTN, Inc. | AIIO, AIIOW | 1 | 0 | 4 | $950,000 | n/a | yes |
-| LIQUIDMETAL TECHNOLOGIES INC | LQMT | 1 | 0 | 2 | $784,000 | n/a | yes |
+| SmartKem, Inc. | SMTK | 1 | 0 | 6 | $697,000 | n/a | yes |
 | Quantum Computing Inc. | QUBT | 1 | 0 | 2 | $682,000 | n/a | yes |
-| Lyra Therapeutics, Inc. | LYRA | 1 | 0 | 14 | $398,000 | n/a | yes |
-| BioAtla, Inc. | BCAB | 1 | 0 | 12 | $300,000 | n/a | yes |
-| Quarta-Rad, Inc. | QURT | 1 | 0 | 4 | $244,955 | n/a | yes |
-| VEEA INC. | VEEA, VEEAW | 1 | 0 | 1 | $222,018 | n/a | yes |
-| N2OFF, Inc. | NXTS | 1 | 0 | 2 | $210,000 | n/a | yes |
-| ATLAS CRITICAL MINERALS Corp | ATCX | 1 | 0 | 1 | $92,491 | n/a | yes |
-| Actinium Pharmaceuticals, Inc. | ATNM | 1 | 0 | 14 | $90,000 | n/a | yes |
-| Forza X1, Inc. | FRZA | 1 | 0 | 1 | $37,118 | n/a | yes |
+| 5E Advanced Materials, Inc. | FEAM, FEAV | 1 | 1 | 2 | n/a | n/a | yes |
 | AMEC (Advanced Micro-Fabrication Equipment) | 688012 | 1 | 0 | 0 | n/a | n/a | no |
-| ARES CAPITAL CORP | ARCC | 1 | 0 | 24 | n/a | n/a | yes |
-| ARKO Petroleum Corp. | APC | 1 | 0 | 2 | n/a | n/a | yes |
 | ASMPT | 0522 | 1 | 0 | 0 | n/a | n/a | no |
 | AT&S Austria Technologie & Systemtechnik AG | ATS | 1 | 0 | 0 | n/a | n/a | no |
-| ATS Corp /ATS | ATS | 1 | 0 | 12 | n/a | n/a | no |
 | ATSC Solartech | - | 1 | 0 | 0 | n/a | n/a | no |
 | Ads-Tec Energy Public Ltd Co | ADSE, ADSEW | 1 | 0 | 4 | n/a | n/a | yes |
-| AirJoule Technologies Corp. | AIRJ, AIRJW | 1 | 0 | 2 | n/a | n/a | yes |
 | Ajinomoto Co., Inc. (Ajinomoto Fine-Techno makes the film) | 2802 | 1 | 0 | 0 | n/a | n/a | no |
 | Asahi Kasei (Asahi-Schwebel) | 3407 | 1 | 0 | 0 | n/a | n/a | no |
 | BE Semiconductor Industries (Besi) | BESI | 1 | 0 | 0 | n/a | n/a | no |
 | CAMECO CORP | CCJ | 1 | 0 | 4 | n/a | n/a | no |
-| CENTRAL PUERTO S.A. | CEPU | 1 | 0 | 2 | n/a | n/a | yes |
 | CORETEC GROUP INC. | CRTG | 1 | 0 | 4 | $0 | n/a | yes |
 | Canatu | - | 1 | 0 | 0 | n/a | n/a | no |
 | ChangXin Memory Technologies (CXMT) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4609,14 +3776,11 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Chinese 300 mm entrants (NSIG / National Silicon Industry Group, Zhonghuan Advanced, Gritek, Zing Semiconductor) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese and Korean entrants (e.g. Taiwan/China resin-film developers; Doosan, Kukdo-type epoxy houses) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese weavers (e.g. Honghe/Grace Fabric, China Jushi, Sinoma Science & Technology/Taishan Fiberglass) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Critical Metals Corp. | CRML, CRMLW, CRTMF | 1 | 0 | 2 | n/a | n/a | yes |
 | DPC Holdings PLC | DPC | 1 | 0 | 2 | n/a | n/a | yes |
 | Daeduck Electronics, Shennan Circuits, Zhen Ding, Simmtech, Korea Circuit, Victory Giant (not researched) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Denka Co., Ltd. | 4061 | 1 | 0 | 0 | n/a | n/a | no |
 | Disco Corporation | 6146 | 1 | 0 | 0 | n/a | n/a | no |
 | Dongjin Semichem | 005290 | 1 | 0 | 0 | n/a | n/a | no |
-| ECOPETROL S.A. | EC | 1 | 0 | 7 | n/a | n/a | yes |
-| ENERGY CO OF PARANA | ELPC | 1 | 0 | 1 | n/a | n/a | yes |
 | EV Group (EVG) | - | 1 | 0 | 0 | n/a | n/a | no |
 | EV Group, SUSS MicroTec, Toray Engineering, SET (France), Finetech, LG Electronics | - | 1 | 0 | 0 | n/a | n/a | no |
 | FST | 036810 | 1 | 0 | 0 | n/a | n/a | no |
@@ -4625,6 +3789,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Fulltech Fiber Glass (富喬 / Fu Chiao) | 1815 | 1 | 0 | 0 | n/a | n/a | no |
 | Fulong Glass Fiber (福隆玻纖), Chiayi, Taiwan | - | 1 | 0 | 0 | n/a | n/a | no |
 | GFL Environmental Inc. | GFL | 1 | 0 | 1 | n/a | n/a | yes |
+| GRUPO SIMEC, S.A.B. de C.V. | SIM | 1 | 0 | 6 | n/a | n/a | yes |
 | GlobalWafers Co., Ltd. | 6488 | 1 | 0 | 0 | n/a | n/a | no |
 | Graphene & Solar Technologies Ltd | GSTX | 1 | 1 | 1 | $0 | n/a | no |
 | Hamamatsu Photonics | 6965.T | 1 | 0 | 0 | n/a | n/a | no |
@@ -4635,6 +3800,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Heraeus Covantics (Heraeus Quarzglas) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Heraeus Covantics / Heraeus Quarzglas | - | 1 | 0 | 0 | n/a | n/a | no |
 | IMS Nanofabrication (Intel majority-owned, Bain Capital minority; Austria) | - | 1 | 0 | 0 | n/a | n/a | no |
+| IPERIONX Ltd | IPX | 1 | 0 | 1 | n/a | n/a | yes |
 | Ibiden Co., Ltd. | 4062 | 1 | 0 | 0 | n/a | n/a | no |
 | JEOL Ltd. | 6951 | 1 | 0 | 0 | n/a | n/a | no |
 | JSR Corporation (Inpria subsidiary) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4642,16 +3808,12 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Jingrui Electronic Materials (晶瑞电材) | 300655 | 1 | 0 | 0 | n/a | n/a | no |
 | Kinsus Interconnect Technology Corp. | 3189 | 1 | 0 | 0 | n/a | n/a | no |
 | Korean and Taiwanese specialists (Nextin, Park Systems, Muetec, Hermes Epitek, Machvision, Utechzone) and Chinese domestic makers (Skyverse, RSIC) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Kyverna Therapeutics, Inc. | KYTX | 1 | 0 | 15 | n/a | n/a | yes |
 | LG Innotek | 011070 | 1 | 0 | 0 | n/a | n/a | no |
 | Lianyungang Southeast Quartz | - | 1 | 0 | 0 | n/a | n/a | no |
-| MSC INCOME FUND, INC. | MSIF | 1 | 0 | 26 | n/a | n/a | yes |
-| Main Street Capital CORP | MAIN | 1 | 0 | 24 | n/a | n/a | yes |
 | Meiki Co., Ltd. | - | 1 | 0 | 0 | n/a | n/a | no |
 | Merck KGaA / EMD Electronics (AZ Electronic Materials) | MRK | 1 | 0 | 0 | n/a | n/a | no |
 | Mitsubishi Electric | 6503 | 1 | 0 | 0 | n/a | n/a | no |
 | Namics Corporation | 4971 | 1 | 0 | 0 | n/a | n/a | no |
-| Namliong SkyCosmos, Inc. | NLSC | 1 | 0 | 1 | $0 | n/a | yes |
 | Nan Ya Plastics | 1303 | 1 | 0 | 0 | n/a | n/a | no |
 | Nan Ya Printed Circuit Board Corp. | 8046 | 1 | 0 | 0 | n/a | n/a | no |
 | Nanda Optoelectronic (南大光电) | 300346 | 1 | 0 | 0 | n/a | n/a | no |
@@ -4661,10 +3823,10 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | NuFlare Technology (Toshiba group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | OCI Holdings | 010060 | 1 | 0 | 0 | n/a | n/a | no |
 | Plasma-Therm | - | 1 | 0 | 0 | n/a | n/a | no |
-| Polyrizon Ltd. | PLRZ | 1 | 0 | 4 | n/a | n/a | yes |
 | Raith GmbH (private, Germany) | - | 1 | 0 | 0 | n/a | n/a | no |
 | S&S Tech | 101490 | 1 | 0 | 0 | n/a | n/a | no |
-| SASOL LTD | SASOF, SSL | 1 | 0 | 4 | n/a | n/a | yes |
+| SASOL LTD | SASOF, SSL | 1 | 1 | 4 | n/a | n/a | yes |
+| SCANDIUM INTERNATIONAL MINING CORP. | SCYYF | 1 | 0 | 3 | n/a | n/a | yes |
 | SCHOTT AG | - | 1 | 0 | 0 | n/a | n/a | no |
 | SEMES | - | 1 | 0 | 0 | n/a | n/a | no |
 | SK Siltron | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4684,7 +3846,6 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Siltronic AG | WAF | 1 | 0 | 0 | n/a | n/a | no |
 | SkyWater Technology | SKYT | 1 | 0 | 0 | n/a | n/a | no |
 | Sow Good Inc. | SOWG | 1 | 0 | 4 | $0 | n/a | yes |
-| Stevanato Group S.p.A. | STVN | 1 | 0 | 6 | n/a | n/a | yes |
 | Sumitomo Bakelite | 4203 | 1 | 0 | 0 | n/a | n/a | no |
 | Sumitomo Chemical | 4005 | 1 | 0 | 0 | n/a | n/a | no |
 | TRUMPF (TRUMPF Lasersystems for Semiconductor Manufacturing) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4698,20 +3859,18 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Tokyo Ohka Kogyo (TOK) | 4186 | 1 | 0 | 0 | n/a | n/a | no |
 | Tokyo Seimitsu (Accretech) | 7729 | 1 | 0 | 0 | n/a | n/a | no |
 | Tongcheng New Materials / Kempur (彤程新材) | 603650 | 1 | 0 | 0 | n/a | n/a | no |
-| UNITED BREWERIES CO INC | CCU | 1 | 0 | 6 | n/a | n/a | yes |
 | Unimicron Technology Corp. | 3037 | 1 | 0 | 0 | n/a | n/a | no |
 | Unitika | 3103 | 1 | 0 | 0 | n/a | n/a | no |
 | VIA optronics AG | VIAOY | 1 | 0 | 2 | n/a | n/a | yes |
 | Vanguard International Semiconductor (VIS) | 5347 | 1 | 0 | 0 | n/a | n/a | no |
-| WESTWATER RESOURCES, INC. | WWR | 1 | 0 | 1 | $0 | n/a | yes |
 | Wacker Chemie | WCH | 1 | 0 | 0 | n/a | n/a | no |
 | Wallbox N.V. | WBX | 1 | 0 | 6 | n/a | n/a | yes |
 | Xanadu Quantum Technologies Ltd | XNDU | 1 | 0 | 2 | n/a | n/a | yes |
-| ZenaTech, Inc. | ZENA | 1 | 0 | 12 | n/a | n/a | yes |
+| Zentek Ltd. | ZTEKF | 1 | 0 | 4 | n/a | n/a | yes |
 
 ## Judged unrelated
 
-236 filings used the part's words with another meaning and are left out above:
+510 filings used the part's words with another meaning and are left out above:
 
 - INTEL CORP, 2.5D advanced packaging (CoWoS-class: silicon interposers, chip-on-wafer bonding): The hit is XBRL cover-page boilerplate; Intel's own 2.5D tech is EMIB/Foveros, not CoWoS, and no CoWoS text was found in the filing.
 - Arbutus Biopharma Corp, Accelerator wafer sort, final test, burn-in and system-level test: Biopharma; no semiconductor test content, hit is incidental text.
@@ -4949,3 +4108,277 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 - Star Equity Holdings, Inc., Spruce Pine pegmatite quartz ore and beneficiation (flotation, acid leach, hot chlorination): Diversified holding company (healthcare, construction); no quartz, and the phrase search found no Spruce Pine text in the document.
 - Oil-Dri Corp of America, Synthetic silica (SiCl4 / sol-gel) for crucible inner layers: Sells cat litter made from synthetic silica-gel granules, a consumer product and not crucible-grade synthetic silica.
 - PureCycle Technologies, Inc., HPQ purification lines (acid leach, hot chlorination, magnetic and optical sorting): The 'purification lines' are polypropylene recycling lines, not quartz purification equipment.
+- Inrad Optics, Inc., Multilayer EUV mirrors and Schwarzschild-type imaging optics: Makes UV-IR optical components and x-ray crystal optics; 'imaging optics' here means x-ray monochromators, with no multilayer EUV mirrors mentioned.
+- LIGHTPATH TECHNOLOGIES INC, Multilayer EUV mirrors and Schwarzschild-type imaging optics: Molded and thermal imaging optics (IR lenses); the phrase 'imaging optics' is generic and has nothing to do with EUV mirrors.
+- Butterfly Network, Inc., Plasma activation and surface-clean modules for wafer bonding: Ultrasound-on-chip maker that licenses a wafer bonding patent from Stanford; not about plasma activation tools.
+- VEECO INSTRUMENTS INC, EUV multilayer mirrors and EUV-sensitive back-thinned CCD/TDI cameras: Veeco sells IBD tools for depositing EUV mask-blank multilayers, not inspection optics or back-thinned EUV cameras; the chain's mirrors and detectors are a different part.
+- BENCHMARK ELECTRONICS INC, Precision alignment, optical coating and vacuum/gas-flow assembly equipment for high-power laser build: The hit is XBRL boilerplate.
+- PRECISION OPTICS CORPORATION, INC., Precision alignment, optical coating and vacuum/gas-flow assembly equipment for high-power laser build: Makes small micro-optics and endoscope assemblies for medical and satellite uses, not equipment for building high-power lasers.
+- RxSight, Inc., Precision alignment, optical coating and vacuum/gas-flow assembly equipment for high-power laser build: Intraocular lens maker; its alignment station is internal and unrelated to laser assembly equipment.
+- Amprius Technologies, Inc., Collector substrate (large cooled mirror body, material not confirmed): Battery anode current collector substrate, a different meaning of the words.
+- 5E Advanced Materials, Inc., Glass furnace refractories and furnace engineering (e.g. Saint-Gobain, AGC Ceramics): Boric acid shipped to a glass maker whose furnace was fed it; a glass-batch raw material, not furnace refractories.
+- GENESIS ENERGY LP, Glass furnace refractories and furnace engineering (e.g. Saint-Gobain, AGC Ceramics): Soda ash is a glass batch ingredient; 'glass furnace' appears only as context, no refractories.
+- Ballard Power Systems Inc., IGBT/SiC power modules and microcontrollers for servo drives: 'Power modules' here means fuel cell stacks, not IGBT/SiC modules.
+- Eaton Corp plc, IGBT/SiC power modules and microcontrollers for servo drives: Power modules are prefabricated data-center power enclosures (NordicEPOD), not semiconductor modules.
+- Nikola Corp, IGBT/SiC power modules and microcontrollers for servo drives: Hit is XBRL cover-page boilerplate, no product text.
+- HEICO CORP, IGBT/SiC power modules and microcontrollers for servo drives: Hit is XBRL boilerplate, no product text.
+- Capstone Green Energy Holdings, Inc., IGBT/SiC power modules and microcontrollers for servo drives: Power modules here are microturbine generator units, not semiconductors.
+- CENTRAL PUERTO S.A., Stator winding and magnet-assembly machinery: Power utility reporting a stator winding failure on a cogeneration turbine.
+- PRECISION OPTICS CORPORATION, INC., Optical and magnetic linear encoders and glass scales: Matched on XBRL cover boilerplate; it makes optical lenses and endoscopes, not encoders.
+- LIGHTPATH TECHNOLOGIES INC, Optical and magnetic linear encoders and glass scales: Infrared optics maker; the word 'optical' matched, not encoders.
+- Optex Systems Holdings Inc, Optical and magnetic linear encoders and glass scales: Optical sighting systems for defense; not encoders.
+- PFIZER INC, Optical and magnetic linear encoders and glass scales: Legal text about American Optical; unrelated.
+- OPTICAL CABLE CORP, Optical and magnetic linear encoders and glass scales: Matched on XBRL boilerplate and company name; fiber cable maker.
+- AMTECH SYSTEMS INC, Optical and magnetic linear encoders and glass scales: Market-driver text mentioning optical interconnect; not encoders.
+- VEECO INSTRUMENTS INC, Optical and magnetic linear encoders and glass scales: Optical coatings application text; not encoders.
+- APPLIED OPTOELECTRONICS, INC., Optical and magnetic linear encoders and glass scales: Optical communications modules; not encoders.
+- AXT INC, Optical and magnetic linear encoders and glass scales: Optical data transmission InP devices; not encoders.
+- Cytek Biosciences, Inc., Optical and magnetic linear encoders and glass scales: Flow cytometry optical subassemblies; not encoders.
+- GEOSPACE TECHNOLOGIES CORP, Optical and magnetic linear encoders and glass scales: Optical downhole seismic sensor; not encoders.
+- IPG PHOTONICS CORP, Optical and magnetic linear encoders and glass scales: Fiber lasers and optical components; no encoders.
+- RAND CAPITAL CORP, Optical and magnetic linear encoders and glass scales: Investment schedule text; unrelated.
+- Lumentum Holdings Inc., Optical and magnetic linear encoders and glass scales: Generic 'optical and photonic' self-description; no encoders.
+- AVIENT CORP, Precision grinding and lapping machines and metrology for stage parts: Matched an executive's past job title, 'Precision Grinding & Finishing'.
+- Semilux International Ltd., Precision grinding and lapping machines and metrology for stage parts: Grinding of raw materials in its own process; not a machine supplier.
+- USA Rare Earth, Inc., Precision grinding and lapping machines and metrology for stage parts: Magnet maker grinding its own products; not a grinding machine supplier.
+- Arlo Technologies, Inc., Single-crystal tungsten <100> wire and rod: Home security cameras; 'wire' matches wireless/wired cameras.
+- GRUPO SIMEC, S.A.B. de C.V., Single-crystal tungsten <100> wire and rod: Steel wire rod and rebar producer; no tungsten.
+- Ternium S.A., Single-crystal tungsten <100> wire and rod: Steel wire rods; the quote is XBRL boilerplate and there is no tungsten.
+- JE Cleantech Holdings Ltd, Electropolishing, UHV test and welding equipment for emitter tips: Electropolishes its own stainless steel modules for corrosion protection; no emitter-tip equipment.
+- Ferrari N.V., MEMS and post-CMOS processing for aperture plates (silicon deep etch, thin membranes): MEMS appears only in an executive's prior job title.
+- MICRON TECHNOLOGY INC, Ultra-flat polishing and interferometry equipment for glass blanks: The phrase is 'reticle glass blanks' in a list of semiconductor materials Micron buys, which is not polishing or interferometry equipment for glass blanks.
+- TREX CO INC, Warping and sizing machines for glass yarn: 'Warping' means wood decking deformation, not textile warp preparation.
+- URANIUM ENERGY CORP, Warping and sizing machines for glass yarn: 'Down-warping' is geology of sedimentary basins.
+- ARMSTRONG WORLD INDUSTRIES INC, Warping and sizing machines for glass yarn: 'Warping' is a product-defect warranty term for ceilings and floors.
+- AZEK Co Inc., Warping and sizing machines for glass yarn: 'Warping' is decking and trim material deformation.
+- Himax Technologies, Inc., Warping and sizing machines for glass yarn: 'De-warping' is an image-processing feature of display timing-controller chips.
+- James Hardie Industries plc, Warping and sizing machines for glass yarn: 'Warping' means railing material deformation.
+- Namliong SkyCosmos, Inc., Warping and sizing machines for glass yarn: 'Warping' means plastic-wood deformation.
+- UNITED STATES LIME & MINERALS INC, Warping and sizing machines for glass yarn: 'Down warping' is geology in an exhibit on mineral reserves.
+- Pacira BioSciences, Inc., Laser gain crystals, nonlinear crystals and IR/UV optics (ZnSe, Ge, fused silica): Fused silica tubing in a cryotherapy device patent; medical product.
+- Akoustis Technologies, Inc., Laser gain crystals, nonlinear crystals and IR/UV optics (ZnSe, Ge, fused silica): Foundry service lists fused silica among wafer materials it processes; not an optics maker.
+- UNIVERSAL DISPLAY CORP \PA\, Specialty organic intermediates (adamantane derivatives, fluorinated sulfonic acids, triarylsulfonium precursors): The quote is a generic contract-chemistry service line (intermediates, toll manufacturing) from an OLED materials company, with no adamantane, PAG or resist intermediates.
+- ECOLAB INC., Specialty organic intermediates (adamantane derivatives, fluorinated sulfonic acids, triarylsulfonium precursors): 'Specialty organic' here is a sales line name in Ecolab's 10-K sales discussion, not resist intermediates.
+- EASTMAN CHEMICAL CO, Specialty organic intermediates (adamantane derivatives, fluorinated sulfonic acids, triarylsulfonium precursors): The quote only lists 'precursors for specialty organic chemicals' as generic raw materials, which is boilerplate unrelated to PAG or ArF intermediates.
+- MSC INCOME FUND, INC., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' matches a portfolio company name (Flame King Holdings) in XBRL boilerplate of a BDC filing.
+- Main Street Capital CORP, Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' matches the portfolio company name Flame King Holdings in XBRL boilerplate.
+- GULF RESOURCES, INC., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from 'brominated flame retardants' in a bromine product description.
+- Enovix Corp, Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from battery fire risk-factor language.
+- Lucid Group, Inc., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from battery fire risk-factor language.
+- Xos, Inc., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from battery fire risk-factor language.
+- UNIFIRST CORP, Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from flame-resistant garments.
+- Compass Diversified Holdings, Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from flameless candles sold by a subsidiary.
+- Expion360 Inc., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from battery fire risk-factor language.
+- Solidion Technology Inc., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from flame-retardant solid-state battery electrolytes, not spheroidization furnaces.
+- Trinseo PLC, Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from halogenated flame retardant raw-material risk language.
+- Tungray Technologies Inc, Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: Its 'flame-type' product is automatic welding equipment for solar, not a spheroidization furnace.
+- HECLA MINING CO/DE/, Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' is a mine project name (Flame and Moth).
+- Intrepid Potash, Inc., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' comes from 'flame photometry' lab technique.
+- SunCoke Energy, Inc., Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers: 'Flame' matches an entity name (Flame Aggregator LLC) in XBRL boilerplate.
+- ENTEGRIS INC, Low-CTE glass wafer carriers: Entegris makes polymer wafer carriers (FOUP-type micro-environments) for moving wafers between fab steps, not low-CTE glass support carriers; the stored quote was XBRL boilerplate.
+- AMTECH SYSTEMS INC, Low-CTE glass wafer carriers: Its 'CMP wafer carriers' are steel polishing-head carriers, not low-CTE glass carrier wafers.
+- VEECO INSTRUMENTS INC, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Quote is about RF filter and amplifier end markets; no sign it makes RF power or vacuum subsystems.
+- ULTRALIFE CORP, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Battery and communications maker; RF amplifiers are radio products, not fab-tool RF power.
+- WOLFSPEED, INC., RF power, vacuum pumps, ceramics and valves for etch/plating tools: Quote is XBRL boilerplate; Wolfspeed makes SiC materials and power devices.
+- NXP Semiconductors N.V., RF power, vacuum pumps, ceramics and valves for etch/plating tools: RF here means radio-frequency chips, not RF generators for etch tools.
+- COHERENT CORP., RF power, vacuum pumps, ceramics and valves for etch/plating tools: Match is generic risk-factor text; its lasers and optics are not this subsystem.
+- GILAT SATELLITE NETWORKS LTD, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Satellite ground equipment; RF means communications, not fab-tool RF power.
+- GLOBALFOUNDRIES Inc., RF power, vacuum pumps, ceramics and valves for etch/plating tools: Quote is about grid and utility supply risk, not RF power subsystems.
+- TOWER SEMICONDUCTOR LTD, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Foundry capex text; matches only on generic power and RF words.
+- TTM TECHNOLOGIES INC, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Makes RF components for circuits (couplers, baluns), not fab-tool RF power.
+- UNITED MICROELECTRONICS CORP, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Quote describes a power-management IC; foundry, not a subsystem supplier.
+- MACOM Technology Solutions Holdings, Inc., RF power, vacuum pumps, ceramics and valves for etch/plating tools: Quote is XBRL boilerplate; MACOM makes RF semiconductors, not tool subsystems.
+- SEQUANS COMMUNICATIONS, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Cellular IoT chips and modules; no link to etch/plating tool subsystems.
+- Akoustis Technologies, Inc., RF power, vacuum pumps, ceramics and valves for etch/plating tools: Cover-page boilerplate; Akoustis makes RF filters.
+- ELECTRONIC SYSTEMS TECHNOLOGY INC, RF power, vacuum pumps, ceramics and valves for etch/plating tools: Wireless modem table listing radio output power in watts; unrelated product.
+- Pacira BioSciences, Inc., High-purity SiCl4 or silane feed for synthetic fused silica: Fused silica tubing in a patent claim for a cryotherapy device.
+- Stevanato Group S.p.A., Vacuum Bridgman-Stockbarger crystal growth furnaces and precision annealing ovens: Its annealing ovens are for pharmaceutical glass-tube forming, not Bridgman CaF2 crystal growth or annealing.
+- RAND CAPITAL CORP, Silicon tetrachloride (SiCl4) electronic grade: Portfolio company distributes electronic-grade nickel alloys; not SiCl4.
+- PHOTRONICS INC, Silicon tetrachloride (SiCl4) electronic grade: Photomask maker that buys unspecified electronic-grade chemicals; no SiCl4 role.
+- SmartKem, Inc., Silicon tetrachloride (SiCl4) electronic grade: Organic semiconductor inks use electronic-grade solvents; not SiCl4.
+- BUTLER NATIONAL CORP, SoC automatic test equipment (testers): Avionics and defense products list generic test equipment; not semiconductor ATE.
+- CareView Communications Inc, SoC automatic test equipment (testers): Property and equipment table line item for test equipment at a patient-monitoring company.
+- MCGRATH RENTCORP, SoC automatic test equipment (testers): Equipment rental company; hit is XBRL cover-page boilerplate.
+- Pure Storage, Inc., SoC automatic test equipment (testers): Only leases engineering test equipment; a storage vendor, not tied to SoC ATE.
+- TEL INSTRUMENT ELECTRONICS CORP, SoC automatic test equipment (testers): Makes avionics IFF flight-line test equipment, not semiconductor testers.
+- Ultra Clean Holdings, Inc., SoC automatic test equipment (testers): Hit is XBRL boilerplate; the company makes fab-tool subsystems, not test equipment.
+- INTEVAC INC, SoC automatic test equipment (testers): Capex line for lab test equipment; Intevac makes thin-film deposition systems.
+- ONE STOP SYSTEMS, INC., SoC automatic test equipment (testers): Capex line for demonstration assets and test equipment at a rugged compute vendor.
+- PHINIA INC., SoC automatic test equipment (testers): Automotive diagnostics and test equipment, not semiconductor.
+- CLEAN HARBORS INC, Dry vacuum pumps and gate valves: Liquid and dry vacuum truck services for industrial cleanup, not dry vacuum pumps.
+- Viomi Technology Co., Ltd, Dry vacuum pumps and gate valves: Wet/dry household vacuum cleaners.
+- ASHLAND INC., Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Ingredients for ceramic capacitor manufacture and catalytic-converter ceramics, not semiconductor chamber parts.
+- FGI Industries Ltd., Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Match is XBRL boilerplate; FGI sells kitchen and bath products.
+- MOHAWK INDUSTRIES INC, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): XBRL boilerplate; Mohawk is a flooring company (ceramic tile).
+- SITIME Corp, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): SiTime is a fabless timing-chip company that buys ceramic packaging; not chamber parts.
+- Compass Diversified Holdings, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Ceramic wax warmers (candle products).
+- KENNAMETAL INC, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Ceramic components for aerospace, energy and earthworks; no semiconductor tool link.
+- Knowles Corp, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Ceramic capacitors, not chamber parts.
+- AMTECH SYSTEMS INC, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Thermal and fab equipment maker whose products serve the technical ceramics industry; it is not a ceramic parts maker.
+- ENERGY FUELS INC, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Generic list of zirconium end uses including ceramics.
+- ROGERS CORP, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Ceramic substrate materials for circuits and power electronics, not chamber parts.
+- PATRICK INDUSTRIES INC, Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): XBRL boilerplate; RV and marine components maker.
+- XPEL, Inc., Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads): Automotive ceramic coatings.
+- ARES CAPITAL CORP, Precision machined modules, weldments and frame assemblies outsourced by tool makers: BDC loan schedule describing a portfolio company that makes precision machined components; Ares is a lender, not a maker.
+- INTEVAC INC, Precision machined modules, weldments and frame assemblies outsourced by tool makers: Match is a biography of an executive's former employer; Intevac is itself a thin-film tool maker.
+- AUTOLIV INC, Precision machined modules, weldments and frame assemblies outsourced by tool makers: Exhibit boilerplate; automotive safety maker with no matching text.
+- HEXCEL CORP /DE/, Precision machined modules, weldments and frame assemblies outsourced by tool makers: Precision machined honeycomb parts for aerospace composites.
+- LIQTECH INTERNATIONAL INC, Gas purification, high-purity cylinders, valves and fluorine electrolysis cells: Diesel particulate filters for exhaust emissions, not high-purity process gas.
+- Corsair Gaming, Inc., Neon, xenon and helium recovery and recycling systems: XBRL boilerplate match; gaming peripherals company.
+- Kornit Digital Ltd., Neon, xenon and helium recovery and recycling systems: Neon is a printing-platform product name.
+- Perfect Moment Ltd., Neon, xenon and helium recovery and recycling systems: Neon Equity AG appears in a director biography.
+- UNITED BREWERIES CO INC, Neon, xenon and helium recovery and recycling systems: Neon signs as a marketing expense.
+- VEECO INSTRUMENTS INC, Neon, xenon and helium recovery and recycling systems: XBRL boilerplate match; Veeco makes deposition tools.
+- Captivision Inc., Neon, xenon and helium recovery and recycling systems: History of neon lighting in architecture.
+- NWTN, Inc., Neon, xenon and helium recovery and recycling systems: Cover-page boilerplate match; EV company.
+- Polyrizon Ltd., Neon, xenon and helium recovery and recycling systems: Neon Laboratories is a pharmaceutical company name.
+- ASHLAND INC., Deposition, etch, and capacitor-high-aspect-ratio process tools for DRAM: 'Deposition' appears in a list of what its cellulose and rheology additives do, not semiconductor deposition.
+- Clene Inc., Deposition, etch, and capacitor-high-aspect-ratio process tools for DRAM: 'Deposition' means residue left on nanoparticle surfaces in a drug-nanoparticle synthesis context.
+- Dragonfly Energy Holdings Corp., Deposition, etch, and capacitor-high-aspect-ratio process tools for DRAM: The quote is about its dry deposition process for battery cells.
+- Amplify Energy Corp., Deposition, etch, and capacitor-high-aspect-ratio process tools for DRAM: 'Environment of deposition' is a geology term from its oil and gas reserves definitions.
+- ASTRONICS CORP, Memory ATE test systems and wafer probers: Aerospace automated test systems, not semiconductor memory ATE.
+- ATS Corp /ATS, Memory ATE test systems and wafer probers: Canadian factory automation company; 'ATS Test Systems' is a subsidiary name in corporate history.
+- ZenaTech, Inc., Memory ATE test systems and wafer probers: Drone test systems risk factor.
+- IMPINJ INC, Memory ATE test systems and wafer probers: RFID inlay test systems from the Voyantic acquisition, not memory ATE.
+- Kimball Electronics, Inc., Memory ATE test systems and wafer probers: Sold a business to Averna Test Systems; no ATE product.
+- DUCOMMUN INC /DE/, Memory ATE test systems and wafer probers: Aerospace switches and filters for test systems, not semiconductor ATE.
+- LINCOLN ELECTRIC HOLDINGS INC, Memory ATE test systems and wafer probers: Welding company; RedViking makes automotive-type dynamic test systems.
+- AXCELIS TECHNOLOGIES INC, Memory ATE test systems and wafer probers: Auditor boilerplate about testing revenue recognition.
+- BIO-RAD LABORATORIES, INC., Memory ATE test systems and wafer probers: Clinical diagnostic test systems.
+- BIODESIX INC, Memory ATE test systems and wafer probers: Diagnostic test systems components.
+- CHARLES RIVER LABORATORIES INTERNATIONAL, INC., Memory ATE test systems and wafer probers: Laboratory animal test systems.
+- HAWKINS INC, Memory ATE test systems and wafer probers: Chemical distributor; hit is an executive's biography mentioning MTS test systems.
+- Graham Holdings Co, Linear and planar motors with rare-earth magnets: XBRL boilerplate; education and media conglomerate.
+- Varex Imaging Corp, Linear and planar motors with rare-earth magnets: Linear accelerators for X-ray imaging, not linear motors.
+- Domtar CORP, Linear and planar motors with rare-earth magnets: XBRL boilerplate; paper company.
+- INTEST CORP, Linear and planar motors with rare-earth magnets: Hit is 'non-linear payout' in an acquisition accounting note, not a linear motor.
+- KADANT INC, Linear and planar motors with rare-earth magnets: 'Linear scale' in an RSU compensation formula.
+- QUANTUM CORP /DE/, Linear and planar motors with rare-earth magnets: Linear tape open (LTO) media, not motors.
+- VALMONT INDUSTRIES INC, Linear and planar motors with rare-earth magnets: Linear irrigation equipment.
+- ACCURAY INC, Linear and planar motors with rare-earth magnets: Medical linear accelerators.
+- Actinium Pharmaceuticals, Inc., Linear and planar motors with rare-earth magnets: Linear accelerator isotope production.
+- COMSCORE, INC., Linear and planar motors with rare-earth magnets: XBRL boilerplate; media measurement company.
+- Xerox Holdings Corp, Linear and planar motors with rare-earth magnets: Equity award agreement exhibit.
+- DIODES INC /DEL/, Linear and planar motors with rare-earth magnets: XBRL boilerplate; the company is a discrete semiconductor maker.
+- ELECTRONIC ARTS INC., Linear and planar motors with rare-earth magnets: 'May not be linear' growth statement.
+- Mediaco Holding Inc., Linear and planar motors with rare-earth magnets: Linear video content, a media term.
+- TIMKEN CO, Linear and planar motors with rare-earth magnets: Makes linear motion products such as bearings and drives; the filing does not mention linear or planar motors with magnets.
+- WOLFSPEED, INC., SiC, alumina ceramic and granite stage structures: Wolfspeed's SiC is semiconductor wafers and devices, not sintered SiC ceramic stage structures; the quote is XBRL boilerplate.
+- AMTECH SYSTEMS INC, SiC, alumina ceramic and granite stage structures: The quote is an abbreviation glossary entry (SiC = silicon carbide) from semiconductor furnace business, not stage bodies.
+- ALPHA & OMEGA SEMICONDUCTOR Ltd, SiC, alumina ceramic and granite stage structures: Quote is XBRL cover boilerplate; AOSL is a power semiconductor company.
+- Navitas Semiconductor Corp, SiC, alumina ceramic and granite stage structures: Quote is an executive biography; Navitas SiC refers to power chips.
+- Qorvo, Inc., SiC, alumina ceramic and granite stage structures: Quote is XBRL boilerplate; Qorvo is an RF chip maker.
+- DIODES INC /DEL/, SiC, alumina ceramic and granite stage structures: SiC here means SiC MOSFETs and diodes (power devices), not ceramic stage structures.
+- POWER INTEGRATIONS INC, SiC, alumina ceramic and granite stage structures: SiC MOSFET gate drivers; unrelated to stage structures.
+- VEECO INSTRUMENTS INC, SiC, alumina ceramic and granite stage structures: SiC CVD refers to deposition process for SiC devices, not ceramic stage bodies.
+- ONTO INNOVATION INC., SiC, alumina ceramic and granite stage structures: SiC and GaN power devices as a process-control end market; not stage structures.
+- VISHAY INTERTECHNOLOGY INC, SiC, alumina ceramic and granite stage structures: Quote is a generic resistor description; no link to SiC ceramic stage bodies.
+- CHARLES & COLVARD LTD, SiC, alumina ceramic and granite stage structures: Moissanite (SiC) gemstone jeweller; quote is XBRL boilerplate.
+- ECOPETROL S.A., SiC, alumina ceramic and granite stage structures: Oil company; the match is a contract exhibit about electricity commercialization (ASIC).
+- ALLEGRO MICROSYSTEMS, INC., SiC, alumina ceramic and granite stage structures: SiC refers to power-conversion semiconductors.
+- AMKOR TECHNOLOGY, INC., SiC, alumina ceramic and granite stage structures: SiC devices in packaged power modules; not stage bodies.
+- KOPIN CORP, Ultra-precision lapping, grinding and interferometric flatness metrology equipment: Display maker; metrology equipment is only an end-use of its headsets.
+- N2OFF, Inc., Formic acid exhaust abatement and gas safety systems: Quote is XBRL boilerplate; the real hit is a food-preservation patent mentioning formic acid as a performic acid source.
+- UNITED STATES LIME & MINERALS INC, Formic acid exhaust abatement and gas safety systems: Formic acid is only a lab test of dolomite content in limestone.
+- EVERSPIN TECHNOLOGIES INC., CMOS and InGaAs SWIR image sensors for vision cameras: CMOS here means wafers for MRAM memory; no image sensors.
+- ALNYLAM PHARMACEUTICALS, INC., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- ImmunityBio, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- Coherus BioSciences, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- Akebia Therapeutics, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- C4 Therapeutics, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization; quote is XBRL boilerplate.
+- Kyverna Therapeutics, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- RHYTHM PHARMACEUTICALS, INC., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- Lyra Therapeutics, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- PRECISION OPTICS CORPORATION, INC., CMOS and InGaAs SWIR image sensors for vision cameras: Makes surgical endoscopes using CMOS sensors; not SWIR or InGaAs sensors for vision cameras.
+- GILEAD SCIENCES, INC., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- Korro Bio, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- Liquidia Corp, CMOS and InGaAs SWIR image sensors for vision cameras: Quote is XBRL boilerplate; CMO means contract manufacturing organization.
+- Atea Pharmaceuticals, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- BioAtla, Inc., CMOS and InGaAs SWIR image sensors for vision cameras: CMO means contract manufacturing organization.
+- MERCER INTERNATIONAL INC., Aerosol particle deposition and certification systems: Forest-products certification systems, not aerosol particle deposition.
+- ESGL Holdings Ltd, Aerosol particle deposition and certification systems: Sustainability certification (ISCC Plus) for waste-plastics recycling.
+- Sylvamo Corp, Aerosol particle deposition and certification systems: Forest certification systems (FSC, SFI, PEFC).
+- DIRTT ENVIRONMENTAL SOLUTIONS LTD, Aerosol particle deposition and certification systems: Product emissions certification (SCS Indoor Advantage).
+- ENERGY CO OF PARANA, Aerosol particle deposition and certification systems: Energy certification systems in the power market.
+- RIO TINTO PLC, Aerosol particle deposition and certification systems: Responsible mining certification systems.
+- ChampionX Corp, Ceria and colloidal/fumed silica abrasive particles: Abrasive particles here are contaminants in oilfield lubricants that wear bearings.
+- Sibanye Stillwater Ltd, Multi-zone clean drying ovens and solvent handling: Mine assay lab step drying samples in laboratory drying ovens; unrelated to coating-line clean drying.
+- Sunrise New Energy Co., Ltd., Carbon nanotube (CNT) aerogel films (EUV-transparent, floating-catalyst CVD): Hit is the 20-F cover page and XBRL boilerplate; no carbon nanotube text found.
+- Pacira BioSciences, Inc., Polysilicon/SiN thin-film membrane wafers and etch release processing: Quote is accounts-receivable service boilerplate from a pharma filing; nothing about membrane wafers.
+- Ferrari N.V., Pellicle frames (low-outgassing alloy/Si frames) and mounting equipment: 'Mounting equipment' refers to car assembly tooling, not EUV pellicle frames.
+- Fortive Corp, EUV pellicle transmission, durability and EUV-exposure test tools: 'Biomedical test tools' are healthcare instruments, not EUV pellicle test tools.
+- TELEDYNE TECHNOLOGIES INC, EUV pellicle transmission, durability and EUV-exposure test tools: 'Test tools' are storage protocol validators, not EUV pellicle transmission or exposure test tools.
+- Piedmont Lithium Inc., High-purity graphite hot zones: Lithium developer; graphite appears only as an equity holding's Kimberley Graphite tenements, and the quote is XBRL boilerplate.
+- Nouveau Monde Graphite Inc., High-purity graphite hot zones: Battery-anode and fuel-cell graphite developer; its high-purity graphite is not for crystal-puller hot zones.
+- WESTWATER RESOURCES, INC., High-purity graphite hot zones: Battery-grade graphite for anodes, not machined hot-zone parts.
+- Arcutis Biotherapeutics, Inc., Fused-quartz crucibles for crystal growth: Drug formulation patent language about reduced crystal growth of roflumilast.
+- Clene Inc., Fused-quartz crucibles for crystal growth: The quote is XBRL cover-page boilerplate from a nanotherapeutics company.
+- Fabrinet, Fused-quartz crucibles for crystal growth: The quote is XBRL boilerplate from an optical contract manufacturer.
+- CHARLES & COLVARD LTD, Fused-quartz crucibles for crystal growth: Lab-grown moissanite and diamond jewelry; crystal growth is a gemstone reference.
+- 5E Advanced Materials, Inc., Fused-quartz crucibles for crystal growth: Boric acid crystallizer design; crystal growth here means solution crystallization.
+- Adamas One Corp., Fused-quartz crucibles for crystal growth: Lab-grown diamond producer; diamond crystal growth is not quartz crucible supply.
+- MOSAIC CO, Fused-quartz crucibles for crystal growth: Fertilizer and potash slurry crystallization.
+- ATLAS CRITICAL MINERALS Corp, Diamond wire and slurry for wafer slicing: Mineral block cutting during a mining project; not wafer slicing.
+- Dragonfly Energy Holdings Corp., Czochralski crystal growth furnaces and vacuum aluminium coating equipment: Battery electrode coating equipment, not vacuum aluminium or crystal growth equipment.
+- MATTHEWS INTERNATIONAL CORP, Czochralski crystal growth furnaces and vacuum aluminium coating equipment: Makes battery electrode coating and calendering equipment, which is not Czochralski or vacuum aluminium equipment.
+- Zentek Ltd., Czochralski crystal growth furnaces and vacuum aluminium coating equipment: Coating equipment for an antimicrobial coating on polypropylene.
+- SONO TEK CORP, Czochralski crystal growth furnaces and vacuum aluminium coating equipment: It sells ultrasonic spray coating equipment (liquid spray), not vacuum aluminium or crystal growth tools; no vacuum mention found in the filing.
+- SURMODICS INC, Czochralski crystal growth furnaces and vacuum aluminium coating equipment: Medical device coating processes.
+- Nouveau Monde Graphite Inc., Czochralski crystal growth furnaces and vacuum aluminium coating equipment: Depreciation note on the graphite-anode coating equipment it owns.
+- Latch, Inc., Helium leak detectors, bakeout and clean-assembly equipment for UHV pumps: The quote is XBRL boilerplate; Latch makes smart-access and building software.
+- Quarta-Rad, Inc., Helium leak detectors, bakeout and clean-assembly equipment for UHV pumps: Its Russian affiliate makes radiation detectors and acoustical leak detectors for fuel and energy firms, not helium leak detectors for UHV pumps.
+- ARKO Corp., Helium leak detectors, bakeout and clean-assembly equipment for UHV pumps: Convenience-store and fuel operator; the leak detectors are fuel tank equipment it installs.
+- ARKO Petroleum Corp., Helium leak detectors, bakeout and clean-assembly equipment for UHV pumps: Fuel wholesaler; the leak detectors are underground storage tank equipment.
+- UNIVERSAL ELECTRONICS INC, Helium leak detectors, bakeout and clean-assembly equipment for UHV pumps: Remote controls and smart-home; the water leak detectors are consumer devices that its software integrates with.
+- VEEA INC., Helium leak detectors, bakeout and clean-assembly equipment for UHV pumps: The quote is 10-K cover-page text and the filing is about Wi-Fi and IoT; its leak detectors are IoT endpoints.
+- ITT INC., Vibration isolation and thermally stabilised metrology enclosures: Elastomeric bearings for rotorcraft vibration isolation are aerospace parts, not metrology enclosures.
+- Forza X1, Inc., Vibration isolation and thermally stabilised metrology enclosures: Battery pack mounting in electric boats; vibration isolation is an incidental design remark.
+- ENTEGRIS INC, Ion-beam figuring and magnetorheological polishing tools: Sells CMP slurries and pads for wafer polishing, not ion-beam figuring or magnetorheological mirror polishing tools; the quote did not settle it and a search of the filing for 'ion-beam' returned nothing.
+- AMTECH SYSTEMS INC, Ion-beam figuring and magnetorheological polishing tools: Wafer CMP and polishing equipment for semiconductor fabs, a different process from optics figuring.
+- GRAHAM CORP, Vacuum distillation and zone refining equipment for tin: Makes vacuum and heat-transfer equipment and sold a vacuum distillation system to a refinery, with no sign of tin or metal refining equipment.
+- HF Sinclair Corp, Vacuum distillation and zone refining equipment for tin: Crude oil refiner; vacuum distillation is a refinery process glossary term.
+- Delek US Holdings, Inc., Vacuum distillation and zone refining equipment for tin: Refinery vacuum distillation unit, not tin.
+- Marathon Petroleum Corp, Vacuum distillation and zone refining equipment for tin: Refinery vacuum distillation, not tin.
+- YPF SOCIEDAD ANONIMA, Vacuum distillation and zone refining equipment for tin: Refinery vacuum distillation units, not tin.
+- MEXICAN PETROLEUM, Vacuum distillation and zone refining equipment for tin: Refining process list item, not tin.
+- Calumet, Inc. /DE, Vacuum distillation and zone refining equipment for tin: Petroleum refinery processing capability.
+- IPERIONX Ltd, Vacuum distillation and zone refining equipment for tin: Describes vacuum distillation in the incumbent titanium Kroll process, not tin equipment.
+- Vertex Energy Inc., Vacuum distillation and zone refining equipment for tin: Used-oil re-refining by vacuum distillation, not tin.
+- PAR PACIFIC HOLDINGS, INC., Vacuum distillation and zone refining equipment for tin: Refinery unit list.
+- PBF Energy Inc., Vacuum distillation and zone refining equipment for tin: Refinery capacity table.
+- PBF Holding Co LLC, Vacuum distillation and zone refining equipment for tin: Refinery capacity table.
+- Phillips 66, Vacuum distillation and zone refining equipment for tin: Refinery vacuum distillation unit.
+- AirJoule Technologies Corp., Vacuum distillation and zone refining equipment for tin: Water purification by vacuum distillation in an atmospheric water product, not tin.
+- Calumet Specialty Products Partners, L.P., Vacuum distillation and zone refining equipment for tin: Petroleum refinery processing capability.
+- MATRIX SERVICE CO, Vacuum chambers, precision platens, servo presses and heating systems for molding presses: Industrial construction contractor whose revenue discussion mentions thermal vacuum chambers; no molding-press vacuum chambers or platens.
+- IonQ, Inc., Vacuum chambers, precision platens, servo presses and heating systems for molding presses: Quantum computing history sentence about ion traps in vacuum chambers.
+- ELTEK LTD, Plating lines: tanks, rectifiers, conveyors: The matched text is XBRL cover boilerplate; Eltek is a printed-circuit-board maker that would use plating lines, with no sign it makes them.
+- WOLFSPEED, INC., RF power transistors, capacitors and ceramic/vacuum variable capacitors: Hit is XBRL cover-page boilerplate; no RF power transistor statement found in the filing.
+- COHERENT CORP., RF power transistors, capacitors and ceramic/vacuum variable capacitors: Matched 'bargaining power' and 'voting power' risk-factor text; nothing on RF power parts.
+- GLOBALFOUNDRIES Inc., RF power transistors, capacitors and ceramic/vacuum variable capacitors: Matched 'power grids' risk-factor text; nothing on RF power parts.
+- TOWER SEMICONDUCTOR LTD, RF power transistors, capacitors and ceramic/vacuum variable capacitors: Matched 'power' capacity capex wording about foundry processes; no RF power transistor or capacitor product.
+- UNITED MICROELECTRONICS CORP, RF power transistors, capacitors and ceramic/vacuum variable capacitors: Quote is a glossary line on power management ICs; no RF power transistor product.
+- MACOM Technology Solutions Holdings, Inc., RF power transistors, capacitors and ceramic/vacuum variable capacitors: Hit is XBRL boilerplate; the filing describes GaAs/GaN MMICs and power amplifier ICs but never says it sells RF power transistors.
+- SEQUANS COMMUNICATIONS, RF power transistors, capacitors and ceramic/vacuum variable capacitors: Matched 'purchasing power' in a risk factor; it makes cellular IoT chips.
+- Akoustis Technologies, Inc., RF power transistors, capacitors and ceramic/vacuum variable capacitors: Hit is the cover page; Akoustis makes RF filters, not RF power transistors or capacitors.
+- ELECTRONIC SYSTEMS TECHNOLOGY INC, RF power transistors, capacitors and ceramic/vacuum variable capacitors: 'RF Power (Watts)' is a spec column in its wireless modem table; it resells radio modems.
+- SCANDIUM INTERNATIONAL MINING CORP., High-purity copper sulfate / methanesulfonic acid electrolyte: Scandium developer; 'high-purity copper' is not a product of its and no copper electrolyte appears.
+- Critical Metals Corp., High-purity copper sulfate / methanesulfonic acid electrolyte: It bought 40kg of ultra-high-purity copper powder as inventory; this is copper powder, not copper sulfate/MSA electrolyte, and it is a miner.
+- Ivanhoe Electric Inc., High-purity copper sulfate / methanesulfonic acid electrolyte: Copper exploration and mining company; no electrolyte product found.
+- McEwen Inc., High-purity copper sulfate / methanesulfonic acid electrolyte: Gold, silver and copper miner; no high-purity copper sulfate electrolyte found.
+- KOPIN CORP, Ultra-precision polishing and surface metrology equipment: Kopin makes microdisplays; its customers use them in headsets and 3D metrology equipment, so it has no role in polishing or metrology tools.
+- LIQUIDMETAL TECHNOLOGIES INC, Precision cast and machined pump rotors and housings: The match is only an exhibit-list entry for a warrant issued to Visser Precision Cast, LLC.
+- META MATERIALS INC., Precision cast and machined pump rotors and housings: 'Precision cast' here means lens fabrication tools for AR eyewear, not pump castings.
+- ASTEC INDUSTRIES INC, Burners, plasma sources and ceramic/coated corrosion-resistant parts: Hit is XBRL cover boilerplate; Astec's burners (if any) are for asphalt plants, not semiconductor abatement.
+- Graham Holdings Co, Burners, plasma sources and ceramic/coated corrosion-resistant parts: Subsidiary Forney makes combustion burners for utility and industrial boilers, a different product from abatement burners or plasma sources.
+- ClearSign Technologies Corp, Burners, plasma sources and ceramic/coated corrosion-resistant parts: Develops process, flare and boiler burner technology for industrial combustion, not semiconductor abatement burners; the quote is about industry-standard NOx controls.
+- MEXICAN PETROLEUM, Burners, plasma sources and ceramic/coated corrosion-resistant parts: Hit is XBRL cover boilerplate and an oil company with no burner business.
+- Li Bang International Corp Inc., Burners, plasma sources and ceramic/coated corrosion-resistant parts: Makes kitchen and gas stove equipment; the burner hit is a gas-stove license and raw-material text.
+- PROFIRE ENERGY INC, Burners, plasma sources and ceramic/coated corrosion-resistant parts: Sells burner-management systems for oilfield heaters, not abatement burners or plasma sources; the quote is only a description of burners.
+- TANTECH HOLDINGS LTD, Burners, plasma sources and ceramic/coated corrosion-resistant parts: Sells charcoal briquettes for grills and incense burners; the word means something else.
+- WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP, Burners, plasma sources and ceramic/coated corrosion-resistant parts: Hit is XBRL boilerplate; a rail equipment maker.
+- Zentek Ltd., High-purity isostatic graphite blocks (for moulds): Junior graphite explorer and graphene developer with no isostatic graphite blocks; its Albany deposit is only a mineral claim.
+- UTAH MEDICAL PRODUCTS INC, Vacuum pumps, high-voltage power supplies, magnets: Reusable hand-held vacuum pumps for obstetric vacuum-assisted delivery, a medical device.
+- SMITH A O CORP, Vacuum pumps, high-voltage power supplies, magnets: Match is an executive biography naming a former employer (Gardner Denver); A. O. Smith makes water heaters and boilers.
+- Glass House Brands Inc., Vacuum pumps, high-voltage power supplies, magnets: Cannabis grower; vacuum pumps appear only in a list of lab equipment at its extraction facility.
+- Sibanye Stillwater Ltd, Vacuum pumps, high-voltage power supplies, magnets: Mining technical report listing 4 vacuum pumps in a concentrator equipment table; the company is a user of the equipment.
