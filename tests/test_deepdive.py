@@ -60,12 +60,24 @@ class TestDeepDive(unittest.TestCase):
         self.assertEqual(pub["risks"][1]["text"], D.WITHHELD); self.assertEqual(pub["risks"][1]["quote"], D.WITHHELD)
         self.assertIn("valuation allowance", pub["fundamentals"]["notes"])
 
+    def test_price_talk_anywhere_is_kept_out(self):
+        d = dive(open_questions=["Why did the stock fall from about $61 (July offering) to about $19?", "What share of backlog is data center?"],
+                 risks=[dict(kind="sentiment", text="The stock fell from a 2026 high of $88.12 to a 52-week low of $29.60.")],
+                 capacity=dict(bottleneck_view="Lead times are long.", signals=[dict(kind="note", quote="Reliable close price (Benzinga $63.40 on Dec 4)", url="https://www.benzinga.com/x", class_="hypothesis")]))
+        D.import_results([dict(ticker="ACM", dive=d, review=review(notes="A close of $131.75 on Dec 4 was found."))], date="2026-12-11")
+        pub = open(D.path()).read() + open(D.report_path()).read()
+        for s in ("$19", "$88.12", "$63.40", "$131.75", "Benzinga"): self.assertNotIn(s, pub, s)
+        c = json.load(open(D.path()))["companies"][0]
+        self.assertEqual(c["open_questions"], ["What share of backlog is data center?"]); self.assertGreaterEqual(c["withheld_count"], 4)
+        full = json.load(open(L.private_twin(D.path(), create=False)))["companies"][0]
+        self.assertIn("$88.12", full["risks"][0]["text"]); self.assertEqual(len(full["open_questions"]), 2)
+
     def test_review_status_and_correction_split(self):
         e = D.entry(dict(ticker="ACM", dive=dive(), review=review(backlog_ok=False, backlog_issue="Prior figure is 1.05B.")))
         self.assertEqual(e["review"]["status"], "corrected")
         self.assertEqual([c["field"] for c in e["review"]["corrections"]], ["backlog_check.prior_value"])
         self.assertEqual([c["field"] for c in e["valuation"]["review"]["corrections"]], ["valuation.pe_ttm"])
-        self.assertEqual(e["review"]["missed_risks"], ["Customer concentration."])
+        self.assertEqual(L.public_view(e)["review"]["missed_risks"], ["Customer concentration."])
         self.assertEqual(D.entry(dict(ticker="ACM", dive=dive(), review=None))["review"]["status"], "not_reviewed")
 
     def test_import_merges_by_ticker(self):

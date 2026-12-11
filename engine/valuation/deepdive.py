@@ -23,9 +23,22 @@ from engine.ingestion.market_data import licensing as L
 VIEWS = ("looks_undervalued", "fair", "looks_expensive", "cannot_tell")
 VIEW_TEXT = dict(looks_undervalued="looks undervalued", fair="fairly valued", looks_expensive="looks expensive", cannot_tell="cannot tell")
 WITHHELD = "Withheld from the public copy: this text mentions market values (price data is private)."
-MARKET = re.compile(r"market\s*cap|market\s+value\s+of|capitali[sz]ation|enterprise\s+value|\bEV\b|\bEV/|P/E|price[- /]to[- ]|"
-                    r"share\s+price|stock\s+price|per\s+share|trades?\s+(?:at|near|around)|trading\s+at|\d\s*x\s+(?:sales|earnings)|"
-                    r"\bmultiples\b|(?:trading|valuation|earnings|sales)\s+multiple|valuation(?!\s+allowance)|undervalued|overvalued|cheap|expensive|\$\s?\d[\d,.]*\s*(?:/|a|per)\s*share", re.I)
+MARKET = re.compile(
+    r"market\s*cap|market\s+value\s+of|capitali[sz]ation|enterprise\s+value|\bEV\b|\bEV/|P/E|price[- /]to[- ]|"
+    r"share\s+price|stock\s+price|per\s+share|trades?\s+(?:at|near|around)|trading\s+at|\d\s*x\s+(?:sales|earnings)|"
+    r"\bmultiples\b|(?:trading|valuation|earnings|sales)\s+multiple|valuation(?!\s+allowance)|undervalued|overvalued|cheap|expensive|"
+    r"\$\s?\d[\d,.]*\s*(?:/|a|per)\s*share|"
+    # a dollar figure near words that only describe the share price (a high, a close, a quote, the stock moving)
+    r"\b(?:stock|quote[sd]?|closing|closed|close\s+(?:of|price|at)|52-week|all-time\s+high|traded|intraday)\b[^.\"]{0,80}\$\s?\d|"
+    r"\$\s?\d[\d.,]*\s*(?:[bmk]n?|billion|million)?\s*(?:cap\b|market\s+value|close\b)|"
+    # how the shares moved or are rated, even without a dollar figure
+    r"52-week|\b(?:premium|discount|rich|full)\s+(?:multiple|valuation|rating)|multiple\s+(?:expansion|compression)|re-?rat(?:ed|ing)|"
+    r"\bstock\s+(?:has\s+|is\s+)?(?:about\s+|roughly\s+|nearly\s+|more\s+than\s+|extremely\s+|very\s+)?(?:fell|fall|rose|rise|dropped|jumped|slid|declined|rallied|gained|lost|doubled|tripled|halved|volatile|near|down|up)\b|"
+    r"(?:off|near|below|from)\s+its\s+(?:52-week\s+|all-time\s+|recent\s+)?highs?\b|(?:discount|premium)\s+to\s+(?:its\s+)?peers|"
+    # quote and data sites: what they report is market data
+    r"benzinga|investing\.com|yahoo|marketwatch|stockanalysis|macrotrends|zacks|morningstar|motley\s*fool|fool\.com|tickeron|finviz|"
+    r"seeking\s*alpha|trefis|\bmsn\b|cnbc|google\s+finance|6ix|marketscreener|simply\s*wall|companiesmarketcap|nasdaq\.com|quiver|macroaxis|aaii",
+    re.I)
 VAL_FIELD = re.compile(r"valuation|price|market|(?:^|[._ ])ev(?:[._ ]|$)|ev_to|pe_(?:ttm|forward)|p/e|multiple|peer|verdict|_view\b", re.I)
 
 
@@ -52,6 +65,33 @@ def _scrub_list(items, keys):
     return items or []
 
 
+# fields that hold identifiers, dates, URLs or enum values, never free text
+_IDS = {"url", "prior_url", "ticker", "name", "cik", "date", "as_of", "prior_as_of", "measure", "scope", "kind", "class", "relevance",
+        "status", "chain", "node_id", "part", "level", "screen", "valuation_view", "corrected_view", "verdict_holds", "field"}
+
+
+def _sweep(x):
+    """Every free-text field of the public part of an entry: withhold text that mentions market values (an SEC quote stays),
+    and drop such strings from plain lists. Returns how many were withheld or dropped."""
+    n = 0
+    if isinstance(x, dict):
+        for k in list(x):
+            if k in ("valuation", "licensed") or k.endswith("_public") or k in _IDS: continue
+            v = x[k]
+            if isinstance(v, str):
+                if k == "quote" and SEC.match(str(x.get("url") or "")): continue
+                if MARKET.search(v) and v != WITHHELD:
+                    L.tag(x, [k]); x[k + "_public"] = WITHHELD; n += 1
+            elif isinstance(v, list) and v and all(isinstance(s, str) for s in v):
+                keep = [s for s in v if not MARKET.search(s)]
+                if len(keep) != len(v): n += len(v) - len(keep); L.tag(x, [k]); x[k + "_public"] = keep   # full list stays private
+            else:
+                n += _sweep(v)
+    elif isinstance(x, list):
+        for v in x: n += _sweep(v)
+    return n
+
+
 def _status(rv):
     if not rv: return "not_reviewed"
     return "confirmed" if rv.get("backlog_ok") and rv.get("relevance_ok") and rv.get("fundamentals_ok", True) else "corrected"
@@ -69,8 +109,7 @@ def entry(res, job=None, date=None):
                   relevance_ok=rv.get("relevance_ok"), relevance_issue=rv.get("relevance_issue") or "",
                   fundamentals_ok=rv.get("fundamentals_ok"), fundamentals_issue=rv.get("fundamentals_issue") or "",
                   corrections=_scrub_list(other_corr, ("was", "should_be", "quote")),
-                  missed_risks=[m for m in rv.get("missed_risks") or [] if not MARKET.search(m)],
-                  missed_risks_withheld=sum(1 for m in rv.get("missed_risks") or [] if MARKET.search(m)),
+                  missed_risks=list(rv.get("missed_risks") or []),
                   notes=rv.get("notes") or "")
     _scrub(review, ("backlog_issue", "relevance_issue", "fundamentals_issue", "notes"))
     view = d.get("valuation_view") if d.get("valuation_view") in VIEWS else "cannot_tell"
@@ -87,11 +126,9 @@ def entry(res, job=None, date=None):
              capacity=_scrub(d.get("capacity") or {}, ("bottleneck_view",)),
              fundamentals=_scrub(d.get("fundamentals") or {}, ("notes", "split_or_dilution_note")),
              risks=_scrub_list(d.get("risks"), ("text", "quote")),
-             thesis=d.get("thesis") or "", open_questions=[q for q in d.get("open_questions") or [] if not MARKET.search(q)],
+             thesis=d.get("thesis") or "", open_questions=list(d.get("open_questions") or []),
              review=review, valuation=valuation)
-    _scrub(e, ("thesis",))
-    for k in ("evidence",): _scrub_list((e["part_relevance"] or {}).get(k), ("quote",))
-    _scrub_list((e["capacity"] or {}).get("signals"), ("quote",))
+    e["withheld_count"] = _sweep(e)
     return L.tag(e, ["valuation"])
 
 
