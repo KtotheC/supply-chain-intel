@@ -375,7 +375,7 @@ async function openRv(page, t) {
         await page.click('[data-ch="ai-chips"]');
         check('X3 connections section shown', await page.$eval('#conn-sec', e => !e.hidden));
         const grid = await page.$$eval('#cnGrid tbody tr', rs => rs.map(r => [...r.cells].map(c => c.innerText.trim()).join('|')));
-        check('X3 grid shows node counts on the diagonal and link counts off it, empty for none', grid.join(' / ') === 'AI chips|3||1 / Jet engines|1|2|2' .replace('AI chips|3||1', 'AI chips|3|1|1').replace('Jet engines|1|2|2', 'Jet engines|1|2|') + ' / Cooling|1||1'.replace('1||1', '1||1'), grid.join(' / '));
+        check('X3 grid shows node counts on the diagonal and link counts off it, empty for none', grid.join(' / ') === 'AI chips|3|2|1 / Jet engines|2|2| / Cooling|1||1', grid.join(' / '));
         await page.click('#cnGrid [data-pa="ai-chips"][data-pb="aero-engines"]');
         let pair = await page.$eval('#cnPair', e => e.innerText);
         check('X4 clicking a cell lists that pair\'s links with relation words, explanation and class', /2 links/.test(pair) && /uses the same equipment/.test(pair) && /same product/.test(pair) && /Same casting furnaces\./.test(pair) && !/Cooling/.test(pair.replace(/AI chips and Jet engines/, '')), pair);

@@ -23,6 +23,7 @@ GENERIC = {"other", "others", "misc", "miscellaneous", "components", "materials"
 SUFFIX = {"inc", "incorporated", "corp", "corporation", "co", "ltd", "limited", "plc", "ag", "se", "sa", "nv", "holdings", "holding",
           "group", "kk", "llc", "company", "the"}
 SRC_RANK = {"research": 0, "same_id": 1, "same_name": 2}
+CLS_RANK = {"verified": 0, "calculated": 1, "management_projection": 2, "hypothesis": 3}
 
 def chain_rank(name):
     return (ORDER.index(name) if name in ORDER else len(ORDER), name)
@@ -41,6 +42,7 @@ def norm_company(s):
 
 def _cls(v, warn, where):
     s = _s(v).strip().lower()
+    if not s: return "hypothesis"
     if s in ("verified", "calculated", "management_projection", "hypothesis"): return s
     warn.append(f"{where}: class {v!r} is not an evidence class; treated as hypothesis")
     return "hypothesis"
@@ -68,7 +70,11 @@ def compute(all_chains):
         old = links.get(k)
         if old is None or SRC_RANK[source] < SRC_RANK[old["source"]]: links[k] = link
         elif source == old["source"]:
-            if explanation: old["explanation"] = explanation; old["class"] = cls     # later record of the same source wins
+            if CLS_RANK.get(cls, 9) < CLS_RANK.get(old["class"], 9):                    # the stronger evidence class wins, with its explanation
+                old["class"] = cls
+                if explanation: old["explanation"] = explanation
+            elif CLS_RANK.get(cls, 9) == CLS_RANK.get(old["class"], 9) and explanation: old["explanation"] = explanation   # tie: later wins
+            elif explanation and not old["explanation"]: old["explanation"] = explanation
             if common: old["makers_in_common"] = sorted(set(old.get("makers_in_common", [])) | set(common))
 
     for c in all_chains:
@@ -122,6 +128,11 @@ def _listing(m):
     if m.get("exchange") and m.get("ticker"): return f"{m['exchange']}:{m['ticker']}"
     return _s(m.get("ticker"))
 
+def _lkey(m):
+    """Listing key for grouping: the bare ticker, lower case, without exchange or '.T'/'.DE' style suffix."""
+    t = _s(m.get("ticker")).strip().lower().split(":")[-1].strip()
+    return re.sub(r"\.[a-z]{1,3}$", "", re.sub(r"\s+", "", t))
+
 def companies(all_chains):
     """Makers (verdict not 'drop') present in two or more chains, grouped by listing, else by name without legal suffixes.
     A maker with no listing joins the listing group of a same-named maker that has one."""
@@ -130,7 +141,7 @@ def companies(all_chains):
         nm = {n["id"]: _s(n.get("name")) or n["id"] for n in c.get("nodes") or []}
         for m in c.get("makers") or []:
             if m.get("verdict") == "drop" or not m.get("name") or not m.get("node_id"): continue
-            rows.append((c["chain"], m["node_id"], nm.get(m["node_id"], m["node_id"]), m, norm_company(m["name"]), _listing(m).lower()))
+            rows.append((c["chain"], m["node_id"], nm.get(m["node_id"], m["node_id"]), m, norm_company(m["name"]), _lkey(m)))
     by_name = {}
     for r in rows:
         if r[5] and r[4]: by_name.setdefault(r[4], set()).add(r[5])

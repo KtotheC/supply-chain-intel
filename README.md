@@ -93,6 +93,17 @@ python -m engine.discovery.recursive site datacenter
   computed evidence strength is capped at the reviewer's grade, because the reviewer re-checks what the record
   calls verified. Wave 2 (24 companies) and what survived are in `research/discovery/shortlist.md`.
 
+#### Connections between chains
+
+A research file can carry `explain` (plain English) and `cross_links` on nodes and a top-level `connections`
+block (walkthrough, links, shared companies, bottlenecks, surprises); `import` keeps them, and re-importing
+changes nothing. `engine.discovery.connections` joins every chain in every sector into one map: explicit
+links (kept only when both chain and node exist; others are dropped with a warning), the same node id in two
+chains, identical node names, and companies that make things in two or more chains (grouped by listing, else by
+name without Inc, Corp, Ltd, NV and similar). Automatic links are marked as hypotheses. `site` writes all of it
+to `chains.json` (one map for all sectors), the chain report gains "How it fits together" and "Connections to
+other chains", and `python -m engine.discovery.connections report` writes `research/chains/connections.md`.
+
 ### Contracts and customer investments
 
 `research/contracts/contracts.json` holds one record per unique contract: total value, term, guaranteed

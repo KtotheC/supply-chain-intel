@@ -1,0 +1,442 @@
+{
+ "chain": "gas-turbines",
+ "sector": "datacenter",
+ "title": "Gas turbines powering AI data centers (grid and on-site generation) down to superalloy castings, forgings, coatings and their equipment",
+ "generated": "2026-12-11",
+ "window": [
+  "2023-12-12",
+  "2026-12-11"
+ ],
+ "parts": [
+  {
+   "node_id": "sx-ds-eq-castings",
+   "name": "Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings",
+   "level": 3,
+   "kind": null,
+   "explain": "Vacuum investment castings of turbine blades, vanes and segments (SX for H-class first stages and aero, DS/EQ for later stages and most IGT vanes), poured from master alloy into ceramic shells around ceramic cores.",
+   "phrases": [
+    "single crystal castings",
+    "directionally solidified castings",
+    "investment castings for industrial gas turbines",
+    "vacuum investment castings",
+    "IGT airfoils",
+    "investment castings"
+   ],
+   "suppliers": [
+    {
+     "cik": "0000004281",
+     "name": "Howmet Aerospace Inc.",
+     "tickers": [
+      "HWM"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 6,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm",
+     "form": "10-Q",
+     "filed": "2026-10-29",
+     "quote": "Howmet’s operations consist of four worldwide reportable segments as follows: Engine Products Engine Products produces investment castings, including airfoils, and seamless rolled rings primarily for aircraft engines and gas turbine applications.",
+     "also_research_maker": true
+    },
+    {
+     "cik": "0000095029",
+     "name": "STURM RUGER & CO INC",
+     "tickers": [
+      "RGR"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 4,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/95029/000117494726000243/rgr-20251231.htm",
+     "form": "10-K",
+     "filed": "2026-03-02",
+     "quote": "The Company manufactures and sells investment castings made from steel alloys and metal injection molding (“MIM”) parts for internal use in the firearms segment and has minimal sales to outside customers.",
+     "also_research_maker": false
+    },
+    {
+     "cik": "0002107018",
+     "name": "DPC Holdings PLC",
+     "tickers": [
+      "DPC"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 2,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
+     "form": "10-Q",
+     "filed": "2026-11-12",
+     "quote": "We are vertically integrated with the production of advanced superalloy materials, which are used as the raw material for our investment castings and also sold externally to other casting manufacturers operating principally in the Aerospace and IGT end markets.",
+     "also_research_maker": true
+    },
+    {
+     "cik": "0001397016",
+     "name": "Optex Systems Holdings Inc",
+     "tickers": [
+      "OPXS"
+     ],
+     "exchange": "Nasdaq",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 2,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315225028071/form10-k.htm",
+     "form": "10-K",
+     "filed": "2025-12-17",
+     "quote": "Looking at investment castings (3D printing) as mitigation.",
+     "also_research_maker": false
+    },
+    {
+     "cik": null,
+     "name": "Anhui Yingliu Electromechanical",
+     "tickers": [
+      "603308"
+     ],
+     "exchange": "SSE",
+     "source": "research",
+     "cue": null,
+     "hits": 0,
+     "doc_url": "https://news.qq.com/rain/a/20260424A07FAD00",
+     "form": null,
+     "filed": null,
+     "quote": "Vacuum investment castings of F/H-class gas turbine blades (Siemens Energy) and aero-engine hot-section parts",
+     "also_research_maker": true
+    },
+    {
+     "cik": null,
+     "name": "Consolidated Precision Products (CPP)",
+     "tickers": [],
+     "exchange": null,
+     "source": "research",
+     "cue": null,
+     "hits": 0,
+     "doc_url": "https://www.turbomachinerymag.com/view/ge-aerospace-cpp-acquisition-spacex-turbine-blade-foundry",
+     "form": null,
+     "filed": null,
+     "quote": "Superalloy investment castings incl. airfoils (IGT share unverified)",
+     "also_research_maker": true
+    },
+    {
+     "cik": null,
+     "name": "PCC Airfoils",
+     "tickers": [],
+     "exchange": null,
+     "source": "research",
+     "cue": null,
+     "hits": 0,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+     "form": null,
+     "filed": null,
+     "quote": "Vacuum investment-cast airfoils (EQ/DS/SX) for aero and IGT",
+     "also_research_maker": true
+    },
+    {
+     "cik": null,
+     "name": "PTC Industries / Aerolloy Technologies",
+     "tickers": [
+      "PTCIL"
+     ],
+     "exchange": "NSE",
+     "source": "research",
+     "cue": null,
+     "hits": 0,
+     "doc_url": "https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/",
+     "form": null,
+     "filed": null,
+     "quote": "VIM superalloy and titanium investment castings (subsidiary Aerolloy), including for industrial gas turbine applications",
+     "also_research_maker": true
+    },
+    {
+     "cik": null,
+     "name": "Rangeview (private)",
+     "tickers": [],
+     "exchange": null,
+     "source": "research",
+     "cue": null,
+     "hits": 0,
+     "doc_url": "https://interestingengineering.com/military/kratos-rangeview-superalloy-castings",
+     "form": null,
+     "filed": null,
+     "quote": "Superalloy castings (new US foundry) supplying Kratos engines. IGT relevance unknown.",
+     "also_research_maker": true
+    },
+    {
+     "cik": null,
+     "name": "SpaceX (Bastrop TX foundry)",
+     "tickers": [],
+     "exchange": null,
+     "source": "research",
+     "cue": null,
+     "hits": 0,
+     "doc_url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-starts-in-house-turbine-blade-manufacturing-to-boost-gas-powered-generator-output-for-elons-ai-data-centers-new-manufacturing-strategy-cuts-generator-delays-by-18-months",
+     "form": null,
+     "filed": null,
+     "quote": "Captive superalloy blade and vane castings for its own gas turbine fleet",
+     "also_research_maker": true
+    }
+   ],
+   "buyers": []
+  }
+ ],
+ "companies": [
+  {
+   "key": "0000004281",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "tickers": [
+    "HWM"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 6,
+   "sic": "3350",
+   "sic_desc": "Rolling Drawing & Extruding of  Nonferrous Metals",
+   "revenue_usd": 8252000000,
+   "net_income_usd": 1508000000,
+   "public_float_usd": 75000000000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": true,
+   "new_to_engine": false
+  },
+  {
+   "key": "0000095029",
+   "cik": "0000095029",
+   "name": "STURM RUGER & CO INC",
+   "tickers": [
+    "RGR"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 4,
+   "sic": "3480",
+   "sic_desc": "Ordnance & Accessories, (No Vehicles/Guided Missiles)",
+   "revenue_usd": 546057000,
+   "net_income_usd": -4391000,
+   "public_float_usd": 582798000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true
+  },
+  {
+   "key": "0002107018",
+   "cik": "0002107018",
+   "name": "DPC Holdings PLC",
+   "tickers": [
+    "DPC"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 2,
+   "sic": "3360",
+   "sic_desc": "Nonferrous Foundries (Castings)",
+   "revenue_usd": null,
+   "net_income_usd": null,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false
+  },
+  {
+   "key": "0001397016",
+   "cik": "0001397016",
+   "name": "Optex Systems Holdings Inc",
+   "tickers": [
+    "OPXS"
+   ],
+   "exchange": "Nasdaq",
+   "source": "edgar",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 2,
+   "sic": "3827",
+   "sic_desc": "Optical Instruments & Lenses",
+   "revenue_usd": 41337000,
+   "net_income_usd": 5147000,
+   "public_float_usd": 25591141,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-09-28",
+   "in_universe": false,
+   "new_to_engine": true
+  },
+  {
+   "key": "name:anhuiyingliuelectromechanical",
+   "cik": null,
+   "name": "Anhui Yingliu Electromechanical",
+   "tickers": [
+    "603308"
+   ],
+   "exchange": "SSE",
+   "source": "research",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 0,
+   "sic": null,
+   "sic_desc": null,
+   "revenue_usd": null,
+   "net_income_usd": null,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false
+  },
+  {
+   "key": "name:consolidatedprecisionproducts",
+   "cik": null,
+   "name": "Consolidated Precision Products (CPP)",
+   "tickers": [],
+   "exchange": null,
+   "source": "research",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 0,
+   "sic": null,
+   "sic_desc": null,
+   "revenue_usd": null,
+   "net_income_usd": null,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false
+  },
+  {
+   "key": "name:pccairfoils",
+   "cik": null,
+   "name": "PCC Airfoils",
+   "tickers": [],
+   "exchange": null,
+   "source": "research",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 0,
+   "sic": null,
+   "sic_desc": null,
+   "revenue_usd": null,
+   "net_income_usd": null,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false
+  },
+  {
+   "key": "name:ptcindustriesaerolloytechnologies",
+   "cik": null,
+   "name": "PTC Industries / Aerolloy Technologies",
+   "tickers": [
+    "PTCIL"
+   ],
+   "exchange": "NSE",
+   "source": "research",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 0,
+   "sic": null,
+   "sic_desc": null,
+   "revenue_usd": null,
+   "net_income_usd": null,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false
+  },
+  {
+   "key": "name:rangeview",
+   "cik": null,
+   "name": "Rangeview (private)",
+   "tickers": [],
+   "exchange": null,
+   "source": "research",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 0,
+   "sic": null,
+   "sic_desc": null,
+   "revenue_usd": null,
+   "net_income_usd": null,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false
+  },
+  {
+   "key": "name:spacex",
+   "cik": null,
+   "name": "SpaceX (Bastrop TX foundry)",
+   "tickers": [],
+   "exchange": null,
+   "source": "research",
+   "parts": [
+    "sx-ds-eq-castings"
+   ],
+   "hits": 0,
+   "sic": null,
+   "sic_desc": null,
+   "revenue_usd": null,
+   "net_income_usd": null,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false
+  }
+ ],
+ "stats": {
+  "parts": 1,
+  "parts_with_edgar_suppliers": 1,
+  "companies": 10,
+  "with_tickers": 6
+ }
+}

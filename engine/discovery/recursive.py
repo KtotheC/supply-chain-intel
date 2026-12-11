@@ -1306,7 +1306,10 @@ def export_site(sector):
     from engine.discovery import connections as CN
     allc = []
     for s in sorted(set(config.chain_sectors()) | {sector}):
-        allc += [dict(c, sector=s) for c in chains(s)]
+        for c in chains(s):
+            if any(x["chain"] == c["chain"] for x in allc):
+                print(f"warning: chain {c['chain']!r} exists in sectors {[x['sector'] for x in allc if x['chain'] == c['chain']][0]!r} and {s!r}; the {s!r} one is skipped", file=sys.stderr); continue
+            allc.append(dict(c, sector=s))
     allc.sort(key=lambda c: CN.chain_rank(c["chain"]))
     X = CN.compute(allc)
     out = []
@@ -1355,6 +1358,7 @@ def export_site(sector):
                         gaps=c.get("gaps"), customer_investments=c.get("customer_investments")))
     p = os.path.join(config.sector_dir(sector), "site", "chains.json")
     from engine.discovery import candidates as CD      # imported here: candidates imports this module
+    os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(dict(generated=TODAY, chains=out, candidates=CD.site_rows(),
                     connections=dict(links=X["links"], pairs=X["pairs"], companies=X["companies"])), open(p, "w"), indent=1, ensure_ascii=False)
     return p

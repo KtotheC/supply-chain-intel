@@ -1,0 +1,9 @@
+{"investment castings":{
+ "make":[{"cik":"0000000001","name":"Alpha Castings Inc","tickers":[],"sic":"3324","hits":5,"latest":{"form":"10-K","date":"2026-02-01","url":"https://sec.example/alpha.htm"}},
+         {"cik":"0000000002","name":"Beta Forge Corp","tickers":["BETA"],"sic":"3462","hits":3,"latest":{"form":"10-Q","date":"2026-05-01","url":"https://sec.example/beta.htm"}},
+         {"cik":"0000000003","name":"Big Bank Holdings","tickers":["BANK"],"sic":"6022","hits":9,"latest":{"form":"10-K","date":"2026-02-01","url":"https://sec.example/bank.htm"}},
+         {"cik":"0000000004","name":"Blank Check Acq","tickers":[],"sic":"6770","hits":4,"latest":{"form":"10-K","date":"2026-02-01","url":"https://sec.example/spac.htm"}}],
+ "supply":[{"cik":"0000000002","name":"Beta Forge Corp","tickers":["BETA"],"sic":"3462","hits":2,"latest":{"form":"10-K","date":"2026-03-01","url":"https://sec.example/beta2.htm"}},
+           {"cik":"0000000005","name":"Gamma Supply Ltd","tickers":[],"sic":"3490","hits":1,"latest":{"form":"20-F","date":"2026-04-01","url":"https://sec.example/gamma.htm"}}],
+ "buy":[{"cik":"0000000006","name":"Buyer Engines Inc","tickers":["BUYR"],"sic":"3510","hits":7,"latest":{"form":"10-K","date":"2026-02-01","url":"https://sec.example/buyer.htm"}},
+        {"cik":"0000000002","name":"Beta Forge Corp","tickers":["BETA"],"sic":"3462","hits":1,"latest":{"form":"10-K","date":"2026-02-01","url":"https://sec.example/betab.htm"}}]}}
