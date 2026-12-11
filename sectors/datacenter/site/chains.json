@@ -16589,7 +16589,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "7 makers: 5 keep_flagged, 2 not_checked; listed: CVD Equipment Corporation (Nasdaq:CVV), Centorr Vacuum Industries (AMETEK) (subsidiary), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE), SECO/WARWICK S.A. (GPW Warsaw:SWG)",
+         "text": "7 makers: 5 keep_flagged, 2 not_checked; listed: CVD Equipment Corporation (Nasdaq:CVV), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE), SECO/WARWICK S.A. (GPW Warsaw:SWG)",
          "cls": "",
          "url": null
         }
@@ -28974,10 +28974,10 @@
      "conflict": null,
      "spot_check": null,
      "node_id": "custom-high-temp-vacuum-furnace-builders",
-     "name": "Centorr Vacuum Industries (AMETEK)",
+     "name": "Centorr Vacuum Industries",
      "country": "US",
-     "listing": "subsidiary",
-     "status": "subsidiary",
+     "listing": "private",
+     "status": "private",
      "market_cap_usd": null,
      "market_cap_date": null,
      "market_cap_checked": null,
@@ -39249,7 +39249,7 @@
     "public_by_level": {
      "filing": 78,
      "company": 12,
-     "unconfirmed": 423
+     "unconfirmed": 422
     },
     "conflicts": 4,
     "researched_nodes_without_confirmed_maker": 30,
@@ -39258,9 +39258,9 @@
       "kind": "maker",
       "stratum": "confirmed",
       "chain": "all",
-      "n": 43,
-      "correct": 36,
-      "partly": 6,
+      "n": 50,
+      "correct": 42,
+      "partly": 7,
       "wrong": 0,
       "cannot_tell": 1
      },
@@ -39268,20 +39268,20 @@
       "kind": "maker",
       "stratum": "not yet confirmed",
       "chain": "all",
-      "n": 137,
-      "correct": 77,
-      "partly": 53,
-      "wrong": 4,
-      "cannot_tell": 3
+      "n": 160,
+      "correct": 87,
+      "partly": 64,
+      "wrong": 5,
+      "cannot_tell": 4
      },
      {
       "kind": "edge",
       "stratum": "all",
       "chain": "all",
-      "n": 90,
-      "correct": 82,
-      "partly": 7,
-      "wrong": 1,
+      "n": 105,
+      "correct": 94,
+      "partly": 9,
+      "wrong": 2,
       "cannot_tell": 0
      },
      {
@@ -57179,7 +57179,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "13 makers: 1 keep, 8 keep_flagged, 4 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), China Rare Earth Resources and Technology (SZSE:000831), Xiamen Tungsten (Jinlong Rare Earth) (SSE:600549), Shenghe Resources Holding (SSE:600392), USA Rare Earth, Inc. (NASDAQ:USAR), Energy Fuels Inc. (NYSE American / TSX:UUUU)",
+         "text": "13 makers: 1 keep, 8 keep_flagged, 4 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), China Rare Earth Resources and Technology (SZSE:000831), Xiamen Tungsten (Jinlong Rare Earth) (SSE:600549), Shenghe Resources Holding (SSE:600392), USA Rare Earth, Inc. (NASDAQ:USAR), Energy Fuels Inc. (NYSE American:UUUU)",
          "cls": "",
          "url": null
         }
@@ -72034,7 +72034,7 @@
      "node_id": "heavy-rare-earth-separation-yttrium",
      "name": "Energy Fuels Inc.",
      "country": "US",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -85492,9 +85492,9 @@
       "kind": "maker",
       "stratum": "confirmed",
       "chain": "all",
-      "n": 43,
-      "correct": 36,
-      "partly": 6,
+      "n": 50,
+      "correct": 42,
+      "partly": 7,
       "wrong": 0,
       "cannot_tell": 1
      },
@@ -85502,20 +85502,20 @@
       "kind": "maker",
       "stratum": "not yet confirmed",
       "chain": "all",
-      "n": 137,
-      "correct": 77,
-      "partly": 53,
-      "wrong": 4,
-      "cannot_tell": 3
+      "n": 160,
+      "correct": 87,
+      "partly": 64,
+      "wrong": 5,
+      "cannot_tell": 4
      },
      {
       "kind": "edge",
       "stratum": "all",
       "chain": "all",
-      "n": 90,
-      "correct": 82,
-      "partly": 7,
-      "wrong": 1,
+      "n": 105,
+      "correct": 94,
+      "partly": 9,
+      "wrong": 2,
       "cannot_tell": 0
      },
      {
@@ -97229,7 +97229,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "12 makers: 8 keep_flagged, 4 not_checked; listed: PVA TePla AG (Xetra (Frankfurt):TPE), ULVAC, Inc. (Tokyo Stock Exchange:6728), Shimadzu Corporation (Tokyo Stock Exchange:7701), ALD Vacuum Technologies GmbH (subsidiary), Centorr Vacuum Industries (subsidiary), SECO/WARWICK S.A. (incl. Retech) (Warsaw Stock Exchange:SWG)",
+         "text": "12 makers: 8 keep_flagged, 4 not_checked; listed: PVA TePla AG (Xetra (Frankfurt):TPE), ULVAC, Inc. (Tokyo Stock Exchange:6728), Shimadzu Corporation (Tokyo Stock Exchange:7701), ALD Vacuum Technologies GmbH (subsidiary), SECO/WARWICK S.A. (incl. Retech) (Warsaw Stock Exchange:SWG), Chugai Ro Co., Ltd. (Tokyo Stock Exchange:1964)",
          "cls": "",
          "url": null
         }
@@ -97488,7 +97488,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "8 makers: 4 keep_flagged, 4 not_checked; listed: SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE), Centorr Vacuum Industries (AMETEK) (subsidiary)",
+         "text": "8 makers: 4 keep_flagged, 4 not_checked; listed: SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE)",
          "cls": "",
          "url": null
         }
@@ -104956,10 +104956,10 @@
      "conflict": null,
      "spot_check": null,
      "node_id": "vacuum-brazing-furnaces",
-     "name": "Centorr Vacuum Industries (AMETEK)",
+     "name": "Centorr Vacuum Industries",
      "country": null,
-     "listing": "subsidiary",
-     "status": "subsidiary",
+     "listing": "private",
+     "status": "private",
      "market_cap_usd": null,
      "market_cap_date": null,
      "market_cap_checked": null,
@@ -110019,8 +110019,8 @@
      "node_id": "cucr-sintering-furnaces",
      "name": "Centorr Vacuum Industries",
      "country": null,
-     "listing": "subsidiary",
-     "status": "subsidiary",
+     "listing": "private",
+     "status": "private",
      "market_cap_usd": null,
      "market_cap_date": null,
      "market_cap_checked": null,
@@ -113163,7 +113163,7 @@
     "public_by_level": {
      "filing": 43,
      "company": 8,
-     "unconfirmed": 290
+     "unconfirmed": 288
     },
     "conflicts": 1,
     "researched_nodes_without_confirmed_maker": 38,
@@ -113172,9 +113172,9 @@
       "kind": "maker",
       "stratum": "confirmed",
       "chain": "all",
-      "n": 43,
-      "correct": 36,
-      "partly": 6,
+      "n": 50,
+      "correct": 42,
+      "partly": 7,
       "wrong": 0,
       "cannot_tell": 1
      },
@@ -113182,20 +113182,20 @@
       "kind": "maker",
       "stratum": "not yet confirmed",
       "chain": "all",
-      "n": 137,
-      "correct": 77,
-      "partly": 53,
-      "wrong": 4,
-      "cannot_tell": 3
+      "n": 160,
+      "correct": 87,
+      "partly": 64,
+      "wrong": 5,
+      "cannot_tell": 4
      },
      {
       "kind": "edge",
       "stratum": "all",
       "chain": "all",
-      "n": 90,
-      "correct": 82,
-      "partly": 7,
-      "wrong": 1,
+      "n": 105,
+      "correct": 94,
+      "partly": 9,
+      "wrong": 2,
       "cannot_tell": 0
      },
      {
@@ -118395,7 +118395,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "11 makers: 2 keep, 7 keep_flagged, 2 not_checked; listed: MP Materials Corp. (NYSE:MP), USA Rare Earth, Inc. (Nasdaq:USAR), Arnold Magnetic Technologies (Compass Diversified) (NYSE:CODI), Neo Performance Materials (TSX:NEO), Energy Fuels Inc. (NYSE:UUUU), JL Mag Rare-Earth (public)",
+         "text": "11 makers: 2 keep, 7 keep_flagged, 2 not_checked; listed: MP Materials Corp. (NYSE:MP), USA Rare Earth, Inc. (Nasdaq:USAR), Arnold Magnetic Technologies (Compass Diversified) (NYSE:CODI), Neo Performance Materials (TSX:NEO), Energy Fuels Inc. (NYSE American:UUUU), JL Mag Rare-Earth (public)",
          "cls": "",
          "url": null
         }
@@ -120046,7 +120046,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "3 makers: 3 keep_flagged; listed: Lynas Rare Earths (ASX:LYC), Energy Fuels Inc. (NYSE American / TSX:UUUU), USA Rare Earth, Inc. (incl. Serra Verde, Brazil) (Nasdaq:USAR)",
+         "text": "3 makers: 3 keep_flagged; listed: Lynas Rare Earths (ASX:LYC), Energy Fuels Inc. (NYSE American:UUUU), USA Rare Earth, Inc. (incl. Serra Verde, Brazil) (Nasdaq:USAR)",
          "cls": "",
          "url": null
         }
@@ -123443,7 +123443,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "7 makers: 2 keep, 2 keep_flagged, 3 not_checked; listed: MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (Korean Metals Plant via acquired Australian Strategic Materials) (NYSE American / TSX:UUUU), Less Common Metals Ltd (UK) (Nasdaq:USAR), ReAlloys Inc. (Nasdaq (assumed, not verified):ALOY), Neo Performance Materials (TSX:NEO), Chinese metal and alloy makers (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, China Rare Earth Resources SZSE:000831, Xiamen Tungsten SSE:600549, Ganzhou/Baotou smelters; magnet makers JL Mag, Zhong Ke San Huan, Ningbo Yunsheng with in-house alloy) (public)",
+         "text": "7 makers: 2 keep, 2 keep_flagged, 3 not_checked; listed: MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (Korean Metals Plant via acquired Australian Strategic Materials) (NYSE American:UUUU), Less Common Metals Ltd (UK) (Nasdaq:USAR), ReAlloys Inc. (Nasdaq (assumed, not verified):ALOY), Neo Performance Materials (TSX:NEO), Chinese metal and alloy makers (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, China Rare Earth Resources SZSE:000831, Xiamen Tungsten SSE:600549, Ganzhou/Baotou smelters; magnet makers JL Mag, Zhong Ke San Huan, Ningbo Yunsheng with in-house alloy) (public)",
          "cls": "",
          "url": null
         }
@@ -125387,7 +125387,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "10 makers: 2 keep, 7 keep_flagged, 1 not_checked; listed: Energy Fuels Inc. (NYSE American / TSX:UUUU), MP Materials Corp. (NYSE:MP), Lynas Rare Earths (ASX:LYC), Neo Performance Materials (Silmet, Estonia) (TSX:NEO), China Northern Rare Earth (Group) High-Tech (SSE:600111), Shenghe Resources Holding (SSE:600392)",
+         "text": "10 makers: 2 keep, 7 keep_flagged, 1 not_checked; listed: Energy Fuels Inc. (NYSE American:UUUU), MP Materials Corp. (NYSE:MP), Lynas Rare Earths (ASX:LYC), Neo Performance Materials (Silmet, Estonia) (TSX:NEO), China Northern Rare Earth (Group) High-Tech (SSE:600111), Shenghe Resources Holding (SSE:600392)",
          "cls": "",
          "url": null
         }
@@ -125636,7 +125636,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "8 makers: 2 keep, 4 keep_flagged, 2 not_checked; listed: Energy Fuels Inc. (Korean Metals Plant via ASM) (NYSE American / TSX:UUUU), USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) (NASDAQ:USAR), MP Materials Corp. (Independence, Fort Worth TX) (NYSE:MP), REalloys Inc. (PMTCM Euclid, Ohio; SRC arrangement) (NASDAQ:ALOY), LS Eco Energy (Vietnam metal plant) (KOSDAQ:229640), China Northern Rare Earth (Group) High-Tech (SSE:600111)",
+         "text": "8 makers: 2 keep, 4 keep_flagged, 2 not_checked; listed: Energy Fuels Inc. (Korean Metals Plant via ASM) (NYSE American:UUUU), USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) (NASDAQ:USAR), MP Materials Corp. (Independence, Fort Worth TX) (NYSE:MP), REalloys Inc. (PMTCM Euclid, Ohio; SRC arrangement) (NASDAQ:ALOY), LS Eco Energy (Vietnam metal plant) (KOSDAQ:229640), China Northern Rare Earth (Group) High-Tech (SSE:600111)",
          "cls": "",
          "url": null
         }
@@ -130126,7 +130126,7 @@
      "node_id": "ndfeb-magnets",
      "name": "Energy Fuels Inc.",
      "country": "US",
-     "listing": "NYSE:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -130610,7 +130610,7 @@
      "node_id": "heavy-rare-earths-dy-tb",
      "name": "Energy Fuels Inc.",
      "country": "US",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -130820,7 +130820,7 @@
      "node_id": "ndpr-metal-alloy",
      "name": "Energy Fuels Inc. (Korean Metals Plant via acquired Australian Strategic Materials)",
      "country": "US/Canada, plant in South Korea",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -130946,7 +130946,7 @@
      "node_id": "ree-metallization-reduction",
      "name": "Energy Fuels Inc. (Korean Metals Plant via ASM)",
      "country": "South Korea (plant), US (parent)",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -131114,7 +131114,7 @@
      "node_id": "ree-solvent-extraction-separation",
      "name": "Energy Fuels Inc.",
      "country": null,
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -138537,9 +138537,9 @@
       "kind": "maker",
       "stratum": "confirmed",
       "chain": "all",
-      "n": 43,
-      "correct": 36,
-      "partly": 6,
+      "n": 50,
+      "correct": 42,
+      "partly": 7,
       "wrong": 0,
       "cannot_tell": 1
      },
@@ -138547,20 +138547,20 @@
       "kind": "maker",
       "stratum": "not yet confirmed",
       "chain": "all",
-      "n": 137,
-      "correct": 77,
-      "partly": 53,
-      "wrong": 4,
-      "cannot_tell": 3
+      "n": 160,
+      "correct": 87,
+      "partly": 64,
+      "wrong": 5,
+      "cannot_tell": 4
      },
      {
       "kind": "edge",
       "stratum": "all",
       "chain": "all",
-      "n": 90,
-      "correct": 82,
-      "partly": 7,
-      "wrong": 1,
+      "n": 105,
+      "correct": 94,
+      "partly": 9,
+      "wrong": 2,
       "cannot_tell": 0
      },
      {
@@ -187343,9 +187343,9 @@
       "kind": "maker",
       "stratum": "confirmed",
       "chain": "all",
-      "n": 43,
-      "correct": 36,
-      "partly": 6,
+      "n": 50,
+      "correct": 42,
+      "partly": 7,
       "wrong": 0,
       "cannot_tell": 1
      },
@@ -187353,20 +187353,20 @@
       "kind": "maker",
       "stratum": "not yet confirmed",
       "chain": "all",
-      "n": 137,
-      "correct": 77,
-      "partly": 53,
-      "wrong": 4,
-      "cannot_tell": 3
+      "n": 160,
+      "correct": 87,
+      "partly": 64,
+      "wrong": 5,
+      "cannot_tell": 4
      },
      {
       "kind": "edge",
       "stratum": "all",
       "chain": "all",
-      "n": 90,
-      "correct": 82,
-      "partly": 7,
-      "wrong": 1,
+      "n": 105,
+      "correct": 94,
+      "partly": 9,
+      "wrong": 2,
       "cannot_tell": 0
      },
      {
@@ -198244,7 +198244,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "9 makers: 1 keep, 7 keep_flagged, 1 not_checked; listed: Chemours (NYSE:CC), Tronox Holdings (NYSE:TROX), Rio Tinto (Richards Bay Minerals, QMM zirsil) (NYSE/LSE/ASX:RIO), Iluka Resources (ASX:ILU), Kenmare Resources (LSE / Euronext Dublin:KMR), Energy Fuels (incl. former Base Resources assets) (NYSE American / TSX:UUUU)",
+         "text": "9 makers: 1 keep, 7 keep_flagged, 1 not_checked; listed: Chemours (NYSE:CC), Tronox Holdings (NYSE:TROX), Rio Tinto (Richards Bay Minerals, QMM zirsil) (NYSE/LSE/ASX:RIO), Iluka Resources (ASX:ILU), Kenmare Resources (LSE / Euronext Dublin:KMR), Energy Fuels (incl. former Base Resources assets) (NYSE American:UUUU)",
          "cls": "",
          "url": null
         }
@@ -226207,7 +226207,7 @@
      "conflict": null,
      "spot_check": null,
      "node_id": "rhenium-hafnium-refining-equipment",
-     "name": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMETEK/PVA); Carbolite Gero (Verder); Nabertherm; Ipsen",
+     "name": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMG); Carbolite Gero (Verder); Nabertherm; Ipsen",
      "country": "US/Germany/UK",
      "listing": "private",
      "status": "private",
@@ -227007,7 +227007,7 @@
      "node_id": "zircon-flour-aero",
      "name": "Energy Fuels (incl. former Base Resources assets)",
      "country": "US (HMS in Kenya, Madagascar, Brazil)",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -229543,9 +229543,9 @@
       "kind": "maker",
       "stratum": "confirmed",
       "chain": "all",
-      "n": 43,
-      "correct": 36,
-      "partly": 6,
+      "n": 50,
+      "correct": 42,
+      "partly": 7,
       "wrong": 0,
       "cannot_tell": 1
      },
@@ -229553,20 +229553,20 @@
       "kind": "maker",
       "stratum": "not yet confirmed",
       "chain": "all",
-      "n": 137,
-      "correct": 77,
-      "partly": 53,
-      "wrong": 4,
-      "cannot_tell": 3
+      "n": 160,
+      "correct": 87,
+      "partly": 64,
+      "wrong": 5,
+      "cannot_tell": 4
      },
      {
       "kind": "edge",
       "stratum": "all",
       "chain": "all",
-      "n": 90,
-      "correct": 82,
-      "partly": 7,
-      "wrong": 1,
+      "n": 105,
+      "correct": 94,
+      "partly": 9,
+      "wrong": 2,
       "cannot_tell": 0
      },
      {
@@ -232718,7 +232718,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "9 makers: 3 keep, 4 keep_flagged, 2 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) (NYSE American / TSX:UUUU), USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) (NASDAQ:USAR), REalloys Inc. (NASDAQ:ALOY), SRE Vietnam (subsidiary of Tokai Trading Co., Ltd.) (subsidiary)",
+         "text": "9 makers: 3 keep, 4 keep_flagged, 2 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) (NYSE American:UUUU), USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) (NASDAQ:USAR), REalloys Inc. (NASDAQ:ALOY), SRE Vietnam (subsidiary of Tokai Trading Co., Ltd.) (subsidiary)",
          "cls": "",
          "url": null
         }
@@ -233539,7 +233539,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "9 makers: 2 keep, 4 keep_flagged, 3 not_checked; listed: Lynas Rare Earths (ASX:LYC), MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (NYSE American / TSX:UUUU), Neo Performance Materials (Silmet, Estonia) (TSX:NEO), Solvay rare earths, La Rochelle (subsidiary), Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others) (SSE / SZSE:600111 / 600392 / 600549)",
+         "text": "9 makers: 2 keep, 4 keep_flagged, 3 not_checked; listed: Lynas Rare Earths (ASX:LYC), MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (NYSE American:UUUU), Neo Performance Materials (Silmet, Estonia) (TSX:NEO), Solvay rare earths, La Rochelle (subsidiary), Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others) (SSE / SZSE:600111 / 600392 / 600549)",
          "cls": "",
          "url": null
         }
@@ -234231,7 +234231,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "12 makers: 4 keep, 5 keep_flagged, 3 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), MP Materials Corp. (NYSE:MP), Lynas Rare Earths (ASX:LYC), Iluka Resources (ASX:ILU), Energy Fuels Inc. (NYSE American / TSX:UUUU), Tronox Holdings plc (NYSE:TROX)",
+         "text": "12 makers: 4 keep, 5 keep_flagged, 3 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), MP Materials Corp. (NYSE:MP), Lynas Rare Earths (ASX:LYC), Iluka Resources (ASX:ILU), Energy Fuels Inc. (NYSE American:UUUU), Tronox Holdings plc (NYSE:TROX)",
          "cls": "",
          "url": null
         }
@@ -234381,14 +234381,6 @@
       }
      ],
      "children": [
-      {
-       "id": "rare-earth-solvent-extraction-reagents",
-       "name": "Solvent extraction equipment, extractants and acids for rare earth separation",
-       "kind": "equipment",
-       "terminal": false,
-       "terminal_reason": null,
-       "researched": true
-      },
       {
        "id": "ionic-clay-heavy-rare-earth-feed",
        "name": "Heavy rare earth feed (ionic clay mixed carbonate, xenotime) outside China",
@@ -235154,7 +235146,6 @@
      "parents": [
       "rare-earth-separation",
       "heavy-rare-earths-dy-tb",
-      "rare-earth-mining-concentrate",
       "samarium-oxide-metal"
      ],
      "content_per_parent": "Not quantified.",
@@ -236570,7 +236561,7 @@
       "Aclara Resources"
      ],
      "qualified_count": "1 operating non-China ionic clay MREC producer (Serra Verde); Lynas Malaysia separating small Dy/Tb volumes",
-     "makers": 11,
+     "makers": 10,
      "makers_confirmed": 2,
      "researched": true,
      "kind": "raw_material",
@@ -236612,7 +236603,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "11 makers: 1 keep, 7 keep_flagged, 3 not_checked; listed: USA Rare Earth, Inc. (Serra Verde Pela Ema mine) (Nasdaq:USAR), Lynas Rare Earths (ASX:LYC), Aclara Resources Inc. (TSX:ARA), Energy Fuels Inc. (NYSE American / TSX:UUUU), MP Materials Corp. (NYSE:MP), Critical Metals Corp. (Tanbreez, Greenland) (Nasdaq:CRML)",
+         "text": "10 makers: 1 keep, 6 keep_flagged, 3 not_checked; listed: USA Rare Earth, Inc. (Serra Verde Pela Ema mine) (Nasdaq:USAR), Lynas Rare Earths (ASX:LYC), Aclara Resources Inc. (TSX:ARA), Energy Fuels Inc. (NYSE American:UUUU), MP Materials Corp. (NYSE:MP), Ramaco Resources (Brook Mine, Wyoming) (Nasdaq:METC)",
          "cls": "",
          "url": null
         }
@@ -236812,7 +236803,7 @@
      ],
      "unexplored": [],
      "small": 0,
-     "unknown_cap": 9
+     "unknown_cap": 8
     },
     {
      "id": "custom-furnace-builders",
@@ -236931,7 +236922,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "9 makers: 1 keep, 3 keep_flagged, 5 not_checked; listed: ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) (TSE:6728), ALD Vacuum Technologies GmbH (subsidiary), SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG), Centorr Vacuum Industries (subsidiary), PVA TePla AG (XETRA:TPE)",
+         "text": "9 makers: 1 keep, 3 keep_flagged, 5 not_checked; listed: ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) (TSE:6728), ALD Vacuum Technologies GmbH (subsidiary), SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG), PVA TePla AG (XETRA:TPE)",
          "cls": "",
          "url": null
         }
@@ -239060,7 +239051,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "8 makers: 1 keep, 1 keep_flagged, 6 not_checked; listed: Lynas Rare Earths (ASX:LYC), Energy Fuels Inc. (NYSE American / TSX:UUUU), Neo Performance Materials (Silmet) (TSX:NEO), Solvay (La Rochelle) (Euronext Brussels:SOLB), Iluka Resources (ASX:ILU), Aclara Resources (TSX:ARA)",
+         "text": "8 makers: 1 keep, 1 keep_flagged, 6 not_checked; listed: Lynas Rare Earths (ASX:LYC), Energy Fuels Inc. (NYSE American:UUUU), Neo Performance Materials (Silmet) (TSX:NEO), Solvay (La Rochelle) (Euronext Brussels:SOLB), Iluka Resources (ASX:ILU), Aclara Resources (TSX:ARA)",
          "cls": "",
          "url": null
         }
@@ -240965,7 +240956,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "5 makers: 4 keep_flagged, 1 not_checked; listed: Serra Verde Group (Pela Ema, Goias, Brazil) (Nasdaq:USAR), Energy Fuels Inc. (NYSE American / TSX:UUUU), MP Materials (NYSE:MP), Lynas Rare Earths (ASX:LYC)",
+         "text": "5 makers: 4 keep_flagged, 1 not_checked; listed: Serra Verde Group (Pela Ema, Goias, Brazil) (Nasdaq:USAR), Energy Fuels Inc. (NYSE American:UUUU), MP Materials (NYSE:MP), Lynas Rare Earths (ASX:LYC)",
          "cls": "",
          "url": null
         }
@@ -241206,7 +241197,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "2 makers: 2 keep_flagged; listed: Energy Fuels Inc. (NYSE American / TSX:UUUU), Lynas Rare Earths (ASX:LYC)",
+         "text": "2 makers: 2 keep_flagged; listed: Energy Fuels Inc. (NYSE American:UUUU), Lynas Rare Earths (ASX:LYC)",
          "cls": "",
          "url": null
         }
@@ -241417,7 +241408,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "7 makers: 5 keep_flagged, 2 not_checked; listed: Energy Fuels Inc. (NYSE American / TSX:UUUU), Tronox Holdings plc (NYSE:TROX), Lynas Rare Earths (ASX:LYC), Iluka Resources (ASX:ILU), Kenmare Resources plc (LSE / Euronext Dublin:KMR)",
+         "text": "7 makers: 5 keep_flagged, 2 not_checked; listed: Energy Fuels Inc. (NYSE American:UUUU), Tronox Holdings plc (NYSE:TROX), Lynas Rare Earths (ASX:LYC), Iluka Resources (ASX:ILU), Kenmare Resources plc (LSE / Euronext Dublin:KMR)",
          "cls": "",
          "url": null
         }
@@ -247916,7 +247907,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "11 makers: 7 keep_flagged, 4 not_checked; listed: Aclara Resources (TSX:ARA), Ucore Rare Metals (TSXV:UCU), Energy Fuels Inc. (NYSE American / TSX:UUUU), USA Rare Earth, Inc. (Nasdaq:USAR), Rare Element Resources Ltd (OTC:REEMF), Neo Performance Materials Inc. (TSX:NEO)",
+         "text": "11 makers: 7 keep_flagged, 4 not_checked; listed: Aclara Resources (TSX:ARA), Ucore Rare Metals (TSXV:UCU), Energy Fuels Inc. (NYSE American:UUUU), USA Rare Earth, Inc. (Nasdaq:USAR), Rare Element Resources Ltd (OTC:REEMF), Neo Performance Materials Inc. (TSX:NEO)",
          "cls": "",
          "url": null
         }
@@ -249159,7 +249150,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "4 makers: 1 keep, 2 keep_flagged, 1 not_checked; listed: Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) (NYSE American / TSX:UUUU), REalloys Inc. (PMTCM, Euclid, Ohio) (Nasdaq:ALOY), Less Common Metals Ltd (UK) (Nasdaq:USAR), Chinese metal smelters (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, Xiamen Tungsten SSE:600549, China Rare Earth Resources SZSE:000831, Ganzhou and Baotou smelters) (public)",
+         "text": "4 makers: 1 keep, 2 keep_flagged, 1 not_checked; listed: Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) (NYSE American:UUUU), REalloys Inc. (PMTCM, Euclid, Ohio) (Nasdaq:ALOY), Less Common Metals Ltd (UK) (Nasdaq:USAR), Chinese metal smelters (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, Xiamen Tungsten SSE:600549, China Rare Earth Resources SZSE:000831, Ganzhou and Baotou smelters) (public)",
          "cls": "",
          "url": null
         }
@@ -251685,7 +251676,7 @@
        "label": "Makers",
        "items": [
         {
-         "text": "7 makers: 5 keep_flagged, 2 not_checked; listed: ULVAC, Inc. (TSE:6728), SECO/WARWICK S.A. (incl. Retech) (WSE (Warsaw):SWG), ALD Vacuum Technologies GmbH (Euronext Amsterdam:AMG), PVA TePla AG (XETRA:TPE), Centorr Vacuum Industries (subsidiary)",
+         "text": "7 makers: 5 keep_flagged, 2 not_checked; listed: ULVAC, Inc. (TSE:6728), SECO/WARWICK S.A. (incl. Retech) (WSE (Warsaw):SWG), ALD Vacuum Technologies GmbH (Euronext Amsterdam:AMG), PVA TePla AG (XETRA:TPE)",
          "cls": "",
          "url": null
         }
@@ -257125,7 +257116,7 @@
      "node_id": "ndpr-metal-alloy",
      "name": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
      "country": "South Korea (plant); US (parent)",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -257545,7 +257536,7 @@
      "node_id": "rare-earth-separation",
      "name": "Energy Fuels Inc.",
      "country": "United States (White Mesa Mill, Utah; Korean Metals Plant via ASM)",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": "",
@@ -257755,7 +257746,7 @@
      "node_id": "rare-earth-mining-concentrate",
      "name": "Energy Fuels Inc.",
      "country": "US",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -258215,7 +258206,7 @@
      "conflict": null,
      "spot_check": null,
      "node_id": "magnet-manufacturing-equipment",
-     "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK)",
+     "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum",
      "country": "Europe/US",
      "listing": "private",
      "status": "private",
@@ -258339,7 +258330,7 @@
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026080645/ea029900101ex99-1.htm",
      "confidence_quote": "Caremag scheduled for commissioning late 2026",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Carester's Caremag plant at Lacq is real and financed (EUR 216m) and is planned for magnet recycling and Dy/Tb separation. As of April 2026 coverage it had not started production, and the claimed capacities are full ramp-up targets.",
      "node_id": "magnet-recycling-alternatives",
      "name": "Carester SAS (Caremag)",
      "country": "France",
@@ -258570,7 +258561,7 @@
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1071236/000107123626000062/rrbi2q26investorpresenta.htm",
      "confidence_quote": "First commercial-scale production module of RapidSX machine; $75M project in Alexandria, LA (Red River Bancshares presentation, not a Ucore filing)",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Ucore owns the RapidSX solvent-extraction technology, but it is a developer with a demo plant in Kingston. Its Louisiana plant is not expected to be commissioned until H1 2027, and I found no evidence it sells equipment, extractants or acids to others.",
      "node_id": "rare-earth-solvent-extraction-reagents",
      "name": "Ucore Rare Metals (RapidSX)",
      "country": "Canada",
@@ -258847,7 +258838,7 @@
      "node_id": "ionic-clay-heavy-rare-earth-feed",
      "name": "Energy Fuels Inc.",
      "country": "US",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -258877,27 +258868,6 @@
      "verdict": "keep_flagged",
      "makes": "Heavy rare earth stream (SEG+) from Mountain Pass; expects separated Tb and Dy by end 2026; US$31.6m bill-and-hold mixed heavy REE sale",
      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-     "agreements": ""
-    },
-    {
-     "confidence": "unconfirmed",
-     "confidence_basis": "the verifier marked it keep flagged; no primary source confirms the product",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026100366/ea030552301ex99-1.htm",
-     "confidence_quote": "Tanbreez MRE 44.9 Mt at 0.38% TREO including about 27% HREO.",
-     "conflict": null,
-     "spot_check": null,
-     "node_id": "ionic-clay-heavy-rare-earth-feed",
-     "name": "Critical Metals Corp. (Tanbreez, Greenland)",
-     "country": "Greenland / Australia",
-     "listing": "Nasdaq:CRML",
-     "status": "public",
-     "market_cap_usd": null,
-     "market_cap_date": null,
-     "market_cap_checked": null,
-     "verified": 0,
-     "verdict": "keep_flagged",
-     "makes": "Eudialyte-hosted REE deposit, 44.9 Mt at 0.38% TREO with about 27% heavy REO; not producing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026100366/ea030552301ex99-1.htm",
      "agreements": ""
     },
     {
@@ -259368,12 +259338,12 @@
      "confidence_url": "https://rareearthexchanges.com/?p=178593",
      "confidence_quote": "Search summary names Centorr among furnace makers shaping rare earth supply chains; not opened.",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Centorr Vacuum Industries does make high-temperature vacuum and controlled-atmosphere furnaces, including sintering. But directory sources show it was bought out by its management in 1997 and name no later owner, so the AMETEK parent and NYSE:AME listing look ",
      "node_id": "custom-furnace-builders",
      "name": "Centorr Vacuum Industries",
      "country": "United States",
-     "listing": "subsidiary",
-     "status": "subsidiary",
+     "listing": "private",
+     "status": "private",
      "market_cap_usd": null,
      "market_cap_date": null,
      "market_cap_checked": null,
@@ -260380,7 +260350,7 @@
      "node_id": "heavy-rare-earth-separation-ex-china",
      "name": "Energy Fuels Inc.",
      "country": "USA",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -260565,7 +260535,7 @@
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
      "confidence_quote": "Listed in engine node known makers; not verified this run.",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Umicore's Euronext Brussels listing (UMI) is right, but it announced in 2020 that cobalt refining would move from Olen to Kokkola, and its output is mainly chemicals and battery materials. I found no evidence of 99.8% alloy-grade metal for SmCo.",
      "node_id": "alloy-grade-cobalt-refining",
      "name": "Umicore",
      "country": "Belgium",
@@ -260880,7 +260850,7 @@
      "confidence_url": "https://magneticsmag.com/?p=10780",
      "confidence_quote": "Netzsch developed new equipment for grinding and classifying sensitive powders for rare earth magnets.",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Netzsch is a German maker of jet mills, including inert-gas mills for NdFeB, but the node is for Chinese strip-caster, HD furnace and field-press builders, and Netzsch makes none of those.",
      "node_id": "ndfeb-equipment-chinese-builders",
      "name": "Netzsch (Netzsch Grinding and Dispersing)",
      "country": "Germany",
@@ -261153,7 +261123,7 @@
      "confidence_url": "https://www.ulvac.co.jp/en/news/20260507a/",
      "confidence_quote": "No direct source; engine lists it in other chains; strip-caster role is hypothesis.",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Pfeiffer Vacuum makes dry and Roots pumps and chambers, but not strip-caster vessels or chill-wheel assemblies. The Busch-controlled status is supported only loosely: a 2023 domination agreement is reported, and I did not confirm whether it is delisted.",
      "node_id": "vacuum-pumping-chambers-strip-caster",
      "name": "Pfeiffer Vacuum Technology (Busch Group)",
      "country": "Germany",
@@ -262060,7 +262030,7 @@
      "node_id": "pilot-demo-plants-sx",
      "name": "Energy Fuels Inc.",
      "country": null,
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -262854,7 +262824,7 @@
      "confidence_url": null,
      "confidence_quote": null,
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Elmet (Elmet Technologies, Maine) makes molybdenum and tungsten products, so moly hot-zone parts are plausible, but I know of no graphite hot zones, and I believe it is privately held, so the ELMT ticker looks wrong. SEC lists Elmet Group Co. as a registrant (",
      "node_id": "high-purity-graphite-moly-hot-zones-magnet-furnaces",
      "name": "Elmet Group Co.",
      "country": "US",
@@ -264916,7 +264886,7 @@
      "node_id": "heavy-ree-feedstock-ionic-clay-monazite",
      "name": "Energy Fuels Inc.",
      "country": null,
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -264933,7 +264903,7 @@
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
      "confidence_quote": "Submitter quote: $31.6M bill-and-hold sale of a mixed heavy rare earth product; agreed to extend HREE refining at Mountain Pass. The quote tool did not re-surface the sentence in this pass.",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. MP makes a stockpiled SEG+ heavy-REE concentrate at Mountain Pass, not clay or xenotime feed. It stopped all third-party REO sales in July 2025, and the $31.6M figure is a year-over-year revenue decline, not a 2026 heavy-product sale.",
      "node_id": "heavy-ree-feedstock-ionic-clay-monazite",
      "name": "MP Materials",
      "country": null,
@@ -265000,7 +264970,7 @@
      "node_id": "rare-earth-radioactive-residue-management",
      "name": "Energy Fuels Inc.",
      "country": null,
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -265042,7 +265012,7 @@
      "node_id": "thorium-uranium-licensing",
      "name": "Energy Fuels Inc.",
      "country": "US",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -265059,7 +265029,7 @@
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm",
      "confidence_quote": "Mineral sands co-products include monazite, which Tronox also supplies to customers.",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Tronox sells monazite from its mineral sands operations, historically as a low-grade waste stream, and its rare-earth processing is still planned (about 2027). It is a feed supplier, not a licensed thorium/uranium residue handler, and I could not confirm the c",
      "node_id": "thorium-uranium-licensing",
      "name": "Tronox Holdings plc",
      "country": "UK/US",
@@ -266970,7 +266940,7 @@
      "confidence_url": null,
      "confidence_quote": null,
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Schunk's company page lists isostatically pressed graphite in its range, but I found no evidence of the specific large fine-grain/extruded blocks for NdPr electrolysis anodes and cell linings.",
      "node_id": "isostatic-graphite-anodes-cell-lining",
      "name": "Schunk Carbon Technology",
      "country": null,
@@ -267012,7 +266982,7 @@
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_ex99-1.htm",
      "confidence_quote": "Langeloth produces technical oxide, pure molybdenum trioxide and rhenium; operations temporarily suspended January 2026. Resumption not confirmed.",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Langeloth roasts molybdenum concentrate into oxide, which is not hydrogen-reduced Mo powder. The January 2026 suspension ended with roasting resuming in April 2026, and by Q3 volumes were back at plan.",
      "node_id": "molybdenum-oxide-powder-rare-earth",
      "name": "Centerra Gold Inc. (Langeloth Metallurgical Facility, Molybdenum Business Unit)",
      "country": null,
@@ -267541,7 +267511,7 @@
      "node_id": "reo-metallization-furnaces",
      "name": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
      "country": "South Korea (plant); US (parent)",
-     "listing": "NYSE American / TSX:UUUU",
+     "listing": "NYSE American:UUUU",
      "status": "public",
      "market_cap_usd": null,
      "market_cap_date": null,
@@ -267894,7 +267864,7 @@
      "confidence_url": "https://www.sesotec.com",
      "confidence_quote": "Sensor sorter makers (knowledge; not opened).",
      "conflict": null,
-     "spot_check": null,
+     "spot_check": "Spot check: a closely related product, not the exact part. Sesotec, Redwave and Pellenc ST do make magnetic, XRF, optical and metal-detection sorters, but these are general scrap and waste sorters. I found no evidence of NdFeB/SmCo magnet identification equipment.",
      "node_id": "magnet-identification-sorting-tech",
      "name": "Sesotec / Redwave / Pellenc ST",
      "country": "Germany/Austria/France",
@@ -268360,8 +268330,8 @@
      "node_id": "magnet-line-fabrication-capacity",
      "name": "Centorr Vacuum Industries",
      "country": "US",
-     "listing": "subsidiary",
-     "status": "subsidiary",
+     "listing": "private",
+     "status": "private",
      "market_cap_usd": null,
      "market_cap_date": null,
      "market_cap_checked": null,
@@ -268904,16 +268874,16 @@
     "unloaded_cross_links": 4,
     "duplicate_node_names": 0,
     "dangling_cross_links": 0,
-    "makers": 570,
+    "makers": 569,
     "makers_by_level": {
      "filing": 50,
      "company": 16,
-     "unconfirmed": 504
+     "unconfirmed": 503
     },
     "public_by_level": {
      "filing": 50,
      "company": 16,
-     "unconfirmed": 326
+     "unconfirmed": 323
     },
     "conflicts": 4,
     "researched_nodes_without_confirmed_maker": 55,
@@ -268922,9 +268892,9 @@
       "kind": "maker",
       "stratum": "confirmed",
       "chain": "all",
-      "n": 43,
-      "correct": 36,
-      "partly": 6,
+      "n": 50,
+      "correct": 42,
+      "partly": 7,
       "wrong": 0,
       "cannot_tell": 1
      },
@@ -268932,20 +268902,20 @@
       "kind": "maker",
       "stratum": "not yet confirmed",
       "chain": "all",
-      "n": 137,
-      "correct": 77,
-      "partly": 53,
-      "wrong": 4,
-      "cannot_tell": 3
+      "n": 160,
+      "correct": 87,
+      "partly": 64,
+      "wrong": 5,
+      "cannot_tell": 4
      },
      {
       "kind": "edge",
       "stratum": "all",
       "chain": "all",
-      "n": 90,
-      "correct": 82,
-      "partly": 7,
-      "wrong": 1,
+      "n": 105,
+      "correct": 94,
+      "partly": 9,
+      "wrong": 2,
       "cannot_tell": 0
      },
      {
@@ -268967,6 +268937,26 @@
       "partly": 0,
       "wrong": 0,
       "cannot_tell": 1
+     },
+     {
+      "kind": "maker",
+      "stratum": "all",
+      "chain": "rare-earth-magnets",
+      "n": 30,
+      "correct": 16,
+      "partly": 12,
+      "wrong": 1,
+      "cannot_tell": 1
+     },
+     {
+      "kind": "edge",
+      "stratum": "all",
+      "chain": "rare-earth-magnets",
+      "n": 15,
+      "correct": 12,
+      "partly": 2,
+      "wrong": 1,
+      "cannot_tell": 0
      }
     ]
    }
@@ -296746,9 +296736,11 @@
      {
       "chain": "optical",
       "node_ids": [
+       "custom-high-temp-vacuum-furnace-builders",
        "graphite-purification-furnaces"
       ],
       "nodes": [
+       "Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers",
        "Halogen purification and graphitization furnaces"
       ]
      },
@@ -296766,10 +296758,12 @@
      {
       "chain": "electrical-distribution",
       "node_ids": [
-       "cucr-sintering-furnaces"
+       "cucr-sintering-furnaces",
+       "vacuum-brazing-furnaces"
       ],
       "nodes": [
-       "Vacuum sintering/infiltration furnaces and vacuum arc melting furnaces"
+       "Vacuum sintering/infiltration furnaces and vacuum arc melting furnaces",
+       "Vacuum brazing and metallizing (H2 wet atmosphere) furnaces"
       ]
      },
      {
@@ -296794,30 +296788,6 @@
       "nodes": [
        "Custom vacuum and hydrogen furnace builders (ALD, SECO/WARWICK, Ipsen, ULVAC, Centorr)",
        "Custom vacuum chamber fabrication and engineering capacity"
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Centorr Vacuum Industries (AMETEK)",
-    "listing": "",
-    "chains": [
-     {
-      "chain": "optical",
-      "node_ids": [
-       "custom-high-temp-vacuum-furnace-builders"
-      ],
-      "nodes": [
-       "Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers"
-      ]
-     },
-     {
-      "chain": "electrical-distribution",
-      "node_ids": [
-       "vacuum-brazing-furnaces"
-      ],
-      "nodes": [
-       "Vacuum brazing and metallizing (H2 wet atmosphere) furnaces"
       ]
      }
     ]
@@ -298834,7 +298804,7 @@
    },
    {
     "name": "Energy Fuels Inc.",
-    "listing": "NYSE American / TSX:UUUU",
+    "listing": "NYSE American:UUUU",
     "chains": [
      {
       "chain": "gas-turbines",

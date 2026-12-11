@@ -717,6 +717,557 @@
    "to": "cooling/magnet-furnaces-strip-caster",
    "was": "cooling/vim-furnaces",
    "why": "Consarc is a listed maker; same equipment"
+  },
+  {
+   "fix": "drop_wrong_maker",
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Critical Metals Corp. (Tanbreez, Greenland)",
+   "why": "Tanbreez is an eudialyte-hosted deposit that is not producing, so Critical Metals supplies no ionic-clay or xenotime heavy-REE feed today. The claim itself says 'not producing'."
+  },
+  {
+   "fix": "listing",
+   "chain": "aero-engines",
+   "node": "rhenium-hafnium-refining-equipment",
+   "company": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMETEK/PVA); Carbolite Gero (Verder); Nabertherm; Ipsen",
+   "before": {
+    "name": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMETEK/PVA); Carbolite Gero (Verder); Nabertherm; Ipsen",
+    "status": "private",
+    "exchange": "",
+    "ticker": "",
+    "parent": null
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMG); Carbolite Gero (Verder); Nabertherm; Ipsen",
+    "status": "private",
+    "exchange": "",
+    "ticker": "",
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "electrical-distribution",
+   "node": "vacuum-brazing-furnaces",
+   "company": "Centorr Vacuum Industries (AMETEK)",
+   "before": {
+    "name": "Centorr Vacuum Industries (AMETEK)",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "NYSE:AME"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "electrical-distribution",
+   "node": "vi-brazing-furnace",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "electrical-distribution",
+   "node": "cucr-sintering-furnaces",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "optical",
+   "node": "custom-high-temp-vacuum-furnace-builders",
+   "company": "Centorr Vacuum Industries (AMETEK)",
+   "before": {
+    "name": "Centorr Vacuum Industries (AMETEK)",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "NYSE:AME"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-manufacturing-equipment",
+   "company": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK)",
+   "before": {
+    "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK)",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "after": {
+    "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "custom-furnace-builders",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE: AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-furnace-makers-strip-caster",
+   "company": "Centorr Vacuum Industries (AMETEK)",
+   "before": {
+    "name": "Centorr Vacuum Industries (AMETEK)",
+    "status": "subsidiary",
+    "exchange": "NYSE",
+    "ticker": "AME",
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "hydrogen-processing-hpms-equipment",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "NYSE:AME (AMETEK)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-line-fabrication-capacity",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "aero-engines",
+   "node": "zircon-flour-aero",
+   "company": "Energy Fuels (incl. former Base Resources assets)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ndpr-metal-alloy",
+   "company": "Energy Fuels Inc. (Korean Metals Plant via acquired Australian Strategic Materials)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ree-metallization-reduction",
+   "company": "Energy Fuels Inc. (Korean Metals Plant via ASM)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "gas-turbines",
+   "node": "calcined-zircon-flour",
+   "company": "Energy Fuels Inc (Base Resources Toliara/Kwale, Donald JV)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "gas-turbines",
+   "node": "yttria-ysz-powder",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "gas-turbines",
+   "node": "heavy-rare-earth-separation-yttrium",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "ndpr-metal-alloy",
+   "company": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-reduction-distillation",
+   "company": "Energy Fuels Inc. (Korean Metals Plant via ASM, pending)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "pilot-demo-plants-sx",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-ree-feedstock-ionic-clay-monazite",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-radioactive-residue-management",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "thorium-uranium-licensing",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "recycling-hydromet-reagents-equipment",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "reo-metallization-furnaces",
+   "company": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "remove_wrong_link",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-solvent-extraction-reagents",
+   "removed": "rare-earth-mining-concentrate",
+   "parents_after": [
+    "rare-earth-separation",
+    "heavy-rare-earths-dy-tb",
+    "samarium-oxide-metal"
+   ],
+   "why": "Solvent extraction separates individual rare earths after the concentrate is made, so it is downstream of mining and concentrate rather than an input to it. The explanation itself is accurate."
   }
  ]
 }

@@ -18553,9 +18553,9 @@
    "verdict": "not_checked"
   },
   {
-   "name": "Centorr Vacuum Industries (AMETEK)",
-   "status": "subsidiary",
-   "parent": "NYSE:AME",
+   "name": "Centorr Vacuum Industries",
+   "status": "private",
+   "parent": null,
    "makes": "High-temperature vacuum furnaces (unverified for brazing).",
    "new_to_engine": false,
    "market_cap_usd": null,
@@ -18582,8 +18582,11 @@
     "source_type": "industry_report",
     "date": "2026"
    },
-   "listing_check": "parent NYSE:AME (not re-verified)",
-   "corrections": "SEC search for 'Centorr' returned zero hits in 10-K. The source is a market report blog with no content on Centorr. Listing field empty; should name the parent. Centorr is a subsidiary of AMETEK Specialty Metal Products. High-temperature vacuum furnaces are plausible, brazing is not shown."
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
+   "corrections": "SEC search for 'Centorr' returned zero hits in 10-K. The source is a market report blog with no content on Centorr. Listing field empty; should name the parent. Centorr is a subsidiary of AMETEK Specialty Metal Products. High-temperature vacuum furnaces are plausible, brazing is not shown.",
+   "exchange": null,
+   "ticker": null,
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "Nippon Steel",
@@ -26022,9 +26025,9 @@
   },
   {
    "name": "Centorr Vacuum Industries",
-   "status": "subsidiary",
+   "status": "private",
    "makes": "High-temperature vacuum furnaces. Use in interrupters is unverified.",
-   "parent": "AMETEK (NYSE:AME)",
+   "parent": null,
    "evidence": [
     {
      "url": "https://www.secowarwick.com/en/brazing-vacuum-interrupters/",
@@ -26050,11 +26053,14 @@
     "source_type": "company_site",
     "date": "2026-12-11"
    },
-   "listing_check": "Parent AMETEK NYSE:AME",
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
    "corrections": "No evidence of interrupter brazing; a high-temperature furnace maker, inferred only. The engine known list also puts Centorr under private, so ownership is inconsistent.",
    "class_corrections": [
     "parent link: hypothesis, conflicts with engine known list"
-   ]
+   ],
+   "exchange": null,
+   "ticker": null,
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "TAV Vacuum Furnaces",
@@ -27070,8 +27076,8 @@
   },
   {
    "name": "Centorr Vacuum Industries",
-   "status": "subsidiary",
-   "parent": "AMETEK (NYSE:AME)",
+   "status": "private",
+   "parent": null,
    "makes": "High-temperature vacuum and controlled atmosphere sintering furnaces",
    "evidence": [
     {
@@ -27098,8 +27104,11 @@
     "source_type": "web_snippet",
     "date": "2026-12"
    },
-   "listing_check": "Subsidiary of AMETEK NYSE:AME; the subsidiary is unlisted",
-   "corrections": "The source is an aggregator supplier directory, so it is not primary. Vacuum sintering furnaces plausible; no CuCr link."
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
+   "corrections": "The source is an aggregator supplier directory, so it is not primary. Vacuum sintering furnaces plausible; no CuCr link.",
+   "exchange": null,
+   "ticker": null,
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "SECO/WARWICK S.A. (incl. Retech)",

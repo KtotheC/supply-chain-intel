@@ -34228,9 +34228,9 @@
    "verdict": "not_checked"
   },
   {
-   "name": "Centorr Vacuum Industries (AMETEK)",
-   "status": "subsidiary",
-   "parent": "NYSE:AME",
+   "name": "Centorr Vacuum Industries",
+   "status": "private",
+   "parent": null,
    "makes": "High-temperature graphite vacuum furnaces; pBN use unverified",
    "country": "US",
    "new_to_engine": false,
@@ -34253,8 +34253,11 @@
     "says": "Does not mention Centorr",
     "class": "hypothesis"
    },
-   "listing_check": "NYSE:AME (parent); subsidiary has no listing",
-   "corrections": "No source read; the cited CVD 10-K does not support it."
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
+   "corrections": "No source read; the cited CVD 10-K does not support it.",
+   "exchange": null,
+   "ticker": null,
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "ALD Vacuum Technologies (AMG Critical Materials)",
