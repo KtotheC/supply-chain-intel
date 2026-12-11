@@ -605,6 +605,118 @@
    "node": "vacuum-pumping-chambers-strip-caster",
    "to": "aero-engines/vacuum-pumps-exhaust-scrubbers-cvi",
    "was": "vacuum-pumps-and-exhaust-scrubbers-cvi"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "hdd-motors",
+   "to": "rare-earth-magnets/sintered-ndfeb-magnets",
+   "was": "rare-earth-magnets/sintered-ndfeb",
+   "why": "the sintered NdFeB part in this chain"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "hdd-motors",
+   "to": "cooling/ec-fans",
+   "was": "cooling/nidec-motors",
+   "why": "Nidec is a listed maker of this part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "defense-aerospace-actuators",
+   "to": "cooling/rotor-balancing-winding-equipment",
+   "was": "cooling/motor-winding-machines",
+   "why": "the cooling chain's motor winding equipment part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "bonded-hot-deformed-ndfeb",
+   "to": "cooling/ec-fans",
+   "was": "cooling/datacenter-cooling-motors-fans",
+   "why": "the cooling chain's fan and motor part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "jet-mill-classifier-systems",
+   "to": "cooling/magnet-furnaces-strip-caster",
+   "was": "gas-turbines/spheroidizing-furnaces",
+   "why": "Hosokawa Micron (Alpine jet mills) is a listed maker there; no gas-turbines part lists it"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-distillation-furnaces",
+   "to": "aero-engines/vim-var-esr-furnaces",
+   "was": "aero-engines/vacuum-melting-furnaces",
+   "why": "ALD, Consarc, Centorr and SECO/WARWICK are listed makers"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-induction-melting-furnaces",
+   "to": "aero-engines/vim-var-esr-furnaces",
+   "was": "aero-engines/vacuum-induction-melting-furnaces",
+   "why": "ALD, Consarc and Retech are listed makers"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-pumping-systems-melt",
+   "to": "ai-chips/high-vacuum-pumps-valves",
+   "was": "ai-chips/vacuum-pumps",
+   "why": "Ebara, Edwards and ULVAC are named for that part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-cobalt-alloy-melting",
+   "to": "cooling/samarium-cobalt",
+   "was": "cooling/arnold-magnetic-technologies",
+   "why": "Arnold (RECOMA SmCo) is a listed maker"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-equipment-non-chinese-vendors",
+   "to": "optical/custom-high-temp-vacuum-furnace-builders",
+   "was": "optical/custom-furnace-builders-cvi",
+   "why": "Centorr (AMETEK) is a listed maker"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "furnace-controls-power-supplies",
+   "to": "rare-earth-magnets/induction-power-supplies-melt",
+   "was": "electrical-distribution/induction-power-supplies-melt",
+   "why": "the overlapping part is in this chain, not electrical-distribution"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "furnace-controls-power-supplies",
+   "to": "aero-engines/induction-heating-furnaces-forging",
+   "was": "electrical-distribution/park-ohio-ajax-tocco",
+   "why": "Park-Ohio (Ajax Tocco) is a listed maker; no electrical-distribution part lists it as confirmed"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-line-fabrication-capacity",
+   "to": "aero-engines/vacuum-hydrogen-furnaces",
+   "was": "aero-engines/vacuum-furnaces",
+   "why": "Ipsen, Centorr and ALD are named for that part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "strip-caster-furnace-builders-capacity",
+   "to": "cooling/magnet-furnaces-strip-caster",
+   "was": "cooling/vim-furnaces",
+   "why": "Consarc is a listed maker; same equipment"
   }
  ]
 }

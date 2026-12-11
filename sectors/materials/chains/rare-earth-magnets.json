@@ -781,20 +781,22 @@
    "cross_links": [
     {
      "chain": "rare-earth-magnets",
-     "node_id": "sintered-ndfeb",
+     "node_id": "sintered-ndfeb-magnets",
      "relation": "same_product",
      "explanation": "HDD VCM magnets are a small high-spec slice of sintered NdFeB output; node id is a guess, verify against the chain.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "rare-earth-magnets/sintered-ndfeb"
     },
     {
      "chain": "cooling",
-     "node_id": "nidec-motors",
+     "node_id": "ec-fans",
      "relation": "shared_maker",
      "explanation": "Nidec (TSE:6594) is the dominant spindle-motor maker and also appears in cooling and AI-chips chains; node id is a guess.",
      "makers_in_common": [
       "Nidec"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "cooling/nidec-motors"
     }
    ],
    "added_by": "research",
@@ -959,10 +961,11 @@
     },
     {
      "chain": "cooling",
-     "node_id": "motor-winding-machines",
+     "node_id": "rotor-balancing-winding-equipment",
      "relation": "shared_equipment",
      "explanation": "Stator winding equipment used for actuator and fan motors.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "cooling/motor-winding-machines"
     },
     {
      "chain": "ai-chips",
@@ -1983,10 +1986,11 @@
     },
     {
      "chain": "cooling",
-     "node_id": "datacenter-cooling-motors-fans",
+     "node_id": "ec-fans",
      "relation": "shared_input",
      "explanation": "Cooling fan and pump motors may use bonded magnets (e.g. Arnold bonded magnets in commercial refrigeration motors). The node id was not checked in the index file.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "cooling/datacenter-cooling-motors-fans"
     }
    ],
    "added_by": "research",
@@ -13461,14 +13465,15 @@
      "class": "calculated"
     },
     {
-     "chain": "gas-turbines",
-     "node_id": "spheroidizing-furnaces",
+     "chain": "cooling",
+     "node_id": "magnet-furnaces-strip-caster",
      "relation": "shared_maker",
      "explanation": "Gas-turbine chain node for flame furnaces, classifiers and jet mills lists the same powder-equipment makers (Hosokawa Micron TSE:6277). Node id is approximate; I saw only the truncated text 'roidizing-furnaces'.",
      "makers_in_common": [
       "Hosokawa Micron"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "gas-turbines/spheroidizing-furnaces"
     }
    ],
    "substitution": "Ball or attritor milling in solvent (wet milling), used for some grades and bonded or SmCo powders (Lower throughput and more oxygen/contamination for sintered NdFeB; niche (hypothesis)); Hydrogen-based processes that skip fine milling (HPMS, hot-deformed routes) (Not mainstream; limited (hypothesis))",
@@ -15018,7 +15023,7 @@
    "cross_links": [
     {
      "chain": "aero-engines",
-     "node_id": "vacuum-melting-furnaces",
+     "node_id": "vim-var-esr-furnaces",
      "relation": "shared_maker",
      "explanation": "Other chains already name vacuum-furnace builders (ALD/AMG, Centorr/AMETEK, PVA TePla, Consarc, Nabertherm, SECO/WARWICK) and tantalum processors (Global Advanced Metals, Taniobis/JX, Ningxia Orient). Node id in the other chain is not verified; match by furnace-builder names. Same builders could in principle supply vacuum furnaces, but it is not confirmed that they sell Sm distillation units.",
      "class": "hypothesis",
@@ -15028,7 +15033,8 @@
       "Consarc (Inductotherm)",
       "SECO/WARWICK",
       "PVA TePla"
-     ]
+     ],
+     "remapped_from": "aero-engines/vacuum-melting-furnaces"
     },
     {
      "chain": "rare-earth-magnets",
@@ -15238,7 +15244,7 @@
     },
     {
      "chain": "aero-engines",
-     "node_id": "vacuum-induction-melting-furnaces",
+     "node_id": "vim-var-esr-furnaces",
      "relation": "shared_maker",
      "explanation": "This is a guess from the engine's known list. The same ALD, Consarc and Retech/SECO-WARWICK builders serve superalloy VIM in aero-engine and gas-turbine chains. The exact node id in those chains was not verified.",
      "class": "hypothesis",
@@ -15246,7 +15252,8 @@
       "ALD Vacuum Technologies",
       "Consarc",
       "Retech"
-     ]
+     ],
+     "remapped_from": "aero-engines/vacuum-induction-melting-furnaces"
     }
    ],
    "substitution": "Induction skull or arc melting, or vacuum induction with static mould casting instead of strip casting (Works for SmCo today, since SmCo ingot is often cast and then crushed. Strip casting mainly helps NdFeB. Hypothesis from process knowledge.); Used or refurbished furnaces, or Chinese-built furnaces (Chinese builders are cheaper, but Western defense customers may be unable to buy them. Hypothesis.)",
@@ -15530,7 +15537,7 @@
    "cross_links": [
     {
      "chain": "ai-chips",
-     "node_id": "vacuum-pumps",
+     "node_id": "high-vacuum-pumps-valves",
      "relation": "same_product",
      "explanation": "Semiconductor fabs use the same Edwards, Ebara, Pfeiffer, ULVAC, Shimadzu and Osaka Vacuum pump families. The node id is a guess; the engine index was only grepped for names, not confirmed. Check the index before using it.",
      "class": "hypothesis",
@@ -15539,7 +15546,8 @@
       "Ebara",
       "Shimadzu",
       "ULVAC"
-     ]
+     ],
+     "remapped_from": "ai-chips/vacuum-pumps"
     },
     {
      "chain": "rare-earth-magnets",
@@ -19325,13 +19333,14 @@
    "cross_links": [
     {
      "chain": "cooling",
-     "node_id": "arnold-magnetic-technologies",
+     "node_id": "samarium-cobalt",
      "relation": "shared_maker",
      "explanation": "Arnold RECOMA SmCo is already listed under the cooling chain's magnet nodes (node id not verified; matched by maker name in the index file)",
      "makers_in_common": [
       "Arnold Magnetic Technologies"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "cooling/arnold-magnetic-technologies"
     }
    ],
    "substitution": "NdFeB with dysprosium or terbium for high temperature (Partial. Works to about 200 C, but needs heavy rare earths, which are also China-controlled.); Alnico (aluminum-nickel-cobalt) (Works at high temperature but with much lower strength; Arnold makes it too.); Iron nitride or other rare-earth-free magnets (Not commercial at scale for 300 C+ uses.)",
@@ -20351,13 +20360,14 @@
     },
     {
      "chain": "optical",
-     "node_id": "custom-furnace-builders-cvi",
+     "node_id": "custom-high-temp-vacuum-furnace-builders",
      "relation": "shared_maker",
      "explanation": "Centorr Vacuum Industries (AMETEK) appears in the optical chain as a furnace builder.",
      "makers_in_common": [
       "Centorr Vacuum Industries (AMETEK)"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "optical/custom-furnace-builders-cvi"
     }
    ],
    "substitution": "Chinese-built strip casters, HD furnaces, presses and sintering furnaces (Technically the main alternative and cheaper (reportedly about one third of Western prices, press report), but subject to Chinese export controls on magnet-making technology; whether controls resumed after the 10 Nov 2026 suspension end is not confirmed.); Other Western furnace builders (PVA TePla, Ipsen, Centorr/AMETEK, Nabertherm) for sintering or melting (Plausible for standard vacuum furnaces; magnet-specific experience is unconfirmed.)",
@@ -21018,21 +21028,23 @@
    },
    "cross_links": [
     {
-     "chain": "electrical-distribution",
+     "chain": "rare-earth-magnets",
      "node_id": "induction-power-supplies-melt",
      "relation": "same_product",
      "explanation": "The map already lists a node for medium-frequency induction power supplies for rare-earth melting in the rare-earth chain, with Inductotherm and Ajax Tocco as makers. It overlaps this node heavily and should be merged or deduplicated.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "electrical-distribution/induction-power-supplies-melt"
     },
     {
-     "chain": "electrical-distribution",
-     "node_id": "park-ohio-ajax-tocco",
+     "chain": "aero-engines",
+     "node_id": "induction-heating-furnaces-forging",
      "relation": "shared_maker",
      "explanation": "Park-Ohio (NASDAQ:PKOH, Ajax Tocco) is already in the engine under the electrical-distribution chain. The node id is a guess and was not verified against the index file.",
      "makers_in_common": [
       "Park-Ohio Holdings"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "electrical-distribution/park-ohio-ajax-tocco"
     }
    ],
    "substitution": "Furnace builders make their own induction supplies. Any major PLC brand can be swapped in. (High. The parts are standardised and multi-sourced, so substitution is mostly an engineering and requalification effort.)",
@@ -21143,7 +21155,7 @@
    "cross_links": [
     {
      "chain": "aero-engines",
-     "node_id": "vacuum-furnaces",
+     "node_id": "vacuum-hydrogen-furnaces",
      "relation": "shared_maker",
      "explanation": "ALD Vacuum Technologies (AMG), Ipsen and Centorr also build vacuum furnaces for aerospace heat treatment and melting. Node id not checked in the index file, so I could not confirm it exists. Class: hypothesis.",
      "makers_in_common": [
@@ -21151,7 +21163,8 @@
       "Ipsen",
       "Centorr Vacuum Industries (AMETEK)"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "aero-engines/vacuum-furnaces"
     }
    ],
    "substitution": "Buy furnaces from Chinese builders such as Shenyang Guangtai (Technically feasible but conflicts with the goal of a non-China supply chain, and export or sanction exposure applies. Class: hypothesis, per trade-press note on the map record.); Use another furnace maker with adjacent experience (for example Centorr, Solar Manufacturing, TAV, or in-house builds) (Possible for sintering; magnet-specific process experience is thinner. Hypothesis.)",
@@ -21382,13 +21395,14 @@
     },
     {
      "chain": "cooling",
-     "node_id": "vim-furnaces",
+     "node_id": "magnet-furnaces-strip-caster",
      "relation": "shared_maker",
      "explanation": "Consarc and others build VIM furnaces for several chains.",
      "makers_in_common": [
       "Consarc"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "cooling/vim-furnaces"
     },
     {
      "chain": "ai-chips",

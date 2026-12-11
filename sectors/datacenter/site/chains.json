@@ -16522,6 +16522,15 @@
        "explanation": "Centorr, PVA TePla and ALD also build optical-crystal and graphite vacuum furnaces.",
        "class": "hypothesis",
        "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
+       "node_id": "ndfeb-equipment-non-chinese-vendors",
+       "name": "Non-Chinese magnet line vendors (ULVAC, Hosokawa Alpine, Netzsch, ALD, SECO/WARWICK)",
+       "relation": "shared_maker",
+       "explanation": "Centorr Vacuum Industries (AMETEK) appears in the optical chain as a furnace builder.",
+       "class": "hypothesis",
+       "source": "research"
       }
      ],
      "level": 5,
@@ -115934,10 +115943,28 @@
       },
       {
        "chain": "rare-earth-magnets",
+       "node_id": "bonded-hot-deformed-ndfeb",
+       "name": "Bonded NdFeB (rapidly quenched powder) and hot-deformed NdFeB magnets",
+       "relation": "shared_input",
+       "explanation": "Cooling fan and pump motors may use bonded magnets (e.g. Arnold bonded magnets in commercial refrigeration motors). The node id was not checked in the index file.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
        "node_id": "datacenter-cooling-motors-fans",
        "name": "Data center cooling motors: magnetic-bearing chillers, pumps and fans",
        "relation": "same_product",
        "explanation": "EC fan motors with PM rotors for heat rejection.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
+       "node_id": "hdd-motors",
+       "name": "Hard-disk drive voice-coil and spindle motors",
+       "relation": "shared_maker",
+       "explanation": "Nidec (TSE:6594) is the dominant spindle-motor maker and also appears in cooling and AI-chips chains; node id is a guess.",
        "class": "hypothesis",
        "source": "research"
       },
@@ -121792,6 +121819,15 @@
       },
       {
        "chain": "rare-earth-magnets",
+       "node_id": "defense-aerospace-actuators",
+       "name": "Defense and aerospace motors, actuators and guidance systems",
+       "relation": "shared_equipment",
+       "explanation": "Stator winding equipment used for actuator and fan motors.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
        "node_id": "ev-traction-motors",
        "name": "EV and hybrid traction motors (permanent-magnet synchronous)",
        "relation": "shared_equipment",
@@ -122993,6 +123029,15 @@
       },
       {
        "chain": "rare-earth-magnets",
+       "node_id": "jet-mill-classifier-systems",
+       "name": "Oxygen-free jet mills and classifiers",
+       "relation": "shared_maker",
+       "explanation": "Gas-turbine chain node for flame furnaces, classifiers and jet mills lists the same powder-equipment makers (Hosokawa Micron TSE:6277). Node id is approximate; I saw only the truncated text 'roidizing-furnaces'.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
        "node_id": "magnet-field-presses-strip-casters",
        "name": "Strip casters, hydrogen decrepitation and field presses",
        "relation": "same_product",
@@ -123060,6 +123105,15 @@
        "name": "Samarium-cobalt magnets for defense, aerospace and high-temperature motors (samarium metal, cobalt)",
        "relation": "shared_equipment",
        "explanation": "Vacuum induction melting, jet mills, magnetic-field presses and sintering furnaces are the same equipment used for NdFeB (strip casters apply less to SmCo).",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
+       "node_id": "strip-caster-furnace-builders-capacity",
+       "name": "Qualified rare-earth strip-casting furnace builders (delivery slots)",
+       "relation": "shared_maker",
+       "explanation": "Consarc and others build VIM furnaces for several chains.",
        "class": "hypothesis",
        "source": "research"
       },
@@ -123640,6 +123694,15 @@
        "name": "Defense and aerospace motors, actuators and guidance systems",
        "relation": "shared_input",
        "explanation": "Same samarium and SmCo supply feeds defense actuators and data-center high-temperature motors.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
+       "node_id": "samarium-cobalt-alloy-melting",
+       "name": "SmCo vacuum induction melting and alloy making",
+       "relation": "shared_maker",
+       "explanation": "Arnold RECOMA SmCo is already listed under the cooling chain's magnet nodes (node id not verified; matched by maker name in the index file)",
        "class": "hypothesis",
        "source": "research"
       },
@@ -162750,6 +162813,15 @@
       },
       {
        "chain": "rare-earth-magnets",
+       "node_id": "vacuum-pumping-systems-melt",
+       "name": "High-vacuum pumps and hydrogen-safe systems",
+       "relation": "same_product",
+       "explanation": "Semiconductor fabs use the same Edwards, Ebara, Pfeiffer, ULVAC, Shimadzu and Osaka Vacuum pump families. The node id is a guess; the engine index was only grepped for names, not confirmed. Check the index before using it.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
        "node_id": "vacuum-pumps-magnet-furnaces",
        "name": "Dry and diffusion vacuum pumps and gas handling for furnaces and jet mills",
        "relation": "competing_use",
@@ -195400,6 +195472,24 @@
       },
       {
        "chain": "rare-earth-magnets",
+       "node_id": "vacuum-distillation-furnaces",
+       "name": "Vacuum induction/distillation furnaces and tantalum crucibles for Sm metal",
+       "relation": "shared_maker",
+       "explanation": "Other chains already name vacuum-furnace builders (ALD/AMG, Centorr/AMETEK, PVA TePla, Consarc, Nabertherm, SECO/WARWICK) and tantalum processors (Global Advanced Metals, Taniobis/JX, Ningxia Orient). Node id in the other chain is not verified; match by furnace-builder names. Same builders could in principle supply vacuum furnaces, but it is not confirmed that they sell Sm distillation units.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
+       "node_id": "vacuum-induction-melting-furnaces",
+       "name": "Vacuum induction melting and strip-casting furnaces for SmCo alloy",
+       "relation": "shared_maker",
+       "explanation": "This is a guess from the engine's known list. The same ALD, Consarc and Retech/SECO-WARWICK builders serve superalloy VIM in aero-engine and gas-turbine chains. The exact node id in those chains was not verified.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
        "node_id": "water-cooled-copper-chill-wheels",
        "name": "Water-cooled copper chill wheels (precision copper alloy forgings with internal channels)",
        "relation": "shared_maker",
@@ -206315,6 +206405,15 @@
       },
       {
        "chain": "rare-earth-magnets",
+       "node_id": "furnace-controls-power-supplies",
+       "name": "Induction power supplies, PLC controls and oxygen/dew-point sensors",
+       "relation": "shared_maker",
+       "explanation": "Park-Ohio (NASDAQ:PKOH, Ajax Tocco) is already in the engine under the electrical-distribution chain. The node id is a guess and was not verified against the index file.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
        "node_id": "mf-induction-power-supplies",
        "name": "Medium-frequency induction power supplies",
        "relation": "shared_maker",
@@ -213970,6 +214069,15 @@
        "name": "Hydrogen processing of magnet scrap (HPMS) furnaces and powder-handling equipment",
        "relation": "shared_maker",
        "explanation": "Same class of vacuum/hydrogen furnace builders; Centorr Vacuum Industries (AMETEK) appears in both chains.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "rare-earth-magnets",
+       "node_id": "magnet-line-fabrication-capacity",
+       "name": "Custom vacuum chamber fabrication and engineering capacity",
+       "relation": "shared_maker",
+       "explanation": "ALD Vacuum Technologies (AMG), Ipsen and Centorr also build vacuum furnaces for aerospace heat treatment and melting. Node id not checked in the index file, so I could not confirm it exists. Class: hypothesis.",
        "class": "hypothesis",
        "source": "research"
       },
@@ -230465,7 +230573,17 @@
      "id": "hdd-motors",
      "name": "Hard-disk drive voice-coil and spindle motors",
      "explain": "Every hard disk drive contains two small motors that rely on strong neodymium-iron-boron magnets. The voice-coil motor is a pair of thin magnet plates beside a wire coil: pass current through the coil and the arm carrying the read-write head swings across the platter, positioning to within nanometres. The spindle motor spins the platters, usually at 7,200 rpm, and uses a magnet ring inside a small precision motor. The magnets are made like other sintered NdFeB magnets: rare-earth alloy is melted, milled to powder, pressed in a magnetic field, sintered, sliced into thin plates, then coated so they do not corrode or shed dust inside the sealed drive. Spindle motors are made mostly by Nidec and a few others; VCM magnet assemblies are bought by head-and-actuator makers inside Seagate, Western Digital and Toshiba from magnet specialists. It is hard because the parts are tiny and cheap, but need very tight tolerance and particle-free coatings, and the drive makers qualify very few suppliers. Per-drive magnet mass is only a few grams, so HDDs are a small share of NdFeB demand but a high-volume, high-spec one. I could not confirm from filings or sources I could open which specific companies make HDD-grade magnets today; the maker list below is therefore largely hypothesis.",
-     "links": [],
+     "links": [
+      {
+       "chain": "cooling",
+       "node_id": "ec-fans",
+       "name": "EC fans and motors for heat rejection and air handling",
+       "relation": "shared_maker",
+       "explanation": "Nidec (TSE:6594) is the dominant spindle-motor maker and also appears in cooling and AI-chips chains; node id is a guess.",
+       "class": "hypothesis",
+       "source": "research"
+      }
+     ],
      "level": 1,
      "priority": "low",
      "parents": [
@@ -230654,6 +230772,15 @@
      "name": "Defense and aerospace motors, actuators and guidance systems",
      "explain": "These are the small electric motors and actuators that move things in weapons and aircraft: the fins that steer a missile, the gimbals that point a seeker or radar, flight-control surfaces on fighters, and pumps and valves in submarines and satellites. An actuator is a motor plus gears or a screw that turns electric power into a push or a turn. Inside is a rotor carrying permanent magnets. Where the motor runs hot or in radiation, as in a missile fin, the magnet is usually samarium-cobalt (SmCo) because it keeps its strength at high temperature, while neodymium-iron-boron (NdFeB) is used where heat is moderate. Makers buy finished or machined magnets, wind copper stators, assemble rotors, add sensors and electronics, then qualify each design against military and aerospace standards. The field is dominated by diversified aerospace-controls groups (Moog, Parker, Woodward, Curtiss-Wright, Honeywell, Collins/RTX, Safran, Nabtesco) plus specialist motor houses (Allient, Kollmorgen/Regal Rexnord). It is hard because qualification takes years, volumes are low and the magnet inputs are tied to Chinese samarium and soon-to-bind US procurement bans on Chinese-origin magnets. The motor makers are mostly buyers of magnets and the scarcity sits upstream, but they are where order backlogs appear in filings.",
      "links": [
+      {
+       "chain": "cooling",
+       "node_id": "rotor-balancing-winding-equipment",
+       "name": "High-speed rotor balancing, automatic winding and motor test equipment",
+       "relation": "shared_equipment",
+       "explanation": "Stator winding equipment used for actuator and fan motors.",
+       "class": "hypothesis",
+       "source": "research"
+      },
       {
        "chain": "cooling",
        "node_id": "samarium-cobalt",
@@ -231583,6 +231710,15 @@
      "name": "Bonded NdFeB (rapidly quenched powder) and hot-deformed NdFeB magnets",
      "explain": "Bonded NdFeB magnets are made by quickly freezing a neodymium-iron-boron melt into thin ribbons (melt spinning), crushing them into a fine powder, mixing the powder with plastic or epoxy and compression- or injection-moulding it into near-final shapes. They are weaker than sintered magnets but can be moulded into complex shapes without machining and need almost no scarce dysprosium or terbium. They go into small motors, spindle and servo motors, sensors and appliance motors. Hot-deformed magnets start from the same ribbon powder, but it is pressed and squeezed hot so the crystals line up on their own. This gives fully dense magnets with good heat resistance without heavy rare earths. Dominant supply is Neo Performance's Magnequench powder (the key patent and process holder, with plants in Thailand and China, and new European production), Daido Steel with Honda for hot-deformed, and Chinese makers. Hard parts are the melt-spinning know-how and patents, plus 1 to 3 year customer qualification. This pass found no listed maker with a stated backlog for this product.",
      "links": [
+      {
+       "chain": "cooling",
+       "node_id": "ec-fans",
+       "name": "EC fans and motors for heat rejection and air handling",
+       "relation": "shared_input",
+       "explanation": "Cooling fan and pump motors may use bonded magnets (e.g. Arnold bonded magnets in commercial refrigeration motors). The node id was not checked in the index file.",
+       "class": "hypothesis",
+       "source": "research"
+      },
       {
        "chain": "cooling",
        "node_id": "ndfeb-magnets",
@@ -241786,6 +241922,15 @@
        "explanation": "The cooling chain lists strip casters, jet mills and vacuum sintering furnaces as one equipment node; same jet mills.",
        "class": "calculated",
        "source": "research"
+      },
+      {
+       "chain": "cooling",
+       "node_id": "magnet-furnaces-strip-caster",
+       "name": "Strip casters, jet mills, vacuum sintering furnaces",
+       "relation": "shared_maker",
+       "explanation": "Gas-turbine chain node for flame furnaces, classifiers and jet mills lists the same powder-equipment makers (Hosokawa Micron TSE:6277). Node id is approximate; I saw only the truncated text 'roidizing-furnaces'.",
+       "class": "hypothesis",
+       "source": "research"
       }
      ],
      "level": 5,
@@ -243937,7 +244082,17 @@
      "id": "vacuum-distillation-furnaces",
      "name": "Vacuum induction/distillation furnaces and tantalum crucibles for Sm metal",
      "explain": "Samarium metal cannot be made by the usual molten-salt electrolysis used for neodymium, because samarium oxide is too stable and the metal is volatile. It is made by heating samarium oxide with a reducing metal (lanthanum or misch metal) in a sealed vessel under high vacuum, so the samarium boils off as a vapour and condenses as pure metal on a cooler surface (reduction-distillation). That needs a vacuum furnace with an induction or resistance heater and a vessel that does not react with hot rare-earth metal, typically tantalum (sometimes molybdenum or tungsten) crucibles and condensers. The metal feeds the samarium-cobalt alloy melt, whose magnets go into defense and high-temperature motors. There is no dedicated Western listed maker of this furnace that I could confirm. Rare-earth metal makers (mostly in China) usually build or order custom furnaces from domestic vacuum-metallurgy builders, and tantalum sheet and fabricated crucibles come from a small group of tantalum processors. It is hard mainly because the furnace is custom, the tantalum is expensive and scarce, and the process knowledge sits inside the few metal producers. Evidence found here is thin: the web-search budget was exhausted and SEC full-text search returned no filer that sells such furnaces. Everything below is mostly hypothesis.",
-     "links": [],
+     "links": [
+      {
+       "chain": "aero-engines",
+       "node_id": "vim-var-esr-furnaces",
+       "name": "Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces",
+       "relation": "shared_maker",
+       "explanation": "Other chains already name vacuum-furnace builders (ALD/AMG, Centorr/AMETEK, PVA TePla, Consarc, Nabertherm, SECO/WARWICK) and tantalum processors (Global Advanced Metals, Taniobis/JX, Ningxia Orient). Node id in the other chain is not verified; match by furnace-builder names. Same builders could in principle supply vacuum furnaces, but it is not confirmed that they sell Sm distillation units.",
+       "class": "hypothesis",
+       "source": "research"
+      }
+     ],
      "level": 4,
      "priority": "low",
      "parents": [
@@ -244152,7 +244307,17 @@
      "id": "vacuum-induction-melting-furnaces",
      "name": "Vacuum induction melting and strip-casting furnaces for SmCo alloy",
      "explain": "A vacuum induction melting (VIM) furnace melts metals inside a sealed steel vessel from which the air has been pumped out (or replaced with argon). A copper coil around a ceramic crucible carries high-frequency current that heats the metal directly, with no flame. For samarium-cobalt (SmCo) magnets, samarium metal, cobalt, iron, copper and zirconium are melted together this way, because samarium oxidises and burns on contact with air. The melt is then poured into a mould or, for some grades, onto a spinning water-cooled copper wheel (strip casting) so it freezes into thin flakes. The flakes or ingot are crushed, milled to powder, pressed in a magnetic field and sintered. The machine is a custom-built unit, not a catalogue item. A small group of vacuum-metallurgy firms builds it: ALD Vacuum Technologies (Germany, owned by AMG), Consarc (US, part of private Inductotherm Group), SECO/WARWICK with its Retech unit (Poland/US), ULVAC (Japan) and PVA TePla (Germany). Chinese builders supply most Chinese magnet plants. What makes it hard is leak-tight vessel design, melt control and the delivery slot, not any scarce material. SmCo is a small market compared with NdFeB, and the same furnace designs serve both, so this part is mostly a sub-case of the NdFeB strip-caster and VIM furnace market. Which firms have actually built SmCo-specific furnaces was not confirmed in this pass.",
-     "links": [],
+     "links": [
+      {
+       "chain": "aero-engines",
+       "node_id": "vim-var-esr-furnaces",
+       "name": "Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces",
+       "relation": "shared_maker",
+       "explanation": "This is a guess from the engine's known list. The same ALD, Consarc and Retech/SECO-WARWICK builders serve superalloy VIM in aero-engine and gas-turbine chains. The exact node id in those chains was not verified.",
+       "class": "hypothesis",
+       "source": "research"
+      }
+     ],
      "level": 4,
      "priority": "medium",
      "parents": [
@@ -244596,6 +244761,15 @@
        "explanation": "Both chains have a node with the same node id (vacuum-pumping-systems-melt).",
        "class": "hypothesis",
        "source": "same_id"
+      },
+      {
+       "chain": "ai-chips",
+       "node_id": "high-vacuum-pumps-valves",
+       "name": "Dry vacuum pumps and gate valves",
+       "relation": "same_product",
+       "explanation": "Semiconductor fabs use the same Edwards, Ebara, Pfeiffer, ULVAC, Shimadzu and Osaka Vacuum pump families. The node id is a guess; the engine index was only grepped for names, not confirmed. Check the index before using it.",
+       "class": "hypothesis",
+       "source": "research"
       },
       {
        "chain": "aero-engines",
@@ -249181,7 +249355,17 @@
      "id": "samarium-cobalt-alloy-melting",
      "name": "SmCo vacuum induction melting and alloy making",
      "explain": "Samarium-cobalt (SmCo) magnets are the heat-tolerant, corrosion-resistant permanent magnets used where neodymium magnets would weaken: missile and aircraft actuators, radar tubes, satellites, downhole oil tools, high-speed motors. They start as an alloy of roughly 50-60% cobalt, 20-25% samarium, plus iron, copper and zirconium (Sm2Co17), or a simpler samarium-cobalt blend (SmCo5). The alloy is made by melting refined cobalt, samarium metal and the other metals in a vacuum induction furnace (a ceramic crucible heated by a coil's magnetic field, in vacuum or argon so the reactive samarium does not oxidise), then casting ingots or strip. The ingot is crushed and jet-milled to a fine powder, pressed in a magnetic field, sintered and heat-treated (those steps are separate parts). Samarium evaporates easily, so melt control and extra-samarium make-up are the craft. Chinese vertically integrated magnet makers dominate volume (hypothesis: no primary source read). Outside China the known producers are Arnold Magnetic Technologies (US, RECOMA), VAC/Vacuumschmelze (Germany, now owned by Apollo-linked investors, private), Electron Energy Corporation (US, private), and Japan's Daido Electronics/TDK/Shin-Etsu-type makers (hypothesis). It is hard because feed (samarium metal, alloy-grade cobalt) is controlled by China and few qualified plants exist outside it. Which makers melt their own alloy versus buying it is largely unconfirmed.",
-     "links": [],
+     "links": [
+      {
+       "chain": "cooling",
+       "node_id": "samarium-cobalt",
+       "name": "Samarium and cobalt for SmCo",
+       "relation": "shared_maker",
+       "explanation": "Arnold RECOMA SmCo is already listed under the cooling chain's magnet nodes (node id not verified; matched by maker name in the index file)",
+       "class": "hypothesis",
+       "source": "research"
+      }
+     ],
      "level": 5,
      "priority": "medium",
      "parents": [
@@ -250334,6 +250518,15 @@
      "explain": "A sintered neodymium magnet plant is a line of sealed machines: a vacuum melting furnace or strip caster that turns the alloy into thin flakes, a hydrogen furnace that cracks the flakes into powder, a jet mill (gas jets that smash the powder to a few microns), a press that squeezes the powder inside a magnetic field so the grains line up, and a vacuum sintering furnace that bakes the pressed blocks into dense magnets. The powder catches fire in air, so every step is oxygen-controlled. China builds most of these machines and sells them cheaply, and Chinese export controls reportedly cover this equipment. Plants outside China therefore depend on a few Japanese, Korean-subsidiary and European builders. ULVAC (Japan, with a Korean arm) is the only one found in SEC filings selling melting and continuous sintering furnaces to a US-listed magnet start-up. SECO/WARWICK (Poland) is reported to have a strip-casting system order for a US magnet plant. Hosokawa Alpine and NETZSCH make the jet mills. The part is hard because each machine is custom-built, magnet process know-how is scarce, and capacity at these vendors is small against the new Western plant demand. No vendor publishes magnet-specific capacity, so most figures below are unconfirmed.",
      "links": [
       {
+       "chain": "optical",
+       "node_id": "custom-high-temp-vacuum-furnace-builders",
+       "name": "Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers",
+       "relation": "shared_maker",
+       "explanation": "Centorr Vacuum Industries (AMETEK) appears in the optical chain as a furnace builder.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
        "chain": "aero-engines",
        "node_id": "custom-high-temp-vacuum-furnace-builders",
        "name": "Vacuum chambers, electron guns and high-power supplies",
@@ -251246,7 +251439,17 @@
      "id": "furnace-controls-power-supplies",
      "name": "Induction power supplies, PLC controls and oxygen/dew-point sensors",
      "explain": "A magnet plant melts rare-earth alloys with induction heating, a coil that heats metal with a rapidly alternating magnetic field. The coil is driven by a medium-frequency power supply, which is a large electronic box that converts mains power into precisely controlled high-frequency current. Programmable logic controllers (PLCs) are industrial computers that run the furnace, jet-mill and press sequences. Oxygen and dew-point sensors check that the nitrogen or argon atmosphere is almost free of oxygen and moisture, because NdFeB powder oxidises and loses magnetic strength. This is a mature, fragmented electrical-controls niche. Induction supplies come from furnace builders and specialists such as Inductotherm/Consarc, Ajax Tocco, Ambrell and Ultraflex. PLCs come from the big automation houses (Siemens, Rockwell, Mitsubishi Electric, Omron, Keyence). Sensors come from specialists such as Vaisala, Michell and Chino. Difficulty is moderate: the parts are standard, but they must be integrated and qualified into a vacuum furnace line. I found no evidence that this part is itself a bottleneck.",
-     "links": [],
+     "links": [
+      {
+       "chain": "aero-engines",
+       "node_id": "induction-heating-furnaces-forging",
+       "name": "Induction and resistance heating systems for billets and dies",
+       "relation": "shared_maker",
+       "explanation": "Park-Ohio (NASDAQ:PKOH, Ajax Tocco) is already in the engine under the electrical-distribution chain. The node id is a guess and was not verified against the index file.",
+       "class": "hypothesis",
+       "source": "research"
+      }
+     ],
      "level": 7,
      "priority": "low",
      "parents": [
@@ -251414,7 +251617,17 @@
      "id": "magnet-line-fabrication-capacity",
      "name": "Custom vacuum chamber fabrication and engineering capacity",
      "explain": "A rare-earth magnet plant does its most delicate steps inside sealed, airless steel vessels (vacuum chambers). Alloy is melted and cast into thin flakes in a vacuum, and pressed powder is baked ('sintered') in a vacuum furnace, because the metal powder burns or oxidises in air. Each vessel is a custom-welded, leak-tested steel chamber with water-cooled walls, heaters, pumps and controls, built to the customer's batch size. The skill is in welding and leak testing to very tight standards, plus magnet-specific process knowledge, so that oxygen stays low. Outside China, a small set of Japanese and European furnace builders (ULVAC, SECO/WARWICK and its Retech unit, ALD inside AMG, PVA TePla, Ipsen) supply this, while Chinese builders such as Shenyang Guangtai supply China's own plants. I could not confirm any builder's published chamber or welding capacity, so the constraint is a hypothesis based on the map record. The web search budget was used up before I could check anything on the web.",
-     "links": [],
+     "links": [
+      {
+       "chain": "aero-engines",
+       "node_id": "vacuum-hydrogen-furnaces",
+       "name": "Vacuum, hydrogen and electron-beam furnaces",
+       "relation": "shared_maker",
+       "explanation": "ALD Vacuum Technologies (AMG), Ipsen and Centorr also build vacuum furnaces for aerospace heat treatment and melting. Node id not checked in the index file, so I could not confirm it exists. Class: hypothesis.",
+       "class": "hypothesis",
+       "source": "research"
+      }
+     ],
      "level": 7,
      "priority": "medium",
      "parents": [
@@ -251594,6 +251807,15 @@
        "name": "Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces",
        "relation": "shared_maker",
        "explanation": "Same vacuum melting furnace builders serve turbine blade casting.",
+       "class": "hypothesis",
+       "source": "research"
+      },
+      {
+       "chain": "cooling",
+       "node_id": "magnet-furnaces-strip-caster",
+       "name": "Strip casters, jet mills, vacuum sintering furnaces",
+       "relation": "shared_maker",
+       "explanation": "Consarc and others build VIM furnaces for several chains.",
        "class": "hypothesis",
        "source": "research"
       },
@@ -268681,7 +268903,7 @@
     "level1_without_parents": 0,
     "unloaded_cross_links": 4,
     "duplicate_node_names": 0,
-    "dangling_cross_links": 14,
+    "dangling_cross_links": 0,
     "makers": 570,
     "makers_by_level": {
      "filing": 50,
@@ -270136,6 +270358,25 @@
     "explanation": "Centorr, PVA TePla and ALD also build optical-crystal and graphite vacuum furnaces.",
     "class": "hypothesis",
     "source": "research"
+   },
+   {
+    "a": {
+     "chain": "optical",
+     "node_id": "custom-high-temp-vacuum-furnace-builders",
+     "name": "Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
+     "node_id": "ndfeb-equipment-non-chinese-vendors",
+     "name": "Non-Chinese magnet line vendors (ULVAC, Hosokawa Alpine, Netzsch, ALD, SECO/WARWICK)"
+    },
+    "relation": "shared_maker",
+    "explanation": "Centorr Vacuum Industries (AMETEK) appears in the optical chain as a furnace builder.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "Centorr Vacuum Industries (AMETEK)"
+    ]
    },
    {
     "a": {
@@ -287527,6 +287768,22 @@
     },
     "b": {
      "chain": "rare-earth-magnets",
+     "node_id": "bonded-hot-deformed-ndfeb",
+     "name": "Bonded NdFeB (rapidly quenched powder) and hot-deformed NdFeB magnets"
+    },
+    "relation": "shared_input",
+    "explanation": "Cooling fan and pump motors may use bonded magnets (e.g. Arnold bonded magnets in commercial refrigeration motors). The node id was not checked in the index file.",
+    "class": "hypothesis",
+    "source": "research"
+   },
+   {
+    "a": {
+     "chain": "cooling",
+     "node_id": "ec-fans",
+     "name": "EC fans and motors for heat rejection and air handling"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
      "node_id": "datacenter-cooling-motors-fans",
      "name": "Data center cooling motors: magnetic-bearing chillers, pumps and fans"
     },
@@ -287534,6 +287791,25 @@
     "explanation": "EC fan motors with PM rotors for heat rejection.",
     "class": "hypothesis",
     "source": "research"
+   },
+   {
+    "a": {
+     "chain": "cooling",
+     "node_id": "ec-fans",
+     "name": "EC fans and motors for heat rejection and air handling"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
+     "node_id": "hdd-motors",
+     "name": "Hard-disk drive voice-coil and spindle motors"
+    },
+    "relation": "shared_maker",
+    "explanation": "Nidec (TSE:6594) is the dominant spindle-motor maker and also appears in cooling and AI-chips chains; node id is a guess.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "Nidec"
+    ]
    },
    {
     "a": {
@@ -288387,6 +288663,25 @@
     },
     "b": {
      "chain": "rare-earth-magnets",
+     "node_id": "jet-mill-classifier-systems",
+     "name": "Oxygen-free jet mills and classifiers"
+    },
+    "relation": "shared_maker",
+    "explanation": "Gas-turbine chain node for flame furnaces, classifiers and jet mills lists the same powder-equipment makers (Hosokawa Micron TSE:6277). Node id is approximate; I saw only the truncated text 'roidizing-furnaces'.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "Hosokawa Micron"
+    ]
+   },
+   {
+    "a": {
+     "chain": "cooling",
+     "node_id": "magnet-furnaces-strip-caster",
+     "name": "Strip casters, jet mills, vacuum sintering furnaces"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
      "node_id": "magnet-field-presses-strip-casters",
      "name": "Strip casters, hydrogen decrepitation and field presses"
     },
@@ -288533,6 +288828,25 @@
     "explanation": "Vacuum induction melting, jet mills, magnetic-field presses and sintering furnaces are the same equipment used for NdFeB (strip casters apply less to SmCo).",
     "class": "hypothesis",
     "source": "research"
+   },
+   {
+    "a": {
+     "chain": "cooling",
+     "node_id": "magnet-furnaces-strip-caster",
+     "name": "Strip casters, jet mills, vacuum sintering furnaces"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
+     "node_id": "strip-caster-furnace-builders-capacity",
+     "name": "Qualified rare-earth strip-casting furnace builders (delivery slots)"
+    },
+    "relation": "shared_maker",
+    "explanation": "Consarc and others build VIM furnaces for several chains.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "Consarc"
+    ]
    },
    {
     "a": {
@@ -289909,6 +290223,22 @@
     },
     "b": {
      "chain": "rare-earth-magnets",
+     "node_id": "defense-aerospace-actuators",
+     "name": "Defense and aerospace motors, actuators and guidance systems"
+    },
+    "relation": "shared_equipment",
+    "explanation": "Stator winding equipment used for actuator and fan motors.",
+    "class": "hypothesis",
+    "source": "research"
+   },
+   {
+    "a": {
+     "chain": "cooling",
+     "node_id": "rotor-balancing-winding-equipment",
+     "name": "High-speed rotor balancing, automatic winding and motor test equipment"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
      "node_id": "ev-traction-motors",
      "name": "EV and hybrid traction motors (permanent-magnet synchronous)"
     },
@@ -290249,6 +290579,25 @@
      "Arnold Magnetic Technologies",
      "Electron Energy",
      "Vacuumschmelze"
+    ]
+   },
+   {
+    "a": {
+     "chain": "cooling",
+     "node_id": "samarium-cobalt",
+     "name": "Samarium and cobalt for SmCo"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
+     "node_id": "samarium-cobalt-alloy-melting",
+     "name": "SmCo vacuum induction melting and alloy making"
+    },
+    "relation": "shared_maker",
+    "explanation": "Arnold RECOMA SmCo is already listed under the cooling chain's magnet nodes (node id not verified; matched by maker name in the index file)",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "Arnold Magnetic Technologies"
     ]
    },
    {
@@ -291097,6 +291446,28 @@
     "source": "research",
     "makers_in_common": [
      "Ebara",
+     "ULVAC"
+    ]
+   },
+   {
+    "a": {
+     "chain": "ai-chips",
+     "node_id": "high-vacuum-pumps-valves",
+     "name": "Dry vacuum pumps and gate valves"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
+     "node_id": "vacuum-pumping-systems-melt",
+     "name": "High-vacuum pumps and hydrogen-safe systems"
+    },
+    "relation": "same_product",
+    "explanation": "Semiconductor fabs use the same Edwards, Ebara, Pfeiffer, ULVAC, Shimadzu and Osaka Vacuum pump families. The node id is a guess; the engine index was only grepped for names, not confirmed. Check the index before using it.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "Atlas Copco (Edwards, Leybold)",
+     "Ebara",
+     "Shimadzu",
      "ULVAC"
     ]
    },
@@ -292740,6 +293111,25 @@
     },
     "b": {
      "chain": "rare-earth-magnets",
+     "node_id": "furnace-controls-power-supplies",
+     "name": "Induction power supplies, PLC controls and oxygen/dew-point sensors"
+    },
+    "relation": "shared_maker",
+    "explanation": "Park-Ohio (NASDAQ:PKOH, Ajax Tocco) is already in the engine under the electrical-distribution chain. The node id is a guess and was not verified against the index file.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "Park-Ohio Holdings"
+    ]
+   },
+   {
+    "a": {
+     "chain": "aero-engines",
+     "node_id": "induction-heating-furnaces-forging",
+     "name": "Induction and resistance heating systems for billets and dies"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
      "node_id": "mf-induction-power-supplies",
      "name": "Medium-frequency induction power supplies"
     },
@@ -294092,6 +294482,27 @@
     },
     "b": {
      "chain": "rare-earth-magnets",
+     "node_id": "magnet-line-fabrication-capacity",
+     "name": "Custom vacuum chamber fabrication and engineering capacity"
+    },
+    "relation": "shared_maker",
+    "explanation": "ALD Vacuum Technologies (AMG), Ipsen and Centorr also build vacuum furnaces for aerospace heat treatment and melting. Node id not checked in the index file, so I could not confirm it exists. Class: hypothesis.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "ALD Vacuum Technologies (AMG)",
+     "Centorr Vacuum Industries (AMETEK)",
+     "Ipsen"
+    ]
+   },
+   {
+    "a": {
+     "chain": "aero-engines",
+     "node_id": "vacuum-hydrogen-furnaces",
+     "name": "Vacuum, hydrogen and electron-beam furnaces"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
      "node_id": "vacuum-hydrogen-furnaces",
      "name": "Vacuum, hydrogen and electron-beam furnaces"
     },
@@ -294495,6 +294906,50 @@
     },
     "b": {
      "chain": "rare-earth-magnets",
+     "node_id": "vacuum-distillation-furnaces",
+     "name": "Vacuum induction/distillation furnaces and tantalum crucibles for Sm metal"
+    },
+    "relation": "shared_maker",
+    "explanation": "Other chains already name vacuum-furnace builders (ALD/AMG, Centorr/AMETEK, PVA TePla, Consarc, Nabertherm, SECO/WARWICK) and tantalum processors (Global Advanced Metals, Taniobis/JX, Ningxia Orient). Node id in the other chain is not verified; match by furnace-builder names. Same builders could in principle supply vacuum furnaces, but it is not confirmed that they sell Sm distillation units.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "ALD Vacuum Technologies (AMG)",
+     "Centorr Vacuum Industries (AMETEK)",
+     "Consarc (Inductotherm)",
+     "PVA TePla",
+     "SECO/WARWICK"
+    ]
+   },
+   {
+    "a": {
+     "chain": "aero-engines",
+     "node_id": "vim-var-esr-furnaces",
+     "name": "Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
+     "node_id": "vacuum-induction-melting-furnaces",
+     "name": "Vacuum induction melting and strip-casting furnaces for SmCo alloy"
+    },
+    "relation": "shared_maker",
+    "explanation": "This is a guess from the engine's known list. The same ALD, Consarc and Retech/SECO-WARWICK builders serve superalloy VIM in aero-engine and gas-turbine chains. The exact node id in those chains was not verified.",
+    "class": "hypothesis",
+    "source": "research",
+    "makers_in_common": [
+     "ALD Vacuum Technologies",
+     "Consarc",
+     "Retech"
+    ]
+   },
+   {
+    "a": {
+     "chain": "aero-engines",
+     "node_id": "vim-var-esr-furnaces",
+     "name": "Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces"
+    },
+    "b": {
+     "chain": "rare-earth-magnets",
      "node_id": "water-cooled-copper-chill-wheels",
      "name": "Water-cooled copper chill wheels (precision copper alloy forgings with internal channels)"
     },
@@ -294595,7 +295050,7 @@
    {
     "a": "optical",
     "b": "rare-earth-magnets",
-    "count": 39
+    "count": 40
    },
    {
     "a": "gas-turbines",
@@ -294655,7 +295110,7 @@
    {
     "a": "cooling",
     "b": "rare-earth-magnets",
-    "count": 118
+    "count": 124
    },
    {
     "a": "ai-chips",
@@ -294665,12 +295120,12 @@
    {
     "a": "ai-chips",
     "b": "rare-earth-magnets",
-    "count": 54
+    "count": 55
    },
    {
     "a": "aero-engines",
     "b": "rare-earth-magnets",
-    "count": 147
+    "count": 151
    }
   ],
   "companies": [
