@@ -1,69 +1,70 @@
-import Image from "next/image";
+import Link from "next/link";
+import { getChains } from "@/lib/data";
+import { Card, H1, H2, Empty } from "@/components/ui";
 
-export default function Home() {
+export const dynamic = "force-dynamic";
+
+export default function Overview() {
+  const { generated, chains, connections } = getChains();
+  const count = (a: string, b: string) => connections.pairs.filter((p) => (p.a === a && p.b === b) || (p.a === b && p.b === a)).reduce((s, p) => s + p.count, 0);
+  const max = Math.max(1, ...connections.pairs.map((p) => p.count));
+  const bottlenecks = chains.flatMap((c) =>
+    c.bottlenecks.length
+      ? c.bottlenecks.map((t) => ({ chain: c, text: t, href: `/chains/${c.chain}` }))
+      : c.nodes.filter((n) => n.priority === "high" && n.constraint).slice(0, 5).map((n) => ({ chain: c, text: `${n.name}: ${n.constraint}`, href: `/chains/${c.chain}/${n.id}` })),
+  );
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div>
+      <H1 sub="A map of what physical things are made of, who makes each part, and which public companies are worth a closer look.">What the map covers</H1>
+      {!chains.length ? <Empty>No chain data found. Run the engine to create <code>sectors/&lt;sector&gt;/site/chains.json</code>, then refresh.</Empty> : (
+        <>
+          <p className="mb-4 text-sm text-slate-600">Data generated {generated || "date unknown"}. Refresh the page after re-running the engine.</p>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {chains.map((c) => (
+              <Link key={c.chain} href={`/chains/${c.chain}`} className="block">
+                <Card className="h-full hover:border-blue-400">
+                  <div className="text-lg font-semibold">{c.short}</div>
+                  {c.title !== c.short && <div className="text-sm text-slate-600 line-clamp-3">{c.title}</div>}
+                  <div className="mt-2 text-xs text-slate-500">{c.nodes.length} parts and materials, {c.makers.length} makers</div>
+                  {c.walkthrough[0] && <p className="mt-2 line-clamp-4 text-sm text-slate-700">{c.walkthrough[0]}</p>}
+                </Card>
+              </Link>
+            ))}
+          </div>
+
+          <H2>How it all connects</H2>
+          <p className="mb-3 text-sm text-slate-600">Each number is how many parts or materials two chains have in common. Click a number to see them.</p>
+          <div className="overflow-x-auto">
+            <table className="border-collapse text-sm">
+              <thead><tr><th className="p-2" />{chains.map((c) => <th key={c.chain} className="p-2 text-xs font-medium text-slate-600">{c.short}</th>)}</tr></thead>
+              <tbody>
+                {chains.map((r) => (
+                  <tr key={r.chain}>
+                    <th className="whitespace-nowrap p-2 text-right text-xs font-medium text-slate-600">{r.short}</th>
+                    {chains.map((c) => {
+                      if (r.chain === c.chain) return <td key={c.chain} className="h-12 w-20 border border-slate-200 bg-slate-100" />;
+                      const n = count(r.chain, c.chain);
+                      return (
+                        <td key={c.chain} className="h-12 w-20 border border-slate-200 text-center" style={{ background: n ? `rgba(37,99,235,${0.1 + 0.6 * (n / max)})` : "white" }}>
+                          {n ? <Link className="block py-3 font-semibold" href={`/connections?a=${r.chain}&b=${c.chain}`}>{n}</Link> : <span className="text-slate-300">0</span>}
+                        </td>
+                      );
+                    })}
+                  </tr>))}
+              </tbody>
+            </table>
+          </div>
+
+          <H2>Biggest bottlenecks</H2>
+          {bottlenecks.length ? (
+            <ul className="space-y-2">
+              {bottlenecks.slice(0, 20).map((b, i) => (
+                <li key={i}><Card className="text-sm"><Link className="lnk font-medium" href={b.href}>{b.chain.short}</Link>: {b.text}</Card></li>
+              ))}
+            </ul>
+          ) : <Empty>No bottlenecks recorded yet.</Empty>}
+        </>
+      )}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 """Tests for cross-chain connections: import of explain / cross_links, link computation, company grouping, the site export.
 Offline; chain files go to a temporary ROOT. Run: python -m unittest discover -s tests -t ."""
-import json, os, tempfile, unittest
+import io, json, os, sys, tempfile, unittest
 from unittest import mock
 from engine import config
 from engine.discovery import recursive as R, connections as CN
@@ -32,7 +32,7 @@ class TestImport(Temp):
         self.assertIn("Plain explanation", n["explain"])
         self.assertEqual(len(n["cross_links"]), 2)
         cp = [x for x in n["cross_links"] if x["node_id"] == "cold-plate"][0]
-        self.assertEqual(cp["explanation"], "Newer explanation.")     # research record replaces the map's
+        self.assertEqual(cp["explanation"], "Newer <script>alert(1)</script> explanation.")     # research record replaces the map's
         self.assertEqual(R.node(c, "hbm")["explain"], "Stacked memory.")   # falls back to the map description
         self.assertEqual(c["connections"]["walkthrough"], "Chips need cooling.")
 
@@ -84,7 +84,6 @@ class TestCompute(unittest.TestCase):
         a = ch("a", [("n1", "One")], [mk("Acme Corp.", "n1", exchange="NYSE", ticker="ACM"), mk("Zeta Holdings NV", "n1"), mk("Only A Inc", "n1"), mk("Gone Ltd", "n1", verdict="drop")])
         b = ch("b", [("n2", "Two")], [mk("ACME Corporation", "n2", exchange="NYSE", ticker="ACM"), mk("Zeta Holdings N.V.", "n2"), mk("Gone Limited", "n2")])
         co = {x["name"]: x for x in CN.compute([a, b])["companies"]}
-        self.assertEqual(sorted(co), ["ACME Corporation", "Zeta Holdings N.V."] if False else sorted(co))
         self.assertEqual(len(co), 2)                       # Gone is dropped in one chain, Only A is in one chain
         acme = [x for x in co.values() if x["listing"] == "NYSE:ACM"][0]
         self.assertEqual([x["chain"] for x in acme["chains"]], ["a", "b"])
@@ -95,6 +94,23 @@ class TestCompute(unittest.TestCase):
         mk = lambda n, nid, **k: dict(name=n, node_id=nid, **k)
         a = ch("a", [("n1", "One")], [mk("Acme Inc", "n1", exchange="NYSE", ticker="ACM")]); b = ch("b", [("n2", "Two")], [mk("Acme", "n2")])
         self.assertEqual(len(CN.compute([a, b])["companies"]), 1)
+
+    def test_listing_variants_group_one_company(self):
+        mk = lambda n, nid, **k: dict(name=n, node_id=nid, **k)
+        a = ch("a", [("n1", "One")], [mk("Mitsubishi Electric", "n1", exchange="TSE", ticker="6503")])
+        b = ch("b", [("n2", "Two")], [mk("Mitsubishi Electric Corp", "n2", exchange="TSE", ticker="6503.T")])
+        c = ch("c", [("n3", "Three")], [mk("STMicro", "n3", exchange="NYSE / Euronext Paris", ticker="STM")])
+        d = ch("d", [("n4", "Four")], [mk("STMicroelectronics", "n4", exchange="NYSE/Euronext Paris/Borsa Italiana", ticker="STM")])
+        co = CN.compute([a, b, c, d])["companies"]
+        self.assertEqual(sorted(len(x["chains"]) for x in co), [2, 2])
+
+    def test_same_pair_keeps_stronger_class(self):
+        a = ch("a", [("y", "Y")]); b = ch("b", [("z", "Z")])
+        a["nodes"][0]["cross_links"] = [dict(chain="b", node_id="z", relation="shared_input", explanation="good", **{"class": "verified"})]
+        b["nodes"][0]["cross_links"] = [dict(chain="a", node_id="y", relation="shared_input", explanation="weak", **{"class": "bogus"})]
+        for order in ([a, b], [b, a]):
+            (l,) = CN.compute(order)["links"]
+            self.assertEqual((l["class"], l["explanation"]), ("verified", "good"))
 
     def test_deterministic(self):
         a = ch("a", [("n", "Nickel")]); b = ch("b", [("n", "Nickel")]); c = ch("aero-engines", [("n", "Nickel")])
@@ -121,6 +137,15 @@ class TestExport(Temp):
         self.assertEqual(sorted(x["listing"] for x in k["companies"]), ["", "NYSE:ACM"])
         self.assertTrue(any(l["source"] == "same_id" for l in k["links"]))
         self.assertIn("candidates", d)
+
+    def test_missing_site_dir_created_and_duplicate_chain_skipped(self):
+        self.both()
+        import shutil; shutil.rmtree(os.path.join(self.tmp.name, "sectors", "a", "site"))
+        p = R.export_site("a"); self.assertTrue(os.path.exists(p))
+        shutil.copy(os.path.join(self.tmp.name, "sectors", "b", "chains", "cooling.json"), os.path.join(self.tmp.name, "sectors", "a", "chains", "cooling.json"))
+        with mock.patch.object(sys, "stderr", io.StringIO()) as e: p = R.export_site("a")
+        names = [c["chain"] for c in json.load(open(p))["chains"]]
+        self.assertEqual(sorted(names), sorted(set(names))); self.assertIn("skipped", e.getvalue())
 
     def test_reports(self):
         self.both()
