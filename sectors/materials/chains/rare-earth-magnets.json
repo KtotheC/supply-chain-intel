@@ -5883,7 +5883,6 @@
    "parents": [
     "rare-earth-separation",
     "heavy-rare-earths-dy-tb",
-    "rare-earth-mining-concentrate",
     "samarium-oxide-metal"
    ],
    "name": "Solvent extraction equipment, extractants and acids for rare earth separation",
@@ -25031,6 +25030,20 @@
      "class": "hypothesis",
      "date": "2026-12-11"
     }
+   },
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m008",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Trade press reports Neo opened its Narva sintered NdFeB plant in Sept 2025 and is ramping it up, and it takes oxide from its Silmet separation plant. Output is still ramping (sample stage, 2,000 t target), so volumes are small.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://projectblue.com/blue/news-analysis/1321/neo-performance-materials-opens-narva-ndfeb-magnet-production-facility",
+     "date": "2025-09",
+     "says": "Neo opened its Narva NdFeB magnet plant in Estonia; ramp-up to 2,000 t/y targeted, fed by oxide from Silmet."
+    }
    }
   },
   {
@@ -25424,7 +25437,7 @@
   {
    "name": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "country": "South Korea (plant); US (parent)",
    "cik": "0001385849",
@@ -25467,7 +25480,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American / TSX:UUUU (UUUU is the NYSE American ticker; the TSX ticker is EFR; this is from my knowledge, not the filing)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Confirmed. Market cap null.",
    "class_corrections": [
     "The 1,300 tpa figure is installed nameplate capacity. The 3,600 tpa full capacity is a management_projection, not verified."
@@ -25479,7 +25492,21 @@
      "note": "The 10-K (2026-02-26) confirms an MOU of Aug 26 2025 for an ex-China magnet supply chain. It is not binding. The Q3 10-Q does not mention Vulcan.",
      "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm"
     }
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m004",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Energy Fuels' Q3 2026 10-Q says that after acquiring ASM on 28 Aug 2026 it makes NdPr, Dy and Tb metals and NdFeB alloy at the Korean Metals Plant. The listing is slightly wrong: UUUU is the NYSE American ticker and the TSX ticker is EFR. I did not check the furnace and strip-caster counts.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+     "date": "2026-11-04",
+     "says": "The Company manufactures REE metals and alloys at its Korean Metals Plant in South Korea, including NdPr, Dy and Tb metals and NdFeB alloy."
+    }
+   }
   },
   {
    "name": "USA Rare Earth, Inc. (Less Common Metals, Cheshire UK)",
@@ -25848,7 +25875,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "sec_filer": true,
@@ -25894,7 +25921,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American / TSX: UUUU. 10-Q filer 1385849 confirms SEC registration; exchange wording not checked.",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Not yet a Dy/Tb producer. The 10-Q says the Phase 1 expansion was approved in Q3 2026 to add capacity of up to about 21 tpa Tb, 122 tpa Dy oxide (plan, management_projection). Light REE oxides are separated today at White Mesa (not re-verified here). OSC is a conditional loan commitment of up to USD 725m, 20-year, senior-secured: not a closed or binding loan, and not a customer investment. Date 2026-11-04 is the 10-Q cover context, not confirmed for the OSC announcement. Confirmation 2026-12-11: makes Commercial separated NdPr oxide; pilot-scale Dy oxide (~30 kg) and Tb oxide (99.9%), not this part; listed under rare-earth-separation instead.",
    "class_corrections": [
     "OSC item should be labeled debt loan commitment, conditional, not customer_investment."
@@ -27010,7 +27037,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "sec_filer": true,
@@ -27058,7 +27085,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American and TSX: UUUU (cover and Neo/ASM text consistent; 264,828 thousand common shares outstanding at 30 Oct 2026)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "10-Q states the Mill 'has the separation capabilities to produce light and heavy separated REE oxides including separated NdPr at commercial scale as well as on-spec Dy oxide and Tb oxide at pilot scale'. FY2025 10-K says ASM's Korean Metals Plant produces NdPr, Dy and Tb metals and NdFeB and DyFe alloys, and that MREC was sold to Neo for separation at Silmet. The 10-Q's own Phase 2 timing and the 28 Aug 2026 ASM completion are in the cited filing; not re-read.",
    "class_corrections": [
     "Dy/Tb is pilot scale, not commercial: keep as stated",
@@ -27817,7 +27844,21 @@
      "status": "unverified",
      "note": "Not found in my 10-Q extract. Needs a quote."
     }
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m005",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "MP Materials' 10-K confirms it mines bastnasite at Mountain Pass and produces NdPr oxide. I did not check the Q1 2026 917 t figure or the heavy rare earth separation plans.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
+     "date": "2026-02-26",
+     "says": "Initial phase of NdPr oxide production resulted in elevated per-unit costs; costs expected to decline as production volumes increase."
+    }
+   }
   },
   {
    "name": "Lynas Rare Earths",
@@ -27938,7 +27979,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "sec_filer": true,
@@ -27971,7 +28012,7 @@
     "date": "2026-11-04",
     "class_before": "verified"
    },
-   "listing_check": "NYSE American and TSX:UUUU (SEC filer; FY2025 10-K and Q3 2026 10-Q found)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "It processes purchased monazite sand at White Mesa. The 10-Q says its HMS projects (Donald, Vara Mada, Bahia and others) contain titanium, zirconium and monazite, and several are not yet in production. Mining Kwale and Donald is still partly future or non-owned, so 'mining' is overstated. The 10-K quote about 10,000 t monazite was not re-extracted.",
    "class_corrections": [
     "White Mesa NdPr: verified (10-Q). Donald and Vara Mada production: management_projection."
@@ -29210,7 +29251,7 @@
    "verdict": "not_checked"
   },
   {
-   "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK)",
+   "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum",
    "status": "private",
    "country": "Europe/US",
    "makes": "Vacuum furnaces and jet mills (Netzsch); magnet use unconfirmed",
@@ -29466,7 +29507,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m030",
+    "verdict": "partly",
+    "problem": "aspiration_or_rnd",
+    "reason": "Carester's Caremag plant at Lacq is real and financed (EUR 216m) and is planned for magnet recycling and Dy/Tb separation. As of April 2026 coverage it had not started production, and the claimed capacities are full ramp-up targets.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://fastmarkets.com/insights/caremag-raises-216-million-to-build-rare-earths-plant-in-france",
+     "date": "2026-04",
+     "says": "Lacq plant to recycle 2,000 t of magnets a year, with 800 t NdPr, 500 t Dy and 100 t Tb oxide at full ramp-up; start planned for Q3 2026."
+    }
+   }
   },
   {
    "name": "REalloys Inc.",
@@ -29589,7 +29644,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m029",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Cyclic Materials is a private company that recovers rare earth oxides from end-of-life magnets, matching the claim. I did not read a primary source this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Cyclic Materials runs hydrometallurgical recycling of rare earths from end-of-life magnets, with plants in Canada and the US."
+    }
+   }
   },
   {
    "name": "Niron Magnetics",
@@ -29738,7 +29805,21 @@
      "note": "Binding purchase orders. Outstanding commitment is $3.8M at 30 Sep 2026. This is the customer's statement, and the 13-machine press release does not give a value in what I read. The 10-Q says eight contracts, the press release says thirteen machines, and the two counts are not reconciled.",
      "url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm"
     }
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m001",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "ULVAC's own site lists Magcaster/FMI vacuum induction melting and strip-casting furnaces (600-800 kg) for Nd-Fe-B and Sm-Co. Sintering furnaces are ULVAC's known product line but I did not confirm them in this search. TSE:6728 is the right listing for the parent.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://www.ulvac.co.jp/en/products/vacuum_melting_furnace/magcaster-fmi/",
+     "date": "2026",
+     "says": "Magcaster/FMI vacuum melting furnace with cooling roller, 600/800 kg, applications include rare-earth magnets (Nd-Fe-B, Sm-Co)."
+    }
+   }
   },
   {
    "name": "ALD Vacuum Technologies (AMG Critical Materials)",
@@ -29970,6 +30051,20 @@
      "source_type": "aggregator",
      "class": "hypothesis",
      "date": "2026-12-11"
+    }
+   },
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m009",
+    "verdict": "partly",
+    "problem": "aspiration_or_rnd",
+    "reason": "Ucore owns the RapidSX solvent-extraction technology, but it is a developer with a demo plant in Kingston. Its Louisiana plant is not expected to be commissioned until H1 2027, and I found no evidence it sells equipment, extractants or acids to others.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "news",
+     "url": "https://www.nasdaq.com/press-release/ucore-readies-louisiana-2026-heavy-rare-earth-element-processing-2025-12-11",
+     "date": "2025-12-11",
+     "says": "Ucore readies Louisiana SMC for RapidSX Machine A; commissioning and qualification trials guided to H1 2027."
     }
    }
   },
@@ -30540,7 +30635,21 @@
      "note": "15-year, 100% take-or-pay MREC offtake for Phase 1, with price floors; sales commenced November 2026. Value not found in the quote.",
      "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm"
     }
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m003",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "USA Rare Earth's Q3 2026 10-Q shows it completed the Serra Verde acquisition on 3 Sept 2026 and describes the Pela Ema mine (Phase I ramp-up). Serra Verde is the ionic-clay MREC producer, so it is now a USAR asset. I did not find the 'only scaled non-Asian producer' wording in the 10-Q.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm",
+     "date": "2026-11-12",
+     "says": "Serra Verde acquisition accounted for as a business combination (purchase price about $2.57bn); risk factors discuss ramp-up of Phase I at the Pela Ema mine."
+    }
+   }
   },
   {
    "name": "Lynas Rare Earths",
@@ -30716,7 +30825,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "country": "US",
    "cik": "0001385849",
    "sec_filer": true,
@@ -30760,7 +30869,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American and TSX:UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Monazite processing is supported. The ionic clay label is a poor fit: its feed is mineral sands monazite, not ionic clay. The OSC loan is conditional, so it is not a binding agreement. The heavy oxide expansion is a management_projection, correctly marked.",
    "agreement_checks": [
     {
@@ -31021,7 +31130,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026100366/ea030552301ex99-1.htm",
@@ -31031,7 +31140,7 @@
     "date": "2026-09-16"
    },
    "listing_check": "Nasdaq:CRML",
-   "corrections": "Eudialyte, not ionic clay, so it does not belong under the ionic clay feed node. Not producing. The 20-F says the Tanbreez 92.5% stake was acquired via a 2024 Heads of Agreement, and the Nov 2026 release says 100% is now owned. The MRE of 44.9 Mt at 0.38% TREO is a resource estimate.",
+   "corrections": "Eudialyte, not ionic clay, so it does not belong under the ionic clay feed node. Not producing. The 20-F says the Tanbreez 92.5% stake was acquired via a 2024 Heads of Agreement, and the Nov 2026 release says 100% is now owned. The MRE of 44.9 Mt at 0.38% TREO is a resource estimate. Spot check 2026-12-11: Tanbreez is an eudialyte-hosted deposit that is not producing, so Critical Metals supplies no ionic-clay or xenotime heavy-REE feed today. The claim itself says 'not producing'.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "cannot_tell",
@@ -31045,6 +31154,18 @@
      "date": "2026-12-11"
     },
     "recheck": "First 100k chars of the exhibit did not show the 44.9 Mt / 0.38% TREO quote (rest unread). It describes Tanbreez as a development project with no production or shipments, so no is right, but the quote is unverified."
+   },
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m017",
+    "verdict": "wrong",
+    "problem": "aspiration_or_rnd",
+    "reason": "Tanbreez is an eudialyte-hosted deposit that is not producing, so Critical Metals supplies no ionic-clay or xenotime heavy-REE feed today. The claim itself says 'not producing'.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Critical Metals Corp. is a pre-production developer of Tanbreez, Greenland."
+    }
    }
   },
   {
@@ -31501,7 +31622,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "country": "US",
    "cik": "0001385849",
@@ -31533,7 +31654,7 @@
     "source_type": "sec_filing",
     "date": "2026-10-13"
    },
-   "listing_check": "NYSE American / TSX:UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "The 8-K's magnet description is of VAC, not Energy Fuels. The acquisition is pending, so Energy Fuels does not make SmCo magnets today. Dropped as an Sm oxide maker; a pending-acquirer note could go on the SmCo magnet node.",
    "agreement_checks": [
     {
@@ -31777,7 +31898,21 @@
     "date": "2026-03-27"
    },
    "listing_check": "NYSE:VALE (Vale Base Metals is a subsidiary)",
-   "corrections": "The parent listing is right. Whether the grade is SmCo-qualified is not stated. Market cap not found from a source."
+   "corrections": "The parent listing is right. Whether the grade is SmCo-qualified is not stated. Market cap not found from a source.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m002",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Vale's 2025 20-F says it produces refined cobalt at Long Harbour, and a customer filing cites Port Colborne cobalt refining. Vale Base Metals is a subsidiary of NYSE:VALE, so the listing is right, though parent_company is blank.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+     "date": "2026-03-27",
+     "says": "In Canada, we also produce refined cobalt at Long Harbour (Newfoundland and Labrador)."
+    }
+   }
   },
   {
    "name": "Glencore",
@@ -32293,8 +32428,8 @@
   },
   {
    "name": "Centorr Vacuum Industries",
-   "status": "subsidiary",
-   "parent": "AMETEK (NYSE: AME)",
+   "status": "private",
+   "parent": null,
    "country": "United States",
    "makes": "High-temperature vacuum furnaces",
    "position": "Named as magnet-furnace competitor",
@@ -32321,7 +32456,7 @@
     "date": "2026",
     "source_type": "trade_press"
    },
-   "listing_check": "Subsidiary of AMETEK (NYSE: AME) (from knowledge, not verified)",
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
    "corrections": "Only evidence is a trade-press summary naming it among furnace makers. No primary source for magnets (sintering, HD).",
    "confirmation": {
     "date": "2026-12-11",
@@ -32335,7 +32470,24 @@
      "class": "hypothesis",
      "date": "2026-12-11"
     }
-   }
+   },
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m010",
+    "verdict": "partly",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "Centorr Vacuum Industries does make high-temperature vacuum and controlled-atmosphere furnaces, including sintering. But directory sources show it was bought out by its management in 1997 and name no later owner, so the AMETEK parent and NYSE:AME listing look wrong. I also found no magnet-specific furnaces.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.metal-am.com/centorr-vacuum-celebrates-70-years-in-vacuum-furnace-industry/",
+     "date": "2024",
+     "says": "Centorr, Nashua NH, makes vacuum and controlled-atmosphere sintering furnaces up to 3500 C; no parent company named."
+    }
+   },
+   "exchange": null,
+   "ticker": null,
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "Ipsen International",
@@ -33719,12 +33871,12 @@
    "verdict": "not_checked"
   },
   {
-   "name": "Centorr Vacuum Industries (AMETEK)",
-   "status": "subsidiary",
-   "exchange": "NYSE",
-   "ticker": "AME",
+   "name": "Centorr Vacuum Industries",
+   "status": "private",
+   "exchange": null,
+   "ticker": null,
    "country": "United States",
-   "parent": "AMETEK (NYSE:AME)",
+   "parent": null,
    "makes": "Vacuum and high-temperature furnaces; named as a niche competitor.",
    "new_to_engine": false,
    "mentions_ai": "unknown",
@@ -33754,8 +33906,9 @@
     "source_type": "trade_press",
     "date": "2026-05"
    },
-   "listing_check": "Parent AMETEK, NYSE:AME (from my knowledge; not checked). Centorr is a subsidiary.",
-   "corrections": "Drop: only an aggregator mention, and no strip-casting or rare-earth evidence."
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
+   "corrections": "Drop: only an aggregator mention, and no strip-casting or rare-earth evidence.",
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "Chinese VIM-SC builders (names not verified)",
@@ -34495,7 +34648,7 @@
   {
    "name": "Energy Fuels Inc. (Korean Metals Plant via ASM, pending)",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "country": "US / South Korea",
    "makes": "Rare-earth metals and alloys (NdPr, Dy, Tb metals, NdFeB alloy) at KMP; no Sm metal found. Plans Sm oxide at White Mesa.",
@@ -34528,7 +34681,7 @@
     "source_type": "sec_filing",
     "date": "2026-10-13"
    },
-   "listing_check": "NYSE American / TSX:UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "The row itself says no Sm metal was found; it is not an Sm metal maker. The KMP and ASM link was not verified here."
   },
   {
@@ -34632,7 +34785,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "country": "USA",
    "cik": "0001385849",
    "sec_filer": true,
@@ -34678,7 +34831,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American and TSX:UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Confirmed by 10-Q wording: the Mill can make separated NdPr at commercial scale and on-spec Dy and Tb oxide at pilot scale. The Phase 1 expansion was approved in Q3 2026 per the node and is a plan. The OSC loan is conditional, so not binding.",
    "class_corrections": [
     "Pilot-scale Dy/Tb: verified. Expansion: management_projection."
@@ -35244,7 +35397,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m024",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Umicore's Euronext Brussels listing (UMI) is right, but it announced in 2020 that cobalt refining would move from Olen to Kokkola, and its output is mainly chemicals and battery materials. I found no evidence of 99.8% alloy-grade metal for SmCo.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_release",
+     "url": "https://www.umicore.com/en/media/newsroom/umicore-streamlines-its-cobalt-specialty-materials-activities/",
+     "date": "2020-09-30",
+     "says": "Cobalt refining work at Olen to shift to the Kokkola refinery (seen via search summary)."
+    }
+   }
   },
   {
    "name": "Sumitomo Metal Mining",
@@ -35910,7 +36077,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m027",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Netzsch is a German maker of jet mills, including inert-gas mills for NdFeB, but the node is for Chinese strip-caster, HD furnace and field-press builders, and Netzsch makes none of those.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Netzsch Grinding & Dispersing sells fluidized-bed opposed jet mills used for NdFeB powder."
+    }
+   }
   },
   {
    "name": "Shenyang Guangtai Vacuum Technology",
@@ -36412,7 +36591,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m026",
+    "verdict": "partly",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "Pfeiffer Vacuum makes dry and Roots pumps and chambers, but not strip-caster vessels or chill-wheel assemblies. The Busch-controlled status is supported only loosely: a 2023 domination agreement is reported, and I did not confirm whether it is delisted.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://bakermckenzie.com/en/newsroom/2023/05/pfeiffer-vacuum-technology-transfer-agreement",
+     "date": "2023-05",
+     "says": "Domination and profit-and-loss transfer agreement with Busch's Pangea GmbH (search snippet)."
+    }
+   }
   },
   {
    "name": "Ebara Corporation",
@@ -37897,7 +38090,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "makes": "Pilot-scale Tb and Dy oxide and Gd oxide runs at its White Mesa Mill, alongside commercial-scale NdPr",
    "evidence": [
     {
@@ -37919,11 +38112,25 @@
    "cik": "0001385849",
    "sec_filer": true,
    "product_check": "unverified",
-   "listing_check": "NYSE American and TSX:UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "The 10-Q wording on pilot-scale Dy and Tb oxide could not be re-read here, because the quote tool only returned XBRL header text for 'terbium'. Treat the claim as a plausible pilot and not a commercial producer. Fetch the exact text of the Tb/Dy statement before upgrading the evidence.",
    "class_corrections": [
     "Verified claim not re-confirmed by me; downgrade to hypothesis until quoted."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m013",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Energy Fuels began pilot Dy oxide production at White Mesa in July 2025 (99.9% purity), followed by first Tb oxide. The TSX ticker is EFR, not UUUU.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.mining.com/energy-fuels-boosts-rare-earths-capacity-with-first-terbium-output/",
+     "date": "2025",
+     "says": "Energy Fuels produced pilot-scale 99.9% Dy oxide and first kilogram of Tb oxide at White Mesa; Sm, Gd, Eu pilots planned."
+    }
+   }
   },
   {
    "name": "USA Rare Earth, Inc.",
@@ -38100,7 +38307,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m019",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Hatch is a private engineering firm that designs and runs metallurgical pilot and demonstration plants, including rare-earth solvent-extraction work, and the claim correctly says it is a service rather than an owner-operator. This rests on general knowledge, not a source I read.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Hatch Ltd is a private engineering consultancy that does pilot-plant testwork and design for mining and metals."
+    }
+   }
   },
   {
    "name": "Orbital Engineering, Inc.",
@@ -39485,7 +39704,19 @@
    ],
    "verdict": "not_checked",
    "cik": "0002101698",
-   "sec_filer": true
+   "sec_filer": true,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m022",
+    "verdict": "partly",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "Elmet (Elmet Technologies, Maine) makes molybdenum and tungsten products, so moly hot-zone parts are plausible, but I know of no graphite hot zones, and I believe it is privately held, so the ELMT ticker looks wrong. SEC lists Elmet Group Co. as a registrant (CIK 2101698, ticker ELMT), so the auditor's doubt about the listing is not applied.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Elmet Technologies is a private maker of Mo and W mill products; no exchange listing known."
+    }
+   }
   },
   {
    "name": "A.L.M.T. Corp.",
@@ -39828,7 +40059,19 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NASDAQ:TSLA",
-   "corrections": "Captive production only, not sold to others. The 10-K says drive units, not motors specifically, so motor magnet type is not shown."
+   "corrections": "Captive production only, not sold to others. The 10-K says drive units, not motors specifically, so motor magnet type is not shown.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m006",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Tesla designs and builds its own permanent-magnet EV drive units in-house (captive, not sold externally), as the claim says. My SEC search returned no Tesla filing quote, so this rests on general knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Tesla manufactures its own drive units, with permanent-magnet motors in several models, at its factories."
+    }
+   }
   },
   {
    "name": "Lucid Group",
@@ -40367,7 +40610,19 @@
     "source_type": "web_snippet"
    },
    "listing_check": "XETRA:SHA (plausible)",
-   "corrections": "No primary source."
+   "corrections": "No primary source.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m016",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Schaeffler (which merged with Vitesco) makes e-axles and electric traction motors for EV and hybrid cars, and its Xetra ticker is SHA. I did not confirm this against a primary source this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Schaeffler and Vitesco supply e-motors and e-axles; Schaeffler AG trades on Xetra as SHA."
+    }
+   }
   },
   {
    "name": "Valeo SE",
@@ -41312,7 +41567,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m020",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Estun Automation is a Chinese maker of servo motors, drives and industrial robots, listed on SZSE as 002747. I did not confirm this against a primary source this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Estun Automation (002747.SZ) sells servo systems and industrial robots."
+    }
+   }
   },
   {
    "name": "Shenzhen Leadshine Technology",
@@ -41523,7 +41790,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m028",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Curtiss-Wright (NYSE:CW) makes defense and aerospace actuation, motors and controls. I did not read a primary source this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Curtiss-Wright's Defense and Commercial segments make electromechanical actuators, motors and controls."
+    }
+   }
   },
   {
    "name": "Woodward, Inc.",
@@ -42669,7 +42948,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m023",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Aichi Steel (MAGFINE rapidly quenched powder and bonded magnets) and Minebea Mitsumi (bonded NdFeB magnets) are known makers. The entry itself says it is unconfirmed and not treated as makers, and I did not read a primary source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Aichi Steel sells MAGFINE bonded NdFeB powder and magnets; Minebea Mitsumi makes bonded NdFeB magnets."
+    }
+   }
   },
   {
    "name": "JL Mag Rare-Earth Co., Ltd.",
@@ -43090,7 +43381,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "makes": "Separated light REE oxides (NdPr) from monazite at White Mesa today; consumes monazite feed. Its own heavy-feed projects (Donald, Vara Mada, Bahia) are not producing. It is a feed processor more than a feed maker, so it is listed with low confidence for this node.",
    "evidence": [
     {
@@ -43130,7 +43421,7 @@
     "date": "2026-11-04",
     "source_type": "sec_filing"
    },
-   "listing_check": "NYSE American and TSX: UUUU (not re-checked)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Not a heavy-feed producer. Should be listed on separation, not on this feed node. Donald JV with Astron: development stage, binding status not read. The 'Six uranium customers backlog' agreement is uranium, not REE, and its value was not confirmed here. EMAT deck says Energy Fuels has no magnet sales and VAC acquisition is targeted Q1 2027 (company-compiled, unverified).",
    "class_corrections": [
     "Verified for status of projects; heavy-feed maker status is not shown, so it is a processor, not a heavy-feed maker."
@@ -43184,7 +43475,21 @@
    "corrections": "Keep flagged: by-product stream, not a dedicated heavy feedstock. MP's separation and other processing belong on other nodes.",
    "class_corrections": [
     "Not re-read; treat as hypothesis until re-quoted. A mixed heavy rare earth by-product is not the ionic-clay/xenotime heavy feed the node names, and Dy/Tb content is unconfirmed."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m011",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "MP makes a stockpiled SEG+ heavy-REE concentrate at Mountain Pass, not clay or xenotime feed. It stopped all third-party REO sales in July 2025, and the $31.6M figure is a year-over-year revenue decline, not a 2026 heavy-product sale.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.businesswire.com/news/home/20251106556406/en/mp-materials-reports-third-quarter-2025-results/",
+     "date": "2025-11-06",
+     "says": "MP has stockpiled heavy REE concentrate (SEG+) since 2023; Materials revenue fell 50% to $31.6M after it ceased third-party REO sales in July 2025."
+    }
+   }
   },
   {
    "name": "Lynas Rare Earths",
@@ -43287,7 +43592,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "cik": "0001385849",
    "sec_filer": true,
    "new_to_engine": false,
@@ -43350,7 +43655,7 @@
     "date": "2026-11-04",
     "source_type": "sec_filing"
    },
-   "listing_check": "NYSE American and TSX: UUUU (not re-checked)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Plausible, since a licensed mill necessarily handles its own residues, but the node's claim (residue management for other producers) needs the licence text. Agreements: the Chemours monazite offtake is described as open-market, so it is not binding supply. The OSC conditional loan up to $725M (June 2026) is conditional, not binding, and was not re-read this pass. Backlog statement: uranium contracts, not REE.",
    "class_corrections": [
     "The quote shows milling, not residue management. The state radioactive materials licence and alternate-feed disposal claim are not shown in the quote."
@@ -43450,7 +43755,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "cik": "0001385849",
    "sec_filer": true,
    "country": "US",
@@ -43492,7 +43797,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American and TSX: UUUU (from my knowledge, not rechecked)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "The 10-K excerpt confirms White Mesa processes monazite and removes radioactive elements before separation. It does not state the licence terms or thorium volumes. The Chemours monazite offtake is not confirmed by any source I read (no date, value or binding status).",
    "agreement_checks": [
     {
@@ -43539,7 +43844,21 @@
     "date": "2026-02-20"
    },
    "listing_check": "NYSE:TROX plausible, not rechecked",
-   "corrections": "Tronox supplies monazite as a co-product. The filing does not show a thorium licence or processing role. Keep only as a feed supplier, not a licensed processor."
+   "corrections": "Tronox supplies monazite as a co-product. The filing does not show a thorium licence or processing role. Keep only as a feed supplier, not a licensed processor.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m015",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Tronox sells monazite from its mineral sands operations, historically as a low-grade waste stream, and its rare-earth processing is still planned (about 2027). It is a feed supplier, not a licensed thorium/uranium residue handler, and I could not confirm the claim that it removes U and Th before sale.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://s1.q4cdn.com/960380961/files/doc_financials/2025/q3/TROX_3Q25_TRANSCRIPT.pdf",
+     "date": "2025-11",
+     "says": "Tronox's Australian and South African mining operations contain substantial monazite; a 2022 letter says it traditionally sold monazite as a waste product."
+    }
+   }
   },
   {
    "name": "Chemours Co",
@@ -45991,7 +46310,19 @@
    "corrections": "Not a confirmed maker of rare-earth melting power supplies. Keep only as a low-confidence candidate. No backlog checked.",
    "class_corrections": [
     "Cited evidence URL is unrelated to Electrotherm; replace with a real Electrotherm source or none."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m012",
+    "verdict": "cannot_tell",
+    "problem": "no_evidence",
+    "reason": "Electrotherm is a known Indian induction furnace maker for foundry and steel use, but I found no evidence it supplies medium-frequency power supplies for rare-earth vacuum melting. SEC tools returned nothing and I did not spend a web search on it.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Electrotherm (India) Ltd makes induction furnaces for foundries and steel; no rare-earth magnet link found."
+    }
+   }
   },
   {
    "name": "Atlas Copco (Edwards Vacuum, Leybold)",
@@ -46384,8 +46715,8 @@
   },
   {
    "name": "Centorr Vacuum Industries",
-   "status": "subsidiary",
-   "parent": "NYSE:AME (AMETEK)",
+   "status": "private",
+   "parent": null,
    "makes": "Custom high-temperature vacuum furnaces; plausible builder, but no evidence it supplies HPMS equipment.",
    "evidence": [
     {
@@ -46406,11 +46737,14 @@
     "says": "Generic SEC homepage, not a source. No evidence of HPMS equipment.",
     "class": "hypothesis"
    },
-   "listing_check": "Subsidiary of AMETEK (NYSE:AME); not re-checked",
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
    "corrections": "No HPMS link found; drop unless a source appears.",
    "class_corrections": [
     "The cited URL is not a document."
-   ]
+   ],
+   "exchange": null,
+   "ticker": null,
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "MP Materials Corp.",
@@ -46475,7 +46809,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "cik": "0001385849",
    "sec_filer": true,
    "country": "US",
@@ -46507,7 +46841,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American/TSX:UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Primary-feed separator, not a confirmed magnet-recycling hydromet maker. Drop from this node."
   },
   {
@@ -46919,7 +47253,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m021",
+    "verdict": "partly",
+    "problem": "no_evidence",
+    "reason": "Schunk's company page lists isostatically pressed graphite in its range, but I found no evidence of the specific large fine-grain/extruded blocks for NdPr electrolysis anodes and cell linings.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://www.schunk-group.com/carbon-technology/en/company",
+     "date": "2026",
+     "says": "Schunk Carbon Technology offers carbon and graphite solutions including isostatically pressed graphite (seen only in a search snippet)."
+    }
+   }
   },
   {
    "name": "GrafTech International",
@@ -47036,7 +47384,21 @@
     "date": "2026-03-23"
    },
    "listing_check": "TSX:CG / NYSE:CGAU (matches engine records in other chains; not re-checked against an exchange page)",
-   "corrections": "Product confirmed (oxide, not powder) but it does not make this part today if still suspended. Flag as not currently producing until a later filing shows restart."
+   "corrections": "Product confirmed (oxide, not powder) but it does not make this part today if still suspended. Flag as not currently producing until a later filing shows restart.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m014",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Langeloth roasts molybdenum concentrate into oxide, which is not hydrogen-reduced Mo powder. The January 2026 suspension ended with roasting resuming in April 2026, and by Q3 volumes were back at plan.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001854640/000162828026050229/exh992_20260630.htm",
+     "date": "2026-06-30",
+     "says": "Centerra's Q2 2026 report says Langeloth roasting resumed in April 2026 after the January 29 explosion and suspension."
+    }
+   }
   },
   {
    "name": "Jinduicheng Molybdenum Group",
@@ -47433,7 +47795,19 @@
     "says": "Knowledge only (Calcarb felt).",
     "class": "hypothesis"
    },
-   "listing_check": "Euronext Paris:MRN"
+   "listing_check": "Euronext Paris:MRN",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m018",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Mersen makes high-purity graphite and, through Calcarb, graphite felt insulation for vacuum furnace hot zones, and it trades on Euronext Paris as MRN. I did not confirm magnet-furnace use.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Mersen supplies graphite hot zones and Calcarb rigid and soft felt for vacuum and high-temperature furnaces."
+    }
+   }
   },
   {
    "name": "Entegris (POCO Graphite)",
@@ -47976,7 +48350,7 @@
    "name": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "cik": "0001385849",
    "sec_filer": true,
    "country": "South Korea (plant); US (parent)",
@@ -48002,7 +48376,8 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR"
   },
   {
    "name": "REalloys Inc. (PMTCM, Euclid, Ohio)",
@@ -48770,7 +49145,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m025",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Sesotec, Redwave and Pellenc ST do make magnetic, XRF, optical and metal-detection sorters, but these are general scrap and waste sorters. I found no evidence of NdFeB/SmCo magnet identification equipment.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "All three sell industrial sensor-based sorting equipment for recycling."
+    }
+   }
   },
   {
    "name": "Cyclic Materials; HyProMag (Mkango-linked); AMP Robotics",
@@ -49120,7 +49507,21 @@
     "class": "hypothesis"
    },
    "listing_check": "TSE:6728 (not re-checked)",
-   "corrections": "Makes vacuum pumps and furnaces generally; magnet-furnace supply rests on the map record only (hypothesis). Needs a company release."
+   "corrections": "Makes vacuum pumps and furnaces generally; magnet-furnace supply rests on the map record only (hypothesis). Needs a company release.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m007",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "ULVAC is a long-established maker of dry, oil-sealed and diffusion vacuum pumps and vacuum furnaces. My web search covered its strip casters but not its pump pages, so the pump claim rests on general knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "https://www.ulvac.co.jp/en/products/vacuum_melting_furnace/magcaster-fmi/",
+     "date": "2026",
+     "says": "ULVAC site confirms vacuum furnace products; vacuum pumps are a core ULVAC line but were not retrieved in this search."
+    }
+   }
   },
   {
    "name": "Atlas Copco AB (Edwards Vacuum, Leybold)",
@@ -49667,8 +50068,8 @@
   },
   {
    "name": "Centorr Vacuum Industries",
-   "status": "subsidiary",
-   "parent": "AMETEK (NYSE:AME)",
+   "status": "private",
+   "parent": null,
    "country": "US",
    "makes": "High-temperature vacuum furnaces. Magnet use unconfirmed; the engine already lists it in the rare-earth-magnets chain.",
    "evidence": [
@@ -49693,8 +50094,11 @@
     "says": "Listed as a subsidiary in the engine.",
     "class": "hypothesis"
    },
-   "listing_check": "NYSE:AME (parent)",
-   "corrections": "Listing was blank; parent is AMETEK, NYSE:AME. Magnet use unconfirmed."
+   "listing_check": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner.",
+   "corrections": "Listing was blank; parent is AMETEK, NYSE:AME. Magnet use unconfirmed.",
+   "exchange": null,
+   "ticker": null,
+   "listing_source": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231xex21.htm"
   },
   {
    "name": "Shenyang Guangtai Vacuum Technology",
@@ -55783,6 +56187,73 @@
    },
    "listing_check": "TWSE:8478 - not re-verified",
    "corrections": "No source of any kind for vacuum pumps (cited ASML URL irrelevant; evidence is own knowledge, primarily screw compressors). Default to unverified; drop until a primary source shows Roots/screw vacuum pumps for furnaces."
+  },
+  {
+   "name": "Critical Metals Corp. (Tanbreez, Greenland)",
+   "status": "public",
+   "ticker": "CRML",
+   "exchange": "Nasdaq",
+   "country": "Greenland / Australia",
+   "cik": "0001951089",
+   "sec_filer": true,
+   "makes": "Eudialyte-hosted REE deposit, 44.9 Mt at 0.38% TREO with about 27% heavy REO; not producing",
+   "position": "Development, heavy-rich hard rock",
+   "capacity": "none",
+   "market_cap_usd": null,
+   "market_cap_source": "deck EV [withheld] (not market cap)",
+   "new_to_engine": true,
+   "mentions_ai": "unknown",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026100366/ea030552301ex99-1.htm",
+     "says": "Tanbreez MRE 44.9 Mt at 0.38% TREO incl about 27% HREO",
+     "class": "verified",
+     "date": "2026-09-16",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "medium",
+   "node_id": "ionic-clay-heavy-rare-earth-feed",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026100366/ea030552301ex99-1.htm",
+    "says": "Tanbreez MRE 44.9 Mt at 0.38% TREO including about 27% HREO.",
+    "class": "verified",
+    "source_type": "sec_filing",
+    "date": "2026-09-16"
+   },
+   "listing_check": "Nasdaq:CRML",
+   "corrections": "Eudialyte, not ionic clay, so it does not belong under the ionic clay feed node. Not producing. The 20-F says the Tanbreez 92.5% stake was acquired via a 2024 Heads of Agreement, and the Nov 2026 release says 100% is now owned. The MRE of 44.9 Mt at 0.38% TREO is a resource estimate. Spot check 2026-12-11: Tanbreez is an eudialyte-hosted deposit that is not producing, so Critical Metals supplies no ionic-clay or xenotime heavy-REE feed today. The claim itself says 'not producing'.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The on-file filing only reports a resource estimate for an eudialyte-hosted deposit that is not producing. It is not an ionic clay MREC or xenotime concentrate and nothing is being shipped.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026100366/ea030552301ex99-1.htm",
+     "says": "Tanbreez MRE 44.9 Mt at 0.38% TREO including about 27% HREO.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "First 100k chars of the exhibit did not show the 44.9 Mt / 0.38% TREO quote (rest unread). It describes Tanbreez as a development project with no production or shipments, so no is right, but the quote is unverified."
+   },
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "m017",
+    "verdict": "wrong",
+    "problem": "aspiration_or_rnd",
+    "reason": "Tanbreez is an eudialyte-hosted deposit that is not producing, so Critical Metals supplies no ionic-clay or xenotime heavy-REE feed today. The claim itself says 'not producing'.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Critical Metals Corp. is a pre-production developer of Tanbreez, Greenland."
+    }
+   }
   }
  ],
  "customer_investments": [

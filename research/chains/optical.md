@@ -2316,7 +2316,7 @@ Chain file `sectors/datacenter/chains/optical.json`, updated 2026-12-11. Researc
 |---|---|---|---|---|---|---|
 | CVD Equipment Corporation | US | Nasdaq:CVV | unknown | keep_flagged |  |  |
 | AVS, Incorporated | US | private | unknown | not_checked |  |  |
-| Centorr Vacuum Industries (AMETEK) | US | subsidiary | unknown | keep_flagged |  |  |
+| Centorr Vacuum Industries | US | private | unknown | keep_flagged |  |  |
 | ALD Vacuum Technologies (AMG Critical Materials) | DE | subsidiary | unknown | keep_flagged |  |  |
 | PVA TePla AG | DE | XETRA:TPE | unknown | keep_flagged |  |  |
 | SECO/WARWICK S.A. | PL | GPW Warsaw:SWG | unknown | keep_flagged |  |  |
@@ -3582,7 +3582,7 @@ Claims by class: hypothesis 3, unknown 2 | priority low
 
 1. **Product**: Batch hot-wall vacuum CVD furnace (graphite heater and insulation, water-cooled vacuum vessel, 1,500-2,000 C, torr-range pressure) with boron-halide/ammonia gas delivery, mandrels, vacuum pumping and acid-gas scrubbing, for depositing free-standing pBN crucibles. Built one-off to the customer recipe.
 2. **Demand growth to 2030**: Unknown. Furnace demand follows pBN crucible demand, which follows InP/GaAs ingot output. No furnace-count forecast found. (Nothing found in SEC search or two web searches.) [unknown]
-3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: CVD Equipment Corporation (Nasdaq:CVV), Centorr Vacuum Industries (AMETEK) (subsidiary), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE), SECO/WARWICK S.A. (GPW Warsaw:SWG)
+3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: CVD Equipment Corporation (Nasdaq:CVV), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE), SECO/WARWICK S.A. (GPW Warsaw:SWG)
 4. **Capacity**: Unknown. No count of pBN CVD furnaces or builder output found. (Not disclosed in sources reached.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Hypothesis: recipe and purity qualified per furnace by the crucible maker, then crucibles qualified by the InP/GaAs grower. Lead time for a custom furnace not found.; lead time unknown [hypothesis]

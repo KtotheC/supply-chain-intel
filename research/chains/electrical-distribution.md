@@ -1365,7 +1365,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | ALD Vacuum Technologies GmbH |  | subsidiary | unknown | keep_flagged |  |  |
 | TAV Vacuum Furnaces |  | private | unknown | not_checked |  |  |
 | Ipsen |  | private | unknown | not_checked |  |  |
-| Centorr Vacuum Industries |  | subsidiary | unknown | drop |  |  |
+| Centorr Vacuum Industries |  | private | unknown | drop |  |  |
 
 ### L4 Bushing-grade epoxy resin, hardener and filler casting systems (`bushing-epoxy-system`)
 
@@ -1464,7 +1464,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | ULVAC, Inc. |  | Tokyo Stock Exchange:6728 | unknown | keep_flagged |  |  |
 | Shimadzu Corporation |  | Tokyo Stock Exchange:7701 | unknown | keep_flagged |  |  |
 | ALD Vacuum Technologies GmbH |  | subsidiary | unknown | keep_flagged |  |  |
-| Centorr Vacuum Industries |  | subsidiary | unknown | keep_flagged |  |  |
+| Centorr Vacuum Industries |  | private | unknown | keep_flagged |  |  |
 | SECO/WARWICK S.A. (incl. Retech) |  | Warsaw Stock Exchange:SWG | unknown | keep_flagged |  |  |
 | Chugai Ro Co., Ltd. |  | Tokyo Stock Exchange:1964 | unknown | keep_flagged |  |  |
 | JTEKT Thermo Systems (JTEKT Corp) |  | subsidiary | unknown | keep_flagged |  |  |
@@ -1647,7 +1647,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Shenyang Hengjin Vacuum Technology | China | unknown | unknown | not_checked |  |  |
 | Shanghai Gehang Vacuum | China | unknown | unknown | not_checked |  |  |
 | TAV Vacuum Furnaces | Italy | private | unknown | not_checked |  |  |
-| Centorr Vacuum Industries (AMETEK) |  | subsidiary | unknown | keep_flagged |  |  |
+| Centorr Vacuum Industries |  | private | unknown | keep_flagged |  |  |
 | ULVAC Inc | Japan | TSE:6728 | unknown | drop |  |  |
 | Amtech Systems (BTU International) | US | NASDAQ:ASYS | unknown | drop |  |  |
 | CVD Equipment Corp | US | NASDAQ:CVV | unknown | drop |  |  |
@@ -2440,7 +2440,7 @@ Claims by class: hypothesis 3, unknown 2 | priority low
 
 1. **Product**: Batch or continuous vacuum furnaces, typically high-vacuum (about 10^-3 to 10^-5 mbar) with graphite or molybdenum hot zones, operating around 1000-1300 C for CuCr sintering and infiltration (copper melts at about 1085 C). Consumable-electrode vacuum arc remelting (VAR) or vacuum induction melting furnaces for cast CuCr. Not confirmed in any source read here.
 2. **Demand growth to 2030**: Unknown. Furnace demand follows CuCr contact output, which follows vacuum interrupter and medium-voltage switchgear volumes. No sourced growth figure found. (Not found in SEC search or the single web search.) [unknown]
-3. **Makers**: 12 makers: 8 keep_flagged, 4 not_checked; listed: PVA TePla AG (Xetra (Frankfurt):TPE), ULVAC, Inc. (Tokyo Stock Exchange:6728), Shimadzu Corporation (Tokyo Stock Exchange:7701), ALD Vacuum Technologies GmbH (subsidiary), Centorr Vacuum Industries (subsidiary), SECO/WARWICK S.A. (incl. Retech) (Warsaw Stock Exchange:SWG)
+3. **Makers**: 12 makers: 8 keep_flagged, 4 not_checked; listed: PVA TePla AG (Xetra (Frankfurt):TPE), ULVAC, Inc. (Tokyo Stock Exchange:6728), Shimadzu Corporation (Tokyo Stock Exchange:7701), ALD Vacuum Technologies GmbH (subsidiary), SECO/WARWICK S.A. (incl. Retech) (Warsaw Stock Exchange:SWG), Chugai Ro Co., Ltd. (Tokyo Stock Exchange:1964)
 4. **Capacity**: Unknown. No installed-base or furnace-count data found for CuCr. (No sources found.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Furnace itself is a standard capital good; qualification is of the CuCr process (gas content, Cr particle size, density) by interrupter makers. Lead times for custom vacuum furnaces are typically months, which is a hypothesis; no source found.; lead time Unknown (hypothesis: roughly 6-12 months for custom units) [hypothesis]
@@ -2590,7 +2590,7 @@ Claims by class: hypothesis 7 | priority low
 
 1. **Product**: Two furnace types. (a) Wet hydrogen/nitrogen atmosphere pusher or belt furnaces, about 1,300-1,500 C with controlled dew point, to fire Mo-Mn paste onto alumina. (b) Cold-wall high-vacuum furnaces (about 1e-4 to 1e-6 mbar, 800-1,000 C, graphite or molybdenum hot zone) to braze Ag-Cu filler between metallized ceramic and Cu or stainless end caps, often combined with bake-out of finished vacuum interrupters.
 2. **Demand growth to 2030**: Unknown for this equipment. Demand is derived from vacuum interrupter and medium-voltage switchgear output. Generic market-report claims of mid-single-digit CAGR for vacuum brazing furnaces were not verified. (No primary source found; only low-quality market-research snippets in search results.) [hypothesis] <https://www.sphericalinsights.com/blogs/top-15-companies-in-global-vacuum-brazing-furnaces-market-2026-2035-expert-view-by-spherical-insights>
-3. **Makers**: 8 makers: 4 keep_flagged, 4 not_checked; listed: SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE), Centorr Vacuum Industries (AMETEK) (subsidiary)
+3. **Makers**: 8 makers: 4 keep_flagged, 4 not_checked; listed: SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), PVA TePla AG (XETRA:TPE)
 4. **Capacity**: Unknown. One Chinese builder (Shanghai Ruijing) markets about 10 brazing furnaces per month; unverified marketing claim. (Promotional article only.) [hypothesis] <https://m.tech.china.com/hea/articles/20260729/202607291928406.html>
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Equipment is qualified by the interrupter or ceramic maker on its own process: temperature uniformity, leak rate (helium), hydrogen dew-point control and safety certification. Hot-zone cleanliness matters for vacuum life. Specific standards not verified.; lead time Generic 9-14 months for new vacuum furnace equipment (supply-risk report, not maker-specific). [hypothesis] <https://storage.googleapis.com/unspsc_code/reports/23271501.html>

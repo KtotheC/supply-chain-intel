@@ -30497,7 +30497,7 @@
   {
    "name": "Energy Fuels Inc (Base Resources Toliara/Kwale, Donald JV)",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "sec_filer": true,
@@ -30531,7 +30531,7 @@
     "class": "verified",
     "source_type": "sec_filing"
    },
-   "listing_check": "NYSE American / TSX:UUUU (plausible)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Primary business is uranium/rare earths; HMS projects are development or co-product, no investment-casting zircon supply shown. Not a maker of this product."
   },
   {
@@ -30670,7 +30670,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "sec_filer": true,
@@ -30701,7 +30701,7 @@
     "source_type": "sec_filing",
     "date": "2026-02-26"
    },
-   "listing_check": "NYSE American / TSX:UUUU (not re-verified)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "The cited exhibit is a technical report for the Donald project that only lists Y2O3 and ZrO2 as abbreviations and uses yttrium in resource estimation; it does not say Energy Fuels sells yttria or YSZ powder. Not a maker of YSZ-grade yttria in the supplied evidence. 'Acquiring ASM' unverified. The 'verified' class for a maker claim is too generous.",
    "class_corrections": [
     "Maker claim marked verified should be hypothesis; document only shows resource data."
@@ -32441,7 +32441,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "country": "US",
    "cik": "0001385849",
@@ -32472,7 +32472,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American: UUUU; TSX: EFR (map record's 'TSX:UUUU' is wrong)",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "Yttrium not confirmed; the filing text was not extractable as a yttrium statement. Do not call it a maker yet.",
    "confirmation": {
     "date": "2026-12-11",

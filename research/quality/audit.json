@@ -1,14 +1,14 @@
 {
  "date": "2026-12-11",
- "note": "Independent agents re-checked a stratified random sample (330 items: 180 maker claims, 90 links between parts, 60 SEC filing judgements) against company sites, filings and patents. For makers, 'correct' means the company makes the exact part named; 'partly' means it makes a closely related product but not the exact grade, size or part (the most common problem); 'wrong' means it does not make it. For links, 'partly' means the link is loose or indirect. For filing judgements, 'wrong' means the quoted sentence does not show what the label claims. Many 'correct' verdicts rest on the auditor's own knowledge rather than a quoted primary source (see audit-details.json).",
+ "note": "Independent agents re-checked a stratified random sample from 7 chains (375 items: 210 maker claims, 105 links between parts, 60 SEC filing judgements) against company sites, filings and patents. For makers, 'correct' means the company makes the exact part named; 'partly' means it makes a closely related product but not the exact grade, size or part (the most common problem); 'wrong' means it does not make it. For links, 'partly' means the link is loose or indirect. For filing judgements, 'wrong' means the quoted sentence does not show what the label claims. Many 'correct' verdicts rest on the auditor's own knowledge rather than a quoted primary source (see audit-details.json).",
  "rows": [
   {
    "kind": "maker",
    "stratum": "confirmed",
    "chain": "all",
-   "n": 43,
-   "correct": 36,
-   "partly": 6,
+   "n": 50,
+   "correct": 42,
+   "partly": 7,
    "wrong": 0,
    "cannot_tell": 1
   },
@@ -16,20 +16,20 @@
    "kind": "maker",
    "stratum": "not yet confirmed",
    "chain": "all",
-   "n": 137,
-   "correct": 77,
-   "partly": 53,
-   "wrong": 4,
-   "cannot_tell": 3
+   "n": 160,
+   "correct": 87,
+   "partly": 64,
+   "wrong": 5,
+   "cannot_tell": 4
   },
   {
    "kind": "edge",
    "stratum": "all",
    "chain": "all",
-   "n": 90,
-   "correct": 82,
-   "partly": 7,
-   "wrong": 1,
+   "n": 105,
+   "correct": 94,
+   "partly": 9,
+   "wrong": 2,
    "cannot_tell": 0
   },
   {
@@ -113,6 +113,16 @@
    "cannot_tell": 1
   },
   {
+   "kind": "maker",
+   "stratum": "all",
+   "chain": "rare-earth-magnets",
+   "n": 30,
+   "correct": 16,
+   "partly": 12,
+   "wrong": 1,
+   "cannot_tell": 1
+  },
+  {
    "kind": "edge",
    "stratum": "all",
    "chain": "aero-engines",
@@ -170,6 +180,16 @@
    "correct": 15,
    "partly": 0,
    "wrong": 0,
+   "cannot_tell": 0
+  },
+  {
+   "kind": "edge",
+   "stratum": "all",
+   "chain": "rare-earth-magnets",
+   "n": 15,
+   "correct": 12,
+   "partly": 2,
+   "wrong": 1,
    "cannot_tell": 0
   }
  ]

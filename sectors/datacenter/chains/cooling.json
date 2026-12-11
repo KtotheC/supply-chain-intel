@@ -14793,7 +14793,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "sec_filer": true,
@@ -14826,7 +14826,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American:UUUU is correct. TSX is a second listing, as UUUU on NYSE American and EF on TSX. The finder wrote 'TSX:UUUU', which is wrong.",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "class_corrections": [
     "Heavy-RE node: 'verified' downgraded to hypothesis because I could not re-read the Dy/Tb pilot sentence. The heavy expansion approval is a management_projection.",
     "The Office of Strategic Capital award (no date or value) is unverified."
@@ -15717,7 +15717,7 @@
   {
    "name": "Energy Fuels Inc.",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "country": "US",
@@ -15763,7 +15763,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American:UUUU; TSX as EF. The finder's 'TSX:UUUU' is wrong.",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "agreement_checks": [
     {
      "counterparty": "US Office of Strategic Capital",
@@ -16446,7 +16446,7 @@
   {
    "name": "Energy Fuels Inc. (Korean Metals Plant via acquired Australian Strategic Materials)",
    "status": "public",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "ticker": "UUUU",
    "cik": "0001385849",
    "sec_filer": true,
@@ -16472,7 +16472,8 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR"
   },
   {
    "name": "Less Common Metals Ltd (UK)",
@@ -16710,7 +16711,7 @@
    "name": "Energy Fuels Inc. (Korean Metals Plant via ASM)",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "makes": "Dy, Tb and NdPr metals and NdFeB alloy at the Korean Metals Plant, South Korea, acquired with ASM on 2026-08-28",
    "country": "South Korea (plant), US (parent)",
    "cik": "0001385849",
@@ -16742,7 +16743,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American: UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "None."
   },
   {
@@ -17035,7 +17036,7 @@
    "name": "Energy Fuels Inc.",
    "status": "public",
    "ticker": "UUUU",
-   "exchange": "NYSE American / TSX",
+   "exchange": "NYSE American",
    "cik": "0001385849",
    "sec_filer": true,
    "makes": "White Mesa Mill SX circuits: commercial NdPr (Phase 1, 850 to 1,000 tpy) and on-spec Dy and Tb oxide at pilot scale; Phase 2 planned",
@@ -17074,7 +17075,7 @@
     "source_type": "sec_filing",
     "date": "2026-11-04"
    },
-   "listing_check": "NYSE American: UUUU",
+   "listing_check": "NYSE American: UUUU (SEC ticker list, CIK 1385849); also TSX: EFR",
    "corrections": "None.",
    "class_corrections": [
     "Phase 2 (200-300 tpy Dy/Tb) correctly management_projection; Dy/Tb is pilot scale only."
