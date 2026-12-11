@@ -141,7 +141,8 @@ def headline(measures):
     """(measure or None, only_segments). The latest-dated measure with scope "total"; on equal dates firm/funded/total backlog
     before plain backlog before RPO before orders. With no total, the largest of the latest segment measures. Bookings and
     other measures are flows or unclear, so they are not used."""
-    ok = [m for m in measures or [] if m.get("measure") in MEASURE_RANK and m.get("value") is not None and _date(m.get("as_of"))]
+    # a zero or negative figure ("not significant" RPO and the like) is not a backlog
+    ok = [m for m in measures or [] if m.get("measure") in MEASURE_RANK and isinstance(m.get("value"), (int, float)) and m["value"] > 0 and _date(m.get("as_of"))]
     tot = [m for m in ok if str(m.get("scope") or "").strip().lower() == "total"]
     if tot:
         return min(tot, key=lambda m: (-_date(m["as_of"]).toordinal(), MEASURE_RANK[m["measure"]], -m["value"])), False
@@ -177,6 +178,9 @@ def analyse(rec, supplier, fu, quote, today, provider_licensed=True):
     if hg is not None:
         growth, basis = hg, f"headline {hm['measure'].replace('_', ' ')}, {hm.get('scope')}: {hm['prior_as_of']} to {hm['as_of']} (value / prior value - 1)"
         if (stated is not None and abs(stated - hg) > CRITERIA["growth_tol"]) or (hg <= 0 and trend == "growing"): flags.append("growth_basis_mismatch")
+    elif hm and stated is not None:
+        # the headline has no year-apart figure of its own, so the stated growth rests on another measure or date pair
+        flags.append("growth_other_measure")
     c.update(trend=trend, yoy_growth=growth, yoy_basis=basis, yoy_stated=stated)
     usd = bool(hm) and str(hm.get("currency") or "").upper() == "USD"
     if hm and not usd: flags.append("non_usd")
@@ -247,8 +251,9 @@ def screen(c, crit=CRITERIA):
     texts = dict(going_concern="The company has a going-concern warning.", jump_suspect="Growth above 200% is more likely a data error or a deal than organic demand.",
                  acquisition_driven="Part of the growth may come from an acquisition.", services_heavy="Much of the backlog is long-dated services, not parts.",
                  growth_basis_mismatch="The growth the extractor stated does not match the headline backlog's own year-on-year change, or the headline backlog fell while the trend says growing.",
+                 growth_other_measure="The headline backlog has no figure from a year earlier, so the growth shown is measured on another figure or period; check it before relying on it.",
                  unchecked="No second-pass check ran on these figures.", stale="The backlog date is more than nine months old.")
-    for k in ("going_concern", "jump_suspect", "growth_basis_mismatch", "acquisition_driven", "services_heavy", "unchecked", "stale"):
+    for k in ("going_concern", "jump_suspect", "growth_basis_mismatch", "growth_other_measure", "acquisition_driven", "services_heavy", "unchecked", "stale"):
         if k in fl: miss.append(texts[k])
     b = c["backlog"]
     if b and str(b.get("scope") or "").strip().lower() != "total": miss.append(f"Only a segment backlog ({b['scope']}) is disclosed, not a company total.")

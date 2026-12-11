@@ -20,15 +20,16 @@ const FLAG_HELP: Record<string, string> = {
   jump_suspect: "Growth above 200% in a year is more often a definition change or a deal than real demand. Check it.",
   stale: "The latest backlog figure is more than 9 months old.",
   non_usd: "Backlog is not in US dollars, so no ratios are shown.",
+  growth_other_measure: "The headline backlog has no figure from a year earlier, so the growth shown is measured on another figure or period. Check it before relying on it.",
   growth_basis_mismatch: "The growth the extractor stated does not match the headline backlog's own year-on-year change, or the headline fell while the trend says growing. The growth shown is the headline's own when it has a prior figure.",
   stale_float: "The public float is more than 15 months old, so no backlog-to-float ratio is shown.",
   unchecked: "A second reviewer has not checked this extraction yet.",
 };
 const FLAG_NAME: Record<string, string> = {
   acquisition_driven: "Bought growth", services_heavy: "Services heavy", cancellable: "Cancellable", customer_concentration: "Few customers", going_concern: "Going concern doubt",
-  dilution: "Dilution", jump_suspect: "Jump to check", stale: "Old figure", non_usd: "Not USD", unchecked: "Unchecked", growth_basis_mismatch: "Growth mismatch", stale_float: "Old float",
+  dilution: "Dilution", jump_suspect: "Jump to check", stale: "Old figure", non_usd: "Not USD", unchecked: "Unchecked", growth_basis_mismatch: "Growth mismatch", growth_other_measure: "Growth on other figure", stale_float: "Old float",
 };
-const WARN = new Set(["going_concern", "jump_suspect", "dilution", "acquisition_driven", "cancellable", "growth_basis_mismatch"]);
+const WARN = new Set(["going_concern", "jump_suspect", "dilution", "acquisition_driven", "cancellable", "growth_basis_mismatch", "growth_other_measure"]);
 const pct = (v: number | null, d = 0) => (v == null ? "" : `${(v * 100).toFixed(d)}%`);
 const times = (v: number | null) => (v == null ? "" : `${v.toFixed(2)}x`);
 const nm = (s: string) => s.replace(/_/g, " ");
