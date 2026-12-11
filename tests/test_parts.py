@@ -151,6 +151,163 @@ class T(unittest.TestCase):
         self.assertEqual(next(s for s in self.part(d)["suppliers"] if s["name"] == "Nas Co")["exchange"], "NASDAQ")
         self.assertEqual(d, P.build("s", "toy", phrases=1, top=10, on="2026-03-01"))
 
+
+    # ------------------------------------------------------------ triage
+    def V(self, nid="castings", cik=None, name="", verdict="maker", **k):
+        return dict(node_id=nid, cik=cik, name=name, verdict=verdict, what=k.pop("what", "x"), evidence=k.pop("evidence", None), note=k.pop("note", ""), **k)
+
+    def tri(self, *v): return dict(chain="toy", generated="2026-01-01", verdicts=list(v))
+    def sup(self, d, name): return next(s for s in d["parts"][0]["suppliers"] if s["name"] == name)
+    def comp(self, d, name): return next((c for c in d["companies"] if c["name"] == name), None)
+
+    def test_triage_matches_by_cik_and_name(self):
+        d = P.apply_triage(self.build(), self.tri(
+            self.V(cik="2", name="whatever", verdict="supplies_input", what="forgings", evidence=dict(url="https://x.example/a", says="we forge", **{"class": "verified"})),
+            self.V(name="Intl Foundry Ltd", verdict="maker"), self.V(cik="0000000005", name="Gamma Supply Ltd", verdict="mention")))
+        b = self.sup(d, "Beta Forge Corp")
+        self.assertEqual((b["triage"], b["triage_what"], b["triage_evidence"]["url"]), ("supplies_input", "forgings", "https://x.example/a"))
+        self.assertEqual(self.sup(d, "Intl Foundry")["triage"], "maker")            # by normalised name (research row, no cik)
+        self.assertEqual(self.sup(d, "Gamma Supply Ltd")["triage"], "mention")
+        a = self.sup(d, "Alpha Castings Inc")
+        self.assertEqual((a["triage"], a["triage_what"], a["triage_evidence"]), (None, None, None))
+        self.assertEqual(self.comp(d, "Beta Forge Corp")["confirmed_parts"], ["castings"])
+        self.assertEqual(self.comp(d, "Gamma Supply Ltd")["confirmed_parts"], [])
+        self.assertEqual(d["stats"]["triaged"], 3); self.assertEqual(d["stats"]["makers_confirmed"], 2)
+        # a name match never crosses two different ciks
+        d2 = P.apply_triage(self.build(), self.tri(self.V(cik="0000000099", name="Beta Forge Corp", verdict="mention")))
+        self.assertIsNone(self.sup(d2, "Beta Forge Corp")["triage"])
+
+    def test_unrelated_rows_move_and_company_disappears(self):
+        d0 = self.build()
+        d = P.apply_triage(d0, self.tri(self.V(cik="0000000005", name="Gamma Supply Ltd", verdict="unrelated", note="hip implants")))
+        self.assertNotIn("Gamma Supply Ltd", [s["name"] for s in d["parts"][0]["suppliers"]])
+        r = d["parts"][0]["rejected"][0]
+        self.assertEqual((r["name"], r["triage"], r["triage_note"], r["cik"]), ("Gamma Supply Ltd", "unrelated", "hip implants", "0000000005"))
+        self.assertIsNone(self.comp(d, "Gamma Supply Ltd"))
+        self.assertEqual(d["rejected_companies"][0]["name"], "Gamma Supply Ltd"); self.assertEqual(d["rejected_companies"][0]["reasons"][0]["note"], "hip implants")
+        self.assertEqual((d["stats"]["rejected"], d["stats"]["companies"]), (1, len(d0["companies"]) - 1))
+        self.assertIn("hip implants", P.report(d))
+
+    def test_company_keeps_other_parts_when_one_row_rejected(self):
+        self.search_data["Gold"] = {"make": [dict(cik="0000000002", name="Beta Forge Corp", tickers=["BETA"], sic="3462", hits=4, latest=dict(form="10-K", date="2026-02-01", url="https://sec.example/b3.htm"))]}
+        d0 = self.build(nodes=["castings", "gold"])
+        c0 = self.comp(d0, "Beta Forge Corp"); self.assertEqual(c0["parts"], ["castings", "gold"])
+        d = P.apply_triage(d0, self.tri(self.V(nid=c0["parts"][0], cik=c0["cik"], name=c0["name"], verdict="unrelated")))
+        c = self.comp(d, c0["name"]); self.assertEqual((c["parts"], c["hits"]), (["gold"], 4))
+
+    def test_idempotent_and_reversible(self):
+        d0 = self.build()
+        t = self.tri(self.V(cik="0000000005", name="Gamma Supply Ltd", verdict="unrelated", note="n"), self.V(cik="2", name="Beta", verdict="maker"))
+        d1 = P.apply_triage(d0, t)
+        self.assertEqual(d1, P.apply_triage(d1, t))
+        again = P.apply_triage(d1, self.tri())                       # no verdicts left: everything is back
+        for k in ("triage", "triage_what", "triage_evidence"):
+            for s in [s for p in again["parts"] for s in p["suppliers"]]: s.pop(k)
+        for c in again["companies"]: c.pop("confirmed_parts"); c.pop("triage_counts")
+        self.assertNotIn("rejected_companies", again); self.assertEqual(again["companies"], d0["companies"])
+        self.assertEqual(again["parts"][0]["suppliers"], d0["parts"][0]["suppliers"])
+        d3 = P.apply_triage(d1, self.tri(self.V(cik="0000000005", name="Gamma Supply Ltd", verdict="maker")))   # verdict changed: row restored
+        self.assertEqual(self.sup(d3, "Gamma Supply Ltd")["triage"], "maker"); self.assertEqual(d3["stats"]["rejected"], 0)
+        self.assertIsNotNone(self.comp(d3, "Gamma Supply Ltd"))
+
+    def test_validation_skips_bad_records(self):
+        good, bad = P.validate_triage(self.tri(
+            self.V(cik="2", verdict="maker"), self.V(cik="3", verdict="great"), dict(verdict="maker", name="x"), self.V(cik="4", evidence=dict(url="javascript:alert(1)", says="s", **{"class": "verified"})),
+            self.V(cik="5", evidence=dict(url="https://ok.example/", says="s", **{"class": "verified"})), "junk", self.V(verdict="maker")))
+        self.assertEqual([g["cik"] for g in good], ["0000000002", "0000000005"]); self.assertEqual(len(bad), 5)
+        self.assertTrue(any("unknown verdict" in m for m in bad)); self.assertTrue(any("node_id" in m for m in bad)); self.assertTrue(any("http" in m for m in bad))
+        with self.assertRaises(ValueError): P.validate_triage([1])
+        P.apply_triage(self.build(), self.tri("junk", self.V(cik="2", verdict="maker")))      # a bad record does not crash apply
+
+    def run_triage(self, *v):
+        f = os.path.join(self.tmp.name, "in.json"); json.dump(self.tri(*v), open(f, "w"))
+        return P.triage_command("s", "toy", f)
+
+    def test_triage_command_merges_and_later_verdict_wins(self):
+        P.write(self.build())
+        s = self.run_triage(self.V(cik="0000000005", name="Gamma Supply Ltd", verdict="unrelated", note="n"), self.V(cik="9", verdict="oops"))
+        self.assertEqual((s["rows_rejected"], s["companies_removed"], len(s["bad_records"])), (1, 1, 1))
+        calls = []
+        with mock.patch.object(ps, "search", lambda *a, **k: calls.append(a) or dict(filers=[])):
+            s = self.run_triage(self.V(cik="5", name="Gamma Supply Ltd", verdict="maker"), self.V(cik="2", verdict="mention"))
+        self.assertEqual(calls, [])                                   # no SEC search
+        self.assertEqual((s["rows_rejected"], s["companies_removed"], s["verdicts_total"]), (0, 0, 2))
+        t = json.load(open(P.triage_path("s", "toy")))
+        self.assertEqual({v["cik"]: v["verdict"] for v in t["verdicts"]}, {"0000000005": "maker", "0000000002": "mention"})
+        d = json.load(open(P.parts_path("s", "toy")))
+        self.assertEqual(self.sup(d, "Gamma Supply Ltd")["triage"], "maker")
+        self.assertIn("[makes it]", open(P.report_path("toy")).read())
+
+    def test_rebuild_keeps_verdicts(self):
+        P.write(self.build())
+        self.run_triage(self.V(cik="0000000005", name="Gamma Supply Ltd", verdict="unrelated", note="n"))
+        d = P.with_triage(self.build()); P.write(d)
+        self.assertEqual(json.load(open(P.parts_path("s", "toy")))["stats"]["rejected"], 1)
+        self.assertNotIn("toy.triage", [x for x in P.list_parts()])
+        self.assertEqual(len(P.list_parts()), 1)
+
+    # ------------------------------------------------------------ merge mode
+    def add_node(self, nid="extra", terminal=False):
+        path = os.path.join(config.ROOT, "sectors", "s", "chains", "toy.json")
+        c = json.load(open(path)); c["nodes"].append(dict(id=nid, name=nid.title(), level=2, phrases=[nid], **({"terminal": True} if terminal else {})))
+        json.dump(c, open(path, "w"))
+        self.search_data[nid] = {"make": [dict(cik="0000000007", name="Delta Extra Inc", tickers=[], sic="3490", hits=2, latest=dict(form="10-K", date="2026-02-01", url="https://sec.example/d.htm"))]}
+
+    def test_merge_keeps_untouched_parts_and_recomputes_companies(self):
+        self.add_node()
+        P.write(self.build(nodes=["castings"]), apply=False)
+        old = json.load(open(P.parts_path("s", "toy")))
+        self.assertEqual([p["node_id"] for p in old["parts"]], ["castings"])
+        calls = []
+        real = ps.search
+        with mock.patch.object(ps, "search", lambda ph, *a, **k: calls.append(ph) or real(ph, *a, **k)):
+            d = P.build("s", "toy", phrases=1, top=10, nodes=["extra"], merge=True)
+        self.assertEqual(set(calls), {"extra"})
+        self.assertEqual([p["node_id"] for p in d["parts"]], ["castings", "extra"])
+        self.assertEqual(d["parts"][0]["suppliers"], old["parts"][0]["suppliers"])
+        names = [c["name"] for c in d["companies"]]
+        self.assertIn("Delta Extra Inc", names); self.assertIn("Alpha Castings Inc", names)
+        a = next(c for c in d["companies"] if c["name"] == "Alpha Castings Inc"); a0 = next(c for c in old["companies"] if c["name"] == "Alpha Castings Inc")
+        self.assertEqual(a, a0)                                        # profile-derived numbers recomputed identically
+        self.assertEqual(d["stats"]["parts"], 2)
+        os.remove(P.parts_path("s", "toy"))
+        with self.assertRaises(SystemExit): P.build("s", "toy", phrases=1, nodes=["extra"], merge=True)
+
+    def test_merge_restores_rejected_rows_before_recomputing(self):
+        P.write(self.build(), apply=False)
+        self.run_triage(self.V(cik="0000000005", name="Gamma Supply Ltd", verdict="unrelated", note="n"))
+        d = P.build("s", "toy", phrases=1, top=10, nodes=["castings"], merge=True)
+        self.assertIn("Gamma Supply Ltd", [s["name"] for s in d["parts"][0]["suppliers"]])     # searched again; the filter comes back on write
+        self.assertEqual(P.with_triage(d)["stats"]["rejected"], 1)
+
+    def test_missing_picks_only_new_non_terminal_parts(self):
+        P.write(self.build(), apply=False)
+        self.add_node("extra"); self.add_node("goldlike", terminal=True)
+        calls = []
+        real = ps.search
+        with mock.patch.object(ps, "search", lambda ph, *a, **k: calls.append(ph) or real(ph, *a, **k)):
+            d = P.build("s", "toy", phrases=1, top=10, missing=True)
+        self.assertEqual(set(calls), {"extra"})
+        self.assertEqual([p["node_id"] for p in d["parts"]], ["castings", "extra"])
+        calls.clear()
+        with mock.patch.object(ps, "search", lambda ph, *a, **k: calls.append(ph) or real(ph, *a, **k)):
+            P.write(d, apply=False); d2 = P.build("s", "toy", phrases=1, top=10, missing=True)
+        self.assertEqual(calls, []); self.assertEqual(d2["stats"]["parts"], 2)
+
+    # ------------------------------------------------------------ quote guard
+    def test_quote_ok_flags(self):
+        ok = P.quote_ok
+        self.assertTrue(ok("We make investment castings for turbines.", "investment castings"))
+        self.assertFalse(ok("", "investment castings")); self.assertFalse(ok(None, "x"))
+        self.assertFalse(ok("0001234567 false FY 2025 investment castings", "investment castings"))
+        self.assertFalse(ok("Address of principal executive offices; investment castings", "investment castings"))
+        self.assertFalse(ok("I.R.S. Employer Identification No. castings", "castings"))
+        self.assertFalse(ok("We sell hip implants and joints.", "investment castings"))
+        self.assertTrue(ok("We supply ABF film to substrate makers.", "ABF"))        # short phrase: must appear whole
+        self.assertFalse(ok("The abfraction rate rose.", "ABF"))
+        d = self.build()
+        self.assertTrue(all(s["quote_ok"] for s in self.part(d)["suppliers"] if s["source"] == "edgar"))
+
     def test_list(self):
         P.write(self.build()); self.assertIn("s/toy", P.list_parts()[0])
 

@@ -1,9 +1,11 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Flag } from "./ui";
+import { Badge, Flag } from "./ui";
 
-export type Cell = { v: number | string | null; t?: string; href?: string; title?: string; sub?: string; flag?: string };
+export type Cell = { v: number | string | null; t?: string; href?: string; title?: string; sub?: string; flag?: string;
+  /** Neutral text badge (a research verdict) and, under the row's first cell, what the company makes plus the evidence it was judged on. */
+  badge?: string; badgeTitle?: string; what?: string; says?: string; saysHref?: string };
 export type Col = { key: string; label: string; num?: boolean; hint?: string; sticky?: boolean; clip?: boolean; wide?: boolean };
 export type Row = { id: string; cells: Record<string, Cell>; f?: Record<string, number | boolean | null> };
 export type Filter = { id: string; label: string; type: "bool"; field: string } | { id: string; label: string; type: "max"; field: string; unit: string; scale: number; note?: string };
@@ -16,6 +18,15 @@ function CellText({ cell, c }: { cell?: Cell; c: Col }) {
   const t = cell?.t ?? (cell?.v == null ? "" : String(cell.v)); const h = safeHref(cell?.href);
   if (!h) return <>{t}</>;
   return h.startsWith("/") ? <Link href={h} className="lnk">{t}</Link> : <a className="lnk" href={h} target="_blank" rel="noopener noreferrer">{t}</a>;
+}
+function Under({ cell }: { cell?: Cell }) {
+  if (!cell || (!cell.what && !cell.says)) return null;
+  const h = safeHref(cell.saysHref);
+  return (
+    <div className="mt-1 whitespace-normal text-sm font-normal leading-snug text-ink-2">
+      {cell.what && <div><span className="font-medium text-ink">Makes or supplies: </span>{cell.what}</div>}
+      {cell.says && <div className="mt-0.5 text-muted">&ldquo;{cell.says}&rdquo;{h && <> <a className="lnk" href={h} target="_blank" rel="noopener noreferrer">source</a></>}</div>}
+    </div>);
 }
 function Quote({ cell, weak }: { cell: Cell; weak: boolean }) {
   if (!cell.sub) return null;
@@ -106,8 +117,9 @@ export default function DataTable({ cols, rows, filters = [], searchKeys, defaul
             <li key={r.id} className="rounded-xl border border-line bg-surface p-4 shadow-card">
               <div className="flex flex-wrap items-baseline gap-x-2 text-lg font-semibold leading-snug text-ink"><span className="[overflow-wrap:anywhere]"><CellText cell={r.cells[first.key]} c={first} /></span>
                 {second && r.cells[second.key]?.v ? <span className="text-base font-medium text-ink-2">{r.cells[second.key]?.t ?? r.cells[second.key]?.v}</span> : null}</div>
+              <Under cell={r.cells[first.key]} />
               {wide && wc && <div className="mt-2 text-[0.9375rem]">
-                {wc.flag && <div className="mb-1">{wc.flag === "weak match" ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{wc.flag}</Flag>}</div>}
+                {(wc.badge || wc.flag) && <div className="mb-1 flex flex-wrap items-center gap-1.5">{wc.badge && <Badge title={wc.badgeTitle}>{wc.badge}</Badge>}{wc.flag && (wc.flag === "weak match" ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{wc.flag}</Flag>)}</div>}
                 <div className="text-ink-2"><CellText cell={wc} c={wide} /></div><Quote cell={wc} weak={wc.flag === "weak match"} /></div>}
               <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 border-t border-line pt-3 text-[0.9375rem]">
                 {small.map((c) => { const cell = r.cells[c.key]; const t = cell?.t ?? (cell?.v == null ? "" : String(cell.v)); const muted = !t || MUTED.has(t.toLowerCase());
@@ -147,8 +159,9 @@ export default function DataTable({ cols, rows, filters = [], searchKeys, defaul
                   const weak = cell?.flag === "weak match";
                   return <td key={c.key} title={cell?.title ?? (c.clip ? String(cell?.v ?? "") : undefined)}
                     className={`border-b border-line px-3.5 py-3.5 group-hover:bg-surface-2 ${c.num ? "text-right tabular-nums whitespace-nowrap" : ""} ${first ? "sticky left-0 z-10 min-w-[9rem] max-w-[10rem] bg-surface font-medium text-ink sm:max-w-[16rem]" : "bg-surface"} ${c.clip ? "max-w-[14rem] truncate" : ""} ${c.wide ? "min-w-[24rem] max-w-[34rem]" : ""} ${muted ? "!text-muted font-normal" : ""}`}>
-                    {c.wide && cell?.flag && <div className="mb-1">{weak ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{cell.flag}</Flag>}</div>}
+                    {c.wide && (cell?.flag || cell?.badge) && <div className="mb-1 flex flex-wrap items-center gap-1.5">{cell.badge && <Badge title={cell.badgeTitle}>{cell.badge}</Badge>}{cell.flag && (weak ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{cell.flag}</Flag>)}</div>}
                     <CellText cell={cell} c={c} />
+                    {first && <Under cell={cell} />}
                     {!c.wide && cell?.flag && <span className="ml-1.5 inline-block align-middle">{weak ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{cell.flag}</Flag>}</span>}
                     {cell?.sub && (c.wide ? <Quote cell={cell} weak={weak} /> : <div className="text-sm font-normal text-muted">{cell.sub}</div>)}</td>;
                 })}

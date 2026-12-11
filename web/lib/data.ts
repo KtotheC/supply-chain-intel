@@ -187,13 +187,16 @@ export function getScores(): { generated: string; companies: ScoreCompany[] } {
 export type Supplier = {
   cik: string | null; name: string; tickers: string[]; exchange?: string | null; source: "edgar" | "research" | string; cue?: string | null; hits: number;
   doc_url?: string | null; form?: string | null; filed?: string | null; quote?: string | null; also_research_maker?: boolean;
+  quote_ok?: boolean | null; phrase?: string | null;
+  /** Research triage verdict (see engine/discovery/parts.py); null or missing means not checked yet. */
+  triage?: string | null; triage_what?: string | null; triage_evidence?: { url: string; says?: string; class?: string } | null; triage_note?: string | null;
 };
 export type Buyer = { cik?: string | null; name: string; tickers: string[]; hits: number; doc_url?: string | null; quote?: string | null };
-export type Part = { node_id: string; name: string; level: number; kind?: string | null; explain?: string | null; phrases: string[]; suppliers: Supplier[]; buyers: Buyer[] };
+export type Part = { node_id: string; name: string; level: number; kind?: string | null; explain?: string | null; phrases: string[]; suppliers: Supplier[]; rejected: Supplier[]; buyers: Buyer[] };
 export type PartsCompany = {
   key: string; cik: string | null; name: string; tickers: string[]; exchange?: string | null; source?: string; parts: string[]; hits: number; sic?: string | null; sic_desc?: string | null;
   revenue_usd: number | null; net_income_usd: number | null; public_float_usd: number | null; market_cap_usd: number | null; ev_usd: number | null; ev_revenue: number | null; pe: number | null;
-  fiscal_end?: string | null; in_universe: boolean; new_to_engine: boolean;
+  fiscal_end?: string | null; in_universe: boolean; new_to_engine: boolean; confirmed_parts: string[]; triage_counts: Record<string, number>;
 };
 export type PartsDataset = { chain: string; sector: string; title: string; generated: string; window: string[]; parts: Part[]; companies: PartsCompany[]; stats: Record<string, number> };
 
@@ -204,7 +207,7 @@ export function getPartsDatasets(): PartsDataset[] {
   for (const sector of listSectors()) {
     const files = new Set<string>();
     for (const dir of [path.join(ROOT, "sectors", sector, "parts"), path.join(ROOT, "private", "sectors", sector, "parts")]) {
-      try { fs.readdirSync(dir).filter((f) => f.endsWith(".json")).forEach((f) => files.add(f)); } catch {}
+      try { fs.readdirSync(dir).filter((f) => f.endsWith(".json") && !f.endsWith(".triage.json")).forEach((f) => files.add(f)); } catch {}
     }
     for (const f of files) {
       const raw = readJson<Record<string, any>>(`sectors/${sector}/parts/${f}`, {});
@@ -213,13 +216,15 @@ export function getPartsDatasets(): PartsDataset[] {
         chain: str(raw.chain) || f.replace(/\.json$/, ""), sector: str(raw.sector) || sector, title: str(raw.title), generated: str(raw.generated), window: arr<string>(raw.window),
         parts: arr<any>(raw.parts).map((p) => ({
           node_id: str(p.node_id), name: str(p.name), level: Number(p.level) || 0, kind: p.kind ?? null, explain: p.explain ?? null, phrases: arr<string>(p.phrases),
-          suppliers: arr<any>(p.suppliers).filter((s) => s.cue !== "buy").map((s) => ({ ...s, tickers: arr<string>(s.tickers), hits: Number(s.hits) || 0 })),
+          suppliers: arr<any>(p.suppliers).filter((s) => s.cue !== "buy" && s.triage !== "unrelated").map((s) => ({ ...s, tickers: arr<string>(s.tickers), hits: Number(s.hits) || 0 })),
+          rejected: [...arr<any>(p.rejected), ...arr<any>(p.suppliers).filter((s) => s.triage === "unrelated")].map((s) => ({ ...s, tickers: arr<string>(s.tickers), hits: Number(s.hits) || 0 })),
           buyers: arr<any>(p.buyers).map((b) => ({ ...b, tickers: arr<string>(b.tickers), hits: Number(b.hits) || 0 })),
         })),
         companies: arr<any>(raw.companies).map((c) => ({
           ...c, key: str(c.key) || str(c.name), name: str(c.name), tickers: arr<string>(c.tickers), parts: arr<string>(c.parts), hits: Number(c.hits) || 0,
           revenue_usd: num(c.revenue_usd), net_income_usd: num(c.net_income_usd), public_float_usd: num(c.public_float_usd), market_cap_usd: num(c.market_cap_usd),
           ev_usd: num(c.ev_usd), ev_revenue: num(c.ev_revenue), pe: num(c.pe), in_universe: !!c.in_universe, new_to_engine: !!c.new_to_engine,
+          confirmed_parts: arr<string>(c.confirmed_parts), triage_counts: c.triage_counts && typeof c.triage_counts === "object" ? c.triage_counts : {},
         })),
         stats: raw.stats || {},
       });
