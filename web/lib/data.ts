@@ -296,6 +296,56 @@ export function getCandidates(): { updated: string; candidates: Candidate[] } {
   return { updated: str(raw.updated), candidates: arr<Candidate>(raw.candidates).filter((c) => c && c.id) };
 }
 
+/* ---------- backlog screen ---------- */
+export type BacklogQuote = { kind: string; quote: string; url: string | null; date: string };
+export type BacklogMeasure = { measure: string; scope: string; value: number | null; currency: string; as_of: string; url: string | null; quote: string; class: string };
+export type BacklogPart = { chain: string; node_id: string; part: string; level: string };
+export type BacklogCompany = {
+  cik: string; name: string; tickers: string[]; parts: BacklogPart[];
+  screen: "pass" | "watch" | "fail"; screen_reasons: string[];
+  /** Headline backlog: value in the company's currency, as of a date, with the filing sentence it came from. */
+  backlog: { measure: string; scope: string; value: number | null; currency: string; as_of: string; url: string | null; quote: string } | null;
+  trend: string; yoy_growth: number | null; yoy_basis: string;
+  backlog_to_revenue: number | null; next12m_coverage: number | null; book_to_bill: { value: number; period: string; url: string | null } | null;
+  revenue_ttm: number | null; revenue_ttm_end: string; revenue_growth_ttm: number | null; gross_margin_ttm: number | null; fcf_ttm: number | null; shares_yoy: number | null;
+  public_float: number | null; public_float_date: string; backlog_to_float: number | null;
+  /** Licensed price-based fields: absent in the public file, present when the private/ twin is merged in. */
+  market_cap: number | null; market_cap_date: string; market_cap_source: string; backlog_to_market_cap: number | null; licensed: string[];
+  capacity_signals: BacklogQuote[]; risks: BacklogQuote[]; flags: string[];
+  check_status: string; check_note: string; summary: string; measures: BacklogMeasure[]; guidance: BacklogQuote[];
+};
+export type BacklogData = { generated: string; note: string; criteria: Record<string, number | string>; counts: { pass: number; watch: number; fail: number }; companies: BacklogCompany[] };
+const quotes = (v: unknown): BacklogQuote[] => arr<Record<string, unknown>>(v).filter(isObj).map((q) => ({ kind: str(q.kind), quote: str(q.quote), url: safeUrl(q.url), date: str(q.date) })).filter((q) => q.quote);
+const strs = (v: unknown): string[] => arr<unknown>(v).filter((x): x is string => typeof x === "string" && !!x);
+/** The backlog screen (engine writes sectors/datacenter/site/backlog.json); null when it has not been built. Bad fields become null. */
+export function getBacklog(): BacklogData | null {
+  const raw = readJson<unknown>("sectors/datacenter/site/backlog.json", null);
+  if (!isObj(raw) || !Array.isArray(raw.companies)) return null;
+  const companies: BacklogCompany[] = [];
+  for (const c of raw.companies) {
+    if (!isObj(c) || !str(c.name)) continue;
+    const b = isObj(c.backlog) ? c.backlog : null, bt = isObj(c.book_to_bill) && num(c.book_to_bill.value) != null ? c.book_to_bill : null;
+    companies.push({
+      cik: str(c.cik), name: str(c.name), tickers: strs(c.tickers),
+      parts: arr<Record<string, unknown>>(c.parts).filter((p) => isObj(p) && str(p.chain) && str(p.node_id)).map((p) => ({ chain: str(p.chain), node_id: str(p.node_id), part: str(p.part) || str(p.node_id), level: str(p.level) })),
+      screen: c.screen === "pass" || c.screen === "watch" ? c.screen : "fail", screen_reasons: strs(c.screen_reasons),
+      backlog: b ? { measure: str(b.measure), scope: str(b.scope), value: num(b.value), currency: str(b.currency), as_of: str(b.as_of), url: safeUrl(b.url), quote: str(b.quote) } : null,
+      trend: str(c.trend), yoy_growth: num(c.yoy_growth), yoy_basis: str(c.yoy_basis),
+      backlog_to_revenue: num(c.backlog_to_revenue), next12m_coverage: num(c.next12m_coverage),
+      book_to_bill: bt ? { value: bt.value as number, period: str(bt.period), url: safeUrl(bt.url) } : null,
+      revenue_ttm: num(c.revenue_ttm), revenue_ttm_end: str(c.revenue_ttm_end), revenue_growth_ttm: num(c.revenue_growth_ttm), gross_margin_ttm: num(c.gross_margin_ttm), fcf_ttm: num(c.fcf_ttm), shares_yoy: num(c.shares_yoy),
+      public_float: num(c.public_float), public_float_date: str(c.public_float_date), backlog_to_float: num(c.backlog_to_float),
+      market_cap: num(c.market_cap), market_cap_date: str(c.market_cap_date), market_cap_source: str(c.market_cap_source), backlog_to_market_cap: num(c.backlog_to_market_cap), licensed: strs(c.licensed),
+      capacity_signals: quotes(c.capacity_signals), risks: quotes(c.risks), flags: strs(c.flags),
+      check_status: str(c.check_status), check_note: str(c.check_note), summary: str(c.summary),
+      measures: arr<Record<string, unknown>>(c.measures).filter(isObj).map((m) => ({ measure: str(m.measure), scope: str(m.scope), value: num(m.value), currency: str(m.currency), as_of: str(m.as_of), url: safeUrl(m.url), quote: str(m.quote), class: str(m.class) })),
+      guidance: quotes(c.guidance),
+    });
+  }
+  const cnt = { pass: 0, watch: 0, fail: 0 }; for (const c of companies) cnt[c.screen]++;
+  return { generated: str(raw.generated), note: str(raw.note), criteria: isObj(raw.criteria) ? (raw.criteria as Record<string, number | string>) : {}, counts: cnt, companies };
+}
+
 /* ---------- helpers ---------- */
 export function safeUrl(u: unknown): string | null {
   return typeof u === "string" && /^https?:\/\//i.test(u) ? u : null;
