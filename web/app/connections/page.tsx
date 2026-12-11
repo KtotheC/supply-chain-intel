@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getChains, chainName, chainColor, relationText } from "@/lib/data";
 import Graph, { GEdge, GNode } from "@/components/Graph";
-import { Badge, Card, Ext, H1, H2, Empty } from "@/components/ui";
+import { Badge, Card, ChainTag, EvidenceBadge, Ext, PageHeader, Section, Empty, Muted, PillTabs, Table, Td } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -41,29 +41,37 @@ export default async function Connections({ searchParams }: { searchParams: Prom
   const shared = [...reach.values()].filter((r) => r.chains.size >= 2 || r.same).sort((a, b) => b.chains.size - a.chains.size);
   const multi = companies.filter((c) => c.chains.length >= 2);
 
+  const tag = (id: string) => <ChainTag key={id} name={name(id)} color={chainColor(chains, id)} />;
   return (
     <div>
-      <H1 sub="Where one supply chain quietly depends on another: the same product, an input in common, or the same factory equipment.">How the chains connect</H1>
+      <PageHeader title="How the chains connect" lede="Where one supply chain quietly depends on another: the same product, an input in common, or the same factory equipment." />
       {!links.length ? <Empty><p>No cross-chain links have been analysed yet. This does not mean the chains are unrelated: the check has not run.</p><p className="mt-2">The site shows them once <code>sectors/&lt;sector&gt;/site/chains.json</code> has a &quot;connections&quot; block. To read the analysis in a terminal, run <code>python -m engine.discovery.connections report</code>.</p></Empty> : (
         <>
           <Graph nodes={gn} edges={edges} legend={chains.map((c) => ({ chain: c.chain, name: c.short, color: chainColor(chains, c.chain) }))} />
-          <H2>Links{sp.a ? `: ${name(sp.a)}${sp.b ? ` and ${name(sp.b)}` : ""}` : " by chain pair"}</H2>
-          {(sp.a || sp.b) && <p className="mb-3 text-sm"><Link className="lnk" href="/connections">Show all pairs</Link></p>}
-          <div className="mb-3 flex flex-wrap gap-2 text-xs">{connections.pairs.map((p, i) => <Link key={i} href={`/connections?a=${p.a}&b=${p.b}`} className="rounded border border-slate-300 bg-white px-2 py-1 hover:border-blue-400">{name(p.a)} / {name(p.b)}: {p.count}</Link>)}</div>
-          {[...groups].map(([k, ls]) => { const [a, b] = k.split("|"); return (
-            <div key={k} className="mb-5"><h3 className="mb-2 font-semibold">{name(a)} and {name(b)} <span className="text-sm font-normal text-slate-500">({ls.length})</span></h3>
-              <div className="space-y-2">{ls.map((l, i) => (
-                <Card key={i} className="text-sm"><Link className="lnk" href={href(l.a.chain, l.a.node_id)}>{l.a.name}</Link> <span className="text-slate-400">&harr;</span> <Link className="lnk" href={href(l.b.chain, l.b.node_id)}>{l.b.name}</Link>
-                  <span className="ml-2"><Badge>{relationText(l.relation)}</Badge></span>{l.class && <span className="ml-1"><Badge tone={l.class}>{l.class}</Badge></span>}
-                  {l.explanation && <p className="mt-1 text-slate-700">{l.explanation}</p>}<div className="mt-1"><Ext href={l.source} /></div></Card>))}</div></div>); })}
-          {!groups.size && <Empty>No links for this pair.</Empty>}
 
-          <H2>Shared parts and materials</H2>
-          {shared.length ? <ul className="space-y-1 text-sm">{shared.slice(0, 60).map((r, i) => <li key={i}><Link className="lnk" href={href(r.chain, r.node_id)}>{r.name}</Link> <span className="text-slate-500">in {name(r.chain)}, linked to {[...r.chains].map(name).join(", ")}{r.same ? " (same product)" : ""}</span></li>)}</ul> : <p className="text-sm text-slate-500">None yet.</p>}
+          <Section title={sp.a ? `Links: ${name(sp.a)}${sp.b ? ` and ${name(sp.b)}` : ""}` : "Links by chain pair"} lede="Pick a pair to read the individual links."
+            aside={(sp.a || sp.b) ? <Link className="lnk text-base" href="/connections">Show all pairs</Link> : undefined}>
+            <div className="mb-6"><PillTabs label="Chain pairs" items={connections.pairs.map((p) => ({ label: `${name(p.a)} / ${name(p.b)}`, href: `/connections?a=${p.a}&b=${p.b}`, active: sp.a === p.a && sp.b === p.b || sp.a === p.b && sp.b === p.a, count: p.count }))} /></div>
+            {[...groups].map(([k, ls]) => { const [a, b] = k.split("|"); return (
+              <div key={k} className="mb-8">
+                <h3 className="mb-3 flex flex-wrap items-center gap-2">{tag(a)} <span className="text-muted" aria-hidden>&harr;</span> {tag(b)} <span className="text-base font-normal text-muted">{ls.length} {ls.length === 1 ? "link" : "links"}</span></h3>
+                <div className="grid gap-3 lg:grid-cols-2">{ls.map((l, i) => (
+                  <Card key={i} className="!p-4">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-base font-medium"><Link className="lnk" href={href(l.a.chain, l.a.node_id)}>{l.a.name}</Link><span className="text-muted" aria-hidden>&harr;</span><Link className="lnk" href={href(l.b.chain, l.b.node_id)}>{l.b.name}</Link></div>
+                    <div className="mt-2 flex flex-wrap gap-1.5"><Badge>{relationText(l.relation)}</Badge>{l.class && <EvidenceBadge cls={l.class} />}</div>
+                    {l.explanation && <p className="mt-3 text-base text-ink-2">{l.explanation}</p>}<div className="mt-2 text-[0.9375rem]"><Ext href={l.source} /></div></Card>))}</div></div>); })}
+            {!groups.size && <Empty>No links for this pair.</Empty>}
+          </Section>
 
-          <H2>Companies in several chains</H2>
-          {multi.length ? <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white"><table className="min-w-full text-sm"><thead className="bg-slate-50 text-left text-xs uppercase text-slate-600"><tr><th className="px-3 py-2">Company</th><th className="px-3 py-2">Listing</th><th className="px-3 py-2">Chains</th></tr></thead>
-            <tbody className="divide-y divide-slate-100">{multi.map((c, i) => <tr key={i}><td className="px-3 py-2 font-medium">{c.name}</td><td className="px-3 py-2">{c.listing}</td><td className="px-3 py-2">{c.chains.map((x) => name(x.chain)).join(", ")}</td></tr>)}</tbody></table></div> : <p className="text-sm text-slate-500">None yet.</p>}
+          <Section title="Shared parts and materials" lede="Parts that show up in more than one chain, or are the same product under two names.">
+            {shared.length ? <Card className="!p-2"><ul className="divide-y divide-line">{shared.slice(0, 60).map((r, i) => <li key={i} className="flex flex-wrap items-center gap-x-3 gap-y-1 px-3 py-2.5"><Link className="lnk font-medium" href={href(r.chain, r.node_id)}>{r.name}</Link>
+              <span className="flex flex-wrap items-center gap-1.5 text-[0.9375rem] text-muted">in {tag(r.chain)} linked to {[...r.chains].map(tag)}{r.same ? <Badge>same product</Badge> : null}</span></li>)}</ul></Card> : <Muted>None yet.</Muted>}
+          </Section>
+
+          <Section title="Companies in several chains" lede="Makers that appear in more than one chain: a shortage in one can show up in the other.">
+            {multi.length ? <Table head={[{ label: "Company" }, { label: "Listing" }, { label: "Chains" }]}>
+              {multi.map((c, i) => <tr key={i}><Td first>{c.name}</Td><Td>{c.listing || <Muted>n/a</Muted>}</Td><Td><span className="flex flex-wrap gap-1.5">{c.chains.map((x) => tag(x.chain))}</span></Td></tr>)}</Table> : <Muted>None yet.</Muted>}
+          </Section>
         </>)}
     </div>
   );

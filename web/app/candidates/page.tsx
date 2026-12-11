@@ -1,6 +1,6 @@
 import { getCandidates, money, fx } from "@/lib/data";
 import DataTable, { Col, Row } from "@/components/DataTable";
-import { Empty, H1 } from "@/components/ui";
+import { Empty, PageHeader } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 const rank: Record<string, number> = { strong: 3, moderate: 2, weak: 1 };
@@ -20,7 +20,7 @@ export default function Candidates() {
     { key: "ni", label: "Base 2030 net income", num: true }, { key: "pe", label: "P/E needed for 3x", num: true, hint: "The earnings multiple the market would have to pay in 2030 for the stock to triple" },
     { key: "verdict", label: "Review" }, { key: "sit", label: "Situation" }];
   return (
-    <div><H1 sub={`Companies the engine has studied closely. Updated ${updated || "date unknown"}. A lower "P/E needed for 3x" means the 3x case is easier to believe. It is only as good as the market cap beside it: most caps here are unverified hypotheses.`}>Evaluated candidates</H1>
+    <div><PageHeader title="Evaluated candidates" lede={`Companies the engine has studied closely (updated ${updated || "date unknown"}). A lower "P/E needed for 3x" means the 3x case is easier to believe, but it is only as good as the market cap beside it: most caps here are unverified hypotheses.`} />
       {rows.length ? <DataTable cols={cols} rows={rows} searchKeys={["name", "ticker", "sit"]} defaultSort="strength" /> : <Empty>No candidates found in research/discovery/candidates.json.</Empty>}</div>
   );
 }

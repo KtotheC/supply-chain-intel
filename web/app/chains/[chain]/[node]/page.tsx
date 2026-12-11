@@ -1,10 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getChains, getPartsDatasets, relationText, money, chainName, normName, tickerOf } from "@/lib/data";
+import { getChains, getPartsDatasets, relationText, money, chainName, chainColor, normName, tickerOf } from "@/lib/data";
 import type { Supplier } from "@/lib/data";
-import { Badge, Card, Ext, H1, H2, Empty, safeDecode, verdictText } from "@/components/ui";
+import { Badge, Card, ChainTag, EvidenceBadge, Ext, PageHeader, PriorityBadge, Section, Empty, Muted, Table, Td, safeDecode, verdictText } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
+
+function Glance({ label, children }: { label: string; children: React.ReactNode }) {
+  return <div className="rounded-xl border border-line bg-surface p-4 shadow-card"><div className="text-[0.9375rem] font-medium text-muted">{label}</div><div className="mt-1">{children}</div></div>;
+}
 
 export default async function NodePage({ params }: { params: Promise<{ chain: string; node: string }> }) {
   const raw = await params;
@@ -28,65 +32,94 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
   };
   const matched = new Set<Supplier>(makers.map(secFor).filter((x): x is Supplier => !!x));
   const nodeHref = (chain: string, id: string) => `/chains/${chain}/${id}`;
+  const qual = n.attrs.find((a) => a.n === 6)?.items[0]?.text || (n.qualified_count != null ? String(n.qualified_count) : null);
+  const col = chainColor(all, c.chain);
+  const lead = n.explain || null;
   return (
     <div>
-      <p className="mb-2 text-sm"><Link className="lnk" href={`/chains/${c.chain}`}>{c.short}</Link> / level {n.level}</p>
-      <H1>{n.name}</H1>
-      <div className="mb-4 flex flex-wrap gap-2 text-xs">
-        {n.kind && <Badge>{n.kind.replace("_", " ")}</Badge>}{n.priority && <Badge>priority: {n.priority}</Badge>}
-        {n.terminal && <Badge>end of the chain</Badge>}{!n.researched && <Badge title="Only the short description is done. The detailed fact sheet (numbered facts with sources) has not been researched for this step yet.">detailed fact sheet not done yet</Badge>}
-      </div>
-      <Card className="space-y-3 text-sm leading-relaxed">
-        {n.explain && <p>{n.explain}</p>}
-        {n.constraint && <p><b>What limits supply:</b> {n.constraint}</p>}
-        {n.substitution && <p><b>Can it be replaced?</b> {n.substitution}</p>}
-        {!n.explain && !n.constraint && !n.substitution && <p className="text-slate-500">No description recorded for this step yet.</p>}
-      </Card>
+      <PageHeader crumbs={[{ label: "Overview", href: "/" }, { label: c.short, href: `/chains/${c.chain}` }, { label: `Level ${n.level}` }]} title={n.name}>
+        <div className="flex flex-wrap items-center gap-2">
+          <ChainTag name={c.short} color={col} href={`/chains/${c.chain}`} />
+          {n.kind && <Badge>{n.kind.replace("_", " ")}</Badge>}
+          {n.terminal && <Badge>end of the chain</Badge>}
+          {!n.researched && <Badge title="Only the short description is done. The detailed fact sheet (numbered facts with sources) has not been researched for this step yet.">detailed fact sheet not done yet</Badge>}
+        </div>
+      </PageHeader>
 
-      {n.attrs.length > 0 && (<><H2>Researched facts</H2>
-        <div className="space-y-3">{n.attrs.map((a) => (
-          <Card key={a.n}><h3 className="mb-1 font-semibold">{a.n}. {a.label}</h3>
-            <ul className="space-y-2 text-sm">{a.items.map((it, i) => (
-              <li key={i} className="flex flex-wrap items-start gap-2">{it.cls && <Badge tone={it.cls}>{it.cls}</Badge>}<span className="min-w-0 flex-1">{it.text}</span><Ext href={it.url} /></li>))}</ul></Card>))}</div></>)}
-
-      <div className="grid gap-4 md:grid-cols-2">
-        <div><H2>Made from (inputs)</H2>
-          {n.children.length ? <ul className="space-y-1 text-sm">{n.children.map((k) => <li key={k.id}><Link className="lnk" href={nodeHref(c.chain, k.id)}>{k.name}</Link></li>)}</ul> : <p className="text-sm text-slate-500">None recorded.</p>}</div>
-        <div><H2>Goes into (parents)</H2>
-          {n.parents.length ? <ul className="space-y-1 text-sm">{n.parents.map((p) => byId.has(p) ? <li key={p}><Link className="lnk" href={nodeHref(c.chain, p)}>{byId.get(p)!.name}</Link></li> : <li key={p} className="text-slate-600">{p === "L0" ? "The finished product" : p}</li>)}</ul> : <p className="text-sm text-slate-500">None recorded.</p>}</div>
+      <div className="prose-measure space-y-4 text-xl leading-relaxed text-ink">
+        {lead ? <p>{lead}</p> : <p className="text-muted">No description recorded for this step yet.</p>}
       </div>
 
-      <H2>Makers ({makers.length})</H2>
-      {makers.length ? (
-        <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white"><table className="min-w-full text-sm">
-          <thead className="bg-slate-50 text-left text-xs uppercase text-slate-600"><tr><th className="px-3 py-2">Company</th><th className="px-3 py-2">Country</th><th className="px-3 py-2">Listing</th><th className="px-3 py-2 text-right">Market cap</th><th className="px-3 py-2" title="Whether our research was reviewed: see the guide at the foot of the page">Research status</th><th className="px-3 py-2" title="Whether an SEC filing also ties the company to this part">SEC filings say</th><th className="px-3 py-2">What it makes</th><th className="px-3 py-2">Source</th></tr></thead>
-          <tbody className="divide-y divide-slate-100">{makers.map((m, i) => (
-            <tr key={i} className="align-top"><td className="px-3 py-2 font-medium">{m.name}</td><td className="px-3 py-2">{m.country}</td><td className="px-3 py-2 whitespace-nowrap">{m.listing || m.status}</td>
-              <td className="px-3 py-2 text-right whitespace-nowrap">{m.market_cap_usd != null ? <>{money(m.market_cap_usd)}<div className="text-xs text-slate-500">{m.market_cap_date}</div></> : "n/a"}</td>
-              <td className="px-3 py-2">{verdictText(m.verdict)}</td>
-              <td className="px-3 py-2 text-xs">{(() => { const x = secFor(m); return x ? <>{x.hits} sentences{x.quote && <div className="italic text-slate-600">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></> : <span className="text-slate-400">nothing found</span>; })()}</td><td className="px-3 py-2 text-slate-700">{m.makes}</td><td className="px-3 py-2"><Ext href={m.url} /></td></tr>))}</tbody></table></div>
-      ) : <Empty>No makers recorded for this step.{n.known_makers.length > 0 && <> Names mentioned so far: {n.known_makers.join("; ")}.</>}</Empty>}
+      <h2 className="sr-only">At a glance</h2>
+      <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <Glance label="Makers"><div className="text-3xl font-bold tabular-nums leading-tight">{makers.length}</div><div className="text-sm text-muted">named in our research</div></Glance>
+        <Glance label="What limits supply">{n.constraint ? <p className="line-clamp-5 text-base leading-snug text-ink" title={n.constraint}>{n.constraint}</p> : <Muted>not recorded</Muted>}</Glance>
+        <Glance label="Qualification time">{qual ? <p className="line-clamp-5 text-base leading-snug text-ink" title={qual}>{qual}</p> : <Muted>not researched yet</Muted>}</Glance>
+        <Glance label="Priority">{n.priority ? <PriorityBadge priority={n.priority} /> : <Muted>not set</Muted>}<div className="mt-2 text-sm text-muted">How much this part matters to the chain.</div></Glance>
+      </div>
 
-      <H2>Connected to other chains</H2>
-      {n.links.length ? <div className="space-y-2">{n.links.map((l, i) => (
-        <Card key={i} className="text-sm"><Link className="lnk font-medium" href={nodeHref(l.chain, l.node_id)}>{l.name}</Link> <span className="text-slate-500">in {chainName(all, l.chain)}</span>
-          <span className="ml-2"><Badge>{relationText(l.relation)}</Badge></span>{l.class && <span className="ml-1"><Badge tone={l.class}>{l.class}</Badge></span>}
-          {l.explanation && <p className="mt-1 text-slate-700">{l.explanation}</p>}<div className="mt-1"><Ext href={l.source} /></div></Card>))}</div>
-        : <p className="text-sm text-slate-500">No links to other chains recorded.</p>}
+      {(n.constraint || n.substitution) && (
+        <Section title="Supply and substitutes">
+          <Card className="space-y-4">
+            {n.constraint && <div><h3 className="text-base text-muted">What limits supply</h3><p className="prose-measure mt-1">{n.constraint}</p></div>}
+            {n.substitution && <div><h3 className="text-base text-muted">Can it be replaced?</h3><p className="prose-measure mt-1">{n.substitution}</p></div>}
+          </Card>
+        </Section>)}
 
-      <H2>Other companies found in SEC filings</H2>
-      {parts.length ? parts.map(({ d, p }) => (
-        <div key={d.sector + d.chain} className="space-y-4">
-          <p className="text-xs text-slate-500">From the parts dataset built {d.generated}. Companies already in the table above are not repeated. A &quot;sentence&quot; is a filing sentence that mentions this part with the company; it counts mentions, not strength.</p>
-          {p!.suppliers.filter((s) => !matched.has(s)).length ? <div className="space-y-2">{p!.suppliers.filter((s) => !matched.has(s)).map((s, i) => (
-            <Card key={i} className="text-sm"><b>{s.name}</b> {s.tickers.length > 0 && <span className="text-slate-600">({s.tickers.join(", ")})</span>} <span className="text-slate-500">{s.hits} sentences{s.cue ? `, ${s.cue}s it` : ""}</span>
-              {s.source === "research" && <span className="ml-2"><Badge>research only</Badge></span>}
-              {s.quote && <p className="mt-1 italic text-slate-700">&ldquo;{s.quote}&rdquo;</p>}
-              <div className="mt-1 text-xs">{s.form} {s.filed} <Ext href={s.doc_url}>{s.source === "edgar" ? "filing" : "research source"}</Ext></div></Card>))}</div> : <p className="text-sm text-slate-500">No further suppliers found.</p>}
-          {p!.buyers.length > 0 && <div><h3 className="mb-1 font-semibold text-sm">Buyers of this part (customers, not makers)</h3>
-            <ul className="space-y-1 text-sm">{p!.buyers.map((b, i) => <li key={i}>{b.name} {b.tickers.length > 0 && `(${b.tickers.join(", ")})`}, {b.hits} sentences <Ext href={b.doc_url}>filing</Ext></li>)}</ul></div>}
-        </div>))
-        : <p className="text-sm text-slate-500">No SEC parts data for this node. Build it with <code>python -m engine.discovery.parts build {c.sector} {c.chain}</code>.</p>}
+      {n.attrs.length > 0 && (
+        <Section title="Researched facts" lede="Each fact carries a badge for how well it is sourced.">
+          <div className="space-y-4">{n.attrs.map((a) => (
+            <Card key={a.n}><h3 className="mb-3 flex items-baseline gap-3"><span className="text-muted tabular-nums">{a.n}</span>{a.label}</h3>
+              <ul className="divide-y divide-line">{a.items.map((it, i) => (
+                <li key={i} className="flex flex-wrap items-start gap-x-3 gap-y-1 py-3 first:pt-0 last:pb-0">
+                  <span className="w-28 shrink-0 pt-0.5">{it.cls && <EvidenceBadge cls={it.cls} />}</span>
+                  <span className="min-w-[14rem] flex-1 text-base text-ink">{it.text}</span><span className="text-[0.9375rem]"><Ext href={it.url} /></span></li>))}</ul></Card>))}</div></Section>)}
+
+      <div className="mt-12 grid gap-x-8 gap-y-12 md:grid-cols-2">
+        <Section className="" title="Made from (inputs)">
+          {n.children.length ? <Card className="!p-2"><ul>{n.children.map((k) => <li key={k.id}><Link className="tap flex items-center rounded-lg px-3 py-2 text-base text-accent hover:bg-surface-2" href={nodeHref(c.chain, k.id)}>{k.name}</Link></li>)}</ul></Card> : <Muted>None recorded.</Muted>}</Section>
+        <Section className="" title="Goes into (parents)">
+          {n.parents.length ? <Card className="!p-2"><ul>{n.parents.map((p) => byId.has(p) ? <li key={p}><Link className="tap flex items-center rounded-lg px-3 py-2 text-base text-accent hover:bg-surface-2" href={nodeHref(c.chain, p)}>{byId.get(p)!.name}</Link></li> : <li key={p} className="px-3 py-2 text-ink-2">{p === "L0" ? "The finished product" : p}</li>)}</ul></Card> : <Muted>None recorded.</Muted>}</Section>
+      </div>
+
+      <Section title={`Makers (${makers.length})`}>
+        {makers.length ? (
+          <Table head={[{ label: "Company" }, { label: "Country" }, { label: "Listing" }, { label: "Market cap", num: true }, { label: "Research status", hint: "Whether our research was reviewed: see the guide at the foot of the page" }, { label: "SEC filings say", hint: "Whether an SEC filing also ties the company to this part" }, { label: "What it makes" }, { label: "Source" }]}>
+            {makers.map((m, i) => { const x = secFor(m); return (
+              <tr key={i}>
+                <Td first>{m.name}</Td><Td>{m.country}</Td><Td className="whitespace-nowrap">{m.listing || m.status}</Td>
+                <Td num>{m.market_cap_usd != null ? <>{money(m.market_cap_usd)}<div className="text-sm text-muted">{m.market_cap_date}</div></> : <Muted>n/a</Muted>}</Td>
+                <Td>{verdictText(m.verdict)}</Td>
+                <Td className="min-w-[14rem]">{x ? <>{x.hits} sentences{x.quote && <div className="mt-1 border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></> : <Muted>nothing found</Muted>}</Td>
+                <Td className="min-w-[14rem] text-ink-2">{m.makes}</Td><Td><Ext href={m.url} /></Td></tr>); })}
+          </Table>
+        ) : <Empty>No makers recorded for this step.{n.known_makers.length > 0 && <> Names mentioned so far: {n.known_makers.join("; ")}.</>}</Empty>}
+      </Section>
+
+      <Section title="Connected to other chains">
+        {n.links.length ? <div className="grid gap-3 md:grid-cols-2">{n.links.map((l, i) => (
+          <Card key={i} className="!p-4">
+            <div className="flex flex-wrap items-center gap-2"><Link className="lnk font-semibold" href={nodeHref(l.chain, l.node_id)}>{l.name}</Link><ChainTag name={chainName(all, l.chain)} color={chainColor(all, l.chain)} /></div>
+            <div className="mt-2 flex flex-wrap gap-1.5"><Badge>{relationText(l.relation)}</Badge>{l.class && <EvidenceBadge cls={l.class} />}</div>
+            {l.explanation && <p className="mt-3 text-base text-ink-2">{l.explanation}</p>}<div className="mt-2 text-[0.9375rem]"><Ext href={l.source} /></div></Card>))}</div>
+          : <Muted>No links to other chains recorded.</Muted>}
+      </Section>
+
+      <Section title="Other companies found in SEC filings">
+        {parts.length ? parts.map(({ d, p }) => (
+          <div key={d.sector + d.chain} className="space-y-5">
+            <p className="prose-measure text-[0.9375rem] text-muted">From the parts dataset built {d.generated}. Companies already in the table above are not repeated. A &quot;sentence&quot; is a filing sentence that mentions this part with the company; it counts mentions, not strength.</p>
+            {p!.suppliers.filter((s) => !matched.has(s)).length ? <div className="grid gap-3 lg:grid-cols-2">{p!.suppliers.filter((s) => !matched.has(s)).map((s, i) => (
+              <Card key={i} className="!p-4"><div className="flex flex-wrap items-baseline gap-x-2"><b className="text-lg">{s.name}</b>{s.tickers.length > 0 && <span className="font-medium text-ink-2">{s.tickers.join(", ")}</span>}
+                {s.source === "research" && <Badge>research only</Badge>}</div>
+                <div className="mt-0.5 text-[0.9375rem] text-muted">{s.hits} sentences{s.cue ? `, ${s.cue}s it` : ""}</div>
+                {s.quote && <blockquote className="mt-3 border-l-[3px] border-line-strong pl-3 text-base text-ink-2">&ldquo;{s.quote}&rdquo;</blockquote>}
+                <div className="mt-2 text-[0.9375rem] text-muted">{s.form} {s.filed} <Ext href={s.doc_url}>{s.source === "edgar" ? "filing" : "research source"}</Ext></div></Card>))}</div> : <Muted>No further suppliers found.</Muted>}
+            {p!.buyers.length > 0 && <div><h3 className="mb-2">Buyers of this part <span className="text-base font-normal text-muted">(customers, not makers)</span></h3>
+              <ul className="space-y-1.5 text-base">{p!.buyers.map((b, i) => <li key={i}>{b.name} {b.tickers.length > 0 && `(${b.tickers.join(", ")})`}, <span className="text-muted">{b.hits} sentences</span> <Ext href={b.doc_url}>filing</Ext></li>)}</ul></div>}
+          </div>))
+          : <Muted>No SEC parts data for this node. Build it with <code>python -m engine.discovery.parts build {c.sector} {c.chain}</code>.</Muted>}
+      </Section>
     </div>
   );
 }

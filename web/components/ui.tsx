@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { safeUrl } from "@/lib/data";
+/* No import from lib/data here: client components use this file, and lib/data reads the disk. */
+const safeUrl = (u: unknown): string | null => (typeof u === "string" && /^https?:\/\//i.test(u) ? u : null);
 
 /* ================= Page structure ================= */
 export type Crumb = { label: string; href?: string };
@@ -34,9 +35,9 @@ export function PageHeader({ title, lede, crumbs = [], children }: { title: Reac
 /** Kept for pages that still use the older name. */
 export function H1({ children, sub }: { children: React.ReactNode; sub?: React.ReactNode }) { return <PageHeader title={children} lede={sub} />; }
 
-export function Section({ title, lede, children, id, aside }: { title: React.ReactNode; lede?: React.ReactNode; children: React.ReactNode; id?: string; aside?: React.ReactNode }) {
+export function Section({ title, lede, children, id, aside, className = "mt-12" }: { className?: string; title: React.ReactNode; lede?: React.ReactNode; children: React.ReactNode; id?: string; aside?: React.ReactNode }) {
   return (
-    <section id={id} className="mt-12 first:mt-0">
+    <section id={id} className={className}>
       <div className="mb-4 flex flex-wrap items-end justify-between gap-x-6 gap-y-1">
         <div><h2>{title}</h2>{lede && <p className="prose-measure mt-1 text-ink-2">{lede}</p>}</div>
         {aside}
@@ -169,4 +170,20 @@ export function TrustLegend() {
       <p className="prose-measure mt-4">A company&apos;s &quot;checked&quot; status says whether our research was reviewed: &quot;kept&quot; is checked, &quot;kept, with a doubt noted&quot; passed with a caveat, &quot;not checked yet&quot; is a lead. Market values marked n/a are withheld in the public files because the price provider&apos;s licence does not allow republishing them.</p>
     </details>
   );
+}
+
+/* ================= Plain tables (server-rendered, not sortable) ================= */
+export function Table({ head, children }: { head: { label: string; num?: boolean; hint?: string }[]; children: React.ReactNode }) {
+  return (
+    <div className="scroll-x max-h-[75vh] overflow-auto rounded-xl border border-line bg-surface shadow-card">
+      <table className="min-w-full border-separate border-spacing-0 text-[0.9375rem] leading-snug">
+        <thead><tr>{head.map((h, i) => (
+          <th key={i} scope="col" title={h.hint} className={`sticky top-0 border-b border-line-strong bg-surface-2 px-3.5 py-3 text-[0.8125rem] font-semibold uppercase tracking-wide text-ink-2 ${h.num ? "text-right" : "text-left"} ${i === 0 ? "left-0 z-30" : "z-20"}`}>{h.label}</th>))}</tr></thead>
+        <tbody className="[&_tr:hover_td]:bg-surface-2">{children}</tbody>
+      </table>
+    </div>
+  );
+}
+export function Td({ children, num, first, className = "" }: { children?: React.ReactNode; num?: boolean; first?: boolean; className?: string }) {
+  return <td className={`border-b border-line bg-surface px-3.5 py-3 align-top ${num ? "text-right tabular-nums whitespace-nowrap" : ""} ${first ? "sticky left-0 z-10 min-w-[9rem] max-w-[10rem] font-medium text-ink sm:max-w-[16rem]" : ""} ${className}`}>{children}</td>;
 }

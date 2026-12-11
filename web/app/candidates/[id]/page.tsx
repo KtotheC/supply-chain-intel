@@ -1,7 +1,6 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCandidates, money, fx } from "@/lib/data";
-import { Badge, Card, Ext, H1, H2, safeDecode } from "@/components/ui";
+import { Badge, Card, EvidenceBadge, Ext, PageHeader, Section, StatGrid, StatTile, safeDecode } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -15,49 +14,62 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
   const scen = c.scenarios || {};
   const ev = c.evidence || {};
   const list = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x) => typeof x === "string") : []);
+  const mc = c.market?.market_cap_usd;
+  const Bullets = ({ items }: { items: string[] }) => <ul className="list-disc space-y-2 pl-5 marker:text-muted">{items.map((t, i) => <li key={i} className="prose-measure">{t}</li>)}</ul>;
   return (
     <div>
-      <p className="mb-2 text-sm"><Link className="lnk" href="/candidates">Candidates</Link></p>
-      <H1 sub={[c.ticker, c.exchange, c.country].filter(Boolean).join(" / ")}>{c.name}</H1>
-      <Card className="space-y-2 text-sm leading-relaxed">
+      <PageHeader crumbs={[{ label: "Candidates", href: "/candidates" }, { label: c.name }]} title={c.name}
+        lede={[c.ticker, c.exchange, c.country].filter(Boolean).join(" / ") || undefined}>
+        <div className="flex flex-wrap gap-2">{comp.strength?.label && <Badge>strength: {comp.strength.label}</Badge>}{c.review?.verdict && <Badge>review: {c.review.verdict}</Badge>}</div>
+      </PageHeader>
+
+      <div className="prose-measure space-y-4 text-xl leading-relaxed">
         {c.assessment?.situation && <p><b>Situation:</b> {c.assessment.situation}</p>}
-        {c.assessment?.summary && <p>{c.assessment.summary}</p>}
-        {c.what_it_makes && <p><b>What it makes:</b> {c.what_it_makes}</p>}
-        <p className="flex flex-wrap gap-2 text-xs">{comp.strength?.label && <Badge>strength: {comp.strength.label}</Badge>}{c.review?.verdict && <Badge>review: {c.review.verdict}</Badge>}
-          <span title={c.market?.market_cap_usd?.basis}>Market cap {money(c.market?.market_cap_usd?.value)}{c.market?.market_cap_usd?.class && <> (<Badge tone={c.market.market_cap_usd.class}>{c.market.market_cap_usd.class}</Badge>{c.market.market_cap_usd.date ? `, ${c.market.market_cap_usd.date}` : ""})</>}, revenue {money(c.total_revenue_usd)}, net income {money(c.net_income_usd)}</span></p>
-      </Card>
-
-      {c.market?.market_cap_usd?.basis && <p className="mt-2 text-xs text-slate-500"><b>How the market cap was found:</b> {c.market.market_cap_usd.basis} <Ext href={c.market.market_cap_usd.source} /></p>}
-
-      <H2>Scenarios for 2030</H2>
-      <div className="grid gap-3 md:grid-cols-3">
-        {["bear", "base", "bull"].map((k) => { const s = scen[k]; const cs = comp.scenarios?.[k]; if (!s) return null; return (
-          <Card key={k} className="text-sm"><h3 className="mb-1 font-semibold capitalize">{k} case</h3>
-            <p>Revenue {money(s.revenue_2030_usd)}, net margin {s.net_margin_2030 != null ? Math.round(s.net_margin_2030 * 100) + "%" : "n/a"}, net income <b>{money(s.net_income_2030_usd)}</b></p>
-            {cs?.eps_2030 != null && <p>EPS about ${fx(cs.eps_2030, 2)}</p>}
-            {Array.isArray(cs?.values) && <ul className="mt-1 text-xs text-slate-600">{cs.values.map((v: any, i: number) => <li key={i}>At {v.pe}x earnings: {money(v.equity_value_usd)}{v.per_share_usd != null ? ` (about $${fx(v.per_share_usd, 2)} a share)` : ""}</li>)}</ul>}
-            <p className="mt-2 text-slate-700">{s.assumptions}</p></Card>); })}
+        {c.assessment?.summary && <p className="!text-lg text-ink-2">{c.assessment.summary}</p>}
+        {c.what_it_makes && <p className="!text-lg"><b>What it makes:</b> {c.what_it_makes}</p>}
       </div>
 
-      <H2>What would it take to triple?</H2>
-      <Card className="space-y-2 text-sm">
-        <p>Base 2030 net income {money(comp.base_net_income_2030_usd)}. To triple the market cap at the multiples tested, the market would need to pay <b>{fx(comp.pe_needed_3x, 1, "x")}</b> earnings, or the company would need about <b>{money(comp.revenue_needed_3x_usd)}</b> of 2030 revenue.</p>
-        {comp.rev3_basis && <p className="text-xs text-slate-500">{comp.rev3_basis}</p>}
-        {comp.scenarios?.bull?.by_pe && <table className="text-xs"><thead><tr><th className="pr-4 text-left">Bull case at</th><th className="pr-4 text-right">Value</th><th className="text-right">x today&apos;s market cap</th></tr></thead>
-          <tbody>{comp.scenarios.bull.by_pe.map((r: any, i: number) => <tr key={i}><td>{r.pe}x earnings</td><td className="pr-4 text-right">{money(r.equity_value_usd)}</td><td className="text-right">{fx(r.multiple_of_market_cap, 2, "x")}</td></tr>)}</tbody></table>}
-        {comp.strength?.basis && <p className="text-xs text-slate-500">{comp.strength.basis}</p>}
-      </Card>
+      <h2 className="sr-only">At a glance</h2>
+      <div className="mt-8"><StatGrid>
+        <StatTile label="Market cap" value={money(mc?.value)} note={mc?.class ? <span className="inline-flex flex-wrap items-center gap-1.5"><EvidenceBadge cls={mc.class} />{mc.date}</span> : undefined} />
+        <StatTile label="Revenue" value={money(c.total_revenue_usd)} />
+        <StatTile label="Net income" value={money(c.net_income_usd)} />
+        <StatTile label="P/E needed for 3x" value={fx(comp.pe_needed_3x, 1, "x")} note="in 2030, base case" />
+      </StatGrid></div>
+      {mc?.basis && <p className="prose-measure -mt-4 mb-6 text-[0.9375rem] text-muted"><b className="text-ink-2">How the market cap was found:</b> {mc.basis} <Ext href={mc.source} /></p>}
 
-      <H2>Evidence</H2>
-      <div className="space-y-3">
-        {Object.entries(ev).map(([cls, items]) => list(items).length > 0 && (
-          <Card key={cls}><h3 className="mb-1 flex items-center gap-2 font-semibold"><Badge tone={cls}>{cls}</Badge><span className="text-xs font-normal text-slate-500">{list(items).length} items</span></h3>
-            <ul className="list-disc space-y-1 pl-5 text-sm">{list(items).map((t, i) => <li key={i}>{t.replace(/\s*-?\s*https?:\/\/\S+/, "")} <Ext href={urlIn(t)} /></li>)}</ul></Card>))}
-      </div>
+      <Section title="Scenarios for 2030">
+        <div className="grid gap-4 md:grid-cols-3">
+          {["bear", "base", "bull"].map((k) => { const s = scen[k]; const cs = comp.scenarios?.[k]; if (!s) return null; return (
+            <Card key={k}><h3 className="mb-2 capitalize">{k} case</h3>
+              <p className="text-base">Revenue <b>{money(s.revenue_2030_usd)}</b>, net margin <b>{s.net_margin_2030 != null ? Math.round(s.net_margin_2030 * 100) + "%" : "n/a"}</b>, net income <b>{money(s.net_income_2030_usd)}</b></p>
+              {cs?.eps_2030 != null && <p className="mt-1 text-base">EPS about ${fx(cs.eps_2030, 2)}</p>}
+              {Array.isArray(cs?.values) && <ul className="mt-3 space-y-1 border-t border-line pt-3 text-[0.9375rem] text-ink-2">{cs.values.map((v: any, i: number) => <li key={i}>At {v.pe}x earnings: {money(v.equity_value_usd)}{v.per_share_usd != null ? ` (about $${fx(v.per_share_usd, 2)} a share)` : ""}</li>)}</ul>}
+              <p className="mt-3 text-[0.9375rem] text-muted">{s.assumptions}</p></Card>); })}
+        </div>
+      </Section>
 
-      {list(c.review?.problems).length > 0 && (<><H2>Problems found in review</H2><Card><ul className="list-disc space-y-1 pl-5 text-sm">{list(c.review?.problems).map((t, i) => <li key={i}>{t}</li>)}</ul></Card></>)}
-      {list(c.risks).length > 0 && (<><H2>Risks</H2><Card><ul className="list-disc space-y-1 pl-5 text-sm">{list(c.risks).map((t, i) => <li key={i}>{t}</li>)}</ul></Card></>)}
-      {list(c.falsifiers).length > 0 && (<><H2>What would prove this wrong</H2><Card><ul className="list-disc space-y-1 pl-5 text-sm">{list(c.falsifiers).map((t, i) => <li key={i}>{t}</li>)}</ul></Card></>)}
+      <Section title="What would it take to triple?">
+        <Card className="space-y-3">
+          <p className="prose-measure text-lg">Base 2030 net income is {money(comp.base_net_income_2030_usd)}. To triple the market cap at the multiples tested, the market would need to pay <b>{fx(comp.pe_needed_3x, 1, "x")}</b> earnings, or the company would need about <b>{money(comp.revenue_needed_3x_usd)}</b> of 2030 revenue.</p>
+          {comp.rev3_basis && <p className="prose-measure text-[0.9375rem] text-muted">{comp.rev3_basis}</p>}
+          {comp.scenarios?.bull?.by_pe && <div className="scroll-x overflow-x-auto"><table className="min-w-[24rem] text-base"><thead><tr className="text-left text-[0.8125rem] uppercase tracking-wide text-muted"><th className="py-2 pr-6 font-semibold">Bull case at</th><th className="py-2 pr-6 text-right font-semibold">Value</th><th className="py-2 text-right font-semibold">x today&apos;s market cap</th></tr></thead>
+            <tbody className="divide-y divide-line">{comp.scenarios.bull.by_pe.map((r: any, i: number) => <tr key={i}><td className="py-2 pr-6">{r.pe}x earnings</td><td className="py-2 pr-6 text-right tabular-nums">{money(r.equity_value_usd)}</td><td className="py-2 text-right tabular-nums">{fx(r.multiple_of_market_cap, 2, "x")}</td></tr>)}</tbody></table></div>}
+          {comp.strength?.basis && <p className="prose-measure text-[0.9375rem] text-muted">{comp.strength.basis}</p>}
+        </Card>
+      </Section>
+
+      <Section title="Evidence" lede="Grouped by how well each claim is sourced.">
+        <div className="space-y-4">
+          {Object.entries(ev).map(([cls, items]) => list(items).length > 0 && (
+            <Card key={cls}><h3 className="mb-3 flex items-center gap-3"><EvidenceBadge cls={cls} /><span className="text-base font-normal text-muted">{list(items).length} items</span></h3>
+              <ul className="divide-y divide-line">{list(items).map((t, i) => <li key={i} className="prose-measure py-2.5 first:pt-0 last:pb-0">{t.replace(/\s*-?\s*https?:\/\/\S+/, "")} <Ext href={urlIn(t)} /></li>)}</ul></Card>))}
+        </div>
+      </Section>
+
+      {list(c.review?.problems).length > 0 && <Section title="Problems found in review"><Card><Bullets items={list(c.review?.problems)} /></Card></Section>}
+      {list(c.risks).length > 0 && <Section title="Risks"><Card><Bullets items={list(c.risks)} /></Card></Section>}
+      {list(c.falsifiers).length > 0 && <Section title="What would prove this wrong"><Card><Bullets items={list(c.falsifiers)} /></Card></Section>}
     </div>
   );
 }
