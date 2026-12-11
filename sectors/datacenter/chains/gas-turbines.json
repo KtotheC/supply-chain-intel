@@ -29204,7 +29204,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.bodycote.com/?p=83324",
@@ -29214,7 +29214,7 @@
     "date": "2026-07"
    },
    "listing_check": "LSE:BOY (not re-verified)",
-   "corrections": "Heat treatment and HIP is not a hot-section coating product; coating capability for TBC unverified. The finder's own note says so. July 2026 capacity investment is a company-site claim not read here. Confirmation 2026-12-11: makes Heat treatment and HIP services for aerospace and IGT parts, not this part; listed under hip-services instead.",
+   "corrections": "Heat treatment and HIP is not a hot-section coating product; coating capability for TBC unverified. The finder's own note says so. July 2026 capacity investment is a company-site claim not read here.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -29356,7 +29356,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "",
@@ -29365,7 +29365,7 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TYO:4042 (not re-verified; no filing or page read)",
-   "corrections": "Evidence URL is a Howmet 10-K that says nothing about Tosoh; the cited source is irrelevant. Tosoh is known as a yttria-stabilized zirconia powder maker (mostly for ceramics and dental), but I found no primary source that it sells thermal-spray or EB-PVD coating-grade powder. Not found in SEC full-text search (foreign non-filer). Web search budget was not spent on Tosoh. Confirmation 2026-12-11: makes Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier, not this part; listed under yttria-ysz-powder instead.",
+   "corrections": "Evidence URL is a Howmet 10-K that says nothing about Tosoh; the cited source is irrelevant. Tosoh is known as a yttria-stabilized zirconia powder maker (mostly for ceramics and dental), but I found no primary source that it sells thermal-spray or EB-PVD coating-grade powder. Not found in SEC full-text search (foreign non-filer). Web search budget was not spent on Tosoh.",
    "class_corrections": [
     "Original evidence marked hypothesis is fine but the URL is mismatched (Howmet 10-K); remove it."
    ],
@@ -29410,7 +29410,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://dempa-digital.com/?p=698828",
@@ -29420,7 +29420,7 @@
     "date": "2025-10-23"
    },
    "listing_check": "TYO:4082 (not re-verified)",
-   "corrections": "Japanese web search found DKKK zirconia powders (DURAZR-S series, calcia-stabilized HSY-0774 announced Oct 2025, ZSL108 zirconia sol Oct 2026) but nothing on thermal-spray or TBC-grade powder. Calcia-stabilized grade is explicitly a different grade (rare-earth free). Product for TBC unconfirmed. Confirmation 2026-12-11: makes Zirconium chemicals and zirconia ceramic powders, not this part; listed under zirconia-zircon-feedstock instead.",
+   "corrections": "Japanese web search found DKKK zirconia powders (DURAZR-S series, calcia-stabilized HSY-0774 announced Oct 2025, ZSL108 zirconia sol Oct 2026) but nothing on thermal-spray or TBC-grade powder. Calcia-stabilized grade is explicitly a different grade (rare-earth free). Product for TBC unconfirmed.",
    "class_corrections": [
     "Original evidence URL (Howmet 10-K) is unrelated; replace."
    ],
@@ -29525,7 +29525,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "",
@@ -29534,7 +29534,7 @@
     "source_type": "web_snippet"
    },
    "listing_check": "STO:SAND (not re-verified)",
-   "corrections": "Evidence URL is Howmet 10-K; irrelevant. Osprey gas-atomized alloy powders are plausible but MCrAlY specifically unverified here. Confirmation 2026-12-11: makes Gas-atomized MCrAlY and alloy powders, not this part; listed under mcraly-bond-coats instead.",
+   "corrections": "Evidence URL is Howmet 10-K; irrelevant. Osprey gas-atomized alloy powders are plausible but MCrAlY specifically unverified here.",
    "class_corrections": [
     "Replace mismatched Howmet URL."
    ],
@@ -33280,7 +33280,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "cik": "0000103730",
    "product_check": "unverified",
    "product_evidence": {
@@ -33290,7 +33290,7 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NYSE:VSH",
-   "corrections": "Filing confirms the 8-inch Itzehoe fab and a 12-inch fab under construction; IGBT on that line not confirmed. Vishay makes for itself, not as a foundry. Confirmation 2026-12-11: makes 8-inch Itzehoe power-semiconductor wafers and IGBT/MOSFET modules; IGBT dies not confirmed, not this part; listed under sic-igbt-power-modules instead.",
+   "corrections": "Filing confirms the 8-inch Itzehoe fab and a 12-inch fab under construction; IGBT on that line not confirmed. Vishay makes for itself, not as a foundry.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -34946,10 +34946,10 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NSE:PTCIL",
-   "corrections": "Evidence is an unrelated screener row. IGT airfoil supply unconfirmed; makes VIM superalloy castings per map record. Confirmation 2026-12-11: makes Superalloy and titanium investment castings (aerospace and defense), not confirmed as finished IGT airfoils, not this part; listed under sx-ds-eq-castings instead.",
+   "corrections": "Evidence is an unrelated screener row. IGT airfoil supply unconfirmed; makes VIM superalloy castings per map record.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -35203,12 +35203,12 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "cik": "0001018963",
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "NYSE:ATI",
-   "corrections": "Evidence URL is a Berkshire 10-Q, wrong source. Forged discs for aero are known, but IGT rotor-quality supply not confirmed; SEC search returned no hits for IGT forged products. Need ATI 10-K quote. Confirmation 2026-12-11: makes Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts), not this part; listed under large-forgings instead.",
+   "corrections": "Evidence URL is a Berkshire 10-Q, wrong source. Forged discs for aero are known, but IGT rotor-quality supply not confirmed; SEC search returned no hits for IGT forged products. Need ATI 10-K quote.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -35624,10 +35624,10 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE:605123",
-   "corrections": "Only a Chinese web snippet (gelonghui); revenue figures and OEM qualifications unverified. Keep class hypothesis. Confirmation 2026-12-11: makes Precision seamless rolled ring and disc forgings (not finished machined rotor parts), not this part; listed under seamless-rolled-rings instead.",
+   "corrections": "Only a Chinese web snippet (gelonghui); revenue figures and OEM qualifications unverified. Keep class hypothesis.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -35781,10 +35781,10 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Vienna:VOE (parent; BOHLER is a subsidiary)",
-   "corrections": "Evidence URL unrelated. Listing belongs to parent voestalpine AG, not the subsidiary. Confirmation 2026-12-11: makes Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts), not this part; listed under large-forgings instead.",
+   "corrections": "Evidence URL unrelated. Listing belongs to parent voestalpine AG, not the subsidiary.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -36423,7 +36423,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -36963,7 +36963,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -37033,7 +37033,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -53729,54 +53729,6 @@
    ]
   },
   {
-   "name": "Vishay Intertechnology",
-   "status": "public",
-   "exchange": "NYSE",
-   "ticker": "VSH",
-   "country": "US",
-   "makes": "8-inch fab in Itzehoe, 12-inch under construction; IGBT/MOSFET modules",
-   "new_to_engine": false,
-   "sec_filer": true,
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm",
-     "says": "12-inch fab in Itzehoe adjacent to existing 8-inch fab",
-     "class": "verified"
-    }
-   ],
-   "confidence": "high",
-   "node_id": "8-inch-silicon-wafer-foundry",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "cik": "0000103730",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm",
-    "says": "12-inch fab in Itzehoe adjacent to existing 8-inch fab",
-    "class": "verified",
-    "source_type": "sec_filing"
-   },
-   "listing_check": "NYSE:VSH",
-   "corrections": "Filing confirms the 8-inch Itzehoe fab and a 12-inch fab under construction; IGBT on that line not confirmed. Vishay makes for itself, not as a foundry. Confirmation 2026-12-11: makes 8-inch Itzehoe power-semiconductor wafers and IGBT/MOSFET modules; IGBT dies not confirmed, not this part; listed under sic-igbt-power-modules instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The 10-K confirms an 8-inch fab in Itzehoe with a 12-inch fab being built next to it. It does not show IGBT dies made there; Vishay's Itzehoe output is mainly power ICs and MOSFETs. The IGBT/MOSFET modules in the claim are packaging, not wafer fab.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm",
-     "says": "12-inch fab in Itzehoe adjacent to existing 8-inch fab (evidence on file; not re-opened)",
-     "source_type": "sec_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "8-inch Itzehoe power-semiconductor wafers and IGBT/MOSFET modules; IGBT dies not confirmed",
-    "better_node": "sic-igbt-power-modules"
-   }
-  },
-  {
    "name": "FTAI Aviation",
    "status": "public",
    "ticker": "FTAI",
@@ -53820,516 +53772,6 @@
     "recheck": "The 10-Q loads and quotes match. FTAI Power was announced Dec 30, 2025 as a platform for converting CFM56 engines to aeroderivative turbines. The only related disclosure is R&D expense ($22.0M for the quarter, $41.5M for nine months, versus $0 in 2025) for design and testing. FTAI Power appears only as a cost line inside Corporate and Other. The filing shows no aeroderivative revenue and no delivered packages, so FTAI does not make this part today. Absence of revenue is inferred from the disclosures I searched, not from a statement that no units have shipped."
    },
    "corrections": "Confirmation 2026-12-11: The 10-Q quoted on file describes FTAI Power as a platform launched Dec 30, 2025, with R&D costs for aeroderivative turbines. That is an announced plan in R&D, not production of delivered 20-60 MW packages."
-  },
-  {
-   "name": "PTC Industries Ltd (Aerolloy)",
-   "status": "public",
-   "ticker": "PTCIL",
-   "exchange": "NSE",
-   "country": "India",
-   "sec_filer": false,
-   "makes": "VIM superalloy investment castings (IGT applications per map record)",
-   "position": "Small Indian caster, IGT airfoil supply not confirmed",
-   "new_to_engine": false,
-   "mentions_ai": "unknown",
-   "market_cap_usd": null,
-   "evidence": [
-    {
-     "url": "https://www.screener.in/company/AZAD/",
-     "says": "Search returned only an unreliable screener row for PTC. IGT airfoil supply not confirmed.",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "low",
-   "node_id": "hot-section-airfoils",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "listing_check": "NSE:PTCIL",
-   "corrections": "Evidence is an unrelated screener row. IGT airfoil supply unconfirmed; makes VIM superalloy castings per map record. Confirmation 2026-12-11: makes Superalloy and titanium investment castings (aerospace and defense), not confirmed as finished IGT airfoils, not this part; listed under sx-ds-eq-castings instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "No primary source opened. From memory PTC makes vacuum-melted superalloy and titanium investment castings, mainly for aerospace and defense. Finished, coated industrial gas turbine airfoils are unconfirmed, and the file says the same.",
-    "source": {
-     "url": "https://www.screener.in/company/AZAD/",
-     "says": "Search returned only an unreliable screener row for PTC; IGT airfoil supply not confirmed (existing file evidence, not opened)",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Superalloy and titanium investment castings (aerospace and defense), not confirmed as finished IGT airfoils",
-    "better_node": "sx-ds-eq-castings"
-   }
-  },
-  {
-   "name": "ATI Inc.",
-   "status": "public",
-   "exchange": "NYSE",
-   "ticker": "ATI",
-   "makes": "Superalloy and specialty-steel ingot and forged disc/rotor-quality products via ATI Forged Products (ex-Ladish)",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
-     "says": "Existing map record lists ATI as a large forging source; no ATI filing read in this pass",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "rotor-wheels-discs-shafts",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "cik": "0001018963",
-   "sec_filer": true,
-   "product_check": "unverified",
-   "listing_check": "NYSE:ATI",
-   "corrections": "Evidence URL is a Berkshire 10-Q, wrong source. Forged discs for aero are known, but IGT rotor-quality supply not confirmed; SEC search returned no hits for IGT forged products. Need ATI 10-K quote. Confirmation 2026-12-11: makes Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts), not this part; listed under large-forgings instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "ATI melts superalloy and specialty-steel ingot and makes forgings, including rotor-quality disc forgings through ATI Forged Products. That is forged or rough-machined stock, not the finished, machined, inspected rotor wheels, spacers and shafts the part describes, which OEMs or machine shops complete. The only source on file is an unrelated Berkshire filing. Web access was unavailable.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
-     "says": "Existing map record lists ATI as a large forging source; no ATI filing read in this pass",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts)",
-    "better_node": "large-forgings"
-   }
-  },
-  {
-   "name": "Paike New Materials (Jiangsu Paike / Pacific forging)",
-   "status": "public",
-   "exchange": "SSE",
-   "ticker": "605123",
-   "country": "China",
-   "makes": "Precision ring and disc forgings for aerospace and power; gas turbine casings, turbine discs reported, in supply chains of Shanghai Electric, Dongfang Electric, Harbin Electric and qualified at GE, Siemens, Mitsubishi (low-reliability post)",
-   "product_revenue_share": "Power-use forgings 1.389 bn RMB of 3.543 bn RMB 2025 revenue (about 39%), +25.4% YoY (all power forgings, not only turbine discs)",
-   "evidence": [
-    {
-     "url": "https://m.gelonghui.com/news/5237635",
-     "says": "Paike New Materials: aerospace forgings growing, gas turbine demand opens growth space; 2025 revenue 3.543 bn RMB, power forgings 1.389 bn RMB",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "node_id": "rotor-wheels-discs-shafts",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "listing_check": "SSE:605123",
-   "corrections": "Only a Chinese web snippet (gelonghui); revenue figures and OEM qualifications unverified. Keep class hypothesis. Confirmation 2026-12-11: makes Precision seamless rolled ring and disc forgings (not finished machined rotor parts), not this part; listed under seamless-rolled-rings instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Web search was unavailable (budget used up) and company sites could not be reached. From my knowledge Paike is a ring and disc forging maker (seamless rolled rings for aerospace and power); a finished, machined gas-turbine rotor disc, spacer or shaft is not shown. The only evidence on file is a low-reliability aggregator post.",
-    "source": {
-     "url": "https://m.gelonghui.com/news/5237635",
-     "says": "Paike New Materials: aerospace forgings growing, gas turbine demand opens growth space; 2025 revenue 3.543 bn RMB, power forgings 1.389 bn RMB",
-     "source_type": "aggregator",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Precision seamless rolled ring and disc forgings (not finished machined rotor parts)",
-    "better_node": "seamless-rolled-rings"
-   }
-  },
-  {
-   "name": "voestalpine BOHLER Edelstahl",
-   "status": "subsidiary",
-   "parent": "Vienna:VOE",
-   "country": "Austria",
-   "makes": "Special steel forgings, remelted ingot",
-   "evidence": [
-    {
-     "url": "https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article",
-     "says": "Map record only",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "rotor-wheels-discs-shafts",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "listing_check": "Vienna:VOE (parent; BOHLER is a subsidiary)",
-   "corrections": "Evidence URL unrelated. Listing belongs to parent voestalpine AG, not the subsidiary. Confirmation 2026-12-11: makes Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts), not this part; listed under large-forgings instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Evidence on file is only a map record. From my knowledge BOHLER makes special-steel bar, remelted ingot and forgings, but a finished, machined gas-turbine rotor wheel or shaft is not shown. Web access was blocked, so no primary source was opened.",
-    "source": {
-     "url": "https://www.voestalpine.com/bohler-edelstahl/en/",
-     "says": "No primary source opened; web access blocked. Based on own knowledge that BOHLER produces special steels, remelted ingots and forgings.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts)",
-    "better_node": "large-forgings"
-   }
-  },
-  {
-   "name": "Haynes International (owned by Acerinox)",
-   "status": "subsidiary",
-   "parent": "Acerinox (BME:ACX)",
-   "country": "US/Spain",
-   "makes": "Nickel and cobalt alloys (Hastelloy, Haynes 230/282), VIM plus ESR/VAR, mostly sheet and plate",
-   "position": "Strong in combustor sheet alloys",
-   "market_cap_usd": null,
-   "new_to_engine": false,
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=haynes+international",
-     "says": "Ownership from the map record and my knowledge, not rechecked.",
-     "class": "hypothesis",
-     "source_type": "sec_filing",
-     "date": "2026-12-11"
-    }
-   ],
-   "agreements": [],
-   "node_id": "superalloy-master-alloy",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The claim itself says its output is mostly sheet and plate. From my knowledge Haynes melts (VIM plus ESR/VAR) its own Hastelloy and Haynes alloys, mainly to roll into sheet, plate, bar and wire, and does not sell cast-grade remelt bar to casters. Web access was blocked, so no primary source was opened.",
-    "source": {
-     "url": "https://www.haynesintl.com",
-     "says": "No page opened. Own knowledge: Haynes sells nickel and cobalt alloys as sheet, plate, bar and wire.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Solid-solution nickel/cobalt alloy sheet, plate and wire (Hastelloy X, Haynes 230/282)",
-    "better_node": "combustor-sheet-alloys"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Solid-solution nickel/cobalt alloy sheet, plate and wire (Hastelloy X, Haynes 230/282), not this part; listed under combustor-sheet-alloys instead."
-  },
-  {
-   "name": "Shenzhen Wanze Group",
-   "status": "public",
-   "ticker": "000534",
-   "exchange": "SZSE",
-   "country": "China",
-   "makes": "Superalloy hot-end castings and master alloy; turbine-area participant",
-   "market_cap_usd": null,
-   "new_to_engine": false,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml",
-     "says": "Wanze listed among gas turbine area participants (snippet).",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-08-26"
-    }
-   ],
-   "agreements": [],
-   "node_id": "superalloy-master-alloy",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The only evidence is a snippet listing Wanze as a gas-turbine participant, and the claim itself describes hot-end castings. That points to cast hot-section parts rather than master alloy or VIM ingot. Not verified with a primary source.",
-    "source": {
-     "url": "https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml",
-     "says": "Wanze listed among gas turbine area participants (snippet on file; not opened)",
-     "source_type": "aggregator",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Superalloy hot-end castings / turbine blades (unverified)",
-    "better_node": "sx-ds-eq-castings"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Superalloy hot-end castings / turbine blades (unverified), not this part; listed under sx-ds-eq-castings instead."
-  },
-  {
-   "name": "Azad Engineering",
-   "status": "public",
-   "ticker": "AZAD",
-   "exchange": "NSE",
-   "country": "India",
-   "makes": "Machined hot-section nozzle vane segments for MHI (8-year agreement per map record); whether it casts them is unconfirmed.",
-   "position": "Qualified Indian supplier; casting role unconfirmed",
-   "mentions_ai": "unknown",
-   "market_cap_usd": null,
-   "new_to_engine": false,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm",
-     "says": "No primary evidence found in this pass; map record only",
-     "class": "hypothesis",
-     "date": "2026-10-29",
-     "source_type": "sec_filing"
-    }
-   ],
-   "agreements": [],
-   "node_id": "sx-ds-eq-castings",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The claim says Azad machines nozzle vane segments for MHI and that casting is unconfirmed. The source on file is an unrelated Howmet SEC filing. Azad is known for forged and machined rotating and static parts, not investment casting, so this is a near miss.",
-    "source": {
-     "url": "https://www.azadindia.com",
-     "says": "Not opened. Own recollection: precision machined and forged aerospace and energy components; no casting evidence found.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Machined hot-section nozzle vane segments / forged and machined turbine components",
-    "better_node": "hot-section-airfoils"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Machined hot-section nozzle vane segments / forged and machined turbine components, not this part; listed under hot-section-airfoils instead."
-  },
-  {
-   "name": "Bodycote",
-   "status": "public",
-   "ticker": "BOY",
-   "exchange": "LSE",
-   "country": "UK",
-   "makes": "Heat treatment and HIP for aerospace and IGT; also offers coatings (not verified for hot-section TBC)",
-   "new_to_engine": false,
-   "confidence": "low",
-   "mentions_ai": "unknown",
-   "evidence": [
-    {
-     "url": "https://www.bodycote.com/?p=83324",
-     "says": "July 2026 vacuum furnace and HIP capacity investment for IGT programmes.",
-     "class": "hypothesis",
-     "source_type": "company_site",
-     "date": "2026-07"
-    }
-   ],
-   "node_id": "tbc-specialty-coatings",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.bodycote.com/?p=83324",
-    "says": "July 2026 vacuum furnace and HIP capacity investment for IGT programmes (not opened)",
-    "class": "hypothesis",
-    "source_type": "company_site",
-    "date": "2026-07"
-   },
-   "listing_check": "LSE:BOY (not re-verified)",
-   "corrections": "Heat treatment and HIP is not a hot-section coating product; coating capability for TBC unverified. The finder's own note says so. July 2026 capacity investment is a company-site claim not read here. Confirmation 2026-12-11: makes Heat treatment and HIP services for aerospace and IGT parts, not this part; listed under hip-services instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The only evidence on file is vacuum furnace and HIP capacity, which is heat treatment and HIP service, not TBC/MCrAlY/PtAl coating. Bodycote site could not be opened to check its coatings line.",
-    "source": {
-     "url": "https://www.bodycote.com/?p=83324",
-     "says": "July 2026 vacuum furnace and HIP capacity investment for IGT programmes (from file, not opened)",
-     "source_type": "company_site",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Heat treatment and HIP services for aerospace and IGT parts",
-    "better_node": "hip-services"
-   }
-  },
-  {
-   "name": "Daiichi Kigenso Kagaku Kogyo (DKKK)",
-   "status": "public",
-   "ticker": "4082",
-   "exchange": "TYO",
-   "country": "Japan",
-   "makes": "Zirconium chemicals and zirconia; turbine coating grade unverified",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "confidence": "low",
-   "product_revenue_share": "unknown",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
-     "says": "Name from task hint and chain map; no source read.",
-     "class": "hypothesis",
-     "source_type": "sec_filing",
-     "date": "2026-02-12"
-    }
-   ],
-   "node_id": "tbc-specialty-coatings",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://dempa-digital.com/?p=698828",
-    "says": "Oct 2025: DKKK announced rare-earth-free zirconia ceramic material; no thermal barrier coating mention found in search summary",
-    "class": "hypothesis",
-    "source_type": "trade_press",
-    "date": "2025-10-23"
-   },
-   "listing_check": "TYO:4082 (not re-verified)",
-   "corrections": "Japanese web search found DKKK zirconia powders (DURAZR-S series, calcia-stabilized HSY-0774 announced Oct 2025, ZSL108 zirconia sol Oct 2026) but nothing on thermal-spray or TBC-grade powder. Calcia-stabilized grade is explicitly a different grade (rare-earth free). Product for TBC unconfirmed. Confirmation 2026-12-11: makes Zirconium chemicals and zirconia ceramic powders, not this part; listed under zirconia-zircon-feedstock instead.",
-   "class_corrections": [
-    "Original evidence URL (Howmet 10-K) is unrelated; replace."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "DKKK makes zirconium chemicals and zirconia powders, an upstream input. It does not apply coating systems, and no TBC product was found.",
-    "source": {
-     "url": "https://dempa-digital.com/?p=698828",
-     "says": "Oct 2025: DKKK announced rare-earth-free zirconia ceramic material; no thermal barrier coating mention found (from file)",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Zirconium chemicals and zirconia ceramic powders",
-    "better_node": "zirconia-zircon-feedstock"
-   }
-  },
-  {
-   "name": "Sandvik (Osprey)",
-   "status": "public",
-   "ticker": "SAND",
-   "exchange": "STO",
-   "country": "Sweden",
-   "makes": "Gas-atomized MCrAlY and alloy powders",
-   "new_to_engine": false,
-   "confidence": "low",
-   "mentions_ai": "unknown",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
-     "says": "Carried over from the chain map; unverified.",
-     "class": "hypothesis",
-     "source_type": "sec_filing",
-     "date": "2026-02-12"
-    }
-   ],
-   "node_id": "tbc-specialty-coatings",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "",
-    "says": "No Sandvik source read",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
-   "listing_check": "STO:SAND (not re-verified)",
-   "corrections": "Evidence URL is Howmet 10-K; irrelevant. Osprey gas-atomized alloy powders are plausible but MCrAlY specifically unverified here. Confirmation 2026-12-11: makes Gas-atomized MCrAlY and alloy powders, not this part; listed under mcraly-bond-coats instead.",
-   "class_corrections": [
-    "Replace mismatched Howmet URL."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Osprey makes gas-atomized alloy powders. That is an input to bond coats, not the applied coating system. No source was opened, so this rests on memory.",
-    "source": {
-     "url": "https://www.materials.sandvik/",
-     "says": "No page read. Own knowledge: Osprey is a gas-atomized metal powder line.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Gas-atomized MCrAlY and alloy powders",
-    "better_node": "mcraly-bond-coats"
-   }
-  },
-  {
-   "name": "Tosoh Corp",
-   "status": "public",
-   "ticker": "4042",
-   "exchange": "TYO",
-   "country": "Japan",
-   "makes": "Zirconia powders (yttria-stabilized); coating-grade link unverified",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "confidence": "low",
-   "product_revenue_share": "unknown",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
-     "says": "Name taken from the task hint; no source read. Market cap not found.",
-     "class": "hypothesis",
-     "source_type": "sec_filing",
-     "date": "2026-02-12"
-    }
-   ],
-   "node_id": "tbc-specialty-coatings",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "",
-    "says": "No primary source read; hypothesis only",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
-   "listing_check": "TYO:4042 (not re-verified; no filing or page read)",
-   "corrections": "Evidence URL is a Howmet 10-K that says nothing about Tosoh; the cited source is irrelevant. Tosoh is known as a yttria-stabilized zirconia powder maker (mostly for ceramics and dental), but I found no primary source that it sells thermal-spray or EB-PVD coating-grade powder. Not found in SEC full-text search (foreign non-filer). Web search budget was not spent on Tosoh. Confirmation 2026-12-11: makes Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier, not this part; listed under yttria-ysz-powder instead.",
-   "class_corrections": [
-    "Original evidence marked hypothesis is fine but the URL is mismatched (Howmet 10-K); remove it."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "From my own knowledge, Tosoh makes zirconia powders. That is an upstream input, not an applied TBC/bond-coat system. A powder maker is not a maker of the coating made from it. I could not open any Tosoh source.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
-     "says": "No Tosoh source read; web fetch blocked.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier",
-    "better_node": "yttria-ysz-powder"
-   }
   }
  ],
  "customer_investments": [

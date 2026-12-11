@@ -22369,7 +22369,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://geaerospace.com/news/press-releases/joint-ventures/nippon-carbon-company-ge-and-safran-establish-silicon-carbide",
@@ -22379,7 +22379,7 @@
     "date": "2012"
    },
    "listing_check": "TSE:5302 (not verified this run; no exchange or aggregator-independent source read)",
-   "corrections": "Nippon Carbon owns 50% of NGS Advanced Fibers; GE and Safran own 25% each (per 2012 GE release, search snippet). Nippon Carbon is a fibre maker, not a CMC parts maker, so it belongs on sic-fibre; as a cmc-components node it is the wrong product. The 2014 JPX filing evidence is a snippet only and the envalith page is an aggregator. Confirmation 2026-12-11: makes Continuous SiC fibre (Nicalon, Hi-Nicalon, Hi-Nicalon Type S) via NGS Advanced Fibers; carbon and graphite products, not this part; listed under sic-fibre instead.",
+   "corrections": "Nippon Carbon owns 50% of NGS Advanced Fibers; GE and Safran own 25% each (per 2012 GE release, search snippet). Nippon Carbon is a fibre maker, not a CMC parts maker, so it belongs on sic-fibre; as a cmc-components node it is the wrong product. The 2014 JPX filing evidence is a snippet only and the envalith page is an aggregator.",
    "class_corrections": [
     "JPX 2014 filing: hypothesis (snippet not opened)",
     "envalith overview: hypothesis (aggregator, not opened)"
@@ -23295,7 +23295,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.chemeurope.com/en/news/61798/toray-to-boost-capacity-of-carbon-fiber-production-by-total-of-4-000-tons-in-japan-u-s-and-france.html",
@@ -23354,7 +23354,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/mitsubishi-chemical-corporation-to-expand-carbon-fiber-capacity-in-japan-40416",
@@ -23410,7 +23410,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -23458,7 +23458,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
@@ -23637,7 +23637,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://news.metal.com/newscontent/103706466",
@@ -23647,7 +23647,7 @@
     "date": "2026-01"
    },
    "listing_check": "TSE:5726 (no evidence of delisting found; SEC search has no hits, listing not independently confirmed)",
-   "corrections": "No primary document read: metal.com is trade press (hypothesis, correctly labelled). 'Exclusive marketing via Sumitomo Corporation' and 'one of four certified engine-grade suppliers' are unsourced here. Capacity (40,000 to 50,000 t/yr) and JPY 39B budget are press figures: hypothesis. Confirmation 2026-12-11: makes Aerospace-grade Kroll titanium sponge (and some ingot), not this part; listed under titanium-sponge instead.",
+   "corrections": "No primary document read: metal.com is trade press (hypothesis, correctly labelled). 'Exclusive marketing via Sumitomo Corporation' and 'one of four certified engine-grade suppliers' are unsourced here. Capacity (40,000 to 50,000 t/yr) and JPY 39B budget are press figures: hypothesis.",
    "class_corrections": [
     "Capacity and capex figures: hypothesis (not management_projection until read in the company IR PDF)"
    ],
@@ -25879,7 +25879,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
@@ -25889,7 +25889,7 @@
     "date": "2026-02-12"
    },
    "listing_check": "NYSE:HWM",
-   "corrections": "The 'main buyer of remelt stock' claim is a hypothesis. Howmet is a customer node, not a melt-stock maker. Confirmation 2026-12-11: makes Nickel superalloy investment castings and seamless rolled rings (a downstream consumer of melt stock), not this part; listed under sx-turbine-blades-aero instead.",
+   "corrections": "The 'main buyer of remelt stock' claim is a hypothesis. Howmet is a customer node, not a melt-stock maker.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -27646,7 +27646,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-ex21.htm",
@@ -27657,7 +27657,7 @@
     "class_before": "verified"
    },
    "listing_check": "Berkshire Hathaway, NYSE:BRK.B. The ticker 'BRK.B' is fine, and 'BRK-B' on the first entry is the same stock.",
-   "corrections": "Berkshire's Exhibit 21 confirms that Cannon-Muskegon Corporation (Michigan) is a Berkshire subsidiary. No filing text I read says what it makes or that it supplies powder. The powder role is knowledge-based. Confirmation 2026-12-11: makes VIM nickel superalloy ingot and master alloy (Cannon-Muskegon); Special Metals powder-metallurgy at Wiggin, not this part; listed under superalloy-melt-stock instead.",
+   "corrections": "Berkshire's Exhibit 21 confirms that Cannon-Muskegon Corporation (Michigan) is a Berkshire subsidiary. No filing text I read says what it makes or that it supplies powder. The powder role is knowledge-based.",
    "class_corrections": [
     "The 'powder' product statement stays hypothesis. Only the ownership is verified."
    ],
@@ -27927,7 +27927,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh20251231-ex211.htm",
@@ -27937,7 +27937,7 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NASDAQ:PKOH (not re-verified)",
-   "corrections": "Evidence is an Exhibit 21 subsidiary list, which only proves the names exist. Erie Press and Ajax-CECO are known hydraulic press and forging equipment makers, and Ajax Tocco does induction heating. That is hypothesis until the 10-K text is read. They are mostly steel and automotive presses, not the very large isothermal presses used for jet disks. Confirmation 2026-12-11: makes Erie hydraulic closed/open-die forging and ring-rolling presses, Ajax-CECO mechanical and hammer presses, and Ajax Tocco induction heating systems; no isothermal press and no confirmed 10,000+ ton class, not this part; listed under induction-heating-furnaces-forging instead.",
+   "corrections": "Evidence is an Exhibit 21 subsidiary list, which only proves the names exist. Erie Press and Ajax-CECO are known hydraulic press and forging equipment makers, and Ajax Tocco does induction heating. That is hypothesis until the 10-K text is read. They are mostly steel and automotive presses, not the very large isothermal presses used for jet disks.",
    "class_corrections": [
     "A subsidiary list shows names only, not that they make the stated product, so verified was too generous. Now hypothesis."
    ],
@@ -28025,7 +28025,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.aist.org/danieli-to-supply-new-forging-line-for-smp",
@@ -28034,7 +28034,7 @@
     "source_type": "trade_press"
    },
    "listing_check": "Borsa Italiana:DAN (ordinary) and DANR (savings); not re-verified.",
-   "corrections": "The AIST headline (Danieli to supply a new forging line for SMP, not opened) says only that it supplies forging lines. SMP is a steel or forging customer and the page does not say the press is for aerospace disks. The agreement is not confirmed. It lacks a date, a value and a binding contract. Confirmation 2026-12-11: makes Open-die/fast-forging hydraulic press line (about 70 MN) for superalloys and a radial-axial ring-rolling mill revamp, not isothermal presses, not this part; listed under forging-presses-ring-mills instead.",
+   "corrections": "The AIST headline (Danieli to supply a new forging line for SMP, not opened) says only that it supplies forging lines. SMP is a steel or forging customer and the page does not say the press is for aerospace disks. The agreement is not confirmed. It lacks a date, a value and a binding contract.",
    "agreement_checks": [
     {
      "counterparty": "SMP (forging line supply)",
@@ -29973,10 +29973,10 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NASDAQ:USAR - not re-checked",
-   "corrections": "The cited release says first yttrium oxide SAMPLES in October 2026, which is pilot or sample output, not commercial supply. Not re-opened this pass. Keep only as an emerging, pre-commercial maker. Confirmation 2026-12-11: makes Demonstration-scale yttrium oxide samples; yttrium metal from Less Common Metals, not this part; listed under yttrium-oxide-separation instead.",
+   "corrections": "The cited release says first yttrium oxide SAMPLES in October 2026, which is pilot or sample output, not commercial supply. Not re-opened this pass. Keep only as an emerging, pre-commercial maker.",
    "class_corrections": [
     "Claim 'makes yttrium oxide' should be management_projection or pilot-scale, not verified commercial production. The verified part is only that the company reported samples; I did not re-read the release."
    ],
@@ -30578,10 +30578,10 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "WSE:KGH",
-   "corrections": "The USGS snippet says only that Poland supplied imported rhenium. It does not name KGHM as the maker. The link is plausible (copper-ore by-product) but inferred. Hypothesis. Confirmation 2026-12-11: makes APR (min 69.4% Re) and rhenium metal from copper smelter gas scrubbing, not this part; listed under rhenium instead.",
+   "corrections": "The USGS snippet says only that Poland supplied imported rhenium. It does not name KGHM as the maker. The link is plausible (copper-ore by-product) but inferred. Hypothesis.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -34880,7 +34880,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
@@ -34888,7 +34888,7 @@
     "class": "hypothesis"
    },
    "listing_check": "Euronext Paris:SAF",
-   "corrections": "GE 10-K cited is not support. Safran does make HPT parts for CFM (own knowledge); GE90 link unverified. Confirmation 2026-12-11: makes Turbine blades (foundry at Gennevilliers, Safran Turbine Airfoils in Rennes) for M88 and LEAP, not this part; listed under sx-turbine-blades-aero instead.",
+   "corrections": "GE 10-K cited is not support. Safran does make HPT parts for CFM (own knowledge); GE90 link unverified.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -34924,7 +34924,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
@@ -34932,7 +34932,7 @@
     "class": "hypothesis"
    },
    "listing_check": "XETRA:MTX",
-   "corrections": "HPT airfoil role unverified; repair via MTU Maintenance plausible. Confirmation 2026-12-11: makes GE9X turbine center frame; GP7000 HPT components; blade repair, not this part; listed under mod-lpt instead.",
+   "corrections": "HPT airfoil role unverified; repair via MTU Maintenance plausible.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -34969,7 +34969,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
@@ -35088,7 +35088,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
@@ -35096,7 +35096,7 @@
     "class": "hypothesis"
    },
    "listing_check": "NSE:AZAD",
-   "corrections": "Aero HPT link is not shown; GE 10-K is not evidence of MHI single-source. Confirmation 2026-12-11: makes Rotating and stationary airfoils for industrial gas turbines; some aero engine blades and vanes, not this part; listed under sx-turbine-blades-aero instead.",
+   "corrections": "Aero HPT link is not shown; GE 10-K is not evidence of MHI single-source.",
    "agreement_checks": [
     {
      "counterparty": "Mitsubishi Heavy Industries (single source)",
@@ -35139,7 +35139,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
@@ -35147,7 +35147,7 @@
     "class": "hypothesis"
    },
    "listing_check": "NSE:PTCIL",
-   "corrections": "Titanium and superalloy castings; HPT blades not verified. Confirmation 2026-12-11: makes Single-crystal and directionally solidified turbine blade and vane castings and post-cast processing, mainly for DRDO/GTRE, not this part; listed under sx-turbine-blades-aero instead.",
+   "corrections": "Titanium and superalloy castings; HPT blades not verified.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -35184,7 +35184,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.cls.cn/detail/2468982",
@@ -35193,7 +35193,7 @@
     "source_type": "news"
    },
    "listing_check": "SSE:603308",
-   "corrections": "Duplicate entry (two records, same company); merge. Aero engine blades only from snippets. Confirmation 2026-12-11: makes Single-crystal/DS turbine blades for gas turbines and some aero blades and casings, not this part; listed under sx-turbine-blades-aero instead.",
+   "corrections": "Duplicate entry (two records, same company); merge. Aero engine blades only from snippets.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -35230,7 +35230,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -35267,7 +35267,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -35305,7 +35305,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://xueqiu.com/1407092006/361775339",
@@ -35314,7 +35314,7 @@
     "source_type": "web_snippet"
    },
    "listing_check": "SZSE:300855",
-   "corrections": "Mainly wrought and cast superalloy material; HPT blade role unverified. Confirmation 2026-12-11: makes Wrought and cast superalloy materials and large precision-cast engine casings, not this part; listed under superalloy-melt-stock instead.",
+   "corrections": "Mainly wrought and cast superalloy material; HPT blade role unverified.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -51423,135 +51423,6 @@
    }
   },
   {
-   "name": "Nippon Carbon Co., Ltd.",
-   "status": "public",
-   "ticker": "5302",
-   "exchange": "TSE",
-   "country": "Japan",
-   "makes": "Inventor and maker of Nicalon SiC fibre, through the 50%-owned NGS Advanced Fibers; also carbon and graphite products.",
-   "position": "Listed way to own the Nicalon fibre. It is the only listed pure-ish fibre play found, which US investors overlook.",
-   "product_revenue_share": "unknown. SiC fibre share of Nippon Carbon revenue was not found.",
-   "market_cap_usd": null,
-   "market_cap_source": "not found",
-   "new_to_engine": true,
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www2.jpx.co.jp/disc/53020/140120140903040818.pdf",
-     "says": "Nippon Carbon filed with the JPX on the NGS second plant (search snippet).",
-     "class": "hypothesis",
-     "source_type": "exchange_filing",
-     "date": "2014-09-03"
-    },
-    {
-     "url": "https://envalith.com/en/companies/5302/overview",
-     "says": "Company overview page for ticker 5302 (not opened).",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "unknown"
-    }
-   ],
-   "mentions_ai": "unknown",
-   "node_id": "cmc-components",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://geaerospace.com/news/press-releases/joint-ventures/nippon-carbon-company-ge-and-safran-establish-silicon-carbide",
-    "says": "Nippon Carbon, GE and Safran establish a joint venture to manufacture and sell SiC continuous fibre (Nicalon); ownership 50% Nippon Carbon, 25% GE, 25% Safran. Snippet of a 2012 release; not a current production statement.",
-    "class": "hypothesis",
-    "source_type": "company_release",
-    "date": "2012"
-   },
-   "listing_check": "TSE:5302 (not verified this run; no exchange or aggregator-independent source read)",
-   "corrections": "Nippon Carbon owns 50% of NGS Advanced Fibers; GE and Safran own 25% each (per 2012 GE release, search snippet). Nippon Carbon is a fibre maker, not a CMC parts maker, so it belongs on sic-fibre; as a cmc-components node it is the wrong product. The 2014 JPX filing evidence is a snippet only and the envalith page is an aggregator. Confirmation 2026-12-11: makes Continuous SiC fibre (Nicalon, Hi-Nicalon, Hi-Nicalon Type S) via NGS Advanced Fibers; carbon and graphite products, not this part; listed under sic-fibre instead.",
-   "class_corrections": [
-    "JPX 2014 filing: hypothesis (snippet not opened)",
-    "envalith overview: hypothesis (aggregator, not opened)"
-   ],
-   "agreement_checks": [
-    {
-     "counterparty": "GE and Safran (NGS Advanced Fibers JV, 50/25/25)",
-     "status": "unverified",
-     "note": "Joint venture announced 2012; seen only as a search snippet from the GE press page, not opened; current status of the ownership not confirmed",
-     "url": "https://geaerospace.com/news/press-releases/joint-ventures/nippon-carbon-company-ge-and-safran-establish-silicon-carbide"
-    }
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Nippon Carbon developed Nicalon and Hi-Nicalon SiC fibre, which it makes through the NGS Advanced Fibers JV (50% Nippon Carbon, 25% GE, 25% Safran). The source is a 2012 release seen only as a search summary. It makes the fibre input, not CMC hot-section parts or BN-coated tape.",
-    "source": {
-     "url": "https://geaerospace.com/news/press-releases/joint-ventures/nippon-carbon-company-ge-and-safran-establish-silicon-carbide",
-     "says": "Search summary only (page not opened): Nippon Carbon, GE and Safran establish a JV to manufacture and sell SiC continuous fibre (Nicalon); 50% Nippon Carbon, 25% GE, 25% Safran.",
-     "source_type": "company_release",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Continuous SiC fibre (Nicalon, Hi-Nicalon, Hi-Nicalon Type S) via NGS Advanced Fibers; carbon and graphite products",
-    "better_node": "sic-fibre"
-   }
-  },
-  {
-   "name": "Mitsubishi Chemical Group (carbon fibre, Tokai and Sacramento)",
-   "status": "public",
-   "ticker": "4188",
-   "exchange": "TSE",
-   "country": "Japan / US",
-   "makes": "High-end carbon fibre and prepreg; aerospace among target markets",
-   "position": "Alternative fibre source, expanding",
-   "product_revenue_share": "unknown, likely small versus group revenue",
-   "market_cap_usd": null,
-   "market_cap_source": "",
-   "market_cap_date": "",
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/mitsubishi-chemical-corporation-to-expand-carbon-fiber-capacity-in-japan-40416",
-     "says": "December 2025 decision to roughly double high-end carbon-fibre capacity at Tokai and Sacramento in phases through 2027.",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "2025-12"
-    }
-   ],
-   "agreements": [],
-   "node_id": "composite-fan-blades",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/mitsubishi-chemical-corporation-to-expand-carbon-fiber-capacity-in-japan-40416",
-    "says": "December 2025 plan to roughly double high-end carbon fibre capacity (aggregator). It says nothing about engine fan blades.",
-    "class": "hypothesis",
-    "source_type": "trade_press",
-    "date": "2025-12"
-   },
-   "listing_check": "TSE:4188 plausible, not checked against a primary source.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The only evidence is aggregator news on carbon-fibre capacity expansion, which is a material input and not the blades or cases. The part in this chain matching what it makes is aerospace carbon fibre and prepreg.",
-    "source": {
-     "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/mitsubishi-chemical-corporation-to-expand-carbon-fiber-capacity-in-japan-40416",
-     "says": "December 2025 decision to roughly double high-end carbon-fibre capacity at Tokai and Sacramento in phases through 2027.",
-     "source_type": "aggregator",
-     "class": "hypothesis",
-     "date": "2025-12-01"
-    },
-    "related_product": "Aerospace-grade carbon fibre and prepreg (an upstream input), with capacity expansion planned. It does not make fan blades or fan cases.",
-    "better_node": "carbon-fibre-prepreg"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Aerospace-grade carbon fibre and prepreg (an upstream input), with capacity expansion planned. It does not make fan blades or fan cases., not this part; listed under carbon-fibre-prepreg instead."
-  },
-  {
    "name": "Park Aerospace Corp.",
    "status": "public",
    "ticker": "PKE",
@@ -51613,173 +51484,6 @@
    }
   },
   {
-   "name": "Syensqo (Cytec Solvay Group heritage)",
-   "status": "public",
-   "ticker": "SYENS",
-   "exchange": "Euronext Brussels",
-   "country": "Belgium / US",
-   "makes": "Aerospace carbon fibre and prepreg (Cytec heritage); listed as a customer of Hexcel in its 10-K; fan-blade role not confirmed",
-   "position": "One of the few aerospace fibre and prepreg makers",
-   "product_revenue_share": "unknown",
-   "market_cap_usd": null,
-   "market_cap_source": "",
-   "market_cap_date": "",
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
-     "says": "Syensqo appears in Hexcel's key-customer list.",
-     "class": "hypothesis",
-     "source_type": "sec_filing",
-     "date": "2026-02-11",
-     "class_before": "verified"
-    }
-   ],
-   "agreements": [],
-   "node_id": "composite-fan-blades",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
-    "says": "Hexcel's 10-K lists Syensqo as a customer. That does not show Syensqo makes fan-blade material. It only shows a buyer relationship with Hexcel.",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-02-11",
-    "class_before": "verified"
-   },
-   "listing_check": "Euronext Brussels:SYENS not checked against a primary source.",
-   "class_corrections": [
-    "The customer-list fact is verified, but the product claim is a hypothesis."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The only evidence is that Syensqo appears as a Hexcel customer, which does not show what Syensqo makes. Its known business is aerospace composite materials, which is an input to blades and not the blades.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
-     "says": "Hexcel's key-customer list includes Syensqo. This shows a buyer relationship only.",
-     "source_type": "sec_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Aerospace carbon fibre and epoxy prepreg and resin systems (Cytec heritage). It does not make fan blades or fan cases, and no source shows an engine fan role.",
-    "better_node": "carbon-fibre-prepreg"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Aerospace carbon fibre and epoxy prepreg and resin systems (Cytec heritage). It does not make fan blades or fan cases, and no source shows an engine fan role., not this part; listed under carbon-fibre-prepreg instead."
-  },
-  {
-   "name": "Teijin (Teijin Carbon America / Tenax)",
-   "status": "public",
-   "ticker": "3401",
-   "exchange": "TSE",
-   "country": "Japan / US / Germany",
-   "makes": "Tenax aerospace carbon fibre and rapid-cure prepreg",
-   "position": "Alternative fibre source; no fan-blade role confirmed",
-   "product_revenue_share": "unknown",
-   "market_cap_usd": null,
-   "market_cap_source": "",
-   "market_cap_date": "",
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.compositesworld.com/products/aerospace--and-defense-grade-carbon-fiber-composites-are-engineered-for-high-rate",
-     "says": "Aerospace-grade carbon-fibre composites for high-rate production (snippet only).",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "unknown"
-    }
-   ],
-   "agreements": [],
-   "node_id": "composite-fan-blades",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Search found Teijin Tenax prepreg for an engine nacelle part and general aerospace fibre supply, but nothing on fan blades or cases. It is a material input maker.",
-    "source": {
-     "url": "https://compositesworld.com/news/teijin-tenax-carbon-fiber-prepreg-adopted-for-ultrafan-aeroengine-nacelle",
-     "says": "Search summary: Teijin's Tenax prepreg chosen for a part of the nacelle on the UltraFan demonstrator, built by Nikkiso (page not opened).",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Tenax aerospace carbon fibre and prepreg, including prepreg adopted for the Airbus UltraFan nacelle. No evidence of fan blades or fan cases.",
-    "better_node": "carbon-fibre-prepreg"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Tenax aerospace carbon fibre and prepreg, including prepreg adopted for the Airbus UltraFan nacelle. No evidence of fan blades or fan cases., not this part; listed under carbon-fibre-prepreg instead."
-  },
-  {
-   "name": "Toray Industries (incl. Toray Advanced Composites and Toray Composite Materials America)",
-   "status": "public",
-   "ticker": "3402",
-   "exchange": "TSE",
-   "country": "Japan (also US, France)",
-   "makes": "World-leading aerospace carbon fibre and prepreg (mostly Boeing 787 and others); engine fan blade use not confirmed",
-   "position": "Largest carbon-fibre maker; potential alternative fibre source, not shown here as a fan-blade supplier",
-   "product_revenue_share": "unknown",
-   "market_cap_usd": null,
-   "market_cap_source": "",
-   "market_cap_date": "",
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.chemeurope.com/en/news/61798/toray-to-boost-capacity-of-carbon-fiber-production-by-total-of-4-000-tons-in-japan-u-s-and-france.html",
-     "says": "Toray announced a 4,000-ton carbon-fibre capacity increase across Japan, US and France with added prepreg lines (date unclear).",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "unknown"
-    }
-   ],
-   "agreements": [],
-   "node_id": "composite-fan-blades",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.chemeurope.com/en/news/61798/toray-to-boost-capacity-of-carbon-fiber-production-by-total-of-4-000-tons-in-japan-u-s-and-france.html",
-    "says": "Capacity increase announced (undated trade press). It does not show that Toray supplies engine fan blades.",
-    "class": "hypothesis",
-    "source_type": "trade_press",
-    "date": "unknown"
-   },
-   "listing_check": "TSE:3402 not checked against a primary source. Toray is not an SEC filer, and I did not use web search.",
-   "class_corrections": [
-    "Capacity claim stays hypothesis. The undated source cannot support any 2026 expansion claim."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Toray sells the fibre and prepreg that go into engine fan cases. The blades and cases are made by others, so this is an upstream input.",
-    "source": {
-     "url": "https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2016/06/toray-increases-carbon-fiber-torayca-and-torayca-prepreg-supply-for-airbus/",
-     "says": "Search summary: Toray T800S prepreg approved for A380 primary structure and selected for the fan case of the Pratt & Whitney PW1100G-JM engine (page not opened).",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Aerospace carbon fibre (T800S class) and prepreg. Toray's release says the fibre was selected for the Pratt & Whitney PW1100G fan case, so it supplies the material and does not make the fan case.",
-    "better_node": "carbon-fibre-prepreg"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Aerospace carbon fibre (T800S class) and prepreg. Toray's release says the fibre was selected for the Pratt & Whitney PW1100G fan case, so it supplies the material and does not make the fan case., not this part; listed under carbon-fibre-prepreg instead."
-  },
-  {
    "name": "SIFCO Industries",
    "status": "public",
    "ticker": "SIF",
@@ -51834,673 +51538,6 @@
    }
   },
   {
-   "name": "Danieli (Danieli Breda)",
-   "status": "public",
-   "ticker": "DAN",
-   "exchange": "Borsa Italiana",
-   "country": "Italy",
-   "makes": "Heavy forging lines and presses (supplied a new forging line to SMP)",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.aist.org/danieli-to-supply-new-forging-line-for-smp",
-     "says": "Danieli to supply new forging line for SMP",
-     "class": "hypothesis",
-     "source_type": "trade_press"
-    }
-   ],
-   "node_id": "forging-presses",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.aist.org/danieli-to-supply-new-forging-line-for-smp",
-    "says": "Danieli to supply new forging line for SMP (headline only).",
-    "class": "hypothesis",
-    "source_type": "trade_press"
-   },
-   "listing_check": "Borsa Italiana:DAN (ordinary) and DANR (savings); not re-verified.",
-   "corrections": "The AIST headline (Danieli to supply a new forging line for SMP, not opened) says only that it supplies forging lines. SMP is a steel or forging customer and the page does not say the press is for aerospace disks. The agreement is not confirmed. It lacks a date, a value and a binding contract. Confirmation 2026-12-11: makes Open-die/fast-forging hydraulic press line (about 70 MN) for superalloys and a radial-axial ring-rolling mill revamp, not isothermal presses, not this part; listed under forging-presses-ring-mills instead.",
-   "agreement_checks": [
-    {
-     "counterparty": "SMP (forging line supply)",
-     "status": "unverified",
-     "note": "Headline only; date, value, scope and whether it is for jet engine disks all unknown."
-    }
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Danieli Breda is supplying a 70 MN superalloy forging line to SMP and revamping a 250/200 t ring-rolling mill for aerospace alloys. These are heavy forging and ring-mill equipment for the same customers. I found no isothermal press or closed-die press of the stated 10,000-50,000+ ton class. Pages were found via search only, because danieli.com could not be opened.",
-    "source": {
-     "url": "https://www.aist.org/danieli-to-supply-new-forging-line-for-smp",
-     "says": "Danieli Breda selected for a 70 MN forging line in Sheffield for Special Melted Products, including the UK's largest superalloy forging press and a hydraulic fast-forging press.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Open-die/fast-forging hydraulic press line (about 70 MN) for superalloys and a radial-axial ring-rolling mill revamp, not isothermal presses",
-    "better_node": "forging-presses-ring-mills"
-   }
-  },
-  {
-   "name": "Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic)",
-   "status": "public",
-   "ticker": "PKOH",
-   "exchange": "NASDAQ",
-   "country": "US",
-   "makes": "Large hydraulic and forging presses (Erie Press, Ajax-CECO) and induction heating systems for forging",
-   "new_to_engine": false,
-   "sec_filer": true,
-   "cik": "0000076282",
-   "market_cap_usd": null,
-   "product_revenue_share": "unknown",
-   "mentions_ai": "unknown",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh20251231-ex211.htm",
-     "says": "Subsidiary list: Doing business as Erie Press Systems, Ajax/CECO/Erie Press; Ajax Tocco Magnethermic",
-     "class": "hypothesis",
-     "source_type": "sec_filing",
-     "date": "2026-03-05",
-     "class_before": "verified"
-    }
-   ],
-   "node_id": "forging-presses",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh20251231-ex211.htm",
-    "says": "Subsidiary list: Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic.",
-    "class": "hypothesis",
-    "date": "2026-03-05",
-    "source_type": "sec_filing"
-   },
-   "listing_check": "NASDAQ:PKOH (not re-verified)",
-   "corrections": "Evidence is an Exhibit 21 subsidiary list, which only proves the names exist. Erie Press and Ajax-CECO are known hydraulic press and forging equipment makers, and Ajax Tocco does induction heating. That is hypothesis until the 10-K text is read. They are mostly steel and automotive presses, not the very large isothermal presses used for jet disks. Confirmation 2026-12-11: makes Erie hydraulic closed/open-die forging and ring-rolling presses, Ajax-CECO mechanical and hammer presses, and Ajax Tocco induction heating systems; no isothermal press and no confirmed 10,000+ ton class, not this part; listed under induction-heating-furnaces-forging instead.",
-   "class_corrections": [
-    "A subsidiary list shows names only, not that they make the stated product, so verified was too generous. Now hypothesis."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Trade press says Park-Ohio's ACE unit builds forging presses (Erie hydraulic, Ajax-CECO mechanical) and Ajax Tocco makes induction heating. The filing on file is only a subsidiary list. Nothing I found shows isothermal presses or presses in the 10,000-50,000 ton class. Park-Ohio is a real forging-equipment maker but is a weaker match to this heavy aerospace press node.",
-    "source": {
-     "url": "https://www.manufacturingtomorrow.com/news/2019/06/17/erie-press-systems-merges-with-ajax-ceco-to-become-the-largest-forging-equipment-supplier-in-north-america/13561",
-     "says": "Erie Press Systems merges with Ajax-CECO to become the largest forging equipment supplier in North America (Erie: hydraulic presses; Ajax-CECO: mechanical and hammer presses).",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Erie hydraulic closed/open-die forging and ring-rolling presses, Ajax-CECO mechanical and hammer presses, and Ajax Tocco induction heating systems; no isothermal press and no confirmed 10,000+ ton class",
-    "better_node": "induction-heating-furnaces-forging"
-   }
-  },
-  {
-   "name": "USA Rare Earth, Inc.",
-   "status": "public",
-   "exchange": "NASDAQ",
-   "ticker": "USAR",
-   "cik": "0001970622",
-   "sec_filer": true,
-   "country": "US",
-   "makes": "First yttrium oxide samples Oct 2026 at Wheat Ridge CO. Subsidiary Less Common Metals makes yttrium metal. Serra Verde stake supplies heavy REE feed.",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm",
-     "says": "First yttrium oxide samples in October 2026",
-     "class": "hypothesis",
-     "date": "2026-11-09",
-     "source_type": "sec_filing",
-     "class_before": "verified"
-    }
-   ],
-   "confidence": "high",
-   "new_to_engine": false,
-   "mentions_ai": "unknown",
-   "market_cap_usd": null,
-   "product_revenue_share": "Pre-commercial for yttrium oxide; about zero of revenue",
-   "node_id": "heavy-rare-earth-separation-yttrium",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "listing_check": "NASDAQ:USAR - not re-checked",
-   "corrections": "The cited release says first yttrium oxide SAMPLES in October 2026, which is pilot or sample output, not commercial supply. Not re-opened this pass. Keep only as an emerging, pre-commercial maker. Confirmation 2026-12-11: makes Demonstration-scale yttrium oxide samples; yttrium metal from Less Common Metals, not this part; listed under yttrium-oxide-separation instead.",
-   "class_corrections": [
-    "Claim 'makes yttrium oxide' should be management_projection or pilot-scale, not verified commercial production. The verified part is only that the company reported samples; I did not re-read the release."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "USA Rare Earth delivered first yttrium oxide samples from a Wheat Ridge demonstration plant (Nov 2026). That is demonstration-scale sampling, not commercial production. Its UK unit Less Common Metals makes yttrium metal, which is a downstream form.",
-    "source": {
-     "url": "https://investors.usare.com/news-releases/news-release-details/usa-rare-earth-delivers-first-yttrium-oxide-samples-wheat-ridge",
-     "says": "USA Rare Earth delivers first yttrium oxide samples from Wheat Ridge demonstration facility (headline from search results; release not opened)",
-     "source_type": "company_release",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Demonstration-scale yttrium oxide samples; yttrium metal from Less Common Metals",
-    "better_node": "yttrium-oxide-separation"
-   }
-  },
-  {
-   "name": "Anhui Yingliu Electromechanical",
-   "status": "public",
-   "ticker": "603308",
-   "exchange": "SSE",
-   "country": "China",
-   "makes": "Single-crystal/DS blades for gas turbines (Siemens Energy F/H-class); aero not confirmed",
-   "evidence": [
-    {
-     "url": "https://t.cj.sina.com.cn/articles/view/1827021883/6ce6243b00102gv7o",
-     "says": "2026 Chinese comparative review of gas turbine blade suppliers (snippet only)",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": false,
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.cls.cn/detail/2468982",
-    "says": "Ample gas turbine orders; participates in domestic gas turbine blade development.",
-    "class": "hypothesis",
-    "source_type": "news"
-   },
-   "listing_check": "SSE:603308",
-   "corrections": "Duplicate entry (two records, same company); merge. Aero engine blades only from snippets. Confirmation 2026-12-11: makes Single-crystal/DS turbine blades for gas turbines and some aero blades and casings, not this part; listed under sx-turbine-blades-aero instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Yingliu casts directionally solidified and single-crystal turbine blades for heavy gas turbines (Siemens Energy F/H class, Baker Hughes) and supplies aero casings and blades for domestic commercial engines. No source shows an HPT module for GE90/GE9X; it makes blades only, not the module.",
-    "source": {
-     "url": "https://stock.10jqka.com.cn/20260909/c679742777.shtml",
-     "says": "Annual report: sole China supplier of Siemens Energy F/H-class heavy gas turbine turbine blades; aero casings and blades delivered for domestic large-aircraft engines (search summary, not opened)",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Single-crystal/DS turbine blades for gas turbines and some aero blades and casings",
-    "better_node": "sx-turbine-blades-aero"
-   }
-  },
-  {
-   "name": "Azad Engineering",
-   "status": "public",
-   "ticker": "AZAD",
-   "exchange": "NSE",
-   "country": "India",
-   "makes": "Rotating and static airfoils, hot-section nozzle vane segments for MHI/GE-class IGT; aero HPT link unverified",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-     "says": "Engine map and gas-turbines chain list Azad as confirmed MHI single source; aero relevance hypothesis",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": false,
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-    "says": "No supporting statement.",
-    "class": "hypothesis"
-   },
-   "listing_check": "NSE:AZAD",
-   "corrections": "Aero HPT link is not shown; GE 10-K is not evidence of MHI single-source. Confirmation 2026-12-11: makes Rotating and stationary airfoils for industrial gas turbines; some aero engine blades and vanes, not this part; listed under sx-turbine-blades-aero instead.",
-   "agreement_checks": [
-    {
-     "counterparty": "Mitsubishi Heavy Industries (single source)",
-     "status": "unverified",
-     "note": "Claimed from another chain; not confirmed here."
-    }
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Azad's large contracts are for rotating and stationary airfoils for GE Vernova gas turbines and steam turbines, plus airfoils for aircraft engines. I found no GE90/GE9X HPT work, and an airfoil supplier does not make the HPT module.",
-    "source": {
-     "url": "https://powerline.net.in/2025/01/20/azad-engineering-signs-supply-agreement-with-ge-vernova-international-for-112-million/",
-     "says": "Long-term supply agreement with GE Vernova International for rotating and stationary airfoils for gas turbines, about USD 112 million",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Rotating and stationary airfoils for industrial gas turbines; some aero engine blades and vanes",
-    "better_node": "sx-turbine-blades-aero"
-   }
-  },
-  {
-   "name": "IHI Corporation",
-   "status": "public",
-   "ticker": "7013",
-   "exchange": "TSE",
-   "country": "Japan",
-   "makes": "GE90/GE9X risk-sharing partner (parts include turbine components, hypothesis); captive foundry",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-     "says": "Hypothesis from own knowledge; not verified in this pass",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-    "says": "No supporting statement.",
-    "class": "hypothesis"
-   },
-   "listing_check": "TSE:7013",
-   "agreement_checks": [
-    {
-     "counterparty": "GE (GE90/GE9X participation)",
-     "status": "unverified",
-     "note": "No source read."
-    }
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "IHI is a GE90/GE9X risk-sharing partner, but its scope is low-pressure turbine components and the fan mid-shaft, not the HPT.",
-    "source": {
-     "url": "https://www.geaerospace.com/press-release/ge9x-engine-family/ge-aviation-finalizes-ge9x-engine-program-participant-agreements",
-     "says": "IHI handles design and manufacturing of various components in the low-pressure turbine and the fan mid-shaft (search summary; page not opened)",
-     "source_type": "company_release",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Low-pressure turbine components and fan mid-shaft for GE90/GE9X",
-    "better_node": "mod-lpt"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Low-pressure turbine components and fan mid-shaft for GE90/GE9X, not this part; listed under mod-lpt instead."
-  },
-  {
-   "name": "MTU Aero Engines",
-   "status": "public",
-   "ticker": "MTX",
-   "exchange": "XETRA",
-   "country": "Germany",
-   "makes": "Engine-module partner; HPT airfoil role for GE90/GE9X unverified; MTU Maintenance repairs blades",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-     "says": "Hypothesis from engine map; not verified",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-    "says": "No supporting statement.",
-    "class": "hypothesis"
-   },
-   "listing_check": "XETRA:MTX",
-   "corrections": "HPT airfoil role unverified; repair via MTU Maintenance plausible. Confirmation 2026-12-11: makes GE9X turbine center frame; GP7000 HPT components; blade repair, not this part; listed under mod-lpt instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "MTU holds a 4% work share on the GE9X, centred on the turbine center frame. It does make HPT components on the GP7000, but I found no GE90/GE9X HPT blade, vane or disk work. MTU Maintenance repairs blades, which is a service.",
-    "source": {
-     "url": "https://www.mtu.de/newsroom/press/press-archive/press-archive-detail/mtu-aero-engines-takes-stake-in-ge9x-engine-program-1/",
-     "says": "MTU takes a four-percent work share in the GE9X; scope is design and manufacture of the turbine center frame (search summary; page not opened)",
-     "source_type": "company_release",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "GE9X turbine center frame; GP7000 HPT components; blade repair",
-    "better_node": "mod-lpt"
-   }
-  },
-  {
-   "name": "PTC Industries / Aerolloy",
-   "status": "public",
-   "ticker": "PTCIL",
-   "exchange": "NSE",
-   "country": "India",
-   "makes": "Titanium and superalloy investment castings (Aerolloy), aerospace; HPT blades unverified",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-     "says": "Known to engine; hypothesis for HPT",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-    "says": "No supporting statement.",
-    "class": "hypothesis"
-   },
-   "listing_check": "NSE:PTCIL",
-   "corrections": "Titanium and superalloy castings; HPT blades not verified. Confirmation 2026-12-11: makes Single-crystal and directionally solidified turbine blade and vane castings and post-cast processing, mainly for DRDO/GTRE, not this part; listed under sx-turbine-blades-aero instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Search coverage shows Aerolloy casts single-crystal HPT blade castings and holds a GTRE order for post-cast processing of SX blades. That is a blade casting for Indian programs, not the whole HPT module (blades, vanes, disks, shrouds) for GE90/GE9X. No link to GE or Safran was found. I could not open the pages (fetch blocked), so the source is a search snippet.",
-    "source": {
-     "url": "https://zeebiz.com/companies/news-technology-for-manufacturing-of-single-crystal-directionally-solidified-castings-299039",
-     "says": "PTC Industries develops technology for manufacturing of single crystal directionally solidified castings (airfoils with complex internal hollow cooling passages); GTRE order for post-cast processing of SX blades.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Single-crystal and directionally solidified turbine blade and vane castings and post-cast processing, mainly for DRDO/GTRE",
-    "better_node": "sx-turbine-blades-aero"
-   }
-  },
-  {
-   "name": "Safran",
-   "status": "public",
-   "ticker": "SAF",
-   "exchange": "Euronext Paris",
-   "country": "France",
-   "makes": "Captive HPT blades (CFM partner on CF6/LEAP; GE90 risk-sharing partner)",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-     "says": "Hypothesis only: Safran in-house foundry per engine map; not verified here",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-    "says": "No supporting statement.",
-    "class": "hypothesis"
-   },
-   "listing_check": "Euronext Paris:SAF",
-   "corrections": "GE 10-K cited is not support. Safran does make HPT parts for CFM (own knowledge); GE90 link unverified. Confirmation 2026-12-11: makes Turbine blades (foundry at Gennevilliers, Safran Turbine Airfoils in Rennes) for M88 and LEAP, not this part; listed under sx-turbine-blades-aero instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Safran's Gennevilliers foundry and the new Rennes entity make turbine blades for M88 and LEAP, but the HPT module on GE90/GE9X/LEAP is GE's scope. Safran's share on CFM is mainly fan, booster and LPT. Blades are a component, not the HPT module. I could not open the primary page; the source is a search snippet.",
-    "source": {
-     "url": "https://www.safran-group.com/pressroom/safran-creates-new-facility-brittany-aircraft-engine-parts-2024-02-27",
-     "says": "New entity Safran Turbine Airfoils in Rennes to manufacture M88/LEAP turbine blades, working closely with the Gennevilliers foundry (from search summary).",
-     "source_type": "company_release",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Turbine blades (foundry at Gennevilliers, Safran Turbine Airfoils in Rennes) for M88 and LEAP",
-    "better_node": "sx-turbine-blades-aero"
-   }
-  },
-  {
-   "name": "Tunan Co (图南股份)",
-   "status": "public",
-   "ticker": "300855",
-   "exchange": "SZSE",
-   "country": "China",
-   "makes": "Superalloy materials (mainly wrought) and castings for aero engines and gas turbines",
-   "evidence": [
-    {
-     "url": "https://xueqiu.com/1407092006/361775339",
-     "says": "Listed as specialty-metals maker whose products can serve gas turbine blades; secondary compilation",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": true,
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://xueqiu.com/1407092006/361775339",
-    "says": "Compilation only.",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
-   "listing_check": "SZSE:300855",
-   "corrections": "Mainly wrought and cast superalloy material; HPT blade role unverified. Confirmation 2026-12-11: makes Wrought and cast superalloy materials and large precision-cast engine casings, not this part; listed under superalloy-melt-stock instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Reports describe Tunan as a maker of wrought and cast superalloy (master alloy, bar, tube, wire) and large thin-wall investment-cast casings. Its flagship is the casing. Searches found no clear single-crystal HPT blade, vane or disk product, so the HPT module claim is not supported.",
-    "source": {
-     "url": "https://cj.sina.com.cn/articles/view/1698921891/65437da30010216ba",
-     "says": "Core product is precision-cast casings; full chain from melting to bar/tube/wire and castings. No single-crystal blade product found.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Wrought and cast superalloy materials and large precision-cast engine casings",
-    "better_node": "superalloy-melt-stock"
-   }
-  },
-  {
-   "name": "Wanze Co (Wanze Shares) / 万泽股份",
-   "status": "public",
-   "ticker": "000534",
-   "exchange": "SZSE",
-   "country": "China",
-   "makes": "High-temperature alloys and precision-cast blades (Chinese secondary listing, from search snippet)",
-   "evidence": [
-    {
-     "url": "https://xueqiu.com/1407092006/361775339",
-     "says": "Listed as superalloy and precision-cast blade supplier among domestic gas-turbine companies; secondary compilation, not verified",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": true,
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Broker research (via search) says Wanze's superalloy units make equiaxed, directionally solidified and single-crystal turbine blades, with powder-disk capacity. These are blades and discs for Chinese engines and gas turbines, not a complete HPT module. The sources are secondary, not primary.",
-    "source": {
-     "url": "https://m.gelonghui.com/news/5259247",
-     "says": "Can produce equiaxed, directional and single-crystal turbine blades; capacity of 60,000 SX/DS blades per year, 100 powder discs per year (broker research summary).",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Equiaxed, DS and single-crystal turbine blades (about 60k/yr) and small powder-disk capacity",
-    "better_node": "sx-turbine-blades-aero"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Equiaxed, DS and single-crystal turbine blades (about 60k/yr) and small powder-disk capacity, not this part; listed under sx-turbine-blades-aero instead."
-  },
-  {
-   "name": "Yingliu Shares (Anhui Yingliu) - Ying Liu / Yingliu see above; Yingliu Shares 应流股份 (same as 603308)",
-   "status": "public",
-   "ticker": "603308",
-   "exchange": "SSE",
-   "country": "China",
-   "makes": "Gas turbine and aero engine blades, per Cailian snippet",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2468982",
-     "says": "Yingliu has ample gas turbine orders and takes part in several domestic gas turbine blade developments",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "medium",
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Yingliu makes superalloy blades and casings for aero engines and gas turbines, and reportedly won overseas single-crystal blade orders. That is the blade casting part, not the HPT module of GE90/GE9X. Evidence is secondary (research notes, news).",
-    "source": {
-     "url": "https://www.cls.cn/detail/2468982",
-     "says": "Yingliu has ample gas turbine orders and takes part in several domestic gas turbine blade developments.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Superalloy turbine blades (including single-crystal for overseas engines) and casings for aero engines and gas turbines",
-    "better_node": "sx-turbine-blades-aero"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Superalloy turbine blades (including single-crystal for overseas engines) and casings for aero engines and gas turbines, not this part; listed under sx-turbine-blades-aero instead."
-  },
-  {
-   "name": "Special Metals / Cannon-Muskegon (PCC)",
-   "status": "subsidiary",
-   "parent": "Berkshire Hathaway (NYSE:BRK.B)",
-   "ticker": "BRK.B",
-   "exchange": "NYSE",
-   "country": "US",
-   "sec_filer": true,
-   "new_to_engine": false,
-   "makes": "Superalloy powder and VIM ingot; PCC Wyman-Gordon forges powder disks; Special Metals Corp makes alloys including powder-adjacent grades (hypothesis, my knowledge).",
-   "position": "Major forger and alloy house; owner Berkshire large cap, immaterial per-product.",
-   "product_revenue_share": "negligible versus Berkshire",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
-     "says": "Berkshire 10-K is the SEC filer for PCC (precision castparts); powder disk role is from my knowledge, not read here.",
-     "class": "hypothesis",
-     "date": "2026-03-02",
-     "source_type": "sec_filing"
-    }
-   ],
-   "confidence": "low",
-   "market_cap_usd": null,
-   "node_id": "pm-superalloy-powder",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-ex21.htm",
-    "says": "Subsidiary list includes Cannon-Muskegon Corporation (Michigan). Exhibit only lists the name.",
-    "class": "hypothesis",
-    "date": "2026-03-02",
-    "source_type": "sec_filing",
-    "class_before": "verified"
-   },
-   "listing_check": "Berkshire Hathaway, NYSE:BRK.B. The ticker 'BRK.B' is fine, and 'BRK-B' on the first entry is the same stock.",
-   "corrections": "Berkshire's Exhibit 21 confirms that Cannon-Muskegon Corporation (Michigan) is a Berkshire subsidiary. No filing text I read says what it makes or that it supplies powder. The powder role is knowledge-based. Confirmation 2026-12-11: makes VIM nickel superalloy ingot and master alloy (Cannon-Muskegon); Special Metals powder-metallurgy at Wiggin, not this part; listed under superalloy-melt-stock instead.",
-   "class_corrections": [
-    "The 'powder' product statement stays hypothesis. Only the ownership is verified."
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Nothing found confirms Cannon-Muskegon makes gas-atomized disk powder. Searches only show Special Metals running powder-metallurgy routes at Wiggin. My own knowledge is that Cannon-Muskegon makes VIM superalloy ingot, including SX alloys. That fits melt stock better than atomized powder. The listing is also a stretch, since Berkshire is only the parent.",
-    "source": {
-     "url": "https://specialmetals.com/divisions/wiggin.html",
-     "says": "Wiggin uses air and vacuum melting, remelting, powder metallurgy, forging, extrusion and rolling to make nickel alloys (search summary).",
-     "source_type": "company_site",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "VIM nickel superalloy ingot and master alloy (Cannon-Muskegon); Special Metals powder-metallurgy at Wiggin",
-    "better_node": "superalloy-melt-stock"
-   }
-  },
-  {
-   "name": "KGHM Polska Miedz",
-   "status": "public",
-   "exchange": "WSE",
-   "ticker": "KGH",
-   "country": "Poland",
-   "makes": "Rhenium as by-product (Poland is a named US import source in USGS)",
-   "evidence": [
-    {
-     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf",
-     "says": "Canada, Chile, Germany, Kazakhstan and Poland supplied most imported rhenium to the US.",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "rhenium-moly-roaster-recovery",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "listing_check": "WSE:KGH",
-   "corrections": "The USGS snippet says only that Poland supplied imported rhenium. It does not name KGHM as the maker. The link is plausible (copper-ore by-product) but inferred. Hypothesis. Confirmation 2026-12-11: makes APR (min 69.4% Re) and rhenium metal from copper smelter gas scrubbing, not this part; listed under rhenium instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "KGHM makes catalytic-grade APR and rhenium pellets and powder, but it recovers them by acid-scrubbing copper smelter gas, not from molybdenite roaster flue gas. I found this only in search summaries and could not open the page, because the host is blocked in this session.",
-    "source": {
-     "url": "https://kghm.com/en/node/16792",
-     "says": "KGHM product page (seen via search summary only): catalytic grade APR, Re min. 69.4%, total impurities max 100 ppm; rhenium recovered as a by-product of copper production at its smelters.",
-     "source_type": "company_site",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "APR (min 69.4% Re) and rhenium metal from copper smelter gas scrubbing",
-    "better_node": "rhenium"
-   }
-  },
-  {
    "name": "Carpenter Technology",
    "status": "public",
    "exchange": "NYSE",
@@ -52552,126 +51589,6 @@
     },
     "related_product": "Specialty alloy bar, billet and powder (718/Waspaloy-class) used as disk feedstock",
     "better_node": "superalloy-melt-stock"
-   }
-  },
-  {
-   "name": "Howmet Aerospace (captive melting; main buyer)",
-   "status": "public",
-   "exchange": "NYSE",
-   "ticker": "HWM",
-   "cik": "0000004281",
-   "sec_filer": true,
-   "country": "US",
-   "makes": "Mostly buys remelt stock for its own castings; is the leading customer, with a $70M Wichita Falls foundry expansion.",
-   "position": "Buyer",
-   "product_revenue_share": "unknown",
-   "market_cap_usd": null,
-   "mentions_ai": "yes",
-   "new_to_engine": false,
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
-     "says": "Investment castings for jet engines and IGT (nickel superalloys, titanium, aluminum); seamless rolled rings mostly nickel superalloys",
-     "class": "verified",
-     "source_type": "sec_filing",
-     "date": "2026-02-12"
-    }
-   ],
-   "agreements": [],
-   "node_id": "superalloy-melt-stock",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
-    "says": "The 10-K confirms castings and rolled rings. It does not say Howmet buys remelt stock or that it has captive melting. The $70M Wichita Falls item is not in the quoted text.",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-02-12"
-   },
-   "listing_check": "NYSE:HWM",
-   "corrections": "The 'main buyer of remelt stock' claim is a hypothesis. Howmet is a customer node, not a melt-stock maker. Confirmation 2026-12-11: makes Nickel superalloy investment castings and seamless rolled rings (a downstream consumer of melt stock), not this part; listed under sx-turbine-blades-aero instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The claim itself says Howmet mostly buys remelt stock, so it is a customer, not a maker. The 10-K text on file shows investment castings and rolled rings, not VIM ingot. A search of Howmet filings found no melt stock production or Wichita Falls remelt item.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
-     "says": "Investment castings for jet engines and IGT (nickel superalloys, titanium, aluminum); seamless rolled rings mostly nickel superalloys",
-     "source_type": "sec_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Nickel superalloy investment castings and seamless rolled rings (a downstream consumer of melt stock)",
-    "better_node": "sx-turbine-blades-aero"
-   }
-  },
-  {
-   "name": "Osaka Titanium Technologies Co., Ltd.",
-   "status": "public",
-   "exchange": "TSE",
-   "ticker": "5726",
-   "country": "Japan",
-   "makes": "Aerospace-grade titanium sponge, ingot; exclusive marketing via Sumitomo Corporation.",
-   "evidence": [
-    {
-     "url": "https://news.metal.com/newscontent/103706466",
-     "says": "Expanding aerospace-grade capacity from 40,000 t/yr toward 50,000 t/yr; one of four certified engine-grade suppliers",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "2026-01"
-    },
-    {
-     "url": "https://news.metal.com/fr/newscontent/103813207-Osaka-Titanium-Boosts-Expansion-Budget-to-%C2%A539B-Amid-Rising-Costs-Aims-for-2027-Completion",
-     "says": "Expansion budget JPY 39B, completion 2027",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "2026-03"
-    }
-   ],
-   "confidence": "medium",
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "product_revenue_share": "unknown; titanium is its core business",
-   "position": "Largest Japanese sponge maker, actively expanding.",
-   "capacity": "about 40,000 t/yr (snippet)",
-   "node_id": "titanium-mill-products",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://news.metal.com/newscontent/103706466",
-    "says": "Trade press: expanding aerospace-grade sponge capacity toward 50,000 t/yr; certified engine-grade supplier",
-    "class": "hypothesis",
-    "source_type": "trade_press",
-    "date": "2026-01"
-   },
-   "listing_check": "TSE:5726 (no evidence of delisting found; SEC search has no hits, listing not independently confirmed)",
-   "corrections": "No primary document read: metal.com is trade press (hypothesis, correctly labelled). 'Exclusive marketing via Sumitomo Corporation' and 'one of four certified engine-grade suppliers' are unsourced here. Capacity (40,000 to 50,000 t/yr) and JPY 39B budget are press figures: hypothesis. Confirmation 2026-12-11: makes Aerospace-grade Kroll titanium sponge (and some ingot), not this part; listed under titanium-sponge instead.",
-   "class_corrections": [
-    "Capacity and capex figures: hypothesis (not management_projection until read in the company IR PDF)"
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Osaka Titanium is known as a Kroll sponge maker. The trade press on file covers sponge capacity, not rotor-grade ingot or billet for engine parts. The claim 'sponge, ingot' is mostly the upstream sponge, which fits titanium-sponge better. No primary source was reachable.",
-    "source": {
-     "url": "https://news.metal.com/newscontent/103706466",
-     "says": "Expanding aerospace-grade capacity from 40,000 t/yr toward 50,000 t/yr; one of four certified engine-grade suppliers",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Aerospace-grade Kroll titanium sponge (and some ingot)",
-    "better_node": "titanium-sponge"
    }
   },
   {

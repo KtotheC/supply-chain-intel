@@ -11,8 +11,9 @@ Outcome per claim, recorded on the maker as maker["confirmation"] (shape like ma
                           rates it "filing" (SEC filing source) or "company" (other primary source); anything else stays unconfirmed.
   exact, re-check fails   the re-checker's match is used instead (never upgraded).
   related                 verdict keep_flagged with a near-miss note. When the agent named another part in the same chain that
-                          matches what the company really makes, the company is added there as a lead (verdict not_checked)
-                          and the claim on the wrong part is dropped, so the map shows it where it belongs.
+                          matches what the company really makes, the company is added there as a lead (verdict not_checked).
+                          The claim on the wrong part is dropped only when the agent opened a source (class verified);
+                          a judgement from knowledge or search snippets keeps it, flagged.
   no, re-check holds      dropped, with the reason.
   no, re-check fails / cannot_tell   unchanged apart from the note.
 Usage: python -m engine.discovery.confirm import <file>   prints a summary; writes research/quality/confirm-<date>.json (the log)
@@ -77,10 +78,14 @@ def apply(chains, claims, checks, date):
                     new.update(node_id=target, makes=(cl.get("related_product") or "")[:300], verdict="not_checked", found_by=["confirmation"],
                                evidence=[dict(src, **{"class": src.get("class") or "hypothesis"})] if src else [], moved_from=m["node_id"])
                     c["makers"].append(new)
-                m["verdict"] = "drop"
-                m["corrections"] = ((m.get("corrections") or "") + f" Confirmation {date}: makes {cl.get('related_product') or 'a related product'}, "
-                                    f"not this part; listed under {target} instead.").strip()
-                c.setdefault("dropped", []).append(dict(m)); entry["result"] = f"moved to {target}"
+                if src.get("class") == "verified":      # a source was opened: the claim here is a near miss, drop it
+                    m["verdict"] = "drop"
+                    m["corrections"] = ((m.get("corrections") or "") + f" Confirmation {date}: makes {cl.get('related_product') or 'a related product'}, "
+                                        f"not this part; listed under {target} instead.").strip()
+                    c.setdefault("dropped", []).append(dict(m)); entry["result"] = f"moved to {target}"
+                else:                                    # judged from knowledge or search snippets only: keep it, flagged, and add the lead
+                    if m.get("verdict") != "drop": m["verdict"] = "keep_flagged"
+                    entry["result"] = f"flagged, also listed under {target}"
             else:
                 if m.get("verdict") != "drop": m["verdict"] = "keep_flagged"
                 entry["result"] = "flagged near miss"

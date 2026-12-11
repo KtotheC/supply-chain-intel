@@ -89,7 +89,8 @@
    "company": "Nippon Carbon Co., Ltd.",
    "match": "related",
    "final": "related",
-   "result": "moved to sic-fibre"
+   "result": "flagged, also listed under sic-fibre",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 10,
@@ -134,7 +135,8 @@
    "company": "Mitsubishi Chemical Group (carbon fibre, Tokai and Sacramento)",
    "match": "related",
    "final": "related",
-   "result": "moved to carbon-fibre-prepreg"
+   "result": "flagged, also listed under carbon-fibre-prepreg",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 15,
@@ -152,7 +154,8 @@
    "company": "Syensqo (Cytec Solvay Group heritage)",
    "match": "related",
    "final": "related",
-   "result": "moved to carbon-fibre-prepreg"
+   "result": "flagged, also listed under carbon-fibre-prepreg",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 17,
@@ -161,7 +164,8 @@
    "company": "Teijin (Teijin Carbon America / Tenax)",
    "match": "related",
    "final": "related",
-   "result": "moved to carbon-fibre-prepreg"
+   "result": "flagged, also listed under carbon-fibre-prepreg",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 18,
@@ -170,7 +174,8 @@
    "company": "Toray Industries (incl. Toray Advanced Composites and Toray Composite Materials America)",
    "match": "related",
    "final": "related",
-   "result": "moved to carbon-fibre-prepreg"
+   "result": "flagged, also listed under carbon-fibre-prepreg",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 19,
@@ -206,7 +211,8 @@
    "company": "Danieli (Danieli Breda)",
    "match": "related",
    "final": "related",
-   "result": "moved to forging-presses-ring-mills"
+   "result": "flagged, also listed under forging-presses-ring-mills",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 23,
@@ -215,7 +221,8 @@
    "company": "Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic)",
    "match": "related",
    "final": "related",
-   "result": "moved to induction-heating-furnaces-forging"
+   "result": "flagged, also listed under induction-heating-furnaces-forging",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 24,
@@ -296,7 +303,8 @@
    "company": "USA Rare Earth, Inc.",
    "match": "related",
    "final": "related",
-   "result": "moved to yttrium-oxide-separation"
+   "result": "flagged, also listed under yttrium-oxide-separation",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 33,
@@ -314,7 +322,8 @@
    "company": "Anhui Yingliu Electromechanical",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-turbine-blades-aero"
+   "result": "flagged, also listed under sx-turbine-blades-aero",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 35,
@@ -323,7 +332,8 @@
    "company": "Azad Engineering",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-turbine-blades-aero"
+   "result": "flagged, also listed under sx-turbine-blades-aero",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 36,
@@ -341,7 +351,8 @@
    "company": "IHI Corporation",
    "match": "related",
    "final": "related",
-   "result": "moved to mod-lpt"
+   "result": "flagged, also listed under mod-lpt",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 38,
@@ -350,7 +361,8 @@
    "company": "MTU Aero Engines",
    "match": "related",
    "final": "related",
-   "result": "moved to mod-lpt"
+   "result": "flagged, also listed under mod-lpt",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 40,
@@ -359,7 +371,8 @@
    "company": "PTC Industries / Aerolloy",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-turbine-blades-aero"
+   "result": "flagged, also listed under sx-turbine-blades-aero",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 41,
@@ -368,7 +381,8 @@
    "company": "Safran",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-turbine-blades-aero"
+   "result": "flagged, also listed under sx-turbine-blades-aero",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 42,
@@ -377,7 +391,8 @@
    "company": "Tunan Co (图南股份)",
    "match": "related",
    "final": "related",
-   "result": "moved to superalloy-melt-stock"
+   "result": "flagged, also listed under superalloy-melt-stock",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 43,
@@ -386,7 +401,8 @@
    "company": "Wanze Co (Wanze Shares) / 万泽股份",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-turbine-blades-aero"
+   "result": "flagged, also listed under sx-turbine-blades-aero",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 44,
@@ -395,7 +411,8 @@
    "company": "Yingliu Shares (Anhui Yingliu) - Ying Liu / Yingliu see above; Yingliu Shares 应流股份 (same as 603308)",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-turbine-blades-aero"
+   "result": "flagged, also listed under sx-turbine-blades-aero",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 45,
@@ -440,7 +457,8 @@
    "company": "Special Metals / Cannon-Muskegon (PCC)",
    "match": "related",
    "final": "related",
-   "result": "moved to superalloy-melt-stock"
+   "result": "flagged, also listed under superalloy-melt-stock",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 50,
@@ -458,7 +476,8 @@
    "company": "KGHM Polska Miedz",
    "match": "related",
    "final": "related",
-   "result": "moved to rhenium"
+   "result": "flagged, also listed under rhenium",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 52,
@@ -539,7 +558,8 @@
    "company": "Howmet Aerospace (captive melting; main buyer)",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-turbine-blades-aero"
+   "result": "flagged, also listed under sx-turbine-blades-aero",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 61,
@@ -683,7 +703,8 @@
    "company": "Osaka Titanium Technologies Co., Ltd.",
    "match": "related",
    "final": "related",
-   "result": "moved to titanium-sponge"
+   "result": "flagged, also listed under titanium-sponge",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 77,
@@ -899,7 +920,8 @@
    "company": "TSMC",
    "match": "related",
    "final": "related",
-   "result": "moved to leading-edge-logic-fab"
+   "result": "flagged, also listed under leading-edge-logic-fab",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 101,
@@ -1061,7 +1083,8 @@
    "company": "Cymer (ASML Holding)",
    "match": "related",
    "final": "related",
-   "result": "moved to euv-light-source"
+   "result": "flagged, also listed under euv-light-source",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 119,
@@ -1070,7 +1093,8 @@
    "company": "ASML (Cymer, San Diego) - source integration and collector refurbishment/cleaning",
    "match": "related",
    "final": "related",
-   "result": "moved to euv-light-source"
+   "result": "flagged, also listed under euv-light-source",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 120,
@@ -1079,7 +1103,8 @@
    "company": "AGC Inc.",
    "match": "related",
    "final": "related",
-   "result": "moved to euv-mask-blanks-pellicles"
+   "result": "flagged, also listed under euv-mask-blanks-pellicles",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 121,
@@ -1088,7 +1113,8 @@
    "company": "HOYA Corporation",
    "match": "related",
    "final": "related",
-   "result": "moved to euv-mask-blanks-pellicles"
+   "result": "flagged, also listed under euv-mask-blanks-pellicles",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 122,
@@ -1097,7 +1123,8 @@
    "company": "Lasertec Corporation",
    "match": "related",
    "final": "related",
-   "result": "moved to actinic-blank-inspection"
+   "result": "flagged, also listed under actinic-blank-inspection",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 123,
@@ -1106,7 +1133,8 @@
    "company": "Mitsui Chemicals Inc.",
    "match": "related",
    "final": "related",
-   "result": "moved to euv-mask-blanks-pellicles"
+   "result": "flagged, also listed under euv-mask-blanks-pellicles",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 124,
@@ -1142,7 +1170,8 @@
    "company": "Lasertec",
    "match": "related",
    "final": "related",
-   "result": "moved to actinic-blank-inspection"
+   "result": "flagged, also listed under actinic-blank-inspection",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 128,
@@ -1196,7 +1225,8 @@
    "company": "Jingrui Electronic Materials (晶瑞电材)",
    "match": "related",
    "final": "related",
-   "result": "moved to semi-grade-acids-solvents-wet-chem"
+   "result": "flagged, also listed under semi-grade-acids-solvents-wet-chem",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 134,
@@ -1358,7 +1388,8 @@
    "company": "Anji Microelectronics",
    "match": "related",
    "final": "related",
-   "result": "moved to cmp-consumables"
+   "result": "flagged, also listed under cmp-consumables",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 152,
@@ -1368,7 +1399,8 @@
    "match": "related",
    "final": "related",
    "listing_fix": "NYSE:Q (Qnity Electronics, Inc.; ticker from own knowledge, verify)",
-   "result": "moved to cmp-consumables"
+   "result": "flagged, also listed under cmp-consumables",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 153,
@@ -1377,7 +1409,8 @@
    "company": "Ebara Corporation",
    "match": "related",
    "final": "related",
-   "result": "moved to cmp-polishing-tools"
+   "result": "flagged, also listed under cmp-polishing-tools",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 154,
@@ -1386,7 +1419,8 @@
    "company": "Fujifilm Holdings (Fujifilm Electronic Materials)",
    "match": "related",
    "final": "related",
-   "result": "moved to cmp-consumables"
+   "result": "flagged, also listed under cmp-consumables",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 155,
@@ -1395,7 +1429,8 @@
    "company": "Fujimi Incorporated",
    "match": "related",
    "final": "related",
-   "result": "moved to cmp-abrasive-particles-ceria-silica"
+   "result": "flagged, also listed under cmp-abrasive-particles-ceria-silica",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 156,
@@ -1404,7 +1439,8 @@
    "company": "Hubei Dinglong",
    "match": "related",
    "final": "related",
-   "result": "moved to cmp-consumables"
+   "result": "flagged, also listed under cmp-consumables",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 157,
@@ -1413,7 +1449,8 @@
    "company": "Hwatsing Technology (Huahai Qingke)",
    "match": "related",
    "final": "related",
-   "result": "moved to cmp-polishing-tools"
+   "result": "flagged, also listed under cmp-polishing-tools",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 158,
@@ -1422,7 +1459,8 @@
    "company": "KLA Corporation",
    "match": "related",
    "final": "related",
-   "result": "moved to wafer-inspection-metrology"
+   "result": "flagged, also listed under wafer-inspection-metrology",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 159,
@@ -1431,7 +1469,8 @@
    "company": "Merck KGaA (EMD Electronics, Versum CMP slurries)",
    "match": "related",
    "final": "related",
-   "result": "moved to cmp-consumables"
+   "result": "flagged, also listed under cmp-consumables",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 160,
@@ -1440,7 +1479,8 @@
    "company": "Park Systems",
    "match": "related",
    "final": "related",
-   "result": "moved to wafer-inspection-metrology"
+   "result": "flagged, also listed under wafer-inspection-metrology",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 161,
@@ -1449,7 +1489,8 @@
    "company": "SUSS MicroTec",
    "match": "related",
    "final": "related",
-   "result": "moved to plasma-activation-modules"
+   "result": "flagged, also listed under plasma-activation-modules",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 162,
@@ -1458,7 +1499,8 @@
    "company": "Tokyo Electron",
    "match": "related",
    "final": "related",
-   "result": "moved to plasma-activation-modules"
+   "result": "flagged, also listed under plasma-activation-modules",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 163,
@@ -1503,7 +1545,8 @@
    "company": "Minebea Mitsumi",
    "match": "related",
    "final": "related",
-   "result": "moved to precision-servo-motors-encoders"
+   "result": "flagged, also listed under precision-servo-motors-encoders",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 168,
@@ -1701,7 +1744,8 @@
    "company": "AGC Inc.",
    "match": "related",
    "final": "related",
-   "result": "moved to fused-silica-ule-substrates"
+   "result": "flagged, also listed under fused-silica-ule-substrates",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 190,
@@ -1973,7 +2017,8 @@
    "company": "Vishay Intertechnology",
    "match": "related",
    "final": "related",
-   "result": "moved to sic-igbt-power-modules"
+   "result": "flagged, also listed under sic-igbt-power-modules",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 420,
@@ -2325,7 +2370,8 @@
    "company": "PTC Industries Ltd (Aerolloy)",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-ds-eq-castings"
+   "result": "flagged, also listed under sx-ds-eq-castings",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 459,
@@ -2515,7 +2561,8 @@
    "company": "ATI Inc.",
    "match": "related",
    "final": "related",
-   "result": "moved to large-forgings"
+   "result": "flagged, also listed under large-forgings",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 480,
@@ -2615,7 +2662,8 @@
    "company": "Paike New Materials (Jiangsu Paike / Pacific forging)",
    "match": "related",
    "final": "related",
-   "result": "moved to seamless-rolled-rings"
+   "result": "flagged, also listed under seamless-rolled-rings",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 491,
@@ -2624,7 +2672,8 @@
    "company": "voestalpine BOHLER Edelstahl",
    "match": "related",
    "final": "related",
-   "result": "moved to large-forgings"
+   "result": "flagged, also listed under large-forgings",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 492,
@@ -2678,7 +2727,8 @@
    "company": "Haynes International (owned by Acerinox)",
    "match": "related",
    "final": "related",
-   "result": "moved to combustor-sheet-alloys"
+   "result": "flagged, also listed under combustor-sheet-alloys",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 498,
@@ -2723,7 +2773,8 @@
    "company": "Shenzhen Wanze Group",
    "match": "related",
    "final": "related",
-   "result": "moved to sx-ds-eq-castings"
+   "result": "flagged, also listed under sx-ds-eq-castings",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 503,
@@ -2777,7 +2828,8 @@
    "company": "Azad Engineering",
    "match": "related",
    "final": "related",
-   "result": "moved to hot-section-airfoils"
+   "result": "flagged, also listed under hot-section-airfoils",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 509,
@@ -2831,7 +2883,8 @@
    "company": "Bodycote",
    "match": "related",
    "final": "related",
-   "result": "moved to hip-services"
+   "result": "flagged, also listed under hip-services",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 515,
@@ -2840,7 +2893,8 @@
    "company": "Daiichi Kigenso Kagaku Kogyo (DKKK)",
    "match": "related",
    "final": "related",
-   "result": "moved to zirconia-zircon-feedstock"
+   "result": "flagged, also listed under zirconia-zircon-feedstock",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 516,
@@ -2867,7 +2921,8 @@
    "company": "Sandvik (Osprey)",
    "match": "related",
    "final": "related",
-   "result": "moved to mcraly-bond-coats"
+   "result": "flagged, also listed under mcraly-bond-coats",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 519,
@@ -2894,7 +2949,8 @@
    "company": "Tosoh Corp",
    "match": "related",
    "final": "related",
-   "result": "moved to yttria-ysz-powder"
+   "result": "flagged, also listed under yttria-ysz-powder",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 522,
@@ -2993,7 +3049,8 @@
    "company": "Sumitomo Electric",
    "match": "related",
    "final": "related",
-   "result": "moved to cw-dfb-lasers"
+   "result": "flagged, also listed under cw-dfb-lasers",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 533,
@@ -3002,7 +3059,8 @@
    "company": "Suzhou TFC Optical Communication (T&S)",
    "match": "related",
    "final": "related",
-   "result": "moved to fiber-arrays-fau"
+   "result": "flagged, also listed under fiber-arrays-fau",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 534,
@@ -3011,7 +3069,8 @@
    "company": "TSMC (COUPE)",
    "match": "related",
    "final": "related",
-   "result": "moved to cpo-advanced-packaging"
+   "result": "flagged, also listed under cpo-advanced-packaging",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 535,
@@ -3020,7 +3079,8 @@
    "company": "Tower Semiconductor",
    "match": "related",
    "final": "related",
-   "result": "moved to siph-pics"
+   "result": "flagged, also listed under siph-pics",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 536,
@@ -3029,7 +3089,8 @@
    "company": "UMC",
    "match": "related",
    "final": "related",
-   "result": "moved to siph-pics"
+   "result": "flagged, also listed under siph-pics",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 537,
@@ -3056,7 +3117,8 @@
    "company": "Everbright Photonics (Changguang Huaxin)",
    "match": "related",
    "final": "related",
-   "result": "moved to gaas-laser-epiwafers"
+   "result": "flagged, also listed under gaas-laser-epiwafers",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 540,
@@ -3111,7 +3173,8 @@
    "match": "related",
    "final": "related",
    "listing_fix": "TPEx:3081.TWO (LandMark); LuxNet is TPEx:4979.TWO",
-   "result": "moved to inp-epiwafers"
+   "result": "flagged, also listed under inp-epiwafers",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 546,
@@ -3120,7 +3183,8 @@
    "company": "LandMark Optoelectronics (聯亞光電)",
    "match": "related",
    "final": "related",
-   "result": "moved to inp-epiwafers"
+   "result": "flagged, also listed under inp-epiwafers",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 547,
@@ -3147,7 +3211,8 @@
    "company": "Mitsubishi Electric",
    "match": "related",
    "final": "related",
-   "result": "moved to eml-lasers"
+   "result": "flagged, also listed under eml-lasers",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 550,
@@ -3354,7 +3419,8 @@
    "company": "Yuanjie Semiconductor Technology (源杰科技)",
    "match": "related",
    "final": "related",
-   "result": "moved to cw-dfb-lasers"
+   "result": "flagged, also listed under cw-dfb-lasers",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 573,
@@ -3418,7 +3484,8 @@
    "company": "Corning",
    "match": "related",
    "final": "related",
-   "result": "moved to fiber-cabling-connectivity"
+   "result": "flagged, also listed under fiber-cabling-connectivity",
+   "repaired": "source was not opened, so the original claim is kept"
   },
   {
    "idx": 580,
@@ -3599,6 +3666,3605 @@
    "match": "cannot_tell",
    "final": "cannot_tell",
    "result": "noted"
+  },
+  {
+   "idx": 200,
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "company": "Shin-Etsu Quartz Products (Shin-Etsu Chemical)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 201,
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "company": "Sumitomo Osaka Cement Co., Ltd.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 202,
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "company": "Tocalo Co., Ltd.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under wfe-ceramic-quartz-parts"
+  },
+  {
+   "idx": 203,
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "company": "Tokai Carbon Co., Ltd.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 204,
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "company": "Tosoh Corporation (Tosoh Quartz)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 205,
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "company": "Toto Ltd. (Toto Advanced Ceramics)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 206,
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "company": "WONIK QnC",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 207,
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "Amkor Technology",
+   "match": "related",
+   "final": "related",
+   "result": "moved to cowos-advanced-packaging"
+  },
+  {
+   "idx": 208,
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "Intel (Foveros / EMIB)",
+   "match": "related",
+   "final": "related",
+   "result": "moved to cowos-advanced-packaging"
+  },
+  {
+   "idx": 209,
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "Samsung Electronics (Foundry, I-Cube)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 210,
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "SkyWater Technology",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 211,
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "Vanguard International Semiconductor (VIS)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 212,
+   "chain": "ai-chips",
+   "node": "spruce-pine-hpq-ore",
+   "company": "Ferroglobe PLC",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 213,
+   "chain": "ai-chips",
+   "node": "spruce-pine-hpq-ore",
+   "company": "Graphene & Solar Technologies Ltd (Ausquartz)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under high-purity-quartz-silica-feed"
+  },
+  {
+   "idx": 214,
+   "chain": "ai-chips",
+   "node": "spruce-pine-hpq-ore",
+   "company": "Jiangsu Pacific Quartz (Shiying Gufen)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under high-purity-quartz-silica-feed"
+  },
+  {
+   "idx": 215,
+   "chain": "ai-chips",
+   "node": "tc-hybrid-bonders",
+   "company": "ASMPT",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 216,
+   "chain": "ai-chips",
+   "node": "tc-hybrid-bonders",
+   "company": "Applied Materials",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 217,
+   "chain": "ai-chips",
+   "node": "tc-hybrid-bonders",
+   "company": "BE Semiconductor Industries (Besi)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 218,
+   "chain": "ai-chips",
+   "node": "tc-hybrid-bonders",
+   "company": "Hanmi Semiconductor",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 219,
+   "chain": "ai-chips",
+   "node": "tc-hybrid-bonders",
+   "company": "Hanwha Semitech",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 220,
+   "chain": "ai-chips",
+   "node": "tc-hybrid-bonders",
+   "company": "SEMES",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 221,
+   "chain": "ai-chips",
+   "node": "wafer-inspection-metrology",
+   "company": "Lasertec Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 222,
+   "chain": "ai-chips",
+   "node": "wafer-inspection-metrology",
+   "company": "Tokyo Electron / Bruker / Cohu / PDF Solutions / Ebara etc. (secondary)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 223,
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "AMEC (Advanced Micro-Fabrication Equipment)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 224,
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "Applied Materials",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 225,
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "Disco Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 226,
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "Naura Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 227,
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "SUSS MicroTec SE",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 228,
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "Tokyo Electron",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 229,
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "Tokyo Seimitsu (Accretech)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 230,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "AMEC (Advanced Micro-Fabrication Equipment)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 231,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Canon Anelva",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 232,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Ebara Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 233,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Eugene Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 234,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Hanwha Semitech",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under tc-hybrid-bonders"
+  },
+  {
+   "idx": 235,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Hitachi High-Tech",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 236,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Hwatsing Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 237,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Jusung Engineering",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 238,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "KLA (SPTS Technologies)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 239,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Kingsemi (Hefei Kingsemi / Shenyang)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under resist-coat-develop-track"
+  },
+  {
+   "idx": 240,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Koyo Thermo Systems",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 241,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Naura Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 242,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Oxford Instruments (Plasma Technology)",
+   "match": "related",
+   "final": "related",
+   "listing_fix": "unlisted, parent Quantum Design (private); sold by Oxford Instruments LSE:OXIG in 2025",
+   "result": "flagged, also listed under dram-deposition-etch-equipment"
+  },
+  {
+   "idx": 243,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "PSK Inc",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 244,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "PVA TePla",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under crystal-growth-wafering-equipment"
+  },
+  {
+   "idx": 245,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Piotech (Tuojing)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 246,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Revasum",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under crystal-growth-wafering-equipment"
+  },
+  {
+   "idx": 247,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "SEMES",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 248,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Samco Inc",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under dram-deposition-etch-equipment"
+  },
+  {
+   "idx": 249,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Scientech Corp",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under wet-process-grinding-equipment"
+  },
+  {
+   "idx": 250,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Shibaura Mechatronics",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 251,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "TES Co",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 252,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Tazmo",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under resist-coat-develop-track"
+  },
+  {
+   "idx": 253,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "Tokyo Electron",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 254,
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "ULVAC",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 255,
+   "chain": "cooling",
+   "node": "cdu",
+   "company": "AirJoule Technologies",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 256,
+   "chain": "cooling",
+   "node": "cdu",
+   "company": "CoolIT Systems",
+   "match": "exact",
+   "final": "exact",
+   "result": "confirmed"
+  },
+  {
+   "idx": 257,
+   "chain": "cooling",
+   "node": "cdu",
+   "company": "Gates Industrial (pumps for CDUs)",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 258,
+   "chain": "cooling",
+   "node": "cdu",
+   "company": "Innventure (Accelsius)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 259,
+   "chain": "cooling",
+   "node": "cdu",
+   "company": "Sanmina",
+   "match": "exact",
+   "final": "exact",
+   "result": "confirmed"
+  },
+  {
+   "idx": 260,
+   "chain": "cooling",
+   "node": "cdu",
+   "company": "Super Micro Computer",
+   "match": "exact",
+   "final": "exact",
+   "result": "confirmed"
+  },
+  {
+   "idx": 261,
+   "chain": "cooling",
+   "node": "cdu",
+   "company": "SuperX AI Technology",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 262,
+   "chain": "cooling",
+   "node": "chiller-compressors",
+   "company": "Carrier Global",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 263,
+   "chain": "cooling",
+   "node": "chiller-compressors",
+   "company": "Hanbell Precise Machinery",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 264,
+   "chain": "cooling",
+   "node": "chiller-compressors",
+   "company": "Trane Technologies",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 265,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Blue Star",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 266,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Daikin Industries (Daikin Applied, McQuay, Airedale-rival; Smardt)",
+   "match": "exact",
+   "final": "exact",
+   "result": "confirmed"
+  },
+  {
+   "idx": 267,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Ebara Corporation (Ebara Refrigeration Equipment & Systems)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 268,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Envicool Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 269,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Gree Electric Appliances",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 270,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Haier Smart Home (Haier commercial HVAC)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 271,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Hitachi (Johnson Controls-Hitachi Air Conditioning; Hitachi Global Air Solutions)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 272,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "LG Electronics",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 273,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Lennox International",
+   "match": "related",
+   "final": "related",
+   "result": "moved to dry-coolers"
+  },
+  {
+   "idx": 274,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Midea Group (Midea Building Technologies, Clivet)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 275,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Mitsubishi Electric (incl. Climaveneta / Mitsubishi Electric Hydronics & IT Cooling Systems)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 276,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Mitsubishi Heavy Industries (Thermal Systems)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 277,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Samsung Electronics (FläktGroup)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 278,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Shenling Environment Systems",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 279,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Swegon / Blue Box (Latour)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 280,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Tecogen",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 281,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Thermax",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 282,
+   "chain": "cooling",
+   "node": "chillers",
+   "company": "Vertiv Holdings",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 283,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "AAON (BASX)",
+   "match": "related",
+   "final": "related",
+   "result": "moved to cdu"
+  },
+  {
+   "idx": 284,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Asia Vital Components (AVC)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 285,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Auras Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 286,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "CoolIT Systems",
+   "match": "exact",
+   "final": "exact",
+   "result": "confirmed"
+  },
+  {
+   "idx": 287,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Cooler Master",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 288,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Delta Electronics",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 289,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Innventure (Accelsius)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 290,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Jentech Precision Industrial",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 291,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Shenzhen Envicool Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 292,
+   "chain": "cooling",
+   "node": "cold-plates",
+   "company": "Super Micro Computer",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 293,
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "AAON, Inc. (BASX)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 294,
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "Alfa Laval AB",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 295,
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "Capstone Energy Plus (Tecogen group)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 296,
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "Envicool (Shenzhen Envicool, SZSE:002837)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 297,
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "LU-VE S.p.A.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 298,
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "Vertiv Holdings Co (incl. ThermoKey S.p.A.)",
+   "match": "exact",
+   "final": "exact",
+   "result": "confirmed"
+  },
+  {
+   "idx": 299,
+   "chain": "cooling",
+   "node": "ec-fans",
+   "company": "Madison Air Solutions Corp",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 300,
+   "chain": "cooling",
+   "node": "ec-fans",
+   "company": "Nidec Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 301,
+   "chain": "cooling",
+   "node": "ec-fans",
+   "company": "Regal Rexnord",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 302,
+   "chain": "cooling",
+   "node": "ec-fans",
+   "company": "Sanyo Denki",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 303,
+   "chain": "cooling",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Energy Fuels Inc.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 304,
+   "chain": "cooling",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Lynas Rare Earths",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 305,
+   "chain": "cooling",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "MP Materials Corp.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 306,
+   "chain": "cooling",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "USA Rare Earth, Inc. (incl. Serra Verde, Brazil)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 307,
+   "chain": "cooling",
+   "node": "mag-bearing-motors",
+   "company": "Magnetic Valley Technology (磁谷科技)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 308,
+   "chain": "cooling",
+   "node": "mag-bearing-motors",
+   "company": "SKF (AB SKF)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 309,
+   "chain": "cooling",
+   "node": "magnet-furnaces-strip-caster",
+   "company": "AMG Critical Materials (ALD Vacuum Technologies)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 310,
+   "chain": "cooling",
+   "node": "magnet-furnaces-strip-caster",
+   "company": "Hosokawa Micron Corporation (Hosokawa Alpine jet mills)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 311,
+   "chain": "cooling",
+   "node": "magnet-furnaces-strip-caster",
+   "company": "SECO/WARWICK S.A. (Retech)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 312,
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "Evolution Metals & Technologies Corp.",
+   "match": "exact",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 313,
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "JL Mag Rare-Earth",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 314,
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "Neo Performance Materials",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 315,
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "Ningbo Yunsheng",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 316,
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "Shin-Etsu Chemical / Proterial / TDK",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 317,
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "Zhong Ke San Huan",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 318,
+   "chain": "cooling",
+   "node": "ndpr-metal-alloy",
+   "company": "Chinese metal and alloy makers (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, China Rare Earth Resources SZSE:000831, Xiamen Tungsten SSE:600549, Ganzhou/Baotou smelters; magnet makers JL Mag, Zhong Ke San Huan, Ningbo Yunsheng with in-house alloy)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 319,
+   "chain": "cooling",
+   "node": "ndpr-metal-alloy",
+   "company": "Neo Performance Materials",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 320,
+   "chain": "cooling",
+   "node": "quick-disconnects",
+   "company": "Amphenol Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 321,
+   "chain": "cooling",
+   "node": "quick-disconnects",
+   "company": "CPC (Colder Products), part of Dover",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 322,
+   "chain": "cooling",
+   "node": "quick-disconnects",
+   "company": "Eaton Corporation plc",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 323,
+   "chain": "cooling",
+   "node": "quick-disconnects",
+   "company": "Fositek",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 324,
+   "chain": "cooling",
+   "node": "quick-disconnects",
+   "company": "Nitto Kohki Co., Ltd.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 325,
+   "chain": "cooling",
+   "node": "quick-disconnects",
+   "company": "Parker-Hannifin",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 326,
+   "chain": "cooling",
+   "node": "ree-metallization-reduction",
+   "company": "China Northern Rare Earth (Group) High-Tech",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 327,
+   "chain": "cooling",
+   "node": "ree-metallization-reduction",
+   "company": "LS Eco Energy (Vietnam metal plant)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 328,
+   "chain": "cooling",
+   "node": "ree-metallization-reduction",
+   "company": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 329,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "China Northern Rare Earth (Group) High-Tech",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under ndpr-oxide"
+  },
+  {
+   "idx": 330,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "China Rare Earth Resources and Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 331,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "Lynas Rare Earths",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 332,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "Neo Performance Materials (Silmet, Estonia)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 333,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "Shenghe Resources Holding",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 334,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "Solvay / Syensqo (La Rochelle)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "listing_fix": "Euronext Brussels:SYENS (rare-earth unit sits in Syensqo; Solvay SOLB is the separate parent group, so verify which entity)",
+   "result": "noted"
+  },
+  {
+   "idx": 335,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "USA Rare Earth, Inc.",
+   "match": "related",
+   "final": "related",
+   "result": "moved to ree-metallization-reduction"
+  },
+  {
+   "idx": 336,
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "Xiamen Tungsten (rare earth division, Jinlong Rare Earth)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 337,
+   "chain": "electrical-distribution",
+   "node": "busway-ups-pdu",
+   "company": "IES Holdings (custom engineered solutions)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 338,
+   "chain": "electrical-distribution",
+   "node": "busway-ups-pdu",
+   "company": "Legrand (Starline busway, Raritan PDUs, UPS)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 339,
+   "chain": "electrical-distribution",
+   "node": "busway-ups-pdu",
+   "company": "Pioneer Power Solutions",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 340,
+   "chain": "electrical-distribution",
+   "node": "busway-ups-pdu",
+   "company": "Powell Industries",
+   "match": "related",
+   "final": "related",
+   "result": "moved to mv-switchgear"
+  },
+  {
+   "idx": 341,
+   "chain": "electrical-distribution",
+   "node": "busway-ups-pdu",
+   "company": "Riot Platforms (ESS Metron, captive)",
+   "match": "exact",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 342,
+   "chain": "electrical-distribution",
+   "node": "busway-ups-pdu",
+   "company": "nVent Electric",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 343,
+   "chain": "electrical-distribution",
+   "node": "core",
+   "company": "Cleveland-Cliffs Inc.",
+   "match": "related",
+   "final": "related",
+   "result": "moved to goes"
+  },
+  {
+   "idx": 344,
+   "chain": "electrical-distribution",
+   "node": "core",
+   "company": "Forgent Power Solutions",
+   "match": "related",
+   "final": "related",
+   "result": "moved to dist-xfmr"
+  },
+  {
+   "idx": 345,
+   "chain": "electrical-distribution",
+   "node": "core",
+   "company": "HD Hyundai Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 346,
+   "chain": "electrical-distribution",
+   "node": "core",
+   "company": "Hyosung Heavy Industries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 347,
+   "chain": "electrical-distribution",
+   "node": "core",
+   "company": "Ilijin Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 348,
+   "chain": "electrical-distribution",
+   "node": "core",
+   "company": "Prolec GE (GE Vernova)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 349,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "ABB",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 350,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Eaton Corporation plc (Cooper Power Systems)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 351,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "HD Hyundai Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 352,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Hammond Power Solutions",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 353,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Hitachi Energy",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 354,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Hubbell Inc (Systems Control)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 355,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Hyosung Heavy Industries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 356,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 357,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "LS Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 358,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Sanmina Corporation",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 359,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Schneider Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 360,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "Siemens Energy",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 361,
+   "chain": "electrical-distribution",
+   "node": "dist-xfmr",
+   "company": "WEG S.A.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 362,
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "company": "Baoshan Iron & Steel (Baosteel, China Baowu)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 363,
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "company": "Hunan Valin Steel (Hunan Hualing)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 364,
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "company": "JSW Steel (JSW Electrical Steel JV with JFE)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 365,
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "company": "Nippon Steel Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 366,
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "company": "Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating)",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 367,
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "company": "Shougang Co., Ltd (Shougang Zhixin / Qian'an)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 368,
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "company": "Stalprodukt S.A.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under core"
+  },
+  {
+   "idx": 369,
+   "chain": "electrical-distribution",
+   "node": "hv-bushings",
+   "company": "CG Power and Industrial Solutions",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "listing_fix": "NSE/BSE:CGPOWER",
+   "result": "noted"
+  },
+  {
+   "idx": 370,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Baoding Tianwei Baobian Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 371,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "CG Power and Industrial Solutions",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 372,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "China XD Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 373,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Elsewedy Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 374,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Fuji Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 375,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "HD Hyundai Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 376,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Hitachi Energy",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 377,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Hitachi Energy India",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 378,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Hyosung Heavy Industries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 379,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Iljin Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 380,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "LS Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 381,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Meidensha",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 382,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Mitsubishi Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 383,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Siemens Energy",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 384,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Sieyuan Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 385,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "Transformers and Rectifiers (India)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 386,
+   "chain": "electrical-distribution",
+   "node": "lpt",
+   "company": "WEG",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 387,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "ABB",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 388,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Beijing Creative Distribution Automation (Kelin)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 389,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "CG Power and Industrial Solutions",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 390,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Eaton",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 391,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Fuji Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 392,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "GE Vernova (incl. Prolec GE)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 393,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "HD Hyundai Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 394,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Hitachi Energy (Hitachi Ltd)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 395,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Hyosung Heavy Industries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 396,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "LS Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 397,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Larsen & Toubro (Electrical and Automation)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 398,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Meidensha",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 399,
+   "chain": "electrical-distribution",
+   "node": "mv-switchgear",
+   "company": "Mitsubishi Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 600,
+   "chain": "optical",
+   "node": "grating-lithography",
+   "company": "JEOL",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 601,
+   "chain": "optical",
+   "node": "grating-lithography",
+   "company": "Ushio",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 602,
+   "chain": "optical",
+   "node": "high-purity-gallium",
+   "company": "5N Plus",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 603,
+   "chain": "optical",
+   "node": "high-purity-gallium",
+   "company": "DOWA Holdings (DOWA Electronics Materials)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 604,
+   "chain": "optical",
+   "node": "high-purity-gallium",
+   "company": "Rio Tinto with Indium Corporation (Quebec gallium pilot)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 605,
+   "chain": "optical",
+   "node": "high-purity-gallium",
+   "company": "Sumitomo Chemical",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 606,
+   "chain": "optical",
+   "node": "high-purity-indium-6n-7n",
+   "company": "5N Plus",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 607,
+   "chain": "optical",
+   "node": "high-purity-indium-6n-7n",
+   "company": "DOWA Holdings",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 608,
+   "chain": "optical",
+   "node": "high-purity-indium-6n-7n",
+   "company": "JX Advanced Metals",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 609,
+   "chain": "optical",
+   "node": "high-purity-indium-6n-7n",
+   "company": "Korea Zinc",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under indium-4n-crude-feed"
+  },
+  {
+   "idx": 610,
+   "chain": "optical",
+   "node": "high-purity-indium-6n-7n",
+   "company": "Umicore",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 611,
+   "chain": "optical",
+   "node": "indium-and-inp-polycrystal",
+   "company": "AXT Inc. raw-material subsidiaries",
+   "match": "related",
+   "final": "related",
+   "result": "moved to high-purity-gallium"
+  },
+  {
+   "idx": 612,
+   "chain": "optical",
+   "node": "indium-and-inp-polycrystal",
+   "company": "DOWA Holdings (Dowa Metals & Mining)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 613,
+   "chain": "optical",
+   "node": "indium-and-inp-polycrystal",
+   "company": "Korea Zinc Co., Ltd.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under indium-4n-crude-feed"
+  },
+  {
+   "idx": 614,
+   "chain": "optical",
+   "node": "indium-and-inp-polycrystal",
+   "company": "Young Poong Corp. (Seokpo smelter)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under indium-4n-crude-feed"
+  },
+  {
+   "idx": 615,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Applied Optoelectronics (in-house)",
+   "match": "related",
+   "final": "related",
+   "result": "moved to inp-laser-chips-eml"
+  },
+  {
+   "idx": 616,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Broadcom",
+   "match": "related",
+   "final": "related",
+   "result": "moved to eml-lasers"
+  },
+  {
+   "idx": 617,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "IQE plc",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 618,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Intel (300mm InP-on-Si photonics)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under inp-silicon-photonics-chips"
+  },
+  {
+   "idx": 619,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "IntelliEPI (英特磊)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 620,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "LandMark Optoelectronics (LuxNet)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "listing_fix": "TPEx:3081",
+   "result": "noted"
+  },
+  {
+   "idx": 621,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "LandMark Optoelectronics (聯亞光電)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "listing_fix": "TPEx:3081",
+   "result": "noted"
+  },
+  {
+   "idx": 622,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Lumentum Holdings",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 623,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Mitsubishi Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 624,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Sanan Optoelectronics",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 625,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Sumitomo Chemical",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 626,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Sumitomo Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 627,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Visual Photonics Epitaxy (VPEC)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 628,
+   "chain": "optical",
+   "node": "inp-epiwafers",
+   "company": "Yuanjie Semiconductor",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 629,
+   "chain": "optical",
+   "node": "inp-polycrystal-synthesis",
+   "company": "AXT Inc (Tongmei and raw-material affiliates)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under pbn-crucibles-b2o3"
+  },
+  {
+   "idx": 630,
+   "chain": "optical",
+   "node": "inp-polycrystal-synthesis",
+   "company": "PVA TePla AG (synthesis and VGF systems)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under vgf-crystal-growth-furnaces"
+  },
+  {
+   "idx": 631,
+   "chain": "optical",
+   "node": "inp-polycrystal-synthesis",
+   "company": "Yunnan Germanium Co (Yunnan Xinyao Semiconductor sub)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under inp-substrates"
+  },
+  {
+   "idx": 632,
+   "chain": "optical",
+   "node": "inp-substrates",
+   "company": "JX Advanced Metals",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 633,
+   "chain": "optical",
+   "node": "inp-substrates",
+   "company": "Sumitomo Electric Industries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 634,
+   "chain": "optical",
+   "node": "inp-substrates",
+   "company": "Wafer Technology Ltd (IQE subsidiary)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 635,
+   "chain": "optical",
+   "node": "inp-substrates",
+   "company": "Wuhan Tianyuan / Zhongxun Semiconductor",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 636,
+   "chain": "optical",
+   "node": "inp-substrates",
+   "company": "Yunnan Germanium (Yunnan Xinyao Semiconductor Materials)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 637,
+   "chain": "optical",
+   "node": "inp-substrates",
+   "company": "Yunnan Lincang Xinyuan Germanium (Yunnan Germanium), via Yunnan Xinyao",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 638,
+   "chain": "optical",
+   "node": "laser-burn-in-test",
+   "company": "Advantest",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 639,
+   "chain": "optical",
+   "node": "laser-burn-in-test",
+   "company": "Chroma ATE",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 640,
+   "chain": "optical",
+   "node": "laser-burn-in-test",
+   "company": "Cohu",
+   "match": "related",
+   "final": "related",
+   "result": "moved to burn-in-slt-handlers"
+  },
+  {
+   "idx": 641,
+   "chain": "optical",
+   "node": "laser-burn-in-test",
+   "company": "Lianxun Instruments (联讯仪器)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 642,
+   "chain": "optical",
+   "node": "laser-burn-in-test",
+   "company": "MKS Instruments (Newport / ILX Lightwave)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 643,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "Air Liquide",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 644,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "Air Liquide / Linde / Matheson (Taiyo Nippon Sanso, Nippon Sanso Holdings 4091.T)",
+   "match": "related",
+   "final": "related",
+   "listing_fix": "unlisted, parent Nippon Sanso Holdings TSE:4091",
+   "result": "flagged, also listed under hydride-gases"
+  },
+  {
+   "idx": 645,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "Albemarle",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under mo-synthesis-alkyl-feedstock"
+  },
+  {
+   "idx": 646,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "JX Advanced Metals",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 647,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "Jiangsu Nata Opto-electronic Material",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 648,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "Jiangsu Nata Opto-electronic Material (Nata, subsidiary Feiyuan Gas runs phosphine)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 649,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "Merck KGaA / EMD Electronics",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 650,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "Nippon Chemical Industrial",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under high-purity-red-phosphorus-arsenic"
+  },
+  {
+   "idx": 651,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "UP Chemical (Yoke Technology)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 652,
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "UP Chemical (subsidiary of Jiangsu Yoke Technology)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 653,
+   "chain": "optical",
+   "node": "mocvd-reactors",
+   "company": "Riber",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 654,
+   "chain": "optical",
+   "node": "optical-circuit-switches",
+   "company": "Accelink Technologies",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 655,
+   "chain": "optical",
+   "node": "optical-circuit-switches",
+   "company": "Eoptolink (Zhongji-class transceiver maker)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 656,
+   "chain": "optical",
+   "node": "optical-circuit-switches",
+   "company": "Polatis (HUBER+SUHNER)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 657,
+   "chain": "optical",
+   "node": "optical-circuit-switches",
+   "company": "UTStarcom Holdings Corp.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 658,
+   "chain": "optical",
+   "node": "optical-dsps",
+   "company": "Innolight (中际旭创) and Eoptolink (新易盛)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under pluggable-transceivers"
+  },
+  {
+   "idx": 659,
+   "chain": "optical",
+   "node": "optical-dsps",
+   "company": "MACOM Technology Solutions",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under tia-drivers"
+  },
+  {
+   "idx": 660,
+   "chain": "optical",
+   "node": "optical-dsps",
+   "company": "MaxLinear, Inc.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 661,
+   "chain": "optical",
+   "node": "optical-dsps",
+   "company": "MediaTek Inc.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 662,
+   "chain": "optical",
+   "node": "optical-dsps",
+   "company": "Semtech Corporation",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under tia-drivers"
+  },
+  {
+   "idx": 663,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "FiberHome Telecommunication Technologies",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 664,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "FiberHome Telecommunication Technologies (Fenghuo)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 665,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Fujikura",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 666,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Furukawa Electric (incl. OFS)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 667,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Hengtong Optic-Electric",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 668,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Prysmian (incl. Draka)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 669,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Shin-Etsu Chemical",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 670,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Sterlite Technologies (STL)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 671,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Sumitomo Electric Industries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 672,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Tongding Interconnection Information",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 673,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Yangtze Optical Fibre and Cable (YOFC, Changfei)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 674,
+   "chain": "optical",
+   "node": "optical-fiber-preform",
+   "company": "Zhongtian Technology (ZTT)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 675,
+   "chain": "optical",
+   "node": "optical-isolators",
+   "company": "Fujian Castech Crystals (Fuzhou Fujing)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 676,
+   "chain": "optical",
+   "node": "photonics-soi-wafers",
+   "company": "GlobalWafers",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 677,
+   "chain": "optical",
+   "node": "photonics-soi-wafers",
+   "company": "National Silicon Industry Group (NSIG / Shanghai Silicon Industry, 沪硅产业), incl. subsidiary Xin Ao Xin Yi (Sino Wafer) and Okmetic",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 678,
+   "chain": "optical",
+   "node": "photonics-soi-wafers",
+   "company": "Okmetic Oy",
+   "match": "related",
+   "final": "related",
+   "listing_fix": "unlisted, parent National Silicon Industry Group Shanghai STAR:688126",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 679,
+   "chain": "optical",
+   "node": "photonics-soi-wafers",
+   "company": "SUMCO Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 680,
+   "chain": "optical",
+   "node": "photonics-soi-wafers",
+   "company": "Shin-Etsu Chemical (Shin-Etsu Handotai)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 681,
+   "chain": "optical",
+   "node": "photonics-soi-wafers",
+   "company": "Shin-Etsu Handotai (Shin-Etsu Chemical)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 682,
+   "chain": "optical",
+   "node": "photonics-soi-wafers",
+   "company": "Soitec S.A.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 683,
+   "chain": "optical",
+   "node": "pluggable-transceivers",
+   "company": "Accelink Technologies",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 684,
+   "chain": "optical",
+   "node": "pluggable-transceivers",
+   "company": "Eoptolink",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 685,
+   "chain": "optical",
+   "node": "pluggable-transceivers",
+   "company": "Hisense Broadband",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 686,
+   "chain": "optical",
+   "node": "pluggable-transceivers",
+   "company": "Zhongji Innolight",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 687,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "Credo Technology (DustPhotonics acquisition)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 688,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "Everbright Photonics / Xingyao Photonics (星钥光子)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 689,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "Himax Technologies (wafer-level optics for CPO, with FOCI)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 690,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "Intel",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 691,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "Marvell Technology / Lumentum (announced combination)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 692,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "SMIC (pre-development)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 693,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "Samsung Electronics (Foundry)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 694,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "SkyWater Technology",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 695,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "TSMC",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 696,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "TSMC (COUPE / SiPh)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 697,
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "X-FAB Silicon Foundries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 698,
+   "chain": "rare-earth-magnets",
+   "node": "custom-furnace-builders",
+   "company": "ALD Vacuum Technologies GmbH",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 699,
+   "chain": "rare-earth-magnets",
+   "node": "custom-furnace-builders",
+   "company": "Centorr Vacuum Industries",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 700,
+   "chain": "rare-earth-magnets",
+   "node": "custom-furnace-builders",
+   "company": "SECO/WARWICK S.A.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 701,
+   "chain": "rare-earth-magnets",
+   "node": "end-of-life-magnet-collection-dismantling",
+   "company": "Ionic Technologies (subsidiary of Ionic Rare Earths)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 702,
+   "chain": "rare-earth-magnets",
+   "node": "end-of-life-magnet-collection-dismantling",
+   "company": "MP Materials Corp.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 703,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Aclara Resources",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 704,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Iluka Resources",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 705,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Lynas Rare Earths",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 706,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "MP Materials Corp.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 707,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Neo Performance Materials (Silmet)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 708,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "REalloys Inc.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 709,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Solvay (La Rochelle)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 710,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "USA Rare Earth, Inc.",
+   "match": "related",
+   "final": "related",
+   "result": "moved to ndpr-metal-alloy"
+  },
+  {
+   "idx": 711,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Ucore Rare Metals (Louisiana SMC)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 712,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "China Northern Rare Earth (Group) High-Tech",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 713,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "China Rare Earth Resources and Technology (China Rare Earth Group)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 714,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Critical Metals Corp. (Tanbreez, Greenland)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under rare-earth-mining-concentrate"
+  },
+  {
+   "idx": 715,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Energy Fuels Inc.",
+   "match": "related",
+   "final": "related",
+   "result": "moved to rare-earth-separation"
+  },
+  {
+   "idx": 716,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "IMC Rare Earths Ltd",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 717,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Iluka Resources",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 718,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Lynas Rare Earths",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 719,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "MP Materials Corp.",
+   "match": "related",
+   "final": "related",
+   "result": "moved to rare-earth-mining-concentrate"
+  },
+  {
+   "idx": 720,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Neo Performance Materials (Silmet, Estonia)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 721,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "REalloys Inc.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 722,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Ramaco Resources, Inc.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 723,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Rare Earths Americas, Inc.",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 724,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Shenghe Resources Holding",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 725,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "USA Rare Earth, Inc. (incl. Serra Verde, Less Common Metals, Carester stake)",
+   "match": "related",
+   "final": "related",
+   "result": "moved to ionic-clay-heavy-rare-earth-feed"
+  },
+  {
+   "idx": 726,
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Xiamen Tungsten (Jinlong Rare Earth)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 727,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Aclara Resources Inc.",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 728,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Atlas Critical Minerals Corp (Ipora, Brazil)",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 729,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Chilwa Minerals Ltd (Malawi)",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 730,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Critical Metals Corp. (Tanbreez, Greenland)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 731,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "IMC Rare Earths Ltd",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 732,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "IperionX Ltd (Atlas-Titan, Tennessee)",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 733,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Lynas Rare Earths",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under heavy-rare-earth-separation-ex-china"
+  },
+  {
+   "idx": 734,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "MP Materials Corp.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under heavy-rare-earth-separation-ex-china"
+  },
+  {
+   "idx": 735,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Meteoric Resources (Caldeira, Brazil)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 736,
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Ramaco Resources (Brook Mine, Wyoming)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 737,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-field-presses-strip-casters",
+   "company": "Hosokawa Micron Corp",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under jet-mill-classifier-systems"
+  },
+  {
+   "idx": 738,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-field-presses-strip-casters",
+   "company": "PVA TePla AG",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under custom-furnace-builders"
+  },
+  {
+   "idx": 739,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-field-presses-strip-casters",
+   "company": "SECO/WARWICK S.A.",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under custom-furnace-builders"
+  },
+  {
+   "idx": 740,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-furnace-makers-strip-caster",
+   "company": "ALD Vacuum Technologies GmbH",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 741,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-furnace-makers-strip-caster",
+   "company": "SECO/WARWICK S.A. (Retech division)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 742,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-manufacturing-equipment",
+   "company": "ALD Vacuum Technologies GmbH (owned by AMG Critical Materials)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 743,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-manufacturing-equipment",
+   "company": "Chugai Ro Co.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 744,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-manufacturing-equipment",
+   "company": "Hosokawa Micron Corp (Hosokawa Alpine jet mills)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under jet-mill-classifier-systems"
+  },
+  {
+   "idx": 745,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-manufacturing-equipment",
+   "company": "SECO/WARWICK S.A.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 746,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-swarf-recycling-feed",
+   "company": "CoTec Holdings Corp.",
+   "match": "related",
+   "final": "related",
+   "result": "moved to magnet-recycling-alternatives"
+  },
+  {
+   "idx": 747,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-swarf-recycling-feed",
+   "company": "Heraeus Remloy (owned by Mkango's German subsidiary)",
+   "match": "related",
+   "final": "related",
+   "result": "moved to magnet-recycling-alternatives"
+  },
+  {
+   "idx": 748,
+   "chain": "rare-earth-magnets",
+   "node": "magnet-swarf-recycling-feed",
+   "company": "Ionic Rare Earths",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under magnet-recycling-alternatives"
+  },
+  {
+   "idx": 749,
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-equipment-chinese-builders",
+   "company": "Hosokawa Micron (Hosokawa Alpine jet mills)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under jet-mill-classifier-systems"
+  },
+  {
+   "idx": 750,
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-ex-china-equipment-builders",
+   "company": "ALD Vacuum Technologies (AMG Critical Materials)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 751,
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-ex-china-equipment-builders",
+   "company": "Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 752,
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-ex-china-equipment-builders",
+   "company": "PVA TePla AG",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 753,
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-ex-china-equipment-builders",
+   "company": "SECO/WARWICK S.A. (Retech division)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 754,
+   "chain": "rare-earth-magnets",
+   "node": "ndpr-metal-alloy",
+   "company": "China Northern Rare Earth (Group) High-Tech",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 755,
+   "chain": "rare-earth-magnets",
+   "node": "ndpr-metal-alloy",
+   "company": "Evolution Metals & Technologies Corp.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 756,
+   "chain": "rare-earth-magnets",
+   "node": "ndpr-metal-alloy",
+   "company": "Other Chinese makers: Shenghe Resources, China Rare Earth Resources, Xiamen Tungsten, Ganzhou smelters, magnet makers with in-house alloy (JL Mag, Zhong Ke San Huan, Ningbo Yunsheng)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 757,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-extractants-acids",
+   "company": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 758,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-extractants-acids",
+   "company": "MP Materials (in-house chlor-alkali, HCl and NaOH)",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 759,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-extractants-acids",
+   "company": "Syensqo (Cyanex phosphinic and phosphonic extractants)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 760,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "Arafura Rare Earths",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 761,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "China Northern Rare Earth (Group) High-Tech",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under rare-earth-separation"
+  },
+  {
+   "idx": 762,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "Critical Metals Corp.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 763,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "IMC Rare Earths Ltd",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 764,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "Iluka Resources",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under heavy-ree-xenotime-sands-concentrate"
+  },
+  {
+   "idx": 765,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "IperionX Ltd",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under mineral-sands-titanium-zircon-mining"
+  },
+  {
+   "idx": 766,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "Lynas Rare Earths",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 767,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "Ramaco Resources, Inc.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 768,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "USA Rare Earth, Inc.",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 769,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+   "match": "related",
+   "final": "related",
+   "result": "flagged near miss"
+  },
+  {
+   "idx": 770,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "Rare Element Resources",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 771,
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-solvent-extraction-reagents",
+   "company": "Ucore Rare Metals (RapidSX)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 772,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "China Northern Rare Earth (Group) High-Tech",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 773,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "Lynas Rare Earths",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 774,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "MP Materials",
+   "match": "no",
+   "final": "no",
+   "result": "dropped"
+  },
+  {
+   "idx": 775,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "Neo Performance Materials",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 776,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "Shenghe Resources Holding",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 777,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "USA Rare Earth (incl. Less Common Metals Ltd, UK)",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 778,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-reduction-distillation",
+   "company": "Chinese rare-earth metal makers (for example China Northern Rare Earth, Shenghe Resources, Ganzhou and Baotou metal smelters)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 779,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-reduction-distillation",
+   "company": "Japanese niche metal makers (for example Santoku, Shin-Etsu Chemical, Daido Steel group)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 780,
+   "chain": "rare-earth-magnets",
+   "node": "samarium-reduction-distillation",
+   "company": "Less Common Metals Ltd",
+   "match": "no",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 781,
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "Anhui Earth-Panda Advanced Magnetic Material Co.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 782,
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "Chengdu Galaxy Magnets Co.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 783,
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "Neo Performance Materials Inc.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 784,
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "Northern Zhaobao Magnetic (China Northern Rare Earth JV)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 785,
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "Shin-Etsu Chemical",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 786,
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "TDK Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 787,
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "Yantai Zhenghai Magnetic Material Co.",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 788,
+   "chain": "rare-earth-magnets",
+   "node": "smco-magnets",
+   "company": "Chinese SmCo makers (Zhong Ke San Huan SZSE:000970, Ningbo Yunsheng SSE:600366, Yantai Zhenghai SZSE:300224, Chengdu Galaxy SZSE:300127, Hunan Hengchuang and others)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 789,
+   "chain": "rare-earth-magnets",
+   "node": "smco-magnets",
+   "company": "Daido Steel (Daido Electronics)",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 790,
+   "chain": "rare-earth-magnets",
+   "node": "smco-magnets",
+   "company": "Shin-Etsu Chemical",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 791,
+   "chain": "rare-earth-magnets",
+   "node": "smco-magnets",
+   "company": "TDK Corporation",
+   "match": "cannot_tell",
+   "final": "cannot_tell",
+   "result": "noted"
+  },
+  {
+   "idx": 792,
+   "chain": "rare-earth-magnets",
+   "node": "smco-magnets",
+   "company": "USA Rare Earth (Stillwater magnet plant, Less Common Metals)",
+   "match": "related",
+   "final": "related",
+   "result": "moved to samarium-oxide-metal"
+  },
+  {
+   "idx": 793,
+   "chain": "rare-earth-magnets",
+   "node": "sx-process-design-pilot-know-how",
+   "company": "Aclara Resources",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under pilot-demo-plants-sx"
+  },
+  {
+   "idx": 794,
+   "chain": "rare-earth-magnets",
+   "node": "sx-process-design-pilot-know-how",
+   "company": "Lynas Rare Earths",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under rare-earth-separation"
+  },
+  {
+   "idx": 795,
+   "chain": "rare-earth-magnets",
+   "node": "sx-process-design-pilot-know-how",
+   "company": "MP Materials",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under rare-earth-separation"
+  },
+  {
+   "idx": 796,
+   "chain": "rare-earth-magnets",
+   "node": "sx-process-design-pilot-know-how",
+   "company": "Neo Performance Materials",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under rare-earth-separation"
+  },
+  {
+   "idx": 797,
+   "chain": "rare-earth-magnets",
+   "node": "sx-process-design-pilot-know-how",
+   "company": "Solvay (Syensqo rare earth unit)",
+   "match": "related",
+   "final": "related",
+   "listing_fix": "unlisted, parent Syensqo (Euronext Brussels:SYENS) for the rare earth unit; Solvay SA is the separate listed Euronext Brussels:SOLB",
+   "result": "flagged, also listed under rare-earth-separation"
+  },
+  {
+   "idx": 798,
+   "chain": "rare-earth-magnets",
+   "node": "sx-process-design-pilot-know-how",
+   "company": "Ucore Rare Metals",
+   "match": "related",
+   "final": "related",
+   "result": "flagged, also listed under pilot-demo-plants-sx"
   }
  ]
 }

@@ -25435,7 +25435,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
@@ -25445,7 +25445,7 @@
     "date": "2026"
    },
    "listing_check": "Tokyo Stock Exchange:7741 (not verified here)",
-   "corrections": "Not an SEC filer; SEC full-text search cannot confirm. Only secondary evidence found (trade press, one search overview naming Hoya and AGC as the two EUV blank sources). Hoya company IR page (hoya.com/ir) is a company site but was not opened. Plausible and widely known, needs primary page. Duplicated in euv-mask-blanks-pellicles; the 'actinic inspection' claim is unsupported and should be removed. Confirmation 2026-12-11: makes EUV and DUV mask blanks, not this part; listed under euv-mask-blanks-pellicles instead.",
+   "corrections": "Not an SEC filer; SEC full-text search cannot confirm. Only secondary evidence found (trade press, one search overview naming Hoya and AGC as the two EUV blank sources). Hoya company IR page (hoya.com/ir) is a company site but was not opened. Plausible and widely known, needs primary page. Duplicated in euv-mask-blanks-pellicles; the 'actinic inspection' claim is unsupported and should be removed.",
    "class_corrections": [
     "Trade press EUV blank claim stays hypothesis",
     "hoya.com IR >10% growth is management_projection; any 'leading supplier' claim is hypothesis"
@@ -25493,7 +25493,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
@@ -25503,7 +25503,7 @@
     "date": "2023-04-27"
    },
    "listing_check": "Tokyo Stock Exchange:5201 (not verified here)",
-   "corrections": "Not an SEC filer. Search overview names AGC as EUV blank source; one low-quality report claims >59% share (conflicts with Hoya-led claims; hypothesis). Fukushima expansion claim is trade press (hypothesis). Merge with the euv-mask-blanks-pellicles entry. Confirmation 2026-12-11: makes EUV mask blanks and low-expansion glass substrates, not this part; listed under euv-mask-blanks-pellicles instead.",
+   "corrections": "Not an SEC filer. Search overview names AGC as EUV blank source; one low-quality report claims >59% share (conflicts with Hoya-led claims; hypothesis). Fukushima expansion claim is trade press (hypothesis). Merge with the euv-mask-blanks-pellicles entry.",
    "class_corrections": [
     "'only maker handling glass to coating' is company self-claim, not verified",
     "Capacity expansion ~30% above 2025 in AGC release 2023-04-27 is management_projection (already so); trade-press Fukushima claim hypothesis"
@@ -25551,7 +25551,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
@@ -25561,7 +25561,7 @@
     "date": "2026"
    },
    "listing_check": "Tokyo Stock Exchange:6920 (not verified here)",
-   "corrections": "SEC search for actinic inspection returned 0 hits (not an SEC filer). Lasertec as sole actinic mask/blank inspection supplier is widely reported but only a snippet backs it here. It is an equipment maker (inspection tools), not a blank maker; place under equipment for mask qualification. Confirmation 2026-12-11: makes Actinic EUV mask and blank inspection systems (ACTIS), not this part; listed under actinic-blank-inspection instead.",
+   "corrections": "SEC search for actinic inspection returned 0 hits (not an SEC filer). Lasertec as sole actinic mask/blank inspection supplier is widely reported but only a snippet backs it here. It is an equipment maker (inspection tools), not a blank maker; place under equipment for mask qualification.",
    "class_corrections": [
     "Snippet from semiconductorx stays hypothesis"
    ],
@@ -25608,7 +25608,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "cik": "0001446420",
    "sec_filer": true,
    "product_check": "unverified",
@@ -25620,7 +25620,7 @@
     "date": "2023-12"
    },
    "listing_check": "Tokyo Stock Exchange:4183 (not verified here)",
-   "corrections": "SEC search 'EUV pellicle' returned 0 hits. Search overview reports Mitsui pellicles are made under ASML license and a Mitsui-imec CNT pellicle partnership signed Dec 2023 (trade press). CNT pellicle is development, with 2027 mounting target a projection, so 'makes today' is only for the licensed polysilicon-type pellicle and is unconfirmed. Confirmation 2026-12-11: makes EUV pellicles (CNT membrane), early or planned production, not this part; listed under euv-mask-blanks-pellicles instead.",
+   "corrections": "SEC search 'EUV pellicle' returned 0 hits. Search overview reports Mitsui pellicles are made under ASML license and a Mitsui-imec CNT pellicle partnership signed Dec 2023 (trade press). CNT pellicle is development, with 2027 mounting target a projection, so 'makes today' is only for the licensed polysilicon-type pellicle and is unconfirmed.",
    "class_corrections": [
     "94% transmission and 2027 target are hypothesis/management_projection, not verified",
     "CNT pellicle 5,000 sheets/year plant (2024-05-28 release) is management_projection"
@@ -26212,7 +26212,20 @@
    "class_corrections": [
     "Specific ACTIS/MATRICS and SiC wafer inspection claims are not confirmed by any primary source read this session; need Lasertec's own annual report or product page",
     "gminsights 93.3% EUV mask inspection share stays hypothesis (industry report, not opened)"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results show Lasertec's own pages list ACTIS A150 (actinic patterned EUV mask inspection), MATRICS patterned-mask inspection, EUV blank tools (ABICS/MAGICS) and SICA SiC wafer inspection. Fetching the pages was blocked, so I did not open them. The claim likely matches the mask-inspection half of the part, but it is unverified and Lasertec has no patterned-wafer defect inspection or CD metrology.",
+    "source": {
+     "url": "https://www.lasertec.co.jp/en/products/semiconductor/actis_a150.html",
+     "says": "Actinic EUV Patterned Mask Inspection System (title from search result; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hitachi High-Tech Corporation",
@@ -26294,7 +26307,21 @@
    "class_corrections": [
     "Cohu inspects packaged die and WLCSP, so it is back-end, not wafer yield inspection for front-end",
     "TEL ~5% inspection share is an estimate: hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "This is a grab-bag of several companies, which is not a single maker of the part. The Cohu 10-K quote on file covers test, inspection and metrology of molded devices, WLCSP and bare die, which is back-end packaged-device inspection, not front-end wafer or mask yield inspection. PDF Solutions is yield software. I did not open the filing myself.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+     "says": "Cohu: growing provider of test, inspection and metrology solutions for molded devices, WLCSP and bare dies.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Packaged-device and WLCSP inspection (Cohu), yield analytics software (PDF Solutions), profilometry (Bruker)"
+   }
   },
   {
    "name": "Korean and Taiwanese specialists (Nextin, Park Systems, Muetec, Hermes Epitek, Machvision, Utechzone) and Chinese domestic makers (Skyverse, RSIC)",
@@ -26781,7 +26808,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
@@ -26791,7 +26818,7 @@
     "date": "2026-09-24"
    },
    "listing_check": "SZSE:300655 (not verified)",
-   "corrections": "Not a meaningful ArF/EUV supplier on this evidence; high-purity wet chemicals is the stronger claim but also unsourced. Confirmation 2026-12-11: makes i-line/broadband resists and semiconductor-grade wet chemicals, not this part; listed under semi-grade-acids-solvents-wet-chem instead.",
+   "corrections": "Not a meaningful ArF/EUV supplier on this evidence; high-purity wet chemicals is the stronger claim but also unsourced.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -27367,7 +27394,21 @@
    "corrections": "No primary source (SEC or Korean filing) obtained. The 71% share figure is a news claim and stays hypothesis. Customer names (SK hynix, Micron) unverified.",
    "class_corrections": [
     "71% share: hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Hanmi makes Dual TC Bonders (Dragon, Griffin, Tiger) for HBM, with SK hynix and Micron orders, so TCB is clearly made. I only saw trade press, not a Hanmi page. It has no hybrid bonder yet and says hybrid is planned for about 2027.",
+    "source": {
+     "url": "https://view.asiae.co.kr/en/article/2025122209224722092",
+     "says": "Hanmi Semiconductor holds a 71.2% share of the HBM TC bonder market by revenue through Q3 2025 (TechInsights).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Dual TC Bonder (thermo-compression only; hybrid bonder not yet shipped)"
+   }
   },
   {
    "name": "ASMPT",
@@ -27405,7 +27446,21 @@
     "date": "2025"
    },
    "listing_check": "HKEX:0522",
-   "corrections": "Only a trade-press snippet. Listing ticker plausible but not checked. SK hynix HBM4 order claim is hypothesis."
+   "corrections": "Only a trade-press snippet. Listing ticker plausible but not checked. SK hynix HBM4 order claim is hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Search snippets of ASMPT's ECTC 2026 release list a FIREBIRD TC platform for HBM and a LITHOBOLT D2W bonder, and trade press reports SK hynix HBM4 TC orders. I could not open the ASMPT page, so this is not verified. Hybrid bonder status is unconfirmed. Likely a real TCB maker but unproven here.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2025/12/12/news-sk-hynix-reportedly-places-hbm4-tc-bonder-order-with-asmpt-as-hanmi-hanwha-patent-clash-heats-up/",
+     "says": "SK hynix reportedly ordered seven ASMPT TC bonder systems for HBM4; ASMPT supplies roughly half of the TC bonders SK hynix uses for HBM4.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "FIREBIRD thermo-compression bonder and LITHOBOLT D2W bonding (per search snippet; unopened)"
+   }
   },
   {
    "name": "BE Semiconductor Industries (Besi)",
@@ -27456,7 +27511,21 @@
      "note": "Applied states it entered an accelerated share purchase agreement; value not stated in quote; counterparty to the purchase is likely a bank/market, not Besi. Also: Besi joining Applied's EPIC Center as innovation partner and expanded co-innovation beyond hybrid bonding.",
      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm"
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Besi's own product pages (seen only as search snippets; not opened) list the Datacon 8800 TC advanced (thermo-compression, 3D memory) and the 8800 CHAMEO ultra plus hybrid bonder. That fits the part, but I did not open the page, so it is not marked exact. The evidence on file (the Applied press release) only shows an equity stake.",
+    "source": {
+     "url": "https://www.besi.com/products-technology/product-details/product/datacon-8800-tc-advanced",
+     "says": "Datacon 8800 TC advanced: Thermo Compression bonding, with TC-CUF as the currently established process for 3D memory applications; two bond heads, up to 1,000 UPH.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Datacon 8800 TC advanced (TCB) and Datacon 8800 CHAMEO ultra plus (hybrid bonding); likely exact once the page is opened"
+   }
   },
   {
    "name": "Kulicke & Soffa",
@@ -27530,7 +27599,21 @@
     "source_type": "news",
     "date": "2025-07-15"
    },
-   "corrections": "Parent listing unverified (Hanwha Aerospace KRX:012450 is a hypothesis). Single news snippet; HBM bonder sales and Hanmi patent dispute unconfirmed by primary source."
+   "corrections": "Parent listing unverified (Hanwha Aerospace KRX:012450 is a hypothesis). Single news snippet; HBM bonder sales and Hanmi patent dispute unconfirmed by primary source.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Trade press says Hanwha Semitech has delivered SFM5 TC bonders to SK hynix since March 2025 and has a second-generation hybrid bonder (SHB2 Nano). I could not open a primary source, so this stays unverified. The company is a subsidiary of Hanwha Aerospace, so the listing is not clearly wrong.",
+    "source": {
+     "url": "https://cm.asiae.co.kr/en/article/2025032105281059182",
+     "says": "Hanwha Semitech TC bonder contract of 21 billion won for SK hynix HBM3E 12-stack lines.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "SFM5 Expert TC bonder (SK hynix HBM3E/HBM4 deliveries) and SHB2 Nano hybrid bonder, per trade press"
+   }
   },
   {
    "name": "SEMES",
@@ -27563,7 +27646,20 @@
     "source_type": "trade_press",
     "date": "2025-10-07"
    },
-   "corrections": "Subsidiary of Samsung Electronics (KRX:005930), parent listing right. Product claim from trade press only."
+   "corrections": "Subsidiary of Samsung Electronics (KRX:005930), parent listing right. Product claim from trade press only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Trade press (TrendForce, Asiae) says SEMES supplies TC-NCF bonders to Samsung and is only developing hybrid bonders. I could not open a primary page (fetch blocked), and SEMES has no filing or product page on file. Hybrid bonding is development, not production.",
+    "source": {
+     "url": "https://view.asiae.co.kr/en/article/2024060313461781042",
+     "says": "Semes, Mass Production of Next-Generation TC Bonder for HBM (headline only; page not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shinkawa / Yamaha Motor (Robotics)",
@@ -27642,7 +27738,21 @@
      "note": "Expanded strategic partnership and accelerated share purchase to ~20% of Besi; the partnership is a collaboration, value not stated, not a supply contract.",
      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm"
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Applied sells Kinex, a die-to-wafer hybrid bonding system co-developed with Besi (search snippet of Applied's own product page; not opened). It is a hybrid bonder but not a TCB. Its application to HBM stacking is limited so far. I could not open the page, so I did not mark it exact.",
+    "source": {
+     "url": "https://www.appliedmaterials.com/us/en/product-library/kinex-integrated-die-to-wafer-hybrid-bonding-system.html",
+     "says": "Co-developed with BE Semiconductor Industries N.V. (Besi), the industry leader in hybrid bonding, Kinex combines best-in-class bonding accuracy, advanced queue-time control, and exceptional system cleanliness.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Kinex integrated die-to-wafer hybrid bonding system (co-developed with Besi)"
+   }
   },
   {
    "name": "EV Group, SUSS MicroTec, Toray Engineering, SET (France), Finetech, LG Electronics",
@@ -27941,7 +28051,20 @@
     "date": "2026-03-02"
    },
    "listing_check": "TSE:6146",
-   "corrections": "Company release URL cited is the company's own but the 4,000 laser saw claim is labeled company_release yet unread; class hypothesis. No SEC route (Japanese filer)."
+   "corrections": "Company release URL cited is the company's own but the 4,000 laser saw claim is labeled company_release yet unread; class hypothesis. No SEC route (Japanese filer).",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Disco's own site, as shown in search results, lists DFG8540/8541/8640 grinders (including a dicing-before-grinding flow), DFP polishers and DFD dicing saws. It is very likely a maker of the grinding and dicing portion. The pages I could see did not mention HBM, the 30-50 micron thinning target or temporary bonding, and I could not open them.",
+    "source": {
+     "url": "https://disco.co.jp/eg/products/grinder/dfg8540.html",
+     "says": "DFG8540 can be integrated with DISCO's Dicing Before Grinding (DBG) system as well as polishers (DFP8140) for in-line processing (search snippet; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tokyo Seimitsu (Accretech)",
@@ -27975,7 +28098,20 @@
     "source_type": "company_site"
    },
    "listing_check": "TSE:7729",
-   "corrections": "Knowledge only; no source read."
+   "corrections": "Knowledge only; no source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Accretech's site, as shown in search results, lists PG-series polish grinders for back-side thinning, AD-series dicers and an inline ML dicing process. Its materials mention use in laminated memory and 3D packaging and 25 micron chips. It likely makes grinders and dicers for this part. I could not open the pages, so this stays unverified, and I saw no HBM-specific or temporary bonding claim.",
+    "source": {
+     "url": "https://www.accretech.com/en/product/semicon/semi/polish/index.html",
+     "says": "Polish Grinders: back surface of wafer covered by protective tape is finished with a grinder and polisher (search snippet; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Okamoto Machine Tool Works",
@@ -28074,7 +28210,20 @@
     "date": "2026-05"
    },
    "listing_check": "XETRA:SMHN",
-   "corrections": "Evidence is an aggregator snippet and an event page; hypothesis."
+   "corrections": "Evidence is an aggregator snippet and an event page; hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "SUSS's site, as shown in search results, lists the XBS300 temporary bonder (200/300 mm), the XBC300 Gen2 debonder with mechanical or excimer-laser options, and a W2W/D2W hybrid bonding platform. That matches the temporary bonding and debonding part of the node. I could not open the pages. A HBM-specific link rests on a financial-report snippet, and SUSS does not make grinders, dicers or TSV etch.",
+    "source": {
+     "url": "https://www.suss.com/en/products-solutions/bonding-solutions/temporary-bonding/xbc300-gen2",
+     "says": "Temporary bonding and debonding solutions: XBC300 Gen2 (title from search result; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tokyo Electron",
@@ -28107,7 +28256,20 @@
     "source_type": "company_site"
    },
    "listing_check": "TSE:8035",
-   "corrections": "Knowledge only; no source read. Broad toolmaker; HBM-specific bonders/debonders unconfirmed."
+   "corrections": "Knowledge only; no source read. Broad toolmaker; HBM-specific bonders/debonders unconfirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "A TEL presentation snippet lists Synapse V temporary bonder, Synapse Z Plus de-bonder, Synapse Si fusion/hybrid bonder and Ulucus LX laser lift-off, and TEL also makes etch and coater/developer tools. The names and categories were ambiguous in the snippet. I found no source tying them to HBM thinning flows, and I did not open a primary page.",
+    "source": {
+     "url": "https://semiconductor-digest.com/?p=30058",
+     "says": "TEL 3D integration product line with debonders and laser lift-off tools (search summary; page not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Lam Research",
@@ -28184,7 +28346,21 @@
     "date": "2026-11-12"
    },
    "listing_check": "NASDAQ:AMAT",
-   "corrections": "No quote pulled; the Besi release confirms hybrid bonding partnership with Besi (verified for that). TSV tools unconfirmed here."
+   "corrections": "No quote pulled; the Besi release confirms hybrid bonding partnership with Besi (verified for that). TSV tools unconfirmed here.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Search results show Applied sells Centura Silvia deep silicon etch, Producer InVia dielectric liner CVD, Endura Ventura PVD barrier/seed and Avila PECVD for TSV. That covers TSV etch and fill-related steps, not wafer grinding, temporary bonding or dicing. The only SEC quote on file is about hybrid-bonding co-innovation with Besi. I did not open the primary pages (fetch blocked).",
+    "source": {
+     "url": "https://www.appliedmaterials.com/us/en/semiconductor/markets-and-inflections/memory/hbm.html",
+     "says": "Applied Materials HBM page, listed in search results alongside Centura Silvia Etch and Endura Ventura PVD (page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "TSV etch, liner CVD and PVD barrier/seed tools (Centura Silvia, Producer, Endura Ventura); no grinders, temporary bonders or dicers"
+   }
   },
   {
    "name": "ACM Research",
@@ -28308,7 +28484,21 @@
     "source_type": "company_site"
    },
    "listing_check": "SSE STAR:688012",
-   "corrections": "Knowledge only."
+   "corrections": "Knowledge only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Trade press and a 2012 launch release show AMEC sells the Primo TSV200E, a 200 mm etch tool for 3DIC, MEMS and packaging. That is TSV etch only and the 300 mm version status is unconfirmed. I found no AMEC grinding, bonding, dicing or TSV fill tools, and no evidence of an HBM line. I could not open the page.",
+    "source": {
+     "url": "https://prnewswire.com/news-releases/advanced-micro-fabrication-equipment-inc-debuts-new-etch-tool-for-3dic-and-packaging-applications-142626586.html",
+     "says": "AMEC debuts new etch tool for 3DIC and packaging applications (headline from search result; page not opened)",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "TSV deep silicon etch tool (Primo TSV200E, 200 mm); no thinning, bonding, dicing or fill"
+   }
   },
   {
    "name": "Naura Technology",
@@ -28341,7 +28531,20 @@
     "source_type": "company_site"
    },
    "listing_check": "SZSE:002371",
-   "corrections": "Knowledge only."
+   "corrections": "Knowledge only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "My search found nothing on Naura TSV etch or plating tools, and the entry on file says 'not verified'. No usable evidence either way.",
+    "source": {
+     "url": "https://www.naura.com",
+     "says": "Not verified; no Naura TSV product page found in search",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Plasma-Therm",
@@ -28641,7 +28844,20 @@
    "corrections": "TSMC 6-K is a primary source but VIS has no own filing here. Needs a VIS or TWSE source. Listing and market cap not checked (no web budget used).",
    "class_corrections": [
     "The sentence is verified as TSMC's statement, but it does not say silicon (vs organic) interposers, volume, or that VIS ships to CoWoS today. Product claim stays unverified; link TSMC->VIS is only plausible-to-confirmed at the generic 'interposer production' level."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence is a TSMC 6-K sentence about outsourcing interposer production to VIS. I could not open a VIS primary source (no VIS site or filing was reachable). Not enough to call it exact.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000280/tsmctosell81ofvanguardinte.htm",
+     "says": "The proposed share sale will not affect TSMC's strategic relations with VIS, including outsourcing of interposer production and licensing of GaN technology to VIS.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "SkyWater Technology",
@@ -28685,7 +28901,21 @@
    "corrections": "Document is the FY2024 10-K (filed Mar 2025), now ~9 months old; look for FY2025 10-K. Not a CoWoS supplier on this evidence.",
    "class_corrections": [
     "Verified only that it holds a licensed interposer technology and has a roadmap; no statement of production or CoWoS-class supply. Capability claim = verified; 'makes today' = unverified."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K says the Florida facility adds interposer technology licensed from IMEC and that this will help accelerate its roadmap. That is a capability being built (low-volume, IBAS/DoD-funded), not a 300 mm mature-node interposer with TSVs and RDL in volume production. The part is a high-volume AI-package interposer.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1819974/000181997425000010/skyt-20241229.htm",
+     "says": "Our Florida facility adds unique interposer technology licensed from IMEC, and we expect it to also accelerate our roadmaps for other key technologies in this category including hybrid bonding, FOWLP, and assembly/test.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Developing/low-volume silicon interposer capability (IMEC-licensed, DoD-funded) plus FOWLP and wafer-level packaging"
+   }
   },
   {
    "name": "ASE Technology Holding (incl. SPIL)",
@@ -28758,7 +28988,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0001047127",
    "product_check": "unverified",
    "product_evidence": {
@@ -28770,10 +29000,25 @@
     "class_before": "verified"
    },
    "listing_check": "NASDAQ:AMKR (not re-verified)",
-   "corrections": "Better placed as consumer/assembler of interposers, not a maker.",
+   "corrections": "Better placed as consumer/assembler of interposers, not a maker. Confirmation 2026-12-11: makes 2.5D / HDFO advanced packaging and assembly using interposers, plus fine-line RDL interposer and molded interposer, not this part; listed under cowos-advanced-packaging instead.",
    "class_corrections": [
     "Fine-line RDL interposer / Si bridge / molded interposer are organic or bridge alternatives, not silicon interposer wafers; Amkor incorporates silicon interposers, no evidence it fabricates them. Different grade from the node product."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K says Amkor's packages may incorporate TSVs and silicon interposers and some FCBGA products use 2.5D, but Amkor sells packaging and assembly services. It does not say it fabricates silicon interposer wafers (these come from foundries). Its own offerings are RDL interposer, bridges and 2.5D assembly.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+     "says": "Some FCBGA products incorporate 2.5D technology, which utilizes high density silicon interposers to enable the integration of high-performance chips, such as high bandwidth memory and graphics processors, into a single package.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "2.5D / HDFO advanced packaging and assembly using interposers, plus fine-line RDL interposer and molded interposer",
+    "better_node": "cowos-advanced-packaging"
+   }
   },
   {
    "name": "Samsung Electronics (Foundry, I-Cube)",
@@ -28814,7 +29059,20 @@
    "corrections": "Captive use; needs Samsung annual report.",
    "class_corrections": [
     "Hypothesis only; no primary source."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "A search summary of Samsung pages says its foundry makes interposer wafers for I-Cube S 2.5D packages, which would be an exact match. I could not open the Samsung page (host not allowed), so I read no primary text. Production is mostly captive or for a few customers.",
+    "source": {
+     "url": "https://news.samsung.com/global/samsung-electronics-announces-availability-of-its-next-generation-2-5d-integration-solution-i-cube4-for-high-performance-applications",
+     "says": "I-Cube4 2.5D package with four HBMs and one logic die on a silicon interposer (search result summary, page not opened).",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Intel (Foveros / EMIB)",
@@ -28842,7 +29100,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0000050863",
    "product_check": "unverified",
    "product_evidence": {
@@ -28853,10 +29111,25 @@
     "date": "2026-01-23"
    },
    "listing_check": "NASDAQ:INTC (not re-verified)",
-   "corrections": "Different product (bridge) than the node; relabel or drop from silicon-interposer.",
+   "corrections": "Different product (bridge) than the node; relabel or drop from silicon-interposer. Confirmation 2026-12-11: makes EMIB silicon bridges and Foveros 3D stacking, mostly captive, not this part; listed under cowos-advanced-packaging instead.",
    "class_corrections": [
     "Node cited the NVIDIA 10-K with 'own knowledge, not sourced here', marked sec_filing: replace with this Intel 10-K. EMIB is a silicon bridge, a different grade from a full silicon interposer; 'silicon base-tile interposer' is hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Intel's 10-K supports EMIB, a small silicon bridge embedded in the package substrate, and Foveros uses active base tiles. Neither is a passive silicon interposer wafer sold as a part, and use is mostly captive. It fits the 2.5D/3D packaging node better.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "says": "Compute dies ... connected in a single package utilizing EMIB technology.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "EMIB silicon bridges and Foveros 3D stacking, mostly captive",
+    "better_node": "cowos-advanced-packaging"
+   }
   },
   {
    "name": "Silicon Box",
@@ -30598,7 +30871,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
@@ -30608,7 +30881,7 @@
     "date": "2026"
    },
    "listing_check": "TSE:6920",
-   "corrections": "Same as above. Orders/sales figures from lasertec.co.jp are company-stated actuals only if the page is a results statement; I could not open it, so class stays hypothesis. Product names ACTIS A200HiT/A300 unverified. Confirmation 2026-12-11: makes EUV actinic mask and blank inspection systems, not this part; listed under actinic-blank-inspection instead.",
+   "corrections": "Same as above. Orders/sales figures from lasertec.co.jp are company-stated actuals only if the page is a results statement; I could not open it, so class stays hypothesis. Product names ACTIS A200HiT/A300 unverified.",
    "class_corrections": [
     "Orders 237,504M yen and sales 230,485M yen: keep hypothesis until the page is read (would be verified if primary actual results)"
    ],
@@ -32272,7 +32545,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
@@ -32282,7 +32555,7 @@
     "date": "2025-09"
    },
    "listing_check": "TSE:4901",
-   "corrections": "Company release URL is plausible primary source but unopened; open to upgrade. Confirmation 2026-12-11: makes CMP slurry for hybrid bonding, buffing cleaner and post-CMP cleaners, not this part; listed under cmp-consumables instead.",
+   "corrections": "Company release URL is plausible primary source but unopened; open to upgrade.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32322,7 +32595,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
@@ -32332,7 +32605,7 @@
     "date": "2026-11-12"
    },
    "listing_check": "TSE:6361",
-   "corrections": "Evidence URL is irrelevant; needs Ebara primary source. Confirmation 2026-12-11: makes 300 mm CMP polishing tools with integrated post-CMP clean, not this part; listed under cmp-polishing-tools instead.",
+   "corrections": "Evidence URL is irrelevant; needs Ebara primary source.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32419,7 +32692,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
@@ -32429,7 +32702,7 @@
     "date": "2026"
    },
    "listing_check": "TSE:5384",
-   "corrections": "Wrong evidence URL (Fujifilm, not Fujimi). Known to engine tagged under gas-turbines chain; tag as ai-chips too. Confirmation 2026-12-11: makes CMP polishing slurries and abrasive powders (silica, alumina), not this part; listed under cmp-abrasive-particles-ceria-silica instead.",
+   "corrections": "Wrong evidence URL (Fujifilm, not Fujimi). Known to engine tagged under gas-turbines chain; tag as ai-chips too.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32469,7 +32742,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
@@ -32479,7 +32752,7 @@
     "date": "2026"
    },
    "listing_check": "XETRA:MRK",
-   "corrections": "Evidence URL irrelevant. Confirmation 2026-12-11: makes CMP slurries and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
+   "corrections": "Evidence URL irrelevant.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32519,7 +32792,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "cik": "0001666700",
    "sec_filer": true,
    "product_check": "unverified",
@@ -32531,7 +32804,7 @@
     "date": "2026-11-03"
    },
    "listing_check": "NYSE:Q (Qnity Electronics, Inc.; ticker from own knowledge, verify)",
-   "corrections": "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing. Confirmation 2026-12-11: makes CMP pads and slurries (consumables), not this part; listed under cmp-consumables instead.",
+   "corrections": "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32571,7 +32844,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
@@ -32581,7 +32854,7 @@
     "date": "2026-03-19"
    },
    "listing_check": "KOSDAQ:140860",
-   "corrections": "AFM metrology, not prep; weak fit. Confirmation 2026-12-11: makes Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation, not this part; listed under wafer-inspection-metrology instead.",
+   "corrections": "AFM metrology, not prep; weak fit.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32621,7 +32894,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
@@ -32631,7 +32904,7 @@
     "date": "2026-06-26"
    },
    "listing_check": "SSE STAR:688120",
-   "corrections": "Not read; hybrid-bond CMP unconfirmed. Confirmation 2026-12-11: makes CMP polishing equipment with integrated cleaning, and wafer thinning tools, not this part; listed under cmp-polishing-tools instead.",
+   "corrections": "Not read; hybrid-bond CMP unconfirmed.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32671,7 +32944,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
@@ -32681,7 +32954,7 @@
     "date": "2026-08-29"
    },
    "listing_check": "SZSE:300054",
-   "corrections": "Aggregator snippet only; CMP pad/slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP polishing pads, slurries and cleaners, not this part; listed under cmp-consumables instead.",
+   "corrections": "Aggregator snippet only; CMP pad/slurry maker per own knowledge.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32721,7 +32994,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
@@ -32731,7 +33004,7 @@
     "date": "2026-08-29"
    },
    "listing_check": "SSE STAR:688019",
-   "corrections": "Snippet only; CMP slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP slurries (copper, barrier, dielectric) and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
+   "corrections": "Snippet only; CMP slurry maker per own knowledge.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32771,7 +33044,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm",
@@ -32781,7 +33054,7 @@
     "date": "2026-11-10"
    },
    "listing_check": "XETRA:SMHN",
-   "corrections": "Bonder maker with plasma activation; bonder node is better fit. Confirmation 2026-12-11: makes Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology, not this part; listed under plasma-activation-modules instead.",
+   "corrections": "Bonder maker with plasma activation; bonder node is better fit.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -32842,7 +33115,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
@@ -32891,7 +33164,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "cik": "0000319201",
    "sec_filer": true,
    "product_check": "unverified",
@@ -32903,7 +33176,7 @@
     "date": "2026-02-24"
    },
    "listing_check": "NASDAQ:KLAC",
-   "corrections": "Generic metrology; weak fit for prep node. Confirmation 2026-12-11: makes Wafer inspection and metrology systems, not this part; listed under wafer-inspection-metrology instead.",
+   "corrections": "Generic metrology; weak fit for prep node.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -33248,7 +33521,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
@@ -33258,7 +33531,7 @@
     "date": "2026-02-25"
    },
    "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
-   "corrections": "Source integrator, not laser maker; class verified is too generous for the laser claim. Confirmation 2026-12-11: makes EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser, not this part; listed under euv-light-source instead.",
+   "corrections": "Source integrator, not laser maker; class verified is too generous for the laser claim.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -33433,7 +33706,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
@@ -33443,7 +33716,7 @@
     "date": "2026-02-25"
    },
    "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
-   "corrections": "Exhibit 8.1 proves a subsidiary exists, not collector work; class 'verified' too generous for the claim. Confirmation 2026-12-11: makes EUV light source vessel integration and collector servicing, not this part; listed under euv-light-source instead.",
+   "corrections": "Exhibit 8.1 proves a subsidiary exists, not collector work; class 'verified' too generous for the claim.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -34080,12 +34353,12 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "cik": "0001034983",
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "TSE:6479",
-   "corrections": "Small motors and encoders, not clearly servo drives; weak fit. Confirmation 2026-12-11: makes Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines, not this part; listed under precision-servo-motors-encoders instead.",
+   "corrections": "Small motors and encoders, not clearly servo drives; weak fit.",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -34651,7 +34924,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "It makes semiconductor-grade quartz sand and tubes from Chinese pegmatite, mostly for its own crucible and tube products. It is not Spruce Pine ore. I could not open its annual report to confirm the grade.",
+    "source": {
+     "url": "https://finance.eastmoney.com/a/202605273751504445.html",
+     "says": "Semiconductor-grade HPQ sand currently only for own use (snippet, 2026-05)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Chinese-pegmatite high-purity quartz sand (largely captive) and fused quartz products",
+    "better_node": "high-purity-quartz-silica-feed"
+   }
   },
   {
    "name": "Ferroglobe PLC",
@@ -34678,7 +34966,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The 20-F says it owns quartz quarries as captive input for its silicon metal and ferroalloys. Its high purity silicon efforts target batteries and fillers. Nothing shows Spruce Pine pegmatite ore or semiconductor crucible-grade 4N8+ sand. The quarry sites are in the US (South Carolina/Alabama), Spain and South Africa.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm",
+     "says": "we own and operate specialty, low ash, metallurgical quality coal mines in the United States, high purity quartz quarries in the United States, Spain and South Africa",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The quoted sentence is in the 20-F. It describes quartz quarries in the US, Spain and South Africa as captive inputs for Ferroglobe's silicon metal and ferroalloys. A search of the filing for Spruce Pine and crucible found nothing. No Spruce Pine pegmatite ore or semiconductor crucible-grade 4N8+ sand is mentioned. The Spruce Pine HPQ sources I know of are other companies (The Quartz Corp, Sibelco), which I did not re-check here. A \"no\" verdict fits."
+   },
+   "corrections": "Confirmation 2026-12-11: The 20-F says it owns quartz quarries as captive input for its silicon metal and ferroalloys. Its high purity silicon efforts target batteries and fillers. Nothing shows Spruce Pine pegmatite ore or semiconductor crucible-grade 4N8+ sand. The quarry sites are in the US (South Carolina/Alabama), Spain and South Africa."
   },
   {
    "name": "Graphene & Solar Technologies Ltd (Ausquartz)",
@@ -34715,7 +35018,22 @@
     "date": "2026-02-25"
    },
    "listing_check": "OTC:GSTX",
-   "corrections": "SEC 10-K (filed 2026-02-25) exists, but it says it acquired a portfolio aiming at HPQ sand; Ausquartz is Australian silica sand, semiconductor-grade purity (4N+) unproven. Not Spruce Pine ore. Micro-cap OTC; market cap unknown."
+   "corrections": "SEC 10-K (filed 2026-02-25) exists, but it says it acquired a portfolio aiming at HPQ sand; Ausquartz is Australian silica sand, semiconductor-grade purity (4N+) unproven. Not Spruce Pine ore. Micro-cap OTC; market cap unknown.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "It sells Australian quartz sand through its Ausquartz unit, described only by aggregators as a pilot-scale HPQ operation in Melbourne. It is not Spruce Pine ore and has no shown semiconductor crucible grade. Its filing language is not grade-qualified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm",
+     "says": "GSTX acquired a portfolio specializing in making high purity quartz sand, silicon, polysilicon and wafers; Ausquartz is an Australian HPQ company",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Australian quartz/silica sand, pilot-scale high purity quartz, not Spruce Pine and not shown to be crucible grade",
+    "better_node": "high-purity-quartz-silica-feed"
+   }
   },
   {
    "name": "Lianyungang Southeast Quartz",
@@ -42356,7 +42674,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I strongly believe from memory that TEL makes etch, CVD/ALD, furnaces and cleaning tools, which fits this part. I could not open a TEL or filing source to quote, so I am not marking exact.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "says": "Applied 10-K names Tokyo Electron among principal competitors (from memory, not re-quoted).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ASM International",
@@ -42494,7 +42825,20 @@
     "date": "2026-02-17"
    },
    "listing_check": "TSE:6361 (from my knowledge)",
-   "corrections": "Nova's 20-F mentions Ebara as a past supplier of products later sold to chipmakers, but the product is not stated in the text I saw. Flowserve names Ebara as a pump competitor. The CMP claim stays unconfirmed."
+   "corrections": "Nova's 20-F mentions Ebara as a past supplier of products later sold to chipmakers, but the product is not stated in the text I saw. Flowserve names Ebara as a pump competitor. The CMP claim stays unconfirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results show Ebara product pages for the F-REX300 CMP system with built-in cleaning, so it very likely makes CMP tools. I could not open the page, so I cannot mark it exact. The cited Nova filing and Applied 10-K do not support it.",
+    "source": {
+     "url": "https://ebara.co.jp/en/products/details/FREX300XA.html",
+     "says": "F-REX CMP system with multi-step chemical cleaning, dry-in/dry-out (as summarized by search; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "SCREEN Holdings",
@@ -42559,7 +42903,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results show Hitachi High-Tech's own pages for a dry etch system line (9000 series microwave ECR conductor etch for 300 mm wafers, DCR 9060 series launched Nov 2024), so it very likely makes etch tools. I could not open the page to quote it, so I cannot mark it exact. It makes no deposition or CMP tools.",
+    "source": {
+     "url": "https://www.hitachi-hightech.com/us/en/products/semiconductor-manufacturing/dry-etch-systems/conductor/9000.html",
+     "says": "9000 platform incorporates the microwave ECR plasma etching chamber; supports 300mm wafers (as summarized by search; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ULVAC",
@@ -42584,7 +42941,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The ULVAC site did not resolve. From memory ULVAC makes sputtering/PVD, CVD, etch and ashing tools plus vacuum pumps, which fits, but I have no opened source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "says": "Own knowledge only; no ULVAC source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Canon Anelva",
@@ -42612,7 +42982,20 @@
    "corrections": "The only SEC hit was Intevac, so I found no primary source for Canon Anelva's PVD products. The parent listing is plausible.",
    "class_corrections": [
     "no usable evidence in the filing cited"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Third-party MRAM directory says Canon Anelva supplies 200/300 mm PVD sputtering, IBE and RIE tools, and Canon's site lists front-end sputtering tools, but I could not open a primary page. Likely a maker of PVD and etch tools but it is niche (MRAM, disk, 3D NAND), not mainstream CVD/etch/CMP.",
+    "source": {
+     "url": "https://mram-info.com/canon-anelva",
+     "says": "Canon ANELVA collaborates with over 20 R&D centers and device manufacturers on 200- and 300-mm wafer-compliant PVD (sputtering), IBE, and RIE equipment for MRAM manufacturing.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tazmo",
@@ -42643,7 +43026,22 @@
    "corrections": "No SEC filing mentions Tazmo and the cited Applied 10-K is irrelevant. It is a small coater/developer maker.",
    "class_corrections": [
     "evidence URL irrelevant; hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From memory Tazmo's semiconductor line is coater/developer (resist track) equipment and wet process equipment, plus display equipment. Coater/developer is a litho-track tool, not deposition/etch/CMP/clean. Not verified against a primary source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "says": "Own knowledge only; no Tazmo source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Coater/developer tracks and wet process equipment (small)",
+    "better_node": "resist-coat-develop-track"
+   }
   },
   {
    "name": "Shibaura Mechatronics",
@@ -42674,7 +43072,20 @@
    "corrections": "No relevant SEC mention. The only SEC hits were unrelated companies, and the cited Applied 10-K is irrelevant.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and the Shibaura site did not resolve, so no primary source was opened. From memory Shibaura makes single-wafer wet cleaning and plasma etch/ash tools, which would fit the clean/etch part, but this is unverified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "says": "Own knowledge only; no primary source opened for Shibaura.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Samco Inc",
@@ -42705,7 +43116,22 @@
    "corrections": "Samco is not new to the engine: the optical chain already holds it as TSE Prime:6387. Its AI-chip relevance is minimal, being compound-semiconductor and MEMS tools.",
    "class_corrections": [
     "new_to_engine: false"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "To my knowledge Samco's tools are research and low-volume systems on small wafers, not high-volume 300 mm production tools. This is a near miss to the 300 mm production-grade part. I could not open a primary source.",
+    "source": {
+     "url": "https://www.samco.co.jp/en/products/",
+     "says": "Own knowledge, not verified: Samco makes RIE, ICP etch, PECVD and ALD systems for compound semiconductors and MEMS.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Small-batch or single-wafer plasma etch, PECVD and ALD systems for compound semiconductors, MEMS and R&D",
+    "better_node": "dram-deposition-etch-equipment"
+   }
   },
   {
    "name": "Koyo Thermo Systems",
@@ -42733,7 +43159,20 @@
    "corrections": "No source found. A subsidiary, so the listing belongs to the parent.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Koyo Thermo makes vertical batch diffusion/oxidation/LPCVD furnaces, including a 300 mm model (up to 100 wafers per batch), which fits the 'thermal' part of this node. I found only a distributor catalog, not Koyo's own page or a filing, and no primary source could be opened (search budget used up, fetches blocked). It is not a maker of deposition, etch, CMP or clean tools. Likely a thermal-only match, unconfirmed.",
+    "source": {
+     "url": "https://www.directindustry.com/prod/koyo-thermos-systems/product-21834-615198.html",
+     "says": "Large-batch mass-production type vertical diffusion furnace can process a maximum of 100 wafers (300-mm / 12-inch) or 16 FOUPs a batch.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Wonik IPS",
@@ -42803,7 +43242,20 @@
    "corrections": "No relevant SEC mention.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Directory and press profiles list ALD, CVD (PECVD, UHV CVD) and a new ALG tool shipped in May 2026, which fits the deposition part. No primary page was opened and I found no epitaxy product, so that claim part is unsupported.",
+    "source": {
+     "url": "https://www.komachine.com/en/companies/jusung-engineering-co-ltd",
+     "says": "Semiconductor lineup: SDP CVD, TSD CVD, SD CVD, UHV CVD, dry etch, ALD and CVD Guidance Series (as summarized by search)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "PSK Inc",
@@ -42834,7 +43286,21 @@
    "corrections": "No SEC mention. Its dry strip claim is from my knowledge only.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "PSK makes plasma strip and descum tools used for DRAM and NAND on 300 mm wafers. That is a resist-removal and dry-clean step, not deposition, etch, CMP, wet clean or thermal. It is adjacent, and it fits the node only loosely under 'clean'. I could not open a primary source.",
+    "source": {
+     "url": "https://www.pskinc.com/eng/product/product.php",
+     "says": "Own knowledge, not verified: PSK supplies dry strip and descum equipment to memory fabs.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Dry strip (photoresist ashing), descum and dry-clean plasma tools"
+   }
   },
   {
    "name": "Eugene Technology",
@@ -42865,7 +43331,20 @@
    "corrections": "No SEC mention.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Trade press says LPCVD is over half of sales, with single-type LPCVD (BlueJay) sold to Samsung, SK hynix and Micron for DRAM. That fits the deposition and thermal part, but no primary company page was opened.",
+    "source": {
+     "url": "https://view.asiae.co.kr/en/article/2025102007591449679",
+     "says": "Eugene Technology supplies all three major DRAM makers; LPCVD makes up more than half of its sales and epitaxy applications are growing",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "TES Co",
@@ -42896,7 +43375,20 @@
    "corrections": "Not searched in SEC beyond the generic pass; no evidence found.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (search budget used up). From memory TES makes PECVD/CVD, dry clean and gas-phase etch tools for memory fabs, which would fit, but this is unverified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "says": "Own knowledge only; the on-file Applied Materials 10-K link does not describe TES.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "SEMES",
@@ -42918,7 +43410,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From my own knowledge SEMES, a Samsung Electronics subsidiary, makes wet clean, coater/developer track, CMP-related and some etch and deposition tools, mainly for Samsung. The wet-clean match looks likely, but captive volume is not merchant supply. I could not open a primary source.",
+    "source": {
+     "url": "https://www.semes.com/eng/",
+     "says": "Own knowledge, not verified: SEMES supplies cleaning, track and other semiconductor equipment, largely to Samsung fabs.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hanwha Semitech",
@@ -42940,7 +43445,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Its documented products are back-end bonders (wire, flip-chip, die, TC and hybrid bonders). One profile mentions PECVD/ALD but no product evidence was found. The engine note already says it is not core wafer deposition.",
+    "source": {
+     "url": "https://www.koreaherald.com/article/10682137",
+     "says": "Hanwha Semitech second-generation hybrid bonder SHB2 Nano; TC bonder supplied to SK Hynix for HBM",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Thermo-compression and hybrid bonders for HBM stacking, plus die/flip-chip/wire bonders",
+    "better_node": "tc-hybrid-bonders"
+   }
   },
   {
    "name": "Naura Technology",
@@ -42965,7 +43485,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From my own knowledge Naura sells production etch, PVD, CVD, furnace, cleaning and ALD tools for 300 mm fabs and is China's largest WFE maker, so a match is likely. I could not open an annual report or product page, so I am not marking it exact.",
+    "source": {
+     "url": "https://www.naura.com/en",
+     "says": "Own knowledge, not verified: Naura product lines include etch, PVD, CVD, vertical furnace, wet clean and ALD equipment.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "AMEC (Advanced Micro-Fabrication Equipment)",
@@ -42990,7 +43523,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Trade press describes Primo CCP/ICP etch tools (AD-RIE, iDEA, XD-RIE) and Prismo MOCVD, so it very likely makes plasma etch, but I could not open any AMEC page (hosts blocked) and the file's cited source is Applied Materials' 10-K, which does not support the claim. MOCVD for LED and LPCVD are only partly in scope.",
+    "source": {
+     "url": "https://www.electronicsforu.com/news/six-semiconductor-tools-target-advanced-chipmaking",
+     "says": "Primo XD-RIE high-aspect-ratio etcher for advanced memory, four-chamber PECVD architecture, 12-inch molybdenum ALD; Prismo series MOCVD",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Piotech (Tuojing)",
@@ -43026,7 +43572,20 @@
     "date": "2026-02-24"
    },
    "listing_check": "SSE STAR:688072 (from my knowledge)",
-   "corrections": "MKS's 10-K names Piotech only in a list of Chinese customers. That does not confirm that it makes deposition tools."
+   "corrections": "MKS's 10-K names Piotech only in a list of Chinese customers. That does not confirm that it makes deposition tools.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From my own knowledge Piotech sells PECVD, ALD, SACVD and HDPCVD tools to Chinese 300 mm fabs, so a match is likely. The only file evidence is a MKS filing naming Piotech as a customer, which does not show what Piotech makes. I could not open a Piotech or STAR Market filing.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1049502/000104950226066820/mksi-20251231.htm",
+     "says": "MKS lists Piotech among Chinese semiconductor equipment customers (customer reference only; does not show Piotech's products).",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hwatsing Technology",
@@ -43057,7 +43616,20 @@
    "corrections": "Zero SEC hits.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Trade press and exchange-listing summaries say its main products are Universal-300 series CMP machines, with over 1,000 units shipped. I could not open a primary page and found no source on post-CMP clean, though CMP tools are integrated with cleaning.",
+    "source": {
+     "url": "https://www.itiger.com/news/1168159624",
+     "says": "Hwatsing Technology (688120.SH) reports cumulative shipments of over 800 CMP equipment units",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Kingsemi (Hefei Kingsemi / Shenyang)",
@@ -43088,7 +43660,22 @@
    "corrections": "Only an ACM Research hit; the quote was not examined.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "A search result quoting its exchange listing says its line is spin coater/developer, spray coater, scrubber, wet etcher and single-wafer cleaner. Coater/developer tracks are a separate part, and the cleaners are the only in-scope item. Production use of its cleaners at 300 mm was not confirmed, and I found no Hefei operation (it is Shenyang-based).",
+    "source": {
+     "url": "https://www.sse.com.cn/star/en/marketdata/snapshot/c/5539589.shtml",
+     "says": "KINGSEMI's full line-up includes spin coater/developer, spray coater, scrubber, wet etcher, single-wafer cleaner (as summarized by search)",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Coater/developer tracks (main product), plus scrubbers and single-wafer cleaners",
+    "better_node": "resist-coat-develop-track"
+   }
   },
   {
    "name": "ACM Research (ACM Shanghai)",
@@ -43165,7 +43752,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "KLA/SPTS literature in search results lists Omega plasma etch (Rapier DSi), Delta PECVD and Sigma PVD, supporting the claim, with wafer sizes 100-300 mm. I could not open the pages. These are aimed at MEMS, packaging, power and photonics, so they are not leading-edge 300 mm logic or DRAM front-end tools.",
+    "source": {
+     "url": "https://kla.com/products/chip-manufacturing/deposition",
+     "says": "Delta PECVD (SiO, SiN); Sigma PVD supporting 100 to 300 mm wafers; Omega plasma etch (as summarized by search; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Oxford Instruments (Plasma Technology)",
@@ -43189,7 +43789,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "To my knowledge these are research and compound-semiconductor tools, not production 300 mm fab tools. Also, Oxford Instruments announced the sale of its Plasma Technology business to Quantum Design in 2025, so the LSE:OXIG listing is likely stale. Unverified: no source could be opened.",
+    "source": {
+     "url": "https://plasma.oxinst.com/products",
+     "says": "Own knowledge, not verified: Plasma Technology offers ICP etch, ALE, ALD and PECVD systems aimed at R&D and compound semiconductor device makers.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Plasma etch, ALD and PECVD tools for R&D, compound semiconductors and small-wafer (up to 200 mm) pilot or low-volume production",
+    "better_node": "dram-deposition-etch-equipment"
+   },
+   "listing_check": "unlisted, parent Quantum Design (private); sold by Oxford Instruments LSE:OXIG in 2025"
   },
   {
    "name": "CVD Equipment Corp",
@@ -43240,7 +43856,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "PVA TePla mainly makes crystal-growing furnaces and plasma and vacuum systems. It does not make production CVD, etch, CMP or clean tools for front-end fabs. The crystal puller line fits the wafer-making equipment node better. I could not open a primary source.",
+    "source": {
+     "url": "https://www.pvatepla.com/en/products/",
+     "says": "Own knowledge, not verified: PVA TePla's Semiconductor segment makes crystal-growing systems and plasma and vacuum equipment.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Crystal-growing furnaces (silicon and SiC), and plasma systems and metrology for industrial and semiconductor uses",
+    "better_node": "crystal-growth-wafering-equipment"
+   }
   },
   {
    "name": "Plasma-Therm",
@@ -43313,7 +43944,22 @@
    "corrections": "No SEC check run.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "To my knowledge Scientech's business is wet bench and wet process equipment, much of it for TSMC advanced packaging and mature-node and back-end steps. It does not make the main deposition, etch, CMP or thermal tools, and its clean tools are not clearly 300 mm leading-edge single-wafer clean. The wet-process packaging node fits better. I could not open a primary source.",
+    "source": {
+     "url": "https://www.scientech.com.tw/en",
+     "says": "Own knowledge, not verified: Scientech makes wet process and wet bench equipment for Taiwanese semiconductor and packaging customers.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wet benches and wet process equipment, plus wet-process, thinning and dispensing tools for Taiwan advanced packaging",
+    "better_node": "wet-process-grinding-equipment"
+   }
   },
   {
    "name": "Revasum",
@@ -43344,7 +43990,22 @@
    "corrections": "Revasum's tools are mainly grinders and polishers for SiC and silicon. It is marginal for AI-accelerator CMP. The only SEC hit was Firsthand Technology Value Fund, which is not evidence for the product.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "To my knowledge Revasum's grinders and CMP tools are aimed at SiC wafer making and thinning, mostly 150/200 mm. They are not leading-edge 300 mm fab CMP with integrated post-CMP clean. They fit the wafer-making equipment node better. I could not open a primary source.",
+    "source": {
+     "url": "https://www.revasum.com/products",
+     "says": "Own knowledge, not verified: Revasum sells the 7AF-HMG grinder and 6EZ/7AF CMP systems for SiC and silicon substrates.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wafer grinders and CMP polishers mainly for 150/200 mm SiC and silicon (wafer-making and device-wafer thinning)",
+    "better_node": "crystal-growth-wafering-equipment"
+   }
   },
   {
    "name": "Linde plc",
@@ -44319,7 +44980,20 @@
    "corrections": "The capacity-doubling claim comes from an industry-report aggregator page, which is hypothesis.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Patents assigned to Sumitomo Osaka Cement on electrostatic chucks exist (e.g. US 12,249,492 B2 on a chuck with focus ring), which points to ESC work. The search gave only patent records, no product page or report, so current commercial production and the capacity-doubling claim are unconfirmed. The only source on file is a market-research blog.",
+    "source": {
+     "url": "https://patentsgazette.uspto.gov/week10/OG/html/1532-2/US12249492-20250311.html",
+     "says": "US 12,249,492 B2 (granted March 2025), assigned to Sumitomo Osaka Cement: chuck with dielectric substrate, internal adsorption electrode, metal base, focus ring (as summarised by search result; not opened).",
+     "source_type": "patent",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Toto Ltd. (Toto Advanced Ceramics)",
@@ -44351,7 +45025,20 @@
    "corrections": "The ESC business is reported by a news article only. FGI's 10-K confirms Toto as a sanitaryware company, not as an ESC maker.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Toto Advanced Ceramics is widely reported to make electrostatic chucks, but the only source on file is trade press and the Toto site could not be opened. No primary source read.",
+    "source": {
+     "url": "https://www.techtimes.com/articles/317858/20260606/toto-electrostatic-chuck-unit-outearns-toilet-business-ai-nand-demand-pushes-20-capacity-expansion.htm",
+     "says": "Toto ESC unit outearns toilet business; AI/NAND demand pushes 20% capacity expansion (headline on file, not opened).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shinko Electric Industries",
@@ -44569,7 +45256,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The company site could not be opened (host not allowed in this session). From general knowledge Shin-Etsu Quartz makes fused quartz and synthetic fused silica semiconductor parts, which fits the claim, but no source was read, so it cannot be graded exact.",
+    "source": {
+     "url": "https://www.shinetsu.co.jp/",
+     "says": "Not opened; fused quartz/synthetic silica semiconductor parts from own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tosoh Corporation (Tosoh Quartz)",
@@ -44595,7 +45295,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Tosoh group has a quartz glass business (Tosoh Quartz) supplying semiconductor equipment parts from own knowledge. The Tosoh site could not be opened, so no source was read.",
+    "source": {
+     "url": "https://www.tosoh.com/",
+     "says": "Not opened (host not allowed); fused quartz parts from own knowledge.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "AGC Inc.",
@@ -44621,7 +45334,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -44663,7 +45376,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself says coating, not bulk ceramic. Tocalo is known for thermal-spray and yttria plasma-resistant coatings applied to chamber parts, which is a surface-treatment service and not sintered ceramic, quartz or ESC bodies. The company site was not reachable, so this rests on own knowledge.",
+    "source": {
+     "url": "https://www.tocalo.co.jp/",
+     "says": "Not opened (host not allowed); thermal spray/yttria coating from own knowledge.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Thermal-spray and yttria plasma-resistant coatings on chamber parts (coating service)",
+    "better_node": "wfe-ceramic-quartz-parts"
+   }
   },
   {
    "name": "Maruwa Co., Ltd.",
@@ -44767,7 +45495,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Tokai Carbon is known for graphite and for SiC-coated graphite and CVD-SiC parts for semiconductor, which would sit within the SiC part of this node. The site could not be opened, so nothing was verified.",
+    "source": {
+     "url": "https://www.tokaicarbon.co.jp/",
+     "says": "Not opened (host not allowed); CVD-SiC and SiC-coated graphite from own knowledge.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mico Ltd. / KoMiCo (incl. Mico Ceramics)",
@@ -44872,7 +45613,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search summaries (semi.org member directory, komachine) describe Wonik QnC as a maker of quartz ware and ceramic ware (Al2O3, Y2O3, YAG, SiC, AlN) for semiconductor with a coating and cleaning business. This fits the node, but I did not open a primary company or filing page, and the company site was not reachable.",
+    "source": {
+     "url": "https://www.semi.org/en/resources/member-directory/wonik-qnc",
+     "says": "Specialized in complex material components for semiconductor and display; core business is quartz ware and ceramic ware (search result summary, page not opened).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "LK Engineering / Egisco (Korean ESC entrants)",
@@ -45137,7 +45891,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "drop",
+   "verdict": "keep_flagged",
    "cik": "0001046179",
    "sec_filer": true,
    "confirmation": {
@@ -58147,6 +58901,192 @@
     }
    ],
    "moved_from": "japanese-servo-motors-controllers"
+  },
+  {
+   "name": "Tocalo Co., Ltd.",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "3433",
+   "country": "Japan",
+   "node_id": "wfe-ceramic-quartz-parts",
+   "makes": "Thermal-spray and yttria plasma-resistant coatings on chamber parts (coating service)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.tocalo.co.jp/",
+     "says": "Not opened (host not allowed); thermal spray/yttria coating from own knowledge.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "precision-ceramics-esc-quartz-parts"
+  },
+  {
+   "name": "Intel (Foveros / EMIB)",
+   "status": "public",
+   "exchange": "NASDAQ",
+   "ticker": "INTC",
+   "cik": "0000050863",
+   "country": "US",
+   "node_id": "cowos-advanced-packaging",
+   "makes": "EMIB silicon bridges and Foveros 3D stacking, mostly captive",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "says": "Compute dies ... connected in a single package utilizing EMIB technology.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "silicon-interposer"
+  },
+  {
+   "name": "Graphene & Solar Technologies Ltd (Ausquartz)",
+   "status": "public",
+   "exchange": "OTC",
+   "ticker": "GSTX",
+   "cik": "0001497649",
+   "country": "US / Australia",
+   "node_id": "high-purity-quartz-silica-feed",
+   "makes": "Australian quartz/silica sand, pilot-scale high purity quartz, not Spruce Pine and not shown to be crucible grade",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm",
+     "says": "GSTX acquired a portfolio specializing in making high purity quartz sand, silicon, polysilicon and wafers; Ausquartz is an Australian HPQ company",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "spruce-pine-hpq-ore"
+  },
+  {
+   "name": "Jiangsu Pacific Quartz (Shiying Gufen)",
+   "status": "public",
+   "exchange": "SSE",
+   "ticker": "603688",
+   "country": "China",
+   "node_id": "high-purity-quartz-silica-feed",
+   "makes": "Chinese-pegmatite high-purity quartz sand (largely captive) and fused quartz products",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://finance.eastmoney.com/a/202605273751504445.html",
+     "says": "Semiconductor-grade HPQ sand currently only for own use (snippet, 2026-05)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "spruce-pine-hpq-ore"
+  },
+  {
+   "name": "Kingsemi (Hefei Kingsemi / Shenyang)",
+   "status": "public",
+   "exchange": "SSE STAR",
+   "ticker": "688037",
+   "country": "China",
+   "node_id": "resist-coat-develop-track",
+   "makes": "Coater/developer tracks (main product), plus scrubbers and single-wafer cleaners",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sse.com.cn/star/en/marketdata/snapshot/c/5539589.shtml",
+     "says": "KINGSEMI's full line-up includes spin coater/developer, spray coater, scrubber, wet etcher, single-wafer cleaner (as summarized by search)",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "wfe-deposition-etch-cmp"
+  },
+  {
+   "name": "Oxford Instruments (Plasma Technology)",
+   "status": "public",
+   "exchange": "LSE",
+   "ticker": "OXIG",
+   "country": "UK",
+   "node_id": "dram-deposition-etch-equipment",
+   "makes": "Plasma etch, ALD and PECVD tools for R&D, compound semiconductors and small-wafer (up to 200 mm) pilot or low-volume production",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://plasma.oxinst.com/products",
+     "says": "Own knowledge, not verified: Plasma Technology offers ICP etch, ALE, ALD and PECVD systems aimed at R&D and compound semiconductor device makers.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "wfe-deposition-etch-cmp"
+  },
+  {
+   "name": "Samco Inc",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "6387",
+   "country": "Japan",
+   "node_id": "dram-deposition-etch-equipment",
+   "makes": "Small-batch or single-wafer plasma etch, PECVD and ALD systems for compound semiconductors, MEMS and R&D",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.samco.co.jp/en/products/",
+     "says": "Own knowledge, not verified: Samco makes RIE, ICP etch, PECVD and ALD systems for compound semiconductors and MEMS.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "wfe-deposition-etch-cmp"
+  },
+  {
+   "name": "Tazmo",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "6266",
+   "country": "Japan",
+   "node_id": "resist-coat-develop-track",
+   "makes": "Coater/developer tracks and wet process equipment (small)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "says": "Own knowledge only; no Tazmo source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "wfe-deposition-etch-cmp"
   }
  ],
  "buyers": [],
@@ -60840,456 +61780,6 @@
    ]
   },
   {
-   "name": "TSMC",
-   "status": "public",
-   "makes": "HBM4 logic base die for some HBM makers (reported, not verified here)",
-   "exchange": "TWSE/NYSE",
-   "ticker": "2330 / TSM",
-   "country": "Taiwan",
-   "market_cap_usd": null,
-   "new_to_engine": false,
-   "position": "Foundry for base die",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
-     "says": "Not a source for TSMC; placed from map record known_makers.",
-     "class": "hypothesis",
-     "source_type": "sec_filing",
-     "date": "2026-10-09"
-    }
-   ],
-   "confidence": "medium",
-   "node_id": "dram-die-fab",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "cik": "0001046179",
-   "sec_filer": true,
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "From own knowledge: TSMC makes logic-process base dies for HBM4 (N12/N5-class) but does not make DRAM core dies, so it covers only half of this part. Could not verify this session: the web search budget ran out and company hosts were not reachable.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
-     "says": "No usable source opened; judgement from own knowledge of TSMC HBM4 base-die announcements (unverified).",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication",
-    "better_node": "leading-edge-logic-fab"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication, not this part; listed under leading-edge-logic-fab instead."
-  },
-  {
-   "name": "Cymer (ASML Holding)",
-   "status": "subsidiary",
-   "country": "United States",
-   "makes": "Integrates the TRUMPF laser with droplet generator and pre-pulse into the EUV source; builds seed/pre-pulse stages (hypothesis)",
-   "parent": "Euronext Amsterdam/Nasdaq:ASML",
-   "ticker": "ASML",
-   "exchange": "Euronext Amsterdam / Nasdaq",
-   "position": "Source integrator, not laser maker",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
-     "says": "ASML 20-F 2025 describes an improved EUV light source delivering more power at wafer level.",
-     "class": "verified",
-     "source_type": "sec_filing",
-     "date": "2026-02-25"
-    }
-   ],
-   "confidence": "medium",
-   "sec_filer": true,
-   "new_to_engine": false,
-   "node_id": "euv-co2-drive-laser",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
-    "says": "20-F mentions improved EUV source; does not say Cymer makes the CO2 laser (TRUMPF does).",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-02-25"
-   },
-   "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
-   "corrections": "Source integrator, not laser maker; class verified is too generous for the laser claim. Confirmation 2026-12-11: makes EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser, not this part; listed under euv-light-source instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The ASML 20-F on file does not say Cymer makes the CO2 drive laser. From own knowledge, TRUMPF makes the high-power CO2 amplifier chain, and Cymer integrates it into the EUV source with the droplet generator and pre-pulse, which is source integration and not the laser itself.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
-     "says": "ASML 20-F 2025 describes an improved EUV light source delivering more power at wafer level.",
-     "source_type": "sec_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser",
-    "better_node": "euv-light-source"
-   }
-  },
-  {
-   "name": "ASML (Cymer, San Diego) - source integration and collector refurbishment/cleaning",
-   "status": "public",
-   "makes": "Builds the source vessel into which the collector is installed; may service or refurbish collectors in-house. Not shown to manufacture the mirror itself.",
-   "country": "Netherlands / US",
-   "exchange": "Euronext Amsterdam / Nasdaq",
-   "ticker": "ASML",
-   "sec_filer": true,
-   "cik": "0000937966",
-   "new_to_engine": false,
-   "mentions_ai": "yes",
-   "position": "Integrator and customer, not mirror maker",
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
-     "says": "ASML subsidiary list, filed with 20-F 2026-02-25; no collector-specific statement found in SEC full-text search for 'EUV collector' or 'collector mirror' (0 hits).",
-     "class": "verified",
-     "source_type": "sec_filing",
-     "date": "2026-02-25"
-    }
-   ],
-   "node_id": "euv-collector-mirror",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
-    "says": "Subsidiary list only; no collector statement.",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-02-25"
-   },
-   "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
-   "corrections": "Exhibit 8.1 proves a subsidiary exists, not collector work; class 'verified' too generous for the claim. Confirmation 2026-12-11: makes EUV light source vessel integration and collector servicing, not this part; listed under euv-light-source instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The claim itself says ASML builds the source vessel and may service collectors, and that manufacture of the mirror is not shown. A SEC full-text search found no collector statement. ASML integrates and services the collector but is not shown to make the multilayer-coated mirror.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
-     "says": "ASML subsidiary list, filed with 20-F 2026-02-25; no collector-specific statement found in SEC full-text search for 'EUV collector' or 'collector mirror' (0 hits).",
-     "source_type": "sec_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "EUV light source vessel integration and collector servicing",
-    "better_node": "euv-light-source"
-   }
-  },
-  {
-   "name": "AGC Inc.",
-   "status": "public",
-   "exchange": "Tokyo Stock Exchange",
-   "ticker": "5201",
-   "country": "Japan",
-   "makes": "EUV mask blanks and low-expansion glass substrates, from its Electronics division. It also makes synthetic quartz.",
-   "position": "Second dominant EUV blank maker.",
-   "capacity": "Expanding at its Fukushima site (reported); size not disclosed.",
-   "product_revenue_share": "Unknown. AGC is a large glass and chemicals group and EUV blanks are a small share of sales (hypothesis).",
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/17/news040.html",
-     "says": "AGC is expanding EUV photomask blank capacity at its Fukushima site",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "2025-12-17"
-    }
-   ],
-   "node_id": "euv-lithography",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
-    "says": "AGC plans to expand EUVL blank capacity (company release, not opened here)",
-    "class": "management_projection",
-    "source_type": "company_release",
-    "date": "2023-04-27"
-   },
-   "listing_check": "Tokyo Stock Exchange:5201 (not verified here)",
-   "corrections": "Not an SEC filer. Search overview names AGC as EUV blank source; one low-quality report claims >59% share (conflicts with Hoya-led claims; hypothesis). Fukushima expansion claim is trade press (hypothesis). Merge with the euv-mask-blanks-pellicles entry. Confirmation 2026-12-11: makes EUV mask blanks and low-expansion glass substrates, not this part; listed under euv-mask-blanks-pellicles instead.",
-   "class_corrections": [
-    "'only maker handling glass to coating' is company self-claim, not verified",
-    "Capacity expansion ~30% above 2025 in AGC release 2023-04-27 is management_projection (already so); trade-press Fukushima claim hypothesis"
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "AGC supplies EUV mask blanks and glass substrates, which are one input to EUV lithography, not the scanner/optics/source system the part describes. Web access was blocked (search budget exhausted, hosts unresolvable), so this rests on prior knowledge.",
-    "source": {
-     "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
-     "says": "Not opened. Prior knowledge: AGC makes EUVL mask blanks; the on-file release is about expanding EUVL blank capacity.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "EUV mask blanks and low-expansion glass substrates",
-    "better_node": "euv-mask-blanks-pellicles"
-   }
-  },
-  {
-   "name": "HOYA Corporation",
-   "status": "public",
-   "exchange": "Tokyo Stock Exchange",
-   "ticker": "7741",
-   "country": "Japan",
-   "makes": "EUV mask blanks (multilayer-coated ULE-type glass substrates), plus mask blanks for DUV. It also makes some actinic and optical blank inspection capability.",
-   "position": "One of two dominant EUV blank makers (with AGC; reportedly about 93% combined, hypothesis).",
-   "capacity": "Not disclosed.",
-   "product_revenue_share": "Unknown. Hoya also has large healthcare and optics divisions, and the mask blank unit is a minority of group revenue (hypothesis).",
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/17/news040.html",
-     "says": "AGC and Hoya are the main EUV mask blank makers; Hoya sees mid-term growth above 10%",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "2025-12-17"
-    }
-   ],
-   "node_id": "euv-lithography",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
-    "says": "Overview: every EUV mask starts as a blank from AGC or Hoya; Samsung buys most blanks from Hoya (search snippet)",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026"
-   },
-   "listing_check": "Tokyo Stock Exchange:7741 (not verified here)",
-   "corrections": "Not an SEC filer; SEC full-text search cannot confirm. Only secondary evidence found (trade press, one search overview naming Hoya and AGC as the two EUV blank sources). Hoya company IR page (hoya.com/ir) is a company site but was not opened. Plausible and widely known, needs primary page. Duplicated in euv-mask-blanks-pellicles; the 'actinic inspection' claim is unsupported and should be removed. Confirmation 2026-12-11: makes EUV and DUV mask blanks, not this part; listed under euv-mask-blanks-pellicles instead.",
-   "class_corrections": [
-    "Trade press EUV blank claim stays hypothesis",
-    "hoya.com IR >10% growth is management_projection; any 'leading supplier' claim is hypothesis"
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Hoya is a leading EUV mask blank maker, a consumable input to EUV lithography, not scanners, optics or sources. Not verified against a primary page because network access was blocked.",
-    "source": {
-     "url": "https://www.hoya.com/ir/2026/en/review/it.html",
-     "says": "Not opened. Prior knowledge: Hoya's Information Technology segment makes mask blanks including EUV.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "EUV and DUV mask blanks",
-    "better_node": "euv-mask-blanks-pellicles"
-   }
-  },
-  {
-   "name": "Lasertec Corporation",
-   "status": "public",
-   "exchange": "Tokyo Stock Exchange",
-   "ticker": "6920",
-   "country": "Japan",
-   "makes": "Actinic (13.5 nm) EUV mask blank and mask inspection systems, which the industry uses to qualify blanks and masks.",
-   "position": "Reported as the only commercial actinic blank and mask inspector, though one report disputes this (unresolved conflict).",
-   "capacity": "Not disclosed.",
-   "product_revenue_share": "Mask and blank inspection is the main part of its revenue (hypothesis).",
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
-     "says": "Overview of EUV mask blank and pellicle ecosystem naming Lasertec as the actinic inspection supplier (search-result snippet)",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
-   "node_id": "euv-lithography",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
-    "says": "Names Lasertec as actinic inspection supplier (snippet)",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026"
-   },
-   "listing_check": "Tokyo Stock Exchange:6920 (not verified here)",
-   "corrections": "SEC search for actinic inspection returned 0 hits (not an SEC filer). Lasertec as sole actinic mask/blank inspection supplier is widely reported but only a snippet backs it here. It is an equipment maker (inspection tools), not a blank maker; place under equipment for mask qualification. Confirmation 2026-12-11: makes Actinic EUV mask and blank inspection systems (ACTIS), not this part; listed under actinic-blank-inspection instead.",
-   "class_corrections": [
-    "Snippet from semiconductorx stays hypothesis"
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Lasertec makes actinic inspection equipment used to qualify EUV blanks and masks. That is metrology equipment, not the scanner or its subsystems, and not a blank. Not verified with a primary page.",
-    "source": {
-     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
-     "says": "Not opened. Prior knowledge: Lasertec sells ACTIS actinic mask/blank inspection tools.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Actinic EUV mask and blank inspection systems (ACTIS)",
-    "better_node": "actinic-blank-inspection"
-   }
-  },
-  {
-   "name": "Mitsui Chemicals Inc.",
-   "status": "public",
-   "exchange": "Tokyo Stock Exchange",
-   "ticker": "4183",
-   "country": "Japan",
-   "makes": "EUV pellicles, including the carbon-nanotube (CNT) pellicle developed with imec.",
-   "position": "Main commercial EUV pellicle supplier; CNT version has 94% transmission and 5,000-10,000 sheet lifetime (secondary report).",
-   "capacity": "Not disclosed.",
-   "product_revenue_share": "Very small share of a large chemicals group (hypothesis).",
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "new_to_engine": true,
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/17/news040.html",
-     "says": "Mitsui CNT pellicle 94% transmission; target mounting on NXE:3800F around 2027",
-     "class": "hypothesis",
-     "source_type": "trade_press",
-     "date": "2025-12-17"
-    }
-   ],
-   "node_id": "euv-lithography",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "cik": "0001446420",
-   "sec_filer": true,
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.optica-opn.org/home/industry/2023/december/imec_and_mitsui_partner_on_key_euv_lithography_com/",
-    "says": "Imec and Mitsui partner on EUV pellicle (CNT)",
-    "class": "hypothesis",
-    "source_type": "trade_press",
-    "date": "2023-12"
-   },
-   "listing_check": "Tokyo Stock Exchange:4183 (not verified here)",
-   "corrections": "SEC search 'EUV pellicle' returned 0 hits. Search overview reports Mitsui pellicles are made under ASML license and a Mitsui-imec CNT pellicle partnership signed Dec 2023 (trade press). CNT pellicle is development, with 2027 mounting target a projection, so 'makes today' is only for the licensed polysilicon-type pellicle and is unconfirmed. Confirmation 2026-12-11: makes EUV pellicles (CNT membrane), early or planned production, not this part; listed under euv-mask-blanks-pellicles instead.",
-   "class_corrections": [
-    "94% transmission and 2027 target are hypothesis/management_projection, not verified",
-    "CNT pellicle 5,000 sheets/year plant (2024-05-28 release) is management_projection"
-   ],
-   "agreement_checks": [
-    {
-     "counterparty": "imec",
-     "status": "nonbinding",
-     "note": "Dec 2023 development partnership; value and binding terms not confirmed",
-     "url": "https://www.optica-opn.org/home/industry/2023/december/imec_and_mitsui_partner_on_key_euv_lithography_com/"
-    },
-    {
-     "counterparty": "ASML (pellicle license)",
-     "status": "unverified",
-     "note": "Search overview says ASML licensed pellicle technology to Mitsui; no primary source found"
-    }
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Mitsui Chemicals' EUV pellicle (CNT, developed with imec, ASML-licensed) is a mask accessory, not a scanner system. The on-file evidence describes a development target and a plant plan, not confirmed volume production.",
-    "source": {
-     "url": "https://www.optica-opn.org/home/industry/2023/december/imec_and_mitsui_partner_on_key_euv_lithography_com/",
-     "says": "Not opened. On file: imec and Mitsui partner on EUV pellicle (CNT).",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "EUV pellicles (CNT membrane), early or planned production",
-    "better_node": "euv-mask-blanks-pellicles"
-   }
-  },
-  {
-   "name": "Lasertec",
-   "status": "public",
-   "exchange": "TSE",
-   "ticker": "6920",
-   "country": "Japan",
-   "makes": "EUV mask blank and mask actinic inspection (ACTIS A200HiT, A300 for High-NA)",
-   "position": "Dominant inspection supplier; FY June 2026 orders 237.5bn yen, sales 230.5bn yen",
-   "product_revenue_share": "Unknown",
-   "market_cap_usd": null,
-   "confidence": "medium",
-   "new_to_engine": true,
-   "evidence": [
-    {
-     "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
-     "says": "Orders FY June 2026 237,504M yen; sales 230,485M yen",
-     "class": "hypothesis",
-     "source_type": "company_site",
-     "date": "2026"
-    }
-   ],
-   "node_id": "euv-mask-blanks-pellicles",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
-    "says": "Orders FY June 2026 237,504M yen; sales 230,485M yen (not opened)",
-    "class": "hypothesis",
-    "source_type": "company_site",
-    "date": "2026"
-   },
-   "listing_check": "TSE:6920",
-   "corrections": "Same as above. Orders/sales figures from lasertec.co.jp are company-stated actuals only if the page is a results statement; I could not open it, so class stays hypothesis. Product names ACTIS A200HiT/A300 unverified. Confirmation 2026-12-11: makes EUV actinic mask and blank inspection systems, not this part; listed under actinic-blank-inspection instead.",
-   "class_corrections": [
-    "Orders 237,504M yen and sales 230,485M yen: keep hypothesis until the page is read (would be verified if primary actual results)"
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Lasertec makes the actinic inspection tools (ACTIS) used to inspect blanks and masks. It does not make the blank itself. The claim's own text lists inspection, not blank production.",
-    "source": {
-     "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
-     "says": "Not opened. The on-file page is financial results only. Prior knowledge: ACTIS A200HiT/A300 are inspection tools.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "EUV actinic mask and blank inspection systems",
-    "better_node": "actinic-blank-inspection"
-   }
-  },
-  {
    "name": "Entegris",
    "status": "public",
    "exchange": "NASDAQ",
@@ -61343,741 +61833,162 @@
    }
   },
   {
-   "name": "Jingrui Electronic Materials (晶瑞电材)",
+   "name": "Amkor Technology",
    "status": "public",
-   "exchange": "SZSE",
-   "ticker": "300655",
-   "country": "China",
-   "makes": "i-line, KrF, small-batch ArF resists; high-purity wet chemicals",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-     "says": "ArF/KrF small-batch sales; resist 80-90% i-line and broadband negative",
-     "class": "hypothesis",
-     "date": "2026-09-24"
-    }
-   ],
-   "node_id": "euv-photoresist-chemicals",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-    "says": "Mostly i-line and broadband negative resist, small-batch ArF/KrF (snippet only). Not an SEC filer.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-09-24"
-   },
-   "listing_check": "SZSE:300655 (not verified)",
-   "corrections": "Not a meaningful ArF/EUV supplier on this evidence; high-purity wet chemicals is the stronger claim but also unsourced. Confirmation 2026-12-11: makes i-line/broadband resists and semiconductor-grade wet chemicals, not this part; listed under semi-grade-acids-solvents-wet-chem instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The evidence on file says most of its resist is i-line and broadband negative resist, with small-batch KrF/ArF. I opened no primary source. It is better known for ultra-pure wet chemicals (hydrogen peroxide, ammonia, acids) than for ArF or EUV resist. This is from memory.",
-    "source": {
-     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-     "says": "ArF/KrF small-batch sales; resist 80-90% i-line and broadband negative",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "i-line/broadband resists and semiconductor-grade wet chemicals",
-    "better_node": "semi-grade-acids-solvents-wet-chem"
-   }
-  },
-  {
-   "name": "Anji Microelectronics",
-   "status": "public",
-   "ticker": "688019",
-   "exchange": "SSE STAR",
-   "country": "China",
-   "makes": "CMP slurries (copper, dielectric) and post-CMP cleaners",
-   "evidence": [
-    {
-     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
-     "says": "Search snippet: Anji named among firms with rapid H1-2026 growth.",
-     "class": "hypothesis",
-     "date": "2026-08-29",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
-    "says": "Search snippet only.",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026-08-29"
-   },
-   "listing_check": "SSE STAR:688019",
-   "corrections": "Snippet only; CMP slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP slurries (copper, barrier, dielectric) and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Anji is known for CMP slurries and cleaning chemicals, which are consumables. The node asks for CMP tools, plasma activation modules and metrology. No primary source could be opened because the search budget was exhausted.",
-    "source": {
-     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
-     "says": "Own knowledge: Anji Microelectronics (688019) makes CMP slurries and functional wet chemicals. The page on file is a news snippet about H1-2026 growth only.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "CMP slurries (copper, barrier, dielectric) and post-CMP cleaning chemicals",
-    "better_node": "cmp-consumables"
-   }
-  },
-  {
-   "name": "DuPont / Qnity Electronics (CMP pads and slurries)",
-   "status": "public",
-   "ticker": "DD",
-   "exchange": "NYSE",
-   "country": "US",
-   "makes": "CMP pads (IC1000/Dow legacy) and slurries; the electronics business was to be spun out as Qnity (ticker to be checked)",
-   "evidence": [
-    {
-     "url": "https://faxiangongchang.com/reports/china-cmp-pad-slurry-2026",
-     "says": "Search title: CMP pad market from Dow monopoly to Dinglong and Anji domestic substitution.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "cik": "0001666700",
+   "ticker": "AMKR",
+   "exchange": "NASDAQ",
+   "country": "US (ops in Korea, Taiwan, Arizona 2028)",
    "sec_filer": true,
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000058/exhibit991enrschedules-3q26.htm",
-    "says": "DuPont completed separation of its Electronics Business into independent public company Qnity Electronics, Inc. on 2025-11-01.",
-    "class": "verified",
-    "source_type": "sec_filing",
-    "date": "2026-11-03"
-   },
-   "listing_check": "NYSE:Q (Qnity Electronics, Inc.; ticker from own knowledge, verify)",
-   "corrections": "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing. Confirmation 2026-12-11: makes CMP pads and slurries (consumables), not this part; listed under cmp-consumables instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The CMP pad and slurry business moved to Qnity Electronics in the 1 Nov 2025 separation, per the SEC exhibit on file, so NYSE:DD is the wrong listing. Pads and slurries are consumables, not CMP tools or plasma modules.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000058/exhibit991enrschedules-3q26.htm",
-     "says": "DuPont completed separation of its Electronics Business into independent public company Qnity Electronics, Inc. on 2025-11-01.",
+   "makes": "Fine-line RDL interposer and silicon bridge, molded interposer (organic alternatives)",
+   "position": "OSAT alternative; Arizona campus production reported 2028",
+   "new_to_engine": false,
+   "mentions_ai": "yes",
+   "market_cap_usd": null,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+     "says": "Amkor offers fine-line RDL interposer or Si bridge, molded interposer for high I/O density.",
+     "class": "hypothesis",
      "source_type": "sec_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "CMP pads and slurries (consumables)",
-    "better_node": "cmp-consumables"
-   }
-  },
-  {
-   "name": "Ebara Corporation",
-   "status": "public",
-   "ticker": "6361",
-   "exchange": "TSE",
-   "country": "Japan",
-   "makes": "CMP polishing tools with integrated post-CMP clean; major CMP tool maker with Applied",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
-     "says": "Not a source on Ebara; Ebara is named as CMP maker in the engine map (wfe-deposition-etch-cmp). Ticker and CMP products from own knowledge.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source_type": "web_snippet"
+     "date": "2026-02-20",
+     "class_before": "verified"
     }
    ],
-   "confidence": "medium",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "node_id": "silicon-interposer",
    "found_by": [
     "research"
    ],
    "verdict": "drop",
+   "cik": "0001047127",
    "product_check": "unverified",
    "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
-    "says": "Cited URL does not mention Ebara; claim from own knowledge.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+    "says": "Our advanced packages may incorporate TSV interconnects and silicon interposers... Some FCBGA products incorporate 2.5D technology, which utilizes high density silicon interposers.",
     "class": "hypothesis",
     "source_type": "sec_filing",
-    "date": "2026-11-12"
+    "date": "2026-02-20",
+    "class_before": "verified"
    },
-   "listing_check": "TSE:6361",
-   "corrections": "Evidence URL is irrelevant; needs Ebara primary source. Confirmation 2026-12-11: makes 300 mm CMP polishing tools with integrated post-CMP clean, not this part; listed under cmp-polishing-tools instead.",
+   "listing_check": "NASDAQ:AMKR (not re-verified)",
+   "corrections": "Better placed as consumer/assembler of interposers, not a maker. Confirmation 2026-12-11: makes 2.5D / HDFO advanced packaging and assembly using interposers, plus fine-line RDL interposer and molded interposer, not this part; listed under cowos-advanced-packaging instead.",
+   "class_corrections": [
+    "Fine-line RDL interposer / Si bridge / molded interposer are organic or bridge alternatives, not silicon interposer wafers; Amkor incorporates silicon interposers, no evidence it fabricates them. Different grade from the node product."
+   ],
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
     "match": "related",
-    "reason": "From own knowledge, Ebara makes CMP polishers with integrated post-CMP clean (the engine map lists it under cmp-tools). That is the CMP planarization step. I could not open a source, and hybrid-bond-specific CMP, plasma activation and metrology are not confirmed, so it is related and not exact.",
+    "reason": "The 10-K says Amkor's packages may incorporate TSVs and silicon interposers and some FCBGA products use 2.5D, but Amkor sells packaging and assembly services. It does not say it fabricates silicon interposer wafers (these come from foundries). Its own offerings are RDL interposer, bridges and 2.5D assembly.",
     "source": {
-     "url": "https://www.ebara.com/en/",
-     "says": "Own knowledge: Ebara's Precision Machinery segment makes CMP systems for semiconductor wafers. Not verified on a page in this session.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
+     "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+     "says": "Some FCBGA products incorporate 2.5D technology, which utilizes high density silicon interposers to enable the integration of high-performance chips, such as high bandwidth memory and graphics processors, into a single package.",
+     "source_type": "sec_filing",
+     "class": "verified",
      "date": "2026-12-11"
     },
-    "related_product": "300 mm CMP polishing tools with integrated post-CMP clean",
-    "better_node": "cmp-polishing-tools"
+    "related_product": "2.5D / HDFO advanced packaging and assembly using interposers, plus fine-line RDL interposer and molded interposer",
+    "better_node": "cowos-advanced-packaging"
    }
   },
   {
-   "name": "Fujifilm Holdings (Fujifilm Electronic Materials)",
+   "name": "Intel (Foveros / EMIB)",
    "status": "public",
-   "ticker": "4901",
-   "exchange": "TSE",
-   "country": "Japan",
-   "makes": "Advanced-packaging CMP slurry for hybrid bonding, buffing cleaner, post-CMP cleaners; claims top share in copper-interconnect CMP slurry",
-   "evidence": [
-    {
-     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
-     "says": "Search snippet: launched hybrid bonding CMP slurry Sept 2025; slurry plants Arizona, Hsinchu, Tainan, Cheonan, Kumamoto.",
-     "class": "hypothesis",
-     "date": "2025-09",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
-    "says": "Snippet: hybrid bonding CMP slurry launched Sept 2025; not opened.",
-    "class": "hypothesis",
-    "source_type": "company_release",
-    "date": "2025-09"
-   },
-   "listing_check": "TSE:4901",
-   "corrections": "Company release URL is plausible primary source but unopened; open to upgrade. Confirmation 2026-12-11: makes CMP slurry for hybrid bonding, buffing cleaner and post-CMP cleaners, not this part; listed under cmp-consumables instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The search snippet on file says Fujifilm launched a hybrid-bonding CMP slurry in Sept 2025. I could not open the page (host blocked). A slurry is a consumable and not the CMP tool, plasma or metrology step in the part, so related.",
-    "source": {
-     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
-     "says": "Search snippet only: Fujifilm launched hybrid bonding CMP slurry in Sept 2025. Page could not be fetched.",
-     "source_type": "company_release",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "CMP slurry for hybrid bonding, buffing cleaner and post-CMP cleaners",
-    "better_node": "cmp-consumables"
-   }
-  },
-  {
-   "name": "Fujimi Incorporated",
-   "status": "public",
-   "ticker": "5384",
-   "exchange": "TSE",
-   "country": "Japan",
-   "makes": "Polishing slurries and abrasive powders (silica, alumina), including CMP slurries",
-   "evidence": [
-    {
-     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
-     "says": "Own knowledge; no hybrid-bond source found.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
-    "says": "Fujifilm page is not about Fujimi; own knowledge only.",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026"
-   },
-   "listing_check": "TSE:5384",
-   "corrections": "Wrong evidence URL (Fujifilm, not Fujimi). Known to engine tagged under gas-turbines chain; tag as ai-chips too. Confirmation 2026-12-11: makes CMP polishing slurries and abrasive powders (silica, alumina), not this part; listed under cmp-abrasive-particles-ceria-silica instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "From own knowledge, Fujimi makes polishing slurries and abrasive powders (silica, alumina) for CMP and lapping, which are consumables and upstream inputs. No source for hybrid-bond tools, plasma or metrology was found.",
-    "source": {
-     "url": "https://www.fujimiinc.co.jp/english/",
-     "says": "Own knowledge: Fujimi supplies polishing compounds and abrasives for semiconductor wafers and CMP. Not verified on a page in this session.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "CMP polishing slurries and abrasive powders (silica, alumina)",
-    "better_node": "cmp-abrasive-particles-ceria-silica"
-   }
-  },
-  {
-   "name": "Hubei Dinglong",
-   "status": "public",
-   "ticker": "300054",
-   "exchange": "SZSE",
-   "country": "China",
-   "makes": "CMP polishing pads and slurries/cleaners",
-   "evidence": [
-    {
-     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
-     "says": "Search snippet: Dinglong, Anji and others reported rapid H1-2026 sales and profit growth from new products and customers.",
-     "class": "hypothesis",
-     "date": "2026-08-29",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
-    "says": "Search snippet only: rapid H1-2026 growth.",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026-08-29"
-   },
-   "listing_check": "SZSE:300054",
-   "corrections": "Aggregator snippet only; CMP pad/slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP polishing pads, slurries and cleaners, not this part; listed under cmp-consumables instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "From own knowledge, Dinglong is the main Chinese maker of CMP polishing pads, plus slurries and cleaners. These are consumables, not CMP tools, plasma modules or metrology. The only source on file is a growth snippet.",
-    "source": {
-     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
-     "says": "Snippet: Dinglong, Anji and others reported rapid H1-2026 sales and profit growth from new products and customers.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "CMP polishing pads, slurries and cleaners",
-    "better_node": "cmp-consumables"
-   }
-  },
-  {
-   "name": "Hwatsing Technology (Huahai Qingke)",
-   "status": "public",
-   "ticker": "688120",
-   "exchange": "SSE STAR",
-   "country": "China",
-   "makes": "China's leading CMP equipment maker, plus thinning and cleaning tools; hybrid-bond-specific CMP not confirmed",
-   "evidence": [
-    {
-     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
-     "says": "SSE disclosure for code 688120 (Hwatsing): fundraising projects for IC equipment base, ion implant and thinning development.",
-     "class": "hypothesis",
-     "date": "2026-06-26",
-     "source_type": "exchange_filing"
-    }
-   ],
-   "confidence": "medium",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
-    "says": "SSE disclosure for 688120; content not opened. CMP tool maker per own knowledge.",
-    "class": "hypothesis",
-    "source_type": "exchange_filing",
-    "date": "2026-06-26"
-   },
-   "listing_check": "SSE STAR:688120",
-   "corrections": "Not read; hybrid-bond CMP unconfirmed. Confirmation 2026-12-11: makes CMP polishing equipment with integrated cleaning, and wafer thinning tools, not this part; listed under cmp-polishing-tools instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "From own knowledge, Hwatsing makes 12-inch CMP tools with integrated clean, plus thinning equipment. That is the planarization step. Hybrid-bond-specific CMP, plasma activation and metrology are not shown, and the SSE disclosure on file was not opened.",
-    "source": {
-     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
-     "says": "SSE disclosure for 688120 (Hwatsing) about fundraising projects for IC equipment; content not opened.",
-     "source_type": "exchange_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "CMP polishing equipment with integrated cleaning, and wafer thinning tools",
-    "better_node": "cmp-polishing-tools"
-   }
-  },
-  {
-   "name": "KLA Corporation",
-   "status": "public",
-   "ticker": "KLAC",
+   "ticker": "INTC",
    "exchange": "NASDAQ",
    "country": "US",
-   "makes": "Inspection and metrology (large cap)",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
-     "says": "Own knowledge; named on engine map.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source_type": "sec_filing"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "cik": "0000319201",
    "sec_filer": true,
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
-    "says": "Onto 10-K, not KLA. Own knowledge.",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-02-24"
-   },
-   "listing_check": "NASDAQ:KLAC",
-   "corrections": "Generic metrology; weak fit for prep node. Confirmation 2026-12-11: makes Wafer inspection and metrology systems, not this part; listed under wafer-inspection-metrology instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "From own knowledge, KLA makes wafer inspection and metrology tools, which fit only the metrology element of the part. It does not make CMP or plasma activation. No source was opened, since the one on file is Onto's 10-K.",
-    "source": {
-     "url": "https://www.kla.com/",
-     "says": "Own knowledge: KLA makes process-control, inspection and metrology equipment for wafers and advanced packaging. Not verified on a page in this session.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Wafer inspection and metrology systems",
-    "better_node": "wafer-inspection-metrology"
-   }
-  },
-  {
-   "name": "Merck KGaA (EMD Electronics, Versum CMP slurries)",
-   "status": "public",
-   "ticker": "MRK",
-   "exchange": "XETRA",
-   "country": "Germany",
-   "makes": "CMP slurries and post-CMP cleaners via Versum Materials",
+   "makes": "Silicon bridge (EMIB) and silicon base-tile interposer technology, mostly captive",
+   "position": "Alternative architecture",
+   "new_to_engine": false,
+   "mentions_ai": "yes",
+   "market_cap_usd": null,
+   "confidence": "low",
    "evidence": [
     {
-     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
-     "says": "Own knowledge; not confirmed for hybrid bonding.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "says": "Own knowledge, not sourced here.",
      "class": "hypothesis",
-     "date": "2026",
-     "source_type": "web_snippet"
+     "source_type": "sec_filing",
+     "date": "2026-02-25"
     }
    ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "node_id": "silicon-interposer",
    "found_by": [
     "research"
    ],
    "verdict": "drop",
+   "cik": "0000050863",
    "product_check": "unverified",
    "product_evidence": {
-    "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
-    "says": "Fujifilm page irrelevant to Merck; own knowledge only.",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026"
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+    "says": "Compute dies ... connected in a single package utilizing EMIB technology.",
+    "class": "verified",
+    "source_type": "sec_filing",
+    "date": "2026-01-23"
    },
-   "listing_check": "XETRA:MRK",
-   "corrections": "Evidence URL irrelevant. Confirmation 2026-12-11: makes CMP slurries and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
+   "listing_check": "NASDAQ:INTC (not re-verified)",
+   "corrections": "Different product (bridge) than the node; relabel or drop from silicon-interposer. Confirmation 2026-12-11: makes EMIB silicon bridges and Foveros 3D stacking, mostly captive, not this part; listed under cowos-advanced-packaging instead.",
+   "class_corrections": [
+    "Node cited the NVIDIA 10-K with 'own knowledge, not sourced here', marked sec_filing: replace with this Intel 10-K. EMIB is a silicon bridge, a different grade from a full silicon interposer; 'silicon base-tile interposer' is hypothesis."
+   ],
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
     "match": "related",
-    "reason": "From own knowledge, Merck's electronics unit sells CMP slurries and post-CMP cleaners, including those from the Versum acquisition. These are consumables and not the CMP tool, plasma or metrology steps. The Fujifilm page on file is irrelevant.",
+    "reason": "Intel's 10-K supports EMIB, a small silicon bridge embedded in the package substrate, and Foveros uses active base tiles. Neither is a passive silicon interposer wafer sold as a part, and use is mostly captive. It fits the 2.5D/3D packaging node better.",
     "source": {
-     "url": "https://www.merckgroup.com/en",
-     "says": "Own knowledge: Merck KGaA's Electronics business (EMD Electronics) supplies CMP slurries and cleaning chemistries via Versum Materials. Not verified on a page in this session.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "says": "Compute dies ... connected in a single package utilizing EMIB technology.",
+     "source_type": "sec_filing",
+     "class": "verified",
      "date": "2026-12-11"
     },
-    "related_product": "CMP slurries and post-CMP cleaning chemicals",
-    "better_node": "cmp-consumables"
+    "related_product": "EMIB silicon bridges and Foveros 3D stacking, mostly captive",
+    "better_node": "cowos-advanced-packaging"
    }
   },
   {
-   "name": "Park Systems",
+   "name": "Ferroglobe PLC",
    "status": "public",
-   "ticker": "140860",
-   "exchange": "KOSDAQ",
-   "country": "South Korea",
-   "makes": "Atomic force microscopy and CMP-profile metrology for nm-level surface flatness and dishing",
+   "ticker": "GSM",
+   "exchange": "NASDAQ",
+   "cik": "0001639877",
+   "sec_filer": true,
+   "makes": "HPQ quarries in the US, Spain and South Africa (not confirmed to be Spruce Pine; semiconductor-grade status unknown)",
+   "country": "UK",
    "evidence": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
-     "says": "Named in the engine map under wafer-inspection-metrology; ticker and AFM product from own knowledge.",
-     "class": "hypothesis",
-     "date": "2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm",
+     "says": "We own and operate ... high purity quartz quarries in the United States, Spain and South Africa",
+     "class": "verified",
+     "date": "2026-03-26",
      "source_type": "sec_filing"
     }
    ],
    "confidence": "medium",
+   "market_cap_usd": null,
    "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "node_id": "spruce-pine-hpq-ore",
    "found_by": [
     "research"
    ],
    "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
-    "says": "Camtek filing; not about Park. Own knowledge.",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-03-19"
-   },
-   "listing_check": "KOSDAQ:140860",
-   "corrections": "AFM metrology, not prep; weak fit. Confirmation 2026-12-11: makes Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation, not this part; listed under wafer-inspection-metrology instead.",
    "confirmation": {
     "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Park Systems is an AFM maker, so it covers only the metrology slice of this bundled part. Web access was blocked in this session, so I could not open a Park product page; this rests on own knowledge.",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The 20-F says it owns quartz quarries as captive input for its silicon metal and ferroalloys. Its high purity silicon efforts target batteries and fillers. Nothing shows Spruce Pine pegmatite ore or semiconductor crucible-grade 4N8+ sand. The quarry sites are in the US (South Carolina/Alabama), Spain and South Africa.",
     "source": {
-     "url": "https://www.parksystems.com",
-     "says": "No page opened (network blocked). Own knowledge: Park Systems makes AFMs for nm-level roughness and CMP profile metrology.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation",
-    "better_node": "wafer-inspection-metrology"
-   }
-  },
-  {
-   "name": "SUSS MicroTec",
-   "status": "public",
-   "ticker": "SMHN",
-   "exchange": "XETRA",
-   "country": "Germany",
-   "makes": "Wafer bonders with plasma activation modules and cleaning for hybrid bonding",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm",
-     "says": "Named in the engine map (tc-hybrid-bonders); product from own knowledge.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source_type": "sec_filing"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm",
-    "says": "Entegris exhibit irrelevant; own knowledge.",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-11-10"
-   },
-   "listing_check": "XETRA:SMHN",
-   "corrections": "Bonder maker with plasma activation; bonder node is better fit. Confirmation 2026-12-11: makes Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology, not this part; listed under plasma-activation-modules instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "SUSS makes bonders with plasma activation and cleaning, which is one step of this part, not CMP planarization or wafer metrology. Not verified: web access was blocked.",
-    "source": {
-     "url": "https://www.suss.com",
-     "says": "No page opened (network blocked). Own knowledge: SUSS XBS300 and bond-cluster tools offer plasma activation for hybrid bonding.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology",
-    "better_node": "plasma-activation-modules"
-   }
-  },
-  {
-   "name": "Tokyo Electron",
-   "status": "public",
-   "ticker": "8035",
-   "exchange": "TSE",
-   "country": "Japan",
-   "makes": "Wafer bonders with surface activation, cleaning and CMP-adjacent tools (large cap)",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
-     "says": "Named in the engine map; product from own knowledge.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source_type": "sec_filing"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "hybrid-bond-prep-cmp-plasma",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
-    "says": "Applied Materials release; not about TEL. Own knowledge.",
-    "class": "hypothesis",
-    "source_type": "sec_filing",
-    "date": "2026-11-12"
-   },
-   "listing_check": "TSE:8035",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "TEL's relevant product is a bonder with a surface-activation step, not CMP planarization or hybrid-bond metrology. Not verified: web access was blocked.",
-    "source": {
-     "url": "https://www.tel.com",
-     "says": "No page opened (network blocked). Own knowledge: TEL sells Synapse wafer bonders with surface modification; CMP is mainly Applied Materials and Ebara.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known",
-    "better_node": "plasma-activation-modules"
-   },
-   "corrections": "Confirmation 2026-12-11: makes Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known, not this part; listed under plasma-activation-modules instead."
-  },
-  {
-   "name": "Minebea Mitsumi",
-   "status": "public",
-   "exchange": "TSE",
-   "ticker": "6479",
-   "country": "Japan",
-   "makes": "Precision small motors and encoders",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.trendforce.com/news/2026/11/26/news-fc-bga-equipment-lead-times-reportedly-jump-fivefold-to-30-months/",
-     "says": "Own knowledge (hypothesis).",
-     "class": "hypothesis"
-    }
-   ],
-   "node_id": "japanese-servo-motors-controllers",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "cik": "0001034983",
-   "sec_filer": true,
-   "product_check": "unverified",
-   "listing_check": "TSE:6479",
-   "corrections": "Small motors and encoders, not clearly servo drives; weak fit. Confirmation 2026-12-11: makes Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines, not this part; listed under precision-servo-motors-encoders instead.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Minebea Mitsumi is mainly a small-motor, bearing and sensor maker, not a maker of matched servo motor, amplifier and controller sets. Not verified: web access was blocked.",
-    "source": {
-     "url": "https://www.minebeamitsumi.com",
-     "says": "No page opened (network blocked). Own knowledge: precision small motors, bearings and sensors.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines",
-    "better_node": "precision-servo-motors-encoders"
-   }
-  },
-  {
-   "name": "AGC Inc.",
-   "status": "public",
-   "exchange": "TSE",
-   "ticker": "5201",
-   "makes": "Synthetic quartz glass and ceramics (hypothesis)",
-   "country": "Japan",
-   "confidence": "low",
-   "new_to_engine": true,
-   "market_cap_usd": null,
-   "mentions_ai": "unknown",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
-     "says": "Corning lists AGC Inc. as principal competitor in glass/ceramic substrates; semiconductor quartz role is hypothesis",
-     "class": "hypothesis",
+     "url": "https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm",
+     "says": "we own and operate specialty, low ash, metallurgical quality coal mines in the United States, high purity quartz quarries in the United States, Spain and South Africa",
      "source_type": "sec_filing",
-     "date": "2026-02-12"
-    }
-   ],
-   "node_id": "precision-ceramics-esc-quartz-parts",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "drop",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "From general knowledge AGC supplies synthetic quartz glass material and mask-blank substrates. That is an input or substrate, not fabricated etch or deposition chamber parts or electrostatic chucks. The on-file Corning filing does not support the claim, and no primary source was opened.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
-     "says": "Corning lists AGC Inc. as principal competitor in glass/ceramic substrates; semiconductor quartz role is hypothesis",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
+     "class": "verified",
      "date": "2026-12-11"
     },
-    "related_product": "Synthetic fused silica and quartz glass material and blanks, plus ceramics via AGC Ceramics (refractories); not shown to make fabricated ESCs, rings or chamber parts",
-    "better_node": "fused-silica-ule-substrates"
+    "recheck": "The quoted sentence is in the 20-F. It describes quartz quarries in the US, Spain and South Africa as captive inputs for Ferroglobe's silicon metal and ferroalloys. A search of the filing for Spruce Pine and crucible found nothing. No Spruce Pine pegmatite ore or semiconductor crucible-grade 4N8+ sand is mentioned. The Spruce Pine HPQ sources I know of are other companies (The Quartz Corp, Sibelco), which I did not re-check here. A \"no\" verdict fits."
    },
-   "corrections": "Confirmation 2026-12-11: makes Synthetic fused silica and quartz glass material and blanks, plus ceramics via AGC Ceramics (refractories); not shown to make fabricated ESCs, rings or chamber parts, not this part; listed under fused-silica-ule-substrates instead."
+   "corrections": "Confirmation 2026-12-11: The 20-F says it owns quartz quarries as captive input for its silicon metal and ferroalloys. Its high purity silicon efforts target batteries and fillers. Nothing shows Spruce Pine pegmatite ore or semiconductor crucible-grade 4N8+ sand. The quarry sites are in the US (South Carolina/Alabama), Spain and South Africa."
   }
  ],
  "customer_investments": [
