@@ -39,6 +39,13 @@ class Apply(unittest.TestCase):
         self.assertIn("moved to prepreg", log[0]["result"])
         self.assertIn("Source check", Q.confidence(dict(old, verdict="keep_flagged"), {})["spot_check"])
 
+    def test_related_from_knowledge_keeps_the_claim(self):
+        weak = dict(SRC, **{"class": "hypothesis", "source_type": "own_knowledge"})
+        c, log = self.run_apply([cl(1, "Fibre Co", "related", related_product="prepreg", better_node="prepreg", source=weak)], [])
+        old = next(m for m in c["makers"] if m["name"] == "Fibre Co" and m["node_id"] == "blades")
+        self.assertEqual(old["verdict"], "keep_flagged"); self.assertTrue(any(m["node_id"] == "prepreg" for m in c["makers"]))
+        self.assertIn("also listed under prepreg", log[0]["result"])
+
     def test_related_without_target_is_flagged(self):
         c, log = self.run_apply([cl(1, "Fibre Co", "related", better_node="nowhere")], [])
         self.assertEqual(c["makers"][1]["verdict"], "keep_flagged"); self.assertEqual(log[0]["result"], "flagged near miss")

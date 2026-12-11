@@ -12640,7 +12640,20 @@
    "listing_check": "Listing unverified: the search returned mainland-A-share material for the same-named company (汉钟精机) and none for 8478. Possible mix-up with the SZSE-listed Shanghai Hanbell; do not assert TWSE:8478 without an exchange check.",
    "class_corrections": [
     "refindustry.com snippet remains hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Hanbell's own site was not reachable from this session and the search budget ran out. From own knowledge Hanbell is a screw and centrifugal compressor maker, and trade press says it launched compressor ranges for water-cooled chillers, but no primary source was opened.",
+    "source": {
+     "url": "https://ejarn.com/detail.php?id=81395",
+     "says": "Hanbell launches new compressor ranges for water-cooled chiller applications (trade press, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Copeland LP",
@@ -12696,7 +12709,20 @@
     "source_type": "news",
     "date": "2026"
    },
-   "listing_check": "NYSE:TT correct (Irish-domiciled)"
+   "listing_check": "NYSE:TT correct (Irish-domiciled)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Trane's FY2025 10-K has no mention of compressors, and trane.com was not reachable. I believe Trane makes its own centrifugal and screw compressors, but I found no opened primary source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/tt-20251231.htm",
+     "says": "Opened the FY2025 10-K and searched for compressor, magnetic, centrifugal and screw: no hits. No evidence either way.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Johnson Controls (YORK)",
@@ -12767,7 +12793,20 @@
     "source_type": "news",
     "date": "2026"
    },
-   "listing_check": "NYSE:CARR correct"
+   "listing_check": "NYSE:CARR correct",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Carrier's FY2025 10-K has no mention of compressors, and the web search budget ran out before I could find a Carrier product page. The Texas chiller expansion source is about chillers, not compressors. Carrier is widely believed to make screw and centrifugal compressors, but I could not confirm it.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000008/carr-20251231.htm",
+     "says": "Opened the FY2025 10-K and searched for compressor, magnetic, centrifugal and screw: no hits. No evidence either way.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Daikin, Mitsubishi Heavy, Hitachi, LG, Midea, Bitzer, Frascold, Fusheng, Highly",
@@ -13962,7 +14001,20 @@
     "source_type": "trade_press",
     "date": "2026-10"
    },
-   "listing_check": "Nasdaq Stockholm:SKF-B correct"
+   "listing_check": "Nasdaq Stockholm:SKF-B correct",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only trade press on the MBx launch is on file, and skf.com was not reachable. It describes magnetic bearings with 90-900 kW motors for oil-free chillers, which fits the part. Without a SKF primary page I cannot confirm that SKF makes the motor and drive as well as the bearings.",
+    "source": {
+     "url": "https://refindustry.com/news/skf-to-unveil-mbx-magnetic-bearings-for-oil-free-data-center-chillers/",
+     "says": "SKF unveils MBx active magnetic bearing series for high-speed centrifugal chillers at Chillventa 2026 (on file; not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Magnetic Valley Technology (磁谷科技)",
@@ -14032,7 +14084,20 @@
      "status": "unverified",
      "note": "A Chinese-language search for a Bitzer JV announcement returned nothing. The only source is a news article. Binding status, date and value are unknown."
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only support on file is a news item and a broker note, and neither was opened. The company is known for magnetic-levitation blowers and compressors with in-house bearings, motors and drives, which fits this part. I could not open its prospectus or annual report, so I cannot confirm it.",
+    "source": {
+     "url": "https://data.eastmoney.com/report/info/AP202607311827529777.html",
+     "says": "Broker initiation: data center demand for magnetic-levitation chillers (on file; not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Dover Corp (Waukesha Bearings)",
@@ -14710,7 +14775,20 @@
      "status": "unverified",
      "note": "Grant of up to EUR 126m was reported by several trade outlets (Mining Weekly, Engineering News, SMM) around 2026-10-20. No primary source was read. A grant is not a supply agreement and carries no stated binding terms."
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The evidence on file is trade press only (Mining Weekly), and I could not open company filings or its site. The claim that Narva began commercial sintered NdFeB production in 2025 is plausible but unconfirmed here.",
+    "source": {
+     "url": "https://www.miningweekly.com/article/neo-secures-126m-grant-from-eu-innovation-fund-ahead-of-permanent-magnet-scale-up-2026-10-20",
+     "says": "Trade press snippet already on file: Narva plant began commercial production in September 2025 at 2,000 t/y nameplate. Not opened by me.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Energy Fuels Inc.",
@@ -14807,7 +14885,20 @@
     "source_type": "web_snippet",
     "date": "2026-06-17"
    },
-   "listing_check": "Dual SZSE/HKEX listing is plausible but unchecked. Tickers not given."
+   "listing_check": "Dual SZSE/HKEX listing is plausible but unchecked. Tickers not given.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open a primary source: the only source on file is an Eastmoney forum snippet, and search and company sites were unavailable. JL Mag is widely known as a large sintered NdFeB maker, but that is my own knowledge. The listing 'public' is vague; I believe it is SZSE:300748 and HKEX:6680, which I did not verify.",
+    "source": {
+     "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
+     "says": "Forum snippet: 2025 sales 25,300 t. Not opened and not a primary source.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Ningbo Yunsheng",
@@ -14839,7 +14930,20 @@
     "source_type": "web_snippet",
     "date": "2026-06-17"
    },
-   "listing_check": "Exchange and ticker missing ('SSE' only). Probably SSE:600366, but I did not verify that."
+   "listing_check": "Exchange and ticker missing ('SSE' only). Probably SSE:600366, but I did not verify that.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source is a forum snippet, and I could not reach a primary source. Ningbo Yunsheng is widely known as a sintered NdFeB maker, but that is my own knowledge. The listing 'public' is vague; I believe it is SSE:600366, which I did not verify.",
+    "source": {
+     "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
+     "says": "Forum snippet: ~14,000 t 2025 sales. Not a primary source.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Zhong Ke San Huan",
@@ -14871,7 +14975,20 @@
     "source_type": "web_snippet",
     "date": "2026-06-17"
    },
-   "listing_check": "Exchange and ticker missing ('SZSE' only). Probably SZSE:000970, but I did not verify that."
+   "listing_check": "Exchange and ticker missing ('SZSE' only). Probably SZSE:000970, but I did not verify that.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source is a forum snippet, and I could not reach a primary source. Zhong Ke San Huan is widely known as a sintered NdFeB maker, but that is my own knowledge. The listing 'public' is vague; I believe it is SZSE:000970, which I did not verify.",
+    "source": {
+     "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
+     "says": "Forum snippet: ~13,000 t 2025 sales. Not a primary source.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shin-Etsu Chemical / Proterial / TDK",
@@ -14894,7 +15011,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "This claim bundles three separate companies. The only source on file is a third-party (MP Materials) exhibit listing them as ex-China magnet producers, and I did not open it or any company page. Proterial, Shin-Etsu and TDK are known sintered NdFeB makers, but that is my own knowledge, and each needs its own claim and listing.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm",
+     "says": "Third-party filing text on file, not opened by me: Major magnet producers outside China include Proterial, Shin-Etsu Chemical, TDK, Vacuumschmelze.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Evolution Metals & Technologies Corp.",
@@ -14933,7 +15063,21 @@
    "listing_check": "Nasdaq:EMAT, per 10-Q filer ticker prefix 'emat'",
    "class_corrections": [
     "'verified' applies only to the segment description. It does not show a producer, so the claim is hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-Q says its subsidiary KMMI focuses on producing sintered magnets from NdPr alloy. That is a stated operating business, not only a plan, so the 'not yet a producer' note on file is too strong. Scale, grades and suitability for chiller-compressor high-coercivity use are not shown, and the company is still buying furnaces from ULVAC Korea, so confidence is moderate.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm",
+     "says": "KMMI focuses on the production of sintered magnets, using the NdPr alloy; NS World specializes in the production of bonded magnets; KCM specializes in NdFeb powder for NdFeb permanent magnets.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The quote is accurate: the 10-Q says KMMI focuses on production of sintered magnets using NdPr alloy. It is only a descriptive line about an acquired Korean subsidiary, though. The same filing says the products are used or expected to be used in various markets. It also says the company has a $3.8M commitment for vacuum sintering and melting furnaces from ULVAC Korea, with delivery due by Nov 30, 2026. The filing gives no output, revenue, grade or coercivity data and says nothing about chiller-compressor use. It supports sintered NdFeB-type magnet activity in general, but not the exact high-coercivity grade named. Confirming 'exact' would take more evidence, so I rate it related and not exact."
+   }
   },
   {
    "name": "Nippon Kinzoku Co., Ltd. (with subsidiary Nikkin Electromagnetic)",
@@ -15555,7 +15699,20 @@
      "status": "unverified",
      "note": "No source found. The finder gave no value, and the date and binding terms are unverified."
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a trade-press headline is on file, and the Lynas site was not reachable in this session. From general knowledge Lynas began separating Dy and Tb in Malaysia in 2025, but I did not open a primary source and so cannot call it exact.",
+    "source": {
+     "url": "https://fastmarkets.com/insights/lynas-to-produce-dysprosium-terbium-oxide-in-malaysia",
+     "says": "Lynas producing Dy/Tb oxide in Malaysia (search result title only; not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Energy Fuels Inc.",
@@ -15613,7 +15770,21 @@
      "status": "unverified",
      "note": "No date, value or document"
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The filing says Dy and Tb oxide are on-spec only at pilot scale, with heavy expansion not yet built. A pilot is not commercial production of the part. The company does make commercial-scale NdPr oxide and, after the ASM acquisition, REE metals and alloys.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+     "says": "The Mill has the separation capabilities to produce 'light' and 'heavy' separated REE oxides including separated NdPr at commercial scale as well as on-spec dysprosium (Dy) oxide and terbium (Tb) oxide at pilot scale.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Commercial NdPr oxide; Dy/Tb oxide at pilot scale only"
+   }
   },
   {
    "name": "MP Materials Corp.",
@@ -15655,7 +15826,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
@@ -15671,7 +15842,22 @@
      "status": "unverified",
      "note": "No date or value"
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "MP's own filing on record says it expects to begin producing separated Tb and Dy only by end 2026, which is a forward plan, not production. Today it makes NdPr oxide, NdFeB magnets and mixed refined REO. I did not re-open the filing in this session.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+     "says": "Expect to begin producing separated terbium and dysprosium by end of 2026 (quoted from the evidence already on file; not re-read)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "Re-read the filing. It says that in Q3 2026 MP began further refining its SEG+ stream and expects to begin producing separated terbium and dysprosium by the end of 2026. That is a forward plan with an initial-production risk warning, so separated Tb/Dy is not yet produced. The filing is dated 2026-12-11, so the end-2026 target has not yet been reported as met. The \"no\" verdict is supported."
+   },
+   "corrections": "Confirmation 2026-12-11: MP's own filing on record says it expects to begin producing separated Tb and Dy only by end 2026, which is a forward plan, not production. Today it makes NdPr oxide, NdFeB magnets and mixed refined REO. I did not re-open the filing in this session."
   },
   {
    "name": "USA Rare Earth, Inc. (incl. Serra Verde, Brazil)",
@@ -15702,7 +15888,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim is Serra Verde mixed rare earth carbonate (MREC) containing Dy/Tb, plus Dy oxide samples from swarf. An unseparated carbonate is an upstream feed, not separated Dy/Tb oxide or metal, and sample runs are not production. I did not open the release in this session.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm",
+     "says": "Serra Verde only scaled producer outside Asia of Nd, Pr, Dy, Tb; MREC sales in Nov 2026 (quoted from the evidence on file; not re-read)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Mixed rare earth carbonate (Nd, Pr, Dy, Tb) and sample-scale Dy oxide"
+   }
   },
   {
    "name": "Iluka Resources",
@@ -16005,7 +16205,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "WSE:SWG (not verified)",
-   "corrections": "Makes vacuum furnaces generally; NdFeB supply unproven."
+   "corrections": "Makes vacuum furnaces generally; NdFeB supply unproven.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The SECO/WARWICK site was blocked and search was unavailable. It is known to make vacuum furnaces and Retech melting systems, but I found no evidence of NdFeB strip casters, jet mills or magnet sintering furnaces.",
+    "source": {
+     "url": "https://rareearthexchanges.com/?p=178593",
+     "says": "No primary source opened; relies on my own knowledge that SECO/WARWICK makes vacuum heat-treatment and melting furnaces. The listed article title is not NdFeB-specific.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "AMG Critical Materials (ALD Vacuum Technologies)",
@@ -16037,7 +16250,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "Euronext Amsterdam:AMG (listing field was blank; not re-verified)",
-   "corrections": "Fill listing. ALD VIM/strip-casting for magnets plausible but unverified."
+   "corrections": "Fill listing. ALD VIM/strip-casting for magnets plausible but unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not reach the ALD site and found no primary source. ALD is known for vacuum induction melting and furnace systems and strip-casting-type equipment, but I saw nothing showing NdFeB jet mills or sintering furnaces. The claim itself says NdFeB supply is unconfirmed.",
+    "source": {
+     "url": "https://rareearthexchanges.com/?p=178593",
+     "says": "Map record lists ALD Vacuum as a known maker; no primary NdFeB evidence found (on file).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hosokawa Micron Corporation (Hosokawa Alpine jet mills)",
@@ -16071,7 +16297,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TSE:6277 (not verified)",
-   "corrections": "Jet mills are a different step from furnaces/strip casting; likely belongs to a milling node, not this one."
+   "corrections": "Jet mills are a different step from furnaces/strip casting; likely belongs to a milling node, not this one.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search quota was used up and the company's own hosts were blocked. Hosokawa Alpine is known to make jet mills, but I found no primary source tying them to NdFeB magnet powder. It would not make strip casters or sintering furnaces.",
+    "source": {
+     "url": "https://rareearthexchanges.com/?p=187294",
+     "says": "No primary source opened; relies on my own knowledge that Hosokawa Alpine makes jet mills and powder-processing equipment.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Consarc (Inductotherm Group)",
@@ -16353,7 +16592,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TSX:NEO (not verified)",
-   "corrections": "Canadian filer; no SEC filings to check."
+   "corrections": "Canadian filer; no SEC filings to check.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary evidence either way. Neo's known businesses are separated rare earths, magnetic powders and bonded or sintered magnets, and I could not confirm NdPr metal or strip-cast alloy production. The smallcaps snippet on file is not evidence of this. A near miss is possible, since oxide or magnet powders are not NdPr metal or alloy.",
+    "source": {
+     "url": "https://portal.smallcaps.com.au/terminal/research/macro-outlook/ndpr-magnet-rare-earth-demand",
+     "says": "Snippet only on file; no primary evidence of metal or alloy. My own knowledge suggests Neo's China sites may make some metal or alloy, unverified.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Chinese metal and alloy makers (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, China Rare Earth Resources SZSE:000831, Xiamen Tungsten SSE:600549, Ganzhou/Baotou smelters; magnet makers JL Mag, Zhong Ke San Huan, Ningbo Yunsheng with in-house alloy)",
@@ -16378,7 +16630,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "This is a group of many companies, not one maker, so it cannot be settled as a single claim. The S&P snippet on file is about NdPr oxide and separation, not metal or strip-cast alloy. Several named firms (Northern Rare Earth, Xiamen Tungsten, the magnet makers) plausibly make metal or alloy, but I could not check a primary source for any. It should be split into per-company claims.",
+    "source": {
+     "url": "https://www.spglobal.com/energy/en/news-research/blog/metals/033126-rare-earths-unpacked-5-things-to-know-about-global-supply-chain-shakeup",
+     "says": "Search snippet on file: China accounts for about 84% of global rare earth separation and NdPr oxide production. This is about oxide, not metal or alloy.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Solvay (La Rochelle) and Shin-Etsu, Proterial, Sumitomo Metal Mining, TDK and others",
@@ -16636,7 +16901,21 @@
     "source_type": "web_snippet"
    },
    "listing_check": "KOSDAQ:229640 (not verified this pass)",
-   "corrections": "Not a producer today per own description; parent LS Cable & System listing was not checked. Keep only as a prospective maker."
+   "corrections": "Not a producer today per own description; parent LS Cable & System listing was not checked. Keep only as a prospective maker.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file says the Vietnam rare earth metal plant is under construction, with Lynas intending to supply oxides and samarium as the priority. That is a planned facility, not production, and Dy/Tb is unconfirmed. I did not open the S&P page myself.",
+    "source": {
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/012726-rare-earth-supply-bottlenecks-set-to-persist-in-2026.html",
+     "says": "Lynas intends to supply oxides to LS Eco Energy's rare earth metal plant in Vietnam, priority samarium (search summary on file; not opened by me)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "Could not open the S&P source: www.spglobal.com did not resolve (outside allowed network), and the web search budget was exhausted, so I could not verify the quote or find any other source. Defaulting to doubt, holds is false. The claim text itself (plant under construction, Lynas to supply oxides, samarium priority) would support 'no' if verified, but that is unconfirmed here."
+   }
   },
   {
    "name": "China Northern Rare Earth (Group) High-Tech",
@@ -16674,7 +16953,20 @@
    "corrections": "Evidence does not support the company claim.",
    "class_corrections": [
     "Cited SEC evidence does not name this company; hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No usable evidence. The SEC filing on file is a generic statement about Asian metallization capability and names no company. From memory Northern Rare Earth sells rare earth oxides, metals and alloys, mostly Nd/Pr and light rare earths. I could not confirm Dy/Tb metal or alloy production. The part is also metallization furnaces; the company would run furnaces, not make them.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+     "says": "Generic statement on Asian metallization capability; names no company (on file, not company-specific)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
@@ -16700,7 +16992,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No evidence could be opened. This entry bundles several companies, which is not a single maker claim. The tickers given do not map cleanly to the named companies; I believe Shenghe is SSE:600392, Xiamen Tungsten SSE:600549 and China Rare Earth Resources and Technology SZSE:000831, but I did not confirm that. Xiamen Tungsten and Shenghe are plausible rare earth metal or alloy producers, but I could not verify Dy/Tb metallization at any of them.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+     "says": "Generic statement that Asia has metallization capability; names no company (on file)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shin-Etsu Chemical (in-house metal for magnets); Proterial; Santoku; Neo Performance Materials (TSX:NEO)",
@@ -16864,7 +17169,20 @@
     "date": "2025"
    },
    "listing_check": "ASX:LYC (not verified)",
-   "corrections": "Very likely a maker, but only press snippets read; Bloomberg snippet figure (8 t) unverified. Lynas files no SEC reports."
+   "corrections": "Very likely a maker, but only press snippets read; Bloomberg snippet figure (8 t) unverified. Lynas files no SEC reports.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Own knowledge says Lynas runs SX separation in Kuantan and began Dy and Tb oxide output in 2025. I could not open a Lynas or ASX primary source because the host is blocked and search was unavailable. The file only holds trade-press titles.",
+    "source": {
+     "url": "https://fastmarkets.com/insights/lynas-to-produce-dysprosium-terbium-oxide-in-malaysia",
+     "says": "Title: Lynas to produce dysprosium, terbium oxide in Malaysia (title only, not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "USA Rare Earth, Inc.",
@@ -16899,7 +17217,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
@@ -16909,10 +17227,25 @@
     "date": "2026-03-30"
    },
    "listing_check": "NASDAQ:USAR",
-   "corrections": "Demo/planned, not commercial separation.",
+   "corrections": "Demo/planned, not commercial separation. Confirmation 2026-12-11: makes SX pilot and demo facility (planned 500+ mixer/settlers), plus metals and alloys through Less Common Metals, not this part; listed under ree-metallization-reduction instead.",
    "class_corrections": [
     "S&P headline on recycled-magnet Dy/NdPr is hypothesis; scale unknown."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The FY2025 10-K calls the facility a Colorado (Wheat Ridge) R&D site, not Stillwater. It says the site is 'not a commercial production facility' and that the 500+ mixer/settlers are planned. The Round Top SX pilot finished in 2025 and commercial production is planned for late 2028. That is a pilot and demo, not production of Dy/Tb oxide at scale.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
+     "says": "We expect that this facility, with 500+ planned mixer/settlers should become one of the largest and most sophisticated solvent extraction (\"SX\") demo facilities in the nation... The Colorado Facility is not a commercial production facility",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "SX pilot and demo facility (planned 500+ mixer/settlers), plus metals and alloys through Less Common Metals",
+    "better_node": "ree-metallization-reduction"
+   }
   },
   {
    "name": "Iluka Resources",
@@ -16986,7 +17319,20 @@
     "source_type": "news"
    },
    "listing_check": "TSX:NEO (not verified)",
-   "corrections": "Silmet separation is plausible but unquoted."
+   "corrections": "Silmet separation is plausible but unquoted.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Silmet is known to run SX separation of rare earths, but I could not open a Neo or Silmet source (host blocked). Heavy-REE Dy/Tb oxide output at the stated purity is not shown. The file holds only a search snippet saying Neo is still expanding.",
+    "source": {
+     "url": "https://www.aol.com/articles/west-scrambles-fill-heavy-rare-081659104.html",
+     "says": "Search snippet: Neo and European firms still expanding (not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "China Northern Rare Earth (Group) High-Tech",
@@ -17024,7 +17370,22 @@
     "date": "2026"
    },
    "listing_check": "SSE:600111 (not verified)",
-   "corrections": "Aggregator page only."
+   "corrections": "Aggregator page only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Northern Rare Earth runs rare earth separation (the P507 process) at its own plants, so it operates SX circuits. The part, however, is the circuits and extractants themselves, and no source shows the company sells them or separates heavy Dy/Tb. The only evidence on file is a trade-press title. It is closer to a separated rare earth oxide producer.",
+    "source": {
+     "url": "https://rareearthexchanges.com/?p=192589",
+     "says": "China Northern Rare Earth highlights P507 separation breakthrough (title only, on file; not opened by me)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Operates rare earth solvent-extraction separation to produce separated oxides, mainly light rare earths (the P507 route); does not sell SX circuits or extractants",
+    "better_node": "ndpr-oxide"
+   }
   },
   {
    "name": "Shenghe Resources Holding",
@@ -17062,7 +17423,20 @@
     "date": "2026"
    },
    "listing_check": "SSE:600392 (not verified)",
-   "corrections": "No company-specific evidence."
+   "corrections": "No company-specific evidence.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be reached and the file holds only a generic article. Shenghe is mainly a trader and mining-interest holder, with some processing through subsidiaries. Whether it runs heavy-REE SX circuits is unverified.",
+    "source": {
+     "url": "https://rareearthexchanges.com/?p=187829",
+     "says": "Title: Rare Earth Separation Is the Real Chokepoint (generic; company not quoted).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "China Rare Earth Resources and Technology",
@@ -17100,7 +17474,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "SZSE:000831 (not verified)",
-   "corrections": "Parent China Rare Earth Group is state-owned, not the listed entity."
+   "corrections": "Parent China Rare Earth Group is state-owned, not the listed entity.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and company sites could not be fetched. The only sources on file are a generic article that does not mention the company. Plausible from own knowledge (Ganzhou ionic-clay separation), but no primary source opened.",
+    "source": {
+     "url": "https://rareearthexchanges.com/?p=187829",
+     "says": "Company not individually quoted (no primary evidence found).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Xiamen Tungsten (rare earth division, Jinlong Rare Earth)",
@@ -17137,7 +17524,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "SSE:600549 (not verified)",
-   "corrections": "No company-specific evidence."
+   "corrections": "No company-specific evidence.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No usable evidence was reachable. Xiamen Tungsten's rare-earth unit is known to do separation and metals, but heavy-REE SX circuits are not confirmed by any source opened. The file holds only a generic article.",
+    "source": {
+     "url": "https://rareearthexchanges.com/?p=187829",
+     "says": "General article; company not individually quoted.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Aclara Resources",
@@ -17311,8 +17711,21 @@
     "class": "hypothesis",
     "source_type": "news"
    },
-   "listing_check": "Euronext Brussels: SOLB (Solvay) / SYENS (Syensqo); the rare earth business sits in Syensqo-or-Solvay, entity unresolved",
-   "corrections": "Must resolve which listed entity owns La Rochelle."
+   "listing_check": "Euronext Brussels:SYENS (rare-earth unit sits in Syensqo; Solvay SOLB is the separate parent group, so verify which entity)",
+   "corrections": "Must resolve which listed entity owns La Rochelle.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The La Rochelle rare-earth separation site is believed to be operated by Solvay/Syensqo, but I could not open a company source to confirm heavy-REE Dy/Tb separation. The file holds only a generic article.",
+    "source": {
+     "url": "https://www.aol.com/articles/west-scrambles-fill-heavy-rare-081659104.html",
+     "says": "European firms expanding; not itemised (no primary evidence).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "voestalpine High Performance Metals (Böhler / Uddeholm)",
@@ -17657,7 +18070,29 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "Ecolab's filing says CoolIT designs and manufactures CDUs and cold plates. The Ecolab parent listing (NYSE:ECL) is correct.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026068208/ecl-20260930.htm",
+     "says": "CoolIT \"designs and manufactures high-performance liquid cooling systems, including coolant distribution units, cold plates and direct-to-chip cooling technologies\"",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Ecolab's 10-Q (acquisitions note) says CoolIT Systems designs and manufactures coolant distribution units, cold plates and direct-to-chip cooling. The deal closed 2 July 2026, so Ecolab (ECL) is the right parent. The quote matches the page."
+   },
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026068208/ecl-20260930.htm",
+    "says": "CoolIT \"designs and manufactures high-performance liquid cooling systems, including coolant distribution units, cold plates and direct-to-chip cooling technologies\"",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   }
   },
   {
    "name": "Super Micro Computer",
@@ -17677,9 +18112,31 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
+   "verdict": "keep",
    "cik": "0001375365",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "Supermicro's FY2026 10-K lists coolant distribution units as one of its DCBBS product lines, which it designs and sells for liquid-cooled data centers.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+     "says": "our DCBBS product lines grew to more than ten key subsystems, including coolant distribution units, liquid-to-air heat exchangers, chilled doors, power shelves, battery backup units, water towers, dry towers",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Opened the 10-K. It quotes the DCBBS line growing to include coolant distribution units, alongside heat exchangers, chilled doors and power shelves. Supermicro sells these as its own liquid-cooling subsystems, so the exact part is supported."
+   },
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+    "says": "our DCBBS product lines grew to more than ten key subsystems, including coolant distribution units, liquid-to-air heat exchangers, chilled doors, power shelves, battery backup units, water towers, dry towers",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   }
   },
   {
    "name": "AirJoule Technologies",
@@ -17701,7 +18158,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0001855474",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The AirJoule filing I opened shows only a Sept 2026 BitSink LLC acquisition in the part I could read, with no mention of coolant distribution units. The on-file quote that its products include CDUs was not confirmed. AirJoule's core product is atmospheric water/dehumidification, so a CDU claim needs checking, possibly via BitSink.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1855474/000185547426000006/airj-20260930.htm",
+     "says": "Filing excerpt references issuance of common stock for the acquisition of BitSink LLC; no CDU text found.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "SuperX AI Technology",
@@ -17721,9 +18191,24 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
+   "verdict": "drop",
    "cik": "0001897087",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The 20-F says CDUs are only under development through joint ventures, have generated no revenue and depend on JV partners. That is a plan, not production.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1897087/000121390026113814/ea0308507-20f_superx.htm",
+     "says": "we are developing 800-volt direct current power solutions, liquid cooling products, including coolant distribution units and cold plates... These solutions remained under development as of June 30, 2026, had not generated revenue for us on a consolidated basis",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Opened the 20-F. It says CDUs and cold plates are being developed through joint ventures. They remained under development as of June 30, 2026, had generated no consolidated revenue, and depend on JV partners' technology and manufacturing. That supports 'no' as of now."
+   },
+   "corrections": "Confirmation 2026-12-11: The 20-F says CDUs are only under development through joint ventures, have generated no revenue and depend on JV partners. That is a plan, not production."
   },
   {
    "name": "Sanmina",
@@ -17743,9 +18228,31 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
+   "verdict": "keep",
    "cik": "0000897723",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "Sanmina's 10-K says it builds coolant distribution units for data center and AI applications. It is a contract manufacturer, so these may be built to customer design, but the filing says it builds CDUs.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm",
+     "says": "builds \"coolant distribution units for traditional data centers, edge compute and AI centric data center applications.\"",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The Sanmina 10-K end-market description lists 'direct-to-chip liquid cooling and coolant distribution units for traditional data centers, edge compute and AI centric data center applications'. The filing has no standalone 'builds' sentence, and it is a contract manufacturer whose CDUs are likely built to customer design. Even so, it does make CDUs today, so exact is acceptable with that caveat."
+   },
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm",
+    "says": "builds \"coolant distribution units for traditional data centers, edge compute and AI centric data center applications.\"",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   }
   },
   {
    "name": "Innventure (Accelsius)",
@@ -17767,7 +18274,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0002001557",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Accelsius release describes the NeuCool two-phase direct-to-chip platform and a multi-rack family, and mentions a CDU only as part of the system it tests. It does not state that Accelsius sells CDUs. A two-phase refrigerant multi-rack unit may differ from a liquid-to-liquid water or glycol CDU, so this may be a near miss.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000194/ocpspringdaleprfinal.htm",
+     "says": "Accelsius NeuCool: \"safe, two-phase, direct-to-chip liquid cooling system\"; tests \"from cold plate to coolant distribution unit (CDU) to facility loop\"",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Flex (JetCool)",
@@ -17809,9 +18329,24 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
+   "verdict": "drop",
    "cik": "0001718512",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "Gates makes data center pumps (and hoses/couplings) used inside CDUs, not the CDU itself. The claim already says pumps for CDUs, not CDUs, so it does not make CDUs.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1718512/000162828026007719/gtes-20251231.htm",
+     "says": "\"Our Data Center Pumps are a complement to our hose and coupling portfolios ... used in data center Coolant Distribution Units.\"",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The Gates 10-K says its Data Center Pumps are a complement to its hose and coupling lines, 'used in data center Coolant Distribution Units'. This confirms Gates makes pumps (a component) and no CDU. That is a near miss and 'no' is right."
+   },
+   "corrections": "Confirmation 2026-12-11: Gates makes data center pumps (and hoses/couplings) used inside CDUs, not the CDU itself. The claim already says pumps for CDUs, not CDUs, so it does not make CDUs."
   },
   {
    "name": "Schneider Electric (Motivair), nVent, Boyd, Trane (LiquidStack), Delta, Envicool, Gaolan, Nidec",
@@ -17978,7 +18513,29 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "Comfort Systems' 10-K lists Daikin among the primary makers of chillers. This is a third-party SEC filing, not Daikin's own page, but it directly names Daikin as a chiller manufacturer. It does not say which chiller types.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+     "says": "The primary manufacturers of the major components in a commercial MEP system are: Trane, Carrier, York, Daikin (chillers and roof top units)",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Opened the Comfort Systems 10-K. It lists 'Daikin (chillers and roof top units)' among primary manufacturers of MEP components. It is a third-party source and gives no chiller type. The node name is the generic 'chillers', and Daikin Applied is a well-known chiller maker, so exact is reasonable."
+   },
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+    "says": "The primary manufacturers of the major components in a commercial MEP system are: Trane, Carrier, York, Daikin (chillers and roof top units)",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   }
   },
   {
    "name": "Mitsubishi Electric (incl. Climaveneta / Mitsubishi Electric Hydronics & IT Cooling Systems)",
@@ -18004,7 +18561,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6503",
-   "corrections": "The cited Comfort Systems 10-K does not mention Mitsubishi Electric, so it is no evidence. Climaveneta ownership and data center chillers are own knowledge only."
+   "corrections": "The cited Comfort Systems 10-K does not mention Mitsubishi Electric, so it is no evidence. Climaveneta ownership and data center chillers are own knowledge only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Mitsubishi Electric site could not be reached. From memory Climaveneta, now Mitsubishi Electric Hydronics & IT Cooling Systems, makes air- and water-cooled chillers and data center cooling, but that is unverified. The source on file is an unrelated SEC filing.",
+    "source": {
+     "url": "https://www.mitsubishielectric.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Heavy Industries (Thermal Systems)",
@@ -18031,7 +18601,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:7011 (parent; Thermal Systems is a subsidiary)",
-   "corrections": "Evidence was a market-report page never opened. No SEC hit; MHI is a foreign private filer. Needs company product page or integrated report."
+   "corrections": "Evidence was a market-report page never opened. No SEC hit; MHI is a foreign private filer. Needs company product page or integrated report.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From memory MHI Thermal Systems makes centrifugal turbo chillers and absorption chillers, but its data center chiller business is unconfirmed.",
+    "source": {
+     "url": "https://www.mhi.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Vertiv Holdings",
@@ -18059,7 +18642,20 @@
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "NYSE:VRT",
-   "corrections": "Cited URL does not name Vertiv chillers. My SEC searches found no Vertiv 10-K sentence on chillers; Liebert AFC is own knowledge."
+   "corrections": "Cited URL does not name Vertiv chillers. My SEC searches found no Vertiv 10-K sentence on chillers; Liebert AFC is own knowledge.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The filing URL on file is a Comfort Systems USA 10-K (ticker fix), not Vertiv's, so it is not evidence. Vertiv's site could not be fetched here. From memory Vertiv sells Liebert AFC and related chillers, which is likely to fit, but this is unverified and cannot be marked exact.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+     "says": "Not Vertiv: this filing lists Trane, Carrier, York, Daikin as chiller makers. Vertiv chillers rest on own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Modine Manufacturing (Airedale by Modine)",
@@ -18150,8 +18746,24 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
-   "cik": "0001069202"
+   "verdict": "drop",
+   "cik": "0001069202",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The FY2025 10-K lists 'process chillers' only inside the commercial refrigeration product line and mentions data centers only as an end use for refrigeration products. Its European chiller business was divested in 2023, so the filing shows no data center HVAC chillers (centrifugal, screw or scroll).",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1069202/000106920226000028/lii-20251231.htm",
+     "says": "our products are used to cool a wide variety of industrial processes, including data centers... condensing units, unit coolers, fluid coolers, air cooled condensers, air handlers, process chillers",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Industrial process chillers, condensing units, unit coolers and air-cooled condensers (commercial refrigeration)",
+    "better_node": "dry-coolers"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Industrial process chillers, condensing units, unit coolers and air-cooled condensers (commercial refrigeration), not this part; listed under dry-coolers instead."
   },
   {
    "name": "Tecogen",
@@ -18176,8 +18788,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
-   "cik": "0001537435"
+   "verdict": "keep_flagged",
+   "cik": "0001537435",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Tecogen manufactures and sells chillers (its Products segment includes a Chiller line), but they are small engine-driven units. Its own filing says a 10,000-ton data center would need about 20 DTx chillers, so it is not a supplier of the 100 kW to 5 MW centrifugal/screw/scroll class named by the part.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000097/tgen-20260930.htm",
+     "says": "Our Products segment designs, manufactures and sells industrial and commercial cogeneration and chiller systems. ... A single data center could use upwards of 10,000 tons of cooling which would require approximately 20 Tecogen DTx chillers",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Small natural-gas-engine-driven chillers (DTx) sold mainly as part of cogeneration/CHP projects, not data-center-scale packaged chillers"
+   }
   },
   {
    "name": "Envicool Technology",
@@ -18204,7 +18830,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:002837",
-   "corrections": "No primary source opened; SEC search cannot reach it. Ticker from own knowledge."
+   "corrections": "No primary source opened; SEC search cannot reach it. Ticker from own knowledge.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened. Envicool is known mainly for precision air conditioning and liquid cooling, and I could not confirm packaged chillers of the claimed type.",
+    "source": {
+     "url": "https://www.marketsandmarkets.com/ResearchInsight/data-center-chillers-companies.asp",
+     "says": "Market-research teaser (aggregator); not a usable source.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shenling Environment Systems",
@@ -18231,7 +18870,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:301018",
-   "corrections": "No primary source opened; ticker from own knowledge."
+   "corrections": "No primary source opened; ticker from own knowledge.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From memory Shenling makes precision air conditioning and cooling for data centers, including some chillers, but that is unverified. It may be closer to the CRAH/fan wall part.",
+    "source": {
+     "url": "https://www.shenling.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Midea Group (Midea Building Technologies, Clivet)",
@@ -18258,7 +18910,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:000333",
-   "corrections": "No primary source; also HKEX listed (own knowledge). Clivet ownership unverified."
+   "corrections": "No primary source; also HKEX listed (own knowledge). Clivet ownership unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From memory Midea makes screw and centrifugal chillers and owns Clivet, but that is unverified.",
+    "source": {
+     "url": "https://www.midea.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Gree Electric Appliances",
@@ -18285,7 +18950,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:000651",
-   "corrections": "No primary source opened."
+   "corrections": "No primary source opened.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened. Gree is believed to make commercial chillers including magnetic-bearing centrifugal units, but I could not confirm it.",
+    "source": {
+     "url": "https://www.marketsandmarkets.com/ResearchInsight/data-center-chillers-companies.asp",
+     "says": "Market-research teaser (aggregator); not a usable source.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Haier Smart Home (Haier commercial HVAC)",
@@ -18312,7 +18990,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE:600690 (also HKEX 6690, own knowledge)",
-   "corrections": "No primary source opened."
+   "corrections": "No primary source opened.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and company sites were not reachable, so no primary source was opened. From memory Haier's commercial HVAC arm sells screw and magnetic-bearing centrifugal chillers, but that is unverified.",
+    "source": {
+     "url": "https://www.haier.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Samsung Electronics (FläktGroup)",
@@ -18339,7 +19030,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "KRX:005930",
-   "corrections": "FläktGroup acquisition (announced 2025) and completion not verified here. Chillers are a minor part of Flakt's range, mostly air handling. Evidence is a market-report page never opened."
+   "corrections": "FläktGroup acquisition (announced 2025) and completion not verified here. Chillers are a minor part of Flakt's range, mostly air handling. Evidence is a market-report page never opened.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From memory FläktGroup makes air handling, CRAH and some chillers, and Samsung announced the acquisition in 2025, but both the deal and its chiller range are unverified.",
+    "source": {
+     "url": "https://www.samsung.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "LG Electronics",
@@ -18366,7 +19070,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "KRX:066570",
-   "corrections": "No primary source opened."
+   "corrections": "No primary source opened.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The LG site could not be reached and search was unavailable. From memory LG sells screw and magnetic-bearing centrifugal chillers and has announced a data center cooling push, but that is unverified.",
+    "source": {
+     "url": "https://www.lg.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Ebara Corporation (Ebara Refrigeration Equipment & Systems)",
@@ -18389,7 +19106,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened, and the only source on file is an aggregator teaser. From own knowledge Ebara makes turbo and absorption chillers, but I did not confirm it.",
+    "source": {
+     "url": "https://www.marketsandmarkets.com/ResearchInsight/data-center-chillers-companies.asp",
+     "says": "Market-research teaser (aggregator); not a usable source.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hitachi (Johnson Controls-Hitachi Air Conditioning; Hitachi Global Air Solutions)",
@@ -18412,7 +19142,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From memory the JV mainly makes VRF and commercial AC, with some chillers, and Hitachi sold much of its stake to Johnson Controls, so current ownership and any data center chiller offering are unconfirmed.",
+    "source": {
+     "url": "https://www.hitachi.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Swegon / Blue Box (Latour)",
@@ -18437,7 +19180,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Parent Investment AB Latour, Nasdaq Stockholm:LATO B. The listing field was empty; the subsidiary is not itself listed.",
-   "corrections": "Listing must be the parent's; ownership of Blue Box by Swegon/Latour is own knowledge, not verified."
+   "corrections": "Listing must be the parent's; ownership of Blue Box by Swegon/Latour is own knowledge, not verified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Blue Box site could not be reached. From memory Blue Box makes air-cooled chillers and heat pumps and Swegon is owned by Latour, but data center chiller sales are unverified.",
+    "source": {
+     "url": "https://www.swegon.com",
+     "says": "Own knowledge; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Thermax",
@@ -18460,7 +19216,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and Thermax's site is not reachable from this session, so no primary source was opened. The only source on file is a market-research teaser, which does not count. From memory Thermax is known mainly for absorption chillers, which would be a different technology from the vapor-compression part.",
+    "source": {
+     "url": "https://www.marketsandmarkets.com/ResearchInsight/data-center-chillers-companies.asp",
+     "says": "Own knowledge: Thermax known for vapor absorption chillers; no primary source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Blue Star",
@@ -18487,7 +19256,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NSE:BLUESTARCO",
-   "corrections": "No primary source opened."
+   "corrections": "No primary source opened.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened. The only source on file is a market-research teaser, which does not count. Blue Star is believed to sell chillers in India, but I could not confirm that it makes the screw and centrifugal types claimed.",
+    "source": {
+     "url": "https://www.marketsandmarkets.com/ResearchInsight/data-center-chillers-companies.asp",
+     "says": "Market-research teaser (aggregator); not a usable source.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Voltas",
@@ -18596,7 +19378,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The LU-VE site was not reachable and searches were unavailable. Own knowledge says LU-VE makes dry coolers and adiabatic coolers, but I opened no primary source. The trade-press item on file only mentions a Texas plant expansion.",
+    "source": {
+     "url": "https://theenergymag.com/news/2026-05-19/lu-ve-texas-ai-cooling/",
+     "says": "Texas plant expansion for data center cooling; hyperscaler framework agreement",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Modine Manufacturing (now Modexus Solutions per Nov-2026 8-K)",
@@ -18652,10 +19447,31 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
-   "product_check": "unverified",
+   "verdict": "keep",
+   "product_check": "confirmed",
    "listing_check": "NYSE:VRT",
-   "corrections": "I could not re-confirm the ThermoKey/dry-cooler sentence: a quote search for chiller in the cited exhibit returned nothing and I did not re-quote dry cooler. Treat the 'verified' class as not independently re-checked."
+   "corrections": "I could not re-confirm the ThermoKey/dry-cooler sentence: a quote search for chiller in the cited exhibit returned nothing and I did not re-quote dry cooler. Treat the 'verified' class as not independently re-checked.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "Vertiv's Q2 2026 release says it completed the ThermoKey acquisition. ThermoKey's technology includes dry coolers, and Rivarotta stays as a manufacturing hub. Vertiv already uses ThermoKey technology in its thermal products.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026042641/exhibit991vrt-q220266122026.htm",
+     "says": "ThermoKey's technology set includes heat-exchange solutions, dry coolers... Vertiv currently uses ThermoKey's technologies in select thermal solutions; Rivarotta, Italy remains a manufacturing and engineering hub",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The release says Vertiv completed the ThermoKey acquisition (dated June 12, 2026). It says ThermoKey's technology set includes dry coolers and that Rivarotta stays a key manufacturing and engineering hub. The quote matches the page. Dry coolers are the exact part, and Vertiv now owns the maker. One caveat: the release does not explicitly say that Rivarotta produces dry coolers."
+   },
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026042641/exhibit991vrt-q220266122026.htm",
+    "says": "ThermoKey's technology set includes heat-exchange solutions, dry coolers... Vertiv currently uses ThermoKey's technologies in select thermal solutions; Rivarotta, Italy remains a manufacturing and engineering hub",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   }
   },
   {
    "name": "AAON, Inc. (BASX)",
@@ -18683,7 +19499,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The AAON/BASX filing describes air-cooled heat rejection with optional adiabatic assist, but never uses the term dry cooler. It appears to be packaged air-cooled heat rejection with waterside economizers, not standalone fluid-loop dry coolers.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000005/aaon-20251231.htm",
+     "says": "Air-cooled heat rejection solutions with optional adiabatic-assisted cooling",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Air-cooled heat rejection units with waterside economizer and optional adiabatic assist (BASX data center line)"
+   }
   },
   {
    "name": "AirJoule Technologies Corp. (BitSink)",
@@ -18739,7 +19569,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Capstone deck lists dry coolers among third-party components and as part of its ESP package, with the unclear note 'Dry Coolers in House'. It sells microturbines and integrates dry coolers and does not show that it makes them.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1009759/000110465926063188/cgeh-20260518xex99d1.htm",
+     "says": "third-party components, including batteries, chillers, dry coolers and balance-of-plant equipment",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The deck does list dry coolers among third-party components (slide 3). But slide 29 says 'Dry Coolers in House' under delivery capability, and the deck never says who makes them. That is not evidence that Capstone does not make them, and it could point to in-house production. The 'no' verdict is unproven."
+   }
   },
   {
    "name": "Alfa Laval AB",
@@ -18766,7 +19610,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Nasdaq Stockholm:ALFA",
-   "corrections": "Company site URL is generic; own knowledge that Alfa Laval sells dry coolers. Foreign filer, no SEC document."
+   "corrections": "Company site URL is generic; own knowledge that Alfa Laval sells dry coolers. Foreign filer, no SEC document.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Alfa Laval site did not resolve in this session and searches were unavailable. Alfa Laval is known for air heat exchangers and coolers, but a dry cooler product was not confirmed.",
+    "source": {
+     "url": "https://www.alfalaval.com",
+     "says": "Known from map record; not verified",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Kelvion",
@@ -18854,7 +19711,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:002837",
-   "corrections": "Homepage cited only; no content read."
+   "corrections": "Homepage cited only; no content read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be reached. Envicool makes outdoor and precision cooling equipment, but a dry cooler product was not confirmed.",
+    "source": {
+     "url": "https://www.envicool.com",
+     "says": "Known from map record",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "NN Inc",
@@ -18957,7 +19827,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0000820313",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was exhausted and the Mouser, Amphenol and other hosts did not resolve in this session, so no primary source could be opened. From memory Amphenol Industrial sells UQD/UQDB-type liquid cooling couplings, which is plausible but unconfirmed. The Mouser page on file is a distributor page and counts only as supporting evidence.",
+    "source": {
+     "url": "https://www.mouser.in/new/amphenol/amphenol-uqd-uqdb-connectors/",
+     "says": "Amphenol Industrial UQD/UQDB/BMQC/LQC/MQD liquid cooling connectors (already on file; not opened this pass)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Parker-Hannifin",
@@ -18984,7 +19867,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0000076334",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source could be opened. From memory Parker makes quick couplings, hoses and fittings, and has marketed data-center liquid cooling couplings. I could not confirm UQD/NVQD-spec products or manifolds.",
+    "source": {
+     "url": "https://www.parker.com",
+     "says": "Not opened this pass; own knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "CPC (Colder Products), part of Dover",
@@ -19010,7 +19906,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source could be opened because search and fetch were unavailable. From memory CPC makes quick disconnect couplings, including for liquid cooling, but I did not confirm UQD or NVQD-type products or manifolds and hoses.",
+    "source": {
+     "url": "https://www.cpcworldwide.com",
+     "says": "Not opened this pass; own knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Eaton Corporation plc",
@@ -19037,7 +19946,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0001551182",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source could be opened. Eaton (Aeroquip) makes hydraulic and industrial couplings and hoses, which could be a related product rather than data-center UQD/NVQD couplings. The Boyd thermal acquisition is an unverified search snippet, and Boyd makes cold plates and CDUs rather than quick disconnects.",
+    "source": {
+     "url": "https://www.eaton.com",
+     "says": "Not opened this pass; own knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Danfoss A/S",
@@ -19132,7 +20054,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6151",
-   "corrections": "Cupla couplings are a real product line (own knowledge) but liquid-cooling use is unverified."
+   "corrections": "Cupla couplings are a real product line (own knowledge) but liquid-cooling use is unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Nitto Kohki is known for Cupla general-purpose quick couplings. I could not confirm UQD/NVQD-type data-center cooling couplings, manifolds or hoses. This is a near miss unless a liquid cooling product line is shown.",
+    "source": {
+     "url": "https://www.nittokohki.com",
+     "says": "Not opened this pass; own knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "General-purpose Cupla quick couplings (industrial fluid and air), plus pumps and compressors"
+   }
   },
   {
    "name": "Shenzhen Envicool Technology",
@@ -19222,7 +20158,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TWSE (ticker not confirmed; own recollection 6805, hypothesis)",
-   "corrections": "Ticker unconfirmed; no source."
+   "corrections": "Ticker unconfirmed; no source.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source could be opened. From memory Fositek (Taiwan) makes hinges and has moved into liquid cooling quick disconnects for AI servers, but I could not confirm this or the ticker. The listing 'public' is unspecific; I believe it is TWSE 6805, but I could not confirm that either.",
+    "source": {
+     "url": "https://www.fositek.com",
+     "says": "Not opened this pass; own knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "TAT Technologies Ltd",
@@ -19317,7 +20266,29 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "Ecolab's 10-Q, which I opened, describes CoolIT as designing and manufacturing cold plates and direct-to-chip cooling technologies, as well as CDUs. It is an Ecolab subsidiary since the acquisition closed on 2 July 2026.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026068208/ecl-20260930.htm",
+     "says": "CoolIT Systems is a pure-play data center liquid cooling company that designs and manufactures high-performance liquid cooling systems, including coolant distribution units, cold plates and direct-to-chip cooling technologies.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "I opened the 10-Q through the SEC fetch tool. Note 3 (Acquisitions) says CoolIT Systems is a pure-play data center liquid cooling company that designs and manufactures liquid cooling systems, including coolant distribution units, cold plates and direct-to-chip cooling technologies. This matches the quote. The note also says Ecolab completed the acquisition on July 2, 2026. The filing is a primary source, written in Ecolab's own words about its subsidiary. Cold plates are named as a product CoolIT designs and manufactures, so this is an exact match, not an adjacent product. One caveat is that the wording is a general product-category statement with no specific cold-plate model."
+   },
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026068208/ecl-20260930.htm",
+    "says": "CoolIT Systems is a pure-play data center liquid cooling company that designs and manufactures high-performance liquid cooling systems, including coolant distribution units, cold plates and direct-to-chip cooling technologies.",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   }
   },
   {
    "name": "Innventure (Accelsius)",
@@ -19345,7 +20316,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K shows Accelsius sells a two-phase refrigerant system with an evaporator plate on the CPU/GPU, not a water or glycol cold plate with loop manifolds. It also positions itself against water-based cold-plate designs. The filing does not describe selling plates or manifolds as separate parts, so this is a near miss rather than an exact match.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000060/innv-20251231.htm",
+     "says": "Accelsius has developed NeuCool, a direct-to-chip liquid cooling solution using a scalable closed loop two-phase system with a dielectric coolant. Liquid coolant enters an evaporator plate that is installed directly on a CPU or GPU.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Two-phase direct-to-chip cooling system (NeuCool): evaporator plate on the chip, condenser and dielectric refrigerant loop"
+   }
   },
   {
    "name": "AAON (BASX)",
@@ -19373,7 +20358,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K says BASX's CDU provides flow, temperature and pressure control to server cold plates; it does not say BASX makes the plates or manifolds. That is the CDU part, one step downstream.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000005/aaon-20251231.htm",
+     "says": "The BASX CDU serves as the critical interface between facility water systems and technology cooling loops, providing precise flow, temperature, and pressure control to server cold plates.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Coolant distribution units (CDUs) that feed server cold plates",
+    "better_node": "cdu"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Coolant distribution units (CDUs) that feed server cold plates, not this part; listed under cdu instead."
   },
   {
    "name": "Super Micro Computer",
@@ -19401,7 +20402,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K says Supermicro delivers rack-scale liquid-cooled direct-to-chip cold plate solutions and makes its own CDUs and manifolds. It does not say it manufactures the cold plates themselves, so it is a system integrator and not a cold plate part maker.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+     "says": "liquid-cooled direct-to-chip cold plate solutions for CPUs, GPUs, and memory; manufactures Cooling Distribution Units, Cooling Distribution Manifolds",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Rack-scale direct liquid cooling systems (integrated cold plates, CDUs, manifolds)"
+   }
   },
   {
    "name": "SuperX AI Technology",
@@ -19506,7 +20521,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TWSE:3017",
-   "corrections": "40-50% share is a crypto-news snippet figure; keep as hypothesis. Source is not primary."
+   "corrections": "40-50% share is a crypto-news snippet figure; keep as hypothesis. Source is not primary.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "AVC's site could not be fetched and search was unavailable. The only source on file is a crypto-news snippet carrying a market-share estimate. From memory AVC makes thermal modules and liquid-cooling cold plates, which is plausible but unverified.",
+    "source": {
+     "url": "https://cryptobriefing.com/asia-vital-components-double-sided-cold-plates/",
+     "says": "AVC estimated at 40-50% of GB200/GB300 cold plate market (snippet, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Auras Technology",
@@ -19535,7 +20563,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TPEx:3324 (own knowledge)",
-   "corrections": "Only a trade press snippet, never opened."
+   "corrections": "Only a trade press snippet, never opened.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (company site not reachable, search unavailable). The TrendForce snippet on file only lists Auras among GB300 cooling suppliers and does not name cold plates. From memory Auras makes cooling modules and cold plates, which is unverified.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2025/03/10/news-nvidia-to-unveil-gb300-at-gtc-with-shipment-reportedly-to-begin-in-may-driving-cooling-demands/",
+     "says": "Own knowledge: Auras listed among GB300 cooling suppliers; no cold-plate statement verified",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Delta Electronics",
@@ -19561,7 +20602,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Delta's site could not be fetched and search was unavailable. The record on file is unconfirmed. From memory Delta sells CDUs and liquid-cooling products, but whether it makes cold plates itself is unverified. It may be CDU-only, which would be a near miss.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2025/03/10/news-nvidia-to-unveil-gb300-at-gtc-with-shipment-reportedly-to-begin-in-may-driving-cooling-demands/",
+     "says": "Own knowledge only; Delta not confirmed in an opened source for cold plates",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Cooler Master",
@@ -19590,7 +20644,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Ticker TWSE:2461 not confirmed; listing status unverified",
-   "corrections": "Evidence is a TrendForce article that says nothing about it; ticker is from memory and may be wrong."
+   "corrections": "Evidence is a TrendForce article that says nothing about it; ticker is from memory and may be wrong.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source was opened. The TrendForce page on file only reflects a map record, and Cooler Master's site could not be fetched. From memory it sells liquid-cooling products including cold plates, but that is unverified.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2025/03/10/news-nvidia-to-unveil-gb300-at-gtc-with-shipment-reportedly-to-begin-in-may-driving-cooling-demands/",
+     "says": "Own knowledge only; no source opened for Cooler Master cold plates",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Jentech Precision Industrial",
@@ -19619,7 +20686,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TWSE:3653",
-   "corrections": "Component supplier (heat spreaders, parts), possibly not a cold plate maker. Evidence is a TrendForce article not shown to name it."
+   "corrections": "Component supplier (heat spreaders, parts), possibly not a cold plate maker. Evidence is a TrendForce article not shown to name it.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and no primary Jentech page was reachable. The only support is own knowledge that it makes GPU heat spreaders and cold-plate parts, and the trendforce link on file is trade press that does not name the company as a cold plate maker.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2025/03/10/news-nvidia-to-unveil-gb300-at-gtc-with-shipment-reportedly-to-begin-in-may-driving-cooling-demands/",
+     "says": "Map record only; not verified",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shenzhen Envicool Technology",
@@ -19648,7 +20728,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:002837",
-   "corrections": "Evidence URL is a TrendForce GB300 article, not about Envicool."
+   "corrections": "Evidence URL is a TrendForce GB300 article, not about Envicool.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened for Envicool cold plates because searches were unavailable. It is known for data-center and liquid cooling (CDUs), but making cold plates is not shown.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2025/03/10/news-nvidia-to-unveil-gb300-at-gtc-with-shipment-reportedly-to-begin-in-may-driving-cooling-demands/",
+     "says": "Map record only; not verified",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Boyd Corporation",
@@ -20371,7 +21464,21 @@
      "url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026070541/spa_annexcombinedselecte.htm",
      "note": "Binding SPA exhibit exists (EX-2.1). Closing, value and date not confirmed. Do not treat Madison as an ebm-papst maker until closing."
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The filed SPA shows Madison Air agreed to buy the ebm-papst group for EUR 4.367bn, but the excerpt I read does not show that the deal has closed. Until closing, Madison makes air-handling and HVAC equipment and not EC fans and motors itself.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026070541/spa_annexcombinedselecte.htm",
+     "says": "SALE & PURCHASE AGREEMENT REGARDING THE SALE AND PURCHASE OF EBM-PAPST GROUP; Purchaser: Madison Air Solutions Germany GmbH; Base Purchase Price EUR 4,367,000,000.00",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "HVAC and air handling equipment; pending acquirer of ebm-papst (EC fan maker)"
+   }
   },
   {
    "name": "Ziehl-Abegg SE",
@@ -20464,7 +21571,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6594",
-   "corrections": "The cited evidence URL does not support it. Nidec files a 20-F-era history, and its current listing was not rechecked."
+   "corrections": "The cited evidence URL does not support it. Nidec files a 20-F-era history, and its current listing was not rechecked.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was exhausted and company sites were not reachable, so no Nidec product page was opened. From general knowledge Nidec makes fans and brushless motors, but I could not confirm EC axial or plug fans sized for dry coolers or CRAH units.",
+    "source": {
+     "url": "https://www.nidec.com/en/product/",
+     "says": "Not opened. Own knowledge: Nidec makes cooling fans and brushless motors; EC fans for data-center heat rejection unverified.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sanyo Denki",
@@ -20492,7 +21612,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6516",
-   "corrections": "The cited evidence URL does not support it. San Ace fans are known from knowledge only."
+   "corrections": "The cited evidence URL does not support it. San Ace fans are known from knowledge only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Sanyo Denki makes San Ace DC axial and blower fans, but these are mostly small to mid-size equipment fans. I could not confirm integrated EC fans in the 355-1,250 mm range, so this may be a near miss.",
+    "source": {
+     "url": "https://products.sanyodenki.com/en/sanace/",
+     "says": "Not opened. Own knowledge: San Ace DC cooling fans up to about 200 mm class; large EC fans unverified.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Regal Rexnord",
@@ -20522,7 +21655,20 @@
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "NYSE:RRX",
-   "corrections": "The cited evidence URL does not support it. EC motors are plausible, fans are less certain."
+   "corrections": "The cited evidence URL does not support it. EC motors are plausible, fans are less certain.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Regal Rexnord is known to make ECM motors (Genteq) and some HVAC fans, but I could not confirm EC axial or plug fans with integrated EC motors in the stated sizes.",
+    "source": {
+     "url": "https://www.regalrexnord.com/",
+     "says": "Not opened. Own knowledge: Genteq ECM motors and blowers; EC fan products for dry coolers and CRAH units unverified.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Chart Industries",
@@ -28422,6 +29568,52 @@
    "class_corrections": [
     "hypothesis"
    ]
+  },
+  {
+   "name": "Lennox International",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "LII",
+   "cik": "0001069202",
+   "node_id": "dry-coolers",
+   "makes": "Industrial process chillers, condensing units, unit coolers and air-cooled condensers (commercial refrigeration)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1069202/000106920226000028/lii-20251231.htm",
+     "says": "our products are used to cool a wide variety of industrial processes, including data centers... condensing units, unit coolers, fluid coolers, air cooled condensers, air handlers, process chillers",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "chillers"
+  },
+  {
+   "name": "China Northern Rare Earth (Group) High-Tech",
+   "status": "public",
+   "exchange": "SSE",
+   "ticker": "600111",
+   "country": "China",
+   "node_id": "ndpr-oxide",
+   "makes": "Operates rare earth solvent-extraction separation to produce separated oxides, mainly light rare earths (the P507 route); does not sell SX circuits or extractants",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://rareearthexchanges.com/?p=192589",
+     "says": "China Northern Rare Earth highlights P507 separation breakthrough (title only, on file; not opened by me)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "ree-solvent-extraction-separation"
   }
  ],
  "buyers": [],
@@ -30592,6 +31784,301 @@
    "class_corrections": [
     "hypothesis"
    ]
+  },
+  {
+   "name": "Gates Industrial (pumps for CDUs)",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "GTES",
+   "makes": "Pumps for CDUs, not CDUs",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1718512/000162828026007719/gtes-20251231.htm",
+     "says": "Data Center Pumps used in CDUs",
+     "class": "verified"
+    }
+   ],
+   "node_id": "cdu",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001718512",
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "Gates makes data center pumps (and hoses/couplings) used inside CDUs, not the CDU itself. The claim already says pumps for CDUs, not CDUs, so it does not make CDUs.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1718512/000162828026007719/gtes-20251231.htm",
+     "says": "\"Our Data Center Pumps are a complement to our hose and coupling portfolios ... used in data center Coolant Distribution Units.\"",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The Gates 10-K says its Data Center Pumps are a complement to its hose and coupling lines, 'used in data center Coolant Distribution Units'. This confirms Gates makes pumps (a component) and no CDU. That is a near miss and 'no' is right."
+   },
+   "corrections": "Confirmation 2026-12-11: Gates makes data center pumps (and hoses/couplings) used inside CDUs, not the CDU itself. The claim already says pumps for CDUs, not CDUs, so it does not make CDUs."
+  },
+  {
+   "name": "SuperX AI Technology",
+   "status": "public",
+   "exchange": "NASDAQ",
+   "ticker": "SUPX",
+   "makes": "CDUs via joint ventures",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1897087/000121390026113814/ea0308507-20f_superx.htm",
+     "says": "developing CDUs and cold plates through JVs",
+     "class": "management_projection"
+    }
+   ],
+   "node_id": "cdu",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001897087",
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The 20-F says CDUs are only under development through joint ventures, have generated no revenue and depend on JV partners. That is a plan, not production.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1897087/000121390026113814/ea0308507-20f_superx.htm",
+     "says": "we are developing 800-volt direct current power solutions, liquid cooling products, including coolant distribution units and cold plates... These solutions remained under development as of June 30, 2026, had not generated revenue for us on a consolidated basis",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Opened the 20-F. It says CDUs and cold plates are being developed through joint ventures. They remained under development as of June 30, 2026, had generated no consolidated revenue, and depend on JV partners' technology and manufacturing. That supports 'no' as of now."
+   },
+   "corrections": "Confirmation 2026-12-11: The 20-F says CDUs are only under development through joint ventures, have generated no revenue and depend on JV partners. That is a plan, not production."
+  },
+  {
+   "name": "Lennox International",
+   "status": "public",
+   "ticker": "LII",
+   "exchange": "NYSE",
+   "makes": "Chillers via Heatcraft/Lennox commercial lines (map record); data center sales not evidenced here",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1069202/000106920226000028/lii-20251231.htm",
+     "says": "Filer hit for chillers/we manufacture; quote not opened",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-02-17"
+    }
+   ],
+   "confidence": "low",
+   "sec_filer": true,
+   "new_to_engine": false,
+   "node_id": "chillers",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001069202",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The FY2025 10-K lists 'process chillers' only inside the commercial refrigeration product line and mentions data centers only as an end use for refrigeration products. Its European chiller business was divested in 2023, so the filing shows no data center HVAC chillers (centrifugal, screw or scroll).",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1069202/000106920226000028/lii-20251231.htm",
+     "says": "our products are used to cool a wide variety of industrial processes, including data centers... condensing units, unit coolers, fluid coolers, air cooled condensers, air handlers, process chillers",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Industrial process chillers, condensing units, unit coolers and air-cooled condensers (commercial refrigeration)",
+    "better_node": "dry-coolers"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Industrial process chillers, condensing units, unit coolers and air-cooled condensers (commercial refrigeration), not this part; listed under dry-coolers instead."
+  },
+  {
+   "name": "AAON (BASX)",
+   "status": "public",
+   "ticker": "AAON",
+   "exchange": "NASDAQ",
+   "cik": "0000824142",
+   "sec_filer": true,
+   "country": "US",
+   "makes": "BASX CDUs serving server cold plates (CDU, not plates)",
+   "market_cap_usd": null,
+   "new_to_engine": false,
+   "mentions_ai": "yes",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000005/aaon-20251231.htm",
+     "says": "The BASX CDU serves as the critical interface between facility water systems and technology cooling loops ... to server cold plates.",
+     "class": "verified",
+     "date": "2026-03-02",
+     "source_type": "sec_filing"
+    }
+   ],
+   "node_id": "cold-plates",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K says BASX's CDU provides flow, temperature and pressure control to server cold plates; it does not say BASX makes the plates or manifolds. That is the CDU part, one step downstream.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000005/aaon-20251231.htm",
+     "says": "The BASX CDU serves as the critical interface between facility water systems and technology cooling loops, providing precise flow, temperature, and pressure control to server cold plates.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Coolant distribution units (CDUs) that feed server cold plates",
+    "better_node": "cdu"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Coolant distribution units (CDUs) that feed server cold plates, not this part; listed under cdu instead."
+  },
+  {
+   "name": "MP Materials Corp.",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "MP",
+   "cik": "0001801368",
+   "country": "US",
+   "makes": "Refined REO at Mountain Pass; separated Tb/Dy expected from end 2026; also NdFeB magnets",
+   "position": "Largest US rare earth producer; Tb/Dy not yet produced",
+   "capacity": "Not stated",
+   "product_revenue_share": "unknown for Dy/Tb (not yet produced)",
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "new_to_engine": true,
+   "sec_filer": true,
+   "agreements": [
+    {
+     "counterparty": "US Department of War",
+     "kind": "supply_agreement",
+     "date": "2025-10",
+     "terms": "NdPr price floor ~10 years to 2035; 10X magnet facility, HREE refining extension",
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+     "binding": "yes",
+     "class": "verified"
+    }
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+     "says": "Expect to begin producing separated terbium and dysprosium by end of 2026",
+     "class": "management_projection",
+     "date": "2026-11-06",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "high",
+   "node_id": "heavy-rare-earths-dy-tb",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+    "says": "Separated Tb/Dy production is only expected by end 2026. This is a forward statement, so the company does not make the product today.",
+    "class": "management_projection",
+    "source_type": "sec_filing",
+    "date": "2026-11-06"
+   },
+   "listing_check": "NYSE:MP",
+   "agreement_checks": [
+    {
+     "counterparty": "US Department of War",
+     "status": "unverified",
+     "note": "No date or value"
+    }
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "MP's own filing on record says it expects to begin producing separated Tb and Dy only by end 2026, which is a forward plan, not production. Today it makes NdPr oxide, NdFeB magnets and mixed refined REO. I did not re-open the filing in this session.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+     "says": "Expect to begin producing separated terbium and dysprosium by end of 2026 (quoted from the evidence already on file; not re-read)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "Re-read the filing. It says that in Q3 2026 MP began further refining its SEG+ stream and expects to begin producing separated terbium and dysprosium by the end of 2026. That is a forward plan with an initial-production risk warning, so separated Tb/Dy is not yet produced. The filing is dated 2026-12-11, so the end-2026 target has not yet been reported as met. The \"no\" verdict is supported."
+   },
+   "corrections": "Confirmation 2026-12-11: MP's own filing on record says it expects to begin producing separated Tb and Dy only by end 2026, which is a forward plan, not production. Today it makes NdPr oxide, NdFeB magnets and mixed refined REO. I did not re-open the filing in this session."
+  },
+  {
+   "name": "USA Rare Earth, Inc.",
+   "status": "public",
+   "ticker": "USAR",
+   "exchange": "Nasdaq",
+   "cik": "0001970622",
+   "sec_filer": true,
+   "makes": "SX demo facility (Stillwater, OK) with 500+ planned mixer-settlers; Dy and NdPr oxide from recycled magnets (S&P headline Jul 2026); owns Less Common Metals and Serra Verde stake per map",
+   "capacity": "unknown",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "position": "Pilot/demo stage",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
+     "says": "500+ planned mixer/settlers, large SX demo facility",
+     "class": "management_projection",
+     "source_type": "sec_filing",
+     "date": "2026-03-30"
+    },
+    {
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/071526-usa-rare-earth-produces-dysprosium-ndpr-from-recycled-magnets",
+     "says": "Title: USA Rare Earth produces dysprosium, NdPr from recycled magnets",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2026-07-15"
+    }
+   ],
+   "node_id": "ree-solvent-extraction-separation",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
+    "says": "500+ planned mixer/settlers at a large SX demo facility (planned).",
+    "class": "management_projection",
+    "source_type": "sec_filing",
+    "date": "2026-03-30"
+   },
+   "listing_check": "NASDAQ:USAR",
+   "corrections": "Demo/planned, not commercial separation. Confirmation 2026-12-11: makes SX pilot and demo facility (planned 500+ mixer/settlers), plus metals and alloys through Less Common Metals, not this part; listed under ree-metallization-reduction instead.",
+   "class_corrections": [
+    "S&P headline on recycled-magnet Dy/NdPr is hypothesis; scale unknown."
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The FY2025 10-K calls the facility a Colorado (Wheat Ridge) R&D site, not Stillwater. It says the site is 'not a commercial production facility' and that the 500+ mixer/settlers are planned. The Round Top SX pilot finished in 2025 and commercial production is planned for late 2028. That is a pilot and demo, not production of Dy/Tb oxide at scale.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
+     "says": "We expect that this facility, with 500+ planned mixer/settlers should become one of the largest and most sophisticated solvent extraction (\"SX\") demo facilities in the nation... The Colorado Facility is not a commercial production facility",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "SX pilot and demo facility (planned 500+ mixer/settlers), plus metals and alloys through Less Common Metals",
+    "better_node": "ree-metallization-reduction"
+   }
   }
  ],
  "customer_investments": [

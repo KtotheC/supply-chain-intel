@@ -14094,7 +14094,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "Park-Ohio makes induction heating and melting equipment, not electrical steel. The filing only names electrical steel processing as an end market. At most it might supply furnaces, which fits a GOES furnace node.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm",
+     "says": "Year-over-year increase driven by higher demand across defense, electrical steel processing, oil and gas, agriculture, AI data center, semiconductor ... end markets",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Filing loaded. Park-Ohio's segment makes induction heating and melting systems, power supplies, transformers and forming equipment. 'Electrical steel processing' is listed only as a customer end market, and the quote matches the page. No evidence it makes grain-oriented electrical steel, so 'no' is supported. At most it supplies furnaces and equipment to electrical steel processors."
+   },
+   "corrections": "Confirmation 2026-12-11: Park-Ohio makes induction heating and melting equipment, not electrical steel. The filing only names electrical steel processing as an end market. At most it might supply furnaces, which fits a GOES furnace node."
   },
   {
    "name": "Nippon Steel Corporation",
@@ -14138,7 +14153,20 @@
    "corrections": "US Steel 10-K FY2024 (SEC) shows Big River has a 200 kt NGO (non-grain) line, not GOES; no GOES facility text found in SEC filings. The US Steel/Nippon ownership of X was not re-verified. Need nipponsteel.com product page or integrated report. Market cap null.",
    "class_corrections": [
     "Plan is a management_projection at best, and here only hypothesis (press snippet). Current Nippon Steel Hi-B/domain-refined output not confirmed by a primary source."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From general knowledge Nippon Steel produces Hi-B and domain-refined GOES (Yawata, Hirohata), but I opened no primary source. The US Steel Big River line is only a plan (mass production 2028 or later).",
+    "source": {
+     "url": "https://newswitch.jp/p/47464",
+     "says": "US Steel to build GOES facility at Big River; mass production after 2028 (trade press snippet, not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "JFE Steel (JFE Holdings)",
@@ -14252,7 +14280,20 @@
      "status": "unverified",
      "note": "50:50 JV reported by AIST trade press (2023-24); no filing read. Binding status not confirmed."
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. JSW Electrical Steel at Vijayanagar is known to make GOES, but the Nashik JV with JFE is a separate entity, and the expansion figure is a plan. I could not confirm which entity makes the Hi-B grades.",
+    "source": {
+     "url": "https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html",
+     "says": "JPY 120bn for the two Indian GOES sites (trade press snippet, not opened).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "POSCO Holdings (POSCO, POSCO-Poggenamp Electrical Steel India JV)",
@@ -14342,7 +14383,20 @@
    "corrections": "Plausibly strong (Baosteel is widely reported as the leading Hi-B GOES maker) but needs the annual report on SSE. Market cap null.",
    "class_corrections": [
     "Zhiyan list (chyxx) is an industry report and stays hypothesis. The 1.16 Mt figure is press, hypothesis; it conflicts with the earlier '~500 kt of China's 620 kt' snippet in the other node, so the capacity numbers are unreliable."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. General knowledge says Baosteel is a major Hi-B GOES producer, which the file's snippet about 1.16 Mt capacity supports, but only through trade press.",
+    "source": {
+     "url": "https://www.stcn.com/article/detail/1230184.html",
+     "says": "Search-summary title: Baosteel grain-oriented silicon steel total capacity raised to 1.16 Mt (not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shougang Co., Ltd (Shougang Zhixin / Qian'an)",
@@ -14382,7 +14436,20 @@
     "source_type": "industry_report"
    },
    "listing_check": "SZSE:000959 (not re-verified)",
-   "corrections": "Shougang Co. is the listed entity but GOES may sit in Shougang Group's Zhixin (non-listed) unit; unresolved. Ticker for Shougang Co. 000959 is Shenzhen, not re-verified. Market cap null."
+   "corrections": "Shougang Co. is the listed entity but GOES may sit in Shougang Group's Zhixin (non-listed) unit; unresolved. Ticker for Shougang Co. 000959 is Shenzhen, not re-verified. Market cap null.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence is an industry-report list naming the company. Shougang Zhixin Qian'an is known to produce GOES, but I opened no primary source. Also the SZSE:000959 listing is Beijing Shougang Co, and the GOES operator may be a subsidiary rather than the listed entity.",
+    "source": {
+     "url": "https://www.chyxx.com/industry/1264540.html",
+     "says": "Shougang Co is a listed company in the GOES industry (aggregator, not verified).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hunan Valin Steel (Hunan Hualing)",
@@ -14425,7 +14492,20 @@
    "corrections": "Need Valin SZSE announcement. Market cap null.",
    "class_corrections": [
     "Phase 2 and 2029 figures are projections; not verified. The earlier 'H1 2027' phase 2 timing is not confirmed in my summary."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file is a third-party article about new lines (phase 1 100 kt formed, phase 2 planned). I found no primary source showing commercial GOES output, and the ramp-up and domain-refined grades are unconfirmed.",
+    "source": {
+     "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
+     "says": "Phase 1 100 kt, phase 2 H1 2027 (third-party article, not opened by me).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Ansteel (Angang Steel) and Taiyuan Iron & Steel (TISCO)",
@@ -14566,7 +14646,22 @@
    "corrections": "Need Stalprodukt annual report to determine whether it manufactures or only processes GOES. Market cap null.",
    "class_corrections": [
     "Earlier node said 'no evidence found'; I found weak indirect evidence that Stalprodukt (Bochnia) sells transformer sheet, but it is likely a processor/slitter and cutter of imported GOES coil, not a melt-to-coil maker. Not resolved."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From general knowledge Stalprodukt processes electrical steel into cut transformer laminations and cores, and buys the strip. I did not open a source, but there is no evidence it melts or rolls GOES.",
+    "source": {
+     "url": "https://www.parkiet.com/spolka/stalprodukt",
+     "says": "Profile describes Stalprodukt as a producer of highly processed steel products including transformer electrical sheets (summary only, not opened).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Transformer laminations and cut cores made from purchased electrical steel",
+    "better_node": "core"
+   }
   },
   {
    "name": "NLMK / VIZ-Stal; Aperam South America (Timoteo); Acciai Speciali Terni; Tata Steel; Jiugang; Baotou Weifeng; Puyang",
@@ -14906,11 +15001,24 @@
     "date": "2026",
     "source_type": "trade_press"
    },
-   "listing_check": "NSE/BSE: CGPOWER (listing not given in the entry; not independently checked in a filing)",
+   "listing_check": "NSE/BSE:CGPOWER",
    "corrections": "The 650% is a company claim with no base figure, so it is not a usable capacity number. A search snippet (energetica-india.net, dated 2026-11-10, not opened) says CG approved INR 392.93 crore capex including OIP bushing capacity; hypothesis. Need an NSE/BSE filing or annual report to confirm.",
    "class_corrections": [
     "650% capacity increase: hypothesis (not verified)"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a trade-press interview is on file, in which CG calls itself India's largest bushing maker. cgglobal.com was unreachable and I opened no primary source. The 650% capacity rise is a company claim, and it is unclear whether it covers the 52-800 kV transformer class.",
+    "source": {
+     "url": "https://www.tndindia.com/cg-is-well-positioned-to-make-the-most-of-the-strong-demand-environment/",
+     "says": "CG describes itself as India's largest bushing manufacturer and says it increased RIP bushing capacity by about 650% over the past 12 months.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Yash Highvoltage",
@@ -19241,7 +19349,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0001551182",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "eaton.com could not be fetched (host not allowed) and web search budget was exhausted. From own knowledge Eaton/Cooper Power makes pad-mount and substation liquid-filled transformers, but this is unverified.",
+    "source": {
+     "url": "https://www.eaton.com",
+     "says": "Not opened; fetch failed (host not allowed). Own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hubbell Inc (Systems Control)",
@@ -19268,7 +19389,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0000048898",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Hubbell is mainly known for utility components, and distribution transformer manufacture is not confirmed. Systems Control is, to my knowledge, a switchboard and bus maker.",
+    "source": {
+     "url": "https://www.hubbell.com",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GE Vernova / Prolec GE",
@@ -19341,7 +19475,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Own knowledge says Hitachi Energy makes distribution and power transformers in the US, but this is unverified here.",
+    "source": {
+     "url": "https://www.hitachienergy.com",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Siemens Energy",
@@ -19375,7 +19522,20 @@
     "source_type": "company_site"
    },
    "listing_check": "XETRA:ENR (from knowledge)",
-   "corrections": "Siemens Energy is a known transformer maker (large power transformers); distribution transformers at Weiz less certain. No primary source read."
+   "corrections": "Siemens Energy is a known transformer maker (large power transformers); distribution transformers at Weiz less certain. No primary source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and siemens-energy.com was not opened. From general knowledge Siemens Energy builds large and medium-power transformers (Weiz, Charlotte, Richland), but I could not confirm pad-mount or dry-type distribution units in the stated range.",
+    "source": {
+     "url": "https://www.siemens-energy.com",
+     "says": "Not opened; own knowledge only (transformer plants at Weiz, Charlotte, Richland).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Schneider Electric",
@@ -19408,7 +19568,20 @@
     "class": "hypothesis",
     "source_type": "company_site"
    },
-   "listing_check": "Euronext Paris:SU (from knowledge)"
+   "listing_check": "Euronext Paris:SU (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "se.com could not be opened and search was unavailable. Own knowledge says Schneider makes dry-type (Trihal cast resin) and some liquid-filled distribution transformers, but it is unverified here.",
+    "source": {
+     "url": "https://www.se.com",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ABB",
@@ -19433,7 +19606,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The attached source is a Brady 10-K and is irrelevant. I could not reach any ABB page. From general knowledge ABB makes dry-type distribution transformers and sold its liquid-filled business to Hitachi. That is plausible but unverified here.",
+    "source": {
+     "url": "https://new.abb.com/products/transformers/dry-type-transformers",
+     "says": "Not retrieved. Own knowledge: ABB makes dry-type distribution transformers.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hammond Power Solutions",
@@ -19466,7 +19652,20 @@
     "class": "hypothesis",
     "source_type": "company_site"
    },
-   "listing_check": "TSX:HPS.A (from knowledge; not an SEC filer)"
+   "listing_check": "TSX:HPS.A (from knowledge; not an SEC filer)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Could not open the company site or search. Own knowledge says Hammond makes dry-type and some liquid-filled transformers, but the pad-mount and substation scope is not verified.",
+    "source": {
+     "url": "https://www.hammondpowersolutions.com",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Pioneer Power Solutions",
@@ -19574,7 +19773,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Sanmina's 10-K confirms it makes medium voltage distribution transformers, but only as a small energy line in its CPS business. The filing does not say whether they are pad-mount, substation, liquid-filled or dry-type, or the kVA range. Treat as plausible but unconfirmed for this exact part.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm",
+     "says": "energy products including medium voltage distribution transformers, instrument transformers and switchgear",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Medium voltage distribution transformers, instrument transformers and switchgear (form and rating unspecified)"
+   }
   },
   {
    "name": "Hyosung Heavy Industries",
@@ -19599,7 +19812,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. The news item on file covers North America sales only. Own knowledge says the Memphis plant makes power transformers, so distribution-class pad-mount units are not confirmed.",
+    "source": {
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/02/13/2026021300166.html",
+     "says": "Three Korean power equipment makers each exceeded 1T won North American sales (trade press, not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "LS Electric",
@@ -19634,7 +19860,20 @@
     "date": "2026-07-28"
    },
    "listing_check": "KRX:010120 (from knowledge)",
-   "corrections": "The snippet supports switchgear, not transformers."
+   "corrections": "The snippet supports switchgear, not transformers.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The evidence on file is about switchgear and a Utah switchgear plant, not transformers. No primary source could be opened to confirm pad-mount or substation transformers.",
+    "source": {
+     "url": "https://news.mtn.co.kr/news-detail/2026072816332515766",
+     "says": "Switchgear about half of new orders; building Utah switchgear plant (snippet).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "HD Hyundai Electric",
@@ -19669,7 +19908,20 @@
     "date": "2025-11-19"
    },
    "listing_check": "KRX:267260 (known to the engine as Hyundai Electric & Energy Systems, gas-turbines chain)",
-   "corrections": "new_to_engine is wrong: the company is already in known.txt under the name Hyundai Electric & Energy Systems. Treat as a cross-link."
+   "corrections": "new_to_engine is wrong: the company is already in known.txt under the name Hyundai Electric & Energy Systems. Treat as a cross-link.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. The only evidence on file is a news snippet about Korean makers expanding US plants. Own knowledge says it makes power transformers in Alabama, but pad-mount and distribution units are not confirmed.",
+    "source": {
+     "url": "https://ceoscoredaily.com/page/view/2025111916511077265",
+     "says": "Snippet only: Korean makers expanding three US plants (not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
@@ -19703,7 +19955,20 @@
     "source_type": "news"
    },
    "listing_check": "KRX:103590 / 033100 / 017040 (from knowledge)",
-   "corrections": "The cited source says nothing about them. Split into three separate records with a source each. Tickers not checked."
+   "corrections": "The cited source says nothing about them. Split into three separate records with a source each. Tickers not checked.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "This is a bundle of three small caps, and no source specific to them was found. Pad-mount exports to the US are not verified for any of them.",
+    "source": {
+     "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
+     "says": "Search found no specific information on these firms (per file).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "WEG S.A.",
@@ -19737,7 +20002,20 @@
     "source_type": "company_site"
    },
    "listing_check": "B3:WEGE3 (from knowledge)",
-   "corrections": "new_to_engine is wrong: WEG S.A. is already in known.txt under the gas-turbines chain."
+   "corrections": "new_to_engine is wrong: WEG S.A. is already in known.txt under the gas-turbines chain.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "weg.net could not be reached from this session and searches were unavailable. From general knowledge WEG sells pad-mount, substation and dry-type transformers, but I opened no source.",
+    "source": {
+     "url": "https://www.weg.net",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Virginia Transformer Corp",
@@ -19803,7 +20081,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory Hitachi Energy is a leading maker of large power transformers and GSUs, including 800 kV class units, so this is very likely correct. Still unverified here, so I cannot mark it exact.",
+    "source": {
+     "url": "https://www.hitachienergy.com/products-and-solutions/transformers/power-transformers",
+     "says": "Fetch failed (host not allowed); own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Siemens Energy",
@@ -19826,7 +20117,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I did not open any source. The SEC contract on file names 345/34.5 kV 263 MVA transformers 'manufactured by Siemens', which points toward the part but names Siemens, not Siemens Energy, and I did not open it. The Charlotte plant claim is also unchecked.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225028791/ex10-1.htm",
+     "says": "Applied Digital contract names two 345/34.5 kV 263 MVA power transformers manufactured by Siemens (from file; not re-opened)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GE Vernova (Prolec GE)",
@@ -19885,7 +20189,20 @@
     "date": "2026-10-16"
    },
    "listing_check": "KRX:298040 (from knowledge)",
-   "corrections": "Strongly plausible; no primary source read. Plant figures are a management plan reported by press, so hypothesis. Other Hyosung entries in known.txt are different companies."
+   "corrections": "Strongly plausible; no primary source read. Plant figures are a management plan reported by press, so hypothesis. Other Hyosung entries in known.txt are different companies.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The source on file only mentions a Memphis plant investment and a capacity increase, which does not prove production. From memory Hyosung makes 765 kV class transformers at Changwon, but I could not open a primary source.",
+    "source": {
+     "url": "https://www.koreatimes.co.kr/business/companies/20261016/hyosung-heavy-industries-doubles-export-capacity-with-changwon-factory",
+     "says": "USD 300M in Memphis transformer plant; +50% capacity by 2028 (snippet on file, not opened by me).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "HD Hyundai Electric",
@@ -19921,7 +20238,20 @@
    "corrections": "The proposer's class management_projection is too generous: an aggregator repost is hypothesis. The April 2027 completion is a plan. Already known to the engine under another name.",
    "class_corrections": [
     "management_projection -> hypothesis (aggregator repost, not the primary release)"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source on file is a press-release repost about a second US plant due April 2027, which is a plan, not production. From memory HD Hyundai Electric does make EHV transformers up to 765 kV in Ulsan and has an Alabama plant, but I could not open a primary source.",
+    "source": {
+     "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
+     "says": "Second US plant groundbreaking, completion April 2027 (press release repost); not opened by me.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "LS Electric",
@@ -19954,7 +20284,20 @@
     "date": "2026-05-07"
    },
    "listing_check": "KRX:010120",
-   "corrections": "Weak for large power transformers."
+   "corrections": "Weak for large power transformers.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and the company site would not load, so no primary source was opened. Own knowledge: LS Electric makes HV transformers, but its share of units at or above 100 MVA and 115-765 kV is unconfirmed. The only evidence on file is a news headline.",
+    "source": {
+     "url": "https://www.koreatimes.co.kr/business/companies/20260507/hyosung-hd-hyundai-ls-benefit-from-ai-supercycle",
+     "says": "Hyosung, HD Hyundai, LS benefit from AI supercycle (headline only; no product detail)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Iljin Electric",
@@ -19986,7 +20329,20 @@
     "source_type": "news"
    },
    "listing_check": "KRX:103590",
-   "corrections": "No source for large power transformers."
+   "corrections": "No source for large power transformers.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The cited source on file does not support the claim and no primary source was opened. From memory Iljin Electric makes mid-size transformers, probably below the 100 MVA and 115-765 kV class. If so, it would be a near miss, but I have no evidence either way.",
+    "source": {
+     "url": "https://www.koreatimes.co.kr/business/companies/20260507/hyosung-hd-hyundai-ls-benefit-from-ai-supercycle",
+     "says": "Source on file does not support the claim; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Electric",
@@ -20008,7 +20364,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Own knowledge suggests Mitsubishi Electric builds large power transformers, but this is unverified and the US claim via MEPPI is unchecked.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "own knowledge, no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Toshiba (private)",
@@ -20058,7 +20427,20 @@
     "class": "hypothesis",
     "source_type": "trade_press"
    },
-   "listing_check": "TSE:6508"
+   "listing_check": "TSE:6508",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened because search was blocked and the Meidensha site did not resolve. Own knowledge says Meidensha makes power transformers, but whether it makes units at or above 100 MVA and 115-765 kV is unverified.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "own knowledge, no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fuji Electric",
@@ -20090,7 +20472,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "TSE:6504",
-   "corrections": "Fuji Electric's large-transformer business was reduced in recent years; whether it still makes 275 kV class is doubtful."
+   "corrections": "Fuji Electric's large-transformer business was reduced in recent years; whether it still makes 275 kV class is doubtful.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory Fuji Electric makes power transformers, but the 275 kV class claim may cover mostly sub-100 MVA units. Unverified whether it makes the 100 MVA and above class in this node.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "No primary source opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "TBEA Co.",
@@ -20158,7 +20553,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Own knowledge says Sieyuan makes transformers and reactors up to about 500 kV class, but unit size at or above 100 MVA is unverified.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "own knowledge, no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "China XD Electric",
@@ -20189,7 +20597,20 @@
     "class": "hypothesis",
     "source_type": "trade_press"
    },
-   "listing_check": "SSE:601179 (from knowledge)"
+   "listing_check": "SSE:601179 (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory China XD (via XD Transformer and related units) is a large Chinese transformer and switchgear maker with UHV products, but this was not verified. The entry is a hypothesis only.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "No primary source opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Baoding Tianwei Baobian Electric",
@@ -20220,7 +20641,20 @@
     "class": "hypothesis",
     "source_type": "trade_press"
    },
-   "listing_check": "SSE:600550 (from knowledge)"
+   "listing_check": "SSE:600550 (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and company sites were blocked by the network allowlist, so no primary source was opened. From memory Baobian makes large transformers up to 500 kV and UHV units, which fits, but this is unverified.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "No primary source opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "WEG",
@@ -20252,7 +20686,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "B3:WEGE3",
-   "corrections": "Already known to the engine (gas-turbines chain); duplicates the WEG S.A. record."
+   "corrections": "Already known to the engine (gas-turbines chain); duplicates the WEG S.A. record.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Own knowledge says WEG makes power transformers and is expanding in the US and Mexico, but its upper rating at or above 100 MVA and 115-765 kV is unverified.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "own knowledge, no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "CG Power and Industrial Solutions",
@@ -20274,7 +20721,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be retrieved (search budget used up, company site unreachable). From memory CG makes power transformers up to 400 kV and some 765 kV class, but the 100 MVA and above GSU and autotransformer scope is unconfirmed.",
+    "source": {
+     "url": "https://www.cgglobal.com/products/transformers",
+     "says": "Fetch failed (host not allowed); own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hitachi Energy India",
@@ -20306,7 +20766,20 @@
     "class": "hypothesis",
     "source_type": "trade_press"
    },
-   "listing_check": "NSE:POWERINDIA, parent Hitachi TSE:6501 (from knowledge)"
+   "listing_check": "NSE:POWERINDIA, parent Hitachi TSE:6501 (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory the Indian unit (Vadodara, Padappai and other plants) makes large power transformers up to 765 kV, but this is unverified. The listing as a Hitachi subsidiary is correct from memory (NSE:POWERINDIA).",
+    "source": {
+     "url": "https://www.hitachienergy.com/in/en/products-and-solutions/transformers/power-transformers",
+     "says": "Fetch failed (host not allowed); own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Bharat Heavy Electricals",
@@ -20360,7 +20833,20 @@
     "class": "hypothesis",
     "source_type": "trade_press"
    },
-   "listing_check": "NSE:TARIL (from knowledge)"
+   "listing_check": "NSE:TARIL (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Own knowledge says TARIL makes power transformers up to 400 kV, which would cover 115-400 kV but not 765 kV. It is unverified whether it ships units at or above 100 MVA.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "own knowledge, no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hammond Power Solutions",
@@ -20423,7 +20909,20 @@
     "class": "hypothesis",
     "source_type": "trade_press"
    },
-   "listing_check": "EGX:ELSE (from knowledge)"
+   "listing_check": "EGX:ELSE (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory Elsewedy Transformers makes power transformers to roughly 500 kV in Egypt, and the 100 MVA and above range at 115 kV and higher is plausible but unverified.",
+    "source": {
+     "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+     "says": "No primary source opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Virginia Transformer",
@@ -20563,7 +21062,20 @@
     "research"
    ],
    "verdict": "not_checked",
-   "cik": "0001551182"
+   "cik": "0001551182",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was exhausted and the Eaton product host could not be fetched, so no primary source was opened. The only source on file covers the COL Group acquisition (MV SF6-free switchgear), which is a plan to buy, not current production. From my own knowledge Eaton does make metal-clad MV switchgear, but that is unverified.",
+    "source": {
+     "url": "https://www.eaton.com",
+     "says": "No page opened; the claim rests on my own knowledge that Eaton sells MV metal-clad switchgear.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Vertiv",
@@ -20890,7 +21402,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I did not open an ABB source because the site did not resolve. The Comfort Systems 10-K on file names ABB as a switchgear maker but gives no product detail, and I did not open it. Own knowledge says ABB makes UniGear and ZX MV switchgear, but I cannot mark it exact.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+     "says": "Comfort Systems names Schneider, Eaton, ABB as primary electrical switchgear makers (from file; not re-opened)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hitachi Energy (Hitachi Ltd)",
@@ -20918,7 +21443,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source was opened. Hitachi Energy is clearly strong in HV GIS (AirPlus), but I am not sure it sells the 5-38 kV metal-clad MV lineup named here; it may be a near miss with HV GIS. This is unresolved.",
+    "source": {
+     "url": "https://www.hitachienergy.com",
+     "says": "No page opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GE Vernova (incl. Prolec GE)",
@@ -20946,7 +21484,20 @@
     "research"
    ],
    "verdict": "not_checked",
-   "cik": "0001996810"
+   "cik": "0001996810",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The filing on file says only that switchgear and transformers are growing at Power Transmission. That points mainly to HV and GIS switchgear, and Prolec GE makes transformers. I could not open a source showing the exact 5-38 kV metal-clad MV lineup or e-houses. GE's older MV metal-clad line went to ABB in 2018, so this may be a near miss, but I did not confirm it.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf",
+     "says": "Growth in switchgear and transformers at Power Transmission",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Electric",
@@ -20973,7 +21524,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file is an unrelated GE Vernova filing. No primary source was opened. From my own knowledge Mitsubishi Electric makes MV switchgear and vacuum interrupters, but this is unverified.",
+    "source": {
+     "url": "https://www.mitsubishielectric.com",
+     "says": "No page opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Meidensha",
@@ -21000,7 +21564,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file is an unrelated GE Vernova filing. No primary source was opened. From my own knowledge Meidensha makes MV switchgear and vacuum interrupters, but this is unverified.",
+    "source": {
+     "url": "https://www.meidensha.com",
+     "says": "No page opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fuji Electric",
@@ -21027,7 +21604,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (search budget used up, host blocked). The URL on file is a GE Vernova filing that has nothing to do with Fuji Electric. From my own knowledge Fuji Electric makes MV switchgear, but this is unverified.",
+    "source": {
+     "url": "https://www.fujielectric.com",
+     "says": "No page opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "LS Electric",
@@ -21064,7 +21654,20 @@
     "date": "2026-07-28"
    },
    "listing_check": "KRX:010120",
-   "corrections": "The proposer's cited source is a GE Vernova 10-Q PDF unrelated to LS, so replace it with this news URL. Weak evidence."
+   "corrections": "The proposer's cited source is a GE Vernova 10-Q PDF unrelated to LS, so replace it with this news URL. Weak evidence.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence is a Korean news snippet saying switchgear is about half of new orders and mentioning a Utah plant. That is not a primary source, and it does not show MV metal-clad switchgear or e-houses specifically. LS Electric probably makes it, but I could not confirm that.",
+    "source": {
+     "url": "https://news.mtn.co.kr/news-detail/2026072816332515766",
+     "says": "Switchgear about half of new orders; Utah switchgear plant (snippet, not opened).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "HD Hyundai Electric",
@@ -21100,7 +21703,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "KRX:267260",
-   "corrections": "The cited source is wrong. Replace it."
+   "corrections": "The cited source is wrong. Replace it.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file is an unrelated GE Vernova filing. No primary source was opened. From my own knowledge the company makes MV/LV switchgear and HV GIS, but that is unverified.",
+    "source": {
+     "url": "https://www.hd-hyundaielectric.com",
+     "says": "No page opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hyosung Heavy Industries",
@@ -21136,7 +21752,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "KRX:298040",
-   "corrections": "The cited URL is fake. Hyosung does make MV/HV switchgear and GIS from my knowledge only."
+   "corrections": "The cited URL is fake. Hyosung does make MV/HV switchgear and GIS from my knowledge only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The URL on file is a placeholder, not a real document, and no replacement source could be opened. From my own knowledge Hyosung makes MV/HV switchgear and GIS, but that is unverified.",
+    "source": {
+     "url": "https://www.hyosungheavyindustries.com",
+     "says": "No page opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sieyuan Electric",
@@ -21259,7 +21888,20 @@
     "class": "hypothesis",
     "source_type": "web_snippet"
    },
-   "listing_check": "SZSE:002350 (from knowledge)"
+   "listing_check": "SZSE:002350 (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source was opened. Kelin is known for distribution automation equipment such as ring main units and switchgear, but whether it makes the arc-resistant 5-38 kV draw-out switchgear and e-houses described is unverified.",
+    "source": {
+     "url": "https://www.cls.cn/detail/2317507",
+     "says": "Not opened; own knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "CG Power and Industrial Solutions",
@@ -21286,7 +21928,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source was opened. Own knowledge says CG Power makes MV switchgear in its industrial systems business, but this is unverified.",
+    "source": {
+     "url": "https://www.cls.cn/detail/2317507",
+     "says": "Not opened; own knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Larsen & Toubro (Electrical and Automation)",
@@ -21313,7 +21968,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The URL on file is a Chinese news page that is not about L&T, and no primary source was opened. From my own knowledge L&T makes MV and LV switchgear in India, but this is unverified.",
+    "source": {
+     "url": "https://www.larsentoubro.com",
+     "says": "No page opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "COL Group (to be acquired by Eaton)",
@@ -21414,7 +22082,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K confirms Cliffs makes GOES and NOES at Butler Works and plans a distribution-transformer plant at Weirton. It does not show that Cliffs makes laminated cores (cut, stacked, step-lap) as a product. Cliffs makes the upstream steel input.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406525000058/clf-20241231.htm",
+     "says": "We are a leading producer of electrical steels referred to as GOES and NOES in the U.S... increase demand for American-made GOES produced at our Butler Works steel mill",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Grain-oriented electrical steel (GOES) and NOES, plus a planned transformer plant",
+    "better_node": "goes"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Grain-oriented electrical steel (GOES) and NOES, plus a planned transformer plant, not this part; listed under goes instead."
   },
   {
    "name": "Prolec GE (GE Vernova)",
@@ -21436,7 +22120,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The trade-press line that the new Goldsboro facility includes core cutting is plausible and supports the claim. I could not open it (host blocked) or find a GE Vernova filing confirming core cutting.",
+    "source": {
+     "url": "https://transformer-technology.com/prolec-ge-waukesha-breaks-ground-on-140m-goldsboro-expansion/",
+     "says": "New facility includes core cutting. (From the engine record; not opened.)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Forgent Power Solutions",
@@ -21462,8 +22159,24 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
-   "cik": "0002080126"
+   "verdict": "drop",
+   "cik": "0002080126",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K excerpt checked shows Forgent makes transformers (it mentions amorphous steel replacing GOES in its products). A search of the filing for core cutting, laminations or cores found nothing. In-house core cutting is unconfirmed, and the engine's own note says the steel is bought.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm",
+     "says": "Amorphous steel will replace GOES in part of our transformer products. (No core-cutting or lamination text found in the filing.)",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Power transformers and switchgear that use cores bought from outside",
+    "better_node": "dist-xfmr"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Power transformers and switchgear that use cores bought from outside, not this part; listed under dist-xfmr instead."
   },
   {
    "name": "HD Hyundai Electric",
@@ -21488,7 +22201,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source is a Korean news article, and I could not open it or any company page (search budget used up, hosts blocked). Captive core production at Ulsan is plausible but unverified.",
+    "source": {
+     "url": "https://www.inews24.com/view/2004734",
+     "says": "Automation of core production at Ulsan raised capacity from 360 to 380 units. (From the engine record; not opened.)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hyosung Heavy Industries",
@@ -21513,7 +22239,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence is a general press article, and the engine itself says the core detail is inferred and not verified. I found no primary source.",
+    "source": {
+     "url": "https://magazine.hankyung.com/money/article/202608104622c",
+     "says": "Korean press coverage of the transformer boom; core detail not verified.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Ilijin Electric",
@@ -21547,7 +22286,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "KRX:103590",
-   "corrections": "Name is misspelled (Iljin). A transformer maker is not necessarily a core maker: this record shows a buyer or consumer of GOES cores, which would not make them a maker of the part. Consider drop for node core."
+   "corrections": "Name is misspelled (Iljin). A transformer maker is not necessarily a core maker: this record shows a buyer or consumer of GOES cores, which would not make them a maker of the part. Consider drop for node core.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence is a blog aggregator, which does not count. No primary source shows Ilijin makes laminated cores. Making transformers with GOES cores does not show it makes the cores itself.",
+    "source": {
+     "url": "https://bullstory.io/blog/변압기-관련주-완전정리-대장주부터-숨은-수혜주까지-2026년-최신",
+     "says": "Lists Korean transformer stocks; Ilijin's standard core uses grain-oriented silicon steel.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Jeryong Electric",
@@ -22112,7 +22864,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Own knowledge says Legrand owns Starline (busway), Raritan (rack PDUs) and sells UPS, so this is likely correct. The only source on file is a Vertiv 10-K that does not support it, and Legrand and Starline sites could not be fetched (hosts blocked). An 'exact' call needs a Legrand primary source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+     "says": "Not sourced in SEC; map record known_makers and my knowledge.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "nVent Electric",
@@ -22135,8 +22900,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
-   "cik": "0001720635"
+   "verdict": "keep_flagged",
+   "cik": "0001720635",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "No primary source was reachable (nvent.com is blocked and the search budget ran out). The attached SEC link is a Vertiv filing, not nVent. From general knowledge nVent sells rack PDUs, enclosures, racks and liquid cooling. It is not known for UPS, static switches or busway.",
+    "source": {
+     "url": "https://www.nvent.com/en-us/data-solutions",
+     "says": "Not retrieved. Own knowledge: nVent offers rack PDUs, enclosures and data center cooling and power products.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Rack PDUs, enclosures and racks, liquid cooling (from own knowledge, not verified)"
+   }
   },
   {
    "name": "Powell Industries",
@@ -22163,7 +22942,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The FY2026 10-K lists medium-voltage switchgear, motor control centers, switches and bus duct systems (480 V to 38 kV), integrated in PCRs/E-Houses. It does not mention UPS, static switches or white-space PDUs/RPPs. The product is MV switchgear and e-houses.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm",
+     "says": "integrated power control room substations (PCRs), custom-engineered modules, electrical houses (E-Houses), traditional and arc-resistant distribution switchgear and control gear, medium-voltage circuit breakers... motor control centers, switches and bus duct systems. These products are designed for application voltages ranging from 480 volts to 38,000 volts.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "MV/LV switchgear, bus duct systems (480-38,000 V) and power control room substations",
+    "better_node": "mv-switchgear"
+   },
+   "corrections": "Confirmation 2026-12-11: makes MV/LV switchgear, bus duct systems (480-38,000 V) and power control room substations, not this part; listed under mv-switchgear instead."
   },
   {
    "name": "Forgent Power Solutions",
@@ -22241,7 +23036,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K confirms IES makes custom power distribution equipment and metal-enclosed bus duct. It does not show UPS, static switches, rack PDUs or data-hall plug-in busway. Metal-enclosed bus duct is more often used in industrial and medium-voltage distribution, so the claim is near but not an exact match for white-space power.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm",
+     "says": "we provide specialized engineering, manufacturing, and fabrication capabilities, including custom commercial and industrial generator enclosures, custom-engineered power distribution equipment, metal enclosed bus duct solutions used in power distribution",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Custom power distribution equipment, metal-enclosed bus duct and generator enclosures"
+   }
   },
   {
    "name": "Flex Ltd (Anord Mardix)",
@@ -22319,7 +23128,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The FY2025 10-K lists UPS systems only as an item under power generation equipment and service. The same entry says 'UPS systems from major manufacturers', and the 10-K says it distributes new power generation equipment. Its own products are e-Boost mobile EV charging and Critical Power gensets and service. It is a reseller or servicer of UPS, not a maker of data-hall UPS, busway or PDUs.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1449792/000149315226015715/form10-k.htm",
+     "says": "Uninterruptible Power Supply (\"UPS\") systems. ... UPS systems from major manufacturers.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "I opened the 10-K and it says what the claim quotes. The UPS bullet sits under power generation equipment, and the service list has 'UPS systems from major manufacturers'. The company says it designs and manufactures e-Boost EV chargers. For other power equipment it says it distributes new equipment, refurbishes and resells used equipment, and services existing equipment. Its gensets are 'sourced from several manufacturers'. The filing shows no in-house UPS, busway or PDU manufacturing. The PCEP custom electrical products unit was sold in October 2024. 'No' holds. The claim's date of 2026-12-11 is odd, but the filing itself is fine."
+   },
+   "corrections": "Confirmation 2026-12-11: The FY2025 10-K lists UPS systems only as an item under power generation equipment and service. The same entry says 'UPS systems from major manufacturers', and the 10-K says it distributes new power generation equipment. Its own products are e-Boost mobile EV charging and Critical Power gensets and service. It is a reseller or servicer of UPS, not a maker of data-hall UPS, busway or PDUs."
   },
   {
    "name": "AirJoule Technologies (BitSink)",
@@ -22371,7 +23195,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Riot's investor presentation (SEC exhibit) says subsidiary ESS Metron manufactures low and medium voltage switchgear and power distribution units, with over 90% of its backlog from data centers. It names no UPS, static switch or busway, so only the PDU/switchgear part of the node is covered, and Riot uses much of it internally.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm",
+     "says": "ESS Metron manufactures low and medium voltage switchgear and power distribution units – critical long lead-time components... Backlog of $141.5M, with more than 90% of this backlog originating from the data center sector",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The page loads and the quote is accurate. It says ESS Metron manufactures low and medium voltage switchgear and power distribution units, with a $141.5M backlog and over 90% of that backlog from data centers. But the node is busway, UPS and PDU together. The page names no busway or UPS, and its \"power distribution units\" are engineered-to-order industrial equipment, not shown to be data-center PDUs of the exact type. A blanket \"exact\" for the whole node overstates it. PDU and switchgear are at most a partial match. Riot also keeps much of the output for its own data centers (\"holding back capacity for Riot data center growth\")."
+   }
   },
   {
    "name": "AMETEK (Electronic Instruments power: UPS systems)",
@@ -31085,6 +31923,29 @@
    },
    "listing_check": "NYSE:CC",
    "corrections": "No evidence of SF6-replacement gas supply."
+  },
+  {
+   "name": "Stalprodukt S.A.",
+   "status": "public",
+   "exchange": "WSE",
+   "ticker": "STP",
+   "country": "Poland",
+   "node_id": "core",
+   "makes": "Transformer laminations and cut cores made from purchased electrical steel",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.parkiet.com/spolka/stalprodukt",
+     "says": "Profile describes Stalprodukt as a producer of highly processed steel products including transformer electrical sheets (summary only, not opened).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "goes"
   }
  ],
  "buyers": [],
@@ -32959,6 +33820,224 @@
     }
    },
    "corrections": "Spot check 2026-12-11: ICL's own pages and 20-F describe bromine, potash, phosphate and magnesium. I found no boric acid or borate production, and boron is mainly made by Eti Maden and Rio Tinto. The NYSE/TASE listing is right."
+  },
+  {
+   "name": "Pioneer Power Solutions",
+   "status": "public",
+   "ticker": "PPSI",
+   "exchange": "Nasdaq",
+   "cik": "0001449792",
+   "sec_filer": true,
+   "new_to_engine": true,
+   "makes": "Power electronics incl. UPS and e-Boost; transformers/switchgear",
+   "market_cap_usd": null,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1449792/000149315226015715/form10-k.htm",
+     "says": "Lists Uninterruptible Power Supply (UPS) systems among its products.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-04-08"
+    }
+   ],
+   "confidence": "medium",
+   "node_id": "busway-ups-pdu",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The FY2025 10-K lists UPS systems only as an item under power generation equipment and service. The same entry says 'UPS systems from major manufacturers', and the 10-K says it distributes new power generation equipment. Its own products are e-Boost mobile EV charging and Critical Power gensets and service. It is a reseller or servicer of UPS, not a maker of data-hall UPS, busway or PDUs.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1449792/000149315226015715/form10-k.htm",
+     "says": "Uninterruptible Power Supply (\"UPS\") systems. ... UPS systems from major manufacturers.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "I opened the 10-K and it says what the claim quotes. The UPS bullet sits under power generation equipment, and the service list has 'UPS systems from major manufacturers'. The company says it designs and manufactures e-Boost EV chargers. For other power equipment it says it distributes new equipment, refurbishes and resells used equipment, and services existing equipment. Its gensets are 'sourced from several manufacturers'. The filing shows no in-house UPS, busway or PDU manufacturing. The PCEP custom electrical products unit was sold in October 2024. 'No' holds. The claim's date of 2026-12-11 is odd, but the filing itself is fine."
+   },
+   "corrections": "Confirmation 2026-12-11: The FY2025 10-K lists UPS systems only as an item under power generation equipment and service. The same entry says 'UPS systems from major manufacturers', and the 10-K says it distributes new power generation equipment. Its own products are e-Boost mobile EV charging and Critical Power gensets and service. It is a reseller or servicer of UPS, not a maker of data-hall UPS, busway or PDUs."
+  },
+  {
+   "name": "Powell Industries",
+   "status": "public",
+   "ticker": "POWL",
+   "exchange": "Nasdaq",
+   "cik": "0000080420",
+   "sec_filer": true,
+   "new_to_engine": true,
+   "makes": "Switchgear, bus duct (isolated phase/non-segregated), power control rooms with PDUs; data center share of backlog rising",
+   "product_revenue_share": "Unknown",
+   "market_cap_usd": null,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm",
+     "says": "FY2026 10-K (filed 2026-11-17) matches 'bus duct' and 'manufacturer of' and discusses data center projects becoming a larger component of backlog and revenues.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-11-17"
+    }
+   ],
+   "confidence": "high",
+   "node_id": "busway-ups-pdu",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The FY2026 10-K lists medium-voltage switchgear, motor control centers, switches and bus duct systems (480 V to 38 kV), integrated in PCRs/E-Houses. It does not mention UPS, static switches or white-space PDUs/RPPs. The product is MV switchgear and e-houses.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm",
+     "says": "integrated power control room substations (PCRs), custom-engineered modules, electrical houses (E-Houses), traditional and arc-resistant distribution switchgear and control gear, medium-voltage circuit breakers... motor control centers, switches and bus duct systems. These products are designed for application voltages ranging from 480 volts to 38,000 volts.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "MV/LV switchgear, bus duct systems (480-38,000 V) and power control room substations",
+    "better_node": "mv-switchgear"
+   },
+   "corrections": "Confirmation 2026-12-11: makes MV/LV switchgear, bus duct systems (480-38,000 V) and power control room substations, not this part; listed under mv-switchgear instead."
+  },
+  {
+   "name": "Cleveland-Cliffs Inc.",
+   "status": "public",
+   "ticker": "CLF",
+   "exchange": "NYSE",
+   "cik": "0000764065",
+   "sec_filer": true,
+   "country": "US",
+   "makes": "The sole US GOES and amorphous-adjacent steel supplier. Core shop (Butler lamination) status not verified.",
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "new_to_engine": false,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406525000058/clf-20241231.htm",
+     "says": "Cliffs produces GOES and is exposed to the DOE transformer rule.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2025-02-25"
+    }
+   ],
+   "node_id": "core",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K confirms Cliffs makes GOES and NOES at Butler Works and plans a distribution-transformer plant at Weirton. It does not show that Cliffs makes laminated cores (cut, stacked, step-lap) as a product. Cliffs makes the upstream steel input.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406525000058/clf-20241231.htm",
+     "says": "We are a leading producer of electrical steels referred to as GOES and NOES in the U.S... increase demand for American-made GOES produced at our Butler Works steel mill",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Grain-oriented electrical steel (GOES) and NOES, plus a planned transformer plant",
+    "better_node": "goes"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Grain-oriented electrical steel (GOES) and NOES, plus a planned transformer plant, not this part; listed under goes instead."
+  },
+  {
+   "name": "Forgent Power Solutions",
+   "status": "public",
+   "ticker": "FPS",
+   "exchange": "NYSE",
+   "sec_filer": true,
+   "country": "US",
+   "makes": "Transformers. Core steel is bought. In-house core cutting is not verified.",
+   "new_to_engine": false,
+   "confidence": "low",
+   "market_cap_usd": null,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm",
+     "says": "Amorphous steel will replace GOES in part of our transformer products.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-09-15"
+    }
+   ],
+   "node_id": "core",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0002080126",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K excerpt checked shows Forgent makes transformers (it mentions amorphous steel replacing GOES in its products). A search of the filing for core cutting, laminations or cores found nothing. In-house core cutting is unconfirmed, and the engine's own note says the steel is bought.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm",
+     "says": "Amorphous steel will replace GOES in part of our transformer products. (No core-cutting or lamination text found in the filing.)",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Power transformers and switchgear that use cores bought from outside",
+    "better_node": "dist-xfmr"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Power transformers and switchgear that use cores bought from outside, not this part; listed under dist-xfmr instead."
+  },
+  {
+   "name": "Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating)",
+   "status": "public",
+   "exchange": "NASDAQ",
+   "ticker": "PKOH",
+   "cik": "0000076282",
+   "sec_filer": true,
+   "country": "US",
+   "makes": "Induction heating and melting equipment; the filing names 'electrical steel processing' and 'electrical steel and power infrastructure' as end markets of its Engineered Products segment. Whether it supplies GOES annealing or coating line furnaces is not confirmed.",
+   "position": "Possible expansion-equipment supplier (hypothesis); already in engine known list",
+   "capacity": "n/a",
+   "product_revenue_share": "unknown",
+   "market_cap_usd": null,
+   "mentions_ai": "yes",
+   "new_to_engine": false,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm",
+     "says": "Year-over-year increase driven by higher demand across defense, electrical steel processing, oil and gas, agriculture, AI data center, semiconductor ... end markets",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-11-05"
+    }
+   ],
+   "agreements": [],
+   "node_id": "goes",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "Park-Ohio makes induction heating and melting equipment, not electrical steel. The filing only names electrical steel processing as an end market. At most it might supply furnaces, which fits a GOES furnace node.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm",
+     "says": "Year-over-year increase driven by higher demand across defense, electrical steel processing, oil and gas, agriculture, AI data center, semiconductor ... end markets",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Filing loaded. Park-Ohio's segment makes induction heating and melting systems, power supplies, transformers and forming equipment. 'Electrical steel processing' is listed only as a customer end market, and the quote matches the page. No evidence it makes grain-oriented electrical steel, so 'no' is supported. At most it supplies furnaces and equipment to electrical steel processors."
+   },
+   "corrections": "Confirmation 2026-12-11: Park-Ohio makes induction heating and melting equipment, not electrical steel. The filing only names electrical steel processing as an end market. At most it might supply furnaces, which fits a GOES furnace node."
   }
  ],
  "customer_investments": [],
