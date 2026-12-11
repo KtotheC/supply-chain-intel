@@ -4,6 +4,7 @@ import json, os, tempfile, unittest
 from unittest import mock
 from engine import config
 from engine.discovery import parts as P, product_search as ps, sec_search
+from engine.ingestion.market_data import licensing as LIC
 
 FIX = os.path.join(config.ROOT, "tests", "fixtures", "parts")
 def fx(n): return json.load(open(os.path.join(FIX, n)))
@@ -256,7 +257,7 @@ class T(unittest.TestCase):
     def test_merge_keeps_untouched_parts_and_recomputes_companies(self):
         self.add_node()
         P.write(self.build(nodes=["castings"]), apply=False)
-        old = json.load(open(P.parts_path("s", "toy")))
+        old = LIC.read_json(P.parts_path("s", "toy"))
         self.assertEqual([p["node_id"] for p in old["parts"]], ["castings"])
         calls = []
         real = ps.search

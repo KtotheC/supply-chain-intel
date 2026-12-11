@@ -22,7 +22,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 
 - **L0 AI data center electrical distribution demand (grid interconnection, on-site substations, white-space power)** `L0` (high, 0 makers)
   - **L0 AI data center electrical distribution demand (grid interconnection, on-site substations, white-space power)** `L0` (high, 0 makers) (seen above)
-  - **L1 Busway, bus duct, UPS, static switches and PDUs (white-space power)** `busway-ups-pdu` (high, 16 makers)
+  - **L1 Busway, bus duct, UPS, static switches and PDUs (white-space power)** `busway-ups-pdu` (high, 14 makers)
     - **L2 Copper and aluminium busbar, bar and sheet** `copper-busbar-aluminium` (medium, 0 makers)
     - **L2 IGBT/SiC power modules and film capacitors for UPS** `power-semiconductors-drives` (high, 0 makers)
     - **L2 Low-voltage circuit breakers and tap-off switches** `lv-breakers-molded-case` (high, 0 makers)
@@ -62,22 +62,22 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
         - **L4 High-purity alumina powder (95% Al2O3 body grade)** `high-purity-alumina-powder` (low, 8 makers)
           - **L5 Smelter/chemical-grade alumina and aluminium hydroxide feedstock** `bayer-alumina-hydrate-calcined` (medium, 0 makers)
         - **L4 Isostatic/dry presses, high-temperature sintering kilns, precision grinding** `ceramic-forming-sintering-equipment` (low, 10 makers)
-        - **L4 Kaolin, ball clay, feldspar and quartz** `porcelain-clay-feldspar-quartz` (medium, 0 makers)
+        - **L4 Kaolin, ball clay, feldspar and quartz** `porcelain-clay-feldspar` (medium, 0 makers)
       - **L3 Porcelain and silicone-composite housings for bushings** `bushing-housings` (medium, 13 makers)
         - **L4 Glass-fibre epoxy hollow tubes** `frp-epoxy-tube` (medium, 0 makers)
         - **L4 HTV/LSR silicone rubber for insulator sheds** `silicone-rubber-htv` (medium, 0 makers)
         - **L4 High-purity alumina powder (95% Al2O3 body grade)** `high-purity-alumina-powder` (low, 8 makers) (seen above)
         - **L4 Isostatic/dry presses, high-temperature sintering kilns, precision grinding** `ceramic-forming-sintering-equipment` (low, 10 makers) (seen above)
-        - **L4 Kaolin, ball clay, feldspar and quartz** `porcelain-clay-feldspar` (medium, 0 makers)
+        - **L4 Kaolin, ball clay, feldspar and quartz** `porcelain-clay-feldspar` (medium, 0 makers) (seen above)
       - **L3 UHV impulse/dielectric test and impregnation-curing equipment** `bushing-test-labs` (low, 4 makers)
         - **L4 Condenser-core winding machines, vacuum impregnation and curing autoclaves** `vacuum-impregnation-curing-equipment` (low, 4 makers) (seen above)
         - **L4 High-voltage capacitors, resistors and measuring dividers for impulse generators** `high-voltage-capacitors-dividers` (medium, 0 makers)
-    - **L2 Laminated transformer cores (cut, stacked, step-lap)** `core` (high, 11 makers)
+    - **L2 Laminated transformer cores (cut, stacked, step-lap)** `core` (high, 10 makers)
       - **L3 Amorphous metal ribbon (iron-based, e.g. Metglas)** `amorphous` (medium, 3 makers)
         - **L4 Alloy feedstock: high-purity iron, ferroboron, silicon** `amorphous-alloy-feedstock` (medium, 0 makers)
         - **L4 Magnetic-field annealing furnaces for amorphous cores** `amorphous-annealing-furnaces` (medium, 0 makers)
         - **L4 Planar-flow melt-spinning casting lines** `rapid-solidification-ribbon-casting` (high, 0 makers)
-      - **L3 Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades** `goes` (high, 12 makers)
+      - **L3 Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades** `goes` (high, 11 makers)
         - **L4 Ferrosilicon, pig iron/scrap, electricity** `goes-ferrosilicon-power` (medium, 0 makers)
         - **L4 High-purity MgO annealing separator and insulating coating chemicals** `goes-mgo-coating` (medium, 4 makers)
           - **L5 High-purity MgO calcining kilns, milling and classification, and slurry-coating lines** `goes-mgo-kilns` (low, 2 makers)
@@ -100,12 +100,10 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
                 - **L8 Clean, low-contamination kiln lining and heat-resistant alloy tubes** `kiln-refractory-lining-high-purity` (medium, 0 makers)
                 - **L8 Kiln, jet mill and classifier OEMs (see makers)** `mgo-kiln-makers-equipment` (medium, 0 makers)
                 - **L8 Wear-resistant ceramic classifier wheels and jet mill liners** `jet-mill-classifier-wheels-ceramic` (medium, 0 makers)
-              - **L7 Separator additives (TiO2, boron, Sr, Sb and sulfur compounds)** `separator-additives` (low, 13 makers)
+              - **L7 Separator additives (TiO2, boron, Sr, Sb and sulfur compounds)** `separator-additives` (low, 12 makers)
                 - **L8 Antimony sulfate and oxychloride** `antimony-compounds` (medium, 0 makers)
                 - **L8 Strontium and barium sulfates** `strontium-barium-sulfates` (medium, 0 makers)
                 - **L8 Titanium dioxide, fine powder grade** `titanium-dioxide-fine-grade` (medium, 0 makers)
-            - **L6 Laser/mechanical domain-refinement equipment** `goes-domain-refinement-lasers` (low, 1 makers)
-              - **L7 High-power (kW class) continuous-wave fibre/CO2 lasers and scanning optics** `industrial-fiber-lasers-kw` (medium, 0 makers)
             - **L6 Phosphate/colloidal-silica tension insulation coating chemistry** `goes-insulation-coating` (low, 7 makers)
               - **L7 Aluminium / magnesium / calcium phosphate solutions (mono-aluminium phosphate)** `metal-phosphate-solutions` (medium, 0 makers)
               - **L7 Chromium-free additives (metal-compound particles, boric/molybdate compounds) and chromic anhydride** `coating-additives-chromium-free` (medium, 0 makers)
@@ -122,6 +120,8 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
             - **L6 Galvanometer scanners, polygon scanners and f-theta lenses** `galvo-scanner-optics` (medium, 0 makers)
             - **L6 High-power fibre-coupled pump diodes (915/976 nm)** `laser-pump-diodes` (medium, 0 makers)
             - **L6 Ytterbium-doped double-clad specialty fibre** `yb-doped-fibre` (medium, 0 makers)
+        - **L4 Laser/mechanical domain-refinement equipment** `goes-domain-refinement-lasers` (low, 1 makers)
+          - **L7 High-power (kW class) continuous-wave fibre/CO2 lasers and scanning optics** `industrial-fiber-lasers-kw` (medium, 0 makers)
         - **L4 Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands** `goes-inhibitor-slabs` (medium, 12 makers)
           - **L5 High-temperature slab reheat furnaces (induction or gas, >1,300 C)** `slab-induction-reheat-furnaces` (medium, 0 makers)
           - **L5 Slab casters and hot strip mills** `hot-strip-mills-casters` (medium, 0 makers)
@@ -193,7 +193,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
       - **L3 Flat wire rolling/drawing, enamelling ovens and CTC transposing machines** `wire-drawing-enamelling-ctc-machines` (medium, 0 makers)
       - **L3 High-purity copper cathode / rod** `copper-cathode-ofhc` (medium, 0 makers)
       - **L3 Wire enamel varnish (polyesterimide, polyamide-imide) and thermally upgraded kraft paper** `enamel-varnish-kraft-paper` (medium, 0 makers)
-    - **L3 Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades** `goes` (high, 12 makers) (seen above)
+    - **L3 Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades** `goes` (high, 11 makers) (seen above)
     - **L3 Insulating oil: naphthenic mineral oil, natural esters and synthetic esters** `insulating-fluid` (medium, 7 makers)
       - **L4 High-oleic soybean/rapeseed oil for natural ester** `vegetable-oil-ester-feed` (medium, 0 makers)
       - **L4 Hydrotreating/hydrofinishing refinery units** `hydrotreating-units` (medium, 0 makers)
@@ -215,17 +215,17 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
       - **L4 Gas mixing, filling and leak-test equipment** `gas-handling-filling-equipment` (medium, 0 makers)
       - **L4 High-purity CO2, oxygen and dry air gases** `high-purity-co2-o2-dry-air` (medium, 0 makers)
   - **L1 Substation and pad-mount distribution transformers, liquid-filled and dry-type (incl. data-center unit substations)** `dist-xfmr` (high, 18 makers)
-    - **L2 Laminated transformer cores (cut, stacked, step-lap)** `core` (high, 11 makers) (seen above)
+    - **L2 Laminated transformer cores (cut, stacked, step-lap)** `core` (high, 10 makers) (seen above)
     - **L2 On-load tap changers and de-energized tap changers for power transformers** `oltc` (high, 7 makers) (seen above)
     - **L2 Tanks, radiators and heavy steel fabrication (transformer tanks, covers, conservators)** `tank-cooling` (medium, 5 makers) (seen above)
     - **L2 Transformer board, pressboard and insulation paper (cellulose)** `insulation-board` (medium, 8 makers) (seen above)
     - **L2 Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC)** `winding-wire` (medium, 13 makers) (seen above)
     - **L3 Amorphous metal ribbon (iron-based, e.g. Metglas)** `amorphous` (medium, 3 makers) (seen above)
-    - **L3 Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades** `goes` (high, 12 makers) (seen above)
+    - **L3 Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades** `goes` (high, 11 makers) (seen above)
     - **L3 Insulating oil: naphthenic mineral oil, natural esters and synthetic esters** `insulating-fluid` (medium, 7 makers) (seen above)
     - **L4 Coil winding and vapor-phase drying / vacuum drying ovens, test labs (impulse, short-circuit)** `coil-winding-vpd` (medium, 6 makers) (seen above)
     - **L4 Core cutting and stacking lines and slitting/annealing lines** `core-lines` (medium, 5 makers) (seen above)
-- **L1 Busway, bus duct, UPS, static switches and PDUs (white-space power)** `busway-ups-pdu` (high, 16 makers) (seen above)
+- **L1 Busway, bus duct, UPS, static switches and PDUs (white-space power)** `busway-ups-pdu` (high, 14 makers) (seen above)
 - **L1 Large power transformers and generator step-up units (>=100 MVA, 115-765 kV)** `lpt` (high, 23 makers) (seen above)
 - **L1 Medium-voltage switchgear, switchboards, e-houses and power control rooms** `mv-switchgear` (high, 26 makers) (seen above)
 - **L1 Substation and pad-mount distribution transformers, liquid-filled and dry-type (incl. data-center unit substations)** `dist-xfmr` (high, 18 makers) (seen above)
@@ -251,6 +251,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
   - shared equipment: Precision thin-lamination stamping, bonding and annealing equipment (progressive dies, laser/etch cutting, stress-relief annealing) in cooling (`lamination-stamping-bonding-tooling`) [hypothesis, research]. Lamination cutting and annealing equipment overlaps with motor-lamination tooling.
   - competing uses: Thin-gauge silicon steel / amorphous or nanocrystalline core material for high-frequency motors in cooling (`thin-gauge-electrical-steel`) [hypothesis, research]. Thin-gauge silicon steel and amorphous ribbon for high-frequency motors compete for the same electrical-steel and Metglas ribbon supply.
 - **Amorphous metal ribbon (iron-based, e.g. Metglas)** (`amorphous`)
+  - the same product: Planar-flow melt-spinning casting lines for amorphous and nanocrystalline ribbon in cooling (`rapid-solidification-ribbon-casting`) [hypothesis, research]. Casting lines make the amorphous ribbon; same makers (Proterial/Metglas, Yunlu, AT&M).
   - shared equipment: Planar-flow melt-spinning casting lines for amorphous and nanocrystalline ribbon in cooling (`rapid-solidification-ribbon-casting`) [hypothesis, research]. Planar-flow melt-spinning casting lines are the same equipment class.
   - the same makers: Thin-gauge silicon steel / amorphous or nanocrystalline core material for high-frequency motors in cooling (`thin-gauge-electrical-steel`) [hypothesis, research]. The cooling chain lists amorphous and nanocrystalline core material, and Proterial and Yunlu appear in both chains.
 - **Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC)** (`winding-wire`)
@@ -270,6 +271,9 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 - **Copper and aluminum conductor (bar, rod, busbar stock)** (`copper-bar`)
   - the same product: Copper conductor (stator bars, field winding) in gas-turbines (`copper-bar`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-bar).
   - a shared input: Turbogenerators (air- and hydrogen-cooled) for gas and steam turbines in gas-turbines (`turbogenerator`) [hypothesis, research]. Copper bar for stator bars and field winding.
+  - the same makers: Copper tube, copper plate and refrigeration-grade copper in cooling (`copper-tube`) [hypothesis, research]. Same copper fabricators (Mueller, Wieland) and same copper cathode/billet input compete for copper supply.
+  - the same makers: Low-impurity 1xxx/3xxx alloy extrusion billet (e.g. 3003 modified) incl. cast and homogenised billet in cooling (`mpe-billet-3003`) [hypothesis, research]. Hydro appears as aluminium conductor stock supplier there.
+  - the same product: Copper winding wire/bar in rare-earth-magnets (`copper-bar`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-bar).
 - **High-voltage porcelain, alumina ceramic and silicone-rubber housings** (`ceramic-porcelain`)
   - the same makers: Silicon nitride AMB and alumina/AlN DBC ceramic substrates in gas-turbines (`amb-dbc-ceramic-substrates`) [hypothesis, research]. Alumina metallized ceramic makers (Kyocera, Maruwa) also make DBC substrates.
   - shared equipment: Isostatic presses and high-temperature sintering kilns for ceramics in gas-turbines (`cold-isostatic-presses-and-sintering-kilns`) [hypothesis, research]. Isostatic presses and sintering kilns are used for ceramic forming here too.
@@ -278,13 +282,22 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
   - the same makers: Precision ceramic and quartz parts and electrostatic chucks (alumina, AlN, yttria-coated, SiC, fused quartz) in ai-chips (`precision-ceramics-esc-quartz-parts`) [hypothesis, research]. Kyocera, NGK and CoorsTek make both technical alumina ceramics and these parts.
 - **Core cutting and stacking lines and slitting/annealing lines** (`core-lines`)
   - shared equipment: Precision thin-lamination stamping, bonding and annealing equipment (progressive dies, laser/etch cutting, stress-relief annealing) in cooling (`lamination-stamping-bonding-tooling`) [hypothesis, research]. Thin lamination stamping/annealing equipment overlaps in technique and possibly vendors
+  - the same makers: Precision thin-lamination stamping, bonding and annealing equipment (progressive dies, laser/etch cutting, stress-relief annealing) in cooling (`lamination-stamping-bonding-tooling`) [hypothesis, research]. Transformer core cutting/stacking lines and motor lamination stamping share Worthington-type processors and electrical steel supply.
+- **Coil winding and vapor-phase drying / vacuum drying ovens, test labs (impulse, short-circuit)** (`coil-winding-vpd`)
+  - the same product: Winding and vacuum pressure impregnation equipment in rare-earth-magnets (`coil-winding-vpd`) [hypothesis, same_id]. Both chains have a node with the same node id (coil-winding-vpd).
+  - shared equipment: Direct-drive and medium-speed wind turbine generators in rare-earth-magnets (`wind-turbine-generators`) [hypothesis, research]. Vacuum pressure impregnation of coils.
 - **Crepe/kraft paper cores and condenser foils plus epoxy for RIP/RIS impregnation** (`ri-paper-resin-cores`)
   - a shared input: Specialty epoxy resins, active-ester and cyanate hardeners, and flow additives in ai-chips (`abf-epoxy-resin-hardener`) [hypothesis, research]. Huntsman and other epoxy makers also supply resin to bushing and transformer insulation, sharing epichlorohydrin and bisphenol feedstock.
+- **High-temperature box annealing, decarburization and coating line furnaces for GOES** (`goes-annealing-furnaces`)
+  - shared equipment: Cold reduction and high-temperature annealing/coating lines for thin-gauge silicon steel (Sendzimir-type mills) in cooling (`cold-rolling-mills-thin-strip`) [hypothesis, research]. High-temperature annealing and coating lines.
+  - the same product: High-temperature annealing furnaces in cooling (`goes-annealing-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (goes-annealing-furnaces).
+  - shared equipment: Precision thin-lamination stamping, bonding and annealing equipment (progressive dies, laser/etch cutting, stress-relief annealing) in cooling (`lamination-stamping-bonding-tooling`) [hypothesis, research]. Stress-relief annealing furnaces overlap with electrical-steel annealing furnaces; Park-Ohio Ajax induction equipment appears in both.
 - **Metallized alumina ceramic insulator envelopes (95% Al2O3, Mo-Mn metallization)** (`metallized-alumina-envelope`)
   - the same makers: Precision ceramic and quartz parts and electrostatic chucks (alumina, AlN, yttria-coated, SiC, fused quartz) in ai-chips (`precision-ceramics-esc-quartz-parts`) [hypothesis, research]. Kyocera and CeramTec make alumina ceramics for vacuum interrupters and for chip-tool parts.
 - **Reversing cold rolling mills (Sendzimir 20-high, SMS, Primetals) for thin silicon steel** (`goes-cold-rolling-mills`)
   - the same makers: Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines in gas-turbines (`forging-presses-ring-mills`) [hypothesis, research]. SMS group (private) also builds heavy forging presses and ring mills, so it sells into both chains.
   - the same makers: Reversing cold-rolling mills (Sendzimir) and bright-annealing lines for nickel alloy strip in gas-turbines (`sheet-cold-rolling-mills`) [hypothesis, research]. Same family of 20-high reversing mills (Sendzimir type) from SMS group, Primetals, Danieli and Fives, used for nickel alloy strip; both draw on the same few builders' capacity.
+  - the same product: Cold reduction and high-temperature annealing/coating lines for thin-gauge silicon steel (Sendzimir-type mills) in cooling (`cold-rolling-mills-thin-strip`) [hypothesis, research]. Same Sendzimir/SMS/Primetals mills for silicon steel.
   - shared equipment: Cold reduction and high-temperature annealing/coating lines for thin-gauge silicon steel (Sendzimir-type mills) in cooling (`cold-rolling-mills-thin-strip`) [hypothesis, research]. Same equipment class: thin-strip cold rolling mills and annealing lines for silicon steel (Sendzimir-type), from the same builders.
 - **Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands** (`goes-inhibitor-slabs`)
   - competing uses: Non-oriented electrical steel for stator cores in gas-turbines (`generator-core-electrical-steel`) [hypothesis, research]. Non-oriented electrical steel for generators competes for the same makers' melt shop and hot-strip capacity
@@ -336,6 +349,8 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 - **Stainless steel welded or hydroformed metal bellows** (`vi-bellows`)
   - a shared input: Electropolished UHP stainless steel tubing and weldments in ai-chips (`uhp-stainless-tubing`) [hypothesis, research]. Thin austenitic stainless strip and tube is a shared input.
   - the same makers: Stainless/titanium UHV chambers and high-purity getter materials in ai-chips (`ultra-high-vacuum-chamber-machining`) [hypothesis, research]. Enpro (Technetics) makes edge-welded metal bellows for semiconductor vacuum equipment as well as other uses; the same edge-welded bellows capacity and skills serve both.
+- **OFHC copper, stainless sheet and shield stock** (`ofhc-copper`)
+  - a shared input: Copper tube, copper plate and refrigeration-grade copper in cooling (`copper-tube`) [hypothesis, research]. OFHC copper plate/foil for cold plates shares high-purity copper input.
 - **Phosphate/colloidal-silica tension insulation coating chemistry** (`goes-insulation-coating`)
   - the same makers: Non-oriented electrical steel for stator cores in gas-turbines (`generator-core-electrical-steel`) [hypothesis, research]. Non-oriented generator-core steel carries the same class of phosphate-based insulation coating from the same mills.
   - the same makers: Thin-gauge silicon steel / amorphous or nanocrystalline core material for high-frequency motors in cooling (`thin-gauge-electrical-steel`) [hypothesis, research]. Thin-gauge silicon steel for motors is insulation-coated by the same mills (Nippon Steel, JFE, POSCO, Baosteel, Cleveland-Cliffs), so coating chemistry and coating lines are shared.
@@ -352,11 +367,13 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
   - the same makers: Custom high-temperature vacuum furnace builders (engineering and fabrication capacity) in aero-engines (`custom-furnace-builders-cvi`) [hypothesis, research]. Custom high-temperature vacuum furnace builders such as Centorr (AMETEK) serve several chains.
   - shared equipment: Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces in aero-engines (`vim-var-esr-furnaces`) [hypothesis, research]. Vacuum induction and vacuum arc melting furnaces are the same equipment class and have overlapping builders (ALD, Consarc, PVA TePla, SECO/WARWICK). Competes for builder capacity with superalloy and titanium melting demand.
   - the same makers: Vacuum induction and vacuum arc remelt furnaces (shared with superalloys) in aero-engines (`vim-var-furnaces-bearing`) [hypothesis, research]. Vacuum arc melting furnaces for CuCr contact material come from the same small builder group.
+  - shared equipment: Japanese and European vacuum furnace and jet mill builders in rare-earth-magnets (`ndfeb-ex-china-equipment-builders`) [hypothesis, research]. Sintering furnace builders also supply other powder-metal sintering uses.
 - **Vacuum brazing and metallizing (H2 wet atmosphere) furnaces** (`vacuum-brazing-furnaces`)
   - shared equipment: Silicon nitride AMB and alumina/AlN DBC ceramic substrates in gas-turbines (`amb-dbc-ceramic-substrates`) [hypothesis, research]. AMB brazing uses vacuum/inert brazing furnaces
   - the same product: Vacuum and controlled-atmosphere brazing and DBC belt furnaces in gas-turbines (`vacuum-brazing-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-brazing-furnaces).
   - competing uses: Vacuum heat-treatment, solutioning and brazing furnaces in gas-turbines (`vacuum-heat-treat-braze`) [hypothesis, research]. Gas turbine vacuum heat-treat and braze furnaces draw on the same builders' order books (SECO/WARWICK, Ipsen, ALD, TAV).
   - the same makers: Controlled-atmosphere and vacuum brazing furnaces and nocolok flux in cooling (`cab-brazing-furnaces`) [hypothesis, research]. Controlled-atmosphere and vacuum brazing furnaces for heat exchangers; SECO/WARWICK and Ipsen are common makers.
+  - the same product: Vacuum brazing furnaces and plate presses in cooling (`vacuum-brazing-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-brazing-furnaces).
   - the same makers: Vacuum, hydrogen and electron-beam furnaces in aero-engines (`vacuum-hydrogen-furnaces`) [hypothesis, research]. Vacuum and hydrogen furnaces from overlapping builders.
 - **High-purity alumina powder (95% Al2O3 body grade)** (`high-purity-alumina-powder`)
   - a shared input: Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths in gas-turbines (`ceramic-crucibles-and-liquid-metal-bath`) [hypothesis, research]. High-purity alumina powder is the main crucible raw material.
@@ -393,6 +410,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 - **Rotary kilns, calciners, jet mills and classifiers for fine MgO** (`mgo-calcining-kilns`)
   - the same makers: Delayed coking and rotary calcining equipment for premium coke in gas-turbines (`delayed-coker-calciner-equipment`) [hypothesis, research]. Rotary kiln builders such as FLSmidth and Metso also supply mineral calciners.
   - the same makers: Calcining kilns, micronizing mills and classifiers for zircon flour in gas-turbines (`zircon-calcining-milling-equipment`) [hypothesis, research]. Rotary kilns, jet mills and classifiers for fine MgO come from the same powder-technology vendors.
+  - shared equipment: Calcination kilns and oxalate precipitation and filtration units in rare-earth-magnets (`calcination-kilns-oxalate-precip`) [hypothesis, research]. High-purity calcining kilns with contamination control; same vendor type.
 - **Separator additives (TiO2, boron, Sr, Sb and sulfur compounds)** (`separator-additives`)
   - a shared input: Boric acid / boron oxide feedstock for B2O3 encapsulant in optical (`boron-oxide-feedstock`) [hypothesis, research]. Boric acid supply is shared with the B2O3 encapsulant feed in the optical chain.
   - a shared input: Dielectric sputter targets and coating materials (Al2O3, SiO2, Ta2O5, TiO2, Si) in optical (`dielectric-coating-materials`) [hypothesis, research]. TiO2 is also a coating material input there, from separate high-purity grades.
@@ -402,10 +420,25 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
   - the same product: Vacuum-grade chromium metal in aero-engines (`chromium-metal-vacuum-grade`) [hypothesis, same_id]. Both chains have a node with the same node id (chromium-metal-vacuum-grade).
 - **Chromite ore and chromium oxide (Cr2O3) for reduction** (`chromite-ore-chromium-oxide`)
   - the same product: Chromium oxide (Cr2O3) from chromite ore in gas-turbines (`chromite-ore-chromium-oxide`) [hypothesis, same_id]. Both chains have a node with the same node id (chromite-ore-chromium-oxide).
+- **Graphite or molybdenum hot zones and insulation** (`furnace-hot-zones-graphite-moly`)
+  - the same product: Graphite and molybdenum hot zones, insulation and heating elements in rare-earth-magnets (`furnace-hot-zones-graphite-moly`) [hypothesis, research]. Identical node title; same hot-zone makers.
+  - the same product: Graphite and molybdenum hot zones, heating elements and insulation for sintering furnaces in rare-earth-magnets (`high-purity-graphite-moly-hot-zones-magnet-furnaces`) [hypothesis, research]. Identical node for ceramic sintering furnaces.
+- **Custom vacuum and hydrogen furnace builders** (`custom-furnace-builders`)
+  - the same product: Custom vacuum and hydrogen furnace builders (ALD, SECO/WARWICK, Ipsen, ULVAC, Centorr) in rare-earth-magnets (`custom-furnace-builders`) [hypothesis, research]. Same builders (ALD, SECO/WARWICK, Ipsen, Centorr) make vacuum and hydrogen furnaces for other chains.
+  - the same makers: Hydrogen processing (HPMS) furnaces and drive disassembly machines in rare-earth-magnets (`hydrogen-processing-furnaces-hpms`) [hypothesis, research]. Same custom vacuum and hydrogen furnace builder pool.
+  - the same makers: Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces) in rare-earth-magnets (`magnet-manufacturing-equipment`) [hypothesis, research]. The same small group of custom vacuum and hydrogen furnace builders (ALD, SECO/WARWICK, Ipsen, Centorr) serves magnet sintering and other chains.
+  - the same makers: Chinese strip caster, HD furnace and field press builders (unnamed) in rare-earth-magnets (`ndfeb-equipment-chinese-builders`) [hypothesis, research]. Same custom vacuum and hydrogen furnace builders (SECO/WARWICK, Ipsen, ALD, ULVAC, Shenyang Hengjin) compete for the same build slots.
+  - the same makers: Vacuum distillation and reduction furnaces with tantalum crucibles in rare-earth-magnets (`rare-earth-metal-vacuum-reduction-furnaces`) [hypothesis, research]. Custom vacuum furnace builders overlap.
+- **Clean, low-contamination kiln lining and heat-resistant alloy tubes** (`kiln-refractory-lining-high-purity`)
+  - the same product: Clean, low-contamination kiln lining and heat-resistant alloy tubes in rare-earth-magnets (`kiln-refractory-lining-high-purity`) [hypothesis, same_id]. Both chains have a node with the same node id (kiln-refractory-lining-high-purity).
+- **Wear-resistant ceramic classifier wheels and jet mill liners** (`jet-mill-classifier-wheels-ceramic`)
+  - a shared input: Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces) in rare-earth-magnets (`magnet-manufacturing-equipment`) [hypothesis, research]. Jet mills with ceramic classifier wheels and liners are used for magnet powder and other fine powders. Hosokawa Micron is the common maker.
 - **High-purity copper cathode / rod** (`copper-cathode-ofhc`)
+  - the same product: Refined copper cathode / billet in cooling (`copper-cathode-ofhc`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-cathode-ofhc).
   - the same product: High-purity copper cathode / feedstock in ai-chips (`copper-cathode-ofhc`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-cathode-ofhc).
 - **IGBT/SiC power modules and film capacitors for UPS** (`power-semiconductors-drives`)
   - the same product: IGBT/SiC power modules and microcontrollers for servo drives in ai-chips (`power-semiconductors-drives`) [hypothesis, same_id]. Both chains have a node with the same node id (power-semiconductors-drives).
+  - the same product: IGBT/SiC power modules and microcontrollers for servo drives in rare-earth-magnets (`power-semiconductors-drives`) [hypothesis, same_id]. Both chains have a node with the same node id (power-semiconductors-drives).
 - **Carbon steel plate and sheet for tanks and radiators** (`stainless-carbon-steel-plate`)
   - the same product: Heavy carbon and stainless steel plate in gas-turbines (`stainless-carbon-steel-plate`) [hypothesis, same_id]. Both chains have a node with the same node id (stainless-carbon-steel-plate).
   - the same product: Heavy carbon and stainless steel plate in aero-engines (`stainless-carbon-steel-plate`) [hypothesis, same_id]. Both chains have a node with the same node id (stainless-carbon-steel-plate).
@@ -419,12 +452,28 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
   - the same product: Epichlorohydrin, bisphenol A and phenol/aniline feedstocks in aero-engines (`epichlorohydrin-bisphenol-a`) [hypothesis, same_id]. Both chains have a node with the same node id (epichlorohydrin-bisphenol-a).
 - **Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements** (`vacuum-furnace-hot-zones`)
   - the same product: Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements in optical (`vacuum-furnace-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-furnace-hot-zones).
+  - the same product: Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements in cooling (`vacuum-furnace-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-furnace-hot-zones).
   - the same product: Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements in aero-engines (`vacuum-furnace-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-furnace-hot-zones).
+  - the same product: Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements in rare-earth-magnets (`vacuum-furnace-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-furnace-hot-zones).
 - **High-capacity vacuum pump trains** (`vacuum-pumping-systems-melt`)
   - the same product: High-capacity vacuum pump trains in gas-turbines (`vacuum-pumping-systems-melt`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pumping-systems-melt).
   - the same product: High-capacity vacuum pump trains (roots blowers, dry/oil pumps) for melting furnaces in aero-engines (`vacuum-pumping-systems-melt`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pumping-systems-melt).
+  - the same product: Dry, oil-sealed and Roots vacuum pump trains in rare-earth-magnets (`dry-roots-vacuum-pump-trains`) [hypothesis, research]. Same pump trains.
+  - the same product: High-vacuum pumps and hydrogen-safe systems in rare-earth-magnets (`vacuum-pumping-systems-melt`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pumping-systems-melt).
+- **Molybdenum trioxide and ammonium molybdate (feed to hydrogen-reduced powder)** (`molybdenum-oxide-concentrate`)
+  - the same product: Molybdenum oxide and hydrogen-reduced Mo powder in rare-earth-magnets (`molybdenum-oxide-powder-rare-earth`) [hypothesis, research]. Molybdenum trioxide and ammonium molybdate feeding hydrogen-reduced powder.
+  - a shared input: Tungsten and molybdenum crucibles and cathodes; graphite cell linings and anodes in rare-earth-magnets (`refractory-metal-crucibles-cathodes`) [hypothesis, research]. Molybdenum oxide feed to hydrogen-reduced Mo powder.
+- **Rare-earth oxides (Ce, La, Y)** (`rare-earth-oxides-additive`)
+  - a shared input: Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides) in rare-earth-magnets (`rare-earth-separation`) [hypothesis, research]. Ce, La and Y oxide additives are co-products of the same separation plants, often lower-value.
+  - the same makers: Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides) in rare-earth-magnets (`rare-earth-separation`) [hypothesis, research]. Ce, La and Y oxides are co-products of the same separation circuits; sold to a different market.
 - **Colloidal silica sol** (`colloidal-silica-binders`)
   - the same product: Colloidal silica and ethyl silicate shell binders in aero-engines (`colloidal-silica-binders`) [hypothesis, same_id]. Both chains have a node with the same node id (colloidal-silica-binders).
+- **Rotary and multi-hearth calcining kilns and controlled-atmosphere furnaces** (`industrial-furnace-vendors`)
+  - the same makers: Calcination kilns and oxalate precipitation and filtration units in rare-earth-magnets (`calcination-kilns-oxalate-precip`) [hypothesis, research]. Rotary and controlled-atmosphere furnace vendors overlap.
+  - the same product: Rotary and multi-hearth calcining kilns and controlled-atmosphere furnace builders in rare-earth-magnets (`industrial-furnace-vendors`) [hypothesis, same_id]. Both chains have a node with the same node id (industrial-furnace-vendors).
+- **Aluminium / magnesium / calcium phosphate solutions (mono-aluminium phosphate)** (`metal-phosphate-solutions`)
+  - the same makers: Organophosphorus feedstocks for extractants (phosphorus oxychloride, 2-ethylhexanol, alkyl phosphonic and phosphinic intermediates) in rare-earth-magnets (`organophosphorus-extractant-precursors`) [hypothesis, research]. ICL and Chinese phosphate chemical makers supply phosphate coating chemistry and also phosphorus chlorides; they draw on the same phosphorus feedstock.
+  - competing uses: Yellow (elemental) phosphorus and phosphorus chlorides (PCl3, POCl3) in rare-earth-magnets (`yellow-phosphorus-chlorides`) [hypothesis, research]. Thermal phosphoric acid and phosphates (from yellow phosphorus) compete for the same furnace phosphorus.
 
 
 ## Public small and unknown-cap makers (under [withheld])
@@ -454,7 +503,6 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Wuhan Raycus Fiber Laser Technologies | SZSE:300747 | unknown (-) | high-power-fiber-laser | keep | Pulsed and CW fibre lasers up to tens of kW; domestic Chinese leader | https://www.sec.gov/Archives/edgar/data/1124796/000112479626000012/lasr-20251231.htm |
 | Huntsman Corporation (Advanced Materials, Araldite) | NYSE:HUN | unknown (-) | epoxy-ris-resin | keep | Basic and advanced epoxy resins and formulations, including bushing insulating materials; the existing map names Huntsma | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
 | ESCO Technologies (Morgan Schaffer, Doble) | NYSE:ESE | unknown (-) | gas-monitoring | keep | DGA analyzers, oil testing and data management (Morgan Schaffer); transformer test and monitoring via Doble (Utility Sol | https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm |
-| Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) | NASDAQ:PKOH | unknown (-) | goes | not_checked | Induction heating and melting equipment; the filing names 'electrical steel processing' and 'electrical steel and power  | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
 | Nippon Steel Corporation | TSE:5401 | unknown (-) | goes | keep_flagged | Hi-B and domain-refined GOES; owner of US Steel, which plans a GOES line at Big River | https://newswitch.jp/p/47464 |
 | JFE Steel (JFE Holdings) | TSE:5411 | unknown (-) | goes | keep_flagged | GOES in Japan; with JSW in India, targeting 350 kt/yr | https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html |
 | JSW Steel (JSW Electrical Steel JV with JFE) | NSE/BSE:JSWSTEEL | unknown (-) | goes | keep_flagged | GOES at Vijayanagar and Nashik, jointly with JFE Steel | https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html |
@@ -530,7 +578,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Schneider Electric | Euronext Paris:SU | unknown (-) | dist-xfmr | keep_flagged | Dry-type and liquid-filled distribution transformers (Square D, Trihal cast resin) | https://www.se.com |
 | ABB | SIX:ABBN | unknown (-) | dist-xfmr | not_checked | Dry-type distribution transformers (sold liquid-filled business to Hitachi); data center electrification | https://www.sec.gov/Archives/edgar/data/746598/000074659825000045/brc-20250731.htm |
 | Hammond Power Solutions | TSX:HPS.A | unknown (-) | dist-xfmr | keep_flagged | Dry-type transformers (Guelph, Mexico), liquid-filled via Hammond/ Southwest; data center focus | https://www.hammondpowersolutions.com |
-| Sanmina Corporation | Nasdaq:SANM | unknown (-) | dist-xfmr | not_checked | Energy products incl. medium voltage distribution transformers, instrument transformers, switchgear (small share of reve | https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm |
+| Sanmina Corporation | Nasdaq:SANM | unknown (-) | dist-xfmr | keep_flagged | Energy products incl. medium voltage distribution transformers, instrument transformers, switchgear (small share of reve | https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm |
 | Hyosung Heavy Industries | KRX:298040 | unknown (-) | dist-xfmr | not_checked | Power and distribution transformers; Memphis plant; North America sales over 1 trillion won | https://biz.newdaily.co.kr/site/data/html/2026/02/13/2026021300166.html |
 | LS Electric | KRX:010120 | unknown (-) | dist-xfmr | keep_flagged | Transformers and switchgear; Utah switchgear plant | https://news.mtn.co.kr/news-detail/2026072816332515766 |
 | HD Hyundai Electric | KRX:267260 | unknown (-) | dist-xfmr | keep_flagged | Power and distribution transformers; Alabama plant | https://ceoscoredaily.com/page/view/2025111916511077265 |
@@ -572,8 +620,6 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | CG Power and Industrial Solutions | NSE:CGPOWER | unknown (-) | mv-switchgear | not_checked | MV switchgear | https://www.cls.cn/detail/2317507 |
 | Larsen & Toubro (Electrical and Automation) | NSE:LT | unknown (-) | mv-switchgear | not_checked | MV and LV switchgear | https://www.cls.cn/detail/2317507 |
 | Worthington Steel, Inc. (incl. Tempel) | NYSE:WS | unknown (-) | core | not_checked | Precision electrical steel laminations and transformer cores (Tempel), plus amorphous cores via the Canada expansion | https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm |
-| Cleveland-Cliffs Inc. | NYSE:CLF | unknown (-) | core | not_checked | The sole US GOES and amorphous-adjacent steel supplier. Core shop (Butler lamination) status not verified. | https://www.sec.gov/Archives/edgar/data/764065/000076406525000058/clf-20241231.htm |
-| Forgent Power Solutions | NYSE:FPS | unknown (-) | core | not_checked | Transformers. Core steel is bought. In-house core cutting is not verified. | https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm |
 | HD Hyundai Electric | KRX:267260 | unknown (-) | core | not_checked | Captive core cutting and stacking, automated in its Ulsan plant | https://www.inews24.com/view/2004734 |
 | Hyosung Heavy Industries | KRX:298040 | unknown (-) | core | not_checked | Captive core processing (inferred, not verified) | https://magazine.hankyung.com/money/article/202608104622c |
 | Ilijin Electric | KRX:103590 | unknown (-) | core | keep_flagged | Transformers using GOES cores, with captive core work (inferred) | https://bullstory.io/blog/변압기-관련주-완전정리-대장주부터-숨은-수혜주까지-2026년-최신 |
@@ -590,16 +636,14 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Eaton Corp plc | NYSE:ETN | unknown (-) | busway-ups-pdu | not_checked | UPS (incl. Tripp Lite), PDUs, busway (50% stake in Jiangsu YiNeng busway in China), switchgear | https://www.sec.gov/Archives/edgar/data/1551182/000155118224000006/etn-20231231.htm |
 | Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) | Euronext Paris:SU | unknown (-) | busway-ups-pdu | not_checked | UPS, busway, PDUs, switchgear | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
 | Legrand (Starline busway, Raritan PDUs, UPS) | Euronext Paris:LR | unknown (-) | busway-ups-pdu | not_checked | Starline track busway, rack PDUs, UPS | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
-| nVent Electric | NYSE:NVT | unknown (-) | busway-ups-pdu | not_checked | Data center power distribution, racks, enclosures | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
-| Powell Industries | Nasdaq:POWL | unknown (-) | busway-ups-pdu | not_checked | Switchgear, bus duct (isolated phase/non-segregated), power control rooms with PDUs; data center share of backlog rising | https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm |
+| nVent Electric | NYSE:NVT | unknown (-) | busway-ups-pdu | keep_flagged | Data center power distribution, racks, enclosures | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
 | Forgent Power Solutions | NYSE (assumed, unverified):FPS | unknown (-) | busway-ups-pdu | not_checked | PDUs, remote power panels, switchgear, switchboards, ATS, transformers, power skids | https://www.sec.gov/Archives/edgar/data/2080126/000208012626000046/fps-20260930.htm |
 | Accelevation Holdings | unknown:ACCV | unknown (-) | busway-ups-pdu | not_checked | Custom PDUs and remote power panels via acquisition | https://www.sec.gov/Archives/edgar/data/2141406/000162828026073820/accv-20260930.htm |
-| IES Holdings (custom engineered solutions) | Nasdaq:IESC | unknown (-) | busway-ups-pdu | not_checked | Metal-enclosed bus duct, custom power distribution equipment (mainly a contractor; manufacturing is a segment) | https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm |
+| IES Holdings (custom engineered solutions) | Nasdaq:IESC | unknown (-) | busway-ups-pdu | keep_flagged | Metal-enclosed bus duct, custom power distribution equipment (mainly a contractor; manufacturing is a segment) | https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm |
 | Flex Ltd (Anord Mardix) | Nasdaq:FLEX | unknown (-) | busway-ups-pdu | not_checked | Prefabricated switchgear, busway, PDUs/RPPs, power pods | https://www.sec.gov/Archives/edgar/data/866374/000119312526454502/d150156dex992.htm |
 | EnerSys | NYSE:ENS | unknown (-) | busway-ups-pdu | not_checked | Batteries for UPS, integrated power and enclosure systems for data centers (battery, not UPS cabinet itself) | https://www.sec.gov/Archives/edgar/data/1289308/000162828026036900/ens-20260331.htm |
-| Pioneer Power Solutions | Nasdaq:PPSI | unknown (-) | busway-ups-pdu | not_checked | Power electronics incl. UPS and e-Boost; transformers/switchgear | https://www.sec.gov/Archives/edgar/data/1449792/000149315226015715/form10-k.htm |
 | AirJoule Technologies (BitSink) | Nasdaq:AIRJ | unknown (-) | busway-ups-pdu | not_checked | UL-listed switchboards, PDUs inside modular AI blocks | https://www.sec.gov/Archives/edgar/data/1855474/000185547426000006/airj-20260930.htm |
-| Riot Platforms (ESS Metron, captive) | Nasdaq:RIOT | unknown (-) | busway-ups-pdu | not_checked | LV/MV switchgear and PDUs, mostly for own use | https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm |
+| Riot Platforms (ESS Metron, captive) | Nasdaq:RIOT | unknown (-) | busway-ups-pdu | keep_flagged | LV/MV switchgear and PDUs, mostly for own use | https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm |
 | AMETEK (Electronic Instruments power: UPS systems) | NYSE:AME | unknown (-) | busway-ups-pdu | not_checked | Uninterruptible power systems (industrial) | https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm |
 | Nippon Kodoshi Corporation | TSE:3891 (unverified) | unknown (-) | insulation-board | keep_flagged | Cellulose specialty and electrical insulating papers; transformer role unverified (own knowledge) | https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/the-transformer-supercycle-why-demand-is-outrunning-supply |
 | DuPont (Nomex aramid paper; substitute, not cellulose) | NYSE:DD | unknown (-) | insulation-board | keep_flagged | Nomex aramid insulation paper | https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/dd-20260930.htm |
@@ -721,7 +765,6 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Tayca Corp | TSE:4027 | unknown (-) | separator-additives | keep_flagged | Fine TiO2 and other fine inorganic powders (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
 | LB Group (Lomon Billions) | SZSE:002601 | unknown (-) | separator-additives | keep_flagged | TiO2 (largest Chinese producer; commodity grades) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
 | Rio Tinto plc (borates) | LSE/NYSE:RIO | unknown (-) | separator-additives | not_checked | Boric acid and borates (Rio Tinto Borates) | https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm |
-| ICL Group Ltd | NYSE/TASE:ICL | unknown (-) | separator-additives | not_checked | Borate salts and boric acid (some product lines) | https://www.sec.gov/Archives/edgar/data/941221/000117891326000817/zk2634483.htm |
 | SQM (Sociedad Quimica y Minera) | NYSE:SQM | unknown (-) | separator-additives | not_checked | Boric acid (produced at Salar de Atacama, though a minor line) | https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm |
 | United States Antimony Corp | NYSE American:UAMY | unknown (-) | separator-additives | keep_flagged | Antimony trioxide and antimony trisulfide (not confirmed as separator additive; antimony sulfate for steel not confirmed | https://www.sec.gov/Archives/edgar/data/101538/000110465925110313/uamy-20250930xex10d1.htm |
 | Hunan Gold Corp | SZSE:002155 | unknown (-) | separator-additives | keep_flagged | Antimony products (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10023932 |
@@ -738,6 +781,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | GE Vernova | NYSE:GEV | unknown (-) | sf6-free | keep_flagged | SF6-free GIS using g3 (fluoronitrile/CO2/O2) gas mixture; finished switchgear, not the additive chemical | https://www.sec.gov/Archives/edgar/data/40545/000004054524000113/ge-20240331.htm |
 | Siemens Energy | XETRA:ENR | unknown (-) | sf6-free | keep_flagged | Blue GIS (clean air, vacuum interrupter) HV switchgear; Siemens AG also dry-air MV | https://assets.new.siemens.com/siemens/assets/api/uuid:2e6249da-d4c7-4360-9678-54965f4690f4/switchinggearsfornetzero-f-gas-free.pdf |
 | ABB | SIX:ABBN | unknown (-) | sf6-free | keep_flagged | SF6-free MV switchgear using dry air (UniSec Air, SafeRing Air) | https://www.abb.com/global/en/areas/electrification/medium-voltage/switchgear/sf6-free |
+| Stalprodukt S.A. | WSE:STP | unknown (-) | core | not_checked | Transformer laminations and cut cores made from purchased electrical steel | https://www.parkiet.com/spolka/stalprodukt |
 
 ## Makers by node
 
@@ -755,18 +799,18 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Eaton Corp plc |  | NYSE:ETN | unknown | not_checked | Large cap; major UPS and busway supplier |  |
 | Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) |  | Euronext Paris:SU | unknown | not_checked | Global top-tier; large cap |  |
 | Legrand (Starline busway, Raritan PDUs, UPS) |  | Euronext Paris:LR | unknown | not_checked | Strong in busway/rack PDU; mid-large cap |  |
-| nVent Electric |  | NYSE:NVT | unknown | not_checked |  |  |
-| Powell Industries |  | Nasdaq:POWL | unknown | not_checked |  |  |
+| nVent Electric |  | NYSE:NVT | unknown | keep_flagged |  |  |
 | Forgent Power Solutions |  | NYSE (assumed, unverified):FPS | unknown | not_checked |  |  |
 | Accelevation Holdings |  | unknown:ACCV | unknown | not_checked |  |  |
-| IES Holdings (custom engineered solutions) |  | Nasdaq:IESC | unknown | not_checked |  |  |
+| IES Holdings (custom engineered solutions) |  | Nasdaq:IESC | unknown | keep_flagged |  |  |
 | Flex Ltd (Anord Mardix) |  | Nasdaq:FLEX | unknown | not_checked |  |  |
 | EnerSys |  | NYSE:ENS | unknown | not_checked |  |  |
-| Pioneer Power Solutions |  | Nasdaq:PPSI | unknown | not_checked |  |  |
 | AirJoule Technologies (BitSink) |  | Nasdaq:AIRJ | unknown | not_checked |  |  |
-| Riot Platforms (ESS Metron, captive) |  | Nasdaq:RIOT | unknown | not_checked |  |  |
+| Riot Platforms (ESS Metron, captive) |  | Nasdaq:RIOT | unknown | keep_flagged |  |  |
 | AMETEK (Electronic Instruments power: UPS systems) |  | NYSE:AME | unknown | not_checked |  |  |
 | Hubbell, ABB, Siemens, Mitsubishi Electric (6503.T), Fuji Electric (6504.T), Delta Electronics (2308.TW), LS Electric (010120.KS), Mersen (MRN.PA), Kehua Data (002335.SZ), Shenzhen Kstar (002518.SZ), Toshiba, Socomec/Riello/Piller (private), HD Hyundai Electric |  | unknown | unknown | not_checked |  |  |
+| Powell Industries |  | Nasdaq:POWL | unknown | drop |  |  |
+| Pioneer Power Solutions |  | Nasdaq:PPSI | unknown | drop |  |  |
 
 ### L1 Substation and pad-mount distribution transformers, liquid-filled and dry-type (incl. data-center unit substations) (`dist-xfmr`)
 
@@ -787,7 +831,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | ABB | Switzerland | SIX:ABBN | unknown | not_checked |  |  |
 | Hammond Power Solutions | Canada | TSX:HPS.A | unknown | keep_flagged |  |  |
 | American Superconductor (AMSC) | US/Brazil | Nasdaq:AMSC | unknown | keep |  |  |
-| Sanmina Corporation | US | Nasdaq:SANM | unknown | not_checked |  |  |
+| Sanmina Corporation | US | Nasdaq:SANM | unknown | keep_flagged |  |  |
 | Hyosung Heavy Industries | South Korea | KRX:298040 | unknown | not_checked |  |  |
 | LS Electric | South Korea | KRX:010120 | unknown | keep_flagged |  |  |
 | HD Hyundai Electric | South Korea | KRX:267260 | unknown | keep_flagged |  |  |
@@ -880,9 +924,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Worthington Steel, Inc. (incl. Tempel) | US | NYSE:WS | unknown | not_checked | Largest independent processor found in SEC filings |  |
-| Cleveland-Cliffs Inc. | US | NYSE:CLF | unknown | not_checked |  |  |
 | Prolec GE (GE Vernova) |  | subsidiary | unknown | not_checked |  |  |
-| Forgent Power Solutions | US | NYSE:FPS | unknown | not_checked |  |  |
 | HD Hyundai Electric | KR | KRX:267260 | unknown | not_checked |  |  |
 | Hyosung Heavy Industries | KR | KRX:298040 | unknown | not_checked |  |  |
 | Ilijin Electric | KR | KRX:103590 | unknown | keep_flagged |  |  |
@@ -890,6 +932,9 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Virginia Transformer | US | private | unknown | not_checked |  |  |
 | PTTX | TR | unknown | unknown | not_checked |  |  |
 | Zhongneng Xingong Power Technology (Wuhan) | CN | unknown | unknown | not_checked |  |  |
+| Stalprodukt S.A. | Poland | WSE:STP | unknown | not_checked |  |  |
+| Cleveland-Cliffs Inc. | US | NYSE:CLF | unknown | drop |  |  |
+| Forgent Power Solutions | US | NYSE:FPS | unknown | drop |  |  |
 | Jeryong Electric | KR | KRX:033100 | unknown | drop |  |  |
 
 ### L2 Transformer monitoring, DGA sensors, protection relays (`gas-monitoring`)
@@ -1171,7 +1216,6 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Cleveland-Cliffs Inc. | US | NYSE:CLF | unknown | keep | Sole US GOES source; vertically integrated into transformers via the Weirton pla |  |
-| Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) | US | NASDAQ:PKOH | unknown | not_checked | Possible expansion-equipment supplier (hypothesis); already in engine known list |  |
 | Nippon Steel Corporation | Japan | TSE:5401 | unknown | keep_flagged | Technology leader in premium low-loss GOES (secondary reports) |  |
 | JFE Steel (JFE Holdings) | Japan | TSE:5411 | unknown | keep_flagged | Large Hi-B maker, expanding in India |  |
 | JSW Steel (JSW Electrical Steel JV with JFE) | India | NSE/BSE:JSWSTEEL | unknown | keep_flagged | Largest Indian GOES maker; third-party description says JFE and JSW expand to 35 |  |
@@ -1182,6 +1226,7 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | thyssenkrupp Electrical Steel (Gelsenkirchen, Isbergues) | Germany/France | XETRA:TKA | unknown | keep_flagged | European leader, curtailing output because of Asian imports |  |
 | Stalprodukt S.A. | Poland | WSE:STP | unknown | keep_flagged | unverified |  |
 | NLMK / VIZ-Stal; Aperam South America (Timoteo); Acciai Speciali Terni; Tata Steel; Jiugang; Baotou Weifeng; Puyang |  | unknown | unknown | not_checked | Not researched |  |
+| Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) | US | NASDAQ:PKOH | unknown | drop | Possible expansion-equipment supplier (hypothesis); already in engine known list |  |
 | Ansteel (Angang Steel) and Taiyuan Iron & Steel (TISCO) | China | SZSE/SSE/HKEX:000898 / 000825 | unknown | drop | Secondary Chinese makers |  |
 | Worthington Steel, Inc. | US | NYSE:WS | unknown | drop | Core lamination processor; downstream of GOES |  |
 | Forgent Power Solutions, Inc. | US | NYSE:FPS | unknown | drop | Demand-side buyer |  |
@@ -1464,6 +1509,19 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Sendzimir (Sendzimir Inc., licensor of the 20-high design) | US | unknown | unknown | not_checked |  |  |
 | Chinese mill makers (CERI, Taiyuan Heavy Industry SSE:600169, China First Heavy / Erzhong, others) | China | unknown | unknown | not_checked |  |  |
 | Kobe Steel / IHI / Nippon Steel Engineering | Japan | TSE:5406 / 7013 / 5401 (parent) | unknown | drop |  |  |
+
+### L4 Laser/mechanical domain-refinement equipment (`goes-domain-refinement-lasers`)
+
+- Constraint: No source found.
+- Substitution: Mechanical grooving or roll-based domain refinement (Exists and is used; gives heat-resistant refinement but at a different cost and loss profile. Hypothesis from patent search snippets.); Electron-beam irradiation (Named as an alternative in the patent snippet; not widely used. Hypothesis.); Skip refinement and use thicker or lower-grade GOES, or amorphous cores (Possible with higher losses or cost; see parent node.)
+- Qualified makers: unknown
+- Concentration: Likely captive. Steelmakers appear to build these systems themselves, though I could not confirm it.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Han's Laser Technology |  | SZSE:002008 | unknown | keep_flagged |  |  |
+| Nippon Steel |  | TSE:5401 | unknown | drop |  |  |
+| Baoshan Iron & Steel (Baosteel) |  | SSE:600019 | unknown | drop |  |  |
 
 ### L4 Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands (`goes-inhibitor-slabs`)
 
@@ -1767,19 +1825,6 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Hexion Inc. |  | private | unknown | not_checked |  |  |
 | Polynt, Lonza, New Japan Chemical, Dixie Chemical (anhydride hardener makers) |  | private | unknown | not_checked |  |  |
 
-### L6 Laser/mechanical domain-refinement equipment (`goes-domain-refinement-lasers`)
-
-- Constraint: No source found.
-- Substitution: Mechanical grooving or roll-based domain refinement (Exists and is used; gives heat-resistant refinement but at a different cost and loss profile. Hypothesis from patent search snippets.); Electron-beam irradiation (Named as an alternative in the patent snippet; not widely used. Hypothesis.); Skip refinement and use thicker or lower-grade GOES, or amorphous cores (Possible with higher losses or cost; see parent node.)
-- Qualified makers: unknown
-- Concentration: Likely captive. Steelmakers appear to build these systems themselves, though I could not confirm it.
-
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
-|---|---|---|---|---|---|---|
-| Han's Laser Technology |  | SZSE:002008 | unknown | keep_flagged |  |  |
-| Nippon Steel |  | TSE:5401 | unknown | drop |  |  |
-| Baoshan Iron & Steel (Baosteel) |  | SSE:600019 | unknown | drop |  |  |
-
 ### L6 Phosphate/colloidal-silica tension insulation coating chemistry (`goes-insulation-coating`)
 
 - Constraint: Not researched; likely proprietary in-house recipes.
@@ -1872,12 +1917,12 @@ Chain file `sectors/datacenter/chains/electrical-distribution.json`, updated 202
 | Tayca Corp | Japan | TSE:4027 | unknown | keep_flagged |  |  |
 | LB Group (Lomon Billions) | China | SZSE:002601 | unknown | keep_flagged |  |  |
 | Rio Tinto plc (borates) |  | LSE/NYSE:RIO | unknown | not_checked |  |  |
-| ICL Group Ltd |  | NYSE/TASE:ICL | unknown | not_checked |  |  |
 | SQM (Sociedad Quimica y Minera) |  | NYSE:SQM | unknown | not_checked |  |  |
 | Eti Maden | Turkey | state_owned | unknown | not_checked |  |  |
 | United States Antimony Corp |  | NYSE American:UAMY | unknown | keep_flagged |  |  |
 | Hunan Gold Corp | China | SZSE:002155 | unknown | keep_flagged |  |  |
 | Nippon Chemical Industrial Co | Japan | TSE:4092 | unknown | not_checked |  |  |
+| ICL Group Ltd |  | NYSE/TASE:ICL | unknown | drop |  |  |
 
 ## Researched nodes: ten attributes
 
@@ -1889,7 +1934,7 @@ Claims by class: verified 4, management_projection 1, hypothesis 6, unknown 1 | 
 
 1. **Product**: Low-voltage (about 400-480 V AC, rising toward 800 V DC) power distribution inside the data hall: UPS (double-conversion, 250 kW to multi-MW, lithium-ion or VRLA battery strings), static transfer switches, floor/row PDUs and remote power panels (RPP, 100-800 A branch panels with breakers), overhead busway and bus duct (800-6,000 A copper or aluminium busbar in an enclosed track with tap-off boxes), and rack PDUs.
 2. **Demand growth to 2030**: Strong multi-year growth; no primary-source 2030 figure found. Vertiv order backlog rose from $7.2B (Dec 2024) to $15.0B (Dec 2025). Syndicated reports project UPS market ~USD 4.5B in 2026 (Mordor) and busway growth led by North America. (Backlog is verified (Vertiv 10-K); the market-size figures are third-party report snippets I could not open. No CAGR to 2030 verified.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm>
-3. **Makers**: 16 makers: 16 not_checked; listed: Vertiv Holdings (NYSE:VRT), Eaton Corp plc (NYSE:ETN), Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) (Euronext Paris:SU), Legrand (Starline busway, Raritan PDUs, UPS) (Euronext Paris:LR), nVent Electric (NYSE:NVT), Powell Industries (Nasdaq:POWL)
+3. **Makers**: 14 makers: 3 keep_flagged, 11 not_checked; listed: Vertiv Holdings (NYSE:VRT), Eaton Corp plc (NYSE:ETN), Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) (Euronext Paris:SU), Legrand (Starline busway, Raritan PDUs, UPS) (Euronext Paris:LR), nVent Electric (NYSE:NVT), Forgent Power Solutions (NYSE (assumed, unverified):FPS)
 4. **Capacity**: Unknown. No maker discloses UPS/busway units or MW per year; no total derived. (Not found in SEC searches or the one web search.) [unknown]
 5. **Capacity expansions**: Flex (Anord Mardix); Flex Nov 2026 Innovation Day: critical-power portfolio of MV/LV switchgear, busway and databar, PDU and RPP, and modular power pods, claiming capacity online in up to half the time; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/866374/000119312526454502/d150156dex992.htm>; Accelevation Holdings (ACCV); Acquired a maker of custom PDUs and remote power panels to add data center power products; completed [verified] <https://www.sec.gov/Archives/edgar/data/2141406/000162828026073820/accv-20260930.htm>; Riot Platforms (ESS Metron); Captive switchgear/PDU maker used to de-risk its own data center build; completed [verified] <https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm>
 6. **Qualification and lead times**: UL 891 (switchboards), UL 1778 / IEC 62040 (UPS), UL 857 / IEC 61439-6 (busway), NRTL listing, short-circuit and arc-flash testing; hyperscaler vendor approval and factory acceptance tests; battery listing (UL 9540A for lithium-ion). Hyperscalers typically approve a short list of vendors per design.; lead time Busway reported near 27 weeks and critical components 18-36 months in industry blogs (hypothesis); map record cites 24-96 weeks (APLD deck, ambiguous). Riot calls switchgear/PDUs 'critical long lead-time components'. [hypothesis] <https://www.datamintelligence.com/blogs/ai-data-center-power-infrastructure-equipment-lead-times>
@@ -1904,7 +1949,7 @@ Claims by class: verified 3, management_projection 1, hypothesis 9 | priority hi
 
 1. **Product**: Three-phase pad-mount and substation transformers, roughly 500 kVA to 60 MVA, primary up to about 69 kV, secondary 480/415 V or MV. Liquid-filled (mineral oil or natural/synthetic ester) for outdoors; dry-type (cast resin or VPI) for indoors. Sold bare or as a data-center unit substation (transformer + MV switchgear + LV switchboard). Core is grain-oriented electrical steel (GOES) or amorphous metal; windings copper or aluminium. Must meet US DOE efficiency standards and IEEE C57 / IEC 60076.
 2. **Demand growth to 2030**: Strong growth; no single reliable unit forecast found. Wood Mackenzie expects most transformer specifications to remain in marginal shortage through 2030; pad-mount three-phase shortage expected to worsen. (Search snippets of trade press (Wood Mackenzie commentary, pv-magazine, E&E News); not opened.) [hypothesis] <https://www.woodmac.com/es/news/opinion/transformer-troubles-manufacturing-and-policy-constraints-hit-us-transformer-supply/>
-3. **Makers**: 18 makers: 2 keep, 7 keep_flagged, 9 not_checked; listed: Forgent Power Solutions, Inc. (NYSE (assumed, unverified):FPS), Eaton Corporation plc (Cooper Power Systems) (NYSE:ETN), Hubbell Inc (Systems Control) (NYSE:HUBB), GE Vernova / Prolec GE (NYSE:GEV), Hitachi Energy (subsidiary), Siemens Energy (XETRA:ENR)
+3. **Makers**: 18 makers: 2 keep, 8 keep_flagged, 8 not_checked; listed: Forgent Power Solutions, Inc. (NYSE (assumed, unverified):FPS), Eaton Corporation plc (Cooper Power Systems) (NYSE:ETN), Hubbell Inc (Systems Control) (NYSE:HUBB), GE Vernova / Prolec GE (NYSE:GEV), Hitachi Energy (subsidiary), Siemens Energy (XETRA:ENR)
 4. **Capacity**: Unknown in aggregate. Only maker figure found: Forgent 2.3 million sq ft of plants after adding 1.8 million sq ft in FY2025-26 (includes switchgear, not only transformers). Trade press: about $1.8B of announced North American transformer investments. (Aggregate unit capacity not found; Forgent area is verified but is not a unit count.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm>
 5. **Capacity expansions**: Forgent Power Solutions; 2025-2026 Capacity Expansion Plan adding 1.8M sq ft of manufacturing space; adds 1.8M sq ft; FY2025-FY2026; completed [verified] <https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm>; LS Electric / Hyosung Heavy / HD Hyundai Electric (Korea); Expanding US plants for transformers and switchgear (LS Utah switchgear plant); details not checked; 2025-2026; announced [hypothesis] <https://ceoscoredaily.com/page/view/2025111916511077265>
 6. **Qualification and lead times**: Utility approval of designs and factory audits; type and routine tests (impulse, temperature rise, short circuit); DOE efficiency compliance; for data centers, hyperscaler and UL/CSA listing of unit substations and arc-flash/fire requirements. New factories typically take 12-24 months to ramp.; lead time Distribution about 30 weeks in Q2 (down from 100+ week peak in 2023) per one report; a remanufacturer source claims 60-80 weeks; large power transformers over 3 years. [hypothesis] <https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/>
@@ -1949,7 +1994,7 @@ Claims by class: verified 2, hypothesis 12, unknown 1 | priority high
 
 1. **Product**: Stacked step-lap or wound cores built from GOES (typically 0.23-0.30 mm high-permeability, domain-refined grades) or amorphous ribbon (about 25 microns), burr-controlled, insulation-coated and annealed or flat-stacked, sized from distribution units to large power transformer limbs and yokes.
 2. **Demand growth to 2030**: Not found as a core-specific figure. Demand tracks transformer output, which the map treats as in deficit. Unquantified (hypothesis: high single to low double digit % CAGR). (The only evidence found is indirect: Forgent says the DOE efficiency rule moves part of its output to amorphous cores, and several core-plant build-outs (Tempel, Prolec) point to rising core volume. No sourced core-specific growth number.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm>
-3. **Makers**: 11 makers: 1 keep_flagged, 10 not_checked; listed: Worthington Steel, Inc. (incl. Tempel) (NYSE:WS), Cleveland-Cliffs Inc. (NYSE:CLF), Prolec GE (GE Vernova) (subsidiary), Forgent Power Solutions (NYSE:FPS), HD Hyundai Electric (KRX:267260), Hyosung Heavy Industries (KRX:298040)
+3. **Makers**: 10 makers: 1 keep_flagged, 9 not_checked; listed: Worthington Steel, Inc. (incl. Tempel) (NYSE:WS), Prolec GE (GE Vernova) (subsidiary), HD Hyundai Electric (KRX:267260), Hyosung Heavy Industries (KRX:298040), Ilijin Electric (KRX:103590), Stalprodukt S.A. (WSE:STP)
 4. **Capacity**: Unknown. No global or maker-level capacity figure was found. (Core shops do not disclose capacity. Worthington and Tempel plants are described only by footprint. Captive shops are not reported.) [unknown] <https://www.worthingtonsteel.com/worthington-steel-expands-canada-operations>
 5. **Capacity expansions**: Worthington Steel (Tempel); Canada expansion of transformer core and lamination capacity, including amorphous core production; adds unknown; capex unknown; 2026; announced [hypothesis] <https://www.worthingtonsteel.com/worthington-steel-expands-canada-operations>; Tempel Canada (Worthington Steel); New Burlington, Ontario plant for laminations and transformer cores; adds unknown; capex USD 120M (reported); opened 2026-06-29; completed [hypothesis] <https://transformer-technology.com/tempel-canada-opens-new-120m-transformer-component-plant-in-burlington/>; Prolec GE Waukesha (GE Vernova); Goldsboro, NC facility with core cutting, coil winding, assembly and testing (captive); adds unknown; capex USD 140M; groundbreaking March 2026; under_construction [hypothesis] <https://transformer-technology.com/prolec-ge-waukesha-breaks-ground-on-140m-goldsboro-expansion/>; PTTX (Turkey); Transformer core manufacturing base in Turkey for Europe, MENA and the Americas; adds unknown; capex unknown; operations expected 2026; announced [hypothesis] <https://transformers-magazine.com/tm-news/pttxs-transformer-core-manufacturing-base-in-turkey-is-set-to-commence-operations-in-2026/>; Virginia Transformer (private); New core-cutting machine installed at the VTCR plant; adds unknown; capex unknown; undated; completed [hypothesis] <https://www.vatransformer.com/new-core-cutting-machine-installed-at-vtcr/>; Zhongneng Xingong Power Technology (Wuhan, private); Core plant with 2 silicon-steel slitting lines and 8 cross-cutting lines; adds unknown; capex unknown; May 2025 report; completed [hypothesis] <https://news.metal.com/newscontent/103309149/Zhongneng-Xingong-Power-Technology-Wuhan-Expands-High-Tech-Transformer-Core-Production>
 6. **Qualification and lead times**: Customer and transformer-design approval of core loss (W/kg at 1.7 T) and noise, burr height, and dimensional and flatness tolerance. Cores are built to each transformer's design drawings, and the steel mill's grade (Hi-B, domain-refined) is specified by the OEM. Large power transformer cores need heavier handling and annealed steps. Captive shops need no third-party qualification.; lead time Not found. Hypothesis: cutting and stacking is weeks to months. The long lead time sits upstream in GOES and downstream in the whole transformer (128-160+ weeks per the map). [hypothesis] <https://transformer-technology.com/tempel-canada-opens-new-120m-transformer-component-plant-in-burlington/>
@@ -2179,7 +2224,7 @@ Claims by class: verified 4, hypothesis 11 | priority high
 
 1. **Product**: Cold-rolled silicon steel (about 3% Si) with Goss texture, coated, 0.18-0.35 mm strip. Conventional CGO, high-permeability Hi-B, and laser or mechanically domain-refined Hi-B grades for large power and distribution transformer cores. Supplied as slit coil.
 2. **Demand growth to 2030**: No global tonnage forecast to 2030 verified. Indicative: thyssenkrupp says demand keeps growing (one report: triple by 2050). China grid investment plan of RMB 4 trillion for 2026-2030 (15th Five-Year Plan) is cited as demand support. Indian demand growth cited by JFE Steel for the India expansion. (Secondary reports and search snippets only. US demand context: the Cleveland-Cliffs 10-Q is read, but it contains no tonnage forecast. Quantified 2030 demand is unknown.) [hypothesis] <https://www.steelorbis.com/steel-news/latest-news/thyssenkrupp-to-cut-goes-production-in-germany-and-france-amid-import-surge-in-eu-1424310.htm>
-3. **Makers**: 12 makers: 2 keep, 8 keep_flagged, 2 not_checked; listed: Cleveland-Cliffs Inc. (NYSE:CLF), Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) (NASDAQ:PKOH), Nippon Steel Corporation (TSE:5401), JFE Steel (JFE Holdings) (TSE:5411), JSW Steel (JSW Electrical Steel JV with JFE) (NSE/BSE:JSWSTEEL), POSCO Holdings (POSCO, POSCO-Poggenamp Electrical Steel India JV) (NYSE ADR / KRX:PKX / 005490)
+3. **Makers**: 11 makers: 2 keep, 8 keep_flagged, 1 not_checked; listed: Cleveland-Cliffs Inc. (NYSE:CLF), Nippon Steel Corporation (TSE:5401), JFE Steel (JFE Holdings) (TSE:5411), JSW Steel (JSW Electrical Steel JV with JFE) (NSE/BSE:JSWSTEEL), POSCO Holdings (POSCO, POSCO-Poggenamp Electrical Steel India JV) (NYSE ADR / KRX:PKX / 005490), Baoshan Iron & Steel (Baosteel, China Baowu) (SSE:600019)
 4. **Capacity**: China: about 4.08 Mt effective capacity (Mysteel) or about 4.51 Mt (SMM and Zhiyan) at end 2025; 2025 output 3.45 Mt; 2026 forecast about 4.9 Mt, about 80% Hi-B; more than 2 Mt more awaiting commissioning 2026-2030. Rest of world total not found. JFE and JSW India target 350 kt/yr. (China figures come from industry-report snippets (SMM, Mysteel, Zhiyan) that I could not open. Non-China capacity by maker was not found in a primary source. Cleveland-Cliffs is the only US maker (secondary reports).) [hypothesis] <https://news.metal.com/newscontent/103781937-SMM-Silicon-Steel-In-Depth---Capacity-Chapter-Silicon-Steel-Landscape-Undergoes-Dramatic-Changes-High-End-Surges-Low-End>
 5. **Capacity expansions**: Cleveland-Cliffs (NYSE: CLF); Butler Works GOES expansion, about 200 million USD, up to 25% more GOES volume, DOE award of 75 million USD reported; adds up to 25% of Butler GOES volume; capex about 200 million USD; Completion early 2028 (reported); DOE timetable 2029; announced [hypothesis] <https://www.steelorbis.com/steel-news/latest-news/cleveland-cliffs-hosts-us-energy-officials-at-butler-works-to-showcase-goes-expansion-1482174.htm>; JFE Steel with JSW (India); Expansion of GOES capacity at two Indian sites (Vijayanagar, Nashik) to 350 kt/yr total; adds to 350 kt/yr total; capex about JPY 120 billion; Vijayanagar full output FY2027; Nashik complete FY2030; announced [hypothesis] <https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html>; US Steel / Nippon Steel (Big River Steel, Arkansas); New GOES production line at Big River, per US Steel medium-term plan reported in Japanese press; adds unknown; capex unknown; Mass production from 2028 or later; announced [hypothesis] <https://newswitch.jp/p/47464>; Chinese mills (Hunan Valin 000932.SZ reported, Baotou Weifeng, Puyang, Hongwang, Jiugang); Hunan Valin (Valin Steel) reported phase 1 100 kt/yr plus phase 2 in H1 2027 toward 200 kt/yr (low-reliability retail forum post). Jiugang reported successful trial of high-induction GOES (Nov 2026).; adds 100-200 kt/yr (Valin); capex unknown; 2027; announced [hypothesis] <https://caifuhao.eastmoney.com/news/20260412093339043132990>; ArcelorMittal (NYSE/Euronext: MT); Calvert, Alabama NOES plant up to 150 kt/yr. This is non-oriented, not GOES. Listed to avoid confusion.; adds 150 kt NOES; capex unknown; announced Feb 2025; announced [verified] <https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm>
 6. **Qualification and lead times**: Transformer OEMs and utilities qualify grade, core-loss guarantee (W17/50) and supplier by supplier. Loss guarantees tie to DOE 2027 efficiency rules in the US. Domain refinement (laser scribing) and tight thickness and coating consistency are required for the lowest-loss grades. Time to qualify a new mill's grade was not found in a primary source.; lead time Unknown. Cliffs Butler expansion completion reported as early 2028 (DOE timetable 2029); US Steel Big River GOES line mass production after 2028 (Japanese press); JFE/JSW India full output FY2027 (Vijayanagar), Nashik by FY2030. [hypothesis] <https://www.utilitydive.com/news/cleveland-cliffs-confirms-150-million-electric-transformer-weirton-plant/723363/>
@@ -2433,6 +2478,21 @@ Claims by class: hypothesis 10, unknown 1 | priority medium
 8. **Shortage and pricing evidence**: unknown [unknown]
 9. **Inputs (suppliers to the makers)**: Work rolls and backing rolls (tungsten carbide or forged alloy) for 20-high mills (component; constrained: unknown); Automation, gauge and shape control systems (component; constrained: unknown); Heavy steel castings and forgings for mill housings (component; constrained: unknown)
 10. **Expansion equipment**: High-temperature box annealing and coating line furnaces for GOES (equipment; constrained: unknown)
+
+### L4 Laser/mechanical domain-refinement equipment (`goes-domain-refinement-lasers`)
+
+Claims by class: hypothesis 4, unknown 2 | priority low
+
+1. **Product**: Line equipment that scribes fine parallel lines across finished, coated grain-oriented electrical steel (GOES) strip at high line speed: a continuous-wave laser of about 1 kW or more per head with scanning optics (alternatives: mechanical grooving or rolls, electron beam), plus strip tension and centering control, dust and spatter extraction, and an enclosed laser room.
+2. **Demand growth to 2030**: Unknown for the equipment itself; it follows demand for low-loss GOES. (No quantified source found.) [unknown]
+3. **Makers**: 1 makers: 1 keep_flagged; listed: Han's Laser Technology (SZSE:002008)
+4. **Capacity**: unknown (No equipment output figures found.) [unknown]
+5. **Capacity expansions**: unknown [unknown]
+6. **Qualification and lead times**: Equipment must run at full line speed without quality drift and cause no coating damage or spatter. Fitting and tuning is done by the steelmaker, and the scribing recipe is tied to the steel grade. Lead time not found. [hypothesis] <https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11072838>
+7. **Substitutes**: Mechanical grooving or roll-based domain refinement: Exists and is used; gives heat-resistant refinement but at a different cost and loss profile. Hypothesis from patent search snippets. [hypothesis]; Electron-beam irradiation: Named as an alternative in the patent snippet; not widely used. Hypothesis. [hypothesis]; Skip refinement and use thicker or lower-grade GOES, or amorphous cores: Possible with higher losses or cost; see parent node. [hypothesis]
+8. **Shortage and pricing evidence**: unknown [unknown]
+9. **Inputs (suppliers to the makers)**: High-power (kW class) continuous-wave fibre/CO2 lasers and scanning optics (component; constrained: no)
+10. **Expansion equipment**: unknown [unknown]
 
 ### L4 Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands (`goes-inhibitor-slabs`)
 
@@ -2689,21 +2749,6 @@ Claims by class: verified 1, hypothesis 6 | priority low
 9. **Inputs (suppliers to the makers)**: Epichlorohydrin and bisphenol A (chemical; constrained: no; terminal: Commodity petrochemical feedstock.); Anhydride hardener (hexahydrophthalic / methyl-hexahydrophthalic anhydride) and accelerator (chemical; constrained: unknown); Silica or alumina mineral filler for casting resin (material; constrained: no; terminal: Commodity mineral.)
 10. **Expansion equipment**: Vacuum resin mixing, degassing and impregnation plant (equipment; constrained: unknown)
 
-### L6 Laser/mechanical domain-refinement equipment (`goes-domain-refinement-lasers`)
-
-Claims by class: hypothesis 4, unknown 2 | priority low
-
-1. **Product**: Line equipment that scribes fine parallel lines across finished, coated grain-oriented electrical steel (GOES) strip at high line speed: a continuous-wave laser of about 1 kW or more per head with scanning optics (alternatives: mechanical grooving or rolls, electron beam), plus strip tension and centering control, dust and spatter extraction, and an enclosed laser room.
-2. **Demand growth to 2030**: Unknown for the equipment itself; it follows demand for low-loss GOES. (No quantified source found.) [unknown]
-3. **Makers**: 1 makers: 1 keep_flagged; listed: Han's Laser Technology (SZSE:002008)
-4. **Capacity**: unknown (No equipment output figures found.) [unknown]
-5. **Capacity expansions**: unknown [unknown]
-6. **Qualification and lead times**: Equipment must run at full line speed without quality drift and cause no coating damage or spatter. Fitting and tuning is done by the steelmaker, and the scribing recipe is tied to the steel grade. Lead time not found. [hypothesis] <https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11072838>
-7. **Substitutes**: Mechanical grooving or roll-based domain refinement: Exists and is used; gives heat-resistant refinement but at a different cost and loss profile. Hypothesis from patent search snippets. [hypothesis]; Electron-beam irradiation: Named as an alternative in the patent snippet; not widely used. Hypothesis. [hypothesis]; Skip refinement and use thicker or lower-grade GOES, or amorphous cores: Possible with higher losses or cost; see parent node. [hypothesis]
-8. **Shortage and pricing evidence**: unknown [unknown]
-9. **Inputs (suppliers to the makers)**: High-power (kW class) continuous-wave fibre/CO2 lasers and scanning optics (component; constrained: no)
-10. **Expansion equipment**: unknown [unknown]
-
 ### L6 Phosphate/colloidal-silica tension insulation coating chemistry (`goes-insulation-coating`)
 
 Claims by class: verified 3, hypothesis 2, unknown 1 | priority low
@@ -2770,7 +2815,7 @@ Claims by class: hypothesis 3, unknown 1 | priority low
 
 1. **Product**: Fine-powder additives blended at roughly 0.5 to 20 parts per 100 parts MgO by weight: TiO2 (typically 0.5-10 parts, per patent text), boron-bearing compounds (boron content in the MgO of about 0.05-0.20 mass% in one patent), sulfates such as antimony sulfate, strontium sulfate and barium sulfate (about 1-7.5 parts), and antimony oxychloride (about 10-20 parts in one patent embodiment). Form: dry powder, controlled purity and particle size, supplied to the MgO slurry makers or the steel mills.
 2. **Demand growth to 2030**: Unknown for this additive specifically; it scales with grain-oriented electrical steel output, which is tied to transformer demand. Quantity is tiny relative to the commodity markets these chemicals serve. (No source found giving additive-specific demand. Inferred from GOES demand tracking transformer build-out. Not quantified.) [hypothesis]
-3. **Makers**: 13 makers: 6 keep_flagged, 7 not_checked; listed: Tronox Holdings plc (NYSE:TROX), Chemours Co (NYSE:CC), Ishihara Sangyo Kaisha (TSE:4028), Titan Kogyo (TSE:4098), Tayca Corp (TSE:4027), LB Group (Lomon Billions) (SZSE:002601)
+3. **Makers**: 12 makers: 6 keep_flagged, 6 not_checked; listed: Tronox Holdings plc (NYSE:TROX), Chemours Co (NYSE:CC), Ishihara Sangyo Kaisha (TSE:4028), Titan Kogyo (TSE:4098), Tayca Corp (TSE:4027), LB Group (Lomon Billions) (SZSE:002601)
 4. **Capacity**: Unknown. No dedicated capacity data; supplied from general TiO2, boron, antimony and strontium chemical industries, far larger than this use. (No SEC or web source found for additive volumes into annealing separators.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Each GOES mill qualifies additive purity and particle size inside its own proprietary separator recipe, with trial coils through high-temperature annealing and magnetic and film testing. Mill recipes are trade secrets. Lead time not found.; lead time Unknown [hypothesis] <https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888>
@@ -2825,13 +2870,13 @@ Every node from end demand down; researched nodes are marked, terminal ones give
         - L4 High-purity alumina powder (95% Al2O3 body grade) `high-purity-alumina-powder` (researched; constrained: unknown)
           - L5 Smelter/chemical-grade alumina and aluminium hydroxide feedstock `bayer-alumina-hydrate-calcined` (not researched; terminal: Commodity raw material; constrained: no)
         - L4 Isostatic/dry presses, high-temperature sintering kilns, precision grinding `ceramic-forming-sintering-equipment` (researched; constrained: unknown)
-        - L4 Kaolin, ball clay, feldspar and quartz `porcelain-clay-feldspar-quartz` (not researched; terminal: Mined raw minerals; constrained: no)
+        - L4 Kaolin, ball clay, feldspar and quartz `porcelain-clay-feldspar` (not researched; terminal: Commodity minerals; constrained: no)
       - L3 Porcelain and silicone-composite housings for bushings `bushing-housings` (researched; constrained: unknown)
         - L4 Glass-fibre epoxy hollow tubes `frp-epoxy-tube` (not researched; constrained: unknown)
         - L4 HTV/LSR silicone rubber for insulator sheds `silicone-rubber-htv` (not researched; constrained: unknown; not followed: deepen pass: suggested for the next pass)
         - L4 High-purity alumina powder (95% Al2O3 body grade) `high-purity-alumina-powder` (researched; constrained: unknown) (seen above)
         - L4 Isostatic/dry presses, high-temperature sintering kilns, precision grinding `ceramic-forming-sintering-equipment` (researched; constrained: unknown) (seen above)
-        - L4 Kaolin, ball clay, feldspar and quartz `porcelain-clay-feldspar` (not researched; terminal: Commodity minerals; constrained: no)
+        - L4 Kaolin, ball clay, feldspar and quartz `porcelain-clay-feldspar` (not researched; terminal: Commodity minerals; constrained: no) (seen above)
       - L3 UHV impulse/dielectric test and impregnation-curing equipment `bushing-test-labs` (researched; constrained: unknown)
         - L4 Condenser-core winding machines, vacuum impregnation and curing autoclaves `vacuum-impregnation-curing-equipment` (researched; constrained: unknown) (seen above)
         - L4 High-voltage capacitors, resistors and measuring dividers for impulse generators `high-voltage-capacitors-dividers` (not researched; constrained: unknown)
@@ -2867,8 +2912,6 @@ Every node from end demand down; researched nodes are marked, terminal ones give
                 - L8 Antimony sulfate and oxychloride `antimony-compounds` (not researched; constrained: unknown)
                 - L8 Strontium and barium sulfates `strontium-barium-sulfates` (not researched; terminal: Commodity salts of mined celestite and barite.; constrained: unknown)
                 - L8 Titanium dioxide, fine powder grade `titanium-dioxide-fine-grade` (not researched; constrained: no)
-            - L6 Laser/mechanical domain-refinement equipment `goes-domain-refinement-lasers` (researched; constrained: unknown)
-              - L7 High-power (kW class) continuous-wave fibre/CO2 lasers and scanning optics `industrial-fiber-lasers-kw` (not researched; constrained: no)
             - L6 Phosphate/colloidal-silica tension insulation coating chemistry `goes-insulation-coating` (researched; constrained: unknown)
               - L7 Aluminium / magnesium / calcium phosphate solutions (mono-aluminium phosphate) `metal-phosphate-solutions` (not researched; constrained: no)
               - L7 Chromium-free additives (metal-compound particles, boric/molybdate compounds) and chromic anhydride `coating-additives-chromium-free` (not researched; terminal: Small-volume specialty chemicals; no sourcing data.; constrained: unknown)
@@ -2885,6 +2928,8 @@ Every node from end demand down; researched nodes are marked, terminal ones give
             - L6 Galvanometer scanners, polygon scanners and f-theta lenses `galvo-scanner-optics` (not researched; constrained: unknown)
             - L6 High-power fibre-coupled pump diodes (915/976 nm) `laser-pump-diodes` (not researched; constrained: no)
             - L6 Ytterbium-doped double-clad specialty fibre `yb-doped-fibre` (not researched; constrained: unknown)
+        - L4 Laser/mechanical domain-refinement equipment `goes-domain-refinement-lasers` (researched; constrained: unknown)
+          - L7 High-power (kW class) continuous-wave fibre/CO2 lasers and scanning optics `industrial-fiber-lasers-kw` (not researched; constrained: no)
         - L4 Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands `goes-inhibitor-slabs` (researched; constrained: no)
           - L5 High-temperature slab reheat furnaces (induction or gas, >1,300 C) `slab-induction-reheat-furnaces` (not researched; constrained: unknown)
           - L5 Slab casters and hot strip mills `hot-strip-mills-casters` (not researched; constrained: unknown)
@@ -3012,7 +3057,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 | Konoshima Chemical Co., Ltd. (dropped by a verifier) (new to the engine) | TSE (Standard):4026 | unknown (-) | weak | goes-mgo-coating, mgo-annealing-separator | A small-cap Japanese magnesia and ceramics chemical maker. Listing 4026 is corroborated by the company outline and two web results. The link to GOES annealing separator MgO is NOT confirmed. The verifier kept it flagged on the GOES coating node and dropped it on the separator node. I include it only | Whether it makes silicon-steel-grade MgO at all.; Market cap.; Customers. |
 | Martin Midstream Partners L.P. (Cross Oil) (new to the engine) | NASDAQ:MMLP | unknown (-) | weak | insulating-fluid | Owns one of the few naphthenic lubricant refineries in North America, a possible transformer-oil feedstock source. A micro-cap partnership with a refinery whose output is only partly electrical grade; the link to transformer oil is plausible but unconfirmed. | Share of Smackover output sold as transformer oil; Debt and distribution status; Market cap |
 | Shaanxi Baoguang Vacuum Electric Device (宝光股份) (new to the engine) | SSE:600379 | unknown (-) | weak | vac-interrupter, metallized-alumina-envelope, cucr-contact | It is a vertically integrated vacuum-interrupter maker, with metallized ceramics as an emerging line above 10% of 2025 revenue and claimed in-house CuCr. Reported 2025 revenue is about RMB 1.26bn (search summary), more than 1.53m interrupters were sold, and overseas revenue is about 12%. Earnings co | Whether it makes OLTC-grade interrupters (about 400 A, 1,500 V step, 600k operations).; Ceramic envelope revenue.; In-house CuCr.; The current market cap.; Revenue and margin trend. |
-| Shaanxi Sirui Advanced Materials (斯瑞新材) (new to the engine) | SSE STAR:688102 | unknown (-) | weak | cucr-contact | It claims about 60% of China's and about 50% of global CuCr contact supply (Nov 2024 broker report, hypothesis). That would make it the largest single supplier of the contact material used in vacuum interrupters and OLTC interrupters. Reported 2025 revenue is [withheld] ([withheld]) and net profit [ | Electrical-contact segment revenue and margin.; Whether the share claim holds.; Customer concentration (Chinese interrupter makers).; Cr powder supply (unexplored branch).; Market cap. |
+| Shaanxi Sirui Advanced Materials (斯瑞新材) (new to the engine) | SSE STAR:688102 | unknown (-) | weak | cucr-contact | It claims about 60% of China's and about 50% of global CuCr contact supply (Nov 2024 broker report, hypothesis). That would make it the largest single supplier of the contact material used in vacuum interrupters and OLTC interrupters. Reported 2025 revenue is [withheld] (+18.2%) and net profit [with | Electrical-contact segment revenue and margin.; Whether the share claim holds.; Customer concentration (Chinese interrupter makers).; Cr powder supply (unexplored branch).; Market cap. |
 | Standex International Corp (Grid Technologies) (new to the engine) | NYSE:SXI | unknown (-) | weak | hv-bushings | The FY2026 10-K says: 'Our grid technologies products include instrument transformers, current sensors and bushings.' It is a primary source read by me and by the verifier. The line has no voltage class, no type (OIP/RIP/resin-paper) and no volume. It is likely small low- and medium-voltage bushings | Bushing voltage class and revenue.; Grid Technologies segment size and growth.; Whether any exposure to HV transformer demand exists. |
 | Yash Highvoltage Ltd (new to the engine) | BSE:544310 | unknown (2026-11-20) | weak | hv-bushings, ri-paper-resin-cores | Bushings are its main business (aggregator description: high-voltage and high-current transformer bushings). It plans about 6,000 more RIP/RIS bushings per year (trade press, management_projection, unverified). Earnings would rise if Indian and export transformer makers need non-GE/non-Hitachi bushi | Voltage classes actually made (RIP or OIP; 245 kV or higher).; Capacity and order book.; Customers.; Whether the cap has already re-rated.; The 2025 listing prospectus. |
 
@@ -3081,7 +3126,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Not checked: web search budget unused and no market caps read, so all market caps are null and shortage claims from the map (Wood Mackenzie deficits, Hitachi pressboard doubling, amorphous lead times) remain hypothesis.
 - Cross-links: busbar/switchgear parts share copper and silver inputs with the vacuum interrupter chain nodes (cu-cr-contact, Baoguang), and vacuum furnace makers (PVA TePla, SECO/WARWICK, ALD/AMG) also appear in the gas-turbine and aero-engine chains' LMC furnace nodes, competing for the same furnace capacity.
 
-## Dropped by verifiers (53)
+## Dropped by verifiers (59)
 
 - Ansteel (Angang Steel) and Taiyuan Iron & Steel (TISCO) (goes): Two distinct companies merged into one node; the only evidence is an aggregator listing, so defaulting to drop/unverified. Revisit if a filing is found.
 - Worthington Steel, Inc. (goes): Not a GOES maker; buyer/processor. Drop from the maker list (could be a downstream node).
@@ -3136,4 +3181,10 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - 3M (Novec 4710/5110 originator, exiting PFAS) (sf6-free): Discontinued as of end-2025 per own listed claim; historical originator only.
 - Solvay/Syensqo (sf6-free): No role in switchgear gas shown; SEC search found no support.
 - Chemours (sf6-free): No evidence of SF6-replacement gas supply.
+- ICL Group Ltd (separator-additives): Spot check 2026-12-11: ICL's own pages and 20-F describe bromine, potash, phosphate and magnesium. I found no boric acid or borate production, and boron is mainly made by Eti Maden and Rio Tinto. The 
+- Pioneer Power Solutions (busway-ups-pdu): Confirmation 2026-12-11: The FY2025 10-K lists UPS systems only as an item under power generation equipment and service. The same entry says 'UPS systems from major manufacturers', and the 10-K says i
+- Powell Industries (busway-ups-pdu): Confirmation 2026-12-11: makes MV/LV switchgear, bus duct systems (480-38,000 V) and power control room substations, not this part; listed under mv-switchgear instead.
+- Cleveland-Cliffs Inc. (core): Confirmation 2026-12-11: makes Grain-oriented electrical steel (GOES) and NOES, plus a planned transformer plant, not this part; listed under goes instead.
+- Forgent Power Solutions (core): Confirmation 2026-12-11: makes Power transformers and switchgear that use cores bought from outside, not this part; listed under dist-xfmr instead.
+- Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) (goes): Confirmation 2026-12-11: Park-Ohio makes induction heating and melting equipment, not electrical steel. The filing only names electrical steel processing as an end market. At most it might supply furn
 

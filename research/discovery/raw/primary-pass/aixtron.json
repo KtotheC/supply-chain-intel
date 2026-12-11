@@ -97,13 +97,13 @@
  },
  "financing": {
   "class": "verified",
-  "needs": "No external financing need apparent. Cash, cash equivalents and other current financial assets [withheld] at 2026-09-30 (EUR224.6M at 2025-12-31); free cash flow 9M 2026 EUR289.9M (Q3 EUR127.8M); no bank borrowings; [withheld] undrawn revolver. Equity ratio 58% (88% at end-2025).",
+  "needs": "No external financing need apparent. Cash, cash equivalents and other current financial assets [withheld] at 2026-09-30 ([withheld] at 2025-12-31); free cash flow 9M 2026 EUR289.9M (Q3 [withheld]); no bank borrowings; [withheld] undrawn revolver. Equity ratio 58% (88% at end-2025).",
   "instruments": [
    "[withheld] zero-coupon convertible bond due 2031-04-23 (accreted redemption 101.26%; conversion price [withheld] = 30% premium over [withheld] reference price; liability component [withheld] at 2026-09-30; [withheld] shares, ~7.9% of capital)",
    "[withheld] revolving credit facility, undrawn"
   ],
   "dilution_risk": "medium",
-  "basis": "Q3 statement p.6-7; convertible release April 2026; Annual Report 2025 (no debt at end-2025). Inventories EUR323.3M (EUR283.6M end-2025). Dilution_risk medium: convertible adds up to [withheld] of capital only if the share price exceeds ~[withheld]; proceeds may also fund buybacks.",
+  "basis": "Q3 statement p.6-7; convertible release April 2026; Annual Report 2025 (no debt at end-2025). Inventories EUR323.3M (EUR283.6M end-2025). Dilution_risk medium: convertible adds up to ~7.9% of capital only if the share price exceeds ~[withheld]; proceeds may also fund buybacks.",
   "source": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf"
  },
  "scenarios": {
@@ -241,9 +241,9 @@
    "live.deutsche-boerse.com (proxy 403; the same release was read on aixtron.com instead)"
   ],
   "what_changed": [
-   "Previous record missed the [withheld] convertible (April 2026): cash [withheld] (not EUR224.6M), convertible debt [withheld] nominal, so debt_usd was wrongly null",
+   "Previous record missed the EUR450M convertible (April 2026): cash EUR944.8M (not EUR224.6M), convertible debt EUR450M nominal, so debt_usd was wrongly null",
    "Customer advance payments EUR309.0M vs EUR44.5M at end-2025 (not previously quantified)",
-   "Share count verified [withheld] outstanding at 2026-09-30 (not ~112.5M); convertible adds up to [withheld]",
+   "Share count verified 112.85M outstanding at 2026-09-30 (not ~112.5M); convertible adds up to [withheld]",
    "Relevant revenue now calculated: optoelectronics >=61% of 9M equipment revenue = ~EUR165M = 46% of revenue; FY2025 was only 23% of systems revenue",
    "Backlog reclassified as aggregate; InP is the majority of backlog (verified quote); FY2026 guidance raised from EUR520M to EUR560M (April 2026)",
    "Lumentum release read: no value, quantity or terms disclosed",

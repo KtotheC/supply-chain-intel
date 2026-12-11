@@ -82,7 +82,7 @@ def import_run(run):
 def load_records(path=None):
     p = path or records_path()
     if not os.path.exists(p): return dict(date=None, runs=[], companies=[])
-    with open(p) as fh: return json.load(fh)
+    return licensing.read_json(p)          # the private/ copy when there is one (free text with market figures is withheld in the tracked file)
 
 def import_files(files, path=None, today=None):
     """Merge run files into the records file: a company imported again replaces its old record, others are kept."""
@@ -95,7 +95,7 @@ def import_files(files, path=None, today=None):
         for r in import_run(run): by[_cik(r["cik"])] = r
         if os.path.basename(f) not in runs: runs.append(os.path.basename(f))
     d = dict(date=(today or datetime.date.today()).isoformat(), runs=runs, companies=sorted(by.values(), key=lambda c: int(c["cik"]) if c["cik"].isdigit() else 0))
-    licensing.write_text(path, json.dumps(d, indent=1))
+    licensing.write_split(path, d, indent=1)
     return d
 
 # ---------------------------------------------------------------- confirmed suppliers

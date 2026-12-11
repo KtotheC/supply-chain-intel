@@ -35,6 +35,7 @@ Edgar rows carry quote_ok (false = empty quote, XBRL or cover-page text, or no w
 """
 import argparse, copy, datetime, json, os, re, sys
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 from engine.ingestion.sec.http import fetch
 from engine.discovery import product_search as ps, sec_search, recursive as R
 
@@ -422,13 +423,12 @@ def merge_verdicts(old, new):
 def load_triage(sector, chain):
     p = triage_path(sector, chain)
     if not os.path.exists(p): return None
-    try: return json.load(open(p))
+    try: return LIC.read_json(p)
     except ValueError as e: raise SystemExit(f"{p} is not valid JSON: {e}")
 
 def save_triage(sector, chain, verdicts, on=None):
     p = triage_path(sector, chain)
-    with open(p, "w") as f:
-        json.dump(dict(chain=chain, generated=today(on), verdicts=verdicts), f, indent=1, ensure_ascii=False); f.write("\n")
+    LIC.write_split(p, dict(chain=chain, generated=today(on), verdicts=verdicts), indent=1, ensure_ascii=False)
     return p
 
 TRIAGE_FIELDS = ("triage", "triage_what", "triage_evidence", "triage_note")
@@ -510,12 +510,12 @@ def _apply(d, triage):
 def load_dataset(sector, chain, restore=True):
     p = parts_path(sector, chain)
     if not os.path.exists(p): return None
-    d = json.load(open(p))
+    d = LIC.read_json(p)
     return restore_rejected(d) if restore else d
 
 def triage_command(sector, chain, path, on=None):
     """Validate the file, merge it into the chain's triage file, re-apply to the existing dataset (no SEC search), write. Returns a summary."""
-    try: new = json.load(open(path))
+    try: new = LIC.read_json(path)
     except (OSError, ValueError) as e: raise SystemExit(f"cannot read {path}: {e}")
     try: good, bad = validate_triage(new)
     except ValueError as e: raise SystemExit(f"{path}: {e}")
@@ -617,9 +617,9 @@ def write(d, apply=True):
     if apply: d = with_triage(d)
     d = redact_emails(trim_quotes(d))
     p = parts_path(d["sector"], d["chain"])
-    with open(p, "w") as f: json.dump(d, f, indent=1, ensure_ascii=False, sort_keys=False); f.write("\n")
+    LIC.write_split(p, d, indent=1, ensure_ascii=False)
     r = report_path(d["chain"])
-    with open(r, "w") as f: f.write(report(d))
+    LIC.write_text_split(r, report(d), report(LIC.scrub(d)))
     return p, r
 
 def list_parts():
@@ -630,7 +630,7 @@ def list_parts():
         if not os.path.isdir(pd): continue
         for fn in sorted(os.listdir(pd)):
             if fn.endswith(".json") and not fn.endswith(".triage.json"):
-                d = json.load(open(os.path.join(pd, fn)))
+                d = LIC.read_json(os.path.join(pd, fn))
                 st = d.get("stats", {})
                 out.append(f"{s}/{d.get('chain', fn[:-5])}  generated {d.get('generated')}  {st.get('parts')} parts "
                            f"({st.get('parts_with_edgar_suppliers')} with SEC filers), {st.get('companies')} companies, {st.get('with_tickers')} with tickers")

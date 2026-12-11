@@ -178,7 +178,7 @@
    "Photonics GBP 57.134M of FY2025 revenue GBP 97.300M (58.7%); H1 2026 Photonics GBP 38.535M of 64.558M; Wireless 26.023M - segment note 7, https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 (2026-09-07)",
    "No InP-vs-GaAs-vs-GaN revenue split disclosed: annual report note 4.3 splits only by segment/timing - https://www.iqep.com/media/ceqnt5tt/iqe-2025-annual-report.pdf (2026-06-03 on iqep.com results page)",
    "Shares with voting rights 1,333,127,889 at 30 Nov 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-total-voting-rights/9902462 (2026-12-01)",
-   "Cash [withheld], 2026 CLN carrying [withheld], no bank debt, leases [withheld], adjusted net cash [withheld] (= cash less CLN carrying) at 30 Jun 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
+   "Cash [withheld], 2026 CLN carrying [withheld], no bank debt, leases [withheld], adjusted net cash GBP 30.2M (= cash less CLN carrying) at 30 Jun 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
    "Cash [withheld], bank-debt free at 17 Nov 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9878181",
    "Cash capex PP&E FY2024 GBP 11.4M, FY2025 GBP 5.1M, H1 2026 GBP 1.1M; planned capex mid-single-digit GBP M 2026, high-single-digit GBP M 2027 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 and https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 note 3",
    "'Existing tooling to be converted to increase Indium Phosphide capacity in H2' - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 operational highlights",
@@ -267,7 +267,7 @@
    "Market cap and price are not reliable. The [withheld] (27 Nov) and the claimed [withheld] drop from a [withheld] peak come from unopened secondary snippets. My one web search returned undated snippets showing [withheld] and [withheld] (after a [withheld] fall), which conflicts with [withheld]. MACOM's 10-K fair value for the IQE equity ([withheld], Level 1 marketable) implies about [withheld] at [withheld] Oct 2026 (my calculation: [withheld] / [withheld] shares = [withheld], about [withheld] at [withheld]), so the October peak is plausible. The November level is unverified. Treat the [withheld] cap and [withheld] EV as indicative only, not calculated from verified inputs.",
    "Share count of [withheld] is unverified (TVR RNS not opened) and correctly labelled hypothesis, yet the market cap is labelled 'calculated' from it. That label should be 'hypothesis' because a calculation on unverified inputs is not verified arithmetic.",
    "FX is inconsistent and unsourced. [withheld] is dated 30 Jun 2026 but applied to a 27 Nov valuation, and also to FY2025 income-statement items, which should use an average rate. MACOM's 10-K implies about 1.347 (40.4/30.0 and 20.2/15.0) at the May 2026 closing. No FX source is cited.",
-   "EV mixes a Nov price with a 30 Jun balance sheet. It subtracts GBP 41.6M cash and adds the GBP 15M note at principal. MACOM carries the note at fair value of only [withheld] (10-K), about 58% of the [withheld] principal, so principal overstates the debt-like claim. It is also unclear whether adjusted net cash of [withheld] already includes the note. H1 cash and net cash are unverified (H1 RNS not opened).",
+   "EV mixes a Nov price with a 30 Jun balance sheet. It subtracts [withheld] cash and adds the GBP 15M note at principal. MACOM carries the note at fair value of only [withheld] (10-K), about 58% of the [withheld] principal, so principal overstates the debt-like claim. It is also unclear whether adjusted net cash of [withheld] already includes the note. H1 cash and net cash are unverified (H1 RNS not opened).",
    "Dilution logic is internally inconsistent. The 10-K says warrants are exercisable 'in lieu of conversion' under early-repayment terms. The [withheld] conversion price and the [withheld]-share dilution are therefore not verified from the filing; the [withheld] price itself comes from the same unverified secondary material. The scenario share counts are also inconsistent with it: 1,331M + [withheld] = 1,407M, yet the base case says 1.38B 'including note conversion' and the bull says 1.40B, both below that sum. Dilution is therefore understated in base and bull.",
    "Relevant revenue is overstated as a measure of data-centre InP exposure. The 58.7% share is all of Photonics, which includes GaAs VCSEL and defence IR. The InP/data-centre share is undisclosed. The FY2025 and H1 2026 figures come from search summaries, not an opened IQE RNS, so they should stay hypothesis. They are plausible: 97.3/118.0 = -17.5% (reported as -18%), and 57.1/97.3 = 58.7% is correct arithmetic on those inputs.",
    "Constraint is not evidenced. The MACOM 10-K sentence 'to secure access to wafer capacity and critical materials' is generic supply-chain risk-factor text: 'we have made, and may in the future make, strategic investments in suppliers, such as our investment in Investee (IQE plc), and suppliers may require prepayments, capacity reservation fees or take-or-pay commitments.' It does not say InP epi is scarce or that IQE is capacity-limited. The 4-6 qualified-makers count is general knowledge and unverified. The assessment line that this is 'hard evidence of a customer paying to secure supply' somewhat overreads the filing.",
@@ -280,7 +280,7 @@
    {
     "field": "commitments[MACOM investment].value_usd / kind",
     "was": "verified, value_usd 60600000, labelled alongside supply commitments",
-    "should_be": "Equity $40.4M + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value [withheld] and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
+    "should_be": "Equity [withheld] + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value $11.7M and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
     "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm"
    },
    {
@@ -298,7 +298,7 @@
    {
     "field": "market.fx",
     "was": "[withheld] at 2026-06-30 applied to 27 Nov valuation and FY2025 P&L",
-    "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ($40.4M/[withheld]; [withheld]/[withheld]).",
+    "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ($40.4M/[withheld]; $20.2M/[withheld]).",
     "source": "MACOM 10-K"
    },
    {
@@ -345,7 +345,7 @@
   "what_changed": [
    "Shares: verified 1,333,127,889 voting shares at 30 Nov 2026 (was hypothesis 1,331.36M).",
    "FY2025 loss after tax corrected to GBP 36.7M (USD 49.2M at 1.34) from GBP 31.5M.",
-   "Net cash: [withheld] adjusted net cash includes the MACOM note at carrying value (41.596-11.411); EV note-at-principal treatment replaced.",
+   "Net cash: GBP 30.2M adjusted net cash includes the MACOM note at carrying value (41.596-11.411); EV note-at-principal treatment replaced.",
    "Cash/debt/leases now from the H1 balance sheet; USD at the filing's 1.34 rate (verified as a company forecast rate).",
    "Capex verified: GBP 5.1M FY25, GBP 1.1M H1 26, guide mid-single-digit 2026 and high-single-digit 2027; InP expansion by converting existing tooling in H2 2026.",
    "Guidance: >40% growth, mid-teens GBP M adjusted EBITDA verified from RNS body; 2027 base-case growth >=30%.",

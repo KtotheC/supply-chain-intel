@@ -21976,7 +21976,7 @@
     "date": "2026-02-12"
    },
    "listing_check": "NYSE:HWM",
-   "corrections": "The earlier cite was a 10-Q dated 2026-10-29 for the quarter ended 2026-09-30. I did not re-open that filing. The FY2025 10-K confirms airfoils and castings. The $75B is a mid-2025 non-affiliate float figure, not a current market cap, so market_cap_usd stays null (no current stated figure found). Competitors named in the 10-K include Doncasters and Consolidated Precision Products, and I found no PCC mention in the quote."
+   "corrections": "The earlier cite was a 10-Q dated 2026-10-29 for the quarter ended 2026-09-30. I did not re-open that filing. The FY2025 10-K confirms airfoils and castings. The [withheld] is a mid-2025 non-affiliate float figure, not a current market cap, so market_cap_usd stays null (no current stated figure found). Competitors named in the 10-K include Doncasters and Consolidated Precision Products, and I found no PCC mention in the quote."
   },
   {
    "name": "PCC Airfoils / Precision Castparts (Berkshire Hathaway)",
@@ -23982,7 +23982,7 @@
     "date": "2026-05-15"
    },
    "listing_check": "NASDAQ:RBC (10-K cover shows registrant; listing not rechecked)",
-   "corrections": "Aerospace bearing maker confirmed, but the filing does not say main shaft or GE90/GE9X; RBC's strength is airframe and engine-accessory bearings, so main shaft role is hypothesis. Market cap not stated in the filing; cover gives only the non-affiliate float at an earlier date (about $12.2 billion at Sept 26, 2025 is the filer's float figure, not market cap).",
+   "corrections": "Aerospace bearing maker confirmed, but the filing does not say main shaft or GE90/GE9X; RBC's strength is airframe and engine-accessory bearings, so main shaft role is hypothesis. Market cap not stated in the filing; cover gives only the non-affiliate float at an earlier date (about [withheld] at Sept 26, 2025 is the filer's float figure, not market cap).",
    "class_corrections": [
     "main shaft position: hypothesis"
    ]
@@ -25364,7 +25364,7 @@
     "date": "2026-02-20"
    },
    "listing_check": "NYSE:ATI",
-   "corrections": "Quote confirmed. The 10-K gives non-affiliate market value of $12.0B at 2025-06-29, which is a stale float figure and not a market cap, so market_cap_usd stays null. The 10-K does not say hafnium is sold for superalloys."
+   "corrections": "Quote confirmed. The 10-K gives non-affiliate market value of [withheld] at 2025-06-29, which is a stale float figure and not a market cap, so market_cap_usd stays null. The 10-K does not say hafnium is sold for superalloys."
   },
   {
    "name": "Framatome (EDF group)",
@@ -27330,7 +27330,7 @@
    "makes": "Runs its own 3D weaving looms, RTM presses and cure equipment to make LEAP fan blades and cases and GE9X fan cases (user of the equipment, not a vendor).",
    "position": "Exclusive LEAP fan blade and case supplier; uses in-house 3D weaving expertise.",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
+   "market_cap_source": "10-K cover: non-affiliate market value [withheld] at 2025-06-30 (not stated as total market cap)",
    "market_cap_date": "2025-06-30",
    "product_revenue_share": "Sales to Safran (mainly LEAP fan blades and cases) about 15% of consolidated net revenue in 2025.",
    "mentions_ai": "unknown",
@@ -32688,7 +32688,7 @@
    "country": "US",
    "makes": "Makes its own PAN precursor from acrylonitrile and spins it into carbon fibre for aerospace prepreg (in-house, not merchant).",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover gives non-affiliate market value USD 4.49bn at 2025-06-30, which is not total market cap",
+   "market_cap_source": "10-K cover gives non-affiliate market value [withheld] at 2025-06-30, which is not total market cap",
    "market_cap_date": "2025-06-30",
    "mentions_ai": "no",
    "new_to_engine": false,
@@ -35808,7 +35808,7 @@
    "position": "Dominant fuel-system supplier for GE large engines",
    "confidence": "high",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover states non-affiliate market value $18.8B at 2026-03-31 (not stated as market capitalization)",
+   "market_cap_source": "10-K cover states non-affiliate market value [withheld] at 2026-03-31 (not stated as market capitalization)",
    "market_cap_date": "2026-03-31",
    "mentions_ai": "unknown",
    "agreements": [
@@ -36025,7 +36025,7 @@
    "sec_filer": true,
    "makes": "Pressure sensors for aircraft engine control (Crane Aerospace & Electronics, incl. Crane Electronics)",
    "market_cap_usd": null,
-   "market_cap_source": "10-K states non-affiliate market value $9.27B at 2025-06-30 at $189.89/share (not stated as market cap)",
+   "market_cap_source": "10-K states non-affiliate market value [withheld] at 2025-06-30 at [withheld]/share (not stated as market cap)",
    "market_cap_date": "2025-06-30",
    "mentions_ai": "unknown",
    "product_revenue_share": "Unknown; aerospace and electronics is a segment, engine pressure sensors a part",

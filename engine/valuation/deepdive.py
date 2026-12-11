@@ -163,7 +163,7 @@ def import_results(results, jobs=None, date=None, p=None, private=True):
 def write(data, p=None, private=True):
     p = p or path()
     L.write_json(p, data, private=private)
-    L.write_text(report_path() if p == path() else os.path.splitext(p)[0] + ".md", render(L.public_view(data)))
+    L.write_text(report_path() if p == path() else os.path.splitext(p)[0] + ".md", L.redact_text(render(L.scrub(L.public_view(data)))))
     if private:
         L.write_text(L.private_twin(report_path() if p == path() else os.path.splitext(p)[0] + ".md"), render(data))
 

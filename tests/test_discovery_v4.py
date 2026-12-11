@@ -5,6 +5,7 @@ import copy, json, os, tempfile, unittest
 from unittest import mock
 from engine import config
 from engine.discovery import recursive as R, candidates as CD
+from engine.ingestion.market_data import licensing as LIC
 from engine.valuation import scenarios as SC
 
 FIX = os.path.join(config.ROOT, "tests", "fixtures", "discovery")
@@ -237,8 +238,11 @@ class TestImportDiscovery(Temp):
         b = json.loads(json.dumps(self.imp()))
         self.assertEqual(a, b)
         self.assertEqual(len(b["runs"]), 1)
-        c = json.loads(open(R.chain_path("t", "fx")).read())
-        self.assertEqual(c, b)
+        self.assertEqual(LIC.read_json(R.chain_path("t", "fx")), b)              # the full copy (private/) is what the engine reads
+        pub = json.loads(open(R.chain_path("t", "fx")).read())
+        self.assertEqual(pub, LIC.scrub(b))                                     # the tracked copy withholds market caps from quote sites
+        self.assertTrue(any(m.get("market_cap_usd") for m in b["makers"]))
+        self.assertFalse(any(m.get("market_cap_usd") for m in pub["makers"]))
 
     def test_reimport_after_verifier_checks_and_changed_file(self):
         self.imp()
@@ -431,7 +435,10 @@ class TestCandidates(Temp):
         self.assertEqual(order[2:], ["Aaa Weak Co", "Example Wafer Co"])           # weak: unknown P/E last, then by name
         p = CD.report()
         self.assertEqual(p, os.path.join(self.tmp.name, "research", "discovery", "candidates.md"))
-        text = open(p).read()
+        pub = open(p).read()
+        self.assertIn("| Alpha Photonics Inc | NASDAQ:APHO | unknown (-) | laser-chips |", pub)   # the market cap is not from a filing
+        self.assertNotIn("$450.0M", pub)
+        text = open(LIC.private_twin(p, create=False)).read()
         for part in ("# Candidate evaluations", "| 1 | Cheaper Co", "| 2 | Alpha Photonics Inc | NASDAQ:APHO | $450.0M (2026-12-01) | laser-chips | strong (10) | $36.0M | 41.3x | $825.0M | pass |",
                      "## Alpha Photonics Inc (NASDAQ:APHO)", "Evidence strength strong: verified 3x2", "Commitment: Example Systems Inc supply_agreement $200.0M, 5 y, binding True",
                      "What each outcome needs in 2030", "3x: equity = 3 x $450.0M x 1.100 = $1.49B", "Revenue needed for 3x: $825.0M", "| bear |", "| bull |", "Open questions: Margin on the new line",
@@ -455,9 +462,13 @@ class TestCandidates(Temp):
         CD.main(["site", "--sector", "t"])
         d = json.load(open(os.path.join(self.tmp.name, "sectors", "t", "site", "chains.json")))
         self.assertEqual(d["chains"], []); self.assertEqual([c["name"] for c in d["candidates"]], ["Alpha Photonics Inc", "Example Wafer Co"])
-        d["chains"] = [dict(chain="keep")]; json.dump(d, open(os.path.join(self.tmp.name, "sectors", "t", "site", "chains.json"), "w"))
+        self.assertIsNone(d["candidates"][0]["market_cap_usd"]); self.assertIsNone(d["candidates"][0]["revenue_needed_3x_usd"])   # public copy
+        sp = os.path.join(self.tmp.name, "sectors", "t", "site", "chains.json")
+        self.assertEqual(LIC.read_json(sp)["candidates"][0]["market_cap_usd"], 450e6)                              # full copy
+        d = LIC.read_json(sp); d["chains"] = [dict(chain="keep")]; LIC.write_split(sp, d)
         CD.site("t")                                                               # an existing chains.json keeps its chains
-        self.assertEqual(json.load(open(os.path.join(self.tmp.name, "sectors", "t", "site", "chains.json")))["chains"], [dict(chain="keep")])
+        self.assertEqual(LIC.read_json(sp)["chains"], [dict(chain="keep")])
+        self.assertEqual(json.load(open(sp))["chains"], [dict(chain="keep")])
 
     def test_hostile_strings_are_stored_as_text(self):
         x = '<img src=x onerror="alert(1)">'
