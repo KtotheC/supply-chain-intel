@@ -1,12 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getChains, getPartsDatasets, relationText, money, chainName } from "@/lib/data";
-import { Badge, Card, Ext, H1, H2, Empty } from "@/components/ui";
+import { getChains, getPartsDatasets, relationText, money, chainName, normName, tickerOf } from "@/lib/data";
+import type { Supplier } from "@/lib/data";
+import { Badge, Card, Ext, H1, H2, Empty, safeDecode, verdictText } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
 export default async function NodePage({ params }: { params: Promise<{ chain: string; node: string }> }) {
-  const { chain: cid, node: nid } = await params;
+  const raw = await params;
+  const cid = safeDecode(raw.chain), nid = safeDecode(raw.node);
+  if (cid == null || nid == null) notFound();
   const all = getChains().chains;
   const c = all.find((x) => x.chain === cid);
   const n = c?.nodes.find((x) => x.id === nid);
@@ -15,6 +18,15 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
   const makers = c.makers.filter((m) => m.node_id === n.id);
   const ds = getPartsDatasets().filter((d) => d.chain === c.chain);
   const parts = ds.map((d) => ({ d, p: d.parts.find((p) => p.node_id === n.id) })).filter((x) => x.p);
+  const secFor = (m: { name: string; listing?: string | null }): Supplier | undefined => {
+    const t = tickerOf(m.listing);
+    for (const { p } of parts) {
+      const hit = p!.suppliers.find((s) => s.source === "edgar" && ((t && s.tickers.map((x) => x.toUpperCase()).includes(t)) || normName(s.name) === normName(m.name)));
+      if (hit) return hit;
+    }
+    return undefined;
+  };
+  const matched = new Set<Supplier>(makers.map(secFor).filter((x): x is Supplier => !!x));
   const nodeHref = (chain: string, id: string) => `/chains/${chain}/${id}`;
   return (
     <div>
@@ -22,7 +34,7 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
       <H1>{n.name}</H1>
       <div className="mb-4 flex flex-wrap gap-2 text-xs">
         {n.kind && <Badge>{n.kind.replace("_", " ")}</Badge>}{n.priority && <Badge>priority: {n.priority}</Badge>}
-        {n.terminal && <Badge>end of the chain</Badge>}{!n.researched && <Badge>not yet researched in depth</Badge>}
+        {n.terminal && <Badge>end of the chain</Badge>}{!n.researched && <Badge title="Only the short description is done. The detailed fact sheet (numbered facts with sources) has not been researched for this step yet.">detailed fact sheet not done yet</Badge>}
       </div>
       <Card className="space-y-3 text-sm leading-relaxed">
         {n.explain && <p>{n.explain}</p>}
@@ -47,11 +59,12 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
       <H2>Makers ({makers.length})</H2>
       {makers.length ? (
         <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white"><table className="min-w-full text-sm">
-          <thead className="bg-slate-50 text-left text-xs uppercase text-slate-600"><tr><th className="px-3 py-2">Company</th><th className="px-3 py-2">Country</th><th className="px-3 py-2">Listing</th><th className="px-3 py-2 text-right">Market cap</th><th className="px-3 py-2">Verdict</th><th className="px-3 py-2">What it makes</th><th className="px-3 py-2">Source</th></tr></thead>
+          <thead className="bg-slate-50 text-left text-xs uppercase text-slate-600"><tr><th className="px-3 py-2">Company</th><th className="px-3 py-2">Country</th><th className="px-3 py-2">Listing</th><th className="px-3 py-2 text-right">Market cap</th><th className="px-3 py-2" title="Whether our research was reviewed: see the guide at the foot of the page">Research status</th><th className="px-3 py-2" title="Whether an SEC filing also ties the company to this part">SEC filings say</th><th className="px-3 py-2">What it makes</th><th className="px-3 py-2">Source</th></tr></thead>
           <tbody className="divide-y divide-slate-100">{makers.map((m, i) => (
             <tr key={i} className="align-top"><td className="px-3 py-2 font-medium">{m.name}</td><td className="px-3 py-2">{m.country}</td><td className="px-3 py-2 whitespace-nowrap">{m.listing || m.status}</td>
               <td className="px-3 py-2 text-right whitespace-nowrap">{m.market_cap_usd != null ? <>{money(m.market_cap_usd)}<div className="text-xs text-slate-500">{m.market_cap_date}</div></> : "n/a"}</td>
-              <td className="px-3 py-2">{m.verdict}</td><td className="px-3 py-2 text-slate-700">{m.makes}</td><td className="px-3 py-2"><Ext href={m.url} /></td></tr>))}</tbody></table></div>
+              <td className="px-3 py-2">{verdictText(m.verdict)}</td>
+              <td className="px-3 py-2 text-xs">{(() => { const x = secFor(m); return x ? <>{x.hits} sentences{x.quote && <div className="italic text-slate-600">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></> : <span className="text-slate-400">nothing found</span>; })()}</td><td className="px-3 py-2 text-slate-700">{m.makes}</td><td className="px-3 py-2"><Ext href={m.url} /></td></tr>))}</tbody></table></div>
       ) : <Empty>No makers recorded for this step.{n.known_makers.length > 0 && <> Names mentioned so far: {n.known_makers.join("; ")}.</>}</Empty>}
 
       <H2>Connected to other chains</H2>
@@ -61,17 +74,17 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
           {l.explanation && <p className="mt-1 text-slate-700">{l.explanation}</p>}<div className="mt-1"><Ext href={l.source} /></div></Card>))}</div>
         : <p className="text-sm text-slate-500">No links to other chains recorded.</p>}
 
-      <H2>Companies found in SEC filings</H2>
+      <H2>Other companies found in SEC filings</H2>
       {parts.length ? parts.map(({ d, p }) => (
         <div key={d.sector + d.chain} className="space-y-4">
-          <p className="text-xs text-slate-500">From the parts dataset built {d.generated}. A hit is a filing sentence tying the company to this part.</p>
-          {p!.suppliers.length ? <div className="space-y-2">{p!.suppliers.map((s, i) => (
-            <Card key={i} className="text-sm"><b>{s.name}</b> {s.tickers.length > 0 && <span className="text-slate-600">({s.tickers.join(", ")})</span>} <span className="text-slate-500">{s.hits} hits{s.cue ? `, ${s.cue}s it` : ""}</span>
+          <p className="text-xs text-slate-500">From the parts dataset built {d.generated}. Companies already in the table above are not repeated. A &quot;sentence&quot; is a filing sentence that mentions this part with the company; it counts mentions, not strength.</p>
+          {p!.suppliers.filter((s) => !matched.has(s)).length ? <div className="space-y-2">{p!.suppliers.filter((s) => !matched.has(s)).map((s, i) => (
+            <Card key={i} className="text-sm"><b>{s.name}</b> {s.tickers.length > 0 && <span className="text-slate-600">({s.tickers.join(", ")})</span>} <span className="text-slate-500">{s.hits} sentences{s.cue ? `, ${s.cue}s it` : ""}</span>
               {s.source === "research" && <span className="ml-2"><Badge>research only</Badge></span>}
               {s.quote && <p className="mt-1 italic text-slate-700">&ldquo;{s.quote}&rdquo;</p>}
-              <div className="mt-1 text-xs">{s.form} {s.filed} <Ext href={s.doc_url}>filing</Ext></div></Card>))}</div> : <p className="text-sm text-slate-500">No suppliers found in filings.</p>}
+              <div className="mt-1 text-xs">{s.form} {s.filed} <Ext href={s.doc_url}>{s.source === "edgar" ? "filing" : "research source"}</Ext></div></Card>))}</div> : <p className="text-sm text-slate-500">No further suppliers found.</p>}
           {p!.buyers.length > 0 && <div><h3 className="mb-1 font-semibold text-sm">Buyers of this part (customers, not makers)</h3>
-            <ul className="space-y-1 text-sm">{p!.buyers.map((b, i) => <li key={i}>{b.name} {b.tickers.length > 0 && `(${b.tickers.join(", ")})`}, {b.hits} hits <Ext href={b.doc_url}>filing</Ext></li>)}</ul></div>}
+            <ul className="space-y-1 text-sm">{p!.buyers.map((b, i) => <li key={i}>{b.name} {b.tickers.length > 0 && `(${b.tickers.join(", ")})`}, {b.hits} sentences <Ext href={b.doc_url}>filing</Ext></li>)}</ul></div>}
         </div>))
         : <p className="text-sm text-slate-500">No SEC parts data for this node. Build it with <code>python -m engine.discovery.parts build {c.sector} {c.chain}</code>.</p>}
     </div>

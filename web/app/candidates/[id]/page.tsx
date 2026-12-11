@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCandidates, money, fx } from "@/lib/data";
-import { Badge, Card, Ext, H1, H2 } from "@/components/ui";
+import { Badge, Card, Ext, H1, H2, safeDecode } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
 const urlIn = (s: string) => s.match(/https?:\/\/[^\s)]+/)?.[0];
 
 export default async function CandidatePage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
-  const c = getCandidates().candidates.find((x) => x.id === decodeURIComponent(id));
+  const id = safeDecode((await params).id);
+  const c = id == null ? undefined : getCandidates().candidates.find((x) => x.id === id);
   if (!c) notFound();
   const comp = c.computed || {};
   const scen = c.scenarios || {};
@@ -24,8 +24,10 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         {c.assessment?.summary && <p>{c.assessment.summary}</p>}
         {c.what_it_makes && <p><b>What it makes:</b> {c.what_it_makes}</p>}
         <p className="flex flex-wrap gap-2 text-xs">{comp.strength?.label && <Badge>strength: {comp.strength.label}</Badge>}{c.review?.verdict && <Badge>review: {c.review.verdict}</Badge>}
-          <span>Market cap {money(c.market?.market_cap_usd?.value)}, revenue {money(c.total_revenue_usd)}, net income {money(c.net_income_usd)}</span></p>
+          <span title={c.market?.market_cap_usd?.basis}>Market cap {money(c.market?.market_cap_usd?.value)}{c.market?.market_cap_usd?.class && <> (<Badge tone={c.market.market_cap_usd.class}>{c.market.market_cap_usd.class}</Badge>{c.market.market_cap_usd.date ? `, ${c.market.market_cap_usd.date}` : ""})</>}, revenue {money(c.total_revenue_usd)}, net income {money(c.net_income_usd)}</span></p>
       </Card>
+
+      {c.market?.market_cap_usd?.basis && <p className="mt-2 text-xs text-slate-500"><b>How the market cap was found:</b> {c.market.market_cap_usd.basis} <Ext href={c.market.market_cap_usd.source} /></p>}
 
       <H2>Scenarios for 2030</H2>
       <div className="grid gap-3 md:grid-cols-3">

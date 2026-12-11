@@ -21,10 +21,19 @@ CUE_ORDER = {"make": 0, "supply": 1}
 LEGAL = r"\b(incorporated|inc|corp|corporation|co|ltd|limited|plc|ag|sa|nv|se|kk|llc|holdings?|group|company|the|lp)\b"
 
 def norm(s):
-    return re.sub(r"[^a-z0-9]+", "", re.sub(LEGAL, " ", re.sub(r"\([^)]*\)", " ", (s or "").lower())))
+    """Name key: lower case, no brackets or legal words, only letters and digits of any script. Never empty for a non-empty name."""
+    low = (s or "").lower()
+    k = re.sub(r"[\W_]+", "", re.sub(LEGAL, " ", re.sub(r"\([^)]*\)", " ", low)))
+    return k or re.sub(r"[\W_]+", "", low)
 
-def today():
-    return datetime.date.today().isoformat()
+def norm_exchange(e):
+    """One casing for exchanges ('Nasdaq' and 'NASDAQ' are the same)."""
+    return e.strip().upper() if isinstance(e, str) and e.strip() else None
+
+def today(on=None):
+    """Today's date as YYYY-MM-DD; on lets a caller (or a test) fix the date. The SEC date window and 'generated' follow it,
+    so two runs on different days give different files even when the SEC results are the same."""
+    return (on or datetime.date.today()).isoformat() if not isinstance(on, str) else on
 
 # ---------------------------------------------------------------- SEC identity
 def ticker_tables():
@@ -44,7 +53,7 @@ def ticker_tables():
         if not t: continue
         e = by_cik.setdefault(cik, dict(tickers=[], exchange=None))
         if t not in e["tickers"]: e["tickers"].append(t)
-        if not e["exchange"] and r.get("exchange"): e["exchange"] = r["exchange"]
+        if not e["exchange"] and r.get("exchange"): e["exchange"] = norm_exchange(r["exchange"])
         by_t.setdefault(t, cik)
     for e in by_cik.values(): e["tickers"].sort()
     return by_cik, by_t
@@ -92,7 +101,7 @@ def parse_listing(m):
         a, b = ls.split(":", 1)
         ex, tk = ex or a.strip(), tk or b.strip()
     tickers = sorted({x.strip().upper() for x in re.split(r"[/,;]", tk or "") if x.strip()})
-    return (ex or None), tickers
+    return norm_exchange(ex), tickers
 
 # ---------------------------------------------------------------- search
 def part_search(phrases, years, top, fallback=()):
@@ -131,7 +140,10 @@ def best_quote(a):
     return qs[0] if qs else None
 
 # ---------------------------------------------------------------- build
-def research_suppliers(chain, nid):
+def research_suppliers(chain, nid, by_t=None):
+    """The research makers of one node. by_t (ticker -> cik) fills the cik of a US-listed maker; a subsidiary never gets one
+    (its listed ticker is its parent's, so the parent's size, profile and EDGAR row must not become the subsidiary's).
+    Rows that are the same company (same cik, or a ticker in common) collapse into the first one."""
     out = []
     for m in chain.get("makers") or []:
         if m.get("node_id") != nid or m.get("verdict") == "drop": continue
@@ -141,8 +153,19 @@ def research_suppliers(chain, nid):
         # a subsidiary's cik is its parent's: sizes and tickers would be the parent's, so the row stays unidentified
         out.append(dict(cik=str(m["cik"]).zfill(10) if m.get("cik") and m.get("status") != "subsidiary" else None, name=m["name"], tickers=tk, exchange=ex, source="research",
                         cue=None, hits=0, doc_url=(ev[0] or {}).get("url"), form=None, filed=None,
-                        quote=q[:300] if q else None, also_research_maker=True))
-    return out
+                        quote=q[:300] if q else None, also_research_maker=True, _sub=m.get("status") == "subsidiary"))
+    for r in out:
+        if not r["cik"] and not r["_sub"] and by_t and r["tickers"] and re.match(r"(?i)^(nyse|nasdaq|otc|amex)", r["exchange"] or ""):
+            r["cik"] = by_t.get(r["tickers"][0]) or None
+    kept = []
+    for r in out:
+        same = next((k for k in kept if not (r["_sub"] or k["_sub"]) and ((r["cik"] and r["cik"] == k["cik"]) or (set(r["tickers"]) & set(k["tickers"])))
+                    or norm(r["name"]) == norm(k["name"])), None)
+        if same is None: kept.append(r); continue
+        if not same["doc_url"]: same["doc_url"] = r["doc_url"]
+        if r["quote"] and r["quote"] not in (same["quote"] or ""): same["quote"] = ((same["quote"] + " " if same["quote"] else "") + r["quote"])[:300]
+        same["tickers"] = sorted(set(same["tickers"]) | set(r["tickers"]))
+    return kept
 
 def universe_ids(sector):
     p = os.path.join(config.sector_dir(sector), "data", "sec_edges.json")
@@ -162,7 +185,7 @@ def unlicensed_quotes(tickers):
         return {}
     return {t: x for t, x in q.items() if not x.get("licensed")}
 
-def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles=True, with_quotes=True):
+def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles=True, with_quotes=True, on=None):
     chain = R.load(sector, chain_name)
     if not chain.get("nodes"): raise SystemExit(f"no chain {chain_name!r} in sector {sector!r}")
     want = set(nodes or [])
@@ -174,7 +197,8 @@ def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles
         if m.get("cik"): maker_ciks.add(str(m["cik"]).zfill(10))
         maker_tickers.update(parse_listing(m)[1]); maker_names.add(norm(m.get("name")))
     parts, rows = [], {}
-    start = (datetime.date.today() - datetime.timedelta(days=int(365 * years))).isoformat()
+    day = datetime.date.fromisoformat(today(on))
+    start = (day - datetime.timedelta(days=int(365 * years))).isoformat()
     for n in chain["nodes"]:
         if want and n["id"] not in want: continue
         if not want and is_terminal(n): continue
@@ -184,18 +208,15 @@ def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles
             ident = by_cik.get(a["cik"], {})
             b = a["best"] or {}
             sup.append(dict(cik=a["cik"], name=a["name"], tickers=ident.get("tickers") or sorted(t.upper() for t in a["tickers"]),
-                            exchange=ident.get("exchange"), source="edgar", cue=a["cue"], hits=a["hits"], doc_url=b.get("url"),
+                            exchange=norm_exchange(ident.get("exchange")), source="edgar", cue=a["cue"], hits=a["hits"], doc_url=b.get("url"),
                             form=b.get("form"), filed=b.get("date"), quote=best_quote(a), also_research_maker=False, _sic=a["sic"]))
-        rs = research_suppliers(chain, n["id"])
-        for r in rs:
-            if not r["cik"] and r["tickers"] and r["exchange"] is not None and re.match(r"(?i)^(nyse|nasdaq|otc|amex)", r["exchange"] or ""):
-                c = by_t.get(r["tickers"][0])
-                if c: r["cik"] = c
+        rs = research_suppliers(chain, n["id"], by_t)
         edgar_ciks = {s["cik"]: s for s in sup}
         edgar_names = {norm(s["name"]): s for s in sup}
         for r in rs:
             hit = (edgar_ciks.get(r["cik"]) if r["cik"] else None) or edgar_names.get(norm(r["name"])) \
-                or next((s for s in sup if r["tickers"] and set(r["tickers"]) & set(s["tickers"])), None)
+                or next((s for s in sup if not r["_sub"] and r["tickers"] and set(r["tickers"]) & set(s["tickers"])), None)
+            r.pop("_sub", None)
             if hit: hit["also_research_maker"] = True
             else: sup.append(r)
         sup.sort(key=lambda s: (s["source"] != "edgar", -s["hits"], s["name"], s["cik"] or ""))
@@ -218,7 +239,7 @@ def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles
     companies = finish_companies(rows, sector, profiles, with_quotes, c_ciks, c_tickers, maker_ciks, maker_tickers, maker_names)
     stats = dict(parts=len(parts), parts_with_edgar_suppliers=sum(any(s["source"] == "edgar" for s in p["suppliers"]) for p in parts),
                  companies=len(companies), with_tickers=sum(bool(c["tickers"]) for c in companies))
-    return dict(chain=chain_name, sector=sector, title=chain.get("title") or chain_name, generated=today(), window=[start, today()],
+    return dict(chain=chain_name, sector=sector, title=chain.get("title") or chain_name, generated=day.isoformat(), window=[start, day.isoformat()],
                 parts=parts, companies=companies, stats=stats)
 
 def finish_companies(rows, sector, profiles, with_quotes, c_ciks, c_tickers, maker_ciks, maker_tickers, maker_names):

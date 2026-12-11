@@ -44,7 +44,7 @@ export default async function Connections({ searchParams }: { searchParams: Prom
   return (
     <div>
       <H1 sub="Where one supply chain quietly depends on another: the same product, an input in common, or the same factory equipment.">How the chains connect</H1>
-      {!links.length ? <Empty>No cross-chain links found yet. They appear once the connections step of the engine has run.</Empty> : (
+      {!links.length ? <Empty><p>No cross-chain links have been analysed yet. This does not mean the chains are unrelated: the check has not run.</p><p className="mt-2">The site shows them once <code>sectors/&lt;sector&gt;/site/chains.json</code> has a &quot;connections&quot; block. To read the analysis in a terminal, run <code>python -m engine.discovery.connections report</code>.</p></Empty> : (
         <>
           <Graph nodes={gn} edges={edges} legend={chains.map((c) => ({ chain: c.chain, name: c.short, color: chainColor(chains, c.chain) }))} />
           <H2>Links{sp.a ? `: ${name(sp.a)}${sp.b ? ` and ${name(sp.b)}` : ""}` : " by chain pair"}</H2>
