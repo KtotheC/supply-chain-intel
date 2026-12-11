@@ -15044,7 +15044,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results quote the annual report summary saying its power equipment business is transformer on-load and de-energized tap changers (R&D, manufacture, sale, maintenance). I did not open the filing, and the stockstar link on file is only a notice page. Likely a maker.",
+    "source": {
+     "url": "https://stock.stockstar.com/notice/SN2026022600035890.shtml",
+     "says": "公司的电力设备业务主要为变压器有载分接开关和无励磁分接开关以及其它输变电设备的研发、制造、销售和全生命周期的运维检修 (search summary, page not opened)",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Maschinenfabrik Reinhausen GmbH (MR)",
@@ -15091,7 +15104,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Hitachi Energy product pages for conventional (UCG, UZE, UZF) and vacuum (VUCG) on-load tap changers appear in search results; VUCG is described as up to 800 MVA, 1050 kV BIL, 1800 A. hitachienergy.com could not be fetched here, so I did not open them. Strongly likely a maker. The Dilovasi factory item is not tied to tap changers.",
+    "source": {
+     "url": "https://www.hitachienergy.com/products-and-solutions/transformer/tap-changers/vacuum-on-load-tap-changers/on-load-tap-changers-type-vucg",
+     "says": "On-load tap changers type VUCG: vacuum OLTC for transformers up to 800 MVA, BIL 1050 kV, 1800 A (search summary, page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Elprom Heavy Industries",
@@ -15150,7 +15176,20 @@
    "corrections": "Mordor industry-report claim is a vague aggregator statement. Hyosung installs tap changers in its transformers; that does not show it makes them. Likely a user, not a maker.",
    "class_corrections": [
     "Mordor 'gaining share' claim stays hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source shows Hyosung makes tap changers. Its catalog says its transformers are fitted with off-load or on-load tap changers, which is a user, not a maker. Market-report mentions are aggregators. Treat as unconfirmed, likely a buyer of OLTCs.",
+    "source": {
+     "url": "https://hyosunghico.s3.us-east-2.amazonaws.com/Transformer+Catalog.pdf",
+     "says": "Transformers come with off-load or on-load tap changers (rated to 765 kV / 2,000 MVA); no tap changer product named (search summary)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Suzhou Silver Technology",
@@ -15202,11 +15241,25 @@
     "source_type": "company_site",
     "date": "2026"
    },
-   "listing_check": "TSE:6503 / SIX:ABBN",
+   "listing_check": "Split into separate entries; ABB's OLTC business is now Hitachi Energy, so ABB (SIX:ABBN) should not be listed as an OLTC maker.",
    "corrections": "Split into two companies. Neither is an OLTC maker in the evidence provided; ABB tap-changer status unverified. Class 'verified' was too generous.",
    "class_corrections": [
     "Mitsubishi interrupter page: hypothesis, unread"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The entry mixes two companies and describes vacuum interrupters, a component used inside vacuum OLTCs, not a tap changer. I could not open the Mitsubishi page to confirm even the interrupter claim. ABB does make vacuum OLTCs (ABB news on a vacuum OLTC portfolio appeared in search, but that is the Hitachi Energy business now).",
+    "source": {
+     "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
+     "says": "Mitsubishi vacuum interrupter product page (not opened; fetch blocked)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Vacuum interrupters (component supplied to switchgear and possibly tap changers)"
+   }
   },
   {
    "name": "Huntsman Corporation (Advanced Materials, Araldite)",
@@ -20690,7 +20743,20 @@
     "research"
    ],
    "verdict": "not_checked",
-   "cik": "0000082811"
+   "cik": "0000082811",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "A search snippet of Thomson brochures describes 15 kV metal-clad draw-out paralleling switchgear to ANSI C37.20.2, so it is probably a maker. I could not open the brochure and it is generator paralleling gear, not a utility MV lineup or e-house. The on-file SEC link is not evidence.",
+    "source": {
+     "url": "https://edge.sitecorecloud.io/regalrexnorc4eb-hubandspoke33d4-prodfa01-faf2/media/Project/Regal-Rexnord/IPS/ThomsonPowerSystems/Literature/Product-Brochures/ES026r3.pdf",
+     "says": "Series 2400 paralleling switchgear, 15 kV, 1200-3000 A MV, metal-clad to ANSI C37.20.2, draw-out breakers (search summary, page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Schneider Electric",
@@ -20726,7 +20792,20 @@
     "source_type": "company_site",
     "date": "2026-07-02"
    },
-   "listing_check": "Euronext Paris:SU"
+   "listing_check": "Euronext Paris:SU",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results show Schneider product pages for Premset (5 and 15 kV, 1,200 A, 25 kA) and the SM6 and RM6 families. se.com could not be fetched here, so I did not open them. The blog on file does not name the product. This is very likely a maker.",
+    "source": {
+     "url": "https://www.se.com/ca/en/work/products/explore/premset",
+     "says": "Premset shielded solid-insulated MV switchgear for data centers, 5 kV and 15 kV (search summary, page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Siemens AG",
@@ -20771,7 +20850,20 @@
      "note": "Press-only; no SEC filing found; binding status and value unknown",
      "url": "https://pv-magazine-usa.com/2026/05/28/siemens-and-jabil-to-expand-electrical-equipment-manufacturing-in-virginia/"
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Siemens NXAIR pages (air-insulated MV switchgear, vacuum breakers, IEC 62271-200, up to 40.5 kV) appear in search results. siemens.com could not be fetched here, so I did not open them. The Jabil Virginia item is press only and is not needed. Very likely a maker.",
+    "source": {
+     "url": "https://www.siemens.com/en-gb/products/energy-systems/nxair",
+     "says": "NXAIR air-insulated medium-voltage switchgear, withdrawable vacuum breakers, IEC 62271-200 (search summary, page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ABB",
@@ -21071,7 +21163,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source found. The only source on file is a press item and the inclusion came from memory. Sieyuan is known for HV GIS, transformers and relays, and a search turned up nothing on its medium-voltage cabinets.",
+    "source": {
+     "url": "https://www.cls.cn/detail/2317507",
+     "says": "Not opened; no company product evidence found",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Zhejiang Chint Electrics",
@@ -21106,7 +21211,20 @@
     "class": "hypothesis",
     "source_type": "web_snippet"
    },
-   "listing_check": "SSE:601877 (from knowledge)"
+   "listing_check": "SSE:601877 (from knowledge)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Chint's own KYN28A-12(Z) page shows in search results, giving 3.6-12 kV, 630-5000 A, IEC 62271-200 withdrawable MV switchgear. chintglobal.com could not be fetched here, so I did not open it. Note the listing: the Shanghai-listed entity is Chint Electric (601877). Likely a maker.",
+    "source": {
+     "url": "https://www.chintglobal.com/global/en/products/power-transmission-and-distribution/distribution/kyn28a-12(z)(630~5000).html",
+     "says": "KYN28A-12(Z) switchgear, rated voltage 3.6-12 kV, rated current 630-5000 A, IEC 62271-200 (search summary, page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Beijing Creative Distribution Automation (Kelin)",

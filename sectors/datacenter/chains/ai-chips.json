@@ -24591,7 +24591,20 @@
    "corrections": "Merge into ASE entry; parent listing correct per parent filing.",
    "class_corrections": [
     "Only evidence is trade press: hypothesis, correctly marked. Parent 20-F covers ASE group but does not name SPIL's CoWoS role."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open a primary source. The only evidence is a trade-press report that ASE and SPIL are building their own chip-on-wafer lines. That is a plan and not production, and I did not open the article. SPIL's known product is FOCoS fan-out packaging, which is related, not CoWoS-class 2.5D.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2026-08-05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/",
+     "says": "ASE and SPIL building own CoW lines (trade press, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Intel Foundry (EMIB / EMIB-T / Foveros)",
@@ -24673,7 +24686,20 @@
    "listing_check": "KRX:005930 (not re-verified)",
    "class_corrections": [
     "Evidence is own knowledge: hypothesis. Needs Samsung annual report or product page."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open a Samsung page because semiconductor.samsung.com was blocked and no primary source is on file. From my own knowledge Samsung Foundry offers I-Cube (2.5D interposer) packaging, but this is unverified here. Production volume for AI accelerators is unconfirmed.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2026-08-05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/",
+     "says": "Context only; Samsung I-Cube is a known alternative (own knowledge)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "UMC (United Microelectronics)",
@@ -24757,7 +24783,20 @@
    "corrections": "No SK hynix filing is searchable via SEC tools. SEC filings by others corroborate it as a major HBM-era DRAM maker: FormFactor 10-Q (Sep 2026) lists SK hynix as a >=10% customer; Adeia and Rambus 10-Ks name it as a DRAM maker. Own HBM output claim rests on TrendForce (industry report) only. Market cap not found.",
    "class_corrections": [
     "TrendForce HBM4 delay claim stays hypothesis (industry report)."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened this pass. Own knowledge strongly says SK hynix makes TSV-stacked HBM3E and HBM4 with MR-MUF, so the claim is very likely right. It stays unverified here.",
+    "source": {
+     "url": "https://news.skhynix.com/",
+     "says": "Not opened. Own knowledge: SK hynix is a leading HBM maker.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Samsung Electronics",
@@ -24795,7 +24834,20 @@
     "date": "2026-08-10"
    },
    "listing_check": "KRX:005930",
-   "corrections": "Micron's 10-K names Samsung as a memory competitor, and Intel/Rambus/Adeia 10-Ks name it as a DRAM maker, but no primary source for Samsung HBM4 shipments or the 80% yield (news, hypothesis)."
+   "corrections": "Micron's 10-K names Samsung as a memory competitor, and Intel/Rambus/Adeia 10-Ks name it as a DRAM maker, but no primary source for Samsung HBM4 shipments or the 80% yield (news, hypothesis).",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Own knowledge says Samsung makes HBM3E and HBM4 stacks with TC-NCF, so the claim is very likely right. It is unverified here.",
+    "source": {
+     "url": "https://semiconductor.samsung.com/",
+     "says": "Not opened. Own knowledge: Samsung produces HBM stacks.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Micron Technology",
@@ -25154,7 +25206,20 @@
     "date": "2026-08-27"
    },
    "listing_check": "KRX:011070 (not re-verified)",
-   "corrections": "Needs company release or Korean DART filing."
+   "corrections": "Needs company release or Korean DART filing.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From memory LG Innotek makes FC-BGA substrates, but I could not open a company release or filing. The on-file Trendforce item is trade press about capacity ramping.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2026/08/27/news-samsung-electro-mechanics-lg-innotek-ramp-up-ai-substrate-capacity-as-1h-utilization-reportedly-nears-90/",
+     "says": "LG Innotek ramping AI substrate capacity (on-file snippet; trade press, not opened by me)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shinko Electric Industries (Fujitsu group; taken private by JIC in 2025, hypothesis)",
@@ -25221,7 +25286,20 @@
     "date": "2026"
    },
    "listing_check": "Vienna:ATS (not re-verified)",
-   "corrections": "Kulim ABF capacity claim needs an AT&S annual report or release."
+   "corrections": "Kulim ABF capacity claim needs an AT&S annual report or release.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From memory AT&S is building IC substrate capacity at Kulim, and the part fits. I could not open a primary source, and the on-file Trendforce item is trade press. Whether Kulim is producing FC-BGA at volume is not confirmed.",
+    "source": {
+     "url": "https://www.trendforce.com/news/?p=67147",
+     "says": "Named as an EMIB substrate partner (on-file snippet; trade press, not opened by me)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Daeduck Electronics, Shennan Circuits, Zhen Ding, Simmtech, Korea Circuit, Victory Giant (not researched)",
@@ -25357,7 +25435,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
@@ -25367,11 +25445,26 @@
     "date": "2026"
    },
    "listing_check": "Tokyo Stock Exchange:7741 (not verified here)",
-   "corrections": "Not an SEC filer; SEC full-text search cannot confirm. Only secondary evidence found (trade press, one search overview naming Hoya and AGC as the two EUV blank sources). Hoya company IR page (hoya.com/ir) is a company site but was not opened. Plausible and widely known, needs primary page. Duplicated in euv-mask-blanks-pellicles; the 'actinic inspection' claim is unsupported and should be removed.",
+   "corrections": "Not an SEC filer; SEC full-text search cannot confirm. Only secondary evidence found (trade press, one search overview naming Hoya and AGC as the two EUV blank sources). Hoya company IR page (hoya.com/ir) is a company site but was not opened. Plausible and widely known, needs primary page. Duplicated in euv-mask-blanks-pellicles; the 'actinic inspection' claim is unsupported and should be removed. Confirmation 2026-12-11: makes EUV and DUV mask blanks, not this part; listed under euv-mask-blanks-pellicles instead.",
    "class_corrections": [
     "Trade press EUV blank claim stays hypothesis",
     "hoya.com IR >10% growth is management_projection; any 'leading supplier' claim is hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Hoya is a leading EUV mask blank maker, a consumable input to EUV lithography, not scanners, optics or sources. Not verified against a primary page because network access was blocked.",
+    "source": {
+     "url": "https://www.hoya.com/ir/2026/en/review/it.html",
+     "says": "Not opened. Prior knowledge: Hoya's Information Technology segment makes mask blanks including EUV.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV and DUV mask blanks",
+    "better_node": "euv-mask-blanks-pellicles"
+   }
   },
   {
    "name": "AGC Inc.",
@@ -25400,7 +25493,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
@@ -25410,11 +25503,26 @@
     "date": "2023-04-27"
    },
    "listing_check": "Tokyo Stock Exchange:5201 (not verified here)",
-   "corrections": "Not an SEC filer. Search overview names AGC as EUV blank source; one low-quality report claims >59% share (conflicts with Hoya-led claims; hypothesis). Fukushima expansion claim is trade press (hypothesis). Merge with the euv-mask-blanks-pellicles entry.",
+   "corrections": "Not an SEC filer. Search overview names AGC as EUV blank source; one low-quality report claims >59% share (conflicts with Hoya-led claims; hypothesis). Fukushima expansion claim is trade press (hypothesis). Merge with the euv-mask-blanks-pellicles entry. Confirmation 2026-12-11: makes EUV mask blanks and low-expansion glass substrates, not this part; listed under euv-mask-blanks-pellicles instead.",
    "class_corrections": [
     "'only maker handling glass to coating' is company self-claim, not verified",
     "Capacity expansion ~30% above 2025 in AGC release 2023-04-27 is management_projection (already so); trade-press Fukushima claim hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "AGC supplies EUV mask blanks and glass substrates, which are one input to EUV lithography, not the scanner/optics/source system the part describes. Web access was blocked (search budget exhausted, hosts unresolvable), so this rests on prior knowledge.",
+    "source": {
+     "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
+     "says": "Not opened. Prior knowledge: AGC makes EUVL mask blanks; the on-file release is about expanding EUVL blank capacity.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV mask blanks and low-expansion glass substrates",
+    "better_node": "euv-mask-blanks-pellicles"
+   }
   },
   {
    "name": "Lasertec Corporation",
@@ -25443,7 +25551,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
@@ -25453,10 +25561,25 @@
     "date": "2026"
    },
    "listing_check": "Tokyo Stock Exchange:6920 (not verified here)",
-   "corrections": "SEC search for actinic inspection returned 0 hits (not an SEC filer). Lasertec as sole actinic mask/blank inspection supplier is widely reported but only a snippet backs it here. It is an equipment maker (inspection tools), not a blank maker; place under equipment for mask qualification.",
+   "corrections": "SEC search for actinic inspection returned 0 hits (not an SEC filer). Lasertec as sole actinic mask/blank inspection supplier is widely reported but only a snippet backs it here. It is an equipment maker (inspection tools), not a blank maker; place under equipment for mask qualification. Confirmation 2026-12-11: makes Actinic EUV mask and blank inspection systems (ACTIS), not this part; listed under actinic-blank-inspection instead.",
    "class_corrections": [
     "Snippet from semiconductorx stays hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Lasertec makes actinic inspection equipment used to qualify EUV blanks and masks. That is metrology equipment, not the scanner or its subsystems, and not a blank. Not verified with a primary page.",
+    "source": {
+     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
+     "says": "Not opened. Prior knowledge: Lasertec sells ACTIS actinic mask/blank inspection tools.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Actinic EUV mask and blank inspection systems (ACTIS)",
+    "better_node": "actinic-blank-inspection"
+   }
   },
   {
    "name": "Mitsui Chemicals Inc.",
@@ -25485,7 +25608,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0001446420",
    "sec_filer": true,
    "product_check": "unverified",
@@ -25497,7 +25620,7 @@
     "date": "2023-12"
    },
    "listing_check": "Tokyo Stock Exchange:4183 (not verified here)",
-   "corrections": "SEC search 'EUV pellicle' returned 0 hits. Search overview reports Mitsui pellicles are made under ASML license and a Mitsui-imec CNT pellicle partnership signed Dec 2023 (trade press). CNT pellicle is development, with 2027 mounting target a projection, so 'makes today' is only for the licensed polysilicon-type pellicle and is unconfirmed.",
+   "corrections": "SEC search 'EUV pellicle' returned 0 hits. Search overview reports Mitsui pellicles are made under ASML license and a Mitsui-imec CNT pellicle partnership signed Dec 2023 (trade press). CNT pellicle is development, with 2027 mounting target a projection, so 'makes today' is only for the licensed polysilicon-type pellicle and is unconfirmed. Confirmation 2026-12-11: makes EUV pellicles (CNT membrane), early or planned production, not this part; listed under euv-mask-blanks-pellicles instead.",
    "class_corrections": [
     "94% transmission and 2027 target are hypothesis/management_projection, not verified",
     "CNT pellicle 5,000 sheets/year plant (2024-05-28 release) is management_projection"
@@ -25514,7 +25637,22 @@
      "status": "unverified",
      "note": "Search overview says ASML licensed pellicle technology to Mitsui; no primary source found"
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Mitsui Chemicals' EUV pellicle (CNT, developed with imec, ASML-licensed) is a mask accessory, not a scanner system. The on-file evidence describes a development target and a plant plan, not confirmed volume production.",
+    "source": {
+     "url": "https://www.optica-opn.org/home/industry/2023/december/imec_and_mitsui_partner_on_key_euv_lithography_com/",
+     "says": "Not opened. On file: imec and Mitsui partner on EUV pellicle (CNT).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV pellicles (CNT membrane), early or planned production",
+    "better_node": "euv-mask-blanks-pellicles"
+   }
   },
   {
    "name": "Veeco Instruments Inc.",
@@ -26282,7 +26420,20 @@
     "date": "2025-11-06"
    },
    "listing_check": "TSE:4063 (not verified)",
-   "corrections": "Product is well known but no primary source reached. The SEC SkyWater hit is for wafers, not resist."
+   "corrections": "Product is well known but no primary source reached. The SEC SkyWater hit is for wafers, not resist.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was reachable. From memory Shin-Etsu makes KrF and ArF resists, and EUV resist is widely reported. The file source is a press item about an Isesaki resist plant, which I did not open and which does not count as primary.",
+    "source": {
+     "url": "https://www.techpowerup.com/342676/japan-ramps-up-photoresist-and-mor-capacity-for-2-nm-euv-lithography",
+     "says": "Shin-Etsu JPY 83bn Isesaki resist facility (press, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sumitomo Chemical",
@@ -26315,7 +26466,20 @@
     "date": "2026"
    },
    "listing_check": "TSE:4005 (not verified)",
-   "corrections": "Aggregator-only evidence; no primary source."
+   "corrections": "Aggregator-only evidence; no primary source.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was reachable. From memory Sumitomo Chemical makes i-line, KrF and ArF resists and reportedly EUV resist. The only file evidence is a market-research competitor list, which does not count.",
+    "source": {
+     "url": "https://www.mordorintelligence.com/industry-reports/evu-photoresist-materials-market",
+     "says": "Listed as EUV resist competitor; no capacity data",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fujifilm Electronic Materials",
@@ -26423,7 +26587,20 @@
     "date": "2026-02-26"
    },
    "listing_check": "XETRA:MRK (not verified)",
-   "corrections": "Photoresist (AZ legacy) is plausible; specific EUV/ArF product not primary-sourced. Not an SEC filer."
+   "corrections": "Photoresist (AZ legacy) is plausible; specific EUV/ArF product not primary-sourced. Not an SEC filer.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was reachable. From memory the AZ brand covers i-line, KrF and ArF resists plus developers, solvents and high-purity chemicals, but EUV resist supply is not confirmed. The file evidence is only a competitor mention in a Qnity 10-K and a market-research teaser, which do not count.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
+     "says": "Qnity 10-K lists Merck KGaA among its most notable competitors in electronic materials",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Dongjin Semichem",
@@ -26467,7 +26644,20 @@
    "corrections": "No primary source for current EUV supply; ArF/KrF resist is plausible but unconfirmed here.",
    "class_corrections": [
     "Quartr H1 2026 revenue/profit snippet is hypothesis; also figures look odd for an H1 and should not be used"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was reachable. From memory Dongjin makes KrF/ArF resists and has supplied EUV resist to Samsung on a limited basis, but the only source on file is a 2022 press item that I did not open. Nothing here shows production at scale.",
+    "source": {
+     "url": "https://english.etnews.com/20221202200001",
+     "says": "Samsung applies Dongjin EUV resist on one mass-production layer (press report, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Nanda Optoelectronic (南大光电)",
@@ -26505,7 +26695,20 @@
    "corrections": "Small volume: treat as a qualifying domestic Chinese supplier, not a proven volume ArF source.",
    "class_corrections": [
     "Capacity 50 t/yr and RMB 20m revenue are design capacity and press figures: hypothesis, not verified"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was reachable. From memory Nanda has a small ArF resist line, with several products validated and tiny revenue. It makes no EUV resist. Its core business is MO precursors and specialty gases. The only file source is an aggregator snippet.",
+    "source": {
+     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
+     "says": "ArF capacity 50 t/yr; H1 2026 resist sales +48% (snippet only)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tongcheng New Materials / Kempur (彤程新材)",
@@ -26540,7 +26743,21 @@
     "date": "2026-09-24"
    },
    "listing_check": "SSE:603650 (not verified)",
-   "corrections": "Capacity (about 1,000 t) and ArF claims unverified; KrF/i-line more plausible than ArF."
+   "corrections": "Capacity (about 1,000 t) and ArF claims unverified; KrF/i-line more plausible than ArF.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From memory its Kempur unit makes mainly i-line and KrF resists in tonne quantities, with ArF still in validation or small volume and no EUV. No primary source was reachable, and the file evidence is an aggregator snippet.",
+    "source": {
+     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
+     "says": "Tonne-scale semiconductor resist sales; validation shortened to 6-12 months",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "i-line and KrF photoresists (ArF early-stage)"
+   }
   },
   {
    "name": "Jingrui Electronic Materials (晶瑞电材)",
@@ -26564,7 +26781,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
@@ -26574,7 +26791,22 @@
     "date": "2026-09-24"
    },
    "listing_check": "SZSE:300655 (not verified)",
-   "corrections": "Not a meaningful ArF/EUV supplier on this evidence; high-purity wet chemicals is the stronger claim but also unsourced."
+   "corrections": "Not a meaningful ArF/EUV supplier on this evidence; high-purity wet chemicals is the stronger claim but also unsourced. Confirmation 2026-12-11: makes i-line/broadband resists and semiconductor-grade wet chemicals, not this part; listed under semi-grade-acids-solvents-wet-chem instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The evidence on file says most of its resist is i-line and broadband negative resist, with small-batch KrF/ArF. I opened no primary source. It is better known for ultra-pure wet chemicals (hydrogen peroxide, ammonia, acids) than for ArF or EUV resist. This is from memory.",
+    "source": {
+     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
+     "says": "ArF/KrF small-batch sales; resist 80-90% i-line and broadband negative",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "i-line/broadband resists and semiconductor-grade wet chemicals",
+    "better_node": "semi-grade-acids-solvents-wet-chem"
+   }
   },
   {
    "name": "Entegris",
@@ -26598,7 +26830,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0001101302",
    "product_check": "refuted",
    "product_evidence": {
@@ -26609,10 +26841,25 @@
     "date": "2026-02-11"
    },
    "listing_check": "NASDAQ:ENTG (consistent with SEC filings; still listed)",
-   "corrections": "Reclassify under high-purity process chemicals, filtration and dispense, not resist chemistry. Note: as a CMC Materials parent it also makes CMP slurries.",
+   "corrections": "Reclassify under high-purity process chemicals, filtration and dispense, not resist chemistry. Note: as a CMC Materials parent it also makes CMP slurries. Confirmation 2026-12-11: makes Photoresist filtration, high-purity packaging and dispense systems; formulated post-etch cleaning and selective etch chemistries, not this part; listed under resist-purification-filtration instead.",
    "class_corrections": [
     "Verified for filtration, packaging and process chemicals; NOT a photoresist maker"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "I opened the Entegris 10-K. It lists filtration, high-purity packaging (NOWPak) and dispense systems for photoresists, plus formulated cleaning and selective etch chemistries. It does not say Entegris makes photoresist, so it handles resist and does not make it.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+     "says": "Liquid filtration, high-purity packaging and high-precision dispense systems that ensure pure, accurate and uniform distribution of contamination-free photoresists onto the wafer",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Photoresist filtration, high-purity packaging and dispense systems; formulated post-etch cleaning and selective etch chemistries",
+    "better_node": "resist-purification-filtration"
+   }
   },
   {
    "name": "Shin-Etsu Chemical (Shin-Etsu Handotai)",
@@ -28717,7 +28964,20 @@
    "corrections": "Very likely true and highly important (single-source bottleneck), but needs a Nittobo release or securities report.",
    "class_corrections": [
     "90% share is press: hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Nittobo is widely reported as the dominant T-glass yarn and cloth maker, and I believe that is correct. I could not open its site or filings, and the on-file evidence is trade press only, so I cannot mark it exact.",
+    "source": {
+     "url": "https://www.trendforce.com/news/2025/11/24/news-what-is-glass-fiber-fabric-and-why-is-t-glass-critical-for-ai-servers/",
+     "says": "T-glass is low-CTE glass cloth for ABF/BT substrates and Nittobo is the dominant supplier (about 90%).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fulong Glass Fiber (福隆玻纖), Chiayi, Taiwan",
@@ -28750,7 +29010,20 @@
     "date": "2026-02"
    },
    "listing_check": "Unlisted subsidiary of Nittobo",
-   "corrections": "Ownership and furnace status unverified."
+   "corrections": "Ownership and furnace status unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a Taiwanese news headline (not opened) says Nittobo is expanding T-glass yarn in Taiwan with Fulong. Yarn production is plausible but unconfirmed, and an expansion is not production.",
+    "source": {
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5340179",
+     "says": "Nittobo expands T-Glass in Taiwan; Fulong supply chain starts",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Chien Jung / Jian Rong (建榮, Baotek)",
@@ -28790,7 +29063,20 @@
     "date": "2026"
    },
    "listing_check": "TPEx:5340 (not re-verified)",
-   "corrections": "Ownership percentage is press-only."
+   "corrections": "Ownership percentage is press-only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only press on file (Nittobo owns about 47.65%, weaves T-glass from Nittobo yarn). If true it makes the cloth but not the yarn. No primary source was opened.",
+    "source": {
+     "url": "https://www.businessweekly.com.tw/business/blog/3021767",
+     "says": "Chien Jung is 47.65% owned by Nittobo; T-glass yarn supplied by Nittobo and woven by Chien Jung",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Nan Ya Plastics",
@@ -28829,7 +29115,20 @@
     "date": "2025-11-28"
    },
    "listing_check": "TWSE:1303 (not re-verified)",
-   "corrections": "20% by 2027 is a forecast."
+   "corrections": "20% by 2027 is a forecast.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Press says Nan Ya will handle about 20% of Nittobo's output by 2027, which is a plan. Nan Ya is known to make electronic glass cloth for laminates, but a low-CTE grade is unconfirmed and no primary source was opened.",
+    "source": {
+     "url": "https://trendforce.com/news/2025/11/28/news-nittobo-expands-glass-fiber-output-with-nan-ya-nan-ya-to-handle-20-by-2027-amid-ai-surge",
+     "says": "Nan Ya to handle 20% by 2027",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Taiwan Glass Industry Corp.",
@@ -28868,7 +29167,20 @@
     "date": "2026"
    },
    "listing_check": "TWSE:1802 (not re-verified)",
-   "corrections": "Low-CTE (T-glass equivalent) not distinguished from low-Dk cloth; may be a different grade."
+   "corrections": "Low-CTE (T-glass equivalent) not distinguished from low-Dk cloth; may be a different grade.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Press relays a company claim of high-end cloth lines and qualifications. A low-CTE grade is not confirmed, and no primary source was opened.",
+    "source": {
+     "url": "https://money.udn.com/money/story/5612/9562886",
+     "says": "High-end lines 4 to 12, passed three qualifications, NT$2bn expansion to 2027",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fulltech Fiber Glass (富喬 / Fu Chiao)",
@@ -28906,7 +29218,21 @@
     "date": "2026"
    },
    "listing_check": "TWSE:1815 (not re-verified)",
-   "corrections": "Likely a different grade (low-Dk) than T-glass; flag."
+   "corrections": "Likely a different grade (low-Dk) than T-glass; flag.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "On-file press ties Fulltech to low-Dk cloth, not low-CTE. This is a near miss, but no primary source was opened.",
+    "source": {
+     "url": "https://news.tvbs.com.tw/money/4038193",
+     "says": "Fulltech among AI glass-cloth beneficiaries",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Glass yarn and cloth, with capacity shifting to low-Dk high-end cloth; low-CTE T-glass is not shown"
+   }
   },
   {
    "name": "Asahi Kasei (Asahi-Schwebel)",
@@ -28945,7 +29271,20 @@
    "corrections": "Do not present as current low-CTE maker.",
    "class_corrections": [
     "Treat as R&D aspiration for low-CTE; existing ultra-thin cloth is a different grade."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Asahi-Schwebel is known as a maker of thin electronic glass cloth, but a low-CTE (T-glass class) product is not shown; on-file evidence calls the quartz cloth R&D and the Taiwan looms low-Dk.",
+    "source": {
+     "url": "https://www.trendforce.com/news/?p=62198",
+     "says": "Asahi-Schwebel Taiwan shifting looms to low-Dk cloth (search summary)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Unitika",
@@ -28980,7 +29319,21 @@
     "source_type": "trade_press"
    },
    "listing_check": "TSE:3103 (not re-verified)",
-   "corrections": "Smartphone-class volume, not AI accelerator scale; weak."
+   "corrections": "Smartphone-class volume, not AI accelerator scale; weak.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The on-file source is a search summary only. Unitika makes thin glass cloth, but whether it is T-glass class for AI package cores is unproven, and the smartphone focus suggests a different grade.",
+    "source": {
+     "url": "https://www.trendforce.com/news/?p=62198",
+     "says": "Unitika supplies ultrathin low-expansion glass cloth (search summary)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Ultra-thin low-expansion glass cloth for smartphone chip substrates (grade unconfirmed)"
+   }
   },
   {
    "name": "Chinese weavers (e.g. Honghe/Grace Fabric, China Jushi, Sinoma Science & Technology/Taishan Fiberglass)",
@@ -29107,7 +29460,20 @@
     "date": "2025"
    },
    "listing_check": "TSE:4204 (not re-verified)",
-   "corrections": "Share claim unverified."
+   "corrections": "Share claim unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only trade press on file says Sekisui is the nearest ABF competitor with a low-single-digit share. I could not open a Sekisui product page or a company filing to confirm it ships a build-up insulating film today.",
+    "source": {
+     "url": "https://www.techradar.com/pro/japanese-firm-behind-ubiquitous-msg-is-ramping-up-production-of-key-material-in-semiconductor-packaging",
+     "says": "Sekisui reported as nearest competitor with low single-digit share (on-file snippet; trade press, not opened by me)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Resonac Holdings Corporation",
@@ -29149,7 +29515,21 @@
    "corrections": "Consider dropping if no primary source is found.",
    "class_corrections": [
     "Not an ABF supplier at scale on any evidence found; treat as adjacent (laminates, photosensitive materials)."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Nothing on file shows Resonac making an ABF-class silica-filled epoxy build-up film. The K&S filing only names Resonac as leader of a packaging consortium. From memory Resonac makes other packaging materials (laminates, encapsulants, photosensitive films), not ABF itself.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+     "says": "K&S 10-K names Resonac as leading a US-Joint packaging consortium; nothing on ABF-class build-up film (on-file note).",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Other advanced-packaging materials (copper-clad laminates, encapsulants, photosensitive films); ABF-class film not confirmed"
+   }
   },
   {
    "name": "Chinese and Korean entrants (e.g. Taiwan/China resin-film developers; Doosan, Kukdo-type epoxy houses)",
@@ -29367,7 +29747,21 @@
    "corrections": "CO2 laser drilling is a known Mitsubishi Electric product line but not verified here.",
    "class_corrections": [
     "Source previously cited does not name Mitsubishi Electric at all; hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From memory Mitsubishi Electric makes CO2 laser via-drilling machines for PCBs and package substrates, which is one tool in this set. It does not make the plating lines, vacuum laminators, direct-imaging systems or AOI, and the part describes complete process tools. I could not open its product page. The file evidence shows only a JPCA exhibit listing.",
+    "source": {
+     "url": "https://www.mitsubishielectric.co.jp/ja/events/2026/jpca/",
+     "says": "Mitsubishi Electric exhibits at JPCA Show 2026 (search result; product listing not read)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CO2 laser drilling machines for PCBs and build-up substrates (laser via drill only)"
+   }
   },
   {
    "name": "Ushio Inc",
@@ -29402,7 +29796,20 @@
     "date": "2026-11-26"
    },
    "listing_check": "TSE:6925 (already in engine; not re-verified)",
-   "corrections": "Product evidence missing."
+   "corrections": "Product evidence missing.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and no primary page could be opened. From own knowledge Ushio sells direct-imaging exposure systems for package substrates, which would cover only one of the listed tools (not laser drills, laminators, plating or AOI). It is not a maker of the complete process set.",
+    "source": {
+     "url": "https://www.ushio.co.jp/",
+     "says": "Not opened. Own knowledge: Ushio makes UV light sources and exposure/direct-imaging equipment.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Via Mechanics",
@@ -29849,7 +30256,20 @@
    "corrections": "Same as euv-lithography entry; merge. No primary source opened.",
    "class_corrections": [
     "management_projection ok for >10% growth; leading-supplier claim hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Hoya is widely known as the leading EUV mask blank supplier, so the claim is very likely correct. I could not open its IR page (network blocked) and have no primary quote, so I cannot mark it exact.",
+    "source": {
+     "url": "https://www.hoya.com/ir/2026/en/review/it.html",
+     "says": "Not opened. On file: EUV mask blank demand grew on AI chips; medium-term growth above 10% expected.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "AGC Inc.",
@@ -29891,7 +30311,20 @@
    "corrections": "Duplicate of the euv-lithography AGC entry; merge. Release is from 2023, so 2025 capacity claim is a stale plan.",
    "class_corrections": [
     "management_projection correct"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "AGC is widely known to make EUV blanks, including its own low-expansion glass substrate and multilayer coating, which is likely correct. I could not open any primary source (network blocked), so I cannot mark it exact. The on-file release is management_projection about capacity expansion.",
+    "source": {
+     "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
+     "says": "Not opened. Prior knowledge: AGC supplies EUVL mask blanks from glass substrate through multilayer coating.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "S&S Tech",
@@ -29933,7 +30366,21 @@
    "corrections": "Only a Google Sites 'report' (aggregator, low quality) backs the [withheld] share claim; treat as hypothesis. EUV blank supply to customers unconfirmed (development).",
    "class_corrections": [
     "industry_report share claim hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "S&S Tech is a Korean maker of DUV blank masks (binary/PSM). Its EUV blanks and pellicles are, as far as I know, development or limited supply, and the only on-file evidence is an unverified market report. It is not confirmed as an EUV blank producer.",
+    "source": {
+     "url": "https://sites.google.com/view/visionany12/research-reports/photomask-blank-binary-psm-euv-market",
+     "says": "Not opened. Aggregator, not counted. Prior knowledge: S&S Tech supplies ArF/KrF blank masks, with EUV blanks in development.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "DUV photomask blanks (EUV blank in development)"
+   }
   },
   {
    "name": "Mitsui Chemicals",
@@ -29976,7 +30423,20 @@
    "corrections": "Merge with the other Mitsui entry. Delete 'ASML sole supplier historically, moved to Mitsui' ambiguity: ASML developed the membrane; Mitsui licensed production (unverified).",
    "class_corrections": [
     "management_projection for 5,000 sheets/yr is correct"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Mitsui Chemicals has long supplied pellicles, and it has an ASML pellicle-technology license and a CNT pellicle plan. I could not confirm that it currently produces EUV pellicles at volume. The on-file release is a planned plant (management_projection).",
+    "source": {
+     "url": "https://jp.mitsuichemicals.com/en/release/2024/2024_0528_1/index.htm",
+     "says": "Not opened. On file: CNT pellicle plant of 5,000 sheets per year (planned).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ASML Holding",
@@ -30058,7 +30518,20 @@
    "corrections": "Cited Photronics 10-K says it buys blanks and pellicles with suppliers not named, so it does not mention Shin-Etsu at all. Evidence class 'verified' is too generous: Shin-Etsu making photomask blanks is knowledge only (hypothesis); EUV blank status unverified.",
    "class_corrections": [
     "verified -> hypothesis for Shin-Etsu product claim"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search and fetch were blocked in this session (search budget used, Shin-Etsu hosts not allowed), so I opened no primary source. From memory Shin-Etsu makes photomask blanks and DUV pellicles. Whether it ships EUV multilayer blanks and EUV pellicles is not confirmed here. The only file evidence is a Photronics 10-K that does not name suppliers.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036125045801/ef20057458_10k.htm",
+     "says": "Photronics buys quartz photomask blanks and pellicles; suppliers not named",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Veeco Instruments",
@@ -30125,7 +30598,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
@@ -30135,10 +30608,25 @@
     "date": "2026"
    },
    "listing_check": "TSE:6920",
-   "corrections": "Same as above. Orders/sales figures from lasertec.co.jp are company-stated actuals only if the page is a results statement; I could not open it, so class stays hypothesis. Product names ACTIS A200HiT/A300 unverified.",
+   "corrections": "Same as above. Orders/sales figures from lasertec.co.jp are company-stated actuals only if the page is a results statement; I could not open it, so class stays hypothesis. Product names ACTIS A200HiT/A300 unverified. Confirmation 2026-12-11: makes EUV actinic mask and blank inspection systems, not this part; listed under actinic-blank-inspection instead.",
    "class_corrections": [
     "Orders 237,504M yen and sales 230,485M yen: keep hypothesis until the page is read (would be verified if primary actual results)"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Lasertec makes the actinic inspection tools (ACTIS) used to inspect blanks and masks. It does not make the blank itself. The claim's own text lists inspection, not blank production.",
+    "source": {
+     "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
+     "says": "Not opened. The on-file page is financial results only. Prior knowledge: ACTIS A200HiT/A300 are inspection tools.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV actinic mask and blank inspection systems",
+    "better_node": "actinic-blank-inspection"
+   }
   },
   {
    "name": "Corning",
@@ -30215,7 +30703,21 @@
     "date": "2026"
    },
    "listing_check": "KOSDAQ:036810 (not verified)",
-   "corrections": "Only a market-report page; search overview says FST is scaling CNT membranes (snippet). DUV pellicle maker, EUV in development."
+   "corrections": "Only a market-report page; search overview says FST is scaling CNT membranes (snippet). DUV pellicle maker, EUV in development.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "FST makes DUV (ArF/KrF) pellicles and thermal-control equipment. Its EUV pellicle is a development effort, and I found no evidence of production. The only on-file source is a market-research page.",
+    "source": {
+     "url": "https://www.mordorintelligence.com/industry-reports/euv-pellicle-market",
+     "says": "Not opened. Aggregator, not counted. Prior knowledge: FST sells DUV pellicles, with EUV pellicle under development.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "DUV photomask pellicles (EUV pellicle in development)"
+   }
   },
   {
    "name": "Canatu",
@@ -31017,7 +31519,20 @@
    "corrections": "Only an aggregator snippet. The cited URL is a stock-portal page, not a company filing, so it is a news and web snippet, not an industry report. Semiconductor-grade crucible output is not shown. No SEC hits.",
    "class_corrections": [
     "Source type should be web_snippet; class hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source is an aggregator page saying it sells high-purity quartz sand, tubes and crucibles. I could not open a company or exchange filing. Own knowledge says it is a real high-purity quartz sand producer, but crucible grade is unconfirmed.",
+    "source": {
+     "url": "https://stock.stockstar.com/JC2025102800025888.shtml",
+     "says": "Pacific Quartz products include HPQ sand, quartz tubes, crucibles; 9M 2025 revenue RMB 750m",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shin-Etsu Quartz (Shin-Etsu Chemical)",
@@ -31058,7 +31573,20 @@
    "corrections": "No SEC or filing evidence. Plausible, but the cited article does not support the maker claim.",
    "class_corrections": [
     "Keep hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was exhausted, so no primary source could be opened. From own knowledge, Shin-Etsu Quartz Products is a known fused-quartz maker and is believed to make Czochralski crucibles, but I could not confirm the 28-36 inch, synthetic-inner-layer grade. The only evidence on file is a Tom's Hardware article that does not name the company.",
+    "source": {
+     "url": "https://www.sqp.co.jp/",
+     "says": "Own knowledge: Shin-Etsu Quartz Products makes fused quartz and silica glass products including crucibles for silicon pulling; not verified on a page.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Heraeus Covantics (Heraeus Quarzglas)",
@@ -31156,7 +31684,21 @@
    "corrections": "Crucibles are mainly for solar (PV), not necessarily for semiconductor-grade wafers. Needs a primary Ferrotec source and its semiconductor share.",
    "class_corrections": [
     "Aggregator page: hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence on file is an aggregator, which says Ferrotec makes large quartz crucibles mainly for solar PV. The part is crucibles for semiconductor Czochralski growth (28 to 36 inch with a high-purity inner layer). No primary source was opened.",
+    "source": {
+     "url": "https://www.coherentmarketinsights.com/industry-reports/quartz-crucible-market",
+     "says": "Ferrotec large PV crucible sales up JPY 7.4bn FY3/24; Yinchuan expansion",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Large quartz crucibles for PV (and quartzware)"
+   }
   },
   {
    "name": "Ferroglobe PLC",
@@ -31200,7 +31742,21 @@
    "corrections": "The quarries are verified. That they supply crucible-grade quartz (the 99.99%+ grade for semiconductor crucibles) is not shown. The quarries mainly feed its own silicon metal. As a crucible-quartz supplier, product is unverified.",
    "class_corrections": [
     "Quarry ownership stays verified; crucible-grade supply is hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The filing shows Ferroglobe operates high-purity quartz quarries, mainly as feed for its silicon metal. A search of the 20-F for crucible text returned nothing. It does not show crucible-grade sand or fused-quartz crucibles.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm",
+     "says": "we own and operate ... high purity quartz quarries in the United States, Spain and South Africa",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "High-purity quartz quarrying (raw material for silicon metal)"
+   }
   },
   {
    "name": "Graphene & Solar Technologies (GSTX) / Ausquartz",
@@ -31716,7 +32272,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
@@ -31726,7 +32282,22 @@
     "date": "2025-09"
    },
    "listing_check": "TSE:4901",
-   "corrections": "Company release URL is plausible primary source but unopened; open to upgrade."
+   "corrections": "Company release URL is plausible primary source but unopened; open to upgrade. Confirmation 2026-12-11: makes CMP slurry for hybrid bonding, buffing cleaner and post-CMP cleaners, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The search snippet on file says Fujifilm launched a hybrid-bonding CMP slurry in Sept 2025. I could not open the page (host blocked). A slurry is a consumable and not the CMP tool, plasma or metrology step in the part, so related.",
+    "source": {
+     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+     "says": "Search snippet only: Fujifilm launched hybrid bonding CMP slurry in Sept 2025. Page could not be fetched.",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP slurry for hybrid bonding, buffing cleaner and post-CMP cleaners",
+    "better_node": "cmp-consumables"
+   }
   },
   {
    "name": "Ebara Corporation",
@@ -31751,7 +32322,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
@@ -31761,7 +32332,22 @@
     "date": "2026-11-12"
    },
    "listing_check": "TSE:6361",
-   "corrections": "Evidence URL is irrelevant; needs Ebara primary source."
+   "corrections": "Evidence URL is irrelevant; needs Ebara primary source. Confirmation 2026-12-11: makes 300 mm CMP polishing tools with integrated post-CMP clean, not this part; listed under cmp-polishing-tools instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Ebara makes CMP polishers with integrated post-CMP clean (the engine map lists it under cmp-tools). That is the CMP planarization step. I could not open a source, and hybrid-bond-specific CMP, plasma activation and metrology are not confirmed, so it is related and not exact.",
+    "source": {
+     "url": "https://www.ebara.com/en/",
+     "says": "Own knowledge: Ebara's Precision Machinery segment makes CMP systems for semiconductor wafers. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "300 mm CMP polishing tools with integrated post-CMP clean",
+    "better_node": "cmp-polishing-tools"
+   }
   },
   {
    "name": "Resonac Holdings",
@@ -31833,7 +32419,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
@@ -31843,7 +32429,22 @@
     "date": "2026"
    },
    "listing_check": "TSE:5384",
-   "corrections": "Wrong evidence URL (Fujifilm, not Fujimi). Known to engine tagged under gas-turbines chain; tag as ai-chips too."
+   "corrections": "Wrong evidence URL (Fujifilm, not Fujimi). Known to engine tagged under gas-turbines chain; tag as ai-chips too. Confirmation 2026-12-11: makes CMP polishing slurries and abrasive powders (silica, alumina), not this part; listed under cmp-abrasive-particles-ceria-silica instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Fujimi makes polishing slurries and abrasive powders (silica, alumina) for CMP and lapping, which are consumables and upstream inputs. No source for hybrid-bond tools, plasma or metrology was found.",
+    "source": {
+     "url": "https://www.fujimiinc.co.jp/english/",
+     "says": "Own knowledge: Fujimi supplies polishing compounds and abrasives for semiconductor wafers and CMP. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP polishing slurries and abrasive powders (silica, alumina)",
+    "better_node": "cmp-abrasive-particles-ceria-silica"
+   }
   },
   {
    "name": "Merck KGaA (EMD Electronics, Versum CMP slurries)",
@@ -31868,7 +32469,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
@@ -31878,7 +32479,22 @@
     "date": "2026"
    },
    "listing_check": "XETRA:MRK",
-   "corrections": "Evidence URL irrelevant."
+   "corrections": "Evidence URL irrelevant. Confirmation 2026-12-11: makes CMP slurries and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Merck's electronics unit sells CMP slurries and post-CMP cleaners, including those from the Versum acquisition. These are consumables and not the CMP tool, plasma or metrology steps. The Fujifilm page on file is irrelevant.",
+    "source": {
+     "url": "https://www.merckgroup.com/en",
+     "says": "Own knowledge: Merck KGaA's Electronics business (EMD Electronics) supplies CMP slurries and cleaning chemistries via Versum Materials. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP slurries and post-CMP cleaning chemicals",
+    "better_node": "cmp-consumables"
+   }
   },
   {
    "name": "DuPont / Qnity Electronics (CMP pads and slurries)",
@@ -31903,7 +32519,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0001666700",
    "sec_filer": true,
    "product_check": "unverified",
@@ -31914,8 +32530,23 @@
     "source_type": "sec_filing",
     "date": "2026-11-03"
    },
-   "listing_check": "NYSE:Q (Qnity) ; DuPont NYSE:DD",
-   "corrections": "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing."
+   "listing_check": "NYSE:Q (Qnity Electronics, Inc.; ticker from own knowledge, verify)",
+   "corrections": "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing. Confirmation 2026-12-11: makes CMP pads and slurries (consumables), not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The CMP pad and slurry business moved to Qnity Electronics in the 1 Nov 2025 separation, per the SEC exhibit on file, so NYSE:DD is the wrong listing. Pads and slurries are consumables, not CMP tools or plasma modules.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000058/exhibit991enrschedules-3q26.htm",
+     "says": "DuPont completed separation of its Electronics Business into independent public company Qnity Electronics, Inc. on 2025-11-01.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP pads and slurries (consumables)",
+    "better_node": "cmp-consumables"
+   }
   },
   {
    "name": "Park Systems",
@@ -31940,7 +32571,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
@@ -31950,7 +32581,22 @@
     "date": "2026-03-19"
    },
    "listing_check": "KOSDAQ:140860",
-   "corrections": "AFM metrology, not prep; weak fit."
+   "corrections": "AFM metrology, not prep; weak fit. Confirmation 2026-12-11: makes Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation, not this part; listed under wafer-inspection-metrology instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Park Systems is an AFM maker, so it covers only the metrology slice of this bundled part. Web access was blocked in this session, so I could not open a Park product page; this rests on own knowledge.",
+    "source": {
+     "url": "https://www.parksystems.com",
+     "says": "No page opened (network blocked). Own knowledge: Park Systems makes AFMs for nm-level roughness and CMP profile metrology.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation",
+    "better_node": "wafer-inspection-metrology"
+   }
   },
   {
    "name": "Hwatsing Technology (Huahai Qingke)",
@@ -31975,7 +32621,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
@@ -31985,7 +32631,22 @@
     "date": "2026-06-26"
    },
    "listing_check": "SSE STAR:688120",
-   "corrections": "Not read; hybrid-bond CMP unconfirmed."
+   "corrections": "Not read; hybrid-bond CMP unconfirmed. Confirmation 2026-12-11: makes CMP polishing equipment with integrated cleaning, and wafer thinning tools, not this part; listed under cmp-polishing-tools instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Hwatsing makes 12-inch CMP tools with integrated clean, plus thinning equipment. That is the planarization step. Hybrid-bond-specific CMP, plasma activation and metrology are not shown, and the SSE disclosure on file was not opened.",
+    "source": {
+     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
+     "says": "SSE disclosure for 688120 (Hwatsing) about fundraising projects for IC equipment; content not opened.",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP polishing equipment with integrated cleaning, and wafer thinning tools",
+    "better_node": "cmp-polishing-tools"
+   }
   },
   {
    "name": "Hubei Dinglong",
@@ -32010,7 +32671,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
@@ -32020,7 +32681,22 @@
     "date": "2026-08-29"
    },
    "listing_check": "SZSE:300054",
-   "corrections": "Aggregator snippet only; CMP pad/slurry maker per own knowledge."
+   "corrections": "Aggregator snippet only; CMP pad/slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP polishing pads, slurries and cleaners, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Dinglong is the main Chinese maker of CMP polishing pads, plus slurries and cleaners. These are consumables, not CMP tools, plasma modules or metrology. The only source on file is a growth snippet.",
+    "source": {
+     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+     "says": "Snippet: Dinglong, Anji and others reported rapid H1-2026 sales and profit growth from new products and customers.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP polishing pads, slurries and cleaners",
+    "better_node": "cmp-consumables"
+   }
   },
   {
    "name": "Anji Microelectronics",
@@ -32045,7 +32721,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
@@ -32055,7 +32731,22 @@
     "date": "2026-08-29"
    },
    "listing_check": "SSE STAR:688019",
-   "corrections": "Snippet only; CMP slurry maker per own knowledge."
+   "corrections": "Snippet only; CMP slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP slurries (copper, barrier, dielectric) and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Anji is known for CMP slurries and cleaning chemicals, which are consumables. The node asks for CMP tools, plasma activation modules and metrology. No primary source could be opened because the search budget was exhausted.",
+    "source": {
+     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+     "says": "Own knowledge: Anji Microelectronics (688019) makes CMP slurries and functional wet chemicals. The page on file is a news snippet about H1-2026 growth only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP slurries (copper, barrier, dielectric) and post-CMP cleaning chemicals",
+    "better_node": "cmp-consumables"
+   }
   },
   {
    "name": "SUSS MicroTec",
@@ -32080,7 +32771,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm",
@@ -32090,7 +32781,22 @@
     "date": "2026-11-10"
    },
    "listing_check": "XETRA:SMHN",
-   "corrections": "Bonder maker with plasma activation; bonder node is better fit."
+   "corrections": "Bonder maker with plasma activation; bonder node is better fit. Confirmation 2026-12-11: makes Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology, not this part; listed under plasma-activation-modules instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "SUSS makes bonders with plasma activation and cleaning, which is one step of this part, not CMP planarization or wafer metrology. Not verified: web access was blocked.",
+    "source": {
+     "url": "https://www.suss.com",
+     "says": "No page opened (network blocked). Own knowledge: SUSS XBS300 and bond-cluster tools offer plasma activation for hybrid bonding.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology",
+    "better_node": "plasma-activation-modules"
+   }
   },
   {
    "name": "EV Group",
@@ -32136,7 +32842,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
@@ -32145,7 +32851,23 @@
     "source_type": "sec_filing",
     "date": "2026-11-12"
    },
-   "listing_check": "TSE:8035"
+   "listing_check": "TSE:8035",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "TEL's relevant product is a bonder with a surface-activation step, not CMP planarization or hybrid-bond metrology. Not verified: web access was blocked.",
+    "source": {
+     "url": "https://www.tel.com",
+     "says": "No page opened (network blocked). Own knowledge: TEL sells Synapse wafer bonders with surface modification; CMP is mainly Applied Materials and Ebara.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known",
+    "better_node": "plasma-activation-modules"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known, not this part; listed under plasma-activation-modules instead."
   },
   {
    "name": "KLA Corporation",
@@ -32169,7 +32891,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0000319201",
    "sec_filer": true,
    "product_check": "unverified",
@@ -32181,7 +32903,22 @@
     "date": "2026-02-24"
    },
    "listing_check": "NASDAQ:KLAC",
-   "corrections": "Generic metrology; weak fit for prep node."
+   "corrections": "Generic metrology; weak fit for prep node. Confirmation 2026-12-11: makes Wafer inspection and metrology systems, not this part; listed under wafer-inspection-metrology instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, KLA makes wafer inspection and metrology tools, which fit only the metrology element of the part. It does not make CMP or plasma activation. No source was opened, since the one on file is Onto's 10-K.",
+    "source": {
+     "url": "https://www.kla.com/",
+     "says": "Own knowledge: KLA makes process-control, inspection and metrology equipment for wafers and advanced packaging. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wafer inspection and metrology systems",
+    "better_node": "wafer-inspection-metrology"
+   }
   },
   {
    "name": "Veeco Instruments Inc.",
@@ -32511,7 +33248,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
@@ -32521,7 +33258,22 @@
     "date": "2026-02-25"
    },
    "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
-   "corrections": "Source integrator, not laser maker; class verified is too generous for the laser claim."
+   "corrections": "Source integrator, not laser maker; class verified is too generous for the laser claim. Confirmation 2026-12-11: makes EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser, not this part; listed under euv-light-source instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The ASML 20-F on file does not say Cymer makes the CO2 drive laser. From own knowledge, TRUMPF makes the high-power CO2 amplifier chain, and Cymer integrates it into the EUV source with the droplet generator and pre-pulse, which is source integration and not the laser itself.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+     "says": "ASML 20-F 2025 describes an improved EUV light source delivering more power at wafer level.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser",
+    "better_node": "euv-light-source"
+   }
   },
   {
    "name": "Gigaphoton Inc. (with Mitsubishi Electric, CO2 driver)",
@@ -32681,7 +33433,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
@@ -32691,7 +33443,22 @@
     "date": "2026-02-25"
    },
    "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
-   "corrections": "Exhibit 8.1 proves a subsidiary exists, not collector work; class 'verified' too generous for the claim."
+   "corrections": "Exhibit 8.1 proves a subsidiary exists, not collector work; class 'verified' too generous for the claim. Confirmation 2026-12-11: makes EUV light source vessel integration and collector servicing, not this part; listed under euv-light-source instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself says ASML builds the source vessel and may service collectors, and that manufacture of the mirror is not shown. A SEC full-text search found no collector statement. ASML integrates and services the collector but is not shown to make the multilayer-coated mirror.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
+     "says": "ASML subsidiary list, filed with 20-F 2026-02-25; no collector-specific statement found in SEC full-text search for 'EUV collector' or 'collector mirror' (0 hits).",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV light source vessel integration and collector servicing",
+    "better_node": "euv-light-source"
+   }
   },
   {
    "name": "Gigaphoton Inc.",
@@ -32835,7 +33602,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No evidence found; search was unavailable. Johnson Matthey sold off much of its precious-metal fabrication business, and the on-file source (Heraeus) does not mention it. Treat as unsupported.",
+    "source": {
+     "url": "https://www.heraeus-precious-metals.com/en/products-solutions/category/equipment-for-glass-making/products-for-glass-fibers/",
+     "says": "Not opened; the file's own note says Johnson Matthey was not mentioned.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "XRF Scientific (Platinum Products / Pt ware for fibreglass)",
@@ -32867,7 +33647,20 @@
    "corrections": "Only a page title seen; platinum labware maker. Need a primary page statement of bushings (not labware). Market cap not found.",
    "class_corrections": [
     "company_site evidence stays hypothesis: page not opened"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The page could not be opened (host not allowed). Only the page title, platinum products for fiberglass production, is known. It likely refers to platinum labware or bushings, but that was not confirmed.",
+    "source": {
+     "url": "https://www.xrfscientific.com/platinum-products-fiberglass-production/",
+     "says": "Page titled platinum products for fiberglass production (title only, not opened).",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Furuya Metal Co., Ltd.",
@@ -32894,7 +33687,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE Growth:7826",
-   "corrections": "Listing believed correct; glass-fibre bushing activity unsupported, own knowledge only. Weak candidate."
+   "corrections": "Listing believed correct; glass-fibre bushing activity unsupported, own knowledge only. Weak candidate.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The company site could not be resolved (host not in allowed network) and search was unavailable. Own knowledge says Furuya is a precious-metal fabricator, but no bushing evidence was seen.",
+    "source": {
+     "url": "https://www.furuyametal.co.jp/",
+     "says": "Not opened (DNS failure). Own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Owens Corning (in-house bushing and furnace operation)",
@@ -32920,7 +33726,21 @@
    ],
    "verdict": "not_checked",
    "cik": "0001370946",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The filing on file shows Owens Corning makes and sells glass fibre reinforcements, which is the downstream product. The file's own note says it buys bushings. Operating furnaces in-house is not the same as making them for sale.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000225/oc-20260930.htm",
+     "says": "GR business manufactured, fabricated and sold glass fibre reinforcements",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "The filing loads and the quoted sentence is there. It says the GR business, which has been sold, \"manufactured, fabricated, and sold glass fiber reinforcements\". The filing never mentions bushings, and the file's note that Owens Corning buys bushings is not in it. A divested glass-reinforcements business shows that Owens Corning no longer sells that downstream product. It does not show that Owens Corning makes no bushings or furnaces. The filing still says the company makes wet use chopped strand and glass fiber insulation products, which also need fiberizing equipment. A no verdict is plausible but this source does not prove it."
+   }
   },
   {
    "name": "Yaskawa Electric",
@@ -32951,7 +33771,20 @@
    "corrections": "Well-known servo maker and listing believed right, but no primary source read; cited TrendForce URL does not name it. Evidence stays hypothesis.",
    "class_corrections": [
     "trendforce evidence is hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Yaskawa site could not be reached. My own knowledge is that Yaskawa makes Sigma-7 servo motors and drives, linear servo motors and MP-series motion controllers. That is very likely exact but unverified.",
+    "source": {
+     "url": "https://www.yaskawa.co.jp/en/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Electric",
@@ -32974,7 +33807,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Mitsubishi Electric is known to sell MELSERVO servo amplifiers and motors and motion controllers, which fits the product, but I did not open a primary source because web access was blocked.",
+    "source": {
+     "url": "https://www.mitsubishielectric.com/fa",
+     "says": "No page opened (network blocked). Own knowledge: MELSERVO-J5 amplifiers, HG servo motors, motion controllers.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Panasonic Holdings (Industry Solutions, MINAS servo)",
@@ -33000,7 +33846,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6752",
-   "corrections": "MINAS servo line is Panasonic Industry (subsidiary); parent listing right. No primary source read."
+   "corrections": "MINAS servo line is Panasonic Industry (subsidiary); parent listing right. No primary source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Could not open a primary source (network blocked). My own knowledge is that the MINAS A6 servo line is a real Panasonic product (made by Panasonic Industry), so this is likely exact but unverified.",
+    "source": {
+     "url": "https://industrial.panasonic.com/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fanuc",
@@ -33028,7 +33887,20 @@
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "TSE:6954",
-   "corrections": "No primary source read; hypothesis."
+   "corrections": "No primary source read; hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Fanuc is known to make alpha-i/beta-i servo motors and amplifiers plus CNC controllers, which fits the product, but I did not open a primary source because web access was blocked.",
+    "source": {
+     "url": "https://www.fanuc.co.jp",
+     "says": "No page opened (network blocked). Own knowledge: alpha-i and beta-i servo motors, servo amplifiers, CNC.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Nidec",
@@ -33054,7 +33926,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6594",
-   "corrections": "Mostly small/auto/cooling motors; servo is minor. Needs source."
+   "corrections": "Mostly small/auto/cooling motors; servo is minor. Needs source.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Network access to company sites was blocked and the search budget was used up, so I opened no primary source. From my own knowledge Nidec makes servo motors and drives, but it is mainly a maker of small and large motors and its precision servo line is not confirmed.",
+    "source": {
+     "url": "https://www.nidec.com/en/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sanyo Denki",
@@ -33080,7 +33965,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6516",
-   "corrections": "No source found; hypothesis."
+   "corrections": "No source found; hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The company site could not be reached. My own knowledge is that SANMOTION is Sanyo Denki's servo brand, so this is likely exact but unverified.",
+    "source": {
+     "url": "https://www.sanyodenki.com/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Omron",
@@ -33106,7 +34004,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6645",
-   "corrections": "Servo (Sysmac/1S) believed real; no primary source read."
+   "corrections": "Servo (Sysmac/1S) believed real; no primary source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (host not resolvable, search budget exhausted). My own knowledge is that Omron sells 1S/G5 servo systems and motion controllers, so this is likely exact but unverified.",
+    "source": {
+     "url": "https://www.omron.com/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Oriental Motor",
@@ -33132,7 +34043,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6644",
-   "corrections": "No primary source read; hypothesis."
+   "corrections": "No primary source read; hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Unverified, from my own knowledge. The AZ series is a closed-loop stepper motor line (with absolute encoder), not a true AC servo. Oriental Motor also sells a separate NX servo line, but that is not confirmed here.",
+    "source": {
+     "url": "https://www.orientalmotor.co.jp/en/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Closed-loop stepper motors and drivers (AZ series), plus small AC/BLDC motors"
+   }
   },
   {
    "name": "Minebea Mitsumi",
@@ -33155,12 +34080,27 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0001034983",
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "TSE:6479",
-   "corrections": "Small motors and encoders, not clearly servo drives; weak fit."
+   "corrections": "Small motors and encoders, not clearly servo drives; weak fit. Confirmation 2026-12-11: makes Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines, not this part; listed under precision-servo-motors-encoders instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Minebea Mitsumi is mainly a small-motor, bearing and sensor maker, not a maker of matched servo motor, amplifier and controller sets. Not verified: web access was blocked.",
+    "source": {
+     "url": "https://www.minebeamitsumi.com",
+     "says": "No page opened (network blocked). Own knowledge: precision small motors, bearings and sensors.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines",
+    "better_node": "precision-servo-motors-encoders"
+   }
   },
   {
    "name": "Nikon / Tamagawa Seiki (Tamagawa Seiki is Nikon-associated, listed TSE:6505 as Tamagawa? unverified)",
@@ -33363,7 +34303,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NYSE:MOG-A",
-   "corrections": "Mainly aerospace servo valves/actuators; semiconductor servo motors not established."
+   "corrections": "Mainly aerospace servo valves/actuators; semiconductor servo motors not established.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Moog's core is hydraulic servo valves and actuators. It has some industrial servo motors and drives, but I found no evidence of qualified motor-drive-encoder sets for chip-substrate tools. Not verified: web access was blocked.",
+    "source": {
+     "url": "https://www.moog.com",
+     "says": "No page opened (network blocked). Own knowledge: servo valves and actuators, some brushless servo motors/drives.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Servo valves, hydraulic and electro-hydraulic actuation, and some brushless servo motors and drives for industrial and aerospace use"
+   }
   },
   {
    "name": "Parker-Hannifin",
@@ -33388,7 +34342,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0000076334",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. My own knowledge is that Parker's Electromechanical and Automation group sells servo motors, drives, linear stages and controllers. The part name says Japan, but Parker is a US maker, so it does not fit a Japanese-supplier node.",
+    "source": {
+     "url": "https://www.parker.com/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Siemens AG",
@@ -33411,7 +34378,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. My own knowledge is that Siemens sells SIMOTICS servo motors and SINAMICS drives, but it is German, not a Japanese supplier as the part name says.",
+    "source": {
+     "url": "https://www.siemens.com/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hiwin Mikrosystem",
@@ -33434,7 +34414,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Hiwin Mikrosystem is known for linear motors, direct-drive motors, servo drives and stages, but I could not open a source. It is a Taiwanese company, not Japanese.",
+    "source": {
+     "url": "https://www.hiwinmikro.tw",
+     "says": "No page opened (network blocked). Own knowledge: linear and torque motors, drives, stages.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Delta Electronics",
@@ -33460,7 +34453,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TWSE:2308",
-   "corrections": "ASDA servo believed real; no primary source read. Cited sec.gov homepage is no evidence."
+   "corrections": "ASDA servo believed real; no primary source read. Cited sec.gov homepage is no evidence.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Delta is widely known to sell ASDA-series servo drives and motors, which fits the product. I could not open a source because web access was blocked, so I can't mark it exact. The part title says Japan but Delta is Taiwanese.",
+    "source": {
+     "url": "https://www.deltaww.com",
+     "says": "No page opened (network blocked). Own knowledge: ASDA-A3/B3 servo drives and ECMA servo motors.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shenzhen Inovance Technology",
@@ -33486,7 +34492,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:300124",
-   "corrections": "No primary source read."
+   "corrections": "No primary source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. My own knowledge is that Inovance sells servo systems and drives, but it is Chinese, not a Japanese supplier as the part name says.",
+    "source": {
+     "url": "https://www.inovance.com/",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Estun Automation",
@@ -33512,7 +34531,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:002747",
-   "corrections": "No primary source read."
+   "corrections": "No primary source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Estun is known to make servo drives, motors and motion controllers, but I could not open a primary source. The part is labelled Japan and Estun is Chinese.",
+    "source": {
+     "url": "https://www.estun.com",
+     "says": "No page opened (network blocked). Own knowledge: Estun Pro-series servo systems and controllers.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Nabtesco",
@@ -40558,7 +41590,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0001158838",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From memory Advantest makes the V93000 SoC tester and system-level-test and handler equipment, which fits the part. I could not open a primary source, and the part also lists burn-in and wafer sort. The RCR Wireless item on file is trade press.",
+    "source": {
+     "url": "https://www.rcrwireless.com/20260130/test-measurement/advantest-rises-with-the-ai-tide",
+     "says": "V93000 main system for AI accelerator test; SLT adds spend per chip (on-file snippet; trade press)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Teradyne",
@@ -40585,7 +41630,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open a Teradyne primary source. The web search budget was exhausted and teradyne.com was blocked. The only evidence on file is trade press. From my own knowledge Teradyne makes SoC ATE (UltraFLEX) and sells into AI accelerator test, but this is unverified.",
+    "source": {
+     "url": "https://www.rcrwireless.com/20260130/test-measurement/advantest-rises-with-the-ai-tide",
+     "says": "Teradyne UltraFLEXplus is main advanced SoC platform; share about 25% (est.)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "FormFactor",
@@ -40612,7 +41670,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "FormFactor's 10-K says it makes probe cards and probe stations. It says its high-frequency capability helps it compete in HBM testing, and that its probe cards test HPC logic SoCs. This covers the wafer-sort part of the node.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
+     "says": "We design, manufacture and sell multiple product lines, including probe cards, analytical probes, probe stations; compete favorably in HBM testing; probe cards test logic SoC devices such as high-performance computing chips",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The page confirms probe cards, probe stations and an HBM-testing claim. These are wafer-level (wafer sort and characterization) products. The node is accelerator final test, which is packaged-device test done with handlers, sockets and ATE. FormFactor does not make those, so this is a near miss: an adjacent test step, not the exact part. The 10-K gives HBM only as a capability FormFactor competes in, not as final test of an accelerator."
+   }
   },
   {
    "name": "Cohu",
@@ -40639,7 +41711,29 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "Cohu's 10-K lists test handlers, thermal test (active thermal control), test contactors/power probe cards and a semiconductor ATE platform. Handlers and contactors are core final-test hardware. It does not make wafer probers, and no system-level test was found in the text read.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+     "says": "semiconductor test, interface solutions, test handlers, and inspection metrology; Interface Solutions include a full suite of test contactors and power probe cards; Semiconductor ATE consists of an instrumentation and universal platform for testing semiconductor devices.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "Cohu 10-K (read via SEC tool) describes test handlers with active thermal control for CPUs, GPUs, ASIC accelerators and network processors. It also lists test contactors, power probe cards and ATE. The quote is stitched from several passages but each part is on the page. Handlers and contactors are packaged-device final-test hardware, so this fits the node."
+   },
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+    "says": "semiconductor test, interface solutions, test handlers, and inspection metrology; Interface Solutions include a full suite of test contactors and power probe cards; Semiconductor ATE consists of an instrumentation and universal platform for testing semiconductor devices.",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   }
   },
   {
    "name": "Aehr Test Systems",
@@ -40707,7 +41801,21 @@
    "corrections": "The 10-K text I extracted shows only the XBRL header, so I did not read the wafer-probe or thermal wording. inTEST is a real test-equipment maker, but its link to AI accelerator final test is unconfirmed. It sells thermal and interface hardware, not probe cards.",
    "class_corrections": [
     "evidence class verified should be hypothesis for the wafer probe/sort claim, which was not read"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "inTEST's 10-K describes ThermoStream thermal test products and tester interface/docking hardware that connects test heads to probers and handlers. It does not make ATE, probe cards, wafer probers or handlers. Burn-in and system-level test do not appear in the text read. It makes thermal and interface add-ons for the test cell, not the test systems.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
+     "says": "ThermoStream products are used by manufacturers in a number of markets to stress test; Tester interface products provide the electrical connection between the test head and the wafer or packaged IC.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Thermal test systems (ThermoStream) and tester interface and docking hardware for probers and handlers"
+   }
   },
   {
    "name": "Micronics Japan (MJC)",
@@ -40865,7 +41973,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "From memory Chroma makes burn-in, SLT and power-device test equipment, which would be a partial fit. The on-file source is a Cohu 10-K list and says nothing confirming Chroma. I could not open a Chroma page, so whether it sells equipment for AI accelerator test is unverified.",
+    "source": {
+     "url": "https://www.chromaate.com/en/product/burn-in_test_systems",
+     "says": "Not opened (host unreachable). Own knowledge: Chroma sells burn-in and test systems.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tokyo Seimitsu (Accretech)",
@@ -40890,7 +42011,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open an Accretech page because accretech.jp was blocked. The source on file is an unrelated Aehr 10-K. From my own knowledge Accretech makes wafer probers, but this is unverified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
+     "says": "Own knowledge, unverified: Accretech is a wafer prober maker",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tokyo Electron",
@@ -40915,7 +42049,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open a TEL page. tel.com was blocked, and the source on file is an unrelated Aehr 10-K. From my own knowledge TEL makes wafer probers (Precio, Wafer Prober series), which fit the wafer-sort part of this node, but this is unverified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
+     "says": "Own knowledge, unverified: TEL sells wafer probers (Precio series)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ASE Technology Holding (test services)",
@@ -41024,7 +42171,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and Samsung hosts did not resolve, so no primary source was opened. From general knowledge Samsung Foundry ran 3 nm GAA (SF3) production and has 2 nm in ramp, so the claim is plausible but it is unverified here; the on-file Qualcomm filing only says Samsung is a foundry.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "says": "Qualcomm's primary foundries include TSMC, Samsung and GlobalFoundries.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Intel Foundry (Intel)",
@@ -41076,7 +42236,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Unverified, from my own knowledge. SMIC is a foundry that is reported to make 7 nm-class (N+2) wafers using DUV only. It does not make N4/N3/N2-class EUV logic, which is what the part describes. The filing on file is TSMC's, not SMIC's.",
+    "source": {
+     "url": "https://www.smics.com/en",
+     "says": "Not opened; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "7 nm-class (N+2) DUV-based logic wafers, reported, plus mature-node logic"
+   }
   },
   {
    "name": "Rapidus",
@@ -42195,7 +43369,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0001707925",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No product page could be opened (fetch blocked, search budget used up). The only source on file is a subsidiary list, which does not show products. From own knowledge Linde Electronics does supply semiconductor-grade specialty and rare gases, which suggests a likely exact match, but this is unverified here.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lindeplc10k-ex2101.htm",
+     "says": "Subsidiary list includes LINDE ELECTRONICS France and Linde Electronics & Specialty Gases (Suzhou) Co Ltd.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Air Products and Chemicals",
@@ -42266,7 +43453,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Own knowledge says Air Liquide Electronics supplies rare gases, helium and dopant/precursor gases (Voltaix) to fabs, so the claim is likely right. I could not open a primary source: the search budget was exhausted and airliquide.com did not resolve.",
+    "source": {
+     "url": "https://www.airliquide.com/group/electronics",
+     "says": "Not opened; unverified own-knowledge judgement that it makes electronic specialty gases.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Nippon Sanso Holdings (Taiyo Nippon Sanso, Matheson)",
@@ -42289,7 +43489,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From own knowledge, Taiyo Nippon Sanso and Matheson supply electronic specialty gases such as monosilane, ammonia and dopants, so a match is likely but unverified here.",
+    "source": {
+     "url": "https://www.gasworld.com/story/japans-nf3-sector-under-strain-as-global-competition-bites/2167279.article/",
+     "says": "Japan gas sector context; maker status from knowledge",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Element Solutions Inc (EFC Gases and Advanced Materials)",
@@ -42361,7 +43574,20 @@
    "corrections": "The only evidence is a Chinese news snippet, so this is hypothesis.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source on file is a Sina news snippet (not primary). Own knowledge says Peric produces NF3, WF6 and other electronic gases, but I could not open a filing or company page.",
+    "source": {
+     "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
+     "says": "Products over 90 types including ultra-high-purity NF3 and WF6; IC field about 61% of revenue (snippet from file, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Haohua Technology (Sinochem/ChemChina group, Chenguang Research Institute)",
@@ -42391,7 +43617,20 @@
    "corrections": "Only a news snippet saying Haohua is working to fill the WF6 gap, which is not proof of current production. Treat NF3 as hypothesis.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Sina snippet only names Haohua among firms trying to fill the WF6 gap, which is an effort and not production proof. Own knowledge says Chenguang makes fluorine gases, but I found no primary source.",
+    "source": {
+     "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
+     "says": "Haohua named among domestic firms accelerating to fill the WF6 gap (from file, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Nanda Optoelectronic (Nata Opto-electronic, 南大光电)",
@@ -42414,7 +43653,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From own knowledge, Nata makes NF3, phosphine, arsine and other electronic gases alongside MO precursors, so a match is likely but unverified here.",
+    "source": {
+     "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
+     "says": "Not named in the snippet; maker status from own knowledge",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hua Te Gas (华特气体)",
@@ -42444,7 +43696,20 @@
    "corrections": "The 2023 PDF cited does not mention Hua Te, so there is no evidence in this pass.",
    "class_corrections": [
     "industry_report 2023 did not name the company; hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The cited PDF does not confirm Hua Te. Own knowledge says it makes excimer-laser Ne/Kr/Xe gas mixes and specialty gases, but I could not verify this with a primary source.",
+    "source": {
+     "url": "https://pdf.dfcfw.com/pdf/H301_AP202305241587131051_1.pdf",
+     "says": "Not opened; unverified own-knowledge judgement.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Jinhong Gas (金宏气体)",
@@ -42474,7 +43739,20 @@
    "corrections": "No evidence beyond my knowledge.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The cited source does not mention Jinhong's products. Own knowledge says it makes bulk and specialty gases such as ammonia, nitrous oxide and silane, but I could not verify this.",
+    "source": {
+     "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
+     "says": "Search did not return capacity data; maker status from knowledge (from file)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Kemei Gas (凯美特气)",
@@ -42504,7 +43782,20 @@
    "corrections": "Only knowledge. The semiconductor-grade move is an aspiration until a source shows production.",
    "class_corrections": [
     "hypothesis; R&D or entry aspiration"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and company sites could not be fetched, so no primary source was opened. From own knowledge, Kemei recovers industrial CO2, hydrogen and some rare/electronic gases from petrochemical streams and is only moving toward semiconductor grade; qualified 5N-7N fab supply of the named gases is unconfirmed.",
+    "source": {
+     "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
+     "says": "Not confirmed in search; knowledge only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Qiaoyuan Gas (侨源股份)",
@@ -42535,7 +43826,20 @@
    "class_corrections": [
     "exchange corrected from Shanghai to Shenzhen",
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Not verified. The source on file says only that Qiaoyuan is expanding into neon, xenon and krypton from air separation. Whether those are semiconductor grade is unconfirmed, and the electronic gas business is unconfirmed.",
+    "source": {
+     "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
+     "says": "Search summary said Qiaoyuan is expanding rare gases neon, xenon, krypton as a new profit driver",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "SK Specialty (formerly SK Materials; owned by SK Inc, sold to private equity)",
@@ -42588,7 +43892,20 @@
    "corrections": "The only evidence is an aggregator market-research page. SEC hits for 'Hyosung' are other Hyosung affiliates (TNS, TNC, Heavy Industries), not this one. 'Hyosung' in the engine's known list is the tap-changer maker in the electrical chain, a different entity.",
    "class_corrections": [
     "industry_report aggregator: hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source on file is a market-research teaser (not a primary source). Own knowledge says Hyosung Chemical makes NF3, but I could not open a filing or company page.",
+    "source": {
+     "url": "https://www.marketresearch.com/APO-Research-Inc-v4273/Global-Nitrogen-Trifluoride-NF3-Forecast-43724997",
+     "says": "Hyosung listed as key NF3 producer (from file, not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Kanto Denka Kogyo",
@@ -42618,7 +43935,20 @@
    "corrections": "Zero SEC hits. The August 2025 fire is from a search summary only.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Own knowledge says Kanto Denka makes NF3 and WF6, and the fire on its NF3 line reported on file fits that. I could not open a primary source: kantodenka.co.jp did not resolve and the search budget was exhausted.",
+    "source": {
+     "url": "https://eetimes.itmedia.co.jp/ee/spv/2505/27/news123.html",
+     "says": "Japanese NF3 trade page; fire from search summary (from file, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Central Glass",
@@ -42648,7 +43978,20 @@
    "corrections": "The trade-press piece does not confirm maker status. There were no SEC hits.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Own knowledge says Central Glass makes NF3, WF6 and other fluorine electronic gases, but the cited gasworld page is only context and I could not reach a primary source.",
+    "source": {
+     "url": "https://www.gasworld.com/story/japans-nf3-sector-under-strain-as-global-competition-bites/2167279.article/",
+     "says": "Japan NF3 sector context; maker status not confirmed (from file, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Resonac Holdings (WF6, specialty gases, ammonia)",
@@ -42671,7 +44014,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. The source on file names no company. From own knowledge, Resonac (formerly Showa Denko) makes high-purity gases including ammonia and WF6, but this is unverified here.",
+    "source": {
+     "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
+     "says": "Japan's two largest WF6 suppliers short of stock (names not in snippet; Resonac and Central Glass/Kanto Denka are candidates)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsui Chemicals (NF3 via Shimonoseki Mitsui Chemicals)",
@@ -42694,7 +44050,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Not verified from a primary source. The claim itself says NF3 production ended in March 2026 and the company is exiting. As of 2026-12-11 that points to no current production, which would make it a 'no', but I could not confirm the exit date.",
+    "source": {
+     "url": "https://www.gasworld.com/story/japans-nf3-sector-under-strain-as-global-competition-bites/2167279.article/",
+     "says": "Japan's NF3 sector under strain; Mitsui exit reported in search summary",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Merck KGaA (EMD Electronics, formerly Versum Materials)",
@@ -42717,7 +44086,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. The only evidence on file is a market-research teaser, which does not count. From own knowledge, Versum made silane, dopant gases and NF3, and EMD Electronics continues this, so a match is likely but unverified here.",
+    "source": {
+     "url": "https://www.marketresearch.com/APO-Research-Inc-v4273/Global-Nitrogen-Trifluoride-NF3-Forecast-43724997",
+     "says": "Merck (Versum Materials) listed as NF3 producer",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shandong FeiYuan (NF3, China)",
@@ -42787,7 +44169,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0000057083",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Kyocera site could not be reached and search was unavailable. Own knowledge says Kyocera sells fine-ceramic semiconductor-equipment components (alumina, AlN, SiC) and electrostatic chucks, so this is probably right, but I did not open a primary source.",
+    "source": {
+     "url": "https://global.kyocera.com/prdct/fc/product/semiconductor/index.html",
+     "says": "Not opened; hypothesis from own knowledge of Kyocera's semiconductor-equipment ceramic components and ESC line",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "NGK Corporation (formerly NGK Insulators)",
@@ -42834,7 +44229,20 @@
    "corrections": "Corning's 10-K names NGK Insulators as a competitor in ceramic substrates, which are a different product. The 70% capacity expansion is news only. Check the exact corporate name.",
    "class_corrections": [
     "JPY 206.5B expansion and the 70% capacity claim: hypothesis (news)"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only verified source on file is Corning's filing naming NGK as a competitor in ceramic substrates, which is a different product. Own knowledge says NGK makes AlN/alumina semiconductor-equipment parts and ESCs, but I could not open an NGK primary source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+     "says": "Corning names NGK Insulators among principal competitors in ceramic substrates (a different product)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Niterra Co., Ltd. (formerly NGK Spark Plug), incl. NTK Ceratec",
@@ -42866,7 +44274,20 @@
    "corrections": "Only a market-report summary. No SEC hits.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a market-research teaser is on file and I could not open a Niterra or NTK Ceratec source. Own knowledge says NTK Ceratec makes ceramic ESCs and heaters, so it is likely, but unverified here.",
+    "source": {
+     "url": "https://www.intelmarketresearch.com/semiconductor-wafer-electrostatic-chucks-market-35867",
+     "says": "Market report lists NTK Ceratec as an ESC maker (search summary, not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sumitomo Osaka Cement Co., Ltd.",
@@ -43048,7 +44469,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K says CVD supplies fabricated quartzware mainly for its own equipment and only to a lesser extent for other customers' tools, and that it makes only part of it in-house. No ceramic parts or ESCs are mentioned. This is captive, minor quartz fabrication, not a merchant maker of this part.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+     "says": "standard and custom fabricated quartzware used in our equipment and to a lesser extent for other customer tools; we partially manufacture internally",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Fabricated quartzware (mostly captive, for its own CVD/furnace tools)"
+   }
   },
   {
    "name": "CoorsTek",
@@ -43097,7 +44532,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was used up and the Ferrotec site would not resolve in this session. Own knowledge says Ferrotec sells quartz, SiC and ceramic parts, and ceramic-coated parts, for semiconductor equipment. That is unverified here.",
+    "source": {
+     "url": "https://www.ferrotec.co.jp/",
+     "says": "Not opened; hypothesis from own knowledge that Ferrotec makes quartz, SiC and ceramic parts for semiconductor equipment",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shin-Etsu Quartz Products (Shin-Etsu Chemical)",
@@ -43173,7 +44621,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From general knowledge AGC supplies synthetic quartz glass material and mask-blank substrates. That is an input or substrate, not fabricated etch or deposition chamber parts or electrostatic chucks. The on-file Corning filing does not support the claim, and no primary source was opened.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+     "says": "Corning lists AGC Inc. as principal competitor in glass/ceramic substrates; semiconductor quartz role is hypothesis",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Synthetic fused silica and quartz glass material and blanks, plus ceramics via AGC Ceramics (refractories); not shown to make fabricated ESCs, rings or chamber parts",
+    "better_node": "fused-silica-ule-substrates"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Synthetic fused silica and quartz glass material and blanks, plus ceramics via AGC Ceramics (refractories); not shown to make fabricated ESCs, rings or chamber parts, not this part; listed under fused-silica-ule-substrates instead."
   },
   {
    "name": "Tocalo Co., Ltd.",
@@ -43225,7 +44689,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source opened. Own knowledge says Maruwa makes alumina and AlN ceramic substrates and some semiconductor-equipment ceramic parts, but I could not confirm the equipment parts.",
+    "source": {
+     "url": "https://www.maruwa-g.com/",
+     "says": "Not opened; hypothesis only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Krosaki Harima Corp.",
@@ -43251,7 +44728,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The site could not be opened. Krosaki Harima is known mainly for refractories, with a fine-ceramics unit. No evidence found here that it makes semiconductor-equipment ceramic parts or ESCs.",
+    "source": {
+     "url": "https://www.krosaki.co.jp/",
+     "says": "Not opened; hypothesis only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tokai Carbon Co., Ltd.",
@@ -43304,7 +44794,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a broker-note snippet (not opened) says Mico Ceramics localised ceramic heaters and ESCs. KoMiCo's own core business is parts cleaning and coating. The ticker and parent link to Mico Ceramics is unconfirmed.",
+    "source": {
+     "url": "https://thevc.kr/mico",
+     "says": "Search snippet: ceramics subsidiary localised ceramic heaters and ESCs; ownership 62.59% at Q1 2026 (not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hana Materials Inc.",
@@ -43330,7 +44833,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The company site was unreachable and search was unavailable. Own knowledge says Hana Materials makes silicon and SiC focus rings and electrodes. Those are silicon and SiC consumables, so a likely partial or related match to the ceramic/SiC part, but not confirmed.",
+    "source": {
+     "url": "https://wikidocs.net/blog/@zsnote/16037/",
+     "says": "Blog analysis: SiC focus-ring market growing, Hana Materials expected to grow (blog only, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "WONIK QnC",
@@ -43452,7 +44968,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Morgan site could not be reached. Own knowledge says Morgan makes technical ceramics including some semiconductor-equipment parts, but I have no verified primary source for this exact part.",
+    "source": {
+     "url": "https://www.morganadvancedmaterials.com/",
+     "says": "Not opened; hypothesis only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "CeramTec",
@@ -43541,7 +45070,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open a Samsung primary source because semiconductor.samsung.com was blocked. The source on file is a share statistic. From my own knowledge Samsung is a leading DRAM and HBM maker with 1b/1c-class nodes, but this is unverified here. The in-house HBM4 base die is flagged as a hypothesis.",
+    "source": {
+     "url": "https://eetimes.itmedia.co.jp/ee/spv/2611/10/news019.html",
+     "says": "Q3 2026 DRAM share 38%",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Micron Technology",
@@ -43595,9 +45137,25 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
+   "verdict": "drop",
    "cik": "0001046179",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge: TSMC makes logic-process base dies for HBM4 (N12/N5-class) but does not make DRAM core dies, so it covers only half of this part. Could not verify this session: the web search budget ran out and company hosts were not reachable.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+     "says": "No usable source opened; judgement from own knowledge of TSMC HBM4 base-die announcements (unverified).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication",
+    "better_node": "leading-edge-logic-fab"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication, not this part; listed under leading-edge-logic-fab instead."
   },
   {
    "name": "ChangXin Memory Technologies (CXMT)",
@@ -43649,7 +45207,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself says Nanya makes commodity and specialty DRAM (DDR4/DDR5, LPDDR) on its own 10nm-class fabs, with no HBM and not HBM-grade. That is DRAM wafer fab, but not 1b/1c EUV-class nor HBM base die. I could not open a Nanya source because nanya.com was blocked.",
+    "source": {
+     "url": "https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b",
+     "says": "Not read; maker status from own knowledge",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Commodity and specialty DDR4/DDR5/LPDDR DRAM wafers on non-HBM-grade nodes"
+   }
   },
   {
    "name": "Winbond Electronics",
@@ -43676,7 +45248,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge: Winbond runs its own DRAM fab but makes niche/specialty DRAM on mature nodes plus CUBE 3D memory, not HBM-grade 1b/1c EUV DRAM or HBM base dies. Not verified against a primary source this session.",
+    "source": {
+     "url": "https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b",
+     "says": "No usable source opened; judgement from own knowledge (unverified).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Specialty DDR3/DDR4/LPDDR DRAM and CUBE stacked DRAM for edge AI (not HBM-grade)"
+   }
   },
   {
    "name": "Fujian Jinhua Integrated Circuit",
@@ -56305,6 +57891,262 @@
     "research"
    ],
    "verdict": "not_checked"
+  },
+  {
+   "name": "TSMC",
+   "status": "public",
+   "exchange": "TWSE/NYSE",
+   "ticker": "2330 / TSM",
+   "cik": "0001046179",
+   "country": "Taiwan",
+   "node_id": "leading-edge-logic-fab",
+   "makes": "Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+     "says": "No usable source opened; judgement from own knowledge of TSMC HBM4 base-die announcements (unverified).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "dram-die-fab"
+  },
+  {
+   "name": "Cymer (ASML Holding)",
+   "status": "subsidiary",
+   "exchange": "Euronext Amsterdam / Nasdaq",
+   "ticker": "ASML",
+   "country": "United States",
+   "node_id": "euv-light-source",
+   "makes": "EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+     "says": "ASML 20-F 2025 describes an improved EUV light source delivering more power at wafer level.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "euv-co2-drive-laser"
+  },
+  {
+   "name": "ASML (Cymer, San Diego) - source integration and collector refurbishment/cleaning",
+   "status": "public",
+   "exchange": "Euronext Amsterdam / Nasdaq",
+   "ticker": "ASML",
+   "cik": "0000937966",
+   "country": "Netherlands / US",
+   "node_id": "euv-light-source",
+   "makes": "EUV light source vessel integration and collector servicing",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
+     "says": "ASML subsidiary list, filed with 20-F 2026-02-25; no collector-specific statement found in SEC full-text search for 'EUV collector' or 'collector mirror' (0 hits).",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "euv-collector-mirror"
+  },
+  {
+   "name": "Ebara Corporation",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "6361",
+   "country": "Japan",
+   "node_id": "cmp-polishing-tools",
+   "makes": "300 mm CMP polishing tools with integrated post-CMP clean",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.ebara.com/en/",
+     "says": "Own knowledge: Ebara's Precision Machinery segment makes CMP systems for semiconductor wafers. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "hybrid-bond-prep-cmp-plasma"
+  },
+  {
+   "name": "Fujimi Incorporated",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "5384",
+   "country": "Japan",
+   "node_id": "cmp-abrasive-particles-ceria-silica",
+   "makes": "CMP polishing slurries and abrasive powders (silica, alumina)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.fujimiinc.co.jp/english/",
+     "says": "Own knowledge: Fujimi supplies polishing compounds and abrasives for semiconductor wafers and CMP. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "hybrid-bond-prep-cmp-plasma"
+  },
+  {
+   "name": "Hwatsing Technology (Huahai Qingke)",
+   "status": "public",
+   "exchange": "SSE STAR",
+   "ticker": "688120",
+   "country": "China",
+   "node_id": "cmp-polishing-tools",
+   "makes": "CMP polishing equipment with integrated cleaning, and wafer thinning tools",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
+     "says": "SSE disclosure for 688120 (Hwatsing) about fundraising projects for IC equipment; content not opened.",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "hybrid-bond-prep-cmp-plasma"
+  },
+  {
+   "name": "Merck KGaA (EMD Electronics, Versum CMP slurries)",
+   "status": "public",
+   "exchange": "XETRA",
+   "ticker": "MRK",
+   "country": "Germany",
+   "node_id": "cmp-consumables",
+   "makes": "CMP slurries and post-CMP cleaning chemicals",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.merckgroup.com/en",
+     "says": "Own knowledge: Merck KGaA's Electronics business (EMD Electronics) supplies CMP slurries and cleaning chemistries via Versum Materials. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "hybrid-bond-prep-cmp-plasma"
+  },
+  {
+   "name": "Park Systems",
+   "status": "public",
+   "exchange": "KOSDAQ",
+   "ticker": "140860",
+   "country": "South Korea",
+   "node_id": "wafer-inspection-metrology",
+   "makes": "Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.parksystems.com",
+     "says": "No page opened (network blocked). Own knowledge: Park Systems makes AFMs for nm-level roughness and CMP profile metrology.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "hybrid-bond-prep-cmp-plasma"
+  },
+  {
+   "name": "SUSS MicroTec",
+   "status": "public",
+   "exchange": "XETRA",
+   "ticker": "SMHN",
+   "country": "Germany",
+   "node_id": "plasma-activation-modules",
+   "makes": "Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.suss.com",
+     "says": "No page opened (network blocked). Own knowledge: SUSS XBS300 and bond-cluster tools offer plasma activation for hybrid bonding.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "hybrid-bond-prep-cmp-plasma"
+  },
+  {
+   "name": "Tokyo Electron",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "8035",
+   "country": "Japan",
+   "node_id": "plasma-activation-modules",
+   "makes": "Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.tel.com",
+     "says": "No page opened (network blocked). Own knowledge: TEL sells Synapse wafer bonders with surface modification; CMP is mainly Applied Materials and Ebara.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "hybrid-bond-prep-cmp-plasma"
+  },
+  {
+   "name": "Minebea Mitsumi",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "6479",
+   "cik": "0001034983",
+   "country": "Japan",
+   "node_id": "precision-servo-motors-encoders",
+   "makes": "Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.minebeamitsumi.com",
+     "says": "No page opened (network blocked). Own knowledge: precision small motors, bearings and sensors.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "japanese-servo-motors-controllers"
   }
  ],
  "buyers": [],
@@ -58996,6 +60838,1246 @@
    "class_corrections": [
     "All claims hypothesis"
    ]
+  },
+  {
+   "name": "TSMC",
+   "status": "public",
+   "makes": "HBM4 logic base die for some HBM makers (reported, not verified here)",
+   "exchange": "TWSE/NYSE",
+   "ticker": "2330 / TSM",
+   "country": "Taiwan",
+   "market_cap_usd": null,
+   "new_to_engine": false,
+   "position": "Foundry for base die",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+     "says": "Not a source for TSMC; placed from map record known_makers.",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-10-09"
+    }
+   ],
+   "confidence": "medium",
+   "node_id": "dram-die-fab",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001046179",
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge: TSMC makes logic-process base dies for HBM4 (N12/N5-class) but does not make DRAM core dies, so it covers only half of this part. Could not verify this session: the web search budget ran out and company hosts were not reachable.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+     "says": "No usable source opened; judgement from own knowledge of TSMC HBM4 base-die announcements (unverified).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication",
+    "better_node": "leading-edge-logic-fab"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication, not this part; listed under leading-edge-logic-fab instead."
+  },
+  {
+   "name": "Cymer (ASML Holding)",
+   "status": "subsidiary",
+   "country": "United States",
+   "makes": "Integrates the TRUMPF laser with droplet generator and pre-pulse into the EUV source; builds seed/pre-pulse stages (hypothesis)",
+   "parent": "Euronext Amsterdam/Nasdaq:ASML",
+   "ticker": "ASML",
+   "exchange": "Euronext Amsterdam / Nasdaq",
+   "position": "Source integrator, not laser maker",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+     "says": "ASML 20-F 2025 describes an improved EUV light source delivering more power at wafer level.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-02-25"
+    }
+   ],
+   "confidence": "medium",
+   "sec_filer": true,
+   "new_to_engine": false,
+   "node_id": "euv-co2-drive-laser",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+    "says": "20-F mentions improved EUV source; does not say Cymer makes the CO2 laser (TRUMPF does).",
+    "class": "hypothesis",
+    "source_type": "sec_filing",
+    "date": "2026-02-25"
+   },
+   "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
+   "corrections": "Source integrator, not laser maker; class verified is too generous for the laser claim. Confirmation 2026-12-11: makes EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser, not this part; listed under euv-light-source instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The ASML 20-F on file does not say Cymer makes the CO2 drive laser. From own knowledge, TRUMPF makes the high-power CO2 amplifier chain, and Cymer integrates it into the EUV source with the droplet generator and pre-pulse, which is source integration and not the laser itself.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+     "says": "ASML 20-F 2025 describes an improved EUV light source delivering more power at wafer level.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV light source module integration (laser-produced plasma source) using a TRUMPF CO2 laser",
+    "better_node": "euv-light-source"
+   }
+  },
+  {
+   "name": "ASML (Cymer, San Diego) - source integration and collector refurbishment/cleaning",
+   "status": "public",
+   "makes": "Builds the source vessel into which the collector is installed; may service or refurbish collectors in-house. Not shown to manufacture the mirror itself.",
+   "country": "Netherlands / US",
+   "exchange": "Euronext Amsterdam / Nasdaq",
+   "ticker": "ASML",
+   "sec_filer": true,
+   "cik": "0000937966",
+   "new_to_engine": false,
+   "mentions_ai": "yes",
+   "position": "Integrator and customer, not mirror maker",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
+     "says": "ASML subsidiary list, filed with 20-F 2026-02-25; no collector-specific statement found in SEC full-text search for 'EUV collector' or 'collector mirror' (0 hits).",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-02-25"
+    }
+   ],
+   "node_id": "euv-collector-mirror",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
+    "says": "Subsidiary list only; no collector statement.",
+    "class": "hypothesis",
+    "source_type": "sec_filing",
+    "date": "2026-02-25"
+   },
+   "listing_check": "Euronext Amsterdam / Nasdaq:ASML",
+   "corrections": "Exhibit 8.1 proves a subsidiary exists, not collector work; class 'verified' too generous for the claim. Confirmation 2026-12-11: makes EUV light source vessel integration and collector servicing, not this part; listed under euv-light-source instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself says ASML builds the source vessel and may service collectors, and that manufacture of the mirror is not shown. A SEC full-text search found no collector statement. ASML integrates and services the collector but is not shown to make the multilayer-coated mirror.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm",
+     "says": "ASML subsidiary list, filed with 20-F 2026-02-25; no collector-specific statement found in SEC full-text search for 'EUV collector' or 'collector mirror' (0 hits).",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV light source vessel integration and collector servicing",
+    "better_node": "euv-light-source"
+   }
+  },
+  {
+   "name": "AGC Inc.",
+   "status": "public",
+   "exchange": "Tokyo Stock Exchange",
+   "ticker": "5201",
+   "country": "Japan",
+   "makes": "EUV mask blanks and low-expansion glass substrates, from its Electronics division. It also makes synthetic quartz.",
+   "position": "Second dominant EUV blank maker.",
+   "capacity": "Expanding at its Fukushima site (reported); size not disclosed.",
+   "product_revenue_share": "Unknown. AGC is a large glass and chemicals group and EUV blanks are a small share of sales (hypothesis).",
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "new_to_engine": true,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/17/news040.html",
+     "says": "AGC is expanding EUV photomask blank capacity at its Fukushima site",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2025-12-17"
+    }
+   ],
+   "node_id": "euv-lithography",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
+    "says": "AGC plans to expand EUVL blank capacity (company release, not opened here)",
+    "class": "management_projection",
+    "source_type": "company_release",
+    "date": "2023-04-27"
+   },
+   "listing_check": "Tokyo Stock Exchange:5201 (not verified here)",
+   "corrections": "Not an SEC filer. Search overview names AGC as EUV blank source; one low-quality report claims >59% share (conflicts with Hoya-led claims; hypothesis). Fukushima expansion claim is trade press (hypothesis). Merge with the euv-mask-blanks-pellicles entry. Confirmation 2026-12-11: makes EUV mask blanks and low-expansion glass substrates, not this part; listed under euv-mask-blanks-pellicles instead.",
+   "class_corrections": [
+    "'only maker handling glass to coating' is company self-claim, not verified",
+    "Capacity expansion ~30% above 2025 in AGC release 2023-04-27 is management_projection (already so); trade-press Fukushima claim hypothesis"
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "AGC supplies EUV mask blanks and glass substrates, which are one input to EUV lithography, not the scanner/optics/source system the part describes. Web access was blocked (search budget exhausted, hosts unresolvable), so this rests on prior knowledge.",
+    "source": {
+     "url": "https://www.agc.com/en/news/pdf/20230427e.pdf",
+     "says": "Not opened. Prior knowledge: AGC makes EUVL mask blanks; the on-file release is about expanding EUVL blank capacity.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV mask blanks and low-expansion glass substrates",
+    "better_node": "euv-mask-blanks-pellicles"
+   }
+  },
+  {
+   "name": "HOYA Corporation",
+   "status": "public",
+   "exchange": "Tokyo Stock Exchange",
+   "ticker": "7741",
+   "country": "Japan",
+   "makes": "EUV mask blanks (multilayer-coated ULE-type glass substrates), plus mask blanks for DUV. It also makes some actinic and optical blank inspection capability.",
+   "position": "One of two dominant EUV blank makers (with AGC; reportedly about 93% combined, hypothesis).",
+   "capacity": "Not disclosed.",
+   "product_revenue_share": "Unknown. Hoya also has large healthcare and optics divisions, and the mask blank unit is a minority of group revenue (hypothesis).",
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "new_to_engine": true,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/17/news040.html",
+     "says": "AGC and Hoya are the main EUV mask blank makers; Hoya sees mid-term growth above 10%",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2025-12-17"
+    }
+   ],
+   "node_id": "euv-lithography",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
+    "says": "Overview: every EUV mask starts as a blank from AGC or Hoya; Samsung buys most blanks from Hoya (search snippet)",
+    "class": "hypothesis",
+    "source_type": "web_snippet",
+    "date": "2026"
+   },
+   "listing_check": "Tokyo Stock Exchange:7741 (not verified here)",
+   "corrections": "Not an SEC filer; SEC full-text search cannot confirm. Only secondary evidence found (trade press, one search overview naming Hoya and AGC as the two EUV blank sources). Hoya company IR page (hoya.com/ir) is a company site but was not opened. Plausible and widely known, needs primary page. Duplicated in euv-mask-blanks-pellicles; the 'actinic inspection' claim is unsupported and should be removed. Confirmation 2026-12-11: makes EUV and DUV mask blanks, not this part; listed under euv-mask-blanks-pellicles instead.",
+   "class_corrections": [
+    "Trade press EUV blank claim stays hypothesis",
+    "hoya.com IR >10% growth is management_projection; any 'leading supplier' claim is hypothesis"
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Hoya is a leading EUV mask blank maker, a consumable input to EUV lithography, not scanners, optics or sources. Not verified against a primary page because network access was blocked.",
+    "source": {
+     "url": "https://www.hoya.com/ir/2026/en/review/it.html",
+     "says": "Not opened. Prior knowledge: Hoya's Information Technology segment makes mask blanks including EUV.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV and DUV mask blanks",
+    "better_node": "euv-mask-blanks-pellicles"
+   }
+  },
+  {
+   "name": "Lasertec Corporation",
+   "status": "public",
+   "exchange": "Tokyo Stock Exchange",
+   "ticker": "6920",
+   "country": "Japan",
+   "makes": "Actinic (13.5 nm) EUV mask blank and mask inspection systems, which the industry uses to qualify blanks and masks.",
+   "position": "Reported as the only commercial actinic blank and mask inspector, though one report disputes this (unresolved conflict).",
+   "capacity": "Not disclosed.",
+   "product_revenue_share": "Mask and blank inspection is the main part of its revenue (hypothesis).",
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "new_to_engine": true,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
+     "says": "Overview of EUV mask blank and pellicle ecosystem naming Lasertec as the actinic inspection supplier (search-result snippet)",
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "date": "2026"
+    }
+   ],
+   "node_id": "euv-lithography",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
+    "says": "Names Lasertec as actinic inspection supplier (snippet)",
+    "class": "hypothesis",
+    "source_type": "web_snippet",
+    "date": "2026"
+   },
+   "listing_check": "Tokyo Stock Exchange:6920 (not verified here)",
+   "corrections": "SEC search for actinic inspection returned 0 hits (not an SEC filer). Lasertec as sole actinic mask/blank inspection supplier is widely reported but only a snippet backs it here. It is an equipment maker (inspection tools), not a blank maker; place under equipment for mask qualification. Confirmation 2026-12-11: makes Actinic EUV mask and blank inspection systems (ACTIS), not this part; listed under actinic-blank-inspection instead.",
+   "class_corrections": [
+    "Snippet from semiconductorx stays hypothesis"
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Lasertec makes actinic inspection equipment used to qualify EUV blanks and masks. That is metrology equipment, not the scanner or its subsystems, and not a blank. Not verified with a primary page.",
+    "source": {
+     "url": "https://www.semiconductorx.com/semiconductor-euv-mask-blanks.html",
+     "says": "Not opened. Prior knowledge: Lasertec sells ACTIS actinic mask/blank inspection tools.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Actinic EUV mask and blank inspection systems (ACTIS)",
+    "better_node": "actinic-blank-inspection"
+   }
+  },
+  {
+   "name": "Mitsui Chemicals Inc.",
+   "status": "public",
+   "exchange": "Tokyo Stock Exchange",
+   "ticker": "4183",
+   "country": "Japan",
+   "makes": "EUV pellicles, including the carbon-nanotube (CNT) pellicle developed with imec.",
+   "position": "Main commercial EUV pellicle supplier; CNT version has 94% transmission and 5,000-10,000 sheet lifetime (secondary report).",
+   "capacity": "Not disclosed.",
+   "product_revenue_share": "Very small share of a large chemicals group (hypothesis).",
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "new_to_engine": true,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/17/news040.html",
+     "says": "Mitsui CNT pellicle 94% transmission; target mounting on NXE:3800F around 2027",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2025-12-17"
+    }
+   ],
+   "node_id": "euv-lithography",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001446420",
+   "sec_filer": true,
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.optica-opn.org/home/industry/2023/december/imec_and_mitsui_partner_on_key_euv_lithography_com/",
+    "says": "Imec and Mitsui partner on EUV pellicle (CNT)",
+    "class": "hypothesis",
+    "source_type": "trade_press",
+    "date": "2023-12"
+   },
+   "listing_check": "Tokyo Stock Exchange:4183 (not verified here)",
+   "corrections": "SEC search 'EUV pellicle' returned 0 hits. Search overview reports Mitsui pellicles are made under ASML license and a Mitsui-imec CNT pellicle partnership signed Dec 2023 (trade press). CNT pellicle is development, with 2027 mounting target a projection, so 'makes today' is only for the licensed polysilicon-type pellicle and is unconfirmed. Confirmation 2026-12-11: makes EUV pellicles (CNT membrane), early or planned production, not this part; listed under euv-mask-blanks-pellicles instead.",
+   "class_corrections": [
+    "94% transmission and 2027 target are hypothesis/management_projection, not verified",
+    "CNT pellicle 5,000 sheets/year plant (2024-05-28 release) is management_projection"
+   ],
+   "agreement_checks": [
+    {
+     "counterparty": "imec",
+     "status": "nonbinding",
+     "note": "Dec 2023 development partnership; value and binding terms not confirmed",
+     "url": "https://www.optica-opn.org/home/industry/2023/december/imec_and_mitsui_partner_on_key_euv_lithography_com/"
+    },
+    {
+     "counterparty": "ASML (pellicle license)",
+     "status": "unverified",
+     "note": "Search overview says ASML licensed pellicle technology to Mitsui; no primary source found"
+    }
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Mitsui Chemicals' EUV pellicle (CNT, developed with imec, ASML-licensed) is a mask accessory, not a scanner system. The on-file evidence describes a development target and a plant plan, not confirmed volume production.",
+    "source": {
+     "url": "https://www.optica-opn.org/home/industry/2023/december/imec_and_mitsui_partner_on_key_euv_lithography_com/",
+     "says": "Not opened. On file: imec and Mitsui partner on EUV pellicle (CNT).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV pellicles (CNT membrane), early or planned production",
+    "better_node": "euv-mask-blanks-pellicles"
+   }
+  },
+  {
+   "name": "Lasertec",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "6920",
+   "country": "Japan",
+   "makes": "EUV mask blank and mask actinic inspection (ACTIS A200HiT, A300 for High-NA)",
+   "position": "Dominant inspection supplier; FY June 2026 orders 237.5bn yen, sales 230.5bn yen",
+   "product_revenue_share": "Unknown",
+   "market_cap_usd": null,
+   "confidence": "medium",
+   "new_to_engine": true,
+   "evidence": [
+    {
+     "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
+     "says": "Orders FY June 2026 237,504M yen; sales 230,485M yen",
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "date": "2026"
+    }
+   ],
+   "node_id": "euv-mask-blanks-pellicles",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
+    "says": "Orders FY June 2026 237,504M yen; sales 230,485M yen (not opened)",
+    "class": "hypothesis",
+    "source_type": "company_site",
+    "date": "2026"
+   },
+   "listing_check": "TSE:6920",
+   "corrections": "Same as above. Orders/sales figures from lasertec.co.jp are company-stated actuals only if the page is a results statement; I could not open it, so class stays hypothesis. Product names ACTIS A200HiT/A300 unverified. Confirmation 2026-12-11: makes EUV actinic mask and blank inspection systems, not this part; listed under actinic-blank-inspection instead.",
+   "class_corrections": [
+    "Orders 237,504M yen and sales 230,485M yen: keep hypothesis until the page is read (would be verified if primary actual results)"
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Lasertec makes the actinic inspection tools (ACTIS) used to inspect blanks and masks. It does not make the blank itself. The claim's own text lists inspection, not blank production.",
+    "source": {
+     "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
+     "says": "Not opened. The on-file page is financial results only. Prior knowledge: ACTIS A200HiT/A300 are inspection tools.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "EUV actinic mask and blank inspection systems",
+    "better_node": "actinic-blank-inspection"
+   }
+  },
+  {
+   "name": "Entegris",
+   "status": "public",
+   "exchange": "NASDAQ",
+   "ticker": "ENTG",
+   "country": "US",
+   "sec_filer": true,
+   "makes": "Filtration, packaging and dispense for photoresist; process and CMP chemicals",
+   "new_to_engine": false,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+     "says": "Liquid filtration, high-purity packaging and dispense systems for photoresists",
+     "class": "verified",
+     "date": "2026-02-11"
+    }
+   ],
+   "node_id": "euv-photoresist-chemicals",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001101302",
+   "product_check": "refuted",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+    "says": "Entegris 10-K: liquid filtration, high-purity packaging and dispense systems for photoresists, plus formulated cleaning and selective etch chemistries. It does not say it makes photoresist; it handles and filters it. SkyWater lists an Entegris subsidiary for process and CMP chemicals.",
+    "class": "verified",
+    "source_type": "sec_filing",
+    "date": "2026-02-11"
+   },
+   "listing_check": "NASDAQ:ENTG (consistent with SEC filings; still listed)",
+   "corrections": "Reclassify under high-purity process chemicals, filtration and dispense, not resist chemistry. Note: as a CMC Materials parent it also makes CMP slurries. Confirmation 2026-12-11: makes Photoresist filtration, high-purity packaging and dispense systems; formulated post-etch cleaning and selective etch chemistries, not this part; listed under resist-purification-filtration instead.",
+   "class_corrections": [
+    "Verified for filtration, packaging and process chemicals; NOT a photoresist maker"
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "I opened the Entegris 10-K. It lists filtration, high-purity packaging (NOWPak) and dispense systems for photoresists, plus formulated cleaning and selective etch chemistries. It does not say Entegris makes photoresist, so it handles resist and does not make it.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+     "says": "Liquid filtration, high-purity packaging and high-precision dispense systems that ensure pure, accurate and uniform distribution of contamination-free photoresists onto the wafer",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Photoresist filtration, high-purity packaging and dispense systems; formulated post-etch cleaning and selective etch chemistries",
+    "better_node": "resist-purification-filtration"
+   }
+  },
+  {
+   "name": "Jingrui Electronic Materials (晶瑞电材)",
+   "status": "public",
+   "exchange": "SZSE",
+   "ticker": "300655",
+   "country": "China",
+   "makes": "i-line, KrF, small-batch ArF resists; high-purity wet chemicals",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
+     "says": "ArF/KrF small-batch sales; resist 80-90% i-line and broadband negative",
+     "class": "hypothesis",
+     "date": "2026-09-24"
+    }
+   ],
+   "node_id": "euv-photoresist-chemicals",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://finance.eastmoney.com/a/202609243883866719.html",
+    "says": "Mostly i-line and broadband negative resist, small-batch ArF/KrF (snippet only). Not an SEC filer.",
+    "class": "hypothesis",
+    "source_type": "news",
+    "date": "2026-09-24"
+   },
+   "listing_check": "SZSE:300655 (not verified)",
+   "corrections": "Not a meaningful ArF/EUV supplier on this evidence; high-purity wet chemicals is the stronger claim but also unsourced. Confirmation 2026-12-11: makes i-line/broadband resists and semiconductor-grade wet chemicals, not this part; listed under semi-grade-acids-solvents-wet-chem instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The evidence on file says most of its resist is i-line and broadband negative resist, with small-batch KrF/ArF. I opened no primary source. It is better known for ultra-pure wet chemicals (hydrogen peroxide, ammonia, acids) than for ArF or EUV resist. This is from memory.",
+    "source": {
+     "url": "https://finance.eastmoney.com/a/202609243883866719.html",
+     "says": "ArF/KrF small-batch sales; resist 80-90% i-line and broadband negative",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "i-line/broadband resists and semiconductor-grade wet chemicals",
+    "better_node": "semi-grade-acids-solvents-wet-chem"
+   }
+  },
+  {
+   "name": "Anji Microelectronics",
+   "status": "public",
+   "ticker": "688019",
+   "exchange": "SSE STAR",
+   "country": "China",
+   "makes": "CMP slurries (copper, dielectric) and post-CMP cleaners",
+   "evidence": [
+    {
+     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+     "says": "Search snippet: Anji named among firms with rapid H1-2026 growth.",
+     "class": "hypothesis",
+     "date": "2026-08-29",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+    "says": "Search snippet only.",
+    "class": "hypothesis",
+    "source_type": "web_snippet",
+    "date": "2026-08-29"
+   },
+   "listing_check": "SSE STAR:688019",
+   "corrections": "Snippet only; CMP slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP slurries (copper, barrier, dielectric) and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Anji is known for CMP slurries and cleaning chemicals, which are consumables. The node asks for CMP tools, plasma activation modules and metrology. No primary source could be opened because the search budget was exhausted.",
+    "source": {
+     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+     "says": "Own knowledge: Anji Microelectronics (688019) makes CMP slurries and functional wet chemicals. The page on file is a news snippet about H1-2026 growth only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP slurries (copper, barrier, dielectric) and post-CMP cleaning chemicals",
+    "better_node": "cmp-consumables"
+   }
+  },
+  {
+   "name": "DuPont / Qnity Electronics (CMP pads and slurries)",
+   "status": "public",
+   "ticker": "DD",
+   "exchange": "NYSE",
+   "country": "US",
+   "makes": "CMP pads (IC1000/Dow legacy) and slurries; the electronics business was to be spun out as Qnity (ticker to be checked)",
+   "evidence": [
+    {
+     "url": "https://faxiangongchang.com/reports/china-cmp-pad-slurry-2026",
+     "says": "Search title: CMP pad market from Dow monopoly to Dinglong and Anji domestic substitution.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001666700",
+   "sec_filer": true,
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000058/exhibit991enrschedules-3q26.htm",
+    "says": "DuPont completed separation of its Electronics Business into independent public company Qnity Electronics, Inc. on 2025-11-01.",
+    "class": "verified",
+    "source_type": "sec_filing",
+    "date": "2026-11-03"
+   },
+   "listing_check": "NYSE:Q (Qnity Electronics, Inc.; ticker from own knowledge, verify)",
+   "corrections": "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing. Confirmation 2026-12-11: makes CMP pads and slurries (consumables), not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The CMP pad and slurry business moved to Qnity Electronics in the 1 Nov 2025 separation, per the SEC exhibit on file, so NYSE:DD is the wrong listing. Pads and slurries are consumables, not CMP tools or plasma modules.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000058/exhibit991enrschedules-3q26.htm",
+     "says": "DuPont completed separation of its Electronics Business into independent public company Qnity Electronics, Inc. on 2025-11-01.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP pads and slurries (consumables)",
+    "better_node": "cmp-consumables"
+   }
+  },
+  {
+   "name": "Ebara Corporation",
+   "status": "public",
+   "ticker": "6361",
+   "exchange": "TSE",
+   "country": "Japan",
+   "makes": "CMP polishing tools with integrated post-CMP clean; major CMP tool maker with Applied",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+     "says": "Not a source on Ebara; Ebara is named as CMP maker in the engine map (wfe-deposition-etch-cmp). Ticker and CMP products from own knowledge.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+    "says": "Cited URL does not mention Ebara; claim from own knowledge.",
+    "class": "hypothesis",
+    "source_type": "sec_filing",
+    "date": "2026-11-12"
+   },
+   "listing_check": "TSE:6361",
+   "corrections": "Evidence URL is irrelevant; needs Ebara primary source. Confirmation 2026-12-11: makes 300 mm CMP polishing tools with integrated post-CMP clean, not this part; listed under cmp-polishing-tools instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Ebara makes CMP polishers with integrated post-CMP clean (the engine map lists it under cmp-tools). That is the CMP planarization step. I could not open a source, and hybrid-bond-specific CMP, plasma activation and metrology are not confirmed, so it is related and not exact.",
+    "source": {
+     "url": "https://www.ebara.com/en/",
+     "says": "Own knowledge: Ebara's Precision Machinery segment makes CMP systems for semiconductor wafers. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "300 mm CMP polishing tools with integrated post-CMP clean",
+    "better_node": "cmp-polishing-tools"
+   }
+  },
+  {
+   "name": "Fujifilm Holdings (Fujifilm Electronic Materials)",
+   "status": "public",
+   "ticker": "4901",
+   "exchange": "TSE",
+   "country": "Japan",
+   "makes": "Advanced-packaging CMP slurry for hybrid bonding, buffing cleaner, post-CMP cleaners; claims top share in copper-interconnect CMP slurry",
+   "evidence": [
+    {
+     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+     "says": "Search snippet: launched hybrid bonding CMP slurry Sept 2025; slurry plants Arizona, Hsinchu, Tainan, Cheonan, Kumamoto.",
+     "class": "hypothesis",
+     "date": "2025-09",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+    "says": "Snippet: hybrid bonding CMP slurry launched Sept 2025; not opened.",
+    "class": "hypothesis",
+    "source_type": "company_release",
+    "date": "2025-09"
+   },
+   "listing_check": "TSE:4901",
+   "corrections": "Company release URL is plausible primary source but unopened; open to upgrade. Confirmation 2026-12-11: makes CMP slurry for hybrid bonding, buffing cleaner and post-CMP cleaners, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The search snippet on file says Fujifilm launched a hybrid-bonding CMP slurry in Sept 2025. I could not open the page (host blocked). A slurry is a consumable and not the CMP tool, plasma or metrology step in the part, so related.",
+    "source": {
+     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+     "says": "Search snippet only: Fujifilm launched hybrid bonding CMP slurry in Sept 2025. Page could not be fetched.",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP slurry for hybrid bonding, buffing cleaner and post-CMP cleaners",
+    "better_node": "cmp-consumables"
+   }
+  },
+  {
+   "name": "Fujimi Incorporated",
+   "status": "public",
+   "ticker": "5384",
+   "exchange": "TSE",
+   "country": "Japan",
+   "makes": "Polishing slurries and abrasive powders (silica, alumina), including CMP slurries",
+   "evidence": [
+    {
+     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+     "says": "Own knowledge; no hybrid-bond source found.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+    "says": "Fujifilm page is not about Fujimi; own knowledge only.",
+    "class": "hypothesis",
+    "source_type": "web_snippet",
+    "date": "2026"
+   },
+   "listing_check": "TSE:5384",
+   "corrections": "Wrong evidence URL (Fujifilm, not Fujimi). Known to engine tagged under gas-turbines chain; tag as ai-chips too. Confirmation 2026-12-11: makes CMP polishing slurries and abrasive powders (silica, alumina), not this part; listed under cmp-abrasive-particles-ceria-silica instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Fujimi makes polishing slurries and abrasive powders (silica, alumina) for CMP and lapping, which are consumables and upstream inputs. No source for hybrid-bond tools, plasma or metrology was found.",
+    "source": {
+     "url": "https://www.fujimiinc.co.jp/english/",
+     "says": "Own knowledge: Fujimi supplies polishing compounds and abrasives for semiconductor wafers and CMP. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP polishing slurries and abrasive powders (silica, alumina)",
+    "better_node": "cmp-abrasive-particles-ceria-silica"
+   }
+  },
+  {
+   "name": "Hubei Dinglong",
+   "status": "public",
+   "ticker": "300054",
+   "exchange": "SZSE",
+   "country": "China",
+   "makes": "CMP polishing pads and slurries/cleaners",
+   "evidence": [
+    {
+     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+     "says": "Search snippet: Dinglong, Anji and others reported rapid H1-2026 sales and profit growth from new products and customers.",
+     "class": "hypothesis",
+     "date": "2026-08-29",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+    "says": "Search snippet only: rapid H1-2026 growth.",
+    "class": "hypothesis",
+    "source_type": "web_snippet",
+    "date": "2026-08-29"
+   },
+   "listing_check": "SZSE:300054",
+   "corrections": "Aggregator snippet only; CMP pad/slurry maker per own knowledge. Confirmation 2026-12-11: makes CMP polishing pads, slurries and cleaners, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Dinglong is the main Chinese maker of CMP polishing pads, plus slurries and cleaners. These are consumables, not CMP tools, plasma modules or metrology. The only source on file is a growth snippet.",
+    "source": {
+     "url": "https://www.cnfin.com/gs-lb/detail/20260829/4462305_1.html",
+     "says": "Snippet: Dinglong, Anji and others reported rapid H1-2026 sales and profit growth from new products and customers.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP polishing pads, slurries and cleaners",
+    "better_node": "cmp-consumables"
+   }
+  },
+  {
+   "name": "Hwatsing Technology (Huahai Qingke)",
+   "status": "public",
+   "ticker": "688120",
+   "exchange": "SSE STAR",
+   "country": "China",
+   "makes": "China's leading CMP equipment maker, plus thinning and cleaning tools; hybrid-bond-specific CMP not confirmed",
+   "evidence": [
+    {
+     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
+     "says": "SSE disclosure for code 688120 (Hwatsing): fundraising projects for IC equipment base, ion implant and thinning development.",
+     "class": "hypothesis",
+     "date": "2026-06-26",
+     "source_type": "exchange_filing"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
+    "says": "SSE disclosure for 688120; content not opened. CMP tool maker per own knowledge.",
+    "class": "hypothesis",
+    "source_type": "exchange_filing",
+    "date": "2026-06-26"
+   },
+   "listing_check": "SSE STAR:688120",
+   "corrections": "Not read; hybrid-bond CMP unconfirmed. Confirmation 2026-12-11: makes CMP polishing equipment with integrated cleaning, and wafer thinning tools, not this part; listed under cmp-polishing-tools instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Hwatsing makes 12-inch CMP tools with integrated clean, plus thinning equipment. That is the planarization step. Hybrid-bond-specific CMP, plasma activation and metrology are not shown, and the SSE disclosure on file was not opened.",
+    "source": {
+     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf",
+     "says": "SSE disclosure for 688120 (Hwatsing) about fundraising projects for IC equipment; content not opened.",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP polishing equipment with integrated cleaning, and wafer thinning tools",
+    "better_node": "cmp-polishing-tools"
+   }
+  },
+  {
+   "name": "KLA Corporation",
+   "status": "public",
+   "ticker": "KLAC",
+   "exchange": "NASDAQ",
+   "country": "US",
+   "makes": "Inspection and metrology (large cap)",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
+     "says": "Own knowledge; named on engine map.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0000319201",
+   "sec_filer": true,
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
+    "says": "Onto 10-K, not KLA. Own knowledge.",
+    "class": "hypothesis",
+    "source_type": "sec_filing",
+    "date": "2026-02-24"
+   },
+   "listing_check": "NASDAQ:KLAC",
+   "corrections": "Generic metrology; weak fit for prep node. Confirmation 2026-12-11: makes Wafer inspection and metrology systems, not this part; listed under wafer-inspection-metrology instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, KLA makes wafer inspection and metrology tools, which fit only the metrology element of the part. It does not make CMP or plasma activation. No source was opened, since the one on file is Onto's 10-K.",
+    "source": {
+     "url": "https://www.kla.com/",
+     "says": "Own knowledge: KLA makes process-control, inspection and metrology equipment for wafers and advanced packaging. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wafer inspection and metrology systems",
+    "better_node": "wafer-inspection-metrology"
+   }
+  },
+  {
+   "name": "Merck KGaA (EMD Electronics, Versum CMP slurries)",
+   "status": "public",
+   "ticker": "MRK",
+   "exchange": "XETRA",
+   "country": "Germany",
+   "makes": "CMP slurries and post-CMP cleaners via Versum Materials",
+   "evidence": [
+    {
+     "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+     "says": "Own knowledge; not confirmed for hybrid bonding.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.fujifilm.com/jp/en/news/hq/12973",
+    "says": "Fujifilm page irrelevant to Merck; own knowledge only.",
+    "class": "hypothesis",
+    "source_type": "web_snippet",
+    "date": "2026"
+   },
+   "listing_check": "XETRA:MRK",
+   "corrections": "Evidence URL irrelevant. Confirmation 2026-12-11: makes CMP slurries and post-CMP cleaning chemicals, not this part; listed under cmp-consumables instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From own knowledge, Merck's electronics unit sells CMP slurries and post-CMP cleaners, including those from the Versum acquisition. These are consumables and not the CMP tool, plasma or metrology steps. The Fujifilm page on file is irrelevant.",
+    "source": {
+     "url": "https://www.merckgroup.com/en",
+     "says": "Own knowledge: Merck KGaA's Electronics business (EMD Electronics) supplies CMP slurries and cleaning chemistries via Versum Materials. Not verified on a page in this session.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CMP slurries and post-CMP cleaning chemicals",
+    "better_node": "cmp-consumables"
+   }
+  },
+  {
+   "name": "Park Systems",
+   "status": "public",
+   "ticker": "140860",
+   "exchange": "KOSDAQ",
+   "country": "South Korea",
+   "makes": "Atomic force microscopy and CMP-profile metrology for nm-level surface flatness and dishing",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
+     "says": "Named in the engine map under wafer-inspection-metrology; ticker and AFM product from own knowledge.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
+    "says": "Camtek filing; not about Park. Own knowledge.",
+    "class": "hypothesis",
+    "source_type": "sec_filing",
+    "date": "2026-03-19"
+   },
+   "listing_check": "KOSDAQ:140860",
+   "corrections": "AFM metrology, not prep; weak fit. Confirmation 2026-12-11: makes Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation, not this part; listed under wafer-inspection-metrology instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Park Systems is an AFM maker, so it covers only the metrology slice of this bundled part. Web access was blocked in this session, so I could not open a Park product page; this rests on own knowledge.",
+    "source": {
+     "url": "https://www.parksystems.com",
+     "says": "No page opened (network blocked). Own knowledge: Park Systems makes AFMs for nm-level roughness and CMP profile metrology.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry or plasma activation",
+    "better_node": "wafer-inspection-metrology"
+   }
+  },
+  {
+   "name": "SUSS MicroTec",
+   "status": "public",
+   "ticker": "SMHN",
+   "exchange": "XETRA",
+   "country": "Germany",
+   "makes": "Wafer bonders with plasma activation modules and cleaning for hybrid bonding",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm",
+     "says": "Named in the engine map (tc-hybrid-bonders); product from own knowledge.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm",
+    "says": "Entegris exhibit irrelevant; own knowledge.",
+    "class": "hypothesis",
+    "source_type": "sec_filing",
+    "date": "2026-11-10"
+   },
+   "listing_check": "XETRA:SMHN",
+   "corrections": "Bonder maker with plasma activation; bonder node is better fit. Confirmation 2026-12-11: makes Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology, not this part; listed under plasma-activation-modules instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "SUSS makes bonders with plasma activation and cleaning, which is one step of this part, not CMP planarization or wafer metrology. Not verified: web access was blocked.",
+    "source": {
+     "url": "https://www.suss.com",
+     "says": "No page opened (network blocked). Own knowledge: SUSS XBS300 and bond-cluster tools offer plasma activation for hybrid bonding.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalone metrology",
+    "better_node": "plasma-activation-modules"
+   }
+  },
+  {
+   "name": "Tokyo Electron",
+   "status": "public",
+   "ticker": "8035",
+   "exchange": "TSE",
+   "country": "Japan",
+   "makes": "Wafer bonders with surface activation, cleaning and CMP-adjacent tools (large cap)",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+     "says": "Named in the engine map; product from own knowledge.",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "hybrid-bond-prep-cmp-plasma",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+    "says": "Applied Materials release; not about TEL. Own knowledge.",
+    "class": "hypothesis",
+    "source_type": "sec_filing",
+    "date": "2026-11-12"
+   },
+   "listing_check": "TSE:8035",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "TEL's relevant product is a bonder with a surface-activation step, not CMP planarization or hybrid-bond metrology. Not verified: web access was blocked.",
+    "source": {
+     "url": "https://www.tel.com",
+     "says": "No page opened (network blocked). Own knowledge: TEL sells Synapse wafer bonders with surface modification; CMP is mainly Applied Materials and Ebara.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known",
+    "better_node": "plasma-activation-modules"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known, not this part; listed under plasma-activation-modules instead."
+  },
+  {
+   "name": "Minebea Mitsumi",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "6479",
+   "country": "Japan",
+   "makes": "Precision small motors and encoders",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.trendforce.com/news/2026/11/26/news-fc-bga-equipment-lead-times-reportedly-jump-fivefold-to-30-months/",
+     "says": "Own knowledge (hypothesis).",
+     "class": "hypothesis"
+    }
+   ],
+   "node_id": "japanese-servo-motors-controllers",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001034983",
+   "sec_filer": true,
+   "product_check": "unverified",
+   "listing_check": "TSE:6479",
+   "corrections": "Small motors and encoders, not clearly servo drives; weak fit. Confirmation 2026-12-11: makes Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines, not this part; listed under precision-servo-motors-encoders instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Minebea Mitsumi is mainly a small-motor, bearing and sensor maker, not a maker of matched servo motor, amplifier and controller sets. Not verified: web access was blocked.",
+    "source": {
+     "url": "https://www.minebeamitsumi.com",
+     "says": "No page opened (network blocked). Own knowledge: precision small motors, bearings and sensors.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive lines",
+    "better_node": "precision-servo-motors-encoders"
+   }
+  },
+  {
+   "name": "AGC Inc.",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "5201",
+   "makes": "Synthetic quartz glass and ceramics (hypothesis)",
+   "country": "Japan",
+   "confidence": "low",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+     "says": "Corning lists AGC Inc. as principal competitor in glass/ceramic substrates; semiconductor quartz role is hypothesis",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-02-12"
+    }
+   ],
+   "node_id": "precision-ceramics-esc-quartz-parts",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From general knowledge AGC supplies synthetic quartz glass material and mask-blank substrates. That is an input or substrate, not fabricated etch or deposition chamber parts or electrostatic chucks. The on-file Corning filing does not support the claim, and no primary source was opened.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+     "says": "Corning lists AGC Inc. as principal competitor in glass/ceramic substrates; semiconductor quartz role is hypothesis",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Synthetic fused silica and quartz glass material and blanks, plus ceramics via AGC Ceramics (refractories); not shown to make fabricated ESCs, rings or chamber parts",
+    "better_node": "fused-silica-ule-substrates"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Synthetic fused silica and quartz glass material and blanks, plus ceramics via AGC Ceramics (refractories); not shown to make fabricated ESCs, rings or chamber parts, not this part; listed under fused-silica-ule-substrates instead."
   }
  ],
  "customer_investments": [

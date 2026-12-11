@@ -22249,7 +22249,20 @@
      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-8/2026-08-29/12565302.PDF"
     }
    ],
-   "verified_on": "2026-12-04"
+   "verified_on": "2026-12-04",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened (Chinese news pages in the file were not fetched). From memory Yingliu makes hot-section castings and supplies Siemens Energy, which is plausible. It is unclear whether it supplies finished, coated airfoils or castings. The listing is likely wrong in the name: it is Anhui Yingliu, SSE:603308.",
+    "source": {
+     "url": "https://news.qq.com/rain/a/20260424A07FAD00",
+     "says": "Yingliu is Siemens Energy's sole China supplier of F/H-class turbine blades (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Azad Engineering",
@@ -22369,7 +22382,20 @@
    ],
    "verified_on": "2026-12-04",
    "sec_filer": false,
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. File evidence is trade press and a blog on an MHI nozzle vane contract. I could not confirm whether Azad delivers finished, cooled and coated airfoils or only machined segments, which may be a near miss. The airfoil-machining node might fit better.",
+    "source": {
+     "url": "https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html",
+     "says": "Azad stock up [withheld] after order win from Japan's Mitsubishi (existing file evidence, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Consolidated Precision Products (CPP)",
@@ -22515,11 +22541,25 @@
      "date": "2026-03-02"
     }
    ],
-   "verdict": "not_checked",
+   "verdict": "keep_flagged",
    "node_id": "rotor-wheels-discs-shafts",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Berkshire's 10-K says PCC uses forging processes to make components for aerospace and power generation, but it does not name gas turbine discs, wheels or shafts. Per the claim, PCC supplies rough-machined forgings and final machining is usually at the OEM, so the finished part is not confirmed. The PCC website was unreachable.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+     "says": "PCC uses forging processes to manufacture components for the aerospace and power generation markets. PCC manufactures high-performance, nickel-based alloys, as well as titanium alloys and products.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Forged superalloy and titanium components for aerospace and power generation (rough forgings)"
+   }
   },
   {
    "name": "Howmet Aerospace",
@@ -22613,7 +22653,20 @@
    "ticker": "BRK-B",
    "exchange": "NYSE",
    "product_revenue_share": "Immaterial to Berkshire; not separately disclosed.",
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Berkshire 10-K quote on file says PCC makes investment castings for aerospace and power and energy, but does not name SX/DS/equiaxed airfoils. The PCC Airfoils site was blocked. Likely true, not confirmed.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+     "says": "PCC manufactures complex metal components and provides high-quality investment castings, forgings, fasteners and aerostructures for critical aerospace and power and energy applications.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "DPC Holdings PLC (Doncasters)",
@@ -22878,7 +22931,20 @@
    ],
    "verified_on": "2026-12-04",
    "product_revenue_share": "unknown",
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "News snippets say Yingliu is Siemens Energy's China supplier of F/H-class blades, which is plausible for vacuum investment castings. No company filing or product page was opened, and it is unclear whether the blades are finished airfoils or castings.",
+    "source": {
+     "url": "https://news.qq.com/rain/a/20260424A07FAD00",
+     "says": "Siemens Energy's sole China supplier of F/H-class turbine blades; two-engine orders >RMB2bn in 2025 (snippet on file, not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "PTC Industries / Aerolloy Technologies",
@@ -22923,7 +22989,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only undated trade press on file (VIM ingots and large castings). Nothing shows SX or DS blade casting; it may be ingot or large equiaxed casting only. Not verified.",
+    "source": {
+     "url": "https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/",
+     "says": "Aerolloy VIM facility for superalloy ingots and investment castings including industrial gas turbine applications (from file, not re-opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Rangeview (private)",
@@ -23175,11 +23254,25 @@
      "date": "2026-03-02"
     }
    ],
-   "verdict": "not_checked",
+   "verdict": "keep_flagged",
    "node_id": "superalloy-master-alloy",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "I opened the Berkshire Hathaway 10-K. It says PCC makes nickel, titanium and cobalt alloys in all standard mill forms, including specialty alloys used to produce investment castings and forgings. That fits superalloy remelt stock for castings and forgings. The filing does not name VIM or Cannon-Muskegon, which I know from my own knowledge as PCC's VIM master-heat maker, so this is somewhat less than a perfect match.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+     "says": "PCC also manufactures ... nickel, titanium and cobalt alloys in all standard mill forms, including specialty alloys used to produce investment castings and forgings for the aerospace, chemical processing, oil and gas, pollution control and other industries",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "The Berkshire 10-K loads and the quote is accurate. It says PCC makes nickel, titanium and cobalt alloys in all standard mill forms, including specialty alloys used to produce castings and forgings. That is generic. The filing does not mention master alloy, master heat, VIM remelt stock, Special Metals or Cannon-Muskegon. Mill-form alloys such as bar, billet and sheet are not the same thing as superalloy master alloy (the remelt stock for castings), which is the part named. The claim relies on outside knowledge, not the page. PCC may well make master heats through those units, but this source does not show it. This is at most a related product, so the 'exact' verdict is not supported."
+   }
   },
   {
    "name": "PTC Industries / Aerolloy Technologies",
@@ -23221,7 +23314,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only trade press on file, and the page could not be opened. It reports a VIM facility commissioned for superalloy ingots, which is not proof of qualified production of the cast and wrought grades named. Needs a company or exchange filing showing shipments.",
+    "source": {
+     "url": "https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/",
+     "says": "Aerolloy commissions VIM facility for superalloy ingots and large investment castings (headline as on file; page not opened by me)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Carpenter Technology Corporation",
@@ -23262,7 +23368,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The SEC fetch returned no matching text and web search was unavailable. From my knowledge Carpenter vacuum-induction-melts nickel and cobalt alloys, but sells mainly wrought billet, bar and powder. Selling cast-grade remelt bar or master alloy is not shown. The quote on file about gas turbine demand does not say which product forms it ships.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/17843/000001784326000034/crs-20260630.htm",
+     "says": "Fiscal year 2026 results reflect higher demand in the power generation sub-market for both new and refurbished industrial gas turbines (as quoted on file, not re-verified by me).",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ATI Inc. (ATI Ladish / Forged Products)",
@@ -23449,7 +23568,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The JSW site did not resolve and searches were unavailable. The July 2026 disclosure on file mentions Muroran forging expansion but not gas-turbine use. JSW is known to make large rotor shafts for generators and turbines, but this is own knowledge only.",
+    "source": {
+     "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf",
+     "says": "Expanding steel forging capacity at Muroran including a forging manipulator and remelting equipment; gas turbine use not stated (as recorded on file, not re-opened).",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "SIFCO Industries",
@@ -23531,7 +23663,21 @@
    "node_id": "large-forgings",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence on file is trade press about a new 4,500/5,100 t open-die forging system with trials from 2026-03-31 and an aerospace focus. That is a new press and not shown production of large IGT rotor forgings. I did not open a primary source.",
+    "source": {
+     "url": "https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system",
+     "says": "Aerolloy new 4,500/5,100 t open-die forging system, trials from 2026-03-31; aerospace focus (as recorded on file, not re-opened).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Aerospace open-die forgings from a new press (trials 2026), not large power-turbine rotor forgings"
+   }
   },
   {
    "name": "Howmet Aerospace (rolled rings)",
@@ -23578,7 +23724,21 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The FY2025 10-K shows Howmet makes seamless rolled rings and jet-engine disk forgings, plus airfoils for industrial gas turbines. It does not describe large IGT wheels, discs or generator rotors. Rolled rings are adjacent to the named part and are not heavy rotor forgings.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "produces components primarily for aircraft engines and industrial gas turbines, including airfoils and seamless rolled rings ... forged jet engine components (e.g., jet engine disks)",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Seamless rolled superalloy rings and forged jet-engine disks, with castings for industrial gas turbines"
+   }
   },
   {
    "name": "Molymet (Molibdenos y Metales)",
@@ -23642,7 +23802,20 @@
     "research"
    ],
    "capacity": "About 40 t/yr nameplate (map record)",
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Molymet is widely known as the largest primary rhenium producer, selling ammonium perrhenate and metal pellets, and the Argus article on file says so. I could not open a primary Molymet page or filing, since the host did not resolve. Trade press only and own knowledge, so not marked exact. The prior is strongly positive.",
+    "source": {
+     "url": "https://www.argusmedia.com/ja/news-and-insights/latest-market-news/2781413-molymet-maritime-house-sign-re-recycling-mou-update",
+     "says": "Molymet is the largest primary producer (~40 t/yr nameplate); recycling MOU with Maritime House",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Centerra Gold (Langeloth Metallurgical Facility)",
@@ -23773,7 +23946,20 @@
    "node_id": "yttria-ysz-powder",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "My recollection is that Oerlikon Metco sells YSZ thermal spray powders (Metco 204 series), but I could not open a product page. The on-file Reuters article says only that Oerlikon recycles yttrium. Exact is withheld without an opened primary source.",
+    "source": {
+     "url": "https://www.mining.com/web/rare-earth-shortages-worsen-in-us-aerospace-chips-despite-trade-truce/",
+     "says": "Reuters: coatings makers rationing; GE Vernova says yttrium is a daily focus; Oerlikon recycling yttrium",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ReElement Technologies",
@@ -23921,7 +24107,20 @@
    "node_id": "ceramic-cores-shell",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The earnings-call summary says H1'26 Technical Ceramics growth was led by ceramic cores for turbine blades. Certech trade articles also describe silica/alumina-type injection-molded cores for aerospace and IGT. The primary Morgan pages were blocked, so I did not open them. The IGT share is unknown.",
+    "source": {
+     "url": "https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights",
+     "says": "Morgan Technical Ceramics H1'26 revenue +7.8% cc led by ceramic cores for turbine blades; investing in capacity",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Howmet Aerospace (captive cores)",
@@ -23968,7 +24167,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence is trade-press saying Howmet expanded ceramic core capacity at Morristown and Whitehall. That is supporting evidence only. The Howmet 10-K could not be fetched because the host is blocked, so there is no primary source.",
+    "source": {
+     "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394",
+     "says": "Howmet expanding ceramic cores plant in Morristown TN; Whitehall MI expansion to produce cores for jet engines and gas turbines",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "DPC Holdings (Doncasters, captive cores)",
@@ -24033,7 +24245,20 @@
      "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
     }
    ],
-   "verified_on": "2026-12-04"
+   "verified_on": "2026-12-04",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "A search summary of Doncasters' Bochum pages lists ceramic core production among its in-house processes. Large-core capability was only planned (new hall due end-2026), so the 'large cores and shells' claim is unconfirmed. Doncasters hosts were blocked, so I opened no primary page.",
+    "source": {
+     "url": "https://www.doncasters.com/?p=6743",
+     "says": "Bochum: vacuum investment casting SX/DS/CC products, heat treatment, hot isostatic pressing, ceramic core production, and mastermelt alloy production. New hall to introduce large core manufacturing capabilities.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "PCC Airfoils (captive)",
@@ -24060,7 +24285,20 @@
    "node_id": "ceramic-cores-shell",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The Berkshire 10-K quote only says investment casting uses ceramic molds and does not name cores. No PCC primary page was opened. PCC Airfoils very likely makes cores in-house, but that is not shown here.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+     "says": "Investment casting technology involves a multi-step process that uses ceramic molds (cores not named explicitly)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ALD Vacuum Technologies (AMG Critical Materials)",
@@ -28377,7 +28615,20 @@
     "source_type": "company_site"
    },
    "listing_check": "Euronext Amsterdam:AMG via parent AMG Critical Materials N.V.; parent listing not re-verified against exchange filing",
-   "corrections": "Search found ALD is the AMG Engineering division making turbine blade coating and crystallization furnaces, but no source describing DS/SX or LMC furnaces specifically. Backlog and Hanau expansion claims are hypothesis (snippet/trade press). No market cap found."
+   "corrections": "Search found ALD is the AMG Engineering division making turbine blade coating and crystallization furnaces, but no source describing DS/SX or LMC furnaces specifically. Backlog and Hanau expansion claims are hypothesis (snippet/trade press). No market cap found.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I believe ALD (AMG Engineering) builds VIM, VAR, ESR and DS/SX furnaces, but I could not open ALD or AMG pages (web search budget exhausted, hosts blocked). Exact needs a primary source I opened, and the on-file items are search summaries or press only.",
+    "source": {
+     "url": "https://amg-nv.com/wp-content/uploads/AMG-Fact-Sheet_AMG-Engineering_230607.pdf",
+     "says": "AMG fact sheet (2023): vacuum metallurgical processes allow large-scale mass production of turbine blades; ALD is AMG Engineering (search summary, not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Consarc Corporation",
@@ -28446,7 +28697,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "Xetra:TPE",
-   "corrections": "Evidence URL is SECO/WARWICK's homepage, unrelated to PVA TePla. DS/SX unconfirmed."
+   "corrections": "Evidence URL is SECO/WARWICK's homepage, unrelated to PVA TePla. DS/SX unconfirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The on-file sources are about SECO/WARWICK, not PVA TePla. PVA TePla is known for crystal growing, hard-metal and other vacuum furnaces, and I could not confirm DS/SX casting or VIM for turbine alloys. Web access was unavailable.",
+    "source": {
+     "url": "https://www.secowarwick.com/en/",
+     "says": "Not relevant to PVA TePla.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shenyang Vacuum Technology Institute and other Chinese builders",
@@ -28511,7 +28775,21 @@
      "status": "unverified",
      "note": "Purchase confirmed in 10-Q text but value, date and binding status not read; irrelevant to DS/SX."
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-Q shows ULVAC Korea supplies VIM and sintering furnaces for rare-earth work. That does not show DS/SX turbine-airfoil casting, VAR or ESR furnaces. VIM is general, but the DS/SX part is not shown.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm",
+     "says": "EMAT purchases vacuum induction melting furnaces and continuous vacuum sintering furnaces from ULVAC Korea for rare earth metal and magnet production.",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Vacuum induction melting and continuous vacuum sintering furnaces for rare-earth metal and magnet production"
+   }
   },
   {
    "name": "Morgan Advanced Materials (Certech)",
@@ -28555,7 +28833,20 @@
     "source_type": "company_release"
    },
    "listing_check": "LSE:MGAM (not checked for any 2025-2026 offer or delisting)",
-   "corrections": "Certech core making is plausible and company-sourced but I could not read the release; the 2019 AZoM item is trade press."
+   "corrections": "Certech core making is plausible and company-sourced but I could not read the release; the 2019 AZoM item is trade press.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search summaries of Certech and Morgan Technical Ceramics pages and trade articles consistently say it makes injection-molded P-52/P-57/P-59 ceramic cores for turbine airfoils (aero and IGT) in New Jersey and Pennsylvania. The company site was blocked, so I did not open a primary page. Likely a real merchant core maker. This is a duplicate of the Technical Ceramics entry.",
+    "source": {
+     "url": "https://www.azom.com/news.aspx?newsID=29562",
+     "says": "Certech offers cores made from its proprietary P-52 material, produced at sites in New Jersey and Pennsylvania; P-57 and P-59 for DS and single crystal applications, chemically leachable.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Noritake Co., Limited",
@@ -28594,7 +28885,20 @@
    "corrections": "Better source than the ipros.com aggregator, but still a snippet. 3D-printed cores R&D claim not verified. Needs the product page opened or a Japanese securities report (yuho).",
    "class_corrections": [
     "ipros aggregator hypothesis stays hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "A search summary of Noritake's own product page says it sells ceramic cores for precision casting of gas turbine and jet engine blades. The noritake.co.jp host was blocked, so I did not open it. Listing TSE:5331 matches my knowledge.",
+    "source": {
+     "url": "https://www.noritake.co.jp/eng/products/ceramic/middles/detail/113/",
+     "says": "Ceramic cores for precision casting used for gas turbine and jet engine moving and stationary blades (medium-pressure injection molded core)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Precision Castparts (PCC)",
@@ -28630,7 +28934,20 @@
    "class_corrections": [
     "Berkshire EDGAR index URL: verified -> hypothesis",
     "pccairfoils ceramics group page: verified -> hypothesis until opened"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The PCC ceramics page, as quoted by an earlier finder, says it produces injection-molded silica and alumina cores. The pccairfoils.com host was blocked, so I could not open it. This is a duplicate of the PCC Airfoils entry.",
+    "source": {
+     "url": "https://www.pccairfoils.com/business-units/ceramics-group/",
+     "says": "PCC ceramics operations produce injection molded silica and alumina cores for investment cast airfoils (per earlier finder, not opened).",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Chemours Co (calcined zircon)",
@@ -28794,7 +29111,20 @@
    "corrections": "Linde 10-K exhibit 21 (2026-02-25) confirms the subsidiaries 'Praxair Surface Technologies Montreal L.P.' and 'Linde Advanced Material Technologies Inc.' exist. That confirms the entities only, not hot-section coating products. Aviation Week marketplace page is an aggregator snippet. Whether Linde still owns this business (divestiture) unchecked.",
    "class_corrections": [
     "Subsidiary existence verified; product claim stays hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The file only shows the subsidiary exists and does 'surface enhancements'. From memory it sells MCrAlY/YSZ powders and applies turbine coatings, but I opened no product page, so it is not confirmed.",
+    "source": {
+     "url": "https://marketplace.aviationweek.com/company/praxair-surface-technologies-inc/",
+     "says": "Surface enhancements to gas turbine and airframe components; overhaul and repair (from file)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Oerlikon (Metco)",
@@ -28836,7 +29166,20 @@
     "Market cap [withheld] is hypothesis (aggregator)."
    ],
    "market_cap_date": null,
-   "market_cap_source": "withheld: not from a filing (full value in private/)"
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only an analyst note is on file. Metco is known for thermal spray powders and equipment; whether Oerlikon applies TBC to turbine parts could not be checked. If only powders and equipment, it would be a near miss.",
+    "source": {
+     "url": "https://www.edisongroup.com/spark/oerlikon-six-oerl-materials-strength-drives-fy26-guidance-upgrade/",
+     "says": "FY26 guidance upgrade driven by materials strength; H1 2026 orders up on aviation and power generation.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Bodycote",
@@ -28861,7 +29204,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.bodycote.com/?p=83324",
@@ -28871,7 +29214,22 @@
     "date": "2026-07"
    },
    "listing_check": "LSE:BOY (not re-verified)",
-   "corrections": "Heat treatment and HIP is not a hot-section coating product; coating capability for TBC unverified. The finder's own note says so. July 2026 capacity investment is a company-site claim not read here."
+   "corrections": "Heat treatment and HIP is not a hot-section coating product; coating capability for TBC unverified. The finder's own note says so. July 2026 capacity investment is a company-site claim not read here. Confirmation 2026-12-11: makes Heat treatment and HIP services for aerospace and IGT parts, not this part; listed under hip-services instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence on file is vacuum furnace and HIP capacity, which is heat treatment and HIP service, not TBC/MCrAlY/PtAl coating. Bodycote site could not be opened to check its coatings line.",
+    "source": {
+     "url": "https://www.bodycote.com/?p=83324",
+     "says": "July 2026 vacuum furnace and HIP capacity investment for IGT programmes (from file, not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Heat treatment and HIP services for aerospace and IGT parts",
+    "better_node": "hip-services"
+   }
   },
   {
    "name": "Sulzer",
@@ -28908,7 +29266,20 @@
    "corrections": "Evidence URL is the Howmet 10-K, which does not mention Sulzer. Claim from chain map only; no source read.",
    "class_corrections": [
     "Replace mismatched Howmet URL."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The source on file is a Honeywell filing and says nothing about Sulzer. Sulzer sold its Metco coatings business to Oerlikon in 2016. Whether its turbine repair services still apply TBC could not be checked.",
+    "source": {
+     "url": "https://www.sulzer.com/",
+     "says": "No page read. Own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tocalo",
@@ -28945,7 +29316,20 @@
    "corrections": "Evidence URL is Howmet 10-K; irrelevant. Thermal spray services plausible but gas turbine hot-section exposure unverified here.",
    "class_corrections": [
     "Replace mismatched Howmet URL."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source on file is an unrelated Howmet SEC filing. Web search budget was exhausted and fetches of tocalo.co.jp failed (host not allowed). My recollection is that Tocalo does thermal spray coating of power-generation parts, but I could not check TBC, MCrAlY or YSZ work.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "Not a Tocalo source; no usable evidence retrieved.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tosoh Corp",
@@ -28972,7 +29356,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "",
@@ -28981,10 +29365,25 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TYO:4042 (not re-verified; no filing or page read)",
-   "corrections": "Evidence URL is a Howmet 10-K that says nothing about Tosoh; the cited source is irrelevant. Tosoh is known as a yttria-stabilized zirconia powder maker (mostly for ceramics and dental), but I found no primary source that it sells thermal-spray or EB-PVD coating-grade powder. Not found in SEC full-text search (foreign non-filer). Web search budget was not spent on Tosoh.",
+   "corrections": "Evidence URL is a Howmet 10-K that says nothing about Tosoh; the cited source is irrelevant. Tosoh is known as a yttria-stabilized zirconia powder maker (mostly for ceramics and dental), but I found no primary source that it sells thermal-spray or EB-PVD coating-grade powder. Not found in SEC full-text search (foreign non-filer). Web search budget was not spent on Tosoh. Confirmation 2026-12-11: makes Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier, not this part; listed under yttria-ysz-powder instead.",
    "class_corrections": [
     "Original evidence marked hypothesis is fine but the URL is mismatched (Howmet 10-K); remove it."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From my own knowledge, Tosoh makes zirconia powders. That is an upstream input, not an applied TBC/bond-coat system. A powder maker is not a maker of the coating made from it. I could not open any Tosoh source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "No Tosoh source read; web fetch blocked.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier",
+    "better_node": "yttria-ysz-powder"
+   }
   },
   {
    "name": "Daiichi Kigenso Kagaku Kogyo (DKKK)",
@@ -29011,7 +29410,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://dempa-digital.com/?p=698828",
@@ -29021,10 +29420,25 @@
     "date": "2025-10-23"
    },
    "listing_check": "TYO:4082 (not re-verified)",
-   "corrections": "Japanese web search found DKKK zirconia powders (DURAZR-S series, calcia-stabilized HSY-0774 announced Oct 2025, ZSL108 zirconia sol Oct 2026) but nothing on thermal-spray or TBC-grade powder. Calcia-stabilized grade is explicitly a different grade (rare-earth free). Product for TBC unconfirmed.",
+   "corrections": "Japanese web search found DKKK zirconia powders (DURAZR-S series, calcia-stabilized HSY-0774 announced Oct 2025, ZSL108 zirconia sol Oct 2026) but nothing on thermal-spray or TBC-grade powder. Calcia-stabilized grade is explicitly a different grade (rare-earth free). Product for TBC unconfirmed. Confirmation 2026-12-11: makes Zirconium chemicals and zirconia ceramic powders, not this part; listed under zirconia-zircon-feedstock instead.",
    "class_corrections": [
     "Original evidence URL (Howmet 10-K) is unrelated; replace."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "DKKK makes zirconium chemicals and zirconia powders, an upstream input. It does not apply coating systems, and no TBC product was found.",
+    "source": {
+     "url": "https://dempa-digital.com/?p=698828",
+     "says": "Oct 2025: DKKK announced rare-earth-free zirconia ceramic material; no thermal barrier coating mention found (from file)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Zirconium chemicals and zirconia ceramic powders",
+    "better_node": "zirconia-zircon-feedstock"
+   }
   },
   {
    "name": "Saint-Gobain",
@@ -29111,7 +29525,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "",
@@ -29120,10 +29534,25 @@
     "source_type": "web_snippet"
    },
    "listing_check": "STO:SAND (not re-verified)",
-   "corrections": "Evidence URL is Howmet 10-K; irrelevant. Osprey gas-atomized alloy powders are plausible but MCrAlY specifically unverified here.",
+   "corrections": "Evidence URL is Howmet 10-K; irrelevant. Osprey gas-atomized alloy powders are plausible but MCrAlY specifically unverified here. Confirmation 2026-12-11: makes Gas-atomized MCrAlY and alloy powders, not this part; listed under mcraly-bond-coats instead.",
    "class_corrections": [
     "Replace mismatched Howmet URL."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Osprey makes gas-atomized alloy powders. That is an input to bond coats, not the applied coating system. No source was opened, so this rests on memory.",
+    "source": {
+     "url": "https://www.materials.sandvik/",
+     "says": "No page read. Own knowledge: Osprey is a gas-atomized metal powder line.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Gas-atomized MCrAlY and alloy powders",
+    "better_node": "mcraly-bond-coats"
+   }
   },
   {
    "name": "SECO/WARWICK S.A. (includes Retech Systems)",
@@ -30386,7 +30815,20 @@
    "corrections": "Duplicate of Oerlikon (Metco). No primary evidence gathered; the cited Energy Fuels exhibit is unrelated. Merge with the other Oerlikon entry.",
    "class_corrections": [
     "Replace mismatched Energy Fuels URL."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Same company as the previous claim (Oerlikon Metco, SIX:OERL), a duplicate entry. No direct evidence on file, and I could not fetch any. It likely makes YSZ spray powders, but this is unverified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326001182/exhibit99-2.htm",
+     "says": "No direct evidence gathered; maker listed in existing chain map only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Saint-Gobain, Tosoh, Daiichi Kigenso (existing node makers)",
@@ -31782,7 +32224,20 @@
    "corrections": "Trade press on a JV plan, not a statement of current yttrium output.",
    "class_corrections": [
     "JV line: management_projection, not hypothesis; current output unverified"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file is a planned JV separation line, which is a plan and not production. I could not run a search for it (the search budget ran out). From my own knowledge, the company is mainly a light rare earth (La, Ce, Pr, Nd) producer, so 99.9%+ yttrium oxide is unconfirmed.",
+    "source": {
+     "url": "https://news.metal.com/newscontent/103123160/China-Northern-Rare-Earth-Plans-to-Invest-153-Million-to-Establish-a-Joint-Venture-with-Jinlong-Rare-Earth-to-Build-a-5000-mt-Rare-Earth-Oxide-Separation-Production-Line-Project",
+     "says": "JV separation line planned for full oxide range incl. yttrium",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "China Rare Earth Resources and Technology",
@@ -31816,7 +32271,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "SZSE:000831",
-   "corrections": "Evidence is a title only; names not confirmed."
+   "corrections": "Evidence is a title only; names not confirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No search was possible (budget ran out) and no primary source was opened. From my own knowledge, the company processes southern ionic-clay heavy rare earths, where yttrium is a major fraction, so it plausibly makes yttrium oxide. That is not verified.",
+    "source": {
+     "url": "https://rareearthexchanges.com/news/china-yttrium-separation-export-pricing/",
+     "says": "Title only: China yttrium separation export pricing; company not confirmed.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Xiamen Tungsten (Jinlong Rare Earth)",
@@ -31849,7 +32317,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "SSE:600549",
-   "corrections": "Approval of a new separation project is not proof of current yttrium output."
+   "corrections": "Approval of a new separation project is not proof of current yttrium output.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. From memory Jinlong separates ionic-clay rare earths and sells oxides including yttrium oxide, which would make this plausible. The only file evidence is about a new separation project approval, which is not proof of yttrium oxide output.",
+    "source": {
+     "url": "https://rareearthexchanges.com/news/north-south-alliance-northern-rare-earth-and-xiamen-tungstens-jinlong-win-approval-for-new-separation-project/",
+     "says": "Jinlong with Northern RE won approval for new separation project (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shenghe Resources Holding",
@@ -31882,7 +32363,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "SSE:600392",
-   "corrections": "Largely a trader and miner; yttrium separation unverified. Treat as possible trader."
+   "corrections": "Largely a trader and miner; yttrium separation unverified. Treat as possible trader.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No search was possible (budget ran out) and no primary source was opened. From my own knowledge, Shenghe is mostly a trader and offtaker with some processing holdings, so own yttrium oxide separation is unconfirmed and may be only trading or distribution.",
+    "source": {
+     "url": "https://news.metal.com/newscontent/103123160",
+     "says": "Mentioned in sector coverage; yttrium output unverified",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Other Chinese separators (Ganzhou/Jiangxi/Sichuan/Guangdong smelter-separators; names unconfirmed)",
@@ -31979,7 +32473,21 @@
     "date": "2026-11-04"
    },
    "listing_check": "NYSE American: UUUU; TSX: EFR (map record's 'TSX:UUUU' is wrong)",
-   "corrections": "Yttrium not confirmed; the filing text was not extractable as a yttrium statement. Do not call it a maker yet."
+   "corrections": "Yttrium not confirmed; the filing text was not extractable as a yttrium statement. Do not call it a maker yet.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Search results show Energy Fuels producing pilot-scale Dy, Tb and Gd oxides at White Mesa, with commercial heavy rare earth output targeted for 2027. Nothing mentions yttrium oxide, so the claim is unsupported. It makes separated rare earth oxides, but not this part.",
+    "source": {
+     "url": "https://www.miningweekly.com/article/us-achieves-first-domestic-heavy-rare-earth-oxide-output-in-decades-2026-03-26",
+     "says": "Search summary: first US heavy rare earth oxide output (Dy); terbium pilot rate about 1 kg/week; 25 kg Gd oxide at 99.9%; no yttrium mentioned.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Pilot-scale separated heavy rare earth oxides (Dy 99.9%, Tb, Gd) and NdPr oxide at White Mesa Mill; yttrium oxide not shown"
+   }
   },
   {
    "name": "Lynas Rare Earths",
@@ -32045,7 +32553,21 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TSX:NEO",
-   "corrections": "Article says not confirmed. Need Neo annual report on Silmet products."
+   "corrections": "Article says not confirmed. Need Neo annual report on Silmet products.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Search results say Silmet's new solvent extraction line, commissioned in 2026, produces terbium and dysprosium oxides in small volumes. No source shows yttrium oxide. The company separates heavy rare earths, but not this specific part.",
+    "source": {
+     "url": "https://www.mining.com/neo-performance-begins-producing-heavy-rare-earths-at-estonia-plant/",
+     "says": "Search summary: solvent extraction line at Silmet commissioned, first batches of terbium oxide and dysprosium oxide, small scale.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Small-scale separated terbium and dysprosium oxides from mixed carbonate feed at Silmet"
+   }
   },
   {
    "name": "Solvay / Syensqo (La Rochelle)",
@@ -32078,7 +32600,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "Solvay SOLB on Euronext Brussels (the rare earth business sits with Solvay, not Syensqo; check)",
-   "corrections": "Source says not confirmed; yttrium separation unverified."
+   "corrections": "Source says not confirmed; yttrium separation unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (no web access). I recall La Rochelle separating a range of rare earths, but I cannot confirm current yttrium oxide production at 99.9%+. The file itself says 'not confirmed'.",
+    "source": {
+     "url": "https://rareearthexchanges.com/news/yttrium-the-quiet-rare-earth-powering-modern-technology-and-why-its-in-short-supply/",
+     "says": "Solvay not confirmed (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shin-Etsu Chemical",
@@ -32113,7 +32648,20 @@
     "source_type": "news"
    },
    "listing_check": "TSE:4063",
-   "corrections": "The planned refinery is a management_projection (Nikkei report), not output. Current yttrium separation needs a Shin-Etsu source."
+   "corrections": "The planned refinery is a management_projection (Nikkei report), not output. Current yttrium separation needs a Shin-Etsu source.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search and fetch were blocked in this session (search budget used up, company hosts not resolvable), so no primary source was opened. From memory, Shin-Etsu runs rare earth separation in Japan and sells yttrium oxide, but the file only holds a 'planned refinery' item, which is not production, and I could not check the 3N-4N grade.",
+    "source": {
+     "url": "https://www.cruxinvestor.com/posts/japans-shrinking-yttrium-stockpiles-put-a-premium-on-non-chinese-processors",
+     "says": "Planned refinery for Dy/Tb/Y (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Santoku / Nippon Yttrium / Treibacher",
@@ -32248,7 +32796,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "XETRA:IFX",
-   "corrections": "Cited URL is Alpha & Omega's filing, not Infineon's. Need Infineon annual report. Also note it mixes 200 mm and 300 mm."
+   "corrections": "Cited URL is Alpha & Omega's filing, not Infineon's. Need Infineon annual report. Also note it mixes 200 mm and 300 mm.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Infineon clearly makes IGBTs on 200 mm and 300 mm wafers (Dresden on both, Villach 300 mm thin-wafer). I did not open a primary page that ties 200 mm IGBT dies to specific sites. The Regensburg and Kulim 200 mm IGBT claims are unverified, and the AOS filing cited is unrelated.",
+    "source": {
+     "url": "https://www.infineon.com/assets/row/public/documents/corporate/press/press-releases/background-dresden-en.pdf",
+     "says": "Dresden produces over 400 products on 200 mm and 300 mm wafers (search excerpt, not opened)",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Electric",
@@ -32279,7 +32840,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TSE:6503",
-   "corrections": "Map record only; in-house dies for own modules, not merchant foundry capacity."
+   "corrections": "Map record only; in-house dies for own modules, not merchant foundry capacity.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Mitsubishi Electric's Fukuyama factory does silicon wafer processing, with 8-inch mass production listed and a 12-inch line added in 2023. No source I found says which fab makes IGBT dies, or that they are 200 mm.",
+    "source": {
+     "url": "https://mitsubishielectric.com/news/2023/0314-b.html",
+     "says": "Fukuyama Factory handles Si wafer processing; 12-inch wafer processing line installed Aug 2023 (search excerpt, not opened)",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fuji Electric",
@@ -32310,7 +32884,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TSE:6504",
-   "corrections": "Map record only; in-house dies for own modules."
+   "corrections": "Map record only; in-house dies for own modules.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "A search excerpt from Fuji's annual report says 8-inch chip production is centred on Yamanashi, with 8th-generation IGBT mass production from end FY2025. I could not open the page (host blocked), so there is no opened primary source. Matsumoto's 8-inch work is a SiC pilot line, so the claim's Matsumoto location looks wrong.",
+    "source": {
+     "url": "https://www.fujielectric.com/ir/library/detail/ar2025_segment_03_e.html",
+     "says": "In fiscal 2025 ... proceed with the construction of an 8-inch pilot line at the Matsumoto Factory (SiC); 8-inch chip production equipment centered on Yamanashi Factory (search excerpt)",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hua Hong Semiconductor",
@@ -32342,7 +32929,20 @@
     "source_type": "news"
    },
    "listing_check": "HKEX 1347 / SSE STAR 688347 (listing plausible, not re-verified)",
-   "corrections": "SEC search finds no filings (not an SEC filer). Product rests on a Chinese news snippet; needs a Hua Hong annual report or exchange filing. IGBT focus unconfirmed."
+   "corrections": "SEC search finds no filings (not an SEC filer). Product rests on a Chinese news snippet; needs a Hua Hong annual report or exchange filing. IGBT focus unconfirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search excerpts of Hua Hong's own releases say its 8-inch foundry offers volume field-stop IGBT and full backside processing, which fits the part. I could not open the release (host blocked). The excerpts are 2016-2020 and say nothing about trench gates.",
+    "source": {
+     "url": "https://www.acnnewswire.com/press-release/english/31229/hua-hong-semiconductor-taps-new-energy-vehicle-market-with-fs-igbt-expertise",
+     "says": "Hua Hong's expanding 8\" foundry provides technology for volume production of Field Stop (FS) IGBT (search excerpt, not opened)",
+     "source_type": "company_release",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "China Resources Microelectronics",
@@ -32420,7 +33020,20 @@
     "source_type": "news"
    },
    "listing_check": "SSE 600460",
-   "corrections": "Not an SEC filer; snippet only."
+   "corrections": "Not an SEC filer; snippet only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Silan has run an 8-inch line since 2017 and sells IGBTs, but the sources I found put its IGBT wafer expansion on the 12-inch line. I did not open an annual report, and the cls.cn price-rise item is only an aggregator.",
+    "source": {
+     "url": "https://www.laoyaoba.com/n/873863",
+     "says": "Silan 8-inch line operating since 2017; IGBT/FRD wafer expansion cited on 12-inch line (search excerpt, trade press)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Vanguard International Semiconductor",
@@ -32451,7 +33064,21 @@
     "source_type": "trade_press"
    },
    "listing_check": "TWSE:5347",
-   "corrections": "Headline only."
+   "corrections": "Headline only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "VIS has five 8-inch fabs, but its listed processes are BCD, high-voltage, SOI, discrete and GaN. I found no IGBT process.",
+    "source": {
+     "url": "https://www.semi.org/en/resources/member-directory/vanguard-international",
+     "says": "Five 8-inch fabs, about 282,000 wafers a month in 2024; process list includes HV, BCD, SOI, discrete (search excerpt)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "8-inch BCD / high-voltage / discrete foundry and GaN; no IGBT found"
+   }
   },
   {
    "name": "Powerchip Semiconductor Manufacturing (PSMC)",
@@ -32483,7 +33110,21 @@
     "source_type": "trade_press"
    },
    "listing_check": "TWSE 6770",
-   "corrections": "Evidence is a headline only; PSMC is a general 8/12-inch foundry, power/IGBT share unverified."
+   "corrections": "Evidence is a headline only; PSMC is a general 8/12-inch foundry, power/IGBT share unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "PSMC runs 8-inch fabs and offers 8-inch power-device foundry services (price rise reported), plus 8-inch GaN-on-Si for Navitas. I found no evidence of IGBT processing or backside thinning, so it is generic 8-inch capacity.",
+    "source": {
+     "url": "https://www.digitimes.com/news/a20260213PD223.html",
+     "says": "PSMC plans to raise prices for 8-inch power device foundry services (summary only, paywalled)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Generic 8-inch foundry capacity for power devices and GaN-on-Si; no IGBT evidence"
+   }
   },
   {
    "name": "United Microelectronics (UMC)",
@@ -32520,7 +33161,21 @@
    "corrections": "The 20-F cited covers an IGBT line on 300 mm wafers at USJC with Denso, which is not 8-inch. UMC 8-inch foundry capacity is plausible but the cited source does not show it. The 20-F is filed April 2025, not 2026.",
    "class_corrections": [
     "IGBT line: management_projection (to be installed), not verified output"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The UMC filing describes an IGBT line planned at USJC on 300 mm wafers with Denso. That is a 300 mm and planned line, not 200 mm production. UMC's 8-inch fabs are general foundry capacity.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312525092142/d846836d20f.htm",
+     "says": "IGBT line to be installed at USJC fab on 300mm wafers with Denso (evidence on file; not re-opened)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Planned 300 mm IGBT line at USJC (with Denso); generic 8-inch foundry"
+   }
   },
   {
    "name": "STMicroelectronics",
@@ -32554,7 +33209,21 @@
     "date": "2026"
    },
    "listing_check": "NYSE and Euronext Paris: STM",
-   "corrections": "200 mm power MOS fabs confirmed by the 20-F; IGBT share unverified, as the map record itself says."
+   "corrections": "200 mm power MOS fabs confirmed by the 20-F; IGBT share unverified, as the map record itself says.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "ST's 10-K lists 200 mm fabs making power MOS and BCD. I found nothing on IGBT dies on 200 mm, so the 200 mm power-silicon capacity is real but not confirmed for IGBT.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm",
+     "says": "Lists 200mm fabs with power MOS and BCD (from the evidence already on file; not re-opened)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "200 mm power MOSFET and BCD wafer output; IGBT share unverified"
+   }
   },
   {
    "name": "Alpha & Omega Semiconductor",
@@ -32611,7 +33280,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0000103730",
    "product_check": "unverified",
    "product_evidence": {
@@ -32621,7 +33290,22 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NYSE:VSH",
-   "corrections": "Filing confirms the 8-inch Itzehoe fab and a 12-inch fab under construction; IGBT on that line not confirmed. Vishay makes for itself, not as a foundry."
+   "corrections": "Filing confirms the 8-inch Itzehoe fab and a 12-inch fab under construction; IGBT on that line not confirmed. Vishay makes for itself, not as a foundry. Confirmation 2026-12-11: makes 8-inch Itzehoe power-semiconductor wafers and IGBT/MOSFET modules; IGBT dies not confirmed, not this part; listed under sic-igbt-power-modules instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K confirms an 8-inch fab in Itzehoe with a 12-inch fab being built next to it. It does not show IGBT dies made there; Vishay's Itzehoe output is mainly power ICs and MOSFETs. The IGBT/MOSFET modules in the claim are packaging, not wafer fab.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm",
+     "says": "12-inch fab in Itzehoe adjacent to existing 8-inch fab (evidence on file; not re-opened)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "8-inch Itzehoe power-semiconductor wafers and IGBT/MOSFET modules; IGBT dies not confirmed",
+    "better_node": "sic-igbt-power-modules"
+   }
   },
   {
    "name": "Tower Semiconductor",
@@ -32723,8 +33407,21 @@
     "class": "hypothesis",
     "source_type": "web_snippet"
    },
-   "listing_check": "Listing field empty. Times Electric is HKEX 3898 and SSE STAR 688187 (own recollection, unverified); parent CRRC HKEX 1766 / SSE 601766",
-   "corrections": "Map record is the only evidence. Fill listing; treat parent as non-maker."
+   "listing_check": "unlisted, parent CRRC Corp HKEX:1766 / SSE:601766; Times Electric itself is listed SSE STAR:688187 and HKEX:3898",
+   "corrections": "Map record is the only evidence. Fill listing; treat parent as non-maker.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Trade press (eepower, China Daily) reports an 8-inch IGBT wafer and module line in Zhuzhou, with 120,000 wafers a year planned and 8-inch chip exports to India in 2016. I opened none of them and found no current company filing, so this is supporting evidence only. Plausibly exact.",
+    "source": {
+     "url": "https://eepower.com/news/8-inch-igbt-wafer-and-module-production-opens-in-china/",
+     "says": "8-inch IGBT wafer and module production line opens in Zhuzhou (search summary, page not opened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Magnachip Semiconductor",
@@ -33446,7 +34143,20 @@
     "research"
    ],
    "verdict": "not_checked",
-   "cik": "0001701605"
+   "cik": "0001701605",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Baker Hughes publishes product sheets for the LM2500 and LM6000 (53.8 MW LM6000PF+) and sells them for mechanical drive and power. The product pages were blocked. It also operates under a GE JV licence with a field-of-use split, so who builds the engine versus the package is unresolved.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160525000035/form10-kex103filingcopy.htm",
+     "says": "JV agreement with GE Aerospace and GE Vernova defines Exclusive Field of Use for BH and Power field for GE Vernova over LM products",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GE Aerospace",
@@ -33497,7 +34207,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results show a Siemens Energy SGT-A35 product page (about 38 MW, 2-spool aeroderivative, ex-RB211) which fits the part, but the site was blocked in this session so I could not open it. Likely accurate; not confirmed by an opened source.",
+    "source": {
+     "url": "https://www.siemens-energy.com/global/en/home/products-services/product/sgt-a35.html",
+     "says": "Search snippet: SGT-A35 uses an aeroderivative 2-spool gas generator with a free power turbine; over 900 units sold; formerly Industrial RB211.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Heavy Industries (Mitsubishi Power Aero)",
@@ -33523,7 +34246,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results show Mitsubishi Power Aero pages for FT8 MOBILEPAC (about 31 MW) and FT4000 SWIFTPAC (70-140 MW). The FT4000 is above the 20-60 MW range. The power.mhi.com host was blocked, so I did not open a page. The newswitch.jp item on file does not mention the aero line.",
+    "source": {
+     "url": "https://power.mhi.com/products/aerogasturbines/lineup/ft8mp",
+     "says": "FT8 MOBILEPAC aeroderivative gas turbine package, 31 MW (per search summary, not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Rolls-Royce Holdings (MT30 marine/power)",
@@ -33549,7 +34285,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "MT30 is a 36-40 MW Trent-derived gas turbine, but Rolls-Royce markets it as a naval/marine alternator set (Type 45, Queen Elizabeth class), not as a packaged on-site power unit. Could not open pages to confirm any land power-generation sales.",
+    "source": {
+     "url": "https://www.rolls-royce.com/products-and-services/defence/naval/gas-turbines/mt30-marine-gas-turbine.aspx",
+     "says": "Search snippet: MT30 rated 36 or 40 MW, two MT30 alternators each delivering 36 MW on Queen Elizabeth-class ship (naval product page; not opened).",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "MT30 naval/marine gas turbine and alternator sets"
+   }
   },
   {
    "name": "FTAI Aviation",
@@ -33578,8 +34328,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked",
-   "cik": "0001590364"
+   "verdict": "drop",
+   "cik": "0001590364",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The 10-Q quoted on file describes FTAI Power as a platform launched Dec 30, 2025, with R&D costs for aeroderivative turbines. That is an announced plan in R&D, not production of delivered 20-60 MW packages.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm",
+     "says": "On December 30, 2025, the Company announced the launch of FTAI Power, a platform focused on converting CFM56 aircraft engines to aeroderivative power turbines. R&D costs for aeroderivative turbines fo",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "The 10-Q loads and quotes match. FTAI Power was announced Dec 30, 2025 as a platform for converting CFM56 engines to aeroderivative turbines. The only related disclosure is R&D expense ($22.0M for the quarter, $41.5M for nine months, versus $0 in 2025) for design and testing. FTAI Power appears only as a cost line inside Corporate and Other. The filing shows no aeroderivative revenue and no delivered packages, so FTAI does not make this part today. Absence of revenue is inferred from the disclosures I searched, not from a statement that no units have shipped."
+   },
+   "corrections": "Confirmation 2026-12-11: The 10-Q quoted on file describes FTAI Power as a platform launched Dec 30, 2025, with R&D costs for aeroderivative turbines. That is an announced plan in R&D, not production of delivered 20-60 MW packages."
   },
   {
    "name": "ProEnergy Services",
@@ -33798,7 +34563,20 @@
    "corrections": "GE Vernova 10-K names Siemens Energy as a competitor, which supports it being a gas turbine maker but does not name the SGT models. Needs Siemens Energy annual report or product page. Press snippet is hypothesis.",
    "class_corrections": [
     "models SGT5-9000HL etc: hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Siemens Energy making SGT-9000HL/4000F class turbines is very likely true, but the only source on file is a GE Vernova 10-K naming it as a competitor, which does not show its products. No Siemens page could be opened.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+     "says": "GE Vernova 10-K names Siemens Energy as a key Power segment competitor (does not describe its products).",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Heavy Industries (Mitsubishi Power)",
@@ -33827,7 +34605,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. MHI is widely known to make J/G/F-class frame turbines at Takasago, but I did not confirm it here.",
+    "source": {
+     "url": "https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/",
+     "says": "Search summary only: MHI large-frame backlog; own knowledge for products.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Doosan Enerbility",
@@ -33873,7 +34664,20 @@
     "date": "2025-10-13"
    },
    "listing_check": "KRX:034020",
-   "corrections": "Only Korean news; the 18-turbine US order split and 380 MW claim are press figures (hypothesis). Needs a DART filing or company release."
+   "corrections": "Only Korean news; the 18-turbine US order split and 380 MW claim are press figures (hypothesis). Needs a DART filing or company release.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results (trade press) say the DGT6-300H S1 (270 MW) is in commercial operation at Gimpo and the 380 MW S2 passed full-speed full-load testing and was shipped to the US. This fits an H-class frame turbine, but I could not open any page (hosts blocked), so it is not confirmed by a primary source.",
+    "source": {
+     "url": "https://www.powermag.com/south-koreas-first-k-gas-turbine-begins-commercial-operation/",
+     "says": "Search snippet: Doosan began commercial operation of 270 MW DGT6-300H.S1 at Gimpo CHP; 380 MW S2 passed performance test and was shipped to the US.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Ansaldo Energia",
@@ -33938,7 +34742,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "SSE:600875 and HKEX:1072",
-   "corrections": "Cited GE Vernova 10-K does not support the claim; the source field admits this. Licence and 300 MW development are hypothesis."
+   "corrections": "Cited GE Vernova 10-K does not support the claim; the source field admits this. Licence and 300 MW development are hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source found or opened. From own knowledge Dongfang builds F-class turbines under Mitsubishi licence, which would fit, but this is unconfirmed here.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+     "says": "No direct evidence of Dongfang gas turbine production found; own knowledge only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shanghai Electric Group",
@@ -33975,7 +34792,20 @@
     "source_type": "trade_press"
    },
    "listing_check": "SSE:601727 and HKEX:2727",
-   "corrections": "Powermag snippet only; JV and licence are from knowledge. Need Shanghai Electric or Ansaldo filing."
+   "corrections": "Powermag snippet only; JV and licence are from knowledge. Need Shanghai Electric or Ansaldo filing.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source found. Shanghai Electric has an Ansaldo Energia tie-up, but from my own knowledge the licensed line is Ansaldo AE94.3A rather than GT26, so the claimed product name looks wrong. Unconfirmed.",
+    "source": {
+     "url": "https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/",
+     "says": "Snippet only; no confirmation of Shanghai Electric gas turbine production.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Harbin Electric Corporation",
@@ -34030,7 +34860,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "BHEL builds GE-design frame gas turbines at Hyderabad (GE licence since 1986), not under a current Siemens licence as claimed. Evidence is for GE-design frame turbines; F/H-class production is not confirmed.",
+    "source": {
+     "url": "https://www.bhel.com/bhel-extends-cooperation-general-electric-gas-turbines",
+     "says": "Search snippet: BHEL has been manufacturing and supplying GE-design gas turbines since 1986; GE agreement for BHEL to manufacture gas turbines at Hyderabad (page not opened).",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "GE-licensed frame gas turbines (older E-class and smaller frames) plus steam turbines"
+   }
   },
   {
    "name": "Anhui Yingliu Electromechanical Co. (Yingliu)",
@@ -34102,10 +34946,25 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "NSE:PTCIL",
-   "corrections": "Evidence is an unrelated screener row. IGT airfoil supply unconfirmed; makes VIM superalloy castings per map record."
+   "corrections": "Evidence is an unrelated screener row. IGT airfoil supply unconfirmed; makes VIM superalloy castings per map record. Confirmation 2026-12-11: makes Superalloy and titanium investment castings (aerospace and defense), not confirmed as finished IGT airfoils, not this part; listed under sx-ds-eq-castings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "No primary source opened. From memory PTC makes vacuum-melted superalloy and titanium investment castings, mainly for aerospace and defense. Finished, coated industrial gas turbine airfoils are unconfirmed, and the file says the same.",
+    "source": {
+     "url": "https://www.screener.in/company/AZAD/",
+     "says": "Search returned only an unreliable screener row for PTC; IGT airfoil supply not confirmed (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Superalloy and titanium investment castings (aerospace and defense), not confirmed as finished IGT airfoils",
+    "better_node": "sx-ds-eq-castings"
+   }
   },
   {
    "name": "Chromalloy",
@@ -34152,7 +35011,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:7011",
-   "corrections": "Inference from a third-party article about Azad; no MHI source read."
+   "corrections": "Inference from a third-party article about Azad; no MHI source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. MHI makes its own large gas turbines and, as far as I recall, its own airfoils at Takasago. The file only has an inference from the Azad supply contract, and I could not confirm in-house casting or finishing.",
+    "source": {
+     "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
+     "says": "Azad is MHI's single-source nozzle vane supplier, implying MHI also makes parts itself (inferred; existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GE Vernova / GE Aerospace (in-house and Avio Aero)",
@@ -34180,7 +35052,20 @@
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "NYSE:GEV; Avio Aero is under GE Aerospace NYSE:GE",
-   "corrections": "Cited URL is an unrelated Howmet-CIK exhibit, not re-verified. Captive casting is hypothesis."
+   "corrections": "Cited URL is an unrelated Howmet-CIK exhibit, not re-verified. Captive casting is hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. GE designs and sells its own buckets and nozzles, but I could not confirm how much is cast in-house versus bought from outside foundries. Avio Aero's main products are aero-engine parts, not industrial gas turbine airfoils. The listing is plausible: GE Vernova is NYSE:GEV and GE Aerospace is NYSE:GE.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926025539/tm268347d1_ex99-1.htm",
+     "says": "Carried from map context, not re-verified (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GKN Aerospace TPC Components (Melrose)",
@@ -34238,7 +35123,20 @@
      "status": "nonbinding",
      "note": "MOU, no source"
     }
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. Doosan has been developing its own large gas turbine, but I could not confirm commercial in-house production of finished blades. The HD Hyundai Marine Engine MOU is unconfirmed, and the only file item is a map record cited to an unrelated Azad article.",
+    "source": {
+     "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
+     "says": "Map-record claim, not verified (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Wanze (000534), Tunan (300855), Gaona (300034)",
@@ -34305,12 +35203,27 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0001018963",
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "NYSE:ATI",
-   "corrections": "Evidence URL is a Berkshire 10-Q, wrong source. Forged discs for aero are known, but IGT rotor-quality supply not confirmed; SEC search returned no hits for IGT forged products. Need ATI 10-K quote."
+   "corrections": "Evidence URL is a Berkshire 10-Q, wrong source. Forged discs for aero are known, but IGT rotor-quality supply not confirmed; SEC search returned no hits for IGT forged products. Need ATI 10-K quote. Confirmation 2026-12-11: makes Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts), not this part; listed under large-forgings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "ATI melts superalloy and specialty-steel ingot and makes forgings, including rotor-quality disc forgings through ATI Forged Products. That is forged or rough-machined stock, not the finished, machined, inspected rotor wheels, spacers and shafts the part describes, which OEMs or machine shops complete. The only source on file is an unrelated Berkshire filing. Web access was unavailable.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+     "says": "Existing map record lists ATI as a large forging source; no ATI filing read in this pass",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts)",
+    "better_node": "large-forgings"
+   }
   },
   {
    "name": "PCC Wyman-Gordon (Precision Castparts)",
@@ -34470,7 +35383,21 @@
     "date": "2026-02-12"
    },
    "listing_check": "NYSE:HWM",
-   "corrections": "Forged jet-engine disks confirmed; IGT rotor wheels not confirmed (the 11% gas turbine share mostly reflects castings). Do not count as an IGT rotor maker without more evidence."
+   "corrections": "Forged jet-engine disks confirmed; IGT rotor wheels not confirmed (the 11% gas turbine share mostly reflects castings). Do not count as an IGT rotor maker without more evidence.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K confirms Howmet makes forged jet engine disks, seamless rolled rings and investment castings (airfoils, structural parts) for industrial gas turbines. It does not say it makes finished rotor wheels, discs or shafts for industrial gas turbines.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "investment castings for jet engines and industrial gas turbines ... including airfoils and structural parts; seamless rolled rings for jet engines; forged jet engine components (e.g., jet engine disks)",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Forged jet engine disks; rolled rings; IGT airfoil and structural castings"
+   }
   },
   {
    "name": "Japan Steel Works",
@@ -34496,7 +35423,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:5631",
-   "corrections": "Evidence URL unrelated. Widely known large rotor forgings maker, but no primary source opened here."
+   "corrections": "Evidence URL unrelated. Widely known large rotor forgings maker, but no primary source opened here.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The JSW site was not reachable and the search budget was used up. JSW is known to make large rotor forgings, mainly steam-turbine and generator rotors, but gas turbine discs and shafts are not verified here.",
+    "source": {
+     "url": "https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article",
+     "says": "Listed in map record; no source opened",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Kobe Steel",
@@ -34522,7 +35462,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:5406",
-   "corrections": "Evidence URL unrelated; no primary source read."
+   "corrections": "Evidence URL unrelated; no primary source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. Kobe Steel makes large forgings and aerospace titanium and superalloy forgings, but finished gas turbine rotor discs and shafts are unverified.",
+    "source": {
+     "url": "https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article",
+     "says": "Map record only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Doosan Enerbility",
@@ -34553,7 +35506,20 @@
     "class": "hypothesis"
    },
    "listing_check": "KRX:034020",
-   "corrections": "Evidence URL is a Pratt & Whitney Georgia forging article unrelated to Doosan. No primary source read; plausible from own turbines and Changwon heavy forging."
+   "corrections": "Evidence URL is a Pratt & Whitney Georgia forging article unrelated to Doosan. No primary source read; plausible from own turbines and Changwon heavy forging.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and no primary source was opened. The on-file sources are unrelated (a Pratt and Whitney article). It is plausible Doosan makes rotors for its own DGT6 turbines, but that is my own knowledge and unverified.",
+    "source": {
+     "url": "https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article",
+     "says": "Unrelated to Doosan; no primary evidence obtained this pass",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Heavy Industries",
@@ -34579,7 +35545,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:7011",
-   "corrections": "Utility Dive summary is not a primary source; in-house rotor machining and bought forgings claims are hypothesis."
+   "corrections": "Utility Dive summary is not a primary source; in-house rotor machining and bought forgings claims are hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. The on-file article only covers MHI doubling gas turbine capacity. In-house rotor machining is plausible but unverified, and the claim itself says the forgings are bought in.",
+    "source": {
+     "url": "https://www.utilitydive.com/news/mitsubishi-gas-turbine-manufacturing-capacity-expansion-supply-demand/759371/",
+     "says": "Doubling gas turbine capacity vs 2024 (summary)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Guizhou Hangyu Technology",
@@ -34605,7 +35584,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE STAR:688239",
-   "corrections": "Source does not even name the company; gas turbine disc role unconfirmed."
+   "corrections": "Source does not even name the company; gas turbine disc role unconfirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Makes aerospace superalloy and titanium forgings; the on-file article does not name the company and no primary source shows finished gas turbine discs or shafts.",
+    "source": {
+     "url": "https://news.10jqka.com.cn/20261105/c681505153.shtml",
+     "says": "Chinese gas turbine localization push; company not named in summary",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Aerospace superalloy and titanium forgings"
+   }
   },
   {
    "name": "Paike New Materials (Jiangsu Paike / Pacific forging)",
@@ -34631,10 +35624,25 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "SSE:605123",
-   "corrections": "Only a Chinese web snippet (gelonghui); revenue figures and OEM qualifications unverified. Keep class hypothesis."
+   "corrections": "Only a Chinese web snippet (gelonghui); revenue figures and OEM qualifications unverified. Keep class hypothesis. Confirmation 2026-12-11: makes Precision seamless rolled ring and disc forgings (not finished machined rotor parts), not this part; listed under seamless-rolled-rings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Web search was unavailable (budget used up) and company sites could not be reached. From my knowledge Paike is a ring and disc forging maker (seamless rolled rings for aerospace and power); a finished, machined gas-turbine rotor disc, spacer or shaft is not shown. The only evidence on file is a low-reliability aggregator post.",
+    "source": {
+     "url": "https://m.gelonghui.com/news/5237635",
+     "says": "Paike New Materials: aerospace forgings growing, gas turbine demand opens growth space; 2025 revenue 3.543 bn RMB, power forgings 1.389 bn RMB",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Precision seamless rolled ring and disc forgings (not finished machined rotor parts)",
+    "better_node": "seamless-rolled-rings"
+   }
   },
   {
    "name": "Gaona Aero Material",
@@ -34660,7 +35668,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:300034",
-   "corrections": "Map record only; IGT disc supply unconfirmed."
+   "corrections": "Map record only; IGT disc supply unconfirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Makes superalloy ingots/bars and forgings (upstream material and rough forgings). Supply of finished gas turbine rotor discs is unconfirmed and no primary source was opened.",
+    "source": {
+     "url": "https://news.10jqka.com.cn/20261105/c681505153.shtml",
+     "says": "Map record only; no primary evidence of finished gas turbine discs",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Superalloy ingot and forgings (upstream material for discs)"
+   }
   },
   {
    "name": "Bharat Heavy Electricals (BHEL)",
@@ -34723,7 +35745,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NSE:PTCIL",
-   "corrections": "Evidence is a Pratt article unrelated to PTC; press commissioning in 2026 unsourced."
+   "corrections": "Evidence is a Pratt article unrelated to PTC; press commissioning in 2026 unsourced.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Per the map record it makes titanium and superalloy forgings and a large press was commissioned in 2026. No primary source opened, and a new press is not production of finished gas turbine rotor parts.",
+    "source": {
+     "url": "https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article",
+     "says": "Map record only",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Titanium and superalloy forgings and castings (aerospace)"
+   }
   },
   {
    "name": "voestalpine BOHLER Edelstahl",
@@ -34745,10 +35781,25 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "Vienna:VOE (parent; BOHLER is a subsidiary)",
-   "corrections": "Evidence URL unrelated. Listing belongs to parent voestalpine AG, not the subsidiary."
+   "corrections": "Evidence URL unrelated. Listing belongs to parent voestalpine AG, not the subsidiary. Confirmation 2026-12-11: makes Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts), not this part; listed under large-forgings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Evidence on file is only a map record. From my knowledge BOHLER makes special-steel bar, remelted ingot and forgings, but a finished, machined gas-turbine rotor wheel or shaft is not shown. Web access was blocked, so no primary source was opened.",
+    "source": {
+     "url": "https://www.voestalpine.com/bohler-edelstahl/en/",
+     "says": "No primary source opened; web access blocked. Based on own knowledge that BOHLER produces special steels, remelted ingots and forgings.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts)",
+    "better_node": "large-forgings"
+   }
   },
   {
    "name": "Aubert & Duval",
@@ -34829,8 +35880,21 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "listing_check": "NYSE:GEV; XETRA:ENR",
-   "corrections": "Grouped entry; split by company. OEM listing blank in submission. In-house rotor finishing is a hypothesis; Utility Dive summary only."
+   "listing_check": "unlisted, parent GE Vernova NYSE:GEV; Siemens Energy XETRA:ENR (two separate companies, should be split)",
+   "corrections": "Grouped entry; split by company. OEM listing blank in submission. In-house rotor finishing is a hypothesis; Utility Dive summary only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. OEMs likely machine and assemble their own rotors, but the on-file article only says Siemens Energy is expanding manufacturing, and the entry is a group of companies, not one maker.",
+    "source": {
+     "url": "https://www.utilitydive.com/news/siemens-gas-turbine-backlog-nears-70-gw-as-company-expands-manufacturing/827390/",
+     "says": "Siemens Energy expanding manufacturing (summary only)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Crawford United (Komtek Forge)",
@@ -34882,7 +35946,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "KRX:034020",
-   "corrections": "Powermag source does not confirm; map record only."
+   "corrections": "Powermag source does not confirm; map record only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened because the search budget ran out and the company site did not resolve. Doosan is widely known to have in-house heavy forging at Changwon for its own turbines, but this is own knowledge and was not checked for gas-turbine superalloy discs.",
+    "source": {
+     "url": "https://www.powermag.com/cracking-the-power-supply-chain-code/",
+     "says": "Own knowledge; no primary source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Kobe Steel",
@@ -34907,7 +35984,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TYO:5406",
-   "corrections": "Knowledge only."
+   "corrections": "Knowledge only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened. Own knowledge is that Kobe Steel makes forged crankshafts and some large forgings, but it is not a known maker of gas-turbine rotor wheels or generator rotors. This is unverified.",
+    "source": {
+     "url": "https://www.powermag.com/cracking-the-power-supply-chain-code/",
+     "says": "Own knowledge; no primary source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Bohler Schmiedetechnik / Buderus Edelstahl",
@@ -34931,7 +36021,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "VIE:VOE (parent)",
-   "corrections": "Subsidiary of voestalpine; Buderus Edelstahl is a separate voestalpine unit. Map record only."
+   "corrections": "Subsidiary of voestalpine; Buderus Edelstahl is a separate voestalpine unit. Map record only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory, Boehler Schmiedetechnik forges large components for energy and aerospace, and Buderus Edelstahl produces special steel forgings and bars. I could not confirm superalloy or alloy-steel gas turbine and generator rotor forgings at the sizes in the part. The only file evidence is a map record.",
+    "source": {
+     "url": "https://www.powermag.com/cracking-the-power-supply-chain-code/",
+     "says": "From map record only (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Saarschmiede (Saarstahl group)",
@@ -34976,7 +36079,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE:601106",
-   "corrections": "Own knowledge only; plausible heavy-forgings maker."
+   "corrections": "Own knowledge only; plausible heavy-forgings maker.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was exhausted and the company site was not reachable, so no primary source was opened. Only own knowledge, which is that CFHI makes large forged rotors, mainly for steam turbines and generators. Whether it supplies gas-turbine wheels or discs is not confirmed.",
+    "source": {
+     "url": "https://www.powermag.com/cracking-the-power-supply-chain-code/",
+     "says": "Own knowledge; no primary source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Larsen & Toubro (heavy forgings)",
@@ -35001,7 +36117,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NSE:LT",
-   "corrections": "Powermag URL does not support the claim; own knowledge only."
+   "corrections": "Powermag URL does not support the claim; own knowledge only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened. Own knowledge is that L&T Heavy Engineering at Hazira makes heavy forgings, mainly for nuclear, petrochemical and defense uses. Gas-turbine rotor forgings are not confirmed.",
+    "source": {
+     "url": "https://www.powermag.com/cracking-the-power-supply-chain-code/",
+     "says": "Own knowledge; no primary source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mishra Dhatu Nigam (MIDHANI)",
@@ -35026,7 +36155,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NSE:MIDHANI",
-   "corrections": "Own knowledge only; superalloy melt/forging is aerospace/defense focused, large IGT forgings unconfirmed."
+   "corrections": "Own knowledge only; superalloy melt/forging is aerospace/defense focused, large IGT forgings unconfirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened. Own knowledge is that MIDHANI melts and forges superalloy, titanium and special steel, mostly for defense and aerospace in bars, billets and small forgings. Large IGT wheels or generator rotors are not confirmed. The listing NSE:MIDHANI is plausible.",
+    "source": {
+     "url": "https://www.powermag.com/cracking-the-power-supply-chain-code/",
+     "says": "Own knowledge; no primary source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "PTC Industries",
@@ -35051,7 +36193,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NSE:PTCIL",
-   "corrections": "Map record only; duplicate of the rotor-wheels entry."
+   "corrections": "Map record only; duplicate of the rotor-wheels entry.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source was opened. PTC is mainly a precision investment-casting and titanium/superalloy maker, with its forging done through Aerolloy and focused on aerospace. Large gas-turbine rotor forgings are not confirmed.",
+    "source": {
+     "url": "https://www.powermag.com/cracking-the-power-supply-chain-code/",
+     "says": "Own knowledge; no primary source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Freeport-McMoRan",
@@ -35075,7 +36230,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0000831259",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Freeport roasts molybdenite in the US. I recall it historically recovered some rhenium, but I found no primary source for current rhenium or ammonium perrhenate sales. Web access was blocked. The USGS link on file is a country-level table that does not name the company.",
+    "source": {
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf",
+     "says": "Country-level data only; company attribution is own knowledge, not opened this run",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "KGHM Polska Miedz",
@@ -35098,7 +36266,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I believe KGHM recovers rhenium (as ammonium perrhenate) from copper concentrate processing, and the USGS shows Poland producing about 10 t. I could not open a KGHM source to confirm the company makes it for sale today. Web access was blocked.",
+    "source": {
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf",
+     "says": "Poland 10,000 kg in 2025 (snippet); company attribution is own knowledge",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Jinduicheng Molybdenum Group",
@@ -35122,7 +36303,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I believe Jinduicheng recovers rhenium and ammonium perrhenate as a molybdenum by-product, but I could not open a company or exchange source. Only a market-research teaser is on file, which does not count. The SSE:601958 listing is Jinduicheng Molybdenum Co., while the Group is the unlisted parent.",
+    "source": {
+     "url": "https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Rhenium-Molybdenum-Research-Competitive-41807894",
+     "says": "Listed among major rhenium and molybdenum manufacturers (aggregator snippet, not a primary source)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Zhezkazgan Sirekmet Republican Copper Company (Kazakhstan)",
@@ -35229,7 +36423,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself says its output is mostly sheet and plate. From my knowledge Haynes melts (VIM plus ESR/VAR) its own Hastelloy and Haynes alloys, mainly to roll into sheet, plate, bar and wire, and does not sell cast-grade remelt bar to casters. Web access was blocked, so no primary source was opened.",
+    "source": {
+     "url": "https://www.haynesintl.com",
+     "says": "No page opened. Own knowledge: Haynes sells nickel and cobalt alloys as sheet, plate, bar and wire.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Solid-solution nickel/cobalt alloy sheet, plate and wire (Hastelloy X, Haynes 230/282)",
+    "better_node": "combustor-sheet-alloys"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Solid-solution nickel/cobalt alloy sheet, plate and wire (Hastelloy X, Haynes 230/282), not this part; listed under combustor-sheet-alloys instead."
   },
   {
    "name": "VDM Metals (Acerinox)",
@@ -35254,7 +36464,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The company site could not be reached, so nothing was verified. From memory VDM melts nickel alloys (Alloy 718, Nimonic) by VIM/ESR/VAR, which would suit the wrought-ingot side, but I did not confirm it or the cast remelt-bar grades.",
+    "source": {
+     "url": "https://www.vdm-metals.com",
+     "says": "Not opened (host unreachable). Own recollection of VDM melt shop with VIM/ESR/VAR.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Universal Stainless & Alloy Products (now Aperam)",
@@ -35308,7 +36531,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was exhausted and the company hosts could not be fetched, so no primary source was opened. From memory, Cannon-Muskegon sells VIM remelt bar for cast alloys and Special Metals makes VIM+VAR wrought ingot, which would fit, but this is unverified.",
+    "source": {
+     "url": "https://www.pccairfoils.com",
+     "says": "Not opened (host unreachable). Own recollection: Cannon-Muskegon supplies VIM master alloy and Special Metals produces Inconel/Waspaloy ingot.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Aubert & Duval",
@@ -35333,7 +36569,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search and the company site were unreachable, so I could not open a primary source. From my knowledge A&D melts nickel superalloys by VIM, VAR and ESR (including Alloy 718 ingot, mostly for its own forgings), which makes the claim plausible, but I cannot confirm sales of VIM remelt ingot or master alloy. Parent and listing are also unconfirmed.",
+    "source": {
+     "url": "https://www.aubertduval.com",
+     "says": "No page opened. Own knowledge: A&D produces VIM/VAR/ESR superalloys and forgings.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Acciai Speciali Cogne (SMP)",
@@ -35382,7 +36631,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The voestalpine site was not opened. From memory Bohler runs VIM/ESR/VAR melting at Kapfenberg and sells nickel-base alloys, but I could not confirm the specific superalloy ingot grades.",
+    "source": {
+     "url": "https://www.voestalpine.com",
+     "says": "Not opened (host unreachable). Own recollection only.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Daido Steel",
@@ -35408,7 +36670,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The company site could not be reached and search was unavailable. From my knowledge Daido makes special steels and has vacuum-melted heat-resistant alloys and superalloy materials, which is plausible but not confirmed for VIM remelt ingot or master alloy.",
+    "source": {
+     "url": "https://www.daido.co.jp",
+     "says": "No page opened. Own knowledge: Daido produces vacuum-melted special steel and heat-resistant alloys.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Proterial, Ltd.",
@@ -35527,7 +36802,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only an aggregator market-share line is on file and I could not open a primary source. From my knowledge Gaona makes cast superalloy master alloy and wrought superalloy and disc billets, so the claim is plausible but not verified.",
+    "source": {
+     "url": "https://www.qianzhan.com/analyst/detail/220/260609-b40784ba.html",
+     "says": "2025 China superalloy share: Gaona 18.19%, Fushun Special Steel 6.94%, Tunan in top four (search summary).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fushun Special Steel",
@@ -35557,7 +36845,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE:600399",
-   "corrections": "Industry-report share snippet only; not a primary source. Check listing: reported as Fushun Special Steel under Liaoning Fangda/Dongbei Special Steel group, ownership change risk."
+   "corrections": "Industry-report share snippet only; not a primary source. Check listing: reported as Fushun Special Steel under Liaoning Fangda/Dongbei Special Steel group, ownership change risk.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file is an aggregator market-share line, and I could not open a company or filing source. From my knowledge Fushun makes superalloys (VIM plus remelt) mainly as wrought bar and billet, which would be a related product, but I could not confirm this.",
+    "source": {
+     "url": "https://www.qianzhan.com/analyst/detail/220/260609-b40784ba.html",
+     "says": "Fushun Special Steel 6.94% share, second.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Jiangsu Tunan Superalloy (Tunan)",
@@ -35584,7 +36885,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only an aggregator ranking is on file and I could not open a primary source. From my knowledge Tunan sells cast superalloy master alloy (revert-based) and castings, which would match, but this is unverified.",
+    "source": {
+     "url": "https://www.qianzhan.com/analyst/detail/220/260609-b40784ba.html",
+     "says": "Tunan ranked among top four Chinese superalloy firms.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Western Superconducting Technologies",
@@ -35610,7 +36924,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No filing could be opened. From memory the company makes titanium alloys, superconducting materials and some superalloy (e.g. GH4169) ingot and bar, but its scope for VIM cast-grade remelt bar is unconfirmed.",
+    "source": {
+     "url": "https://www.sse.com.cn",
+     "says": "Not opened. Own recollection of superalloy ingot/bar product line; no verified text.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Shenzhen Wanze Group",
@@ -35636,7 +36963,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence is a snippet listing Wanze as a gas-turbine participant, and the claim itself describes hot-end castings. That points to cast hot-section parts rather than master alloy or VIM ingot. Not verified with a primary source.",
+    "source": {
+     "url": "https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml",
+     "says": "Wanze listed among gas turbine area participants (snippet on file; not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Superalloy hot-end castings / turbine blades (unverified)",
+    "better_node": "sx-ds-eq-castings"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Superalloy hot-end castings / turbine blades (unverified), not this part; listed under sx-ds-eq-castings instead."
   },
   {
    "name": "Chromalloy",
@@ -35690,7 +37033,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim says Azad machines nozzle vane segments for MHI and that casting is unconfirmed. The source on file is an unrelated Howmet SEC filing. Azad is known for forged and machined rotating and static parts, not investment casting, so this is a near miss.",
+    "source": {
+     "url": "https://www.azadindia.com",
+     "says": "Not opened. Own recollection: precision machined and forged aerospace and energy components; no casting evidence found.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Machined hot-section nozzle vane segments / forged and machined turbine components",
+    "better_node": "hot-section-airfoils"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Machined hot-section nozzle vane segments / forged and machined turbine components, not this part; listed under hot-section-airfoils instead."
   },
   {
    "name": "Gangyan Gaona (Beijing Gaona Materials)",
@@ -35718,7 +37077,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a social-media snippet is on file and no primary source could be opened. From memory Gaona sells master alloy, powder and some castings and forgings, but its SX/DS turbine blade casting is unconfirmed.",
+    "source": {
+     "url": "https://xueqiu.com/1407092006/361775339",
+     "says": "Search result: domestic gas-turbine leaders and listed companies (snippet only)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Anhui Tunan Technology",
@@ -35746,7 +37118,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source is a social-media snippet and nothing primary could be opened. Whether Tunan casts SX/DS/EQ turbine airfoils, as opposed to master alloy or other castings, is unverified.",
+    "source": {
+     "url": "https://xueqiu.com/1407092006/361775339",
+     "says": "Search result snippet, unverified",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Wanze Co (Wanze Holdings)",
@@ -35774,7 +37159,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No evidence found that this company casts turbine blades; the file only has a map record and an empty search. Could not search further. Treat as unsupported.",
+    "source": {
+     "url": "https://t.cj.sina.com.cn/articles/view/1827021883/6ce6243b00102gv7o",
+     "says": "Search for Wanze returned nothing relevant (from file)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "HD Hyundai Marine Engine",
@@ -35830,7 +37228,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and company sites were blocked, so no primary source was opened. From memory MHI casts its own SX/DS blades at Takasago, but that is unverified here.",
+    "source": {
+     "url": "https://www.mhi.com/",
+     "says": "No page read. Own knowledge only: MHI produces gas turbine blades in-house.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Pursuit Aerospace",
@@ -36083,7 +37494,20 @@
     "date": "2026"
    },
    "listing_check": "XETRA:ENR correct.",
-   "corrections": "Product (SGT-400/800, Finspang) is well known but cited source is a trade-press summary about backlog only."
+   "corrections": "Product (SGT-400/800, Finspang) is well known but cited source is a trade-press summary about backlog only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search snippets from Siemens pages show the SGT-400 (10-15 MW) and SGT-800 (variants of 45-62 MW) for power generation and mechanical drive. That matches the part, but I could not open a primary page, so I am not marking it exact. The listing looks fine.",
+    "source": {
+     "url": "https://siemens-energy.com/us/en/home/products-services/product/sgt-400.html",
+     "says": "Search summary: SGT-400 twin-shaft gas turbine for power generation and mechanical drive in the 10-15 MW band; SGT-800 variants 45, 50, 56, 57, 62 MW.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Baker Hughes Company",
@@ -36155,7 +37579,20 @@
     "date": "2026-02-13"
    },
    "listing_check": "TSE:7012 correct.",
-   "corrections": "No primary source read."
+   "corrections": "No primary source read.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search snippets from Kawasaki pages show GPB baseload gas turbine generator sets (GPB15 at 1,510 kW, up to GPB180). That is in the target class, but I could not open the pages. The claimed 30 MW top end was not confirmed.",
+    "source": {
+     "url": "https://global.kawasaki.com/en/energy/equipment/gas_turbines/pdf/GPB15.pdf",
+     "says": "Search summary: GPB15 output 1,510 kW, heat rate 14,635 kJ/kWh; GPB Series designed for base load, grid-parallel or island mode; GPB80D and GPB180D installations named.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Everllence (formerly MAN Energy Solutions)",
@@ -36190,7 +37627,20 @@
    "corrections": "Parent listing note 'via Traton' is doubtful. The cited Baker Hughes 10-K does not mention Everllence. The Cat 10-K names Everllence only as a competitor in engines.",
    "class_corrections": [
     "Baker Hughes 10-K URL does not support this maker; evidence is hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search results (page not opened) show Everllence sells MGT (about 6.6-8.9 MW) and THM (about 10-12 MW) gas turbines for power generation and mechanical drive, which fits the 1-60 MW size, but I could not open a primary page. The claimed 'HGT' family and the 50 MW upper end were not found, and the 6-12 MW range is narrower than claimed.",
+    "source": {
+     "url": "https://man-es.com/oil-gas/products/gas-turbines",
+     "says": "Search summary: MGT6000 twin-shaft, about 6.9-8.3 MWmech; THM twin-shaft 10.5-12.0 MWmech / 10.0-11.5 MWel, power generation and mechanical drive; no HGT product found.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Heavy Industries (Mitsubishi Power)",
@@ -36225,7 +37675,20 @@
     "date": "2026-07"
    },
    "listing_check": "TSE:7011 correct.",
-   "corrections": "FT8 aeroderivative is a Pratt & Whitney design that Mitsubishi packages; H-25 size from knowledge."
+   "corrections": "FT8 aeroderivative is a Pratt & Whitney design that Mitsubishi packages; H-25 size from knowledge.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search snippets from Mitsubishi Power pages show an H-25 gas turbine (utility and industrial, 60.1 MW in 1-on-1 combined cycle) and the FT8 MOBILEPAC package (31 MW), so both claimed lines appear to exist. The H-25 simple-cycle rating was not confirmed, and I could not open the pages.",
+    "source": {
+     "url": "https://power.mhi.com/regions/amer/products/gas-turbines/h25",
+     "says": "Search summary: H-25 for utility and industrial customers, 55 ton, 22 min start; FT8 MOBILEPAC 31 MW, natural gas or dual fuel.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "IHI Corporation",
@@ -36256,7 +37719,20 @@
     "class": "hypothesis"
    },
    "listing_check": "TSE:7013 correct.",
-   "corrections": "No source opened; Niigata Power Systems role unverified."
+   "corrections": "No source opened; Niigata Power Systems role unverified.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The claimed IM270 is about 2 MW (cogeneration), not 27 MW. A search snippet says IHI also offers LM2500-based plants of about 20-30 MW. Both sizes fall inside 1-60 MW, but I could not open the page, and the LM2500 is a GE-licensed engine.",
+    "source": {
+     "url": "https://mono.ipros.com/product/detail/2000503211",
+     "says": "Search summary: IM270 gas turbine with heat recovery boiler, about 2 MW electric and 6 t/h steam; LM2500-based plants listed in the 20-30 MW class.",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GE Vernova",
@@ -36373,7 +37849,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Bharat Forge won a Rs 425 crore Indian Navy contract (June 2026) for 12 marine 1.25 MW gas turbine generators, its first entry into marine gas turbines; trials are starting. This is a small naval genset in early development, not a commercial 1-60 MW industrial/data-center unit.",
+    "source": {
+     "url": "https://www.freepressjournal.in/business/bharat-forge-bags-425-crore-navy-deal-to-supply-125-mw-gas-turbine-generators-in-5-years",
+     "says": "Search snippet: MoD signed contract for 12 sets of 1.25 MW marine gas turbine generators; BFL's first entry into the marine gas turbine business; turbine made in-house, generator sourced externally.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "1.25 MW marine gas turbine generator for the Indian Navy (contract/trials stage)"
+   }
   },
   {
    "name": "Ansaldo Energia",
@@ -36458,7 +37948,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "This is a grouped entry of several companies with 'exact products unverified' and a non-ticker listing field. No evidence was found for any of them making 1-60 MW industrial turbines; it should be split into individual companies and checked one by one.",
+    "source": {
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/070326-interview-mitsubishi-power-gas-turbine-orders-stretch-to-2030-amid-ai-security-demand",
+     "says": "No relevant evidence; knowledge only, not checked.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   },
+   "listing_check": "unlisted placeholder: split into individual companies (Dongfang 600875, Shanghai Electric 601727, AECC Aero Engine 600893, Harbin Electric 1133.HK)"
   },
   {
    "name": "GE Vernova (HRSG business, ex-Alstom)",
@@ -37152,7 +38656,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The part names mtu Series 4000 gas engines, and I believe Rolls-Royce Power Systems sells them as gas gensets for data centers. I could not open a primary page because web fetch and search were blocked. The Power article on file is trade press only. Own knowledge, so I am not marking it exact.",
+    "source": {
+     "url": "https://www.powermag.com/engine-power-plants-surge-as-data-centers-drive-unprecedented-demand/",
+     "says": "Rolls-Royce adding new mtu gas engines with fast-start for data centers (trade press, not opened this run)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Generac Holdings",
@@ -37320,7 +38837,21 @@
    "corrections": "Cat 10-K names Weichai as a competitor; this does not show large gas engines or genset makers for data centers.",
    "class_corrections": [
     "Competitor mention only: product claim is hypothesis"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Weichai makes natural-gas engines (WP series) and gensets, but as I recall mostly in the roughly 1-2 MW class, not the medium-speed 34-50 cm bore, 5-20 MW plants named. The Caterpillar 10-K on file only names it as a competitor. Web access was unavailable.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+     "says": "Names Weichai Power among competitors in certain markets.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Smaller high-speed natural-gas engines and gensets (WP series)"
+   }
   },
   {
    "name": "China Yuchai International",
@@ -37362,7 +38893,21 @@
    "corrections": "Mostly truck engines. Genset-engine and gas-for-data-center role unconfirmed; weak fit.",
    "class_corrections": [
     "Verified label too generous for the data center product claim"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Web fetch and search were unavailable this run, so this rests on own knowledge. Yuchai makes truck and genset natural-gas and diesel engines, mostly well below the 1-20 MW medium-speed class named in the part. The filing on file shows no large gas genset or data-center product.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/932695/000119312526191559/ck0000932695-20251231.htm",
+     "says": "Diesel and natural gas engine industry (on-file snippet; no 1-20 MW gas genset claim seen)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Small and medium natural-gas and diesel engines for trucks, buses and small gensets"
+   }
   },
   {
    "name": "HD Hyundai Heavy Industries (HD Hyundai Power Systems / HiMSEN)",
@@ -37388,7 +38933,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "HiMSEN is a real medium-speed engine line, but my recollection is that it is mainly dual-fuel and heavy-fuel-oil marine and power-plant engines. I could not confirm a spark-ignited gas-only 1-20 MW genset product. The on-file source is a Caterpillar 10-K that does not mention HiMSEN. Web access was unavailable.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+     "says": "Not confirmed: the Caterpillar filing on file does not support HiMSEN as a gas engine maker; claim rests on own knowledge",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "HiMSEN medium-speed dual-fuel and heavy-fuel engines and gensets"
+   }
   },
   {
    "name": "Everllence SE (formerly MAN Energy Solutions)",
@@ -37483,7 +39042,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "This is a bundle of six companies, not one claim. Kawasaki and Mitsubishi do make gas engine gensets, but mostly smaller than 1-20 MW. Deutz, Yanmar, Volvo Penta and FPT make small gas or diesel engines. The Cummins 10-K on file only names MHI as a competitor. Web checks were unavailable, so this is from own knowledge. The entry should be split by company, and the listing 'public' is not a valid ticker.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+     "says": "Competitors include INNIO, Generac, Mitsubishi Heavy Industries and regional genset assemblers",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Smaller gas engines and gensets (below about 10 MW)"
+   }
   },
   {
    "name": "Capstone Energy Plus; Tecogen",
@@ -37504,7 +39077,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The Capstone Green Energy 10-K shows it makes microturbines (65 kW to about 1 MW class) and lists Caterpillar, Cummins, Innio Jenbacher and MTU as reciprocating-engine competitors, so it does not make piston gensets. Tecogen makes small natural-gas engine cogeneration units well under 1 MW, but I could not open its site to confirm. Neither makes 1-20 MW gas piston engine plants. The listing 'CGEH / TGEN' is two companies on one line, and the name is wrong because Capstone Energy Plus is not a co",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1009759/000110465926077817/cgeh-20260331x10k.htm",
+     "says": "Capstone's microturbines are compact, lightweight, and environmentally advanced distributed power generation systems; reciprocating engines are listed as competitors (Caterpillar, Cummins, Innio Jenbacher, MTU).",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Capstone: gas microturbines (65 kW to about 1 MW). Tecogen: sub-MW gas-engine CHP (own knowledge).",
+    "better_node": "microturbines"
+   },
+   "listing_check": "OTC:CGEH (Capstone Green Energy) and NASDAQ:TGEN (Tecogen) are separate companies"
   },
   {
    "name": "GE Vernova",
@@ -49947,6 +51536,142 @@
    "class_corrections": [
     "Keep hypothesis"
    ]
+  },
+  {
+   "name": "ATI Inc.",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "ATI",
+   "cik": "0001018963",
+   "node_id": "large-forgings",
+   "makes": "Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+     "says": "Existing map record lists ATI as a large forging source; no ATI filing read in this pass",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "rotor-wheels-discs-shafts"
+  },
+  {
+   "name": "Paike New Materials (Jiangsu Paike / Pacific forging)",
+   "status": "public",
+   "exchange": "SSE",
+   "ticker": "605123",
+   "country": "China",
+   "node_id": "seamless-rolled-rings",
+   "makes": "Precision seamless rolled ring and disc forgings (not finished machined rotor parts)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://m.gelonghui.com/news/5237635",
+     "says": "Paike New Materials: aerospace forgings growing, gas turbine demand opens growth space; 2025 revenue 3.543 bn RMB, power forgings 1.389 bn RMB",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "rotor-wheels-discs-shafts"
+  },
+  {
+   "name": "voestalpine BOHLER Edelstahl",
+   "status": "subsidiary",
+   "country": "Austria",
+   "node_id": "large-forgings",
+   "makes": "Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.voestalpine.com/bohler-edelstahl/en/",
+     "says": "No primary source opened; web access blocked. Based on own knowledge that BOHLER produces special steels, remelted ingots and forgings.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "rotor-wheels-discs-shafts"
+  },
+  {
+   "name": "Shenzhen Wanze Group",
+   "status": "public",
+   "exchange": "SZSE",
+   "ticker": "000534",
+   "country": "China",
+   "node_id": "sx-ds-eq-castings",
+   "makes": "Superalloy hot-end castings / turbine blades (unverified)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml",
+     "says": "Wanze listed among gas turbine area participants (snippet on file; not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "superalloy-master-alloy"
+  },
+  {
+   "name": "Daiichi Kigenso Kagaku Kogyo (DKKK)",
+   "status": "public",
+   "exchange": "TYO",
+   "ticker": "4082",
+   "country": "Japan",
+   "node_id": "zirconia-zircon-feedstock",
+   "makes": "Zirconium chemicals and zirconia ceramic powders",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://dempa-digital.com/?p=698828",
+     "says": "Oct 2025: DKKK announced rare-earth-free zirconia ceramic material; no thermal barrier coating mention found (from file)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "tbc-specialty-coatings"
+  },
+  {
+   "name": "Tosoh Corp",
+   "status": "public",
+   "exchange": "TYO",
+   "ticker": "4042",
+   "country": "Japan",
+   "node_id": "yttria-ysz-powder",
+   "makes": "Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "No Tosoh source read; web fetch blocked.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "tbc-specialty-coatings"
   }
  ],
  "buyers": [],
@@ -52002,6 +53727,609 @@
    "class_corrections": [
     "Cited 'verified' evidence supports only in-house use, not the product"
    ]
+  },
+  {
+   "name": "Vishay Intertechnology",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "VSH",
+   "country": "US",
+   "makes": "8-inch fab in Itzehoe, 12-inch under construction; IGBT/MOSFET modules",
+   "new_to_engine": false,
+   "sec_filer": true,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm",
+     "says": "12-inch fab in Itzehoe adjacent to existing 8-inch fab",
+     "class": "verified"
+    }
+   ],
+   "confidence": "high",
+   "node_id": "8-inch-silicon-wafer-foundry",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0000103730",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm",
+    "says": "12-inch fab in Itzehoe adjacent to existing 8-inch fab",
+    "class": "verified",
+    "source_type": "sec_filing"
+   },
+   "listing_check": "NYSE:VSH",
+   "corrections": "Filing confirms the 8-inch Itzehoe fab and a 12-inch fab under construction; IGBT on that line not confirmed. Vishay makes for itself, not as a foundry. Confirmation 2026-12-11: makes 8-inch Itzehoe power-semiconductor wafers and IGBT/MOSFET modules; IGBT dies not confirmed, not this part; listed under sic-igbt-power-modules instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The 10-K confirms an 8-inch fab in Itzehoe with a 12-inch fab being built next to it. It does not show IGBT dies made there; Vishay's Itzehoe output is mainly power ICs and MOSFETs. The IGBT/MOSFET modules in the claim are packaging, not wafer fab.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm",
+     "says": "12-inch fab in Itzehoe adjacent to existing 8-inch fab (evidence on file; not re-opened)",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "8-inch Itzehoe power-semiconductor wafers and IGBT/MOSFET modules; IGBT dies not confirmed",
+    "better_node": "sic-igbt-power-modules"
+   }
+  },
+  {
+   "name": "FTAI Aviation",
+   "status": "public",
+   "ticker": "FTAI",
+   "exchange": "NASDAQ",
+   "makes": "FTAI Power: conversion of CFM56 aircraft engines to aeroderivative power turbines (platform launched Dec 30, 2025; in R&D stage per 10-Q)",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm",
+     "says": "On December 30, 2025, the Company announced the launch of FTAI Power, a platform focused on converting CFM56 aircraft engines to aeroderivative power turbines. R&D costs for aeroderivative turbines for FTAI Power.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-11-02"
+    }
+   ],
+   "confidence": "high",
+   "position": "entrant, pre-revenue as far as read",
+   "product_revenue_share": "Not stated; FTAI Power expenses sit in Corporate and Other, so near zero revenue",
+   "new_to_engine": false,
+   "sec_filer": true,
+   "market_cap_usd": null,
+   "mentions_ai": "yes",
+   "country": "US",
+   "node_id": "gt-aeroderivative",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001590364",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "wrong",
+    "match": "no",
+    "reason": "The 10-Q quoted on file describes FTAI Power as a platform launched Dec 30, 2025, with R&D costs for aeroderivative turbines. That is an announced plan in R&D, not production of delivered 20-60 MW packages.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm",
+     "says": "On December 30, 2025, the Company announced the launch of FTAI Power, a platform focused on converting CFM56 aircraft engines to aeroderivative power turbines. R&D costs for aeroderivative turbines fo",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "The 10-Q loads and quotes match. FTAI Power was announced Dec 30, 2025 as a platform for converting CFM56 engines to aeroderivative turbines. The only related disclosure is R&D expense ($22.0M for the quarter, $41.5M for nine months, versus $0 in 2025) for design and testing. FTAI Power appears only as a cost line inside Corporate and Other. The filing shows no aeroderivative revenue and no delivered packages, so FTAI does not make this part today. Absence of revenue is inferred from the disclosures I searched, not from a statement that no units have shipped."
+   },
+   "corrections": "Confirmation 2026-12-11: The 10-Q quoted on file describes FTAI Power as a platform launched Dec 30, 2025, with R&D costs for aeroderivative turbines. That is an announced plan in R&D, not production of delivered 20-60 MW packages."
+  },
+  {
+   "name": "PTC Industries Ltd (Aerolloy)",
+   "status": "public",
+   "ticker": "PTCIL",
+   "exchange": "NSE",
+   "country": "India",
+   "sec_filer": false,
+   "makes": "VIM superalloy investment castings (IGT applications per map record)",
+   "position": "Small Indian caster, IGT airfoil supply not confirmed",
+   "new_to_engine": false,
+   "mentions_ai": "unknown",
+   "market_cap_usd": null,
+   "evidence": [
+    {
+     "url": "https://www.screener.in/company/AZAD/",
+     "says": "Search returned only an unreliable screener row for PTC. IGT airfoil supply not confirmed.",
+     "class": "hypothesis",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "low",
+   "node_id": "hot-section-airfoils",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "NSE:PTCIL",
+   "corrections": "Evidence is an unrelated screener row. IGT airfoil supply unconfirmed; makes VIM superalloy castings per map record. Confirmation 2026-12-11: makes Superalloy and titanium investment castings (aerospace and defense), not confirmed as finished IGT airfoils, not this part; listed under sx-ds-eq-castings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "No primary source opened. From memory PTC makes vacuum-melted superalloy and titanium investment castings, mainly for aerospace and defense. Finished, coated industrial gas turbine airfoils are unconfirmed, and the file says the same.",
+    "source": {
+     "url": "https://www.screener.in/company/AZAD/",
+     "says": "Search returned only an unreliable screener row for PTC; IGT airfoil supply not confirmed (existing file evidence, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Superalloy and titanium investment castings (aerospace and defense), not confirmed as finished IGT airfoils",
+    "better_node": "sx-ds-eq-castings"
+   }
+  },
+  {
+   "name": "ATI Inc.",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "ATI",
+   "makes": "Superalloy and specialty-steel ingot and forged disc/rotor-quality products via ATI Forged Products (ex-Ladish)",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+     "says": "Existing map record lists ATI as a large forging source; no ATI filing read in this pass",
+     "class": "hypothesis"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "rotor-wheels-discs-shafts",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001018963",
+   "sec_filer": true,
+   "product_check": "unverified",
+   "listing_check": "NYSE:ATI",
+   "corrections": "Evidence URL is a Berkshire 10-Q, wrong source. Forged discs for aero are known, but IGT rotor-quality supply not confirmed; SEC search returned no hits for IGT forged products. Need ATI 10-K quote. Confirmation 2026-12-11: makes Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts), not this part; listed under large-forgings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "ATI melts superalloy and specialty-steel ingot and makes forgings, including rotor-quality disc forgings through ATI Forged Products. That is forged or rough-machined stock, not the finished, machined, inspected rotor wheels, spacers and shafts the part describes, which OEMs or machine shops complete. The only source on file is an unrelated Berkshire filing. Web access was unavailable.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+     "says": "Existing map record lists ATI as a large forging source; no ATI filing read in this pass",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts)",
+    "better_node": "large-forgings"
+   }
+  },
+  {
+   "name": "Paike New Materials (Jiangsu Paike / Pacific forging)",
+   "status": "public",
+   "exchange": "SSE",
+   "ticker": "605123",
+   "country": "China",
+   "makes": "Precision ring and disc forgings for aerospace and power; gas turbine casings, turbine discs reported, in supply chains of Shanghai Electric, Dongfang Electric, Harbin Electric and qualified at GE, Siemens, Mitsubishi (low-reliability post)",
+   "product_revenue_share": "Power-use forgings 1.389 bn RMB of 3.543 bn RMB 2025 revenue (about 39%), +25.4% YoY (all power forgings, not only turbine discs)",
+   "evidence": [
+    {
+     "url": "https://m.gelonghui.com/news/5237635",
+     "says": "Paike New Materials: aerospace forgings growing, gas turbine demand opens growth space; 2025 revenue 3.543 bn RMB, power forgings 1.389 bn RMB",
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "date": "2026"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "node_id": "rotor-wheels-discs-shafts",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "SSE:605123",
+   "corrections": "Only a Chinese web snippet (gelonghui); revenue figures and OEM qualifications unverified. Keep class hypothesis. Confirmation 2026-12-11: makes Precision seamless rolled ring and disc forgings (not finished machined rotor parts), not this part; listed under seamless-rolled-rings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Web search was unavailable (budget used up) and company sites could not be reached. From my knowledge Paike is a ring and disc forging maker (seamless rolled rings for aerospace and power); a finished, machined gas-turbine rotor disc, spacer or shaft is not shown. The only evidence on file is a low-reliability aggregator post.",
+    "source": {
+     "url": "https://m.gelonghui.com/news/5237635",
+     "says": "Paike New Materials: aerospace forgings growing, gas turbine demand opens growth space; 2025 revenue 3.543 bn RMB, power forgings 1.389 bn RMB",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Precision seamless rolled ring and disc forgings (not finished machined rotor parts)",
+    "better_node": "seamless-rolled-rings"
+   }
+  },
+  {
+   "name": "voestalpine BOHLER Edelstahl",
+   "status": "subsidiary",
+   "parent": "Vienna:VOE",
+   "country": "Austria",
+   "makes": "Special steel forgings, remelted ingot",
+   "evidence": [
+    {
+     "url": "https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article",
+     "says": "Map record only",
+     "class": "hypothesis"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "node_id": "rotor-wheels-discs-shafts",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "Vienna:VOE (parent; BOHLER is a subsidiary)",
+   "corrections": "Evidence URL unrelated. Listing belongs to parent voestalpine AG, not the subsidiary. Confirmation 2026-12-11: makes Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts), not this part; listed under large-forgings instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Evidence on file is only a map record. From my knowledge BOHLER makes special-steel bar, remelted ingot and forgings, but a finished, machined gas-turbine rotor wheel or shaft is not shown. Web access was blocked, so no primary source was opened.",
+    "source": {
+     "url": "https://www.voestalpine.com/bohler-edelstahl/en/",
+     "says": "No primary source opened; web access blocked. Based on own knowledge that BOHLER produces special steels, remelted ingots and forgings.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Special steel and remelted ingot, and forging stock/forgings (not finished machined gas-turbine rotor parts)",
+    "better_node": "large-forgings"
+   }
+  },
+  {
+   "name": "Haynes International (owned by Acerinox)",
+   "status": "subsidiary",
+   "parent": "Acerinox (BME:ACX)",
+   "country": "US/Spain",
+   "makes": "Nickel and cobalt alloys (Hastelloy, Haynes 230/282), VIM plus ESR/VAR, mostly sheet and plate",
+   "position": "Strong in combustor sheet alloys",
+   "market_cap_usd": null,
+   "new_to_engine": false,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=haynes+international",
+     "says": "Ownership from the map record and my knowledge, not rechecked.",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-12-11"
+    }
+   ],
+   "agreements": [],
+   "node_id": "superalloy-master-alloy",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself says its output is mostly sheet and plate. From my knowledge Haynes melts (VIM plus ESR/VAR) its own Hastelloy and Haynes alloys, mainly to roll into sheet, plate, bar and wire, and does not sell cast-grade remelt bar to casters. Web access was blocked, so no primary source was opened.",
+    "source": {
+     "url": "https://www.haynesintl.com",
+     "says": "No page opened. Own knowledge: Haynes sells nickel and cobalt alloys as sheet, plate, bar and wire.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Solid-solution nickel/cobalt alloy sheet, plate and wire (Hastelloy X, Haynes 230/282)",
+    "better_node": "combustor-sheet-alloys"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Solid-solution nickel/cobalt alloy sheet, plate and wire (Hastelloy X, Haynes 230/282), not this part; listed under combustor-sheet-alloys instead."
+  },
+  {
+   "name": "Shenzhen Wanze Group",
+   "status": "public",
+   "ticker": "000534",
+   "exchange": "SZSE",
+   "country": "China",
+   "makes": "Superalloy hot-end castings and master alloy; turbine-area participant",
+   "market_cap_usd": null,
+   "new_to_engine": false,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml",
+     "says": "Wanze listed among gas turbine area participants (snippet).",
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "date": "2026-08-26"
+    }
+   ],
+   "agreements": [],
+   "node_id": "superalloy-master-alloy",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence is a snippet listing Wanze as a gas-turbine participant, and the claim itself describes hot-end castings. That points to cast hot-section parts rather than master alloy or VIM ingot. Not verified with a primary source.",
+    "source": {
+     "url": "https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml",
+     "says": "Wanze listed among gas turbine area participants (snippet on file; not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Superalloy hot-end castings / turbine blades (unverified)",
+    "better_node": "sx-ds-eq-castings"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Superalloy hot-end castings / turbine blades (unverified), not this part; listed under sx-ds-eq-castings instead."
+  },
+  {
+   "name": "Azad Engineering",
+   "status": "public",
+   "ticker": "AZAD",
+   "exchange": "NSE",
+   "country": "India",
+   "makes": "Machined hot-section nozzle vane segments for MHI (8-year agreement per map record); whether it casts them is unconfirmed.",
+   "position": "Qualified Indian supplier; casting role unconfirmed",
+   "mentions_ai": "unknown",
+   "market_cap_usd": null,
+   "new_to_engine": false,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm",
+     "says": "No primary evidence found in this pass; map record only",
+     "class": "hypothesis",
+     "date": "2026-10-29",
+     "source_type": "sec_filing"
+    }
+   ],
+   "agreements": [],
+   "node_id": "sx-ds-eq-castings",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim says Azad machines nozzle vane segments for MHI and that casting is unconfirmed. The source on file is an unrelated Howmet SEC filing. Azad is known for forged and machined rotating and static parts, not investment casting, so this is a near miss.",
+    "source": {
+     "url": "https://www.azadindia.com",
+     "says": "Not opened. Own recollection: precision machined and forged aerospace and energy components; no casting evidence found.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Machined hot-section nozzle vane segments / forged and machined turbine components",
+    "better_node": "hot-section-airfoils"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Machined hot-section nozzle vane segments / forged and machined turbine components, not this part; listed under hot-section-airfoils instead."
+  },
+  {
+   "name": "Bodycote",
+   "status": "public",
+   "ticker": "BOY",
+   "exchange": "LSE",
+   "country": "UK",
+   "makes": "Heat treatment and HIP for aerospace and IGT; also offers coatings (not verified for hot-section TBC)",
+   "new_to_engine": false,
+   "confidence": "low",
+   "mentions_ai": "unknown",
+   "evidence": [
+    {
+     "url": "https://www.bodycote.com/?p=83324",
+     "says": "July 2026 vacuum furnace and HIP capacity investment for IGT programmes.",
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "date": "2026-07"
+    }
+   ],
+   "node_id": "tbc-specialty-coatings",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.bodycote.com/?p=83324",
+    "says": "July 2026 vacuum furnace and HIP capacity investment for IGT programmes (not opened)",
+    "class": "hypothesis",
+    "source_type": "company_site",
+    "date": "2026-07"
+   },
+   "listing_check": "LSE:BOY (not re-verified)",
+   "corrections": "Heat treatment and HIP is not a hot-section coating product; coating capability for TBC unverified. The finder's own note says so. July 2026 capacity investment is a company-site claim not read here. Confirmation 2026-12-11: makes Heat treatment and HIP services for aerospace and IGT parts, not this part; listed under hip-services instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence on file is vacuum furnace and HIP capacity, which is heat treatment and HIP service, not TBC/MCrAlY/PtAl coating. Bodycote site could not be opened to check its coatings line.",
+    "source": {
+     "url": "https://www.bodycote.com/?p=83324",
+     "says": "July 2026 vacuum furnace and HIP capacity investment for IGT programmes (from file, not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Heat treatment and HIP services for aerospace and IGT parts",
+    "better_node": "hip-services"
+   }
+  },
+  {
+   "name": "Daiichi Kigenso Kagaku Kogyo (DKKK)",
+   "status": "public",
+   "ticker": "4082",
+   "exchange": "TYO",
+   "country": "Japan",
+   "makes": "Zirconium chemicals and zirconia; turbine coating grade unverified",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "confidence": "low",
+   "product_revenue_share": "unknown",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "Name from task hint and chain map; no source read.",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-02-12"
+    }
+   ],
+   "node_id": "tbc-specialty-coatings",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://dempa-digital.com/?p=698828",
+    "says": "Oct 2025: DKKK announced rare-earth-free zirconia ceramic material; no thermal barrier coating mention found in search summary",
+    "class": "hypothesis",
+    "source_type": "trade_press",
+    "date": "2025-10-23"
+   },
+   "listing_check": "TYO:4082 (not re-verified)",
+   "corrections": "Japanese web search found DKKK zirconia powders (DURAZR-S series, calcia-stabilized HSY-0774 announced Oct 2025, ZSL108 zirconia sol Oct 2026) but nothing on thermal-spray or TBC-grade powder. Calcia-stabilized grade is explicitly a different grade (rare-earth free). Product for TBC unconfirmed. Confirmation 2026-12-11: makes Zirconium chemicals and zirconia ceramic powders, not this part; listed under zirconia-zircon-feedstock instead.",
+   "class_corrections": [
+    "Original evidence URL (Howmet 10-K) is unrelated; replace."
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "DKKK makes zirconium chemicals and zirconia powders, an upstream input. It does not apply coating systems, and no TBC product was found.",
+    "source": {
+     "url": "https://dempa-digital.com/?p=698828",
+     "says": "Oct 2025: DKKK announced rare-earth-free zirconia ceramic material; no thermal barrier coating mention found (from file)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Zirconium chemicals and zirconia ceramic powders",
+    "better_node": "zirconia-zircon-feedstock"
+   }
+  },
+  {
+   "name": "Sandvik (Osprey)",
+   "status": "public",
+   "ticker": "SAND",
+   "exchange": "STO",
+   "country": "Sweden",
+   "makes": "Gas-atomized MCrAlY and alloy powders",
+   "new_to_engine": false,
+   "confidence": "low",
+   "mentions_ai": "unknown",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "Carried over from the chain map; unverified.",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-02-12"
+    }
+   ],
+   "node_id": "tbc-specialty-coatings",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "",
+    "says": "No Sandvik source read",
+    "class": "hypothesis",
+    "source_type": "web_snippet"
+   },
+   "listing_check": "STO:SAND (not re-verified)",
+   "corrections": "Evidence URL is Howmet 10-K; irrelevant. Osprey gas-atomized alloy powders are plausible but MCrAlY specifically unverified here. Confirmation 2026-12-11: makes Gas-atomized MCrAlY and alloy powders, not this part; listed under mcraly-bond-coats instead.",
+   "class_corrections": [
+    "Replace mismatched Howmet URL."
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Osprey makes gas-atomized alloy powders. That is an input to bond coats, not the applied coating system. No source was opened, so this rests on memory.",
+    "source": {
+     "url": "https://www.materials.sandvik/",
+     "says": "No page read. Own knowledge: Osprey is a gas-atomized metal powder line.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Gas-atomized MCrAlY and alloy powders",
+    "better_node": "mcraly-bond-coats"
+   }
+  },
+  {
+   "name": "Tosoh Corp",
+   "status": "public",
+   "ticker": "4042",
+   "exchange": "TYO",
+   "country": "Japan",
+   "makes": "Zirconia powders (yttria-stabilized); coating-grade link unverified",
+   "new_to_engine": true,
+   "market_cap_usd": null,
+   "mentions_ai": "unknown",
+   "confidence": "low",
+   "product_revenue_share": "unknown",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "Name taken from the task hint; no source read. Market cap not found.",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-02-12"
+    }
+   ],
+   "node_id": "tbc-specialty-coatings",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "",
+    "says": "No primary source read; hypothesis only",
+    "class": "hypothesis",
+    "source_type": "web_snippet"
+   },
+   "listing_check": "TYO:4042 (not re-verified; no filing or page read)",
+   "corrections": "Evidence URL is a Howmet 10-K that says nothing about Tosoh; the cited source is irrelevant. Tosoh is known as a yttria-stabilized zirconia powder maker (mostly for ceramics and dental), but I found no primary source that it sells thermal-spray or EB-PVD coating-grade powder. Not found in SEC full-text search (foreign non-filer). Web search budget was not spent on Tosoh. Confirmation 2026-12-11: makes Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier, not this part; listed under yttria-ysz-powder instead.",
+   "class_corrections": [
+    "Original evidence marked hypothesis is fine but the URL is mismatched (Howmet 10-K); remove it."
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "From my own knowledge, Tosoh makes zirconia powders. That is an upstream input, not an applied TBC/bond-coat system. A powder maker is not a maker of the coating made from it. I could not open any Tosoh source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "says": "No Tosoh source read; web fetch blocked.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a material input, not a coating applier",
+    "better_node": "yttria-ysz-powder"
+   }
   }
  ],
  "customer_investments": [
