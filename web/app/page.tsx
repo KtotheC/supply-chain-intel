@@ -38,7 +38,7 @@ export default function Overview() {
           </StatGrid>
 
           <Section title="The chains" lede="Pick one to see it level by level, from the finished product down to raw materials.">
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className={`grid gap-4 sm:grid-cols-2 ${chains.length === 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
               {chains.map((c) => {
                 const col = chainColor(chains, c.chain);
                 const hi = c.nodes.filter((n) => n.priority === "high").length;
@@ -46,12 +46,12 @@ export default function Overview() {
                   <Link key={c.chain} href={`/chains/${c.chain}`} className="card-link group block rounded-xl border border-line bg-surface shadow-card" style={{ borderTop: `4px solid ${col}` }}>
                     <div className="p-5">
                       <div className="flex items-center gap-2"><ChainDot color={col} size={12} /><h3 className="text-xl font-semibold group-hover:text-accent">{c.short}</h3></div>
-                      {c.title !== c.short && <div className="mt-1 line-clamp-2 text-[0.9375rem] text-muted">{c.title}</div>}
+                      {c.title !== c.short && <div className="mt-1 line-clamp-3 text-[0.9375rem] text-ink-2" title={c.title}>{c.title}</div>}
                       <dl className="mt-4 grid grid-cols-3 gap-2 border-y border-line py-3 text-center">
                         {[["Parts", c.nodes.length], ["Makers", c.makers.length], ["Bottlenecks", hi]].map(([k, v]) => (
                           <div key={k}><dd className="text-xl font-bold tabular-nums">{v}</dd><dt className="text-sm text-muted">{k}</dt></div>))}
                       </dl>
-                      {c.walkthrough[0] && <p className="mt-4 line-clamp-4 text-base text-ink-2">{c.walkthrough[0]}</p>}
+                      {c.walkthrough[0] && <p className="mt-4 line-clamp-4 text-base text-ink-2" title={c.walkthrough[0]}>{c.walkthrough[0]}</p>}
                     </div>
                   </Link>);
               })}
@@ -61,18 +61,18 @@ export default function Overview() {
           <Section title="How it all connects" lede={hasPairs ? "Each number is how many parts or materials two chains have in common. Click a number to see them." : undefined}>
             {!hasPairs ? <Empty>Links between chains have not been analysed yet, so there is nothing to show here (this does not mean the chains are unrelated). They appear once <code>chains.json</code> has a &quot;connections&quot; block; <code>python -m engine.discovery.connections report</code> prints the analysis in a terminal.</Empty> : (
               <div className="scroll-x overflow-x-auto rounded-xl border border-line bg-surface p-3 shadow-card sm:p-4">
-                <table className="border-separate border-spacing-1 text-base">
-                  <thead><tr><td />{chains.map((c) => <th key={c.chain} scope="col" className="w-24 min-w-24 px-1 pb-2 align-bottom text-[0.8125rem] font-semibold leading-tight text-ink-2"><span className="flex flex-col items-center gap-1"><ChainDot color={chainColor(chains, c.chain)} />{c.short}</span></th>)}</tr></thead>
+                <table className="w-full border-separate border-spacing-1.5 text-base">
+                  <thead><tr><td />{chains.map((c) => <th key={c.chain} scope="col" className="min-w-24 px-1 pb-2 align-bottom text-[0.9375rem] font-semibold leading-tight text-ink-2"><span className="flex flex-col items-center gap-1"><ChainDot color={chainColor(chains, c.chain)} />{c.short}</span></th>)}</tr></thead>
                   <tbody>
                     {chains.map((r) => (
                       <tr key={r.chain}>
-                        <th scope="row" className="sticky left-0 z-10 min-w-28 max-w-40 bg-surface py-1 pr-2 text-right text-[0.8125rem] font-semibold leading-tight text-ink-2"><span className="inline-flex items-center justify-end gap-1.5"><span>{r.short}</span><ChainDot color={chainColor(chains, r.chain)} /></span></th>
+                        <th scope="row" className="sticky left-0 z-10 min-w-32 max-w-44 bg-surface py-1 pr-3 text-right text-[0.9375rem] font-semibold leading-tight text-ink-2"><span className="inline-flex items-center justify-end gap-1.5"><span>{r.short}</span><ChainDot color={chainColor(chains, r.chain)} /></span></th>
                         {chains.map((c) => {
-                          if (r.chain === c.chain) return <td key={c.chain} className="h-12 rounded-md bg-surface-2" aria-label="same chain" />;
+                          if (r.chain === c.chain) return <td key={c.chain} className="h-14 rounded-md bg-surface-2" aria-label="same chain" />;
                           const n = count(r.chain, c.chain);
                           return (
-                            <td key={c.chain} className="h-12 rounded-md border border-line p-0 text-center" style={{ background: n ? `color-mix(in srgb, var(--accent) ${12 + 30 * (n / max)}%, var(--surface))` : "var(--surface)" }}>
-                              {n ? <Link className="flex h-12 items-center justify-center text-lg font-bold tabular-nums text-ink hover:underline" aria-label={`${r.short} and ${c.short}: ${n} shared`} href={`/connections?a=${r.chain}&b=${c.chain}`}>{n}</Link> : <span className="text-muted">0</span>}
+                            <td key={c.chain} className="h-14 rounded-md border border-line p-0 text-center" style={{ background: n ? `color-mix(in srgb, var(--accent) ${12 + 30 * (n / max)}%, var(--surface))` : "var(--surface)" }}>
+                              {n ? <Link className="flex h-14 items-center justify-center text-lg font-bold tabular-nums text-ink hover:underline" aria-label={`${r.short} and ${c.short}: ${n} shared`} href={`/connections?a=${r.chain}&b=${c.chain}`}>{n}</Link> : <span className="text-muted" aria-label="none shared">-</span>}
                             </td>);
                         })}
                       </tr>))}

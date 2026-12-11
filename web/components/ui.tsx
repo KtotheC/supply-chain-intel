@@ -13,7 +13,7 @@ export function Crumbs({ items }: { items: Crumb[] }) {
         {items.map((c, i) => (
           <li key={i} className="flex items-center gap-2">
             {i > 0 && <span aria-hidden className="text-line-strong">/</span>}
-            {c.href ? <Link href={c.href} className="lnk">{c.label}</Link> : <span aria-current="page" className="text-ink-2">{c.label}</span>}
+            {c.href ? <Link href={c.href} className="lnk tap-link">{c.label}</Link> : <span aria-current="page" className="text-ink-2">{c.label}</span>}
           </li>
         ))}
       </ol>
@@ -103,7 +103,7 @@ export const verdictText = (v?: string | null) => (v ? VERDICTS[v] || v.replace(
 export function safeDecode(s: string): string | null {
   try { return decodeURIComponent(s); } catch { return null; }
 }
-const BASE = "inline-flex items-center whitespace-nowrap rounded-md border px-2 py-0.5 text-[0.8125rem] font-medium leading-5";
+const BASE = "inline-flex items-center whitespace-nowrap rounded-md border px-2 py-0.5 text-sm font-medium leading-5";
 /** A small label. With `tone` set to an evidence class it takes that class's colour; otherwise it is neutral. */
 export function Badge({ children, tone, title }: { children: React.ReactNode; tone?: string; title?: string }) {
   const key = tone ? TONE_ALIAS[tone] || tone : undefined;
@@ -120,17 +120,21 @@ export function PriorityBadge({ priority }: { priority?: string | null }) {
 /** Used for flags such as "weak match" that must be noticed. */
 export function Flag({ children, title }: { children: React.ReactNode; title?: string }) {
   return (
-    <span title={title} className="inline-flex items-center gap-1 rounded-md border border-[var(--warn-bd)] bg-[var(--warn-bg)] px-2 py-0.5 text-[0.8125rem] font-semibold text-[var(--warn-fg)]">
+    <span title={title} className="inline-flex items-center gap-1 rounded-md border border-[var(--warn-bd)] bg-[var(--warn-bg)] px-2 py-0.5 text-sm font-semibold text-[var(--warn-fg)]">
       <svg aria-hidden viewBox="0 0 16 16" width="13" height="13" fill="currentColor"><path d="M8 1.5 15 14H1L8 1.5Zm-.75 4.5v4h1.5V6h-1.5Zm0 5v1.5h1.5V11h-1.5Z" /></svg>{children}
     </span>
   );
 }
 
 /* ================= Navigation helpers ================= */
-export function PillTabs({ label, items }: { label: string; items: { label: string; href: string; active: boolean; color?: string; count?: number }[] }) {
+export function PillTabs({ label, items }: { label: string; items: { label: string; href: string; active: boolean; color?: string; count?: number; disabled?: boolean; note?: string }[] }) {
   return (
     <div role="group" aria-label={label} className="flex flex-wrap gap-2">
-      {items.map((t) => (
+      {items.map((t) => t.disabled ? (
+        <span key={t.href} title={t.note} className="tap inline-flex cursor-not-allowed items-center gap-2 rounded-full border border-dashed border-line-strong px-4 py-2 text-base text-muted">
+          {t.color && <span aria-hidden className="inline-block h-2.5 w-2.5 rounded-full opacity-50" style={{ background: t.color }} />}{t.label}<span className="text-sm">not built</span>
+        </span>
+      ) : (
         <Link key={t.href} href={t.href} aria-current={t.active ? "page" : undefined}
           className={`tap inline-flex items-center gap-2 rounded-full border px-4 py-2 text-base font-medium transition-colors ${t.active
             ? "border-accent bg-accent text-[var(--accent-ink)]" : "border-line-strong bg-surface text-ink hover:border-accent hover:text-accent"}`}>
@@ -146,10 +150,10 @@ export function Callout({ children, tone = "info" }: { children: React.ReactNode
   const c = tone === "warn" ? "border-[var(--warn-bd)] bg-[var(--warn-bg)] text-[var(--warn-fg)]" : "border-line bg-surface-2 text-ink-2";
   return <div className={`prose-measure rounded-xl border px-4 py-3 text-base ${c}`}>{children}</div>;
 }
-export function Ext({ href, children }: { href?: string | null; children?: React.ReactNode }) {
+export function Ext({ href, children, tap }: { href?: string | null; children?: React.ReactNode; tap?: boolean }) {
   const u = safeUrl(href);
   if (!u) return null;
-  return <a className="lnk" href={u} target="_blank" rel="noopener noreferrer">{children ?? "source"}</a>;
+  return <a className={tap ? "lnk tap-link" : "lnk"} href={u} target="_blank" rel="noopener noreferrer">{children ?? "source"}</a>;
 }
 export function Empty({ children }: { children: React.ReactNode }) {
   return <div className="prose-measure rounded-xl border border-dashed border-line-strong bg-surface p-6 text-base text-ink-2">{children}</div>;

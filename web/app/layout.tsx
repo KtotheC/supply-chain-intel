@@ -8,7 +8,7 @@ import { getChains, chainColor } from "@/lib/data";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 export const metadata: Metadata = { title: "Supply Chain Intel", description: "Physical supply chains, who makes each part, and where the value is" };
-export const viewport: Viewport = { colorScheme: "light dark", themeColor: [{ media: "(prefers-color-scheme: light)", color: "#ffffff" }, { media: "(prefers-color-scheme: dark)", color: "#131b26" }] };
+export const viewport: Viewport = { colorScheme: "light dark", themeColor: [{ media: "(prefers-color-scheme: light)", color: "#ffffff" }, { media: "(prefers-color-scheme: dark)", color: "#162030" }] };
 export const dynamic = "force-dynamic";   // the chain switcher reads the data files on every request, like the pages
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
