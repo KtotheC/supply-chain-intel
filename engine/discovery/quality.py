@@ -90,11 +90,11 @@ def _lookup(m, side):
             if tk in side["tickers"]: return side["tickers"][tk]
     return None
 
-def _spot_note(au):
-    """A plain sentence for the site when an independent spot check found a problem; None when it found none."""
+def _spot_note(au, label="Spot check"):
+    """A plain sentence for the site when an independent check found a problem; None when it found none."""
     v = au.get("verdict")
     if v not in ("partly", "wrong"): return None
-    head = "Spot check: a closely related product, not the exact part" if v == "partly" else "Spot check: the company does not appear to make this part"
+    head = f"{label}: a closely related product, not the exact part" if v == "partly" else f"{label}: the company does not appear to make this part"
     r = _quote(au.get("reason"))
     return f"{head}. {r[:260]}" if r else head + "."
 
@@ -108,6 +108,8 @@ def confidence(m, filing_index=None):
     conflict = None
     au = m.get("audit") if isinstance(m.get("audit"), dict) else {}
     spot = _spot_note(au)
+    if not au and isinstance(m.get("confirmation"), dict):    # a targeted source check (engine/discovery/confirm.py)
+        au = m["confirmation"]; spot = _spot_note(au, "Source check")
     if m.get("product_check") == "refuted":
         return dict(level="unconfirmed", basis="the verifier found the product claim false", url=pe.get("url"),
                     quote=_quote(pe.get("says")) or None, conflict="Verifier found the product claim false", spot_check=spot)
