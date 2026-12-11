@@ -35,7 +35,7 @@ Public means a listed company or a subsidiary of one. A conflict means the SEC f
 | electrical-distribution | 172 | 59 | 0 | 0 | 0 | 0 | 0 | 0 |
 | gas-turbines | 257 | 77 | 0 | 0 | 0 | 0 | 0 | 2 |
 | optical | 227 | 78 | 0 | 0 | 0 | 0 | 0 | 0 |
-| rare-earth-magnets | 227 | 90 | 0 | 0 | 0 | 0 | 14 | 4 |
+| rare-earth-magnets | 227 | 90 | 0 | 0 | 0 | 0 | 0 | 4 |
 
 ### Parts that point to a parent that does not exist
 
@@ -55,9 +55,7 @@ None.
 
 ### Cross-links to a part that does not exist in a loaded chain
 
-(part -> chain/part)
-
-- **rare-earth-magnets**: bonded-hot-deformed-ndfeb -> cooling/datacenter-cooling-motors-fans; defense-aerospace-actuators -> cooling/motor-winding-machines; furnace-controls-power-supplies -> electrical-distribution/induction-power-supplies-melt; furnace-controls-power-supplies -> electrical-distribution/park-ohio-ajax-tocco; hdd-motors -> cooling/nidec-motors; hdd-motors -> rare-earth-magnets/sintered-ndfeb; jet-mill-classifier-systems -> gas-turbines/spheroidizing-furnaces; magnet-line-fabrication-capacity -> aero-engines/vacuum-furnaces; ndfeb-equipment-non-chinese-vendors -> optical/custom-furnace-builders-cvi; samarium-cobalt-alloy-melting -> cooling/arnold-magnetic-technologies; strip-caster-furnace-builders-capacity -> cooling/vim-furnaces; vacuum-distillation-furnaces -> aero-engines/vacuum-melting-furnaces; vacuum-induction-melting-furnaces -> aero-engines/vacuum-induction-melting-furnaces; vacuum-pumping-systems-melt -> ai-chips/vacuum-pumps
+None.
 
 ### Cross-links to chains that are not loaded (not necessarily errors)
 
