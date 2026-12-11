@@ -151,7 +151,7 @@
    "No SEC filings name Nata as a supplier (product_search returned 0 hits)",
    "Market cap input (close [withheld] on 2026-11-25) is aggregator-sourced - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html (not opened)",
    "Subsidiary-based upper bound on MO sources: Nata Semiconductor Materials subsidiary revenue CNY 507.8m in annual report subsidiary table vs line CNY 713.8m leaves about CNY 206m for other items incl. MO; attribution not confirmed, treat as loose bound",
-   "Pre-announced net profit CNY 653-[withheld] (Feb 2026 article): not in the annual report; annual report shows [withheld]. Treated as noise (hypothesis, not found in any filing I opened)"
+   "Pre-announced net profit CNY [withheld] (Feb 2026 article): not in the annual report; annual report shows [withheld]. Treated as noise (hypothesis, not found in any filing I opened)"
   ]
  },
  "risks": [
@@ -208,7 +208,7 @@
    "none; note the first hisAnnouncement queries with stock=300346 alone returned 0 rows, orgId 9900022326 (from topSearch) was needed; page-2 pagination repeated page 1"
   ],
   "what_changed": [
-   "Revenue conflict resolved: CNY 2,585.46m total (verified); 2,459.82m is main-business revenue (ex CNY 125.64m other business). Net profit [withheld] verified; 653-[withheld] pre-announcement not in the report, drop",
+   "Revenue conflict resolved: CNY 2,585.46m total (verified); 2,459.82m is main-business revenue (ex CNY 125.64m other business). Net profit [withheld] verified; [withheld] pre-announcement not in the report, drop",
    "Share count 691,156,903 verified; the +20% was a 2-for-10 bonus conversion, not a placement; dilution risk low confirmed; buyback is CNY 20-35m (0.05-0.08%), immaterial",
    "Cash CNY 563m + CNY 1.44bn wealth products vs borrowings CNY 77m (2026-09-30): net cash about [withheld]; added cash_usd and debt_usd",
    "TMIn revenue NOT disclosed and MO is not split from ALD/CVD precursors; precursor line CNY 713.8m (27.6%, +23.5%, GM 50.9%); H1 2026 CNY 403.5m (+18%, GM 60%)",
