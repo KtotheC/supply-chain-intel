@@ -2,11 +2,11 @@
 
 Generated 2026-12-11 from backlog records dated 2026-12-11.
 
-**Research output, not investment advice.** 176 of 176 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.
+**Research output, not investment advice.** 183 of 183 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.
 
 ## What this is
 
-A list of listed companies that our supply-chain maps confirm as makers or suppliers of a part (confidence level filing or company), whose order backlog (or remaining performance obligations) is growing. Backlog is revenue a company has contracted but not yet recognised. A backlog that grows faster than the share price may point to a company the market has not yet noticed, which is why this is a starting point for further work and nothing more. Backlog figures are extracted from SEC filings (verified, with the filing sentence quoted); a second pass checks some of them (176 of 176 records here). Growth and ratios are calculated from them; management guidance is a projection.
+A list of listed companies that our supply-chain maps confirm as makers or suppliers of a part (confidence level filing or company), whose order backlog (or remaining performance obligations) is growing. Backlog is revenue a company has contracted but not yet recognised. A backlog that grows faster than the share price may point to a company the market has not yet noticed, which is why this is a starting point for further work and nothing more. Backlog figures are extracted from SEC filings (verified, with the filing sentence quoted); a second pass checks some of them (183 of 183 records here). Growth and ratios are calculated from them; management guidance is a projection.
 
 ## Criteria
 
@@ -14,7 +14,7 @@ A list of listed companies that our supply-chain maps confirm as makers or suppl
 - **watch**: backlog growing, but misses one of the above.
 - **fail**: not disclosed, not growing, or rejected by the checker.
 
-Counts: 12 pass, 57 watch, 107 fail.
+Counts: 12 pass, 58 watch, 113 fail.
 
 ## Pass (12)
 
@@ -213,7 +213,7 @@ Parts: Turbine and compressor disks and shafts [aero-engines, filing]; Aerospace
 
 ATI reports a backlog of confirmed orders of $4.3B at the end of September 2026, up about 19% from $3.6B a year earlier. About 75% of it should convert to revenue within 12 months. Nearly all of it sits in the segment that makes jet-engine materials and parts, so it fits the parts we confirmed.
 
-## Watch (57)
+## Watch (58)
 
 ### Materion Corp (MTRN, CIK 1104657)
 
@@ -793,6 +793,24 @@ Parts: Ceramic matrix composite [aero-engines, filing]; Engine aftermarket: GE90
 
 GE Aerospace's contracted backlog (RPO) is $212.1B, up about 20% from a year earlier on the supplied XBRL series and up 11% since December. About 84% of it is long-dated engine service agreements and only $33.3B is equipment, so the headline number overstates near-term parts demand. Management says it is expanding manufacturing and MRO capacity.
 
+### Cohu (COHU, CIK 21535)
+
+Parts: Accelerator wafer sort, final test, burn-in and system-level test [ai-chips, filing]
+- Backlog: unfilled orders, total (backlog of unfilled orders for products): USD 165.1M as of 2025-12-27 ([filing](https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm)). "Our backlog of unfilled orders for products was $165.1 million at December 27, 2025 and $138.0 million at December 28, 2024."
+- Growth: 20% (calculated; headline unfilled orders, total (backlog of unfilled orders for products): 2024-12-28 to 2025-12-27 (value / prior value - 1)); trend growing; check corrected
+- Backlog / trailing revenue: n/a; next-12-month cover: n/a; revenue TTM 569.3M to 2026-09-26, growth 34%, gross margin n/a, free cash flow 55.9M, shares 1% y/y
+- Public float 879.4M as of 2025-06-27 (SEC cover page, not market cap); backlog / float n/a
+- Market cap: not available (no quote)
+- Flags: cancellable, stale, stale_float
+- Only a segment backlog is disclosed, so no ratio to company revenue was computed.
+- The backlog date is more than nine months old.
+- Only a segment backlog (total (backlog of unfilled orders for products)) is disclosed, not a company total.
+- Backlog grew 20% over the year.
+- The public float is more than 15 months old, so no backlog-to-float ratio is shown.
+- Orders may be rescheduled or cancelled.
+
+Cohu sells chip test handlers and thermal test systems to outside customers. Its product backlog grew from $138.0M to $165.1M over fiscal 2025 (about +20%), and the latest press release says Q3 2026 bookings were up 126% year over year, driven by AI computing test demand. The company discloses backlog only once a year, and its orders can be cancelled.
+
 ### TAT TECHNOLOGIES LTD (TATT, CIK 808439)
 
 Parts: MCrAlY bond coat powders and platinum-aluminide coatings [aero-engines, filing]; Direct-to-chip cold plates and loop manifolds [cooling, filing]
@@ -1176,7 +1194,7 @@ Parts: Deposition precursors and sputter targets [ai-chips, filing]; Low-GWP ref
 
 Solstice's remaining performance obligations rose from about $2.8B at year-end 2025 to $3.3B at September 2026. Roughly 71% will convert after more than a year, and the backlog is mostly nuclear conversion service contracts rather than the semiconductor targets or refrigerants we track. It is a growing but long-dated, services-heavy figure.
 
-## Fail (107)
+## Fail (113)
 
 - Regal Rexnord (RRX): Backlog trend is mixed, not growing.
 - KADANT INC (KAI): Backlog trend is mixed, not growing.
@@ -1209,7 +1227,9 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 - Albemarle (ALB): The company does not disclose a usable backlog figure.
 - Alcoa Corp (AA): The company does not disclose a usable backlog figure.
 - Almonty Industries Inc. (ALM): The company does not disclose a usable backlog figure.
+- Avantor (AVTR): The company does not disclose a usable backlog figure.
 - Berkshire Hathaway (PCC) (BRK-B): The company does not disclose a usable backlog figure.
+- BorgWarner Inc. (BWA): The company does not disclose a usable backlog figure.
 - CARPENTER TECHNOLOGY CORP (CRS): The company does not disclose a usable backlog figure.
 - CELESTICA INC (CLS): The company does not disclose a usable backlog figure.
 - CLEVELAND-CLIFFS INC. (CLF): The company does not disclose a usable backlog figure.
@@ -1223,6 +1243,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 - Century Aluminum (CENX): The company does not disclose a usable backlog figure.
 - Credo Technology (DustPhotonics acquisition) (CRDO): The company does not disclose a usable backlog figure.
 - DPC Holdings (Doncasters) (DPC): The company does not disclose a usable backlog figure.
+- Dauch Corp (formerly American Axle and Manufacturing) (AXL): The company does not disclose a usable backlog figure.
 - DuPont (Nomex aramid paper; substitute, not cellulose) (DD): The company does not disclose a usable backlog figure.
 - ECOLAB INC. (ECL): The company does not disclose a usable backlog figure.
 - ENERGY FUELS INC (UUUU): Backlog trend is shrinking, not growing.
@@ -1247,6 +1268,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 - Koppers Holdings Inc. (KOP): The company does not disclose a usable backlog figure.
 - LAM RESEARCH CORP (LRCX): The company does not disclose a usable backlog figure.
 - Less Common Metals Ltd (UK) (USAR): The company does not disclose a usable backlog figure.
+- Lucid Group (LCID): The company does not disclose a usable backlog figure.
 - Lumentum (LITE): The company does not disclose a usable backlog figure.
 - LyondellBasell (LYB): The company does not disclose a usable backlog figure.
 - MACOM Technology Solutions (MTSI): The company does not disclose a usable backlog figure.
@@ -1269,12 +1291,14 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 - ROGERS CORP (ROG): The company does not disclose a usable backlog figure.
 - Rio Tinto (Richards Bay Minerals, QMM Madagascar) (RIO): The company does not disclose a usable backlog figure.
 - Riot Platforms (ESS Metron) (RIOT): Backlog trend is flat, not growing.
+- Sanmina (SANM): The company does not disclose a usable backlog figure.
 - Shell plc (SHEL): The company does not disclose a usable backlog figure.
 - Sibanye Stillwater Ltd (SBSW): The company does not disclose a usable backlog figure.
 - Soitec (SOI-PA): The company does not disclose a usable backlog figure.
 - TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (2330-TW, TSM): The company does not disclose a usable backlog figure.
 - TECK RESOURCES LTD (TECK, TECK-B): The company does not disclose a usable backlog figure.
 - TOWER SEMICONDUCTOR LTD (TSEM): The company does not disclose a usable backlog figure.
+- Tesla, Inc. (TSLA): The company does not disclose a usable backlog figure.
 - Tronox Holdings (TROX): The company does not disclose a usable backlog figure.
 - Tungray Technologies Inc (TRSG): The company does not disclose a usable backlog figure.
 - UMC (2303-TW, UMC): The company does not disclose a usable backlog figure.
@@ -1288,7 +1312,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 
 ## What is missing
 
-- 7 confirmed suppliers have no backlog record yet: Avantor, BorgWarner Inc., Cohu, Dauch Corp (formerly American Axle and Manufacturing), Lucid Group, Sanmina, Tesla, Inc..
+- 0 confirmed suppliers have no backlog record yet.
 - 0 records are for companies that are not confirmed suppliers in our maps, so they are left out.
 - Market cap is shown only where research/market_data/quotes.csv (or the chosen provider) has a quote; licensed prices are never written to tracked files.
 - Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.
