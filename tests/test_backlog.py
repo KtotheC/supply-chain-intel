@@ -71,6 +71,30 @@ class TestFlags(unittest.TestCase):
     def test_dilution_boundary(self):
         self.assertNotIn("dilution", run(rec(), fu=dict(FU, shares_yoy=0.10))["flags"])
 
+class TestGrowthBasis(unittest.TestCase):
+    def test_growth_from_headline_pair(self):
+        c = run(rec(yoy=2.14, measures=[meas(1.11e9, prior_value=1e9, prior_as_of="2025-09-30")]))
+        self.assertAlmostEqual(c["yoy_growth"], 0.11); self.assertEqual(c["yoy_stated"], 2.14)
+        self.assertIn("growth_basis_mismatch", c["flags"]); self.assertNotIn("jump_suspect", c["flags"]); self.assertEqual(c["screen"], "watch")
+    def test_shrinking_headline_with_growing_trend(self):
+        c = run(rec(yoy=0.61, measures=[meas(6.5e8, prior_value=1e9, prior_as_of="2025-09-30")]))
+        self.assertIn("growth_basis_mismatch", c["flags"]); self.assertEqual(c["screen"], "watch")
+    def test_matching_pair_passes(self):
+        c = run(rec(yoy=0.40, measures=[meas(1.4e9, prior_value=1e9, prior_as_of="2025-09-30")]))
+        self.assertNotIn("growth_basis_mismatch", c["flags"]); self.assertEqual(c["screen"], "pass")
+    def test_pair_not_a_year_apart_keeps_stated(self):
+        c = run(rec(yoy=0.4, measures=[meas(1.4e9, prior_value=1e9, prior_as_of="2026-06-30")]))
+        self.assertEqual(c["yoy_growth"], 0.4); self.assertNotIn("growth_basis_mismatch", c["flags"])
+
+class TestScopeAndFloat(unittest.TestCase):
+    def test_segment_has_no_company_ratios(self):
+        c = run(rec(measures=[meas(6e8, scope="Segment A", next12m_share=0.5)]))
+        for k in ("backlog_to_revenue", "next12m_coverage", "backlog_to_float"): self.assertIsNone(c[k])
+        self.assertEqual(c["screen"], "watch")
+    def test_old_float_gives_no_ratio(self):
+        c = run(rec(), fu=dict(FU, public_float_date="2025-06-30"))
+        self.assertIsNone(c["backlog_to_float"]); self.assertIn("stale_float", c["flags"]); self.assertEqual(c["screen"], "pass")
+
 class TestScreen(unittest.TestCase):
     def test_pass(self):
         c = run(rec())
