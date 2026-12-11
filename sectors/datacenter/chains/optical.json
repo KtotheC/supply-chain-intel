@@ -20717,7 +20717,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I opened Broadcom's FY2025 10-K. It confirms internal fabs making side-emitting InP lasers for fiber-optic communications, but the text does not name EMLs or 100G/200G per lane. Own knowledge says Broadcom sells EMLs, but the filing alone does not show the exact part.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+     "says": "We use our internal fabrication facilities for products utilizing our innovative and proprietary processes, such as ... vertical-cavity surface emitting laser and side emitting lasers based on gallium arsenide (GaAs) and indium phosphide (InP) lasers for fiber optic communications",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Electric",
@@ -20766,7 +20779,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "I could not open the 2023 release (host blocked). The file notes a Mitsubishi release for a 200Gbps EML for 800G and 1.6T transceivers, and from own knowledge Mitsubishi is a long-standing EML maker. That is likely exact, but I did not read the source, so I do not mark it exact.",
+    "source": {
+     "url": "https://www.businesswire.com/news/home/20230301005514/en/",
+     "says": "200Gbps EML: four make 800G, eight make 1.6T (as recorded on file, page not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Coherent Corp.",
@@ -20877,7 +20903,20 @@
    "node_id": "eml-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was used up and company hosts were unreachable, so no primary source was opened. Only trade press (TrendForce via UDN) groups it with Broadcom and Lumentum on combined EML plus CW-DFB capacity, which does not isolate EML. It is well known for DFB and EML devices (own knowledge), but that is unverified here.",
+    "source": {
+     "url": "https://udn.com/news/story/7240/9543590",
+     "says": "Broadcom, Lumentum and Sumitomo Electric hold 55% of combined EML plus CW-DFB capacity (TrendForce, trade press)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Source Photonics (索尔思光电)",
@@ -20999,7 +21038,7 @@
     }
    ],
    "confidence": "medium",
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://cfi.net.cn/p20261114000085.html",
@@ -21016,12 +21055,27 @@
      "note": "Counterparty undisclosed. The order 'may be changed or terminated', so its binding force is limited. Seen only via news, not the SSE filing itself."
     }
    ],
-   "corrections": "Map record only; cited source does not name it.",
+   "corrections": "Map record only; cited source does not name it. Confirmation 2026-12-11: makes High-power CW InP DFB laser chips (data-center silicon photonics light source); 100G EML validated, 200G EML in customer validation, not this part; listed under cw-dfb-lasers instead.",
    "node_id": "eml-lasers",
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The evidence on file shows its volume business is high-power CW DFB laser chips, with 200G EML only in customer validation and capacity going to CW. 100G EML is said to be validated, but I could not open an exchange filing to confirm EML shipments. Treat 200G EML as not yet in production.",
+    "source": {
+     "url": "https://m.c114.com.cn/w5472-1321079.html",
+     "says": "200G EML customer validation progressing; mass-production timing uncertain; capacity being allocated toward CW",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "High-power CW InP DFB laser chips (data-center silicon photonics light source); 100G EML validated, 200G EML in customer validation",
+    "better_node": "cw-dfb-lasers"
+   }
   },
   {
    "name": "Everbright Photonics / Changguang Huaxin (长光华芯)",
@@ -21066,7 +21120,21 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence on file says 200G EML is in R&D, sampling and customer validation, with mass production planned for Q4 2026. That is development, not production. Its known main business is high-power GaAs pump and industrial lasers. Source is a trade report I could not reopen.",
+    "source": {
+     "url": "https://cn.chinadaily.com.cn/a/202607/24/WS6a62fbada310d709c2fbf7ac.html",
+     "says": "Chairman: 200G EML chips in R&D, sampling and customer validation; mass production planned for Q4 2026",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "Could not open the source: cn.chinadaily.com.cn does not resolve from this session (it needs to be allowed in the network settings). The web search budget was also used up, so I found no other evidence. The quote cannot be confirmed. If the quote is accurate, 200G EML is still in sampling and validation, which would support 'no' for production today. I am defaulting to doubt because the page was not seen. The source is also trade press, and its date of 2026-12-11 does not match the 202607 URL path."
+   }
   },
   {
    "name": "Accelink Technologies (光迅科技)",
@@ -21174,7 +21242,20 @@
    "node_id": "eml-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only an investment-analysis site and news say the EML line started volume production in Q3 2026. There is no company release or exchange filing, and no 100G/200G per lane spec. Not enough to call it exact.",
+    "source": {
+     "url": "https://uanalyze.com.tw/articles/9075056989",
+     "says": "EML line started volume production in Q3 2026; real ramp in 2027 (analysis site, not primary)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Broadcom",
@@ -21262,7 +21343,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (search budget exhausted, hosts blocked). Only an industry report ranking Sumitomo among top CW-DFB suppliers is on file; own knowledge says it makes InP lasers but the exact high-power CW SiPh part is unverified.",
+    "source": {
+     "url": "https://www.trendforce.com/presscenter/news/20260603-13077.html",
+     "says": "Among the top CW-DFB suppliers (about 74% combined) (from file, not opened by me)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Coherent Corp.",
@@ -21387,7 +21481,7 @@
     }
    ],
    "confidence": "high",
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://uanalyze.com.tw/articles/4407557898",
@@ -21404,7 +21498,7 @@
      "note": "Counterparty unnamed, value undisclosed, binding status unknown. Trade press only."
     }
    ],
-   "corrections": "A strong candidate, but every claim (orders above capacity, LTA, margins) comes from secondary Taiwanese sites. The udn attribution is uncertain. Web search was unavailable to find a MOPS filing or company release.",
+   "corrections": "A strong candidate, but every claim (orders above capacity, LTA, margins) comes from secondary Taiwanese sites. The udn attribution is uncertain. Web search was unavailable to find a MOPS filing or company release. Confirmation 2026-12-11: makes InP epitaxial wafers for CW laser structures, not this part; listed under inp-epiwafers instead.",
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
@@ -21433,7 +21527,22 @@
      "url": "https://uanalyze.com.tw/articles/2769454097"
     }
    ],
-   "verified_on": "2026-12-04"
+   "verified_on": "2026-12-04",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Evidence says LandMark supplies upstream epi for CW lasers and LuxNet is the back-end partner. The revenue rise is attributed to CW lasers, but the source is an analysis site and attribution is flagged uncertain. LandMark is best described as the epiwafer maker, not the laser chip maker.",
+    "source": {
+     "url": "https://money.udn.com/money/amp/story/5607/9675600",
+     "says": "Upstream epi for CW lasers used with SiPh; LuxNet is its CW back-end partner (attribution among search results uncertain)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "InP epitaxial wafers for CW laser structures",
+    "better_node": "inp-epiwafers"
+   }
   },
   {
    "name": "LuxNet Corporation (華星光通)",
@@ -21471,7 +21580,20 @@
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Evidence says LuxNet does chip processing, testing and burn-in on LandMark epi, with CW monthly capacity doubling. That would be making finished CW chips, but it rests on an analysis site only and no primary source was opened.",
+    "source": {
+     "url": "https://uanalyze.com.tw/articles/9075056989",
+     "says": "CW laser monthly capacity to double from 1.5M to 3-4M in Q4 2026; LuxNet does back-end processing of CW chips on LandMark epi",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Lumentum Holdings",
@@ -21660,7 +21782,20 @@
    "new_to_engine": false,
    "class_corrections": [
     "Evidence marked verified for a facility contract; it does not evidence CW lasers. Product hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The 10-Q confirms in-house laser chip manufacture by MBE/MOCVD, but my search of it found no mention of CW or DFB. The 400 mW CW ELSFP is a trade-press demo, and I could not open that article. By own knowledge AAOI likely makes CW lasers, but I could not confirm the InP DFB chip or production.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm",
+     "says": "We manufacture the majority of the laser chips and optical components that are used in our products",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Yuanjie Semiconductor Technology (源杰科技)",
@@ -21728,7 +21863,20 @@
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The file shows a news relay of an exchange announcement (RMB1.744B order for high-power laser chips) and data-center CW shipments driving Q3 revenue, which is plausible, but I could not open the announcement or company page, so I cannot mark it exact.",
+    "source": {
+     "url": "https://cfi.net.cn/p20261114000085.html",
+     "says": "Signed RMB1.744B purchase order for high-power laser chips from customer B (from file, not opened by me)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GCS Holdings (環宇-KY)",
@@ -21790,7 +21938,20 @@
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "A blog summary of the Nov 2026 call says 70 mW CW is in small-volume supply, with 100 mW slipped to 3Q27. This is secondary and I could not open the company's own filing or call transcript. If true, this is production of the 70 mW class only, not the 100 mW-plus CPO class.",
+    "source": {
+     "url": "https://blog.fugle.tw/post/earnings-call-4991-2026-11-03",
+     "says": "Nov 2026 call: 70 mW CW in volume supply; 100 mW CW to 3Q27; 200G PD meaningful revenue from 2Q27; 2027 InP supply secured by LTAs",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Henan Shijia Photons Technology (仕佳光子)",
@@ -21828,7 +21989,20 @@
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a news report on an institutional survey (batch shipments of 100 mW CW), with the company itself saying 70-100 mW was small-batch in May. No exchange filing or company page was opened. Likely a real but early producer; small-batch shipments are not clearly volume production.",
+    "source": {
+     "url": "https://finance.eastmoney.com/a/202608203847737715.html",
+     "says": "Institutional survey: overseas revenue doubled in 1H; 100 mW CW light source in batch shipments (company said 70-100 mW small-batch in May)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Furukawa Electric",
@@ -21869,7 +22043,20 @@
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only trade press (EE Times Japan) and an OFS ELSFP module release are on file; I could not open a Furukawa primary page (search budget exhausted, hosts not reachable). Own knowledge says Furukawa makes high-power CW DFB laser chips for ELS and is expanding capacity, so the claim is plausible but not confirmed here.",
+    "source": {
+     "url": "https://eetimes.itmedia.co.jp/ee/spv/2512/23/news032.html",
+     "says": "Furukawa to raise DFB LD chip output more than 5x with ~38B yen in Iwate and Thailand; chips expected in ELSFP for CPO",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "MACOM Technology Solutions",
@@ -21914,7 +22101,21 @@
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "By its own earnings call, the 75 mW CW part is still in qualification and CW market entry is targeted for 2028, so it does not make this part in production today. It makes other InP lasers (datacom DFB/EML class). I could not open the 10-K.",
+    "source": {
+     "url": "https://www.benzinga.com/node/62182563",
+     "says": "Earnings call: 75 mW qualification ongoing; strategy to enter the multi-billion-dollar CW laser market, targeted for 2028",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "recheck": "Could not open the source (www.benzinga.com failed to resolve; host not allowed in session network). Page unverified, so default to doubt. The claim also rests on a trade-press earnings-call summary, and the exact part (CW DFB laser, 75 mW) is not confirmed either way. 'No' is plausible but unverified."
+   }
   },
   {
    "name": "Sivers Semiconductors (Sivers Photonics, Glasgow)",
@@ -22008,7 +22209,20 @@
    "node_id": "cw-dfb-lasers",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search was out of budget and the fetch tool could not reach any company or press host, so no primary source was opened. Trade press on file only shows a joint ELS development using Sivers DFB laser arrays, which is not evidence of high-power CW part production.",
+    "source": {
+     "url": "https://www.semiconductor-today.com/news_items/2026/mar/sivers-onet-enablence-170326.shtml",
+     "says": "Sivers, O-Net and Enablence announce ELS for AI data centers using Sivers DFB laser arrays (not opened by me; from file).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Tower Semiconductor",
@@ -22797,7 +23011,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only broker summaries and Eastmoney snippets are on file, with no filing or company page. TFC is widely known as a passive optical component maker, and FAU is plausible, but I could not open a primary source.",
+    "source": {
+     "url": "https://data.eastmoney.com/report/info/AP202608201828192006.html",
+     "says": "CPO FAU and ELS in stable delivery; Thailand passive capacity expanding",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Advanced Fiber Resources (光库科技), via subsidiary Agix",
@@ -22843,7 +23070,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a search snippet and aggregator say Agix supplies FAUs to Innolight, and the file itself flags the attribution as uncertain. No company page or filing could be opened.",
+    "source": {
+     "url": "https://wap.stockstar.com/detail/IG2026112500035029",
+     "says": "Agix is a main FAU supplier to Innolight (attribution among search results uncertain)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hengdong Light (珩东光)",
@@ -22920,7 +23160,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only the Himax 20-F calling FOCI a silicon photonics connector maker is on file; it does not name FAU. My own knowledge is that FOCI sells fiber arrays, but I could not open a FOCI page (the host is blocked in this session).",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm",
+     "says": "Himax, in partnership with FOCI Fiber Optic Communications, Inc. (FOCI), a world leader in silicon photonics connector, unveiled an industry-leading co-packaged optics (CPO) technology",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Corning",
@@ -22959,7 +23212,7 @@
     }
    ],
    "confidence": "low",
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm",
@@ -22976,7 +23229,7 @@
      "note": "8-K: securities purchase agreement dated May 6, 2026, tied to a long-term partnership. It covers a traditional warrant at $180.00 and a pre-funded warrant for up to 3M shares at [withheld], for an aggregate purchase price of [withheld]. The traditional warrant expires on the 3rd anniversary or on termination of the partnership agreement. The 15M share count is from the finder; I saw only the [withheld] price."
     }
    ],
-   "corrections": "Evidence URL is Fabrinet's 10-K, which does not support a Corning claim.",
+   "corrections": "Evidence URL is Fabrinet's 10-K, which does not support a Corning claim. Confirmation 2026-12-11: makes Optical fiber, fiber cabling and multifiber connectivity, not this part; listed under fiber-cabling-connectivity instead.",
    "node_id": "fiber-arrays-fau",
    "found_by": [
     "research"
@@ -22985,7 +23238,22 @@
    "new_to_engine": false,
    "class_corrections": [
     "Source mismatch: cited Fabrinet filing; claim is hypothesis."
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only source on file is an 8-K about the NVIDIA partnership and warrants, with no mention of FAUs. Corning makes optical fiber, cable and connectivity, which is upstream of or adjacent to FAU. FAU production was not verified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm",
+     "says": "8-K: securities purchase agreement with NVIDIA tied to a long-term partnership; warrant for 15M shares; no FAU product named",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Optical fiber, fiber cabling and multifiber connectivity",
+    "better_node": "fiber-cabling-connectivity"
+   }
   },
   {
    "name": "Henan Shijia Photons (仕佳光子)",
@@ -23020,7 +23288,20 @@
    "node_id": "fiber-arrays-fau",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only an Eastmoney investor blog (an aggregator) names FAU arrays as a Shijia product. Shijia is a known maker of AWG chips, and I recall it also sells FAU and MPO, but I opened no company or exchange filing.",
+    "source": {
+     "url": "https://caifuhao.eastmoney.com/news/20260617200701256063040",
+     "says": "Investor blog: AWG, CW light sources and FAU arrays are Shijia's core CPO-related products",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sumitomo Electric Industries",
@@ -24204,7 +24485,7 @@
     }
    ],
    "confidence": "high",
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
@@ -24213,12 +24494,27 @@
     "date": "2026-08-14"
    },
    "listing_check": "NYSE: COHR",
-   "corrections": "Isolators are confirmed, but in-house Faraday-rotator garnet growth is not stated in filings. The 'monopoly with Granopt' and 'stopped external sales in 2025' claims come from an eastmoney snippet. Granopt (Sumitomo Metal Mining group) is a missing maker for this node.",
+   "corrections": "Isolators are confirmed, but in-house Faraday-rotator garnet growth is not stated in filings. The 'monopoly with Granopt' and 'stopped external sales in 2025' claims come from an eastmoney snippet. Granopt (Sumitomo Metal Mining group) is a missing maker for this node. Confirmation 2026-12-11: makes Optical isolators (passive optics) for datacom transceivers; garnet rotator film not confirmed in filing, not this part; listed under optical-isolators instead.",
    "node_id": "faraday-rotator-garnet",
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "I opened the 10-K. It names passive optics including isolators and datacom isolators, but it never names Bi-substituted garnet or Faraday rotator films; the only garnet it mentions is YAG. Trade press says Coherent is a rotator maker that stopped external sales, which is unverified. It makes the isolator, a downstream assembly.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+     "says": "passive optics including isolators, transceivers... Datacom transceivers and components for datacom transceivers: 800G/1.6T transceivers, CPO, VCSELs, EMLs, silicon photonics, ICs, isolators",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Optical isolators (passive optics) for datacom transceivers; garnet rotator film not confirmed in filing",
+    "better_node": "optical-isolators"
+   }
   },
   {
    "name": "Oxide Corporation",
@@ -24289,7 +24585,20 @@
    ],
    "verified_on": "2026-12-04",
    "new_to_engine": false,
-   "product_revenue_share": "unknown"
+   "product_revenue_share": "unknown",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Trade press (logi-today) relays company disclosures of capex to expand Faraday rotator capacity at the No.6 plant, which strongly suggests production. I could not open the company's own release or datasheet, and whether the product is Bi-garnet LPE film is not confirmed. Own knowledge also says Oxide makes Faraday rotators.",
+    "source": {
+     "url": "https://www.logi-today.com/990053",
+     "says": "JPY1.455B capex to expand Faraday rotator capacity at No.6 plant (Hokuto, Yamanashi)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fujian Castech Crystals (福晶科技)",
@@ -24332,7 +24641,20 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only an aggregator/news snippet says rotators are about [withheld] of revenue. The company site was unreachable and no datasheet was opened. Castech does sell Faraday rotators and isolators (own knowledge), but whether the rotator is Bi-garnet LPE film made in-house is not verified.",
+    "source": {
+     "url": "https://finance.eastmoney.com/a/202603273687008773.html",
+     "says": "Castech rotators about 1% of revenue",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Senyi Quantum (森意量子)",
@@ -25857,7 +26179,20 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No Mycronic or MRSI product page could be opened (hosts blocked). Own knowledge: MRSI makes high-accuracy die bonders for photonics/lasers, so the die-bonder half is likely, but active-alignment is unconfirmed and trade press on file is only generic demand commentary.",
+    "source": {
+     "url": "https://iconnect007.com/article/152107/mycronic-reports-38-q3-sales-growth/152104/smt",
+     "says": "Q3 2026 sales +38%; Die Bonding saw healthy demand driven by AI infrastructure and aerospace & defense (from file, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "RoboTechnik (ficonTEC)",
@@ -25951,7 +26286,20 @@
     "research"
    ],
    "new_to_engine": false,
-   "product_revenue_share": "unknown"
+   "product_revenue_share": "unknown",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (search budget used up, ficontec.com not reachable). On file there is only press and news about the acquisition. From own knowledge ficonTEC is a core maker of active-alignment and die-attach equipment for photonics, which would likely be exact, but it is not confirmed here.",
+    "source": {
+     "url": "https://www.trendforce.com/presscenter/news/20261013-13267.html",
+     "says": "RoboTechnik completed its ficonTEC acquisition; ficonTEC among vendors updating CPO coupling equipment (trade press, not reopened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Suruga Seiki",
@@ -26029,7 +26377,21 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "On file, TOYO makes linear motion modules and has shown a CPO coupling alignment platform with Suruga Seiki, with only small shipments to equipment makers. That is motion stages and a platform in early shipment, not a proven die bonder or alignment cell sold in volume. No primary source could be opened.",
+    "source": {
+     "url": "https://finance.technews.tw/2026/09/02/metrology/",
+     "says": "TOYO with Suruga Seiki pushing a CPO coupling alignment platform at SEMICON Taiwan 2026; small shipments to domestic equipment makers; volume expected 1H next year (news, not reopened)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Linear motion modules and an early-stage CPO coupling alignment platform (with Suruga Seiki)"
+   }
   },
   {
    "name": "GMT Global (高明鐵)",
@@ -26069,7 +26431,21 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself is a six-axis precision stage, which is a motion component used inside alignment equipment, not a complete die bonder or active-alignment cell. Evidence is a search summary only and was not opened. The listing field 'public' is not a ticker, but I could not verify the right one.",
+    "source": {
+     "url": "https://uanalyze.com.tw/articles/8639154225",
+     "says": "GMT Global's 1H optical-communications products 79% of revenue; its six-axis stage handles the precision fiber-coupling alignment in CPO (search summary, not opened)",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Six-axis precision positioning stages for fiber-coupling alignment (component)"
+   }
   },
   {
    "name": "Allring Tech (萬潤)",
@@ -26196,7 +26572,21 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "It supplies positioning platforms (stages) to an inspection equipment maker, which is a component of a tool, not a die bonder or active-alignment machine. Source on file is trade news that I could not open.",
+    "source": {
+     "url": "https://finance.technews.tw/2026/09/02/metrology/",
+     "says": "Hiwin Mikrosystem (4576) began supplying positioning platforms for CPO inspection to a domestic SiPh inspection equipment maker in April 2026 and received a volume follow-on order in August",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Precision positioning platforms for CPO/SiPh inspection equipment"
+   }
   },
   {
    "name": "Aerotech, Santec and Senko (PICAlign)",
@@ -26406,7 +26796,20 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a CSDN blog snippet, an aggregator, says it is building coupling equipment. This is entering/plan language, not production, and no primary source could be opened.",
+    "source": {
+     "url": "https://gitcode.csdn.net/6a2a602b662f9a54cb7cf7f9.html",
+     "says": "Bozhon Precision and Colibri Technology are also building optical module coupling equipment",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Colibri Technologies (科瑞技术)",
@@ -26440,7 +26843,20 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a CSDN blog snippet (aggregator) says it is building coupling equipment. No primary source could be opened and 'building' is not evidence of production.",
+    "source": {
+     "url": "https://gitcode.csdn.net/6a2a602b662f9a54cb7cf7f9.html",
+     "says": "Colibri (科瑞技术) building optical module coupling equipment",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Coherent",
@@ -34053,7 +34469,21 @@
    "corrections": "Cited 8-K is about Coherent CPO product families, not NVIDIA's own CPO switches; the claim needs NVIDIA's own filing or release.",
    "class_corrections": [
     "Source supports a Coherent supply tie-up, not NVIDIA making the engines"
-   ]
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Own knowledge: NVIDIA designs Quantum-X/Spectrum-X Photonics CPO switch systems and co-designs the photonic engine, but TSMC fabricates and packages it and lasers come from suppliers. The only filing on file is Coherent's 8-K, not NVIDIA's. I could not open an NVIDIA primary source (developer.nvidia.com is blocked here and the search budget was used up).",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526084366/d42735d8k.htm",
+     "says": "NVIDIA has access to five additional Coherent product families related to co-packaged optics.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CPO switch systems (design); engine fabrication and ELS come from partners"
+   }
   },
   {
    "name": "Broadcom",
@@ -34088,7 +34518,20 @@
     "source_type": "industry_report"
    },
    "listing_check": "Nasdaq:AVGO",
-   "corrections": "Only an unopened newsletter snippet."
+   "corrections": "Only an unopened newsletter snippet.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "My recollection is that Broadcom has shipped CPO switches (Bailly, Davisson) with its own silicon photonics engines. I could not open any primary source, and the on-file SemiAnalysis item was only a snippet.",
+    "source": {
+     "url": "https://newsletter.semianalysis.com/p/co-packaged-optics-cpo-book-scaling",
+     "says": "Broadcom CPO generations covered (snippet, not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "TSMC (COUPE)",
@@ -34112,7 +34555,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "cik": "0001046179",
    "sec_filer": true,
    "product_check": "unverified",
@@ -34123,7 +34566,22 @@
     "source_type": "industry_report"
    },
    "listing_check": "TWSE:2330 / NYSE:TSM",
-   "corrections": "Only a newsletter heading."
+   "corrections": "Only a newsletter heading. Confirmation 2026-12-11: makes SiPh foundry and COUPE PIC+EIC advanced packaging, not this part; listed under cpo-advanced-packaging instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "TSMC makes the SiPh PIC wafers and does COUPE EIC-on-PIC stacking as a foundry and packaging service. That is the fabrication and integration step, not the engine as a product. I could not open the SemiAnalysis page, whose evidence is a heading only.",
+    "source": {
+     "url": "https://newsletter.semianalysis.com/i/178153689/tsmc-coupe-is-emerging-as-the-integration-option-of-choice",
+     "says": "TSMC COUPE emerging as integration option of choice (heading).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "SiPh foundry and COUPE PIC+EIC advanced packaging",
+    "better_node": "cpo-advanced-packaging"
+   }
   },
   {
    "name": "Lumentum Holdings",
@@ -34184,7 +34642,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://uanalyze.com.tw/articles/8331255940",
@@ -34194,7 +34652,22 @@
     "date": "2026-08"
    },
    "listing_check": "SZSE:300394",
-   "corrections": "Only a snippet of investor notes."
+   "corrections": "Only a snippet of investor notes. Confirmation 2026-12-11: makes Fiber array units (FAU) and passive optics for CPO, not this part; listed under fiber-arrays-fau instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "TFC is known for fibre array units and passive optical components. The ELS and CPO delivery claim rests only on an aggregator snippet, which I could not corroborate. Its firm product is the FAU, not the engine.",
+    "source": {
+     "url": "https://uanalyze.com.tw/articles/8331255940",
+     "says": "Snippet citing Aug 2026 investor notes: CPO FAU and ELS in delivery; Thailand and Jiangxi expansion.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Fiber array units (FAU) and passive optics for CPO",
+    "better_node": "fiber-arrays-fau"
+   }
   },
   {
    "name": "Himax Technologies",
@@ -34348,7 +34821,7 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm",
@@ -34358,7 +34831,22 @@
     "date": "2026-04-30"
    },
    "listing_check": "Nasdaq/TASE:TSEM",
-   "corrections": "Company says prototyping CPO; foundry for SiPh PICs, not confirmed engines in production."
+   "corrections": "Company says prototyping CPO; foundry for SiPh PICs, not confirmed engines in production. Confirmation 2026-12-11: makes Silicon photonics PIC foundry wafers, not this part; listed under siph-pics instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Tower is a SiPh PIC foundry. Its own filing says it is only prototyping CPO, which is not production, and a foundry does not make the engine.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm",
+     "says": "Ramping 1.6Tb/s platform; prototyping 3.2Tb/s and CPO.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Silicon photonics PIC foundry wafers",
+    "better_node": "siph-pics"
+   }
   },
   {
    "name": "ASE Technology Holding",
@@ -34460,7 +34948,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The earnings release says GF expanded SiGe capacity for Marvell for NPO and CPO. That is a foundry process supply, not the assembled optical engine or ELS module. I did not open the filing; it is the on-file source.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/globalfoundries3q2026earni.htm",
+     "says": "Expanded Marvell agreement for SiGe capacity supporting NPO and CPO.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Foundry wafer capacity (SiPh and SiGe) used by CPO/NPO engine designers"
+   }
   },
   {
    "name": "UMC",
@@ -34486,7 +34988,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "UMC licensed imec's iSiPP300 SiPh process, which is a foundry process that is not yet in volume. It does not make CPO engines or ELS modules.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm",
+     "says": "Licensing agreement with imec for iSiPP300 SiPh process with CPO compatibility.",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Silicon photonics foundry process (licensed)",
+    "better_node": "siph-pics"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Silicon photonics foundry process (licensed), not this part; listed under siph-pics instead."
   },
   {
    "name": "Furukawa Electric",
@@ -34510,7 +35028,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Furukawa is known for high-power lasers and ELS-type laser sources. The only evidence is a secondary snippet about sample shipments, and a sample is not production. I could not verify it.",
+    "source": {
+     "url": "https://uanalyze.com.tw/articles/8331255940",
+     "says": "Snippet: Furukawa Electric has begun sample shipments (ELS).",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sumitomo Electric",
@@ -34534,7 +35065,23 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Own knowledge: Sumitomo Electric makes InP CW/DFB laser chips, which is the laser component and not a CPO engine or ELS module. The listed evidence is only a market-share mention, and CPO ELS supply is unverified.",
+    "source": {
+     "url": "https://semiengineering.com/lasers-are-the-heartbeat-of-the-optical-ai-data-center/",
+     "says": "Coherent, Lumentum, Sumitomo hold 68% share (Fact.MR).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "High-power CW InP DFB laser chips",
+    "better_node": "cw-dfb-lasers"
+   },
+   "corrections": "Confirmation 2026-12-11: makes High-power CW InP DFB laser chips, not this part; listed under cw-dfb-lasers instead."
   },
   {
    "name": "Guangchuanglian (光创联, Everbright/HGTECH-related; owner not confirmed)",
@@ -34591,7 +35138,20 @@
     "date": "2026"
    },
    "listing_check": "SZSE:002902",
-   "corrections": "Only a trade-press snippet of sample delivery; samples are not production."
+   "corrections": "Only a trade-press snippet of sample delivery; samples are not production.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only support is an aggregator article saying ELS samples were delivered. I found no company or exchange source, and samples are not production.",
+    "source": {
+     "url": "https://uanalyze.com.tw/articles/8331255940",
+     "says": "Mingpu has started sample delivery of ELS.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Ayar Labs / Lightmatter / Celestial AI / Ranovus / Nubis (Ciena acquired)",
@@ -34832,10 +35392,25 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
-   "listing_check": "TPEx:3081.TWO. Note: known.txt lists LuxNet Corporation (華星光通) separately as TPEx:4979; LandMark is not LuxNet, so the label '(LuxNet)' is likely wrong.",
-   "corrections": "Entity naming conflict; trade press only."
+   "listing_check": "TPEx:3081.TWO (LandMark); LuxNet is TPEx:4979.TWO",
+   "corrections": "Entity naming conflict; trade press only. Confirmation 2026-12-11: makes InP epitaxial wafers for CW lasers (upstream input), not this part; listed under inp-epiwafers instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The source only says LandMark and LuxNet follow in CW-DFB capacity; this record merges two companies. LandMark is an InP epiwafer maker, and the chip back end is done by LuxNet. No primary source opened. The listing TPEx:3081 is LandMark's and the name pairs it with LuxNet (TPEx:4979), so the entry is ambiguous.",
+    "source": {
+     "url": "https://technews.tw/2026/06/03/ai-data-center-expansion-drives-eml-cw-dfb-ld-monthly-capacity-to-50-7m-by-2026/",
+     "says": "Coherent and LandMark/LuxNet follow Broadcom and Sumitomo in CW-DFB capacity",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "InP epitaxial wafers for CW lasers (upstream input)",
+    "better_node": "inp-epiwafers"
+   }
   },
   {
    "name": "Yuanjie Semiconductor",
@@ -34862,7 +35437,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE STAR:688498",
-   "corrections": "Broker report snippet only."
+   "corrections": "Broker report snippet only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened. Own knowledge: Yuanjie makes InP DFB laser chips including CW types, but the grade (high-power SiPh CW) is not confirmed by a source I read. Same company as idx 553 (duplicate listing).",
+    "source": {
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
+     "says": "Brokerage report snippet on file: external CW source is mainstream SiPh solution (not opened).",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GCS Holdings",
@@ -34889,7 +35477,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TPEx:4991",
-   "corrections": "Evidence explicitly says listed in map only; nothing confirms CW DFB."
+   "corrections": "Evidence explicitly says listed in map only; nothing confirms CW DFB.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Only a trade-press article that lists it in a map; no primary source opened. A separate record of the same company points to 70 mW CW in small-volume supply, but that comes from a blog summary of an earnings call.",
+    "source": {
+     "url": "https://technews.tw/2026/06/03/ai-data-center-expansion-drives-eml-cw-dfb-ld-monthly-capacity-to-50-7m-by-2026/",
+     "says": "Listed in map only; not confirmed here",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Mitsubishi Electric",
@@ -34913,10 +35514,25 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "TSE:6503",
-   "corrections": "EML leader per trade press; CW DFB unverified."
+   "corrections": "EML leader per trade press; CW DFB unverified. Confirmation 2026-12-11: makes InP EML lasers (and other optical device lasers), not this part; listed under eml-lasers instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence is that it is a top-3 EML maker; no CW high-power DFB source was found. EMLs are a different laser (modulated, used in pluggable transmitters), not the CW light source.",
+    "source": {
+     "url": "https://technews.tw/2026/06/03/ai-data-center-expansion-drives-eml-cw-dfb-ld-monthly-capacity-to-50-7m-by-2026/",
+     "says": "Top-3 EML maker",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "InP EML lasers (and other optical device lasers)",
+    "better_node": "eml-lasers"
+   }
   },
   {
    "name": "HieFo Corporation",
@@ -34963,10 +35579,25 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "SSE STAR:688048; known.txt also lists a 'Xingyao Photonics' variant, name unresolved",
-   "corrections": "Known for high-power industrial/ranging lasers; no evidence of datacom CW DFB. Weak candidate."
+   "corrections": "Known for high-power industrial/ranging lasers; no evidence of datacom CW DFB. Weak candidate. Confirmation 2026-12-11: makes High-power GaAs semiconductor laser chips, not this part; listed under gaas-laser-epiwafers instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Own knowledge: Everbright makes high-power semiconductor laser chips, mainly GaAs-based, for industrial and lidar use. No source shows an InP CW DFB for silicon photonics. The only evidence is a brokerage snippet naming domestic CW makers, which I could not open.",
+    "source": {
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
+     "says": "Domestic CW laser chip makers named in Chinese brokerage report (snippet)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "High-power GaAs semiconductor laser chips",
+    "better_node": "gaas-laser-epiwafers"
+   }
   },
   {
    "name": "Henan Shijia Photons (Sourcephotonics)",
@@ -34993,7 +35624,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE STAR:688313 (not re-verified)",
-   "corrections": "Own knowledge only; the cited search could not confirm."
+   "corrections": "Own knowledge only; the cited search could not confirm.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source on file other than a note that search could not confirm. I could not search further. Own knowledge says the company makes DFB laser chips, but CW high-power status is unverified.",
+    "source": {
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
+     "says": "Search could not confirm; recorded as candidate",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Accelink Technologies",
@@ -35020,7 +35664,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:002281",
-   "corrections": "Candidate only; no source."
+   "corrections": "Candidate only; no source.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Accelink makes optical chips including DFB and EML, but I found no source showing a high-power CW DFB product. The listed evidence is a brokerage PDF marked 'candidate only', and I could not open it.",
+    "source": {
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
+     "says": "Candidate only",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sumitomo Electric Industries (Sumitomo Electric Device Innovations)",
@@ -35047,7 +35704,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:5802 (parent); maker is the subsidiary",
-   "corrections": "Trade press only."
+   "corrections": "Trade press only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary product page or datasheet could be opened (company site not reachable, search budget exhausted). The only evidence is a TrendForce press mention naming it among EML suppliers, which is trade press and unverified. Based on own knowledge, SEDI sells EML chips and TOSA, but this is not confirmed here.",
+    "source": {
+     "url": "https://www.trendforce.com/presscenter/news/20251208-12823.html",
+     "says": "Named among the few EML suppliers",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hisense Broadband (Hisense Visual Technology)",
@@ -35075,7 +35745,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Parent Hisense Visual Technology SSE:600060 plausible; not re-verified; Hisense Broadband is a subsidiary",
-   "corrections": "Only evidence is a TrendForce page that does not mention Hisense. No primary source found. Class stays hypothesis."
+   "corrections": "Only evidence is a TrendForce page that does not mention Hisense. No primary source found. Class stays hypothesis.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No evidence of 100G/200G EML chip production. Hisense Broadband is mainly known as a transceiver module maker, so any laser chip work would be unconfirmed and likely a buyer or packager role.",
+    "source": {
+     "url": "https://www.trendforce.com/presscenter/news/20251208-12823.html",
+     "says": "Not mentioned; hypothesis from own knowledge",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Furukawa Electric",
@@ -35102,7 +35785,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:5801 (plausible, not re-verified)",
-   "corrections": "Cited source does not mention Furukawa. No primary source for 200G EML. Hypothesis only."
+   "corrections": "Cited source does not mention Furukawa. No primary source for 200G EML. Hypothesis only.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No source found. The claim itself says only historic 10G/25G EML and DFB lasers are known and 200G status is unknown. Searches were not possible.",
+    "source": {
+     "url": "https://www.trendforce.com/presscenter/news/20251208-12823.html",
+     "says": "Not mentioned; own knowledge",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Browave (波若威)",
@@ -35128,8 +35824,21 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "listing_check": "3163 is believed TPEx; exchange unconfirmed",
-   "corrections": "Evidence is a news headline only; Vera Rubin claim unsupported by a primary source."
+   "listing_check": "TPEx:3163",
+   "corrections": "Evidence is a news headline only; Vera Rubin claim unsupported by a primary source.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Evidence on file is only a news headline about Browave and Luxnet pushing CPO. No primary source could be opened. Browave is a passive fiber-optic component maker, and the claim to FAU and shuffle lines is unverified.",
+    "source": {
+     "url": "https://money.udn.com/money/amp/story/5607/9465556",
+     "says": "Search result title: Browave and Luxnet push CPO",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Largan Precision (大立光)",
@@ -35257,7 +35966,20 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:5803",
-   "corrections": "Blog only; FAU not confirmed."
+   "corrections": "Blog only; FAU not confirmed.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source is a blog that lists Fujikura as CPO-related. Fujikura plausibly makes MT-type multifiber connectors and fiber arrays, but I opened no primary page, because web search was exhausted and company hosts did not resolve.",
+    "source": {
+     "url": "https://www.tousaiblog.org/koudenyuugou-kanren",
+     "says": "Blog lists Fujikura as CPO-related",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Furukawa Electric (5801.T)",
@@ -35284,7 +36006,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:5801",
-   "corrections": "Blog says 12-core CPO connector; this is a connector, not FAU."
+   "corrections": "Blog says 12-core CPO connector; this is a connector, not FAU.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The blog only says Furukawa is developing a small 12-core CPO connector, which is a connector in development and not a fiber array unit. No primary source shows FAU production.",
+    "source": {
+     "url": "https://www.tousaiblog.org/koudenyuugou-kanren",
+     "says": "Blog: developing small 12-core connector for CPO",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "CPO small-form-factor multi-core fiber connector (in development)"
+   }
   },
   {
    "name": "US Conec",
@@ -35836,7 +36572,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0001442651",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No evidence was found either way; the file says only that older reports mention garnet Faraday rotator materials. Shin-Etsu has historically made magneto-optical garnet and isolators (own knowledge), but current production is unverified.",
+    "source": {
+     "url": "https://www.logi-today.com/1011115",
+     "says": "No confirmation found; carried from map record.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "LandMark Optoelectronics (LuxNet)",
@@ -36739,7 +37488,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Web search budget was exhausted and the MRSI and Mycronic sites could not be fetched, so no primary source was opened. From own knowledge MRSI makes high-accuracy die bonders for optoelectronics, which would likely fit, but this is unverified here.",
+    "source": {
+     "url": "https://www.knowledge-sourcing.com/report/multichannel-fiber-array-active-alignment-equipment-for-co-packaged-optics-market",
+     "says": "Report names Mycronic (MRSI) as a player in CPO alignment equipment (aggregator/market-research teaser, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Santec Holdings",
@@ -36764,7 +37526,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "keep_flagged",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The claim itself says Santec supplies optical power meters, tunable lasers and light sources used inside alignment systems, not a bonder or alignment machine. I could not reopen the SENKO release, so this rests on the claim wording and own knowledge. It is a component or test-instrument supplier to the equipment.",
+    "source": {
+     "url": "https://www.senko.com/aerotech-santec-and-senko-unveil-advanced-active-alignment-architecture-for-high-volume-co-packaged-optics/",
+     "says": "Aerotech, Santec and SENKO unveil active alignment architecture for high-volume CPO (title only; page not reopened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Tunable lasers, optical power meters and light sources used as the measurement part of alignment systems"
+   }
   },
   {
    "name": "Aerotech",
@@ -36832,7 +37608,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. Own knowledge: ASMPT (via AMICRA) sells sub-micron photonics die bonders, but active-alignment capability is unconfirmed. The only source on file is a market-report teaser.",
+    "source": {
+     "url": "https://www.knowledge-sourcing.com/report/multichannel-fiber-array-active-alignment-equipment-for-co-packaged-optics-market",
+     "says": "Report names ASMPT as a player (teaser, not opened)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "TOYO Automation, GMT Global, Allring Tech, FitTech",
@@ -36922,7 +37711,20 @@
    ],
    "verdict": "not_checked",
    "cik": "0001158838",
-   "sec_filer": true
+   "sec_filer": true,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. Advantest has sold electron-beam lithography systems in the past, but whether it still sells them today, and whether they are used for DFB gratings, is unconfirmed. Its main business is semiconductor test equipment.",
+    "source": {
+     "url": "https://www.advantest.com",
+     "says": "Own knowledge only: Advantest has offered e-beam lithography systems; current status not confirmed.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Raith GmbH",
@@ -37161,7 +37963,21 @@
     "date": "2026-02-17"
    },
    "listing_check": "NYSE:BDC",
-   "corrections": "Original evidence was a bare directory URL. Real 10-K evidence is for transceivers (Precision Optical, a value-added reseller/configurator) and enterprise connectivity; fibre cable manufacture not confirmed by a quote."
+   "corrections": "Original evidence was a bare directory URL. Real 10-K evidence is for transceivers (Precision Optical, a value-added reseller/configurator) and enterprise connectivity; fibre cable manufacture not confirmed by a quote.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The Belden 10-K that I opened says it makes copper, coax and fiber optic cable and connectivity for enterprise and industrial networks, and that it buys optical fiber as a raw material. It does not show high-fiber-count MPO/MMC data center trunks or MT ferrules. Its focus is enterprise and industrial, not hyperscale multifiber trunking.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/913142/000091314226000009/bdc-20251231.htm",
+     "says": "R&D efforts are focused on ensuring continuously evolving solutions, be it copper and coax cable or fiber optic cable and connectivity ... Other materials we purchase in large quantities include ... optical fiber",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Enterprise and industrial fiber optic cable and connectivity, built from purchased optical fiber; optical transceivers via Precision Optical Technologies"
+   }
   },
   {
    "name": "Amphenol Corporation",
@@ -37200,7 +38016,20 @@
     "date": "2026-02-11"
    },
    "listing_check": "NYSE:APH",
-   "corrections": "CommScope CCS acquisition is unverified; the SEC subsidiary list is not a product statement, so class lowered from verified to hypothesis for the product claim."
+   "corrections": "CommScope CCS acquisition is unverified; the SEC subsidiary list is not a product statement, so class lowered from verified to hypothesis for the product claim.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only evidence is a subsidiary list entry for Amphenol Fiber Optic Technology (Shenzhen), which shows a fiber-optic unit exists and not what it makes. I believe Amphenol sells MPO/MTP assemblies, but I opened no product page.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926013549/aph-20251231xex21d1.htm",
+     "says": "Subsidiary list includes Amphenol Fiber Optic Technology (Shenzhen) Co., Ltd.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Preformed Line Products",
@@ -37276,7 +38105,20 @@
     "source_type": "sec_filing"
    },
    "listing_check": "Nasdaq:BELFA/BELFB",
-   "corrections": "Evidence is a bare directory; Bel makes magnetics, power and some fibre-optic interconnect assemblies, adjacent at best."
+   "corrections": "Evidence is a bare directory; Bel makes magnetics, power and some fibre-optic interconnect assemblies, adjacent at best.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The file holds only a directory page and a search hit, with no quote showing Bel makes multifiber MPO/MMC assemblies or trunks. Bel's core products are magnetics, power and copper interconnect. I could not verify fiber production.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/729580/",
+     "says": "Directory page only; no fibre cabling quote opened.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Fujikura Ltd.",
@@ -37312,7 +38154,20 @@
     "source_type": "trade_press",
     "date": "2026"
    },
-   "listing_check": "TSE:5803"
+   "listing_check": "TSE:5803",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Search budget was exhausted and company sites could not be fetched (network blocked), so no primary source was opened. From memory Fujikura makes fibre, high-count ribbon cable, MT/MPO connectors and splicers, but this is unverified.",
+    "source": {
+     "url": "https://www.tomshardware.com/tech-industry/ai-data-centers-are-consuming-fiber-optic-cable-faster-than-suppliers-can-make-it",
+     "says": "Own knowledge only: Fujikura reportedly makes fibre, SpiderWeb ribbon cable and MPO connectivity; no primary source opened.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sumitomo Electric Industries",
@@ -37347,7 +38202,20 @@
     "source_type": "trade_press",
     "date": "2026"
    },
-   "listing_check": "TSE:5802"
+   "listing_check": "TSE:5802",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory Sumitomo Electric makes fibre, ribbon cable and MT/MPO connectors, but this is unverified in this pass.",
+    "source": {
+     "url": "https://www.tomshardware.com/tech-industry/ai-data-centers-are-consuming-fiber-optic-cable-faster-than-suppliers-can-make-it",
+     "says": "Own knowledge only; the article is industry context.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Furukawa Electric (incl. OFS)",
@@ -37383,7 +38251,20 @@
     "date": "2026-08-04"
    },
    "listing_check": "TSE:5801",
-   "corrections": "Investment figure is a plan, not fact; evidence class was hypothesis, management_projection only if from company release."
+   "corrections": "Investment figure is a plan, not fact; evidence class was hypothesis, management_projection only if from company release.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source could be opened (search limit hit, hosts blocked). From memory Furukawa/OFS makes fibre and rollable ribbon cable, but the on-file evidence is only a trade-press snippet about a future expansion (mass production 2H FY2028), which is a plan, not current output.",
+    "source": {
+     "url": "https://www.tomshardware.com/tech-industry/ai-data-centers-are-consuming-fiber-optic-cable-faster-than-suppliers-can-make-it",
+     "says": "Own knowledge only: OFS (Furukawa) makes optical fibre and rollable ribbon cable; not verified in this pass.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Yangtze Optical Fibre and Cable (YOFC)",
@@ -37417,7 +38298,20 @@
     "source_type": "news",
     "date": "2026"
    },
-   "listing_check": "SSE:601869 / HKEX:6869"
+   "listing_check": "SSE:601869 / HKEX:6869",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory YOFC makes preforms, fibre and cable (including ribbon), but this was not confirmed against a company page or filing.",
+    "source": {
+     "url": "https://forklog.com/en/ai-and-war-strain-global-fiber-optic-supply-as-china-sets-terms/",
+     "says": "Own knowledge only; the article is supply context.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hengtong Optic-Electric",
@@ -37499,7 +38393,20 @@
     "source_type": "news",
     "date": "2026"
    },
-   "listing_check": "SSE:600522"
+   "listing_check": "SSE:600522",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory ZTT makes fibre and cable, but whether it makes the high-count ribbon trunks or MPO connectivity in this node was not checked.",
+    "source": {
+     "url": "https://forklog.com/en/ai-and-war-strain-global-fiber-optic-supply-as-china-sets-terms/",
+     "says": "Own knowledge only; context article.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "FiberHome Telecommunication Technologies",
@@ -37533,7 +38440,20 @@
     "source_type": "news",
     "date": "2026"
    },
-   "listing_check": "SSE:600498"
+   "listing_check": "SSE:600498",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only sources on file are context articles. From my own knowledge FiberHome makes optical fiber and cable, which would cover the fiber and cable part of this node, but I found no primary source and no evidence of MPO/MMC or MT ferrule production.",
+    "source": {
+     "url": "https://forklog.com/en/ai-and-war-strain-global-fiber-optic-supply-as-china-sets-terms/",
+     "says": "Context only; no FiberHome product statement.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Suzhou TFC Optical Communication (Tianfu)",
@@ -37567,7 +38487,20 @@
     "source_type": "trade_press",
     "date": "2026"
    },
-   "listing_check": "SZSE ChiNext:300394"
+   "listing_check": "SZSE ChiNext:300394",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory TFC makes passive components and MT ferrule assemblies, not drawn fibre or trunk cable, so it may fit only the connector part of this node. Unverified.",
+    "source": {
+     "url": "https://iconnect007.com/article/152032/optical-fiber-prices-surge-amid-data-centerdriven-shortages-through-2028/152029/ein",
+     "says": "Own knowledge only; the article does not name TFC.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "FOCI Fiber Optic Communications",
@@ -37601,7 +38534,20 @@
     "source_type": "trade_press",
     "date": "2026"
    },
-   "listing_check": "TPEx:3363"
+   "listing_check": "TPEx:3363",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "The only source on file is a market-context article that does not mention FOCI products. FOCI plausibly makes MT ferrule assemblies, but I found no primary source, and the company site is blocked in this session.",
+    "source": {
+     "url": "https://iconnect007.com/article/152032/optical-fiber-prices-surge-amid-data-centerdriven-shortages-through-2028/152029/ein",
+     "says": "Context only; no FOCI product statement.",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Prysmian S.p.A.",
@@ -37638,7 +38584,20 @@
     "date": "2026"
    },
    "listing_check": "Borsa Italiana:PRY",
-   "corrections": "Listing believed correct (Euronext Milan, formerly MTA). Needs company annual report."
+   "corrections": "Listing believed correct (Euronext Milan, formerly MTA). Needs company annual report.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened (search budget used up, hosts blocked). From memory Prysmian draws optical fibre and makes high-count ribbon cables, but this is unverified here.",
+    "source": {
+     "url": "https://www.fierce-network.com/broadband/major-fiber-vendors-strategize-huge-demand-ai-2026",
+     "says": "Own knowledge only: Prysmian is an optical fibre and cable maker (Sirocco/Flextube ribbon cables); not verified.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Hexatronic Group",
@@ -37673,7 +38632,20 @@
     "date": "2026"
    },
    "listing_check": "Nasdaq Stockholm:HTRO",
-   "corrections": "Cited source does not support the claim."
+   "corrections": "Cited source does not support the claim.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory Hexatronic makes cable, microduct and data-center connectivity (and may buy in glass fibre rather than draw it), so a near miss on the fibre part is possible. The on-file source does not mention Hexatronic.",
+    "source": {
+     "url": "https://www.fierce-network.com/broadband/major-fiber-vendors-strategize-huge-demand-ai-2026",
+     "says": "Own knowledge only; source does not mention Hexatronic.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Sterlite Technologies",
@@ -37707,7 +38679,20 @@
     "source_type": "trade_press",
     "date": "2026"
    },
-   "listing_check": "NSE:STLTECH"
+   "listing_check": "NSE:STLTECH",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "No primary source opened. From memory STL makes preforms, fibre and ribbon cable and has some connectivity products, but this was not checked against a company page or filing.",
+    "source": {
+     "url": "https://communicationstoday.co.in/global-optical-fibre-shortfall-to-hit-180m-kilometres-in-2026/",
+     "says": "Own knowledge only; the article is fibre shortfall context.",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "US Conec",
@@ -47678,6 +48663,77 @@
    },
    "listing_check": "NASDAQ/NYSE:EMKR/COHR",
    "corrections": "They are buyers of the gases, not makers. Drop them from the maker list, and verify whether Emcore is still listed given its 2025 asset sales."
+  },
+  {
+   "name": "TSMC (COUPE)",
+   "status": "public",
+   "exchange": "TWSE / NYSE",
+   "ticker": "2330.TW / TSM",
+   "cik": "0001046179",
+   "country": "Taiwan",
+   "node_id": "cpo-advanced-packaging",
+   "makes": "SiPh foundry and COUPE PIC+EIC advanced packaging",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://newsletter.semianalysis.com/i/178153689/tsmc-coupe-is-emerging-as-the-integration-option-of-choice",
+     "says": "TSMC COUPE emerging as integration option of choice (heading).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "cpo-optical-engines"
+  },
+  {
+   "name": "UMC",
+   "status": "public",
+   "exchange": "NYSE / TWSE",
+   "ticker": "UMC / 2303.TW",
+   "cik": "0001033767",
+   "country": "Taiwan",
+   "node_id": "siph-pics",
+   "makes": "Silicon photonics foundry process (licensed)",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm",
+     "says": "Licensing agreement with imec for iSiPP300 SiPh process with CPO compatibility.",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "cpo-optical-engines"
+  },
+  {
+   "name": "Everbright Photonics (Changguang Huaxin)",
+   "status": "public",
+   "exchange": "SSE STAR",
+   "ticker": "688048.SS",
+   "country": "China",
+   "node_id": "gaas-laser-epiwafers",
+   "makes": "High-power GaAs semiconductor laser chips",
+   "verdict": "not_checked",
+   "found_by": [
+    "confirmation"
+   ],
+   "evidence": [
+    {
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
+     "says": "Domestic CW laser chip makers named in Chinese brokerage report (snippet)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   ],
+   "moved_from": "cw-dfb-lasers"
   }
  ],
  "buyers": [],
@@ -50540,6 +51596,694 @@
     }
    },
    "corrections": "Spot check 2026-12-11: Nichia is an LED, laser and phosphor maker that buys high-purity gallium. I know of no public evidence that it refines 6N-7N gallium for sale, and the claim is marked as an unverified task seed."
+  },
+  {
+   "name": "Sumitomo Electric",
+   "status": "public",
+   "ticker": "5802.T",
+   "exchange": "TSE",
+   "country": "Japan",
+   "makes": "High-power CW lasers (one of top-3 laser suppliers per Fact.MR via SemiEngineering); CPO ELS supply not verified",
+   "evidence": [
+    {
+     "url": "https://semiengineering.com/lasers-are-the-heartbeat-of-the-optical-ai-data-center/",
+     "says": "Coherent, Lumentum, Sumitomo hold 68% share (Fact.MR).",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "trade_press"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "node_id": "cpo-optical-engines",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Own knowledge: Sumitomo Electric makes InP CW/DFB laser chips, which is the laser component and not a CPO engine or ELS module. The listed evidence is only a market-share mention, and CPO ELS supply is unverified.",
+    "source": {
+     "url": "https://semiengineering.com/lasers-are-the-heartbeat-of-the-optical-ai-data-center/",
+     "says": "Coherent, Lumentum, Sumitomo hold 68% share (Fact.MR).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "High-power CW InP DFB laser chips",
+    "better_node": "cw-dfb-lasers"
+   },
+   "corrections": "Confirmation 2026-12-11: makes High-power CW InP DFB laser chips, not this part; listed under cw-dfb-lasers instead."
+  },
+  {
+   "name": "Suzhou TFC Optical Communication (T&S)",
+   "status": "public",
+   "ticker": "300394.SZ",
+   "exchange": "SZSE ChiNext",
+   "country": "China",
+   "makes": "FAU and ELS external laser source for CPO; CPO products in delivery",
+   "evidence": [
+    {
+     "url": "https://uanalyze.com.tw/articles/8331255940",
+     "says": "Snippet citing Aug 2026 investor notes: CPO FAU and ELS in delivery; Thailand and Jiangxi expansion.",
+     "class": "hypothesis",
+     "date": "2026-08",
+     "source_type": "trade_press"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": false,
+   "node_id": "cpo-optical-engines",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://uanalyze.com.tw/articles/8331255940",
+    "says": "CPO FAU and ELS in delivery (snippet)",
+    "class": "hypothesis",
+    "source_type": "trade_press",
+    "date": "2026-08"
+   },
+   "listing_check": "SZSE:300394",
+   "corrections": "Only a snippet of investor notes. Confirmation 2026-12-11: makes Fiber array units (FAU) and passive optics for CPO, not this part; listed under fiber-arrays-fau instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "TFC is known for fibre array units and passive optical components. The ELS and CPO delivery claim rests only on an aggregator snippet, which I could not corroborate. Its firm product is the FAU, not the engine.",
+    "source": {
+     "url": "https://uanalyze.com.tw/articles/8331255940",
+     "says": "Snippet citing Aug 2026 investor notes: CPO FAU and ELS in delivery; Thailand and Jiangxi expansion.",
+     "source_type": "aggregator",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Fiber array units (FAU) and passive optics for CPO",
+    "better_node": "fiber-arrays-fau"
+   }
+  },
+  {
+   "name": "TSMC (COUPE)",
+   "status": "public",
+   "ticker": "2330.TW / TSM",
+   "exchange": "TWSE / NYSE",
+   "country": "Taiwan",
+   "makes": "SiPh PIC fab and COUPE EIC-on-PIC stacking for Nvidia engines",
+   "evidence": [
+    {
+     "url": "https://newsletter.semianalysis.com/i/178153689/tsmc-coupe-is-emerging-as-the-integration-option-of-choice",
+     "says": "TSMC COUPE emerging as integration option of choice (heading).",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "industry_report"
+    }
+   ],
+   "confidence": "high",
+   "new_to_engine": false,
+   "node_id": "cpo-optical-engines",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "cik": "0001046179",
+   "sec_filer": true,
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://newsletter.semianalysis.com/i/178153689/tsmc-coupe-is-emerging-as-the-integration-option-of-choice",
+    "says": "Heading only",
+    "class": "hypothesis",
+    "source_type": "industry_report"
+   },
+   "listing_check": "TWSE:2330 / NYSE:TSM",
+   "corrections": "Only a newsletter heading. Confirmation 2026-12-11: makes SiPh foundry and COUPE PIC+EIC advanced packaging, not this part; listed under cpo-advanced-packaging instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "TSMC makes the SiPh PIC wafers and does COUPE EIC-on-PIC stacking as a foundry and packaging service. That is the fabrication and integration step, not the engine as a product. I could not open the SemiAnalysis page, whose evidence is a heading only.",
+    "source": {
+     "url": "https://newsletter.semianalysis.com/i/178153689/tsmc-coupe-is-emerging-as-the-integration-option-of-choice",
+     "says": "TSMC COUPE emerging as integration option of choice (heading).",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "SiPh foundry and COUPE PIC+EIC advanced packaging",
+    "better_node": "cpo-advanced-packaging"
+   }
+  },
+  {
+   "name": "Tower Semiconductor",
+   "status": "public",
+   "ticker": "TSEM",
+   "exchange": "Nasdaq/TASE",
+   "cik": "0000928876",
+   "sec_filer": true,
+   "country": "Israel",
+   "makes": "SiPh PIC foundry for engines; CPO platform prototyping",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm",
+     "says": "Ramping 1.6Tb/s platform; prototyping 3.2Tb/s and CPO.",
+     "class": "management_projection",
+     "date": "2026-04-30",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "medium",
+   "new_to_engine": false,
+   "node_id": "cpo-optical-engines",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm",
+    "says": "Ramping 1.6Tb/s platform; prototyping 3.2Tb/s and CPO.",
+    "class": "management_projection",
+    "source_type": "sec_filing",
+    "date": "2026-04-30"
+   },
+   "listing_check": "Nasdaq/TASE:TSEM",
+   "corrections": "Company says prototyping CPO; foundry for SiPh PICs, not confirmed engines in production. Confirmation 2026-12-11: makes Silicon photonics PIC foundry wafers, not this part; listed under siph-pics instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Tower is a SiPh PIC foundry. Its own filing says it is only prototyping CPO, which is not production, and a foundry does not make the engine.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm",
+     "says": "Ramping 1.6Tb/s platform; prototyping 3.2Tb/s and CPO.",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Silicon photonics PIC foundry wafers",
+    "better_node": "siph-pics"
+   }
+  },
+  {
+   "name": "UMC",
+   "status": "public",
+   "ticker": "UMC / 2303.TW",
+   "exchange": "NYSE / TWSE",
+   "cik": "0001033767",
+   "sec_filer": true,
+   "country": "Taiwan",
+   "makes": "SiPh foundry (imec iSiPP300 licence, CPO-compatible); not yet volume",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm",
+     "says": "Licensing agreement with imec for iSiPP300 SiPh process with CPO compatibility.",
+     "class": "verified",
+     "date": "2025-12-08",
+     "source_type": "sec_filing"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "node_id": "cpo-optical-engines",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "UMC licensed imec's iSiPP300 SiPh process, which is a foundry process that is not yet in volume. It does not make CPO engines or ELS modules.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm",
+     "says": "Licensing agreement with imec for iSiPP300 SiPh process with CPO compatibility.",
+     "source_type": "exchange_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Silicon photonics foundry process (licensed)",
+    "better_node": "siph-pics"
+   },
+   "corrections": "Confirmation 2026-12-11: makes Silicon photonics foundry process (licensed), not this part; listed under siph-pics instead."
+  },
+  {
+   "name": "Everbright Photonics (Changguang Huaxin)",
+   "status": "public",
+   "exchange": "SSE STAR",
+   "ticker": "688048.SS",
+   "makes": "High-power laser chips; CW DFB involvement unverified (hypothesis)",
+   "evidence": [
+    {
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
+     "says": "Domestic CW laser chip makers named in Chinese brokerage report (snippet)",
+     "class": "hypothesis",
+     "source_type": "industry_report",
+     "date": "2026-04-22"
+    }
+   ],
+   "confidence": "low",
+   "country": "China",
+   "new_to_engine": false,
+   "node_id": "cw-dfb-lasers",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "SSE STAR:688048; known.txt also lists a 'Xingyao Photonics' variant, name unresolved",
+   "corrections": "Known for high-power industrial/ranging lasers; no evidence of datacom CW DFB. Weak candidate. Confirmation 2026-12-11: makes High-power GaAs semiconductor laser chips, not this part; listed under gaas-laser-epiwafers instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Own knowledge: Everbright makes high-power semiconductor laser chips, mainly GaAs-based, for industrial and lidar use. No source shows an InP CW DFB for silicon photonics. The only evidence is a brokerage snippet naming domestic CW makers, which I could not open.",
+    "source": {
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
+     "says": "Domestic CW laser chip makers named in Chinese brokerage report (snippet)",
+     "source_type": "own_knowledge",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "High-power GaAs semiconductor laser chips",
+    "better_node": "gaas-laser-epiwafers"
+   }
+  },
+  {
+   "name": "LandMark Optoelectronics (LuxNet)",
+   "status": "public",
+   "exchange": "TPEx",
+   "ticker": "3081.TWO",
+   "makes": "CW-DFB laser chips and InP epiwafers",
+   "evidence": [
+    {
+     "url": "https://technews.tw/2026/06/03/ai-data-center-expansion-drives-eml-cw-dfb-ld-monthly-capacity-to-50-7m-by-2026/",
+     "says": "Coherent and LandMark/LuxNet follow Broadcom and Sumitomo in CW-DFB capacity",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2026-06-03"
+    }
+   ],
+   "confidence": "medium",
+   "country": "Taiwan",
+   "new_to_engine": false,
+   "node_id": "cw-dfb-lasers",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "TPEx:3081.TWO (LandMark); LuxNet is TPEx:4979.TWO",
+   "corrections": "Entity naming conflict; trade press only. Confirmation 2026-12-11: makes InP epitaxial wafers for CW lasers (upstream input), not this part; listed under inp-epiwafers instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The source only says LandMark and LuxNet follow in CW-DFB capacity; this record merges two companies. LandMark is an InP epiwafer maker, and the chip back end is done by LuxNet. No primary source opened. The listing TPEx:3081 is LandMark's and the name pairs it with LuxNet (TPEx:4979), so the entry is ambiguous.",
+    "source": {
+     "url": "https://technews.tw/2026/06/03/ai-data-center-expansion-drives-eml-cw-dfb-ld-monthly-capacity-to-50-7m-by-2026/",
+     "says": "Coherent and LandMark/LuxNet follow Broadcom and Sumitomo in CW-DFB capacity",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "InP epitaxial wafers for CW lasers (upstream input)",
+    "better_node": "inp-epiwafers"
+   }
+  },
+  {
+   "name": "LandMark Optoelectronics (聯亞光電)",
+   "status": "public",
+   "exchange": "TPEx",
+   "ticker": "3081.TWO",
+   "country": "Taiwan",
+   "makes": "InP epitaxial wafers and CW DFB laser front end for SiPh/CPO light sources. Orders exceed capacity.",
+   "position": "leader in merchant CW epi (part of the 74% top group with LuxNet)",
+   "qualified_with": [
+    "Large US data-center customer (4-year LTA 2027-2030; customer not named)"
+   ],
+   "capacity": "Capacity expanding again in 2027; orders exceed capacity",
+   "agreements": [
+    {
+     "counterparty": "Large US data-center customer (unnamed)",
+     "kind": "supply_agreement",
+     "term": "2027-2030 (4 years)",
+     "terms": "Long-term agreement",
+     "binding": "unknown",
+     "url": "https://uanalyze.com.tw/articles/4407557898"
+    }
+   ],
+   "mentions_ai": "yes",
+   "sec_filer": false,
+   "market_cap_usd": null,
+   "revenue_usd": 119000000,
+   "revenue_period": "Jan-Sep 2026: NT$3.688B (+136% y/y); Q3 NT$1.562B, gross margin 58.6%, EPS NT$6.12; approximate USD conversion",
+   "evidence": [
+    {
+     "url": "https://uanalyze.com.tw/articles/4407557898",
+     "says": "Q3 revenue NT$1.562B, +183% y/y; profit driven by CW lasers for 1.6T/3.2T external lasers; US data-center customer signed a 2027-2030 LTA",
+     "source_type": "trade_press",
+     "date": "2026-10"
+    },
+    {
+     "url": "https://money.udn.com/money/amp/story/5607/9675600",
+     "says": "Upstream epi for CW lasers used with SiPh; LuxNet is its CW back-end partner (attribution among search results uncertain)",
+     "source_type": "news",
+     "date": "2026"
+    }
+   ],
+   "confidence": "high",
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://uanalyze.com.tw/articles/4407557898",
+    "says": "Taiwanese investment-analysis site: Q3 2026 revenue of NT$1.562B (+183% y/y), driven by CW lasers for 1.6T/3.2T external light sources. A US data-center customer signed a 2027-2030 LTA. No MOPS or company release was retrieved.",
+    "source_type": "trade_press",
+    "date": "2026-10"
+   },
+   "listing_check": "TPEx: 3081 as claimed. Not rechecked.",
+   "agreement_checks": [
+    {
+     "counterparty": "Large US data-center customer (unnamed)",
+     "status": "unverified",
+     "url": "https://uanalyze.com.tw/articles/4407557898",
+     "note": "Counterparty unnamed, value undisclosed, binding status unknown. Trade press only."
+    }
+   ],
+   "corrections": "A strong candidate, but every claim (orders above capacity, LTA, margins) comes from secondary Taiwanese sites. The udn attribution is uncertain. Web search was unavailable to find a MOPS filing or company release. Confirmation 2026-12-11: makes InP epitaxial wafers for CW laser structures, not this part; listed under inp-epiwafers instead.",
+   "node_id": "cw-dfb-lasers",
+   "found_by": [
+    "research"
+   ],
+   "market_cap_date": null,
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
+   "market_cap_method": null,
+   "market_cap_checked": null,
+   "verified_claims": [
+    {
+     "claim": "Four-year 2027-2030 long-term agreement with a large US data-center customer (binding? value?)",
+     "verdict": "partly",
+     "finding": "The agreement exists. Media citing LandMark's 2026-08-26 material-information filing report a 4-year (2027-2030) long-term supply contract for CW lasers used in data centers, with a large US customer. It extends an existing long-term cooperation framework and is for AI, high-performance computing (HPC) and data-center applications. Not disclosed: the customer's name, total contract value, unit prices, annual price-downs, price-adjustment terms, and whether there are take-or-pay or minimum-volume commitments or prepayments. So I cannot say whether it is binding or what it is worth. Do NOT confuse it with Applied Optoelectronics' (AOI, a different company) Dec 2026-Dec 2030 hyperscaler agreement with about US$2.2bn of minimum purchase commitments. Search engines mix the two up. I did not retrieve the primary MOPS filing.",
+     "url": "https://uanalyze.com.tw/articles/2769454097"
+    },
+    {
+     "claim": "Latest quarterly revenue and growth; CW laser epi share",
+     "verdict": "partly",
+     "finding": "The revenue part is confirmed. Q3 2026 revenue was NT$1.562bn, +28% QoQ and +183% YoY. Net income was NT$621M, EPS NT$6.12 (a record), gross margin 58.56% and operating margin about 49%. Latest month: Oct 2026 revenue NT$570M (+183.0% YoY). The CW laser share is NOT disclosed in anything I found. Proxies: datacom is about 80-85% of revenue, mostly silicon-photonics (SiPh) products. An analyst estimate puts SiPh at 74% of revenue in 2025 and 86% in 2026. LandMark also says its CW lasers are in volume production for 800G and 1.6T.",
+     "url": "https://www.sinotrade.com.tw/richclub/hotnews/%E8%81%AF%E4%BA%9E%E6%B3%95%E8%AA%AA-%E7%AC%AC3%E5%AD%A3EPS-6-12%E5%85%83%E5%89%B5%E9%AB%98-%E6%AF%9B%E5%88%A9%E7%8E%87%E5%8D%87%E8%87%B359--%E7%AC%AC4%E5%AD%A3%E7%87%9F%E6%94%B6%E5%AD%A3%E5%A2%9E%E5%B9%85%E5%BA%A6%E8%88%87%E5%8E%BB%E5%B9%B4%E5%90%8C%E6%9C%9F16-%E7%9B%B8%E8%BF%91-%E9%95%B7%E5%96%AE%E8%88%87%E6%96%B0%E7%94%A2%E8%83%BD%E6%94%AF%E6%92%90%E5%B1%95%E6%9C%9B-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-69e87c64828d0b0adef97326"
+    },
+    {
+     "claim": "Capacity expansion plans and InP substrate supply agreement",
+     "verdict": "confirmed",
+     "finding": "Confirmed in media coverage of the 2026-08-26 filings. LandMark approved up to NT$2.27bn of new production equipment. It also signed long-term agreements locking in indium phosphide (InP) substrate supply from US and Japanese suppliers. The suppliers are not named in the sources I found, and pricing and volume terms are undisclosed. In Aug 2026 the board added NT$3bn of capex, bringing the cumulative capex plan to about NT$8bn. The capacity target is +150% by end-2027 versus end-2026, and another +150% by end-2028. I did not retrieve the primary MOPS filing.",
+     "url": "https://uanalyze.com.tw/articles/2769454097"
+    }
+   ],
+   "verified_on": "2026-12-04",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "Evidence says LandMark supplies upstream epi for CW lasers and LuxNet is the back-end partner. The revenue rise is attributed to CW lasers, but the source is an analysis site and attribution is flagged uncertain. LandMark is best described as the epiwafer maker, not the laser chip maker.",
+    "source": {
+     "url": "https://money.udn.com/money/amp/story/5607/9675600",
+     "says": "Upstream epi for CW lasers used with SiPh; LuxNet is its CW back-end partner (attribution among search results uncertain)",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "InP epitaxial wafers for CW laser structures",
+    "better_node": "inp-epiwafers"
+   }
+  },
+  {
+   "name": "Mitsubishi Electric",
+   "status": "public",
+   "exchange": "TSE",
+   "ticker": "6503.T",
+   "makes": "EML leader; CW unverified",
+   "evidence": [
+    {
+     "url": "https://technews.tw/2026/06/03/ai-data-center-expansion-drives-eml-cw-dfb-ld-monthly-capacity-to-50-7m-by-2026/",
+     "says": "Top-3 EML maker",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2026-06-03"
+    }
+   ],
+   "confidence": "low",
+   "country": "Japan",
+   "new_to_engine": false,
+   "node_id": "cw-dfb-lasers",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "TSE:6503",
+   "corrections": "EML leader per trade press; CW DFB unverified. Confirmation 2026-12-11: makes InP EML lasers (and other optical device lasers), not this part; listed under eml-lasers instead.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only evidence is that it is a top-3 EML maker; no CW high-power DFB source was found. EMLs are a different laser (modulated, used in pluggable transmitters), not the CW light source.",
+    "source": {
+     "url": "https://technews.tw/2026/06/03/ai-data-center-expansion-drives-eml-cw-dfb-ld-monthly-capacity-to-50-7m-by-2026/",
+     "says": "Top-3 EML maker",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "InP EML lasers (and other optical device lasers)",
+    "better_node": "eml-lasers"
+   }
+  },
+  {
+   "name": "Yuanjie Semiconductor Technology (源杰科技)",
+   "status": "public",
+   "exchange": "SSE STAR",
+   "ticker": "688498.SS",
+   "country": "China",
+   "makes": "InP laser chips: 100G EML (validated), 200G EML (in customer validation), and high-power CW DFB (its main data-center product)",
+   "position": "challenger in EML; China's leading merchant InP laser-chip maker",
+   "qualified_with": [
+    "Overseas cloud provider (200G EML reliability validation per an aggregator; unverified)"
+   ],
+   "capacity": "Capacity being shifted toward CW. 200G EML mass-production timing uncertain (late 2026 targeted).",
+   "mentions_ai": "yes",
+   "sec_filer": false,
+   "market_cap_usd": null,
+   "market_cap_date": null,
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
+   "revenue_usd": 227000000,
+   "revenue_period": "9M 2026: RMB1.609B (Q3 RMB684M, +283.6% y/y); approximate USD conversion",
+   "evidence": [
+    {
+     "url": "https://m.c114.com.cn/w5472-1321079.html",
+     "says": "200G EML customer validation progressing; mass-production timing uncertain; capacity being allocated toward CW",
+     "source_type": "web_snippet",
+     "date": "2026-11-16"
+    },
+    {
+     "url": "https://caifuhao.eastmoney.com/news/20260418123730643587940",
+     "says": "200G EML completed reliability validation at an overseas cloud provider; volume expected end-2026 (aggregator)",
+     "source_type": "web_snippet",
+     "date": "2026-04-18"
+    },
+    {
+     "url": "https://www.trendforce.com/presscenter/news/20251208-12823.html",
+     "says": "Not named in search; claim from map record only",
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "date": "2025-12-08"
+    }
+   ],
+   "confidence": "medium",
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://cfi.net.cn/p20261114000085.html",
+    "says": "News relaying the company's exchange announcement: a purchase order worth RMB1.744B (excl. tax) for high-power laser chips from 'customer B'. Q3 2026 revenue of RMB684M (+283.6%) was driven by data-center CW (c114).",
+    "source_type": "news",
+    "date": "2026-11-14"
+   },
+   "listing_check": "SSE STAR:688498",
+   "agreement_checks": [
+    {
+     "counterparty": "Customer B (undisclosed)",
+     "status": "unverified",
+     "url": "https://cfi.net.cn/p20261114000085.html",
+     "note": "Counterparty undisclosed. The order 'may be changed or terminated', so its binding force is limited. Seen only via news, not the SSE filing itself."
+    }
+   ],
+   "corrections": "Map record only; cited source does not name it. Confirmation 2026-12-11: makes High-power CW InP DFB laser chips (data-center silicon photonics light source); 100G EML validated, 200G EML in customer validation, not this part; listed under cw-dfb-lasers instead.",
+   "node_id": "eml-lasers",
+   "found_by": [
+    "research"
+   ],
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The evidence on file shows its volume business is high-power CW DFB laser chips, with 200G EML only in customer validation and capacity going to CW. 100G EML is said to be validated, but I could not open an exchange filing to confirm EML shipments. Treat 200G EML as not yet in production.",
+    "source": {
+     "url": "https://m.c114.com.cn/w5472-1321079.html",
+     "says": "200G EML customer validation progressing; mass-production timing uncertain; capacity being allocated toward CW",
+     "source_type": "trade_press",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "High-power CW InP DFB laser chips (data-center silicon photonics light source); 100G EML validated, 200G EML in customer validation",
+    "better_node": "cw-dfb-lasers"
+   }
+  },
+  {
+   "name": "Coherent Corp.",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "COHR",
+   "country": "US",
+   "makes": "Magneto-optic garnet rotators and isolators, mostly for its own transceivers and isolators",
+   "position": "leader, largely captive",
+   "mentions_ai": "yes",
+   "sec_filer": true,
+   "cik": "0000820318",
+   "market_cap_usd": null,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+     "says": "10-K: expertise in 'materials growth and fabrication of specialty materials ... passive optics including isolators'; datacom components include isolators",
+     "source_type": "sec_filing",
+     "date": "2026-08-14"
+    },
+    {
+     "url": "https://finance.eastmoney.com/a/202603273687008773.html",
+     "says": "Coherent and Granopt monopolize rotators; Coherent stopped direct external sales in 2025",
+     "source_type": "web_snippet",
+     "date": "2026-03-27"
+    },
+    {
+     "url": "https://www.coherent.com/ja/news/glossary/faraday-rotators-and-isolators",
+     "says": "Coherent describes Faraday rotators and isolators as products.",
+     "class": "verified",
+     "source_type": "company_site",
+     "date": "2026"
+    }
+   ],
+   "confidence": "high",
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+    "says": "10-K: expertise in 'materials growth and fabrication of specialty materials ... passive optics including isolators'. Datacom components include isolators. The only garnet named is 'yttrium aluminum garnet', a laser crystal, not a magneto-optic rotator garnet.",
+    "source_type": "sec_filing",
+    "date": "2026-08-14"
+   },
+   "listing_check": "NYSE: COHR",
+   "corrections": "Isolators are confirmed, but in-house Faraday-rotator garnet growth is not stated in filings. The 'monopoly with Granopt' and 'stopped external sales in 2025' claims come from an eastmoney snippet. Granopt (Sumitomo Metal Mining group) is a missing maker for this node. Confirmation 2026-12-11: makes Optical isolators (passive optics) for datacom transceivers; garnet rotator film not confirmed in filing, not this part; listed under optical-isolators instead.",
+   "node_id": "faraday-rotator-garnet",
+   "found_by": [
+    "research"
+   ],
+   "new_to_engine": false,
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "I opened the 10-K. It names passive optics including isolators and datacom isolators, but it never names Bi-substituted garnet or Faraday rotator films; the only garnet it mentions is YAG. Trade press says Coherent is a rotator maker that stopped external sales, which is unverified. It makes the isolator, a downstream assembly.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+     "says": "passive optics including isolators, transceivers... Datacom transceivers and components for datacom transceivers: 800G/1.6T transceivers, CPO, VCSELs, EMLs, silicon photonics, ICs, isolators",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "related_product": "Optical isolators (passive optics) for datacom transceivers; garnet rotator film not confirmed in filing",
+    "better_node": "optical-isolators"
+   }
+  },
+  {
+   "name": "Corning",
+   "status": "public",
+   "exchange": "NYSE",
+   "ticker": "GLW",
+   "country": "US",
+   "makes": "Optical fiber and connectivity (FAU/CPO fiber-routing role per the task list; product-level FAU evidence not retrieved in this pass)",
+   "position": "major",
+   "agreements": [
+    {
+     "counterparty": "NVIDIA",
+     "kind": "customer_investment",
+     "date": "2026-05-06",
+     "terms": "Warrant for up to 15M shares at $180 plus a pre-funded warrant, under a long-term partnership",
+     "binding": "yes",
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm"
+    }
+   ],
+   "mentions_ai": "yes",
+   "sec_filer": true,
+   "market_cap_usd": null,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm",
+     "says": "8-K: securities purchase agreement with NVIDIA tied to a long-term partnership; warrant for 15M shares at $180 plus pre-funded warrant",
+     "source_type": "sec_filing",
+     "date": "2026-05-06"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm",
+     "says": "From map record only; not re-verified",
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "date": "2026"
+    }
+   ],
+   "confidence": "low",
+   "verdict": "drop",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm",
+    "says": "The 8-K covers only the NVIDIA partnership and warrants. No source shows that Corning makes FAUs.",
+    "source_type": "sec_filing",
+    "date": "2026-05-06"
+   },
+   "listing_check": "NYSE:GLW",
+   "agreement_checks": [
+    {
+     "counterparty": "NVIDIA",
+     "status": "confirmed",
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm",
+     "note": "8-K: securities purchase agreement dated May 6, 2026, tied to a long-term partnership. It covers a traditional warrant at $180.00 and a pre-funded warrant for up to 3M shares at [withheld], for an aggregate purchase price of [withheld]. The traditional warrant expires on the 3rd anniversary or on termination of the partnership agreement. The 15M share count is from the finder; I saw only the [withheld] price."
+    }
+   ],
+   "corrections": "Evidence URL is Fabrinet's 10-K, which does not support a Corning claim. Confirmation 2026-12-11: makes Optical fiber, fiber cabling and multifiber connectivity, not this part; listed under fiber-cabling-connectivity instead.",
+   "node_id": "fiber-arrays-fau",
+   "found_by": [
+    "research"
+   ],
+   "cik": "0000024741",
+   "new_to_engine": false,
+   "class_corrections": [
+    "Source mismatch: cited Fabrinet filing; claim is hypothesis."
+   ],
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The only source on file is an 8-K about the NVIDIA partnership and warrants, with no mention of FAUs. Corning makes optical fiber, cable and connectivity, which is upstream of or adjacent to FAU. FAU production was not verified.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000273/glw4631061-8k.htm",
+     "says": "8-K: securities purchase agreement with NVIDIA tied to a long-term partnership; warrant for 15M shares; no FAU product named",
+     "source_type": "sec_filing",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Optical fiber, fiber cabling and multifiber connectivity",
+    "better_node": "fiber-cabling-connectivity"
+   }
   }
  ],
  "customer_investments": [
