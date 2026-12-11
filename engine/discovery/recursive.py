@@ -34,6 +34,7 @@ Usage:
 """
 import argparse, datetime, json, os, re, sys
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 from engine.ingestion.sec.http import fetch
 from engine.discovery import product_search as ps
 
@@ -50,19 +51,19 @@ def chain_path(sector, chain):
 
 def load(sector, chain):
     p = chain_path(sector, chain)
-    if os.path.exists(p):
-        return json.load(open(p))
+    full = LIC.read_json(p)          # the private/ copy holds what the public file withholds (market caps from quote sites)
+    if full is not None:
+        return full
     return dict(chain=chain, title=chain, updated=TODAY, end_demand=[], nodes=[], makers=[], buyers=[],
                 proposals=[], dropped=[], customer_investments=[], hypotheses=None, reviews=[], runs=[])
 
 def save(sector, c):
     c["updated"] = TODAY
-    with open(chain_path(sector, c["chain"]), "w") as f:
-        json.dump(c, f, indent=1, ensure_ascii=False)
+    LIC.write_split(chain_path(sector, c["chain"]), c, indent=1, ensure_ascii=False)
 
 def chains(sector):
     d = chain_dir(sector)
-    return [json.load(open(os.path.join(d, f))) for f in sorted(os.listdir(d)) if f.endswith(".json")]
+    return [load(sector, f[:-5]) for f in sorted(os.listdir(d)) if f.endswith(".json")]
 
 LEGAL = r"\b(incorporated|inc|corp|corporation|co|ltd|limited|plc|ag|sa|nv|se|kk|llc|holdings?|group|company|the)\b"
 
@@ -225,7 +226,7 @@ def resolve(m):
 def import_research(sector, chain, path):
     """Merge a research record (the chain-research workflow's output or a hand-made file
     with the same keys) into the chain file."""
-    r = json.load(open(path))
+    r = LIC.read_json(path)
     c = load(sector, chain)
     c["title"] = r.get("title") or c["title"]
     m = r.get("map") or {}
@@ -504,7 +505,7 @@ def import_discovery(sector, chain, path):
     """Merge the output of the recursive-discovery workflow into the chain file, creating it when missing.
     Idempotent: importing the same file again changes nothing. Returns the chain; warnings are in the run record."""
     import hashlib
-    with open(path, "rb") as f: raw = f.read()
+    raw = LIC.read_bytes(path)       # the full copy when the tracked research file has a private/ twin
     r = json.loads(raw)
     digest = hashlib.sha1(raw).hexdigest()[:12]
     c = load(sector, chain)
@@ -1129,7 +1130,14 @@ def _connection_sections(c):
     return L
 
 def report(sector, chain):
+    """research/chains/<chain>.md from the public copy of the chain, and the full report under private/."""
     c = load(sector, chain)
+    out = os.path.join(config.ROOT, "research", "chains"); os.makedirs(out, exist_ok=True)
+    p = os.path.join(out, f"{chain}.md")
+    LIC.write_text_split(p, _report_text(sector, chain, c), _report_text(sector, chain, LIC.scrub(c)))
+    return p
+
+def _report_text(sector, chain, c):
     L = [f"# {c['title']}", "", f"Chain file `sectors/{sector}/chains/{chain}.json`, updated {c['updated']}. "
          "Research output, not investment advice. Verdicts: keep = product confirmed by an adversarial check; keep_flagged = plausible, "
          "needs more evidence; sec_candidate = the company's own filing pairs the product with a maker verb, not yet reviewed; "
@@ -1231,10 +1239,7 @@ def report(sector, chain):
         for d in c["dropped"]:
             L.append(f"- {d.get('name')} ({d.get('node_id')}): {(d.get('corrections') or d.get('product_check') or '')[:200]}")
         L.append("")
-    out = os.path.join(config.ROOT, "research", "chains"); os.makedirs(out, exist_ok=True)
-    p = os.path.join(out, f"{chain}.md")
-    open(p, "w").write("\n".join(L) + "\n")
-    return p
+    return "\n".join(L) + "\n"
 
 # ---------------------------------------------------------------- verified facts
 def _symbol(t):
@@ -1253,7 +1258,7 @@ def _matches(m, v):
 def apply_verified(sector, path):
     """Merge a verification record (research/chains/verified_claims.json) into every chain's makers:
     dated market cap with its method and whether a second agent could re-open the source, and claim checks."""
-    V = json.load(open(path))
+    V = LIC.read_json(path)
     comps = V.get("companies") or []
     for c in chains(sector):
         n = 0
@@ -1370,8 +1375,8 @@ def export_site(sector):
     p = os.path.join(config.sector_dir(sector), "site", "chains.json")
     from engine.discovery import candidates as CD      # imported here: candidates imports this module
     os.makedirs(os.path.dirname(p), exist_ok=True)
-    json.dump(dict(generated=TODAY, chains=out, candidates=CD.site_rows(),
-                    connections=dict(links=X["links"], pairs=X["pairs"], companies=X["companies"])), open(p, "w"), indent=1, ensure_ascii=False)
+    LIC.write_split(p, dict(generated=TODAY, chains=out, candidates=CD.site_rows(),
+                            connections=dict(links=X["links"], pairs=X["pairs"], companies=X["companies"])), indent=1, ensure_ascii=False)
     return p
 
 def main(argv=None):

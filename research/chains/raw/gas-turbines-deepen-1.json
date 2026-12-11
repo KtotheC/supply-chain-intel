@@ -32340,7 +32340,7 @@
      "market_cap_usd": null,
      "agreements": [],
      "class_corrections": [
-      "Non-affiliate float of $346.8M at 2025-06-27 is not market cap; correctly left null."
+      "Non-affiliate float of [withheld] at 2025-06-27 is not market cap; correctly left null."
      ],
      "corrections": "Confirmed by SEC full-text search."
     },

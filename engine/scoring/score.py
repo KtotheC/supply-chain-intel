@@ -641,7 +641,7 @@ def chain_makers(sector):
     import re
     for fn in sorted(os.listdir(d)):
         if not fn.endswith(".json"): continue
-        c = json.load(open(os.path.join(d, fn)))
+        c = licensing.read_json(os.path.join(d, fn))
         nodes = {n["id"]: n for n in c["nodes"]}
         for m in c["makers"]:
             if not m.get("cik"): continue

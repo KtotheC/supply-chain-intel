@@ -13917,7 +13917,7 @@
      },
      "class_corrections": [
       "Better primary source than the KLA competitor mention; 15% share (gminsights) is hypothesis",
-      "10-K cover non-affiliate value ($121.3B at 2025-04-27) is not a current market cap"
+      "10-K cover non-affiliate value ([withheld] at 2025-04-27) is not a current market cap"
      ],
      "agreements": []
     },
@@ -14152,7 +14152,7 @@
      "product": "confirmed",
      "listing": "WRONG as submitted: DuPont completed the separation of its electronics business into Qnity Electronics, Inc. on 2025-11-01; Qnity trades on NYSE as Q (regular-way trading began 2025-11-03). Photoresists now belong to Qnity, not DuPont NYSE:DD.",
      "market_cap_usd": null,
-     "market_cap_source": "Qnity 10-K states only about USD 20bn held by non-affiliates as of 2025-11-03; that is public float, not market capitalization, so null",
+     "market_cap_source": "Qnity 10-K states only about [withheld] held by non-affiliates as of 2025-11-03; that is public float, not market capitalization, so null",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
       "says": "Qnity 10-K: 'Lithographic materials, such as photoresists and anti-reflective coating materials, help create precise patterns'; offers materials for all lithography wavelengths including DUV and EUV; also CMP slurries and cleans.",
@@ -14305,7 +14305,7 @@
      "product": "refuted",
      "listing": "NASDAQ:ENTG (consistent with SEC filings; still listed)",
      "market_cap_usd": null,
-     "market_cap_source": "10-K gives only USD 8.5bn non-affiliate value at 2025-06-28; that is float, not market cap, so null",
+     "market_cap_source": "10-K gives only [withheld] non-affiliate value at 2025-06-28; that is float, not market cap, so null",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
       "says": "Entegris 10-K: liquid filtration, high-purity packaging and dispense systems for photoresists, plus formulated cleaning and selective etch chemistries. It does not say it makes photoresist; it handles and filters it. SkyWater lists an Entegris subsidiary for process and CMP chemicals.",
@@ -14525,7 +14525,7 @@
       "source_type": "sec_filing",
       "date": "2026-02-25"
      },
-     "corrections": "A pilot facility and microcap with ambitions, not a commercial supplier into crucibles or wafers. Its own 10-K describes 'ambitions' for polysilicon and wafers. Drop. The $112,160 is non-affiliate stock value, not market capitalization.",
+     "corrections": "A pilot facility and microcap with ambitions, not a commercial supplier into crucibles or wafers. Its own 10-K describes 'ambitions' for polysilicon and wafers. Drop. The [withheld] is non-affiliate stock value, not market capitalization.",
      "class_corrections": [
       "'Verified' applies only to the pilot-scale statement."
      ],

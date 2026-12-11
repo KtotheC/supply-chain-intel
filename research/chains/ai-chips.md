@@ -29,7 +29,7 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
 
 ## Tree
 
-- **L1 2.5D advanced packaging (CoWoS-class: silicon interposers, chip-on-wafer bonding)** `cowos-advanced-packaging` (high, 7 makers)
+- **L1 2.5D advanced packaging (CoWoS-class: silicon interposers, chip-on-wafer bonding)** `cowos-advanced-packaging` (high, 8 makers)
   - **L2 ABF build-up package substrates (ABF film, low-CTE glass cloth, high-layer-count substrates)** `abf-substrates` (high, 9 makers)
     - **L3 ABF insulating film and its epoxy, silica filler and resin inputs** `abf-film-resin` (high, 4 makers)
       - **L4 High-purity silicon metal / quartz feed for synthetic silica** `abf-silica-feed-quartz` (medium, 0 makers)
@@ -54,7 +54,7 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
     - **L3 FC-BGA substrate equipment: laser via drilling, plating lines, vacuum laminators, direct imaging and AOI** `fc-bga-substrate-equipment` (high, 8 makers)
       - **L4 CO2/UV laser sources, galvo scanners and UV LED/lamp exposure light sources** `laser-sources-scanners-uv-light` (medium, 16 makers)
         - **L5 Laser gain crystals, nonlinear crystals and IR/UV optics (ZnSe, Ge, fused silica)** `laser-crystals-optics-znse` (medium, 0 makers)
-        - **L5 Precision servo motors and encoders (Japanese) for scanners and tools** `precision-servo-motors-encoders` (medium, 0 makers)
+        - **L5 Precision servo motors and encoders (Japanese) for scanners and tools** `precision-servo-motors-encoders` (medium, 1 makers)
         - **L5 UV LED chips and spatial light modulators (DMD) for direct imaging** `uv-led-chips-dmd-modulators` (medium, 0 makers)
       - **L4 Plating, desmear and etch chemistry and plating-line tanks/rectifiers** `plating-chemistry-desmear` (medium, 7 makers) (seen above)
       - **L4 Precision servo motors, drives, linear stages and motion controllers (Japan)** `japanese-servo-motors-controllers` (high, 21 makers)
@@ -73,7 +73,7 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
       - **L4 Platinum and rhodium alloy for bushings** `platinum-rhodium-alloy` (medium, 0 makers)
       - **L4 Silane coupling agents and sizing chemicals for glass cloth finishing** `silane-sizing-chemicals` (low, 5 makers)
         - **L5 Silicon metal, chlorosilanes and alcohols feedstock for alkoxysilanes** `silicon-metal-and-chlorosilanes` (medium, 0 makers)
-  - **L2 Silicon interposers (passive silicon wafers with fine wiring and TSVs) and redistribution layers** `silicon-interposer` (high, 11 makers)
+  - **L2 Silicon interposers (passive silicon wafers with fine wiring and TSVs) and redistribution layers** `silicon-interposer` (high, 9 makers)
     - **L3 300 mm prime silicon wafers (and polysilicon, quartz crucibles)** `silicon-wafers-300mm` (medium, 13 makers)
       - **L4 Crystal pullers, wire saws, grinders, polishers and epi reactors for wafer making** `crystal-growth-wafering-equipment` (medium, 13 makers)
         - **L5 Diamond wire and slurry for wafer slicing** `diamond-wire` (medium, 0 makers)
@@ -93,14 +93,14 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
           - **L6 Chlorine and HCl gas for hot chlorination** `hcl-chlorine-gas` (medium, 0 makers)
           - **L6 High-purity hydrofluoric and hydrochloric acid for leaching** `hf-semiconductor-acids` (medium, 0 makers)
           - **L6 Optical sorters, magnetic separators, flotation cells** `sorting-and-magnetic-separators` (medium, 0 makers)
-        - **L5 Spruce Pine pegmatite quartz ore and beneficiation (flotation, acid leach, hot chlorination)** `spruce-pine-hpq-ore` (high, 6 makers)
+        - **L5 Spruce Pine pegmatite quartz ore and beneficiation (flotation, acid leach, hot chlorination)** `spruce-pine-hpq-ore` (high, 5 makers)
           - **L6 Hydrochloric and hydrofluoric acid, chlorine gas for leach and hot chlorination** `hcl-hf-chlorine-leach-chemicals` (medium, 0 makers)
           - **L6 Pegmatite quartz ore deposits (Spruce Pine mining rights)** `pegmatite-quartz-ore-mining` (medium, 0 makers)
         - **L5 Synthetic silica (SiCl4 / sol-gel) for crucible inner layers** `synthetic-fused-silica-feed` (medium, 11 makers)
           - **L6 Hydrogen and oxygen process gases** `hydrogen-oxygen-flame-gases` (medium, 0 makers)
           - **L6 Silicon alkoxides (TEOS/TMOS) for sol-gel** `silicon-alkoxides-teos` (medium, 0 makers)
           - **L6 Silicon tetrachloride (SiCl4) electronic grade** `silicon-tetrachloride-sicl4` (medium, 0 makers)
-    - **L3 CMP slurries, pads and post-CMP cleaners** `cmp-consumables` (medium, 13 makers)
+    - **L3 CMP slurries, pads and post-CMP cleaners** `cmp-consumables` (medium, 14 makers)
       - **L4 CMP polishers (Applied Materials, Ebara)** `cmp-tools` (medium, 0 makers)
       - **L4 Ceria and colloidal/fumed silica abrasive particles** `cerium-oxide-abrasive` (medium, 0 makers)
       - **L4 Polyurethane pad resins and pad conditioner diamond discs** `polyurethane-pad-material` (medium, 0 makers)
@@ -109,10 +109,10 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
       - **L4 High-purity ruthenium, cobalt, tantalum, tungsten, hafnium metal** `ruthenium-molybdenum-refined-metal` (high, 0 makers)
       - **L4 PVD sputtering and ALD/CVD tools** `pvd-sputter-systems` (medium, 0 makers)
       - **L4 Vacuum melting, HIP, rolling and bonding equipment for targets** `target-vacuum-melting-hip-bonding` (medium, 0 makers)
-    - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 12 makers)
+    - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 11 makers)
       - **L4 Clean-room polymerisation, blending and filling lines** `resist-clean-synthesis-plant` (medium, 9 makers)
         - **L5 Fluoropolymer-lined/high-purity reactors, tanks and clean-room fit-out** `high-purity-reactors-tanks` (medium, 0 makers)
-      - **L4 Coater/developer tracks and resist quality metrology** `resist-coat-develop-track` (medium, 7 makers)
+      - **L4 Coater/developer tracks and resist quality metrology** `resist-coat-develop-track` (medium, 9 makers)
         - **L5 ASML scanner-track interface and inline metrology (KLA, Onto, Hitachi High-Tech)** `lithography-scanner-interface` (medium, 0 makers)
       - **L4 Photo-acid generators, specialty acrylate/hydroxystyrene monomers and polymer resins for resists** `resist-photoacid-generators-monomers` (medium, 15 makers)
         - **L5 High-purity solvents (PGMEA etc.)** `high-purity-solvents-pgmea` (medium, 0 makers)
@@ -160,9 +160,9 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
         - **L5 Hot presses, sintering furnaces and precision grinding/lapping machines** `ceramic-sintering-grinding-equipment` (medium, 0 makers)
         - **L5 Yttria and yttrium-oxyfluoride coating materials** `yttria-coating-materials` (medium, 0 makers)
     - **L3 Hybrid-bond surface prep: CMP planarization, plasma activation, wafer metrology** `hybrid-bond-prep-cmp-plasma` (high, 21 makers)
-      - **L4 CMP polishing tools with integrated post-CMP clean** `cmp-polishing-tools` (medium, 0 makers)
-      - **L4 Colloidal silica and ceria abrasive particles for CMP slurry** `cmp-abrasive-particles-ceria-silica` (medium, 0 makers)
-      - **L4 Plasma activation and surface-clean modules for wafer bonding** `plasma-activation-modules` (medium, 0 makers)
+      - **L4 CMP polishing tools with integrated post-CMP clean** `cmp-polishing-tools` (medium, 2 makers)
+      - **L4 Colloidal silica and ceria abrasive particles for CMP slurry** `cmp-abrasive-particles-ceria-silica` (medium, 1 makers)
+      - **L4 Plasma activation and surface-clean modules for wafer bonding** `plasma-activation-modules` (medium, 2 makers)
     - **L3 Machine vision, alignment optics and lasers/cameras** `bonder-vision-optics` (medium, 16 makers)
       - **L4 CMOS and InGaAs SWIR image sensors for vision cameras** `industrial-image-sensors-swir` (medium, 0 makers)
     - **L3 Ultra-precision motion: linear motors, air bearings, granite/ceramic stages and encoders** `bonder-precision-motion-stages` (medium, 10 makers)
@@ -171,7 +171,7 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
       - **L4 Precision grinding and lapping machines and metrology for stage parts** `lapping-grinding-machines` (medium, 0 makers)
       - **L5 Neodymium-iron-boron permanent magnets for servo motors** `rare-earth-magnets-ndfeb` (medium, 0 makers) (seen above)
     - **L4 Precision ceramic and quartz parts and electrostatic chucks (alumina, AlN, yttria-coated, SiC, fused quartz)** `precision-ceramics-esc-quartz-parts` (high, 26 makers) (seen above)
-  - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 10 makers)
+  - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 11 makers)
     - **L3 Calibration wafers, defect standards and reference materials** `cleanroom-test-wafers-reference-standards` (low, 9 makers)
       - **L4 Aerosol particle deposition and certification systems** `particle-deposition-systems` (medium, 0 makers)
       - **L4 Size-certified PSL and silica spheres** `psl-silica-certified-spheres` (medium, 0 makers)
@@ -240,7 +240,7 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
       - **L5 Zirconia milling beads and mill liners** `bead-mill-media` (medium, 0 makers)
     - **L4 Ultra-fine spherical fused silica (and alumina) filler for underfill and EMC** `spherical-silica-filler` (medium, 12 makers)
       - **L5 Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers** `spheroidization-furnaces` (medium, 0 makers)
-      - **L5 High-purity quartz sand / fused silica feedstock and silicon metal powder** `high-purity-quartz-silica-feed` (medium, 0 makers)
+      - **L5 High-purity quartz sand / fused silica feedstock and silicon metal powder** `high-purity-quartz-silica-feed` (medium, 2 makers)
       - **L5 Silane coupling agents for surface treatment** `silane-coupling-agents` (medium, 0 makers) (seen above)
 - **L1 Accelerator wafer sort, final test, burn-in and system-level test** `accelerator-final-test` (high, 14 makers)
   - **L2 HBM known-good-die, stack test and burn-in (probe cards, ATE, burn-in boards)** `hbm-stack-test-burn-in` (medium, 18 makers)
@@ -254,11 +254,11 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
   - **L2 HBM known-good-die, stack test and burn-in (probe cards, ATE, burn-in boards)** `hbm-stack-test-burn-in` (medium, 18 makers) (seen above)
   - **L2 HBM-grade DRAM wafer fabrication (1b/1c-class DRAM, EUV layers) and HBM base die** `dram-die-fab` (high, 8 makers)
     - **L2 Deposition, etch, CMP, clean and thermal tools (the main wafer fab equipment)** `wfe-deposition-etch-cmp` (high, 36 makers)
-      - **L3 CMP slurries, pads and post-CMP cleaners** `cmp-consumables` (medium, 13 makers) (seen above)
-      - **L3 Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads)** `wfe-ceramic-quartz-parts` (high, 0 makers)
+      - **L3 CMP slurries, pads and post-CMP cleaners** `cmp-consumables` (medium, 14 makers) (seen above)
+      - **L3 Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads)** `wfe-ceramic-quartz-parts` (high, 1 makers)
       - **L3 Deposition precursors and sputter targets (tungsten, cobalt, ruthenium, hafnium, tantalum, copper and high-k precursors)** `deposition-precursors-targets` (medium, 26 makers) (seen above)
       - **L3 Dry vacuum pumps and gate valves** `high-vacuum-pumps-valves` (medium, 0 makers)
-      - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 12 makers) (seen above)
+      - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 11 makers) (seen above)
       - **L3 Precision CNC machining, welding and ultra-clean cleaning/coating lines for tool subsystems** `wfe-subsystem-machining-equipment` (medium, 0 makers)
       - **L3 Precision machined modules, weldments and frame assemblies outsourced by tool makers** `wfe-precision-machined-modules` (medium, 0 makers)
       - **L3 Specialty and rare gases: helium, neon, NF3, WF6, silane, ammonia, hydrogen, xenon/krypton and dopant gases** `electronic-specialty-gases` (high, 21 makers)
@@ -280,8 +280,8 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
       - **L3 Actinic EUV mask-blank and mask inspection tools** `euv-actinic-inspection` (high, 2 makers)
         - **L4 Compact 13.5 nm EUV plasma light sources for metrology (e.g. Energetiq, Hamamatsu)** `euv-light-source-inspection` (medium, 0 makers)
         - **L4 Multilayer EUV mirrors and Schwarzschild-type imaging optics** `euv-mirror-optics` (medium, 0 makers)
-      - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 12 makers) (seen above)
-      - **L3 EUV light source: tin-droplet laser-produced plasma source, CO2 drive laser, collector** `euv-light-source` (high, 2 makers)
+      - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 11 makers) (seen above)
+      - **L3 EUV light source: tin-droplet laser-produced plasma source, CO2 drive laser, collector** `euv-light-source` (high, 4 makers)
         - **L4 CO2 laser optics: diamond/ZnSe windows, mirrors, lenses** `co2-laser-optics-diamond-znse` (medium, 9 makers)
           - **L5 High-purity zinc and hydrogen selenide/selenium for CVD ZnSe growth** `cvd-znse-feedstock-zinc-selenium` (medium, 0 makers)
           - **L5 Ion-beam/ion-assisted coating and precision polishing for 10.6 micron optics** `ir-optical-coating-polishing-tools` (medium, 0 makers)
@@ -343,25 +343,25 @@ Chain file `sectors/datacenter/chains/ai-chips.json`, updated 2026-12-11. Resear
       - **L3 E-beam mask writers (multi-beam and VSB)** `mask-writers` (high, 0 makers)
       - **L3 EUV mask blanks (multilayer-coated low-expansion glass) and pellicles** `euv-mask-blanks-pellicles` (high, 10 makers) (seen above)
       - **L4 Ultra-low-expansion glass and synthetic fused silica for masks and optics** `fused-silica-ule-substrates` (medium, 9 makers) (seen above)
-    - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 10 makers) (seen above)
+    - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 11 makers) (seen above)
     - **L3 300 mm prime silicon wafers (and polysilicon, quartz crucibles)** `silicon-wafers-300mm` (medium, 13 makers) (seen above)
-    - **L3 Deposition, etch, and capacitor-high-aspect-ratio process tools for DRAM** `dram-deposition-etch-equipment` (medium, 0 makers)
-    - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 12 makers) (seen above)
+    - **L3 Deposition, etch, and capacitor-high-aspect-ratio process tools for DRAM** `dram-deposition-etch-equipment` (medium, 2 makers)
+    - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 11 makers) (seen above)
     - **L3 Specialty and rare gases: helium, neon, NF3, WF6, silane, ammonia, hydrogen, xenon/krypton and dopant gases** `electronic-specialty-gases` (high, 21 makers) (seen above)
   - **L2 Thermo-compression bonders (TCB) and hybrid bonders for HBM stacking and chip-on-wafer** `tc-hybrid-bonders` (high, 8 makers) (seen above)
-  - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 10 makers) (seen above)
+  - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 11 makers) (seen above)
   - **L3 Underfill, non-conductive film (NCF/NCP), molded underfill and epoxy mold compound for HBM and 2.5D** `underfill-mold-compounds` (medium, 5 makers) (seen above)
   - **L3 Wafer thinning, grinding, temporary bonding/debonding, dicing and TSV etch/fill for HBM** `wafer-thinning-grinding-dicing` (high, 13 makers) (seen above)
   - **L4 Precision ceramic and quartz parts and electrostatic chucks (alumina, AlN, yttria-coated, SiC, fused quartz)** `precision-ceramics-esc-quartz-parts` (high, 26 makers) (seen above)
-- **L1 Leading-edge logic wafer fabrication (the GPU and ASIC compute die, TSMC N4/N3 class, N2 coming)** `leading-edge-logic-fab` (high, 5 makers)
+- **L1 Leading-edge logic wafer fabrication (the GPU and ASIC compute die, TSMC N4/N3 class, N2 coming)** `leading-edge-logic-fab` (high, 6 makers)
   - **L2 Deposition, etch, CMP, clean and thermal tools (the main wafer fab equipment)** `wfe-deposition-etch-cmp` (high, 36 makers) (seen above)
   - **L2 EUV lithography (scanners, optics, light source, mask blanks, pellicles)** `euv-lithography` (high, 8 makers) (seen above)
   - **L2 Ion implantation tools** `ion-implant` (low, 8 makers) (seen above)
   - **L2 Photomasks and reticles (EUV and DUV masks) and mask writing** `photomasks` (medium, 12 makers) (seen above)
-  - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 10 makers) (seen above)
+  - **L2 Wafer and mask inspection and metrology for yield** `wafer-inspection-metrology` (high, 11 makers) (seen above)
   - **L3 300 mm prime silicon wafers (and polysilicon, quartz crucibles)** `silicon-wafers-300mm` (medium, 13 makers) (seen above)
-  - **L3 CMP slurries, pads and post-CMP cleaners** `cmp-consumables` (medium, 13 makers) (seen above)
-  - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 12 makers) (seen above)
+  - **L3 CMP slurries, pads and post-CMP cleaners** `cmp-consumables` (medium, 14 makers) (seen above)
+  - **L3 EUV and ArF photoresists and high-purity process chemicals** `euv-photoresist-chemicals` (high, 11 makers) (seen above)
   - **L3 Specialty and rare gases: helium, neon, NF3, WF6, silane, ammonia, hydrogen, xenon/krypton and dopant gases** `electronic-specialty-gases` (high, 21 makers) (seen above)
 
 ## How it fits together
@@ -396,15 +396,22 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 
 ## Connections to other chains
 
+- **Leading-edge logic wafer fabrication (the GPU and ASIC compute die, TSMC N4/N3 class, N2 coming)** (`leading-edge-logic-fab`)
+  - the same product: TSMC 3nm-class leading-edge logic wafer fabrication in optical (`leading-edge-logic-fab`) [hypothesis, same_id]. Both chains have a node with the same node id (leading-edge-logic-fab).
+  - the same makers: Silicon photonics PICs and foundry capacity in optical (`siph-pics`) [hypothesis, research]. TSMC makes both AI compute dies and SiPh/COUPE; its mature-node and 65 nm photonic lines are separate from leading-edge capacity but the customer (Nvidia, Broadcom) is shared.
+  - competing uses: 200 mm silicon wafer fab capacity for IGBT dies in gas-turbines (`8-inch-silicon-wafer-foundry`) [hypothesis, research]. Not the same node, but AI power-delivery ICs (PMIC/BCD) compete for 8-inch capacity that IGBT dies need.
 - **HBM DRAM stacking (TSVs, thermo-compression and hybrid bonding, underfill)** (`hbm-stacking`)
   - competing uses: CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) in optical (`cpo-advanced-packaging`) [hypothesis, research]. Co-packaged optics packaging uses the same hybrid/TC bonders, TSV and 2.5D/3D capacity (SoIC/CoWoS-class) as HBM accelerators, competing for bonders and OSAT capacity.
   - the same makers: Precision die bonders and active-alignment / fiber-coupling equipment in optical (`die-bonders-active-alignment`) [hypothesis, research]. Kulicke & Soffa, Besi-class and ASMPT-class precision die and thermo-compression bonders serve both optical module assembly and HBM stacking; same pool of bonder makers.
   - shared equipment: Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) in optical (`siph-wafer-test`) [hypothesis, research]. Wafer probe and test (FormFactor, Advantest, Teradyne) serve HBM known-good-die/stack test and silicon photonics test.
 - **2.5D advanced packaging (CoWoS-class: silicon interposers, chip-on-wafer bonding)** (`cowos-advanced-packaging`)
+  - the same product: CoWoS-class / COUPE advanced packaging in optical (`cowos-advanced-packaging`) [hypothesis, same_id]. Both chains have a node with the same node id (cowos-advanced-packaging).
   - competing uses: CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) in optical (`cpo-advanced-packaging`) [calculated, research]. Co-packaged optics uses CoWoS/SoIC/FOCoS-class lines at TSMC, ASE and Amkor, so CPO ramps draw on the same interposer, bonder and engineer capacity as GPUs.
   - the same makers: CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) in optical (`cpo-advanced-packaging`) [verified, research]. Same three packaging makers appear in the optical chain node.
-  - competing uses: Co-packaged / near-packaged optics engines and external laser source (ELS) modules in optical (`cpo-optical-engines`) [hypothesis, research]. Nvidia and Broadcom CPO engines use TSMC COUPE packaging on the same platform; each CPO engine uses capacity a GPU could use.
+  - competing uses: Co-packaged / near-packaged optics engines and external laser source (ELS) modules in optical (`cpo-optical-engines`) [hypothesis, research]. COUPE/CPO packaging competes with accelerator CoWoS-class capacity at TSMC and OSATs (TrendForce, per map record).
+  - competing uses: Silicon photonics PICs and foundry capacity in optical (`siph-pics`) [hypothesis, research]. TSMC COUPE stacks the photonic die on SoIC/CoWoS-class packaging, so CPO engines compete with AI accelerators for the same advanced packaging capacity.
 - **Accelerator wafer sort, final test, burn-in and system-level test** (`accelerator-final-test`)
+  - shared equipment: Co-packaged / near-packaged optics engines and external laser source (ELS) modules in optical (`cpo-optical-engines`) [hypothesis, research]. Wafer and package test (FormFactor, Teradyne, Advantest) is used for CPO known-good-die test.
   - the same makers: Laser burn-in, reliability and wafer-level burn-in systems in optical (`laser-burn-in-test`) [hypothesis, research]. Burn-in and reliability test systems from Aehr, Chroma and others serve lasers and accelerator packages.
   - shared equipment: Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) in optical (`siph-wafer-test`) [hypothesis, research]. FormFactor probe cards, Advantest and Teradyne testers sell into both silicon-photonics wafer test and accelerator wafer sort and final test. FormFactor lists SK hynix as a 10%+ customer (10-Q, Sep 2026).
   - the same makers: Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) in optical (`siph-wafer-test`) [hypothesis, research]. FormFactor probe stations, Advantest and Teradyne testers sell into both silicon photonics wafer test and accelerator wafer test.
@@ -412,6 +419,8 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
   - competing uses: CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) in optical (`cpo-advanced-packaging`) [verified, research]. Camtek's 6-K cites COUPE photonic engines on CoWoS, so CPO consumes the same interposer and chip-on-wafer capacity as accelerators.
   - the same makers: Silicon photonics PICs and foundry capacity in optical (`siph-pics`) [hypothesis, research]. TSMC, GlobalFoundries and Tower make both silicon photonics wafers and mature-node specialty wafers; GF's Malta and Fab 8 type mature capacity and its silicon photonics lines compete for the same 300 mm tools and engineering.
 - **ABF build-up package substrates (ABF film, low-CTE glass cloth, high-layer-count substrates)** (`abf-substrates`)
+  - the same product: ABF / FC-BGA package substrates in optical (`abf-substrates`) [hypothesis, same_id]. Both chains have a node with the same node id (abf-substrates).
+  - a shared input: CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) in optical (`cpo-advanced-packaging`) [hypothesis, research]. CPO modules sit on large ABF/FC-BGA substrates.
   - the same makers: High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified) in optical (`semiconductor-grade-isostatic-graphite`) [hypothesis, research]. Ibiden is a top ABF substrate maker and also a graphite and ceramics maker.
 - **Low-expansion electronic glass cloth (T-glass / low-CTE glass fabric) and glass yarn** (`low-cte-glass-cloth`)
   - competing uses: Platinum for PtAl bond coats in gas-turbines (`platinum-group-metal-pt`) [hypothesis, research]. Glass fibre is drawn through platinum-rhodium bushings, so platinum-group metal supply and refurbishment is shared. Inferred from general process knowledge.
@@ -425,14 +434,22 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
   - a shared input: Filled epoxy resin and anhydride hardener for vacuum impregnation in electrical-distribution (`epoxy-ris-resin`) [hypothesis, research]. Both rely on electronic-grade epoxy resins and hardeners.
   - a shared input: High-purity alumina powder (95% Al2O3 body grade) in electrical-distribution (`high-purity-alumina-powder`) [hypothesis, research]. Spherical alumina is the thermally conductive filler option in high-end underfill.
 - **Thermo-compression bonders (TCB) and hybrid bonders for HBM stacking and chip-on-wafer** (`tc-hybrid-bonders`)
+  - shared equipment: CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) in optical (`cpo-advanced-packaging`) [hypothesis, research]. Hybrid/thermo-compression bonders used for PIC+EIC stacking are the same tool class as for HBM and SoIC.
+  - shared equipment: Co-packaged / near-packaged optics engines and external laser source (ELS) modules in optical (`cpo-optical-engines`) [hypothesis, research]. Precision die/hybrid bonding tools used for EIC-on-PIC stacking.
   - shared equipment: Precision die bonders and active-alignment / fiber-coupling equipment in optical (`die-bonders-active-alignment`) [hypothesis, research]. High-accuracy die and thermo-compression bonders from the same small maker pool (K&S, ASMPT, Besi class) serve optical module assembly and HBM stacking.
+  - the same makers: Precision die bonders and active-alignment / fiber-coupling equipment in optical (`die-bonders-active-alignment`) [hypothesis, research]. ASMPT, Besi, K&S, Toray Engineering, Shibaura and others build advanced-packaging bonders and compete for the same engineering and component capacity.
+  - the same product: Thermo-compression and hybrid bonders in optical (`tc-hybrid-bonders`) [hypothesis, same_id]. Both chains have a node with the same node id (tc-hybrid-bonders).
   - the same makers: Module assembly and test equipment (die attach, sintering, wire/ribbon bond, power-cycling test) in gas-turbines (`module-packaging-equipment`) [hypothesis, research]. Besi and K&S also sell die-attach tools for power-module packaging.
 - **Wafer thinning, grinding, temporary bonding/debonding, dicing and TSV etch/fill for HBM** (`wafer-thinning-grinding-dicing`)
   - the same makers: InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) in optical (`inp-etch-tools`) [verified, research]. Veeco's WaferEtch wet-processing line, which its 10-K says addresses wafer thinning, appears in both chains.
 - **EUV lithography (scanners, optics, light source, mask blanks, pellicles)** (`euv-lithography`)
+  - the same makers: CVD SiC coating furnaces and graphite purification/graphitization furnaces in optical (`cvd-sic-coating-furnaces`) [hypothesis, research]. Corning and Heraeus make high-purity fused silica that also appears in the optical chain. Corning ULE glass is the EUV substrate class. Check the overlap on fused silica nodes.
+  - the same product: EUV lithography and advanced mask sets for 3nm in optical (`euv-lithography`) [hypothesis, same_id]. Both chains have a node with the same node id (euv-lithography).
   - shared equipment: DFB grating lithography: e-beam lithography and displacement Talbot lithography in optical (`grating-lithography`) [hypothesis, research]. Both chains depend on lithography and mask-writing ecosystems (JEOL, Raith e-beam tools), at very different scales. Weak link.
   - the same makers: High-vacuum pumps and gate valves in gas-turbines (`high-vacuum-pumps-valves`) [hypothesis, research]. Vacuum pumps and valves are a shared input class (EUV tools run in vacuum, as do turbine furnaces), though the grades differ. The link is plausible but the node id match was not verified closely.
   - the same makers: High-power fibre and solid-state laser sources (kW-class Yb fibre) and scanner optics in electrical-distribution (`high-power-fiber-laser`) [hypothesis, research]. TRUMPF supplies the CO2 drive laser that turns tin into EUV light and also sells industrial high-power lasers; same laser factory and optics suppliers.
+- **EUV multilayer mirrors, projection optics and illuminators (Zeiss), with ULE glass and substrates** (`euv-optics-zeiss`)
+  - a shared input: High-purity quartz sand and synthetic silica for fused quartz in optical (`high-purity-quartz-sand-feed`) [hypothesis, research]. Both depend on high-purity synthetic/fused silica supply, but at very different grades; ULE and synthetic fused silica blanks are a much more demanding niche than flour for crucibles. Weak link, hypothesis.
 - **EUV light source: tin-droplet laser-produced plasma source, CO2 drive laser, collector** (`euv-light-source`)
   - the same makers: High-power fibre and solid-state laser sources (kW-class Yb fibre) and scanner optics in electrical-distribution (`high-power-fiber-laser`) [hypothesis, research]. TRUMPF makes the EUV CO2 drive laser and also industrial lasers; the technology differs (CO2 vs fiber) but the maker is shared.
 - **EUV mask blanks (multilayer-coated low-expansion glass) and pellicles** (`euv-mask-blanks-pellicles`)
@@ -442,10 +459,12 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 - **Wafer and mask inspection and metrology for yield** (`wafer-inspection-metrology`)
   - the same makers: InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) in optical (`inp-etch-tools`) [verified, research]. KLA (via SPTS) makes etch tools in the optical chain and dominates inspection here.
   - a shared input: Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust in optical (`mocvd-vacuum-and-abatement`) [hypothesis, research]. Vacuum-based fab and inspection tools use the same dry pump and abatement makers (Edwards, Ebara, Pfeiffer) as MOCVD exhaust.
+  - the same makers: ICP-MS/GC and moisture/oxygen analyzers for ppb impurity certification in optical (`trace-impurity-analytics`) [hypothesis, research]. Thermo Fisher, Hitachi High-Tech, Bruker and Horiba also appear in chip metrology; analytical instrument makers overlap.
   - a shared input: NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection in gas-turbines (`ndt-ct-inspection`) [hypothesis, research]. Both rely on X-ray/electron imaging detectors and high-resolution CT-style imaging components; the link is generic and not verified.
 - **Deposition, etch, CMP, clean and thermal tools (the main wafer fab equipment)** (`wfe-deposition-etch-cmp`)
   - a shared input: Vacuum pumps, halogen gas handling and scrubbers in optical (`furnace-vacuum-pumps-gas-scrubbing`) [hypothesis, research]. Same dry pump and abatement suppliers.
   - the same product: InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) in optical (`inp-etch-tools`) [hypothesis, research]. InP dry/wet etch tools are the same class of plasma etch equipment made by Oxford Instruments/SPTS (KLA) and Lam-class makers at smaller scale.
+  - the same makers: InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) in optical (`inp-etch-tools`) [hypothesis, research]. Large silicon etch makers (Lam, AMAT, TEL, Naura, AMEC) compete for the same etch-chamber subsystem supply; InP tools are a small niche beside them.
   - a shared input: Gas panels, mass flow controllers and valves for MOCVD (hydride and metalorganic lines) in optical (`mocvd-gas-delivery-mfc`) [hypothesis, research]. Gas panels, MFCs and valves from Ichor, MKS and UCT are used in both fab tools and MOCVD reactors.
   - the same makers: MOCVD reactors for InP/GaAs photonics (As/P-capable) in optical (`mocvd-reactors`) [hypothesis, research]. MOCVD reactor makers Aixtron and Veeco are also CVD tool makers; they compete for the same vacuum, RF and gas-panel subsystems.
   - a shared input: High-vacuum pumps and gate valves in gas-turbines (`high-vacuum-pumps-valves`) [hypothesis, research]. Deposition and etch tools use the same class of vacuum pumps and valves as turbine casting furnaces.
@@ -454,46 +473,76 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
   - a shared input: Acid-grade fluorspar (97% CaF2) and hydrofluoric acid in cooling (`acid-grade-fluorspar-hf`) [hypothesis, research]. Electronic-grade HF etchants and fluorinated resist components derive from the same fluorspar chain.
 - **300 mm prime silicon wafers (and polysilicon, quartz crucibles)** (`silicon-wafers-300mm`)
   - the same makers: Photonics-SOI wafers (200/300mm) in optical (`photonics-soi-wafers`) [hypothesis, research]. Shin-Etsu, GlobalWafers and Soitec supply SOI wafers for silicon photonics and prime wafers for AI chips from related crystal-growth and wafering capacity.
+  - the same product: 300 mm prime silicon wafers (donor and handle wafers) in optical (`silicon-wafers-300mm`) [hypothesis, same_id]. Both chains have a node with the same node id (silicon-wafers-300mm).
+  - a shared input: Silicon photonics PICs and foundry capacity in optical (`siph-pics`) [hypothesis, research]. 300 mm photonics-SOI wafers are made by the same few wafer makers (Soitec, Shin-Etsu, SUMCO class) as other 300 mm SOI/silicon wafers.
   - a shared input: 200 mm silicon wafer fab capacity for IGBT dies in gas-turbines (`8-inch-silicon-wafer-foundry`) [hypothesis, research]. Silicon wafers are the input of 200 mm power-semiconductor fabs, and crystal growers allocate pullers across sizes.
 - **Electronic-grade polysilicon (9N-11N, made by the Siemens process from trichlorosilane)** (`polysilicon-feedstock`)
   - a shared input: Ferrosilicon, pig iron/scrap, electricity in electrical-distribution (`goes-ferrosilicon-power`) [hypothesis, research]. Polysilicon and ferrosilicon both start from silicon metal and cheap electricity.
   - a shared input: Polycarbosilane precursor polymer and high-purity silane feedstock for SiC fibre in aero-engines (`sic-fibre-precursor-polycarbosilane`) [hypothesis, research]. Both depend on chlorosilane chemistry (Shin-Etsu, Wacker, Tokuyama, Hemlock).
 - **High-purity quartz sand and fused-quartz crucibles for crystal growth** (`hpq-quartz-crucibles`)
-  - a shared input: High-purity quartz, graphite and pBN crucibles and boats for ultra-pure indium handling in optical (`high-purity-quartz-graphite-crucibles-indium`) [hypothesis, research]. Indium purification crucibles and boats use the same high-purity quartz.
+  - a shared input: High-purity quartz, graphite and pBN crucibles and boats for ultra-pure indium handling in optical (`high-purity-quartz-graphite-crucibles-indium`) [hypothesis, research]. Fused quartz ware uses the same high-purity quartz supply as silicon crystal-growth crucibles, which dominate demand for it.
   - the same makers: Quartzware, showerheads and reactor liners in optical (`mocvd-quartzware-showerheads`) [hypothesis, research]. Heraeus, Momentive, Shin-Etsu and Ferrotec make fused quartz for crucibles and for MOCVD quartzware, from the same Spruce Pine sand.
+  - competing uses: Vacuum sublimation / zone refining / distillation equipment and quartz/PBN ware for P and As purification in optical (`zone-refining-sublimation-equipment`) [hypothesis, research]. High-purity quartz is also needed for silicon crystal growth crucibles, competing for the same feedstock.
   - competing uses: High-purity fused silica grain and flour in gas-turbines (`fused-silica-flour-feed`) [hypothesis, research]. Turbine investment-casting cores consume fused silica flour from overlapping quartz suppliers (Tosoh listed there).
+  - competing uses: VIM crucible and refractory liners in rare-earth-magnets (`vim-crucibles-refractories-input`) [hypothesis, research]. Different material (fused quartz) but shared crucible-making skills; not a direct substitute.
 - **Crystal pullers, wire saws, grinders, polishers and epi reactors for wafer making** (`crystal-growth-wafering-equipment`)
+  - the same product: Wire saws, grinders, polishers and cleaning tools for wafering in optical (`crystal-growth-wafering-equipment`) [hypothesis, same_id]. Both chains have a node with the same node id (crystal-growth-wafering-equipment).
+  - shared equipment: Indium phosphide (InP) substrates, 2- to 6-inch in optical (`inp-substrates`) [hypothesis, research]. Wire saws, grinders, polishers and epi reactors for wafering are the same classes of tool used for silicon.
   - a shared input: High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified) in optical (`semiconductor-grade-isostatic-graphite`) [hypothesis, research]. Silicon puller hot zones use the same fine isostatic graphite (Toyo Tanso, Tokai Carbon, SGL) as photonics crystal growth.
   - the same makers: VGF/VB crystal growth furnaces for InP and GaAs in optical (`vgf-crystal-growth-furnaces`) [hypothesis, research]. PVA TePla builds silicon pullers and VGF furnaces for InP/GaAs.
 - **Specialty and rare gases: helium, neon, NF3, WF6, silane, ammonia, hydrogen, xenon/krypton and dopant gases** (`electronic-specialty-gases`)
   - a shared input: Boron precursors (BCl3, BF3) and high-purity ammonia for pBN CVD in optical (`boron-halide-ammonia-precursors`) [hypothesis, research]. High-purity ammonia and halide gases draw on the same purification capacity.
-  - the same makers: MOCVD-grade phosphine and arsine in optical (`hydride-gases`) [hypothesis, research]. Linde, Air Liquide, Nippon Sanso (Matheson) and Merck supply high-purity gases to photonics epitaxy and chip fabs.
+  - the same makers: MOCVD-grade phosphine and arsine in optical (`hydride-gases`) [hypothesis, research]. Same industrial gas majors (Linde, Air Liquide, Merck, Nippon Sanso) and Chinese specialty-gas makers produce dopant gases including phosphine and arsine for silicon ion implant and epitaxy.
+  - competing uses: High-purity argon in gas-turbines (`argon-gas`) [hypothesis, research]. Helium and argon from the same industrial-gas majors are used as atomizing gas for superalloy powder; helium is scarce. Node id approximate.
   - a shared input: Acid-grade fluorspar (97% CaF2) and hydrofluoric acid in cooling (`acid-grade-fluorspar-hf`) [hypothesis, research]. NF3, WF6 and HF all come from fluorspar-based fluorine chemistry, which also feeds brazing flux for cooling hardware.
   - competing uses: Helium leak testing, skiving and microchannel machining equipment in cooling (`leak-test-skiving`) [hypothesis, research]. Helium for leak-testing liquid-cooling parts competes with fab helium use, per the Qatar shortage noted by the research agent.
+- **CMP slurries, pads and post-CMP cleaners** (`cmp-consumables`)
+  - a shared input: Indium phosphide (InP) substrates, 2- to 6-inch in optical (`inp-substrates`) [hypothesis, research]. Epi-ready polishing uses CMP-type slurries, pads and cleaners.
 - **Deposition precursors and sputter targets (tungsten, cobalt, ruthenium, hafnium, tantalum, copper and high-k precursors)** (`deposition-precursors-targets`)
+  - a shared input: Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving in optical (`facet-coating`) [hypothesis, research]. Sputter targets (Si, Ta, Ti, Al) feed dielectric coatings.
+  - a shared input: Alkyl feedstocks (methyl/ethyl halides, trialkylaluminium) and high-purity distillation/purification in optical (`mo-synthesis-alkyl-feedstock`) [hypothesis, research]. Not verified: AI-chip chain likely uses the same aluminium alkyl (TMA) for ALD alumina films; recorded as a hypothesis only, node id unconfirmed.
   - the same makers: Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn) in optical (`mocvd-precursors`) [hypothesis, research]. Merck/EMD and JX Advanced Metals make precursors for both photonics MOCVD and chip-fab deposition.
+  - competing uses: Hafnium in gas-turbines (`hafnium`) [hypothesis, research]. Hafnium high-k precursors and sputter targets for chip fabs buy the same hafnium metal.
+  - competing uses: Tantalum metal (superalloy grade) in gas-turbines (`tantalum`) [hypothesis, research]. Semiconductor sputter targets and barrier layers consume high-purity tantalum from the same refiners (Materion Konasol acquisition, JX).
   - a shared input: Tungsten (APT, tungsten metal powder) for superalloy melting in gas-turbines (`tungsten`) [hypothesis, research]. Chip fabs use tungsten (WF6, targets) for contacts; the turbine chain also draws on tungsten supply. Inferred from product knowledge.
+  - the same makers: High-purity chromium powder/metal (low-oxygen, low-gas) for CuCr in electrical-distribution (`cr-powder`) [hypothesis, research]. High-purity Cr is also used for sputter targets (Sirui chromium powder goes to superalloys and targets per snippet).
   - competing uses: Hafnium recovered from nuclear-grade zirconium refining (Zr/Hf solvent extraction, Kroll reduction) in aero-engines (`hafnium-zirconium-separation`) [verified, research]. Hafnium chloride and oxide for high-k gate precursors and sputter targets draw on the same scarce hafnium; Entegris lists hafnium precursors.
+  - competing uses: Tantalum (crucibles, sheet) in rare-earth-magnets (`tantalum`) [hypothesis, research]. Tantalum sputter targets compete for the same refined tantalum; JX Advanced Metals and Plansee are on both.
 - **Vacuum pumps, abatement (scrubbers) and gas exhaust systems for fab tools** (`vacuum-pumps-abatement`)
+  - competing uses: Vacuum pumps, halogen gas handling and scrubbers in optical (`furnace-vacuum-pumps-gas-scrubbing`) [hypothesis, research]. Fab tools take the same pumps and abatement capacity.
+  - the same product: Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust in optical (`mocvd-vacuum-and-abatement`) [hypothesis, research]. Same dry pumps and abatement used on fab deposition and etch tools; same vendors.
   - the same makers: Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust in optical (`mocvd-vacuum-and-abatement`) [hypothesis, research]. Edwards, Pfeiffer and Ebara supply vacuum and abatement to photonics MOCVD and chip fabs.
   - the same makers: High-vacuum pumps and gate valves in gas-turbines (`high-vacuum-pumps-valves`) [hypothesis, research]. Same high-vacuum pump makers sell to turbine-casting vacuum furnaces; EUV and e-beam columns (ULVAC in the turbine chain) also need high vacuum.
   - the same makers: Helium leak testing, skiving and microchannel machining equipment in cooling (`leak-test-skiving`) [hypothesis, research]. Inficon and Pfeiffer sell helium leak detectors to cooling-part makers and chip-tool builders.
   - the same makers: High-capacity vacuum pump trains (roots blowers, dry/oil pumps) for melting furnaces in aero-engines (`vacuum-pumping-systems-melt`) [hypothesis, research]. Edwards, Ebara and Pfeiffer sell dry pumps to chip fabs; competing demand for the same vendors' factories.
   - the same product: Vacuum pumps and corrosive-exhaust abatement for CVI (HCl, chlorosilane) in aero-engines (`vacuum-pumps-exhaust-scrubbers-cvi`) [hypothesis, research]. Same dry pumps and halogen/silane abatement used in fab CVD and epitaxy.
   - the same makers: Vacuum pumps and corrosive-exhaust abatement for CVI (HCl, chlorosilane) in aero-engines (`vacuum-pumps-exhaust-scrubbers-cvi`) [hypothesis, research]. Pumps and corrosive-exhaust abatement for CVI are the same product family.
+  - competing uses: Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces) in rare-earth-magnets (`magnet-manufacturing-equipment`) [hypothesis, research]. Semiconductor fabs are the largest buyer of dry vacuum pumps (ULVAC, Ebara, Edwards), so chip demand sets vendor priorities.
+  - competing uses: Japanese and European vacuum furnace and jet mill builders in rare-earth-magnets (`ndfeb-ex-china-equipment-builders`) [hypothesis, research]. Vacuum pumps are demanded by semiconductor tools and by furnaces alike (ULVAC and others make both).
+  - the same makers: Qualified rare-earth strip-casting furnace builders (delivery slots) in rare-earth-magnets (`strip-caster-furnace-builders-capacity`) [hypothesis, research]. ULVAC is also a major semiconductor vacuum equipment maker; its engineering and plant capacity serves both.
+  - competing uses: Large vacuum pumps, vessels and chill-wheel assemblies for strip casters in rare-earth-magnets (`vacuum-pumping-chambers-strip-caster`) [hypothesis, research]. Semiconductor fabs are the largest buyer of dry pumps; chip-fab demand sets the pump vendors' priorities and capacity, though magnet casters need only a small share.
 - **RF power generators and matching networks, gas panels, mass flow controllers and valves** (`rf-power-gas-delivery`)
+  - a shared input: InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) in optical (`inp-etch-tools`) [hypothesis, research]. ICP etchers use RF generators, matching networks and gas panels also consumed by silicon wafer-fab tools.
   - the same makers: Electropolished stainless bubblers, cylinders, VCR valves; point-of-use gas purifiers in optical (`mo-cylinders-valves-purifiers`) [hypothesis, research]. Entegris and Ultra Clean supply purifiers and valves to photonics and chip fabs.
+  - the same product: Gas panels, mass flow controllers and valves for MOCVD (hydride and metalorganic lines) in optical (`mocvd-gas-delivery-mfc`) [hypothesis, research]. Same gas panels, MFCs and valves used on wafer-fab tools; same makers.
   - the same makers: Gas panels, mass flow controllers and valves for MOCVD (hydride and metalorganic lines) in optical (`mocvd-gas-delivery-mfc`) [hypothesis, research]. Ultra Clean, MKS and Ichor supply gas panels and flow controllers to MOCVD and wafer-fab tools.
+  - the same product: RF power generators, matching networks and gas panels in optical (`rf-power-gas-delivery`) [hypothesis, same_id]. Both chains have a node with the same node id (rf-power-gas-delivery).
   - the same product: Process control, mass flow controllers and furnace control software in aero-engines (`process-control-mfc-cvi`) [hypothesis, research]. The same MFCs, valves and gas panels are made by Horiba, MKS, Fujikin and Ichor, and CVI buys from the semiconductor-driven supply base.
 - **Precision ceramic and quartz parts and electrostatic chucks (alumina, AlN, yttria-coated, SiC, fused quartz)** (`precision-ceramics-esc-quartz-parts`)
+  - the same makers: High-pressure vessels, forgings and refractory or quartz liners for synthesis in optical (`high-pressure-vessels-forgings`) [hypothesis, research]. Quartz and ceramic part makers overlap.
   - the same makers: Laser submounts and chip carriers (AlN/CuW/SiC, pre-deposited AuSn) and hermetic ceramic packages and feedthroughs for TOSA/ROSA and external laser source modules in optical (`laser-submounts-ceramic-packages`) [hypothesis, research]. Kyocera and Niterra supply AlN ceramic packages for lasers and ceramics for chip tools.
-  - the same makers: Quartzware, showerheads and reactor liners in optical (`mocvd-quartzware-showerheads`) [hypothesis, research]. Heraeus and Momentive make quartz parts for MOCVD and chip tools.
+  - the same makers: Quartzware, showerheads and reactor liners in optical (`mocvd-quartzware-showerheads`) [hypothesis, research]. Same ceramic and quartz parts makers.
   - a shared input: Silicon nitride AMB and alumina/AlN DBC ceramic substrates in gas-turbines (`amb-dbc-ceramic-substrates`) [hypothesis, research]. AlN and Si3N4 powder and sintering capacity (Kyocera, Ferrotec, NGK) are shared with power-module substrates.
+  - the same makers: Silicon nitride AMB and alumina/AlN DBC ceramic substrates in gas-turbines (`amb-dbc-ceramic-substrates`) [hypothesis, research]. Kyocera, Maruwa, Ferrotec, CeramTec and others make both precision ceramics and substrates
   - shared equipment: Isostatic/dry presses, high-temperature sintering kilns, precision grinding in electrical-distribution (`ceramic-forming-sintering-equipment`) [hypothesis, research]. Isostatic presses, kilns and precision grinders are shared.
+  - the same makers: High-voltage porcelain, alumina ceramic and silicone-rubber housings in electrical-distribution (`ceramic-porcelain`) [hypothesis, research]. Kyocera, NGK and CoorsTek make both technical alumina ceramics and these parts.
   - a shared input: High-purity alumina powder (95% Al2O3 body grade) in electrical-distribution (`high-purity-alumina-powder`) [hypothesis, research]. Both rely on high-purity alumina powder.
   - the same makers: Metallized alumina ceramic insulator envelopes (95% Al2O3, Mo-Mn metallization) in electrical-distribution (`metallized-alumina-envelope`) [hypothesis, research]. Kyocera and CeramTec make alumina ceramics for vacuum interrupters and for chip-tool parts.
   - competing uses: Yttrium oxide separation (99.9%+) and yttria powder in aero-engines (`heavy-rare-earth-separation-yttrium`) [hypothesis, research]. Yttria-coated chamber parts in chip fabs use the same yttrium oxide
+  - shared equipment: Hot isostatic presses and gas-pressure sintering furnaces for ceramics in aero-engines (`hip-gps-ceramic-sintering`) [hypothesis, research]. Same hot-pressing and sintering equipment and technical-ceramics makers (CoorsTek, Morgan, CeramTec, Saint-Gobain).
   - a shared input: Ytterbium oxide and rare-earth disilicate EBC powders in aero-engines (`ytterbium-oxide`) [hypothesis, research]. Yttria and rare-earth oxide coatings also used in semiconductor chamber parts
+- **Ultra-low-expansion glass and synthetic fused silica for masks and optics** (`fused-silica-ule-substrates`)
+  - the same makers: Data center fiber cabling and multifiber connectivity (high-fiber-count trunks, MPO/MMC, TMT/MT ferrules) in optical (`fiber-cabling-connectivity`) [hypothesis, research]. Corning also makes fused silica for optics; synthetic silica capacity is shared know-how.
 - **FC-BGA substrate equipment: laser via drilling, plating lines, vacuum laminators, direct imaging and AOI** (`fc-bga-substrate-equipment`)
   - competing uses: Co-packaged / near-packaged optics engines and external laser source (ELS) modules in optical (`cpo-optical-engines`) [hypothesis, research]. CPO and optical engines also need ABF/high-layer substrates and packaging; they compete for the same substrate capacity and thus the same tool slots.
   - the same makers: High-power fibre and solid-state laser sources (kW-class Yb fibre) and scanner optics in electrical-distribution (`high-power-fiber-laser`) [hypothesis, research]. Laser sources and scanner optics (Coherent, MKS/Spectra-Physics class) serve substrate via drills and industrial lasers. Plausible, unconfirmed.
@@ -504,16 +553,33 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
   - a shared input: High-vacuum pumps and gate valves in gas-turbines (`high-vacuum-pumps-valves`) [hypothesis, research]. E-beam columns need ultra-high vacuum pumps like those in the turbine vacuum node (ULVAC).
   - competing uses: Sintered NdFeB permanent magnets and rare earths in cooling (`ndfeb-magnets`) [hypothesis, research]. Magnetic lenses use high-grade magnetic materials; volumes are tiny next to cooling-pump motors, so this is a weak link.
 - **HBM known-good-die, stack test and burn-in (probe cards, ATE, burn-in boards)** (`hbm-stack-test-burn-in`)
-  - the same makers: Laser burn-in, reliability and wafer-level burn-in systems in optical (`laser-burn-in-test`) [hypothesis, research]. Aehr FOX wafer-level burn-in and Chroma/Advantest/Teradyne test platforms serve both laser and DRAM burn-in.
+  - competing uses: High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source) in optical (`cw-dfb-lasers`) [hypothesis, research]. Burn-in/test equipment makers (e.g. Aehr) serve both; weak link.
+  - the same makers: Laser burn-in, reliability and wafer-level burn-in systems in optical (`laser-burn-in-test`) [hypothesis, research]. Wafer/stack burn-in tools and probe-contact technology overlap.
   - shared equipment: Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) in optical (`siph-wafer-test`) [hypothesis, research]. Probers and probe cards from FormFactor, MPI, Tokyo Electron are common to wafer test.
 - **Ion beam deposition tools for multilayer mirror coating on blanks** (`ion-beam-deposition-tools`)
+  - shared equipment: Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving in optical (`facet-coating`) [hypothesis, research]. Same family of ion beam deposition tools (Veeco) used for EUV mask blank multilayers; competing demand on Veeco IBD capacity.
   - the same makers: Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving in optical (`facet-coating`) [hypothesis, research]. Veeco Spector IBD for laser facet coating; same toolmaker
   - the same makers: MOCVD reactors for InP/GaAs photonics (As/P-capable) in optical (`mocvd-reactors`) [hypothesis, research]. Veeco also sells MOCVD
+- **High-purity tin for droplet generators** (`tin-high-purity`)
+  - the same product: High-purity tin (Sn) for LMC baths in gas-turbines (`tin-high-purity`) [hypothesis, same_id]. Both chains have a node with the same node id (tin-high-purity).
+- **Ultra-precision motion: linear motors, air bearings, granite/ceramic stages and encoders** (`bonder-precision-motion-stages`)
+  - the same product: Sub-micron motion stages and piezo/air-bearing positioners in optical (`bonder-precision-motion-stages`) [hypothesis, same_id]. Both chains have a node with the same node id (bonder-precision-motion-stages).
+  - the same makers: Sub-micron motion stages and piezo/air-bearing positioners in optical (`bonder-precision-motion-stages`) [hypothesis, research]. Index file lists Hiwin Mikrosystem (TWSE:4576) and Aerotech in the optical chain; node id guessed, check the index file.
+  - a shared input: Precision die bonders and active-alignment / fiber-coupling equipment in optical (`die-bonders-active-alignment`) [hypothesis, research]. Both rely on sub-micron motion stages (Aerotech, PI, Newport/MKS).
 - **Heated bond heads: AlN/SiC ceramic heaters, fast-cycle heat and cooling, tooling** (`bonder-heater-head-ceramics`)
+  - the same product: Bond heads and ceramic heater tooling in optical (`bonder-heater-head-ceramics`) [hypothesis, same_id]. Both chains have a node with the same node id (bonder-heater-head-ceramics).
   - a shared input: Silicon nitride AMB and alumina/AlN DBC ceramic substrates in gas-turbines (`amb-dbc-ceramic-substrates`) [hypothesis, research]. AlN powder and sintered AlN ceramics are also used for DBC/AMB power substrates.
+- **Machine vision, alignment optics and lasers/cameras** (`bonder-vision-optics`)
+  - the same product: Machine-vision cameras and optics in optical (`bonder-vision-optics`) [hypothesis, same_id]. Both chains have a node with the same node id (bonder-vision-optics).
+  - a shared input: Precision die bonders and active-alignment / fiber-coupling equipment in optical (`die-bonders-active-alignment`) [hypothesis, research]. Alignment cells use the same machine-vision cameras and optics as bonders.
+- **Hybrid-bond surface prep: CMP planarization, plasma activation, wafer metrology** (`hybrid-bond-prep-cmp-plasma`)
+  - shared equipment: CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs) in optical (`cpo-advanced-packaging`) [hypothesis, research]. Hybrid bond prep steps for SoIC-X style PIC/EIC stacking.
 - **Ultra-fine spherical fused silica (and alumina) filler for underfill and EMC** (`spherical-silica-filler`)
+  - the same makers: High-purity fused silica grain and flour in gas-turbines (`fused-silica-flour-feed`) [hypothesis, research]. Japanese fused silica makers (Denka, Admatechs, Tatsumori) make spherical fused silica filler; casting flour is a different, ground (angular) product.
   - a shared input: Fused silica, cristobalite and alumina flours and grains in aero-engines (`fused-silica-alumina-flours`) [hypothesis, research]. Both use fused silica as feedstock.
 - **Electronic-grade epoxy resins, phenolic/anhydride hardeners and catalysts** (`electronic-epoxy-resins-hardeners`)
+  - a shared input: Bushing-grade epoxy resin, hardener and filler casting systems in electrical-distribution (`bushing-epoxy-system`) [hypothesis, research]. Same base epoxy resin producers (Huntsman, Olin, Westlake, Nippon Steel Chemical, DIC, Nan Ya).
+  - a shared input: Filled epoxy resin and anhydride hardener for vacuum impregnation in electrical-distribution (`epoxy-ris-resin`) [hypothesis, research]. Electronic-grade epoxy and anhydride hardeners come from the same producers and the same bisphenol A and epichlorohydrin base.
   - a shared input: Aerospace epoxy resins, toughening agents and curing agents in aero-engines (`aerospace-epoxy-resin-systems`) [hypothesis, research]. Specialty epoxies (novolac, multifunctional) from Nippon Steel Chemical & Material, DIC, Nippon Kayaku, Nan Ya, Kukdo compete for the same epoxy production lines as electronics grades.
   - a shared input: Toughened epoxy matrix resin (RTM and prepreg grade) in aero-engines (`toughened-epoxy-rtm-resin`) [hypothesis, research]. Both use bisphenol/novolac epoxy and amine hardeners from the same base-chemical producers (Huntsman, Westlake, Nan Ya, Kukdo-type houses).
 - **Glass-melting furnaces and platinum-rhodium fibre-drawing bushings** (`glass-yarn-furnace-bushings`)
@@ -523,31 +589,262 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
   - the same makers: Jacquard heads and heavy-duty weaving loom builders in aero-engines (`jacquard-loom-builders`) [hypothesis, research]. Same industrial loom builders (Toyota Industries, Tsudakoma, Picanol, Dornier) make the air-jet and rapier looms used for ultra-thin glass cloth in AI chip substrates, so they compete for the same loom builders' attention and capacity.
 - **Specialty epoxy resins, active-ester and cyanate hardeners, and flow additives** (`abf-epoxy-resin-hardener`)
   - a shared input: Crepe/kraft paper cores and condenser foils plus epoxy for RIP/RIS impregnation in electrical-distribution (`ri-paper-resin-cores`) [hypothesis, research]. Huntsman and other epoxy makers also supply resin to bushing and transformer insulation, sharing epichlorohydrin and bisphenol feedstock.
+- **PET carrier and protective films (optical-grade)** (`abf-carrier-pet-film`)
+  - a shared input: Spunbond nonwoven production lines (wide-width) in electrical-distribution (`pet-spunbond-lines`) [hypothesis, research]. Both use PET polymer as feedstock; PET chip grade supply competes at the margin, though volumes are very different.
 - **EUV collector: multilayer-coated large ellipsoidal mirror** (`euv-collector-mirror`)
   - shared equipment: Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving in optical (`facet-coating`) [hypothesis, research]. Ion beam deposition tools used for laser facet coating overlap with the tool class for multilayer mirrors; Veeco serves both (its 10-Q cites compound-semiconductor demand from AI optical connectivity).
+- **Nonlinear crystals (BBO, LBO, CLBO) for 266 nm and 193 nm frequency conversion** (`uv-nonlinear-crystals`)
+  - the same makers: Faraday rotator crystals (Bi-substituted rare-earth iron garnet LPE films on SGGG substrates) in optical (`faraday-rotator-garnet`) [hypothesis, research]. Castech also makes Faraday rotator crystals for optical isolators. Node id is a guess from a grep of all_nodes.json, so check it.
+- **UV-grade fused silica and calcium fluoride optical blanks** (`uv-grade-fused-silica-caf2`)
+  - a shared input: Micro-optics: silicon lenses, glass-molded aspheric lenses, lens arrays, WLO in optical (`micro-optics-lenses`) [hypothesis, research]. Fused silica optical blanks/wafers are an alternative lens-array substrate; competes for optical-grade silica makers (Corning, Hoya, AGC, Ohara).
 - **Ultra-high-vacuum pumps, ion/getter pumps and kV high-voltage supplies** (`ebeam-uhv-vacuum-and-hv-supplies`)
   - the same makers: High-capacity vacuum pump trains (roots blowers, dry/oil pumps) for melting furnaces in aero-engines (`vacuum-pumping-systems-melt`) [hypothesis, research]. Pfeiffer (Busch) also supplies melting-furnace vacuum pumping.
   - the same makers: Vacuum pumps and corrosive-exhaust abatement for CVI (HCl, chlorosilane) in aero-engines (`vacuum-pumps-exhaust-scrubbers-cvi`) [hypothesis, research]. Same pump makers (Pfeiffer/Busch, Edwards, ULVAC) sell vacuum pump trains to other industries. Different pump class, though.
+- **Synthetic silica (SiCl4 / sol-gel) for crucible inner layers** (`synthetic-fused-silica-feed`)
+  - the same makers: Optical fiber and fiber preform (incl. bend-insensitive single-mode) in optical (`optical-fiber-preform`) [hypothesis, research]. Synthetic silica tubes and rods for preforms come from Heraeus, Shin-Etsu and Tosoh-type quartz makers that also serve fabs.
 - **Arc-fusion crucible moulding furnaces and graphite moulds/electrodes** (`arc-fusion-crucible-furnaces`)
+  - the same product: Arc-fusion crucible moulding furnaces in optical (`arc-fusion-crucible-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (arc-fusion-crucible-furnaces).
   - the same makers: High-purity isostatic graphite heaters, insulation and mandrels for 1,800-2,000 C CVD in optical (`high-purity-graphite-hot-zones`) [hypothesis, research]. Same graphite makers (Toyo Tanso, Mersen, Entegris-POCO, Ibiden) supply hot zones elsewhere.
   - shared equipment: Graphitisation furnaces, large cold isostatic presses and large-format graphite machining in gas-turbines (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, research]. Graphite supply expansion needs the same cold isostatic presses and graphitisation furnaces.
   - a shared input: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in gas-turbines (`isostatic-graphite-blocks-purification`) [hypothesis, research]. Moulds are machined from high-purity isostatic graphite, the same product made by the same few carbon makers.
   - a shared input: Premium petroleum/coal-tar coke and binder pitch for isostatic graphite in gas-turbines (`needle-coke-pitch-isographite`) [hypothesis, research]. Graphite feedstock coke and pitch.
   - competing uses: High-purity graphite and C/C furnace hot zones (heaters, insulation, tooling) in aero-engines (`graphite-hot-zones-cvi`) [hypothesis, research]. Graphite moulds and electrodes draw on the same isostatic graphite.
+- **Broad-beam ion sources, grids and power supplies for IBD** (`ion-sources-and-ion-optics`)
+  - a shared input: Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving in optical (`facet-coating`) [hypothesis, research]. Broad-beam ion sources and grids are inputs to IBD tools.
+- **Neodymium-iron-boron permanent magnets for servo motors** (`rare-earth-magnets-ndfeb`)
+  - a shared input: EC fans and motors for heat rejection and air handling in cooling (`ec-fans`) [hypothesis, research]. Both use sintered NdFeB magnets; EC fan rotors compete for the same magnet supply.
+  - the same product: Strip casters, jet mills, vacuum sintering furnaces in cooling (`magnet-furnaces-strip-caster`) [hypothesis, research]. Same NdFeB magnets and therefore same production equipment.
+  - one is made from the other: NdPr metal and strip-cast alloy in cooling (`ndpr-metal-alloy`) [hypothesis, research]. NdPr metal and alloy feed NdFeB magnets for servo motors in the AI chip equipment chain.
+  - a shared input: Dy/Tb oxide-to-metal and alloy metallization (fluoride/calciothermic/electrolytic) furnaces in cooling (`ree-metallization-reduction`) [hypothesis, research]. NdFeB magnets for servo motors use the same Dy/Tb metal.
+  - competing uses: Solvent-extraction separation circuits and extractants for heavy REE in cooling (`ree-solvent-extraction-separation`) [hypothesis, research]. NdFeB servo magnets compete for Dy/Tb.
+  - a shared input: Rotor retention sleeves and magnet coatings in cooling (`rotor-sleeve`) [hypothesis, research]. Same NdFeB magnets and platers as servo motors
+  - the same makers: Samarium and cobalt for SmCo in cooling (`samarium-cobalt`) [hypothesis, research]. Shin-Etsu, TDK, Proterial make both NdFeB and SmCo.
+  - a shared input: EV and hybrid traction motors (permanent-magnet synchronous) in rare-earth-magnets (`ev-traction-motors`) [hypothesis, research]. Servo motors for chip tools and EV traction motors draw on the same sintered NdFeB magnet capacity.
+  - one is made from the other: Dysprosium and terbium (oxides and metals) from ionic clays, xenotime and other heavy rare earth sources in rare-earth-magnets (`heavy-rare-earths-dy-tb`) [hypothesis, research]. Servo, linear and planar motors in lithography and wafer tools use NdFeB magnets with Dy/Tb diffusion.
+  - the same product: Magnet machining, coating, grain-boundary diffusion and magnetising in rare-earth-magnets (`magnet-finishing-coating-machining`) [hypothesis, research]. Servo-motor magnets need the same finishing.
+  - one is made from the other: Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces) in rare-earth-magnets (`magnet-manufacturing-equipment`) [verified, research]. The magnets from these machines go into lithography and wafer-handling motors.
+  - one is made from the other: Magnet recycling (swarf and end-of-life) and rare-earth-free alternatives (iron nitride, ferrite, reduced-dysprosium designs) in rare-earth-magnets (`magnet-recycling-alternatives`) [hypothesis, research]. Servo and linear motors in lithography and wafer-handling tools use NdFeB; recycled or reduced-Dy magnets are a possible cushion but qualification is slow.
+  - one is made from the other: Magnet swarf and end-of-life magnet scrap (feed) in rare-earth-magnets (`magnet-swarf-recycling-feed`) [hypothesis, research]. Servo-motor NdFeB magnets for chip tools draw on the same Dy and Tb supply that scrap recycling aims to supplement.
+  - one is made from the other: NdPr metal and NdFeB alloy (fluoride molten-salt electrolysis, strip-cast alloy flake) in rare-earth-magnets (`ndpr-metal-alloy`) [hypothesis, research]. Servo, linear and planar motor magnets in lithography and wafer handling depend on this alloy.
+  - one is made from the other: Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides) in rare-earth-magnets (`rare-earth-separation`) [hypothesis, research]. Wafer-stage and lithography motors use NdFeB magnets built from this oxide.
+  - the same product: Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors in rare-earth-magnets (`sintered-ndfeb-magnets`) [hypothesis, research]. Servo-motor magnets for chip tools are the same sintered NdFeB, from Shin-Etsu, Proterial, TDK and JL Mag, per the research agents. Makers named are not confirmed from primary sources.
+  - the same makers: Samarium-cobalt magnets for defense, aerospace and high-temperature motors (samarium metal, cobalt) in rare-earth-magnets (`smco-magnets`) [hypothesis, research]. Servo motor magnets for chip tools are mostly NdFeB, but Shin-Etsu, TDK and Proterial also make SmCo; the same magnet plants and furnaces serve both.
+- **High-resolution optical/magnetic encoders and resolvers** (`precision-encoders`)
+  - the same product: High-resolution optical/magnetic encoders and resolvers in rare-earth-magnets (`precision-encoders`) [hypothesis, same_id]. Both chains have a node with the same node id (precision-encoders).
+- **IGBT/SiC power modules and microcontrollers for servo drives** (`power-semiconductors-drives`)
+  - the same makers: 200 mm silicon wafer fab capacity for IGBT dies in gas-turbines (`8-inch-silicon-wafer-foundry`) [hypothesis, research]. Infineon, Mitsubishi Electric and Fuji Electric make IGBTs for servo drives too.
+  - the same product: Module assembly and test equipment (die attach, sintering, wire/ribbon bond, power-cycling test) in gas-turbines (`module-packaging-equipment`) [hypothesis, research]. Same IGBT/SiC power module family, built on the same tools.
+  - a shared input: Busway, bus duct, UPS, static switches and PDUs (white-space power) in electrical-distribution (`busway-ups-pdu`) [hypothesis, research]. UPS rectifiers/inverters use IGBT/SiC modules from Infineon, Mitsubishi Electric and Fuji Electric.
+  - the same product: IGBT/SiC power modules and film capacitors for UPS in electrical-distribution (`power-semiconductors-drives`) [hypothesis, same_id]. Both chains have a node with the same node id (power-semiconductors-drives).
+  - a shared input: EC fans and motors for heat rejection and air handling in cooling (`ec-fans`) [hypothesis, research]. EC fan drive boards use the same class of MOSFET/IGBT power chips and microcontrollers.
+  - a shared input: Variable frequency drives and motor controls in cooling (`vfd`) [hypothesis, research]. Same IGBT/SiC power modules and MCUs feed servo drives and VFDs.
+  - a shared input: EV and hybrid traction motors (permanent-magnet synchronous) in rare-earth-magnets (`ev-traction-motors`) [hypothesis, research]. IGBT/SiC modules for drives.
+  - the same product: IGBT/SiC power modules and microcontrollers for servo drives in rare-earth-magnets (`power-semiconductors-drives`) [hypothesis, same_id]. Both chains have a node with the same node id (power-semiconductors-drives).
+- **Stator winding and magnet-assembly machinery** (`motor-winding-machines`)
+  - competing uses: Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC) in electrical-distribution (`winding-wire`) [hypothesis, research]. EV traction-motor flat wire (hairpin) competes for the same flat-wire drawing and enamelling capacity
+  - the same product: High-speed rotor balancing, automatic winding and motor test equipment in cooling (`rotor-balancing-winding-equipment`) [hypothesis, research]. Same stator winding machinery (Nittoku, Aumann, Odawara) listed in the AI chips chain.
+  - shared equipment: EV and hybrid traction motors (permanent-magnet synchronous) in rare-earth-magnets (`ev-traction-motors`) [hypothesis, research]. Stator winding and magnet-assembly machinery is the same equipment family used to scale EV motor lines.
+  - the same product: Stator hairpin winding and magnet-insertion assembly machinery in rare-earth-magnets (`motor-winding-machines`) [hypothesis, same_id]. Both chains have a node with the same node id (motor-winding-machines).
+- **Hydrochloric and hydrofluoric acid, chlorine gas for leach and hot chlorination** (`hcl-hf-chlorine-leach-chemicals`)
+  - a shared input: Extractants (P507, PC88A, D2EHPA, Cyanex 572 and 801, naphthenic acid), hydrochloric acid, oxalic acid, caustic in rare-earth-magnets (`rare-earth-extractants-acids`) [hypothesis, research]. Hydrochloric acid and chlorine chemistry is the same commodity.
+  - a shared input: Solvent extraction equipment, extractants and acids for rare earth separation in rare-earth-magnets (`rare-earth-solvent-extraction-reagents`) [hypothesis, research]. Hydrochloric acid is the same chlor-alkali commodity.
+- **High-purity aluminium nitride powder** (`aln-powder-high-purity`)
+  - the same product: High-purity aluminium nitride powder in gas-turbines (`aln-powder-high-purity`) [hypothesis, same_id]. Both chains have a node with the same node id (aln-powder-high-purity).
+  - a shared input: Silicon nitride AMB and alumina/AlN DBC ceramic substrates in gas-turbines (`amb-dbc-ceramic-substrates`) [hypothesis, research]. AlN DBC uses the same high-purity AlN powder and ceramic sintering
+- **Hot-press/sintering furnaces and precision lapping/grinding machines** (`sintering-lapping-equipment`)
+  - shared equipment: Spray-drying, sintering and plasma densification equipment for YSZ powder in gas-turbines (`plasma-spray-powder-agglomeration`) [hypothesis, research]. Ceramic sintering furnaces overlap.
+- **Epichlorohydrin, bisphenol and phenol feedstocks** (`epichlorohydrin`)
+  - a shared input: Filled epoxy resin and anhydride hardener for vacuum impregnation in electrical-distribution (`epoxy-ris-resin`) [hypothesis, research]. Same epichlorohydrin and bisphenol A feedstocks.
+- **Flame/VMC spheroidizing furnaces, classifiers and jet mills** (`vmc-flame-spheroidizing-furnaces`)
+  - shared equipment: Calcining kilns, micronizing mills and classifiers for zircon flour in gas-turbines (`zircon-calcining-milling-equipment`) [hypothesis, research]. Jet mills and fine classifiers are also needed for spheroidized filler powders.
+- **MEMS and post-CMOS processing for aperture plates (silicon deep etch, thin membranes)** (`mems-wafer-foundry-for-multibeam`)
+  - the same product: MEMS wafer foundry and silicon deep-etch processing (SOI wafers) in optical (`mems-wafer-foundry-for-multibeam`) [hypothesis, same_id]. Both chains have a node with the same node id (mems-wafer-foundry-for-multibeam).
+  - shared equipment: OCS MEMS mirror arrays and 2D fiber collimator arrays in optical (`ocs-mems-mirror-arrays`) [hypothesis, research]. Silicon deep-etch MEMS wafer processing and deep reactive ion etch tools are shared with MEMS aperture fabrication.
+- **Deep reactive ion etch and lithography equipment for MEMS aperture fabrication** (`ebeam-multibeam-deep-silicon-etch-equipment`)
+  - the same product: Deep reactive ion etch and lithography equipment for MEMS in optical (`ebeam-multibeam-deep-silicon-etch-equipment`) [hypothesis, same_id]. Both chains have a node with the same node id (ebeam-multibeam-deep-silicon-etch-equipment).
+  - shared equipment: OCS MEMS mirror arrays and 2D fiber collimator arrays in optical (`ocs-mems-mirror-arrays`) [hypothesis, research]. Deep reactive ion etch tools used for MEMS mirrors.
+- **High-purity silicon tetrachloride and titanium tetrachloride glass precursors** (`silicon-tetrachloride-titanium-precursors`)
+  - a shared input: Germanium tetrachloride (GeCl4), fiber-optic grade in optical (`germanium-tetrachloride`) [hypothesis, research]. Same family of high-purity chloride glass precursors made with similar distillation equipment.
+- **Laser gain crystals, nonlinear crystals and IR/UV optics (ZnSe, Ge, fused silica)** (`laser-crystals-optics-znse`)
+  - the same makers: Micro-optics: silicon lenses, glass-molded aspheric lenses, lens arrays, WLO in optical (`micro-optics-lenses`) [hypothesis, research]. Fujian Castech (002222.SZ) and Coherent make precision optics in both chains.
+- **Precision servo motors and encoders (Japanese) for scanners and tools** (`precision-servo-motors-encoders`)
+  - competing uses: Defense and aerospace motors, actuators and guidance systems in rare-earth-magnets (`defense-aerospace-actuators`) [hypothesis, research]. Precision servo motors compete for the same SmCo/NdFeB supply and for motor-winding capacity.
+- **High-purity quartz sand / fused silica feedstock and silicon metal powder** (`high-purity-quartz-silica-feed`)
+  - a shared input: Quartzware, showerheads and reactor liners in optical (`mocvd-quartzware-showerheads`) [hypothesis, research]. Fused quartz depends on high-purity quartz sand (Spruce Pine) or synthetic silica; competes with crucible demand.
+  - competing uses: High-purity fused silica grain and flour in gas-turbines (`fused-silica-flour-feed`) [hypothesis, research]. Competes for high-purity quartz feed; chips take far purer grades, so little real overlap in casting grade.
+- **Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers** (`spheroidization-furnaces`)
+  - shared equipment: Spray-drying, sintering and plasma densification equipment for YSZ powder in gas-turbines (`plasma-spray-powder-agglomeration`) [hypothesis, research]. Plasma and flame spheroidization reactors serve both ceramic spray powders and electronics fillers.
+  - the same product: Plasma spheroidization reactors in gas-turbines (`spheroidization-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (spheroidization-furnaces).
+- **RF power, vacuum pumps, ceramics and valves for etch/plating tools** (`wfe-subsystems-rf-vacuum`)
+  - a shared input: InP dry and wet etch tools (ICP/RIE ridge, mesa and grating etch) in optical (`inp-etch-tools`) [hypothesis, research]. Vacuum pumps, ceramics and valves for etch tools come from the same subsystem suppliers.
+- **Silicon tetrachloride (SiCl4) electronic grade** (`silicon-tetrachloride-sicl4`)
+  - a shared input: Germanium tetrachloride (GeCl4), fiber-optic grade in optical (`germanium-tetrachloride`) [hypothesis, research]. GeCl4 is co-vaporised with SiCl4 in the preform deposition process; both are chloride glass precursors.
+  - a shared input: Optical fiber and fiber preform (incl. bend-insensitive single-mode) in optical (`optical-fiber-preform`) [hypothesis, research]. High-purity SiCl4 is the main glass-forming feed for preforms and also for synthetic silica used in chips.
+  - the same product: Silicon tetrachloride (SiCl4), fiber grade in optical (`silicon-tetrachloride-sicl4`) [hypothesis, same_id]. Both chains have a node with the same node id (silicon-tetrachloride-sicl4).
+- **SoC automatic test equipment (testers)** (`soc-automatic-test-equipment`)
+  - the same makers: Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) in optical (`siph-wafer-test`) [hypothesis, research]. Advantest and Teradyne testers feed photonics test cells.
+- **Probe cards and wafer probers** (`probe-cards-wafer-sort`)
+  - a shared input: Laser burn-in, reliability and wafer-level burn-in systems in optical (`laser-burn-in-test`) [hypothesis, research]. Wafer-level contact (probe cards and WaferPak contactors) uses similar MEMS probe and substrate supply.
+  - the same product: Probe cards and wafer probers in optical (`probe-cards-wafer-sort`) [hypothesis, same_id]. Both chains have a node with the same node id (probe-cards-wafer-sort).
+  - the same makers: Silicon photonics wafer-level optical/electrical test (probers, optical probes, KGD) in optical (`siph-wafer-test`) [hypothesis, research]. FormFactor and MPI make probe cards and probers for chips too.
+- **Test handlers, burn-in systems and SLT cells** (`burn-in-slt-handlers`)
+  - the same product: Burn-in systems and handlers (existing) in optical (`burn-in-slt-handlers`) [hypothesis, same_id]. Both chains have a node with the same node id (burn-in-slt-handlers).
+  - the same product: Laser burn-in, reliability and wafer-level burn-in systems in optical (`laser-burn-in-test`) [hypothesis, research]. Aehr FOX-XP and Cohu burn-in systems serve both AI processor and photonics burn-in; Aehr cites AI processor WLBI as its lead segment, so photonics competes with it for the same tool output.
+  - the same makers: Module assembly and test equipment (die attach, sintering, wire/ribbon bond, power-cycling test) in gas-turbines (`module-packaging-equipment`) [hypothesis, research]. Aehr, K&S and ASMPT sell test and bonding tools into both power and AI chip packaging.
 - **Dry vacuum pumps and gate valves** (`high-vacuum-pumps-valves`)
-  - the same product: High-vacuum pumps and gate valves in gas-turbines (`high-vacuum-pumps-valves`) [hypothesis, same_id]. Both chains have a node with the same node id (high-vacuum-pumps-valves).
+  - the same product: High-vacuum pumps and gate valves in gas-turbines (`high-vacuum-pumps-valves`) [calculated, research]. Same dry pumps and gate valves; semiconductor fabs compete for the same VAT, Edwards, Pfeiffer, Ebara and Ulvac output.
+  - competing uses: Dry, oil-sealed and Roots vacuum pump trains in rare-earth-magnets (`dry-roots-vacuum-pump-trains`) [hypothesis, research]. Fab tools use the same dry pumps in far larger volume (Edwards, Ebara, ULVAC, Busch); fab demand cycle sets pump makers' capacity.
+  - a shared input: Large vacuum pumps, vessels and chill-wheel assemblies for strip casters in rare-earth-magnets (`vacuum-pumping-chambers-strip-caster`) [hypothesis, research]. Dry pumps and valves for fab tools use the same vendors.
+  - competing uses: Dry and diffusion vacuum pumps and gas handling for furnaces and jet mills in rare-earth-magnets (`vacuum-pumps-magnet-furnaces`) [hypothesis, research]. Semiconductor fab demand for dry pumps competes for the same makers' capacity.
+- **Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads)** (`wfe-ceramic-quartz-parts`)
+  - the same product: Quartzware, showerheads and reactor liners in optical (`mocvd-quartzware-showerheads`) [hypothesis, research]. Same fused-quartz and showerhead machining capability serves silicon wafer-fab chamber parts, competing for the same quartz makers.
+  - the same product: Ceramic and quartz chamber parts in optical (`wfe-ceramic-quartz-parts`) [hypothesis, same_id]. Both chains have a node with the same node id (wfe-ceramic-quartz-parts).
+  - competing uses: Vacuum sublimation / zone refining / distillation equipment and quartz/PBN ware for P and As purification in optical (`zone-refining-sublimation-equipment`) [hypothesis, research]. Quartz tubes and parts also go to wafer fab equipment.
+- **Fluorspar and anhydrous hydrofluoric acid (fluorine source for NF3, WF6)** (`fluorspar-hydrofluoric-acid`)
+  - competing uses: Low-GWP refrigerants (R1234ze, R513A, R515B) and coolant fluids (propylene glycol, dielectric) in cooling (`refrigerants`) [hypothesis, research]. Semiconductor fluorine gases and refrigerants both draw on HF supply.
+  - a shared input: Neodymium fluoride, lithium fluoride and HF-derived salt electrolyte in rare-earth-magnets (`fluoride-salts-ndf3-lif`) [hypothesis, research]. Fluorspar-derived anhydrous HF is the fluorine source for these salts and also feeds NF3 and WF6 for chips, so the two chains draw on the same HF supply.
+  - a shared input: Rare earth fluorides and LiF-NdF3 electrolyte salts, graphite anodes, W/Mo cathodes in rare-earth-magnets (`fluoride-salts-neodymium-fluoride`) [hypothesis, research]. Same fluorspar/HF supply
+  - the same product: Fluorspar and anhydrous hydrofluoric acid in rare-earth-magnets (`fluorspar-hydrofluoric-acid`) [hypothesis, same_id]. Both chains have a node with the same node id (fluorspar-hydrofluoric-acid).
+- **High-purity tungsten metal powder for WF6** (`high-purity-tungsten-metal`)
+  - competing uses: Molybdenum and tungsten powder, sintering and rolling capacity in gas-turbines (`mo-w-powder-sintering-capacity`) [hypothesis, research]. Semiconductor WF6 tungsten and AI demand compete for non-China tungsten
+  - competing uses: Tungsten (APT, tungsten metal powder) for superalloy melting in gas-turbines (`tungsten`) [hypothesis, research]. Chip makers buy very pure tungsten powder for WF6 gas and compete with superalloy melters for non-Chinese APT and powder.
+  - competing uses: Tungsten APT and high-purity tungsten powder in rare-earth-magnets (`tungsten-apt-powder-rare-earth`) [hypothesis, research]. High-purity W powder for WF6 competes for the same Chinese-controlled APT.
+- **Crude helium from natural gas fields** (`helium-supply`)
+  - a shared input: Optical fiber and fiber preform (incl. bend-insensitive single-mode) in optical (`optical-fiber-preform`) [hypothesis, research]. Helium is used in preform consolidation and draw cooling and competes with chip fabs for supply.
+- **Silicon, ammonia, hydrogen, phosphorus and arsenic feedstocks** (`silicon-metal-ammonia-hydrogen-feedstocks`)
+  - a shared input: 6N-7N red/yellow phosphorus in optical (`high-purity-phosphorus-6n-7n`) [hypothesis, research]. Phosphorus feedstocks also listed there.
+  - a shared input: MOCVD-grade phosphine and arsine in optical (`hydride-gases`) [hypothesis, research]. Lists phosphorus and arsenic feedstocks, the raw inputs of these hydrides.
+  - a shared input: Yellow (elemental) phosphorus and phosphorus chlorides (PCl3, POCl3) in rare-earth-magnets (`yellow-phosphorus-chlorides`) [hypothesis, research]. That node lists phosphorus feedstock for chip dopants and compounds.
+- **Gas purification, high-purity cylinders, valves and fluorine electrolysis cells** (`gas-purifiers-cylinders-valves`)
+  - the same product: Electropolished stainless bubblers, cylinders, VCR valves; point-of-use gas purifiers in optical (`mo-cylinders-valves-purifiers`) [hypothesis, research]. Same product class (purifiers, high-purity cylinders, valves) sold to silicon fabs; shared makers Entegris, Swagelok, Pall, Parker.
+  - the same makers: ICP-MS/GC and moisture/oxygen analyzers for ppb impurity certification in optical (`trace-impurity-analytics`) [hypothesis, research]. Same ultra-high-purity gas ecosystem; trace moisture analyzers are sold to the gas purification and delivery customer base.
+  - a shared input: Molten-salt electrolysis cells and metal-reduction furnaces in rare-earth-magnets (`rare-earth-metal-electrolysis-furnaces`) [hypothesis, research]. Fluorine/fluoride electrolysis cells and handling overlap in know-how (weak link).
+- **High-purity alumina, AlN, SiC and yttria powders** (`high-purity-ceramic-powders`)
+  - a shared input: Micro thermoelectric coolers (TEC) in optical (`thermoelectric-coolers`) [hypothesis, research]. AlN and alumina ceramic plate supply overlaps.
+  - competing uses: Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths in gas-turbines (`ceramic-crucibles-and-liquid-metal-bath`) [hypothesis, research]. High-purity alumina/yttria powders also feed semiconductor ceramics.
+  - a shared input: Heavy rare earth separation (yttrium oxide 99.9%+) in gas-turbines (`heavy-rare-earth-separation-yttrium`) [hypothesis, research]. Yttria powders for ceramic parts.
+  - a shared input: High-voltage porcelain, alumina ceramic and silicone-rubber housings in electrical-distribution (`ceramic-porcelain`) [hypothesis, research]. Alumina powder competes with semiconductor ceramic parts demand.
+  - the same product: High-purity alumina powder (95% Al2O3 body grade) in electrical-distribution (`high-purity-alumina-powder`) [hypothesis, research]. Same family of ceramic powders (alumina) from Sumitomo Chemical, Tokuyama, Almatis; ai-chips uses higher purity grades.
+- **Yttria and yttrium-oxyfluoride coating materials** (`yttria-coating-materials`)
+  - competing uses: Heavy rare earth separation (yttrium oxide 99.9%+) in gas-turbines (`heavy-rare-earth-separation-yttrium`) [hypothesis, research]. Semiconductor chamber yttria coatings use the same Y2O3 supply.
+  - competing uses: Heavy rare earth feed (ionic clay mixed carbonate, xenotime) outside China in rare-earth-magnets (`ionic-clay-heavy-rare-earth-feed`) [hypothesis, research]. Yttria for etch-chamber coatings uses yttrium co-produced in the same heavy clays and xenotime.
+- **Hot presses, sintering furnaces and precision grinding/lapping machines** (`ceramic-sintering-grinding-equipment`)
+  - shared equipment: Ceramic core injection tooling and additive core printers in gas-turbines (`core-tooling-am`) [hypothesis, research]. Ceramic sintering furnaces and grinding equipment overlap.
+- **MEMS probe pins, ceramic and space-transformer substrates for probe cards** (`mems-probe-pins-substrates`)
+  - the same product: MEMS probe pins and substrates in optical (`mems-probe-pins-substrates`) [hypothesis, same_id]. Both chains have a node with the same node id (mems-probe-pins-substrates).
+- **Burn-in boards and sockets** (`burn-in-sockets-boards`)
+  - the same product: Burn-in boards, sockets and wafer contactors in optical (`burn-in-sockets-boards`) [hypothesis, same_id]. Both chains have a node with the same node id (burn-in-sockets-boards).
+  - a shared input: Laser burn-in, reliability and wafer-level burn-in systems in optical (`laser-burn-in-test`) [hypothesis, research]. Burn-in boards, sockets and contactor consumables are inputs to both.
+- **E-beam mask writers (multi-beam and VSB)** (`mask-writers`)
+  - the same makers: DFB grating lithography: e-beam lithography and displacement Talbot lithography in optical (`grating-lithography`) [hypothesis, research]. Mask writers use e-beam technology; JEOL, Advantest and NuFlare compete for e-beam column and stage engineering capacity.
+  - the same product: E-beam mask writers / e-beam columns and precision stages in optical (`mask-writers`) [hypothesis, same_id]. Both chains have a node with the same node id (mask-writers).
+- **Linear and planar motors with rare-earth magnets** (`linear-planar-motors-magnets`)
+  - the same product: Industrial servo, robot and humanoid actuator motors in rare-earth-magnets (`industrial-servo-robot-motors`) [hypothesis, research]. Linear and planar motors in lithography and wafer-handling tools are specialised servo motors using the same NdFeB (and sometimes SmCo). They compete with EV, robot and wind demand for high-grade magnet capacity and Dy/Tb.
+  - one is made from the other: Strip casters, hydrogen decrepitation and field presses in rare-earth-magnets (`magnet-field-presses-strip-casters`) [hypothesis, research]. Wafer-stage motors use NdFeB magnets made on this equipment.
+  - competing uses: Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors in rare-earth-magnets (`sintered-ndfeb-magnets`) [hypothesis, research]. Semiconductor tool motors compete with EV, robot and wind for the same high-grade magnet capacity and Dy/Tb.
+- **CMOS and InGaAs SWIR image sensors for vision cameras** (`industrial-image-sensors-swir`)
+  - competing uses: Indium phosphide (InP) substrates, 2- to 6-inch in optical (`inp-substrates`) [hypothesis, research]. InGaAs SWIR sensors are also built on InP substrates and compete for the same wafers.
+- **High-purity ruthenium, cobalt, tantalum, tungsten, hafnium metal** (`ruthenium-molybdenum-refined-metal`)
+  - competing uses: Hafnium in gas-turbines (`hafnium`) [hypothesis, research]. Lists high-purity hafnium metal as a chip-fab input drawing on the same supply.
+  - competing uses: Tantalum metal (superalloy grade) in gas-turbines (`tantalum`) [hypothesis, research]. High-purity tantalum metal is also listed there for chip use.
+  - a shared input: Alloy-grade cobalt refining outside China in rare-earth-magnets (`alloy-grade-cobalt-refining`) [hypothesis, research]. High-purity cobalt metal for interconnect and deposition targets draws on the same refiners (Umicore, Sumitomo Metal Mining).
+  - a shared input: Cobalt metal and samarium-cobalt alloy feed in rare-earth-magnets (`cobalt-for-smco`) [hypothesis, research]. High-purity cobalt metal for deposition targets draws on the same refiners (Umicore, Sumitomo Metal Mining).
+- **PVD sputtering and ALD/CVD tools** (`pvd-sputter-systems`)
+  - shared equipment: EB-PVD thermal barrier coating systems in gas-turbines (`eb-pvd-coaters`) [hypothesis, research]. Both are vacuum PVD equipment sharing electron guns, pumps and vacuum parts (ULVAC overlap); different applications.
+- **Vacuum melting, HIP, rolling and bonding equipment for targets** (`target-vacuum-melting-hip-bonding`)
+  - shared equipment: Hot isostatic pressing (HIP) presses and services in gas-turbines (`hip-services`) [hypothesis, research]. HIP vessels also used for sputtering target consolidation.
+- **High-purity copper cathode / feedstock** (`copper-cathode-ofhc`)
+  - the same product: High-purity copper cathode / rod in electrical-distribution (`copper-cathode-ofhc`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-cathode-ofhc).
+  - a shared input: Copper-chromium contact material and ceramic envelopes for interrupters in electrical-distribution (`cu-cr-contact`) [hypothesis, research]. High-purity copper feedstock.
+  - a shared input: Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC) in electrical-distribution (`winding-wire`) [hypothesis, research]. High-purity copper cathode feeds rod and wire
+  - a shared input: Direct-to-chip cold plates and loop manifolds in cooling (`cold-plates`) [hypothesis, research]. Both ultimately rely on high-purity copper cathode.
+  - the same product: Refined copper cathode / billet in cooling (`copper-cathode-ofhc`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-cathode-ofhc).
 - **High-purity graphite hot zones** (`high-purity-graphite-hot-zones`)
-  - the same product: High-purity isostatic graphite heaters, insulation and mandrels for 1,800-2,000 C CVD in optical (`high-purity-graphite-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-graphite-hot-zones).
+  - the same product: High-purity isostatic graphite heaters, insulation and mandrels for 1,800-2,000 C CVD in optical (`high-purity-graphite-hot-zones`) [hypothesis, research]. Graphite hot zones for crystal and polysilicon growth
+  - the same makers: High-purity isostatic graphite mandrels, heaters and furnace parts for pBN CVD in optical (`high-purity-graphite-mandrels`) [hypothesis, research]. Same graphite makers supply semiconductor crystal-growth hot zones.
+  - the same product: High-purity graphite hot zones, heaters and insulation in optical (`hot-zone-graphite-insulation`) [hypothesis, research]. Same hot-zone graphite parts used in silicon and SiC crystal/CVD furnaces.
+  - the same makers: PBN crucibles and high-purity graphite hot-zone parts in optical (`pbn-crucibles-graphite`) [hypothesis, research]. Same isostatic graphite makers (Toyo Tanso, Tokai Carbon, Ibiden, Mersen, SGL, Entegris/POCO) supply silicon crystal growth hot zones; competing demand for same blocks.
+  - competing uses: High-temperature halogen purification and CVD SiC coating for graphite in gas-turbines (`cvd-sic-coating-and-purification`) [hypothesis, research]. Same graphite suppliers serve semiconductor crystal and silicon-carbide growth hot zones and compete for the same purified capacity.
+  - the same makers: Graphite felt insulation and carbon-carbon composite baffles in gas-turbines (`graphite-felt-cc-composites`) [hypothesis, research]. Same graphite makers supply hot zones
+  - competing uses: Graphite heaters, insulation and ceramic crucibles in gas-turbines (`graphite-heaters-insulation`) [hypothesis, research]. Silicon crystal growth uses the same isostatic graphite hot zones
   - the same product: Isostatic graphite heaters and molybdenum/tungsten hot zone parts in gas-turbines (`high-purity-graphite-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-graphite-hot-zones).
   - the same product: High-purity graphite heaters, insulation and tooling for CVI furnaces in aero-engines (`high-purity-graphite-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-graphite-hot-zones).
+  - competing uses: Graphite and molybdenum hot zones, insulation and heating elements in rare-earth-magnets (`furnace-hot-zones-graphite-moly`) [hypothesis, research]. Semiconductor graphite parts draw on the same isostatic graphite supply.
+  - the same product: Graphite and molybdenum hot zones, heating elements and insulation for sintering furnaces in rare-earth-magnets (`high-purity-graphite-moly-hot-zones-magnet-furnaces`) [hypothesis, research]. Same product for semiconductor furnaces; semiconductor and SiC customers are larger buyers of isostatic graphite.
+- **Fused-quartz crucibles for crystal growth** (`high-purity-quartz-crucibles`)
+  - the same makers: High-pressure vessels, forgings and refractory or quartz liners for synthesis in optical (`high-pressure-vessels-forgings`) [hypothesis, research]. Fused-quartz liners and ampoules come from the same quartz makers (Heraeus, Ferrotec Quartz, Momentive).
+  - the same product: Fused-quartz crucibles for crystal growth in optical (`high-purity-quartz-crucibles`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-quartz-crucibles).
+  - competing uses: High-purity quartz, graphite and pBN crucibles and boats for ultra-pure indium handling in optical (`high-purity-quartz-graphite-crucibles-indium`) [hypothesis, research]. Silicon and solar crucible demand competes for high-purity quartz sand and fused-quartz capacity.
+- **Stainless/titanium UHV chambers and high-purity getter materials** (`ultra-high-vacuum-chamber-machining`)
+  - the same makers: Stainless steel welded or hydroformed metal bellows in electrical-distribution (`vi-bellows`) [hypothesis, research]. Enpro (Technetics) makes edge-welded metal bellows for semiconductor vacuum equipment as well as other uses; the same edge-welded bellows capacity and skills serve both.
+- **Caustic soda** (`caustic-soda`)
+  - a shared input: Extractants (P507, PC88A, D2EHPA, Cyanex 572 and 801, naphthenic acid), hydrochloric acid, oxalic acid, caustic in rare-earth-magnets (`rare-earth-extractants-acids`) [hypothesis, research]. Caustic soda is the same commodity as in the AI-chip chain.
+  - a shared input: Solvent extraction equipment, extractants and acids for rare earth separation in rare-earth-magnets (`rare-earth-solvent-extraction-reagents`) [hypothesis, research]. Caustic soda is the same commodity. MP is recommissioning its own chlor-alkali plant (planned, 10-K).
+- **High-purity molybdenum and silicon sputtering targets** (`sputtering-targets-mo-si`)
+  - the same makers: ITO target manufacturing and display sputtering fabs (source of scrap) in optical (`ito-target-makers-scrap-supply`) [hypothesis, research]. Mitsui Mining, JX Advanced Metals and SCI Engineered Materials also make sputtering targets for semiconductors. Node id is a guess and was not checked against the index file.
+  - competing uses: Molybdenum oxide and hydrogen-reduced Mo powder in rare-earth-magnets (`molybdenum-oxide-powder-rare-earth`) [hypothesis, research]. Semiconductor moly targets compete for high-purity Mo powder.
+- **Zirconia milling beads and mill liners** (`bead-mill-media`)
+  - the same product: Zirconia milling beads and mill liners in gas-turbines (`bead-mill-media`) [hypothesis, same_id]. Both chains have a node with the same node id (bead-mill-media).
+  - a shared input: Calcining kilns, micronizing mills and classifiers for zircon flour in gas-turbines (`zircon-calcining-milling-equipment`) [hypothesis, research]. Zirconia milling beads and liners are consumables of fine mills.
+- **Plating lines: tanks, rectifiers, conveyors** (`plating-line-hardware`)
+  - the same makers: High-current DC rectifiers and induction power supplies in rare-earth-magnets (`dc-rectifiers-furnace-power`) [hypothesis, research]. Plating rectifiers come from the same DC power vendors.
+- **MFC sensors, micro-valves, ceramics and UHP valves/fittings** (`mfc-sensors-valves-components`)
+  - the same product: MFC sensors, micro-valves, ceramics and UHP valves/fittings in optical (`mfc-sensors-valves-components`) [hypothesis, same_id]. Both chains have a node with the same node id (mfc-sensors-valves-components).
+  - a shared input: Gas panels, mass flow controllers and valves for MOCVD (hydride and metalorganic lines) in optical (`mocvd-gas-delivery-mfc`) [hypothesis, research]. MFC sensors and UHP valves feed these panels.
+  - the same makers: Valves, sensors and electronic expansion valves in cooling (`valves-controls`) [hypothesis, research]. Different product (semiconductor-grade valves) but the same type of precision-valve makers; low overlap.
+- **Electropolished UHP stainless steel tubing and weldments** (`uhp-stainless-tubing`)
+  - a shared input: Stainless steel welded or hydroformed metal bellows in electrical-distribution (`vi-bellows`) [hypothesis, research]. Thin austenitic stainless strip and tube is a shared input.
 - **Acid-grade fluorspar and anhydrous HF** (`acid-grade-fluorspar-hf`)
   - the same product: Acid-grade fluorspar (97% CaF2) and hydrofluoric acid in cooling (`acid-grade-fluorspar-hf`) [hypothesis, same_id]. Both chains have a node with the same node id (acid-grade-fluorspar-hf).
+  - a shared input: Rare earth fluorides and LiF-NdF3 electrolyte salts, graphite anodes, W/Mo cathodes in rare-earth-magnets (`fluoride-salts-neodymium-fluoride`) [hypothesis, research]. Acid-grade fluorspar and HF also feed semiconductor fluorine chemicals; competing use for HF
+- **Ion-beam sputtering and coating deposition chambers** (`ibs-coating-systems`)
+  - shared equipment: Laser facet passivation and coating (ion beam deposition, ECR sputtering) and bar cleaving in optical (`facet-coating`) [hypothesis, research]. Ion-beam sputtering chambers overlap with facet coating tool families.
+- **GaAs substrates and epitaxial wafers for laser diodes** (`gaas-laser-epiwafers`)
+  - the same makers: Co-packaged / near-packaged optics engines and external laser source (ELS) modules in optical (`cpo-optical-engines`) [hypothesis, research]. Compound-semiconductor epi houses supply laser wafers.
+  - shared equipment: High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source) in optical (`cw-dfb-lasers`) [hypothesis, research]. GaAs laser epi shares MOCVD tools and some fabs, competing for reactor capacity.
+  - the same product: GaAs laser epiwafers in optical (`gaas-laser-epiwafers`) [hypothesis, same_id]. Both chains have a node with the same node id (gaas-laser-epiwafers).
+  - the same product: GaAs substrates (6-inch, for VCSELs) in optical (`gaas-substrates`) [hypothesis, research]. GaAs substrates for laser diodes, same wafers and same makers (AXT, Sumitomo, Freiberger).
+  - shared equipment: InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures) in optical (`inp-epiwafers`) [hypothesis, research]. GaAs and InP epi share MOCVD reactors (Aixtron, Veeco) and precursors; same merchant growers (IQE, IntelliEPI, VPEC).
+  - the same makers: Indium phosphide (InP) substrates, 2- to 6-inch in optical (`inp-substrates`) [hypothesis, research]. GaAs substrates/epiwafers for lasers share crystal-growth makers and epi tools with InP.
+  - shared equipment: In-situ reflectance, curvature and temperature metrology for MOCVD in optical (`mocvd-insitu-metrology`) [hypothesis, research]. GaAs laser epi growth uses in-situ monitoring.
+- **MOCVD epitaxy reactors** (`mocvd-epi-tools`)
+  - shared equipment: High-power CW InP DFB lasers (silicon photonics light source and CPO external laser source) in optical (`cw-dfb-lasers`) [hypothesis, research]. Same MOCVD reactor class (Aixtron, Veeco) used for InP epi.
+  - shared equipment: InP electro-absorption modulated lasers (EML), 100G/200G per lane in optical (`eml-lasers`) [hypothesis, research]. MOCVD reactors (Veeco, Aixtron) used for InP epitaxy are shared with other compound-semiconductor demand.
+  - shared equipment: InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures) in optical (`inp-epiwafers`) [hypothesis, research]. Same MOCVD reactor makers and backlog.
+  - the same product: In-situ reflectance, curvature and temperature metrology for MOCVD in optical (`mocvd-insitu-metrology`) [hypothesis, research]. The same MOCVD reactors and their in-situ sensors are used for GaAs and InP laser epi in the AI-chips chain.
+  - shared equipment: Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust in optical (`mocvd-vacuum-and-abatement`) [hypothesis, research]. MOCVD reactors in the AI-chips chain also need this exhaust train.
+  - shared equipment: InP PIN/APD photodetectors (100G/200G per lane) and Ge-on-Si PDs in optical (`photodetectors`) [hypothesis, research]. MOCVD reactors for InP PD epi are the same tool class as the AI-chips MOCVD node.
+- **Precision cast and machined pump rotors and housings** (`vacuum-pump-castings-rotors`)
+  - a shared input: Vacuum pumps, halogen gas handling and scrubbers in optical (`furnace-vacuum-pumps-gas-scrubbing`) [hypothesis, research]. Pump rotors and housings are common inputs.
+  - the same product: Precision cast and machined pump rotors and housings in optical (`vacuum-pump-castings-rotors`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pump-castings-rotors).
+  - a shared input: High-vacuum pumps and gate valves in gas-turbines (`high-vacuum-pumps-valves`) [hypothesis, research]. Pump rotors and housings castings feed both.
+  - a shared input: Dry, oil-sealed and Roots vacuum pump trains in rare-earth-magnets (`dry-roots-vacuum-pump-trains`) [hypothesis, research]. Pump rotors and housings castings.
+- **Burners, plasma sources and ceramic/coated corrosion-resistant parts** (`abatement-burner-plasma-modules`)
+  - the same product: Burners, plasma sources and ceramic/coated corrosion-resistant parts in optical (`abatement-burner-plasma-modules`) [hypothesis, same_id]. Both chains have a node with the same node id (abatement-burner-plasma-modules).
+- **Electric motors and drives for dry pumps** (`pump-motors-and-drives`)
+  - the same product: Electric motors and drives for dry pumps in optical (`pump-motors-and-drives`) [hypothesis, same_id]. Both chains have a node with the same node id (pump-motors-and-drives).
+  - the same product: Electric motors (EC/PM, canned) and variable-frequency drives for circulator pumps in cooling (`pump-motors-and-drives`) [hypothesis, same_id]. Both chains have a node with the same node id (pump-motors-and-drives).
+  - the same makers: Variable frequency drives and motor controls in cooling (`vfd`) [hypothesis, research]. Drive makers such as Yaskawa, Nidec, Delta and Mitsubishi Electric also supply motors and drives to other chains.
+  - the same makers: Data center cooling motors: magnetic-bearing chillers, pumps and fans in rare-earth-magnets (`datacenter-cooling-motors-fans`) [hypothesis, research]. Motors for dry pumps in fabs, same motor type.
+  - the same product: Electric motors and drives for dry pumps in rare-earth-magnets (`pump-motors-and-drives`) [hypothesis, same_id]. Both chains have a node with the same node id (pump-motors-and-drives).
+- **Precision rotor grinding and machining centers** (`precision-rotor-grinding-machines`)
+  - the same product: Precision rotor grinding and machining centers in optical (`precision-rotor-grinding-machines`) [hypothesis, same_id]. Both chains have a node with the same node id (precision-rotor-grinding-machines).
 - **High-purity isostatic graphite blocks (for moulds)** (`isostatic-graphite-blocks-purification`)
-  - the same product: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in gas-turbines (`isostatic-graphite-blocks-purification`) [hypothesis, same_id]. Both chains have a node with the same node id (isostatic-graphite-blocks-purification).
+  - the same product: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in optical (`isostatic-graphite-blocks-purification`) [hypothesis, same_id]. Both chains have a node with the same node id (isostatic-graphite-blocks-purification).
+  - the same product: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in gas-turbines (`isostatic-graphite-blocks-purification`) [verified, research]. Same fine-grain halogen-purified isostatic graphite blocks, used for moulds in ai-chips chain.
   - the same product: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in aero-engines (`isostatic-graphite-blocks-purification`) [hypothesis, same_id]. Both chains have a node with the same node id (isostatic-graphite-blocks-purification).
+  - the same product: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in rare-earth-magnets (`isostatic-graphite-blocks-purification`) [hypothesis, same_id]. Both chains have a node with the same node id (isostatic-graphite-blocks-purification).
+  - competing uses: Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements in rare-earth-magnets (`vacuum-furnace-hot-zones`) [hypothesis, research]. Semiconductor graphite parts compete for the same isostatic graphite and purification capacity.
 - **Graphitisation furnaces and cold isostatic presses** (`graphite-graphitisation-furnaces-cip-presses`)
-  - the same product: Graphitisation furnaces, large cold isostatic presses and large-format graphite machining in gas-turbines (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-graphitisation-furnaces-cip-presses).
+  - the same product: Cold isostatic presses and graphitization (Acheson/LWG) furnaces for isostatic graphite in optical (`cip-presses-graphite-forming`) [hypothesis, research]. Same equipment mapped in ai-chips chain; competing demand for scarce press and furnace capacity.
+  - the same product: Large cold isostatic presses (CIP) in optical (`graphite-cip-presses`) [hypothesis, research]. Same CIP equipment.
+  - the same product: Graphitisation furnaces and cold isostatic presses in optical (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-graphitisation-furnaces-cip-presses).
+  - the same product: Graphitisation furnaces, large cold isostatic presses and large-format graphite machining in gas-turbines (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, research]. Same equipment used for isostatic graphite for chip crystal growth moulds.
   - the same product: Graphitisation furnaces, large cold isostatic presses and graphite machining in aero-engines (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-graphitisation-furnaces-cip-presses).
+  - the same product: Graphitisation furnaces and cold isostatic presses in rare-earth-magnets (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-graphitisation-furnaces-cip-presses).
+- **Optical sorters, magnetic separators, flotation cells** (`sorting-and-magnetic-separators`)
+  - the same product: Magnet detection and alloy-sorting equipment (magnetic separators, XRF, automated disassembly) in rare-earth-magnets (`magnet-identification-sorting-tech`) [hypothesis, research]. Optical sorters and magnetic separators from the same vendors (Steinert, Eriez, Sesotec, Redwave, Tomra, Metso).
+  - the same makers: Solvent extraction equipment, extractants and acids for rare earth separation in rare-earth-magnets (`rare-earth-solvent-extraction-reagents`) [hypothesis, research]. Metso also makes mineral processing equipment used upstream of separation.
 
 
 ## Public small and unknown-cap makers (under [withheld])
@@ -567,6 +864,9 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | KLA Corporation | NASDAQ:KLAC | unknown (-) | wafer-inspection-metrology | keep | Patterned/unpatterned wafer defect inspectors, reticle inspectors (including EUV), optical and e-beam metrology, advance | https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm |
 | ASML (HMI e-beam, YieldStar optical metrology) | NASDAQ/Euronext Amsterdam:ASML | unknown (-) | wafer-inspection-metrology | keep | eScan multibeam e-beam wafer inspection (25 beams), HMI e-beam metrology, YieldStar optical overlay metrology | https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm |
 | Applied Materials | NASDAQ:AMAT | unknown (-) | wafer-inspection-metrology | keep | E-beam and optical inspection (Enlight, SEMVision) and CD-SEM | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
+| Onto Innovation | NYSE:ONTO | unknown (-) | wafer-inspection-metrology | keep | Optical CD and thin-film metrology, 2D/3D macro inspection, Dragonfly G5 advanced packaging inspection, packaging lithog | https://www.sec.gov/Archives/edgar/data/704532/000119312526059380/onto-ex99_1.htm |
+| Nova Ltd. | NASDAQ and TASE:NVMI | unknown (-) | wafer-inspection-metrology | keep | Optical CD, materials and X-ray metrology, Dragonfly-class advanced-packaging metrology; software analytics | https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm |
+| Camtek Ltd. | NASDAQ and TASE:CAMT | unknown (-) | wafer-inspection-metrology | keep | 2D inspection and 3D metrology for advanced packaging, HBM, chiplets, CIS, compound semiconductors (Eagle, Hawk, Golden  | https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm |
 | Tokyo Ohka Kogyo (TOK) | TSE:4186 | unknown (-) | euv-photoresist-chemicals | keep | EUV, ArF, KrF resists, developers, high-purity solvents | https://www.sec.gov/Archives/edgar/data/1819974/000181997426000009/skyt-20251228.htm |
 | DuPont (Rohm and Haas Electronic Materials) | NYSE:DD | unknown (-) | euv-photoresist-chemicals | keep | Photoresists, anti-reflective coatings, CMP | https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm |
 | Shin-Etsu Chemical (Shin-Etsu Handotai) | TSE:4063 | unknown (-) | silicon-wafers-300mm | keep | 300 mm polished and epi wafers, SOI; also own quartz crucible supply (Shin-Etsu Quartz) and polysilicon | https://www.sec.gov/Archives/edgar/data/1709048/000170904825000024/gfs-20241231.htm |
@@ -609,6 +909,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | ACM Research | NASDAQ:ACMR | unknown (-) | tsv-etch-plating-tools | keep | Ultra ECP 3d electroplating platform for TSV; Ultra ECP ap for advanced packaging | https://www.sec.gov/Archives/edgar/data/1680062/000168006225000003/acmr-20241231.htm |
 | Corning Incorporated | NYSE:GLW | unknown (-) | uv-grade-fused-silica-caf2 | keep | Fused silica (HPFS) and OptiGrade CaF2 for lithography and laser optics | https://www.corning.com/worldwide/en/products/advanced-optics/product-materials/laser-optics.html |
 | Nikon Corporation | TSE:7731 | unknown (-) | uv-grade-fused-silica-caf2 | keep | NICF series large single-crystal CaF2 for lithography lenses (also in-house for its scanners) | https://www.nikon.com/business/components/lineup/materials/caf2/ |
+| Cohu | Nasdaq:COHU | unknown (-) | accelerator-final-test | keep | Test handlers, contactors, power probe cards, thermal test; named Advantest, Teradyne, Hon Precision as competitors | https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm |
 | Micronics Japan (MJC) | TSE:6871 | unknown (-) | accelerator-final-test | keep | Probe cards, 97.7% of 2025 sales; world-leading in memory/HBM probe cards | https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm |
 | Technoprobe | Euronext Milan (Italy):TPRO | unknown (-) | accelerator-final-test | keep | Probe cards for GPUs/ASICs/SoCs, one of the largest probe card makers | https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm |
 | ASM International | Euronext Amsterdam:ASM | unknown (-) | wfe-deposition-etch-cmp | keep | Single-wafer ALD (market leader), epitaxy (Si, SiGe), PECVD, vertical furnaces | https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm |
@@ -664,7 +965,6 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Nanda Optoelectronic (南大光电) | SZSE:300346 | unknown (-) | euv-photoresist-chemicals | keep_flagged | ArF resist, about 50 t/yr design capacity, 6 products validated; 2025 ArF revenue about RMB 20 million | https://finance.eastmoney.com/a/202609243883866719.html |
 | Tongcheng New Materials / Kempur (彤程新材) | SSE:603650 | unknown (-) | euv-photoresist-chemicals | keep_flagged | KrF/ArF/i-line resists, Shanghai total about 1,000 t | https://finance.eastmoney.com/a/202609243883866719.html |
 | Jingrui Electronic Materials (晶瑞电材) | SZSE:300655 | unknown (-) | euv-photoresist-chemicals | keep_flagged | i-line, KrF, small-batch ArF resists; high-purity wet chemicals | https://finance.eastmoney.com/a/202609243883866719.html |
-| Entegris | NASDAQ:ENTG | unknown (-) | euv-photoresist-chemicals | keep_flagged | Filtration, packaging and dispense for photoresist; process and CMP chemicals | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
 | Siltronic AG | XETRA:WAF | unknown (-) | silicon-wafers-300mm | keep_flagged | 300 mm polished/epi wafers (Burghausen, Freiberg, Singapore) | https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm |
 | Wacker Chemie | XETRA:WCH | unknown (-) | silicon-wafers-300mm | keep_flagged | Electronic-grade polysilicon (Burghausen, Nunchritz) | https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm |
 | Tokuyama Corporation | TSE:4043 | unknown (-) | silicon-wafers-300mm | keep_flagged | Electronic-grade polysilicon (Yamaguchi), Malaysia plant | https://www.sec.gov/Archives/edgar/data/1163653/000119312524167439/d834744d6ka.htm |
@@ -691,9 +991,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Vanguard International Semiconductor (VIS) | TWSE (Taiex-listed; TSMC affiliate):5347 | unknown (-) | silicon-interposer | keep_flagged | Interposer production outsourced from TSMC (confirmed only by a TSMC 6-K sentence) | https://www.sec.gov/Archives/edgar/data/1046179/000104617926000280/tsmctosell81ofvanguardinte.htm |
 | SkyWater Technology | NASDAQ:SKYT | unknown (-) | silicon-interposer | keep_flagged | Interposer technology licensed from IMEC at Florida facility; early-stage | https://www.sec.gov/Archives/edgar/data/1819974/000181997425000010/skyt-20241229.htm |
 | ASE Technology Holding (incl. SPIL) | TWSE / NYSE:3711 / ASX | unknown (-) | silicon-interposer | keep_flagged | 2.5D silicon interposer packaging, FOCoS, CoWoS-class (CoWoP) services; SPIL leads CoWoS-like projects (press) | https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm |
-| Amkor Technology | NASDAQ:AMKR | unknown (-) | silicon-interposer | keep_flagged | Fine-line RDL interposer and silicon bridge, molded interposer (organic alternatives) | https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm |
 | Samsung Electronics (Foundry, I-Cube) | KRX:005930 | unknown (-) | silicon-interposer | keep_flagged | I-Cube silicon interposer packaging, mostly captive for HBM-plus-logic | https://www.digitimes.com/news/a20250628RS401.html?chid=2 |
-| Intel (Foveros / EMIB) | NASDAQ:INTC | unknown (-) | silicon-interposer | keep_flagged | Silicon bridge (EMIB) and silicon base-tile interposer technology, mostly captive | https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm |
 | Nitto Boseki Co., Ltd. (Nittobo) | TSE:3110 | unknown (-) | low-cte-glass-cloth | keep_flagged | T-glass yarn and ultra-thin low-CTE glass cloth for IC substrates (about 90% share per press); also low-Dk NE-glass clot | https://www.trendforce.com/news/2025/11/24/news-what-is-glass-fiber-fabric-and-why-is-t-glass-critical-for-ai-servers/ |
 | Chien Jung / Jian Rong (建榮, Baotek) | TPEx:5340 | unknown (-) | low-cte-glass-cloth | keep_flagged | Weaves T-glass and other high-end cloth from Nittobo yarn; has no own yarn plant | https://www.businessweekly.com.tw/business/blog/3021767 |
 | Nan Ya Plastics | TWSE:1303 | unknown (-) | low-cte-glass-cloth | keep_flagged | Weaves Nittobo yarn into glass cloth; reported to handle about 20% of Nittobo cloth by 2027; also makes own electronic g | https://trendforce.com/news/2025/11/28/news-nittobo-expands-glass-fiber-output-with-nan-ya-nan-ya-to-handle-20-by-2027-amid-ai-surge |
@@ -768,8 +1066,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Delta Electronics | TWSE:2308 | unknown (-) | japanese-servo-motors-controllers | keep_flagged | ASDA servo systems | https://www.sec.gov/ |
 | Shenzhen Inovance Technology | SZSE:300124 | unknown (-) | japanese-servo-motors-controllers | keep_flagged | Servo systems and drives | https://www.sec.gov/ |
 | Estun Automation | SZSE:002747 | unknown (-) | japanese-servo-motors-controllers | keep_flagged | Servo systems and motion controllers | https://www.sec.gov/ |
-| Jiangsu Pacific Quartz (Shiying Gufen) | SSE:603688 | unknown (-) | spruce-pine-hpq-ore | not_checked | Chinese pegmatite-derived HPQ sand up to about 5N4 (not Spruce Pine); semiconductor-grade sand mostly captive | https://finance.eastmoney.com/a/202605273751504445.html |
-| Ferroglobe PLC | NASDAQ:GSM | unknown (-) | spruce-pine-hpq-ore | not_checked | HPQ quarries in the US, Spain and South Africa (not confirmed to be Spruce Pine; semiconductor-grade status unknown) | https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm |
+| Jiangsu Pacific Quartz (Shiying Gufen) | SSE:603688 | unknown (-) | spruce-pine-hpq-ore | keep_flagged | Chinese pegmatite-derived HPQ sand up to about 5N4 (not Spruce Pine); semiconductor-grade sand mostly captive | https://finance.eastmoney.com/a/202605273751504445.html |
 | Graphene & Solar Technologies Ltd (Ausquartz) | OTC:GSTX | unknown (-) | spruce-pine-hpq-ore | keep_flagged | Australian high purity quartz sand via Ausquartz; claims HPQ business | https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm |
 | Grand Process Technology (弘塑) | TPEx:3131 | unknown (-) | wet-process-grinding-equipment | keep_flagged | Wet benches and single-wafer spin wet processors for CoWoS | https://news.cnyes.com/news/id/5869612 |
 | Scientech (辛耘企業) | TWSE:3583 | unknown (-) | wet-process-grinding-equipment | keep_flagged | Wet process tools, wafer thinning/grinding and bonding/debonding equipment; agent for Japanese tools | https://smart.businessweekly.com.tw/Reading/IndepArticle.aspx?id=6021406 |
@@ -915,8 +1212,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Ferrotec Holdings (Ferrotec Quartz) | TSE:6890 | unknown (-) | synthetic-fused-silica-feed | not_checked | Quartz crucibles; synthetic inner layer unconfirmed | https://patentsgazette.uspto.gov/week07/OG/html/1531-3/US12227870-20250218.html |
 | Advantest | TSE:6857 | unknown (-) | accelerator-final-test | not_checked | SoC and memory ATE (V93000), SLT systems, probe-card interface hardware | https://www.rcrwireless.com/20260130/test-measurement/advantest-rises-with-the-ai-tide |
 | Teradyne | Nasdaq:TER | unknown (-) | accelerator-final-test | not_checked | SoC ATE (UltraFLEX family), also test for AI accelerators | https://www.rcrwireless.com/20260130/test-measurement/advantest-rises-with-the-ai-tide |
-| FormFactor | Nasdaq:FORM | unknown (-) | accelerator-final-test | not_checked | Probe cards, probe stations for GPUs/ASICs and HBM | https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm |
-| Cohu | Nasdaq:COHU | unknown (-) | accelerator-final-test | not_checked | Test handlers, contactors, power probe cards, thermal test; named Advantest, Teradyne, Hon Precision as competitors | https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm |
+| FormFactor | Nasdaq:FORM | unknown (-) | accelerator-final-test | keep_flagged | Probe cards, probe stations for GPUs/ASICs and HBM | https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm |
 | Aehr Test Systems | Nasdaq:AEHR | unknown (-) | accelerator-final-test | not_checked | Wafer-level and package-level burn-in and test systems (FOX), WaferPak full-wafer probe contactors | https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm |
 | inTEST Corp | NYSE American:INTT | unknown (-) | accelerator-final-test | keep_flagged | Thermal test systems, handlers/wafer prober interface hardware (wafer sort environment) | https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm |
 | Hon Precision | TPEx/TWSE:7769 (unverified) | unknown (-) | accelerator-final-test | keep_flagged | Handlers and ATE (Taiwan); named by Cohu as competitor | https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm |
@@ -927,7 +1223,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Amkor Technology (test services) | Nasdaq:AMKR | unknown (-) | accelerator-final-test | not_checked | Outsourced wafer probe, burn-in, system-level and final test | https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm |
 | Taiwan Semiconductor Manufacturing Company (TSMC) | TWSE / NYSE:2330 / TSM | unknown (-) | leading-edge-logic-fab | not_checked | N4/N3/N2 compute wafers for Nvidia, AMD, Broadcom, Marvell and others; effectively the sole merchant supplier at the lea | https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm |
 | Intel Foundry (Intel) | NASDAQ:INTC | unknown (-) | leading-edge-logic-fab | not_checked | Intel 18A / 14A logic wafers; mainly internal products, external AI accelerator customers unconfirmed here | https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm |
-| SMIC (Semiconductor Manufacturing International Corp) | HKEX / SSE STAR:0981.HK / 688981.SS | unknown (-) | leading-edge-logic-fab | not_checked | N+2 7 nm-class logic wafers for China-market AI accelerators (e.g. Huawei Ascend, reported); no EUV | https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm |
+| SMIC (Semiconductor Manufacturing International Corp) | HKEX / SSE STAR:0981.HK / 688981.SS | unknown (-) | leading-edge-logic-fab | keep_flagged | N+2 7 nm-class logic wafers for China-market AI accelerators (e.g. Huawei Ascend, reported); no EUV | https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm |
 | Applied Materials | NASDAQ:AMAT | unknown (-) | wfe-deposition-etch-cmp | not_checked | CVD, ALD, PVD, epitaxy, ion implant, etch, e-beam metrology, CMP; widest portfolio | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
 | Lam Research | NASDAQ:LRCX | unknown (-) | wfe-deposition-etch-cmp | not_checked | Etch (conductor, dielectric, high-aspect-ratio), CVD, ALD, tungsten fill, plating, wet clean | https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm |
 | Tokyo Electron | TSE:8035 | unknown (-) | wfe-deposition-etch-cmp | not_checked | Etch, CVD, ALD, furnaces, wet clean, coater/developer tracks, wafer prober | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
@@ -948,9 +1244,9 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Kingsemi (Hefei Kingsemi / Shenyang) | SSE STAR:688037 | unknown (-) | wfe-deposition-etch-cmp | keep_flagged | Coater/developer tracks and single-wafer wet clean | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
 | ACM Research (ACM Shanghai) | NASDAQ:ACMR | unknown (-) | wfe-deposition-etch-cmp | not_checked | Single-wafer and tank wet cleaning (Ultra C), PECVD, furnace, track, electroplating, panel-level; sub ACM Shanghai liste | https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm |
 | Veeco Instruments | NASDAQ:VECO | unknown (-) | wfe-deposition-etch-cmp | not_checked | Ion beam deposition/etch, MOCVD, wet processing (WaferStorm/WaferEtch); post-merger context with Axcelis in progress per | https://www.sec.gov/Archives/edgar/data/103145/000155837025001001/veco-20241231x10k.htm |
-| Oxford Instruments (Plasma Technology) | LSE:OXIG | unknown (-) | wfe-deposition-etch-cmp | not_checked | ALE, ICP etch, ALD and PECVD for compound semiconductors and R&D | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
+| Oxford Instruments (Plasma Technology) | LSE:OXIG | unknown (-) | wfe-deposition-etch-cmp | keep_flagged | ALE, ICP etch, ALD and PECVD for compound semiconductors and R&D | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
 | CVD Equipment Corp | NASDAQ:CVV | unknown (-) | wfe-deposition-etch-cmp | not_checked | Small CVD, PVT and thermal process systems (research and materials, not leading-edge fabs) | https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm |
-| PVA TePla | Xetra:TPE | unknown (-) | wfe-deposition-etch-cmp | not_checked | Plasma systems and crystal-growing furnaces; peripheral to fab deposition | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
+| PVA TePla | Xetra:TPE | unknown (-) | wfe-deposition-etch-cmp | keep_flagged | Plasma systems and crystal-growing furnaces; peripheral to fab deposition | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
 | Scientech Corp | TWSE:3583 | unknown (-) | wfe-deposition-etch-cmp | keep_flagged | Wet bench/clean equipment and related process tools for TSMC and Taiwanese fabs (small/mid) | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
 | Revasum | ASX:RVS | unknown (-) | wfe-deposition-etch-cmp | keep_flagged | CMP grinders and polishers for SiC and silicon | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
 | Linde plc | NASDAQ/NYSE:LIN | unknown (-) | electronic-specialty-gases | not_checked | Electronic gases, rare gases, helium, NF3/specialty fluorine gases via Linde Electronics; Linde Electronics & Specialty  | https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lindeplc10k-ex2101.htm |
@@ -976,11 +1272,11 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Sumitomo Osaka Cement Co., Ltd. | TSE:5232 | unknown (-) | precision-ceramics-esc-quartz-parts | keep_flagged | Electrostatic chucks (new plant roughly doubling output) and ceramic parts | https://www.sphericalinsights.com/blogs/top-15-companies-in-global-electrostatic-chucks-market-statistics-report-till-2035- |
 | Toto Ltd. (Toto Advanced Ceramics) | TSE:5332 | unknown (-) | precision-ceramics-esc-quartz-parts | keep_flagged | Electrostatic chucks and ceramic parts; ESC unit reportedly out-earns toilet business | https://www.techtimes.com/articles/317858/20260606/toto-electrostatic-chuck-unit-outearns-toilet-business-ai-nand-demand-pushes-20-capacity-expansion.htm |
 | Entegris, Inc. | NASDAQ:ENTG | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Electrostatic chucks and proprietary low-temperature plasma coatings for ion implant tool core components | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
-| CVD Equipment Corp | NASDAQ:CVV | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Quartzware for its own process tools, partly made in-house (captive, immaterial to this chain) | https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm |
+| CVD Equipment Corp | NASDAQ:CVV | unknown (-) | precision-ceramics-esc-quartz-parts | keep_flagged | Quartzware for its own process tools, partly made in-house (captive, immaterial to this chain) | https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm |
 | Ferrotec Holdings | TSE:6890 | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Quartz, SiC and ceramic parts and coated parts for semiconductor equipment (hypothesis from knowledge) | https://www.ferrotec.co.jp/ |
 | Tosoh Corporation (Tosoh Quartz) | TSE:4042 | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Fused quartz and silica glass parts for semiconductor equipment (hypothesis) | https://www.tosoh.com/ |
-| AGC Inc. | TSE:5201 | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Synthetic quartz glass and ceramics (hypothesis) | https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm |
-| Tocalo Co., Ltd. | TSE:3433 | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Thermal-spray and yttria plasma-resistant coatings on chamber parts (coating, not bulk ceramic) | https://www.tocalo.co.jp/ |
+| AGC Inc. | TSE:5201 | unknown (-) | precision-ceramics-esc-quartz-parts | keep_flagged | Synthetic quartz glass and ceramics (hypothesis) | https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm |
+| Tocalo Co., Ltd. | TSE:3433 | unknown (-) | precision-ceramics-esc-quartz-parts | keep_flagged | Thermal-spray and yttria plasma-resistant coatings on chamber parts (coating, not bulk ceramic) | https://www.tocalo.co.jp/ |
 | Maruwa Co., Ltd. | TSE:5344 | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Alumina and AlN ceramic parts and substrates, including semiconductor equipment parts (hypothesis) | https://www.maruwa-g.com/ |
 | Krosaki Harima Corp. | TSE:5352 | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Fine ceramics including semiconductor-equipment parts (hypothesis) | https://www.krosaki.co.jp/ |
 | Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | precision-ceramics-esc-quartz-parts | not_checked | Solid CVD-SiC parts and SiC-coated graphite for semiconductor etch and furnace (hypothesis) | https://www.tokaicarbon.co.jp/ |
@@ -991,9 +1287,9 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | SK hynix | KRX:000660 | unknown (-) | dram-die-fab | not_checked | HBM-grade DRAM wafers (1b/1c) and HBM stacks; HBM leader in HBM3E | https://www.neoteo.com/en/cxmts-reported-dram-share-fell-to-9-in-q3 |
 | Samsung Electronics | KRX:005930 | unknown (-) | dram-die-fab | not_checked | DRAM wafers and HBM; own foundry for HBM4 base die (hypothesis) | https://eetimes.itmedia.co.jp/ee/spv/2611/10/news019.html |
 | Micron Technology | NASDAQ:MU | unknown (-) | dram-die-fab | not_checked | DRAM wafers on 1-beta and 1-gamma (EUV); HBM4 with in-house CMOS base die | https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm |
-| TSMC | TWSE/NYSE:2330 / TSM | unknown (-) | dram-die-fab | not_checked | HBM4 logic base die for some HBM makers (reported, not verified here) | https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm |
-| Nanya Technology | TWSE:2408 | unknown (-) | dram-die-fab | not_checked | Commodity and specialty DRAM (DDR4/DDR5, LPDDR); no HBM; uses own 10nm-class fabs, not HBM-grade | https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b |
-| Winbond Electronics | TWSE:2344 | unknown (-) | dram-die-fab | not_checked | Specialty and niche DRAM (DDR3/4, LPDDR, CUBE 3D memory for edge AI); not HBM-grade | https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b |
+| TSMC | TWSE/NYSE:2330 / TSM | unknown (-) | dram-die-fab | keep_flagged | HBM4 logic base die for some HBM makers (reported, not verified here) | https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm |
+| Nanya Technology | TWSE:2408 | unknown (-) | dram-die-fab | keep_flagged | Commodity and specialty DRAM (DDR4/DDR5, LPDDR); no HBM; uses own 10nm-class fabs, not HBM-grade | https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b |
+| Winbond Electronics | TWSE:2344 | unknown (-) | dram-die-fab | keep_flagged | Specialty and niche DRAM (DDR3/4, LPDDR, CUBE 3D memory for edge AI); not HBM-grade | https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b |
 | FormFactor | NASDAQ:FORM | unknown (-) | hbm-stack-test-burn-in | not_checked | DRAM and HBM probe cards, probe stations | https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm |
 | Advantest | TSE:6857 | unknown (-) | hbm-stack-test-burn-in | not_checked | Memory ATE test systems for DRAM/HBM | https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm |
 | Teradyne | NASDAQ:TER | unknown (-) | hbm-stack-test-burn-in | not_checked | Memory and SoC ATE | https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm |
@@ -1239,6 +1535,24 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | FLSmidth & Co | Nasdaq Copenhagen:FLS | unknown (-) | hpq-processing-equipment | keep_flagged | Minerals processing flowsheets and equipment (flotation, leaching); not confirmed for HPQ | https://www.sec.gov/Archives/edgar/data/1798562/000162828026073463/tmc-20260930.htm |
 | NAURA Technology Group | SZSE:002371 | unknown (-) | ion-implant | keep_flagged | Ion implanters (among broad equipment line) | https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm |
 | Hwatsing Technology | SSE STAR:688120 | unknown (-) | ion-implant | keep_flagged | Ion implanters (CMP is main business) | https://cset.georgetown.edu/article/inside-beijings-chipmaking-offensive-one-year-on/ |
+| TSMC | TWSE/NYSE:2330 / TSM | unknown (-) | leading-edge-logic-fab | not_checked | Logic-process wafers used as HBM4 base/logic dies; no DRAM wafer fabrication | https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm |
+| ASML (Cymer, San Diego) - source integration and collector refurbishment/cleaning | Euronext Amsterdam / Nasdaq:ASML | unknown (-) | euv-light-source | not_checked | EUV light source vessel integration and collector servicing | https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit81.htm |
+| Ebara Corporation | TSE:6361 | unknown (-) | cmp-polishing-tools | not_checked | 300 mm CMP polishing tools with integrated post-CMP clean | https://www.ebara.com/en/ |
+| Fujimi Incorporated | TSE:5384 | unknown (-) | cmp-abrasive-particles-ceria-silica | not_checked | CMP polishing slurries and abrasive powders (silica, alumina) | https://www.fujimiinc.co.jp/english/ |
+| Hwatsing Technology (Huahai Qingke) | SSE STAR:688120 | unknown (-) | cmp-polishing-tools | not_checked | CMP polishing equipment with integrated cleaning, and wafer thinning tools | https://static.sse.com.cn/stock/disclosure/announcement/c/202606/688120_20260626_RQAM.pdf |
+| Merck KGaA (EMD Electronics, Versum CMP slurries) | XETRA:MRK | unknown (-) | cmp-consumables | not_checked | CMP slurries and post-CMP cleaning chemicals | https://www.merckgroup.com/en |
+| Park Systems | KOSDAQ:140860 | unknown (-) | wafer-inspection-metrology | not_checked | Atomic force microscopes and AFM-based surface metrology (incl. CMP roughness/dishing measurement); no CMP tools, slurry | https://www.parksystems.com |
+| SUSS MicroTec | XETRA:SMHN | unknown (-) | plasma-activation-modules | not_checked | Wafer bonders and bond-cluster modules with plasma activation and cleaning for hybrid/fusion bonding; no CMP or standalo | https://www.suss.com |
+| Tokyo Electron | TSE:8035 | unknown (-) | plasma-activation-modules | not_checked | Wafer bonders with surface modification/activation (Synapse series) and cleaning tools; no CMP polishers known | https://www.tel.com |
+| Minebea Mitsumi | TSE:6479 | unknown (-) | precision-servo-motors-encoders | not_checked | Small precision DC/stepper/BLDC motors, bearings, resolvers and sensors; no known 50 W to several kW AC servo drive line | https://www.minebeamitsumi.com |
+| Tocalo Co., Ltd. | TSE:3433 | unknown (-) | wfe-ceramic-quartz-parts | not_checked | Thermal-spray and yttria plasma-resistant coatings on chamber parts (coating service) | https://www.tocalo.co.jp/ |
+| Intel (Foveros / EMIB) | NASDAQ:INTC | unknown (-) | cowos-advanced-packaging | not_checked | EMIB silicon bridges and Foveros 3D stacking, mostly captive | https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm |
+| Graphene & Solar Technologies Ltd (Ausquartz) | OTC:GSTX | unknown (-) | high-purity-quartz-silica-feed | not_checked | Australian quartz/silica sand, pilot-scale high purity quartz, not Spruce Pine and not shown to be crucible grade | https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm |
+| Jiangsu Pacific Quartz (Shiying Gufen) | SSE:603688 | unknown (-) | high-purity-quartz-silica-feed | not_checked | Chinese-pegmatite high-purity quartz sand (largely captive) and fused quartz products | https://finance.eastmoney.com/a/202605273751504445.html |
+| Kingsemi (Hefei Kingsemi / Shenyang) | SSE STAR:688037 | unknown (-) | resist-coat-develop-track | not_checked | Coater/developer tracks (main product), plus scrubbers and single-wafer cleaners | https://www.sse.com.cn/star/en/marketdata/snapshot/c/5539589.shtml |
+| Oxford Instruments (Plasma Technology) | LSE:OXIG | unknown (-) | dram-deposition-etch-equipment | not_checked | Plasma etch, ALD and PECVD tools for R&D, compound semiconductors and small-wafer (up to 200 mm) pilot or low-volume pro | https://plasma.oxinst.com/products |
+| Samco Inc | TSE:6387 | unknown (-) | dram-deposition-etch-equipment | not_checked | Small-batch or single-wafer plasma etch, PECVD and ALD systems for compound semiconductors, MEMS and R&D | https://www.samco.co.jp/en/products/ |
+| Tazmo | TSE:6266 | unknown (-) | resist-coat-develop-track | not_checked | Coater/developer tracks and wet process equipment (small) | https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm |
 
 ## Makers by node
 
@@ -1252,8 +1566,8 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 |---|---|---|---|---|---|---|
 | Advantest | Japan | TSE:6857 | unknown | not_checked | Largest; est. about 65% of tester market (second-hand) |  |
 | Teradyne | US | Nasdaq:TER | unknown | not_checked |  |  |
-| FormFactor | US | Nasdaq:FORM | unknown | not_checked |  |  |
-| Cohu | US | Nasdaq:COHU | unknown | not_checked |  |  |
+| FormFactor | US | Nasdaq:FORM | unknown | keep_flagged |  |  |
+| Cohu | US | Nasdaq:COHU | unknown | keep |  |  |
 | Aehr Test Systems | US | Nasdaq:AEHR | unknown | not_checked |  |  |
 | inTEST Corp | US | NYSE American:INTT | unknown | keep_flagged |  |  |
 | Micronics Japan (MJC) | Japan | TSE:6871 | unknown | keep |  |  |
@@ -1282,6 +1596,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Intel Foundry (EMIB / EMIB-T / Foveros) | United States (packaging in New Mexico, Malaysia) | Nasdaq:INTC | unknown | keep_flagged | Emerging alternative |  |
 | Samsung Electronics (I-Cube, X-Cube) | South Korea | KRX:005930.KS | unknown | keep_flagged | Minor for AI accelerators; in-house and select customers |  |
 | UMC (United Microelectronics) | Taiwan | TWSE / NYSE:2303.TW / UMC | unknown | keep | Interposer second source |  |
+| Intel (Foveros / EMIB) | US | NASDAQ:INTC | unknown | not_checked |  |  |
 
 ### L1 HBM DRAM stacking (TSVs, thermo-compression and hybrid bonding, underfill) (`hbm-stacking`)
 
@@ -1311,8 +1626,9 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Taiwan Semiconductor Manufacturing Company (TSMC) | Taiwan | TWSE / NYSE:2330 / TSM | unknown | not_checked |  |  |
 | Samsung Foundry (Samsung Electronics) | South Korea | KRX:005930 | unknown | not_checked |  |  |
 | Intel Foundry (Intel) | United States | NASDAQ:INTC | unknown | not_checked |  |  |
-| SMIC (Semiconductor Manufacturing International Corp) | China | HKEX / SSE STAR:0981.HK / 688981.SS | unknown | not_checked |  |  |
+| SMIC (Semiconductor Manufacturing International Corp) | China | HKEX / SSE STAR:0981.HK / 688981.SS | unknown | keep_flagged |  |  |
 | Rapidus | Japan | private | unknown | not_checked |  |  |
+| TSMC | Taiwan | TWSE/NYSE:2330 / TSM | unknown | not_checked |  |  |
 
 ### L2 ABF build-up package substrates (ABF film, low-CTE glass cloth, high-layer-count substrates) (`abf-substrates`)
 
@@ -1346,10 +1662,10 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | SK hynix | South Korea | KRX:000660 | unknown | not_checked | Number 2 DRAM, HBM leader |  |
 | Samsung Electronics | South Korea | KRX:005930 | unknown | not_checked | Number 1 DRAM, 38% Q3 2026 |  |
 | Micron Technology | US | NASDAQ:MU | unknown | not_checked | Number 3, about 21% Q3 2026 |  |
-| TSMC | Taiwan | TWSE/NYSE:2330 / TSM | unknown | not_checked | Foundry for base die |  |
+| TSMC | Taiwan | TWSE/NYSE:2330 / TSM | unknown | keep_flagged | Foundry for base die |  |
 | ChangXin Memory Technologies (CXMT) | China | private | unknown | not_checked | Number 4, about 9% Q3 2026 |  |
-| Nanya Technology | Taiwan | TWSE:2408 | unknown | not_checked | Small, but benefits when big three shift wafers to HBM |  |
-| Winbond Electronics | Taiwan | TWSE:2344 | unknown | not_checked | Niche; does not make HBM dies |  |
+| Nanya Technology | Taiwan | TWSE:2408 | unknown | keep_flagged | Small, but benefits when big three shift wafers to HBM |  |
+| Winbond Electronics | Taiwan | TWSE:2344 | unknown | keep_flagged | Niche; does not make HBM dies |  |
 | Fujian Jinhua Integrated Circuit | China | state_owned | unknown | not_checked |  |  |
 
 ### L2 EUV lithography (scanners, optics, light source, mask blanks, pellicles) (`euv-lithography`)
@@ -1452,11 +1768,11 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Vanguard International Semiconductor (VIS) | Taiwan | TWSE (Taiex-listed; TSMC affiliate):5347 | unknown | keep_flagged | Existing TSMC outsource partner; volume unknown |  |
 | SkyWater Technology | US | NASDAQ:SKYT | unknown | keep_flagged | Small US entrant |  |
 | ASE Technology Holding (incl. SPIL) | Taiwan | TWSE / NYSE:3711 / ASX | unknown | keep_flagged | OSAT challenger, mostly assembly rather than interposer wafers |  |
-| Amkor Technology | US (ops in Korea, Taiwan, Arizona 2028) | NASDAQ:AMKR | unknown | keep_flagged | OSAT alternative; Arizona campus production reported 2028 |  |
 | Samsung Electronics (Foundry, I-Cube) | South Korea | KRX:005930 | unknown | keep_flagged | Captive; no filing confirmation found |  |
-| Intel (Foveros / EMIB) | US | NASDAQ:INTC | unknown | keep_flagged | Alternative architecture |  |
 | Silicon Box | Singapore | private | unknown | not_checked | Private challenger, volume for AI unverified |  |
 | Nhanced Semiconductors (being acquired by Quantum Computing Inc.) | US | private | unknown | not_checked | Tiny, peripheral |  |
+| Amkor Technology | US (ops in Korea, Taiwan, Arizona 2028) | NASDAQ:AMKR | unknown | drop | OSAT alternative; Arizona campus production reported 2028 |  |
+| Intel (Foveros / EMIB) | US | NASDAQ:INTC | unknown | drop | Alternative architecture |  |
 
 ### L2 Thermo-compression bonders (TCB) and hybrid bonders for HBM stacking and chip-on-wafer (`tc-hybrid-bonders`)
 
@@ -1488,16 +1804,17 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Onto Innovation | US | NYSE:ONTO | [withheld] | keep | Leader in advanced-packaging inspection; closest to KLA among specialists | supply_agreement Leading HBM maker (unnamed)  >$240M volume agreement for Dragonfly |
-| Nova Ltd. | Israel | NASDAQ and TASE:NVMI | [withheld] | keep | Specialist, key in leading-edge logic and HBM metrology |  |
-| Camtek Ltd. | Israel | NASDAQ and TASE:CAMT | [withheld] | keep | Leading specialist in HBM/advanced-packaging inspection; sole integration facili | purchase_order Two HBM manufacturers (unnamed)  >$260M expected revenue 2026-2027 |
 | KLA Corporation | US | NASDAQ:KLAC | unknown | keep | Global leader, share estimates 53%-74% of inspection/metrology depending on sour |  |
 | ASML (HMI e-beam, YieldStar optical metrology) | Netherlands | NASDAQ/Euronext Amsterdam:ASML | unknown | keep | Number three by share estimate (~11%) |  |
 | Applied Materials | US | NASDAQ:AMAT | unknown | keep | Second largest by share estimates (9.8%-15%) |  |
+| Onto Innovation | US | NYSE:ONTO | unknown | keep | Leader in advanced-packaging inspection; closest to KLA among specialists | supply_agreement Leading HBM maker (unnamed)  >$240M volume agreement for Dragonfly |
+| Nova Ltd. | Israel | NASDAQ and TASE:NVMI | unknown | keep | Specialist, key in leading-edge logic and HBM metrology |  |
+| Camtek Ltd. | Israel | NASDAQ and TASE:CAMT | unknown | keep | Leading specialist in HBM/advanced-packaging inspection; sole integration facili | purchase_order Two HBM manufacturers (unnamed)  >$260M expected revenue 2026-2027 |
 | Lasertec Corporation | Japan | Tokyo Stock Exchange:6920 | unknown | keep_flagged | With KLA reportedly ~93% of EUV mask inspection |  |
 | Hitachi High-Tech Corporation | Japan | subsidiary | unknown | keep | Share ~7.8% estimate; strong in CD-SEM |  |
 | Tokyo Electron / Bruker / Cohu / PDF Solutions / Ebara etc. (secondary) | Japan/US | public | unknown | keep_flagged | Niche |  |
 | Korean and Taiwanese specialists (Nextin, Park Systems, Muetec, Hermes Epitek, Machvision, Utechzone) and Chinese domestic makers (Skyverse, RSIC) | KR/TW/CN | unknown | unknown | not_checked | Not verified in this research; named from prior knowledge only |  |
+| Park Systems | South Korea | KOSDAQ:140860 | unknown | not_checked |  |  |
 
 ### L2 Wet process, thinning/grinding, dispensing, laser and thermal tools for CoWoS (Taiwan supply chain) (`wet-process-grinding-equipment`)
 
@@ -1554,7 +1871,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Eugene Technology | South Korea | KOSDAQ:084370 | unknown | keep_flagged |  |  |
 | TES Co | South Korea | KOSDAQ:095610 | unknown | keep_flagged |  |  |
 | SEMES |  | subsidiary | unknown | not_checked |  |  |
-| Hanwha Semitech |  | subsidiary | unknown | not_checked |  |  |
+| Hanwha Semitech |  | subsidiary | unknown | keep_flagged |  |  |
 | Naura Technology | China | SZSE:002371 | unknown | not_checked | No.1 in China; strong domestic share |  |
 | AMEC (Advanced Micro-Fabrication Equipment) | China | SSE STAR:688012 | unknown | not_checked | No.2 in China; etch into advanced node lines |  |
 | Piotech (Tuojing) | China | SSE STAR:688072 | unknown | keep_flagged | China's leading thin-film deposition maker |  |
@@ -1563,9 +1880,9 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | ACM Research (ACM Shanghai) | US/China | NASDAQ:ACMR | unknown | not_checked | Challenger in cleaning and plating, with China-weighted revenue |  |
 | Veeco Instruments | US | NASDAQ:VECO | unknown | not_checked |  |  |
 | KLA (SPTS Technologies) |  | subsidiary | unknown | not_checked |  |  |
-| Oxford Instruments (Plasma Technology) | UK | LSE:OXIG | unknown | not_checked |  |  |
+| Oxford Instruments (Plasma Technology) | UK | LSE:OXIG | unknown | keep_flagged |  |  |
 | CVD Equipment Corp | US | NASDAQ:CVV | unknown | not_checked |  |  |
-| PVA TePla | Germany | Xetra:TPE | unknown | not_checked |  |  |
+| PVA TePla | Germany | Xetra:TPE | unknown | keep_flagged |  |  |
 | Plasma-Therm |  | private | unknown | not_checked |  |  |
 | Evatec | Switzerland | private | unknown | not_checked |  |  |
 | Scientech Corp | Taiwan | TWSE:3583 | unknown | keep_flagged |  |  |
@@ -1739,6 +2056,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Merck KGaA (EMD Electronics, Versum legacy) | Germany | XETRA:MRK | unknown | not_checked |  |  |
 | Ebara | Japan | TSE:6361 | unknown | not_checked |  |  |
 | Nitta DuPont / Fujibo / SKC / Ace Nanochem / Cabot Micro legacy (pad and slurry makers named from knowledge) |  | unknown | unknown | not_checked |  |  |
+| Merck KGaA (EMD Electronics, Versum CMP slurries) | Germany | XETRA:MRK | unknown | not_checked |  |  |
 | 3M | US | NYSE:MMM | unknown | drop |  |  |
 
 ### L3 Deposition precursors and sputter targets (tungsten, cobalt, ruthenium, hafnium, tantalum, copper and high-k precursors) (`deposition-precursors-targets`)
@@ -1778,6 +2096,14 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Umicore | Belgium | Euronext Brussels:UMI | unknown | not_checked |  |  |
 | Soulbrain Co | Korea | KOSDAQ:357780 | unknown | drop |  |  |
 | Tanaka Holdings (Tanaka Kikinzoku) | Japan | TSE:5384 | unknown | drop |  |  |
+
+### L3 Deposition, etch, and capacitor-high-aspect-ratio process tools for DRAM (`dram-deposition-etch-equipment`)
+
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Oxford Instruments (Plasma Technology) | UK | LSE:OXIG | unknown | not_checked |  |  |
+| Samco Inc | Japan | TSE:6387 | unknown | not_checked |  |  |
 
 ### L3 Electron-beam columns, multibeam sources and SEM components (`ebeam-columns-electron-sources`)
 
@@ -1854,6 +2180,8 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 |---|---|---|---|---|---|---|
 | ASML Holding (Cymer Light Sources, San Diego) | Netherlands / US | Euronext Amsterdam / NASDAQ:ASML | unknown | keep | Sole producer |  |
 | TRUMPF (TRUMPF Lasersystems for Semiconductor Manufacturing) | Germany | private | unknown | not_checked | Sole known supplier of EUV drive laser |  |
+| Cymer (ASML Holding) | United States | Euronext Amsterdam / Nasdaq:ASML | unknown | not_checked |  |  |
+| ASML (Cymer, San Diego) - source integration and collector refurbishment/cleaning | Netherlands / US | Euronext Amsterdam / Nasdaq:ASML | unknown | not_checked |  |  |
 | Carl Zeiss SMT (collector mirror, believed) | Germany | subsidiary | unknown | drop | Believed sole collector maker |  |
 | Gigaphoton (Komatsu subsidiary) | Japan | subsidiary | unknown | drop | Potential alternative source |  |
 | Coherent Corp. | US | NYSE:COHR | unknown | drop | Possible CO2 optics supplier |  |
@@ -1914,7 +2242,7 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Nanda Optoelectronic (南大光电) | China | SZSE:300346 | unknown | keep_flagged |  |  |
 | Tongcheng New Materials / Kempur (彤程新材) | China | SSE:603650 | unknown | keep_flagged |  |  |
 | Jingrui Electronic Materials (晶瑞电材) | China | SZSE:300655 | unknown | keep_flagged |  |  |
-| Entegris | US | NASDAQ:ENTG | unknown | keep_flagged |  |  |
+| Entegris | US | NASDAQ:ENTG | unknown | drop |  |  |
 
 ### L3 FC-BGA substrate equipment: laser via drilling, plating lines, vacuum laminators, direct imaging and AOI (`fc-bga-substrate-equipment`)
 
@@ -2159,6 +2487,14 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Amkor / Akoustis GDSI | US | NASDAQ:AMKR | unknown | keep_flagged |  |  |
 | Okamoto Machine Tool Works | Japan | TSE:6125 | unknown | drop |  |  |
 
+### L3 Ceramic and quartz chamber parts (electrostatic chucks, SiC rings, quartz tubes, showerheads) (`wfe-ceramic-quartz-parts`)
+
+- Constraint: Hypothesis: few qualified suppliers (NGK, Kyocera, Ferrotec, CoorsTek, Shinko, Heraeus, Tosoh) and parts are consumables that rise with wafer starts.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Tocalo Co., Ltd. | Japan | TSE:3433 | unknown | not_checked |  |  |
+
 ### L4 Precision roll-to-roll coating, drying and lamination lines for dry film (`abf-coating-lamination-equipment`)
 
 - Constraint: New plant needs clean-room coating lines; plant lead time 5-6 years reported; line builders not identified.
@@ -2232,6 +2568,21 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | EUV Tech (Martinez, California) | US | private | unknown | not_checked |  |  |
 | KLA Corporation | US | Nasdaq:KLAC | unknown | drop | Adjacent, not confirmed actinic |  |
 | Hitachi High-Tech / ASML HMI (e-beam mask and wafer inspection) |  | subsidiary | unknown | drop |  |  |
+
+### L4 Colloidal silica and ceria abrasive particles for CMP slurry (`cmp-abrasive-particles-ceria-silica`)
+
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Fujimi Incorporated | Japan | TSE:5384 | unknown | not_checked |  |  |
+
+### L4 CMP polishing tools with integrated post-CMP clean (`cmp-polishing-tools`)
+
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Ebara Corporation | Japan | TSE:6361 | unknown | not_checked |  |  |
+| Hwatsing Technology (Huahai Qingke) | China | SSE STAR:688120 | unknown | not_checked |  |  |
 
 ### L4 Carbon nanotube and polysilicon pellicle membranes and frames (`cnt-pellicle-membranes`)
 
@@ -2702,6 +3053,14 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Nichia / Phoseon (Excelitas) |  | private | unknown | not_checked |  |  |
 | Iwasaki Electric / Eye Graphics |  | TSE:6924 | unknown | drop |  |  |
 
+### L4 Plasma activation and surface-clean modules for wafer bonding (`plasma-activation-modules`)
+
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| SUSS MicroTec | Germany | XETRA:SMHN | unknown | not_checked |  |  |
+| Tokyo Electron | Japan | TSE:8035 | unknown | not_checked |  |  |
+
 ### L4 Plating, desmear and etch chemistry and plating-line tanks/rectifiers (`plating-chemistry-desmear`)
 
 - Constraint: Not found.
@@ -2756,13 +3115,13 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Shinko Electric Industries | Japan | private | unknown | not_checked |  |  |
 | Entegris, Inc. | US | NASDAQ:ENTG | unknown | not_checked |  |  |
 | Enpro Inc. (Technetics Semi) | US | NYSE:NPO | unknown | keep |  |  |
-| CVD Equipment Corp | US | NASDAQ:CVV | unknown | not_checked |  |  |
+| CVD Equipment Corp | US | NASDAQ:CVV | unknown | keep_flagged |  |  |
 | CoorsTek | US | private | unknown | not_checked |  |  |
 | Ferrotec Holdings | Japan | TSE:6890 | unknown | not_checked |  |  |
 | Shin-Etsu Quartz Products (Shin-Etsu Chemical) | Japan | subsidiary | unknown | not_checked |  |  |
 | Tosoh Corporation (Tosoh Quartz) | Japan | TSE:4042 | unknown | not_checked |  |  |
-| AGC Inc. | Japan | TSE:5201 | unknown | not_checked |  |  |
-| Tocalo Co., Ltd. | Japan | TSE:3433 | unknown | not_checked |  |  |
+| AGC Inc. | Japan | TSE:5201 | unknown | keep_flagged |  |  |
+| Tocalo Co., Ltd. | Japan | TSE:3433 | unknown | keep_flagged |  |  |
 | Maruwa Co., Ltd. | Japan | TSE:5344 | unknown | not_checked |  |  |
 | Krosaki Harima Corp. | Japan | TSE:5352 | unknown | not_checked |  |  |
 | Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | not_checked |  |  |
@@ -2806,6 +3165,8 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | ACM Research |  | NASDAQ:ACMR | unknown | keep |  |  |
 | Suzhou Jingtuo Semiconductor Technology |  | private | unknown | not_checked |  |  |
 | SUSS MicroTec |  | XETRA:SMHN | unknown | keep_flagged |  |  |
+| Kingsemi (Hefei Kingsemi / Shenyang) | China | SSE STAR:688037 | unknown | not_checked |  |  |
+| Tazmo | Japan | TSE:6266 | unknown | not_checked |  |  |
 
 ### L4 Photo-acid generators, specialty acrylate/hydroxystyrene monomers and polymer resins for resists (`resist-photoacid-generators-monomers`)
 
@@ -3112,6 +3473,15 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | SGL Carbon SE | Germany | XETRA:SGL | unknown | drop |  |  |
 | Graphite India Ltd | India | NSE:GRAPHITE | unknown | drop |  |  |
 
+### L5 High-purity quartz sand / fused silica feedstock and silicon metal powder (`high-purity-quartz-silica-feed`)
+
+- Constraint: Chain already maps Sibelco, The Quartz Corp and Jiangsu Pacific Quartz. Low-uranium and thorium feed is the real limit (hypothesis).
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Graphene & Solar Technologies Ltd (Ausquartz) | US / Australia | OTC:GSTX | unknown | not_checked |  |  |
+| Jiangsu Pacific Quartz (Shiying Gufen) | China | SSE:603688 | unknown | not_checked |  |  |
+
 ### L5 HPQ purification lines (acid leach, hot chlorination, magnetic and optical sorting) (`hpq-processing-equipment`)
 
 - Constraint: Not researched; mostly custom plants.
@@ -3130,6 +3500,14 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 | Sibelco; The Quartz Corp; Shin-Etsu Quartz; Heraeus; Momentive |  | private | unknown | not_checked |  |  |
 | Binder+Co AG | Austria | Vienna:BNDR | unknown | drop |  |  |
 
+### L5 Precision servo motors and encoders (Japanese) for scanners and tools (`precision-servo-motors-encoders`)
+
+- Constraint: Parent node cites tool lead time rise to about 30 months from Japanese motor and servo shortage (hypothesis, ETNews via TrendForce)
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Minebea Mitsumi | Japan | TSE:6479 | unknown | not_checked |  |  |
+
 ### L5 Spruce Pine pegmatite quartz ore and beneficiation (flotation, acid leach, hot chlorination) (`spruce-pine-hpq-ore`)
 
 - Constraint: Near single-region source for semiconductor-grade sand; two producers; Helene shut both in 2024 (hypothesis from press).
@@ -3141,10 +3519,10 @@ Where it is hard to expand: single or near-single sources (TSMC CoWoS, ASML/Zeis
 |---|---|---|---|---|---|---|
 | Sibelco | Belgium / US | private | unknown | not_checked | Dominant semiconductor-grade source (hypothesis) |  |
 | The Quartz Corp | US / Norway | private | unknown | not_checked |  |  |
-| Jiangsu Pacific Quartz (Shiying Gufen) | China | SSE:603688 | unknown | not_checked |  |  |
-| Ferroglobe PLC | UK | NASDAQ:GSM | unknown | not_checked |  |  |
+| Jiangsu Pacific Quartz (Shiying Gufen) | China | SSE:603688 | unknown | keep_flagged |  |  |
 | Graphene & Solar Technologies Ltd (Ausquartz) | US / Australia | OTC:GSTX | unknown | keep_flagged |  |  |
 | Lianyungang Southeast Quartz | China | private | unknown | not_checked |  |  |
+| Ferroglobe PLC | UK | NASDAQ:GSM | unknown | drop |  |  |
 
 ### L5 Synthetic silica (SiCl4 / sol-gel) for crucible inner layers (`synthetic-fused-silica-feed`)
 
@@ -3178,7 +3556,7 @@ Claims by class: management_projection 3, hypothesis 8 | priority high
 
 1. **Product**: Automatic test equipment (SoC testers), probe cards and wafer probers, test handlers, burn-in systems and system-level-test (SLT) cells, plus the outsourced test service run on them
 2. **Demand growth to 2030**: Not found as a stated 2030 figure. Advantest plans SoC tester output of at least 5,000 units a year by March 2027, up from 3,000 in July 2025, with a mid-term plan to 7,500 and later 10,000 (about 3x on 2025 base). (Company capacity plan reported via search snippet; a second-hand estimate puts the 2025 tester market at about 9.0B USD, up 50%. Not opened.) [management_projection] <https://www.bloomberg.com/news/articles/2026-01-28/advantest-rushes-to-boost-ai-chip-tester-capacity-to-meet-demand>
-3. **Makers**: 14 makers: 2 keep, 2 keep_flagged, 10 not_checked; listed: Advantest (TSE:6857), Teradyne (Nasdaq:TER), FormFactor (Nasdaq:FORM), Cohu (Nasdaq:COHU), Aehr Test Systems (Nasdaq:AEHR), inTEST Corp (NYSE American:INTT)
+3. **Makers**: 14 makers: 3 keep, 3 keep_flagged, 8 not_checked; listed: Advantest (TSE:6857), Teradyne (Nasdaq:TER), FormFactor (Nasdaq:FORM), Cohu (Nasdaq:COHU), Aehr Test Systems (Nasdaq:AEHR), inTEST Corp (NYSE American:INTT)
 4. **Capacity**: Advantest SoC testers: about 3,000/yr (Jul 2025) rising to at least 5,000/yr by Mar 2027. Other makers' capacity unknown. (Search summary of Advantest statements; not read in a primary document.) [management_projection] <https://apps.digitimes.com/news/a20260129PD222/advantest-soc-ic-inspection-equipment-capacity-2027.html>
 5. **Capacity expansions**: Advantest; SoC tester capacity from 3,000 to 5,000+ per year; adds +2,000 testers/yr; by March 2027; announced [management_projection] <https://apps.digitimes.com/news/a20260129PD222/advantest-soc-ic-inspection-equipment-capacity-2027.html>; Micronics Japan (TSE:6871); Expanded memory probe card production capacity; adds not stated; 2026; under_construction [hypothesis] <https://finance.matsui.co.jp/news/574963/index>
 6. **Qualification and lead times**: Test programs and device-interface boards are written for one tester platform and qualified with each chip customer; probe cards are custom per die design and must be approved by the chip maker and foundry/OSAT; HBM and large-package probing needs high-frequency, high-current, thermally stable contact. Lead time for testers and probe cards not found.; lead time Unknown (testers reportedly capacity-limited, see shortage evidence) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm>
@@ -3193,7 +3571,7 @@ Claims by class: verified 1, management_projection 1, hypothesis 14 | priority h
 
 1. **Product**: Packaged 2.5D accelerator modules: silicon (or RDL/bridge-based) interposer wafers with TSVs and multi-layer fine-pitch wiring, with compute and HBM dies attached by micro-bump chip-on-wafer bonding with underfill, then bonded to a large ABF organic substrate (CoWoS-S silicon interposer, CoWoS-R RDL, CoWoS-L local-silicon-interconnect bridges). Interposer sizes are multiples of the reticle (about 3.3x to 5.5x and rising). Alternatives with the same function are Intel EMIB/EMIB-T and Samsung I-Cube.
 2. **Demand growth to 2030**: Reported CoWoS-class capacity roughly 70k wafers/month (wpm) end-2025 to about 120-140k wpm end-2026, with 260k wpm targeted by end-2028 (about 3.7x in three years); OSAT partners add about 50-60k wpm. Demand is reportedly still about 10-20% above supply. Nvidia alone reportedly booked about 800-850k CoWoS wafers for 2026. (Taiwanese and industry press and analyst estimates. TSMC does not publish CoWoS wafer capacity. Estimates vary (115k, 125k, 130k, 140k for end-2026), so a range is shown. The 2030 figure is an extrapolation and has no direct source.) [hypothesis] <https://trendforce.com/news/2026/09/14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028>
-3. **Makers**: 7 makers: 3 keep, 4 keep_flagged; listed: TSMC (Taiwan Semiconductor Manufacturing Co.) (TWSE / NYSE:2330.TW / TSM), Amkor Technology (Nasdaq:AMKR), ASE Technology Holding (includes SPIL) (TWSE / NYSE:3711.TW / ASX), Siliconware Precision Industries (SPIL) (subsidiary), Intel Foundry (EMIB / EMIB-T / Foveros) (Nasdaq:INTC), Samsung Electronics (I-Cube, X-Cube) (KRX:005930.KS)
+3. **Makers**: 8 makers: 3 keep, 4 keep_flagged, 1 not_checked; listed: TSMC (Taiwan Semiconductor Manufacturing Co.) (TWSE / NYSE:2330.TW / TSM), Amkor Technology (Nasdaq:AMKR), ASE Technology Holding (includes SPIL) (TWSE / NYSE:3711.TW / ASX), Siliconware Precision Industries (SPIL) (subsidiary), Intel Foundry (EMIB / EMIB-T / Foveros) (Nasdaq:INTC), Samsung Electronics (I-Cube, X-Cube) (KRX:005930.KS)
 4. **Capacity**: TSMC in-house about 70k wpm end-2025, about 115-140k wpm end-2026 (estimates); plus about 50-60k wpm via OSAT partners; combined near 200k wpm per press. Intel EMIB-T projected at 15-20k CoWoS-equivalent wpm in 2027. (All figures are press and analyst estimates. No primary filing states wafers per month. TSMC's 20-F confirms it offers CoWoS and SoIC services but gives no capacity number.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm>
 5. **Capacity expansions**: TSMC; Total 2026 capex guided at US$52-56 billion; a large share goes to leading-edge and advanced packaging (CoWoS AP7 in Chiayi, Arizona packaging). The packaging share is not stated in the filing.; adds CoWoS to about 130k wpm end-2026 and about 260k wpm end-2028 (press); capex US$52-56 billion total 2026 (all uses); 2026-2028; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm>; ASE / SPIL; Building their own chip-on-wafer lines and taking outsourced CoW work from TSMC, partly backed by AMD per reports; adds OSAT CoWoS-class about 50-60k wpm (press); capex unknown; 2026-2027; under_construction [hypothesis] <https://www.trendforce.com/news/2026-08-05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/>; Amkor; Advanced packaging expansion including a US facility in Arizona (not verified in this run); adds unknown; capex unknown; unknown; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm>; Intel Foundry; EMIB-T packaging scale-up as an alternative to CoWoS; adds 15-20k CoWoS-equivalent wpm in 2027, 40-45k in 2028 (analyst projection); capex unknown; 2027-2028; announced [hypothesis] <https://wccftech.com/report-tsmc-to-double-cowos-capacity-by-2028-as-ai-chip-shortage-spills-over-to-rivals/>
 6. **Qualification and lead times**: Each accelerator design is co-engineered with TSMC (interposer layout, bump map, HBM placement, thermal and warpage simulation, known-good-die test). Moving a design to another package house means requalifying the full stack (interposer, substrate, underfill, reliability). TSMC licenses WoS (back end) to Amkor, SPIL and ASE, and is now reportedly outsourcing more chip-on-wafer (CoW) front-end steps. Tool qualification of bonders and inspection tools at TSMC is lengthy.; lead time Equipment: 7-9 months from order to shipment per Taiwanese press (Digitimes); Unimicron's chairman says some key equipment has stretched to up to 30 months; thermo-compression bonders commonly cited at 12-18 months. A new CoWoS fab (AP7/Arizona) takes about 2 years to build. [hypothesis] <https://trendforce.com/news/2026/10/20/news-unimicron-warns-of-ic-substrate-crunch-up-to-30-month-equipment-lead-times-20-material-gap-in-2027>
@@ -3223,7 +3601,7 @@ Claims by class: verified 4, management_projection 1, hypothesis 6 | priority hi
 
 1. **Product**: Processed 300 mm silicon wafers carrying the compute die at 5/4 nm (N4), 3 nm (N3) and, from late 2025, 2 nm (N2) class logic processes, using EUV lithography for the critical layers. Delivered as finished wafers (large reticle-size dies, roughly 800 mm2 for flagship GPUs) to the packager/test house, with known-good-die yield and low defect density.
 2. **Demand growth to 2030**: Strong but not quantified from a primary source in this pass. Reported: Goldman Sachs expects data-center AI chips to exceed 40% of TSMC revenue by 2029; Morgan Stanley expects TSMC to lift its AI foundry growth outlook to 60-75%. TSMC says 2025 revenue grew 31.6% on advanced-node mix and wafer shipments and plans capex focused on N2/N3. (Analyst figures relayed by trade press; TSMC's own 2030 CAGR target not found in the one search allowed.) [hypothesis] <https://www.trendforce.com/news/2026/01/15/news-tsmc-flags-significantly-higher-capex-over-next-3-years-arizona-4th-fab-packaging-site-in-works/>
-3. **Makers**: 5 makers: 5 not_checked; listed: Taiwan Semiconductor Manufacturing Company (TSMC) (TWSE / NYSE:2330 / TSM), Samsung Foundry (Samsung Electronics) (KRX:005930), Intel Foundry (Intel) (NASDAQ:INTC), SMIC (Semiconductor Manufacturing International Corp) (HKEX / SSE STAR:0981.HK / 688981.SS)
+3. **Makers**: 6 makers: 1 keep_flagged, 5 not_checked; listed: Taiwan Semiconductor Manufacturing Company (TSMC) (TWSE / NYSE:2330 / TSM), Samsung Foundry (Samsung Electronics) (KRX:005930), Intel Foundry (Intel) (NASDAQ:INTC), SMIC (Semiconductor Manufacturing International Corp) (HKEX / SSE STAR:0981.HK / 688981.SS), TSMC (TWSE/NYSE:2330 / TSM)
 4. **Capacity**: TSMC total capacity exceeded 17 million 12-inch-equivalent wafers in 2025 (all nodes, not only leading edge). Reported N2 target about 90,000 wafer starts per month by end-2026 (press, unconfirmed). Split by node for N4/N3 not found. (Total from TSMC 20-F (verified); N2 figure from press report.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm>
 5. **Capacity expansions**: TSMC; 2026 capex focus on N2 and N3 capacity incl. Fab 20, 21, 22 expansion; advanced packaging Fab 24; capex Guided USD 52-56 bn initially, later reported raised to USD 56-64 bn (press); 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm>; TSMC; 2 nm entered volume production; 2025; completed [verified] <https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm>
 6. **Qualification and lead times**: Chip designer must license the foundry PDK, design to the node's rules, tape out masks, run test chips and risk production, then qualify yield and reliability. New design on a new foundry typically takes 1-2 years (map hypothesis); first-wafer-to-product at a node is roughly 3 months of cycle time per lot.; lead time About 3 months wafer cycle time; capacity booked a year or more ahead; new fab 2-3 years from groundbreaking. [hypothesis] <https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm>
@@ -3253,7 +3631,7 @@ Claims by class: verified 3, hypothesis 6 | priority high
 
 1. **Product**: Processed 300 mm DRAM wafers on 1-alpha/1-beta/1-gamma (1b/1c-class) nodes with EUV layers, yielding known-good DRAM core dies (16-24 Gb) and, for HBM4, a logic base die on an advanced CMOS or foundry logic node.
 2. **Demand growth to 2030**: Not quantified from a verified source. Counterpoint (via search snippet) says Q3 2026 DRAM revenue rose nearly 5x year on year, approaching $200B annualised; HBM is the fastest-growing segment. No sourced 2030 figure found. (Single search snippet; industry forecasts of HBM TAM through 2030 not checked (search budget used).) [hypothesis] <https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b>
-3. **Makers**: 8 makers: 8 not_checked; listed: SK hynix (KRX:000660), Samsung Electronics (KRX:005930), Micron Technology (NASDAQ:MU), TSMC (TWSE/NYSE:2330 / TSM), Nanya Technology (TWSE:2408), Winbond Electronics (TWSE:2344)
+3. **Makers**: 8 makers: 3 keep_flagged, 5 not_checked; listed: SK hynix (KRX:000660), Samsung Electronics (KRX:005930), Micron Technology (NASDAQ:MU), TSMC (TWSE/NYSE:2330 / TSM), Nanya Technology (TWSE:2408), Winbond Electronics (TWSE:2344)
 4. **Capacity**: Total HBM-grade DRAM wafer capacity not found. DRAM revenue share Q3 2026 (Counterpoint): Samsung 38%, SK hynix 29%, Micron 21%, CXMT 9%. (Revenue share used as a proxy; wafer-start capacity by maker not verified.) [hypothesis] <https://eetimes.itmedia.co.jp/ee/spv/2611/10/news019.html>
 5. **Capacity expansions**: Micron; Shipping 1-gamma, its first EUV DRAM node, since 2025; HBM4 36GB 12-high in volume production in 2026 on 1-beta with in-house base die.; adds unknown; capex unknown; 2025-2026; completed [verified] <https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm>; Veeco / memory customers; Veeco says it is production tool of record at a Tier 1 HBM customer accelerating investments in 2026 (evidence of HBM capex).; adds unknown; capex unknown; 2026; announced [verified] <https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm>
 6. **Qualification and lead times**: A new DRAM node must be yield-qualified internally, then each HBM generation must pass customer qualification (Nvidia, AMD, Google, Broadcom ASIC customers) on the stacked product; base die must meet JEDEC HBM4 interface and thermal specs. Lead time to build a new fab is multi-year (industry knowledge).; lead time 2-4 years for a new fab shell plus tool install and ramp (hypothesis). [hypothesis] <https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm>
@@ -3328,7 +3706,7 @@ Claims by class: verified 6, hypothesis 7 | priority high
 
 1. **Product**: Passive (or lightly active) silicon wafers, 300 mm, built on mature-node (roughly 65 nm and coarser design rules) BEOL-style processing: 3 to 6 fine-pitch copper damascene RDL layers (sub-micron line/space), TSVs (roughly 5 to 10 micron diameter, high aspect ratio, copper-filled), micro-bumps/C4 pads, optionally deep-trench capacitors; reticle-stitched to interposer sizes of about 2x to 3.3x reticle (about 1,700 to 2,700 mm2 and beyond), then thinned and TSV-revealed. Organic RDL interposers (fan-out, CoWoS-R) and silicon bridges (CoWoS-L, EMIB) are variants.
 2. **Demand growth to 2030**: Unknown directly. Interposer wafer demand tracks CoWoS-class output, which trade press says could roughly double again by 2028 (TSMC CoWoS capacity reported heading toward 130-140k wafers per month by end-2026). Interposer area per accelerator is also growing (larger reticle multiples), so wafer demand grows faster than accelerator units. No interposer-specific forecast found. (Inferred from CoWoS capacity reports; each CoWoS-S package consumes interposer area, so interposer wafers scale with CoWoS wafers. Search snippet only, not opened.) [hypothesis] <https://wccftech.com/report-tsmc-to-double-cowos-capacity-by-2028-as-ai-chip-shortage-spills-over-to-rivals/>
-3. **Makers**: 11 makers: 3 keep, 6 keep_flagged, 2 not_checked; listed: TSMC (TWSE / NYSE:2330 / TSM), United Microelectronics Corp (UMC) (TWSE / NYSE:2303 / UMC), GlobalFoundries (NASDAQ:GFS), Vanguard International Semiconductor (VIS) (TWSE (Taiex-listed; TSMC affiliate):5347), SkyWater Technology (NASDAQ:SKYT), ASE Technology Holding (incl. SPIL) (TWSE / NYSE:3711 / ASX)
+3. **Makers**: 9 makers: 3 keep, 4 keep_flagged, 2 not_checked; listed: TSMC (TWSE / NYSE:2330 / TSM), United Microelectronics Corp (UMC) (TWSE / NYSE:2303 / UMC), GlobalFoundries (NASDAQ:GFS), Vanguard International Semiconductor (VIS) (TWSE (Taiex-listed; TSMC affiliate):5347), SkyWater Technology (NASDAQ:SKYT), ASE Technology Holding (incl. SPIL) (TWSE / NYSE:3711 / ASX)
 4. **Capacity**: No interposer-specific capacity figure found. Proxy: total CoWoS capacity reported at about 120-140k wafers per month at TSMC by end-2026, plus OSAT additions of 50-60k, near 200k per month industry-wide (June 2026 report). One interposer wafer is roughly needed per CoWoS-S wafer-equivalent, but larger interposers mean fewer packages per wafer, so this is not a unit count. UMC, VIS and GF volumes unknown; GF Malta ramp starts H1 2028. (Search-result summary of TrendForce and Digitimes capacity estimates; not primary sources.) [hypothesis] <https://www.trendforce.com/news/2026-08-05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/>
 5. **Capacity expansions**: GlobalFoundries; US-based silicon interposer production for TSMC CoWoS at Malta, NY, $2B multi-year manufacturing agreement (reported five-year initial term, framework for further expansion); adds Unknown; capex Contract value $2 billion (revenue to GF, not capex). GF capex not stated here.; Agreement October 2026; volume ramp reported H1 2028; announced [verified] <https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/globalfoundries3q2026earni.htm>; UMC; 2.5D Si interposer with deep trench capacitors shipped to major customers; active TSV-middle interposer in customer validation; adds Unknown; capex Unknown; 2025-2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm>; SkyWater Technology; Florida fab (acquired from Infineon-era Osceola site) adds interposer technology licensed from IMEC, aimed at US advanced packaging; adds Unknown; capex Unknown; 2025; announced [verified] <https://www.sec.gov/Archives/edgar/data/1819974/000181997425000010/skyt-20241229.htm>
 6. **Qualification and lead times**: Design-specific: each interposer is tied to a customer package (GPU plus HBM layout), so a second source must reproduce the same wiring masks, TSV and micro-bump geometry and then pass chip-on-wafer assembly yield and reliability (thermal cycling, warpage) with TSMC. UMC says its 2.5D interposer wafers are shipping to major customers and its active interposer is still being validated with multiple customers. GF is a subcontractor making customer-specific designs for TSMC, not a free-standing merchant.; lead time Not stated in sources. GF deal signed October 2026 with volume ramp expected H1 2028, implying about 18 to 24 months from contract to volume (from trade press). Qualification time unknown. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/globalfoundries3q2026earni.htm>
@@ -3358,7 +3736,7 @@ Claims by class: verified 2, hypothesis 7, unknown 1 | priority high
 
 1. **Product**: Production inspection and metrology systems: brightfield/darkfield patterned-wafer defect inspectors (DUV/broadband), e-beam inspection and CD-SEM review tools, optical CD (scatterometry) and film thickness metrology, overlay metrology, actinic and non-actinic mask/blank inspectors, and advanced-packaging 2D/3D inspection and metrology (bumps, hybrid bond, TSV, void). Delivered as cleanroom tools with embedded defect-classification software and fab-wide data analytics; roughly 20-23% of vendor revenue is recurring service.
 2. **Demand growth to 2030**: Market above $18B in 2025 after about 15% growth; KLA guides process control systems to grow more than 20% in 2026; Onto guides about 30% revenue growth in 2026; Camtek sees HBM/advanced-packaging inspection TAM above $2B in 2027. No 2030 figure found. (Yole figure and company guidance came from web-search snippets, not opened documents. Direction (process-control intensity rising faster than WFE) is consistent across sources. Camtek 20-F states AI-related products (~50% of its revenue) drive its expected growth.) [hypothesis] <https://www.yolegroup.com/press-release/15-in-2025-metrology-inspection-accelerate-semiconductor-innovation/>
-3. **Makers**: 10 makers: 7 keep, 2 keep_flagged, 1 not_checked; listed: KLA Corporation (NASDAQ:KLAC), ASML (HMI e-beam, YieldStar optical metrology) (NASDAQ/Euronext Amsterdam:ASML), Applied Materials (NASDAQ:AMAT), Onto Innovation (NYSE:ONTO), Nova Ltd. (NASDAQ and TASE:NVMI), Camtek Ltd. (NASDAQ and TASE:CAMT)
+3. **Makers**: 11 makers: 7 keep, 2 keep_flagged, 2 not_checked; listed: KLA Corporation (NASDAQ:KLAC), ASML (HMI e-beam, YieldStar optical metrology) (NASDAQ/Euronext Amsterdam:ASML), Applied Materials (NASDAQ:AMAT), Onto Innovation (NYSE:ONTO), Nova Ltd. (NASDAQ and TASE:NVMI), Camtek Ltd. (NASDAQ and TASE:CAMT)
 4. **Capacity**: No unit capacity published. Production is low-volume, build-to-order assembly of a few hundred to low thousands of tools per year across vendors. Market value is roughly $18B+ (2025). (Vendors do not disclose unit output. Camtek states its sole integration facility for most lines is in northern Israel (single-site concentration).) [unknown] <https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm>
 5. **Capacity expansions**: Camtek; Acquired FRT (metrology, advanced packaging and SiC) to extend 3D metrology; no specific capacity expansion capex found; completed [verified] <https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm>
 6. **Qualification and lead times**: Tool must be qualified in the fab's process of record: matched sensitivity and capture rate on the customer's defect-of-interest, recipe matching tool-to-tool, integration with fab MES and yield software. Advanced-packaging tools are qualified per OSAT/HBM maker (e.g. Dragonfly G5 qualified at a 2.5D logic and an HBM customer). Customers (TSMC alone >10% of KLA revenue) co-develop for node transitions.; lead time Not found in filings; typical new-node evaluation 6-18 months plus tool delivery of several months (hypothesis). KLA warns supplier sole-source parts and lead times can lengthen. [hypothesis] <https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm>
@@ -3388,7 +3766,7 @@ Claims by class: hypothesis 9, unknown 1 | priority high
 
 1. **Product**: Production-grade, automated single-wafer and batch process tools for 300 mm wafers: CVD/PECVD/ALD and PVD thin-film deposition chambers, electroplating, plasma etch (conductor, dielectric, high-aspect-ratio and atomic-layer etch), CMP polishers with post-CMP clean, single-wafer and batch wet clean, and furnaces/anneal. Each tool is a vacuum or wet platform with chambers, robots, gas/chemical delivery, RF power and software, qualified on a customer's specific process recipe to atomic-level uniformity and defect specs.
 2. **Demand growth to 2030**: Total wafer fab equipment (WFE) market grows from about $115-120B (2025, hypothesis) to roughly $144B in 2026 and about $200B by 2028 per SEMI's mid-2026 outlook; deposition and etch are about 40-45% of WFE (hypothesis from supplier mix). A 2030 figure was not found; extrapolation is hypothesis. (SEMI forecast snippets (search result, not opened): WFE +23.1% to $143.9B in 2026, +21.8% in 2027, +14.1% in 2028 to $200B; earlier Dec 2025 SEMI forecast was lower ($135B in 2027). Lam guided 2026 WFE about $140B with upside bias. Lam's own 10-Q lists risk 'growth of deposition and etch intensity' as a driver.) [hypothesis] <https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports>
-3. **Makers**: 36 makers: 3 keep, 16 keep_flagged, 17 not_checked; listed: Applied Materials (NASDAQ:AMAT), Lam Research (NASDAQ:LRCX), Tokyo Electron (TSE:8035), ASM International (Euronext Amsterdam:ASM), Kokusai Electric (TSE:6525), Ebara Corporation (TSE:6361)
+3. **Makers**: 36 makers: 3 keep, 19 keep_flagged, 14 not_checked; listed: Applied Materials (NASDAQ:AMAT), Lam Research (NASDAQ:LRCX), Tokyo Electron (TSE:8035), ASM International (Euronext Amsterdam:ASM), Kokusai Electric (TSE:6525), Ebara Corporation (TSE:6361)
 4. **Capacity**: Not published by tool makers; industry is built to order. Order of magnitude: the three leaders ship thousands of chambers per year; no verified unit capacity found. Lead constraint is subsystem supply, not final assembly. (Tool makers do not disclose unit capacity. Ichor 10-K says five companies account for over 70% of all WFE revenues (verified, concentration only).) [unknown] <https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm>
 5. **Capacity expansions**: Lam Research / Applied Materials / Tokyo Electron; Expanded manufacturing and R&D sites (Lam Malaysia, Applied EPIC Center in Silicon Valley, TEL new Miyagi/Kumamoto plants) to meet higher WFE spending; details from memory, not verified in this pass; unknown [hypothesis] <https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm>; Mixed (SEMI); WFE spend forecast raised through 2028 to about $200B, which is the demand signal behind expansions; announced [hypothesis] <https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports>
 6. **Qualification and lead times**: A new tool or chamber is qualified step-by-step on the customer's own process: process-of-record recipe transfer, film/etch uniformity, particle and defect counts, matching across chambers, then high-volume reliability (mean time between cleans, uptime). A new supplier typically wins a single non-critical layer first. Leading-edge logic/DRAM adoption is a multi-year, tool-by-tool design win.; lead time Tool order-to-delivery roughly 6-12 months (hypothesis); process qualification 1-3 years for a new layer at a new supplier (hypothesis). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm>
@@ -3508,7 +3886,7 @@ Claims by class: hypothesis 3, unknown 1 | priority medium
 
 1. **Product**: Chemical-mechanical planarization consumables: ultra-pure slurries (water with nano-abrasive particles of silica, ceria or alumina plus oxidisers and inhibitors), polyurethane polishing pads (plus pad conditioner discs), and post-CMP cleaning chemistries, qualified per fab and per process step (oxide/STI, tungsten, copper, barrier, hybrid-bond dielectric, silicon interposer RDL).
 2. **Demand growth to 2030**: Unknown for this node; third-party market reports put CMP slurry at about USD 2.6B in 2025 rising to about USD 5.1B in 2034 (roughly 7-8% a year). Growth above wafer volume is driven by more CMP steps per chip (advanced logic, HBM, 3D NAND, hybrid bonding). (Search snippets of paid market-research reports; not opened or verified.) [hypothesis] <https://www.fortunebusinessinsights.com/cmp-slurry-market-115384>
-3. **Makers**: 13 makers: 2 keep, 6 keep_flagged, 5 not_checked; listed: Entegris (incl. former CMC Materials) (NASDAQ:ENTG), DuPont / Qnity Electronics (CMP pads and slurries, Electronics spin-off) (NYSE:Q), Fujimi Incorporated (TSE:5384), Resonac Holdings (ex Hitachi Chemical / Showa Denko) (TSE:4004), Fujifilm Holdings (Fujifilm Electronic Materials) (TSE:4901), AGC Inc. (TSE:5201)
+3. **Makers**: 14 makers: 2 keep, 6 keep_flagged, 6 not_checked; listed: Entegris (incl. former CMC Materials) (NASDAQ:ENTG), DuPont / Qnity Electronics (CMP pads and slurries, Electronics spin-off) (NYSE:Q), Fujimi Incorporated (TSE:5384), Resonac Holdings (ex Hitachi Chemical / Showa Denko) (TSE:4004), Fujifilm Holdings (Fujifilm Electronic Materials) (TSE:4901), AGC Inc. (TSE:5201)
 4. **Capacity**: Unknown. No maker publishes slurry or pad capacity; supply is consumables made to order near fabs, not a capacity-limited commodity. (No source found.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Per-fab, per-process-step qualification of slurry, pad and cleaner as a matched set: defect (scratch) rates, removal rate, uniformity, particle size distribution (large-particle count), metal contamination, lot-to-lot consistency; typically 6-18 months at leading nodes, longer for new chemistries. Local supply and blending near fabs is often required.; lead time Qualification typically 6-18 months (hypothesis, general industry knowledge). [hypothesis]
@@ -3583,7 +3961,7 @@ Claims by class: verified 1, hypothesis 6, unknown 1 | priority high
 
 1. **Product**: Production EUV source module for ASML NXE/EXE scanners: CO2 drive laser (pulsed, tens of kW amplifier chain, seed laser and pre-pulse laser), beam transport, tin droplet generator, vacuum vessel with hydrogen buffer gas, and normal-incidence multilayer (Mo/Si) collector mirror with debris mitigation. Output about 250-600 W of 13.5 nm light at intermediate focus today.
 2. **Demand growth to 2030**: Source output is rising from about 600 W (current highest industrial) towards 1,000 W (demonstrated as a proof of concept in early 2026), with a stated path to 1,500-2,000 W. Reported ASML aim: up to ~50% more chips per machine by 2030 (about 330 wafers per hour). Unit demand scales with EUV scanner shipments, which are not quantified here. (Trade press coverage of the Feb 2026 ASML announcement. Details differ between outlets (pulse scheme, 330 wph figure). Not read from an ASML primary document. ASML 20-F for FY2024 (verified) states it is further increasing EUV source power to meet customer dose needs, but gives no figures.) [hypothesis] <https://www.techpowerup.com/346671/asml-boosts-euv-power-to-1-000w-for-better-yields-and-lower-chip-costs>
-3. **Makers**: 2 makers: 1 keep, 1 not_checked; listed: ASML Holding (Cymer Light Sources, San Diego) (Euronext Amsterdam / NASDAQ:ASML)
+3. **Makers**: 4 makers: 1 keep, 3 not_checked; listed: ASML Holding (Cymer Light Sources, San Diego) (Euronext Amsterdam / NASDAQ:ASML), Cymer (ASML Holding) (Euronext Amsterdam / Nasdaq:ASML), ASML (Cymer, San Diego) - source integration and collector refurbishment/cleaning (Euronext Amsterdam / Nasdaq:ASML)
 4. **Capacity**: Unknown. One source per scanner; output is tied to ASML EUV scanner shipments. No published source or laser capacity figures found. (No source states annual source or CO2 laser build capacity. Capacity is effectively ASML's scanner output plus TRUMPF laser output.) [unknown]
 5. **Capacity expansions**: ASML (Cymer, San Diego); 1,000 W source proof of concept tested at San Diego research facility in 2025; industrialisation into NXE/EXE roadmaps pending; Announced Feb 2026; product timing unknown (reports say by 2030); announced [hypothesis] <https://www.techpowerup.com/346671/asml-boosts-euv-power-to-1-000w-for-better-yields-and-lower-chip-costs>
 6. **Qualification and lead times**: Not a merchant product: sources are co-developed with ASML and qualified inside the scanner. Requirements include dose stability, 24/7 uptime, collector lifetime and tin debris control. The CO2 laser supplier is locked in by years of joint development (hypothesis). Typical new-supplier qualification multiple years (hypothesis).; lead time Unknown; multi-year for any new source or laser supplier (hypothesis). [hypothesis]
@@ -3628,7 +4006,7 @@ Claims by class: hypothesis 10, unknown 1 | priority high
 
 1. **Product**: Chemically amplified and metal-oxide EUV resists; ArF immersion/dry and KrF resists; underlayers and anti-reflective coatings; developers (TMAH) and rinses; semiconductor-grade (SEMI G4/G5, ppt-level metals) acids, solvents, peroxide and ammonia. Liquids shipped in ultra-clean filtered packaging.
 2. **Demand growth to 2030**: Not found as a verified figure. Qualitative: EUV layer counts rise with N3/N2 logic and 1b/1c DRAM; Japanese suppliers are adding capacity (JSR metal-oxide resist ramp, Shin-Etsu Isesaki plant, TOK Korea plant). (Search snippets only; no quantified 2030 forecast read.) [unknown] <https://www.techpowerup.com/342676/japan-ramps-up-photoresist-and-mor-capacity-for-2-nm-euv-lithography>
-3. **Makers**: 12 makers: 3 keep, 8 keep_flagged, 1 not_checked; listed: Tokyo Ohka Kogyo (TOK) (TSE:4186), Shin-Etsu Chemical (Shin-Etsu MicroSi) (TSE:4063), Sumitomo Chemical (TSE:4005), Fujifilm Electronic Materials (subsidiary), DuPont (Rohm and Haas Electronic Materials) (NYSE:DD), Merck KGaA / EMD Electronics (AZ Electronic Materials) (XETRA:MRK)
+3. **Makers**: 11 makers: 3 keep, 7 keep_flagged, 1 not_checked; listed: Tokyo Ohka Kogyo (TOK) (TSE:4186), Shin-Etsu Chemical (Shin-Etsu MicroSi) (TSE:4063), Sumitomo Chemical (TSE:4005), Fujifilm Electronic Materials (subsidiary), DuPont (Rohm and Haas Electronic Materials) (NYSE:DD), Merck KGaA / EMD Electronics (AZ Electronic Materials) (XETRA:MRK)
 4. **Capacity**: Global capacity not found. Maker data points: Nanda Optoelectronic ArF resist design capacity about 50 t/yr; Tongcheng (Kempur) Shanghai semiconductor resist total about 1,000 t; Dinglong 300 t line started March 2026 (per Chinese press). (Chinese-language press snippets; tonnage definitions differ by source and one source conflicts with another on Nanda.) [hypothesis] <https://finance.eastmoney.com/a/202609243883866719.html>
 5. **Capacity expansions**: JSR (Inpria); Taiwan photoresist plant via JV with Wah Lee and LCY; first production-scale metal-oxide resist facility ramping in South Korea; capex unknown; 2025-2026; under_construction [hypothesis] <https://www.tomshardware.com/tech-industry/jsr-builds-first-taiwan-photoresist-plant-as-japanese-materials-makers-race-to-embed-next-to-tsmc>; Shin-Etsu Chemical; New photoresist facility at Isesaki, Gunma; capex JPY 83 billion (press); unknown; announced [hypothesis] <https://www.techpowerup.com/342676/japan-ramps-up-photoresist-and-mor-capacity-for-2-nm-euv-lithography>; Tokyo Ohka Kogyo; Photoresist plant in South Korea; capex JPY 20 billion (press); unknown; announced [hypothesis] <https://www.techpowerup.com/342676/japan-ramps-up-photoresist-and-mor-capacity-for-2-nm-euv-lithography>; Dinglong (Hubei); 300 t semiconductor materials line in production; capex unknown; Mar 2026; completed [hypothesis] <https://finance.eastmoney.com/a/202609243883866719.html>
 6. **Qualification and lead times**: Fab-specific co-development with scanner and process; defect and metal-contamination qualification per layer. Chinese makers say validation has shortened from 1-2 years to 6-12 months (company claim). Korean Dongjin took years before Samsung used its EUV resist on one layer in 2022.; lead time Customer qualification roughly 1-2 years typical; supplier delivery lead time reportedly about 4 months at JSR (Dec 2026 report). [hypothesis] <https://www.trendforce.com/news/2026/12/01/breaking-photoresist-supply-squeeze-threatens-chinas-advanced-node-push-as-jsr-lead-times-reportedly-hit-4-months/>
@@ -4279,7 +4657,7 @@ Claims by class: hypothesis 13 | priority high
 
 1. **Product**: Sintered high-purity alumina (Al2O3), aluminium nitride (AlN), silicon carbide (SiC) and yttria-coated or bulk-yttria ceramic parts; fused quartz and synthetic fused silica rings, tubes, bell jars and boats; and electrostatic chucks (ESCs): ceramic discs (alumina or AlN, Coulomb or Johnsen-Rahbek type) with embedded electrodes and heaters, helium cooling channels and a surface textured to micron tolerances, bonded to a metal base. Parts are machined to micron flatness with very low particle shedding and metal contamination, and are usually refurbished and recoated during life.
 2. **Demand growth to 2030**: Roughly 2x for ESCs 2026-2030; consumable rings and quartz track etch and deposition intensity (hypothesis) (Market-research and broker figures only, not primary: one report sizes electrostatic chucks at about $1.8B in 2026 rising to $3.81B by 2035; a Korean broker briefing projects a $1.7B ESC market by 2030 (the two are not consistent). Capacity additions of about 2x (Sumitomo Osaka Cement) and 1.7x (NGK) suggest management expects strong growth.) [hypothesis] <https://markwideresearch.com/electrostatic-chucks-market>
-3. **Makers**: 26 makers: 1 keep, 4 keep_flagged, 21 not_checked; listed: Kyocera Corporation (TSE:6971), NGK Corporation (formerly NGK Insulators) (TSE:5333), Niterra Co., Ltd. (formerly NGK Spark Plug), incl. NTK Ceratec (TSE:5334), Sumitomo Osaka Cement Co., Ltd. (TSE:5232), Toto Ltd. (Toto Advanced Ceramics) (TSE:5332), Entegris, Inc. (NASDAQ:ENTG)
+3. **Makers**: 26 makers: 1 keep, 7 keep_flagged, 18 not_checked; listed: Kyocera Corporation (TSE:6971), NGK Corporation (formerly NGK Insulators) (TSE:5333), Niterra Co., Ltd. (formerly NGK Spark Plug), incl. NTK Ceratec (TSE:5334), Sumitomo Osaka Cement Co., Ltd. (TSE:5232), Toto Ltd. (Toto Advanced Ceramics) (TSE:5332), Entegris, Inc. (NASDAQ:ENTG)
 4. **Capacity**: Total not disclosed. Announced additions: NGK about +70% semiconductor ceramic capacity (JPY 206.5B); Sumitomo Osaka Cement ESC plant about 2x; Toto ESC about +20% (Company totals not found. Expansion figures come from news summaries of company announcements and were not read at the primary source.) [hypothesis] <https://timestech.in/ngk-to-boost-global-production-capacity-by-70-amid-ai-chip-demand/>
 5. **Capacity expansions**: NGK Corporation (formerly NGK Insulators) TSE:5333; Equipment investments across Japan, the US and Malaysia to expand ceramic components for semiconductor equipment; adds about +70% global production capacity; capex JPY 206.5 billion; announced 2026 (one summary dated 2026-12-01, another 2026-04-24; relation unconfirmed); announced [hypothesis] <https://www.communicationstoday.co.in/ngk-to-invest-¥206-5b-to-expand-semiconductor-components-capacity-by-70/>; Sumitomo Osaka Cement TSE:5232; New electrostatic chuck manufacturing facility in Japan; adds about 2x ESC production; capex unknown; completed around July 2026 per a listing; completed [hypothesis] <https://www.sphericalinsights.com/blogs/top-15-companies-in-global-electrostatic-chucks-market-statistics-report-till-2035->; Toto TSE:5332; Electrostatic chuck capacity expansion driven by AI and NAND; adds about +20%; capex unknown; reported June 2026; announced [hypothesis] <https://www.techtimes.com/articles/317858/20260606/toto-electrostatic-chuck-unit-outearns-toilet-business-ai-nand-demand-pushes-20-capacity-expansion.htm>; Korean quartz makers (company not named in source); Silicon and quartz capex that stalled after 2022-23 resumed in 2026; adds unknown; capex unknown; 2026; announced [hypothesis] <https://alphasquare.co.kr/home/theme-factor?theme-id=152>
 6. **Qualification and lead times**: Qualified per tool model: first by the equipment maker (Applied, Lam, Tokyo Electron, ASML, bonder makers) on particle count, metal contamination, plasma erosion, thermal uniformity and chucking force, then by the fab or memory maker on wafer data. Moving suppliers takes about 6-12 months (map record; hypothesis). Consumable rings and quartz are qualified per chamber, sometimes with a second source allowed by the chipmaker (hypothesis).; lead time 6-12 months to qualify a new supplier (hypothesis); ESC build lead time not found [hypothesis] <https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm>
@@ -4309,7 +4687,7 @@ Claims by class: hypothesis 4 | priority medium
 
 1. **Product**: 300 mm wafer coater/developer track: spin-coat, bake/chill and develop modules, inline interface to EUV and ArF immersion scanners, resist and developer dispense with filtration, plus film and defect metrology. Also 200 mm and advanced-packaging coaters.
 2. **Demand growth to 2030**: Market about $3.78B in 2025, down about 2.6% from about $3.88B in 2024; growth to 2030 follows advanced-node litho tool shipments. No sourced 2030 forecast found. (Third-party 2025 market size via press article; no 2030 forecast located.) [hypothesis] <https://247wallst.com/investing/2026/10/22/tokyo-electron-ltd-controls-87-of-this-semiconductor-equipment-market-can-smaller-rivals-break-in/>
-3. **Makers**: 7 makers: 2 keep, 4 keep_flagged, 1 not_checked; listed: Tokyo Electron (TSE:8035), SCREEN Holdings (SCREEN Semiconductor Solutions) (TSE:7735), SEMES (subsidiary), Kingsemi (Shenyang Kingsemi) (Shanghai STAR:688037), ACM Research (NASDAQ:ACMR), SUSS MicroTec (XETRA:SMHN)
+3. **Makers**: 9 makers: 2 keep, 4 keep_flagged, 3 not_checked; listed: Tokyo Electron (TSE:8035), SCREEN Holdings (SCREEN Semiconductor Solutions) (TSE:7735), SEMES (subsidiary), Kingsemi (Shenyang Kingsemi) (Shanghai STAR:688037), ACM Research (NASDAQ:ACMR), SUSS MicroTec (XETRA:SMHN)
 4. **Capacity**: Unknown. Annual market about $3.78B (2025); TEL about 86.6% by revenue. (No unit capacity located.) [hypothesis]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Tool must be co-qualified with the scanner (ASML interface) and with each resist for defectivity, CD uniformity and throughput on the specific fab layer; fabs run multi-month process qualifications per node.; lead time Unknown; multi-quarter tool delivery and about 1-2 years new-vendor qualification (hypothesis) [hypothesis]
@@ -4566,7 +4944,7 @@ Claims by class: hypothesis 9 | priority high
 
 1. **Product**: High-purity quartz sand for semiconductor crucible inner layers: typically 4N8 to 5N+ SiO2 (99.998 to 99.999+ percent), with total metallic impurities in low parts per million and very low Al, Li, Na, K, B, Fe, in sized grains from pegmatite ore after flotation, acid leach and hot chlorination.
 2. **Demand growth to 2030**: Not found as a figure. Demand follows 300 mm wafer volume, and solar-grade demand is weak. Given AI chip demand, a rise for the semiconductor grade is plausible but unquantified. (No sourced forecast read. Sibelco's roughly $700M two-phase Spruce Pine expansion implies it expects strong growth, but I could not open the primary source.) [hypothesis] <https://sibelco.com/en/news/sibelco-provides-an-update-on-the-expansion-of-its-spruce-pine-usa-high-purity-quartz-operations>
-3. **Makers**: 6 makers: 1 keep_flagged, 5 not_checked; listed: Jiangsu Pacific Quartz (Shiying Gufen) (SSE:603688), Ferroglobe PLC (NASDAQ:GSM), Graphene & Solar Technologies Ltd (Ausquartz) (OTC:GSTX)
+3. **Makers**: 5 makers: 2 keep_flagged, 3 not_checked; listed: Jiangsu Pacific Quartz (Shiying Gufen) (SSE:603688), Graphene & Solar Technologies Ltd (Ausquartz) (OTC:GSTX)
 4. **Capacity**: Total unknown. Sibelco says it doubled Spruce Pine capacity in 2023-25 (hypothesis). Jiangsu Pacific Quartz states about 100,000 t/yr of HPQ sand (all grades, not semiconductor-only). (Both figures come from search snippets, not primary documents I read. No tonnage found for The Quartz Corp.) [hypothesis] <https://data.eastmoney.com/report/info/AP202606071823340037.html>
 5. **Capacity expansions**: Sibelco; Spruce Pine HPQ expansion, phase 1 about $200M (double capacity, target 2025) and phase 2 about $500M (2024-2027); capex about $200M plus about $500M (hypothesis); 2024-2027; under_construction [hypothesis] <https://sibelco.com/en/news/sibelco-provides-an-update-on-the-expansion-of-its-spruce-pine-usa-high-purity-quartz-operations>; Jiangsu Pacific Quartz; HPQ sand to 100,000 t/yr by end-2024; semiconductor-grade sand used in-house; adds 100,000 t/yr (all grades); completed [hypothesis] <https://data.eastmoney.com/report/info/AP202606071823340037.html>
 6. **Qualification and lead times**: Crucible makers and wafer makers qualify each sand lot and source by running crystal pulls and checking wafer yield, bubble content, and impurities. Chinese semiconductor-grade sand is reported to be only starting to pass certification.; lead time Unknown; typically many months to years (hypothesis). [hypothesis] <https://finance.eastmoney.com/a/202605273751543824.html>
@@ -5022,7 +5400,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 | Besi | Applied Materials (equipment partner) | 2026-11-12 | equity stake raised from about 9% to about 20% via accelerated share purchase |  | Pending antitrust review; no board seat sought (per trade press) | https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm |
 | IMS Nanofabrication | TSMC | 2025-02-27 | Convertible preferred stock | US$432.8 million carrying value (fair value through profit or loss) |  | https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm |
 
-## Dropped by verifiers (82)
+## Dropped by verifiers (86)
 
 - Shinkawa / Yamaha Motor (Robotics) (tc-hybrid-bonders): Cited source is a Hanmi page on Komachine with no Shinkawa evidence; the entry itself says no direct evidence was read. Drop until a primary source shows an HBM TCB product.
 - Nagase & Co (Nagase ChemteX) (underfill-mold-compounds): Entry admits no source; cited report does not confirm. Drop until a primary source found.
@@ -5038,7 +5416,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Coherent Corp. (euv-light-source): Match was only a zinc selenide keyword hit; EUV supply (the CO2 drive laser is reported to come from Trumpf, private) not stated. Drop from EUV chain.
 - ASML Holding (euv-mask-blanks-pellicles): Listing ok but entry is about pellicles, where ASML is only a technology licensor and no source says it still makes them; the evidence cited (imec-Mitsui) does not support it. ASML belongs on scanner 
 - Nikon Corp. (inspection-optical-subsystems): No source ties Nikon to inspection optical subsystems. Drop for this node unless a Nikon filing or product page is found.
-- Graphene & Solar Technologies (GSTX) / Ausquartz (hpq-quartz-crucibles): A pilot facility and microcap with ambitions, not a commercial supplier into crucibles or wafers. Its own 10-K describes 'ambitions' for polysilicon and wafers. Drop. The $112,160 is non-affiliate sto
+- Graphene & Solar Technologies (GSTX) / Ausquartz (hpq-quartz-crucibles): A pilot facility and microcap with ambitions, not a commercial supplier into crucibles or wafers. Its own 10-K describes 'ambitions' for polysilicon and wafers. Drop. The [withheld] is non-affiliate s
 - Gigaphoton Inc. (with Mitsubishi Electric, CO2 driver) (euv-co2-drive-laser): R&D only, no scanner shipments; not a supplier to the chain. Komatsu is not a driver-laser maker.
 - KLA Corporation (euv-actinic-inspection): No actinic tool found; drop from actinic node.
 - Kulicke & Soffa (hybrid-bond-prep-cmp-plasma): Bonder belongs to the bonder node, not prep/CMP/plasma.
@@ -5106,4 +5484,8 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Graphite India Ltd (arc-fusion-crucible-furnaces): refuted
 - Entegris (tsv-plating-chemistry): No evidence it makes TSV plating chemistry.
 - Binder+Co AG (hpq-processing-equipment): SEC search returned zero hits. Cited evidence is knowledge only. Not shown to make HPQ equipment and listing not confirmed. Drop until a primary source is found.
+- Entegris (euv-photoresist-chemicals): Reclassify under high-purity process chemicals, filtration and dispense, not resist chemistry. Note: as a CMC Materials parent it also makes CMP slurries. Confirmation 2026-12-11: makes Photoresist fi
+- Amkor Technology (silicon-interposer): Better placed as consumer/assembler of interposers, not a maker. Confirmation 2026-12-11: makes 2.5D / HDFO advanced packaging and assembly using interposers, plus fine-line RDL interposer and molded 
+- Intel (Foveros / EMIB) (silicon-interposer): Different product (bridge) than the node; relabel or drop from silicon-interposer. Confirmation 2026-12-11: makes EMIB silicon bridges and Foveros 3D stacking, mostly captive, not this part; listed un
+- Ferroglobe PLC (spruce-pine-hpq-ore): Confirmation 2026-12-11: The 20-F says it owns quartz quarries as captive input for its silicon metal and ferroalloys. Its high purity silicon efforts target batteries and fillers. Nothing shows Spruc
 

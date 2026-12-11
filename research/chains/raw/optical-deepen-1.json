@@ -24975,7 +24975,7 @@
      "product": "unverified",
      "listing": "Nasdaq:CVV",
      "market_cap_usd": null,
-     "corrections": "Makes custom CVD/CVI systems per 10-K; no pBN furnace mention found (boron nitride search returned nothing). $14.6M is non-affiliate market value, not market cap.",
+     "corrections": "Makes custom CVD/CVI systems per 10-K; no pBN furnace mention found (boron nitride search returned nothing). [withheld] is non-affiliate market value, not market cap.",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
       "says": "Orders for production CVI systems from an aerospace company; backlog $6.6M at 12/31/2025",

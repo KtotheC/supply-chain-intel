@@ -22,9 +22,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 ## Tree
 
-- **L1 Aeroderivative gas turbines (on-site / behind-the-meter power)** `gt-aeroderivative` (high, 13 makers)
+- **L1 Aeroderivative gas turbines (on-site / behind-the-meter power)** `gt-aeroderivative` (high, 12 makers)
   - **L2 Casings, exhaust frames and structural rings** `casings-frames` (medium, 10 makers)
-    - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 12 makers)
+    - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 13 makers)
       - **L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines** `forging-presses-ring-mills` (medium, 12 makers)
         - **L5 Hydraulic cylinders, pumps and heavy cast/fabricated press frames** `heavy-steel-plate-hydraulic-components` (medium, 0 makers)
         - **L5 Superalloy and alloy-steel ingots and billets** `superalloy-ingot-billet` (medium, 0 makers)
@@ -67,8 +67,8 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
       - **L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** `thermal-spray-equipment` (medium, 14 makers)
         - **L5 Vacuum plasma chambers, robotic manipulators, powder feeders** `vacuum-chambers-robots` (medium, 0 makers)
     - **L3 Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles** `metal-am-powder-bed-machines` (medium, 0 makers)
-    - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 12 makers) (seen above)
-    - **L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings** `sx-ds-eq-castings` (high, 16 makers)
+    - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 13 makers) (seen above)
+    - **L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings** `sx-ds-eq-castings` (high, 17 makers)
       - **L3 Ceramic cores and investment shell systems** `ceramic-cores-shell` (high, 9 makers)
         - **L4 Ceramic additive printers and slurries** `core-3d-printers` (medium, 3 makers)
           - **L5 High-purity fused silica grain and flour** `fused-silica-flour-feed` (low, 6 makers)
@@ -222,7 +222,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
       - **L4 Reversing cold-rolling mills (Sendzimir) and bright-annealing lines for nickel alloy strip** `sheet-cold-rolling-mills` (medium, 0 makers)
       - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 7 makers) (seen above)
     - **L3 Specialty coatings for hot-section parts: thermal barrier coatings, MCrAlY and platinum-aluminide bond coats, environmental barrier coatings** `tbc-specialty-coatings` (high, 12 makers)
-      - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 5 makers)
+      - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 6 makers)
         - **L4 EB-PVD thermal barrier coating systems** `eb-pvd-coaters` (medium, 9 makers)
           - **L5 High-power electron beam guns and high-voltage power supplies** `ebeam-guns-power-supplies` (medium, 0 makers)
           - **L5 High-vacuum pumps (turbomolecular, diffusion, roots)** `high-vacuum-pumps` (medium, 0 makers)
@@ -236,11 +236,11 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
           - **L5 Spray dryer atomizer wheels and nozzles** `spray-dryer-atomizers-nozzles` (medium, 0 makers)
           - **L5 Zirconia/alumina kiln furniture and MoSi2/SiC heating elements** `zirconia-sintering-furniture-heating-elements` (medium, 0 makers)
         - **L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** `thermal-spray-equipment` (medium, 14 makers) (seen above)
-        - **L4 Zircon / zirconium oxychloride and zirconia powder** `zirconia-zircon-feedstock` (medium, 0 makers)
+        - **L4 Zircon / zirconium oxychloride and zirconia powder** `zirconia-zircon-feedstock` (medium, 1 makers)
       - **L4 EB-PVD thermal barrier coating systems** `eb-pvd-coaters` (medium, 9 makers) (seen above)
       - **L4 Platinum for PtAl bond coats** `platinum-group-metal-pt` (medium, 0 makers)
       - **L4 Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** `thermal-spray-equipment` (medium, 14 makers) (seen above)
-    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 5 makers) (seen above)
+    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 6 makers) (seen above)
     - **L4 Hot-gas-path repair, refurbishment and rotor life extension shops** `hot-gas-path-repair` (medium, 17 makers)
       - **L5 Certified superalloy welders and repair engineers** `certified-welder-labor` (medium, 0 makers)
       - **L5 Laser cladding, robotic welding and NDT inspection systems** `laser-cladding-ndt-systems` (medium, 0 makers)
@@ -270,10 +270,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
     - **L3 Ceramic matrix composites (SiC/SiC) for hot-section parts** `cmc-components` (low, 9 makers) (seen above)
     - **L3 MCrAlY bond coat powders and diffusion aluminide / platinum-aluminide coatings** `mcraly-bond-coats` (medium, 17 makers) (seen above)
     - **L3 Rhenium (metal pellets, ammonium perrhenate)** `rhenium` (high, 10 makers) (seen above)
-    - **L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings** `sx-ds-eq-castings` (high, 16 makers) (seen above)
+    - **L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings** `sx-ds-eq-castings` (high, 17 makers) (seen above)
     - **L3 Specialty coatings for hot-section parts: thermal barrier coatings, MCrAlY and platinum-aluminide bond coats, environmental barrier coatings** `tbc-specialty-coatings` (high, 12 makers) (seen above)
     - **L3 Superalloy master alloy / VIM remelt ingot (cast and wrought grades)** `superalloy-master-alloy` (high, 21 makers) (seen above)
-    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 5 makers) (seen above)
+    - **L3 Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** `yttria-ysz-powder` (high, 6 makers) (seen above)
     - **L4 Airfoil machining: creep-feed grinding, cooling-hole EDM/laser drilling, ECM, 5-axis blade milling** `airfoil-machining` (medium, 23 makers) (seen above)
     - **L4 EB-PVD thermal barrier coating systems** `eb-pvd-coaters` (medium, 9 makers) (seen above)
     - **L4 Hot-gas-path repair, refurbishment and rotor life extension shops** `hot-gas-path-repair` (medium, 17 makers) (seen above)
@@ -298,12 +298,12 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
     - **L3 Carburizing-grade alloy steel gear forgings and bars (e.g. 18CrNiMo7-6, 9310, AISI 4320)** `gear-steel-forgings` (medium, 0 makers)
     - **L3 Large CNC gear grinding machines and gear inspection equipment** `gear-grinding-machines` (medium, 0 makers)
   - **L2 Rotor wheels, discs, spacers and shafts (finished)** `rotor-wheels-discs-shafts` (high, 21 makers)
-    - **L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)** `large-forgings` (high, 14 makers)
+    - **L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)** `large-forgings` (high, 16 makers)
       - **L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines** `forging-presses-ring-mills` (medium, 12 makers) (seen above)
       - **L4 Hot isostatic pressing (HIP) presses and services** `hip-services` (medium, 8 makers) (seen above)
       - **L4 NDT: X-ray/CT, ultrasonic, FPI and crystal-orientation inspection** `ndt-ct-inspection` (low, 7 makers) (seen above)
       - **L4 Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** `vacuum-melting-casting-furnaces` (high, 7 makers) (seen above)
-    - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 12 makers) (seen above)
+    - **L3 Seamless rolled rings (superalloy, titanium, steel)** `seamless-rolled-rings` (medium, 13 makers) (seen above)
     - **L3 Superalloy master alloy / VIM remelt ingot (cast and wrought grades)** `superalloy-master-alloy` (high, 21 makers) (seen above)
     - **L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines** `forging-presses-ring-mills` (medium, 12 makers) (seen above)
     - **L4 Hot-gas-path repair, refurbishment and rotor life extension shops** `hot-gas-path-repair` (medium, 17 makers) (seen above)
@@ -352,7 +352,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - **L2 Casings, exhaust frames and structural rings** `casings-frames` (medium, 10 makers) (seen above)
   - **L2 Hydrodynamic bearings and sealing systems** `bearings-seals` (low, 11 makers) (seen above)
   - **L2 Long last-stage blades (12Cr steel and titanium)** `steam-turbine-last-stage-blades` (medium, 0 makers)
-  - **L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)** `large-forgings` (high, 14 makers) (seen above)
+  - **L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)** `large-forgings` (high, 16 makers) (seen above)
   - **L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines** `forging-presses-ring-mills` (medium, 12 makers) (seen above)
 - **L1 Turbogenerators (air- and hydrogen-cooled) for gas and steam turbines** `turbogenerator` (medium, 17 makers)
   - **L2 Copper conductor (stator bars, field winding)** `copper-bar` (medium, 0 makers)
@@ -364,7 +364,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
     - **L4 Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines** `forging-presses-ring-mills` (medium, 12 makers) (seen above)
     - **L4 Hydraulic cold-expansion mandrels and large vertical lathes for rings** `ring-cold-expansion-equipment` (medium, 0 makers)
     - **L4 Nitrogen-alloyed 18Mn18Cr remelted (ESR) ingot** `18mn18cr-esr-ingot` (medium, 0 makers)
-  - **L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)** `large-forgings` (high, 14 makers) (seen above)
+  - **L3 Large superalloy and alloy-steel rotor forgings (wheels, discs, shafts, generator rotors)** `large-forgings` (high, 16 makers) (seen above)
 ## Connections to other chains
 
 - **Heavy-duty frame gas turbines (F/H class, simple and combined cycle)** (`gt-heavy-duty`)
@@ -388,6 +388,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - competing uses: Large power transformers and generator step-up units (>=100 MVA, 115-765 kV) in electrical-distribution (`lpt`) [hypothesis, research]. Generator step-up transformers pair with each generator, and both compete for copper, electrical steel, insulation and winding labor at overlapping makers (Hitachi, Mitsubishi Electric, Toshiba, Siemens Energy, GE Vernova, BHEL).
   - a shared input: Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC) in electrical-distribution (`winding-wire`) [hypothesis, research]. Copper conductors and insulation for windings.
 - **Hot-section turbine blades (buckets) and vanes (nozzles), finished** (`hot-section-airfoils`)
+  - competing uses: Large power transformers and generator step-up units (>=100 MVA, 115-765 kV) in electrical-distribution (`lpt`) [hypothesis, research]. GSUs are required to connect each gas turbine to the grid; turbine buildout competes with data centers for the same transformer slots. Node id is a weak anchor; no GSU node found in other chains.
   - a shared input: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [hypothesis, research]. Hollow cooling passages are formed by ceramic cores made in the same captive core plants.
   - one is made from the other: Ceramic matrix composite (CMC) hot-section parts and SiC fibre in aero-engines (`cmc-components`) [hypothesis, research]. CMC is the substitute for metal airfoils in the hottest stages.
   - competing uses: High-pressure turbine module (stage 1 and 2 blades, vanes, disks, shrouds) in aero-engines (`mod-hpt`) [verified, research]. Jet engine and power turbine blades and vanes are cast in the same foundries (Howmet, PCC, Doncasters), so data center turbine demand and engine demand draw on the same furnaces and cores.
@@ -415,6 +416,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - shared equipment: Vacuum induction and vacuum arc remelt furnaces (shared with superalloys) in aero-engines (`vim-var-furnaces-bearing`) [hypothesis, research]. VIM/VAR/ESR furnaces (ALD, Consarc, Retech, ULVAC) used for disc ingot.
 - **Compressor blades and vanes** (`compressor-airfoils`)
   - the same product: Compressor blades, vanes, blisks and cases (titanium and nickel) in aero-engines (`compressor-airfoils-cases`) [hypothesis, research]. Compressor blades and vanes, same makers.
+  - shared equipment: Compressor blades, vanes, blisks and cases (titanium and nickel) in aero-engines (`compressor-airfoils-cases`) [hypothesis, research]. Airfoil finish machining capacity is shared with the jet engine chain.
   - shared equipment: 5-axis and linear-friction/milling and electrochemical machining equipment for blisks in aero-engines (`five-axis-blisk-machining`) [hypothesis, research]. 5-axis machining capacity competes with jet engine blisk machining.
   - shared equipment: Heavy closed-die, isothermal presses and ring mills in aero-engines (`forging-presses`) [hypothesis, research]. Forging presses are shared inputs.
   - the same product: Compressor module (booster and high-pressure compressor) in aero-engines (`mod-compressor`) [hypothesis, research]. LM6000 uses the CF6-80C2 compressor design; same blade/vane and blisk machining base.
@@ -424,6 +426,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - competing uses: Very large steel ingots, castings and forgings (100+ tonne pieces) in aero-engines (`large-steel-castings-forgings-heavy`) [hypothesis, research]. Very large steel castings and forgings (Japan Steel Works, Kobe Steel, China First Heavy, China National Erzhong) are the same scarce heavy-foundry pool.
 - **Hydrodynamic bearings and sealing systems** (`bearings-seals`)
   - competing uses: High-speed permanent-magnet motors, magnetic bearings and drives for oil-free compressors in cooling (`mag-bearing-motors`) [hypothesis, research]. Magnetic bearings are an alternative to hydrodynamic bearings only in small high-speed machines. Not a substitute for large turbines.
+  - the same makers: Rotor containment sleeves (carbon fibre or Inconel), position sensors and ceramic touchdown bearings in cooling (`rotor-sleeve-sensors`) [hypothesis, research]. Waukesha Bearings (Dover) and SKF appear in both active-magnetic-bearing and turbine bearing contexts.
   - the same makers: Main shaft bearings (aerospace bearing steels, ceramic rolling elements) in aero-engines (`main-shaft-bearings`) [hypothesis, research]. Bearing makers serve both markets, though power turbines mostly use hydrodynamic bearings.
 - **Load gearboxes and high-speed precision reduction gearing** (`precision-gearing`)
   - a shared input: High-pressure turbine module (stage 1 and 2 blades, vanes, disks, shrouds) in aero-engines (`mod-hpt`) [hypothesis, research]. Aero engine gearboxes and turbine gear sets draw on the same carburizing-grade forged gear steel and precision grinding capacity; weak link, hypothesis.
@@ -436,6 +439,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - competing uses: Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts in aero-engines (`engine-aftermarket-mro`) [hypothesis, research]. Spare and repair blades draw on the same casting capacity as new engines and power turbines.
   - shared equipment: Low-pressure turbine module in aero-engines (`mod-lpt`) [hypothesis, research]. Vacuum investment-casting furnaces and core tooling are shared across aero LPT and industrial castings.
   - competing uses: Rhenium (metal pellets, ammonium perrhenate) in aero-engines (`rhenium`) [hypothesis, research]. Jet-engine SX blades draw on the same small rhenium supply.
+  - competing uses: Nickel superalloy ingot and remelt stock (VIM, VAR, ESR cast-and-wrought and master alloy) in aero-engines (`superalloy-melt-stock`) [hypothesis, research]. Data center gas turbine demand (GE Vernova LM6000/LM9000 and heavy frames) and jet engine ramp compete for the same aerospace-approved melt capacity, cast shops and trace-controlled stock.
   - a shared input: Nickel superalloy ingot and remelt stock (VIM, VAR, ESR cast-and-wrought and master alloy) in aero-engines (`superalloy-melt-stock`) [hypothesis, research]. Same master alloy and remelt stock.
   - one is made from the other: Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten in aero-engines (`sx-alloy-elements`) [hypothesis, research]. Single-crystal and DS castings for turbines use the same alloys.
   - competing uses: Single-crystal high-pressure turbine blades and vanes for jet engines (casting and coatings) in aero-engines (`sx-turbine-blades-aero`) [hypothesis, research]. Same single-crystal and directionally solidified nickel castings from the same foundries (Howmet, PCC, Doncasters). Jet and data-center turbine orders draw on the same furnaces and cores. Howmet's sold-out 2031 industrial capacity is a CEO statement relayed by trade press.
@@ -475,6 +479,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same makers: Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces in aero-engines (`vim-var-esr-furnaces`) [hypothesis, research]. ATI and PCC supply ingot and forgings to both aero and power-turbine rotors.
 - **Seamless rolled rings (superalloy, titanium, steel)** (`seamless-rolled-rings`)
   - the same makers: Compressor blades, vanes, blisks and cases (titanium and nickel) in aero-engines (`compressor-airfoils-cases`) [hypothesis, research]. Titanium and nickel compressor cases and rings are made by the same ring rollers.
+  - the same makers: Heavy closed-die, isothermal presses and ring mills in aero-engines (`forging-presses`) [hypothesis, research]. Howmet rolled rings and ATI Ladish forged products, plus Park-Ohio (Ajax/Erie Press), appear in the gas-turbine chain; aeroderivative and industrial turbines compete with jet engines for the same press and ring-mill time (node id unverified, check index).
   - shared equipment: Heavy extrusion and forging presses in aero-engines (`forging-presses-ring-mills`) [hypothesis, research]. Same heavy presses and ring mills.
   - a shared input: Fan module (fan blades, fan case, fan frame) in aero-engines (`mod-fan`) [hypothesis, research]. Fan disks and cases draw on titanium and superalloy forging and ring-rolling capacity also used for power turbine rings.
   - shared equipment: Turbine and compressor disks and shafts (life-limited parts): powder-metal and cast-and-wrought superalloy forgings in aero-engines (`rotating-disks-llp`) [verified, research]. Same ring mills (Howmet, Carlton).
@@ -508,11 +513,18 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten in aero-engines (`sx-alloy-elements`) [verified, research]. Same hafnium. GE Vernova's 10-K names cobalt and hafnium as single or few-supplier inputs.
   - a shared input: Single-crystal high-pressure turbine blades and vanes for jet engines (casting and coatings) in aero-engines (`sx-turbine-blades-aero`) [hypothesis, research]. Hafnium alloying addition.
 - **Cobalt (superalloy grade)** (`cobalt`)
+  - the same product: Cobalt (metal) in cooling (`cobalt`) [hypothesis, same_id]. Both chains have a node with the same node id (cobalt).
   - the same product: Cobalt (superalloy grade) in aero-engines (`cobalt`) [hypothesis, same_id]. Both chains have a node with the same node id (cobalt).
   - a shared input: Powder-metal superalloy (gas-atomized nickel powder for disks) in aero-engines (`pm-superalloy-powder`) [hypothesis, research]. Cobalt and other alloying elements for disk alloys also feed turbine superalloys.
   - a shared input: VIM remelt feedstock and master alloy for atomization in aero-engines (`superalloy-master-alloy`) [hypothesis, research]. Cobalt feeds both.
+  - a shared input: Nickel superalloy ingot and remelt stock (VIM, VAR, ESR cast-and-wrought and master alloy) in aero-engines (`superalloy-melt-stock`) [hypothesis, research]. Superalloy-grade cobalt, tantalum and tungsten are shared elements between both chains.
   - the same product: Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten in aero-engines (`sx-alloy-elements`) [hypothesis, research]. Same superalloy-grade cobalt.
+  - competing uses: Alloy-grade cobalt refining outside China in rare-earth-magnets (`alloy-grade-cobalt-refining`) [hypothesis, research]. Superalloy cobalt for turbine blades and combustor alloys competes with SmCo for non-Chinese alloy-grade metal.
+  - competing uses: Cobalt metal and samarium-cobalt alloy feed in rare-earth-magnets (`cobalt-for-smco`) [hypothesis, research]. Turbine superalloy cobalt competes with SmCo for non-Chinese alloy-grade metal.
+  - the same makers: Cobalt metal and samarium-cobalt alloy feed in rare-earth-magnets (`cobalt-for-smco`) [hypothesis, research]. Gas-turbines chain lists CMOC, Vale Base Metals, Sherritt and Jinchuan as cobalt makers. Exact node id not verified.
+  - competing uses: Samarium-cobalt magnets for defense, aerospace and high-temperature motors (samarium metal, cobalt) in rare-earth-magnets (`smco-magnets`) [hypothesis, research]. Cobalt for SmCo (about 30% of alloy by mass) competes with superalloy cobalt for turbine parts for the same limited non-Chinese cobalt supply.
 - **Yttrium oxide and yttria-stabilized zirconia (YSZ) thermal barrier coating powder and ingot** (`yttria-ysz-powder`)
+  - the same makers: Dy/Tb oxide-to-metal and alloy metallization (fluoride/calciothermic/electrolytic) furnaces in cooling (`ree-metallization-reduction`) [hypothesis, research]. USAR (LCM) and others produce yttrium metal and Dy/Tb metal.
   - the same makers: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [hypothesis, research]. Some cores use yttria-based or alumina refractories for reactive alloys; not confirmed for SX jet blades, shown only as a possible overlap.
   - a shared input: Ceramic matrix composite (CMC) hot-section parts and SiC fibre in aero-engines (`cmc-components`) [hypothesis, research]. Rare-earth oxides (yttrium, ytterbium) are used in barrier coatings for CMC and in YSZ thermal barrier coatings on metal blades.
   - one is made from the other: Yttrium oxide separation (99.9%+) and yttria powder in aero-engines (`heavy-rare-earth-separation-yttrium`) [hypothesis, research]. YSZ powder made from this oxide
@@ -529,6 +541,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - a shared input: Thermal spray and cladding powders (WC-Co, MCrAlY, nickel and cobalt alloys) in aero-engines (`thermal-spray-powders`) [hypothesis, research]. MCrAlY powders are thermal spray powders from the same atomisers
 - **Ceramic cores and investment shell systems** (`ceramic-cores-shell`)
   - the same product: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [hypothesis, research]. Same cores and shells for jet and power blades. Most are made inside the casters. Morgan's Certech is a merchant supplier, per a company-site snippet.
+  - a shared input: Colloidal silica and ethyl silicate shell binders in aero-engines (`colloidal-silica-binders`) [hypothesis, research]. Land-based gas-turbine blade casting uses the same shell binders; node id unverified, check index.
   - a shared input: High-pressure turbine module (stage 1 and 2 blades, vanes, disks, shrouds) in aero-engines (`mod-hpt`) [hypothesis, research]. Ceramic cores and shells for blades are shared.
   - a shared input: Single-crystal high-pressure turbine blades and vanes for jet engines (casting and coatings) in aero-engines (`sx-turbine-blades-aero`) [hypothesis, research]. Ceramic cores and shells, largely captive to casters, plus Morgan/Certech and CoorsTek.
 - **Ceramic matrix composites (SiC/SiC) for hot-section parts** (`cmc-components`)
@@ -542,6 +555,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Thermal barrier, bond and environmental barrier coatings in aero-engines (`tbc-bond-coatings-aero`) [hypothesis, research]. EBC is the essential protective coating for the CMC parts in the gas-turbines chain; same CVI/CVD furnace makers such as CVD Equipment.
   - a shared input: Thermal barrier, bond and environmental barrier coatings in aero-engines (`tbc-bond-coatings-aero`) [hypothesis, research]. Environmental barrier coatings protect CMCs.
 - **Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces** (`vacuum-melting-casting-furnaces`)
+  - competing uses: Strip casters, jet mills, vacuum sintering furnaces in cooling (`magnet-furnaces-strip-caster`) [hypothesis, research]. Gas-turbine blade casting furnaces draw on the same ALD, Retech, Consarc capacity.
   - shared equipment: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [hypothesis, research]. SX casting furnaces consume the shells and cores, so casting furnace lead times and core supply set blade output together.
   - shared equipment: High-pressure turbine module (stage 1 and 2 blades, vanes, disks, shrouds) in aero-engines (`mod-hpt`) [hypothesis, research]. DS/SX casting furnaces by ALD, Retech, Consarc, Centorr serve both.
   - shared equipment: Single-crystal high-pressure turbine blades and vanes for jet engines (casting and coatings) in aero-engines (`sx-turbine-blades-aero`) [hypothesis, research]. SX casting furnaces are the same equipment for aero and power blades.
@@ -549,7 +563,14 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - shared equipment: High-capacity vacuum pump trains (roots blowers, dry/oil pumps) for melting furnaces in aero-engines (`vacuum-pumping-systems-melt`) [hypothesis, research]. Same superalloy melt and casting furnaces need these pump trains.
   - the same product: Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces in aero-engines (`vim-var-esr-furnaces`) [verified, research]. Same VIM/VAR/ESR and SX casting furnaces and same builders (ALD, Retech, Consarc, Centorr, INTECO); engines and power turbines draw on the same few furnace vendors.
   - the same product: Vacuum induction and vacuum arc remelt furnaces (shared with superalloys) in aero-engines (`vim-var-furnaces-bearing`) [hypothesis, research]. Same VIM, VAR and ESR furnaces and builders (ALD, Consarc, Retech, INTECO) serve superalloy melters for turbine disks and blades.
+  - shared equipment: Chinese strip caster and vacuum sintering furnace builders in rare-earth-magnets (`chinese-vim-sc-builders`) [hypothesis, research]. Vacuum induction melting furnaces compete for the same vacuum furnace builders' capacity.
+  - the same makers: Custom vacuum and hydrogen furnace builders (ALD, SECO/WARWICK, Ipsen, ULVAC, Centorr) in rare-earth-magnets (`custom-furnace-builders`) [hypothesis, research]. Vacuum induction melting furnaces from ALD and Consarc serve turbine castings and magnet alloy.
+  - the same makers: Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces) in rare-earth-magnets (`magnet-manufacturing-equipment`) [hypothesis, research]. ALD and Consarc vacuum induction furnaces serve turbine castings and magnet alloy.
+  - competing uses: Chinese strip caster, HD furnace and field press builders (unnamed) in rare-earth-magnets (`ndfeb-equipment-chinese-builders`) [hypothesis, research]. Same VIM furnace builders serve turbine castings.
+  - competing uses: Vacuum distillation and reduction furnaces with tantalum crucibles in rare-earth-magnets (`rare-earth-metal-vacuum-reduction-furnaces`) [hypothesis, research]. Turbine blade casting furnaces draw on the same builders' capacity; gas-turbine notes cite strong ALD and Retech orders.
+  - the same makers: Qualified rare-earth strip-casting furnace builders (delivery slots) in rare-earth-magnets (`strip-caster-furnace-builders-capacity`) [hypothesis, research]. Same vacuum melting furnace builders serve turbine blade casting.
 - **Vacuum heat-treatment, solutioning and brazing furnaces** (`vacuum-heat-treat-braze`)
+  - competing uses: Vacuum brazing and metallizing (H2 wet atmosphere) furnaces in electrical-distribution (`vacuum-brazing-furnaces`) [hypothesis, research]. Gas turbine vacuum heat-treat and braze furnaces draw on the same builders' order books (SECO/WARWICK, Ipsen, ALD, TAV).
   - the same makers: EB-PVD and thermal spray coating equipment in aero-engines (`coating-equipment-aero`) [hypothesis, research]. Vacuum furnace builders (ALD, ULVAC, SECO/WARWICK) overlap with coater builders.
   - the same makers: CVI/CVD furnaces for CMC and fibre coating in aero-engines (`cvi-furnaces-cmc`) [hypothesis, research]. Vacuum furnace builders (SECO/WARWICK, Ipsen, PVA TePla) could build CVI-type furnaces. No CMC order from them was verified.
   - a shared input: High-purity graphite heaters, insulation and tooling for CVI furnaces in aero-engines (`high-purity-graphite-hot-zones`) [hypothesis, research]. Graphite hot zones and felt insulation are consumed by both furnace types.
@@ -564,8 +585,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same makers: Vacuum, hydrogen and electron-beam furnaces in aero-engines (`vacuum-hydrogen-furnaces`) [hypothesis, research]. ALD also builds vacuum and electron-beam furnaces.
   - the same makers: Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces in aero-engines (`vim-var-esr-furnaces`) [hypothesis, research]. ALD also builds EB-PVD coating systems for engine and turbine blades.
 - **Thermal spray coating equipment and coating services (APS, HVOF, LPPS/VPS)** (`thermal-spray-equipment`)
+  - shared equipment: Zinc wire/flux and in-line zinc arc-spray (or Zn flux coating) systems for MPE tube in cooling (`zinc-arc-spray`) [hypothesis, research]. Same family of thermal spray equipment (arc wire guns), lower-end variant.
   - the same product: EB-PVD and thermal spray coating equipment in aero-engines (`coating-equipment-aero`) [hypothesis, research]. Same plasma and HVOF spray systems.
   - shared equipment: High-pressure turbine module (stage 1 and 2 blades, vanes, disks, shrouds) in aero-engines (`mod-hpt`) [hypothesis, research]. Aero-engine HPT blades and vanes are coated on the same APS/LPPS/EB-PVD lines and by the same shops (Chromalloy, Curtiss-Wright, Howmet, Praxair).
+  - shared equipment: Spray-drying and plasma densification equipment for YSZ and EBC powder in aero-engines (`plasma-spray-powder-agglomeration`) [hypothesis, research]. Thermal spray coating shared with power turbines; same coating shops and powder makers serve both. Loose link, not verified.
   - shared equipment: Thermal barrier, bond and environmental barrier coatings in aero-engines (`tbc-bond-coatings-aero`) [hypothesis, research]. Plasma and HVOF spray systems for EBC and TBC.
 - **Ceramic core injection tooling and additive core printers** (`core-tooling-am`)
   - shared equipment: Hot presses, sintering furnaces and precision grinding/lapping machines in ai-chips (`ceramic-sintering-grinding-equipment`) [hypothesis, research]. Ceramic sintering furnaces and grinding equipment overlap.
@@ -585,6 +608,8 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - shared equipment: Industrial X-ray and CT inspection systems for powder, cans and billet in aero-engines (`powder-ct-xray-inspection`) [hypothesis, research]. Same family of X-ray and CT systems used for powder, cans and billet.
   - a shared input: Industrial X-ray tubes and flat-panel detectors in aero-engines (`xray-tubes-detectors`) [hypothesis, research]. Same tubes and detectors.
 - **Heavy forging presses, manipulators, ring-rolling mills and remelt-to-forge lines** (`forging-presses-ring-mills`)
+  - the same makers: Reversing cold rolling mills (Sendzimir 20-high, SMS, Primetals) for thin silicon steel in electrical-distribution (`goes-cold-rolling-mills`) [hypothesis, research]. SMS group (private) also builds heavy forging presses and ring mills, so it sells into both chains.
+  - the same makers: Horizontal extrusion presses (10-30 MN class, multi-strand) in cooling (`mpe-extrusion-presses`) [hypothesis, research]. Heavy forging and extrusion presses compete for the same builders' fabrication and machining capacity.
   - competing uses: 3D weaving looms, resin transfer presses and autoclaves in aero-engines (`composite-tooling-looms`) [hypothesis, research]. Heavy presses are a separate class from RTM presses, but Schuler (Andritz) appears in the gas-turbine chain and also makes composite presses; weak link only.
   - the same product: Heavy closed-die, isothermal presses and ring mills in aero-engines (`forging-presses`) [verified, research]. Same presses.
   - the same product: Heavy extrusion and forging presses in aero-engines (`forging-presses-ring-mills`) [hypothesis, same_id]. Both chains have a node with the same node id (forging-presses-ring-mills).
@@ -621,12 +646,17 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten in aero-engines (`sx-alloy-elements`) [hypothesis, research]. Same tantalum.
   - a shared input: Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten in aero-engines (`sx-alloy-elements`) [verified, research]. Tantalum is one of the superalloy elements listed there.
   - the same product: Tantalum metal (superalloy grade) in aero-engines (`tantalum`) [verified, research]. Same superalloy-grade tantalum feeds jet-engine SX blade alloys, competing for the same refiners.
+  - the same product: Tantalum (crucibles, sheet) in rare-earth-magnets (`tantalum`) [hypothesis, research]. Same metal and processors, but superalloy grade rather than sheet; tantalum is already mapped as constrained there.
 - **High-purity (vacuum-grade aluminothermic or electrolytic) chromium metal** (`chromium-metal-vacuum-grade`)
-  - the same product: High-purity chromium powder/metal (low-oxygen, low-gas) for CuCr in electrical-distribution (`cr-powder`) [hypothesis, research]. The same high-purity chromium metal feeds CuCr vacuum-interrupter contacts. Switchgear and turbines compete for the same few producers.
+  - the same product: Vacuum-grade aluminothermic or electrolytic chromium metal in electrical-distribution (`chromium-metal-vacuum-grade`) [hypothesis, same_id]. Both chains have a node with the same node id (chromium-metal-vacuum-grade).
+  - the same product: High-purity chromium powder/metal (low-oxygen, low-gas) for CuCr in electrical-distribution (`cr-powder`) [hypothesis, research]. Same family of vacuum-grade chromium metal (aluminothermic or electrolytic), also used for superalloy melting. They share producers and compete for the same low-gas Cr.
   - competing uses: Copper-chromium contact material and ceramic envelopes for interrupters in electrical-distribution (`cu-cr-contact`) [hypothesis, research]. CuCr contacts compete for the same chromium metal supply.
+  - a shared input: Copper-chromium contact material and ceramic envelopes for interrupters in electrical-distribution (`cu-cr-contact`) [hypothesis, research]. Low-gas chromium metal feeds CuCr as well as superalloys; same scarce Chinese/Russian supply base.
   - the same product: Vacuum-grade chromium metal in aero-engines (`chromium-metal-vacuum-grade`) [hypothesis, research]. The jet-engine chain maps the same product.
   - competing uses: Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten in aero-engines (`sx-alloy-elements`) [hypothesis, research]. Aerospace superalloys draw on the same limited Western supply of chromium metal.
   - the same product: Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten in aero-engines (`sx-alloy-elements`) [hypothesis, research]. Same vacuum-grade chromium.
+- **Generator retaining rings (18Mn18Cr non-magnetic steel) and generator rotor forgings** (`generator-retaining-rings`)
+  - competing uses: Very large steel ingots, castings and forgings (100+ tonne pieces) in aero-engines (`large-steel-castings-forgings-heavy`) [hypothesis, research]. Large forgemasters (Saarschmiede, JSW, Aubert & Duval) also serve aerospace; check exact node id in index file.
 - **Specialty coatings for hot-section parts: thermal barrier coatings, MCrAlY and platinum-aluminide bond coats, environmental barrier coatings** (`tbc-specialty-coatings`)
   - a shared input: Ceramic matrix composite (CMC) hot-section parts and SiC fibre in aero-engines (`cmc-components`) [hypothesis, research]. CMC parts need an environmental barrier coating, a ceramic coating related to thermal barrier coating, and use the same coating houses and plasma-spray equipment.
   - a shared input: Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts in aero-engines (`engine-aftermarket-mro`) [hypothesis, research]. Re-coating at overhaul uses the same thermal barrier and bond coat materials and applicators as power turbines.
@@ -640,24 +670,31 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: High-purity graphite hot zones in ai-chips (`high-purity-graphite-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-graphite-hot-zones).
   - the same product: High-purity graphite and C/C furnace hot zones (heaters, insulation, tooling) in aero-engines (`graphite-hot-zones-cvi`) [hypothesis, research]. Same product family: isostatic graphite and refractory-metal hot-zone parts.
   - the same product: High-purity graphite heaters, insulation and tooling for CVI furnaces in aero-engines (`high-purity-graphite-hot-zones`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-graphite-hot-zones).
+  - the same makers: High-purity graphite heaters, insulation and tooling for CVI furnaces in aero-engines (`high-purity-graphite-hot-zones`) [hypothesis, research]. The gas-turbine chain lists Toyo Tanso, Tokai Carbon, SGL, Mersen, Ibiden and Fangda as graphite makers, and Entegris (POCO).
   - a shared input: Isothermal forging dies (TZM molybdenum and nickel alloy) in aero-engines (`isothermal-dies-tzm`) [hypothesis, research]. Molybdenum hot-zone parts draw on the same refractory metal makers.
+  - the same makers: Graphite and molybdenum hot zones, insulation and heating elements in rare-earth-magnets (`furnace-hot-zones-graphite-moly`) [hypothesis, research]. Gas-turbine DS/SX furnaces use the same graphite hot-zone makers.
+  - the same makers: Graphite and molybdenum hot zones, heating elements and insulation for sintering furnaces in rare-earth-magnets (`high-purity-graphite-moly-hot-zones-magnet-furnaces`) [hypothesis, research]. Same isostatic graphite suppliers for gas-turbine casting furnace hot zones.
 - **Precision core injection dies and presses** (`core-injection-tooling`)
   - shared equipment: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [hypothesis, research]. Precision core injection dies and presses serve both markets.
   - the same product: Precision ceramic core injection dies, presses and firing/leach equipment in aero-engines (`core-injection-tooling`) [verified, research]. Same dies and presses serve industrial and aeroderivative turbine blade cores; already researched there.
 - **Zircon sand/flour and fused silica flour** (`calcined-zircon-flour`)
-  - the same product: Calcined zircon flour and sand for shells and cores in aero-engines (`calcined-zircon-flour`) [hypothesis, same_id]. Both chains have a node with the same node id (calcined-zircon-flour).
   - a shared input: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [hypothesis, research]. Zircon and fused silica flour feed shells and cores for all single-crystal casting.
   - the same makers: Fused silica, cristobalite and alumina flours and grains in aero-engines (`fused-silica-alumina-flours`) [hypothesis, research]. Zircon and fused silica flour are sold to the same core and shell makers.
   - the same product: Calcined zircon flour and sand for shells and cores in aero-engines (`zircon-flour-aero`) [hypothesis, research]. Same calcined zircon flour used in shells for industrial gas turbine blade castings; shared maker Chemours and shared mine suppliers.
 - **Furnace process control software, thermal control and precision weighing/load cells** (`furnace-control-software-weighing`)
   - a shared input: Process control, mass flow controllers and furnace control software in aero-engines (`process-control-mfc-cvi`) [hypothesis, research]. Both are furnace process control. The same PLC, SCADA and thermal-control vendors apply.
 - **High-power medium-frequency induction power supplies (IGBT/SiC inverters)** (`mf-induction-power-supplies`)
+  - the same product: Medium-frequency induction power supplies in cooling (`mf-induction-power-supplies`) [hypothesis, same_id]. Both chains have a node with the same node id (mf-induction-power-supplies).
   - the same product: Rectifier/induction power supply expertise (shared) in aero-engines (`mf-induction-power-supplies`) [hypothesis, same_id]. Both chains have a node with the same node id (mf-induction-power-supplies).
+  - the same product: High-current DC rectifiers and induction power supplies in rare-earth-magnets (`dc-rectifiers-furnace-power`) [hypothesis, research]. Same IGBT/SiC medium-frequency induction supply.
+  - the same product: Induction power supplies and furnace controls in rare-earth-magnets (`induction-power-supplies`) [hypothesis, research]. Same medium-frequency induction power supplies, used for vacuum induction melting of superalloys.
+  - the same product: Medium-frequency induction power supplies in rare-earth-magnets (`mf-induction-power-supplies`) [verified, research]. Same product (high-power medium-frequency induction supplies for vacuum induction melting) mapped in the gas-turbine chain with makers Park-Ohio, Inductotherm, TRUMPF Huettinger, Pillar, Ultraflex.
 - **Premium petroleum/coal-tar coke and binder pitch for isostatic graphite** (`needle-coke-pitch-isographite`)
   - the same product: Fine calcined coke filler and coal-tar/petroleum pitch binder in optical (`graphite-calcined-coke-pitch-binder`) [hypothesis, research]. Premium coke and binder pitch for isostatic graphite
   - the same product: Premium coke and binder pitch for isostatic graphite in optical (`needle-coke-pitch-isographite`) [hypothesis, same_id]. Both chains have a node with the same node id (needle-coke-pitch-isographite).
   - a shared input: Arc-fusion crucible moulding furnaces and graphite moulds/electrodes in ai-chips (`arc-fusion-crucible-furnaces`) [hypothesis, research]. Graphite feedstock coke and pitch.
   - the same product: Premium coke and binder pitch for isostatic graphite in aero-engines (`needle-coke-pitch-isographite`) [hypothesis, same_id]. Both chains have a node with the same node id (needle-coke-pitch-isographite).
+  - the same product: Premium coke and binder pitch for isostatic graphite in rare-earth-magnets (`needle-coke-pitch-isographite`) [hypothesis, same_id]. Both chains have a node with the same node id (needle-coke-pitch-isographite).
 - **Cold isostatic presses and Acheson/LWG graphitisation furnaces** (`cip-graphitization-furnaces`)
   - the same product: Cold isostatic presses and graphitization (Acheson/LWG) furnaces for isostatic graphite in optical (`cip-presses-graphite-forming`) [hypothesis, research]. Same equipment (CIP presses and Acheson/LWG furnaces) for isostatic graphite, mapped in the gas-turbine chain.
   - the same product: Large cold isostatic presses (CIP) in optical (`graphite-cip-presses`) [hypothesis, research]. Same CIP presses.
@@ -668,7 +705,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Graphite hot-zone parts in aero-engines (`furnace-hot-zone-graphite-heaters`) [hypothesis, same_id]. Both chains have a node with the same node id (furnace-hot-zone-graphite-heaters).
   - the same product: High-purity graphite and C/C furnace hot zones (heaters, insulation, tooling) in aero-engines (`graphite-hot-zones-cvi`) [hypothesis, research]. Same graphite heaters, insulation and baffles; the gas-turbine DS/SX casting furnace hot zones draw on the same isostatic graphite makers.
 - **High-current IGBT and SiC MOSFET power modules (1200V and above)** (`sic-igbt-power-modules`)
+  - a shared input: Variable frequency drives and motor controls in cooling (`vfd`) [hypothesis, research]. High-current IGBT/SiC modules compete for the same module supply.
   - the same product: High-current IGBT and SiC MOSFET power modules in aero-engines (`sic-igbt-power-modules`) [hypothesis, same_id]. Both chains have a node with the same node id (sic-igbt-power-modules).
+  - a shared input: Medium-frequency induction power supplies in rare-earth-magnets (`mf-induction-power-supplies`) [hypothesis, research]. The IGBT / SiC modules inside the inverter are the same part as in the gas-turbine chain.
+  - the same product: High-current IGBT and SiC power modules in rare-earth-magnets (`sic-igbt-power-modules`) [hypothesis, same_id]. Both chains have a node with the same node id (sic-igbt-power-modules).
 - **High-vacuum pumps and gate valves** (`high-vacuum-pumps-valves`)
   - the same makers: Vacuum pumps, scrubbers and abatement for arsine/phosphine exhaust in optical (`mocvd-vacuum-and-abatement`) [hypothesis, research]. Same vacuum pump vendors.
   - a shared input: Vacuum brazing and bake-out furnaces and high-vacuum pump and leak-test systems in electrical-distribution (`vi-brazing-furnace`) [hypothesis, research]. High-vacuum pump and leak-test systems for vacuum interrupter brazing.
@@ -682,6 +722,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same makers: High-capacity vacuum pump trains (roots blowers, dry/oil pumps) for melting furnaces in aero-engines (`vacuum-pumping-systems-melt`) [hypothesis, research]. Overlapping vacuum pump vendors.
   - the same makers: Vacuum pumps and corrosive-exhaust abatement for CVI (HCl, chlorosilane) in aero-engines (`vacuum-pumps-exhaust-scrubbers-cvi`) [hypothesis, research]. Same vacuum pump vendors (Pfeiffer, Edwards, Leybold).
   - the same makers: Vacuum induction, vacuum arc and electroslag furnaces and SX casting furnaces in aero-engines (`vim-var-esr-furnaces`) [hypothesis, research]. Same VIM/VAR furnaces buy these pumps.
+  - the same product: Dry and diffusion vacuum pumps and gas handling for furnaces and jet mills in rare-earth-magnets (`vacuum-pumps-magnet-furnaces`) [hypothesis, research]. Same pump families.
 - **Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths** (`ceramic-crucibles-and-liquid-metal-bath`)
   - one is made from the other: Pyrolytic boron nitride (pBN) crucibles and B2O3 encapsulant in optical (`pbn-crucibles`) [hypothesis, research]. Another crystal-growth crucible niche, different material (pBN).
   - a shared input: High-purity alumina powder (95% Al2O3 body grade) in electrical-distribution (`high-purity-alumina-powder`) [hypothesis, research]. High-purity alumina powder is the main crucible raw material.
@@ -693,7 +734,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - a shared input: Zirconia and zircon feedstock in aero-engines (`zirconia-zircon-feedstock`) [hypothesis, research]. Zirconia powder input.
 - **Ceramic additive printers and slurries** (`core-3d-printers`)
   - the same makers: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [hypothesis, research]. Same casters and core makers consume the printers
-  - the same product: Ceramic stereolithography and additive core printers in aero-engines (`core-am-printers`) [hypothesis, research]. Same ceramic stereolithography core printers, used for jet engine blades
+  - the same product: Ceramic stereolithography and additive core printers in aero-engines (`core-am-printers`) [hypothesis, research]. The engine already lists Lithoz, Prodways, Tethon 3D, 3DCeram and XJet in the gas-turbines chain. The same printers serve land-based turbine cores. The node id is a guess, so check it against the index.
   - the same product: Photocurable ceramic slurry (silica/alumina/zircon in resin) in aero-engines (`photocurable-ceramic-slurry`) [hypothesis, research]. Same photocurable ceramic slurry
 - **Platinum for PtAl bond coats** (`platinum-group-metal-pt`)
   - competing uses: Glass-melting furnaces and platinum-rhodium fibre-drawing bushings in ai-chips (`glass-yarn-furnace-bushings`) [hypothesis, research]. Platinum for PtAl bond coats competes for the same platinum supply
@@ -709,13 +750,15 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: High-purity graphite and C/C furnace hot zones (heaters, insulation, tooling) in aero-engines (`graphite-hot-zones-cvi`) [hypothesis, research]. Same high-purity graphite heaters, felt and C/C hot-zone parts from the same makers, used in CVI furnaces for jet engines
   - the same product: VIM crucible and ceramic refractory liners in aero-engines (`vim-crucibles-refractories`) [hypothesis, research]. VIM crucible and ceramic liners for superalloy melting
 - **Molybdenum and tungsten powder, sintering and rolling capacity** (`mo-w-powder-sintering-capacity`)
-  - a shared input: Molybdenum powder and Mo-Mn metallizing paste, Ni plating chemicals in electrical-distribution (`mo-mn-metallization-paste`) [hypothesis, research]. Mo powder used for metallizing paste
+  - a shared input: Molybdenum powder and Mo-Mn metallizing paste, Ni plating chemicals in electrical-distribution (`mo-mn-metallization-paste`) [hypothesis, research]. Same molybdenum and tungsten powder capacity.
   - competing uses: High-purity tungsten metal powder for WF6 in ai-chips (`high-purity-tungsten-metal`) [hypothesis, research]. Semiconductor WF6 tungsten and AI demand compete for non-China tungsten
+  - one is made from the other: Isothermal forging dies (TZM molybdenum and nickel alloy) in aero-engines (`isothermal-dies-tzm`) [hypothesis, research]. TZM dies are made from the same Mo powder and mill capacity
   - a shared input: Isothermal forging dies (TZM molybdenum and nickel alloy) in aero-engines (`isothermal-dies-tzm`) [hypothesis, research]. Same molybdenum powder, sintering and rolling capacity feeds TZM plate.
-  - one is made from the other: Isothermal forging dies (TZM molybdenum and nickel alloy) in aero-engines (`isothermal-forging-dies`) [hypothesis, research]. TZM dies are made from the same Mo powder and mill capacity
   - the same product: Molybdenum and tungsten powder, sintering and rolling capacity in aero-engines (`mo-w-powder-sintering-capacity`) [hypothesis, research]. Identical node mapped in the jet-engine chain
   - a shared input: Tungsten (APT, metal powder) in aero-engines (`tungsten`) [hypothesis, research]. Tungsten APT is the feedstock for W powder
   - one is made from the other: Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements in aero-engines (`vacuum-furnace-hot-zones`) [hypothesis, research]. Hot-zone parts are made from this powder and mill product
+  - the same product: Tungsten and molybdenum crucibles and cathodes; graphite cell linings and anodes in rare-earth-magnets (`refractory-metal-crucibles-cathodes`) [hypothesis, research]. Same capacity node in a second chain.
+  - the same makers: Tungsten APT and high-purity tungsten powder in rare-earth-magnets (`tungsten-apt-powder-rare-earth`) [hypothesis, research]. Same W powder sintering makers compete for capacity.
 - **High-temperature halogen purification and CVD SiC coating for graphite** (`cvd-sic-coating-and-purification`)
   - shared equipment: CVD SiC coating furnaces and graphite purification/graphitization furnaces in optical (`cvd-sic-coating-furnaces`) [hypothesis, research]. Same CVD SiC coating and purification furnaces.
   - the same product: SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE in optical (`sic-coated-graphite-susceptors`) [hypothesis, research]. The same CVD SiC-on-isostatic-graphite product, sold as susceptors for MOCVD and MBE.
@@ -725,13 +768,17 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - shared equipment: Halogen purification furnaces in aero-engines (`graphite-purification-halogen`) [hypothesis, research]. Halogen purification furnaces.
 - **High-precision 5-axis milling, EDM and jig-grinding machines for die cutting** (`core-die-machining-equipment`)
   - the same product: Precision wire EDM machines for die cutting in cooling (`wire-edm-machines`) [hypothesis, research]. Wire EDM for die cutting in cooling extrusion dies
+  - the same makers: Precision wire EDM machines for die cutting in cooling (`wire-edm-machines`) [hypothesis, research]. EDM and jig-grinding machines for die cutting from the same machine-tool makers
   - the same makers: Large 5-axis gantry machining centres for mould cutting in aero-engines (`large-5-axis-machining-centres`) [hypothesis, research]. 5-axis machining centres from the same builders
   - the same product: 5-axis milling, wire/sinker EDM and jig grinders for micron die making in aero-engines (`tool-steel-edm-5axis-machines`) [hypothesis, research]. Same die-cutting machines for ceramic core tooling in jet engines
+- **Hardened tool steel (H13-class) die blocks** (`hardened-tool-steel`)
+  - the same product: Premium H13 hot-work tool steel for extrusion dies in cooling (`h13-die-steel`) [hypothesis, research]. Same H13-class die block product.
 - **Zircon-bearing heavy mineral sands concentrate and primary zircon** (`heavy-mineral-sands-zircon-concentrate`)
   - the same product: Zircon-bearing heavy mineral sands concentrate and primary zircon in aero-engines (`heavy-mineral-sands-zircon-concentrate`) [hypothesis, same_id]. Both chains have a node with the same node id (heavy-mineral-sands-zircon-concentrate).
   - a shared input: Titanium sponge (Kroll process) and TiCl4 in aero-engines (`titanium-sponge`) [hypothesis, research]. Rutile for TiCl4 and zircon come from the same heavy mineral sands operators. Tronox supplies TiCl4 to ATTM by pipeline per its 10-Q.
   - the same makers: Titanium sponge (Kroll process) and TiCl4 in aero-engines (`titanium-sponge`) [hypothesis, research]. Rutile for TiCl4 and zircon come from the same heavy mineral sands miners and chloride-process operators.
   - a shared input: Calcined zircon flour and sand for shells and cores in aero-engines (`zircon-flour-aero`) [hypothesis, research]. Upstream zircon concentrate from heavy mineral sands feeds this node.
+  - a shared input: Rare earth mining and concentrate (bastnasite, monazite from mineral sands, ionic clays, xenotime) in rare-earth-magnets (`rare-earth-mining-concentrate`) [hypothesis, research]. The same mineral-sands concentrate is the source of zircon in the gas-turbine chain.
 - **Calcining kilns, micronizing mills and classifiers for zircon flour** (`zircon-calcining-milling-equipment`)
   - the same makers: Rotary kilns, calciners, jet mills and classifiers for fine MgO in electrical-distribution (`mgo-calcining-kilns`) [hypothesis, research]. Rotary kilns, jet mills and classifiers for fine MgO come from the same powder-technology vendors.
   - a shared input: Zirconia milling beads and mill liners in ai-chips (`bead-mill-media`) [hypothesis, research]. Zirconia milling beads and liners are consumables of fine mills.
@@ -751,6 +798,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 - **Heavy rare earth separation (yttrium oxide 99.9%+)** (`heavy-rare-earth-separation-yttrium`)
   - competing uses: Dysprosium and terbium oxides/metal (heavy rare earths) in cooling (`heavy-rare-earths-dy-tb`) [hypothesis, research]. Dy/Tb and Y are co-separated from the same heavy REE feed and licensing regime; magnet demand competes for the same separation capacity.
   - a shared input: Heavy-REE-bearing feedstock (ionic clay MREC, xenotime/monazite, heavy REE carbonates) in cooling (`heavy-ree-feedstock-ionic-clay-monazite`) [verified, research]. Same feedstock.
+  - competing uses: Solvent-extraction separation circuits and extractants for heavy REE in cooling (`ree-solvent-extraction-separation`) [hypothesis, research]. Yttrium and Dy/Tb compete for the same scarce ex-China heavy SX stages.
   - a shared input: High-purity alumina, AlN, SiC and yttria powders in ai-chips (`high-purity-ceramic-powders`) [hypothesis, research]. Yttria powders for ceramic parts.
   - competing uses: Yttria and yttrium-oxyfluoride coating materials in ai-chips (`yttria-coating-materials`) [hypothesis, research]. Semiconductor chamber yttria coatings use the same Y2O3 supply.
   - the same product: Yttrium oxide separation (99.9%+) and yttria powder in aero-engines (`heavy-rare-earth-separation-yttrium`) [verified, research]. Same yttrium oxide separation feeds jet-engine TBC.
@@ -760,6 +808,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - a shared input: Thermal barrier, bond and environmental barrier coatings in aero-engines (`tbc-bond-coatings-aero`) [hypothesis, research]. Yttrium separation, dominated by China, is the upstream chokepoint for both.
   - a shared input: Ytterbium oxide and rare-earth disilicate EBC powders in aero-engines (`ytterbium-oxide`) [hypothesis, research]. Same separation capacity
   - the same makers: Ytterbium oxide and rare-earth disilicate EBC powders in aero-engines (`ytterbium-oxide`) [hypothesis, research]. Heavy REE separators also make ytterbia for EBC powders.
+  - the same makers: Heavy rare earth separation capacity (Dy, Tb solvent extraction) outside China in rare-earth-magnets (`heavy-rare-earth-separation-ex-china`) [hypothesis, research]. Same heavy rare earth separation plants, here for yttria for gas-turbine thermal barrier coatings.
+  - competing uses: Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides) in rare-earth-magnets (`rare-earth-separation`) [hypothesis, research]. Yttria for gas-turbine coatings comes out of the same separation plants.
+  - the same product: Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides) in rare-earth-magnets (`rare-earth-separation`) [hypothesis, research]. Same separation step (heavy rare earth separation) in the gas-turbine coating chain.
 - **Zircon / zirconium oxychloride and zirconia powder** (`zirconia-zircon-feedstock`)
   - a shared input: Ceramic cores and investment shell systems for blade casting in aero-engines (`ceramic-cores-aero`) [verified, research]. Zircon flour is a shell and core filler. Chemours' 10-K says its calcined zircon targets investment casting, and that zircon is under 5% of its Titanium Technologies sales.
   - a shared input: VIM crucible and ceramic refractory liners in aero-engines (`vim-crucibles-refractories`) [hypothesis, research]. Same zirconia raw material.
@@ -770,6 +821,13 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - shared equipment: Flame, plasma and metal-combustion (VMC) spheroidization furnaces and fine classifiers in ai-chips (`spheroidization-furnaces`) [hypothesis, research]. Plasma and flame spheroidization reactors serve both ceramic spray powders and electronics fillers.
   - shared equipment: Debinding and high-temperature sintering furnaces in aero-engines (`debinding-sintering-furnaces`) [hypothesis, research]. High-temperature sintering furnaces are the same class of equipment.
   - the same product: Spray-drying and plasma densification equipment for YSZ and EBC powder in aero-engines (`plasma-spray-powder-agglomeration`) [hypothesis, research]. Same equipment for YSZ and EBC powder in the jet engine chain.
+- **High-temperature thermocouples (W-Re, B/S-type) and pyrometers for mold and melt temperature** (`high-temp-thermocouples-pyrometers`)
+  - the same makers: Fuel pumps, metering units, actuators and engine sensors in aero-engines (`fuel-control-sensors`) [hypothesis, research]. AMETEK appears in the jet engine chain as an engine-sensor maker and owns Land Instruments (pyrometers); node id not confirmed, so treat as maker-level link.
+- **Water-cooled medium-frequency resonant (tank) capacitors and busbar/coil leads** (`resonant-capacitors-water-cooled`)
+  - a shared input: Medium-frequency induction power supplies in rare-earth-magnets (`mf-induction-power-supplies`) [hypothesis, research]. Water-cooled resonant capacitor banks are an input to the supply.
+  - the same product: Water-cooled medium-frequency resonant capacitors in rare-earth-magnets (`resonant-capacitors-water-cooled`) [hypothesis, same_id]. Both chains have a node with the same node id (resonant-capacitors-water-cooled).
+- **High-power load test benches and cooling-water skids for power supply production** (`power-supply-test-equipment`)
+  - the same product: High-power load test benches and cooling-water skids in rare-earth-magnets (`power-supply-test-equipment`) [hypothesis, same_id]. Both chains have a node with the same node id (power-supply-test-equipment).
 - **Decant oil (FCC slurry oil) and coal tar feedstock** (`decant-oil-coal-tar-feedstock`)
   - the same product: Decant oil (FCC slurry oil) and coal tar feedstock in optical (`decant-oil-coal-tar-feedstock`) [hypothesis, same_id]. Both chains have a node with the same node id (decant-oil-coal-tar-feedstock).
 - **Delayed coking and rotary calcining equipment for premium coke** (`delayed-coker-calciner-equipment`)
@@ -792,6 +850,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: High-purity isostatic graphite blocks (for moulds) in ai-chips (`isostatic-graphite-blocks-purification`) [verified, research]. Same fine-grain halogen-purified isostatic graphite blocks, used for moulds in ai-chips chain.
   - a shared input: High-purity graphite and C/C furnace hot zones (heaters, insulation, tooling) in aero-engines (`graphite-hot-zones-cvi`) [hypothesis, research]. Source blocks for the hot zones.
   - the same product: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in aero-engines (`isostatic-graphite-blocks-purification`) [verified, research]. Same blocks feeding CVI and furnace hot zones for jet engine parts.
+  - the same product: Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification) in rare-earth-magnets (`isostatic-graphite-blocks-purification`) [hypothesis, same_id]. Both chains have a node with the same node id (isostatic-graphite-blocks-purification).
 - **Graphite felt insulation and carbon-carbon composite baffles** (`graphite-felt-cc-composites`)
   - the same product: High-purity graphite hot-zone parts and carbon felt insulation for furnaces in optical (`furnace-hot-zone-graphite-insulation`) [hypothesis, research]. Graphite hot-zone parts and carbon felt insulation for furnaces
   - the same product: Graphite felt insulation and carbon-carbon composites in optical (`graphite-felt-cc-composites`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-felt-cc-composites).
@@ -801,6 +860,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Graphite felt insulation and carbon-carbon composite baffles in aero-engines (`graphite-felt-cc-composites`) [hypothesis, research]. Same product mapped in the jet engine chain
   - a shared input: High-purity graphite and C/C furnace hot zones (heaters, insulation, tooling) in aero-engines (`graphite-hot-zones-cvi`) [hypothesis, research]. Same graphite felt insulation and C/C baffles.
   - the same makers: High-purity graphite and C/C furnace hot zones (heaters, insulation, tooling) in aero-engines (`graphite-hot-zones-cvi`) [hypothesis, research]. CVI furnaces use the same felt and C/C hot-zone parts from the same makers
+  - the same product: Graphite felt insulation and carbon-carbon composite baffles in rare-earth-magnets (`graphite-felt-cc-composites`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-felt-cc-composites).
 - **Calcined petroleum/pitch coke and coal-tar pitch binder** (`needle-pitch-coke-binder`)
   - the same product: Fine calcined coke filler and coal-tar/petroleum pitch binder in optical (`graphite-calcined-coke-pitch-binder`) [hypothesis, research]. Same calcined coke and coal-tar pitch for isostatic graphite hot zones
 - **Graphitisation furnaces, large cold isostatic presses and large-format graphite machining** (`graphite-graphitisation-furnaces-cip-presses`)
@@ -810,7 +870,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Graphitisation furnaces, large cold isostatic presses and graphite machining in aero-engines (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, research]. Same equipment node mapped in the jet engine chain; same graphite makers.
   - the same makers: Hot isostatic presses and gas-pressure sintering furnaces for ceramics in aero-engines (`hip-gps-ceramic-sintering`) [hypothesis, research]. Quintus and similar isostatic press builders also make HIP.
   - the same product: Cold isostatic presses and Acheson or LWG graphitisation furnaces in aero-engines (`isostatic-graphite-presses-graphitisation-furnaces`) [hypothesis, research]. Cold isostatic presses and Acheson graphitisation furnaces.
+  - the same product: Graphitisation furnaces and cold isostatic presses in rare-earth-magnets (`graphite-graphitisation-furnaces-cip-presses`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-graphitisation-furnaces-cip-presses).
 - **Silicon nitride AMB and alumina/AlN DBC ceramic substrates** (`amb-dbc-ceramic-substrates`)
+  - the same makers: High-voltage porcelain, alumina ceramic and silicone-rubber housings in electrical-distribution (`ceramic-porcelain`) [hypothesis, research]. Alumina metallized ceramic makers (Kyocera, Maruwa) also make DBC substrates.
   - shared equipment: Vacuum brazing and metallizing (H2 wet atmosphere) furnaces in electrical-distribution (`vacuum-brazing-furnaces`) [hypothesis, research]. AMB brazing uses vacuum/inert brazing furnaces
   - a shared input: High-purity aluminium nitride powder in ai-chips (`aln-powder-high-purity`) [hypothesis, research]. AlN DBC uses the same high-purity AlN powder and ceramic sintering
   - a shared input: Heated bond heads: AlN/SiC ceramic heaters, fast-cycle heat and cooling, tooling in ai-chips (`bonder-heater-head-ceramics`) [hypothesis, research]. AlN powder and sintered AlN ceramics are also used for DBC/AMB power substrates.
@@ -823,8 +885,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - shared equipment: CVD SiC coating furnaces and graphite purification/graphitization furnaces in optical (`cvd-sic-coating-furnaces`) [hypothesis, research]. CVD and high-temperature furnaces overlap with SiC growth furnace suppliers such as PVA TePla.
   - the same makers: SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE in optical (`sic-coated-graphite-susceptors`) [hypothesis, research]. Graphite crucibles and TaC/SiC-coated graphite parts from Toyo Tanso, Tokai Carbon, SGL, Mersen serve both SiC crystal growth and MOCVD susceptors.
   - one is made from the other: Power modules (SiC MOSFET / IGBT) and DSP controllers for high-frequency VFDs and bearing amplifiers in cooling (`power-semis-sic-igbt`) [hypothesis, research]. SiC power modules for cooling VFDs use the same substrates.
+  - the same product: 4H-SiC substrates (150/200 mm) in cooling (`sic-substrates`) [hypothesis, same_id]. Both chains have a node with the same node id (sic-substrates).
   - the same product: High-current IGBT and SiC MOSFET power modules in aero-engines (`sic-igbt-power-modules`) [hypothesis, research]. Same SiC power module parent, same substrate input.
 - **200 mm silicon wafer fab capacity for IGBT dies** (`8-inch-silicon-wafer-foundry`)
+  - the same product: 200 mm silicon wafer fab capacity for IGBT dies in cooling (`8-inch-silicon-wafer-foundry`) [hypothesis, same_id]. Both chains have a node with the same node id (8-inch-silicon-wafer-foundry).
   - a shared input: Power modules (SiC MOSFET / IGBT) and DSP controllers for high-frequency VFDs and bearing amplifiers in cooling (`power-semis-sic-igbt`) [hypothesis, research]. Same IGBT dies feed VFD and bearing-amplifier power modules.
   - competing uses: Leading-edge logic wafer fabrication (the GPU and ASIC compute die, TSMC N4/N3 class, N2 coming) in ai-chips (`leading-edge-logic-fab`) [hypothesis, research]. Not the same node, but AI power-delivery ICs (PMIC/BCD) compete for 8-inch capacity that IGBT dies need.
   - the same makers: IGBT/SiC power modules and microcontrollers for servo drives in ai-chips (`power-semiconductors-drives`) [hypothesis, research]. Infineon, Mitsubishi Electric and Fuji Electric make IGBTs for servo drives too.
@@ -839,14 +903,34 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 - **Heavy-REE-bearing feedstock (ionic clay MREC, xenotime/monazite, heavy REE carbonates)** (`heavy-ree-feedstock-ionic-clay-monazite`)
   - the same product: Heavy-REE-bearing feedstock (ionic clay MREC, xenotime/monazite, heavy REE carbonates) in cooling (`heavy-ree-feedstock-ionic-clay-monazite`) [hypothesis, same_id]. Both chains have a node with the same node id (heavy-ree-feedstock-ionic-clay-monazite).
   - the same product: Heavy-REE-bearing feedstock (ionic clay MREC, xenotime/monazite, heavy REE carbonates) in aero-engines (`heavy-ree-feedstock-ionic-clay-monazite`) [hypothesis, same_id]. Both chains have a node with the same node id (heavy-ree-feedstock-ionic-clay-monazite).
+  - the same product: Heavy-REE-bearing feedstock (ionic clay MREC, xenotime, monazite) in rare-earth-magnets (`heavy-ree-feedstock-ionic-clay-monazite`) [hypothesis, research]. Same feedstock, used for yttrium separation.
+  - the same product: Heavy rare earth feed (ionic clay mixed carbonate, xenotime) outside China in rare-earth-magnets (`ionic-clay-heavy-rare-earth-feed`) [verified, research]. The same feed is the upstream of yttria for turbine thermal-barrier coatings.
 - **Solvent extraction mixer-settler banks, extractants and calcination kilns for rare earth separation** (`rare-earth-solvent-extraction-equipment`)
+  - shared equipment: NdPr metal and strip-cast alloy in cooling (`ndpr-metal-alloy`) [hypothesis, research]. Separation equipment upstream makes the NdPr oxide that feeds metallisation, and competes for the same separation capacity.
+  - the same product: Solvent-extraction separation circuits and extractants for heavy REE in cooling (`ree-solvent-extraction-separation`) [hypothesis, research]. Same product node mapped in the gas turbine chain.
   - the same product: Solvent extraction mixer-settler banks, extractants and calcination kilns for rare earth separation in aero-engines (`rare-earth-solvent-extraction-equipment`) [hypothesis, same_id]. Both chains have a node with the same node id (rare-earth-solvent-extraction-equipment).
+  - the same product: Calcination kilns and oxalate precipitation and filtration units in rare-earth-magnets (`calcination-kilns-oxalate-precip`) [hypothesis, research]. Same product grouping, mixer-settlers plus calcination kilns.
+  - the same product: Solvent extraction mixer-settler banks and extractants in rare-earth-magnets (`rare-earth-solvent-extraction-equipment`) [hypothesis, same_id]. Both chains have a node with the same node id (rare-earth-solvent-extraction-equipment).
+  - the same product: Solvent extraction equipment, extractants and acids for rare earth separation in rare-earth-magnets (`rare-earth-solvent-extraction-reagents`) [hypothesis, research]. Same SX equipment for yttrium and heavy rare earth separation for thermal barrier coatings.
+  - the same product: Acid leaching, solvent-extraction circuits and reagents for long-loop recycling in rare-earth-magnets (`recycling-hydromet-reagents-equipment`) [hypothesis, research]. Same product class: solvent extraction banks, extractants and kilns for rare earth separation.
+  - the same product: Solvent extraction mixer-settler banks, extractants (P507/PC88A, Cyanex) and HCl/oxalic acid in rare-earth-magnets (`ree-solvent-extraction-equipment-extractants`) [hypothesis, research]. Same mixer-settler banks and extractants.
+  - the same product: Mixer-settler banks and SX plant engineering in rare-earth-magnets (`sx-mixer-settler-equipment`) [hypothesis, research]. Same SX equipment node.
+- **Extractants (P507/D2EHPA, Cyanex), hydrochloric acid, oxalic acid and caustic** (`rare-earth-extractants-acids`)
+  - the same product: Rare earth extractants (P507/PC88A, D2EHPA, Cyanex 572/801, naphthenic acid) plus HCl and oxalic acid in cooling (`rare-earth-extractants-acids`) [hypothesis, same_id]. Both chains have a node with the same node id (rare-earth-extractants-acids).
+  - a shared input: Solvent-extraction separation circuits and extractants for heavy REE in cooling (`ree-solvent-extraction-separation`) [hypothesis, research]. Extractants P507/D2EHPA/Cyanex plus HCl and oxalic acid are the same inputs.
+  - a shared input: Magnet swarf and end-of-life magnet scrap (feed) in rare-earth-magnets (`magnet-swarf-recycling-feed`) [hypothesis, research]. Long-loop recycling uses the same acids and extractants as primary rare-earth separation.
+  - the same product: Extractants (P507, PC88A, D2EHPA, Cyanex 572 and 801, naphthenic acid), hydrochloric acid, oxalic acid, caustic in rare-earth-magnets (`rare-earth-extractants-acids`) [verified, research]. The gas-turbine chain has the same extractants and acids node, feeding yttria separation.
+  - a shared input: Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides) in rare-earth-magnets (`rare-earth-separation`) [hypothesis, research]. Same extractants (P507, D2EHPA, Cyanex), hydrochloric acid, oxalic acid and caustic.
+  - the same product: Solvent extraction equipment, extractants and acids for rare earth separation in rare-earth-magnets (`rare-earth-solvent-extraction-reagents`) [verified, research]. The same extractant node feeding yttria separation.
 - **High-purity silicon nitride powder** (`si3n4-powder`)
   - the same product: High-purity silicon nitride powder in aero-engines (`si3n4-powder`) [hypothesis, same_id]. Both chains have a node with the same node id (si3n4-powder).
 - **High-purity aluminium nitride powder** (`aln-powder-high-purity`)
   - the same product: High-purity aluminium nitride powder in ai-chips (`aln-powder-high-purity`) [hypothesis, same_id]. Both chains have a node with the same node id (aln-powder-high-purity).
 - **Vacuum and controlled-atmosphere brazing and DBC belt furnaces** (`vacuum-brazing-furnaces`)
+  - shared equipment: Copper-chromium contact material and ceramic envelopes for interrupters in electrical-distribution (`cu-cr-contact`) [hypothesis, research]. Vacuum/H2 brazing and metallizing furnaces.
   - the same product: Vacuum brazing and metallizing (H2 wet atmosphere) furnaces in electrical-distribution (`vacuum-brazing-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-brazing-furnaces).
+  - the same makers: CAB furnace muffle, mesh belt and nitrogen supply in cooling (`cab-furnace-components`) [hypothesis, research]. Belt-furnace builders (Amtech/BTU, Ipsen) overlap with the CAB furnace builders.
+  - the same product: Vacuum brazing furnaces and plate presses in cooling (`vacuum-brazing-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-brazing-furnaces).
 - **Halogen purification furnaces** (`graphite-purification-halogen`)
   - the same product: Halogen purification furnaces in aero-engines (`graphite-purification-halogen`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-purification-halogen).
 - **Halogen gases (chlorine/freon) for purification** (`halogen-gases-purification`)
@@ -855,6 +939,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Large-engine test cells (GE90-rated, over 100,000 lbf) in aero-engines (`engine-test-cells`) [hypothesis, same_id]. Both chains have a node with the same node id (engine-test-cells).
 - **Molybdenite concentrate from copper-moly mines** (`molybdenite-concentrate`)
   - the same product: Molybdenite concentrate from copper-moly mines in aero-engines (`molybdenite-concentrate`) [hypothesis, same_id]. Both chains have a node with the same node id (molybdenite-concentrate).
+  - the same product: Molybdenite concentrate from copper-moly mines in rare-earth-magnets (`molybdenite-concentrate`) [hypothesis, same_id]. Both chains have a node with the same node id (molybdenite-concentrate).
 - **Molybdenite concentrate roaster off-gas (rhenium feedstock)** (`molybdenite-concentrate-roaster-gas`)
   - the same product: Molybdenite concentrate roaster off-gas (rhenium feedstock) in aero-engines (`molybdenite-concentrate-roaster-gas`) [hypothesis, same_id]. Both chains have a node with the same node id (molybdenite-concentrate-roaster-gas).
 - **Ion-exchange resins and scrubbing equipment for rhenium capture** (`rhenium-recovery-ion-exchange-resin`)
@@ -869,22 +954,51 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: VIM crucible and ceramic refractory liners in aero-engines (`vim-crucibles-refractories`) [hypothesis, same_id]. Both chains have a node with the same node id (vim-crucibles-refractories).
 - **Medium-voltage switchgear for engine plants** (`mv-switchgear`)
   - the same product: Medium-voltage switchgear, switchboards, e-houses and power control rooms in electrical-distribution (`mv-switchgear`) [hypothesis, same_id]. Both chains have a node with the same node id (mv-switchgear).
+- **Non-oriented electrical steel for stator cores** (`generator-core-electrical-steel`)
+  - competing uses: Laminated transformer cores (cut, stacked, step-lap) in electrical-distribution (`core`) [hypothesis, research]. Generator stator cores use non-oriented electrical steel from the same mills and the same lamination processors.
+  - competing uses: Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands in electrical-distribution (`goes-inhibitor-slabs`) [hypothesis, research]. Non-oriented electrical steel for generators competes for the same makers' melt shop and hot-strip capacity
+  - the same makers: Phosphate/colloidal-silica tension insulation coating chemistry in electrical-distribution (`goes-insulation-coating`) [hypothesis, research]. Non-oriented generator-core steel carries the same class of phosphate-based insulation coating from the same mills.
+  - one is made from the other: Precision thin-lamination stamping, bonding and annealing equipment (progressive dies, laser/etch cutting, stress-relief annealing) in cooling (`lamination-stamping-bonding-tooling`) [hypothesis, research]. Generator stator cores are also stamped laminations.
+  - the same product: Electrical steel laminations for stator in rare-earth-magnets (`generator-core-electrical-steel`) [hypothesis, same_id]. Both chains have a node with the same node id (generator-core-electrical-steel).
+  - a shared input: Direct-drive and medium-speed wind turbine generators in rare-earth-magnets (`wind-turbine-generators`) [hypothesis, research]. Stator laminations use electrical steel.
+- **Mica tape and VPI epoxy resin for stator bars** (`mica-epoxy-stator-insulation`)
+  - the same makers: Bushing-grade epoxy resin, hardener and filler casting systems in electrical-distribution (`bushing-epoxy-system`) [hypothesis, research]. Elantas and Huntsman-type VPI epoxy resins for electrical insulation.
+  - a shared input: Filled epoxy resin and anhydride hardener for vacuum impregnation in electrical-distribution (`epoxy-ris-resin`) [hypothesis, research]. Stator bar vacuum-pressure impregnation also uses anhydride- or other epoxy resins from the same producers.
 - **Copper conductor (stator bars, field winding)** (`copper-bar`)
   - the same product: Copper and aluminum conductor (bar, rod, busbar stock) in electrical-distribution (`copper-bar`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-bar).
+  - a shared input: Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC) in electrical-distribution (`winding-wire`) [hypothesis, research]. Generator stator bars and field windings use the same copper
+  - the same product: Copper winding wire/bar in rare-earth-magnets (`copper-bar`) [hypothesis, same_id]. Both chains have a node with the same node id (copper-bar).
+  - a shared input: Direct-drive and medium-speed wind turbine generators in rare-earth-magnets (`wind-turbine-generators`) [hypothesis, research]. Copper windings.
+- **Rotor slot milling, large lathes, VPI tanks, balancing and overspeed spin pits** (`rotor-machining-and-spin-test-equipment`)
+  - shared equipment: UHV impulse/dielectric test and impregnation-curing equipment in electrical-distribution (`bushing-test-labs`) [hypothesis, research]. VPI tanks for stator insulation are similar to bushing impregnation vessels.
+  - shared equipment: High-speed impeller machining and rotor balancing equipment in cooling (`precision-machining-balancing`) [hypothesis, research]. Rotor balancing and spin-test systems from Schenck (Duerr) serve both turbines and compressors.
+  - the same product: High-speed rotor balancing, automatic winding and motor test equipment in cooling (`rotor-balancing-winding-equipment`) [hypothesis, research]. Balancing and spin test machines (Schenck/Duerr) overlap.
 - **Very large steel ingots, castings and forgings (100+ tonne pieces)** (`large-steel-castings-forgings-heavy`)
   - the same product: Very large steel ingots, castings and forgings (100+ tonne pieces) in aero-engines (`large-steel-castings-forgings-heavy`) [hypothesis, same_id]. Both chains have a node with the same node id (large-steel-castings-forgings-heavy).
 - **Very large vertical lathes, boring mills and heat-treat furnaces** (`heavy-machining-boring-mills`)
   - the same product: Very large vertical lathes, boring mills and heat-treat furnaces in aero-engines (`heavy-machining-boring-mills`) [hypothesis, same_id]. Both chains have a node with the same node id (heavy-machining-boring-mills).
 - **Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles** (`metal-am-powder-bed-machines`)
   - the same product: Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles in aero-engines (`metal-am-powder-bed-machines`) [hypothesis, same_id]. Both chains have a node with the same node id (metal-am-powder-bed-machines).
+- **Certified welders and brazers (labor)** (`certified-welders-brazers`)
+  - the same product: Certified welders in electrical-distribution (`certified-welders-brazers`) [hypothesis, same_id]. Both chains have a node with the same node id (certified-welders-brazers).
+  - competing uses: Tanks, radiators and heavy steel fabrication (transformer tanks, covers, conservators) in electrical-distribution (`tank-cooling`) [hypothesis, research]. Certified welders are a shared scarce labour pool across heavy fabrication.
 - **Forging presses and ring mills** (`forging-presses`)
   - the same product: Heavy closed-die, isothermal presses and ring mills in aero-engines (`forging-presses`) [hypothesis, same_id]. Both chains have a node with the same node id (forging-presses).
 - **5-axis machining centres** (`five-axis-blisk-machining`)
   - the same product: 5-axis and linear-friction/milling and electrochemical machining equipment for blisks in aero-engines (`five-axis-blisk-machining`) [hypothesis, same_id]. Both chains have a node with the same node id (five-axis-blisk-machining).
 - **Heavy carbon and stainless steel plate** (`stainless-carbon-steel-plate`)
+  - the same product: Carbon steel plate and sheet for tanks and radiators in electrical-distribution (`stainless-carbon-steel-plate`) [hypothesis, same_id]. Both chains have a node with the same node id (stainless-carbon-steel-plate).
+  - a shared input: Tanks, radiators and heavy steel fabrication (transformer tanks, covers, conservators) in electrical-distribution (`tank-cooling`) [hypothesis, research]. Heavy carbon steel plate is the main input for tanks and for gas-turbine structures.
   - the same product: Heavy carbon and stainless steel plate in aero-engines (`stainless-carbon-steel-plate`) [hypothesis, same_id]. Both chains have a node with the same node id (stainless-carbon-steel-plate).
+- **Chromium oxide (Cr2O3) from chromite ore** (`chromite-ore-chromium-oxide`)
+  - the same product: Chromite ore and chromium oxide (Cr2O3) for reduction in electrical-distribution (`chromite-ore-chromium-oxide`) [hypothesis, same_id]. Both chains have a node with the same node id (chromite-ore-chromium-oxide).
+- **Cobalt hydroxide / mixed sulfide intermediates (DRC, Indonesia HPAL)** (`copper-nickel-ore-cobalt-byproduct`)
+  - a shared input: Alloy-grade cobalt refining outside China in rare-earth-magnets (`alloy-grade-cobalt-refining`) [hypothesis, research]. Hydroxide and sulfide intermediates from DRC and Indonesia are the feed for the refiners here.
 - **Nickel, cobalt, chromium, molybdenum and tungsten raw metals** (`nickel-cobalt-feed`)
   - the same product: Nickel, cobalt, rhenium primary metals in aero-engines (`nickel-cobalt-feed`) [hypothesis, same_id]. Both chains have a node with the same node id (nickel-cobalt-feed).
+- **Reversing cold-rolling mills (Sendzimir) and bright-annealing lines for nickel alloy strip** (`sheet-cold-rolling-mills`)
+  - the same makers: Reversing cold rolling mills (Sendzimir 20-high, SMS, Primetals) for thin silicon steel in electrical-distribution (`goes-cold-rolling-mills`) [hypothesis, research]. Same family of 20-high reversing mills (Sendzimir type) from SMS group, Primetals, Danieli and Fives, used for nickel alloy strip; both draw on the same few builders' capacity.
+  - the same makers: Cold reduction and high-temperature annealing/coating lines for thin-gauge silicon steel (Sendzimir-type mills) in cooling (`cold-rolling-mills-thin-strip`) [hypothesis, research]. 20-high mills are also used for nickel alloy strip.
 - **Nuclear-grade zirconium feed (hafnium source)** (`zirconium-hafnium-nuclear-zirconium-feed`)
   - the same product: Nuclear-grade zirconium feed (hafnium source) in aero-engines (`zirconium-hafnium-nuclear-zirconium-feed`) [hypothesis, same_id]. Both chains have a node with the same node id (zirconium-hafnium-nuclear-zirconium-feed).
 - **Zircon sand / zirconium oxychloride feedstock** (`zircon-sand`)
@@ -894,19 +1008,51 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 - **Plasma spray / HVOF / CVD coating equipment** (`coating-equipment-aero`)
   - the same product: EB-PVD and thermal spray coating equipment in aero-engines (`coating-equipment-aero`) [hypothesis, same_id]. Both chains have a node with the same node id (coating-equipment-aero).
 - **Superalloy ingot and billet (VIM/VAR/ESR cast-and-wrought)** (`superalloy-melt-stock`)
+  - the same product: Inconel 718/625 bar and tube in cooling (`superalloy-melt-stock`) [hypothesis, same_id]. Both chains have a node with the same node id (superalloy-melt-stock).
   - the same makers: Vacuum-melted bearing steels and silicon nitride balls in aero-engines (`bearing-steels-si3n4`) [hypothesis, research]. Carpenter, ATI and Aubert & Duval run the same VIM and VAR furnaces for turbine superalloys and aerospace bearing steel, so bearing steel competes with superalloy for remelt furnace time.
   - the same product: Nickel superalloy ingot and remelt stock (VIM, VAR, ESR cast-and-wrought and master alloy) in aero-engines (`superalloy-melt-stock`) [hypothesis, same_id]. Both chains have a node with the same node id (superalloy-melt-stock).
   - a shared input: Superalloy revert and scrap (returned foundry scrap, machining turnings) in aero-engines (`superalloy-scrap-revert`) [hypothesis, research]. Power-turbine castings and aero castings draw on the same melters and revert loops; id guessed from the aero node, not checked in the index file.
 - **Titanium billet** (`titanium-mill-products`)
   - the same product: Aerospace titanium: sponge, ingot and billet for fan and compressor parts in aero-engines (`titanium-mill-products`) [hypothesis, same_id]. Both chains have a node with the same node id (titanium-mill-products).
+- **Tantalum ore concentrate (tantalite, Ta2O5 basis)** (`tantalum-concentrate`)
+  - the same product: Tantalum ore concentrate (tantalite, Ta2O5 basis) in rare-earth-magnets (`tantalum-concentrate`) [hypothesis, same_id]. Both chains have a node with the same node id (tantalum-concentrate).
+- **Electron-beam and vacuum melting furnaces for refractory metals** (`electron-beam-melting-furnaces`)
+  - the same product: Electron-beam and vacuum melting furnaces for refractory metals in rare-earth-magnets (`electron-beam-melting-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (electron-beam-melting-furnaces).
+- **Hydrofluoric-acid solvent-extraction and reduction plants (K2TaF7, sodium reduction)** (`tantalum-chemical-separation`)
+  - competing uses: Neodymium fluoride, lithium fluoride and HF-derived salt electrolyte in rare-earth-magnets (`fluoride-salts-ndf3-lif`) [hypothesis, research]. Hydrofluoric-acid solvent-extraction and reduction plants for K2TaF7 draw on the same HF supply and fluoride chemistry handling.
+  - the same product: Hydrofluoric-acid solvent-extraction and reduction plants (K2TaF7, sodium reduction) in rare-earth-magnets (`tantalum-chemical-separation`) [hypothesis, same_id]. Both chains have a node with the same node id (tantalum-chemical-separation).
+- **Tungsten ore concentrate (scheelite, wolframite)** (`tungsten-concentrate-scheelite-wolframite`)
+  - a shared input: Tungsten and molybdenum crucibles and cathodes; graphite cell linings and anodes in rare-earth-magnets (`refractory-metal-crucibles-cathodes`) [hypothesis, research]. Same scheelite/wolframite concentrate feeds W cathodes.
+  - the same product: Tungsten ore concentrate (scheelite, wolframite) in rare-earth-magnets (`tungsten-concentrate-scheelite-wolframite`) [hypothesis, same_id]. Both chains have a node with the same node id (tungsten-concentrate-scheelite-wolframite).
+- **Ammonium paratungstate (APT)** (`ammonium-paratungstate`)
+  - the same product: Tungsten APT and high-purity tungsten powder in rare-earth-magnets (`tungsten-apt-powder-rare-earth`) [hypothesis, research]. Same APT product; same makers (Almonty, GTP, Elmet, Xiamen Tungsten) and the same Chinese export licensing.
+- **Hydrogen reduction furnaces (pusher, rotary tube) for APT to W powder** (`apt-hydrogen-reduction-furnaces`)
+  - the same product: Hydrogen reduction furnaces for APT to W powder in rare-earth-magnets (`apt-hydrogen-reduction-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (apt-hydrogen-reduction-furnaces).
+  - shared equipment: Hydrogen sintering furnaces, swaging and rolling lines for W and Mo in rare-earth-magnets (`hydrogen-sintering-swaging-rolling-wm`) [hypothesis, research]. Hydrogen furnaces for APT to W powder are the upstream sibling of the sintering furnaces.
+- **APT refinery equipment (autoclaves, ion exchange, crystallizers)** (`apt-refinery-equipment`)
+  - the same product: APT refinery equipment (autoclaves, ion exchange, crystallizers) in rare-earth-magnets (`apt-refinery-equipment`) [hypothesis, same_id]. Both chains have a node with the same node id (apt-refinery-equipment).
+- **Airfoil machine tools: creep-feed grinders, 5-axis blade mills, EDM and laser drilling machines, ECM** (`airfoil-machine-tools`)
+  - the same makers: Precision wire EDM machines for die cutting in cooling (`wire-edm-machines`) [hypothesis, research]. EDM machines for turbine parts; same vendors
+- **Industrial lasers for cooling-hole drilling** (`laser-sources-drilling`)
+  - the same makers: High-power fibre and solid-state laser sources (kW-class Yb fibre) and scanner optics in electrical-distribution (`high-power-fiber-laser`) [hypothesis, research]. Industrial laser sources for cooling-hole drilling come from the same laser makers.
 - **Photocurable ceramic slurry (silica/alumina/zircon in resin)** (`photocurable-ceramic-slurry`)
   - the same product: Photocurable ceramic slurry (silica/alumina/zircon in resin) in aero-engines (`photocurable-ceramic-slurry`) [hypothesis, same_id]. Both chains have a node with the same node id (photocurable-ceramic-slurry).
+- **Hardened tool steel and carbide die stock** (`tool-steel-die-blocks`)
+  - the same product: Premium H13 hot-work tool steel for extrusion dies in cooling (`h13-die-steel`) [hypothesis, research]. Hardened tool steel die stock overlaps.
+- **Vacuum arc and electroslag remelting furnaces (VAR/ESR)** (`vacuum-remelt-furnaces`)
+  - the same makers: Water-cooled copper crucibles, stingers and electron guns in aero-engines (`copper-crucibles-electrodes`) [hypothesis, research]. Same furnace builders (ALD, Consarc, Retech) and same wear parts serve disk-grade superalloy and titanium remelting for power turbines
+  - shared equipment: Arc control and process-monitoring software (drip-short, melt-rate control) in aero-engines (`furnace-controls-software-var`) [hypothesis, research]. Same remelt furnaces and controls serve land-based turbine disks and blades. Node id is a hypothesis; check the gas-turbines chain index.
+  - shared equipment: Heavy fabricated chambers and cranes for 20 t ingot furnaces in aero-engines (`large-fabricated-vessels-melt`) [hypothesis, research]. Same furnace families (ALD, Consarc) serve gas-turbine disk and casting alloys; node id name inferred from this chain, verify in the index.
+  - shared equipment: VIM remelt feedstock and master alloy for atomization in aero-engines (`superalloy-master-alloy`) [hypothesis, research]. Same VIM furnace builders.
+  - shared equipment: Nickel superalloy ingot and remelt stock (VIM, VAR, ESR cast-and-wrought and master alloy) in aero-engines (`superalloy-melt-stock`) [hypothesis, research]. Same vacuum induction, arc and electroslag furnace makers (Consarc/Inductotherm, ALD, Retech/SECO-WARWICK, Centorr) supply melters for both chains.
+  - shared equipment: Aerospace titanium: sponge, ingot and billet for fan and compressor parts in aero-engines (`titanium-mill-products`) [hypothesis, research]. VAR furnaces (Consarc, Retech/SECO-WARWICK, INTECO) melt titanium, nickel and steel; the same few furnace makers serve all.
 - **Large pressure-vessel forgings and wire winding for HIP vessels** (`high-pressure-vessels-forgings`)
   - the same product: High-pressure vessels, forgings and refractory or quartz liners for synthesis in optical (`high-pressure-vessels-forgings`) [hypothesis, same_id]. Both chains have a node with the same node id (high-pressure-vessels-forgings).
   - the same product: Large pressure-vessel forgings and wire winding for HIP vessels in aero-engines (`high-pressure-vessels-forgings`) [hypothesis, same_id]. Both chains have a node with the same node id (high-pressure-vessels-forgings).
 - **Molybdenum or graphite hot zones, argon compressors and controls for HIP** (`hip-furnace-heating-elements`)
   - the same product: Molybdenum or graphite hot zones, argon compressors and controls for HIP in aero-engines (`hip-furnace-heating-elements`) [hypothesis, same_id]. Both chains have a node with the same node id (hip-furnace-heating-elements).
 - **High-purity argon** (`argon-gas`)
+  - competing uses: Specialty and rare gases: helium, neon, NF3, WF6, silane, ammonia, hydrogen, xenon/krypton and dopant gases in ai-chips (`electronic-specialty-gases`) [hypothesis, research]. Helium and argon from the same industrial-gas majors are used as atomizing gas for superalloy powder; helium is scarce. Node id approximate.
   - the same product: High-purity argon gas in aero-engines (`argon-gas`) [hypothesis, same_id]. Both chains have a node with the same node id (argon-gas).
 - **High-temperature sintering furnaces** (`debinding-sintering-furnaces`)
   - the same product: Debinding and high-temperature sintering furnaces in aero-engines (`debinding-sintering-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (debinding-sintering-furnaces).
@@ -918,12 +1064,24 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Vacuum pumps, halogen gas handling and scrubbers in optical (`furnace-vacuum-pumps-gas-scrubbing`) [hypothesis, same_id]. Both chains have a node with the same node id (furnace-vacuum-pumps-gas-scrubbing).
 - **Heavy fabricated chambers** (`large-fabricated-vessels-melt`)
   - the same product: Heavy fabricated chambers and cranes for 20 t ingot furnaces in aero-engines (`large-fabricated-vessels-melt`) [hypothesis, same_id]. Both chains have a node with the same node id (large-fabricated-vessels-melt).
+- **Molybdenum and tungsten heating elements, shields** (`molybdenum-tungsten-heating-elements`)
+  - the same product: Molybdenum and tungsten sheet, rod and heating elements in rare-earth-magnets (`molybdenum-tungsten-heating-elements`) [hypothesis, same_id]. Both chains have a node with the same node id (molybdenum-tungsten-heating-elements).
+  - the same product: Tungsten and molybdenum crucibles and cathodes; graphite cell linings and anodes in rare-earth-magnets (`refractory-metal-crucibles-cathodes`) [hypothesis, research]. Mo/W worked parts from the same shops.
 - **Furnace controls, thermocouples and process software** (`furnace-controls-software-var`)
   - the same product: Arc control and process-monitoring software (drip-short, melt-rate control) in aero-engines (`furnace-controls-software-var`) [hypothesis, same_id]. Both chains have a node with the same node id (furnace-controls-software-var).
 - **High-purity tin (Sn) for LMC baths** (`tin-high-purity`)
   - the same product: High-purity tin for droplet generators in ai-chips (`tin-high-purity`) [hypothesis, same_id]. Both chains have a node with the same node id (tin-high-purity).
 - **High-purity alumina powder** (`high-purity-alumina-powder`)
+  - a shared input: Porcelain and silicone-composite housings for bushings in electrical-distribution (`bushing-housings`) [hypothesis, research]. High-alumina porcelain uses alumina powder.
+  - a shared input: High-voltage porcelain, alumina ceramic and silicone-rubber housings in electrical-distribution (`ceramic-porcelain`) [hypothesis, research]. Interrupter envelope ceramic uses the same high-purity alumina powder.
+  - a shared input: Copper-chromium contact material and ceramic envelopes for interrupters in electrical-distribution (`cu-cr-contact`) [hypothesis, research]. High-purity alumina powder used for envelope ceramics.
   - the same product: High-purity alumina powder (95% Al2O3 body grade) in electrical-distribution (`high-purity-alumina-powder`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-alumina-powder).
+- **Isostatic presses and high-temperature sintering kilns for ceramics** (`cold-isostatic-presses-and-sintering-kilns`)
+  - shared equipment: Porcelain and silicone-composite housings for bushings in electrical-distribution (`bushing-housings`) [hypothesis, research]. Isostatic presses and kilns used for ceramics.
+  - shared equipment: High-voltage porcelain, alumina ceramic and silicone-rubber housings in electrical-distribution (`ceramic-porcelain`) [hypothesis, research]. Isostatic presses and sintering kilns are used for ceramic forming here too.
+- **EDM brass and coated wire** (`edm-wire-electrode`)
+  - the same product: EDM brass and coated wire in cooling (`edm-wire-electrode`) [hypothesis, same_id]. Both chains have a node with the same node id (edm-wire-electrode).
+  - a shared input: Precision wire EDM machines for die cutting in cooling (`wire-edm-machines`) [hypothesis, research]. Brass/coated EDM wire is the consumable of the same machines
 - **High-purity quartz sand and lump** (`high-purity-quartz-sand`)
   - the same product: High-purity quartz sand and lump in aero-engines (`high-purity-quartz-sand`) [hypothesis, same_id]. Both chains have a node with the same node id (high-purity-quartz-sand).
 - **Electric arc fusion furnaces, mills and classifiers** (`fused-silica-melting-furnaces`)
@@ -931,17 +1089,39 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
   - the same product: Electric arc fusion furnaces, mills and classifiers in aero-engines (`fused-silica-melting-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (fused-silica-melting-furnaces).
 - **Precision cast pump housings and rotors** (`pump-rotor-housing-castings`)
   - the same product: Precision cast iron housings and machined lobe rotors for Roots and screw pumps in aero-engines (`pump-rotor-housing-castings`) [hypothesis, same_id]. Both chains have a node with the same node id (pump-rotor-housing-castings).
+  - the same product: Precision cast pump housings and rotors in rare-earth-magnets (`pump-rotor-housing-castings`) [hypothesis, same_id]. Both chains have a node with the same node id (pump-rotor-housing-castings).
 - **Vacuum pump oils and diffusion pump fluids** (`vacuum-pump-fluids`)
   - the same product: Vacuum pump oils and PFPE fluids in aero-engines (`vacuum-pump-fluids`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pump-fluids).
+  - the same product: Vacuum pump oils and diffusion pump fluids in rare-earth-magnets (`vacuum-pump-fluids`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pump-fluids).
+- **Precision machining and balancing equipment for turbo rotors** (`rotor-balancing-5-axis-machining`)
+  - the same product: High-speed rotor balancing, automatic winding and motor test equipment in cooling (`rotor-balancing-winding-equipment`) [hypothesis, research]. Turbo rotor balancing equipment.
 - **Zirconia milling beads and mill liners** (`bead-mill-media`)
   - the same product: Zirconia milling beads and mill liners in ai-chips (`bead-mill-media`) [hypothesis, same_id]. Both chains have a node with the same node id (bead-mill-media).
 - **Chlorine / fluorine-bearing purification gases** (`halogen-purification-gases`)
   - the same product: Halogen gases (chlorine/freon) for purification in optical (`halogen-purification-gases`) [hypothesis, same_id]. Both chains have a node with the same node id (halogen-purification-gases).
 - **Halogen purification and CVD SiC coating furnaces** (`graphite-purification-furnaces`)
   - the same product: Halogen purification and graphitization furnaces in optical (`graphite-purification-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (graphite-purification-furnaces).
+- **Hydrogen reduction furnaces, high-temperature sintering furnaces, rolling and forging mills** (`hydrogen-reduction-and-sintering-furnaces`)
+  - the same product: Hydrogen sintering furnaces, swaging and rolling lines for W and Mo in rare-earth-magnets (`hydrogen-sintering-swaging-rolling-wm`) [hypothesis, research]. Same family of hydrogen reduction and high-temperature sintering furnaces and rolling and forging mills for W/Mo; the same furnace vendors serve both.
 - **High-capacity vacuum pump trains** (`vacuum-pumping-systems-melt`)
+  - the same product: High-capacity vacuum pump trains in electrical-distribution (`vacuum-pumping-systems-melt`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pumping-systems-melt).
   - the same product: High-capacity vacuum pump trains (roots blowers, dry/oil pumps) for melting furnaces in aero-engines (`vacuum-pumping-systems-melt`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pumping-systems-melt).
+  - the same product: Dry, oil-sealed and Roots vacuum pump trains in rare-earth-magnets (`dry-roots-vacuum-pump-trains`) [hypothesis, research]. Same pump trains for VIM/VAR furnaces.
+  - the same product: High-vacuum pumps and hydrogen-safe systems in rare-earth-magnets (`vacuum-pumping-systems-melt`) [hypothesis, same_id]. Both chains have a node with the same node id (vacuum-pumping-systems-melt).
+- **Rotary kiln calciners and coolers** (`rotary-calciner-kilns`)
+  - shared equipment: Calcination kilns and oxalate precipitation and filtration units in rare-earth-magnets (`calcination-kilns-oxalate-precip`) [hypothesis, research]. Rotary kiln calciners built by the same thermal-processing vendors; may compete for kiln-builder capacity.
+- **Oxygen-free copper tube and bar for water-cooled leads** (`oxygen-free-copper-tube-busbar`)
+  - a shared input: Copper tube, copper plate and refrigeration-grade copper in cooling (`copper-tube`) [hypothesis, research]. Oxygen-free copper tube uses the same refined cathode and drawing capacity.
+- **Capacitor winding and impregnation equipment** (`capacitor-winding-machines`)
+  - the same makers: Condenser-core winding machines, vacuum impregnation and curing autoclaves in electrical-distribution (`vacuum-impregnation-curing-equipment`) [hypothesis, research]. Capacitor winding and impregnation equipment is a related winding plus vacuum impregnation machine class and may share builders.
+- **SiC PVT crystal growth furnaces (induction-heated)** (`pvt-sic-growth-furnaces`)
+  - the same product: SiC PVT crystal growth furnaces (induction-heated) in cooling (`pvt-sic-growth-furnaces`) [hypothesis, same_id]. Both chains have a node with the same node id (pvt-sic-growth-furnaces).
+- **Carbon and alloy steel pipe, fittings, flanges and valves** (`carbon-alloy-steel-pipe-fittings`)
+  - the same makers: Valves, sensors and electronic expansion valves in cooling (`valves-controls`) [hypothesis, research]. Industrial valve makers (Flowserve, Emerson) overlap with different product lines.
+- **Steel plate, sections and fasteners for light fabrication** (`structural-steel-plate`)
+  - a shared input: Tanks, radiators and heavy steel fabrication (transformer tanks, covers, conservators) in electrical-distribution (`tank-cooling`) [hypothesis, research]. Steel plate and sections for fabrication.
 - **Silicon carbide fibre (Hi-Nicalon type) and boron-nitride interface** (`sic-fibre`)
+  - the same product: Polycarbosilane preceramic polymer and chlorosilane feedstock in aero-engines (`polycarbosilane-precursor`) [calculated, research]. Same polymer and silane feedstock feeds SiC fibre for GE Vernova turbine CMC parts.
   - the same product: Silicon carbide fibre (Hi-Nicalon type) and boron-nitride interface in aero-engines (`sic-fibre`) [hypothesis, same_id]. Both chains have a node with the same node id (sic-fibre).
 - **CVI/CVD furnaces for CMC and fibre coating** (`cvi-furnaces-cmc`)
   - the same product: CVI/CVD furnaces for CMC and fibre coating in aero-engines (`cvi-furnaces-cmc`) [hypothesis, same_id]. Both chains have a node with the same node id (cvi-furnaces-cmc).
@@ -958,13 +1138,21 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Listing | Market cap (date) | Node | Verdict | Makes | Evidence |
 |---|---|---|---|---|---|---|
-| Broadwind, Inc. (Brad Foote Gear Works) | NASDAQ:BWEN | [withheld] (2026-12-02) | precision-gearing | keep | Precision-machined gearing components and gearboxes for midsized natural gas turbines (for an unnamed leading OEM). Its  | https://www.sec.gov/Archives/edgar/data/1120370/000143774926007742/bwen20251231_10k.htm |
 | Howmet Aerospace | NYSE:HWM | unknown (-) | hot-section-airfoils | keep | Cast, machined and coated cooled turbine blades and vanes (airfoils) for industrial gas turbines and jet engines. Engine | https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm |
+| DPC Holdings PLC (Doncasters) | NYSE:DPC | unknown (-) | hot-section-airfoils | keep | Turbine airfoils (blades and vanes) for IGT and aero, plus combustion heat tiles and near-flow-path seals. Vertically in | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm |
 | Howmet Aerospace | NYSE:HWM | unknown (-) | sx-ds-eq-castings | keep | Vacuum investment castings (EQ/DS/SX) of IGT and aero turbine blades and vanes | https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm |
+| DPC Holdings PLC (Doncasters) | NYSE:DPC | unknown (-) | sx-ds-eq-castings | keep | Precision investment-cast IGT and aero turbine airfoils from in-house VIM superalloy. Casting at Deritend, Bochum and Ch | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm |
+| ATI Inc. | NYSE:ATI | unknown (-) | superalloy-master-alloy | keep | VIM, VAR and ESR nickel superalloy ingot and billet (Alloy 718/706 class) for discs and forgings, sold into specialty en | https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm |
+| DPC Holdings PLC (Doncasters) | NYSE:DPC | unknown (-) | superalloy-master-alloy | keep | VIM superalloy (cast-grade master alloy) at R&C Sheffield UK and Bochum, used in-house and sold to other casting makers  | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm |
 | Carpenter Technology Corporation | NYSE:CRS | unknown (-) | superalloy-master-alloy | keep | Premium specialty alloys including nickel- and cobalt-base alloys (wrought superalloy mill products and remelted ingot)  | https://www.sec.gov/Archives/edgar/data/17843/000001784326000034/crs-20260630.htm |
+| ATI Inc. (ATI Ladish / Forged Products) | NYSE:ATI | unknown (-) | large-forgings | keep | Superalloy disc and rotor forgings for aero and gas turbines, made from in-house VIM/VAR/ESR ingot | https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm |
 | Molymet (Molibdenos y Metales) | Santiago:MOLYMET | unknown (-) | rhenium | keep | Rhenium metal pellets and ammonium perrhenate from molybdenite roasting | https://www.argusmedia.com/ja/news-and-insights/latest-market-news/2781413-molymet-maritime-house-sign-re-recycling-mou-update |
 | Woodward, Inc. | NASDAQ:WWD | unknown (-) | combustion-hardware | keep | Fuel, combustion-control and fluid systems for industrial gas turbines (fuel metering, valves, actuators, combustion con | https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm |
+| Broadwind, Inc. (Brad Foote Gear Works) | NASDAQ:BWEN | unknown (-) | precision-gearing | keep | Precision-machined gearing components and gearboxes for midsized natural gas turbines (for an unnamed leading OEM). Its  | https://www.sec.gov/Archives/edgar/data/1120370/000143774926007742/bwen20251231_10k.htm |
+| CECO Environmental Corp. | NASDAQ:CECO | unknown (-) | inlet-exhaust-emissions | keep | Emissions-control and exhaust systems (exhaust, SCR/emissions management) for large natural gas power generation project | https://www.cecoenviro.com/wp-content/uploads/2024/02/Aarding-Gas-Turbine-Exhaust-Brochure.pdf |
 | Howmet Aerospace Inc. | NYSE:HWM | unknown (-) | seamless-rolled-rings | keep | Seamless rolled rings (mostly nickel superalloy) for jet engines and gas turbines | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm |
+| ATI Inc. | NYSE:ATI | unknown (-) | combustor-sheet-alloys | keep | Nickel-based alloys in plate, sheet and strip (AA&S segment), sold into specialty energy including gas turbines. Which c | https://www.sec.gov/Archives/edgar/data/1018963/000162828026068145/ati-20260927.htm |
+| ATI Inc. | NYSE:ATI | unknown (-) | hafnium | keep | Hafnium and zirconium (reactor-grade zirconium and hafnium alloys, 'pioneered by ATI') from its zirconium operations, pl | https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm |
 | Almonty Industries Inc. | NASDAQ:ALM | unknown (-) | tungsten | keep | Tungsten (WO3) concentrate from the Sangdong mine (South Korea), which reached commercial operation in 2026 and is rampi | https://www.sec.gov/Archives/edgar/data/1670061/000149315226052705/ex99-1.htm |
 | Chemours Co (calcined zircon) | NYSE:CC | unknown (-) | ceramic-cores-shell | keep | Calcined zircon for the precision investment casting industry (shell/core filler input) | https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm |
 | Howmet Aerospace | NYSE:HWM | unknown (-) | tbc-specialty-coatings | keep | In-house advanced coatings on its airfoils, including for heavy-duty and small/mid-size industrial gas turbines | https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm |
@@ -1000,11 +1188,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Coherent Corp. | NYSE:COHR | unknown (-) | sic-substrates | keep | 100/150/200 mm SiC substrates (semi-insulating and conductive) | https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm |
 | IDEX (FTL Seals Technology) | NYSE:IEX | unknown (-) | bearings-seals | keep | High-integrity rotary seals and specialty bearings for power generation | https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm |
 | Mistras Group | NYSE:MG | unknown (-) | ndt-ct-inspection | keep | NDT services and instruments | https://www.sec.gov/Archives/edgar/data/1436126/000162828026068961/mg-20260930.htm |
-| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG | [withheld] (2026-11-07 (approx.)) | vacuum-heat-treat-braze | keep_flagged | Vector single-chamber high-pressure gas-quench vacuum furnaces for solution, age and braze cycles on gas turbine compone | https://www.secowarwick.com/en/?p=198693 |
-| Koppers Holdings Inc. | NYSE:KOP | [withheld] (2026-08-05) | needle-coke-pitch-isographite | keep_flagged | Coal tar pitch (carbon pitch) via CMC segment; used for aluminum anodes and steel/graphite electrodes; binder pitch for  | https://www.sec.gov/Archives/edgar/data/1315257/000131525726000058/kop-20260930.htm |
-| Vishay Precision Group, Inc. | NYSE:VPG | [withheld] (2026-08) | furnace-control-software-weighing | not_checked | Strain-gage load cells and force measurement (Stress-Tek, KELK) and foil strain gauges used in precision weighing; no ev | https://www.sec.gov/Archives/edgar/data/1487952/000143774926005982/vpg20251231_10k.htm |
-| Oerlikon (Metco) | SIX:OERL | [withheld] (2026-08) | tbc-specialty-coatings | keep_flagged | YSZ, MCrAlY and other thermal spray powders and spray equipment; HOSP YSZ is its largest TBC material line | https://www.edisongroup.com/spark/oerlikon-six-oerl-materials-strength-drives-fy26-guidance-upgrade/ |
+| Jiangsu/Anhui Yingliu Electromechanical (Anhui Yingliu) | SSE:603308 | unknown (-) | hot-section-airfoils | not_checked | Cast and machined F/H-class gas turbine blades for Siemens Energy (China), plus aero-engine and gas turbine hot-section  | https://news.qq.com/rain/a/20260424A07FAD00 |
 | Azad Engineering | NSE/BSE:AZAD | unknown (-) | hot-section-airfoils | keep_flagged | Precision-machined and finished hot-section nozzle vane segments and turbine airfoils for MHI gas turbines. It also make | https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html |
+| Anhui Yingliu Electromechanical | SSE:603308 | unknown (-) | sx-ds-eq-castings | not_checked | Vacuum investment castings of F/H-class gas turbine blades (Siemens Energy) and aero-engine hot-section parts | https://news.qq.com/rain/a/20260424A07FAD00 |
 | PTC Industries / Aerolloy Technologies | NSE:PTCIL | unknown (-) | sx-ds-eq-castings | keep_flagged | VIM superalloy and titanium investment castings (subsidiary Aerolloy), including for industrial gas turbine applications | https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/ |
 | PTC Industries / Aerolloy Technologies | NSE:PTCIL | unknown (-) | superalloy-master-alloy | keep_flagged | VIM superalloy ingots (and castings) | https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/ |
 | Japan Steel Works | TSE:5631 | unknown (-) | large-forgings | keep_flagged | Large steel forgings (rotor shafts) from Muroran; turbine use in the latest filing not stated | https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf |
@@ -1015,7 +1201,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) | NASDAQ:USAR | unknown (-) | yttria-ysz-powder | keep_flagged | Yttrium-bearing heavy mixed rare earth carbonate (MREC) from Serra Verde's Pela Ema mine in Brazil, with sales from Nov  | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm |
 | Morgan Advanced Materials (Technical Ceramics / Certech) | LSE:MGAM | unknown (-) | ceramic-cores-shell | keep_flagged | Merchant silica/alumina ceramic cores for investment-cast turbine blades (aero-led, IGT share unknown) | https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights |
 | Howmet Aerospace (captive cores) | NYSE:HWM | unknown (-) | ceramic-cores-shell | keep_flagged | Captive ceramic cores for its own IGT and aero castings (Morristown TN, Whitehall MI) | https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394 |
+| DPC Holdings (Doncasters, captive cores) | NYSE:DPC | unknown (-) | ceramic-cores-shell | not_checked | Captive large ceramic cores and investment shells for IGT airfoils at Bochum | https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings |
 | Azad Engineering Ltd | NSE/BSE:AZAD | unknown (-) | combustion-hardware | keep_flagged | Precision-machined combustion commodities, blades and vanes for Siemens Energy gas turbines. Prior-run notes, not re-ver | https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ |
+| DPC Holdings PLC (Doncasters) | NYSE:DPC | unknown (-) | combustion-hardware | keep_flagged | For industrial gas turbines: combustion heat tiles and near-flow-path seals, turbine airfoils (blades and vanes) and VIM | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm |
 | Parker Hannifin Corp | NYSE:PH | unknown (-) | combustion-hardware | keep_flagged | Fuel nozzles for turbine engines, supplied through a joint venture with GE Aerospace (aero). Its role in IGT combustion  | https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm |
 | Azad Engineering Ltd | NSE/BSE:AZAD | unknown (-) | compressor-airfoils | keep_flagged | Rotating and stationary compressor and turbine airfoils for advanced gas turbines (GE Vernova); stator vanes and rotor b | https://powerline.net.in/2025/01/20/azad-engineering-signs-supply-agreement-with-ge-vernova-international-for-112-million/ |
 | Howmet Aerospace Inc. | NYSE:HWM | unknown (-) | casings-frames | keep_flagged | Investment castings (airfoils and structural parts) and seamless rolled rings, primarily for aircraft engines and gas tu | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm |
@@ -1029,6 +1217,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Zhejiang Huayou Cobalt | SSE:603799 | unknown (-) | cobalt | keep_flagged | Cobalt chemicals and cobalt metal products. It also holds stakes in Indonesian HPAL plants producing mixed hydroxide (pr |  |
 | Howmet Aerospace | NYSE:HWM | unknown (-) | mcraly-bond-coats | keep_flagged | In-house advanced coatings on its own cast IGT airfoils (captive, not sold separately) | https://www.howmet.com |
 | Fujimi Incorporated | TSE:5384 | unknown (-) | mcraly-bond-coats | keep_flagged | Thermal-spray powders. Whether it makes MCrAlY grades, and whether it is qualified on IGT parts, was not verified. | https://www.fujimiinc.co.jp |
+| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG | unknown (-) | vacuum-heat-treat-braze | keep_flagged | Vector single-chamber high-pressure gas-quench vacuum furnaces for solution, age and braze cycles on gas turbine compone | https://www.secowarwick.com/en/?p=198693 |
 | PVA TePla | XETRA:TPE | unknown (2026-05) | vacuum-heat-treat-braze | keep_flagged | Industrial vacuum systems including vacuum brazing and heat-treatment furnaces. The company is mostly exposed to semicon | https://www.pvatepla.com |
 | Chugai Ro | TSE:1964 | unknown (-) | vacuum-heat-treat-braze | keep_flagged | Industrial furnaces including vacuum heat-treatment furnaces. IGT exposure was not verified. | https://www.chugai.co.jp |
 | Bodycote | LSE:BOY | unknown (-) | vacuum-heat-treat-braze | keep_flagged | Toll vacuum heat treatment, brazing and HIP services, including for IGT parts | https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm |
@@ -1051,6 +1240,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | ULVAC Inc. | Tokyo:6728 | unknown (-) | vacuum-melting-casting-furnaces | keep_flagged | Vacuum induction melting and sintering furnaces (named as a supplier in EMAT 10-Q for rare earth work); DS/SX casting no | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
 | Morgan Advanced Materials (Certech) | LSE:MGAM | unknown (-) | ceramic-cores-shell | keep_flagged | Merchant injection-molded ceramic cores (P-52 material) for investment casting of turbine blades, made at Certech sites  | https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/half-year-2026-financial-results/ |
 | Noritake Co., Limited | TSE:5331 | unknown (-) | ceramic-cores-shell | keep_flagged | Ceramic cores for precision casting (hollow turbine blades); researching 3D-printed cores | https://www.noritake.co.jp/eng/products/ceramic/middles/detail/113/ |
+| Oerlikon (Metco) | SIX:OERL | unknown (-) | tbc-specialty-coatings | keep_flagged | YSZ, MCrAlY and other thermal spray powders and spray equipment; HOSP YSZ is its largest TBC material line | https://www.edisongroup.com/spark/oerlikon-six-oerl-materials-strength-drives-fy26-guidance-upgrade/ |
 | Bodycote | LSE:BOY | unknown (-) | tbc-specialty-coatings | keep_flagged | Heat treatment and HIP for aerospace and IGT; also offers coatings (not verified for hot-section TBC) | https://www.bodycote.com/?p=83324 |
 | Sulzer | SIX:SUN | unknown (-) | tbc-specialty-coatings | keep_flagged | HICoat and TBC coating services for F-class buckets (per existing chain map) |  |
 | Tocalo | TYO:3433 | unknown (-) | tbc-specialty-coatings | keep_flagged | Thermal spray coating services; gas turbine exposure unverified |  |
@@ -1072,8 +1262,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | 3M Company (fused silica for investment casting) | NYSE:MMM | unknown (-) | calcined-zircon-flour | keep_flagged | Fused silica grains, flours and advanced shell systems for investment casting | https://multimedia.3m.com/mws/media/1048978O/3m-fused-silica-advanced-shell-systems-gm2.pdf |
 | Imerys (investment casting line; zircon sourcing unverified) | Euronext Paris:NK | unknown (-) | calcined-zircon-flour | keep_flagged | Minerals for investment casting (page exists; products not read) | https://imerys.com/da/node/1828 |
 | Oerlikon Metco (Oerlikon Surface Solutions) | SIX:OERL | unknown (-) | yttria-ysz-powder | keep_flagged | YSZ thermal spray powders (from existing node knowledge, not re-verified) |  |
+| Vishay Precision Group, Inc. | NYSE:VPG | unknown (-) | furnace-control-software-weighing | not_checked | Strain-gage load cells and force measurement (Stress-Tek, KELK) and foil strain gauges used in precision weighing; no ev | https://www.sec.gov/Archives/edgar/data/1487952/000143774926005982/vpg20251231_10k.htm |
 | SECO/WARWICK S.A. (Retech Systems) | WSE:SWG | unknown (-) | furnace-control-software-weighing | not_checked | DS/SC and VIM furnaces with in-house PLC/PC control and closed-loop temperature and withdrawal control. | https://www.secowarwick.com/wp-content/uploads/2016/03/Vacuum-Induction-Melting-Furnaces-VIM.pdf |
 | Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) | NASDAQ:PKOH | unknown (-) | mf-induction-power-supplies | not_checked | Induction heating and melting systems, including power supplies, from the Engineered Products segment (Ajax Tocco Magnet | https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm |
+| Koppers Holdings Inc. | NYSE:KOP | unknown (-) | needle-coke-pitch-isographite | keep_flagged | Coal tar pitch (carbon pitch) via CMC segment; used for aluminum anodes and steel/graphite electrodes; binder pitch for  | https://www.sec.gov/Archives/edgar/data/1315257/000131525726000058/kop-20260930.htm |
 | GrafTech International Ltd | NYSE:EAF | unknown (-) | needle-coke-pitch-isographite | keep_flagged | Petroleum needle coke at Seadrift (Port Lavaca, Texas), mostly consumed internally for graphite electrodes; also says it | https://www.sec.gov/Archives/edgar/data/931148/000093114826000017/gti-20251231.htm |
 | Phillips 66 | NYSE:PSX | unknown (-) | needle-coke-pitch-isographite | keep_flagged | Petroleum needle coke (specialty), named by GrafTech and Novonix as a producer/supplier | https://www.sec.gov/Archives/edgar/data/1859795/000119312526072814/nvx-20251231.htm |
 | Kobe Steel (Kobelco) Machinery - Isostatic Pressing | TSE:5406 | unknown (-) | cip-graphitization-furnaces | not_checked | Wet-bag and dry-bag CIPs for carbon, refractories, ceramics | https://www.kobelco.co.jp/english/products/machinery/ip/cip/ |
@@ -1130,15 +1322,14 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | GE Aerospace | NYSE:GE | unknown (-) | gt-aeroderivative | not_checked | Owner of the underlying jet core designs (CF6, LM2500 gas generator) and JV partner; also uses LM2500 for marine and mob | https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm |
 | Siemens Energy | XETRA:ENR | unknown (-) | gt-aeroderivative | not_checked | SGT-A35 and SGT-A45 aeroderivative units (ex-Rolls-Royce Industrial Trent / RB211, acquired 2014) | https://www.utilitydive.com/news/5-year-waits-and-rising-costs-how-demand-is-redefining-the-gas-turbine-mar/813385/ |
 | Mitsubishi Heavy Industries (Mitsubishi Power Aero) | TSE:7011 | unknown (-) | gt-aeroderivative | not_checked | FT8 MOBILEPAC and FT4000 aeroderivatives (originating from Pratt & Whitney FT8 design) | https://newswitch.jp/p/50699 |
-| Rolls-Royce Holdings (MT30 marine/power) | LSE:RR. | unknown (-) | gt-aeroderivative | not_checked | MT30 (about 36 MW, Trent-derived) marine and power aeroderivative; Industrial Trent line sold to Siemens in 2014, MT30 r | https://www.utilitydive.com/news/5-year-waits-and-rising-costs-how-demand-is-redefining-the-gas-turbine-mar/813385/ |
-| FTAI Aviation | NASDAQ:FTAI | unknown (-) | gt-aeroderivative | not_checked | FTAI Power: conversion of CFM56 aircraft engines to aeroderivative power turbines (platform launched Dec 30, 2025; in R& | https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm |
+| Rolls-Royce Holdings (MT30 marine/power) | LSE:RR. | unknown (-) | gt-aeroderivative | keep_flagged | MT30 (about 36 MW, Trent-derived) marine and power aeroderivative; Industrial Trent line sold to Siemens in 2014, MT30 r | https://www.utilitydive.com/news/5-year-waits-and-rising-costs-how-demand-is-redefining-the-gas-turbine-mar/813385/ |
 | GE Vernova | NYSE:GEV | unknown (-) | gt-heavy-duty | not_checked | HA-class (7HA, 9HA) and F-class (7F, 9F) heavy-duty gas turbines plus services. 2025: 54 heavy-duty units sold (24 HA),  | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm |
 | Siemens Energy AG | XETRA:ENR | unknown (-) | gt-heavy-duty | keep_flagged | SGT5-9000HL, SGT5-4000F, SGT6-9000HL, SGT6-5000F heavy-duty gas turbines | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm |
 | Mitsubishi Heavy Industries (Mitsubishi Power) | TSE:7011 | unknown (-) | gt-heavy-duty | not_checked | M501JAC, M701JAC, M501GAC and M701F series heavy-duty gas turbines (Takasago) | https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/ |
 | Doosan Enerbility | KRX:034020 | unknown (-) | gt-heavy-duty | keep_flagged | DGT6-300H, 380 MW class H-class gas turbine (combined cycle efficiency over 63%); also large forgings | https://www.segye.com/newsView/20251013514636 |
 | Dongfang Electric Corp | SHA (also HKG:1072):600875 | unknown (-) | gt-heavy-duty | keep_flagged | F-class (G50) and E-class gas turbines for China, based on licensed Mitsubishi designs, and a domestic 300 MW class in d | map-record |
 | Shanghai Electric Group | SHA (also HKG:2727):601727 | unknown (-) | gt-heavy-duty | keep_flagged | Heavy-duty gas turbines via a joint venture with Ansaldo Energia (licensed GT26 line) | https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/ |
-| Bharat Heavy Electricals (BHEL) | NSE:BHEL | unknown (-) | gt-heavy-duty | not_checked | Gas turbines under Siemens licence; state-owned majority | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm |
+| Bharat Heavy Electricals (BHEL) | NSE:BHEL | unknown (-) | gt-heavy-duty | keep_flagged | Gas turbines under Siemens licence; state-owned majority | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm |
 | Anhui Yingliu Electromechanical Co. (Yingliu) | SSE:603308 | unknown (-) | hot-section-airfoils | keep_flagged | Investment-cast hot-section blades for Siemens Energy F/H-class turbines (sole China supplier per the map record) | https://www.screener.in/company/AZAD/ |
 | PTC Industries Ltd (Aerolloy) | NSE:PTCIL | unknown (-) | hot-section-airfoils | keep_flagged | VIM superalloy investment castings (IGT applications per map record) | https://www.screener.in/company/AZAD/ |
 | Mitsubishi Heavy Industries (in-house) | TSE:7011 | unknown (-) | hot-section-airfoils | keep_flagged | In-house casting and machining of its own IGT airfoils, supplemented by Azad | https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries |
@@ -1171,8 +1362,8 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Fushun Special Steel | SSE:600399 | unknown (-) | superalloy-master-alloy | keep_flagged | Superalloy VIM/ESR/VAR ingot and bar | https://www.qianzhan.com/analyst/detail/220/260609-b40784ba.html |
 | Jiangsu Tunan Superalloy (Tunan) | SZSE:300855 | unknown (-) | superalloy-master-alloy | not_checked | Superalloy master alloy and castings | https://www.qianzhan.com/analyst/detail/220/260609-b40784ba.html |
 | Western Superconducting Technologies | SSE STAR:688122 | unknown (-) | superalloy-master-alloy | not_checked | Superalloy ingot and bar alongside titanium | https://www.sse.com.cn |
-| Shenzhen Wanze Group | SZSE:000534 | unknown (-) | superalloy-master-alloy | not_checked | Superalloy hot-end castings and master alloy; turbine-area participant | https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml |
-| Azad Engineering | NSE:AZAD | unknown (-) | sx-ds-eq-castings | not_checked | Machined hot-section nozzle vane segments for MHI (8-year agreement per map record); whether it casts them is unconfirme | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm |
+| Shenzhen Wanze Group | SZSE:000534 | unknown (-) | superalloy-master-alloy | keep_flagged | Superalloy hot-end castings and master alloy; turbine-area participant | https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml |
+| Azad Engineering | NSE:AZAD | unknown (-) | sx-ds-eq-castings | keep_flagged | Machined hot-section nozzle vane segments for MHI (8-year agreement per map record); whether it casts them is unconfirme | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm |
 | Gangyan Gaona (Beijing Gaona Materials) | SZSE (Shenzhen):300034 | unknown (-) | sx-ds-eq-castings | not_checked | Superalloy master alloy and castings; a social-media post calls it China's leading gas-turbine superalloy blade maker (u | https://xueqiu.com/1407092006/361775339 |
 | Anhui Tunan Technology | SZSE (Shenzhen):300855 | unknown (-) | sx-ds-eq-castings | not_checked | Integrated precision castings and master alloy; 2023 superalloy sales about 3,693 t per a social-media post (unverified) | https://xueqiu.com/1407092006/361775339 |
 | Wanze Co (Wanze Holdings) | SZSE (Shenzhen):000534 | unknown (-) | sx-ds-eq-castings | not_checked | Map record lists it as Chinese blade candidate; no evidence found. | https://t.cj.sina.com.cn/articles/view/1827021883/6ce6243b00102gv7o |
@@ -1183,7 +1374,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Mitsubishi Heavy Industries (Mitsubishi Power) | TSE:7011 | unknown (-) | gt-industrial-midsize | keep_flagged | H-25 (about 41 MW) industrial turbine and FT8 aeroderivative packages | https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/070326-interview-mitsubishi-power-gas-turbine-orders-stretch-to-2030-amid-ai-security-demand |
 | IHI Corporation | TSE:7013 | unknown (-) | gt-industrial-midsize | keep_flagged | IHI IM270 (about 27 MW) and smaller gas turbines; Niigata Power Systems subsidiary packages (hypothesis) | https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm |
 | Capstone Green Energy Holdings (Capstone Energy Plus) | OTC/Nasdaq (confirm):CGEH | unknown (-) | gt-industrial-midsize | not_checked | Microturbines 30-1000 kW (sub-megawatt end of the class) | https://www.sec.gov/Archives/edgar/data/1009759/000110465926128474/cepl-20260930x10q.htm |
-| Bharat Forge | BSE/NSE:500493 | unknown (-) | gt-industrial-midsize | not_checked | Entering with 1.25 MW marine gas turbine generators (map record) | https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/070326-interview-mitsubishi-power-gas-turbine-orders-stretch-to-2030-amid-ai-security-demand |
+| Bharat Forge | BSE/NSE:500493 | unknown (-) | gt-industrial-midsize | keep_flagged | Entering with 1.25 MW marine gas turbine generators (map record) | https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/070326-interview-mitsubishi-power-gas-turbine-orders-stretch-to-2030-amid-ai-security-demand |
 | Chinese makers (Dongfang Electric SZSE/SSE 600875, Shanghai Electric 601727, AECC Aero Engine and Harbin Electric) | public | unknown (-) | gt-industrial-midsize | not_checked | Domestic medium and heavy industrial gas turbines (R0110 about 10 MW class and others); exact products unverified | https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/070326-interview-mitsubishi-power-gas-turbine-orders-stretch-to-2030-amid-ai-security-demand |
 | GE Vernova (HRSG business, ex-Alstom) | NYSE:GEV | unknown (-) | hrsg | not_checked | HRSGs bundled with its gas turbines; fabrication-method issue disclosed by Venture Global. | https://www.sec.gov/Archives/edgar/data/2007855/000200785525000010/vginc10-kxye2024.htm |
 | Siemens Energy / NEM Energy | XETRA:ENR | unknown (-) | hrsg | not_checked | HRSGs via NEM Energy (Netherlands/Spain/China); search snippet says Korea's MiCo acquired NEM in September 2026 (unverif | https://www.sec.gov/Archives/edgar/data/2071778/000207177826000010/frmi-20251231.htm |
@@ -1204,9 +1395,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | ERock, Inc. | unknown (US):EROC | unknown (-) | recip-gas-gensets | keep_flagged | Proprietary natural gas engines and generators in Houston; modular power for hyperscalers; 1,104 MW installed base | https://www.sec.gov/Archives/edgar/data/2110029/000119312526458698/eroc-20260930.htm |
 | Weichai Power | SZSE / HKEX:000338.SZ / 2338.HK | unknown (-) | recip-gas-gensets | keep_flagged | Large gas engines and gensets (WP-series), owner of PSI, stake in Kion; named as competitor by Caterpillar | https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm |
 | China Yuchai International | NYSE:CYD | unknown (-) | recip-gas-gensets | keep_flagged | Diesel and natural gas engines, mostly truck; genset engines | https://www.sec.gov/Archives/edgar/data/932695/000119312526191559/ck0000932695-20251231.htm |
-| HD Hyundai Heavy Industries (HD Hyundai Power Systems / HiMSEN) | KRX:329180 | unknown (-) | recip-gas-gensets | not_checked | HiMSEN medium-speed engines (gas and dual-fuel) and gensets | https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm |
-| Deutz AG; Kawasaki Heavy (TSE:7012); Mitsubishi Heavy (TSE:7011); Yanmar; Volvo Penta (AB Volvo); FPT/Iveco | public | unknown (-) | recip-gas-gensets | not_checked | Smaller gas engines/gensets; named as competitors; not verified for data center gas plants | https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm |
-| Capstone Energy Plus; Tecogen | CGEH / TGEN | unknown (-) | recip-gas-gensets | not_checked | Microturbines / small gas-engine CHP (sub-MW), marginal to data center scale | https://www.sec.gov/Archives/edgar/data/1009759/000110465926077817/cgeh-20260331x10k.htm |
+| HD Hyundai Heavy Industries (HD Hyundai Power Systems / HiMSEN) | KRX:329180 | unknown (-) | recip-gas-gensets | keep_flagged | HiMSEN medium-speed engines (gas and dual-fuel) and gensets | https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm |
+| Deutz AG; Kawasaki Heavy (TSE:7012); Mitsubishi Heavy (TSE:7011); Yanmar; Volvo Penta (AB Volvo); FPT/Iveco | public | unknown (-) | recip-gas-gensets | keep_flagged | Smaller gas engines/gensets; named as competitors; not verified for data center gas plants | https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm |
+| Capstone Energy Plus; Tecogen | CGEH / TGEN | unknown (-) | recip-gas-gensets | keep_flagged | Microturbines / small gas-engine CHP (sub-MW), marginal to data center scale | https://www.sec.gov/Archives/edgar/data/1009759/000110465926077817/cgeh-20260331x10k.htm |
 | GE Vernova | NYSE:GEV | unknown (-) | steam-turbine-bottoming | not_checked | Combined-cycle steam turbines and generators (GE Steam Power heritage) | https://www.turbomachinerymag.com/view/steam-turbines-gas-turbine-bottleneck-siemens-energy |
 | Siemens Energy | XETRA:ENR | unknown (-) | steam-turbine-bottoming | not_checked | Steam turbines for combined cycle and industrial | https://www.turbomachinerymag.com/view/steam-turbines-gas-turbine-bottleneck-siemens-energy |
 | Mitsubishi Heavy Industries | TSE:7011 | unknown (-) | steam-turbine-bottoming | not_checked | Steam turbines in GTCC packages (Mitsubishi Power) | https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.html |
@@ -1425,6 +1616,11 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Team Inc (TISI) | NYSE:TISI | unknown (-) | ndt-ct-inspection | keep_flagged | NDT inspection services (process, pipeline, power); service, not equipment | https://www.sec.gov/Archives/edgar/data/318833/000031883326000007/tisi-20251231.htm |
 | Illinois Tool Works (North Star Imaging, Magnaflux) | NYSE:ITW | unknown (-) | ndt-ct-inspection | keep_flagged | CT systems and penetrants | https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/a20251231-ex21.htm |
 | Varex Imaging | NASDAQ:VREX | unknown (-) | ndt-ct-inspection | keep_flagged | X-ray tubes and detectors | https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/exhibit211-10xk2026.htm |
+| ATI Inc. | NYSE:ATI | unknown (-) | large-forgings | not_checked | Superalloy and specialty-steel ingot, billet and forged disc and ring forgings (not finished rotor parts) | https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm |
+| Paike New Materials (Jiangsu Paike / Pacific forging) | SSE:605123 | unknown (-) | seamless-rolled-rings | not_checked | Precision seamless rolled ring and disc forgings (not finished machined rotor parts) | https://m.gelonghui.com/news/5237635 |
+| Shenzhen Wanze Group | SZSE:000534 | unknown (-) | sx-ds-eq-castings | not_checked | Superalloy hot-end castings / turbine blades (unverified) | https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml |
+| Daiichi Kigenso Kagaku Kogyo (DKKK) | TYO:4082 | unknown (-) | zirconia-zircon-feedstock | not_checked | Zirconium chemicals and zirconia ceramic powders | https://dempa-digital.com/?p=698828 |
+| Tosoh Corp | TYO:4042 | unknown (-) | yttria-ysz-powder | not_checked | Zirconia / yttria-stabilized zirconia ceramic powder (mainly for structural ceramics, fuel cells and similar uses), a ma | https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm |
 
 ## Makers by node
 
@@ -1443,14 +1639,14 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | GE Aerospace |  | NYSE:GE | unknown | not_checked | core designer and JV partner |  |
 | Siemens Energy | Germany | XETRA:ENR | unknown | not_checked | second source |  |
 | Mitsubishi Heavy Industries (Mitsubishi Power Aero) | Japan | TSE:7011 | unknown | not_checked | niche |  |
-| Rolls-Royce Holdings (MT30 marine/power) | UK | LSE:RR. | unknown | not_checked | minor in land power |  |
-| FTAI Aviation | US | NASDAQ:FTAI | unknown | not_checked | entrant, pre-revenue as far as read |  |
+| Rolls-Royce Holdings (MT30 marine/power) | UK | LSE:RR. | unknown | keep_flagged | minor in land power |  |
 | ProEnergy Services | US | private | unknown | not_checked | largest non-OEM |  |
 | Boom Supersonic | US | private | unknown | not_checked | entrant, not yet shipping |  |
 | Vericor Power Systems | US | private | unknown | not_checked | small |  |
 | Centrax Gas Turbines | UK | private | unknown | not_checked | small packager |  |
 | Zorya-Mashproekt | Ukraine | state_owned | unknown | not_checked | marginal |  |
 | Chinese aero-derived makers (AECC group, CSSC / Harbin Marine; Dongfang Electric 1072.HK licensed small turbines) | China | unknown | unknown | not_checked | domestic only |  |
+| FTAI Aviation | US | NASDAQ:FTAI | unknown | drop | entrant, pre-revenue as far as read |  |
 
 ### L1 Heavy-duty frame gas turbines (F/H class, simple and combined cycle) (`gt-heavy-duty`)
 
@@ -1470,7 +1666,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Dongfang Electric Corp | China | SHA (also HKG:1072):600875 | unknown | keep_flagged | Domestic China OEM, licensed designs, limited export |  |
 | Shanghai Electric Group | China | SHA (also HKG:2727):601727 | unknown | keep_flagged | Domestic China, licensed design |  |
 | Harbin Electric Corporation | China | state_owned | unknown | not_checked | Domestic China |  |
-| Bharat Heavy Electricals (BHEL) | India | NSE:BHEL | unknown | not_checked | Licensed domestic Indian OEM |  |
+| Bharat Heavy Electricals (BHEL) | India | NSE:BHEL | unknown | keep_flagged | Licensed domestic Indian OEM |  |
 
 ### L1 Small and medium industrial gas turbines and gensets (`gt-industrial-midsize`)
 
@@ -1491,7 +1687,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | IHI Corporation | Japan | TSE:7013 | unknown | keep_flagged |  |  |
 | GE Vernova | US | NYSE:GEV | unknown | keep |  |  |
 | Capstone Green Energy Holdings (Capstone Energy Plus) | US | OTC/Nasdaq (confirm):CGEH | unknown | not_checked |  |  |
-| Bharat Forge | India | BSE/NSE:500493 | unknown | not_checked |  |  |
+| Bharat Forge | India | BSE/NSE:500493 | unknown | keep_flagged |  |  |
 | Ansaldo Energia | Italy | private | unknown | not_checked |  |  |
 | Zorya-Mashproekt (Ukraine) and UEC-Saturn (Russia) | Ukraine/Russia | state_owned | unknown | not_checked |  |  |
 | Centrax, OPRA Turbines, Vericor, ProEnergy | UK/Netherlands/US | private | unknown | not_checked |  |  |
@@ -1544,11 +1740,11 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | ERock, Inc. |  | unknown (US):EROC | unknown | keep_flagged |  |  |
 | Weichai Power | China | SZSE / HKEX:000338.SZ / 2338.HK | unknown | keep_flagged |  |  |
 | China Yuchai International | China (Singapore-registered) | NYSE:CYD | unknown | keep_flagged |  |  |
-| HD Hyundai Heavy Industries (HD Hyundai Power Systems / HiMSEN) | South Korea | KRX:329180 | unknown | not_checked |  |  |
+| HD Hyundai Heavy Industries (HD Hyundai Power Systems / HiMSEN) | South Korea | KRX:329180 | unknown | keep_flagged |  |  |
 | Everllence SE (formerly MAN Energy Solutions) | Germany | subsidiary | unknown | keep_flagged |  |  |
 | Rehlko (formerly Kohler Energy) |  | private | unknown | not_checked |  |  |
-| Deutz AG; Kawasaki Heavy (TSE:7012); Mitsubishi Heavy (TSE:7011); Yanmar; Volvo Penta (AB Volvo); FPT/Iveco |  | public | unknown | not_checked |  |  |
-| Capstone Energy Plus; Tecogen |  | CGEH / TGEN | unknown | not_checked |  |  |
+| Deutz AG; Kawasaki Heavy (TSE:7012); Mitsubishi Heavy (TSE:7011); Yanmar; Volvo Penta (AB Volvo); FPT/Iveco |  | public | unknown | keep_flagged |  |  |
+| Capstone Energy Plus; Tecogen |  | CGEH / TGEN | unknown | keep_flagged |  |  |
 
 ### L1 Steam turbines and steam turbine generators for combined-cycle bottoming (`steam-turbine-bottoming`)
 
@@ -1662,9 +1858,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| DPC Holdings PLC (Doncasters) | United Kingdom | NYSE:DPC | [withheld] | keep_flagged | Major independent IGT hot-section and combustion component supplier. IGT revenue | capacity_reservation Unnamed OEM customers (aerospace and IGT) 2026 (9M to 2026-09-27) $98.0M capacity reservation fees received in 9M 2026 (FY2025: $10.1M); re |
 | Woodward, Inc. | United States | NASDAQ:WWD | unknown | keep | Leader in gas turbine fuel and combustion-control systems. FY2025 power generati |  |
 | Azad Engineering Ltd | India | NSE/BSE:AZAD | unknown | keep_flagged | Challenger: a low-cost-country supplier gaining multi-year OEM contracts with Si | supply_agreement Siemens Energy 2025-01 EUR90.1M |
+| DPC Holdings PLC (Doncasters) | United Kingdom | NYSE:DPC | unknown | keep_flagged | Major independent IGT hot-section and combustion component supplier. IGT revenue | capacity_reservation Unnamed OEM customers (aerospace and IGT) 2026 (9M to 2026-09-27) $98.0M capacity reservation fees received in 9M 2026 (FY2025: $10.1M); re |
 | Parker Hannifin Corp | United States | NYSE:PH | unknown | keep_flagged | Big name; aero fuel nozzle incumbent |  |
 | Hanwha Aerospace (PSM) | South Korea | KRX:012450 | unknown | keep_flagged | Aftermarket maker and repairer. |  |
 | Sulzer | Switzerland | SIX:SUN | unknown | keep_flagged |  |  |
@@ -1719,10 +1915,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| DPC Holdings PLC (Doncasters) | UK | NYSE:DPC | [withheld] | keep | Challenger and No. 3 merchant IGT airfoil house (estimate). IGT revenue $144.3M  | supply_agreement Unnamed IGT OEM 2026-09-01 >$200M capacity investment (customer share ~80%); capacity_reservation Specific customers (unnamed) 2026-09-27 $98.0 |
-| Jiangsu/Anhui Yingliu Electromechanical (Anhui Yingliu) | China | SSE:603308 | [withheld] | not_checked | Challenger and main Chinese merchant source. Siemens Energy's sole China supplie | other Siemens Energy 2026-04-24 |
 | Howmet Aerospace | US | NYSE:HWM | unknown | keep | Leader. CEO says >50% of IGT blades. Gas Turbines revenue was $349M in Q3'26 (pe |  |
 | PCC Airfoils (Precision Castparts Corp.) | US | NYSE:BRK-B | unknown | keep | Leader, No. 2 in IGT airfoils (estimate). Large, one line. |  |
+| DPC Holdings PLC (Doncasters) | UK | NYSE:DPC | unknown | keep | Challenger and No. 3 merchant IGT airfoil house (estimate). IGT revenue $144.3M  | supply_agreement Unnamed IGT OEM 2026-09-01 >$200M capacity investment (customer share ~80%); capacity_reservation Specific customers (unnamed) 2026-09-27 $98.0 |
+| Jiangsu/Anhui Yingliu Electromechanical (Anhui Yingliu) | China | SSE:603308 | unknown | not_checked | Challenger and main Chinese merchant source. Siemens Energy's sole China supplie | other Siemens Energy 2026-04-24 |
 | Azad Engineering | India | NSE/BSE:AZAD | unknown | keep_flagged | Niche and rising. Single source to MHI for certain hot-section nozzle vane segme | supply_agreement Mitsubishi Heavy Industries 2026-03 Combined contract value USD 156.36M (single blog source; unverified); purchase_order Mitsubishi Heavy Indus |
 | Consolidated Precision Products (CPP) | US | private | unknown | keep_flagged | Major casting house; GE is buying it to secure airfoil capacity | customer_investment GE Aerospace 2026-09-08 $11.75bn |
 | SpaceX (Bastrop TX turbine blade foundry) | US | private | unknown | not_checked | Entrant; Jefferies sees product ~4 years away |  |
@@ -1791,7 +1987,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | MD&A (Mechanical Dynamics & Analysis) | US | private | unknown | not_checked | Niche independent; one of the few non-OEM sources |  |
-| PCC (Wyman-Gordon / PCC Forged Products) | US | subsidiary | unknown | not_checked | Leader in large superalloy forgings. Large, one line. |  |
+| PCC (Wyman-Gordon / PCC Forged Products) | US | subsidiary | unknown | keep_flagged | Leader in large superalloy forgings. Large, one line. |  |
 | ATI Inc. |  | NYSE:ATI | unknown | keep_flagged |  |  |
 | PCC Wyman-Gordon (Precision Castparts) |  | subsidiary | unknown | keep |  |  |
 | SIFCO Industries |  | NYSE American:SIF | unknown | keep |  |  |
@@ -1822,9 +2018,9 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| DPC Holdings (Doncasters, captive cores) | UK/Germany | NYSE:DPC | [withheld] | not_checked | Captive |  |
 | Morgan Advanced Materials (Technical Ceramics / Certech) | UK | LSE:MGAM | unknown | keep_flagged | Leader among merchant core makers (estimate). Small/mid cap; market cap not foun |  |
 | Howmet Aerospace (captive cores) | US | NYSE:HWM | unknown | keep_flagged | Captive leader |  |
+| DPC Holdings (Doncasters, captive cores) | UK/Germany | NYSE:DPC | unknown | not_checked | Captive |  |
 | PCC Airfoils (captive) | US | subsidiary | unknown | not_checked | Captive |  |
 | Morgan Advanced Materials (Certech) | United Kingdom | LSE:MGAM | unknown | keep_flagged |  |  |
 | Noritake Co., Limited | Japan | TSE:5331 | unknown | keep_flagged |  |  |
@@ -1903,8 +2099,8 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ATI Inc. | United States | NYSE:ATI | [withheld] | keep | Major independent producer (big name) |  |
 | Haynes International, Inc. | United States | BME:ACX (parent) | unknown | keep | Leader; originator and primary global producer of Hastelloy X (low-authority sou |  |
+| ATI Inc. | United States | NYSE:ATI | unknown | keep | Major independent producer (big name) |  |
 | VDM Metals GmbH | Germany | BME:ACX (parent) | unknown | keep | Major European maker |  |
 | Special Metals Corporation (PCC) | US/UK | subsidiary | unknown | keep_flagged |  |  |
 | Universal Stainless & Alloy Products | US | NASDAQ:USAP | unknown | keep_flagged |  |  |
@@ -1980,6 +2176,8 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Larsen & Toubro (heavy forgings) | India | NSE:LT | unknown | keep_flagged |  |  |
 | Mishra Dhatu Nigam (MIDHANI) | India | NSE:MIDHANI | unknown | keep_flagged |  |  |
 | PTC Industries | India | NSE:PTCIL | unknown | keep_flagged |  |  |
+| ATI Inc. |  | NYSE:ATI | unknown | not_checked |  |  |
+| voestalpine BOHLER Edelstahl | Austria | subsidiary | unknown | not_checked |  |  |
 | SIFCO Industries | US | NYSE American:SIF | unknown | drop | Niche micro-cap |  |
 | Crawford United (Komtek Forge) | US | OTC:CRAWA | unknown | drop |  |  |
 
@@ -2054,6 +2252,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Rotek Inc. | US | private | unknown | not_checked |  |  |
 | Aubert & Duval | FR | subsidiary | unknown | not_checked |  |  |
 | Otto Fuchs / Weber Metals | DE | private | unknown | not_checked |  |  |
+| Paike New Materials (Jiangsu Paike / Pacific forging) | China | SSE:605123 | unknown | not_checked |  |  |
 
 ### L3 Superalloy master alloy / VIM remelt ingot (cast and wrought grades) (`superalloy-master-alloy`)
 
@@ -2067,10 +2266,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 |---|---|---|---|---|---|---|
 | ATI Inc. | US | NYSE:ATI | unknown | keep | Leader. Large, one line. |  |
 | DPC Holdings PLC (Doncasters) | UK | NYSE:DPC | unknown | keep | Niche merchant cast-grade melter |  |
-| PCC (Special Metals / Cannon-Muskegon) | US | subsidiary | unknown | not_checked | Leader. Large, one line. |  |
+| PCC (Special Metals / Cannon-Muskegon) | US | subsidiary | unknown | keep_flagged | Leader. Large, one line. |  |
 | PTC Industries / Aerolloy Technologies | India | NSE:PTCIL | unknown | keep_flagged | Niche Indian entrant |  |
 | Carpenter Technology Corporation | United States | NYSE:CRS | unknown | keep | One of roughly [withheld] Western premium nickel and cobalt alloy melters servin |  |
-| Haynes International (owned by Acerinox) | US/Spain | subsidiary | unknown | not_checked | Strong in combustor sheet alloys |  |
+| Haynes International (owned by Acerinox) | US/Spain | subsidiary | unknown | keep_flagged | Strong in combustor sheet alloys |  |
 | VDM Metals (Acerinox) | Germany | subsidiary | unknown | not_checked |  |  |
 | Universal Stainless & Alloy Products (now Aperam) | US/Luxembourg | subsidiary | unknown | not_checked | Small VIM shop; acquisition status unverified |  |
 | PCC Special Metals / Cannon-Muskegon (Precision Castparts) | US | subsidiary | unknown | not_checked | Likely largest merchant supplier of SX master alloy (hypothesis) |  |
@@ -2085,7 +2284,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | Fushun Special Steel | China | SSE:600399 | unknown | keep_flagged | Second in China by share (6.94%) |  |
 | Jiangsu Tunan Superalloy (Tunan) | China | SZSE:300855 | unknown | not_checked | Top four in China |  |
 | Western Superconducting Technologies | China | SSE STAR:688122 | unknown | not_checked |  |  |
-| Shenzhen Wanze Group | China | SZSE:000534 | unknown | not_checked |  |  |
+| Shenzhen Wanze Group | China | SZSE:000534 | unknown | keep_flagged |  |  |
 
 ### L3 Single-crystal, directionally solidified and equiaxed nickel superalloy investment castings (`sx-ds-eq-castings`)
 
@@ -2097,22 +2296,23 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| DPC Holdings PLC (Doncasters) | UK | NYSE:DPC | [withheld] | keep | Challenger, No. 3 merchant (estimate). Mid-cap ~[withheld]. | customer_investment Unnamed IGT OEM 2026-09-01 [withheld] of a >[withheld] project |
-| Anhui Yingliu Electromechanical | China | SSE:603308 | [withheld] | not_checked | Challenger; sole China source for Siemens Energy F/H blades |  |
 | Howmet Aerospace | US | NYSE:HWM | unknown | keep | Leader, >50% of IGT blades |  |
 | PCC Airfoils | US | NYSE:BRK-B | unknown | not_checked | Leader, No. 2 (estimate) |  |
-| Consolidated Precision Products (CPP) | US | private | unknown | keep_flagged | Major casting house | customer_investment GE Aerospace 2026-09-08 $11.75bn |
+| DPC Holdings PLC (Doncasters) | UK | NYSE:DPC | unknown | keep | Challenger, No. 3 merchant (estimate). Mid-cap ~[withheld]. | customer_investment Unnamed IGT OEM 2026-09-01 [withheld] of a >[withheld] project |
+| Consolidated Precision Products (CPP) | US | private | unknown | keep_flagged | Major casting house | customer_investment GE Aerospace 2026-09-08 [withheld] |
+| Anhui Yingliu Electromechanical | China | SSE:603308 | unknown | not_checked | Challenger; sole China source for Siemens Energy F/H blades |  |
 | PTC Industries / Aerolloy Technologies | India | NSE:PTCIL | unknown | keep_flagged | Niche Indian entrant and challenger. IGT qualification status not confirmed. |  |
 | Rangeview (private) | US | private | unknown | not_checked | Entrant |  |
 | SpaceX (Bastrop TX foundry) | US | private | unknown | not_checked | Entrant (~4 years from product per Jefferies) |  |
 | Chromalloy |  | private | unknown | not_checked | Mid-size caster/repairer |  |
-| Azad Engineering | India | NSE:AZAD | unknown | not_checked | Qualified Indian supplier; casting role unconfirmed |  |
+| Azad Engineering | India | NSE:AZAD | unknown | keep_flagged | Qualified Indian supplier; casting role unconfirmed |  |
 | Gangyan Gaona (Beijing Gaona Materials) | China | SZSE (Shenzhen):300034 | unknown | not_checked | Chinese candidate; IGT blade supply unverified |  |
 | Anhui Tunan Technology | China | SZSE (Shenzhen):300855 | unknown | not_checked | Chinese candidate; IGT blade supply unverified |  |
 | Wanze Co (Wanze Holdings) | China | SZSE (Shenzhen):000534 | unknown | not_checked | Unverified |  |
 | Mitsubishi Heavy Industries (in-house) | Japan | TSE (Tokyo):7011 | unknown | not_checked | Captive |  |
 | Pursuit Aerospace |  | private | unknown | not_checked |  |  |
 | SpaceX (Bastrop TX) and Boom Supersonic captive foundries |  | private | unknown | not_checked |  |  |
+| Shenzhen Wanze Group | China | SZSE:000534 | unknown | not_checked |  |  |
 | HD Hyundai Marine Engine | South Korea | KRX:071970 | unknown | drop | Entrant, development stage |  |
 
 ### L3 Tantalum metal (superalloy grade) (`tantalum`)
@@ -2142,10 +2342,10 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Oerlikon (Metco) | Switzerland | SIX:OERL | [withheld] | keep_flagged |  |  |
 | Howmet Aerospace | US | NYSE:HWM | unknown | keep | Vertically integrated airfoil maker with captive coatings |  |
 | Chromalloy |  | private | unknown | not_checked | Largest independent coater and repairer; goal to double the business in 3-5 year |  |
 | Linde Advanced Material Technologies (Praxair Surface Technologies) |  | subsidiary | unknown | keep_flagged | One of the two largest merchant powder-plus-coating suppliers |  |
+| Oerlikon (Metco) | Switzerland | SIX:OERL | unknown | keep_flagged |  |  |
 | Bodycote | UK | LSE:BOY | unknown | keep_flagged |  |  |
 | Sulzer | Switzerland | SIX:SUN | unknown | keep_flagged |  |  |
 | Tocalo | Japan | TYO:3433 | unknown | keep_flagged |  |  |
@@ -2194,6 +2394,7 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 | USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) | United States (mine in Brazil, metals plant in UK) | NASDAQ:USAR | unknown | keep_flagged | Upgrade of an existing not_checked entry. It is one of the first ex-China source | supply_agreement US SIIE, LLC 2026-11 |
 | Oerlikon Metco (Oerlikon Surface Solutions) |  | SIX:OERL | unknown | keep_flagged |  |  |
 | Saint-Gobain, Tosoh, Daiichi Kigenso (existing node makers) |  | unknown | unknown | not_checked |  |  |
+| Tosoh Corp | Japan | TYO:4042 | unknown | not_checked |  |  |
 | Energy Fuels Inc. |  | NYSE American / TSX:UUUU | unknown | drop |  |  |
 | IperionX Ltd |  | NASDAQ / ASX:IPX | unknown | drop |  |  |
 | IMC Rare Earths Ltd |  | ASX / SEC filer (6-K):IMC | unknown | drop |  |  |
@@ -2526,14 +2727,22 @@ Chain file `sectors/datacenter/chains/gas-turbines.json`, updated 2026-12-11. Re
 
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Retech Systems (SECO/WARWICK) | US (parent Poland) | Warsaw Stock Exchange:SWG | [withheld] | keep | Challenger | purchase_order Unnamed customer serving the power generation turbine industry |
 | ALD Vacuum Technologies (AMG Critical Materials) | Germany | subsidiary | unknown | keep | Leader | purchase_order Various (unnamed) turbine blade casting and coating customers 2025 $317M intake (2025) |
+| Retech Systems (SECO/WARWICK) | US (parent Poland) | Warsaw Stock Exchange:SWG | unknown | keep | Challenger | purchase_order Unnamed customer serving the power generation turbine industry |
 | Centorr Vacuum Industries | US | private | unknown | not_checked | Niche |  |
 | ALD Vacuum Technologies GmbH | Germany (US site in Rolla/Hanau group) | Euronext Amsterdam:AMG | unknown | keep_flagged | Leading Western builder |  |
 | PVA TePla AG |  | Xetra:TPE | unknown | keep_flagged | Unconfirmed |  |
 | Shenyang Vacuum Technology Institute and other Chinese builders | China | unknown | unknown | not_checked |  |  |
 | ULVAC Inc. | Japan | Tokyo:6728 | unknown | keep_flagged |  |  |
 | Consarc Corporation | USA (Rancocas NJ) | subsidiary | unknown | drop | Major Western builder |  |
+
+### L4 Zircon / zirconium oxychloride and zirconia powder (`zirconia-zircon-feedstock`)
+
+- Constraint: Zircon widely supplied (Iluka, Kenmare, others); not found constrained.
+
+| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+|---|---|---|---|---|---|---|
+| Daiichi Kigenso Kagaku Kogyo (DKKK) | Japan | TYO:4082 | unknown | not_checked |  |  |
 
 ### L5 Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths (`ceramic-crucibles-and-liquid-metal-bath`)
 
@@ -3100,7 +3309,7 @@ Claims by class: verified 2, hypothesis 11, unknown 1 | priority high
 
 1. **Product**: Complete 20-60 MW gas turbine generator packages built on a jet-engine core (gas generator) plus a power turbine, gearbox/generator, enclosure, controls and fuel system. Examples: GE LM2500/LM6000/LM2500XPRESS/TM2500 (trailer-mounted), Siemens Energy SGT-A35/A45, Mitsubishi Power Aero FT8/FT4000, Rolls-Royce MT30, ProEnergy PE6000 (CF6-80C2 core), FTAI Power (CFM56 core, planned). 50/60 Hz, dual-fuel capable, start to full load in about 5-10 minutes.
 2. **Demand growth to 2030**: Strong but unquantified: orders at record levels in 2026 as data centers buy bridging power. GE Vernova aero orders reported up about 6x year on year in Q3 2026 (map record). Crusoe alone ordered 29 GEV 35 MW units; ProEnergy reports over 1 GW of PE6000 delivered to two data center clients. No reliable 2030 unit forecast found. (Press and map-record figures; no primary 2030 unit forecast read.) [hypothesis] <https://www.tomshardware.com/tech-industry/turbine-shortage-threatens-ai-datacenters-as-wait-times-stretch-into-2030>
-3. **Makers**: 13 makers: 13 not_checked; listed: GE Vernova (NYSE:GEV), Baker Hughes (NASDAQ:BKR), GE Aerospace (NYSE:GE), Siemens Energy (XETRA:ENR), Mitsubishi Heavy Industries (Mitsubishi Power Aero) (TSE:7011), Rolls-Royce Holdings (MT30 marine/power) (LSE:RR.)
+3. **Makers**: 12 makers: 1 keep_flagged, 11 not_checked; listed: GE Vernova (NYSE:GEV), Baker Hughes (NASDAQ:BKR), GE Aerospace (NYSE:GE), Siemens Energy (XETRA:ENR), Mitsubishi Heavy Industries (Mitsubishi Power Aero) (TSE:7011), Rolls-Royce Holdings (MT30 marine/power) (LSE:RR.)
 4. **Capacity**: Unknown. No source states annual unit output for the aero family. Capacity is bounded by jet-core hot-section parts and test cells shared with commercial engines. (No primary capacity disclosure found; GE and Baker Hughes LM production is not reported in units.) [unknown]
 5. **Capacity expansions**: FTAI Aviation (NASDAQ:FTAI); Launched FTAI Power on Dec 30, 2025 to convert CFM56 aircraft engines into aeroderivative power turbines; R&D expense now booked for it; 2025-2026; announced [verified] <https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm>; ProEnergy (private); Order from Crusoe for 13 PE6000 units (April 2026); over 1 GW PE6000 delivered to two data center clients; builds on used CF6-80C2 cores; 2026; announced [hypothesis] <https://decrypt.co/382890/ai-data-centers-used-jet-engines-power-turbines>; Mitsubishi Heavy Industries (TSE:7011); Expanding Savannah, Georgia gas turbine plant for about $490 million; doubling large gas turbine capacity from FY2030 vs FY2024. This is mainly large frame turbines, not the Aero line, so only indirect.; to FY2030; announced [hypothesis] <https://newswitch.jp/p/50699>
 6. **Qualification and lead times**: Core and package must have a proven fleet track record (thousands of fleet hours), emissions permits (NOx/CO, SCR for sites), grid-code compliance, and OEM-controlled part numbers. New cores (Boom, FTAI CFM56 conversion) need conversion engineering and run testing; customers typically want reference plants. Used-core conversions need engine records and overhaul to OEM-level standards.; lead time Reported 24+ months for GEV aero (map record); EPRI says 18-36 months for smaller turbines; Enverus cites about 40 months for aeroderivatives vs up to 6 years for large combined-cycle (press). [hypothesis] <https://www.utilitydive.com/news/5-year-waits-and-rising-costs-how-demand-is-redefining-the-gas-turbine-mar/813385/>
@@ -3115,7 +3324,7 @@ Claims by class: verified 6, management_projection 3, hypothesis 10 | priority h
 
 1. **Product**: Large 50/60 Hz frame gas turbine (about 200-570 MW simple cycle per unit; F-class around 250-300 MW, H/J/HL-class 330-570 MW in combined cycle), supplied as a turbine-generator island with long-term service agreements.
 2. **Demand growth to 2030**: GE Vernova heavy-duty gas turbine orders rose from 41 units (2023) to 68 (2024) to 110 (2025); gas turbine gigawatts ordered rose 9.5 to 20.2 to 29.8 GW. GEV plans output of 24 GW/yr in 2028 and 30 GW in 2030 (from about 20 GW). Siemens Energy sees global installations of 110-120 GW/yr, up from 90-100 (press report). (GEV unit and GW figures are verified from its 10-K. The 2030 outlook figures come from search-result summaries (S&P Global, Power Magazine) that I could not open.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm>
-3. **Makers**: 9 makers: 4 keep_flagged, 5 not_checked; listed: GE Vernova (NYSE:GEV), Siemens Energy AG (XETRA:ENR), Mitsubishi Heavy Industries (Mitsubishi Power) (TSE:7011), Doosan Enerbility (KRX:034020), Dongfang Electric Corp (SHA (also HKG:1072):600875), Shanghai Electric Group (SHA (also HKG:2727):601727)
+3. **Makers**: 9 makers: 5 keep_flagged, 4 not_checked; listed: GE Vernova (NYSE:GEV), Siemens Energy AG (XETRA:ENR), Mitsubishi Heavy Industries (Mitsubishi Power) (TSE:7011), Doosan Enerbility (KRX:034020), Dongfang Electric Corp (SHA (also HKG:1072):600875), Shanghai Electric Group (SHA (also HKG:2727):601727)
 4. **Capacity**: Roughly 60-70 GW/yr global gas turbine manufacturing capacity (Wood Mackenzie, per search summary) against about 110 GW/yr of orders. GE Vernova shipped 15.3 GW (54 heavy-duty units) in 2025 and plans 24 GW in 2028 and 30 GW in 2030. (GEV 2025 shipments are verified. Industry totals and plans come from search summaries, not opened. Per-maker capacity for Siemens Energy, MHI, Doosan and the Chinese OEMs was not found.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm>
 5. **Capacity expansions**: GE Vernova (NYSE:GEV); Raise annual gas turbine output from about 20 GW to 24 GW in 2028 and 30 GW in 2030; adds +10 GW/yr by 2030; capex unknown; 2028-2030; announced [management_projection] <https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/>; Mitsubishi Heavy Industries (TYO:7011); Target at least 30% higher GTCC shipments by FY2028, evaluating a further 50%+ increase; adds +30% to +50%; capex unknown; FY2028 and later; announced [management_projection] <https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/>; Siemens Energy (ETR:ENR); Raised its gas turbine demand outlook; capacity plans not itemised in the snippet; adds unknown; capex unknown; 2026; announced [management_projection] <https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/063026-siemens-energy-lifts-global-gas-turbine-outlook-on-data-center-demand>; Doosan Enerbility (KRX:034020); Ramping DGT6-300H: two 380 MW class units to the US by end 2026. An H-class capacity expansion was not found.; adds unknown; capex unknown; 2026; announced [hypothesis] <https://www.segye.com/newsView/20251013514636>
 6. **Qualification and lead times**: The OEM designs and qualifies the whole machine: full-speed full-load validation in an OEM test bed, then years of fleet operating hours before banks and utilities accept a new class. Hot-section part suppliers must pass the OEM's source approval (first article, material and process certification, NDT and coating specifications) for each part number. A new frame turbine takes about a decade to develop and validate (own knowledge).; lead time Turbine slots are sold into 2029-2031. Hot-section part qualification takes 1-3 years (map record). Doosan took about 10 years from development to its first US order. [hypothesis] <https://www.power-eng.com/gas/turbines/data-centers-drive-record-surge-in-ge-vernova-power-equipment-orders-as-turbine-slots-tighten-through-2030/>
@@ -3130,7 +3339,7 @@ Claims by class: verified 1, hypothesis 10, unknown 1 | priority high
 
 1. **Product**: Packaged gas turbine generator set, 1 to 60 MW class: single- or two-shaft industrial turbine, gearbox, 50/60 Hz generator, enclosure, fuel skid, dry-low-emissions combustor, controls. Examples: Solar Titan 130/250/350, Siemens SGT-400/SGT-800, Baker Hughes NovaLT5/12/16, Kawasaki GPB series. Natural gas, some dual-fuel/hydrogen blend.
 2. **Demand growth to 2030**: Strong but not quantified for this size class. EPRI counts 846 gas turbines (100.3 GW) ordered worldwide in 2025; Siemens Energy reports a 69 GW gas turbine backlog with over 60% of US orders linked to AI data centers; data centers are estimated at 20-30% of MW on order worldwide. No figure found for the 5-60 MW class alone. (Industry-wide figures from one web search (press snippets, not opened). Size-class split unknown.) [hypothesis] <https://www.utilitydive.com/news/5-year-waits-and-rising-costs-how-demand-is-redefining-the-gas-turbine-mar/813385/>
-3. **Makers**: 14 makers: 4 keep, 4 keep_flagged, 6 not_checked; listed: Solar Turbines Incorporated (NYSE:CAT), Siemens Energy AG (XETRA:ENR), Baker Hughes Company (NASDAQ:BKR), Kawasaki Heavy Industries (TSE:7012), Everllence (formerly MAN Energy Solutions) (subsidiary), Mitsubishi Heavy Industries (Mitsubishi Power) (TSE:7011)
+3. **Makers**: 14 makers: 4 keep, 5 keep_flagged, 5 not_checked; listed: Solar Turbines Incorporated (NYSE:CAT), Siemens Energy AG (XETRA:ENR), Baker Hughes Company (NASDAQ:BKR), Kawasaki Heavy Industries (TSE:7012), Everllence (formerly MAN Energy Solutions) (subsidiary), Mitsubishi Heavy Industries (Mitsubishi Power) (TSE:7011)
 4. **Capacity**: Unknown. Map record states Siemens Energy is lifting medium gas turbine capacity from about 50 to about 80 units per year and Caterpillar is taking turbine orders into 2030. No verified unit capacity found for Solar, Baker Hughes or Kawasaki. (No primary source read.) [unknown]
 5. **Capacity expansions**: Siemens Energy; Lift medium gas turbine capacity from about 50 to about 80 units per year (from map record, not re-verified); announced [hypothesis] <https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/070326-interview-mitsubishi-power-gas-turbine-orders-stretch-to-2030-amid-ai-security-demand>
 6. **Qualification and lead times**: OEM qualification of each hot-section casting, forging, coating and combustor supplier takes years (material specification, first-article testing, engine test). Packaged units also need emissions permits and grid or site interconnection. Lead times for new turbines are reported at 3 to 5+ years for large units; small-unit lead times not verified.; lead time Hot-section supplier qualification: multiple years (hypothesis). Turbine delivery slots into 2030 per map record. [hypothesis] <https://www.tomshardware.com/tech-industry/turbine-shortage-threatens-ai-datacenters-as-wait-times-stretch-into-2030>
@@ -3160,7 +3369,7 @@ Claims by class: verified 3, management_projection 2, hypothesis 5, unknown 1 | 
 
 1. **Product**: Spark-ignited natural-gas piston engines of about 1-20 MW each (medium-speed 34-50 cm bore such as Wartsila 34SG/50SG, INNIO Jenbacher J920, Caterpillar G3520/CG260, mtu Series 4000 gas, HD Hyundai HiMSEN), coupled to a synchronous generator, packaged as gensets or multi-engine plants of 10 to 1000+ MW. Pipeline gas, lean-burn/low-NOx, full load in about 2-5 minutes, N+1 redundancy.
 2. **Demand growth to 2030**: Very high; no quantified 2030 market forecast found. Evidence: INNIO data center equipment revenue 9M 2026 $802.4M vs $208.7M 9M 2025 (about 3.8x); Caterpillar order backlog $51.2B at 2025 year-end vs $30.0B a year earlier, largest increase in Power and Energy; Cummins says data center demand extends six to eight quarters; Wartsila over 1.6 GW of US data center engine orders (press). (Company-reported revenue and backlog (verified); no third-party 2030 forecast obtained (web budget used), so 2030 growth itself is unknown.) [verified] <https://www.sec.gov/Archives/edgar/data/2109150/000162828026067448/inio-20260930.htm>
-3. **Makers**: 15 makers: 4 keep, 5 keep_flagged, 6 not_checked; listed: INNIO N.V. (Jenbacher, Waukesha) (US (IPO June 2026; exact exchange not verified):INIO), Caterpillar Inc. (NYSE:CAT), Wartsila Oyj (Nasdaq Helsinki:WRT1V), Cummins Inc. (NYSE:CMI), Rolls-Royce Holdings (Power Systems, mtu) (LSE:RR.), Generac Holdings (NYSE:GNRC)
+3. **Makers**: 15 makers: 4 keep, 8 keep_flagged, 3 not_checked; listed: INNIO N.V. (Jenbacher, Waukesha) (US (IPO June 2026; exact exchange not verified):INIO), Caterpillar Inc. (NYSE:CAT), Wartsila Oyj (Nasdaq Helsinki:WRT1V), Cummins Inc. (NYSE:CMI), Rolls-Royce Holdings (Power Systems, mtu) (LSE:RR.), Generac Holdings (NYSE:GNRC)
 4. **Capacity**: Unknown in total. INNIO says it is executing self-funded capacity expansions in Europe and North America; no unit or GW per year figure found. Hypothesis: industry large-engine output is only several GW per year, sold out into 2028-2029. (No filing quantifies annual output; Caterpillar reportedly booking large engines to 2029 (map record, hypothesis).) [unknown] <https://www.sec.gov/Archives/edgar/data/2109150/000162828026067448/inio-20260930.htm>
 5. **Capacity expansions**: INNIO; Self-funded capacity expansions in Europe and North America; Jenbach factory model replicated for US data center equipment assembly; supplier asset expansion; 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/2109150/000162828026067448/inio-20260930.htm>; Generac; Ramping capacity and capabilities for large megawatt generators for data centers; 2025-2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1474735/000143774926004568/gnrc20251231_10k.htm>
 6. **Qualification and lead times**: Engine models need emissions certification (EPA/NSPS, EU), grid-code and fast-start validation, and customer acceptance testing; data center buyers want proven N+1 plant references and 24/7 service networks. New large-bore designs take years of field validation. Key components (crankshaft forgings, blocks, turbochargers, generators) need supplier qualification.; lead time Hypothesis: 18-36 months for large engines/plants; Cummins reports demand visibility of six to eight quarters; Caterpillar reportedly booking out to 2029. [hypothesis] <https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm>
@@ -3326,7 +3535,7 @@ Claims by class: verified 1, hypothesis 10, unknown 1 | priority high
 
 1. **Product**: Finished, machined rotor parts: compressor and turbine wheels/discs, spacers, tie bolts and shafts. Hot turbine discs of large-frame units use Alloy 706/718 nickel-iron/nickel superalloy; compressor discs and shafts use NiCrMoV / 12Cr / 3.5NiCrMoV steels. Supplied as heat-treated, ultrasonically inspected, machined forgings from VIM+ESR/VAR (superalloy) or ESR/VAR (steel) ingot, to OEM-certified drawings. Aeroderivative units reuse jet-engine disc grades (718, Waspaloy, some powder metal). Grades and forms are engineering knowledge, not read in a filing (hypothesis).
 2. **Demand growth to 2030**: No part-level figure found. Demand tracks large and medium gas turbine output: OEM slot reservations run into 2030-2031 and OEMs are roughly doubling or adding 40%+ output (MHI doubling capacity vs 2024; Siemens Energy adding ~15 large units in 2027 on a ~35 base). Replacement/life-extension rotor demand adds on top. (Derived from OEM capacity statements in a web-search summary; no primary source opened. Rotors scale roughly 1:1 with units shipped.) [hypothesis] <https://www.utilitydive.com/news/siemens-gas-turbine-backlog-nears-70-gw-as-company-expands-manufacturing/827390/>
-3. **Makers**: 21 makers: 2 keep, 13 keep_flagged, 6 not_checked; listed: PCC (Wyman-Gordon / PCC Forged Products) (subsidiary), ATI Inc. (NYSE:ATI), PCC Wyman-Gordon (Precision Castparts) (subsidiary), SIFCO Industries (NYSE American:SIF), Crawford United (Komtek Forge) (OTC:CRAWA), Howmet Aerospace (NYSE:HWM)
+3. **Makers**: 21 makers: 2 keep, 14 keep_flagged, 5 not_checked; listed: PCC (Wyman-Gordon / PCC Forged Products) (subsidiary), ATI Inc. (NYSE:ATI), PCC Wyman-Gordon (Precision Castparts) (subsidiary), SIFCO Industries (NYSE American:SIF), Crawford United (Komtek Forge) (OTC:CRAWA), Howmet Aerospace (NYSE:HWM)
 4. **Capacity**: Unknown. No published worldwide count of qualified large-rotor forging lines or tonnage. Qualitative: only a handful of facilities worldwide can make and service these rotors. (No maker discloses rotor-wheel capacity; web summary says only a handful of facilities have the equipment.) [unknown] <https://about.bnef.com/insights/industry-and-buildings/global-gas-turbine-manufacturing-outlook-crunch-for-now/>
 5. **Capacity expansions**: PTC Industries (NSE:PTCIL); 4,500/5,100 t open-die press commissioned 2026 (from map record); completed [hypothesis] <https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm>; Japan Steel Works (TSE:5631); Muroran forging manipulator and remelting expansion (from map record); unknown [hypothesis] <https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article>
 6. **Qualification and lead times**: OEM-specific approval of alloy, ingot size, melt route (VIM+ESR/VAR), forging reduction ratio, grain size, heat treatment, ultrasonic and mechanical test results, with first-article rotor tests and typically spin or engine validation. Aerospace-type process approvals (Nadcap) help but do not replace OEM approval. Third-party 7FA/7EA rotors need reverse-engineering and operator acceptance.; lead time 2-3 years for wheel forgings (map record); superalloy forgings for life extension carry multi-year lead times (web summary) [hypothesis] <https://www.industrialsage.com/gas-turbine-manufacturing-capacity-bottleneck/>
@@ -3447,7 +3656,7 @@ Claims by class: verified 1, hypothesis 9, unknown 1 | priority high
 
 1. **Product**: Open-die and closed-die forgings: nickel superalloy (Alloy 706, 718, A286-type) wheels, discs, spacers and stub shafts from VIM+ESR/VAR triple-melt ingots; alloy-steel (NiCrMoV, 1CrMoV, 12Cr) compressor wheels, turbine and generator rotor shafts; 18Mn18Cr retaining-ring forgings. Supplied heat-treated, ultrasonically tested, rough or semi-machined to OEM specs (hypothesis from own knowledge; spec numbers not verified).
 2. **Demand growth to 2030**: About +50% in global gas turbine manufacturing capacity by 2030 (to ~102 GW/yr per BNEF); forging demand should track this plus 7FA-fleet rotor replacement. (BNEF figure seen only as a search snippet; forging demand inferred, not measured.) [hypothesis] <https://about.bnef.com/insights/finance/global-gas-turbine-manufacturing-outlook-crunch-for-now/>
-3. **Makers**: 14 makers: 2 keep, 10 keep_flagged, 2 not_checked; listed: ATI Inc. (ATI Ladish / Forged Products) (NYSE:ATI), PCC Wyman-Gordon (subsidiary), Japan Steel Works (TSE:5631), PTC Industries / Aerolloy (NSE:PTCIL), Howmet Aerospace (rolled rings) (NYSE:HWM), Doosan Enerbility (KRX:034020)
+3. **Makers**: 16 makers: 2 keep, 10 keep_flagged, 4 not_checked; listed: ATI Inc. (ATI Ladish / Forged Products) (NYSE:ATI), PCC Wyman-Gordon (subsidiary), Japan Steel Works (TSE:5631), PTC Industries / Aerolloy (NSE:PTCIL), Howmet Aerospace (rolled rings) (NYSE:HWM), Doosan Enerbility (KRX:034020)
 4. **Capacity**: unknown (No maker-level tonnage or press-count found; no total worldwide capacity figure located in the searches.) [unknown]
 5. **Capacity expansions**: PTC Industries (NSE:PTCIL); 4,500/5,100 t open-die press commissioned 2026; completed [hypothesis] <https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/sif-20260930.htm>; Japan Steel Works (TYO:5631); Muroran forging/remelting expansion; investor deck notes rising demand for GTCC rotor shafts; unknown [hypothesis] <https://edinetdb.jp/company/E01232/presentations/>
 6. **Qualification and lead times**: OEM-specific material and process approval per part family (ingot melt practice, forging reduction, heat treatment, ultrasonic grain-noise limits, mechanical test of prolongations), plus first-article and often a trial rotor. Same houses serve aerospace so approvals are shared in part.; lead time Wheel forgings 2-3 years per map record; EPRI expects 4-5 year lead times on turbines to persist [hypothesis] <https://www.powermag.com/the-clock-is-ticking-on-7fa-gas-turbine-rotors/>
@@ -3492,7 +3701,7 @@ Claims by class: hypothesis 10, unknown 1 | priority medium
 
 1. **Product**: Seamless rolled and contoured rings, from about 0.3 m to over 3 m in diameter. Alloys include Inconel 718, Waspaloy, Haynes 282, A286 and Rene 41 for the hot section. Titanium alloys (Ti-6Al-4V) and low-alloy or stainless steels (12Cr, 17-4PH, 9-12Cr) are used for compressor and cooler sections. Ring-rolled from pierced billet, then heat-treated and rough machined to OEM material specifications. Contoured (profiled) rings and flash-welded rings are variants.
 2. **Demand growth to 2030**: Not quantified for rings. Howmet reported industrial gas turbine revenue up about 45% year on year in Q3 2026. Large-turbine OEM backlogs run to 2029-2030. Ring demand follows turbine builds, plus aero-engine growth that shares the same capacity. (Derived from a web-search snippet on Howmet gas-turbine growth. No ring-specific forecast found. A MarkNtel aircraft-ring market estimate of about USD 1.32bn (2026) to USD 2.98bn (2032) is third-party and aerospace only.) [hypothesis] <https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394>
-3. **Makers**: 12 makers: 1 keep, 4 keep_flagged, 7 not_checked; listed: Howmet Aerospace Inc. (NYSE:HWM), Guizhou Hangyu Technology Development Co., Ltd. (Shanghai STAR Market:688239), Precision Castparts Corp. (incl. Carlton Forge Works) (subsidiary), PCC (Wyman-Gordon / Carlton Forge Works) (subsidiary), ATI Inc. (Forged Products incl. former Ladish) (NYSE:ATI), Taewoong Co., Ltd. (KOSDAQ:044490)
+3. **Makers**: 13 makers: 1 keep, 4 keep_flagged, 8 not_checked; listed: Howmet Aerospace Inc. (NYSE:HWM), Guizhou Hangyu Technology Development Co., Ltd. (Shanghai STAR Market:688239), Precision Castparts Corp. (incl. Carlton Forge Works) (subsidiary), PCC (Wyman-Gordon / Carlton Forge Works) (subsidiary), ATI Inc. (Forged Products incl. former Ladish) (NYSE:ATI), Taewoong Co., Ltd. (KOSDAQ:044490)
 4. **Capacity**: Unknown. No public tonnage or ring-mill count found for gas-turbine rings. Capacity is constrained by large ring mills, vacuum-melted billet and heat-treat, shared with jet engines. (No source states ring capacity; not checked beyond one web search and SEC full text.) [unknown]
 5. **Capacity expansions**: Balu Forge Industries (India, NSE-listed); Acquired a large ring-rolling production line for seamless forged rings (wind, aerospace, defence, power). Not shown to be gas-turbine superalloy.; announced [hypothesis] <https://www.autocarpro.in/news/balu-forge-industries-acquires-large-scale-ring-rolling-production-line-134488?amp=1>; Doncasters; USD 52m investment in Bochum, Germany manufacturing facility. Relevance to rings unconfirmed, as the site is mainly castings and fabrication.; announced [hypothesis] <https://www.doncasters.com/news/doncasters-announces-52-million-investment-in-bochum-manufacturing-facility>
 6. **Qualification and lead times**: Each OEM (GE Vernova, Siemens Energy, Mitsubishi Power, Ansaldo, Solar/Baker Hughes) approves the forger, its melt source and its process, and requires first-article tests and heat-lot traceability. Aerospace work also needs AS9100 and Nadcap approval of heat treatment and NDT. Superalloy rings need ultrasonic inspection and mechanical tests per heat lot.; lead time Typically 12 to 24 months to qualify a new source for a rotating or critical ring, and longer for the hottest alloys. Billet lead times are a further 6 to 12 months. Both are from industry knowledge, not verified. [hypothesis]
@@ -3511,7 +3720,7 @@ Claims by class: verified 2, management_projection 1, hypothesis 12 | priority h
 
 1. **Product**: Nickel superalloy VIM bar/ingot: cast grades CMSX-4, Rene N5, GTD-111, IN738, IN939, MAR-M247 as remelt bar; wrought grades Alloy 718/706, Waspaloy, Alloy 720 as VIM electrode or VIM+VAR/ESR (triple-melt) ingot, to OEM material specifications and AMS, with tight limits on oxygen, nitrogen, sulphur, tramp elements and inclusions.
 2. **Demand growth to 2030**: Not found as a number for melt stock. Directionally strong: Argus says alloy makers must balance aerospace against defence and industrial gas turbines. A Chinese industry snippet puts Chinese superalloy output at 22,000 t (2018) rising to 62,000 t (2025), roughly 16% a year. (Chinese growth rate calculated as (62/22)^(1/7)-1 = 16% a year on unverified snippet inputs. No primary-source global tonnage demand forecast through 2030 found.) [hypothesis] <https://www.argusmedia.com/en/news-and-insights/latest-market-news/2860247-jet-engines-driving-nickel-pq-titanium-demand>
-3. **Makers**: 21 makers: 3 keep, 3 keep_flagged, 15 not_checked; listed: ATI Inc. (NYSE:ATI), DPC Holdings PLC (Doncasters) (NYSE:DPC), PCC (Special Metals / Cannon-Muskegon) (subsidiary), PTC Industries / Aerolloy Technologies (NSE:PTCIL), Carpenter Technology Corporation (NYSE:CRS), Haynes International (owned by Acerinox) (subsidiary)
+3. **Makers**: 21 makers: 3 keep, 6 keep_flagged, 12 not_checked; listed: ATI Inc. (NYSE:ATI), DPC Holdings PLC (Doncasters) (NYSE:DPC), PCC (Special Metals / Cannon-Muskegon) (subsidiary), PTC Industries / Aerolloy Technologies (NSE:PTCIL), Carpenter Technology Corporation (NYSE:CRS), Haynes International (owned by Acerinox) (subsidiary)
 4. **Capacity**: Global VIM/VAR superalloy capacity not found. ATI's fifth VIM furnace at Monroe NC is said to add about 9,000 t/yr (Argus) and about 25% to ATI's VIM fleet, implying an ATI fleet near 36,000 t/yr; 80% of the new output is under contract. Chinese superalloy production is cited at about 62,000 t in 2025. One unnamed Chinese listed company reports 5,000 t wrought and 5,000 t cast master alloy capacity at Q1 2026, with 3,000 t more wrought in 2026. (ATI fleet = 9,000 / 0.25 = 36,000 t/yr (arithmetic on two unverified press figures, so hypothesis). The unnamed Chinese figure is attributed to no maker.) [hypothesis] <https://www.aol.com/articles/ati-ati-q4-2025-earnings-150307374.html>
 5. **Capacity expansions**: ATI (NYSE:ATI); Fifth VIM furnace at Monroe, NC; adds about 9,000 t/yr (Argus); about 25% of ATI VIM fleet; capex unknown; start-up 2H 2027; $350M revenue run rate targeted mid-2028; announced [management_projection] <https://www.aol.com/articles/ati-ati-q4-2025-earnings-150307374.html>; DPC Holdings / Doncasters (NYSE:DPC); Greenfield superalloy production facility, Auburn AL; adds unknown; capex about $50M (Argus, hypothesis); under construction; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm>; Acciai Speciali Cogne (SMP), Italy (private); Project Vulcan: new 18 t VIM furnace, two 20 t ESR and two 20 t VAR furnaces ordered from Consarc; adds unknown; capex unknown; unknown; announced [hypothesis] <https://www.argusmedia.com/en/news-and-insights/latest-market-news/2860247-jet-engines-driving-nickel-pq-titanium-demand>; Unnamed Chinese listed producer; 3,000 t additional wrought superalloy capacity in 2026 on top of 5,000 t wrought and 5,000 t cast master alloy at Q1 2026; adds 3,000 t wrought; capex unknown; 2026; unknown [hypothesis] <https://news.10jqka.com.cn/field/sr/20260903/59654683.shtml>
 6. **Qualification and lead times**: Each melt shop and furnace is approved by each engine or turbine OEM against its material specification (chemistry, cleanliness, inclusion rating, mechanical tests on trial heats), plus aerospace-type quality systems (Nadcap, AS9100). Rotating discs need triple melt (VIM, ESR, VAR) with fully qualified process windows. Cast master alloy is approved per grade and per foundry. A new furnace needs trial melts and re-approval by every customer before it ships production material.; lead time New furnace roughly 2+ years from order to production (Howmet says equipment lead times mean capacity committed now arrives about 2 years later); customer requalification adds an estimated 12-24 months. A market brief claims over 52 weeks lead time for popular grades (low confidence). [hypothesis] <https://www.meticulousresearch.com/meticulous-next/nickel-superalloy-supply-outlook-2026-2034>
@@ -3526,7 +3735,7 @@ Claims by class: verified 5, management_projection 1, hypothesis 10, unknown 1 |
 
 1. **Product**: Vacuum investment-cast nickel-superalloy turbine blades, vanes and segments in single-crystal (SX), directionally solidified (DS) and equiaxed (EQ) grain structure, with internal cooling passages formed by ceramic cores. Typical alloys: SX second/third-generation (CMSX-4, Rene N5/N6, PWA 1484; rhenium-bearing), DS (GTD-111 DS, Rene 80 DS, CM 247 LC), EQ (IN738LC, GTD-111, MAR-M-247). Delivered as as-cast, heat-treated, X-ray/CT-inspected castings per OEM part-number specification; the OEM or a finishing shop then machines, drills cooling holes and coats them. (Alloy grades are from general knowledge, hypothesis.)
 2. **Demand growth to 2030**: Strong double-digit growth through 2026 and likely to 2030. Howmet gas-turbine end-market revenue was $349M in Q3 2026 vs $241M in Q3 2025 (+45%, calculated). DPC IGT revenue was $144.3M vs $100.9M (+43%, calculated). A Chinese brokerage view (Guoxin, Nov 2026, citing BloombergNEF) has global gas-turbine manufacturing capacity rising from 67 GW (2025) to 102 GW (2030), about +52%. No casting-specific 2030 figure found. (Reported 2026 growth is verified; the 2030 figure is a secondary report of a forecast and is not casting-specific.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm>
-3. **Makers**: 16 makers: 2 keep, 2 keep_flagged, 12 not_checked; listed: Howmet Aerospace (NYSE:HWM), PCC Airfoils (NYSE:BRK-B), DPC Holdings PLC (Doncasters) (NYSE:DPC), Anhui Yingliu Electromechanical (SSE:603308), PTC Industries / Aerolloy Technologies (NSE:PTCIL), Azad Engineering (NSE:AZAD)
+3. **Makers**: 17 makers: 2 keep, 3 keep_flagged, 12 not_checked; listed: Howmet Aerospace (NYSE:HWM), PCC Airfoils (NYSE:BRK-B), DPC Holdings PLC (Doncasters) (NYSE:DPC), Anhui Yingliu Electromechanical (SSE:603308), PTC Industries / Aerolloy Technologies (NSE:PTCIL), Azad Engineering (NSE:AZAD)
 4. **Capacity**: Unknown in units. No source gives blade counts for the world or any maker. Qualitative: Howmet says customers' 2031 capacity is sold out and new commitments take about 2 years to become capacity (map record, not re-verified). (Only capex was found, not capacity: DPC $62.4M unspent committed capex including $31.2M for Bochum; an IGT OEM will fund about 80% of a >$200M DPC programme.) [unknown] <https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm>
 5. **Capacity expansions**: Howmet Aerospace; Superalloy foundry expansion in Wichita Falls, Texas for gas-turbine blades, airfoils and vanes (city council approved $5.275M incentive); ceramic cores plant in Morristown, Tennessee started Q2 2025. Map record cites about $70M.; adds unknown; capex about $70M (map record, not re-verified); 2025-2027; under_construction [hypothesis] <https://www.industrialinfo.com/news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394>; DPC Holdings (Doncasters); Bochum, Germany expansion for vacuum-cast blades and vanes: about $52M three-year programme, new 3,000 sq m hall (ground works spring 2026); $31.2M committed at 27 Sep 2026.; adds unknown; capex $52M (company news); $31.2M committed; 2025-2028; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm>; DPC Holdings (Doncasters); IGT-OEM-funded capacity programme: >$200M, ~80% paid by OEM, minimum 10-year contract, >$100M added annual revenue by 2032.; adds >$100M annual revenue by 2032; capex >$200M; to 2032; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/2107018/000110465926125825/tm2629268d1_ex99-1.htm>; GE Aerospace / Consolidated Precision Products; Acquisition of CPP for [withheld], vertical integration of castings (ownership change, no new capacity by itself).; adds none directly; capex [withheld] purchase price; announced 2026; close 2H27; announced [hypothesis] <https://www.foundrymag.com/molds-cores/news/55403676/ge-investing-1175b-to-integrate-component-casting-ge-aerospace>; Pursuit Aerospace; Investment casting expansion in Tunis, Tunisia, completion expected 2H27 (aerospace; IGT airfoil relevance unconfirmed).; adds unknown; capex unknown; 2H27; under_construction [hypothesis] <https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings>
 6. **Qualification and lead times**: Alloy and process are qualified per part number by each OEM (GE Vernova, Siemens Energy, MHI, Ansaldo, Solar/Caterpillar). A new foundry must show controlled melting and casting, dimensional accuracy, grain structure (no stray grains), X-ray/CT and mechanical-test results, then first-article and engine validation. For SX parts the furnace, core and shell system are frozen into the qualification, so moving a part means requalification.; lead time OEM part qualification 1-3 years; new furnace capacity 2+ years (both from the map record, unverified). DPC's customer-funded programme pays off by 2032, which implies roughly 5 years from investment to revenue. [hypothesis] <https://www.sec.gov/Archives/edgar/data/2107018/000110465926125825/tm2629268d1_ex99-1.htm>
@@ -3587,7 +3796,7 @@ Claims by class: verified 2, hypothesis 6, unknown 1 | priority high
 
 1. **Product**: Y2O3 oxide (typically 99.9-99.99% purity, separated from heavy rare earths by solvent extraction) used to make yttria-stabilized zirconia (YSZ, usually 6-8 wt% Y2O3 in ZrO2) spray powder: agglomerated/sintered or fused-and-crushed, plasma-spray grade particle size, for air-plasma-spray TBC topcoats; also EB-PVD ingots and suspension precursors.
 2. **Demand growth to 2030**: Unknown for YSZ powder specifically. Qualitative: demand rising with gas turbine and aeroengine build-out (GE Vernova gas backlog plus slot reservations 122 GW, Q3 2026), but no quantified tonnage forecast to 2030 found. (No primary-source tonnage forecast found; YSZ-specific forecast not searched.) [unknown]
-3. **Makers**: 5 makers: 3 keep_flagged, 2 not_checked; listed: Oerlikon Metco (OC Oerlikon) (SIX:OERL), USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) (NASDAQ:USAR), Oerlikon Metco (Oerlikon Surface Solutions) (SIX:OERL)
+3. **Makers**: 6 makers: 3 keep_flagged, 3 not_checked; listed: Oerlikon Metco (OC Oerlikon) (SIX:OERL), USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) (NASDAQ:USAR), Oerlikon Metco (Oerlikon Surface Solutions) (SIX:OERL), Tosoh Corp (TYO:4042)
 4. **Capacity**: Unknown. Non-China separated yttrium oxide capacity is tiny and pre-commercial; China dominates. China exported 934 t yttrium oxide Jan-Sep 2026 (-26% y/y) per a search summary. (Search-summary figure, not opened. No maker-level YSZ powder capacity found.) [hypothesis] <https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-yttrium.pdf>
 5. **Capacity expansions**: USA Rare Earth; First commercial-grade yttrium oxide samples delivered to a major customer from the Wheat Ridge, CO solvent extraction demonstration plant; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm>; Energy Fuels; Heavy rare earth separation including yttrium; acquiring Australian Strategic Materials; Donald project with yttria and zirconia content; announced [verified] <https://www.sec.gov/Archives/edgar/data/1385849/000106299326001182/exhibit99-2.htm>
 6. **Qualification and lead times**: Coating shops and turbine OEMs qualify spray powder by specification: chemistry (SiO2, TiO2, Fe2O3, HfO2 limits), non-transformable t' phase, particle size distribution and flowability, then coating tests and engine/rig approval. Changing powder source usually means requalifying the coating process. Specific lead times not found. [hypothesis]
@@ -4856,7 +5065,7 @@ Global gas turbine package output is expected to increase: GE Vernova sold 86 ga
 
 ### Cheap, but no moat
 
-- Broadwind (NASDAQ:BWEN): Market cap [withheld] against ~[withheld] of annualized continuing revenue with record gas turbine backlog. But IS kits purchased components and competes with distributors (Gexpro). Sales are cancellable POs, capacity is not scarce, adjusted EBITDA is [withheld] of revenue, and continuing operations lose money. It has volume exposure without a bottleneck.
+- Broadwind (NASDAQ:BWEN): Market cap [withheld] against ~[withheld] of annualized continuing revenue with record gas turbine backlog. But IS kits purchased components and competes with distributors (Gexpro). Sales are cancellable POs, capacity is not scarce, adjusted EBITDA is 2% of revenue, and continuing operations lose money. It has volume exposure without a bottleneck.
 - SIFCO Industries (NYSE American:SIF): A micro-cap forger of IGT and aero components and steam turbine blades. It makes smaller parts, not the large wheels that are scarce, and no IGT agreement or qualification evidence was found. Market cap not retrieved.
 - Centerra Gold (TSX:CG / NYSE:CGAU): It owns one of very few US rhenium roasters (Langeloth), but rhenium is an immaterial by-product to a gold, copper and moly miner. The rhenium squeeze does not move its earnings.
 - Almonty Industries (NASDAQ:ALM): It is an ex-China tungsten source with China-driven APT price upside. But superalloys are a small share of tungsten demand, its concentrate goes to GTP/Plansee, and the gas turbine pull is negligible to its economics.
@@ -4894,7 +5103,7 @@ Global gas turbine package output is expected to increase: GE Vernova sold 86 ga
 | Elmet Group | US Department of War | 2026-11-24 | package of investments and commitments |  | Up to about $450M (expected) | https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/ea031320701ex99-1.htm |
 | Guardian Metal Resources | US Department of War | 2026-09-17 | Title III DPA award |  | Amount not extracted | https://www.sec.gov/Archives/edgar/data/2039972/000165495426008413/a1035v.htm |
 
-## Dropped by verifiers (59)
+## Dropped by verifiers (60)
 
 - HD Hyundai Marine Engine (sx-ds-eq-castings): R&D and MOU stage. It does not make gas turbine castings commercially today. Revisit if a supply contract or qualification appears.
 - Doosan Enerbility (sx-ds-eq-castings): Doosan is a gas turbine OEM and a buyer of castings, not a confirmed caster. Belongs at the OEM node, not this one.
@@ -4955,4 +5164,5 @@ Global gas turbine package output is expected to increase: GE Vernova sold 86 ga
 - H.C. Starck Solutions (mo-w-powder-sintering-capacity): Wrong parent in the record. Drop as a separate Masan-linked maker; fold into Elmet. Masan is a tungsten supplier/investee of Elmet, not the owner of H.C. Starck Solutions; other H.C. Starck units (Eur
 - Capstone Green Energy (bearings-seals): Captive air bearings in its own product, not a supplier of bearings or seals. It is a turbine maker (competitor), not a part maker for this node. Company renamed.
 - Crawford United (CAD Enterprises) (ndt-ct-inspection): Uses Nadcap-accredited FPI in-house on its own aerospace parts. It is a user of NDT, not a maker of NDT or CT equipment or an inspection-service vendor. SEC search for 'Crawford United Nadcap' returne
+- FTAI Aviation (gt-aeroderivative): Confirmation 2026-12-11: The 10-Q quoted on file describes FTAI Power as a platform launched Dec 30, 2025, with R&D costs for aeroderivative turbines. That is an announced plan in R&D, not production 
 

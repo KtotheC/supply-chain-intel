@@ -20,8 +20,8 @@ How well is each claim backed? Every "company X makes part Y" entry is scored by
 | electrical-distribution | 501 | 43 | 8 | 450 | 43 | 8 | 290 | 1 |
 | gas-turbines | 824 | 70 | 18 | 736 | 70 | 15 | 486 | 5 |
 | optical | 681 | 78 | 14 | 589 | 78 | 12 | 423 | 4 |
-| rare-earth-magnets | 231 | 25 | 15 | 191 | 25 | 15 | 117 | 2 |
-| **All** | 4304 | 489 | 97 | 3718 | 489 | 89 | 2545 | 32 |
+| rare-earth-magnets | 570 | 50 | 16 | 504 | 50 | 16 | 326 | 2 |
+| **All** | 4643 | 514 | 98 | 4031 | 514 | 90 | 2754 | 32 |
 
 Public means a listed company or a subsidiary of one. A conflict means the SEC filing suggests the company buys the part rather than making it, or the verifier found the product claim false. Companies listed in the parts dataset only as buyers (no triage) count as buyers.
 
@@ -35,7 +35,7 @@ Public means a listed company or a subsidiary of one. A conflict means the SEC f
 | electrical-distribution | 172 | 59 | 0 | 0 | 0 | 0 | 0 | 0 |
 | gas-turbines | 257 | 77 | 0 | 0 | 0 | 0 | 0 | 2 |
 | optical | 227 | 78 | 0 | 0 | 0 | 0 | 0 | 0 |
-| rare-earth-magnets | 113 | 28 | 0 | 0 | 0 | 0 | 0 | 3 |
+| rare-earth-magnets | 227 | 90 | 0 | 0 | 0 | 0 | 14 | 4 |
 
 ### Parts that point to a parent that does not exist
 
@@ -55,7 +55,9 @@ None.
 
 ### Cross-links to a part that does not exist in a loaded chain
 
-None.
+(part -> chain/part)
+
+- **rare-earth-magnets**: bonded-hot-deformed-ndfeb -> cooling/datacenter-cooling-motors-fans; defense-aerospace-actuators -> cooling/motor-winding-machines; furnace-controls-power-supplies -> electrical-distribution/induction-power-supplies-melt; furnace-controls-power-supplies -> electrical-distribution/park-ohio-ajax-tocco; hdd-motors -> cooling/nidec-motors; hdd-motors -> rare-earth-magnets/sintered-ndfeb; jet-mill-classifier-systems -> gas-turbines/spheroidizing-furnaces; magnet-line-fabrication-capacity -> aero-engines/vacuum-furnaces; ndfeb-equipment-non-chinese-vendors -> optical/custom-furnace-builders-cvi; samarium-cobalt-alloy-melting -> cooling/arnold-magnetic-technologies; strip-caster-furnace-builders-capacity -> cooling/vim-furnaces; vacuum-distillation-furnaces -> aero-engines/vacuum-melting-furnaces; vacuum-induction-melting-furnaces -> aero-engines/vacuum-induction-melting-furnaces; vacuum-pumping-systems-melt -> ai-chips/vacuum-pumps
 
 ### Cross-links to chains that are not loaded (not necessarily errors)
 
@@ -64,7 +66,7 @@ None.
 - **aero-engines**: high-purity-graphite-hot-zones -> optical-interconnect/graphite-hot-zones-cvi
 - **ai-chips**: deposition-precursors-targets -> nodes/cobalt; deposition-precursors-targets -> nodes/hafnium; deposition-precursors-targets -> nodes/indium-itos-scrap-recycling; deposition-precursors-targets -> nodes/mask-blank-sputter-targets-films; deposition-precursors-targets -> nodes/tantalum; deposition-precursors-targets -> nodes/tungsten; electronic-specialty-gases -> optical-interconnect/electronic-specialty-gases; euv-light-source -> optical-interconnect/high-power-fiber-laser; ion-beam-figuring-and-multilayer-coating-tools -> optical-interconnect/ion-beam-deposition-tools; rf-power-gas-delivery -> optical-interconnect/mocvd-gas-delivery-mfc; silicon-wafers-300mm -> optical interconnect/cvd-sic-coating-and-purification; silicon-wafers-300mm -> optical interconnect/high-purity-quartz-graphite-crucibles-indium; silicon-wafers-300mm -> optical interconnect/mocvd-quartzware-showerheads; silicon-wafers-300mm -> optical interconnect/photonics-soi-wafers
 - **gas-turbines**: load-cells-strain-gauges -> jet-engines/strain-gauge-pressure-sensing-elements; load-cells-strain-gauges -> jet-engines/thrust-load-cells-data-acquisition
-- **rare-earth-magnets**: heavy-rare-earths-dy-tb -> data-center-cooling/heavy-rare-earths-dy-tb; heavy-rare-earths-dy-tb -> data-center-cooling/rare-earth-extractants-acids; heavy-rare-earths-dy-tb -> data-center-cooling/rare-earth-metal-vacuum-reduction-furnaces
+- **rare-earth-magnets**: heavy-rare-earths-dy-tb -> data-center-cooling/heavy-rare-earths-dy-tb; heavy-rare-earths-dy-tb -> data-center-cooling/rare-earth-extractants-acids; heavy-rare-earths-dy-tb -> data-center-cooling/rare-earth-metal-vacuum-reduction-furnaces; vacuum-furnace-hot-zones -> data-center-cooling/magnet-furnaces-strip-caster
 
 ### Conflicts: filing suggests the company buys the part, or verifier refuted the product
 
@@ -88,7 +90,7 @@ These parts were researched and have listed makers, but no maker reaches the fil
 - **electrical-distribution** (38): amorphous, bushing-housings, ceramic-forming-sintering-equipment, coil-winding-vpd, core-lines, cr-powder, cu-cr-contact, cucr-contact, cucr-sintering-furnaces, goes-annealing-furnaces, goes-cold-rolling-mills, goes-domain-refinement-lasers, goes-insulation-coating, goes-laser-scribing, goes-mgo-coating, goes-mgo-kilns, high-purity-alumina-powder, hydrogen-atmosphere-and-refractories, insulation-board, metallized-alumina-envelope, mgo-annealing-separator, mgo-calcining-kilns, oltc, oltc-precision-machining, oltc-test-equipment, pet-spunbond-lines, rip-core-paper-foil, rip-synthetic-nonwoven-web, separator-additives, sf6-free, tank-cooling, turnkey-line-vendors, vac-interrupter, vacuum-brazing-furnaces, vacuum-impregnation-curing-equipment, vi-bellows, vi-brazing-furnace, winding-wire
 - **gas-turbines** (32): casings-frames, ceramic-crucibles-and-liquid-metal-bath, chromium-metal-vacuum-grade, cip-graphitization-furnaces, compressor-airfoils, core-3d-printers, core-injection-tooling, cvd-sic-coating-and-purification, delayed-coker-calciner-equipment, eb-pvd-coaters, forging-presses-ring-mills, furnace-control-software-weighing, furnace-hot-zone-graphite-heaters, fused-silica-flour-feed, generator-retaining-rings, graphite-felt-cc-composites, graphite-graphitisation-furnaces-cip-presses, graphite-heaters-insulation, high-purity-graphite-hot-zones, hip-services, hrsg, isostatic-graphite-blocks-purification, large-pressure-vessel-forgings, mcraly-bond-coats, mf-induction-power-supplies, plasma-spray-powder-agglomeration, resonant-capacitors-water-cooled, tantalum, thermal-spray-equipment, turbogenerator, water-cooled-vacuum-chambers, zircon-calcining-milling-equipment
 - **optical** (30): cip-presses-graphite-forming, custom-high-temp-vacuum-furnace-builders, faraday-rotator-garnet, fiber-arrays-fau, furnace-hot-zone-graphite-insulation, furnace-vacuum-pumps-gas-scrubbing, germanium-tetrachloride, graphite-cip-presses, graphite-purification-furnaces, grating-lithography, high-pressure-vessels-controls, high-pressure-vessels-forgings, high-purity-graphite-hot-zones, high-purity-graphite-mandrels, high-purity-indium-6n-7n, high-purity-phosphorus-6n-7n, high-purity-red-phosphorus-arsenic, hot-zone-graphite-insulation, hydride-gases, indium-itos-scrap-recycling, indium-purification-equipment, inp-polycrystal-synthesis, inp-polycrystal-synthesis-furnaces, laser-submounts-ceramic-packages, mocvd-insitu-metrology, mocvd-quartzware-showerheads, ocs-mems-mirror-arrays, pbn-cvd-furnaces, zone-refining-sublimation-equipment, zone-refining-vacuum-distillation-equipment
-- **rare-earth-magnets** (9): alloy-grade-cobalt-refining, end-of-life-magnet-collection-dismantling, heavy-rare-earths-dy-tb, organophosphorus-extractant-precursors, rare-earth-extractants-acids, refractory-metal-crucibles-cathodes, samarium-oxide-metal, samarium-reduction-distillation, sx-process-design-pilot-know-how
+- **rare-earth-magnets** (55): alloy-grade-cobalt-refining, calcination-kilns-oxalate-precip, chinese-vim-sc-builders, cobalt-solvent-extraction-electrowinning-equipment, datacenter-cooling-motors-fans, dc-rectifiers-furnace-power, defense-aerospace-actuators, demagnetisation-hydrogen-processing-furnaces, end-of-life-magnet-collection-dismantling, eol-motor-wind-ev-takeback, ewaste-hdd-shredding-presorting, fluoride-salts-neodymium-fluoride, furnace-hot-zones-graphite-moly, hdd-motors, heavy-rare-earths-dy-tb, heavy-ree-feedstock-ionic-clay-monazite, high-purity-graphite-furnace-hot-zones-magnet, high-purity-graphite-moly-hot-zones-magnet-furnaces, hydrogen-processing-hpms-equipment, hydrogen-sintering-swaging-rolling-wm, industrial-servo-robot-motors, isostatic-graphite-anodes-cell-lining, jet-mill-classifier-systems, magnet-finishing-coating-machining, magnet-identification-sorting-tech, magnet-line-fabrication-capacity, magnet-swarf-and-end-of-life-recycled-feed, mining-hydrometallurgy-equipment-clay, mixer-settler-fabrication, organophosphorus-extractant-precursors, phosphine-alkylation-intermediates, pilot-demo-plants-sx, rare-earth-extractants-acids, rare-earth-metal-vacuum-reduction-furnaces, rare-earth-policy-controls, rare-earth-radioactive-residue-management, recycling-hydromet-reagents-equipment, ree-solvent-extraction-equipment-extractants, refractory-metal-crucibles-cathodes, samarium-oxide-metal, samarium-reduction-distillation, strip-caster-furnace-builders-capacity, sx-mixer-settler-equipment, sx-process-design-pilot-know-how, tantalum, thorium-uranium-licensing, tungsten-apt-powder-rare-earth, vacuum-distillation-furnaces, vacuum-furnace-hot-zones, vacuum-induction-melting-furnaces, vacuum-pumps-magnet-furnaces, vim-crucibles-refractories-input, water-cooled-copper-chill-wheels, wind-turbine-generators, yellow-phosphorus-chlorides
 
 ## Audit results
 

@@ -21,6 +21,7 @@ and the file is left unchanged if no search succeeded.
 import argparse, datetime, functools, json, os, re, sys
 from concurrent.futures import ThreadPoolExecutor
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 from engine.discovery import product_search as ps
 from engine.ingestion.sec.http import fetch
 
@@ -366,16 +367,14 @@ def main(argv=None):
         raise SystemExit(f"no EDGAR search succeeded ({len(stats.get('failed', []))} failed); {a.out} left unchanged")
     old = {}
     if os.path.exists(a.out):
-        with open(a.out) as f: old = json.load(f)
+        old = LIC.read_json(a.out)
     merged = merge(old.get("candidates", []), res)
     doc = dict(old)       # keeps the hand-written top-level fields, e.g. 'reviewed'
     doc.update(generated=datetime.date.today().isoformat(), since=min(x for x in (old.get("since"), a.since) if x),
                method=__doc__.split("\n\n")[2], candidates=merged,
                last_sweep=dict(since=a.since, forms=a.forms, buyers=buyers or "all", searches=stats["searches"],
                                failed=stats["failed"], truncated=stats["truncated"]))
-    tmp = f"{a.out}.{os.getpid()}.tmp"
-    with open(tmp, "w") as f: json.dump(doc, f, indent=1, ensure_ascii=False)
-    os.replace(tmp, a.out)
+    LIC.write_split(a.out, doc, indent=1, ensure_ascii=False)
     new_keys = {(r["cik"], r["buyer"]) for r in res} - {(r.get("cik"), r.get("buyer")) for r in old.get("candidates", [])}
     print(f"{len(res)} candidate customer investments found, {len(new_keys)} new; {len(merged)} records -> {a.out}")
     for r in merged:

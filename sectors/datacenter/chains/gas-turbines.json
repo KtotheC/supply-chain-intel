@@ -29762,7 +29762,7 @@
    "evidence": [
     {
      "url": "https://stock3.com/news/pva-tepla-reitet-auf-der-ki-welle-auftragseingang-164-17061611",
-     "says": "PVA TePla orders 9M 2026 EUR273.4M, book-to-bill 1.50; 2026 revenue guidance EUR255-275M; no market cap found",
+     "says": "PVA TePla orders 9M 2026 [withheld], book-to-bill 1.50; 2026 revenue guidance [withheld]; no market cap found",
      "class": "hypothesis",
      "source_type": "news",
      "date": "2026"
@@ -49000,7 +49000,7 @@
    "listing_check": "NYSE:VPG",
    "corrections": "Confirmed by SEC full-text search.",
    "class_corrections": [
-    "Non-affiliate float of $346.8M at 2025-06-27 is not market cap; correctly left null."
+    "Non-affiliate float of [withheld] at 2025-06-27 is not market cap; correctly left null."
    ]
   },
   {

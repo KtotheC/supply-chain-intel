@@ -14,6 +14,7 @@ Usage:
 """
 import argparse, os, re
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 
 ORDER = ["optical", "gas-turbines", "electrical-distribution", "cooling", "ai-chips", "aero-engines", "rare-earth-magnets"]
 RELATIONS = ("same_product", "shared_input", "shared_equipment", "shared_maker", "derived_product", "competing_use")
@@ -203,7 +204,7 @@ def report():
     if r["warnings"]: L += ["", "## Warnings", ""] + [f"- {w}" for w in r["warnings"]]
     out = os.path.join(config.ROOT, "research", "chains"); os.makedirs(out, exist_ok=True)
     p = os.path.join(out, "connections.md")
-    open(p, "w").write("\n".join(L) + "\n")
+    LIC.write_text_split(p, "\n".join(L) + "\n")
     return p
 
 def main(argv=None):

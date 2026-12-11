@@ -245,17 +245,16 @@ def merge(store, rec):
 
 def load():
     p = store_path()
-    return licensing.public_view(json.load(open(p))["candidates"]) if os.path.exists(p) else []
+    return licensing.public_view(licensing.read_json(p)["candidates"]) if os.path.exists(p) else []
 
 def save(store):
     store[:] = [_strip_licensed(r) for r in store]
     for r in store: r["computed"] = compute(r)
     os.makedirs(os.path.dirname(store_path()), exist_ok=True)
-    with open(store_path(), "w") as f:
-        json.dump(licensing.public_view(dict(updated=TODAY, candidates=store)), f, indent=1, ensure_ascii=False)
+    licensing.write_split(store_path(), dict(updated=TODAY, candidates=store), indent=1, ensure_ascii=False)
 
 def records_in(path):
-    d = json.load(open(path))
+    d = licensing.read_json(path)
     if isinstance(d, dict): d = d["candidates"] if isinstance(d.get("candidates"), list) else [d]
     return d
 
@@ -355,7 +354,14 @@ def _cap(r):
 def _pe(x): return "unknown" if x is None else f"{x:.1f}x"
 
 def report():
-    rows = ranked(load())
+    """research/discovery/candidates.md from the public copy of each record; the full report goes under private/."""
+    recs = load()
+    p = report_path(); os.makedirs(os.path.dirname(p), exist_ok=True)
+    licensing.write_text_split(p, _report_text(recs), _report_text([licensing.scrub(r) for r in recs]))
+    return p
+
+def _report_text(recs):
+    rows = ranked(recs)
     L = ["# Candidate evaluations", "",
          f"Generated {TODAY} from `research/discovery/candidates.json`. Research output, not investment advice. Ranked by evidence strength, then by the lowest "
          "P/E at which the base case reaches 3x today's market cap (unknown last). Net income, EPS and what each outcome needs are computed from the record's "
@@ -420,9 +426,7 @@ def report():
     return _write(L)
 
 def _write(L):
-    p = report_path(); os.makedirs(os.path.dirname(p), exist_ok=True)
-    open(p, "w").write("\n".join(L) + "\n")
-    return p
+    return "\n".join(L) + "\n"
 
 def site_rows():
     """Compact rows for the page, ranked. Empty when no candidates file exists."""
@@ -441,9 +445,9 @@ def site_rows():
 def site(sector="datacenter"):
     """Add the candidates list to sectors/<sector>/site/chains.json (created when missing)."""
     p = os.path.join(config.sector_dir(sector), "site", "chains.json")
-    d = json.load(open(p)) if os.path.exists(p) else dict(generated=TODAY, chains=[])
-    d["candidates"] = licensing.public_view(site_rows())
-    json.dump(d, open(p, "w"), indent=1, ensure_ascii=False)
+    d = licensing.read_json(p) if os.path.exists(p) else dict(generated=TODAY, chains=[])
+    d["candidates"] = site_rows()
+    licensing.write_split(p, d, indent=1, ensure_ascii=False)
     return p
 
 def main(argv=None):

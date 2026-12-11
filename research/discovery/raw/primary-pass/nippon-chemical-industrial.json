@@ -194,8 +194,8 @@
    {
     "field": "market.market_cap_usd / market cap JPY",
     "was": "[withheld] (Aug-Sep 2026)",
-    "should_be": "About [withheld] at [withheld] on 2026-11-20 (aggregator snippet, class hypothesis; calculated cross-check 3,[withheld] [withheld] = [withheld]). USD needs an FX source and date; none given.",
-    "source": "Search results: kabutan.jp/stock/?code=[withheld], kabuyoho.jp (snippets, not opened)"
+    "should_be": "About [withheld] at [withheld] yen on 2026-11-20 (aggregator snippet, class hypothesis; calculated cross-check [withheld] x [withheld] = [withheld]). USD needs an FX source and date; none given.",
+    "source": "Search results: kabutan.jp/stock/?code=[withheld] kabuyoho.jp (snippets, not opened)"
    },
    {
     "field": "shares_outstanding",

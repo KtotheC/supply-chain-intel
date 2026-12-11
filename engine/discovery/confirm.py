@@ -21,6 +21,7 @@ Usage: python -m engine.discovery.confirm import <file>   prints a summary; writ
 import json, os, sys
 from collections import Counter
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 from engine.discovery import recursive as R
 
 PRIMARY = ("company_site", "company_release", "sec_filing", "exchange_filing", "patent", "government")
@@ -95,7 +96,7 @@ def apply(chains, claims, checks, date):
     return log
 
 def import_file(path):
-    d = json.load(open(path))
+    d = LIC.read_json(path)
     date = d.get("date") or R.TODAY
     claims = [x for b in d.get("batches") or [] for x in b.get("claims") or []]
     checks = [x for b in d.get("batches") or [] for x in b.get("checks") or []]
@@ -106,8 +107,8 @@ def import_file(path):
         s, c = chains[name]; R.save(s, c)
     out = os.path.join(config.ROOT, "research", "quality", f"confirm-{date}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    prev = json.load(open(out))["changes"] if os.path.exists(out) else []
-    json.dump(dict(date=date, changes=prev + log), open(out, "w"), indent=1, ensure_ascii=False)
+    prev = LIC.read_json(out)["changes"] if os.path.exists(out) else []
+    LIC.write_split(out, dict(date=date, changes=prev + log), indent=1, ensure_ascii=False)
     return log
 
 def main(argv=None):

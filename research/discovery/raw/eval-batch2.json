@@ -189,9 +189,9 @@
      "source": "No dated market cap; SEC search 0 hits for ALD Vacuum Technologies"
     },
     {
-     "field": "evidence.hypotheses (Q3 revenue $471.5M, adj. EBITDA $77.5M, NI [withheld], EPS $0.61, net debt [withheld], liquidity $550M)",
+     "field": "evidence.hypotheses (Q3 revenue $471.5M, adj. EBITDA $77.5M, NI [withheld], EPS $0.61, net debt $469.4M, liquidity $550M)",
      "was": "hypothesis (snippet only)",
-     "should_be": "Corroborated by a second secondary source (Quartr summary text in my search: revenue $471.5M up 8%, adj. EBITDA $77.5M vs $64M, NI [withheld] vs $13.1M, EPS +56% to $0.61, net debt [withheld] down $74M YoY, cash $350.2M plus $200M revolver, guidance ~[withheld] from $230-250M). Still not 'verified' until the company release itself is read; upgrade only after opening it.",
+     "should_be": "Corroborated by a second secondary source (Quartr summary text in my search: revenue $471.5M up 8%, adj. EBITDA $77.5M vs $64M, NI [withheld] vs $13.1M, EPS +56% to $0.61, net debt $469.4M down $74M YoY, cash $350.2M plus $200M revolver, guidance ~$280M from $230-250M). Still not 'verified' until the company release itself is read; upgrade only after opening it.",
      "source": "https://quartr.com/events/amg-critical-materials-n-v-amg-q3-2026_3gG9wchz ; https://via.ritzau.dk/pressemeddelelse/15273132/amg-critical-materials-nv?publisherId=90446"
     },
     {
@@ -203,7 +203,7 @@
     {
      "field": "market.market_cap_usd / enterprise_value_usd",
      "was": "[withheld] / [withheld] (hypothesis)",
-     "should_be": "null/unresolved until a dated share price x share count with EURUSD rate is obtained; if cap range is [withheld] then EV is [withheld] (net debt [withheld], secondary); EV/2026E adj. EBITDA (~[withheld] guidance) would be [withheld], but that is a group multiple, not a furnace multiple.",
+     "should_be": "null/unresolved until a dated share price x share count with EURUSD rate is obtained; if cap range is [withheld] then EV is [withheld] (net debt [withheld], secondary); EV/2026E adj. EBITDA (~[withheld] guidance) would be [withheld]x, but that is a group multiple, not a furnace multiple.",
      "source": "Arithmetic on stated hypothesis range; guidance ~[withheld] per Quartr/Ideal Investisseur results"
     },
     {
@@ -368,7 +368,7 @@
     ],
     "calculated": [
      "Market cap ~[withheld] = [withheld] shares x [withheld] - shares from the 10-Q (2026-10-20), price from a Fox Business snippet (2026-11-06)",
-     "EV ~[withheld] = [withheld] + [withheld] - arithmetic on the above (2026-09-30)",
+     "EV ~[withheld] = 6,430 + 7,645 - 77 - arithmetic on the above (2026-09-30)",
      "GOES-relevant revenue share is not calculable because GOES revenue is not disclosed in the text I read"
     ],
     "management_projections": [
@@ -524,7 +524,7 @@
     "class": "hypothesis",
     "period": "FY2025",
     "share_pct": null,
-    "basis": "TMIn revenue is not disclosed in anything I could open. Broker-report figures via search: precursors (incl. MO sources) CNY 714m (about 27.6% of CNY 2.59bn), specialty gases CNY 1,536m (59.3%). TMIn is a subset of the precursor line. Note a discrepancy: the verifier cited 2025 sales of CNY 2,459.82m, the search summary says CNY 2.59bn (+9.9%). Segment sum 714+1,536 = 2,250 + photoresist and other. Net profit attributable [withheld] (+18%); an earlier Jan 2026 pre-announcement reportedly said CNY 653-733m, which conflicts and is unresolved.",
+    "basis": "TMIn revenue is not disclosed in anything I could open. Broker-report figures via search: precursors (incl. MO sources) CNY 714m (about 27.6% of CNY 2.59bn), specialty gases CNY 1,536m (59.3%). TMIn is a subset of the precursor line. Note a discrepancy: the verifier cited 2025 sales of CNY 2,459.82m, the search summary says CNY 2.59bn (+9.9%). Segment sum 714+1,536 = 2,250 + photoresist and other. Net profit attributable [withheld] (+18%); an earlier Jan 2026 pre-announcement reportedly said CNY 653-[withheld], which conflicts and is unresolved.",
     "sources": [
      "https://finance.eastmoney.com/a/202604093699748590.html",
      "https://wap.stockstar.com/detail/RB2026041000019864",
@@ -593,7 +593,7 @@
    },
    "risks": [
     "TMIn is a small slice of revenue; thesis cannot move earnings much",
-    "FY2025 revenue and profit figures conflict across sources (2.46bn vs 2.59bn; net profit [withheld] vs pre-announced 653-733m)",
+    "FY2025 revenue and profit figures conflict across sources (2.46bn vs 2.59bn; net profit [withheld] vs pre-announced 653-[withheld])",
     "Capacity claims rest on forum replies",
     "Indium price cycle may reverse (already fell from March high)",
     "Competition from global MO-source makers and other Chinese players",
@@ -617,7 +617,7 @@
     ],
     "management_projections": [],
     "hypotheses": [
-     "FY2025 revenue CNY 2.59bn (+9.9%), attributable net profit [withheld] (+18%), operating cash flow CNY 733m - https://finance.eastmoney.com/a/202604093699748590.html (2026-04-09)",
+     "FY2025 revenue CNY 2.59bn (+9.9%), attributable net profit [withheld] (+18%), operating cash flow [withheld] - https://finance.eastmoney.com/a/202604093699748590.html (2026-04-09)",
      "Q4 2025 net profit CNY 18.97m, +253% - same source",
      "Segment revenue: precursors CNY 714m, gases CNY 1,536m; photoresist over CNY 20m; six ArF resists validated - https://wap.stockstar.com/detail/RB2026041000019864 (2026-04-10)",
      "TMIn 5 t/yr total, about 2 t/yr high-purity - https://www.stcn.com/article/detail/4066202.html (2026-08-07); https://wap.stockstar.com/detail/RB2026072500006368 (2026-07-25)",
@@ -632,7 +632,7 @@
    },
    "open_questions": [
     "Open the FY2025 annual report MD&A: TMIn revenue, volume, price, gross margin, customers",
-    "Reconcile revenue (2.46bn vs 2.59bn) and net profit ([withheld] vs pre-announced 653-733m)",
+    "Reconcile revenue (2.46bn vs 2.59bn) and net profit ([withheld] vs pre-announced 653-[withheld])",
     "Cash, interest-bearing debt, share count at year-end",
     "Are Lumentum/Coherent/Chinese InP epi houses qualified customers",
     "Is the claim of over 80% domestic share and orders booked to 2027 sourced to the company",
@@ -654,9 +654,9 @@
     "TMIn revenue is unknown. The 5 t/yr total (2 t/yr high purity) is a forum reply. A rough bound: at an assumed CNY 10-20k/kg (my assumption, not sourced), 5 t is CNY 50-100m, about 2-4% of CNY 2.59bn revenue. That sits at or below the evaluation's own 3% falsifier. The constrained product is probably not material to earnings, so the thesis fails the 'scale that matters' test.",
     "Segment shares are not verified. 714/2590 = 27.6% and 1536/2590 = 59.3% use broker figures. 714+1,536 = 2,250, leaving about 340m unexplained, and photoresist is only about 20m. The precursor line includes non-MO precursors, so the TMIn share is a small fraction of 27.6%.",
     "Revenue conflict (2,459.82m vs 2.59bn) is unresolved. My one search found 2.59bn (+9.9%) and attributable net profit [withheld] (+18%) quoted from the annual report. Segment shares computed on 2.46bn would differ. The 2.46bn figure was not reproduced.",
-    "Net profit conflict is resolved against the evaluation's risk framing. The 653-733m figure is a Feb 2026 article's claimed pre-announcement; the annual report shows [withheld], and the search summary calls the article unreliable. The upper bound 733m equals the quoted operating cash flow of CNY 733m, which suggests a number mix-up. It also implies a prior-year base of about 463m, inconsistent with [withheld]/1.18 = 271m. Treat 653-733m as noise and drop it as a live risk. Open item: confirm the operating cash flow of 733m. Also unconfirmed: actual [withheld] vs consensus about 395m (a miss), and non-recurring items (adjusted profit 254m).",
+    "Net profit conflict is resolved against the evaluation's risk framing. The 653-[withheld] figure is a Feb 2026 article's claimed pre-announcement; the annual report shows [withheld], and the search summary calls the article unreliable. The upper bound [withheld] equals the quoted operating cash flow of [withheld], which suggests a number mix-up. It also implies a prior-year base of about 463m, inconsistent with [withheld]/1.18 = 271m. Treat 653-[withheld] as noise and drop it as a live risk. Open item: confirm the operating cash flow of [withheld]. Also unconfirmed: actual [withheld] vs consensus about 395m (a miss), and non-recurring items (adjusted profit 254m).",
     "The constraint is not established. No qualified-maker count, lead times or pricing evidence was found. The 'over 80% domestic InP TMIn share' and 'booked to 2027' claims come from a third-party article. The evaluation itself concedes that indium metal and InP substrates are the tighter nodes. Global makers were not checked. No customer qualification (Lumentum, Coherent, Chinese epi houses) is verified. A zero-hit SEC search for Nata as a named supplier means there is no primary customer evidence.",
-    "Market cap is a hypothesis built from aggregator inputs. The [withheld] shares is uncertain: the FY2024 distribution base was [withheld], so about +20% shares is unexplained (bonus issue or placement?). If it was a placement, dilution already occurred. The sources are a Sina page plus a Xueqiu snippet. FX of 7.1 is assumed and unsourced. Arithmetic is correct: [withheld] x 37.52 = [withheld]; /7.1 = [withheld]. P/E: [withheld]/0.32 = [withheld]. Net margin: 320/2590 = 12.4%. Net income: 320/7.1 = USD 45.1m. EV is not computed, so cash/debt is missing.",
+    "Market cap is a hypothesis built from aggregator inputs. The [withheld] shares is uncertain: the FY2024 distribution base was [withheld], so about +20% shares is unexplained (bonus issue or placement?). If it was a placement, dilution already occurred. The sources are a Sina page plus a Xueqiu snippet. FX of 7.1 is assumed and unsourced. Arithmetic is correct: [withheld] x 37.52 = [withheld]; /7.1 = USD 3.65bn. P/E: [withheld]/0.32 = [withheld]. Net margin: 320/2590 = 12.4%. Net income: 320/7.1 = USD 45.1m. EV is not computed, so cash/debt is missing.",
     "Scenarios are arithmetically consistent: bear 3.2bn/7.1 = 450m x 9% = 40.5m; base 4.5bn/7.1 = 634m x 13% = 82m; bull 6.5bn/7.1 = 915m x 17% = 155.6m. CAGRs from 2.59bn over 5 years are about 4.3%, 11.7% and 20.2%. But growth rates are unsupported by any evidence (the evaluation admits no management targets). The base margin is flat while the Q4 2025 margin was only 2.7% (18.97m/701m), so the base's 13% may be generous. Q4 2025 net profit +253% is off a very small base. Share count is flat at [withheld] in all cases with no dilution modelled. The buyback is only a chairman proposal on 2026-11-06, not an executed program, so it does not support the flat-share claim.",
     "Internal inconsistency in the incremental block: it assumes a TMIn market of $100-150M, while the constraint block cites $47-82M. The [withheld] operating profit in 2030 is against a [withheld] cap, so the TMIn thesis is immaterial even if true. The base case values the whole company at about [withheld] ([withheld] x [withheld]), below the current [withheld], so even the evaluation's own base case implies downside.",
     "Not overlooked: it is a known A-share InP/optical-materials concept stock (peak [withheld] on 2026-06-11, [withheld] drawdown since), with price moves tied to InP and indium news. The 'largely not overlooked' judgment is right and the evaluation's own 'promising' label does not follow from it. No evidence of a mispricing the market has missed. The stock is not cheap at about [withheld] trailing earnings.",
@@ -665,8 +665,8 @@
    "corrections": [
     {
      "field": "risks / open_questions: net profit conflict",
-     "was": "FY2025 net profit [withheld] vs pre-announced 653-733m unresolved",
-     "should_be": "Resolved for now: the annual report shows attributable net profit [withheld] (+18%) and ex-items CNY 254m (+31.5%); the 653-733m figure was a Feb 2026 article's claim of a pre-announcement that does not reconcile with the 2024 base (320/1.18 = 271m vs implied 463m), and 733m equals the quoted operating cash flow, suggesting a data mix-up. Treat the 653-733m figure as unreliable. The [withheld] figure is itself still unverified from the report; only a search summary of it was read.",
+     "was": "FY2025 net profit [withheld] vs pre-announced 653-[withheld] unresolved",
+     "should_be": "Resolved for now: the annual report shows attributable net profit [withheld] (+18%) and ex-items CNY 254m (+31.5%); the 653-[withheld] figure was a Feb 2026 article's claim of a pre-announcement that does not reconcile with the 2024 base (320/1.18 = 271m vs implied 463m), and [withheld] equals the quoted operating cash flow, suggesting a data mix-up. Treat the 653-[withheld] figure as unreliable. The [withheld] figure is itself still unverified from the report; only a search summary of it was read.",
      "source": "https://stock.10jqka.com.cn/20260212/c674767604.shtml ; https://finance.eastmoney.com/a/202604093699748590.html (secondary, hypothesis class)"
     },
     {
@@ -901,7 +901,7 @@
    "problems": [
     "Wrong node: the 10-Q and 10-K say Data Centers sells chillers, air handlers, CRAC, fan walls, rear-door heat exchangers, CDUs and immersion. My 10-K search for 'microchannel' returned nothing. The 'microchannel-coils' tag is unsupported, and the evaluation says so itself.",
     "Constraint not shown. The 10-K says Modine competes with many manufacturers of heat transfer and HVAC&R solutions. No primary source shows few qualified makers, lead times or pricing power. The evaluation lists Vertiv, Trane, Carrier, JCI, Daikin and Stulz as competitors, so this is not a sole-source or two-maker bottleneck. It also does not say whether Modine is qualified with the hyperscalers beyond the one unnamed customer.",
-    "Market cap is stale or wrong. The [withheld] price comes from an undated quote page, and the [withheld] market cap and [withheld] EV are built on it. A search result for a Seeking Alpha page shows [withheld] at 11/16/26 with a market cap of [withheld] (hypothesis; I could not open the page). On that basis the market cap is about [withheld] ([withheld] x [withheld] = [withheld], calculated), and EV is about [withheld] before spin proceeds. The evaluation's range of [withheld] to [withheld] puts its point estimate at the bottom, and the cheap-versus-priced-in framing depends on it. Other cached quotes in the same results ([withheld], [withheld]) are undated or older and conflict, so the current price is still unverified.",
+    "Market cap is stale or wrong. The [withheld] price comes from an undated quote page, and the [withheld] market cap and [withheld] EV are built on it. A search result for a Seeking Alpha page shows [withheld] at 11/16/26 with a market cap of [withheld] (hypothesis; I could not open the page). On that basis the market cap is about [withheld] ([withheld] x [withheld] = [withheld], calculated), and EV is about [withheld] before spin proceeds. The evaluation's range of [withheld] to [withheld] puts its point estimate at the bottom, and the cheap-versus-priced-in framing depends on it. Other cached quotes in the same results ([withheld] [withheld]) are undated or older and conflict, so the current price is still unverified.",
     "Revenue base inconsistent. The FY2026 $3.2B net sales and the 35% Data Centers share are pre-spin and include Performance Technologies. The post-spin FY2027 guide of $3.1-3.2B (press) is a different perimeter. Net income for FY2026 is null, and H1 FY2027 net earnings include the spun business. The 35% share (10-K product-group table) and the +93% H1 growth (10-Q) are verified, so the relevant-revenue figure is directionally right. The 10-Q also says HVAC Technologies sells commercial chillers, so 'chillers' is not entirely inside Data Centers.",
     "Commitment sizing rests on press. The 10-Q only says 'During March 2026, the Company entered into a long-term capacity agreement with one of its strategic data center customers.' My 10-Q search for 'take-or-pay' and 'upfront' found nothing, and the only match for deposits was a generic note that contract liabilities primarily consist of customer deposits. The $4B and $165M figures, binding status and take-or-pay terms are all unverified (hypothesis). The base case leans on this agreement.",
     "Base case assumes more than the evidence supports. It takes 2030 Data Centers revenue of $4B (up from about $1.12B in FY2026, per the 10-K 35% share) from a press-reported 50-70% growth guide and a single-customer agreement. Revenue x margin is internally consistent: 5.0B x 6.5% = $325M, and 7.0B x 8% = $560M. But the 9-10% segment operating margin is an assumption, and it sits against a falling gross margin (20.7% total, 10-Q; 19.7% for Data Centers, press). The bear case still has Data Centers growing. Cash is burning: operating cash flow was -$57.1M and the revolver availability was $84.2M, which supports the evaluation's own financing concerns.",
@@ -914,7 +914,7 @@
     {
      "field": "market.market_cap_usd",
      "was": "[withheld] ([withheld] x [withheld], undated Earnings Whispers)",
-     "should_be": "about [withheld] (calculated: [withheld],[withheld] [withheld]) if the Seeking Alpha 11/16/26 quote holds. That page also states a market cap of [withheld]. Mark it hypothesis and re-verify with a dated source.",
+     "should_be": "about [withheld] (calculated: [withheld] x [withheld]) if the Seeking Alpha 11/16/26 quote holds. That page also states a market cap of [withheld]. Mark it hypothesis and re-verify with a dated source.",
      "source": "https://seekingalpha.com/symbol/MOD?ticker=MOD (search result text, not opened)"
     },
     {
@@ -1100,7 +1100,7 @@
    "evidence": {
     "verified": [],
     "calculated": [
-     "890,000 shares x JPY 3,088 = JPY 2,748.32M, matching the reported JX investment - https://www.moneypost.jp/1463740 (2026-11)",
+     "890,000 shares x [withheld] = [withheld], matching the reported JX investment - https://www.moneypost.jp/1463740 (2026-11)",
      "Capex JPY 1,455M + JPY 841M = about JPY 2.30B - https://www.logi-today.com/1011115 (2026-10-14)",
      "Implied shares: 890,000 / 7.66% = about [withheld] before; about [withheld] after - https://www.semiconductor-today.com/news_items/2026/nov/jx-oxide-111126.shtml (2026-11-11)",
      "FY2/2027 guided net margin: 597 / 9,828 = about 6.1% - https://finance.yahoo.co.jp/quote/6521.T/financials (search summary, 2026-12)"
@@ -1378,7 +1378,7 @@
     "Market cap is stale and mixed in date. The figures run from [withheld] to [withheld] (Jul-Aug 2026) and are about 4 months old. My search found early July at EUR11.34 / [withheld], 31 Jul at about EUR9.40 / [withheld] (abcbourse) and 17 Jul at EUR9.80 / [withheld]. Investing and eToro pages are undated (EUR8.98 and EUR9.90). The 52-week range is [withheld] to [withheld].",
     "The price narrative is internally inconsistent. The evaluation says the share 'passed [withheld] for the first time since 2001' on 24 Aug 2026, while the same sources show [withheld] in early July and a 52-week high of [withheld]. That implies a peak and a fall of roughly [withheld] or more, not a fresh breakout. The 'record +471%' headline must be dated and reconciled.",
     "EUR/USD 1.17 is assumed and unsourced. The USD conversions are therefore not 'calculated', and the 'hypothesis' label is correct. The EV is also unsupported: net debt [withheld] is a snippet, and gross cash, debt and lease figures are missing. EV of [withheld] equals market cap plus about [withheld], which is arithmetically fine but built on hypothesis inputs.",
-    "Arithmetic checks pass. [withheld] shares x EUR9.80 = [withheld], 30.9/40.3 = 76.7%, and the scenario USD figures equal EUR x 1.17 with margin applied. Scenario construction has gaps. FY2025 net income is left null although the text says 'near breakeven'. The base case grows 6% a year from a guided-flat 2026 with an order book down 3% y/y and over EUR8M blocked, which is more than the evidence supports. Net margin rises from about 0 to 7% with no mechanism. The base 2030 value (USD 74M) is not discounted back, so it overstates present value. Even the bull case at the mid multiple gives [withheld] x 18 = [withheld], below today's [withheld]. The bull case only works at the [withheld] high multiple ([withheld], about [withheld]). The bull's 'AI-optics laser makers order tools' has no evidence behind it.",
+    "Arithmetic checks pass. [withheld] shares x [withheld] = [withheld], 30.9/40.3 = 76.7%, and the scenario USD figures equal EUR x 1.17 with margin applied. Scenario construction has gaps. FY2025 net income is left null although the text says 'near breakeven'. The base case grows 6% a year from a guided-flat 2026 with an order book down 3% y/y and over EUR8M blocked, which is more than the evidence supports. Net margin rises from about 0 to 7% with no mechanism. The base 2030 value (USD 74M) is not discounted back, so it overstates present value. Even the bull case at the mid multiple gives [withheld] x 18 = [withheld], below today's [withheld]. The bull case only works at the [withheld] high multiple ([withheld], about [withheld]). The bull's 'AI-optics laser makers order tools' has no evidence behind it.",
     "The 'incremental' block (USD 12M revenue, USD 2M operating profit in 2030) is not linked to the scenarios. It is not clear what it adds to base or bull, and it rests on the analyst's own estimate of EUR5-8M per tool, which is undisclosed.",
     "Commitments are all hypothesis from trade press. There are no values or terms, and 'binding: true' is asserted for the purchase orders without a filing. The Almae order (Jan 2025) is likely already in the FY2025 numbers and the order book, so it is not incremental. The Dec 2025 order is probably in the EUR26.8-26.9M order book too, so there is double-count risk. The EUR6M financing is not a customer commitment, and its type and terms are unread.",
     "Dilution is only assumed through share counts (24M, 22M, 21.5M) with no check of warrants, convertibles or past raises. Note that the bull case has fewer shares than the base, which is internally inconsistent given the higher capital needs of a growth scenario.",
@@ -1395,7 +1395,7 @@
     },
     {
      "field": "market.market_cap_usd",
-     "was": "[withheld] (Aug 2026, about 4 months old)",
+     "was": "[withheld] (Aug [withheld] about 4 months old)",
      "should_be": "Treat as stale hypothesis. Dated points found: [withheld] at [withheld] Jul ([withheld]), [withheld] at [withheld] Jul ([withheld]), about [withheld] at [withheld] Jul ([withheld]). No December 2026 quote exists. The 52-week range is [withheld].",
      "source": "abcbourse.com/cotation/ALRIBp; ideal-investisseur.fr/actions/riber-FR0000075954.html (search snippets)"
     },
@@ -1822,7 +1822,7 @@
     ],
     "hypotheses": [
      "Market cap [withheld] Cr (2026-11-20) - https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price",
-     "Market cap [withheld] Cr, price [withheld], 52-week range [withheld] - https://www.screener.in/company/544310/consolidated/ (2026-11)",
+     "Market cap [withheld] Cr, price [withheld] 52-week range [withheld] - https://www.screener.in/company/544310/consolidated/ (2026-11)",
      "FY26 revenue about INR 235.1 Cr (+57%), PAT INR 37.4 Cr (+75%), EPS 13.08, margin 15.9% (conflicting outlier reports exist) - https://www.pv-magazine-india.com/press-releases/yash-highvoltage-reports-highest-ever-half-year-and-full-year-financial-performance/ (2026)",
      "H1 FY27 revenue INR 194.5 Cr (+95%), EBITDA 54.7 Cr, PAT 36.2 Cr (+165%) - https://powerpeakdigest.com/yash-highvoltage-h1-fy27-results-us-expansion/ (2026-11)",
      "Order book about INR 760 Cr at 2026-09-30; OIP shortage; brownfield autoclave - https://www.freepressjournal.in/business/yash-highvoltage-reports-strong-h1-fy27-results-profit-up-165-revenue-rises-95 (2026-11)",

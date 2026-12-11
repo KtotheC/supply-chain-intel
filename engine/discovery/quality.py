@@ -20,6 +20,7 @@ Audit results (a human or agent spot check) are read from research/quality/audit
 """
 import argparse, json, math, os, re, sys
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 from engine.discovery import recursive as R
 
 LEVELS = ("filing", "company", "unconfirmed")
@@ -60,7 +61,7 @@ def filing_index(sector, chain):
     {"ciks": {int: row}, "tickers": {str: row}}. A missing or unreadable parts file gives {}."""
     p = parts_path(sector, chain)
     if not os.path.exists(p): return {}
-    try: d = json.load(open(p))
+    try: d = LIC.read_json(p)
     except (OSError, ValueError): return {}
     idx = {}
     for part in d.get("parts") or []:
@@ -229,7 +230,7 @@ def audit_path(): return os.path.join(config.ROOT, "research", "quality", "audit
 def load_audit():
     p = audit_path()
     if not os.path.exists(p): return None
-    try: d = json.load(open(p))
+    try: d = LIC.read_json(p)
     except (OSError, ValueError): return None
     return d if isinstance(d, dict) else None
 
@@ -326,7 +327,7 @@ def report(as_json=False):
     if as_json: return json.dumps(d, indent=1, ensure_ascii=False, sort_keys=True)
     p = os.path.join(config.ROOT, "research", "quality.md")
     os.makedirs(os.path.dirname(p), exist_ok=True)
-    open(p, "w").write(render(d))
+    LIC.write_text_split(p, render(d))
     return p
 
 def main(argv=None):

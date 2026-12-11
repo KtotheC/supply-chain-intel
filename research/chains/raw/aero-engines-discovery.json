@@ -9476,7 +9476,7 @@
      "makes": "Runs its own 3D weaving looms, RTM presses and cure equipment to make LEAP fan blades and cases and GE9X fan cases (user of the equipment, not a vendor).",
      "position": "Exclusive LEAP fan blade and case supplier; uses in-house 3D weaving expertise.",
      "market_cap_usd": null,
-     "market_cap_source": "10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
+     "market_cap_source": "10-K cover: non-affiliate market value [withheld] at 2025-06-30 (not stated as total market cap)",
      "market_cap_date": "2025-06-30",
      "product_revenue_share": "Sales to Safran (mainly LEAP fan blades and cases) about 15% of consolidated net revenue in 2025.",
      "mentions_ai": "unknown",
@@ -12186,7 +12186,7 @@
       "source_type": "sec_filing",
       "date": "2026-02-12"
      },
-     "corrections": "The earlier cite was a 10-Q dated 2026-10-29 for the quarter ended 2026-09-30. I did not re-open that filing. The FY2025 10-K confirms airfoils and castings. The $75B is a mid-2025 non-affiliate float figure, not a current market cap, so market_cap_usd stays null (no current stated figure found). Competitors named in the 10-K include Doncasters and Consolidated Precision Products, and I found no PCC mention in the quote."
+     "corrections": "The earlier cite was a 10-Q dated 2026-10-29 for the quarter ended 2026-09-30. I did not re-open that filing. The FY2025 10-K confirms airfoils and castings. The [withheld] is a mid-2025 non-affiliate float figure, not a current market cap, so market_cap_usd stays null (no current stated figure found). Competitors named in the 10-K include Doncasters and Consolidated Precision Products, and I found no PCC mention in the quote."
     },
     {
      "node_id": "sx-turbine-blades-aero",
@@ -12377,7 +12377,7 @@
       "source_type": "sec_filing",
       "date": "2026-02-20"
      },
-     "corrections": "Quote confirmed. The 10-K gives non-affiliate market value of $12.0B at 2025-06-29, which is a stale float figure and not a market cap, so market_cap_usd stays null. The 10-K does not say hafnium is sold for superalloys."
+     "corrections": "Quote confirmed. The 10-K gives non-affiliate market value of [withheld] at 2025-06-29, which is a stale float figure and not a market cap, so market_cap_usd stays null. The 10-K does not say hafnium is sold for superalloys."
     },
     {
      "node_id": "sx-alloy-elements",
@@ -14103,7 +14103,7 @@
       "date": "2026-05-15"
      },
      "agreements": [],
-     "corrections": "Aerospace bearing maker confirmed, but the filing does not say main shaft or GE90/GE9X; RBC's strength is airframe and engine-accessory bearings, so main shaft role is hypothesis. Market cap not stated in the filing; cover gives only the non-affiliate float at an earlier date (about $12.2 billion at Sept 26, 2025 is the filer's float figure, not market cap).",
+     "corrections": "Aerospace bearing maker confirmed, but the filing does not say main shaft or GE90/GE9X; RBC's strength is airframe and engine-accessory bearings, so main shaft role is hypothesis. Market cap not stated in the filing; cover gives only the non-affiliate float at an earlier date (about [withheld] at Sept 26, 2025 is the filer's float figure, not market cap).",
      "class_corrections": [
       "main shaft position: hypothesis"
      ]
