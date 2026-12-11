@@ -159,6 +159,7 @@ def trim_quote(q, phrase=None, n=QUOTE_MAX):
     """Cap a filing quote at n characters, centred on the search phrase when it is there.
     Inline-XBRL documents with no sentence breaks otherwise yield quotes of a megabyte or more."""
     if not isinstance(q, str) or len(q) <= n: return q
+    if len(q) <= n + 6 and q.endswith("..."): return q     # already trimmed: trimming again would shift it 3 characters each time
     i = q.lower().find((phrase or "").strip('"').lower()) if phrase else -1
     start = 0 if i < 0 else max(0, min(i - n // 2, len(q) - n))
     return ("..." if start else "") + q[start:start + n].strip() + "..."

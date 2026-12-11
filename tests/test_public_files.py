@@ -113,6 +113,9 @@ class Scrub(unittest.TestCase):
             "Market cap unknown, possibly above $3B.": "Market cap unknown, possibly above [withheld].",
             "an aggregator showed EUR 16.40bn undated, not used": "an aggregator showed [withheld] undated, not used",
             "The price rose from about $27 to $30 in November.": "The price rose from about [withheld] to [withheld] in November.",
+            # a reverse-valuation table: multiples of today's market cap
+            "| Outcome | Equity value | Net income at 20x |\n|---|---|---|\n| 2x | $5.10B | $255.0M |\n| 3x | $7.65B | $382.5M |":
+                "| Outcome | Equity value | Net income at 20x |\n|---|---|---|\n| 2x | [withheld] | [withheld] |\n| 3x | [withheld] | [withheld] |",
             "Acme rose about 38% from July to October 2026.": "Acme rose about [withheld] from July to October 2026.",
             "A tiny builder (cap about PLN 210-240M) with real orders.": "A tiny builder (cap about [withheld]) with real orders.",
             "Net income of about $95M at 28x gives roughly $2.7bn, below the current cap.": "Net income of about [withheld] at [withheld] gives roughly [withheld], below the current cap.",

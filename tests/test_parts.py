@@ -355,6 +355,7 @@ class TrimQuotes(unittest.TestCase):
         out = trim_quote(q, "SCR")
         self.assertLessEqual(len(out), QUOTE_MAX + 6)
         self.assertIn("SCR catalyst", out)
+        self.assertEqual(trim_quote(out, "SCR"), out)     # trimming again leaves it where it is (no drift on each rewrite)
 
     def test_trim_quotes_walks_rows(self):
         from engine.discovery.parts import trim_quotes, QUOTE_MAX
