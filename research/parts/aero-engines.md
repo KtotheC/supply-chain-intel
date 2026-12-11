@@ -2,7 +2,7 @@
 
 Built 2026-12-11 from SEC EDGAR filings made 2023-12-12 to 2026-12-11. A filer is listed when its reports use the part's name near wording such as "we manufacture" or "we supply". "Hits" counts matching filings: more hits means the company talks about the part more often, not that it is bigger. Companies marked [research] come from our own research, which also covers firms that do not file with the SEC. Companies that only say they buy the part are listed separately as buyers.
 
-178 parts searched, 120 with at least one SEC filer, 428 companies, 377 with a ticker.
+178 parts searched, 105 with at least one SEC filer, 291 companies, 242 with a ticker.
 
 ## Fan module (fan blades, fan case, fan frame)
 
@@ -1375,55 +1375,46 @@ No suppliers found.
 
 Hf is a by-product so Zr volumes set supply
 
-- LIGHTBRIDGE Corp (LTBR) 1 hits, 10-K filed 2025-03-03 [not checked yet]
+- LIGHTBRIDGE Corp (LTBR) 1 hits, 10-K filed 2025-03-03 [buys it]
   > On February 12, 2025, we announced a successful co-extrusion demonstration of a coupon sample consisting of an alloy of depleted uranium and zirconium with an outer cladding made of nuclear-grade zirconium alloy material at INL.
   https://www.sec.gov/Archives/edgar/data/1084554/000147793225001404/ltbr_10k.htm
 
 ## Solvent extraction mixer-settler banks, extractants and calcination kilns for rare earth separation
 
-- ENERGY FUELS INC (UUUU) 9 hits, 10-Q filed 2026-05-06 [not checked yet]
+- ENERGY FUELS INC (UUUU) 9 hits, 10-Q filed 2026-05-06 [buys it]
   > 35 Tabl e of Con tent s Rare Earth Elements Segment REE Separation Circuits at the Mill Existing Phase 1 Circuit In late 2023 and early 2024, the Company constructed enhancements and modifications to its existing solvent extraction (“ SX ”) circuits at the Mill for commercial separation of NdPr at the Mill, while at the same time producing “heavy” (Sm+) RE Concentrate.
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm
-- MP Materials Corp. / DE (MP) 8 hits, 10-K filed 2026-02-26 [not checked yet]
+- MP Materials Corp. / DE (MP) 8 hits, 10-K filed 2026-02-26 [buys it]
   > The solvent extraction and finishing processes are highly reliant upon commodity reagents.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
-- BHP Group Ltd (BHP, BHPLF) 6 hits, 20-F filed 2026-08-18 [not checked yet] [weak match]
-  > 20-F 0000811809 --06-30 false FY 20-F C3 AU AU 1.936 1.778 1.558 1.932 1.774 1.555 100 1.936 1.778 1.558 1.932 1.774 1.555 2.391 1.824 1.959 2.386 1.820 1.956 0.60 0.74 0.80 0.73 0.50 0.72 1.33 1.24 1.52 0.99 0.60 0.74 four years 0.01 0.01 0.01 0.01 0.01 two years 42.00 42.00 42.73 52.26 43.45 43.45 42.08 56.17 48.14 0000811809 ifrs-full:AggregatedIndividuallyImmaterialAssociatesMember 2025-06-30 0000811809 ifrs-full:OperatingSegmentsMember bhp:IronOreMember bhp:ThirdPartyProductsMember 2024-07-01 2025-06-30 0000811809 ifrs-full:BottomOfRangeMember ifrs-full:ProvisionForDecommissioningRestorat...
-  https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm
-- CHEMICAL & MINING CO OF CHILE INC (SQM) 6 hits, 20-F filed 2026-04-22 [not checked yet]
+- CHEMICAL & MINING CO OF CHILE INC (SQM) 6 hits, 20-F filed 2026-04-22 [buys it]
   > The iodine is then extracted from the aqueous solutions and concentrated in iodide form using a solvent extraction and stripping plant in the Pedro de Valdivia and Nueva Victoria facilities and using a blow out plant in the Iris facility.
   https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm
-- Nexa Resources S.A. (NEXA) 6 hits, 20-F filed 2026-03-26 [not checked yet]
+- Nexa Resources S.A. (NEXA) 6 hits, 20-F filed 2026-03-26 [only mentions it]
   > Mining operations Cash cost, net of by-products credits: For our mining operations, cash cost, net of by-products credits includes all direct costs associated with mining, concentrating, leaching, solvent extraction, on-site administration and general expenses, any off-site services essential to the operation, concentrate freight costs, marketing costs and property and severance taxes paid to state or federal agencies that are not profit-related.
   https://www.sec.gov/Archives/edgar/data/1713930/000129281426001787/nexaform20f_2025.htm
-- SOUTHERN COPPER CORP/ (SCCO) 6 hits, 10-Q filed 2026-10-30 [not checked yet]
+- SOUTHERN COPPER CORP/ (SCCO) 6 hits, 10-Q filed 2026-10-30 [buys it]
   > In the wet area, work to build the solvent extraction (SX) and electrodeposition (EW) facilities, among others, is progressing.
   https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm
-- TASEKO MINES LTD (TGB) 6 hits, 40-F filed 2026-03-31 [not checked yet]
+- TASEKO MINES LTD (TGB) 6 hits, 40-F filed 2026-03-31 [only mentions it]
   > Solvent Extraction/ Electrowinning ("SX/EW") Solvent extraction is the technique of transferring a solute from one solution to another; for example, when copper oxide is dissolved into solution, copper becomes the solute.
   https://www.sec.gov/Archives/edgar/data/878518/000106299326001708/exhibit99-1.htm
-- CAMECO CORP (CCJ) 4 hits, 40-F filed 2026-03-19 [not checked yet]
+- CAMECO CORP (CCJ) 4 hits, 40-F filed 2026-03-19 [buys it]
   > The Key Lake mill comprises the following eight plants: • ore slurry receiving plant; • grinding/blending plant; • reverse osmosis plant; • leaching/counter current decantation plant; • solvent extraction plant; • yellowcake precipitation/calcining/packaging/ammonium sulfate plant; • bulk neutralization/lime handling/tailings treatment and pumping; and • powerhouse/utilities/acid plant/oxygen plant complex.
   https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605dex991.htm
-- Stardust Power Inc. (SDST, SDSTW) 4 hits, 10-K filed 2026-03-25 [not checked yet] [weak match]
-  > false FY 0001831979 0001831979 2025-01-01 2025-12-31 0001831979 SDST:CommonStockParValue0.0001PerShareMember 2025-01-01 2025-12-31 0001831979 SDST:RedeemableWarrantsEachWholeWarrantExercisableForOneShareOfCommonStockAtExercisePriceOf11.50Member 2025-01-01 2025-12-31 0001831979 2025-06-30 0001831979 2026-03-24 0001831979 2025-12-31 0001831979 2024-12-31 0001831979 us-gaap:RelatedPartyMember 2025-12-31 0001831979 us-gaap:RelatedPartyMember 2024-12-31 0001831979 us-gaap:NonrelatedPartyMember 2025-12-31 0001831979 us-gaap:NonrelatedPartyMember 2024-12-31 0001831979 2025-09-08 2025-09-08 0001831979...
-  https://www.sec.gov/Archives/edgar/data/1831979/000149315226012709/form10-k.htm
-- AMERICAN BATTERY MATERIALS, INC. (BLTH) 3 hits, 10-K filed 2026-03-19 [not checked yet]
+- AMERICAN BATTERY MATERIALS, INC. (BLTH) 3 hits, 10-K filed 2026-03-19 [only mentions it]
   > There are several technologies to extract lithium and magnesium, broadly grouped into four main categories: adsorption, ion exchange, solvent extraction and chemical precipitation: ● Adsorption physically absorbs lithium chloride (“LiCl”) or magnesium chloride (“MgCl2”) molecules onto the surface of a sorbent from a loaded solution, with the lithium and magnesium then stripped from the surface of the sorbent using water.
   https://www.sec.gov/Archives/edgar/data/1487718/000149315226011615/form10-k.htm
-- DENISON MINES CORP. (DNN) 3 hits, 40-F filed 2026-03-30 [not checked yet]
+- DENISON MINES CORP. (DNN) 3 hits, 40-F filed 2026-03-30 [only mentions it]
   > Tests conducted included: grinding test; leaching tests on three composite samples to validate leaching characteristics; settling and filtration tests; solvent extraction tests; yellowcake precipitation tests; and a tailings neutralization test.
   https://www.sec.gov/Archives/edgar/data/1063259/000110465926036912/dnn-20251231xex99d1.htm
-- Electra Battery Materials Corp (ELBM) 3 hits, 20-F filed 2026-03-30 [not checked yet]
+- Electra Battery Materials Corp (ELBM) 3 hits, 20-F filed 2026-03-30 [buys it]
   > The $750,000 program advanced key infrastructure in the solvent extraction area and other site activities, supported by U.S.
   https://www.sec.gov/Archives/edgar/data/1907184/000117184326001993/elbm20251231_20f.htm
-- Ero Copper Corp. (ERO) 3 hits, 40-F filed 2026-03-30 [not checked yet]
+- Ero Copper Corp. (ERO) 3 hits, 40-F filed 2026-03-30 [only mentions it]
   > The active operations include the Caraíba Complex (comprised of the underground Pilar Mine (“Pilar UG Mine”), the underground Vermelhos Mine (“Vermelhos UG Mine”), the Surubim Mine and the integrated Caraíba Mill (which includes an inactive solvent extraction electrowinning plant (“SX/EW Plant”)).
   https://www.sec.gov/Archives/edgar/data/1853860/000162828026022073/a991-2026aif.htm
-- Glass House Brands Inc. (GLAS) 3 hits, 40-F filed 2026-03-24 [not checked yet]
-  > The facility holds Type 7 cannabis manufacturing licenses which enables it to conduct all manufacturing, extraction, infusion, conversion, and packaging processes legal in the State of California, ranging from physical, “solventless” extraction processes to volatile solvent extraction and remediation methods.
-  https://www.sec.gov/Archives/edgar/data/1848731/000184873126000015/glas-20251231xex993.htm
-- Hudbay Minerals Inc. (HBM) 3 hits, 40-F filed 2026-03-27 [not checked yet]
+- Hudbay Minerals Inc. (HBM) 3 hits, 40-F filed 2026-03-27 [buys it]
   > Copper Cathode will be produced via a standard solvent extraction and electrowinning circuit (SXEW) on the pregnant leach solutions, with the leach residue being processed to recover valuable secondary products including Au, Ag and sulfur.
   https://www.sec.gov/Archives/edgar/data/1322422/000106299326001648/exhibit99-1.htm
 
@@ -1433,9 +1424,9 @@ Buyers (they say they purchase it): BIOHARVEST SCIENCES INC. (BHST); AMERICAN BA
 
 Needed to scale polymer batches.
 
-- PARK AEROSPACE CORP (PKE) 3 hits, 10-K filed 2026-05-29 [not checked yet] [weak match]
+- PARK AEROSPACE CORP (PKE) 3 hits, 10-K filed 2026-05-29 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/76267/000143774926018900/pke20260301_10k.htm
-- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF) 3 hits, 10-K filed 2024-04-01 [not checked yet]
+- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF) 3 hits, 10-K filed 2024-04-01 [buys it]
   > Lycopodium commenced work on select critical path components for the project, including design and specification engineering on the high-pressure autoclave unit, associated flash and splash vessels and several specialized high-pressure input pumps.
   https://www.sec.gov/Archives/edgar/data/1408146/000143774924010242/scy20231231_10k.htm
 
@@ -1443,13 +1434,13 @@ Needed to scale polymer batches.
 
 Needed to add recovery circuits to roasters (hypothesis)
 
-- TTM TECHNOLOGIES INC (TTMI) 6 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1116942/000119312526051976/ttmi-20251229.htm
-- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [not checked yet] [weak match]
+- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/933972/000165495426003094/scwo_10k.htm
-- DuPont de Nemours, Inc. (DD) 2 hits, 10-K filed 2025-02-14 [not checked yet] [weak match]
+- DuPont de Nemours, Inc. (DD) 2 hits, 10-K filed 2025-02-14 [makes it]
+  Checked: AMBERLITE ion exchange resins
   https://www.sec.gov/Archives/edgar/data/1666700/000166670025000005/dd-20241231.htm
-- ECOLAB INC. (ECL) 2 hits, 10-K filed 2024-02-23 [not checked yet] [weak match]
+- ECOLAB INC. (ECL) 2 hits, 10-K filed 2024-02-23 [makes it]
+  Checked: ion exchange resins (Purolite)
   https://www.sec.gov/Archives/edgar/data/31462/000155837024001581/ecl-20231231x10k.htm
 
 Buyers (they say they purchase it): i-80 Gold Corp. (IAUX, IAUX-WT)
@@ -1465,9 +1456,8 @@ No suppliers found.
 
 Core fabricated parts of any CVI reactor.
 
-- NANOVIRICIDES, INC. (NNVC) 4 hits, 10-K filed 2026-09-28 [not checked yet] [weak match]
-  > NANOVIRICIDES, INC._2026-06-30 0001379006 --06-30 2026 FY false NNVC false 2026-06-30 DE CT P17Y 237000 237000 P5Y6M 0 http://xbrl.sec.gov/country/2026#US P5Y6M 0001379006 us-gaap:ResearchMember 2026-06-30 0001379006 us-gaap:ResearchMember 2025-06-30 0001379006 nnvc:EmployeeCompensationsMember us-gaap:ShareBasedPaymentArrangementEmployeeMember us-gaap:SeriesAPreferredStockMember 2025-07-01 2026-06-30 0001379006 nnvc:FounderChairmanAndPresidentMember us-gaap:SeriesAPreferredStockMember 2025-07-01 2025-07-01 0001379006 us-gaap:ShareBasedPaymentArrangementEmployeeMember us-gaap:SeriesAPreferredSt...
-  https://www.sec.gov/Archives/edgar/data/1379006/000110465926111390/nnvc-20260630x10k.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): SK TELECOM CO LTD (SKM)
 
@@ -1475,51 +1465,8 @@ Buyers (they say they purchase it): SK TELECOM CO LTD (SKM)
 
 The process gas the furnace delivers and scrubs.
 
-- ASPEN AEROGELS INC (ASPN) 21 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > In addition, global supply chain disturbances, increased reliance on foreign materials procurement, industrial gas supply constraints, increases in the cost of our raw materials, engineering changes, higher prototype sales and other factors may significantly impact our material costs and have a material impact on our operations.
-  https://www.sec.gov/Archives/edgar/data/1145986/000119312526449947/aspn-20260930.htm
-- CF Industries Holdings, Inc. (CF) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > The Middle East is one of the world’s largest nitrogen producing and exporting regions due to its low-cost natural gas supply.
-  https://www.sec.gov/Archives/edgar/data/1324404/000132440426000025/cf-20260930.htm
-- METHANEX CORP (MEOH) 15 hits, 40-F filed 2026-03-05 [not checked yet]
-  > EX-99.1 8 a2025aif.htm EX-99.1 Document Exhibit 99.1 METHANEX CORPORATION ANNUAL INFORMATION FORM www.methanex.com March 5, 2026 TABLE OF CONTENTS Page REFERENCE INFORMATION 2 CAUTION REGARDING FORWARD-LOOKING STATEMENTS 3 THE COMPANY 6 BUSINESS OF THE COMPANY 7 DEVELOPMENT OF THE BUSINESS AND CORPORATE STRATEGY 7 Three Year History 7 Our Strategy 8 Leadership 9 Low Cost 9 Operational Excellence 10 Sustainability 10 METHANOL INDUSTRY INFORMATION 11 Demand Factors 11 Supply Factors 13 Methanol Prices 13 PRODUCTION 14 Production Process 14 Operating Data and Other Information 14 MARKETING 15 DIS...
-  https://www.sec.gov/Archives/edgar/data/886977/000162828026015362/a2025aif.htm
-- PACKAGING CORP OF AMERICA (PKG) 14 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > As of September 30, 2026, we are party to certain physical commodity transactions related to natural gas supply contracts.
-  https://www.sec.gov/Archives/edgar/data/75677/000119312526449161/pkg-20260930.htm
-- CNX Resources Corp (CNX) 12 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > In order to manage the market risk exposure of volatile natural gas prices in the future, CNX enters into various physical natural gas supply transactions with both gas marketers and end users for terms varying in length as well as financial hedges.
-  https://www.sec.gov/Archives/edgar/data/1070412/000107041226000066/cnx-20260930.htm
-- Cheniere Corpus Christi Holdings, LLC (no ticker) 12 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > We also own an approximately 21 -mile natural gas supply pipeline that interconnects the Corpus Christi LNG Terminal with several large interstate and intrastate natural gas pipelines (the “Corpus Christi Pipeline” ).
-  https://www.sec.gov/Archives/edgar/data/1693317/000169331726000011/cch-20260930.htm
-- Cheniere Energy Partners, L.P. (CQP) 12 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > We also own and operate a 94 -mile natural gas supply pipeline that interconnects the Sabine Pass LNG Terminal with several large interstate and intrastate pipelines (the “Creole Trail Pipeline” ).
-  https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm
-- Cheniere Energy, Inc. (LNG) 12 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > CQP also owns and operates a 94 -mile natural gas supply pipeline that interconnects the Sabine Pass LNG Terminal with several large interstate and intrastate pipelines (the “Creole Trail Pipeline” ).
-  https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm
-- Civeo Corp (CVEO) 12 hits, 10-Q filed 2026-10-30 [not checked yet]
-  > Evolving government energy policies around the world and ongoing geopolitical conflicts have reinforced the importance of secure and diversified natural gas supply globally, particularly in Europe and Asia.
-  https://www.sec.gov/Archives/edgar/data/1590584/000159058426000094/cveo-20260930.htm
-- Constellation Energy Corp (CEG) 12 hits, 10-Q filed 2026-11-09 [not checked yet]
-  > As an owner-operator of a large fleet of natural gas-fired generation facilities, the cost of our natural gas supply has a significant impact on our Purchased power and fuel expense.
-  https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm
-- Delek US Holdings, Inc. (DK) 12 hits, 10-Q filed 2026-11-06 [not checked yet]
-  > With respect to our business, we have experienced periodic declines in demand thought to be associated with slowing economic growth in certain markets coupled with new oil and gas supplies coming on line and other circumstances beyond our control that resulted in oil and gas supply exceeding global demand which, in turn, resulted in steep declines in prices of oil and natural gas.
-  https://www.sec.gov/Archives/edgar/data/1694426/000162828026071515/dk-20260930.htm
-- EVERSOURCE ENERGY (ES) 12 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
-  > Costs recovered through cost tracking mechanisms include, among others, • energy supply and natural gas supply procurement; • electric retail transmission charges; • state-mandated charges incurred in furtherance of grid reliability, affordability, clean energy and other energy policy directives from the state, such as energy purchase agreements required by legislation and regulation and other energy-related costs, energy efficiency program costs, electric restructuring and stranded cost recovery revenues (including securitized RRB charges), hardship and low income programs, net metering for d...
-  https://www.sec.gov/Archives/edgar/data/72741/000162828026071541/es-20260930.htm
-- NATIONAL FUEL GAS CO (NFG) 12 hits, 10-K filed 2026-11-20 [not checked yet] [weak match]
-  > Honeoye Honeoye Storage Corporation Midstream Company National Fuel Gas Midstream Company, LLC National Fuel National Fuel Gas Company Registrant National Fuel Gas Company Seneca Seneca Resources Company, LLC Supply Corporation National Fuel Gas Supply Corporation Regulatory Agencies CFTC Commodity Futures Trading Commission EPA United States Environmental Protection Agency FASB Financial Accounting Standards Board FERC Federal Energy Regulatory Commission IRS Internal Revenue Service NYDEC New York State Department of Environmental Conservation NYPSC State of New York Public Service Commissio...
-  https://www.sec.gov/Archives/edgar/data/70145/000007014526000042/nfg-20260930.htm
-- Nutrien Ltd. (NTR) 12 hits, 40-F filed 2026-02-27 [not checked yet]
-  > Divestitures Gross Proceeds (US$ millions) Profertil 595 Sinofert 193 Strategic Actions In the fourth quarter of 2025, we completed a controlled shutdown of our Trinidad Nitrogen facility due to uncertainty with respect to port access and a lack of reliable and economic gas supply.
-  https://www.sec.gov/Archives/edgar/data/1725964/000119312526081326/d56746dex991.htm
-- PPL Corp (PPL, PPLC) 12 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
-  > ppl-20260930 false 0000922224 --12-31 Large Accelerated Filer false false 2026 Q3 false 0000317187 Non-accelerated Filer false false false 0000060549 Non-accelerated Filer false false false 0000055387 Non-accelerated Filer false false KY VA false false false true true http://fasb.org/us-gaap/2026#RelatedPartyMember http://fasb.org/us-gaap/2026#RelatedPartyMember http://fasb.org/us-gaap/2026#RelatedPartyMember http://fasb.org/us-gaap/2026#RelatedPartyMember XX. Summary of Significant Accounting Policies (All Registrants) The following accounting policy disclosures represent updates to Note 1 in...
-  https://www.sec.gov/Archives/edgar/data/922224/000092222426000052/ppl-20260930.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): AVISTA CORP (AVA); Via Renewables, Inc. (VIASP); CENTURY ALUMINUM CO (CENX); MDU RESOURCES GROUP INC (MDU); AMPCO PITTSBURGH CORP (AP); Delek Logistics Partners, LP (DKL); NISOURCE INC. (NI); NorthWestern Energy Group, Inc. (NWE)
 
@@ -1527,38 +1474,31 @@ Buyers (they say they purchase it): AVISTA CORP (AVA); Via Renewables, Inc. (VIA
 
 Needed on every CVI reactor.
 
-- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [not checked yet]
+- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [makes it]
+  Checked: vacuum pumps (lab/analytical scale)
   > Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.
   https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm
-- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
+- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [makes it]
+  Checked: industrial vacuum pumps and compressors
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper, and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric...
   https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm
-- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [not checked yet]
+- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [makes it]
+  Checked: fractional-horsepower vacuum pumps (Gast)
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
-- UTAH MEDICAL PRODUCTS INC (UTMD) 6 hits, 10-K filed 2026-03-27 [not checked yet]
-  > UTMD’s VAD Systems include CMI™ soft silicone bell-shaped birthing cups and reusable hand-held vacuum pumps which are the safest products available for use in vacuum-assisted operative deliveries.
-  https://www.sec.gov/Archives/edgar/data/706698/000109690626000395/utmd-20251231_10k.htm
-- SMITH A O CORP (AOS) 4 hits, 10-K filed 2026-02-10 [not checked yet]
+- SMITH A O CORP (AOS) 4 hits, 10-K filed 2026-02-10 [only mentions it]
   > Selby (57) Senior Vice President - Human Resources and Public Affairs 2024 to Present Chief Operating Officer - Board & Brush Creative Studio (painting workshops) 2015 to 2024 Chief Human Resource Officer - Gardner Denver (manufacturer of compressors, blowers and vacuum pumps) 2014 to 2015 Vice President of International Human Resources - Regal Beloit (manufacturer of electric motors) 2011 to 2014 Vice President of Global Human Resources - A.
   https://www.sec.gov/Archives/edgar/data/91142/000009114226000008/aos-20251231.htm
-- Glass House Brands Inc. (GLAS) 3 hits, 40-F filed 2026-03-24 [not checked yet]
-  > • Post-processing/refinement lab : This room houses solvent reclamation equipment, hazardous/flammable material storage, vacuum ovens, vacuum pumps, small benchtop chillers, water heaters, heating mantels, distillation apparati, etc.
-  https://www.sec.gov/Archives/edgar/data/1848731/000184873126000015/glas-20251231xex993.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [not checked yet]
+- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
-- Sibanye Stillwater Ltd (SBSW, SBYSF) 1 hits, 20-F filed 2026-04-24 [not checked yet] [weak match]
-  > EX-96.2 9 ssw_marikanaxoperationsx.htm EX-96.2 ssw_marikanaxoperationsx Exhibit 96.2 TECHNICAL REPORT SUMMARY ON THE MARIKANA OPERATION Situated near Brits, North West, South Africa 31 December 2025 Prepared by: Qualified Persons from Sibanye-Stillwater, PGM Operations i Important Notices Mineral Resources and Mineral Reserves are declared as attributable to Sibanye-Stillwater Ltd (registrant). For transparency and because it is not possible to accurately separate the non- attributable interests in these models, the Life-of-Mine plan and associated financial analyses are provided for the full...
-  https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/ssw_marikanaxoperationsx.htm
 
 Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
 ## Furnace hot zones, seals and exhaust treatment (graphite heaters, insulation, cyanide scrubbers)
 
-- NANOVIRICIDES, INC. (NNVC) 4 hits, 10-K filed 2026-09-28 [not checked yet] [weak match]
-  > NANOVIRICIDES, INC._2026-06-30 0001379006 --06-30 2026 FY false NNVC false 2026-06-30 DE CT P17Y 237000 237000 P5Y6M 0 http://xbrl.sec.gov/country/2026#US P5Y6M 0001379006 us-gaap:ResearchMember 2026-06-30 0001379006 us-gaap:ResearchMember 2025-06-30 0001379006 nnvc:EmployeeCompensationsMember us-gaap:ShareBasedPaymentArrangementEmployeeMember us-gaap:SeriesAPreferredStockMember 2025-07-01 2026-06-30 0001379006 nnvc:FounderChairmanAndPresidentMember us-gaap:SeriesAPreferredStockMember 2025-07-01 2025-07-01 0001379006 us-gaap:ShareBasedPaymentArrangementEmployeeMember us-gaap:SeriesAPreferredSt...
-  https://www.sec.gov/Archives/edgar/data/1379006/000110465926111390/nnvc-20260630x10k.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): SK TELECOM CO LTD (SKM)
 
@@ -1573,24 +1513,21 @@ No suppliers found.
 
 Sub-components of EB-PVD coaters; Ferrotec, ULVAC, Sciaky are possible suppliers (hypothesis, unverified).
 
-- MATRIX SERVICE CO (MTRX) 10 hits, 10-Q filed 2026-05-07 [not checked yet]
+- MATRIX SERVICE CO (MTRX) 10 hits, 10-Q filed 2026-05-07 [unclear]
   > The decrease is primarily attributable to lower revenue volumes for thermal vacuum chambers, refinery work, and industrial facilities.
   https://www.sec.gov/Archives/edgar/data/866273/000086627326000029/mtrx-20260331.htm
-- Sow Good Inc. (SOWG) 4 hits, 10-K filed 2025-03-27 [not checked yet]
+- Sow Good Inc. (SOWG) 4 hits, 10-K filed 2025-03-27 [buys it]
   > Freeze drying removes up to 99% of moisture from a product in its frozen state by applying a small amount of heat in an extremely low air pressure, near outer space-like environment, through the use of massive vacuum chambers, resulting in moisture being removed from the product at the speed of sound.
   https://www.sec.gov/Archives/edgar/data/1490161/000095017025045749/sowg-20241231.htm
-- IonQ, Inc. (IONQ) 3 hits, 10-K filed 2026-02-25 [not checked yet]
-  > The basic protocol for this photonic interconnect between ion traps in two different vacuum chambers was first realized in 2007.
-  https://www.sec.gov/Archives/edgar/data/1824920/000119312526071562/ionq-20251231.htm
 
 ## 5-axis milling, wire/sinker EDM and jig grinders for micron die making
 
 Public Japanese and European makers are the investable layer here
 
-- Ferrari N.V. (RACE) 6 hits, 20-F filed 2026-02-19 [not checked yet]
+- Ferrari N.V. (RACE) 6 hits, 20-F filed 2026-02-19 [buys it]
   > It operates a modeling studio fully equipped with 5-axis milling machines with the capacity to develop various full-scale models (interior and exterior) in parallel.
   https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm
-- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [not checked yet] [weak match]
+- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [buys it]
   https://www.sec.gov/Archives/edgar/data/933972/000165495426003094/scwo_10k.htm
 
 ## High-temperature firing kilns and caustic leach autoclaves
@@ -1609,51 +1546,8 @@ No suppliers found.
 
 Buyers of HIP vessels; also a substitute for owning one
 
-- ARES CAPITAL CORP (ARCC) 24 hits, 10-Q filed 2026-10-27 [not checked yet] [weak match]
-  > arcc-20260930 FALSE 2026 Q3 December 31 0001287750 http://fasb.org/us-gaap/2026#ForeignExchangeForwardMember http://www.arescapitalcorp.com/20260930#CanadianImperialBankOfCommerceMember http://fasb.org/us-gaap/2026#ForeignExchangeForwardMember http://www.arescapitalcorp.com/20260930#RoyalBankOfCanadaMember http://fasb.org/us-gaap/2026#ForeignExchangeForwardMember http://www.arescapitalcorp.com/20260930#RoyalBankOfCanadaMember http://fasb.org/us-gaap/2026#ForeignExchangeForwardMember http://www.arescapitalcorp.com/20260930#CanadianImperialBankOfCommerceMember http://fasb.org/us-gaap/2026#Foreig...
-  https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/arcc-20260930.htm
-- Sintx Technologies, Inc. (SINT) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > These revenue sources primarily include coatings, materials, and components for aerospace and medical device markets, toll processing services, and government contracts and grants.
-  https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/form10-q.htm
-- AMAZON COM INC (AMZN) 12 hits, 10-Q filed 2026-10-30 [not checked yet]
-  > We rely on third parties to provide certain Amazon-branded payment methods and payment processing services, including the processing of credit cards, debit cards, electronic checks, and promotional financing.
-  https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm
-- Phreesia, Inc. (PHR) 12 hits, 10-Q filed 2026-12-03 [not checked yet]
-  > These metrics have replaced patient payment volume and payment facilitator volume percentage, which reflected only the legacy Phreesia payment processing services 1 .
-  https://www.sec.gov/Archives/edgar/data/1412408/000141240826000276/phr-20261031.htm
-- MATTHEWS INTERNATIONAL CORP (MATW) 10 hits, 10-K filed 2026-11-30 [not checked yet] [weak match]
-  > matw-20260930 0000063296 2026 FY false http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#LongTermDebtNoncurrent http://fasb.org/us-gaap/2026#LongTermDebtNoncurrent http://fasb.org/us-gaap/2026#AccountsPaya...
-  https://www.sec.gov/Archives/edgar/data/63296/000006329626000154/matw-20260930.htm
-- OPAL Fuels Inc. (OPAL) 10 hits, 10-Q filed 2026-11-09 [not checked yet]
-  > The Company's variable interests in each of the VIEs arise primarily from ownership of membership interests, construction commitments, the provision of operating and maintenance services, and the provision of environmental credit processing services to VIEs.
-  https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm
-- SNDL Inc. (SNDL) 10 hits, 40-F filed 2026-03-12 [not checked yet]
-  > Valens is a manufacturer of cannabis products providing proprietary cannabis processing services, in addition to product development, manufacturing, and commercialization of cannabis consumer packaged goods.
-  https://www.sec.gov/Archives/edgar/data/1766600/000119312526102524/sndl-ex99_1.htm
-- ESCO TECHNOLOGIES INC (ESE) 9 hits, 10-K filed 2026-11-30 [not checked yet]
-  > and UK Navy maritime survivability; precision-tolerance machined components for the aerospace and defense industry; and metal processing services; and miniature electro-explosive devices utilized in mission-critical defense and aerospace applications.
-  https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm
-- Phillips 66 (PSX) 9 hits, 10-K filed 2026-02-20 [not checked yet]
-  > The Midstream segment provides crude oil and refined petroleum product transportation, terminaling and processing services; natural gas and NGL gathering, processing, transportation, fractionation, storage export and marketing services.
-  https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm
-- Erayak Power Solution Group Inc. (RAYA) 8 hits, 20-F/A filed 2026-07-06 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 20-F/A (Amendment No. 1) (Mark One) ☐ REGISTRATION STATEMENT PURSUANT TO SECTION 12(B) OR 12(G) OF THE SECURITIES EXCHANGE ACT OF 1934 OR ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended December 31 , 2025 OR ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 OR ☐ SHELL COMPANY REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from to Commission file number: 001-...
-  https://www.sec.gov/Archives/edgar/data/1825875/000118518526002809/erayak20fa1123125.htm
-- FISERV INC (FISV) 8 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > The Company and the financial institution enter into a long-term processing service agreement, which governs the Company’s provision of transaction processing services to the alliance.
-  https://www.sec.gov/Archives/edgar/data/798354/000079835426000042/fisv-20260930.htm
-- URANIUM ENERGY CORP (UEC) 8 hits, 10-K filed 2026-09-29 [not checked yet] [weak match]
-  > Although we generated revenue from sales of purchased uranium inventory and toll processing services totaling $164.4 million during fiscal year ended July 31, 2023, from sales of purchased uranium inventory of $66.84 million during Fiscal 2025, and from sales of purchased uranium inventory of $37.25 million during Fiscal 2026, we have yet to achieve consistent profitability or positive cash flow from operations, and we do not expect to do so in the near term. Our reliance on equity and debt financings is expected to continue for the foreseeable future, and their availability whenever such addi...
-  https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm
-- Waldencast plc (MLKMF, MLKWF) 8 hits, 20-F filed 2026-03-13 [not checked yet]
-  > We also rely on third parties to provide payment processing services.
-  https://www.sec.gov/Archives/edgar/data/1840199/000184019926000019/wald-20251231.htm
-- AMMO, INC. (POWW, POWWP) 7 hits, 10-K filed 2026-06-22 [not checked yet]
-  > In the MN Action, DCP alleged that GunBroker.com breached a May 2021 contract, pursuant to which DCP was to provide specified digital payment processing services, and it alleged $100 million in damages.
-  https://www.sec.gov/Archives/edgar/data/1015383/000119312526276653/poww-20260331.htm
-- OLENOX INDUSTRIES INC. (OLOX) 7 hits, 10-K filed 2026-06-30 [not checked yet] [weak match]
-  > olox-20251231 2037-12-31 http://fasb.org/srt/2025#ChiefExecutiveOfficerMember P9M P4M P9M P9M P10D http://fasb.org/us-gaap/2025#OperatingLeaseRightOfUseAsset http://fasb.org/us-gaap/2025#LiabilitiesCurrent 0001023994 false FY 0001023994 2025-12-31 0001023994 2025-01-01 2025-12-31 0001023994 olox:ShermanOilsMember 2025-12-31 0001023994 olox:ProvedPropertiesNAHDMember 2025-12-31 0001023994 olox:ProvedDevelopedProducingPDPMember 2025-12-31 0001023994 olox:WestTexasIntermediateMember 2025-01-01 2025-12-31 0001023994 us-gaap:CommonStockMember 2025-01-01 2025-12-31 0001023994 us-gaap:ShortTermDebtMe...
-  https://www.sec.gov/Archives/edgar/data/1023994/000121390026073749/ea0295463-10k_olenox.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): Delek Logistics Partners, LP (DKL); HEALTHEQUITY, INC. (HQY); INTUIT INC. (INTU); RELIANCE, INC. (RS); Sabre Corp (SABR); Weave Communications, Inc. (WEAV); NCR Atleos Corp (NATL); PLAINS ALL AMERICAN PIPELINE LP (PAA, PAAPU)
 
@@ -1661,27 +1555,20 @@ Buyers (they say they purchase it): Delek Logistics Partners, LP (DKL); HEALTHEQ
 
 Needed inside each HIP vessel
 
-- LAM RESEARCH CORP (LRCX) 3 hits, 10-K filed 2026-08-07 [not checked yet] [weak match]
-  > Products Market Process/Application Technology Products Deposition Metal Films Electrochemical Deposition (“ECD”) (Copper & Other) SABRE ® family Chemical Vapor Deposition (“CVD”) Atomic Layer Deposition (“ALD”) (Tungsten & Molybdenum) ALTUS ® family Dielectric Films Plasma-enhanced CVD (“PECVD”) ALD VECTOR ® family Striker ® family Etch Conductor Etch Reactive Ion Etch Kiyo ® family Versys ® Metal family Akara ® family Dielectric Etch Reactive Ion Etch Flex ® family Vantex ® family Through-silicon Via (“TSV”) Etch Deep Reactive Ion Etch Syndion ® family Selective Etch Selective Etch Argos ® f...
-  https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm
-- ASP Isotopes Inc. (ASPI) 2 hits, 10-K filed 2024-04-10 [not checked yet]
-  > Our initial focus is on the production and commercialization of enriched Carbon-14 (“C-14”), Molybdenum-100 (“Mo-100”) and Silicon-28 (“Si-28”).
-  https://www.sec.gov/Archives/edgar/data/1921865/000147793224001964/aspi_10k.htm
-- Amaero Inc. (AMRO) 2 hits, 10-Q filed 2026-11-09 [not checked yet]
+- Amaero Inc. (AMRO) 2 hits, 10-Q filed 2026-11-09 [buys it]
   > We expect our future revenues to be derived from the sale of our refractory and titanium alloy powders, including refractory alloy powders such as niobium, tungsten, tantalum, molybdenum, rhenium and zirconium alloys, and from the manufacture and sale of our PM-HIP components.
   https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm
-- HARMONY GOLD MINING CO LTD (HGMCF, HMY) 1 hits, 20-F filed 2026-10-30 [not checked yet] [weak match]
-  > hmy-20260630 False 0001023514 2026 FY xbrli:shares iso4217:ZAR iso4217:ZAR xbrli:shares xbrli:pure iso4217:USD utr:oz iso4217:USD hmy:Ounce utr:kg iso4217:ZAR iso4217:USD iso4217:ZAR utr:kg utr:oz iso4217:USD iso4217:USD xbrli:shares iso4217:USD utr:lb hmy:uSDollarPerAustralianDollar hmy:ZAR_per_AUD utr:t iso4217:AUD utr:MW hmy:Basis_points hmy:Ratio hmy:numberOfEmployees hmy:year hmy:papuaNewGuineanKinaPerAustralianDollar hmy:southAfricanRandPerUSDollar hmy:australianDollarPerPapuaNewGuineanKina hmy:australianDollarPerUSDollar iso4217:USD utr:t iso4217:USD hmy:Tonne hmy:product 0001023514 202...
-  https://www.sec.gov/Archives/edgar/data/1023514/000162828026068459/hmy-20260630.htm
 
 ## Heavy extrusion and forging presses
 
 Extrusion route needs the same press builders
 
-- PARK OHIO HOLDINGS CORP (PKOH) 6 hits, 10-K filed 2026-03-05 [not checked yet] [weak match]
+- PARK OHIO HOLDINGS CORP (PKOH) 6 hits, 10-K filed 2026-03-05 [makes it]
+  Checked: mechanical forging presses (engineered and installed)
   > pkoh-20251231 0000076282 FALSE 2025 FY P5Y P3Y http://www.pkoh.com/20251231#RestructuringAndOtherSpecialCharges http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations iso4217:USD xbrli:shares iso42...
   https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm
-- PARK OHIO INDUSTRIES INC/OH (no ticker) 6 hits, 10-K filed 2026-03-05 [not checked yet] [weak match]
+- PARK OHIO INDUSTRIES INC/OH (no ticker) 6 hits, 10-K filed 2026-03-05 [makes it]
+  Checked: mechanical forging presses (engineered and installed)
   > pkoh-20251231 PARK OHIO INDUSTRIES INC/OH 0001068148 FALSE 2025 FY — P5Y P3Y http://www.pkoh.com/20251231#RestructuringAndOtherSpecialCharges http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations...
   https://www.sec.gov/Archives/edgar/data/1068148/000106814826000003/pkoh-20251231.htm
 
@@ -1696,30 +1583,8 @@ No suppliers found.
 
 Hypothesis; makers not identified
 
-- TANTECH HOLDINGS LTD (TANH) 6 hits, 20-F/A filed 2025-09-18 [not checked yet] [weak match]
-  > These factors include, but are not limited to: · Industrial accidents, including in connection with the operation of mining transportation equipment and accidents associated with the preparation and ignition of any blasting operations, milling equipment, conveyor systems and transportation of chemicals, explosions or other materials; 16 · Environmental hazards, including discharge of metals, concentrates, pollutants or hazardous chemicals; · Surface or underground fires or floods; · Unexpected geological formations or conditions (whether in mineral or gaseous form); · Ground and water conditio...
-  https://www.sec.gov/Archives/edgar/data/1588084/000147793225006862/tanh_20fa.htm
-- MINERALS TECHNOLOGIES INC (MTX) 5 hits, 10-K filed 2026-02-20 [not checked yet]
-  > The mined material is finely pulverized at the processing facility using a variety of crushing and milling equipment.
-  https://www.sec.gov/Archives/edgar/data/891014/000089101426000067/form10k.htm
-- ASTEC INDUSTRIES INC (ASTE) 4 hits, 10-K filed 2025-02-26 [not checked yet]
-  > Milling equipment • Bomag (part of Fayat Group) • Caterpillar Paving Products (part of Caterpillar, Inc.) • CMI Roadbuilding • Dynapac (part of Fayat Group) • Wirtgen Group (a John Deere Company) Forestry and recycling equipment • Bandit Industries, Inc.
-  https://www.sec.gov/Archives/edgar/data/792987/000079298725000013/aste-20241231.htm
-- Centerra Gold Inc. (CGAU) 3 hits, 40-F filed 2026-03-23 [not checked yet]
-  > We use expensive, large mining and milling equipment at the Mount Milligan Mine, Öksüt Mine and Thompson Creek Mine that is internationally sourced and requires a long lead time to procure, build, and install.
-  https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_ex99-1.htm
-- Comstock Inc. (LODE) 3 hits, 10-K filed 2026-03-24 [not checked yet] [weak match]
-  > These factors include, but are not limited to: • environmental hazards, including discharge of metals, concentrates, pollutants or hazardous chemicals; • industrial accidents, including in connection with the operation of mining transportation equipment, milling equipment and/or conveyor systems, and accidents associated with the preparation and ignition of large-scale blasting operations, milling, processing and transportation of chemicals, explosives or other materials; • surface or underground fires or floods; • unexpected geological formations or conditions (whether in mineral or gaseous f...
-  https://www.sec.gov/Archives/edgar/data/1120970/000143774926009589/lode20251231_10k.htm
-- FREEPORT-MCMORAN INC (FCX) 3 hits, 10-K filed 2026-02-13 [not checked yet] [weak match]
-  > fcx-20251231 0000831259 2025 FY false 7.125 9.5 6.125 http://fasb.org/us-gaap/2024#Liabilities http://fasb.org/us-gaap/2024#Liabilities http://fasb.org/us-gaap/2024#Liabilities http://www.fcx.com/20251231#EnvironmentalAndAssetRetirementObligationsCurrent http://www.fcx.com/20251231#EnvironmentalAndAssetRetirementObligationsCurrent http://www.fcx.com/20251231#EnvironmentalAndAssetRetirementObligationsCurrent http://www.fcx.com/20251231#EnvironmentalAndAssetRetirementObligationsNoncurrent http://www.fcx.com/20251231#EnvironmentalAndAssetRetirementObligationsNoncurrent http://www.fcx.com/20251231...
-  https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm
-- DYNARESOURCE INC (DYNR) 2 hits, 10-K filed 2024-04-16 [not checked yet]
-  > The Company believes it has addressed the issues contributing to the differences in the assays that occurred since the installation of the new milling equipment in late 2022.
-  https://www.sec.gov/Archives/edgar/data/1111741/000095017024044527/dynr-20231231.htm
-- Idaho Strategic Resources, Inc. (IDR) 1 hits, 10-K filed 2024-03-25 [not checked yet] [weak match]
-  > These factors include, but are not limited to: · environmental hazards, including discharge of metals, concentrates, pollutants or hazardous chemicals; · industrial accidents, including in connection with the operation of mining transportation equipment, milling equipment and/or conveyor systems, and accidents associated with the preparation and ignition of large-scale blasting operations, milling, processing and transportation of chemicals, explosives or other materials; · surface or underground fires or floods; · unexpected geological formations or conditions (whether in mineral or gaseous f...
-  https://www.sec.gov/Archives/edgar/data/1030192/000165495424003564/njmc_10k.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): NEWMONT Corp /DE/ (NEM, NEMCL); Benson Hill, Inc. (BHIL, BHILW)
 
@@ -1727,7 +1592,7 @@ Buyers (they say they purchase it): NEWMONT Corp /DE/ (NEM, NEMCL); Benson Hill,
 
 Source material for heaters and fixtures; already mapped in gas-turbines chain.
 
-- Zentek Ltd. (ZTEKF) 2 hits, 40-F/A filed 2026-06-26 [not checked yet] [weak match]
+- Zentek Ltd. (ZTEKF) 2 hits, 40-F/A filed 2026-06-26 [only mentions it]
   > EX-99.1 2 exhibit99-1.htm EXHIBIT 99.1 Zentek Ltd.: Exhibit 99.1 - Filed by newsfilecorp.com Annual Information Form ZENTEK LTD. For the year ended March 31, 2026 Dated as of June 25, 2026 TABLE OF CONTENTS PRELIMINARY NOTES 1 FORWARD-LOOKING INFORMATION 1 CORPORATE STRUCTURE 2 Name, Address, and Incorporation 2 Inter-corporate Relationships 2 GENERAL DEVELOPMENT OF THE BUSINESS 3 Three Year History 3 Subsequent Events 18 Significant Acquisitions 20 DESCRIPTION OF THE BUSINESS 20 General 20 Other 22 RISK FACTORS 23 Negative Operating Cash Flow 23 Uncertainties Relating to the Company's Busines...
   https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-1.htm
 
@@ -1763,51 +1628,43 @@ No suppliers found.
 
 Molybdenum powder is the starting material for sintered TZM.
 
-- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [not checked yet]
+- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [buys it]
   > We require certain raw materials, such as copper, nickel, silver, gold, lead, tungsten, iridium, rhenium, molybdenum, rhodium, niobium, zirconium, beryllium, and various high grades of steel alloy for X-ray tubes and industrial products.
   https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- FREEPORT-MCMORAN INC (FCX) 13 hits, 10-Q filed 2026-11-06 [not checked yet] [weak match]
+- FREEPORT-MCMORAN INC (FCX) 13 hits, 10-Q filed 2026-11-06 [supplies inputs or tools]
+  Checked: molybdenum concentrate and products from its mines (raw material for Mo powder)
   > fcx-20260930 0000831259 12/31 2026 Q3 false xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure utr:lb iso4217:USD utr:lb iso4217:USD fcx:lb utr:oz iso4217:USD fcx:oz fcx:segment fcx:operation 0000831259 2026-01-01 2026-09-30 0000831259 2026-10-31 0000831259 2026-09-30 0000831259 2025-12-31 0000831259 2026-07-01 2026-09-30 0000831259 2025-07-01 2025-09-30 0000831259 2025-01-01 2025-09-30 0000831259 fcx:NorthAmericaCopperMinesSegmentMember 2026-01-01 2026-09-30 0000831259 fcx:NorthAmericaCopperMinesSegmentMember 2025-01-01 2025-09-30 0000831259 fcx:SouthAmericaMinesSegmentMember 2026-0...
   https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm
-- CARPENTER TECHNOLOGY CORP (CRS) 12 hits, 10-Q filed 2026-10-22 [not checked yet]
+- CARPENTER TECHNOLOGY CORP (CRS) 12 hits, 10-Q filed 2026-10-22 [buys it]
   > We primarily process basic raw materials such as nickel, cobalt, titanium, manganese, chromium, molybdenum, iron scrap and other metal alloying elements through various melting, hot forming and cold working facilities to produce finished products in the form of billet, bar, rod, wire and narrow strip in many sizes and finishes.
   https://www.sec.gov/Archives/edgar/data/17843/000001784326000045/crs-20260930.htm
-- Lantheus Holdings, Inc. (LNTH) 12 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Through December 31, 2025, the Company had Molybdenum-99 supply agreements with Institute for Radioelements of Belgium, NTP Radioisotopes and its subcontractor Australian Nuclear Science and Technology Organisation.
-  https://www.sec.gov/Archives/edgar/data/1521036/000119312526073498/lnth-20251231.htm
-- SOUTHERN COPPER CORP/ (SCCO) 12 hits, 10-Q filed 2026-10-30 [not checked yet] [weak match]
+- SOUTHERN COPPER CORP/ (SCCO) 12 hits, 10-Q filed 2026-10-30 [supplies inputs or tools]
+  Checked: molybdenum concentrate as a copper by-product (raw material)
   > SOUTHERN COPPER CORP/_September 30, 2026 0001001838 --12-31 2026 Q3 false SOUTHERN COPPER CORP/ P3Y P3Y P3Y 0.1 0001001838 country:PE 2026-06-30 0001001838 srt:ParentCompanyMember 2026-09-30 0001001838 scco:HoldingCompanyMember 2026-09-30 0001001838 srt:ParentCompanyMember 2025-12-31 0001001838 scco:HoldingCompanyMember 2025-12-31 0001001838 srt:ParentCompanyMember us-gaap:TreasuryStockCommonMember 2026-09-30 0001001838 scco:HoldingCompanyMember us-gaap:TreasuryStockCommonMember 2026-09-30 0001001838 us-gaap:TreasuryStockCommonMember 2026-09-30 0001001838 us-gaap:RetainedEarningsMember 2026-09...
   https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm
-- ASP Isotopes Inc. (ASPI) 11 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > The specialist isotopes and related services segment is focused on research and development of technologies and methods used to separate high-value, low-volume isotopes (such as C-14, Molybdenum-100 (“Mo-100"), Si-28 and Yb-176) for highly specialized target end markets other than advanced nuclear fuels, including pharmaceuticals and agrochemicals, nuclear medical imaging and semiconductors, as well as services related to these isotopes, and this segment includes operations of PET Labs, Numed and ECNP.
-  https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm
-- HONEYWELL INTERNATIONAL INC (HON) 9 hits, 10-Q filed 2026-07-23 [not checked yet]
+- HONEYWELL INTERNATIONAL INC (HON) 9 hits, 10-Q filed 2026-07-23 [buys it]
   > The cost of raw materials is a key element in the cost of our products, particularly in Process Automation and Technology (copper, tungsten salts, aluminum, and molybdenum).
   https://www.sec.gov/Archives/edgar/data/773840/000077384026000124/hon-20260630.htm
-- TECK RESOURCES LTD (TCKRF, TECK) 9 hits, 40-F filed 2026-02-19 [not checked yet]
+- TECK RESOURCES LTD (TCKRF, TECK) 9 hits, 40-F filed 2026-02-19 [supplies inputs or tools]
+  Checked: molybdenum concentrate (by-product of copper mining)
   > We also produce lead, silver, molybdenum and various specialty and other metals, chemicals and fertilizers.
   https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx993mda.htm
-- BWX Technologies, Inc. (BWXT) 8 hits, 10-K filed 2026-02-23 [not checked yet]
-  > The medical isotope business will be the platform from which we plan to launch our Molybdenum-99 product line and a number of future radioisotope-based imaging, diagnostic and therapeutic products.
-  https://www.sec.gov/Archives/edgar/data/1486957/000148695726000007/bwxt-20251231.htm
-- Huadi International Group Co., Ltd. (HUDI) 8 hits, 20-F filed 2026-01-30 [not checked yet]
+- Huadi International Group Co., Ltd. (HUDI) 8 hits, 20-F filed 2026-01-30 [buys it]
   > Stainless steel has more than 150 grades with varying chromium and molybdenum contents to suit the environment the alloy must endure, and this diversity offers extensive applications in various industries.
   https://www.sec.gov/Archives/edgar/data/1791725/000121390026010177/ea0274248-20f_huadiinter.htm
-- LEGGETT & PLATT INC (LEG) 8 hits, 10-K filed 2026-02-26 [not checked yet]
+- LEGGETT & PLATT INC (LEG) 8 hits, 10-K filed 2026-02-26 [only mentions it]
   > In addition, China has implemented export restrictions on several critical minerals, including rare earth elements like dysprosium, terbium, and samarium, as well as tungsten, tellurium, bismuth, indium, and molybdenum.
   https://www.sec.gov/Archives/edgar/data/58492/000005849226000107/leg-20251231.htm
-- BHP Group Ltd (BHP, BHPLF) 6 hits, 20-F filed 2026-08-18 [not checked yet]
+- BHP Group Ltd (BHP, BHPLF) 6 hits, 20-F filed 2026-08-18 [supplies inputs or tools]
+  Checked: molybdenum as a by-product of copper mining (raw material)
   > Spence produces copper cathodes and copper concentrate, with by-products including gold, silver and molybdenum.
   https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [not checked yet]
+- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [only mentions it]
   > As leading semiconductor manufacturers implement molybdenum into advanced nodes, Entegris is uniquely positioned to support this transition and to solve challenges associated with integrating a new material through our expertise and solutions in precursors, deposition, etch, CMP consumables and contamination control.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
-- Largo Inc. (LGO) 6 hits, 40-F filed 2026-04-01 [not checked yet]
+- Largo Inc. (LGO) 6 hits, 40-F filed 2026-04-01 [only mentions it]
   > (3) Holds a 100% interest in the tungsten-molybdenum Northern Dancer Project in the Yukon, Canada.
   https://www.sec.gov/Archives/edgar/data/1400438/000106299326001778/exhibit99-1.htm
-- MP Materials Corp. / DE (MP) 6 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Molybdenum Corporation of America began REE mining operations at Mountain Pass in 1952.
-  https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
 
 Buyers (they say they purchase it): TXNM ENERGY INC (TXNM); Wheaton Precious Metals Corp. (WPM); SKYWORKS SOLUTIONS, INC. (SWKS); Linear Minerals Corp (LINMF); AMARC RESOURCES LTD (AXREF); EMX Royalty Corp (EMX); NEWMONT Corp /DE/ (NEM, NEMCL); Osisko Development Corp. (OGG, OGGWZ, OSDVF)
 
@@ -1822,10 +1679,10 @@ No suppliers found.
 
 Needed for new capacity; makers not identified
 
-- NEWMARKET CORP (NEU) 4 hits, 10-K filed 2026-02-12 [not checked yet]
+- NEWMARKET CORP (NEU) 4 hits, 10-K filed 2026-02-12 [buys it]
   > Graphite is utilized in the fabrication of the electrolytic cells used in the manufacturing process of perchlorates and is replaced on a periodic basis.
   https://www.sec.gov/Archives/edgar/data/1282637/000128263726000005/neu-20251231.htm
-- SOUTHERN COPPER CORP/ (SCCO) 3 hits, 10-K filed 2026-02-27 [not checked yet]
+- SOUTHERN COPPER CORP/ (SCCO) 3 hits, 10-K filed 2026-02-27 [buys it]
   > The precious metal refinery plant has a hydrometallurgical stage and a pyrometallurgical stage, in addition to a steam dryer, Dore casting system, Kaldo furnace, 20 electrolytic cells in the silver refinery, one induction furnace for fine silver, one silver ingot casting system and two reactors for obtaining fine gold.
   https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm
 
@@ -1833,15 +1690,8 @@ Needed for new capacity; makers not identified
 
 Core wear parts of every pump; unverified
 
-- DPC Holdings PLC (DPC) 2 hits, 10-Q filed 2026-11-12 [not checked yet]
-  > The segment manufactures complex, highly engineered precision cast components and superalloys which are primarily used in the IGT end market with some elements of Aerospace.
-  https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm
-- LIQUIDMETAL TECHNOLOGIES INC (LQMT) 2 hits, 10-K/A filed 2024-11-21 [not checked yet]
-  > 10.4 Common Stock Purchase Warrant, dated June 1, 2012, issued to Visser Precision Cast, LLC.
-  https://www.sec.gov/Archives/edgar/data/1141240/000143774924035959/lqmt20231231_10ka.htm
-- META MATERIALS INC. (MMATQ) 1 hits, 10-K filed 2024-03-28 [not checked yet]
-  > Additionally, our ARfusion ® technology (acquired in 2021 from Swiss company Interglass Technology) combines precision cast lens fabrication tools with functional metamaterials and volume holograms, to provide AR wearable developers with a platform for seamlessly integrating smart technologies into thin lightweight prescription glasses.
-  https://www.sec.gov/Archives/edgar/data/1431959/000095017024038010/mmat-20231231.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP)
 
@@ -1849,7 +1699,7 @@ Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP)
 
 Needed to scale screw/Roots rotor output; makers not researched
 
-- Rocket Lab USA, Inc. (RKLB) 3 hits, 10-K filed 2026-02-26 [not checked yet]
+- Rocket Lab USA, Inc. (RKLB) 3 hits, 10-K filed 2026-02-26 [buys it]
   > These capabilities include computer numerically controlled machining stations, balancing machines and 3D printers and related expertise.
   https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm
 
@@ -1866,73 +1716,59 @@ Buyers (they say they purchase it): TMC the metals Co Inc. (TMC)
 
 GE prints fuel nozzles; machine makers (Colibrium Additive, GE-owned; EOS private) not researched.
 
-- Velo3D, Inc. (VELO) 15 hits, 10-Q filed 2026-11-10 [not checked yet]
+- Velo3D, Inc. (VELO) 15 hits, 10-Q filed 2026-11-10 [makes it]
+  Checked: metal powder-bed additive manufacturing systems
   > The Company designs and manufactures metal additive manufacturing systems (“3D Printers”), which it sells or leases to customers, and provides parts production services through its Rapid Production Solutions (“RPS”) business.
   https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-20260930.htm
-- UNITED THERAPEUTICS Corp (UTHR) 11 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > The lung scaffold used in the ULung is printed using 3D printers being developed in collaboration with 3D Systems, Inc.
-  https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [not checked yet]
+- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [supplies inputs or tools]
+  Checked: blue laser light engines for metal additive manufacturing
   > The 3D printing portion is included in our calculation of SAM given our intent to penetrate this market with blue-laser based 3D printers.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
-- 3D SYSTEMS CORP (DDD) 6 hits, 10-K filed 2026-03-09 [not checked yet]
+- 3D SYSTEMS CORP (DDD) 6 hits, 10-K filed 2026-03-09 [makes it]
+  Checked: 3D printers for plastics and metals (metal powder-bed printers)
   > We provide comprehensive 3D printing and digital manufacturing solutions, including 3D printers for plastics and metals, materials, software, and services, including maintenance, advanced manufacturing and applications engineering.
   https://www.sec.gov/Archives/edgar/data/910638/000162828026015997/ddd-20251231.htm
-- Boxlight Corp (BOXL) 6 hits, 10-K filed 2026-04-15 [not checked yet]
-  > Boxlight’s brands were also awarded eight product and innovation awards at the ISTELive 2024 conference for UNITY, Robo E4 and E4 Pro 3D printers, Xploris, Clevertouch Impact Lux, Clevertouch Impact Max, MimioPro 4, MimioWall, and MimioDS Series.
-  https://www.sec.gov/Archives/edgar/data/1624512/000162828026025273/boxl-20251231.htm
-- KAMADA LTD (KMDA) 6 hits, 20-F filed 2026-03-11 [not checked yet]
-  > (NASDAQ: SSYS), a developer and manufacturer of 3D printers and additive solutions, from January 2017 to February 2022.
-  https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm
-- MATERIALISE NV (MTLS) 6 hits, 20-F filed 2026-04-23 [not checked yet] [weak match]
+- MATERIALISE NV (MTLS) 6 hits, 20-F filed 2026-04-23 [only mentions it]
   > MATERIALISE NV_December 31, 2025 0001091223 FY International Financial Reporting Standards P30D P1Y 3968000 M5 false 0001091223 2025-11-14 0001091223 ifrs-full:MachineryMember ifrs-full:TopOfRangeMember 2025-01-01 2025-12-31 0001091223 ifrs-full:MachineryMember ifrs-full:BottomOfRangeMember 2025-01-01 2025-12-31 0001091223 ifrs-full:LandAndBuildingsMember ifrs-full:TopOfRangeMember 2025-01-01 2025-12-31 0001091223 ifrs-full:LandAndBuildingsMember ifrs-full:BottomOfRangeMember 2025-01-01 2025-12-31 0001091223 mtls:MaterialiseNvMember 2025-12-31 0001091223 mtls:MaterialiseNvMember 2024-12-31 000...
   https://www.sec.gov/Archives/edgar/data/1091223/000110465926047671/mtls-20251231x20f.htm
-- STRATASYS LTD. (SSYS) 6 hits, 20-F filed 2026-03-05 [not checked yet]
+- STRATASYS LTD. (SSYS) 6 hits, 20-F filed 2026-03-05 [only mentions it]
   > • As our patents expire, additional competitors using our technology could enter the market, which could offer competitive printers and consumables, require us to reduce our prices for our products and result in lost sales.
   https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm
-- Markforged Holding Corp (MKFG, MKFG-WT) 5 hits, 10-K filed 2025-03-28 [not checked yet]
+- Markforged Holding Corp (MKFG, MKFG-WT) 5 hits, 10-K filed 2025-03-28 [makes it]
+  Checked: metal and composite 3D printers with metal materials (FFF and binder-jet, not strictly laser powder-bed)
   > The Digital Forge combines precise and reliable 3D printers, proprietary metal and composite materials and cloud-based software to empower manufacturers to bring industrial production to the point of need on the factory floor.
   https://www.sec.gov/Archives/edgar/data/1816613/000095017025046869/mkfg-20241231.htm
-- Nano Dimension Ltd. (NNDM) 5 hits, 10-K filed 2026-03-31 [not checked yet]
+- Nano Dimension Ltd. (NNDM) 5 hits, 10-K filed 2026-03-31 [makes it]
+  Checked: metal and composite 3D printers, through its Markforged subsidiary
   > Markforged designs, produces and markets cloud-based software products and hardware products, including precise and reliable 3D printers connected to its software enabled platform The Digital Forge, proprietary metal and composite materials to bring industrial production to the point of need on the factory floor.
   https://www.sec.gov/Archives/edgar/data/1643303/000119312526134641/nndm-20251231.htm
-- SILICOM LTD. (SILC) 5 hits, 20-F filed 2026-04-28 [not checked yet]
-  > 3D Systems provides comprehensive 3D products and services, including 3D printers, print materials, on-demand manufacturing services and digital design and manufacturing tools.
-  https://www.sec.gov/Archives/edgar/data/916793/000117891326002258/zk2635063.htm
-- Sidus Space Inc. (SIDU) 5 hits, 10-Q filed 2025-11-14 [not checked yet]
+- Sidus Space Inc. (SIDU) 5 hits, 10-Q filed 2025-11-14 [buys it]
   > Our 3D printers enable us to provide rapid manufacturing with industrial micron-level laser scanning accuracy and 50 µm repeatability.
   https://www.sec.gov/Archives/edgar/data/1879726/000149315225023543/form10-q.htm
-- Desktop Metal, Inc. (DM) 4 hits, 10-Q filed 2024-10-31 [not checked yet]
+- Desktop Metal, Inc. (DM) 4 hits, 10-Q filed 2024-10-31 [makes it]
+  Checked: metal additive manufacturing printers (binder jet, a powder-bed process) and materials
   > Across printers, parts, and materials, we intend to continue investing to advance our current technology portfolio and develop new technologies that allow us to serve a broader customer base and reach new verticals, thereby expanding our addressable market and driving adoption of Additive Manufacturing 2.0 .
   https://www.sec.gov/Archives/edgar/data/1754820/000155837024013999/dm-20240930x10q.htm
-- Northann Corp. (NCL) 3 hits, 10-K filed 2026-04-14 [not checked yet]
-  > 3D Printing Technology 3D printers work similarly to traditional printers.
-  https://www.sec.gov/Archives/edgar/data/1923780/000157587226000245/ncl120_10k.htm
-- Oddity Tech Ltd (ODD) 3 hits, 20-F filed 2026-03-17 [not checked yet]
-  > Payorski also served as the chief financial officer of Stratasys Ltd., a developer and manufacturer of 3D printers and additive solutions, from January 2017 to February 2022.
-  https://www.sec.gov/Archives/edgar/data/1907085/000110465926029490/odd-20251231x20f.htm
 
 Buyers (they say they purchase it): Blackwell 3D Construction Corp. (BDCC); KULR Technology Group, Inc. (KULR)
 
 ## 5-axis and linear-friction/milling and electrochemical machining equipment for blisks
 
-- HURCO COMPANIES INC (HURC) 11 hits, 10-Q filed 2026-09-04 [not checked yet]
+- HURCO COMPANIES INC (HURC) 11 hits, 10-Q filed 2026-09-04 [makes it]
+  Checked: 5-axis machining centers (machine tools, not blisk-specific)
   > For our 5-axis machines that we install, we estimate the fair value of the installation performance obligation and recognize that installation revenue on a prorata basis over the period of the installation process.
   https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/hurc-20260731x10q.htm
-- Ferrari N.V. (RACE) 6 hits, 20-F filed 2026-02-19 [not checked yet]
+- Ferrari N.V. (RACE) 6 hits, 20-F filed 2026-02-19 [buys it]
   > It operates a modeling studio fully equipped with 5-axis milling machines with the capacity to develop various full-scale models (interior and exterior) in parallel.
   https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm
-- Spirit AeroSystems Holdings, Inc. (SPR) 4 hits, 10-K filed 2025-02-28 [not checked yet] [weak match]
+- Spirit AeroSystems Holdings, Inc. (SPR) 4 hits, 10-K filed 2025-02-28 [buys it]
   > These capabilities are utilized for both internal and external sourcing and include the following: 6 Table of Contents Fabrication Description Machine Fabrication 5-axis machining capabilities: high-speed aluminum fabrication up to 23 feet, seat track machining, and extensive hard metal capabilities 3- and 4-axis machining capabilities: range of hard metal capabilities, multi-spindle machines, and manufactured parts Sheet Metal Fabrication Includes stretch and hydro forming, roll, hammer, profiling, gauge reduction of extrusions and aluminum heat treat, as well as subassemblies Chemical Proces...
   https://www.sec.gov/Archives/edgar/data/1364885/000162828025009088/spr-20241231.htm
-- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [not checked yet] [weak match]
+- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [buys it]
   https://www.sec.gov/Archives/edgar/data/933972/000165495426003094/scwo_10k.htm
-- BUTLER NATIONAL CORP (BUKS) 1 hits, 10-Q filed 2026-03-12 [not checked yet]
+- BUTLER NATIONAL CORP (BUKS) 1 hits, 10-Q filed 2026-03-12 [buys it]
   > We have also purchased machining equipment to expand our internal parts fabrication productivity, including a new 5-axis machine expected to arrive prior to April 30, 2026.
   https://www.sec.gov/Archives/edgar/data/15847/000001584726000003/buks-20260131.htm
-- Telesis Bio Inc. (TBIO) 1 hits, 10-K filed 2024-03-29 [not checked yet] [weak match]
-  > Key features of the BioXp systems include: ▪ a high precision patented thermalcycler for precise control of thermal cycling parameters; ▪ a high precision fluid handling system for accurate transfer and mixing of reagents; ▪ a high reliability 5-axis motion control system for accurate positioning; ▪ an integrated camera system for confirmation of proper loading and reading barcodes on the components of BioXp kits; ▪ a touchscreen interface and integrated computer processor, which allows for simple, intuitive operation; ▪ internet connectivity enabling custom scripts to be loaded for each custo...
-  https://www.sec.gov/Archives/edgar/data/1850079/000095017024038389/tbio-20231231.htm
 
 Buyers (they say they purchase it): Twin Vee PowerCats, Co. (VEEE); Babcock & Wilcox Enterprises, Inc. (BW, BW-PA)
 
@@ -1940,57 +1776,47 @@ Buyers (they say they purchase it): Twin Vee PowerCats, Co. (VEEE); Babcock & Wi
 
 FADEC computers need extended-temperature, long-lifecycle chips
 
-- ONE STOP SYSTEMS, INC. (OSS) 2 hits, 10-K filed 2024-03-21 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1394056/000095017024034668/oss-20231231.htm
+No suppliers found.
+
 
 ## Precision-ground pump and servo-valve parts (hardened steel, bearings, tungsten carbide)
 
 Micron-tolerance parts drive yield
 
-- KENNAMETAL INC (KMT) 12 hits, 10-Q filed 2026-11-04 [not checked yet]
+- KENNAMETAL INC (KMT) 12 hits, 10-Q filed 2026-11-04 [supplies inputs or tools]
+  Checked: engineered tungsten carbide components and metallurgical powders
   > INFRASTRUCTURE Our Infrastructure segment produces engineered tungsten carbide and ceramic components, earth-cutting tools, and advanced metallurgical powders, primarily for the Aerospace & Defense, Energy, Earthworks and General Engineering end markets.
   https://www.sec.gov/Archives/edgar/data/55242/000162828026069995/kmt-20260930.htm
-- GRACO INC (GGG) 6 hits, 10-K filed 2026-02-17 [not checked yet]
+- GRACO INC (GGG) 6 hits, 10-K filed 2026-02-17 [buys it]
   > Raw Materials The primary materials and components in our products are steel of various alloys, sizes and hardness; specialty stainless steel and aluminum bar stock, tubing and castings; tungsten carbide; electric and gas motors; injection molded plastics; sheet metal; forgings; powdered metal; hoses; electronic components and high-performance plastics, such as polytetrafluoroethylene ("PTFE").
   https://www.sec.gov/Archives/edgar/data/42888/000004288826000081/ggg-20251226.htm
-- NCS Multistage Holdings, Inc. (NCSM) 4 hits, 10-K filed 2026-03-05 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1692427/000143774926007065/ncsm20251231_10k.htm
-- Baker Hughes Co (BKR) 3 hits, 10-K filed 2026-02-05 [not checked yet]
+- Baker Hughes Co (BKR) 3 hits, 10-K filed 2026-02-05 [buys it]
   > The principal raw materials we use include steel alloys, chromium, nickel, titanium, barite, beryllium, copper, lead, tungsten carbide, synthetic and natural diamonds, gels, sand and other proppants, printed circuit boards and other electronic components, and hydrocarbon-based chemical feed stocks.
   https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm
-- LIVE VENTURES Inc (LIVE) 3 hits, 10-K filed 2025-12-17 [not checked yet] [weak match]
+- LIVE VENTURES Inc (LIVE) 3 hits, 10-K filed 2025-12-17 [unclear]
   > Kinetic manufactures and sells steel perforation blades and tungsten carbide anvils for paper or tissue-converting machinery, fly knives for napkin folding machinery, cut-off blades for diaper machinery, wrapper knives for tissue, film, and foil wrapping machines, chopper blades used in tissue, towel, and printing machinery, and tube and core cutter blades, core saws, slitters, slitter anvils, sheeted knives, pulp cutters, guillotine blades, roll splitter blades to the tissue/paper industry. Kinetic also manufactures profile knives, shear blades, scrap choppers, and side trimmers for the steel...
   https://www.sec.gov/Archives/edgar/data/1045742/000162828025057711/live-20250930.htm
-- NOV Inc. (NOV) 3 hits, 10-K filed 2026-02-12 [not checked yet]
+- NOV Inc. (NOV) 3 hits, 10-K filed 2026-02-12 [buys it]
   > The cutting element is steel teeth, tungsten carbide buttons, industrial diamonds, or polycrystalline diamonds (“PDCs”).
   https://www.sec.gov/Archives/edgar/data/1021860/000119312526048350/nov-20251231.htm
-- ALBEMARLE CORP (ALB, ALB-PA) 1 hits, 10-K filed 2026-02-11 [not checked yet]
-  > Historically, ferrous steel bowls were utilized, but recently the procedure has been updated to utilize nonferrous tungsten carbide grinding media to reduce the likelihood of iron contamination.
-  https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/ex961greenbushes2025trs.htm
-- Elmet Group Co. (ELMT) 1 hits, 10-Q filed 2026-11-09 [not checked yet] [weak match]
+- Elmet Group Co. (ELMT) 1 hits, 10-Q filed 2026-11-09 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm
 
 ## Samarium-cobalt magnets for torque motors and resolvers
 
 Servo valve torque motors
 
-- REALLOYS INC. (ALOY) 1 hits, 10-Q filed 2026-05-20 [not checked yet] [weak match]
+- REALLOYS INC. (ALOY) 1 hits, 10-Q filed 2026-05-20 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026036966/aloy-20260331.htm
 
 ## Precision grinding, honing and lapping machines and coordinate measuring machines
 
 Needed to expand servo valve and pump part production
 
-- 3M CO (MMM) 2 hits, 10-Q filed 2026-10-20 [not checked yet]
+- 3M CO (MMM) 2 hits, 10-Q filed 2026-10-20 [only mentions it]
   > Divestitures: In the second quarter of 2026, 3M completed the sale of its precision grinding and finishing business, formerly within the Safety and Industrial business.
   https://www.sec.gov/Archives/edgar/data/66740/000006674026000311/mmm-20260930.htm
-- AVIENT CORP (AVNT) 2 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
-  > Business Director, from March 2017 to May 2018; Regional Business Leader, Precision Grinding & Finishing, from January 2016 to March 2017; Global Business Leader, from February 2014 to December 2015; Global Business manager, from September 2012 to February 2014; Global Market Development Manager, from February 2011 to August 2012; Global Marketing Manager, from July 2010 to January 2011; Marketing Supervisor, from December 2008 to June 2010; and other positions beginning in November 2002 including Lean Six Sigma Black Belt. 15 AVIENT CORPORATION Woon Keat Moh : Senior Vice President and Presid...
-  https://www.sec.gov/Archives/edgar/data/1122976/000112297626000039/avnt-20251231.htm
-- Semilux International Ltd. (SELX) 2 hits, 20-F filed 2025-11-10 [not checked yet]
-  > Grinding: This initial phase of the manufacturing process involves precision grinding of raw materials.
-  https://www.sec.gov/Archives/edgar/data/1990950/000121390025108334/ea0262667-20f_semilux.htm
-- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [not checked yet]
+- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [buys it]
   > Our finishing capabilities include precision grinding, slicing, wire electrical discharge machining (“EDM”), and surface treatment including nickel, zinc, and epoxy coating lines.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 
@@ -1998,24 +1824,13 @@ Needed to expand servo valve and pump part production
 
 Acceptance testing
 
-- Allison Transmission Holdings Inc (ALSN) 6 hits, 10-K filed 2026-02-24 [not checked yet] [weak match]
-  > 10-K 456 0001411207 false FY http://fasb.org/us-gaap/2025#ImpairmentOfLongLivedAssetsHeldForUse P1Y P1Y P1Y P1Y P2Y http://fasb.org/us-gaap/2025#Assets http://fasb.org/us-gaap/2025#Assets http://fasb.org/us-gaap/2025#SecuredOvernightFinancingRateSofrOvernightIndexSwapRateMember http://fasb.org/us-gaap/2025#Assets http://fasb.org/us-gaap/2025#Assets http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiab...
-  https://www.sec.gov/Archives/edgar/data/1411207/000119312526065627/alsn-20251231.htm
-- INTEST CORP (INTT) 4 hits, 10-K filed 2025-03-13 [not checked yet]
+- INTEST CORP (INTT) 4 hits, 10-K filed 2025-03-13 [supplies inputs or tools]
+  Checked: thermal test chambers and temperature forcing systems (environmental test equipment)
   > Our acquisition strategy focuses on adding to our current solutions by expanding capabilities within our three divisions, such as broadening our induction heating frequencies, adding additional environmental test and process solutions such as vibration and humidity, or bringing a larger customer base for our automated test solutions that can expand our geographic presence.
   https://www.sec.gov/Archives/edgar/data/1036262/000143774925007520/intt20241231_10k.htm
-- ESPEY MFG & ELECTRONICS CORP (ESP) 3 hits, 10-K filed 2026-09-23 [not checked yet]
+- ESPEY MFG & ELECTRONICS CORP (ESP) 3 hits, 10-K filed 2026-09-23 [unclear]
   > Espey services include design and development to specification, build to specifications provided by the customer “build to print”, design services, design studies, environmental testing services, metal fabrication, painting services, and development of automatic testing equipment.
   https://www.sec.gov/Archives/edgar/data/33533/000117494726000891/esp-20260630.htm
-- AirJoule Technologies Corp. (AIRJ, AIRJW) 2 hits, 10-K filed 2026-03-31 [not checked yet]
-  > Our AirJoule JV operates a 45,000 square-foot manufacturing and testing facility in Newark, Delaware, which supports productization, assembly, quality assurance, environmental testing and performance validation of AirJoule products.
-  https://www.sec.gov/Archives/edgar/data/1855474/000119312526133335/airj-20251231.htm
-- Nova Minerals Ltd (NVA, NVA-WT) 1 hits, 20-F filed 2025-09-19 [not checked yet] [weak match]
-  > grants for antimony ● Assay results from the current drill program ● Assay results from the surface exploration programs currently underway ● Mine and infrastructure permitting ● Technical project studies ● Resource update, gold and antimony ● Feasibility Study ● Metallurgical test work ongoing ● Environmental test work ongoing ● West Susitna access road updates - 73 - Recent Developments July 2025 Public Offering On July 16, 2025, we consummated an underwritten public offering of 1,200,000 ADSs, with an ADS-to-ordinary-share ratio of 1 to 60 representing 72,000,000 ordinary shares, at a price...
-  https://www.sec.gov/Archives/edgar/data/1852551/000149315225014226/form20-f.htm
-- Sigma Lithium Corp (SGML) 1 hits, 40-F filed 2025-03-31 [not checked yet]
-  > Stage 1 test work was conducted on variability samples, and included feed characterisation, grindability, ore sorting, heavy liquid separation, bulk test work including reflux, further dense media separation and environmental testing.
-  https://www.sec.gov/Archives/edgar/data/1848309/000117184325001837/ex_796089.htm
 
 Buyers (they say they purchase it): Distribution Solutions Group, Inc. (DSGR); NEW PACIFIC METALS CORP (NEWP); CEMENTOS PACASMAYO SAA (CPAC); VISTA GOLD CORP (VGZ)
 
@@ -2030,99 +1845,26 @@ No suppliers found.
 
 Avio runs about 50 for TiAl blades
 
-- NEXGEL, INC. (NXGL, NXGLW) 14 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > (“NexGel” or the “Company”) manufactures high water content, electron beam cross-linked, aqueous polymer hydrogels, or gels, used for wound care, medical diagnostics, transdermal drug delivery and cosmetics.
-  https://www.sec.gov/Archives/edgar/data/1468929/000149315226051902/form10-q.htm
-- TECHPRECISION CORP (TPCS) 14 hits, 10-Q filed 2026-12-03 [not checked yet]
+- TECHPRECISION CORP (TPCS) 14 hits, 10-Q filed 2026-12-03 [buys it]
   > In addition, Stadco features a large electron beam welding cell, and two NonDestructive Testing work cells, a unique mission-critical technology set.
   https://www.sec.gov/Archives/edgar/data/1328792/000110465926134346/tpcs-20260930x10q.htm
-- MAGNA INTERNATIONAL INC (MGA) 12 hits, 40-F filed 2026-03-27 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/749098/000119312526128771/d20215dex9911.pdf
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [not checked yet]
+- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [only mentions it]
   > Lasers are the preferable option for the energy source because alternative methods, such as an electron beam, require the build volume to be in a vacuum.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
-- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [not checked yet]
-  > Wafer Fabrication Process begins with the generation of a photomask through the definition of the circuit design pattern on a photographic negative, known as a mask, by an electron beam or laser beam writer.
-  https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [not checked yet]
-  > E-beam metrology and inspection (HMI) Our HMI e-beam systems use an electron beam to locate and analyze individual chip defects – errors that would affect the chip’s performance – among millions of printed patterns.
-  https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
-- INTEL CORP (INTC) 6 hits, 10-K filed 2026-01-23 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm
-- MATERIALISE NV (MTLS) 6 hits, 20-F filed 2026-04-23 [not checked yet]
+- MATERIALISE NV (MTLS) 6 hits, 20-F filed 2026-04-23 [only mentions it]
   > research projects to understand and develop cutting-edge software tools for industrially relevant additive manufacturing technologies (powder bed fusion for plastics (laser sintering) and metal (laser melting and electron beam), stereolithography, FDM (also known as Filament Fusion), binder jetting power bed fusion, DLP-based printing and inkjet based technologies); 3.
   https://www.sec.gov/Archives/edgar/data/1091223/000110465926047671/mtls-20251231x20f.htm
-- PHOTRONICS INC (PLAB) 6 hits, 10-K filed 2025-12-17 [not checked yet]
-  > We support customers across the full spectrum of IC Production by manufacturing photomasks using electron beam or optical (laser-based) lithography systems.
-  https://www.sec.gov/Archives/edgar/data/810136/000114036125045801/ef20057458_10k.htm
-- Sotera Health Co (SHC) 6 hits, 10-K filed 2026-02-24 [not checked yet]
-  > We provide gamma irradiation services at 23 of our facilities, EO processing services at 17 of our facilities and electron beam (“E-beam”) irradiation services at eight of our facilities.
-  https://www.sec.gov/Archives/edgar/data/1822479/000182247926000015/shc-20251231.htm
-- VIVOS INC (RDGL) 6 hits, 10-Q filed 2026-11-12 [not checked yet]
-  > 63/873,014) was filed for sterile thermogels using electron beam sterilization, enhancing manufacturing processes for the hydrogel component.
-  https://www.sec.gov/Archives/edgar/data/1449349/000149315226051418/form10-q.htm
-- ATI INC (ATI) 5 hits, 10-K filed 2026-02-20 [not checked yet]
-  > Domestic melting operations are located in Monroe and Bakers, NC, and Richland, WA (vacuum induction melting, vacuum arc re-melt, electro-slag re-melt, plasma melting, electron beam melting).
-  https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm
-- BRUKER CORP (BRKR, BRKRP) 4 hits, 10-K filed 2026-02-27 [not checked yet] [weak match]
-  > 10-K 0001109354 FY false P3Y P7Y P11Y P15Y http://bruker.com/20251231#BusinessCombinationBargainPurchaseAdjustmentGainLoss http://bruker.com/20251231#InvestmentInBusinessesMember http://fasb.org/srt/2025#ChiefExecutiveOfficerMember http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/2025#CostOfRevenue http://fasb.org/us-gaap/...
-  https://www.sec.gov/Archives/edgar/data/1109354/000119312526082523/brkr-20251231.htm
-- BENCHMARK ELECTRONICS INC (BHE) 3 hits, 10-K filed 2026-02-24 [not checked yet] [weak match]
+- BENCHMARK ELECTRONICS INC (BHE) 3 hits, 10-K filed 2026-02-24 [buys it]
   > 4 The processes supporting these include: ▪ Complex small / medium / large precision machining; ▪ Advanced metal joining, including vacuum chamber welding, electron beam welding, and brazing; ▪ Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments; ▪ Complex clean room assembly and functional testing; ▪ Integration of major electromechanical assemblies; ▪ Large precision and industrial frame fabrication, welding, grinding, bead blasting, and powder coating; and ▪ Sheet metal forming, powder coating, and painting. Our Global Network Our operati...
   https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm
-- China SXT Pharmaceuticals, Inc. (SXTC) 3 hits, 20-F filed 2026-07-01 [not checked yet]
-  > In 2017, our R&D team found that electron beam (“e-beam”) processing could break down certain medicinal plant cells to create additional paths for components in the cells to be extracted into aqueous solution more easily.
-  https://www.sec.gov/Archives/edgar/data/1723980/000121390026074310/ea0295524-20f_chinasxt.htm
 
 Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); CITIUS ONCOLOGY, INC. (CTOR); Medicus Pharma Ltd. (MDCX, MDCXW); StandardAero, Inc. (SARO)
 
 ## Five-axis blisk milling, ECM and inspection equipment
 
-- COHU INC (COHU) 15 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > As a result, we report in one segment, Semiconductor Test and Inspection Equipment (“Semiconductor Test & Inspection”).
-  https://www.sec.gov/Archives/edgar/data/21535/000143774926033843/cohu20260926_10q.htm
-- Meihua International Medical Technologies Co., Ltd. (MHUAF) 8 hits, 20-F/A filed 2026-12-02 [not checked yet] [weak match]
-  > mhua-20251231 19998000000 http://fasb.org/srt/2025#PresidentMember NONE 0001835615 FY true 0001835615 mhua:RepaymentsOnBankBorrowingsMember 2008-01-01 2008-12-31 0001835615 mhua:JiangsuYadaMember mhua:AgriculturalBankOfChinaMember mhua:RepaymentsOnBankBorrowingsMember 2008-01-01 2008-12-31 0001835615 mhua:JiangsuYadaMember mhua:AgriculturalBankOfChinaMember mhua:RepaymentsOnBankBorrowingsMember 2008-12-31 0001835615 mhua:YangzhouHuadaMember mhua:ChinaZheShangBankMember mhua:RepaymentsOnBankBorrowingsMember 2008-01-01 2008-12-31 0001835615 mhua:YangzhouHuadaMember mhua:ChinaZheShangBankMember m...
-  https://www.sec.gov/Archives/edgar/data/1835615/000121390026125836/ea0306349-20fa1_meihua.htm
-- ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [not checked yet]
-  > (“MACHVISION”) Engaged in the manufacturing and trading of non-contact optical inspection equipment R.O.C.
-  https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [not checked yet]
-  > Third parties, including one of our competitors in the field of semiconductor wafer inspection equipment, previously asserted claims, and may assert additional claims in the future, that we have infringed their patents or intellectual property rights.
-  https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm
-- DIODES INC /DEL/ (DIOD) 6 hits, 10-K filed 2026-02-10 [not checked yet] [weak match]
-  > 10-K false FY 0000029002 DIODES INC /DEL/ One May 31, 2028 http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#AccruedLiabilitiesAndOtherLiabilities http://fasb.org/us-gaap/...
-  https://www.sec.gov/Archives/edgar/data/29002/000119312526044918/diod-20251231.htm
-- Hongli Group Inc. (HLP) 6 hits, 20-F filed 2026-05-13 [not checked yet]
+- Hongli Group Inc. (HLP) 6 hits, 20-F filed 2026-05-13 [buys it]
   > The PRC operating entities currently have 11 lines of CRF production lines, 3 units of laser welding coupled with inspection equipment, 3 units for high frequency welding coupled with inspection equipment, 5 units for welding robots, 5 units for 3D laser cutting machines, 3 units for 3D CNC bending machines, a hydraulic press, 2 units of CNC machining and 2D laser cutting machines.
   https://www.sec.gov/Archives/edgar/data/1855557/000121390026055737/ea0289800-20f_hongli.htm
-- KOPIN CORP (KOPN) 6 hits, 10-K filed 2026-04-13 [not checked yet]
-  > LCOS displays, manufactured by Kopin Europe Limited (“KEL”) in Scotland, are reflective and used in 3D optical inspection equipment, offering high-speed, high-density imaging capabilities.
-  https://www.sec.gov/Archives/edgar/data/771266/000149315226016338/form10-k.htm
-- Kimball Electronics, Inc. (KE) 6 hits, 10-Q filed 2025-05-07 [not checked yet]
-  > Our revenue from contracts with customers is generated primarily from manufacturing services provided for the production of electronic assemblies, components, medical devices, medical disposables, precision molded plastics, and automation, test, and inspection equipment built to customer’s specifications.
-  https://www.sec.gov/Archives/edgar/data/1606757/000160675725000016/ke-20250331.htm
-- OSI SYSTEMS INC (OSIS) 6 hits, 10-K filed 2026-08-21 [not checked yet]
-  > The international market for non-intrusive inspection equipment and related services also continues to expand as nations procure and operate equipment to meet their own security objectives and address evolving threats, including bolstering security operations at their own borders, transportation networks, critical infrastructure facilities, and other venues.
-  https://www.sec.gov/Archives/edgar/data/1039065/000110465926099752/osis-20260630x10k.htm
-- PHOTRONICS INC (PLAB) 6 hits, 10-K filed 2025-12-17 [not checked yet]
-  > These equipment manufacturers usually require lead times of twelve months or longer between the order date and the delivery of certain photomask imaging and inspection equipment.
-  https://www.sec.gov/Archives/edgar/data/810136/000114036125045801/ef20057458_10k.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [not checked yet]
-  > In the front-end process, we use steppers, scanners, tracking equipment, strippers, chemo-mechanical polishing equipment, cleaners, inspection equipment, etchers, physical and chemical vapor-deposition equipment, implanters, furnaces, testers, probers and other specialized equipment.
-  https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
-- Stevanato Group S.p.A. (STVN) 6 hits, 20-F filed 2026-03-04 [not checked yet]
-  > • Pharmaceutical Visual Inspection Equipment : we provide pharmaceutical visual inspection manufacturing lines for ampoules, vials, cartridges, syringes or bottles, filled with clear or opaque liquids, emulsions, viscous gels, lyophilized products and other difficult-to-inspect solutions.
-  https://www.sec.gov/Archives/edgar/data/1849853/000119312526091540/stvn-20251231.htm
-- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF) 6 hits, 20-F filed 2026-04-16 [not checked yet]
-  > The principal pieces of equipment used by us to manufacture semiconductors are scanners, cleaners and track equipment, inspection equipment, etchers, furnaces, wet stations, strippers, implanters, sputterers, chemical vapor deposition (“CVD”) equipment, chemical mechanism polish (“CMP”) equipment, testers and probers.
-  https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
-- TENARIS SA (TNRSF, TS) 6 hits, 20-F filed 2026-03-31 [not checked yet] [weak match]
-  > ts-20251231.htm 5 0 Tenaris applies the exception regarding the recognition and disclosure of deferred tax assets and liabilities related to Pillar Two income taxes 0 0 LU LU TS TS FY 2025 false 0001190723 --12-31 true true true true true true false Tenaris SA 0001190723 2025-01-01 2025-12-31 0001190723 2024-01-01 2024-12-31 0001190723 2023-01-01 2023-12-31 0001190723 ts:AmericanDepositarySharesMember 2025-01-01 2025-12-31 0001190723 ts:AmericanDepositarySharesMember 2024-01-01 2024-12-31 0001190723 ts:AmericanDepositarySharesMember 2023-01-01 2023-12-31 0001190723 2025-12-31 0001190723 2024-1...
-  https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm
-- ULTRALIFE CORP (ULBI) 6 hits, 10-K filed 2026-03-23 [not checked yet]
-  > Significant commercial applications include oil and gas downhole drilling, pipeline inspection equipment, automatic re-closers and oceanographic and subsea devices.
-  https://www.sec.gov/Archives/edgar/data/875657/000143774926009385/ulbi20251231_10k.htm
 
 Buyers (they say they purchase it): Danaos Corp (DAC); KNOT Offshore Partners LP (KNOP); Navios Maritime Partners L.P. (NMM); QUHUO Ltd (QH); Uxin Ltd (UXIN); Atlas Corp. (ATCO-PD, ATCO-PH, ATCOL); Ridgetech Inc. (RDGT); Summit Midstream Corp (SMC)
 
@@ -2130,25 +1872,7 @@ Buyers (they say they purchase it): Danaos Corp (DAC); KNOT Offshore Partners LP
 
 Largest sub-system by size; noise permits drive design.
 
-- ESCO TECHNOLOGIES INC (ESE) 9 hits, 10-K filed 2026-11-30 [not checked yet]
-  > ETS-Lindgren also supplies a broad range of components including RF absorptive materials, filters, antennas, field probes, test cells, proprietary measurement software and other test accessories required to perform a variety of tests and measurements.
-  https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm
-- TECOGEN INC. (TGEN) 7 hits, 10-K filed 2026-03-19 [not checked yet]
-  > The factory relocation also necessitated construction activities to install equipment test cells and comply with local regulations.
-  https://www.sec.gov/Archives/edgar/data/1537435/000153743526000013/tgen-20251231.htm
-- Enovix Corp (ENVX, ENVXW) 4 hits, 10-K filed 2026-02-25 [not checked yet]
-  > Architecture Enables Fast Charge — We demonstrated a 0-80% state-of-charge in 5.2 minutes and a 0-98% state-of-charge in just under 10 minutes on 0.27Ah test cells.
-  https://www.sec.gov/Archives/edgar/data/1828318/000182831826000006/envx-20251228.htm
-- Factorial Energy Inc. (FAC, FACWW) 2 hits, 10-Q filed 2026-11-10 [not checked yet]
-  > The Company and Stellantis jointly developed a production timeline as outlined in the agreement, which includes deliverables of Stellantis to the Company through June 2027 such as, module and pack safety reports, battery management system results, installation and retrofitting of test cells, and validation results of the demo fleet.
-  https://www.sec.gov/Archives/edgar/data/2049662/000162828026072741/fac-20260930.htm
-- Nouveau Monde Graphite Inc. (NMG) 2 hits, 40-F filed 2024-03-28 [not checked yet]
-  > » Results from the experimental co-disposal test cells are positive, validating the co-disposal technology developed by NMG.
-  https://www.sec.gov/Archives/edgar/data/1649752/000155837024004147/nmg-20231231xex99d3.htm
-- Lithium Americas (Argentina) Corp. (LAR) 1 hits, 40-F filed 2024-03-21 [not checked yet]
-  > All loose and sandy samples were packed into test cells with moderate effort without prior knowledge of bulk density or other consolidation tests.
-  https://www.sec.gov/Archives/edgar/data/1440972/000095017024034767/laac-ex99_1.htm
-- Spirit Airlines, Inc. (SAVE) 1 hits, 10-K filed 2024-02-09 [not checked yet]
+- Spirit Airlines, Inc. (SAVE) 1 hits, 10-K filed 2024-02-09 [buys it]
   > The Maintenance Facilities Planning Service also provides consultant services which are specifically related to the development of engine test cells, and the adaptation of existing maintenance facilities to accommodate expanding production requirements and/or new or additional IAE models.
   https://www.sec.gov/Archives/edgar/data/1498710/000149871024000117/save-ex1045x20231231x10k.htm
 
@@ -2158,10 +1882,12 @@ Buyers (they say they purchase it): FTAI Aviation Ltd. (FTAI, FTAIM); QuantumSca
 
 Calibrated instrumentation needed for certified tests; public suppliers may exist (not checked).
 
-- Vishay Precision Group, Inc. (VPG) 7 hits, 10-K filed 2026-02-27 [not checked yet]
+- Vishay Precision Group, Inc. (VPG) 7 hits, 10-K filed 2026-02-27 [makes it]
+  Checked: strain gage based load cells and force measurement systems (Stress-Tek)
   > Stress-Tek designs and manufactures state-of-the-art, rugged and reliable strain gage-based load cells and force measurement systems.
   https://www.sec.gov/Archives/edgar/data/1487952/000143774926005982/vpg20251231_10k.htm
-- COLUMBUS MCKINNON CORP (CMCO) 2 hits, 10-K filed 2026-06-08 [not checked yet]
+- COLUMBUS MCKINNON CORP (CMCO) 2 hits, 10-K filed 2026-06-08 [makes it]
+  Checked: digital load cells (Crosby Straightpoint load monitoring)
   > Our product lineup includes lifting chain, wire rope fittings, shackles, blocks and sheaves, load monitoring, wind and industrial tools, traction chain, shackles, digital load cells, crane camera systems and wind tools and other lifting products, which are essential tools in environments like warehouses, factories and construction sites.
   https://www.sec.gov/Archives/edgar/data/1005229/000100522926000022/cmco-20260331.htm
 
@@ -2171,47 +1897,55 @@ Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW)
 
 Housings and lapped spools are what the pumps and metering valves are made of.
 
-- ARES CAPITAL CORP (ARCC) 24 hits, 10-Q filed 2026-10-27 [not checked yet] [weak match]
+- ARES CAPITAL CORP (ARCC) 24 hits, 10-Q filed 2026-10-27 [only mentions it]
   > (4)(13) Manufacturer of precision machined components for defense and high-tech industrial platforms First lien senior secured loan 10.60 % PIK SOFR (S) 6.75 % 07/2025 07/2030 16.5 16.4 16.5 (2)(9) Class A-2 Units 07/2025 6,310 — 0.6 (2) 16.4 17.1 Allclear Commercial Inc., Allclear Military Inc., Allclear Space Inc., and Allclear Group LLC (13) Provider of military aircraft aftermarket parts and distribution, repair and logistics services First lien senior secured loan 10.01 % SOFR (S) 5.50 % 05/2025 05/2030 2.8 2.1 2.8 (2)(9) First lien senior secured loan 11.01 % ( 2.00 % PIK) SOFR (S) 6.50...
   https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/arcc-20260930.htm
-- SANMINA CORP (SANM) 13 hits, 10-K filed 2026-11-17 [not checked yet]
+- SANMINA CORP (SANM) 13 hits, 10-K filed 2026-11-17 [makes it]
+  Checked: precision machined parts as part of EMS component fabrication
   > Components include advanced PCBs, backplanes and backplane assemblies, cable assemblies, fabricated metal parts, precision machined parts, and plastic injected molded parts.
   https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm
-- BROADWIND, INC. (BWEN) 12 hits, 10-Q filed 2026-11-12 [not checked yet]
+- BROADWIND, INC. (BWEN) 12 hits, 10-Q filed 2026-11-12 [makes it]
+  Checked: gearboxes and precision machined components
   > The Company’s segments and their product and service offerings are summarized below: Gearing The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.
   https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm
-- Sidus Space Inc. (SIDU) 11 hits, 10-Q filed 2026-08-13 [not checked yet]
+- Sidus Space Inc. (SIDU) 11 hits, 10-Q filed 2026-08-13 [makes it]
+  Checked: precision machined and electrical component parts for launch and ground systems
   > We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.
   https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm
-- HELIOS TECHNOLOGIES, INC. (HLIO) 6 hits, 10-K filed 2026-03-03 [not checked yet]
+- HELIOS TECHNOLOGIES, INC. (HLIO) 6 hits, 10-K filed 2026-03-03 [makes it]
+  Checked: precision machined components and assemblies (Schultes), alongside its hydraulics business
   > Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.
   https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm
-- INTERLINK ELECTRONICS INC (LINK) 6 hits, 10-K filed 2026-03-26 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/828146/000110465926035244/link-20251231x10k.htm
-- NUCOR CORP (NUE) 6 hits, 10-K filed 2026-02-25 [not checked yet]
+- NUCOR CORP (NUE) 6 hits, 10-K filed 2026-02-25 [supplies inputs or tools]
+  Checked: cold-drawn, turned, ground and polished steel bars for precision machined applications
   > These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.
   https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm
-- BARNES GROUP INC (B) 5 hits, 10-Q filed 2024-10-29 [not checked yet]
+- BARNES GROUP INC (B) 5 hits, 10-Q filed 2024-10-29 [makes it]
+  Checked: precision machined components and assemblies for turbine engines and nacelles
   > Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.
   https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm
-- Palladyne AI Corp. (PDYN) 5 hits, 10-Q filed 2026-11-10 [not checked yet]
+- Palladyne AI Corp. (PDYN) 5 hits, 10-Q filed 2026-11-10 [makes it]
+  Checked: precision machined and fabricated components, subassemblies and structures
   > Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.
   https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm
-- CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [not checked yet]
+- CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [makes it]
+  Checked: precision machined components for capital equipment customers
   > 10 Complex Mechanical Assembly We provide systems integration and precision machined components to our Capital Equipment customers.
   https://www.sec.gov/Archives/edgar/data/1030894/000103089425000014/cls-20241231.htm
-- INTEVAC INC (IVAC) 4 hits, 10-K filed 2025-02-14 [not checked yet]
+- INTEVAC INC (IVAC) 4 hits, 10-K filed 2025-02-14 [only mentions it]
   > Valencia was Western Regional Sales Manager at Maine Machine, a manufacturer of high tolerance precision machined components and assemblies.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
-- AUTOLIV INC (ALV) 3 hits, 10-Q filed 2026-04-17 [not checked yet] [weak match]
+- AUTOLIV INC (ALV) 3 hits, 10-Q filed 2026-04-17 [buys it]
   https://www.sec.gov/Archives/edgar/data/1034670/000119312526160472/alv-ex4_7.htm
-- HEXCEL CORP /DE/ (HXL) 3 hits, 10-K filed 2026-02-11 [not checked yet]
+- HEXCEL CORP /DE/ (HXL) 3 hits, 10-K filed 2026-02-11 [unclear]
   > Engineered Products The Engineered Products segment manufactures and markets composite structures and precision machined honeycomb parts primarily for use in the aerospace industry.
   https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm
-- ICHOR HOLDINGS, LTD. (ICHR) 3 hits, 10-K filed 2026-02-20 [not checked yet]
+- ICHOR HOLDINGS, LTD. (ICHR) 3 hits, 10-K filed 2026-02-20 [makes it]
+  Checked: precision machined products for semiconductor fluid delivery
   > Our precision machined products can be used in both wet and dry applications and include both small- and large‑format machining applications.
   https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm
-- PRO DEX INC (PDEX) 3 hits, 10-Q filed 2026-10-29 [not checked yet]
+- PRO DEX INC (PDEX) 3 hits, 10-Q filed 2026-10-29 [makes it]
+  Checked: precision machined parts and assemblies for aerospace and defense (via Advanced Precision Machining, LLC)
   > Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (“APM”).
   https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm
 
@@ -2221,51 +1955,8 @@ Buyers (they say they purchase it): PHINIA INC. (PHIN)
 
 This is the sensing element in engine pressure and temperature probes.
 
-- WOLFSPEED, INC. (WOLF) 22 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > As of the date of this Agreement, you acknowledge that 8 the Company’s Business includes or may in the future include: wide bandgap (including silicon carbide ("SiC") and gallium nitride ("GaN") semiconductor materials, wafers and devices (including modules, dies and discrete devices).
-  https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-ex101xformofpsuawarda.htm
-- Varex Imaging Corp (VREX) 20 hits, 10-K filed 2026-11-23 [not checked yet]
-  > Our amorphous silicon based digital detector technology, our photon counting technology, and our complementary metal-oxide-semiconductor technology compete with other detector technologies, such as amorphous selenium, charge-coupled devices, and variations of amorphous silicon scintillators.
-  https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 18 hits, 10-Q filed 2026-10-27 [not checked yet] [weak match]
-  > amkr-20260930 0001047127 12/31 2026 Q3 FALSE 1 0.0094013 http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://...
-  https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm
-- Arista Networks, Inc. (ANET) 18 hits, 10-Q filed 2026-11-04 [not checked yet] [weak match]
-  > anet-20260930 0001596532 12/31 2026 Q3 FALSE 3 463 460 445 490 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure anet:segment 0001596532 2026-01-01 2026-09-30 0001596532 2026-10-29 0001596532 2026-09-30 0001596532 2025-12-31 0001596532 us-gaap:ProductMember 2026-07-01 2026-09-30 0001596532 us-gaap:ProductMember 2025-07-01 2025-09-30 0001596532 us-gaap:ProductMember 2026-01-01 2026-09-30 0001596532 us-gaap:ProductMember 2025-01-01 2025-09-30 0001596532 us-gaap:ServiceMember 2026-07-01 2026-09-30 0001596532 us-gaap:ServiceMember 2025-07-01 2025-09-30 0001596532 us-gaap:ServiceMember 2...
-  https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm
-- AMTECH SYSTEMS INC (ASYS) 17 hits, 10-K filed 2026-12-09 [not checked yet]
-  > ROU Right-of-use RSU Restricted stock unit SEC Securities and Exchange Commission Securities Act Securities Act of 1933, as amended SG&A Selling, general and administrative expenses Si Silicon SiC Silicon carbide SSP Standalone selling price Subsidiaries Subsidiaries of Amtech Systems, Inc.
-  https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
-- Amprius Technologies, Inc. (AMPX, AMPX-WT) 17 hits, 10-Q filed 2026-11-12 [not checked yet]
-  > We have been in commercial battery production since 2018 and our disruptive silicon anode technology is intended to enable batteries with high energy density, high power density and fast charging capabilities over a wide range of operating temperatures.
-  https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm
-- VEECO INSTRUMENTS INC (VECO) 16 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > ​ Veeco serves the following four end-markets: ​ Semiconductor ​ The Semiconductor market refers to early process steps in logic and memory applications where silicon wafers are processed.
-  https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [not checked yet]
-  > Our substrate wafers are used when a typical silicon substrate wafer cannot meet the performance requirements of a semiconductor or optoelectronic device.
-  https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- CADENCE DESIGN SYSTEMS INC (CDNS) 15 hits, 10-Q filed 2026-10-28 [not checked yet]
-  > Business Overview Cadence ® is a global technology leader that develops computational, AI-driven software, accelerated hardware, and silicon intellectual property (“IP”) products and solutions.
-  https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm
-- FIRST SOLAR, INC. (FSLR) 15 hits, 10-K filed 2026-02-24 [not checked yet]
-  > Developed at R&D labs in California and Ohio, our technology provides a competitive, high-performance, and responsibly produced alternative to conventional crystalline silicon PV solar modules.
-  https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm
-- MAGNACHIP SEMICONDUCTOR Corp (MX) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > Recent Developments Strategic Partnership for Silicon Carbide (SiC) Technologies In July 2026, we entered into a strategic partnership with Navitas to accelerate adoption of SiC technologies in high-voltage (“HV”) and ultra-high-voltage (“UHV”) power markets.
-  https://www.sec.gov/Archives/edgar/data/1325702/000119312526449981/mx-20260930.htm
-- SITIME Corp (SITM) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > To maximize MEMS first-silicon success, we have also developed our own MEMS simulation tools.
-  https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm
-- Sintx Technologies, Inc. (SINT) 15 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > SINTX develops silicon nitride (Si₃N₄)-based biomedical solutions for musculoskeletal and antipathogenic medical device applications.
-  https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/form10-q.htm
-- BIOLIFE SOLUTIONS INC (BLFS) 14 hits, 10-Q filed 2026-08-06 [not checked yet] [weak match]
-  > Long-term debt Term Loan On September 20, 2022, the Company and certain of its subsidiaries entered into the Loan and Security Agreement, dated September 20, 2022, by and among Silicon Valley Bank, a division of First-Citizens Bank & Trust Company (“Bank”), the Company, SAVSU, Arctic Solutions, Inc., a Delaware corporation (doing business as Custom Biogenic Systems, or “CBS”, SciSafe Holdings, Inc., a Delaware corporation (“SciSafe Parent”), and Sexton (together with the Company, SAVSU, CBS and SciSafe Parent, “Borrower”), as amended by that certain Waiver and First Amendment to Loan and Secur...
-  https://www.sec.gov/Archives/edgar/data/834365/000162828026054355/blfs-20260630.htm
-- Enovix Corp (ENVX, ENVXW) 14 hits, 10-Q filed 2026-11-13 [not checked yet]
-  > Enovix is headquartered in Silicon Valley, a region of California, with offices and facilities in Asia.
-  https://www.sec.gov/Archives/edgar/data/1828318/000182831826000072/envx-20261004.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): ROKU, INC (ROKU); ALX ONCOLOGY HOLDINGS INC (ALXO); AMBARELLA INC (AMBA); Weave Communications, Inc. (WEAV); CEMENTOS PACASMAYO SAA (CPAC); Nautilus Biotechnology, Inc. (NAUT); 908 Devices Inc. (MASS); Eledon Pharmaceuticals, Inc. (ELDN)
 
@@ -2273,16 +1964,10 @@ Buyers (they say they purchase it): ROKU, INC (ROKU); ALX ONCOLOGY HOLDINGS INC 
 
 They finish valve spools and sleeves to micron fits.
 
-- 3M CO (MMM) 2 hits, 10-Q filed 2026-10-20 [not checked yet]
+- 3M CO (MMM) 2 hits, 10-Q filed 2026-10-20 [only mentions it]
   > Divestitures: In the second quarter of 2026, 3M completed the sale of its precision grinding and finishing business, formerly within the Safety and Industrial business.
   https://www.sec.gov/Archives/edgar/data/66740/000006674026000311/mmm-20260930.htm
-- AVIENT CORP (AVNT) 2 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
-  > Business Director, from March 2017 to May 2018; Regional Business Leader, Precision Grinding & Finishing, from January 2016 to March 2017; Global Business Leader, from February 2014 to December 2015; Global Business manager, from September 2012 to February 2014; Global Market Development Manager, from February 2011 to August 2012; Global Marketing Manager, from July 2010 to January 2011; Marketing Supervisor, from December 2008 to June 2010; and other positions beginning in November 2002 including Lean Six Sigma Black Belt. 15 AVIENT CORPORATION Woon Keat Moh : Senior Vice President and Presid...
-  https://www.sec.gov/Archives/edgar/data/1122976/000112297626000039/avnt-20251231.htm
-- Semilux International Ltd. (SELX) 2 hits, 20-F filed 2025-11-10 [not checked yet]
-  > Grinding: This initial phase of the manufacturing process involves precision grinding of raw materials.
-  https://www.sec.gov/Archives/edgar/data/1990950/000121390025108334/ea0262667-20f_semilux.htm
-- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [not checked yet]
+- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [buys it]
   > Our finishing capabilities include precision grinding, slicing, wire electrical discharge machining (“EDM”), and surface treatment including nickel, zinc, and epoxy coating lines.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 
@@ -2306,9 +1991,8 @@ Buyers (they say they purchase it): Chilean Cobalt Corp. (COBA)
 
 Core consumable and wear parts of brazing furnaces.
 
-- NANOVIRICIDES, INC. (NNVC) 4 hits, 10-K filed 2026-09-28 [not checked yet] [weak match]
-  > NANOVIRICIDES, INC._2026-06-30 0001379006 --06-30 2026 FY false NNVC false 2026-06-30 DE CT P17Y 237000 237000 P5Y6M 0 http://xbrl.sec.gov/country/2026#US P5Y6M 0001379006 us-gaap:ResearchMember 2026-06-30 0001379006 us-gaap:ResearchMember 2025-06-30 0001379006 nnvc:EmployeeCompensationsMember us-gaap:ShareBasedPaymentArrangementEmployeeMember us-gaap:SeriesAPreferredStockMember 2025-07-01 2026-06-30 0001379006 nnvc:FounderChairmanAndPresidentMember us-gaap:SeriesAPreferredStockMember 2025-07-01 2025-07-01 0001379006 us-gaap:ShareBasedPaymentArrangementEmployeeMember us-gaap:SeriesAPreferredSt...
-  https://www.sec.gov/Archives/edgar/data/1379006/000110465926111390/nnvc-20260630x10k.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): SK TELECOM CO LTD (SKM)
 
@@ -2316,19 +2000,21 @@ Buyers (they say they purchase it): SK TELECOM CO LTD (SKM)
 
 Core of CT inspection of repaired blades.
 
-- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [not checked yet]
+- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [makes it]
+  Checked: X-ray tubes, flat panel detectors and industrial X-ray systems
   > Business Overview Varex Imaging Corporation is a leading innovator, designer and manufacturer of X-ray imaging components including X-ray tubes, flat panel and photon counting detectors and accessories, linear accelerators, image software processing solutions, and stand-alone X-ray based systems for Industrial applications.
   https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- RICHARDSON ELECTRONICS, LTD. (RELL) 8 hits, 10-K filed 2026-08-03 [not checked yet]
+- RICHARDSON ELECTRONICS, LTD. (RELL) 8 hits, 10-K filed 2026-08-03 [makes it]
+  Checked: X-ray tubes (repaired/replacement CT tubes, medical imaging grade)
   > On January 24, 2025, the Company sold a substantial portion of the assets of its Healthcare business to DirectMed Imaging, LLC (“DirectMed”), a Delaware limited liability company, and entered into an exclusive 10-year global supply agreement in which Richardson will supply DirectMed with repaired Siemens CT X-ray tubes.
   https://www.sec.gov/Archives/edgar/data/355948/000035594826000002/rell-20260530.htm
-- Sensus Healthcare, Inc. (SRTS) 6 hits, 10-K filed 2026-03-04 [not checked yet]
+- Sensus Healthcare, Inc. (SRTS) 6 hits, 10-K filed 2026-03-04 [buys it]
   > 4 The Company has a single preferred supplier for the x-ray tubes and other major components used in its products.
   https://www.sec.gov/Archives/edgar/data/1494891/000175392626000435/g085449_10k.htm
-- BRUKER CORP (BRKR, BRKRP) 4 hits, 10-K filed 2026-02-27 [not checked yet]
+- BRUKER CORP (BRKR, BRKRP) 4 hits, 10-K filed 2026-02-27 [buys it]
   > We obtain some of the components included in our products from a limited group of suppliers or from a single-source supplier for items such as ceramics, charge coupled device area detectors, X-ray tubes, robotics, infrared optics, and others.
   https://www.sec.gov/Archives/edgar/data/1109354/000119312526082523/brkr-20251231.htm
-- Nano-X Imaging Ltd. (NNOX) 3 hits, 20-F filed 2026-04-30 [not checked yet]
+- Nano-X Imaging Ltd. (NNOX) 3 hits, 20-F filed 2026-04-30 [buys it]
   > We have continued to engage third-party manufacturers and suppliers for the commercial production of our digital X-ray tubes for use in the Nanox.ARC and the Nanox.ARC X, following receipt of clearance from the FDA in 2023, 2024, 2025, and 2026.
   https://www.sec.gov/Archives/edgar/data/1795251/000121390026050191/ea0282652-20f_nanox.htm
 
@@ -2336,48 +2022,53 @@ Core of CT inspection of repaired blades.
 
 Positions the torch or laser on the part.
 
-- MAGNA INTERNATIONAL INC (MGA) 8 hits, 40-F filed 2026-03-27 [not checked yet] [weak match]
+- MAGNA INTERNATIONAL INC (MGA) 8 hits, 40-F filed 2026-03-27 [unclear]
   https://www.sec.gov/Archives/edgar/data/749098/000119312526128771/d20215dex9911.pdf
-- MP Materials Corp. / DE (MP) 6 hits, 10-K filed 2026-02-26 [not checked yet] [weak match]
+- MP Materials Corp. / DE (MP) 6 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
+  Checked: rare earth materials and magnets for robot motors and actuators
   > Rare earth materials are used in a diverse array of end markets, including: • Electric Mobility: traction motors in passenger xEVs, commercial xEVs, special purpose vehicles, two-wheelers, and other applications; • Industrial, Consumer and Professional Service Robotics: motors, actuators, brakes and sensors used in industrial robots and welders, as well as consumer, service and humanoid robots, and other physical AI applications; • Renewable Power Generation: wind power generators, for on- and offshore applications; • Energy-Efficient Motors, Pumps and Compressors: heating, ventilation and air...
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
-- BLACKBERRY Ltd (BB) 5 hits, 10-Q filed 2024-12-20 [not checked yet]
+- BLACKBERRY Ltd (BB) 5 hits, 10-Q filed 2024-12-20 [supplies inputs or tools]
+  Checked: QNX embedded operating system software for robot controllers
   > BlackBerry QNX is also a preferred supplier of embedded systems for companies building medical devices, train-control systems, industrial robots, hardware security modules, building automation systems, green energy solutions, and other mission-critical applications.
   https://www.sec.gov/Archives/edgar/data/1070235/000107023524000156/bbry-20241130.htm
-- Palladyne AI Corp. (PDYN) 5 hits, 10-Q filed 2026-11-10 [not checked yet]
+- Palladyne AI Corp. (PDYN) 5 hits, 10-Q filed 2026-11-10 [supplies inputs or tools]
+  Checked: AI control software (Palladyne IQ) for industrial robots and cobots
   > These products are designed to be hardware agnostic, enabling integration across a wide range of robotic platforms, whether third-party or our own proprietary platforms, including industrial robots, collaborative robots (“cobots”), UAVs, unmanned ground vehicles (“UGVs”), and remotely operated vehicles (“ROVs”) across multiple domains.
   https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm
-- TERADYNE, INC (TER) 5 hits, 10-K filed 2025-02-20 [not checked yet]
+- TERADYNE, INC (TER) 5 hits, 10-K filed 2025-02-20 [makes it]
+  Checked: collaborative and mobile industrial robots (Universal Robots, MiR)
   > Robotics Our Robotics segment is comprised of two business units: Universal Robots and Mobile Industrial Robots.
   https://www.sec.gov/Archives/edgar/data/97210/000095017025023784/ter-20241231.htm
-- ATS Corp /ATS (ATS) 4 hits, 40-F filed 2026-05-28 [not checked yet]
+- ATS Corp /ATS (ATS) 4 hits, 40-F filed 2026-05-28 [buys it]
   > In addition to metals and supplies, the Company often buys items such as industrial robots, controllers, machine vision components and subsystems, computers, computer control software, machines, conveyor material handling devices, software, sensors, bearings, pneumatic and hydraulic valves and cylinders.
   https://www.sec.gov/Archives/edgar/data/1394832/000139483226000015/ats-annualinformationformx.htm
-- Arbe Robotics Ltd. (ARBE) 4 hits, 20-F filed 2025-03-28 [not checked yet]
+- Arbe Robotics Ltd. (ARBE) 4 hits, 20-F filed 2025-03-28 [only mentions it]
   > We also intend to target markets beyond mass production passenger vehicles, including vehicle applications like trucks, shuttles, automated ground delivery vehicles, and industrial verticals like industrial robots, security systems, ground protection, drones, traffic monitoring.
   https://www.sec.gov/Archives/edgar/data/1861841/000101376225004037/ea0235828-20f_arbe.htm
-- CN ENERGY GROUP. INC. (CNEY) 4 hits, 20-F/A filed 2026-09-10 [not checked yet]
+- CN ENERGY GROUP. INC. (CNEY) 4 hits, 20-F/A filed 2026-09-10 [makes it]
+  Checked: industrial robots (via Pathenbot)
   > Pathenbot’s primary products include logistics robots, food service robots, and industrial robots, and its services include localized data storage, after-sales support, and product development, research, and sales.
   https://www.sec.gov/Archives/edgar/data/1780785/000147793226005520/cney_20fa.htm
-- Wearable Devices Ltd. (WLDS, WLDSW) 4 hits, 20-F filed 2026-03-12 [not checked yet]
+- Wearable Devices Ltd. (WLDS, WLDSW) 4 hits, 20-F filed 2026-03-12 [only mentions it]
   > The common use-cases include defining new input methods for industrial robots, drones, and other machines or devices.
   https://www.sec.gov/Archives/edgar/data/1887673/000121390026026977/ea0280234-20f_wearable.htm
-- Laser Photonics Corp (LASE) 3 hits, 10-K/A filed 2024-09-12 [not checked yet]
+- Laser Photonics Corp (LASE) 3 hits, 10-K/A filed 2024-09-12 [buys it]
   > The CleanTech™ EZ-Rider can be coupled with industrial robots and placed inside safety work cells with interlocks for full compliance with OSHA and FDA CDRH regulations.
   https://www.sec.gov/Archives/edgar/data/1807887/000149315224036018/form10-ka.htm
-- CADENCE DESIGN SYSTEMS INC (CDNS) 2 hits, 10-K filed 2025-02-21 [not checked yet]
+- CADENCE DESIGN SYSTEMS INC (CDNS) 2 hits, 10-K filed 2025-02-21 [only mentions it]
   > It will drive many applications such as automobiles, industrial robots, and many other autonomous systems.
   https://www.sec.gov/Archives/edgar/data/813672/000081367225000024/cdns-20241231.htm
-- INLIF Ltd (INLF) 2 hits, 20-F filed 2026-03-06 [not checked yet]
+- INLIF Ltd (INLF) 2 hits, 20-F filed 2026-03-06 [buys it]
   > The Operating Entity plans to use industrial robots and auxiliary equipment with integrated 5G modules to manufacture its products in the production base.
   https://www.sec.gov/Archives/edgar/data/1991592/000121390026024760/ea0278051-20f_inlifltd.htm
-- J-Star Holding Co., Ltd. (YMAT) 2 hits, 20-F filed 2026-04-30 [not checked yet]
+- J-Star Holding Co., Ltd. (YMAT) 2 hits, 20-F filed 2026-04-30 [only mentions it]
   > In addition, with the continuous improvement of carbon fiber production and processing technology, carbon fiber has gained market share in robotic arms, particularly industrial robots.
   https://www.sec.gov/Archives/edgar/data/1875016/000149315226019802/form20-f.htm
-- VIAVI SOLUTIONS INC. (VIAV) 1 hits, 10-K filed 2026-08-13 [not checked yet]
+- VIAVI SOLUTIONS INC. (VIAV) 1 hits, 10-K filed 2026-08-13 [only mentions it]
   > As advanced 3D sensing is increasingly deployed in advanced consumer electronics, automobiles and industrial robots, VIAVI’s OSP technologies continue to innovate to enable devices to feature thinner and smaller form factors and power consumption and lower device latency.
   https://www.sec.gov/Archives/edgar/data/912093/000162828026056765/viav-20260627.htm
-- Wisekey International Holding S.A. (WQEY, WSKEF) 1 hits, 20-F filed 2026-04-30 [not checked yet]
+- Wisekey International Holding S.A. (WQEY, WSKEF) 1 hits, 20-F filed 2026-04-30 [only mentions it]
   > As autonomous devices—from smart meters and drones to industrial robots and connected vehicles—increasingly require the ability to negotiate, execute, and settle transactions independently and without human intervention, the demand for hardware-rooted, quantum-resistant trust infrastructure for such transactions is expected to grow.
   https://www.sec.gov/Archives/edgar/data/1738699/000110465926053033/tmb-20251231x20f.htm
 
@@ -2392,13 +2083,13 @@ No suppliers found.
 
 ## Cold isostatic presses and Acheson or LWG graphitisation furnaces
 
-- SCI Engineered Materials, Inc. (SCIA) 14 hits, 10-Q filed 2026-07-30 [not checked yet]
+- SCI Engineered Materials, Inc. (SCIA) 14 hits, 10-Q filed 2026-07-30 [buys it]
   > New initiatives are being pursued that utilize our vacuum hot presses, cold isostatic press, and kilns for increased production and development projects, including specialty diffusion bonding processes.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926088472/scia-20260630x10q.htm
 
 ## Halogen purification furnaces
 
-- Nouveau Monde Graphite Inc. (NMG) 1 hits, 40-F filed 2024-03-28 [not checked yet]
+- Nouveau Monde Graphite Inc. (NMG) 1 hits, 40-F filed 2024-03-28 [buys it]
   > In Bécancour, Québec, the Company’s two commercial-scale pilot purification furnaces (Phase 1) – that have a nameplate capacity of 2,000 tpa – are producing spherical purified graphite (“SPG”) samples with purity levels of up to +99.99%, above the level required for energy applications.
   https://www.sec.gov/Archives/edgar/data/1649752/000155837024004147/nmg-20231231xex99d3.htm
 
@@ -2406,7 +2097,7 @@ No suppliers found.
 
 Starting monomer for polydimethylsilane then PCS.
 
-- CABOT CORP (CBT) 4 hits, 10-K filed 2026-11-20 [not checked yet]
+- CABOT CORP (CBT) 4 hits, 10-K filed 2026-11-20 [buys it]
   > Raw materials for the production of fumed silica are various chlorosilane feedstocks.
   https://www.sec.gov/Archives/edgar/data/16040/000119312526469897/cbt-20260930.htm
 
@@ -2421,7 +2112,8 @@ No suppliers found.
 
 Core chemistry; the resin maker blends these with toughener.
 
-- WESTLAKE CORP (WLK) 4 hits, 10-K filed 2025-02-25 [not checked yet]
+- WESTLAKE CORP (WLK) 4 hits, 10-K filed 2025-02-25 [makes it]
+  Checked: epoxy base resins (bisphenol-type)
   > Our income from operations and net income for the twelve months ended December 31, 2023 was negatively impacted by an impairment charge of $475 million that comprised of Westlake Epoxy goodwill and long-lived assets of our epoxy base resin business in the Netherlands in the fourth quarter of 2023, and a pre-tax litigation charge of approximately $150 million related to a final settlement to fully resolve lawsuits involving certain liability claims.
   https://www.sec.gov/Archives/edgar/data/1262823/000126282325000011/wlk-20241231.htm
 
@@ -2443,9 +2135,8 @@ No suppliers found.
 
 Needed to expand resin and prepreg output
 
-- ARAUCO & CONSTITUTION PULP INC (no ticker) 3 hits, 20-F filed 2026-03-20 [not checked yet] [weak match]
-  > ARAUCO & CONSTITUTION PULP INC Brazilian Real Brazilian Real Brazilian Real Brazilian Real Mexican Pesos Argentine Pesos Chilean Pesos Chilean Pesos Chilean Pesos Chilean Pesos Brazilian Real Brazilian Real Chilean Pesos Chilean Pesos Chilean Pesos Chilean Pesos Chilean Pesos Chilean Pesos Canadian Dollar Chilean Pesos Chilean Pesos Chilean Pesos U.S. Dollar Brazilian Real Mexican Pesos U.S. Dollar Brazilian Real U.S. Dollar Chilean Pesos Chilean Pesos Brazilian Real Argentine Pesos false FY ARAUCO & CONSTITUTION PULP INC 0001004156 Non-accelerated Filer Company changed its corporate name from...
-  https://www.sec.gov/Archives/edgar/data/1004156/000157587226000150/cik0001004156-20251231.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): ADURO CLEAN TECHNOLOGIES INC. (ADUR); EURO TECH HOLDINGS CO LTD (CLWT)
 
@@ -2460,10 +2151,10 @@ No suppliers found.
 
 Printed green parts must be debound and fired. Shrinkage control sets accuracy.
 
-- SCI Engineered Materials, Inc. (SCIA) 3 hits, 10-Q filed 2026-10-29 [not checked yet]
+- SCI Engineered Materials, Inc. (SCIA) 3 hits, 10-Q filed 2026-10-29 [unclear]
   > The Company identified additional opportunities through development of debinding processes for domestic commercial additive manufacturing applications.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926119901/scia-20260930x10q.htm
-- STURM RUGER & CO INC (RGR) 2 hits, 10-K filed 2026-03-02 [not checked yet]
+- STURM RUGER & CO INC (RGR) 2 hits, 10-K filed 2026-03-02 [buys it]
   > Metal injection molding is a three part powder metallurgy process by which a feedstock consisting of finely powdered metal and binders is processed through injection molding, debinding, and sintering equipment to produce steel, stainless steel, and alloy parts of complex shape and geometry.
   https://www.sec.gov/Archives/edgar/data/95029/000117494726000243/rgr-20251231.htm
 
@@ -2471,10 +2162,12 @@ Printed green parts must be debound and fired. Shrinkage control sets accuracy.
 
 The core parts of any CT scanner.
 
-- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [not checked yet]
+- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [makes it]
+  Checked: X-ray tubes and flat panel detectors
   > The Company conducts an active research and development program to focus on new technologies and applications in both medical and industrial X-ray imaging.
   https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [not checked yet]
+- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [supplies inputs or tools]
+  Checked: high voltage power supplies for CT scanners and industrial X-ray systems
   > We also produce high voltage power supplies found in satellite communications, CT scanners and in medical and industrial x-ray systems.
   https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
 
@@ -2482,51 +2175,8 @@ The core parts of any CT scanner.
 
 Needed to add flour capacity; makers not identified.
 
-- CLEVELAND-CLIFFS INC. (CLF) 24 hits, 10-Q filed 2026-10-20 [not checked yet]
-  > Department of Energy EAF Electric arc furnace EBITDA Earnings before interest, taxes, depreciation and amortization EPA U.S.
-  https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm
-- COMMERCIAL METALS Co (CMC) 15 hits, 10-K filed 2026-10-16 [not checked yet]
-  > To execute our strategy, we seek to (i) obtain inputs at the lowest possible cost, including materials procured from our recycling facilities, which are operated to generate attractive returns on capital deployed and provide low-cost scrap to our steel mills, (ii) operate modern, efficient electric arc furnace ("EAF") steel mills and (iii) enhance operational efficiency by utilizing our fabrication operations to generate attractive returns on capital deployed and optimize our steel mill volumes and obtain the highest possible selling prices to maximize metal margin.
-  https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm
-- GRAFTECH INTERNATIONAL LTD (EAF) 15 hits, 10-Q filed 2026-10-23 [not checked yet] [weak match]
-  > We believe that these factors include, but are not limited to: • our dependence on the global steel industry generally and the electric arc furnace (“EAF”) steel industry in particular; • the cyclical nature of our business and the selling prices of our products, which may remain at depressed levels or further decline in the future, and may continue to experience prolonged periods of reduced profitability and net losses or adversely impact liquidity; • the sensitivity of our business and operating results to economic conditions, including any recession, and the possibility that others may not...
-  https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm
-- Metallus Inc. (MTUS) 15 hits, 10-Q filed 2026-11-03 [not checked yet]
-  > Overview Business Overview We manufacture alloy steel, as well as carbon and micro-alloy steel, using electric arc furnace ("EAF") technology.
-  https://www.sec.gov/Archives/edgar/data/1598428/000119312526444884/mtus-20260930.htm
-- RADIUS RECYCLING, INC. (RDUS) 13 hits, 10-Q filed 2025-07-01 [not checked yet]
-  > The Company also produces a range of finished steel long products at its electric arc furnace (“EAF”) steel mill using recycled ferrous metal sourced internally from its recycling and joint venture operations and other raw materials.
-  https://www.sec.gov/Archives/edgar/data/912603/000095017025092082/rdus-20250531.htm
-- Alpha Metallurgical Resources, Inc. (AMR) 12 hits, 10-K filed 2026-02-27 [not checked yet]
-  > The North American steel industry increasingly relies on processes to make steel that do not use coke, such as electric arc furnaces or pulverized coal processes.
-  https://www.sec.gov/Archives/edgar/data/1704715/000170471526000010/amr-20251231.htm
-- SunCoke Energy, Inc. (SXC) 10 hits, 10-Q filed 2026-10-27 [not checked yet]
-  > The acquisition of Phoenix Global expands our industrial services offerings including adding servicing of electric arc furnace operations and international markets to the Company’s portfolio.
-  https://www.sec.gov/Archives/edgar/data/1514705/000151470526000049/sxc-20260930.htm
-- NATIONAL STEEL CO (SID) 8 hits, 20-F filed 2026-04-30 [not checked yet]
-  > The plant consists of an electric arc steelmaking furnace, continuous casting for billets and a hot rolling mill for round section long products.
-  https://www.sec.gov/Archives/edgar/data/1049659/000129281426002714/sidform20f_2025.htm
-- Algoma Steel Group Inc. (ASTL) 6 hits, 40-F filed 2026-03-12 [not checked yet]
-  > EX-99.1 2 d92446dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 ANNUAL INFORMATION FORM for the twelve month period ended December 31, 2025 Dated: March 11, 2026 TABLE OF CONTENTS INTRODUCTION 1 CAUTIONARY NOTE REGARDING FORWARD-LOOKING INFORMATION 1 MARKET AND INDUSTRY DATA 3 CORPORATE STRUCTURE 3 DESCRIPTION OF THE BUSINESS 5 RISK FACTORS 22 DIVIDENDS 51 DESCRIPTION OF CAPITAL STRUCTURE 51 MARKET FOR SECURITIES 58 AGREEMENTS WITH SHAREHOLDERS 60 ESCROWED SECURITIES AND SECURITIES SUBJECT TO CONTRACTUAL RESTRICTIONS ON TRANSFER 61 DIRECTORS AND EXECUTIVE OFFICERS 61 LEGAL PROCEEDINGS AND REGULATORY A...
-  https://www.sec.gov/Archives/edgar/data/1860805/000119312526102628/d92446dex991.htm
-- ArcelorMittal (AMSYF, ARCXF, MT) 6 hits, 20-F filed 2026-03-06 [not checked yet]
-  > 12 pilots have commenced covering a range of different assets (coke plant, DRI module, steel plant, pellet plant, sinter plant and electric arc furnace) and across many geographies (Europe, North America, Brazil and India).
-  https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm
-- Ferroglobe PLC (GSM) 6 hits, 20-F filed 2026-03-26 [not checked yet] [weak match]
-  > The level of power consumption of our submerged electric arc furnaces is highly dependent on which products are being produced and typically fall in the following ranges: (i) manganese based alloys require between 1.5 and 5.5 megawatt hours to produce one ton of product, (ii) silicon based alloys require between 7 and 8 megawatt hours to produce one ton of product and (iii) silicon metal requires approximately 12 megawatt hours to produce one ton of product. As a result, consistent access to low-cost, reliable sources of electricity is essential to our business. Mining Operations Reserves A mi...
-  https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm
-- GRUPO SIMEC, S.A.B. de C.V. (SIM) 6 hits, 20-F filed 2026-07-31 [not checked yet]
-  > Our steel making operations in Brazil and Mexico use electric arc furnaces where carbon dioxide generation is primarily linked to energy use, although our blast and electric arc furnaces have shutdown.
-  https://www.sec.gov/Archives/edgar/data/887153/000121390026083889/ea0299895-20f_grupo.htm
-- Koppers Holdings Inc. (KOP) 6 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Carbon pitch is used in the production of aluminum and steel in electric arc furnaces.
-  https://www.sec.gov/Archives/edgar/data/1315257/000131525726000012/kop-20251231.htm
-- NUCOR CORP (NUE) 6 hits, 10-K filed 2026-02-25 [not checked yet]
-  > Nucor manufactures steel principally from scrap steel and scrap steel substitutes using electric arc furnaces (“EAFs”) along with continuous casting and automated rolling mills.
-  https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm
-- Nexa Resources S.A. (NEXA) 6 hits, 20-F filed 2026-03-26 [not checked yet]
-  > In 2025, 37.2% of the zinc raw material used in Juiz de Fora was zinc concentrate sourced from our mining operations, 52.6% was purchased from third parties and 10.1% was obtained from secondary feed materials from electric arc furnace (“EAF”) and brass oxide.
-  https://www.sec.gov/Archives/edgar/data/1713930/000129281426001787/nexaform20f_2025.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP); TMC the metals Co Inc. (TMC)
 
@@ -2534,14 +2184,15 @@ Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP); TMC the metals C
 
 Hot-zone parts and heavy forgings go into every GPS or HIP unit (hypothesis).
 
-- DANA INC (DAN) 6 hits, 10-K filed 2026-02-27 [not checked yet] [weak match]
+- DANA INC (DAN) 6 hits, 10-K filed 2026-02-27 [buys it]
   https://www.sec.gov/Archives/edgar/data/26780/000143774926006076/dan20251231_10k.htm
-- Luda Technology Group Ltd (LUD) 4 hits, 20-F filed 2026-05-15 [not checked yet]
+- Luda Technology Group Ltd (LUD) 4 hits, 20-F filed 2026-05-15 [makes it]
+  Checked: steel forgings and forged flanges/fittings
   > 3) October 6, 2025 September 12, 2028 DNV GL Certificate of Works Approval in relation to Forging and Steel Forgings (Certificate No.
   https://www.sec.gov/Archives/edgar/data/1984124/000121390026057512/ea0285589-20f_ludatech.htm
-- OIL STATES INTERNATIONAL, INC (OIS) 2 hits, 10-K filed 2026-03-04 [not checked yet] [weak match]
+- OIL STATES INTERNATIONAL, INC (OIS) 2 hits, 10-K filed 2026-03-04 [buys it]
   https://www.sec.gov/Archives/edgar/data/1121484/000112148426000007/ois-20251231.htm
-- Zurn Elkay Water Solutions Corp (ZWS) 1 hits, 10-K filed 2024-02-06 [not checked yet] [weak match]
+- Zurn Elkay Water Solutions Corp (ZWS) 1 hits, 10-K filed 2024-02-06 [buys it]
   https://www.sec.gov/Archives/edgar/data/1439288/000143928824000016/zws-20231231.htm
 
 Buyers (they say they purchase it): X-Energy, Inc. (XE)
@@ -2571,10 +2222,12 @@ No suppliers found.
 
 Inclusion detection.
 
-- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [not checked yet]
+- Varex Imaging Corp (VREX) 24 hits, 10-K filed 2026-11-23 [makes it]
+  Checked: X-ray tubes, detectors and stand-alone X-ray systems for industrial inspection
   > The Company conducts an active research and development program to focus on new technologies and applications in both medical and industrial X-ray imaging.
   https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [not checked yet]
+- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [supplies inputs or tools]
+  Checked: high voltage power supplies used in industrial x-ray systems
   > We also produce high voltage power supplies found in satellite communications, CT scanners and in medical and industrial x-ray systems.
   https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
 
@@ -2582,21 +2235,20 @@ Inclusion detection.
 
 Sample-based cleanliness testing.
 
-- i-80 Gold Corp. (IAUX, IAUX-WT) 1 hits, 10-K filed 2026-02-19 [not checked yet]
-  > Polymetallic Sheeted Veins (Au-Ag±Pb-Zn) : The polymetallic veins in the 2201 zone are enveloped by a zone of illitic of the conglomerate matrix detected by sodium cobaltinitride staining and confirmed by SEM analysis.
-  https://www.sec.gov/Archives/edgar/data/1853962/000162828026009886/iaux-20251231.htm
+No suppliers found.
+
 
 ## Strong-base ion-exchange resins
 
 Consumable that captures perrhenate from scrubber liquor
 
-- TTM TECHNOLOGIES INC (TTMI) 6 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1116942/000119312526051976/ttmi-20251229.htm
-- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [not checked yet] [weak match]
+- 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/933972/000165495426003094/scwo_10k.htm
-- DuPont de Nemours, Inc. (DD) 2 hits, 10-K filed 2025-02-14 [not checked yet] [weak match]
+- DuPont de Nemours, Inc. (DD) 2 hits, 10-K filed 2025-02-14 [makes it]
+  Checked: AMBERLITE ion exchange resins
   https://www.sec.gov/Archives/edgar/data/1666700/000166670025000005/dd-20241231.htm
-- ECOLAB INC. (ECL) 2 hits, 10-K filed 2024-02-23 [not checked yet] [weak match]
+- ECOLAB INC. (ECL) 2 hits, 10-K filed 2024-02-23 [makes it]
+  Checked: ion exchange resins, through its Purolite subsidiary
   https://www.sec.gov/Archives/edgar/data/31462/000155837024001581/ecl-20231231x10k.htm
 
 Buyers (they say they purchase it): i-80 Gold Corp. (IAUX, IAUX-WT)
@@ -2605,51 +2257,9 @@ Buyers (they say they purchase it): i-80 Gold Corp. (IAUX, IAUX-WT)
 
 Needed for rhenium hydrogen reduction and hafnium refining
 
-- FEDERAL SIGNAL CORP /DE/ (FSS) 30 hits, 10-Q filed 2026-10-29 [not checked yet] [weak match]
-  > fss-20260930 0000277509 12/31 2026 Q3 FALSE P1Y xbrli:shares iso4217:USD iso4217:USD xbrli:shares fss:Segment xbrli:pure fss:segment 0000277509 2026-01-01 2026-09-30 0000277509 2026-09-30 0000277509 2026-07-01 2026-09-30 0000277509 2025-07-01 2025-09-30 0000277509 2025-01-01 2025-09-30 0000277509 us-gaap:RetainedEarningsMember 2026-01-01 2026-09-30 0000277509 2025-12-31 0000277509 2024-12-31 0000277509 2025-09-30 0000277509 us-gaap:CommonStockMember 2026-06-30 0000277509 us-gaap:AdditionalPaidInCapitalMember 2026-06-30 0000277509 us-gaap:RetainedEarningsMember 2026-06-30 0000277509 us-gaap:Tre...
-  https://www.sec.gov/Archives/edgar/data/277509/000162828026068175/fss-20260930.htm
-- KLA CORP (KLAC) 21 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > Specialty Semiconductor Process The Specialty Semiconductor Process segment develops and sells advanced vacuum deposition and etching process tools, which are used by a broad range of specialty semiconductor customers, including manufacturers of microelectromechanical systems (“MEMS”), radio frequency (“RF”) communication chips and power semiconductors for automotive and industrial applications.
-  https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm
-- GRAHAM CORP (GHM) 19 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > The Company and its operating subsidiaries design and manufacture mission critical fluid, power, heat transfer, vacuum and advanced mixing technologies for the Defense, Space, Energy & Process industries.
-  https://www.sec.gov/Archives/edgar/data/716314/000119312526448595/ghm-20260930.htm
-- LENSAR, Inc. (LNSR) 19 hits, 10-Q filed 2026-11-10 [not checked yet]
-  > The PID kit includes a suction ring, vacuum filter and fluidic connection that are designed to facilitate placement of the laser while minimizing a patient’s discomfort, intraocular pressure and trauma to the retina and maintaining corneal integrity.
-  https://www.sec.gov/Archives/edgar/data/1320350/000119312526455586/lnsr-20260930.htm
-- ASTROTECH Corp (ASTC) 16 hits, 10-Q filed 2026-11-13 [not checked yet]
-  > Unlike other technologies, the AMS Technology works under ultra-high vacuum, which eliminates competing molecules, yielding higher resolution and fewer false alarms.
-  https://www.sec.gov/Archives/edgar/data/1001907/000143774926036951/astc20260930_10q.htm
-- Ingersoll Rand Inc. (IR) 16 hits, 10-Q filed 2026-10-30 [not checked yet]
-  > In the Industrial Technologies and Services segment, the Company designs, manufactures, markets, and services a broad range of compression and vacuum equipment as well as fluid transfer equipment, and loading systems.
-  https://www.sec.gov/Archives/edgar/data/1699150/000162828026068577/iri-20260930.htm
-- ALBANY INTERNATIONAL CORP /DE/ (AIN) 15 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > AEC also supplies vacuum waste tanks for the Boeing commercial programs, and specialty components for the Rolls Royce lift fan on the F-35, as well as the fan case for the GE9X engine.
-  https://www.sec.gov/Archives/edgar/data/819793/000162828026068150/ain-20260930.htm
-- Omega Flex, Inc. (OFLX) 15 hits, 10-Q filed 2026-10-30 [not checked yet]
-  > The Company’s newest product line MediTrac ® corrugated medical tubing (“CMT”) is used for piping medical gases (oxygen, nitrogen, nitrous oxide, carbon dioxide, and medical vacuum) in health care facilities.
-  https://www.sec.gov/Archives/edgar/data/1317945/000149315226049387/form10-q.htm
-- Penumbra Inc (PEN) 15 hits, 10-Q filed 2026-10-29 [not checked yet]
-  > The Company’s broad portfolio, which includes computer assisted vacuum thrombectomy (CAVT), centers on removing blood clots from head-to-toe with speed, safety and simplicity.
-  https://www.sec.gov/Archives/edgar/data/1321732/000132173226000043/pen-20260930.htm
-- RICHTECH ROBOTICS INC. (RR) 14 hits, 10-K/A filed 2026-08-07 [not checked yet]
-  > The S utilizes a high-power vacuum and multi-roller system designed to support efficient one-pass cleaning performance The S comes with many integrated features, including an automatic charging station, scheduled cleaning functions and high-precision localization that brings down the wall gap to approximately three centimeters.
-  https://www.sec.gov/Archives/edgar/data/1963685/000121390026086751/ea0298288-10ka1_richtech.htm
-- SCI Engineered Materials, Inc. (SCIA) 14 hits, 10-Q filed 2026-07-30 [not checked yet]
+- SCI Engineered Materials, Inc. (SCIA) 14 hits, 10-Q filed 2026-07-30 [buys it]
   > New initiatives are being pursued that utilize our vacuum hot presses, cold isostatic press, and kilns for increased production and development projects, including specialty diffusion bonding processes.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926088472/scia-20260630x10q.htm
-- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [not checked yet]
-  > Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.
-  https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm
-- INTEVAC INC (IVAC) 12 hits, 10-K/A filed 2025-03-19 [not checked yet]
-  > Hunton served in various management roles at the Edwards Group, a global vacuum technology company.
-  https://www.sec.gov/Archives/edgar/data/1001902/000119312525057827/d896482d10ka.htm
-- ALAMO GROUP INC (ALG) 11 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > Ring-O-Matic is a leading manufacturer of trailer-mounted and truck-mounted vacuum excavators and excavation systems.
-  https://www.sec.gov/Archives/edgar/data/897077/000089707726000110/alg-20260930.htm
-- Crane Co (CR) 10 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Technifab is a leading provider of vacuum insulated pipe systems and valves for cryogenic applications.
-  https://www.sec.gov/Archives/edgar/data/1944013/000194401326000095/cr-20251231.htm
 
 Buyers (they say they purchase it): C21 Investments Inc. (CWLXF); Altice USA, Inc. (OPTU); National Energy Services Reunited Corp. (NESR); 908 Devices Inc. (MASS); Alcoa Corp (AA); C3is Inc. (CISS); CHIPMOS TECHNOLOGIES INC (IMOS); Custom Truck One Source, Inc. (CTOS)
 
@@ -2657,25 +2267,20 @@ Buyers (they say they purchase it): C21 Investments Inc. (CWLXF); Altice USA, In
 
 Builds scrubber, ion-exchange and mixer-settler circuits
 
-- MP Materials Corp. / DE (MP) 4 hits, 10-K filed 2026-02-26 [not checked yet]
+- MP Materials Corp. / DE (MP) 4 hits, 10-K filed 2026-02-26 [buys it]
   > The hydrometallurgy, separations, and product finishing processes are reliant upon certain commodity reagents.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
-- AngloGold Ashanti PLC (AU) 3 hits, 20-F filed 2026-03-26 [not checked yet]
+- AngloGold Ashanti PLC (AU) 3 hits, 20-F filed 2026-03-26 [buys it]
   > The concentrate, transported by aerial ropeway, is received at the Queiroz plant which is located in Nova Lima and comprises the refractory ore circuit (from Cuiabá or Lamego) with facilities for pyrometallurgy and hydrometallurgy.
   https://www.sec.gov/Archives/edgar/data/1973832/000197383226000066/au-20251231.htm
-- BUENAVENTURA MINING CO INC (BVN) 3 hits, 20-F filed 2025-04-30 [not checked yet] [weak match]
-  > BUENAVENTURA MINING CO INC_December 31, 2024 1.59 0.08 2.372 1.64 0.16 0.49 0.00 0.03 1.88 0.00 0.03 1.88 2.225 2.225 2.643 2.643 3.404 0.784 0001013131 FY 350056012 350056012 350056012 350056012 0 0 0 0 0 0 1.59 0.08 2.372 1.64 0.16 0.49 BUENAVENTURA MINING CO INC R5 PE 1501000 2820000 31500000 5889000 18638000 18638000 18638000 40400000 false 0001013131 ifrs-full:VehiclesMember ifrs-full:TopOfRangeMember bvn:SociedadMineraCerroVerdeSaaMember 2024-01-01 2024-12-31 0001013131 ifrs-full:VehiclesMember ifrs-full:BottomOfRangeMember bvn:SociedadMineraCerroVerdeSaaMember 2024-01-01 2024-12-31 0001...
-  https://www.sec.gov/Archives/edgar/data/1013131/000141057825001056/tmb-20241231x20f.htm
-- Foremost Lithium Resource & Technology Ltd. (FMST, FMSTW) 3 hits, 20-F filed 2026-06-30 [not checked yet]
+- Foremost Lithium Resource & Technology Ltd. (FMST, FMSTW) 3 hits, 20-F filed 2026-06-30 [only mentions it]
   > The project included a single stage Dense Media Separation (“DMS”), flotation, pyrometallurgy and hydrometallurgy.
   https://www.sec.gov/Archives/edgar/data/1935418/000117184326004369/fmst20260331_20f.htm
-- Lifezone Metals Ltd (LZM, LZM-WT) 3 hits, 20-F filed 2025-04-09 [not checked yet]
-  > He was Associate Editor for Hydrometallurgy Journal for eight years and has edited three books, including Gold Ore Processing, second edition, published in 2016 by Elsevier.
-  https://www.sec.gov/Archives/edgar/data/1958217/000162828025017198/lzm-20241231.htm
-- Almonty Industries Inc. (ALM) 1 hits, 40-F filed 2026-03-19 [not checked yet]
+- Almonty Industries Inc. (ALM) 1 hits, 40-F filed 2026-03-19 [only mentions it]
   > All products can be separated into saleable products by processing or hydrometallurgy.
   https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm
-- DMC Global Inc. (BOOM) 1 hits, 10-K filed 2026-02-23 [not checked yet]
+- DMC Global Inc. (BOOM) 1 hits, 10-K filed 2026-02-23 [supplies inputs or tools]
+  Checked: explosion-welded titanium-clad plate used to build hydrometallurgy leaching equipment and autoclaves
   > Hydrometallurgy: The processes for the production of nickel, gold, and copper involve acids, high pressures, and high temperatures, and titanium-clad plates are used extensively for the construction of associated leaching and peripheral equipment such as autoclaves.
   https://www.sec.gov/Archives/edgar/data/34067/000003406726000009/boom-20251231.htm
 
@@ -2685,16 +2290,13 @@ Buyers (they say they purchase it): AMERICAN BATTERY TECHNOLOGY Co (ABAT); Aqua 
 
 Revert is consumed in VIM charges; furnace capacity limits how much is reprocessed.
 
-- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (USAP) 4 hits, 10-Q filed 2024-10-30 [not checked yet] [weak match]
+- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (USAP) 4 hits, 10-Q filed 2024-10-30 [buys it]
   > usap20240930_10q.htm 0000931584 UNIVERSAL STAINLESS & ALLOY PRODUCTS INC false --12-31 Q3 2024 34 34 0.001 0.001 1,980,000 1,980,000 0 0 0 0 0.001 0.001 20,000,000 20,000,000 9,307,550 9,185,307 3 6 1 1 0.2 7 false false false false Premium alloys represent all vacuum induction melted (VIM) products.
   https://www.sec.gov/Archives/edgar/data/931584/000143774924032576/usap20240930_10q.htm
-- ATI INC (ATI) 3 hits, 10-K filed 2026-02-20 [not checked yet]
+- ATI INC (ATI) 3 hits, 10-K filed 2026-02-20 [buys it]
   > Domestic melting operations are located in Monroe and Bakers, NC, and Richland, WA (vacuum induction melting, vacuum arc re-melt, electro-slag re-melt, plasma melting, electron beam melting).
   https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm
-- OPAL Fuels Inc. (OPAL) 3 hits, 10-K filed 2026-03-16 [not checked yet]
-  > The most common method is drilling vertical wells into the waste mass and connecting the wellheads to lateral piping that transports the gas to a collection header using a blower or vacuum induction system.
-  https://www.sec.gov/Archives/edgar/data/1842279/000162828026017908/wdq-20251231.htm
-- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [not checked yet] [weak match]
+- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [buys it]
   > This includes molten salt electrolysis cells and metallothermic reduction furnaces for converting REE oxides/fluorides into high-purity metals; vacuum induction melting systems for producing custom alloy compositions to precise customer specifications; strip-casting lines that produce thin alloy flakes with optimized grain-boundary microstructure for subsequent hydrogen decrepitation and jet milling in sintered magnet production; and a full analytical laboratory with inductively coupled plasma spectrometry, X-ray fluorescence, and other characterization instruments to ensure product consistenc...
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 
@@ -2704,10 +2306,10 @@ Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
 
 Crucible makers need cold isostatic presses and 1,600+ C kilns; makers not researched.
 
-- Sintx Technologies, Inc. (SINT) 4 hits, 10-K filed 2026-03-20 [not checked yet]
+- Sintx Technologies, Inc. (SINT) 4 hits, 10-K filed 2026-03-20 [buys it]
   > 7 We believe our silicon nitride is ideal as an implant material and is superior to other biomaterials currently used in the spine implant market such as PEEK, allograft and autograft bone, metal and traditional oxide ceramics, none of which possess all of the favorable characteristics of silicon nitride: ● Promotes Bone Growth.
   https://www.sec.gov/Archives/edgar/data/1269026/000149315226011924/form10-k.htm
-- MATERION Corp (MTRN) 3 hits, 10-K filed 2026-02-12 [not checked yet]
+- MATERION Corp (MTRN) 3 hits, 10-K filed 2026-02-12 [only mentions it]
   > Beryllium foil products are provided for radiographic and acoustic applications, beryllium oxide ceramics are provided for a wide range of heat sink and high temperature industrial applications, and our copper beryllium products meet the demanding strength and corrosion resistance specifications required for sub-sea telecommunication equipment.
   https://www.sec.gov/Archives/edgar/data/1104657/000110465726000011/mtrn-20251231.htm
 
@@ -2715,13 +2317,13 @@ Crucible makers need cold isostatic presses and 1,600+ C kilns; makers not resea
 
 Core subassemblies of the furnace; see gas-turbines chain node
 
-- MATRIX SERVICE CO (MTRX) 10 hits, 10-Q filed 2026-05-07 [not checked yet]
+- MATRIX SERVICE CO (MTRX) 10 hits, 10-Q filed 2026-05-07 [unclear]
   > The decrease is primarily attributable to lower revenue volumes for thermal vacuum chambers, refinery work, and industrial facilities.
   https://www.sec.gov/Archives/edgar/data/866273/000086627326000029/mtrx-20260331.htm
-- Sow Good Inc. (SOWG) 4 hits, 10-K filed 2025-03-27 [not checked yet]
+- Sow Good Inc. (SOWG) 4 hits, 10-K filed 2025-03-27 [buys it]
   > Freeze drying removes up to 99% of moisture from a product in its frozen state by applying a small amount of heat in an extremely low air pressure, near outer space-like environment, through the use of massive vacuum chambers, resulting in moisture being removed from the product at the speed of sound.
   https://www.sec.gov/Archives/edgar/data/1490161/000095017025045749/sowg-20241231.htm
-- IonQ, Inc. (IONQ) 3 hits, 10-K filed 2026-02-25 [not checked yet]
+- IonQ, Inc. (IONQ) 3 hits, 10-K filed 2026-02-25 [only mentions it]
   > The basic protocol for this photonic interconnect between ion traps in two different vacuum chambers was first realized in 2007.
   https://www.sec.gov/Archives/edgar/data/1824920/000119312526071562/ionq-20251231.htm
 
@@ -2734,30 +2336,27 @@ No suppliers found.
 
 The autoclave needs a cure-recipe controller and data logging for qualification.
 
-- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [not checked yet]
+- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [supplies inputs or tools]
+  Checked: vacuum pumps
   > Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.
   https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm
-- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [not checked yet] [weak match]
+- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [supplies inputs or tools]
+  Checked: vacuum pumps
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper, and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric...
   https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm
-- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [not checked yet]
+- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [supplies inputs or tools]
+  Checked: vacuum pumps
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
-- UTAH MEDICAL PRODUCTS INC (UTMD) 6 hits, 10-K filed 2026-03-27 [not checked yet]
-  > UTMD’s VAD Systems include CMI™ soft silicone bell-shaped birthing cups and reusable hand-held vacuum pumps which are the safest products available for use in vacuum-assisted operative deliveries.
-  https://www.sec.gov/Archives/edgar/data/706698/000109690626000395/utmd-20251231_10k.htm
-- SMITH A O CORP (AOS) 4 hits, 10-K filed 2026-02-10 [not checked yet]
+- SMITH A O CORP (AOS) 4 hits, 10-K filed 2026-02-10 [only mentions it]
   > Selby (57) Senior Vice President - Human Resources and Public Affairs 2024 to Present Chief Operating Officer - Board & Brush Creative Studio (painting workshops) 2015 to 2024 Chief Human Resource Officer - Gardner Denver (manufacturer of compressors, blowers and vacuum pumps) 2014 to 2015 Vice President of International Human Resources - Regal Beloit (manufacturer of electric motors) 2011 to 2014 Vice President of Global Human Resources - A.
   https://www.sec.gov/Archives/edgar/data/91142/000009114226000008/aos-20251231.htm
-- Glass House Brands Inc. (GLAS) 3 hits, 40-F filed 2026-03-24 [not checked yet]
+- Glass House Brands Inc. (GLAS) 3 hits, 40-F filed 2026-03-24 [buys it]
   > • Post-processing/refinement lab : This room houses solvent reclamation equipment, hazardous/flammable material storage, vacuum ovens, vacuum pumps, small benchtop chillers, water heaters, heating mantels, distillation apparati, etc.
   https://www.sec.gov/Archives/edgar/data/1848731/000184873126000015/glas-20251231xex993.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [not checked yet]
+- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
-- Sibanye Stillwater Ltd (SBSW, SBYSF) 1 hits, 20-F filed 2026-04-24 [not checked yet] [weak match]
-  > EX-96.2 9 ssw_marikanaxoperationsx.htm EX-96.2 ssw_marikanaxoperationsx Exhibit 96.2 TECHNICAL REPORT SUMMARY ON THE MARIKANA OPERATION Situated near Brits, North West, South Africa 31 December 2025 Prepared by: Qualified Persons from Sibanye-Stillwater, PGM Operations i Important Notices Mineral Resources and Mineral Reserves are declared as attributable to Sibanye-Stillwater Ltd (registrant). For transparency and because it is not possible to accurately separate the non- attributable interests in these models, the Life-of-Mine plan and associated financial analyses are provided for the full...
-  https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/ssw_marikanaxoperationsx.htm
 
 Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
@@ -2765,13 +2364,11 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
 Makers need large code welding and heat-treatment capacity to expand.
 
-- INNOVATE Corp. (VATE) 6 hits, 10-K filed 2026-03-26 [not checked yet]
+- INNOVATE Corp. (VATE) 6 hits, 10-K filed 2026-03-26 [makes it]
+  Checked: pressure vessels
   > DBMG offers a range of services across a broad geography through its 12 fabrication shops in the United States in 2025 and 33 sales and management facilities located in the United States, Australia, Canada, India, New Zealand, the Philippines, and the UK.
   https://www.sec.gov/Archives/edgar/data/1006837/000100683726000014/vate-20251231.htm
-- LIGHTPATH TECHNOLOGIES INC (LPTH) 2 hits, 10-K filed 2026-09-11 [not checked yet]
-  > We compete with suppliers of conventionally fabricated crystalline infrared optics, including single-point diamond-turned germanium, silicon and zinc selenide components, and with regional optical fabrication shops.
-  https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm
-- Otter Tail Corp (OTTR) 2 hits, 10-K filed 2026-02-18 [not checked yet]
+- Otter Tail Corp (OTTR) 2 hits, 10-K filed 2026-02-18 [only mentions it]
   > Most competition is comprised of privately owned small-scale fabrication shops that specialize in a single or limited set of production capabilities or focus on certain end markets or geographical service territories.
   https://www.sec.gov/Archives/edgar/data/1466593/000146659326000008/ottr-20251231.htm
 
@@ -2781,9 +2378,10 @@ Buyers (they say they purchase it): EMCOR Group, Inc. (EME); NATURAL GAS SERVICE
 
 Electron guns need kV supplies and tungsten/tantalum cathodes
 
-- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [not checked yet] [weak match]
+- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
-- ADVANCED ENERGY INDUSTRIES INC (AEIS) 2 hits, 10-K filed 2024-02-20 [not checked yet] [weak match]
+- ADVANCED ENERGY INDUSTRIES INC (AEIS) 2 hits, 10-K filed 2024-02-20 [makes it]
+  Checked: high-voltage power supplies
   https://www.sec.gov/Archives/edgar/data/927003/000092700324000003/aeis-20231231x10k.htm
 
 Buyers (they say they purchase it): VISTA GOLD CORP (VGZ)
@@ -2792,51 +2390,36 @@ Buyers (they say they purchase it): VISTA GOLD CORP (VGZ)
 
 Controller regulates the arc current; an existing map node already exists
 
-- ULTRALIFE CORP (ULBI) 24 hits, 10-Q filed 2026-11-05 [not checked yet]
-  > The Battery & Energy Products segment includes Lithium 9-volt, cylindrical and various other non-rechargeable batteries, in addition to rechargeable batteries, uninterruptable power supplies, charging systems and accessories.
-  https://www.sec.gov/Archives/edgar/data/875657/000143774926035323/ulbi20260930_10q.htm
-- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 15 hits, 10-Q filed 2026-11-06 [not checked yet]
+- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 15 hits, 10-Q filed 2026-11-06 [supplies inputs or tools]
+  Checked: power semiconductors (MOSFET/IGBT) used in power supplies
   > The Company’s portfolio of products targets high-volume applications, including personal computers, graphic cards, game consoles, home appliances, power tools, smart phones, battery packs, consumer and industrial motor controls and power supplies for computers, servers and telecommunications equipment.
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm
-- CBAK Energy Technology, Inc. (CBAT) 15 hits, 10-Q filed 2026-05-18 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-Q (Mark One) ☒ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the quarterly period ended: March 31, 2026 ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from _____________ to _____________ Commission File Number: 001-32898 CBAK ENERGY TECHNOLOGY, INC. (Exact Name of Registrant as Specified in Its Charter) Nevada 88-0442833 (State or other jurisdiction of incorporation or organization) (I.R.S. Employer I...
-  https://www.sec.gov/Archives/edgar/data/1117171/000121390026058528/ea0290546-10q_cbakenergy.htm
-- SURGE COMPONENTS INC (SPRS) 15 hits, 10-Q filed 2026-10-14 [not checked yet] [weak match]
-  > sprs-20260831 http://fasb.org/srt/2026#ChiefExecutiveOfficerMember true 0000747540 false --11-30 Q3 http://fasb.org/us-gaap/2026#UsefulLifeTermOfLeaseMember 0000747540 2026-06-01 2026-08-31 0000747540 country:MX 2025-12-01 2026-08-31 0000747540 srt:EuropeMember 2024-12-01 2025-08-31 0000747540 srt:EuropeMember 2025-12-01 2026-08-31 0000747540 srt:SouthAmericaMember 2024-12-01 2025-08-31 0000747540 srt:SouthAmericaMember 2025-12-01 2026-08-31 0000747540 sprs:ElsewhereInAsiaMember 2024-12-01 2025-08-31 0000747540 sprs:ElsewhereInAsiaMember 2025-12-01 2026-08-31 0000747540 country:CN 2024-12-01 2...
-  https://www.sec.gov/Archives/edgar/data/747540/000121390026109408/ea0308060-10q_surge.htm
-- Arista Networks, Inc. (ANET) 14 hits, 10-K filed 2026-02-17 [not checked yet]
+- Arista Networks, Inc. (ANET) 14 hits, 10-K filed 2026-02-17 [buys it]
   > Our products rely on key components, including merchant silicon, integrated circuit components and power supplies, which are purchased from a limited number of suppliers, including certain sole source providers.
   https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm
-- POWER INTEGRATIONS INC (POWI) 11 hits, 10-K filed 2026-02-06 [not checked yet]
+- POWER INTEGRATIONS INC (POWI) 11 hits, 10-K filed 2026-02-06 [only mentions it]
   > A large percentage of our products are ICs used in AC-DC power supplies, which convert the high-voltage AC from a wall outlet to the low-voltage DC required by most electronic devices.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- WOLFSPEED, INC. (WOLF) 11 hits, 10-K filed 2026-08-20 [not checked yet]
+- WOLFSPEED, INC. (WOLF) 11 hits, 10-K filed 2026-08-20 [supplies inputs or tools]
+  Checked: SiC power devices and modules used in industrial power supplies
   > Power products are sold to customers and distributors for use in applications such as electric vehicles, including charging infrastructure, server power supplies, solar inverters, uninterruptible power supplies, industrial power supplies, AI data centers, grid modernization and other applications.
   https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm
-- AMERICAN SUPERCONDUCTOR CORP /DE/ (AMSC) 10 hits, 10-Q filed 2026-11-04 [not checked yet]
-  > We also sell critical shipyard infrastructure power solutions, ship power supplies and ship protection products to U.S.
-  https://www.sec.gov/Archives/edgar/data/880807/000143774926034936/amsc20260930_10q.htm
-- ESPEY MFG & ELECTRONICS CORP (ESP) 10 hits, 10-Q filed 2026-11-13 [not checked yet]
+- ESPEY MFG & ELECTRONICS CORP (ESP) 10 hits, 10-Q filed 2026-11-13 [unclear]
   > Our primary products are power supplies, power converters, filters, power transformers, magnetic components, power distribution equipment, UPS systems, and antennas.
   https://www.sec.gov/Archives/edgar/data/33533/000117494726000989/esp-20260930.htm
-- EnerSys (ENS) 10 hits, 10-K filed 2026-05-20 [not checked yet]
+- EnerSys (ENS) 10 hits, 10-K filed 2026-05-20 [only mentions it]
   > Energy Systems, which combine power conversion, power distribution, energy storage, and enclosures, are used in the telecommunication, broadband, data center, and utility industries, uninterruptible power supplies, and numerous applications requiring stored energy solutions.
   https://www.sec.gov/Archives/edgar/data/1289308/000162828026036900/ens-20260331.htm
-- LITTELFUSE INC /DE (LFUS) 10 hits, 10-K filed 2026-02-19 [not checked yet]
+- LITTELFUSE INC /DE (LFUS) 10 hits, 10-K filed 2026-02-19 [supplies inputs or tools]
+  Checked: power semiconductors for power supplies
   > The Dortmund Fab enhances the resilience and reliability of our power semiconductor supply chain thereby strengthening our ability to support a broad base of industrial end markets, including energy storage, automation, motor drives, renewables, power supplies, and charging infrastructure.
   https://www.sec.gov/Archives/edgar/data/889331/000162828026009585/lfus-20251227.htm
-- Beam Global (BEEM) 9 hits, 10-Q filed 2026-11-18 [not checked yet]
+- Beam Global (BEEM) 9 hits, 10-Q filed 2026-11-18 [only mentions it]
   > We further design, engineer and manufacture specialized power electronics including inverters, charge controllers, power supplies and LED lighting.
   https://www.sec.gov/Archives/edgar/data/1398805/000143774926037540/beem20260930_10q.htm
-- Super Micro Computer, Inc. (SMCI, SMCIP) 9 hits, 10-K filed 2026-08-31 [not checked yet]
-  > In addition to our server and storage platforms business, we offer a large array of modular server subsystems and accessories, including server boards, chassis, power supplies and other accessories.
-  https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm
-- BEL FUSE INC /NJ (BELFA, BELFB) 8 hits, 10-K filed 2026-02-24 [not checked yet]
+- BEL FUSE INC /NJ (BELFA, BELFB) 8 hits, 10-K filed 2026-02-24 [unclear]
   > Power Solutions and Protection Bel's power conversion products include internal and external AC/DC power supplies, DC/DC converters and DC/AC inverters.
   https://www.sec.gov/Archives/edgar/data/729580/000143774926005354/belfb20251231d_10k.htm
-- Montauk Renewables, Inc. (MNTK) 8 hits, 10-Q filed 2026-08-05 [not checked yet] [weak match]
-  > In October 2025, we filed response comments to the joint motion with the NCUC requesting they grant modifications or delays only to individual power supplies that have demonstrated need, require power suppliers that have not achieved 100% compliance in 2025 to apply any cumulatively acquired swine RECs to the suppliers unsatisfied 2025 pro rata obligation, and modify the swine REC set-aside for 2026 and beyond to match the requirement originally set by North Carolina in 2018. In January 2026, the NCUC denied the request for waivers and determined that parties must use banked 32 Table of Conten...
-  https://www.sec.gov/Archives/edgar/data/1826600/000119312526335335/mntk-20260630.htm
 
 Buyers (they say they purchase it): COGENT COMMUNICATIONS HOLDINGS, INC. (CCOI); American Airlines Group Inc. (AAL); MICROPAC INDUSTRIES INC (MPAD); ACUITY BRANDS INC (AYI); AMERICAN STATES WATER CO (AWR); ARROW ELECTRONICS, INC. (ARW); KT CORP (KT); ON SEMICONDUCTOR CORP (ON)
 
@@ -2844,51 +2427,36 @@ Buyers (they say they purchase it): COGENT COMMUNICATIONS HOLDINGS, INC. (CCOI);
 
 Needed for next-generation low-ripple supplies. Thyristors are used in today's units.
 
-- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [not checked yet]
+- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [supplies inputs or tools]
+  Checked: SiC substrate processing equipment and consumables for SiC power modules
   > In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.
   https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm
-- Ballard Power Systems Inc. (BLDP) 8 hits, 40-F filed 2026-03-12 [not checked yet]
-  > The Weichai-Ballard JV’s business is to manufacture Ballard’s FCgen ® -LCS fuel cell bipolar plates, stacks and power modules for bus, commercial truck and forklift applications with certain exclusive rights in China.
-  https://www.sec.gov/Archives/edgar/data/1453015/000162828026017045/ballard993123125annualinfo.htm
-- Eaton Corp plc (ETN) 8 hits, 10-K filed 2026-02-26 [not checked yet]
-  > Acquisition of a 49 % stake in NordicEPOD AS On May 31, 2024, Eaton acquired a 49 percent stake in NordicEPOD AS, which designs and assembles standardized power modules for data centers in the Nordic region.
-  https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm
-- Nikola Corp (NKLA) 7 hits, 10-K filed 2025-10-09 [not checked yet] [weak match]
-  > nkla-20241231 0001731289 2024 FY false 0.03333 0.03333 0.03333 0.03333 1 1 1 http://fasb.org/us-gaap/2024#AssetImpairmentCharges 1 1 http://fasb.org/us-gaap/2024#OtherNonoperatingIncomeExpense http://fasb.org/us-gaap/2024#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2024#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2024#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2024#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-ga...
-  https://www.sec.gov/Archives/edgar/data/1731289/000173128925000065/nkla-20241231.htm
-- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 6 hits, 10-K filed 2026-08-27 [not checked yet]
+- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 6 hits, 10-K filed 2026-08-27 [makes it]
+  Checked: IGBTs and integrated power modules
   > We also developed new technologies and products designed to penetrate into markets beyond our MOSFET computing base, including the consumer, communications and industrial markets, Insulated Gate Bipolar Transistors, or IGBTs and integrated power modules for the home appliance market, as well as power integrated circuits (“ICs”) for personal computing (“PC”), advanced computing and gaming applications.
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026059261/aosl-20260630.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [not checked yet]
+- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
+  Checked: packaging and assembly services for SiC high-power modules
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
-- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [not checked yet] [weak match]
-  > hei-20251031 0000046619 false FY 2025 http://fasb.org/us-gaap/2025#StraightLineDepreciationMethodMember http://www.heico.com/20251031#ElectronicTechnologiesGroupMember http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense 1 year, 1 day 1 1 year, 1 day http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#SellingGeneralAndAdministrativeExpense http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabil...
-  https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [not checked yet]
+- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [makes it]
+  Checked: SiC MOSFETs, IGBTs and power modules
   > We combine a full range of packaging options with innovative die bonding technologies, utilizing both 36 silicon and wide bandgap materials Our portfolio includes silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules as well as a wide range of power bipolar transistors.
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
-- VICOR CORP (VICR) 6 hits, 10-K filed 2026-03-02 [not checked yet]
-  > We believe our Advanced Products generally compete with power modules and power ICs developed and manufactured by IDMs and other fabless vendors of power semiconductors.
-  https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm
-- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [not checked yet]
+- VISHAY INTERTECHNOLOGY INC (VSH) 6 hits, 10-K filed 2026-02-13 [makes it]
+  Checked: power modules and thyristors
   > The products that comprise our Diodes business represent our broadest product line and include rectifiers, small signal diodes, protection diodes, thyristors/SCRs and power modules.
   https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm
-- WOLFSPEED, INC. (WOLF) 6 hits, 10-K filed 2026-08-20 [not checked yet]
+- WOLFSPEED, INC. (WOLF) 6 hits, 10-K filed 2026-08-20 [makes it]
+  Checked: SiC MOSFETs and power modules
   > Power Devices Our power device products consist of silicon carbide Schottky diodes, metal oxide semiconductor field effect transistors ("MOSFETs") and power modules.
   https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm
-- Wallbox N.V. (WBX) 6 hits, 20-F filed 2026-04-09 [not checked yet]
-  > Supernova offers an internal design, with six independent power modules, makes it reliable, light and easy to install and service.
-  https://www.sec.gov/Archives/edgar/data/1866501/000119312526149722/wbx-20251231.htm
-- POWER INTEGRATIONS INC (POWI) 5 hits, 10-K filed 2026-02-06 [not checked yet]
+- POWER INTEGRATIONS INC (POWI) 5 hits, 10-K filed 2026-02-06 [only mentions it]
   > Our motor-driver ICs compete with power modules from such companies as ON Semiconductor, Infineon, STMicroelectronics, Mitsubishi and Sanken as well as discrete designs from a wide range of other suppliers.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 4 hits, 20-F filed 2025-05-12 [not checked yet]
+- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 4 hits, 20-F filed 2025-05-12 [buys it]
   > Raw Materials and Suppliers ADSE sources primarily in European Union and Asia a number of key raw materials, parts and supplies for the assembly of its products including but not limited to semiconductors, power modules, battery cells, HVAC components, mechanical systems, electrical components, and electronic components, such as conductors, switches, fuses and DC-meters.
   https://www.sec.gov/Archives/edgar/data/1879248/000121390025041631/ea0239649-20f_adstec.htm
-- Capstone Green Energy Holdings, Inc. (CEPL) 4 hits, 10-K filed 2025-06-27 [not checked yet]
-  > By packaging the C200 microturbine power modules into single enclosures which are available in multiple sizes and are built in similar dimensions to a standard shipping container, we have created an upgradable family of microturbine offerings from 400 kW up to 1000 kW, or 1 MW, in a compact footprint engineered to function as a single source of power.
-  https://www.sec.gov/Archives/edgar/data/1009759/000155837025008930/cgeh-20250331x10k.htm
 
 Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
 
@@ -2896,11 +2464,8 @@ Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc
 
 Same type of high-power supply builder as Ajax Tocco and Inductotherm.
 
-- Creative Global Technology Holdings Ltd (CGTL) 2 hits, 20-F filed 2026-01-30 [not checked yet] [weak match]
-  https://www.sec.gov/Archives/edgar/data/1967822/000121390026009962/ea0273323-20f_creative.htm
-- Origin Materials, Inc. (ORGN, ORGNW) 2 hits, 10-K filed 2024-03-05 [not checked yet]
-  > In these relationships, we expect to supply expertise and materials, including products we manufacture at our Origin 1 plant, and our customer partner provides funding and its own expertise.
-  https://www.sec.gov/Archives/edgar/data/1802457/000180245724000019/orgn-20231231.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): FLUOR CORP (FLR)
 
@@ -2908,49 +2473,23 @@ Buyers (they say they purchase it): FLUOR CORP (FLR)
 
 Inverter supplies the high-frequency current.
 
-- GENERAC HOLDINGS INC. (GNRC) 8 hits, 10-Q filed 2025-11-04 [not checked yet]
-  > As part of this evolution, we have made significant investments into developing markets such as residential and commercial & industrial (C&I) energy storage, solar power inverters, energy monitoring & management devices, and electric vehicle (EV) charging.
-  https://www.sec.gov/Archives/edgar/data/1474735/000143774925033048/gnrc20250930_10q.htm
-- AMTECH SYSTEMS INC (ASYS) 6 hits, 10-Q filed 2026-08-05 [not checked yet]
+- AMTECH SYSTEMS INC (ASYS) 6 hits, 10-Q filed 2026-08-05 [supplies inputs or tools]
+  Checked: SiC substrate CMP consumables and cleaning systems for SiC used in power inverters
   > Our products intersect these markets in multiple ways: CMP consumables and wafer cleaning systems for the SiC substrates used in the EV power inverters; thermal processing systems for producing EV battery cooling systems and ceramic substrates for HEV power semiconductor packaging; and reflow ovens for ADAS, infotainment and telematics component assemblies.
   https://www.sec.gov/Archives/edgar/data/720500/000072050026000010/asys-20260630.htm
-- DANA INC (DAN) 6 hits, 10-K filed 2026-02-27 [not checked yet]
-  > As a global provider of high technology driveline (axles, driveshafts and transmissions); sealing and thermal-management products; and motors, power inverters, and control systems for electric vehicles, our customer base includes virtually every major on-highway vehicle manufacturer in the world.
-  https://www.sec.gov/Archives/edgar/data/26780/000143774926006076/dan20251231_10k.htm
-- Ellomay Capital Ltd. (ELLO) 6 hits, 20-F filed 2026-05-01 [not checked yet] [weak match]
-  > UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 20-F (Mark One) ☐ REGISTRATION STATEMENT PURSUANT TO SECTION 12(b) OR (g) OF THE SECURITIES EXCHANGE ACT OF 1934 OR ☑ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended December 31 , 2025 OR ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 OR ☐ SHELL COMPANY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of event requiring this shell company report…… For the transition period from _...
-  https://www.sec.gov/Archives/edgar/data/946394/000121390026050533/ea0286054-20f_ellomay.htm
-- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 5 hits, 20-F filed 2026-05-15 [not checked yet]
-  > The ChargeBox is perfect for separated installations of up to two dispensers and the ChargeBox which contains the battery and power inverters.
-  https://www.sec.gov/Archives/edgar/data/1879248/000121390026057891/ea0290629-20f_adstec.htm
-- Shoals Technologies Group, Inc. (SHLS) 5 hits, 10-K filed 2026-02-24 [not checked yet]
-  > Many of our patents relate to more efficient electrical wiring and power transmission from solar panels to power inverters at solar installations.
-  https://www.sec.gov/Archives/edgar/data/1831651/000183165126000021/shls-20251231.htm
-- CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [not checked yet]
-  > Our energy portfolio includes power inverters, energy storage products, smart meters and other electronic componentry, and encompasses complete product lifecycle solutions, including design, manufacturing and reliability services.
-  https://www.sec.gov/Archives/edgar/data/1030894/000103089425000014/cls-20241231.htm
-- Sensata Technologies Holding plc (ST) 4 hits, 10-K filed 2025-02-28 [not checked yet]
-  > Some of the products and solutions the segment sells include pressure, temperature, and position sensors, motor and compressor protectors, high-voltage contactors, solid state relays, bimetal electromechanical controls, power inverters, charge controllers, battery management systems, operator controls, and power conversion systems.
-  https://www.sec.gov/Archives/edgar/data/1477294/000147729425000022/st-20241231.htm
-- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 2 hits, 10-K filed 2026-08-27 [not checked yet] [weak match]
-  > aosl-20260630 0001387467 2026 FY false P3Y P5Y6M http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet P4Y P4Y iso4217:USD xbrli:shares iso4217:USD xbrli:shares xbrli:pure iso4217:CNY aosl:installment aosl:votes aosl:segment 0001387467 2025-07-01 2026-06-30 0001387467 2025-12-31 0001387467 2026-07-31 0001387467 2026-04-01 2026-06-30 0001387467 2024-07-01 2025-06-30 0001387467 2026-06-30 0001387467 2025-06-30 0001387467 us-gaap:NonrelatedPartyMember 2026-06-30 0001387467 us-gaap:NonrelatedPartyMember 2025-06-30 0001387467 us-gaap:Rel...
-  https://www.sec.gov/Archives/edgar/data/1387467/000162828026059261/aosl-20260630.htm
-- Energy Vault Holdings, Inc. (NRGV) 2 hits, 10-Q filed 2026-11-16 [not checked yet]
+- Energy Vault Holdings, Inc. (NRGV) 2 hits, 10-Q filed 2026-11-16 [only mentions it]
   > Government, through the Federal Communications Commission (“FCC”) Covered List, also prohibits new models of certain devices, including, in July 2026, “foreign-produced power inverters,” from receiving FCC authorization (and therefore from being imported or sold in the United States).
   https://www.sec.gov/Archives/edgar/data/1828536/000182853626000119/nrgv-20260930.htm
-- Erayak Power Solution Group Inc. (RAYA) 2 hits, 20-F filed 2024-04-16 [not checked yet]
-  > Pure sine wave power inverters can also meet most of our daily electricity needs, with high efficiency and low noise.
-  https://www.sec.gov/Archives/edgar/data/1825875/000121390024033441/ea0203896-20f_erayak.htm
-- Nextpower Inc. (NXT) 2 hits, 10-Q filed 2026-11-02 [not checked yet]
+- Nextpower Inc. (NXT) 2 hits, 10-Q filed 2026-11-02 [only mentions it]
   > On July 28, 2026, the Federal Communications Commission (“FCC”) added foreign-produced power inverters to its Covered List based on a national security risk determination.
   https://www.sec.gov/Archives/edgar/data/1852131/000185213126000058/nxt-20261002.htm
-- SOLAREDGE TECHNOLOGIES, INC. (SEDG) 2 hits, 10-Q filed 2026-11-05 [not checked yet]
+- SOLAREDGE TECHNOLOGIES, INC. (SEDG) 2 hits, 10-Q filed 2026-11-05 [only mentions it]
   > On July 28, 2026, the FCC updated its “Covered List,” maintained under the Secure and Trusted Communications Networks Act, to include certain power inverters produced in foreign countries, which generally prevents covered new inverter models from receiving FCC equipment authorizations required for their importation and sale in the United States.
   https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm
-- TIGO ENERGY, INC. (TYGO) 2 hits, 10-Q filed 2026-11-04 [not checked yet]
+- TIGO ENERGY, INC. (TYGO) 2 hits, 10-Q filed 2026-11-04 [only mentions it]
   > For example, although we believe the July 2026 decision of the Federal Communications Commission (“FCC”) to restrict future authorizations of foreign-produced power inverters could support the strategic rationale for our U.S.
   https://www.sec.gov/Archives/edgar/data/1855447/000185544726000010/tygo-20260930.htm
-- Fluence Energy, Inc. (FLNC) 1 hits, 10-K filed 2026-11-23 [not checked yet]
+- Fluence Energy, Inc. (FLNC) 1 hits, 10-K filed 2026-11-23 [only mentions it]
   > On August 20, 2026, it announced that foreign-produced power inverters that did not already receive FCC equipment authorization, or that required new authorization based on material equipment changes, were added to its covered list.
   https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm
 
@@ -2960,7 +2499,8 @@ Buyers (they say they purchase it): AES CORP (AES)
 
 Dies are the load the heaters keep hot.
 
-- Elmet Group Co. (ELMT) 1 hits, 10-Q filed 2026-08-13 [not checked yet]
+- Elmet Group Co. (ELMT) 1 hits, 10-Q filed 2026-08-13 [makes it]
+  Checked: isothermal forging dies for aerospace (molybdenum/TZM)
   > Our CMC division revenues for the three months ended July 3, 2026, increased $15.3 million, or 36.8%, compared to the three months ended June 30, 2025, driven by increases in isothermal forging dies for aerospace applications, molybdenum powder products in our medical end market, increased shipments with key missile programs Javelin and Hellfire and favorable pricing impacts associated with tungsten products in general.
   https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/elmt-20260703.htm
 
@@ -2968,13 +2508,16 @@ Dies are the load the heaters keep hot.
 
 Shell and water jackets are welded vessels
 
-- GERDAU S.A. (GGB) 4 hits, 20-F filed 2026-03-13 [not checked yet]
+- GERDAU S.A. (GGB) 4 hits, 20-F filed 2026-03-13 [supplies inputs or tools]
+  Checked: heavy steel plate
   > Its product mix includes crude steel (slabs, blooms and billets), which is sold to rolling plants; finished products for the construction industry, such as rebar, wire-rods, structural shapes, hot-rolled coils and heavy plates; finished industrial products, such as commercial rolled-steel bars, light profiles and wires; and agricultural products, such as stakes, smooth wire and barbed-wire.
   https://www.sec.gov/Archives/edgar/data/1073404/000110465926027678/ggb-20251231x20f.htm
-- Ternium S.A. (TX) 4 hits, 20-F filed 2026-03-31 [not checked yet]
+- Ternium S.A. (TX) 4 hits, 20-F filed 2026-03-31 [supplies inputs or tools]
+  Checked: heavy steel plate (via affiliate Usiminas)
   > In addition, in Brazil, Usiminas obtains plates from conventional slabs in a hot-rolled heavy plate line.
   https://www.sec.gov/Archives/edgar/data/1342874/000134287426000020/tx-20251231.htm
-- ArcelorMittal (AMSYF, ARCXF, MT) 2 hits, 20-F filed 2024-02-28 [not checked yet]
+- ArcelorMittal (AMSYF, ARCXF, MT) 2 hits, 20-F filed 2024-02-28 [supplies inputs or tools]
+  Checked: heavy steel plate
   > The steel slabs are then transformed into heavy plates used for the manufacture of wind turbine towers, at ArcelorMittal’s heavy plate mill in Gijón, Spain.
   https://www.sec.gov/Archives/edgar/data/1243429/000124342924000005/mt-20231231.htm
 
@@ -2991,51 +2534,8 @@ No suppliers found.
 
 Raw frame and cylinder blanks.
 
-- SANMINA CORP (SANM) 13 hits, 10-K filed 2026-11-17 [not checked yet]
-  > Backplanes are typically very large PCBs that serve as the backbones of sophisticated electronics products, such as internet routers and switches, and in a wide variety of other applications.
-  https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm
-- Worksport Ltd (WKSP) 13 hits, 10-Q filed 2026-11-10 [not checked yet]
-  > As we begin marketing our Worksport SOLIS and COR, we plan to market the SOLIS to electric light duty vehicle owners and to leverage consumer interest in EVs to promote our other products (COR and conventional tonneau covers) to the very large population of Americans who have an interest in EVs without the funds to purchase them.
-  https://www.sec.gov/Archives/edgar/data/1096275/000143774926036143/wksp20260930_10q.htm
-- AEye, Inc. (LIDR) 12 hits, 10-Q filed 2026-11-06 [not checked yet]
-  > In such matters, government agencies or private parties may seek to recover from us very large, indeterminate amounts in penalties or monetary damages (including, in some cases, treble or punitive damages), or seek to limit our operations in some way.
-  https://www.sec.gov/Archives/edgar/data/1818644/000143774926035565/lidr20260930_10q.htm
-- INTERNATIONAL ISOTOPES INC (INIS) 12 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > DUF6 is the waste by-product of uranium enrichment, and any uranium enrichment facility will create very large quantities of DUF6.
-  https://www.sec.gov/Archives/edgar/data/1038277/000143774926037034/inis20260930_10q.htm
-- ROKU, INC (ROKU) 12 hits, 10-Q filed 2026-11-02 [not checked yet]
-  > These competitors are 40 Table of Contents often very large and have more advertising experience and financial resources than we do, which may adversely affect our ability to compete for advertisers and may result in lower revenue and gross profit from advertising.
-  https://www.sec.gov/Archives/edgar/data/1428439/000162828026068887/roku-20260930.htm
-- AUTOLIV INC (ALV) 11 hits, 10-Q filed 2026-04-17 [not checked yet]
-  > In such matters, government agencies or private parties may seek to recover from the Group very large, indeterminate amounts in penalties or monetary damages (including, in some cases, treble or punitive damages) or seek to limit the Group’s operations in some way.
-  https://www.sec.gov/Archives/edgar/data/1034670/000119312526160472/alv-ex4_7.htm
-- fuboTV Inc. /FL (FUBO) 11 hits, 10-Q filed 2026-08-05 [not checked yet]
-  > These competitors are often very large and have more advertising experience and financial resources than we do, which may adversely affect our ability to compete for advertisers and may result in lower revenue from advertising.
-  https://www.sec.gov/Archives/edgar/data/1484769/000162828026053535/fubo-20260630.htm
-- Beam Global (BEEM) 9 hits, 10-Q filed 2026-11-18 [not checked yet] [weak match]
-  > beem20260930_10q.htm 0001398805 Beam Global false --12-31 Q3 2026 2,687 939 0.001 0.001 10,000,000 10,000,000 0 0 0.001 0.001 350,000,000 350,000,000 23,338,261 23,338,261 19,124,163 19,124,163 2 2 1 2 1 17 17 0 0.6 0.1 0.2 0 0.2 0.1 0.7 0.2 4.25 5 5 2 0.2 0 0 0 10 4 0.1 0.3 5 1 false false false false 0001398805 2026-01-01 2026-09-30 xbrli:shares 0001398805 2026-11-11 thunderdome:item iso4217:USD 0001398805 2026-09-30 0001398805 2025-12-31 iso4217:USD xbrli:shares 0001398805 2026-07-01 2026-09-30 0001398805 2025-07-01 2025-09-30 0001398805 2025-01-01 2025-09-30 0001398805 beem:CommonStockOuts...
-  https://www.sec.gov/Archives/edgar/data/1398805/000143774926037540/beem20260930_10q.htm
-- FULLER H B CO (FUL) 9 hits, 10-K filed 2026-01-22 [not checked yet]
-  > The plaintiffs generally bring these lawsuits against multiple defendants and seek damages (both actual and punitive) in very large amounts.
-  https://www.sec.gov/Archives/edgar/data/39368/000143774926001767/ful20251130_10k.htm
-- LSB INDUSTRIES, INC. (LXU) 9 hits, 10-K filed 2025-02-27 [not checked yet]
-  > • Vopak Exolum currently operates ammonia storage and handling infrastructure from its Very Large Gas Carriers-capable deepwater berth located in the deepest part of the Houston Ship Channel.
-  https://www.sec.gov/Archives/edgar/data/60714/000095017025029046/lxu-20241231.htm
-- DUCOMMUN INC /DE/ (DCO) 8 hits, 10-K/A filed 2026-05-08 [not checked yet]
-  > Our larger competitors may be able to compete more effectively for very large-scale contracts than we can by providing different or greater capabilities or benefits such as technical qualifications, past performance on large-scale contracts, geographic presence, price and availability of key professional personnel.
-  https://www.sec.gov/Archives/edgar/data/30305/000162828026032536/dco-20251231.htm
-- GENERAC HOLDINGS INC. (GNRC) 8 hits, 10-Q filed 2026-11-03 [not checked yet]
-  > ○ Massive capital investment into hyperscale and edge data centers has created a very large market for back-up power that is supply-constrained, providing a significant growth opportunity for our newly introduced large-megawatt C&I products.
-  https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm
-- Loar Holdings Inc. (LOAR) 8 hits, 10-K filed 2026-03-02 [not checked yet]
-  > The outcome of litigation, particularly class action lawsuits and regulatory actions, is difficult to assess or quantify, as plaintiffs may seek recovery of very large or indeterminate amounts in these types of lawsuits, and the magnitude of the potential loss may remain unknown for substantial periods of time.
-  https://www.sec.gov/Archives/edgar/data/2000178/000200017826000003/ck0002000178-20251231.htm
-- MOBIX LABS, INC (MOBX, MOBXW) 8 hits, 10-K filed 2026-01-13 [not checked yet]
-  > In such matters, government agencies or private parties may seek to recover very large, indeterminate amounts of monetary damages or penalties from us, including, in some cases, treble or punitive damages.
-  https://www.sec.gov/Archives/edgar/data/1855467/000149315226001921/form10-k.htm
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [not checked yet]
-  > Some companies have used 6-axis robots to accomplish the same type of build, allowing very large parts to be fabricated out of materials such as titanium and other alloys.
-  https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): COMMUNITY HEALTH SYSTEMS INC (CYH); AURA SYSTEMS INC (AUSI); AMBARELLA INC (AMBA); H&R BLOCK INC (HRB); VISTEON CORP (VC); Blackstone Private Equity Strategies Fund L.P. (no ticker); FORD MOTOR CO (F, F-PB, F-PC, F-PD); Cloudflare, Inc. (NET)
 
@@ -3043,7 +2543,7 @@ Buyers (they say they purchase it): COMMUNITY HEALTH SYSTEMS INC (CYH); AURA SYS
 
 Drive fluid power for the press.
 
-- Liberty Energy Inc. (LBRT) 3 hits, 10-K filed 2026-02-02 [not checked yet]
+- Liberty Energy Inc. (LBRT) 3 hits, 10-K filed 2026-02-02 [buys it]
   > Our hydraulic fracturing units consist primarily of high-pressure hydraulic pumps, engines, transmissions, radiators and other supporting equipment (including power generation units for electric fleets) that are typically mounted on trailers.
   https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm
 
@@ -3053,51 +2553,8 @@ Buyers (they say they purchase it): ProPetro Holding Corp. (PUMP); RPC INC (RES)
 
 Needed to machine and treat the frames and cylinders.
 
-- SANMINA CORP (SANM) 13 hits, 10-K filed 2026-11-17 [not checked yet]
-  > Backplanes are typically very large PCBs that serve as the backbones of sophisticated electronics products, such as internet routers and switches, and in a wide variety of other applications.
-  https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm
-- Worksport Ltd (WKSP) 13 hits, 10-Q filed 2026-11-10 [not checked yet]
-  > As we begin marketing our Worksport SOLIS and COR, we plan to market the SOLIS to electric light duty vehicle owners and to leverage consumer interest in EVs to promote our other products (COR and conventional tonneau covers) to the very large population of Americans who have an interest in EVs without the funds to purchase them.
-  https://www.sec.gov/Archives/edgar/data/1096275/000143774926036143/wksp20260930_10q.htm
-- AEye, Inc. (LIDR) 12 hits, 10-Q filed 2026-11-06 [not checked yet]
-  > In such matters, government agencies or private parties may seek to recover from us very large, indeterminate amounts in penalties or monetary damages (including, in some cases, treble or punitive damages), or seek to limit our operations in some way.
-  https://www.sec.gov/Archives/edgar/data/1818644/000143774926035565/lidr20260930_10q.htm
-- INTERNATIONAL ISOTOPES INC (INIS) 12 hits, 10-Q filed 2026-11-16 [not checked yet]
-  > DUF6 is the waste by-product of uranium enrichment, and any uranium enrichment facility will create very large quantities of DUF6.
-  https://www.sec.gov/Archives/edgar/data/1038277/000143774926037034/inis20260930_10q.htm
-- ROKU, INC (ROKU) 12 hits, 10-Q filed 2026-11-02 [not checked yet]
-  > These competitors are 40 Table of Contents often very large and have more advertising experience and financial resources than we do, which may adversely affect our ability to compete for advertisers and may result in lower revenue and gross profit from advertising.
-  https://www.sec.gov/Archives/edgar/data/1428439/000162828026068887/roku-20260930.htm
-- AUTOLIV INC (ALV) 11 hits, 10-Q filed 2026-04-17 [not checked yet]
-  > In such matters, government agencies or private parties may seek to recover from the Group very large, indeterminate amounts in penalties or monetary damages (including, in some cases, treble or punitive damages) or seek to limit the Group’s operations in some way.
-  https://www.sec.gov/Archives/edgar/data/1034670/000119312526160472/alv-ex4_7.htm
-- fuboTV Inc. /FL (FUBO) 11 hits, 10-Q filed 2026-08-05 [not checked yet]
-  > These competitors are often very large and have more advertising experience and financial resources than we do, which may adversely affect our ability to compete for advertisers and may result in lower revenue from advertising.
-  https://www.sec.gov/Archives/edgar/data/1484769/000162828026053535/fubo-20260630.htm
-- Beam Global (BEEM) 9 hits, 10-Q filed 2026-11-18 [not checked yet] [weak match]
-  > beem20260930_10q.htm 0001398805 Beam Global false --12-31 Q3 2026 2,687 939 0.001 0.001 10,000,000 10,000,000 0 0 0.001 0.001 350,000,000 350,000,000 23,338,261 23,338,261 19,124,163 19,124,163 2 2 1 2 1 17 17 0 0.6 0.1 0.2 0 0.2 0.1 0.7 0.2 4.25 5 5 2 0.2 0 0 0 10 4 0.1 0.3 5 1 false false false false 0001398805 2026-01-01 2026-09-30 xbrli:shares 0001398805 2026-11-11 thunderdome:item iso4217:USD 0001398805 2026-09-30 0001398805 2025-12-31 iso4217:USD xbrli:shares 0001398805 2026-07-01 2026-09-30 0001398805 2025-07-01 2025-09-30 0001398805 2025-01-01 2025-09-30 0001398805 beem:CommonStockOuts...
-  https://www.sec.gov/Archives/edgar/data/1398805/000143774926037540/beem20260930_10q.htm
-- FULLER H B CO (FUL) 9 hits, 10-K filed 2026-01-22 [not checked yet]
-  > The plaintiffs generally bring these lawsuits against multiple defendants and seek damages (both actual and punitive) in very large amounts.
-  https://www.sec.gov/Archives/edgar/data/39368/000143774926001767/ful20251130_10k.htm
-- LSB INDUSTRIES, INC. (LXU) 9 hits, 10-K filed 2025-02-27 [not checked yet]
-  > • Vopak Exolum currently operates ammonia storage and handling infrastructure from its Very Large Gas Carriers-capable deepwater berth located in the deepest part of the Houston Ship Channel.
-  https://www.sec.gov/Archives/edgar/data/60714/000095017025029046/lxu-20241231.htm
-- DUCOMMUN INC /DE/ (DCO) 8 hits, 10-K/A filed 2026-05-08 [not checked yet]
-  > Our larger competitors may be able to compete more effectively for very large-scale contracts than we can by providing different or greater capabilities or benefits such as technical qualifications, past performance on large-scale contracts, geographic presence, price and availability of key professional personnel.
-  https://www.sec.gov/Archives/edgar/data/30305/000162828026032536/dco-20251231.htm
-- GENERAC HOLDINGS INC. (GNRC) 8 hits, 10-Q filed 2026-11-03 [not checked yet]
-  > ○ Massive capital investment into hyperscale and edge data centers has created a very large market for back-up power that is supply-constrained, providing a significant growth opportunity for our newly introduced large-megawatt C&I products.
-  https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm
-- Loar Holdings Inc. (LOAR) 8 hits, 10-K filed 2026-03-02 [not checked yet]
-  > The outcome of litigation, particularly class action lawsuits and regulatory actions, is difficult to assess or quantify, as plaintiffs may seek recovery of very large or indeterminate amounts in these types of lawsuits, and the magnitude of the potential loss may remain unknown for substantial periods of time.
-  https://www.sec.gov/Archives/edgar/data/2000178/000200017826000003/ck0002000178-20251231.htm
-- MOBIX LABS, INC (MOBX, MOBXW) 8 hits, 10-K filed 2026-01-13 [not checked yet]
-  > In such matters, government agencies or private parties may seek to recover very large, indeterminate amounts of monetary damages or penalties from us, including, in some cases, treble or punitive damages.
-  https://www.sec.gov/Archives/edgar/data/1855467/000149315226001921/form10-k.htm
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [not checked yet]
-  > Some companies have used 6-axis robots to accomplish the same type of build, allowing very large parts to be fabricated out of materials such as titanium and other alloys.
-  https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
+No suppliers found.
+
 
 Buyers (they say they purchase it): COMMUNITY HEALTH SYSTEMS INC (CYH); AURA SYSTEMS INC (AUSI); AMBARELLA INC (AMBA); H&R BLOCK INC (HRB); VISTEON CORP (VC); Blackstone Private Equity Strategies Fund L.P. (no ticker); FORD MOTOR CO (F, F-PB, F-PC, F-PD); Cloudflare, Inc. (NET)
 
@@ -3139,133 +2596,84 @@ No suppliers found.
 | Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
 |---|---|---|---|---|---|---|---|
 | Howmet Aerospace Inc. | HWM | 10 | 5 | 39 | $8.3B | n/a | no |
-| ATI INC | ATI | 10 | 4 | 40 | $4.6B | n/a | no |
-| Varex Imaging Corp | VREX | 8 | 1 | 188 | $856.1M | n/a | yes |
-| Sintx Technologies, Inc. | SINT | 8 | 1 | 68 | $1.0M | n/a | yes |
+| ATI INC | ATI | 9 | 4 | 35 | $4.6B | n/a | no |
 | Carpenter Technology | CRS | 7 | 0 | 24 | $3.1B | n/a | no |
 | HEXCEL CORP /DE/ | HXL | 7 | 5 | 45 | $1.9B | n/a | no |
+| Varex Imaging Corp | VREX | 7 | 4 | 168 | $856.1M | n/a | yes |
 | GENERAL ELECTRIC CO | GE | 6 | 3 | 15 | $45.9B | n/a | no |
-| HEICO CORP | HEI, HEI-A | 6 | 2 | 42 | $4.5B | n/a | no |
-| MP Materials Corp. / DE | MP | 6 | 0 | 29 | $224.4M | n/a | yes |
 | USA Rare Earth, Inc. | USAR | 6 | 0 | 6 | $1.6M | n/a | no |
+| Sintx Technologies, Inc. | SINT | 6 | 1 | 38 | $1.0M | n/a | yes |
 | Amaero Inc. | AMRO | 6 | 1 | 12 | n/a | n/a | yes |
-| Ecolab (Colloidal Technologies Group, Nalco) | ECL | 5 | 0 | 12 | $16.1B | n/a | no |
-| ALBANY INTERNATIONAL CORP /DE/ | AIN | 5 | 1 | 46 | $1.2B | n/a | no |
-| DPC Holdings PLC | DPC | 5 | 3 | 8 | n/a | n/a | no |
+| Ecolab (Colloidal Technologies Group, Nalco) | ECL | 5 | 2 | 12 | $16.1B | n/a | no |
+| HEICO CORP | HEI, HEI-A | 5 | 4 | 36 | $4.5B | n/a | no |
+| MP Materials Corp. / DE | MP | 5 | 1 | 23 | $224.4M | n/a | yes |
 | RTX Corp | RTX | 4 | 3 | 16 | $88.6B | n/a | no |
 | 3M (Ceradyne silicon nitride bearing components) | MMM | 4 | 0 | 4 | $24.9B | n/a | no |
-| Ingersoll Rand Inc. | IR | 4 | 1 | 46 | $7.7B | n/a | no |
-| AGILENT TECHNOLOGIES, INC. | A | 4 | 1 | 48 | $6.9B | n/a | yes |
+| ALBANY INTERNATIONAL CORP /DE/ | AIN | 4 | 1 | 31 | $1.2B | n/a | no |
 | UNIVERSAL STAINLESS & ALLOY PRODUCTS INC | USAP | 4 | 1 | 15 | $285.9M | n/a | no |
 | 374Water Inc. | SCWO | 4 | 0 | 8 | $215,037 | n/a | yes |
-| ASML HOLDING NV | ASML, ASMLF | 4 | 0 | 12 | n/a | n/a | yes |
 | Aubert & Duval | - | 4 | 0 | 0 | n/a | n/a | no |
-| Elmet Group Co. (CMC division, isothermal forging dies) | ELMT | 4 | 1 | 3 | n/a | n/a | no |
-| Nouveau Monde Graphite Inc. | NMG | 4 | 0 | 5 | n/a | n/a | yes |
-| Nuburu, Inc. | BURU, BURUW | 4 | 0 | 32 | $0 | n/a | yes |
-| MAGNA INTERNATIONAL INC | MGA | 3 | 0 | 32 | $42.0B | n/a | yes |
-| CLEVELAND-CLIFFS INC. | CLF | 3 | 0 | 38 | $18.6B | n/a | yes |
-| SANMINA CORP | SANM | 3 | 0 | 39 | $14.5B | n/a | yes |
-| SOUTHERN COPPER CORP/ | SCCO | 3 | 0 | 21 | $13.4B | n/a | yes |
-| AUTOLIV INC | ALV | 3 | 0 | 25 | $10.8B | n/a | yes |
+| DPC Holdings PLC | DPC | 4 | 3 | 6 | n/a | n/a | no |
+| Elmet Group Co. (CMC division, isothermal forging dies) | ELMT | 4 | 2 | 3 | n/a | n/a | no |
+| SOUTHERN COPPER CORP/ | SCCO | 3 | 1 | 21 | $13.4B | n/a | yes |
 | TransDigm Group INC | TDG | 3 | 2 | 28 | $10.6B | n/a | no |
-| Arista Networks, Inc. | ANET | 3 | 0 | 46 | $9.0B | n/a | yes |
+| Ingersoll Rand Inc. | IR | 3 | 3 | 30 | $7.7B | n/a | no |
+| AGILENT TECHNOLOGIES, INC. | A | 3 | 3 | 36 | $6.9B | n/a | yes |
 | Chemours (calcined zircon for investment casting) | CC | 3 | 1 | 12 | $5.8B | n/a | no |
 | Spirit Airlines, Inc. | SAVE | 3 | 0 | 8 | $4.9B | n/a | yes |
-| GENERAC HOLDINGS INC. | GNRC | 3 | 0 | 24 | $4.2B | n/a | yes |
-| IDEX CORP /DE/ | IEX | 3 | 1 | 18 | $3.5B | n/a | yes |
+| IDEX CORP /DE/ | IEX | 3 | 3 | 18 | $3.5B | n/a | yes |
 | Tronox Holdings plc | TROX | 3 | 3 | 96 | $2.9B | n/a | no |
 | MATERION Corp | MTRN | 3 | 0 | 33 | $1.8B | n/a | yes |
-| Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic) | PKOH | 3 | 1 | 15 | $1.6B | n/a | no |
-| ESCO TECHNOLOGIES INC | ESE | 3 | 0 | 24 | $1.3B | n/a | yes |
-| Centerra Gold (Langeloth Metallurgical Facility) | CGAU | 3 | 0 | 6 | $1.1B | n/a | no |
-| WOLFSPEED, INC. | WOLF | 3 | 0 | 39 | $757.6M | n/a | yes |
-| ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 3 | 0 | 23 | $678.9M | [withheld] | yes |
+| Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic) | PKOH | 3 | 2 | 15 | $1.6B | n/a | no |
 | Global Crossing Airlines Group Inc. | JETBF, JETMF | 3 | 0 | 38 | $246.3M | n/a | yes |
-| RICHARDSON ELECTRONICS, LTD. | RELL | 3 | 1 | 38 | $228.6M | n/a | yes |
-| Glass House Brands Inc. | GLAS | 3 | 0 | 9 | $182.0M | n/a | yes |
+| RICHARDSON ELECTRONICS, LTD. | RELL | 3 | 2 | 38 | $228.6M | n/a | yes |
 | SIFCO INDUSTRIES INC | SIF | 3 | 1 | 5 | $106.8M | n/a | no |
-| AMTECH SYSTEMS INC | ASYS | 3 | 0 | 32 | $85.7M | n/a | yes |
 | Park Aerospace Corp. | PKE | 3 | 1 | 12 | $73.3M | n/a | no |
 | ESPEY MFG & ELECTRONICS CORP | ESP | 3 | 0 | 23 | $46.1M | n/a | yes |
-| URANIUM ENERGY CORP | UEC | 3 | 0 | 10 | $37.2M | n/a | yes |
-| Beam Global | BEEM | 3 | 0 | 27 | $28.2M | n/a | yes |
 | CVD EQUIPMENT CORP | CVV | 3 | 3 | 18 | $25.8M | n/a | no |
 | SCI Engineered Materials, Inc. | SCIA | 3 | 0 | 31 | $19.6M | n/a | yes |
-| Semilux International Ltd. | SELX | 3 | 0 | 6 | $3.7M | n/a | yes |
+| ASML HOLDING NV | ASML, ASMLF | 3 | 0 | 6 | n/a | n/a | yes |
 | Chromalloy | - | 3 | 0 | 0 | n/a | n/a | no |
 | CoorsTek (Cerbec) | - | 3 | 0 | 0 | n/a | n/a | no |
 | Ferrari N.V. | RACE | 3 | 0 | 18 | n/a | n/a | yes |
 | IPERIONX Ltd | IPX | 3 | 1 | 36 | n/a | n/a | yes |
-| NANOVIRICIDES, INC. | NNVC | 3 | 0 | 12 | $0 | n/a | yes |
-| Sibanye Stillwater Ltd | SBSW, SBYSF | 3 | 0 | 3 | n/a | n/a | yes |
+| Nouveau Monde Graphite Inc. | NMG | 3 | 0 | 3 | n/a | n/a | yes |
 | Zentek Ltd. | ZTEKF | 3 | 0 | 10 | n/a | n/a | yes |
-| ArcelorMittal | AMSYF, ARCXF, MT | 2 | 0 | 8 | $68.7B | n/a | yes |
-| BHP Group Ltd | BHP, BHPLF | 2 | 0 | 12 | $51.3B | n/a | yes |
-| NUCOR CORP | NUE | 2 | 0 | 12 | $32.5B | n/a | yes |
-| Eaton Corp plc | ETN | 2 | 1 | 32 | $27.4B | n/a | no |
-| FREEPORT-MCMORAN INC | FCX | 2 | 0 | 16 | $25.9B | n/a | yes |
-| ASE Technology Holding Co., Ltd. | ASX | 2 | 0 | 12 | $20.6B | n/a | yes |
-| CELESTICA INC | CLS | 2 | 0 | 8 | $12.4B | n/a | yes |
-| STMicroelectronics N.V. | STM, STMEF | 2 | 0 | 12 | $11.8B | n/a | yes |
-| WESTLAKE CORP | WLK | 2 | 1 | 16 | $11.2B | n/a | yes |
-| DANA INC | DAN | 2 | 0 | 12 | $7.5B | n/a | no |
-| DuPont de Nemours, Inc. | DD | 2 | 0 | 4 | $6.8B | n/a | yes |
-| AMKOR TECHNOLOGY, INC. | AMKR | 2 | 0 | 24 | $6.7B | n/a | yes |
-| fuboTV Inc. /FL | FUBO | 2 | 0 | 22 | $6.1B | n/a | yes |
-| CADENCE DESIGN SYSTEMS INC | CDNS | 2 | 0 | 17 | $5.3B | n/a | yes |
-| ROKU, INC | ROKU | 2 | 0 | 24 | $4.7B | n/a | yes |
+| MAGNA INTERNATIONAL INC | MGA | 2 | 0 | 20 | $42.0B | n/a | yes |
+| CLEVELAND-CLIFFS INC. | CLF | 2 | 0 | 14 | $18.6B | n/a | yes |
+| WESTLAKE CORP | WLK | 2 | 2 | 16 | $11.2B | n/a | yes |
+| Arista Networks, Inc. | ANET | 2 | 0 | 28 | $9.0B | n/a | yes |
+| DuPont de Nemours, Inc. | DD | 2 | 2 | 4 | $6.8B | n/a | yes |
 | Woodward, Inc. | WWD | 2 | 2 | 18 | $4.4B | n/a | no |
 | LEGGETT & PLATT INC | LEG | 2 | 0 | 16 | $4.1B | n/a | yes |
 | SMITH A O CORP | AOS | 2 | 0 | 8 | $3.8B | n/a | yes |
 | CABOT CORP | CBT | 2 | 0 | 8 | $3.7B | n/a | yes |
-| FULLER H B CO | FUL | 2 | 0 | 18 | $3.5B | n/a | yes |
-| BRUKER CORP | BRKR, BRKRP | 2 | 0 | 8 | $3.4B | n/a | yes |
-| AVIENT CORP | AVNT | 2 | 0 | 4 | $3.3B | n/a | yes |
-| Nexa Resources S.A. | NEXA | 2 | 0 | 12 | $3.0B | n/a | yes |
-| TTM TECHNOLOGIES INC | TTMI | 2 | 0 | 12 | $2.9B | n/a | yes |
 | BENCHMARK ELECTRONICS INC | BHE | 2 | 1 | 6 | $2.7B | n/a | yes |
-| Crane Co | CR | 2 | 1 | 15 | $2.3B | n/a | no |
 | GRACO INC | GGG | 2 | 1 | 10 | $2.2B | n/a | no |
-| Ferroglobe PLC | GSM | 2 | 1 | 12 | $1.7B | n/a | yes |
-| PARK OHIO INDUSTRIES INC/OH | - | 2 | 1 | 15 | $1.6B | n/a | yes |
-| BARNES GROUP INC | B | 2 | 1 | 7 | $1.5B | n/a | yes |
+| PARK OHIO INDUSTRIES INC/OH | - | 2 | 2 | 15 | $1.6B | n/a | yes |
+| BARNES GROUP INC | B | 2 | 2 | 7 | $1.5B | n/a | yes |
+| Centerra Gold (Langeloth Metallurgical Facility) | CGAU | 2 | 0 | 3 | $1.1B | n/a | no |
 | MATRIX SERVICE CO | MTRX | 2 | 0 | 20 | $873.6M | n/a | yes |
-| PHOTRONICS INC | PLAB | 2 | 0 | 12 | $849.3M | n/a | yes |
-| DUCOMMUN INC /DE/ | DCO | 2 | 0 | 16 | $824.7M | n/a | yes |
+| WOLFSPEED, INC. | WOLF | 2 | 2 | 17 | $757.6M | n/a | yes |
+| ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 2 | 2 | 21 | $678.9M | n/a | yes |
 | BEL FUSE INC /NJ | BELFA, BELFB | 2 | 0 | 16 | $675.5M | n/a | yes |
-| LSB INDUSTRIES, INC. | LXU | 2 | 0 | 18 | $615.2M | n/a | yes |
 | STRATASYS LTD. | SSYS | 2 | 1 | 12 | $551.1M | n/a | no |
 | STURM RUGER & CO INC | RGR | 2 | 0 | 4 | $546.1M | n/a | yes |
-| Loar Holdings Inc. | LOAR | 2 | 0 | 16 | $496.3M | n/a | yes |
 | POWER INTEGRATIONS INC | POWI | 2 | 0 | 16 | $443.5M | n/a | yes |
-| OPAL Fuels Inc. | OPAL | 2 | 0 | 13 | $349.0M | n/a | yes |
-| ULTRALIFE CORP | ULBI | 2 | 0 | 30 | $191.2M | n/a | yes |
-| Desktop Metal, Inc. | DM | 2 | 1 | 5 | $189.7M | n/a | yes |
-| IonQ, Inc. | IONQ | 2 | 0 | 6 | $130.0M | n/a | yes |
-| INTEST CORP | INTT | 2 | 1 | 30 | $113.8M | n/a | no |
-| Nano Dimension Ltd. | NNDM | 2 | 1 | 7 | $102.4M | n/a | no |
+| Desktop Metal, Inc. | DM | 2 | 2 | 5 | $189.7M | n/a | yes |
+| INTEST CORP | INTT | 2 | 2 | 30 | $113.8M | n/a | no |
+| Nano Dimension Ltd. | NNDM | 2 | 2 | 7 | $102.4M | n/a | no |
 | BUTLER NATIONAL CORP | BUKS | 2 | 1 | 16 | $98.0M | n/a | yes |
+| AMTECH SYSTEMS INC | ASYS | 2 | 2 | 15 | $85.7M | n/a | yes |
 | ENERGY FUELS INC | UUUU | 2 | 0 | 20 | $65.9M | n/a | no |
-| INTEVAC INC | IVAC | 2 | 0 | 16 | $64.0M | n/a | yes |
-| Velo3D, Inc. | VELO | 2 | 0 | 19 | $46.0M | n/a | yes |
-| UTAH MEDICAL PRODUCTS INC | UTMD | 2 | 0 | 12 | $38.5M | n/a | yes |
-| Enovix Corp | ENVX, ENVXW | 2 | 0 | 18 | $31.8M | n/a | yes |
-| ASP Isotopes Inc. | ASPI | 2 | 0 | 13 | $23.8M | n/a | yes |
-| Erayak Power Solution Group Inc. | RAYA | 2 | 0 | 10 | $22.9M | n/a | yes |
-| Worksport Ltd | WKSP | 2 | 0 | 26 | $16.1M | n/a | yes |
-| INTERNATIONAL ISOTOPES INC | INIS | 2 | 0 | 24 | $13.1M | n/a | yes |
-| MOBIX LABS, INC | MOBX, MOBXW | 2 | 0 | 16 | $9.9M | n/a | yes |
+| Velo3D, Inc. | VELO | 2 | 1 | 19 | $46.0M | n/a | yes |
+| URANIUM ENERGY CORP | UEC | 2 | 0 | 2 | $37.2M | n/a | yes |
 | Laser Photonics Corp | LASE | 2 | 0 | 6 | $8.3M | n/a | yes |
 | Newton Golf Company, Inc. | NWTG | 2 | 0 | 15 | $8.1M | n/a | yes |
-| Palladyne AI Corp. | PDYN | 2 | 0 | 10 | $5.2M | n/a | yes |
-| Sidus Space Inc. | SIDU | 2 | 0 | 16 | $3.4M | n/a | yes |
-| AEye, Inc. | LIDR | 2 | 0 | 24 | $233,000 | n/a | yes |
+| Palladyne AI Corp. | PDYN | 2 | 2 | 10 | $5.2M | n/a | yes |
+| Sidus Space Inc. | SIDU | 2 | 1 | 16 | $3.4M | n/a | yes |
 | ATLAS CRITICAL MINERALS Corp | ATCX | 2 | 0 | 2 | $92,491 | n/a | yes |
 | AMERICAN BATTERY MATERIALS, INC. | BLTH | 2 | 0 | 4 | $80,233 | n/a | yes |
-| ARES CAPITAL CORP | ARCC | 2 | 0 | 48 | n/a | n/a | yes |
-| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW | 2 | 0 | 9 | n/a | n/a | yes |
-| Algoma Steel Group Inc. | ASTL | 2 | 0 | 12 | n/a | n/a | yes |
 | Almonty Industries Inc. | ALM | 2 | 0 | 2 | n/a | n/a | yes |
 | Consolidated Precision Products (CPP) | - | 2 | 0 | 0 | n/a | n/a | no |
 | J-Star Holding Co., Ltd. | YMAT | 2 | 0 | 4 | n/a | n/a | yes |
@@ -3274,6 +2682,7 @@ No suppliers found.
 | Mitsubishi Chemical Group (carbon fibre, Tokai and Sacramento) | 4188 | 2 | 0 | 0 | n/a | n/a | no |
 | NGS Advanced Fibers Co., Ltd. (Toyama, Japan) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Nippon Carbon Co., Ltd. | 5302 | 2 | 0 | 0 | n/a | n/a | no |
+| Nuburu, Inc. | BURU, BURUW | 2 | 1 | 16 | $0 | n/a | yes |
 | Osaka Titanium Technologies Co., Ltd. | 5726 | 2 | 0 | 0 | n/a | n/a | no |
 | Sow Good Inc. | SOWG | 2 | 0 | 8 | $0 | n/a | yes |
 | Syensqo (Cytec Solvay Group heritage) | SYENS | 2 | 0 | 0 | n/a | n/a | no |
@@ -3282,201 +2691,120 @@ No suppliers found.
 | Toray Industries (incl. Toray Advanced Composites and Toray Composite Materials America) | 3402 | 2 | 0 | 0 | n/a | n/a | no |
 | VSMPO-AVISMA | - | 2 | 0 | 0 | n/a | n/a | no |
 | WESTWATER RESOURCES, INC. | WWR | 2 | 0 | 2 | $0 | n/a | yes |
-| AMAZON COM INC | AMZN | 1 | 0 | 12 | $716.9B | n/a | yes |
-| Phillips 66 | PSX | 1 | 0 | 9 | $132.4B | n/a | yes |
-| TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | TSM, TSMWF | 1 | 0 | 6 | $88.3B | n/a | yes |
+| ArcelorMittal | AMSYF, ARCXF, MT | 1 | 1 | 2 | $68.7B | n/a | yes |
 | DELTA AIR LINES, INC. | DAL | 1 | 0 | 4 | $63.4B | n/a | yes |
-| INTEL CORP | INTC | 1 | 0 | 6 | $52.9B | n/a | yes |
-| Super Micro Computer, Inc. | SMCI, SMCIP | 1 | 0 | 9 | $39.1B | n/a | yes |
+| BHP Group Ltd | BHP, BHPLF | 1 | 1 | 6 | $51.3B | n/a | yes |
 | HONEYWELL INTERNATIONAL INC | HON | 1 | 0 | 9 | $37.4B | n/a | no |
+| NUCOR CORP | NUE | 1 | 1 | 6 | $32.5B | n/a | yes |
 | Baker Hughes Co | BKR | 1 | 0 | 3 | $27.7B | n/a | no |
-| Constellation Energy Corp | CEG | 1 | 0 | 12 | $25.5B | n/a | yes |
-| LAM RESEARCH CORP | LRCX | 1 | 0 | 3 | $23.2B | n/a | yes |
-| FISERV INC | FISV | 1 | 0 | 8 | $21.2B | n/a | yes |
-| Cheniere Energy, Inc. | LNG | 1 | 0 | 12 | $20.0B | n/a | yes |
-| Ternium S.A. | TX | 1 | 0 | 4 | $15.6B | n/a | yes |
-| KLA CORP | KLAC | 1 | 0 | 21 | $13.6B | n/a | yes |
-| EVERSOURCE ENERGY | ES | 1 | 0 | 12 | $13.5B | n/a | yes |
+| Eaton Corp plc | ETN | 1 | 1 | 24 | $27.4B | n/a | no |
+| FREEPORT-MCMORAN INC | FCX | 1 | 1 | 13 | $25.9B | n/a | yes |
+| Ternium S.A. | TX | 1 | 1 | 4 | $15.6B | n/a | yes |
+| SANMINA CORP | SANM | 1 | 1 | 13 | $14.5B | n/a | yes |
 | Alcoa Corp | AA | 1 | 0 | 6 | $12.8B | n/a | yes |
-| TENARIS SA | TNRSF, TS | 1 | 0 | 6 | $12.0B | n/a | yes |
-| Cheniere Energy Partners, L.P. | CQP | 1 | 0 | 12 | $10.8B | n/a | yes |
-| Delek US Holdings, Inc. | DK | 1 | 0 | 12 | $10.7B | n/a | yes |
-| COMMERCIAL METALS Co | CMC | 1 | 0 | 15 | $9.4B | n/a | yes |
+| CELESTICA INC | CLS | 1 | 1 | 4 | $12.4B | n/a | yes |
+| STMicroelectronics N.V. | STM, STMEF | 1 | 1 | 6 | $11.8B | n/a | yes |
+| AUTOLIV INC | ALV | 1 | 0 | 3 | $10.8B | n/a | yes |
 | JETBLUE AIRWAYS CORP | JBLU | 1 | 0 | 10 | $9.1B | n/a | yes |
-| PPL Corp | PPL, PPLC | 1 | 0 | 12 | $9.0B | n/a | yes |
-| PACKAGING CORP OF AMERICA | PKG | 1 | 0 | 14 | $9.0B | n/a | yes |
 | NOV Inc. | NOV | 1 | 0 | 3 | $8.7B | n/a | yes |
-| CF Industries Holdings, Inc. | CF | 1 | 0 | 15 | $7.1B | n/a | yes |
+| DANA INC | DAN | 1 | 0 | 6 | $7.5B | n/a | no |
 | OLIN Corp | OLN | 1 | 1 | 15 | $6.8B | n/a | yes |
-| Cheniere Corpus Christi Holdings, LLC | - | 1 | 0 | 12 | $6.5B | n/a | yes |
+| AMKOR TECHNOLOGY, INC. | AMKR | 1 | 1 | 6 | $6.7B | n/a | yes |
 | Spirit AeroSystems Holdings, Inc. | SPR | 1 | 0 | 4 | $6.3B | n/a | yes |
-| ARAUCO & CONSTITUTION PULP INC | - | 1 | 0 | 3 | $6.1B | n/a | yes |
 | Huntsman CORP | HUN | 1 | 1 | 6 | $5.7B | n/a | no |
-| FIRST SOLAR, INC. | FSLR | 1 | 0 | 15 | $5.2B | n/a | yes |
-| ALBEMARLE CORP | ALB, ALB-PA | 1 | 0 | 1 | $5.1B | n/a | yes |
+| CADENCE DESIGN SYSTEMS INC | CDNS | 1 | 0 | 2 | $5.3B | n/a | yes |
 | Axalta Coating Systems Ltd. | AXTA | 1 | 0 | 6 | $5.1B | n/a | yes |
 | The Timken Company | TKR | 1 | 0 | 0 | $4.6B | n/a | no |
 | CHEMICAL & MINING CO OF CHILE INC | SQM | 1 | 0 | 6 | $4.5B | n/a | yes |
 | SKYWEST INC | SKYW | 1 | 0 | 4 | $4.1B | n/a | yes |
 | Liberty Energy Inc. | LBRT | 1 | 0 | 3 | $4.0B | n/a | yes |
 | EnerSys | ENS | 1 | 0 | 10 | $3.8B | n/a | yes |
-| Sensata Technologies Holding plc | ST | 1 | 0 | 4 | $3.7B | n/a | yes |
-| METHANEX CORP | MEOH | 1 | 0 | 15 | $3.6B | n/a | yes |
 | Nextpower Inc. | NXT | 1 | 0 | 2 | $3.6B | n/a | yes |
 | Curtiss-Wright (Surface Technologies) | CW | 1 | 0 | 0 | $3.5B | n/a | no |
+| BRUKER CORP | BRKR, BRKRP | 1 | 0 | 4 | $3.4B | n/a | yes |
 | AAR CORP | AIR | 1 | 1 | 3 | $3.3B | n/a | yes |
-| BWX Technologies, Inc. | BWXT | 1 | 0 | 8 | $3.2B | n/a | yes |
 | ENTEGRIS INC | ENTG | 1 | 0 | 6 | $3.2B | n/a | no |
-| TERADYNE, INC | TER | 1 | 0 | 5 | $3.2B | n/a | yes |
-| UNITED THERAPEUTICS Corp | UTHR | 1 | 0 | 11 | $3.2B | n/a | yes |
-| VISHAY INTERTECHNOLOGY INC | VSH | 1 | 0 | 6 | $3.1B | n/a | yes |
+| TERADYNE, INC | TER | 1 | 1 | 5 | $3.2B | n/a | yes |
+| VISHAY INTERTECHNOLOGY INC | VSH | 1 | 1 | 6 | $3.1B | n/a | yes |
 | ADVANCED DRAINAGE SYSTEMS, INC. | WMS | 1 | 0 | 2 | $3.1B | n/a | yes |
-| Allison Transmission Holdings Inc | ALSN | 1 | 0 | 6 | $3.0B | n/a | yes |
-| RADIUS RECYCLING, INC. | RDUS | 1 | 0 | 13 | $2.7B | n/a | yes |
+| Nexa Resources S.A. | NEXA | 1 | 0 | 6 | $3.0B | n/a | yes |
 | NEWMARKET CORP | NEU | 1 | 0 | 4 | $2.7B | n/a | yes |
-| NATIONAL FUEL GAS CO | NFG | 1 | 0 | 12 | $2.5B | n/a | yes |
-| LITTELFUSE INC /DE | LFUS | 1 | 0 | 10 | $2.4B | n/a | yes |
-| KENNAMETAL INC | KMT | 1 | 0 | 12 | $2.4B | n/a | yes |
+| LITTELFUSE INC /DE | LFUS | 1 | 1 | 10 | $2.4B | n/a | yes |
+| KENNAMETAL INC | KMT | 1 | 1 | 12 | $2.4B | n/a | yes |
 | Fluence Energy, Inc. | FLNC | 1 | 0 | 1 | $2.3B | n/a | yes |
-| CNX Resources Corp | CNX | 1 | 0 | 12 | $2.2B | n/a | yes |
+| Crane Co | CR | 1 | 1 | 5 | $2.3B | n/a | no |
 | Hudbay Minerals Inc. | HBM | 1 | 0 | 3 | $2.2B | n/a | yes |
-| FEDERAL SIGNAL CORP /DE/ | FSS | 1 | 0 | 30 | $2.2B | n/a | yes |
-| Alpha Metallurgical Resources, Inc. | AMR | 1 | 0 | 12 | $2.1B | n/a | yes |
-| MINERALS TECHNOLOGIES INC | MTX | 1 | 0 | 5 | $2.1B | n/a | no |
-| Koppers Holdings Inc. | KOP | 1 | 0 | 6 | $1.9B | n/a | yes |
 | RBC Bearings INC | RBC | 1 | 1 | 16 | $1.9B | n/a | no |
-| SunCoke Energy, Inc. | SXC | 1 | 0 | 10 | $1.8B | n/a | yes |
-| ADVANCED ENERGY INDUSTRIES INC | AEIS | 1 | 0 | 2 | $1.8B | n/a | yes |
-| OSI SYSTEMS INC | OSIS | 1 | 0 | 6 | $1.8B | n/a | yes |
+| ADVANCED ENERGY INDUSTRIES INC | AEIS | 1 | 1 | 2 | $1.8B | n/a | yes |
+| Ferroglobe PLC | GSM | 1 | 1 | 6 | $1.7B | n/a | yes |
 | Zurn Elkay Water Solutions Corp | ZWS | 1 | 0 | 1 | $1.7B | n/a | yes |
 | MESA AIR GROUP INC | RJET | 1 | 0 | 4 | $1.7B | n/a | yes |
-| ALAMO GROUP INC | ALG | 1 | 0 | 11 | $1.6B | n/a | yes |
-| HARMONY GOLD MINING CO LTD | HGMCF, HMY | 1 | 0 | 1 | $1.6B | n/a | yes |
-| Lantheus Holdings, Inc. | LNTH | 1 | 0 | 12 | $1.5B | n/a | yes |
 | AdvanSix Inc. | ASIX | 1 | 0 | 3 | $1.5B | n/a | yes |
 | VIAVI SOLUTIONS INC. | VIAV | 1 | 0 | 1 | $1.5B | n/a | yes |
 | Gentherm Inc | THRM | 1 | 0 | 6 | $1.5B | n/a | yes |
-| DIODES INC /DEL/ | DIOD | 1 | 0 | 6 | $1.5B | n/a | yes |
-| Kimball Electronics, Inc. | KE | 1 | 0 | 6 | $1.4B | n/a | yes |
-| ASTEC INDUSTRIES INC | ASTE | 1 | 0 | 4 | $1.4B | n/a | yes |
-| Penumbra Inc | PEN | 1 | 0 | 15 | $1.4B | n/a | yes |
+| ESCO TECHNOLOGIES INC | ESE | 1 | 0 | 6 | $1.3B | n/a | yes |
 | Otter Tail Corp | OTTR | 1 | 0 | 2 | $1.3B | n/a | yes |
 | TRIUMPH GROUP INC | TGI | 1 | 1 | 3 | $1.3B | n/a | no |
-| INNOVATE Corp. | VATE | 1 | 0 | 6 | $1.2B | n/a | yes |
-| COLUMBUS MCKINNON CORP | CMCO | 1 | 0 | 2 | $1.2B | n/a | yes |
+| INNOVATE Corp. | VATE | 1 | 1 | 6 | $1.2B | n/a | yes |
+| COLUMBUS MCKINNON CORP | CMCO | 1 | 1 | 2 | $1.2B | n/a | yes |
 | SOLAREDGE TECHNOLOGIES, INC. | SEDG | 1 | 0 | 2 | $1.2B | n/a | yes |
-| Sotera Health Co | SHC | 1 | 0 | 6 | $1.2B | n/a | yes |
-| Metallus Inc. | MTUS | 1 | 0 | 15 | $1.2B | n/a | yes |
-| BUENAVENTURA MINING CO INC | BVN | 1 | 0 | 3 | $1.2B | n/a | yes |
 | KADANT INC | KAI | 1 | 0 | 6 | $1.1B | n/a | yes |
-| MATTHEWS INTERNATIONAL CORP | MATW | 1 | 0 | 10 | $1.0B | n/a | yes |
-| ICHOR HOLDINGS, LTD. | ICHR | 1 | 0 | 3 | $947.7M | n/a | no |
+| ICHOR HOLDINGS, LTD. | ICHR | 1 | 1 | 3 | $947.7M | n/a | no |
 | TPI COMPOSITES, INC | TPIC | 1 | 0 | 9 | $918.5M | n/a | yes |
-| HELIOS TECHNOLOGIES, INC. | HLIO | 1 | 0 | 6 | $839.0M | n/a | yes |
-| Oddity Tech Ltd | ODD | 1 | 0 | 3 | $809.8M | n/a | yes |
+| HELIOS TECHNOLOGIES, INC. | HLIO | 1 | 1 | 6 | $839.0M | n/a | yes |
 | WILLIS LEASE FINANCE CORP | WLFC | 1 | 0 | 11 | $730.2M | n/a | yes |
 | OIL STATES INTERNATIONAL, INC | OIS | 1 | 0 | 2 | $669.0M | n/a | yes |
-| VEECO INSTRUMENTS INC | VECO | 1 | 0 | 16 | $664.3M | n/a | yes |
-| Civeo Corp | CVEO | 1 | 0 | 12 | $638.8M | n/a | yes |
-| DMC Global Inc. | BOOM | 1 | 0 | 1 | $609.8M | n/a | yes |
+| DMC Global Inc. | BOOM | 1 | 1 | 1 | $609.8M | n/a | yes |
 | Rocket Lab USA, Inc. | RKLB | 1 | 0 | 3 | $601.8M | n/a | yes |
-| BLACKBERRY Ltd | BB | 1 | 0 | 5 | $549.1M | n/a | yes |
+| BLACKBERRY Ltd | BB | 1 | 1 | 5 | $549.1M | n/a | yes |
 | CTS CORP | CTS | 1 | 0 | 15 | $541.3M | n/a | yes |
-| GRAFTECH INTERNATIONAL LTD | EAF | 1 | 0 | 15 | $504.1M | n/a | yes |
-| CAMTEK LTD | CAMT | 1 | 0 | 6 | $496.1M | n/a | yes |
-| Phreesia, Inc. | PHR | 1 | 0 | 12 | $480.6M | n/a | yes |
-| Shoals Technologies Group, Inc. | SHLS | 1 | 0 | 5 | $475.3M | n/a | yes |
-| COHU INC | COHU | 1 | 0 | 15 | $453.0M | n/a | yes |
-| VICOR CORP | VICR | 1 | 0 | 6 | $452.7M | n/a | yes |
 | LIVE VENTURES Inc | LIVE | 1 | 0 | 3 | $444.9M | n/a | yes |
-| 3D SYSTEMS CORP | DDD | 1 | 0 | 6 | $386.9M | n/a | yes |
+| 3D SYSTEMS CORP | DDD | 1 | 1 | 6 | $386.9M | n/a | yes |
 | Redwire Corp | RDW | 1 | 0 | 4 | $335.4M | n/a | yes |
 | AerSale Corp | ASLE | 1 | 1 | 3 | $335.3M | n/a | yes |
-| SITIME Corp | SITM | 1 | 0 | 15 | $326.7M | n/a | yes |
-| Vishay Precision Group, Inc. | VPG | 1 | 0 | 7 | $307.2M | n/a | yes |
-| AMERICAN SUPERCONDUCTOR CORP /DE/ | AMSC | 1 | 0 | 10 | $299.2M | n/a | yes |
+| Vishay Precision Group, Inc. | VPG | 1 | 1 | 7 | $307.2M | n/a | yes |
 | CORE MOLDING TECHNOLOGIES INC | CMT | 1 | 0 | 6 | $273.8M | n/a | yes |
-| Waldencast plc | MLKMF, MLKWF | 1 | 0 | 8 | $272.1M | n/a | yes |
-| ASPEN AEROGELS INC | ASPN | 1 | 0 | 21 | $271.1M | n/a | yes |
-| GRAHAM CORP | GHM | 1 | 0 | 19 | $245.3M | n/a | yes |
 | Energy Vault Holdings, Inc. | NRGV | 1 | 0 | 2 | $203.7M | n/a | yes |
-| CBAK Energy Technology, Inc. | CBAT | 1 | 0 | 15 | $195.2M | n/a | yes |
-| NCS Multistage Holdings, Inc. | NCSM | 1 | 0 | 4 | $183.6M | n/a | yes |
-| KAMADA LTD | KMDA | 1 | 0 | 6 | $180.5M | n/a | yes |
-| MAGNACHIP SEMICONDUCTOR Corp | MX | 1 | 0 | 15 | $178.9M | n/a | yes |
-| HURCO COMPANIES INC | HURC | 1 | 0 | 11 | $178.6M | n/a | yes |
+| Glass House Brands Inc. | GLAS | 1 | 0 | 3 | $182.0M | n/a | yes |
+| HURCO COMPANIES INC | HURC | 1 | 1 | 11 | $178.6M | n/a | yes |
 | TAT TECHNOLOGIES LTD | TATT | 1 | 1 | 10 | $178.0M | n/a | no |
-| Montauk Renewables, Inc. | MNTK | 1 | 0 | 8 | $176.4M | n/a | yes |
-| BROADWIND, INC. | BWEN | 1 | 0 | 12 | $158.1M | [withheld] | yes |
-| Ballard Power Systems Inc. | BLDP | 1 | 0 | 8 | $121.3M | n/a | yes |
-| Sigma Lithium Corp | SGML | 1 | 0 | 1 | $110.0M | n/a | yes |
+| BROADWIND, INC. | BWEN | 1 | 1 | 12 | $158.1M | n/a | yes |
+| IonQ, Inc. | IONQ | 1 | 0 | 3 | $130.0M | n/a | yes |
 | Largo Inc. | LGO | 1 | 0 | 6 | $109.9M | n/a | yes |
-| Boxlight Corp | BOXL | 1 | 0 | 6 | $109.2M | n/a | yes |
-| Capstone Green Energy Holdings, Inc. | CEPL | 1 | 0 | 4 | $106.0M | n/a | yes |
 | TIGO ENERGY, INC. | TYGO | 1 | 0 | 2 | $103.5M | n/a | yes |
 | Piedmont Lithium Inc. | PLL, PLLTL | 1 | 0 | 2 | $99.9M | n/a | yes |
-| Omega Flex, Inc. | OFLX | 1 | 0 | 15 | $98.3M | n/a | yes |
-| BIOLIFE SOLUTIONS INC | BLFS | 1 | 0 | 14 | $96.2M | n/a | yes |
-| i-80 Gold Corp. | IAUX, IAUX-WT | 1 | 0 | 1 | $95.2M | n/a | yes |
-| AXT INC | AXTI | 1 | 0 | 15 | $88.3M | [withheld] | yes |
-| Markforged Holding Corp | MKFG, MKFG-WT | 1 | 0 | 5 | $85.1M | n/a | yes |
+| Markforged Holding Corp | MKFG, MKFG-WT | 1 | 1 | 5 | $85.1M | n/a | yes |
 | INNOVATIVE SOLUTIONS & SUPPORT INC | IA | 1 | 0 | 2 | $84.3M | n/a | yes |
-| PRO DEX INC | PDEX | 1 | 0 | 3 | $77.5M | n/a | yes |
-| Amprius Technologies, Inc. | AMPX, AMPX-WT | 1 | 0 | 17 | $73.0M | n/a | yes |
-| LIGHTPATH TECHNOLOGIES INC | LPTH | 1 | 0 | 2 | $71.7M | n/a | yes |
+| PRO DEX INC | PDEX | 1 | 1 | 3 | $77.5M | n/a | yes |
+| INTEVAC INC | IVAC | 1 | 0 | 4 | $64.0M | n/a | yes |
 | Huadi International Group Co., Ltd. | HUDI | 1 | 0 | 8 | $62.9M | n/a | yes |
-| SILICOM LTD. | SILC | 1 | 0 | 5 | $61.9M | n/a | yes |
-| Meihua International Medical Technologies Co., Ltd. | MHUAF | 1 | 0 | 8 | $61.8M | n/a | yes |
 | EHang Holdings Ltd | EH | 1 | 0 | 6 | $59.8M | n/a | yes |
 | Dragonfly Energy Holdings Corp. | DFLI, DFLIW | 1 | 0 | 6 | $58.6M | n/a | yes |
-| DYNARESOURCE INC | DYNR | 1 | 0 | 2 | $58.5M | n/a | yes |
-| LENSAR, Inc. | LNSR | 1 | 0 | 19 | $58.4M | n/a | yes |
-| AMMO, INC. | POWW, POWWP | 1 | 0 | 7 | $51.1M | n/a | yes |
-| Nikola Corp | NKLA | 1 | 0 | 7 | $50.8M | n/a | yes |
-| Idaho Strategic Resources, Inc. | IDR | 1 | 0 | 1 | $42.4M | n/a | yes |
-| Ellomay Capital Ltd. | ELLO | 1 | 0 | 6 | $42.1M | n/a | yes |
-| TANTECH HOLDINGS LTD | TANH | 1 | 0 | 6 | $38.4M | n/a | yes |
-| SURGE COMPONENTS INC | SPRS | 1 | 0 | 15 | $36.3M | n/a | yes |
-| CN ENERGY GROUP. INC. | CNEY | 1 | 0 | 4 | $35.6M | n/a | yes |
-| Luda Technology Group Ltd | LUD | 1 | 0 | 4 | $33.5M | n/a | yes |
-| ONE STOP SYSTEMS, INC. | OSS | 1 | 0 | 2 | $32.2M | n/a | yes |
+| CN ENERGY GROUP. INC. | CNEY | 1 | 1 | 4 | $35.6M | n/a | yes |
+| Luda Technology Group Ltd | LUD | 1 | 1 | 4 | $33.5M | n/a | yes |
 | TECHPRECISION CORP | TPCS | 1 | 0 | 14 | $31.6M | n/a | yes |
 | IEH Corp | IEHC | 1 | 1 | 6 | $29.4M | n/a | yes |
-| Telesis Bio Inc. | TBIO | 1 | 0 | 1 | $27.5M | n/a | yes |
+| Beam Global | BEEM | 1 | 0 | 9 | $28.2M | n/a | yes |
 | Sensus Healthcare, Inc. | SRTS | 1 | 0 | 6 | $27.5M | n/a | yes |
-| TECOGEN INC. | TGEN | 1 | 0 | 7 | $27.1M | [withheld] | yes |
-| Creative Global Technology Holdings Ltd | CGTL | 1 | 0 | 2 | $21.2M | n/a | yes |
 | SONO TEK CORP | SOTK | 1 | 0 | 3 | $20.9M | n/a | yes |
 | Hongli Group Inc. | HLP | 1 | 0 | 6 | $19.6M | n/a | yes |
 | Wisekey International Holding S.A. | WQEY, WSKEF | 1 | 0 | 1 | $19.3M | n/a | yes |
-| Origin Materials, Inc. | ORGN, ORGNW | 1 | 0 | 2 | $18.9M | n/a | yes |
 | INLIF Ltd | INLF | 1 | 0 | 2 | $18.4M | n/a | yes |
-| Northann Corp. | NCL | 1 | 0 | 3 | $15.3M | n/a | yes |
 | Nano-X Imaging Ltd. | NNOX | 1 | 0 | 3 | $13.0M | n/a | yes |
-| INTERLINK ELECTRONICS INC | LINK | 1 | 0 | 6 | $11.9M | n/a | yes |
-| NEXGEL, INC. | NXGL, NXGLW | 1 | 0 | 14 | $11.4M | n/a | yes |
-| META MATERIALS INC. | MMATQ | 1 | 0 | 1 | $8.0M | n/a | yes |
-| RICHTECH ROBOTICS INC. | RR | 1 | 0 | 14 | $5.0M | n/a | no |
-| Lithium Americas (Argentina) Corp. | LAR | 1 | 0 | 1 | $4.8M | n/a | yes |
-| OLENOX INDUSTRIES INC. | OLOX | 1 | 0 | 7 | $3.0M | n/a | yes |
+| Semilux International Ltd. | SELX | 1 | 0 | 2 | $3.7M | n/a | yes |
 | REALLOYS INC. | ALOY | 1 | 0 | 1 | $2.4M | n/a | yes |
-| Comstock Inc. | LODE | 1 | 0 | 3 | $1.6M | n/a | yes |
-| KOPIN CORP | KOPN | 1 | 0 | 6 | $1.5M | n/a | yes |
 | Nano Nuclear Energy Inc. | NNE | 1 | 0 | 1 | $1.2M | n/a | yes |
-| China SXT Pharmaceuticals, Inc. | SXTC | 1 | 0 | 3 | $1.1M | n/a | yes |
-| Lifezone Metals Ltd | LZM, LZM-WT | 1 | 0 | 3 | $1.1M | n/a | yes |
 | Arbe Robotics Ltd. | ARBE | 1 | 0 | 4 | $1.0M | n/a | yes |
-| ASTROTECH Corp | ASTC | 1 | 0 | 16 | $913,000 | n/a | yes |
-| LIQUIDMETAL TECHNOLOGIES INC | LQMT | 1 | 0 | 2 | $784,000 | n/a | yes |
 | Wearable Devices Ltd. | WLDS, WLDSW | 1 | 0 | 4 | $647,000 | n/a | yes |
-| VIVOS INC | RDGL | 1 | 0 | 6 | $68,379 | n/a | yes |
 | AB SKF | SKF-B | 1 | 0 | 0 | n/a | n/a | no |
 | ALD Vacuum Technologies (AMG Critical Materials) | AMG | 1 | 0 | 0 | n/a | n/a | no |
+| ARES CAPITAL CORP | ARCC | 1 | 0 | 24 | n/a | n/a | yes |
 | ATS Corp /ATS | ATS | 1 | 0 | 4 | n/a | n/a | yes |
 | ATTM (AMIC and Toho Titanium JV) | - | 1 | 0 | 0 | n/a | n/a | no |
 | AZUL SA | AZUL, AZUXY | 1 | 0 | 8 | n/a | n/a | yes |
+| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW | 1 | 0 | 4 | n/a | n/a | yes |
 | Advanced Titanium (ATTM), Yanbu, Saudi Arabia | - | 1 | 0 | 0 | n/a | n/a | no |
-| AirJoule Technologies Corp. | AIRJ, AIRJW | 1 | 0 | 2 | n/a | n/a | yes |
+| Algoma Steel Group Inc. | ASTL | 1 | 0 | 6 | n/a | n/a | yes |
 | AngloGold Ashanti PLC | AU | 1 | 0 | 3 | n/a | n/a | yes |
 | Anhui Yingliu Electromechanical | 603308 | 1 | 0 | 0 | n/a | n/a | no |
 | Autoclave builders (e.g. Thermal Equipment Corp, Taricco, ASC Process Systems, Scholz) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3500,14 +2828,12 @@ No suppliers found.
 | Ellwood Quality Steels (private, US) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Emirates Engineering (Emirates Group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Ero Copper Corp. | ERO | 1 | 0 | 3 | n/a | n/a | yes |
-| Factorial Energy Inc. | FAC, FACWW | 1 | 0 | 2 | n/a | n/a | yes |
 | Foremost Lithium Resource & Technology Ltd. | FMST, FMSTW | 1 | 0 | 3 | n/a | n/a | yes |
 | Framatome (EDF group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Free Form Fibers | - | 1 | 0 | 0 | n/a | n/a | no |
 | Free Form Fibers; COI Ceramics; Specialty Materials; Starfire Systems; IHI; Suzhou Saifei (China) | - | 1 | 0 | 0 | n/a | n/a | no |
 | GE Aerospace in-house equipment design and build (Huntsville AL and Asheville NC CMC plants) | - | 1 | 0 | 0 | n/a | n/a | no |
-| GERDAU S.A. | GGB | 1 | 0 | 4 | n/a | n/a | yes |
-| GRUPO SIMEC, S.A.B. de C.V. | SIM | 1 | 0 | 6 | n/a | n/a | yes |
+| GERDAU S.A. | GGB | 1 | 1 | 4 | n/a | n/a | yes |
 | Gaona Aero Material Co (CISRI / Beijing Gaona) | 300034 | 1 | 0 | 0 | n/a | n/a | no |
 | General Atomics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Glencore / CMOC / Umicore / Sumitomo Metal Mining / Huayou (cobalt) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3523,10 +2849,7 @@ No suppliers found.
 | MTU Aero Engines (MTU Maintenance) | MTX | 1 | 0 | 0 | n/a | n/a | no |
 | Molymet (Molibdenos y Metales) | MOLYMET | 1 | 0 | 0 | n/a | n/a | no |
 | Morgan Advanced Materials (Certech / Technical Ceramics) | MGAM | 1 | 0 | 0 | n/a | n/a | no |
-| NATIONAL STEEL CO | SID | 1 | 0 | 8 | n/a | n/a | yes |
 | NIOCORP DEVELOPMENTS LTD | NB, NIOBW | 1 | 0 | 3 | n/a | n/a | yes |
-| Nova Minerals Ltd | NVA, NVA-WT | 1 | 0 | 1 | n/a | n/a | yes |
-| Nutrien Ltd. | NTR | 1 | 0 | 12 | n/a | n/a | yes |
 | Oerlikon (Oerlikon Metco, Surface Solutions) | OERL | 1 | 0 | 0 | n/a | n/a | no |
 | Otto Fuchs / Weber Metals; Saarschmiede (Saarstahl group); Doncasters (NYSE:DPC); Consolidated Precision Products; Japan Steel Works (TSE:5631); Kobe Steel (TSE:5406); Guizhou Hangyu (SSE STAR:688239); Gaona Aero (SZ:300034); MIDHANI (India); Bharat Forge (BSE:500493) | - | 1 | 0 | 0 | n/a | n/a | no |
 | PCC Airfoils / Precision Castparts (Berkshire Hathaway) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3543,7 +2866,6 @@ No suppliers found.
 | Rolls-Royce plc | RR. | 1 | 0 | 0 | n/a | n/a | no |
 | SCANDIUM INTERNATIONAL MINING CORP. | SCYYF | 1 | 0 | 3 | n/a | n/a | yes |
 | SECO/WARWICK S.A. (Retech Systems) | SWG | 1 | 0 | 0 | n/a | n/a | no |
-| SNDL Inc. | SNDL | 1 | 0 | 10 | n/a | n/a | yes |
 | Safran (Safran Ceramics, Safran Aircraft Engines) | SAF | 1 | 0 | 0 | n/a | n/a | no |
 | Safran / Rolls-Royce / IHI / Kawasaki / MTU captive foundries | - | 1 | 0 | 0 | n/a | n/a | no |
 | Saint-Gobain (Coating Solutions) | SGO | 1 | 0 | 0 | n/a | n/a | no |
@@ -3551,25 +2873,23 @@ No suppliers found.
 | Sandvik Osprey (Neath, UK) | SAND | 1 | 0 | 0 | n/a | n/a | no |
 | Schaeffler AG (FAG aerospace bearings) | SHA | 1 | 0 | 0 | n/a | n/a | no |
 | Schuler (Andritz) | - | 1 | 0 | 0 | n/a | n/a | no |
+| Sibanye Stillwater Ltd | SBSW, SBYSF | 1 | 0 | 1 | n/a | n/a | yes |
 | Special Metals / Cannon-Muskegon (PCC) | BRK.B | 1 | 0 | 0 | n/a | n/a | no |
-| Stardust Power Inc. | SDST, SDSTW | 1 | 0 | 4 | n/a | n/a | yes |
-| Stevanato Group S.p.A. | STVN | 1 | 0 | 6 | n/a | n/a | yes |
 | TASEKO MINES LTD | TGB | 1 | 0 | 6 | n/a | n/a | yes |
-| TECK RESOURCES LTD | TCKRF, TECK | 1 | 0 | 9 | n/a | n/a | yes |
+| TECK RESOURCES LTD | TCKRF, TECK | 1 | 1 | 9 | n/a | n/a | yes |
 | Timet (Titanium Metals Corp) / PCC | - | 1 | 0 | 0 | n/a | n/a | no |
 | Toshiba Materials / Tsubaki Nakashima | - | 1 | 0 | 0 | n/a | n/a | no |
 | UBE Corporation | 4208 | 1 | 0 | 0 | n/a | n/a | no |
 | ULVAC Inc. | 6728 | 1 | 0 | 0 | n/a | n/a | no |
 | Ust-Kamenogorsk Titanium and Magnesium Plant (UKTMP) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Vacuum furnace builders that could make CVI-type furnaces: SECO/WARWICK, Ipsen, PVA TePla, Centorr Vacuum Industries | - | 1 | 0 | 0 | n/a | n/a | no |
-| Wallbox N.V. | WBX | 1 | 0 | 6 | n/a | n/a | yes |
 | Westinghouse (Western Zirconium) | - | 1 | 0 | 0 | n/a | n/a | no |
 | ZenaTech, Inc. | ZENA | 1 | 0 | 12 | n/a | n/a | yes |
 | voestalpine BÖHLER Edelstahl (voestalpine High Performance Metals) | - | 1 | 0 | 0 | n/a | n/a | no |
 
 ## Judged unrelated
 
-271 filings used the part's words with another meaning and are left out above:
+487 filings used the part's words with another meaning and are left out above:
 
 - Brownie's Marine Group, Inc, Compressor module (booster and high-pressure compressor): Makes scuba and industrial air compressor packages, not jet engine compressors.
 - TC ENERGY CORP, Compressor module (booster and high-pressure compressor): Pipeline compressor stations, not aero engine compressors.
@@ -3842,3 +3162,219 @@ No suppliers found.
 - Canadian Solar Inc., High-purity silicon nitride powder: The hit is XBRL boilerplate; it buys polysilicon for solar cells and has no silicon nitride role.
 - DAQO NEW ENERGY CORP., High-purity silicon nitride powder: It makes polysilicon for solar use; the 'high-purity silicon' match has nothing to do with silicon nitride.
 - DMC Global Inc., High-purity silicon nitride powder: It makes clad alloys used in polysilicon plants; no silicon nitride role.
+- BHP Group Ltd, Solvent extraction mixer-settler banks, extractants and calcination kilns for rare earth separation: Hit is XBRL cover boilerplate plus a glossary definition of solvent extraction; no SX equipment business.
+- Stardust Power Inc., Solvent extraction mixer-settler banks, extractants and calcination kilns for rare earth separation: Hit is XBRL boilerplate in a 10-K for a lithium refinery developer; no SX equipment sold.
+- Glass House Brands Inc., Solvent extraction mixer-settler banks, extractants and calcination kilns for rare earth separation: Cannabis solvent extraction, unrelated to rare earth separation.
+- TTM TECHNOLOGIES INC, Ion-exchange resins and scrubbing equipment for rhenium capture: A PCB maker that mentions spent ion exchange resins in its waste treatment; it is a user and not a resin maker.
+- NANOVIRICIDES, INC., Large gas-tight stainless and graphite-lined vacuum vessels and graphite hot zones: Biotech 10-K; match is XBRL boilerplate and 'hot zones' of a virus outbreak.
+- ASPEN AEROGELS INC, Methyltrichlorosilane (MTS) precursor gas supply: Match is generic 'industrial gas supply constraints' risk language; aerogel insulation maker, no MTS.
+- CF Industries Holdings, Inc., Methyltrichlorosilane (MTS) precursor gas supply: 'Natural gas supply' feedstock for nitrogen fertilizer; not MTS.
+- METHANEX CORP, Methyltrichlorosilane (MTS) precursor gas supply: Methanol producer; 'natural gas supply' is its feedstock section.
+- PACKAGING CORP OF AMERICA, Methyltrichlorosilane (MTS) precursor gas supply: Natural gas supply contracts for a paper mill.
+- CNX Resources Corp, Methyltrichlorosilane (MTS) precursor gas supply: Natural gas producer; 'gas supply' is fuel, not precursor gas.
+- Cheniere Corpus Christi Holdings, LLC, Methyltrichlorosilane (MTS) precursor gas supply: LNG pipeline natural gas supply; not MTS.
+- Cheniere Energy Partners, L.P., Methyltrichlorosilane (MTS) precursor gas supply: LNG pipeline natural gas supply; not MTS.
+- Cheniere Energy, Inc., Methyltrichlorosilane (MTS) precursor gas supply: LNG pipeline natural gas supply; not MTS.
+- Civeo Corp, Methyltrichlorosilane (MTS) precursor gas supply: Workforce accommodation firm; energy policy commentary on natural gas supply.
+- Constellation Energy Corp, Methyltrichlorosilane (MTS) precursor gas supply: Power generator; natural gas fuel cost.
+- Delek US Holdings, Inc., Methyltrichlorosilane (MTS) precursor gas supply: Refiner; oil and gas supply market commentary.
+- EVERSOURCE ENERGY, Methyltrichlorosilane (MTS) precursor gas supply: Utility; natural gas supply procurement costs.
+- NATIONAL FUEL GAS CO, Methyltrichlorosilane (MTS) precursor gas supply: Names of gas utility subsidiaries (Supply Corporation); not MTS.
+- Nutrien Ltd., Methyltrichlorosilane (MTS) precursor gas supply: Fertilizer; Trinidad natural gas supply shutdown.
+- PPL Corp, Methyltrichlorosilane (MTS) precursor gas supply: Utility accounting policy text; no MTS.
+- UTAH MEDICAL PRODUCTS INC, Vacuum pumps and chlorosilane exhaust scrubbing: Hand-held vacuum pumps for obstetric delivery devices.
+- Glass House Brands Inc., Vacuum pumps and chlorosilane exhaust scrubbing: Cannabis grower listing lab vacuum pumps among its own equipment.
+- Sibanye Stillwater Ltd, Vacuum pumps and chlorosilane exhaust scrubbing: Mining technical report; match is a boilerplate hit, no vacuum pump supply.
+- NANOVIRICIDES, INC., Furnace hot zones, seals and exhaust treatment (graphite heaters, insulation, cyanide scrubbers): Biotech 10-K; 'hot zones' means outbreak regions, not furnaces.
+- IonQ, Inc., Vacuum chambers, electron guns and high-power supplies: Quantum ion-trap vacuum chambers in a technical description, not an EB-PVD part.
+- ARES CAPITAL CORP, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): XBRL boilerplate in a BDC filing.
+- Sintx Technologies, Inc., HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Mentions toll processing services for ceramics and materials; no sign of hot isostatic pressing.
+- AMAZON COM INC, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Payment processing services.
+- Phreesia, Inc., HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Patient payment processing services.
+- MATTHEWS INTERNATIONAL CORP, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): XBRL header boilerplate.
+- OPAL Fuels Inc., HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Environmental credit processing services.
+- SNDL Inc., HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Cannabis processing services.
+- ESCO TECHNOLOGIES INC, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Generic 'metal processing services' phrase in a segment list; the filing has no mention of hot isostatic pressing.
+- Phillips 66, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Oil and gas midstream processing services.
+- Erayak Power Solution Group Inc., HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Cover-page boilerplate.
+- FISERV INC, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Transaction processing services.
+- URANIUM ENERGY CORP, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Uranium toll processing, not HIP.
+- Waldencast plc, HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Payment processing services.
+- AMMO, INC., HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): Payment processing litigation.
+- OLENOX INDUSTRIES INC., HIP toll processing services (Bodycote, Wallwork, Kittyhawk, ITS, OWL): XBRL header boilerplate.
+- LAM RESEARCH CORP, Molybdenum or graphite hot zones, argon compressors and controls for HIP: Molybdenum atomic layer deposition for chips, a different use.
+- ASP Isotopes Inc., Molybdenum or graphite hot zones, argon compressors and controls for HIP: Enriched Mo-100 isotope, not furnace hot zones.
+- HARMONY GOLD MINING CO LTD, Molybdenum or graphite hot zones, argon compressors and controls for HIP: XBRL header boilerplate in a mining filing.
+- TANTECH HOLDINGS LTD, High-temperature nitriding and milling equipment: Risk-factor boilerplate about mining milling equipment accidents, nothing about nitriding.
+- MINERALS TECHNOLOGIES INC, High-temperature nitriding and milling equipment: Uses crushing and milling equipment to pulverize mined minerals; unrelated to nitriding equipment.
+- ASTEC INDUSTRIES INC, High-temperature nitriding and milling equipment: Road-paving milling machines and a competitor list, not industrial milling or nitriding equipment.
+- Centerra Gold Inc., High-temperature nitriding and milling equipment: Gold miner buying mining and milling equipment; unrelated to nitriding.
+- Comstock Inc., High-temperature nitriding and milling equipment: Mining risk-factor boilerplate on milling equipment accidents.
+- FREEPORT-MCMORAN INC, High-temperature nitriding and milling equipment: Quote is XBRL cover-page boilerplate; mining company with no nitriding equipment.
+- DYNARESOURCE INC, High-temperature nitriding and milling equipment: Gold miner discussing its own ore-milling equipment installation.
+- Idaho Strategic Resources, Inc., High-temperature nitriding and milling equipment: Mining risk-factor boilerplate on milling equipment accidents.
+- Lantheus Holdings, Inc., Molybdenum and tungsten powder, sintering and rolling capacity: Molybdenum-99 is a medical radioisotope.
+- ASP Isotopes Inc., Molybdenum and tungsten powder, sintering and rolling capacity: Mo-100 is an enriched medical isotope, not metal powder.
+- BWX Technologies, Inc., Molybdenum and tungsten powder, sintering and rolling capacity: Molybdenum-99 medical isotope business.
+- MP Materials Corp. / DE, Molybdenum and tungsten powder, sintering and rolling capacity: Quote is a historical reference to the company Molybdenum Corporation of America; MP makes rare earths.
+- DPC Holdings PLC, Precision cast iron housings and machined lobe rotors for Roots and screw pumps: Makes precision cast superalloy turbine components for IGT/aerospace, not cast iron housings and lobe rotors for Roots/screw pumps; the 10-Q text has no pump mention.
+- LIQUIDMETAL TECHNOLOGIES INC, Precision cast iron housings and machined lobe rotors for Roots and screw pumps: Match is only the name Visser Precision Cast, LLC in an exhibit list of a warrant.
+- META MATERIALS INC., Precision cast iron housings and machined lobe rotors for Roots and screw pumps: Precision cast lens tooling for AR wearables, not pump castings.
+- UNITED THERAPEUTICS Corp, Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles: Prints lung scaffolds with 3D Systems printers for organ manufacturing; a medical use, not metal AM.
+- Boxlight Corp, Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles: Sells educational desktop 3D printers (Robo E4), not metal powder-bed machines.
+- KAMADA LTD, Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles: Biography of a director who was CFO at Stratasys.
+- SILICOM LTD., Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles: Describes 3D Systems in a director or other biography; Silicom is a networking company.
+- Northann Corp., Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles: Explains 3D printing generally for its decorative flooring products; not metal AM.
+- Oddity Tech Ltd, Metal powder-bed 3D printers and cobalt-chrome/nickel powder for fuel nozzles: Biography of an executive who was CFO at Stratasys.
+- Telesis Bio Inc., 5-axis and linear-friction/milling and electrochemical machining equipment for blisks: 5-axis motion control inside a DNA synthesis instrument, not machining equipment.
+- ONE STOP SYSTEMS, INC., High-reliability engine-control electronics (microcontrollers, ASICs, PCBs, connectors): Makes rugged compute and storage for edge AI and sensor processing, not engine-control electronics; the filing text showed no engine-control phrase.
+- NCS Multistage Holdings, Inc., Precision-ground pump and servo-valve parts (hardened steel, bearings, tungsten carbide): Oilfield frac tools with tungsten-carbide nozzles; unrelated to aero pump or servo-valve parts.
+- ALBEMARLE CORP, Precision-ground pump and servo-valve parts (hardened steel, bearings, tungsten carbide): Tungsten carbide grinding media in a lab sample-prep procedure.
+- AVIENT CORP, Precision grinding, honing and lapping machines and coordinate measuring machines: Quote is an executive's job title history (Precision Grinding & Finishing role at a prior employer), not a product.
+- Semilux International Ltd., Precision grinding, honing and lapping machines and coordinate measuring machines: Describes grinding raw materials in its own display/semiconductor production process, not grinding machines.
+- Allison Transmission Holdings Inc, Environmental test chambers and automated test equipment for FADEC/valves: Quote is XBRL cover-page boilerplate, no product text.
+- AirJoule Technologies Corp., Environmental test chambers and automated test equipment for FADEC/valves: Environmental testing of its own AirJoule water/HVAC products in its facility; not a test equipment supplier.
+- Nova Minerals Ltd, Environmental test chambers and automated test equipment for FADEC/valves: Environmental test work means mining environmental studies.
+- Sigma Lithium Corp, Environmental test chambers and automated test equipment for FADEC/valves: Environmental testing of lithium ore samples; mining context.
+- NEXGEL, INC., Electron beam melting (EBM) printers: Electron beam cross-linked hydrogels for wound care, not additive manufacturing.
+- MAGNA INTERNATIONAL INC, Electron beam melting (EBM) printers: Quote empty and no EBM printer text found in the document; auto parts maker with no sign of EBM printers.
+- ASE Technology Holding Co., Ltd., Electron beam melting (EBM) printers: E-beam photomask writing in semiconductor wafer fabrication.
+- ASML HOLDING NV, Electron beam melting (EBM) printers: E-beam metrology and inspection for chips, not additive manufacturing.
+- INTEL CORP, Electron beam melting (EBM) printers: Empty quote; electron beam mentions relate to semiconductor lithography/mask tools, nothing on EBM printers.
+- PHOTRONICS INC, Electron beam melting (EBM) printers: Photomask writing by electron beam lithography for ICs.
+- Sotera Health Co, Electron beam melting (EBM) printers: E-beam sterilization services.
+- VIVOS INC, Electron beam melting (EBM) printers: Electron beam sterilization of hydrogels for medical use.
+- ATI INC, Electron beam melting (EBM) printers: Electron beam melting here is a titanium/alloy ingot melting process, not an EBM 3D printer; ATI makes materials, not printers.
+- BRUKER CORP, Electron beam melting (EBM) printers: Quote is XBRL boilerplate; Bruker makes scientific instruments (electron microscopy-related), not EBM printers.
+- China SXT Pharmaceuticals, Inc., Electron beam melting (EBM) printers: E-beam processing of medicinal plant cells.
+- COHU INC, Five-axis blisk milling, ECM and inspection equipment: Semiconductor test and inspection equipment, not blisk machining.
+- Meihua International Medical Technologies Co., Ltd., Five-axis blisk milling, ECM and inspection equipment: Quote is XBRL boilerplate; medical device maker.
+- ASE Technology Holding Co., Ltd., Five-axis blisk milling, ECM and inspection equipment: Subsidiary makes optical inspection equipment for semiconductor use, not blisk inspection.
+- CAMTEK LTD, Five-axis blisk milling, ECM and inspection equipment: Semiconductor wafer inspection equipment, not blisk.
+- DIODES INC /DEL/, Five-axis blisk milling, ECM and inspection equipment: Quote is XBRL boilerplate; discrete semiconductor maker.
+- KOPIN CORP, Five-axis blisk milling, ECM and inspection equipment: Makes microdisplays used in 3D optical inspection equipment, not blisk inspection.
+- Kimball Electronics, Inc., Five-axis blisk milling, ECM and inspection equipment: EMS building test and inspection equipment to customer specs, not blisk machining or inspection.
+- OSI SYSTEMS INC, Five-axis blisk milling, ECM and inspection equipment: Security non-intrusive inspection equipment (X-ray), not blisk inspection.
+- PHOTRONICS INC, Five-axis blisk milling, ECM and inspection equipment: Buys photomask imaging and inspection equipment for semiconductor masks.
+- STMicroelectronics N.V., Five-axis blisk milling, ECM and inspection equipment: Lists chip fab equipment it uses.
+- Stevanato Group S.p.A., Five-axis blisk milling, ECM and inspection equipment: Pharmaceutical visual inspection equipment, not blisk.
+- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD, Five-axis blisk milling, ECM and inspection equipment: Lists chip fab equipment it uses.
+- TENARIS SA, Five-axis blisk milling, ECM and inspection equipment: Quote is XBRL boilerplate; steel pipe maker.
+- ULTRALIFE CORP, Five-axis blisk milling, ECM and inspection equipment: Battery maker; pipeline inspection equipment is a battery application.
+- ESCO TECHNOLOGIES INC, Acoustic silencers and inlet/exhaust ducting for engine test cells: ETS-Lindgren test cells are RF/EMC test chambers, not engine test cell silencers or ducting.
+- TECOGEN INC., Acoustic silencers and inlet/exhaust ducting for engine test cells: Its own factory equipment test cells for cogeneration units, not engine-test-cell acoustic ducting.
+- Enovix Corp, Acoustic silencers and inlet/exhaust ducting for engine test cells: Battery test cells, meaning small electrochemical cells.
+- Factorial Energy Inc., Acoustic silencers and inlet/exhaust ducting for engine test cells: Battery pack test cells in an automotive validation program.
+- Nouveau Monde Graphite Inc., Acoustic silencers and inlet/exhaust ducting for engine test cells: Co-disposal test cells are mine tailings experiments.
+- Lithium Americas (Argentina) Corp., Acoustic silencers and inlet/exhaust ducting for engine test cells: Test cells are geotechnical sample containers for brine/consolidation tests.
+- INTERLINK ELECTRONICS INC, Precision machined hardened steel and aluminium pump and valve bodies, spools and sleeves: The matched text is XBRL boilerplate, and no precision machined phrase appears in the filing.
+- WOLFSPEED, INC., Silicon and strain-gauge sensing elements, thermocouples and RTDs: Silicon carbide semiconductor materials in an exhibit agreement, not sensing elements.
+- Varex Imaging Corp, Silicon and strain-gauge sensing elements, thermocouples and RTDs: Amorphous silicon X-ray detectors, not strain-gauge or pressure sensing elements.
+- AMKOR TECHNOLOGY, INC., Silicon and strain-gauge sensing elements, thermocouples and RTDs: The match is XBRL boilerplate.
+- Arista Networks, Inc., Silicon and strain-gauge sensing elements, thermocouples and RTDs: The match is XBRL boilerplate.
+- AMTECH SYSTEMS INC, Silicon and strain-gauge sensing elements, thermocouples and RTDs: The match is an abbreviation glossary entry for Si (silicon).
+- Amprius Technologies, Inc., Silicon and strain-gauge sensing elements, thermocouples and RTDs: Silicon anode batteries.
+- VEECO INSTRUMENTS INC, Silicon and strain-gauge sensing elements, thermocouples and RTDs: Semiconductor process equipment that handles silicon wafers.
+- AXT INC, Silicon and strain-gauge sensing elements, thermocouples and RTDs: Compound semiconductor substrate wafers, not sensing elements.
+- CADENCE DESIGN SYSTEMS INC, Silicon and strain-gauge sensing elements, thermocouples and RTDs: EDA software and silicon IP, not sensing elements.
+- FIRST SOLAR, INC., Silicon and strain-gauge sensing elements, thermocouples and RTDs: Thin-film PV modules, compared with crystalline silicon modules.
+- MAGNACHIP SEMICONDUCTOR Corp, Silicon and strain-gauge sensing elements, thermocouples and RTDs: Power semiconductors and SiC partnership, not sensing elements.
+- SITIME Corp, Silicon and strain-gauge sensing elements, thermocouples and RTDs: MEMS timing devices, not pressure or strain sensing elements.
+- Sintx Technologies, Inc., Silicon and strain-gauge sensing elements, thermocouples and RTDs: Silicon nitride biomedical ceramics.
+- BIOLIFE SOLUTIONS INC, Silicon and strain-gauge sensing elements, thermocouples and RTDs: Silicon Valley Bank loan, a name match only.
+- Enovix Corp, Silicon and strain-gauge sensing elements, thermocouples and RTDs: Silicon Valley headquarters location, a name match only.
+- AVIENT CORP, Precision grinding, lapping and honing machines and flow test benches: Phrase is only a former job title of an executive in the officer biographies.
+- Semilux International Ltd., Precision grinding, lapping and honing machines and flow test benches: Describes a grinding step in its own display/glass manufacturing process, not grinding machines.
+- NANOVIRICIDES, INC., Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements: Hit is XBRL cover-page boilerplate of a drug developer; no vacuum furnace text.
+- ARAUCO & CONSTITUTION PULP INC, Batch reactors, hot-melt filming and prepreg impregnation lines: Quote is XBRL cover-page currency boilerplate; a pulp company with no reactor or prepreg line.
+- CLEVELAND-CLIFFS INC., Electric arc fusion furnaces, mills and classifiers: Steel EAF abbreviation in a glossary; a steelmaker, not a fused silica furnace builder.
+- COMMERCIAL METALS Co, Electric arc fusion furnaces, mills and classifiers: Steel mills that operate electric arc furnaces; steelmaking meaning, not fused silica.
+- GRAFTECH INTERNATIONAL LTD, Electric arc fusion furnaces, mills and classifiers: Graphite electrodes for steel EAFs; risk-factor mention of the EAF steel industry, not fused silica.
+- Metallus Inc., Electric arc fusion furnaces, mills and classifiers: Steelmaker using electric arc furnaces; steelmaking meaning.
+- RADIUS RECYCLING, INC., Electric arc fusion furnaces, mills and classifiers: Scrap recycler with a steel mill using an EAF; steelmaking meaning.
+- Alpha Metallurgical Resources, Inc., Electric arc fusion furnaces, mills and classifiers: Coal producer commenting on EAF steel competition; not fused silica.
+- SunCoke Energy, Inc., Electric arc fusion furnaces, mills and classifiers: Industrial services to steel EAF operations; not fused silica.
+- NATIONAL STEEL CO, Electric arc fusion furnaces, mills and classifiers: Steel plant description with an EAF; steelmaking meaning.
+- Algoma Steel Group Inc., Electric arc fusion furnaces, mills and classifiers: Steelmaker's annual information form (table of contents quote); steel EAF, not fused silica.
+- ArcelorMittal, Electric arc fusion furnaces, mills and classifiers: Steel producer with EAF assets in a pilot list; steelmaking meaning.
+- Ferroglobe PLC, Electric arc fusion furnaces, mills and classifiers: Alloy and silicon metal producer that runs submerged arc furnaces; it is not a fused silica furnace maker.
+- GRUPO SIMEC, S.A.B. de C.V., Electric arc fusion furnaces, mills and classifiers: Steelmaker with EAFs (CO2 discussion); steelmaking meaning.
+- Koppers Holdings Inc., Electric arc fusion furnaces, mills and classifiers: Sells carbon pitch used in steel EAFs; steel meaning, not fused silica.
+- NUCOR CORP, Electric arc fusion furnaces, mills and classifiers: Steelmaker using EAFs; steelmaking meaning.
+- Nexa Resources S.A., Electric arc fusion furnaces, mills and classifiers: Zinc producer using secondary feed from steel-mill EAF dust; not fused silica.
+- i-80 Gold Corp., Electron-beam button melting and metallography labs and SEM analysis: SEM analysis here is a mineral-exploration lab technique on gold-mine rock samples, not metallurgical cleanliness testing.
+- TTM TECHNOLOGIES INC, Strong-base ion-exchange resins: The resin in the TTM filing is the glass-reinforced epoxy resin in printed circuit board laminates, not ion-exchange resin.
+- FEDERAL SIGNAL CORP /DE/, Vacuum, hydrogen and electron-beam furnaces: Quote is XBRL cover-page boilerplate; Federal Signal's vacuum products are street-sweeper/vacuum trucks.
+- KLA CORP, Vacuum, hydrogen and electron-beam furnaces: Semiconductor vacuum deposition and etch tools, not metallurgical furnaces.
+- GRAHAM CORP, Vacuum, hydrogen and electron-beam furnaces: Makes vacuum ejector/condenser systems for process industries; no furnace product shown.
+- LENSAR, Inc., Vacuum, hydrogen and electron-beam furnaces: Eye laser surgery vacuum filter.
+- ASTROTECH Corp, Vacuum, hydrogen and electron-beam furnaces: Mass spectrometer operating under high vacuum, not a furnace.
+- Ingersoll Rand Inc., Vacuum, hydrogen and electron-beam furnaces: Compressors and vacuum pumps; filing shows no furnace product.
+- ALBANY INTERNATIONAL CORP /DE/, Vacuum, hydrogen and electron-beam furnaces: Vacuum waste tanks for aircraft, a different meaning of vacuum.
+- Omega Flex, Inc., Vacuum, hydrogen and electron-beam furnaces: Medical vacuum piping.
+- Penumbra Inc, Vacuum, hydrogen and electron-beam furnaces: Vacuum thrombectomy medical devices.
+- RICHTECH ROBOTICS INC., Vacuum, hydrogen and electron-beam furnaces: Vacuum of a cleaning robot.
+- AGILENT TECHNOLOGIES, INC., Vacuum, hydrogen and electron-beam furnaces: Sells vacuum pumps as lab consumables, not furnaces.
+- INTEVAC INC, Vacuum, hydrogen and electron-beam furnaces: Quote is an executive biography mentioning a vacuum technology company.
+- ALAMO GROUP INC, Vacuum, hydrogen and electron-beam furnaces: Vacuum excavator trucks.
+- Crane Co, Vacuum, hydrogen and electron-beam furnaces: Vacuum insulated cryogenic piping.
+- BUENAVENTURA MINING CO INC, Hydrometallurgy and solvent-extraction plant engineering: Quote is XBRL data dump, not a statement about plant engineering.
+- Lifezone Metals Ltd, Hydrometallurgy and solvent-extraction plant engineering: Quote only names the Hydrometallurgy journal in an executive biography; Lifezone's own hydromet technology is a process licence, not shown here as plant engineering.
+- OPAL Fuels Inc., Vacuum induction melting furnaces: Landfill gas collection vacuum, unrelated to melting.
+- UTAH MEDICAL PRODUCTS INC, Autoclave controls, PLCs, thermocouples and vacuum pumps: Its vacuum pumps are hand-held obstetric devices for assisted deliveries.
+- Sibanye Stillwater Ltd, Autoclave controls, PLCs, thermocouples and vacuum pumps: The hit is a mining technical report exhibit, not a commercial role for this part.
+- LIGHTPATH TECHNOLOGIES INC, Large pressure-vessel welding and ASME code fabrication shops: The hit is about optical fabrication shops named as competitors, not pressure vessels.
+- ULTRALIFE CORP, High-current DC power supplies and controls for VAR/ESR arcs: UPS batteries, not arc power supplies.
+- CBAK Energy Technology, Inc., High-current DC power supplies and controls for VAR/ESR arcs: Lithium batteries for UPS; quote is cover-page boilerplate.
+- SURGE COMPONENTS INC, High-current DC power supplies and controls for VAR/ESR arcs: Quote is XBRL boilerplate; passive component distributor.
+- AMERICAN SUPERCONDUCTOR CORP /DE/, High-current DC power supplies and controls for VAR/ESR arcs: Ship power supplies, not VAR/ESR arc supplies.
+- Super Micro Computer, Inc., High-current DC power supplies and controls for VAR/ESR arcs: Server maker; power supplies are IT accessories.
+- Montauk Renewables, Inc., High-current DC power supplies and controls for VAR/ESR arcs: Utility power suppliers in a regulatory context.
+- Ballard Power Systems Inc., High-current IGBT and SiC MOSFET power modules: Fuel cell power modules.
+- Eaton Corp plc, High-current IGBT and SiC MOSFET power modules: Data center power modules.
+- Nikola Corp, High-current IGBT and SiC MOSFET power modules: Fuel cell power modules; XBRL boilerplate.
+- HEICO CORP, High-current IGBT and SiC MOSFET power modules: Microwave power modules; XBRL boilerplate.
+- VICOR CORP, High-current IGBT and SiC MOSFET power modules: Vicor DC-DC power modules, not IGBT/SiC.
+- Wallbox N.V., High-current IGBT and SiC MOSFET power modules: EV charger internal power modules.
+- Capstone Green Energy Holdings, Inc., High-current IGBT and SiC MOSFET power modules: Microturbine power modules.
+- Creative Global Technology Holdings Ltd, Rectifier/induction power supply expertise (shared): No relevant quote; Hong Kong power-loss risk text and cover boilerplate.
+- Origin Materials, Inc., Rectifier/induction power supply expertise (shared): Generic 'supply expertise' wording about partners.
+- GENERAC HOLDINGS INC., Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): Solar/storage inverters, not MF induction inverters.
+- DANA INC, Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): EV traction inverters, not MF induction inverters.
+- Ellomay Capital Ltd., Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): Cover-page boilerplate; solar developer.
+- Ads-Tec Energy Public Ltd Co, Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): EV charger with battery and inverters.
+- Shoals Technologies Group, Inc., Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): Solar wiring supplier.
+- CELESTICA INC, Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): EMS offering generic inverters.
+- Sensata Technologies Holding plc, Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): Automotive/industrial inverters, not MF.
+- ALPHA & OMEGA SEMICONDUCTOR Ltd, Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): Quote is XBRL boilerplate.
+- Erayak Power Solution Group Inc., Medium-frequency power inverters (IGBT/SiC power semiconductors and capacitors): Consumer pure-sine inverters.
+- SANMINA CORP, Very large steel ingots, castings and forgings (100+ tonne pieces): 'Very large' describes backplane PCBs.
+- Worksport Ltd, Very large steel ingots, castings and forgings (100+ tonne pieces): 'Very large' describes the EV owner population.
+- AEye, Inc., Very large steel ingots, castings and forgings (100+ tonne pieces): Litigation boilerplate about very large damages.
+- INTERNATIONAL ISOTOPES INC, Very large steel ingots, castings and forgings (100+ tonne pieces): 'Very large' describes quantities of depleted uranium hexafluoride waste.
+- ROKU, INC, Very large steel ingots, castings and forgings (100+ tonne pieces): Competitors are described as very large advertisers.
+- AUTOLIV INC, Very large steel ingots, castings and forgings (100+ tonne pieces): Litigation boilerplate about very large damages.
+- fuboTV Inc. /FL, Very large steel ingots, castings and forgings (100+ tonne pieces): Competitors are described as very large advertisers.
+- Beam Global, Very large steel ingots, castings and forgings (100+ tonne pieces): The match is XBRL/cover-page boilerplate, not text about steel.
+- FULLER H B CO, Very large steel ingots, castings and forgings (100+ tonne pieces): Litigation text about very large damages.
+- LSB INDUSTRIES, INC., Very large steel ingots, castings and forgings (100+ tonne pieces): 'Very Large Gas Carriers' are ships at an ammonia terminal.
+- DUCOMMUN INC /DE/, Very large steel ingots, castings and forgings (100+ tonne pieces): Competition text about very large-scale contracts, not steel ingots.
+- GENERAC HOLDINGS INC., Very large steel ingots, castings and forgings (100+ tonne pieces): 'Very large' describes the back-up power market.
+- Loar Holdings Inc., Very large steel ingots, castings and forgings (100+ tonne pieces): Litigation boilerplate about very large amounts.
+- MOBIX LABS, INC, Very large steel ingots, castings and forgings (100+ tonne pieces): Litigation boilerplate about very large amounts.
+- Nuburu, Inc., Very large steel ingots, castings and forgings (100+ tonne pieces): 'Very large parts' refers to robotic additive manufacturing, not steel ingots, castings or forgings.
+- SANMINA CORP, Very large vertical lathes, boring mills and heat-treat furnaces: 'very large PCBs' is circuit boards, not machine tools.
+- Worksport Ltd, Very large vertical lathes, boring mills and heat-treat furnaces: 'very large population' of truck owners, generic phrase.
+- AEye, Inc., Very large vertical lathes, boring mills and heat-treat furnaces: Litigation boilerplate about 'very large' damages.
+- INTERNATIONAL ISOTOPES INC, Very large vertical lathes, boring mills and heat-treat furnaces: 'very large quantities' of DUF6 waste, unrelated to lathes.
+- ROKU, INC, Very large vertical lathes, boring mills and heat-treat furnaces: Advertising competitors described as 'very large'.
+- AUTOLIV INC, Very large vertical lathes, boring mills and heat-treat furnaces: Litigation boilerplate about 'very large' damages.
+- fuboTV Inc. /FL, Very large vertical lathes, boring mills and heat-treat furnaces: Advertising competitors described as 'very large'.
+- Beam Global, Very large vertical lathes, boring mills and heat-treat furnaces: Quote is XBRL cover-page boilerplate.
+- FULLER H B CO, Very large vertical lathes, boring mills and heat-treat furnaces: Litigation text about damages in 'very large amounts'.
+- LSB INDUSTRIES, INC., Very large vertical lathes, boring mills and heat-treat furnaces: 'Very Large Gas Carriers' are ships.
+- DUCOMMUN INC /DE/, Very large vertical lathes, boring mills and heat-treat furnaces: 'very large-scale contracts' in competition text; no sign it makes boring mills or lathes.
+- GENERAC HOLDINGS INC., Very large vertical lathes, boring mills and heat-treat furnaces: 'very large market' for backup power, generic phrase.
+- Loar Holdings Inc., Very large vertical lathes, boring mills and heat-treat furnaces: Litigation boilerplate about 'very large' amounts.
+- MOBIX LABS, INC, Very large vertical lathes, boring mills and heat-treat furnaces: Litigation boilerplate about 'very large' damages.
+- Nuburu, Inc., Very large vertical lathes, boring mills and heat-treat furnaces: 'very large parts' refers to 6-axis robot additive builds, not lathes or boring mills.
