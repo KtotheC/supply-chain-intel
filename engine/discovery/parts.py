@@ -33,7 +33,7 @@ application, so a changed verdict restores the row. write() applies the triage f
 Edgar rows carry quote_ok (false = empty quote, XBRL or cover-page text, or no word of the search phrase in it); the site shows
 "Weak match" for those until a verdict exists.
 """
-import argparse, datetime, json, os, re, sys
+import argparse, copy, datetime, json, os, re, sys
 from engine import config
 from engine.ingestion.sec.http import fetch
 from engine.discovery import product_search as ps, sec_search, recursive as R
@@ -281,9 +281,10 @@ def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles
         else:
             have = {p["node_id"] for p in old["parts"]}
             if missing: want |= {n["id"] for n in chain["nodes"] if not is_terminal(n) and n["id"] not in have}
-            if missing and not want and not merge: return old
-            if merge and not want: raise SystemExit("--merge needs --nodes (or --missing)")
-    elif missing: pass
+            if not want:
+                if not missing: raise SystemExit("--merge needs --nodes (or --missing)")
+                print("  no missing parts", file=sys.stderr)
+                return old
     by_cik, by_t = ticker_tables()
     c_ciks, c_tickers = universe_ids(sector)
     maker_ciks, maker_tickers, maker_names = set(), set(), set()
@@ -346,6 +347,179 @@ def finish_companies(rows, sector, profiles, with_quotes, c_ciks, c_tickers, mak
         out.append(row)
     return out
 
+# ---------------------------------------------------------------- triage
+VERDICTS = ("maker", "supplies_input", "buyer", "mention", "unrelated", "unclear")
+CONFIRMED = ("maker", "supplies_input")
+VERDICT_TEXT = {"maker": "makes it", "supplies_input": "supplies inputs or tools", "buyer": "buys it", "mention": "only mentions it",
+                "unrelated": "unrelated", "unclear": "unclear"}
+
+def triage_path(sector, chain):
+    return parts_path(sector, chain)[:-len(".json")] + ".triage.json"
+
+def pad_cik(c):
+    c = str(c).strip()
+    return c.zfill(10) if c.isdigit() and len(c) <= 10 else None
+
+def clean_verdict(r):
+    """(record, None) or (None, message) for one verdict record."""
+    if not isinstance(r, dict): return None, "not an object"
+    nid = r.get("node_id")
+    if not isinstance(nid, str) or not nid.strip(): return None, "missing node_id"
+    who = f"{nid}/{r.get('name') or r.get('cik')}"
+    v = r.get("verdict")
+    if v not in VERDICTS: return None, f"{who}: unknown verdict {v!r} (use one of {', '.join(VERDICTS)})"
+    cik = None
+    if r.get("cik") not in (None, ""):
+        cik = pad_cik(r["cik"])
+        if not cik: return None, f"{who}: cik {r['cik']!r} is not a number of up to 10 digits"
+    name = r.get("name") if isinstance(r.get("name"), str) else ""
+    if not cik and not norm(name): return None, f"{who}: needs a cik or a name"
+    ev = r.get("evidence")
+    if ev is not None:
+        if not isinstance(ev, dict): return None, f"{who}: evidence must be an object or null"
+        if not isinstance(ev.get("url"), str) or not re.match(r"(?i)^https?://\S+$", ev["url"].strip()):
+            return None, f"{who}: evidence url must start with http:// or https://"
+        if ev.get("class") not in ("verified", "hypothesis"): return None, f"{who}: evidence class must be verified or hypothesis"
+        ev = dict(url=ev["url"].strip(), says=str(ev.get("says") or ""), **{"class": ev["class"]})
+    return dict(node_id=nid.strip(), cik=cik, name=name, verdict=v, what=str(r.get("what") or ""), evidence=ev, note=str(r.get("note") or "")), None
+
+def validate_triage(t):
+    """(good verdict records, messages about skipped ones). A file that is not a triage file at all raises ValueError."""
+    if not isinstance(t, dict) or not isinstance(t.get("verdicts"), list): raise ValueError('a triage file is an object with a "verdicts" list')
+    good, bad = [], []
+    for i, r in enumerate(t["verdicts"]):
+        c, err = clean_verdict(r)
+        if err: bad.append(f"record {i}: {err}")
+        else: good.append(c)
+    return good, bad
+
+def verdict_key(v):
+    return (v["node_id"], v["cik"]) if v["cik"] else (v["node_id"], "name:" + norm(v["name"]))
+
+def merge_verdicts(old, new):
+    """Old and new valid records; a later record for the same (node_id, cik or name) replaces the earlier one. A new cik record also
+    replaces a name-only record of the same company in the same part."""
+    out = {verdict_key(v): v for v in old}
+    for v in new:
+        if v["cik"]: out.pop((v["node_id"], "name:" + norm(v["name"])), None)
+        out.pop(verdict_key(v), None)           # re-insert so the order follows the latest write
+        out[verdict_key(v)] = v
+    return list(out.values())
+
+def load_triage(sector, chain):
+    p = triage_path(sector, chain)
+    if not os.path.exists(p): return None
+    try: return json.load(open(p))
+    except ValueError as e: raise SystemExit(f"{p} is not valid JSON: {e}")
+
+def save_triage(sector, chain, verdicts, on=None):
+    p = triage_path(sector, chain)
+    with open(p, "w") as f:
+        json.dump(dict(chain=chain, generated=today(on), verdicts=verdicts), f, indent=1, ensure_ascii=False); f.write("\n")
+    return p
+
+TRIAGE_FIELDS = ("triage", "triage_what", "triage_evidence", "triage_note")
+
+def restore_rejected(d):
+    """d with every rejected row back among its part's suppliers and every removed company back in companies (nothing else changed)."""
+    d = copy.deepcopy(d)
+    for p in d["parts"]:
+        back = [{k: v for k, v in r.items() if k != "triage_note"} for r in p.pop("rejected", None) or []]
+        p["suppliers"] = sorted(p["suppliers"] + back, key=lambda s: (s["source"] != "edgar", -s["hits"], s["name"], s["cik"] or ""))
+    d["companies"] += [{k: v for k, v in c.items() if k != "reasons"} for c in d.pop("rejected_companies", None) or []]
+    return d
+
+def apply_triage(d, triage):
+    """d with the verdicts applied (see the module docstring). triage: the parsed triage file; bad records in it are skipped.
+    Safe to call again on its own output, and a changed verdict restores rows an earlier one had rejected."""
+    return _apply(d, triage)[0]
+
+def _apply(d, triage):
+    d = restore_rejected(d)
+    verdicts = {}
+    for v in (validate_triage(triage)[0] if triage else []): verdicts[verdict_key(v)] = v
+    by_name = {(v["node_id"], "name:" + norm(v["name"])): v for v in verdicts.values() if norm(v["name"])}
+    used = set()
+    def find(nid, s):
+        v = verdicts.get((nid, s["cik"])) if s["cik"] else None
+        if v is None:
+            v = by_name.get((nid, "name:" + norm(s["name"])))
+            if v is not None and v["cik"] and s["cik"]: v = None      # both have a cik and they differ
+        if v is not None: used.add(verdict_key(v))
+        return v
+    rejected_keys = {}
+    for p in d["parts"]:
+        keep, rej = [], []
+        for s in p["suppliers"]:
+            v = find(p["node_id"], s)
+            s["triage"], s["triage_what"], s["triage_evidence"] = (v["verdict"], v["what"], v["evidence"]) if v else (None, None, None)
+            s.pop("triage_note", None)
+            if v and v["verdict"] == "unrelated":
+                s["triage_note"] = v["note"]; rej.append(s)
+                rejected_keys.setdefault(row_key(s), []).append(dict(node_id=p["node_id"], part=p["name"], note=v["note"]))
+            else: keep.append(s)
+        p["suppliers"] = keep
+        if rej: p["rejected"] = rej
+        else: p.pop("rejected", None)
+    active, seen = {}, set()
+    for p in d["parts"]:
+        for s in p["suppliers"]: active.setdefault(row_key(s), []).append((p["node_id"], s)); seen.add(row_key(s))
+        for s in p.get("rejected", []): seen.add(row_key(s))
+    companies, gone = [], []
+    for c in d["companies"]:
+        rows = active.get(c["key"])
+        if c["key"] not in seen:      # no supplier row at all (an odd file): leave the company alone
+            c.setdefault("confirmed_parts", []); c.setdefault("triage_counts", {}); companies.append(c); continue
+        if not rows:
+            gone.append(dict(c, reasons=rejected_keys.get(c["key"], []))); continue
+        counts = {}
+        for _, s in rows:
+            k = s["triage"] or "unchecked"; counts[k] = counts.get(k, 0) + 1
+        c["parts"] = sorted({nid for nid, _ in rows})
+        c["hits"] = sum(s["hits"] for _, s in rows)
+        c["source"] = "edgar" if any(s["source"] == "edgar" for _, s in rows) else "research"
+        c["confirmed_parts"] = sorted({nid for nid, s in rows if s["triage"] in CONFIRMED})
+        c["triage_counts"] = dict(sorted(counts.items()))
+        companies.append(c)
+    companies.sort(key=lambda c: (-len(c["parts"]), -c["hits"], c["name"], c["key"]))
+    d["companies"] = companies
+    if gone: d["rejected_companies"] = sorted(gone, key=lambda c: (c["name"], c["key"]))
+    rows_all = [s for p in d["parts"] for s in p["suppliers"]]
+    d["stats"].update(parts_with_edgar_suppliers=sum(any(s["source"] == "edgar" for s in p["suppliers"]) for p in d["parts"]),
+                      companies=len(companies), with_tickers=sum(bool(c["tickers"]) for c in companies),
+                      triaged=sum(s["triage"] is not None for s in rows_all) + sum(len(p.get("rejected", [])) for p in d["parts"]),
+                      makers_confirmed=sum(s["triage"] in CONFIRMED for s in rows_all),
+                      rejected=sum(len(p.get("rejected", [])) for p in d["parts"]))
+    return d, used
+
+def load_dataset(sector, chain, restore=True):
+    p = parts_path(sector, chain)
+    if not os.path.exists(p): return None
+    d = json.load(open(p))
+    return restore_rejected(d) if restore else d
+
+def triage_command(sector, chain, path, on=None):
+    """Validate the file, merge it into the chain's triage file, re-apply to the existing dataset (no SEC search), write. Returns a summary."""
+    try: new = json.load(open(path))
+    except (OSError, ValueError) as e: raise SystemExit(f"cannot read {path}: {e}")
+    try: good, bad = validate_triage(new)
+    except ValueError as e: raise SystemExit(f"{path}: {e}")
+    old = load_triage(sector, chain)
+    try: old_good = validate_triage(old)[0] if old else []
+    except ValueError as e: raise SystemExit(f"{triage_path(sector, chain)}: {e}")
+    merged = merge_verdicts(old_good, good)
+    tp = save_triage(sector, chain, merged, on)
+    d0 = load_dataset(sector, chain, restore=False)
+    s = dict(file=tp, verdicts_in_file=len(good), bad_records=bad, verdict_counts={v: sum(g["verdict"] == v for g in good) for v in VERDICTS if any(g["verdict"] == v for g in good)},
+             verdicts_total=len(merged), dataset=d0 is not None)
+    if d0 is None: return s
+    d, used = _apply(d0, dict(verdicts=merged))
+    before = len(d0.get("rejected_companies", []))
+    write(d, apply=False)
+    s.update(rows_rejected=d["stats"]["rejected"], companies_removed=len(d.get("rejected_companies", [])), companies_removed_now=len(d.get("rejected_companies", [])) - before,
+             verdicts_without_row=len(merged) - len(used), stats=d["stats"])
+    return s
+
 # ---------------------------------------------------------------- output
 def parts_path(sector, chain):
     d = os.path.join(config.sector_dir(sector), "parts"); os.makedirs(d, exist_ok=True)
@@ -379,21 +553,34 @@ def report(d):
         if not p["suppliers"]: L += ["No suppliers found.", ""]
         for x in p["suppliers"]:
             tag = "[research]" if x["source"] == "research" else f"{x['hits']} hits"
+            vt = VERDICT_TEXT.get(x.get("triage")) if x.get("triage") else ("not checked yet" if x["source"] == "edgar" else None)
             L.append(f"- {x['name']} ({tk(x)}) {tag}" + (", also in our research" if x["source"] == "edgar" and x["also_research_maker"] else "")
-                     + (f", {x['form']} filed {x['filed']}" if x.get("form") else ""))
+                     + (f", {x['form']} filed {x['filed']}" if x.get("form") else "") + (f" [{vt}]" if vt else "")
+                     + (" [weak match]" if x["source"] == "edgar" and x.get("quote_ok") is False and not x.get("triage") else ""))
+            if x.get("triage_what"): L.append(f"  Checked: {x['triage_what']}")
             if x.get("quote"): L.append(f"  > {x['quote']}")
             if x.get("doc_url") and x["source"] == "edgar": L.append(f"  {x['doc_url']}")
         if p["buyers"]:
             L += ["", "Buyers (they say they purchase it): " + "; ".join(f"{b['name']} ({tk(b)})" for b in p["buyers"][:8])]
         L.append("")
     L += ["## Companies ranked by number of parts supplied, then size", ""]
-    L += ["| Company | Ticker | Parts | Hits | Revenue | Market cap | New to engine |", "|---|---|---|---|---|---|---|"]
+    L += ["| Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |", "|---|---|---|---|---|---|---|---|"]
     for c in sorted(d["companies"], key=lambda c: (-len(c["parts"]), -(c["revenue_usd"] or 0), c["name"])):
-        L.append(f"| {c['name']} | {', '.join(c['tickers']) or '-'} | {len(c['parts'])} | {c['hits']} | {money(c['revenue_usd'])} | "
+        L.append(f"| {c['name']} | {', '.join(c['tickers']) or '-'} | {len(c['parts'])} | {len(c.get('confirmed_parts') or [])} | {c['hits']} | {money(c['revenue_usd'])} | "
                  f"{money(c['market_cap_usd'])} | {'yes' if c['new_to_engine'] else 'no'} |")
+    rej = [(p["name"], r) for p in d["parts"] for r in p.get("rejected", [])]
+    if rej:
+        L += ["", "## Judged unrelated", "", f"{len(rej)} filings used the part's words with another meaning and are left out above:", ""]
+        L += [f"- {r['name']}, {pn}: {r.get('triage_note') or 'no note'}" for pn, r in rej]
     return "\n".join(L) + "\n"
 
-def write(d):
+def with_triage(d):
+    """d with the chain's triage file applied, when there is one."""
+    t = load_triage(d["sector"], d["chain"])
+    return apply_triage(d, t) if t else d
+
+def write(d, apply=True):
+    if apply: d = with_triage(d)
     p = parts_path(d["sector"], d["chain"])
     with open(p, "w") as f: json.dump(d, f, indent=1, ensure_ascii=False, sort_keys=False); f.write("\n")
     r = report_path(d["chain"])
@@ -407,7 +594,7 @@ def list_parts():
         pd = os.path.join(base, s, "parts")
         if not os.path.isdir(pd): continue
         for fn in sorted(os.listdir(pd)):
-            if fn.endswith(".json"):
+            if fn.endswith(".json") and not fn.endswith(".triage.json"):
                 d = json.load(open(os.path.join(pd, fn)))
                 st = d.get("stats", {})
                 out.append(f"{s}/{d.get('chain', fn[:-5])}  generated {d.get('generated')}  {st.get('parts')} parts "
@@ -420,12 +607,27 @@ def main(argv=None):
     b = sp.add_parser("build"); b.add_argument("sector"); b.add_argument("chain")
     b.add_argument("--nodes", default=""); b.add_argument("--phrases", type=int, default=3); b.add_argument("--top", type=int, default=15)
     b.add_argument("--years", type=float, default=3.0); b.add_argument("--no-profiles", action="store_true")
+    b.add_argument("--merge", action="store_true", help="rebuild only --nodes, keep every other part, recompute companies from all parts")
+    b.add_argument("--missing", action="store_true", help="rebuild only non-terminal parts on the chain that are not in the dataset yet (merged)")
+    t = sp.add_parser("triage", help="merge a verdict file into the chain's triage file and re-apply it (no SEC search)")
+    t.add_argument("sector"); t.add_argument("chain"); t.add_argument("file")
     sp.add_parser("list")
     a = ap.parse_args(argv)
     if a.cmd == "list":
         print("\n".join(list_parts()) or "no parts datasets yet"); return
-    d = build(a.sector, a.chain, [x for x in a.nodes.split(",") if x], a.phrases, a.top, a.years, not a.no_profiles)
-    p, r = write(d)
+    if a.cmd == "triage":
+        s = triage_command(a.sector, a.chain, a.file)
+        print(f"merged {s['verdicts_in_file']} verdicts from {a.file} into {s['file']} ({s['verdicts_total']} in all)")
+        print("verdicts in this file: " + (", ".join(f"{k} {v}" for k, v in s["verdict_counts"].items()) or "none"))
+        for m in s["bad_records"]: print(f"  skipped bad record, {m}")
+        print(f"{len(s['bad_records'])} bad records skipped")
+        if not s["dataset"]: print(f"no dataset for {a.sector}/{a.chain} yet: build it and the verdicts will be applied"); return
+        print(f"rows judged unrelated: {s['rows_rejected']}; companies removed: {s['companies_removed']} ({s['companies_removed_now']} newly); "
+              f"verdicts matching no row: {s['verdicts_without_row']}")
+        print(f"stats: {s['stats']}"); return
+    d = build(a.sector, a.chain, [x for x in a.nodes.split(",") if x], a.phrases, a.top, a.years, not a.no_profiles, merge=a.merge, missing=a.missing)
+    d = with_triage(d)
+    p, r = write(d, apply=False)
     print(f"wrote {p} and {r}: {d['stats']}")
 
 if __name__ == "__main__":

@@ -8,6 +8,10 @@ import { Callout, Empty, PageHeader, PillTabs, StatGrid, StatTile } from "@/comp
 export const dynamic = "force-dynamic";
 
 /** Wording that shows a filing mentions the part without the company selling it to others. */
+/** What each research verdict means, as plain words. Neutral badges: the evidence-class colours are not reused. */
+const VERDICT_LABEL: Record<string, string> = { maker: "Makes it", supplies_input: "Supplies inputs or tools", buyer: "Buys it", mention: "Only mentions it", unclear: "Unclear" };
+const verdictLabel = (v?: string | null) => (v ? VERDICT_LABEL[v] || "Unclear" : "Not checked yet");
+const CONFIRMED = new Set(["maker", "supplies_input"]);
 const WEAK = /internal use|captive|in-house|own use|minimal sales|not (?:sell|offer)|exploring|looking at|considering|mitigation|evaluat/i;
 
 export default async function PartsPage({ searchParams }: { searchParams: Promise<{ chain?: string }> }) {
@@ -31,38 +35,46 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
     cells: { name: { v: p.name, href: `/chains/${d.chain}/${p.node_id}` }, level: { v: p.level },
       edgar: { v: p.suppliers.filter((s) => s.source === "edgar").length }, research: { v: research.get(p.node_id) ?? p.suppliers.filter((s) => s.source === "research" || s.also_research_maker).length } },
   }));
-  const allSup: Supplier[] = d.parts.flatMap((p) => p.suppliers);
+  const allSup: (Supplier & { node_id: string })[] = d.parts.flatMap((p) => p.suppliers.map((s) => ({ ...s, node_id: p.node_id })));
   let capsKnown = 0;
   const companyRows: Row[] = d.companies.map((c) => {
     const names = c.parts.map((id) => nameOf.get(id) || id);
     const tk = c.tickers.map((t) => t.toUpperCase());
     const mine = allSup.filter((s) => (c.cik && s.cik === c.cik) || (s.tickers.length > 0 && s.tickers.some((t) => tk.includes(t.toUpperCase()))) || normName(s.name) === normName(c.name));
-    const best = [...mine].sort((a, b) => Number(b.source === "edgar") - Number(a.source === "edgar") || b.hits - a.hits)[0];
+    const rank = (s: Supplier) => Number(CONFIRMED.has(s.triage || "")) * 2 + Number(s.source === "edgar");
+    const best = [...mine].sort((a, b) => rank(b) - rank(a) || b.hits - a.hits)[0];
     const edgar = !!best && best.source === "edgar";
     const known = c.market_cap_usd != null ? { cap: c.market_cap_usd, date: undefined as string | undefined, note: "from the parts file" }
       : tk.map((t) => lookup.byTicker.get(t)).find(Boolean) || lookup.byName.get(normName(c.name));
     const cap = known?.cap ?? null;
     if (cap != null) capsKnown++;
-    const weak = best?.quote && WEAK.test(best.quote);
+    const verdict = best?.triage || null;
+    const weak = !verdict && edgar && ((best?.quote && WEAK.test(best.quote)) || best?.quote_ok === false);
+    const ev = best?.triage_evidence;
+    const evUrl = safeUrl(ev?.url) || undefined;
+    const confirmed = c.confirmed_parts.map((id) => nameOf.get(id) || id);
     const filing = safeUrl(best?.doc_url) || undefined;
     const noCap = "Not loaded. Prices from our data provider are left out of the public files; the number appears on a machine with the private price files.";
     return {
-      id: c.key, f: { ticker: c.tickers.length > 0, isNew: c.new_to_engine, cap, edgar },
+      id: c.key, f: { ticker: c.tickers.length > 0, isNew: c.new_to_engine, cap, edgar, confirmed: confirmed.length > 0 },
       cells: {
-        name: { v: c.name }, tickers: { v: c.tickers.join(", ") },
+        name: { v: c.name, what: best?.triage_what || undefined, says: ev?.says ? ev.says.slice(0, 240) : undefined, saysHref: evUrl }, tickers: { v: c.tickers.join(", ") },
         cap: cap != null ? { v: cap, t: money(cap) + (known?.date ? ` (${known.date})` : ""), title: known?.note } : { v: null, t: "not loaded", title: noCap },
         evrev: c.ev_revenue != null ? { v: c.ev_revenue, t: fx(c.ev_revenue, 1, "x") } : { v: null, t: "not loaded", title: noCap },
         pe: c.pe != null ? { v: c.pe, t: fx(c.pe, 1) } : { v: null, t: "n/a", title: "Needs a market cap and positive profit" },
         rev: { v: c.revenue_usd, t: money(c.revenue_usd) }, ni: { v: c.net_income_usd, t: money(c.net_income_usd) }, float: { v: c.public_float_usd, t: money(c.public_float_usd) },
         src: { v: edgar ? 1 : 0, t: edgar ? `SEC filing${best.form ? ` (${best.form}${best.filed ? ", " + best.filed : ""})` : ""}` : "our research only", href: edgar ? filing : undefined,
-          flag: weak ? "weak match" : undefined, sub: best?.quote ? `"${best.quote.slice(0, 220)}${best.quote.length > 220 ? "..." : ""}"` : undefined,
+          flag: weak ? "weak match" : undefined,
+          badge: edgar || verdict ? verdictLabel(verdict) : undefined, badgeTitle: verdict ? `Research check of the filing for ${nameOf.get(best.node_id) || "this part"}` : "No research check of this filing yet", sub: best?.quote ? `"${best.quote.slice(0, 220)}${best.quote.length > 220 ? "..." : ""}"` : undefined,
           title: edgar ? undefined : "No SEC filing ties this company to the part. The claim comes from our own research (news, company sites)." },
         hits: { v: c.hits }, parts: { v: c.parts.length },
+        confirmed: { v: confirmed.length, title: confirmed.join("; ") || "No part confirmed yet" },
         status: { v: c.in_universe ? 2 : c.new_to_engine ? 0 : 1, t: c.in_universe ? "already scored" : c.new_to_engine ? "new to us" : "already researched" },
         partNames: { v: names.join("; "), t: names.slice(0, 2).join("; ") + (names.length > 2 ? ` (+${names.length - 2})` : "") },
       },
     };
   });
+  const rejected = d.parts.flatMap((p) => p.rejected.map((r) => ({ name: r.name, part: p.name, note: r.triage_note || r.triage_what || "" })));
   const withTk = d.companies.filter((c) => c.tickers.length).length;
   const edgarNamed = companyRows.filter((r) => r.f?.edgar).length;
   return (
@@ -84,7 +96,7 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
         <summary className="tap cursor-pointer py-1 font-medium text-ink">Built {d.generated || "date unknown"}{d.window.length === 2 && `, filings from ${d.window[0]} to ${d.window[1]}`}. How to rebuild</summary>
         <p className="prose-measure mt-1">Refresh with <code>python -m engine.discovery.parts build {d.sector} {d.chain}</code>.</p>
       </details>
-      <PartsExplorer partRows={partRows} companyRows={companyRows} capsKnown={capsKnown} />
+      <PartsExplorer partRows={partRows} companyRows={companyRows} capsKnown={capsKnown} rejected={rejected} />
     </div>
   );
 }
