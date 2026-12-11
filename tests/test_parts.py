@@ -331,3 +331,13 @@ class T(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RedactEmails(unittest.TestCase):
+    def test_redacts_nested_strings(self):
+        from engine.discovery.parts import redact_emails
+        d = {"parts": [{"suppliers": [{"quote": "Contact j.doe@example.com for the report", "hits": 3}]}], "n": 1}
+        out = redact_emails(d)
+        self.assertEqual(out["parts"][0]["suppliers"][0]["quote"], "Contact [email removed] for the report")
+        self.assertEqual(out["parts"][0]["suppliers"][0]["hits"], 3)
+        self.assertEqual(out["n"], 1)
