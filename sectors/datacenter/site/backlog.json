@@ -760,6 +760,12 @@
      "node_id": "bonder-precision-motion-stages",
      "part": "Ultra-precision motion: linear motors, air bearings, granite/ceramic stages and encoders",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "industrial-servo-robot-motors",
+     "part": "Industrial servo, robot and humanoid actuator motors",
+     "level": "filing"
     }
    ],
    "backlog": {
@@ -2110,6 +2116,18 @@
      "node_id": "mo-w-powder-sintering-capacity",
      "part": "Molybdenum and tungsten powder, sintering and rolling capacity",
      "level": "company"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "tungsten-apt-powder-rare-earth",
+     "part": "Tungsten APT and high-purity tungsten powder",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "molybdenum-oxide-powder-rare-earth",
+     "part": "Molybdenum oxide and hydrogen-reduced Mo powder",
+     "level": "filing"
     }
    ],
    "backlog": {
@@ -9192,6 +9210,12 @@
      "node_id": "japanese-servo-motors-controllers",
      "part": "Precision servo motors, drives, linear stages and motion controllers (Japan)",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "industrial-servo-robot-motors",
+     "part": "Industrial servo, robot and humanoid actuator motors",
+     "level": "filing"
     }
    ],
    "backlog": {
@@ -13740,6 +13764,24 @@
      "node_id": "heavy-rare-earth-separation-ex-china",
      "part": "Heavy rare earth separation capacity (Dy, Tb solvent extraction) outside China",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "heavy-ree-feedstock-ionic-clay-monazite",
+     "part": "Heavy-REE-bearing feedstock (ionic clay MREC, xenotime, monazite)",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "rare-earth-radioactive-residue-management",
+     "part": "Thorium and uranium residue handling and radioactive waste permits for monazite processing",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "reo-metallization-furnaces",
+     "part": "Dy/Tb oxide-to-metal and alloy metallization (downstream, not an input)",
+     "level": "filing"
     }
    ],
    "backlog": {
@@ -13871,6 +13913,12 @@
      "chain": "optical",
      "node_id": "mo-cylinders-valves-purifiers",
      "part": "Electropolished stainless bubblers, cylinders, VCR valves; point-of-use gas purifiers",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "furnace-hot-zones-graphite-moly",
+     "part": "Graphite and molybdenum hot zones, insulation and heating elements",
      "level": "filing"
     }
    ],
@@ -15473,7 +15521,7 @@
      "chain": "rare-earth-magnets",
      "node_id": "sintered-ndfeb-magnets",
      "part": "Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors",
-     "level": "company"
+     "level": "filing"
     },
     {
      "chain": "rare-earth-magnets",
@@ -15498,6 +15546,12 @@
      "node_id": "magnet-swarf-recycling-feed",
      "part": "Magnet swarf and end-of-life magnet scrap (feed)",
      "level": "company"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "samarium-reduction-distillation",
+     "part": "Metallothermic reduction and vacuum distillation of Sm metal (lanthanum or calcium reductant, tantalum crucibles)",
+     "level": "filing"
     }
    ],
    "backlog": null,
@@ -16158,7 +16212,7 @@
      "chain": "rare-earth-magnets",
      "node_id": "sintered-ndfeb-magnets",
      "part": "Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors",
-     "level": "company"
+     "level": "filing"
     },
     {
      "chain": "rare-earth-magnets",
@@ -16170,19 +16224,19 @@
      "chain": "rare-earth-magnets",
      "node_id": "rare-earth-separation",
      "part": "Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides)",
-     "level": "company"
+     "level": "filing"
     },
     {
      "chain": "rare-earth-magnets",
      "node_id": "rare-earth-mining-concentrate",
      "part": "Rare earth mining and concentrate (bastnasite, monazite from mineral sands, ionic clays, xenotime)",
-     "level": "company"
+     "level": "filing"
     },
     {
      "chain": "rare-earth-magnets",
      "node_id": "magnet-recycling-alternatives",
      "part": "Magnet recycling (swarf and end-of-life) and rare-earth-free alternatives (iron nitride, ferrite, reduced-dysprosium designs)",
-     "level": "company"
+     "level": "filing"
     },
     {
      "chain": "rare-earth-magnets",
