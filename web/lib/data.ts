@@ -71,7 +71,7 @@ export type ChainNode = {
 export type Maker = {
   node_id: string; name: string; country?: string | null; listing?: string | null; status?: string | null; market_cap_usd?: number | null;
   market_cap_date?: string | null; verified?: number | null; verdict?: string | null; makes?: string | null; url?: string | null; agreements?: string | null;
-  confidence: Confidence; confidence_basis?: string | null; confidence_url?: string | null; confidence_quote?: string | null; conflict?: string | null;
+  confidence: Confidence; confidence_basis?: string | null; confidence_url?: string | null; confidence_quote?: string | null; conflict?: string | null; spot_check?: string | null;
 };
 /** How well a "company X makes part Y" claim is backed (see engine/discovery/quality.py). "Unconfirmed" means nobody has shown it yet, not that it is wrong. */
 export type Confidence = "filing" | "company" | "unconfirmed";
@@ -173,7 +173,7 @@ export function getChains(): ChainsData {
         chain: str(c.chain), short: shortName(str(c.short), str(c.chain)), title: str(c.title), sector: str(c.sector) || sector, updated: str(c.updated),
         end_demand: endDemand(c.end_demand),
         walkthrough: paras(c.walkthrough), bottlenecks: textList(c.bottlenecks), surprises: textList(c.surprises),
-        makers: arr<any>(c.makers).map((m) => ({ ...m, confidence: asConfidence(m.confidence), conflict: str(m.conflict) || null,
+        makers: arr<any>(c.makers).map((m) => ({ ...m, confidence: asConfidence(m.confidence), conflict: str(m.conflict) || null, spot_check: str(m.spot_check) || null,
           confidence_basis: str(m.confidence_basis) || null, confidence_url: str(m.confidence_url) || null, confidence_quote: str(m.confidence_quote) || null }) as Maker),
         quality: cleanQuality(c.quality),
         nodes: arr<any>(c.nodes).map((n) => ({

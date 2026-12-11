@@ -3234,10 +3234,11 @@
     },
     {
      "chain": "aero-engines",
-     "node_id": "airfoil-machining",
+     "node_id": "compressor-airfoils-cases",
      "relation": "shared_equipment",
      "explanation": "Airfoil finish machining capacity is shared with the jet engine chain.",
-     "makers_in_common": []
+     "makers_in_common": [],
+     "remapped_from": "airfoil-machining"
     },
     {
      "chain": "aero-engines",
@@ -10924,10 +10925,11 @@
     },
     {
      "chain": "aero-engines",
-     "node_id": "large-forgings",
+     "node_id": "large-steel-castings-forgings-heavy",
      "relation": "competing_use",
      "explanation": "Large forgemasters (Saarschmiede, JSW, Aubert & Duval) also serve aerospace; check exact node id in index file.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "large-forgings"
     }
    ],
    "suppliers": [
@@ -14444,7 +14446,7 @@
     },
     {
      "chain": "aero-engines",
-     "node_id": "isothermal-forging-dies",
+     "node_id": "isothermal-dies-tzm",
      "relation": "derived_product",
      "explanation": "TZM dies are made from the same Mo powder and mill capacity",
      "makers_in_common": [
@@ -15949,13 +15951,14 @@
    "cross_links": [
     {
      "chain": "aero-engines",
-     "node_id": "ametek-engine-sensors",
+     "node_id": "fuel-control-sensors",
      "relation": "shared_maker",
      "explanation": "AMETEK appears in the jet engine chain as an engine-sensor maker and owns Land Instruments (pyrometers); node id not confirmed, so treat as maker-level link.",
      "makers_in_common": [
       "AMETEK"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "ametek-engine-sensors"
     }
    ],
    "substitution": "Pt-Rh B/S-type thermocouples instead of W-Re (air use or shorter vacuum life); optical or two-colour pyrometers instead of contact probes; Mo/Ir-Rh or other refractory thermocouples (Partial: choice depends on atmosphere and temperature; pyrometers need clear line-of-sight and emissivity compensation.)",
@@ -22729,7 +22732,21 @@
    ],
    "verified_on": "2026-12-04",
    "product_revenue_share": "IGT $343.9M of $813.4M nine-month 2026 third-party revenue (42.3%, calculated); Q3 $144.3M of $308.1M (46.8%).",
-   "new_to_engine": false
+   "new_to_engine": false,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q226",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "DPC Holdings (Doncasters) IPO'd on the NYSE as DPC in June 2026 and is an aerospace and industrial gas turbine airfoil caster. I could not confirm the specific plant list in a filing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "news",
+     "url": "https://www.renaissancecapital.com/Profile/DPC/DPC-Holdings-(Doncasters-Group)/IPO",
+     "date": "2026-06",
+     "says": "Doncasters parent DPC Holdings listed on NYSE under DPC on June 25, 2026; aerospace and power engine components maker."
+    }
+   }
   },
   {
    "name": "Consolidated Precision Products (CPP)",
@@ -25618,7 +25635,21 @@
    ],
    "verified_on": "2026-12-04",
    "new_to_engine": false,
-   "product_revenue_share": "Not disclosed (hafnium within AA&S segment)"
+   "product_revenue_share": "Not disclosed (hafnium within AA&S segment)",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q222",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "The ATI 10-K states its AA&S segment produces zirconium, hafnium and niobium and that it makes hafnium for military-grade materials. The hafnium grade the chain needs (superalloy additive) was not confirmed in the filing.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+     "date": "2026-02-20",
+     "says": "AA&S produces specialty alloys including zirconium, hafnium, and niobium; also military-grade materials including zirconium and hafnium."
+    }
+   }
   },
   {
    "name": "Framatome",
@@ -26218,7 +26249,19 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q229",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Howmet is a major maker of cast turbine airfoils and applies coatings to them in-house, as the claim says. The claim is captive coating, not sold powder, so it fits only if the chain accepts captive supply. Based on own knowledge, not read in a filing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Howmet Engines applies airfoil coatings in-house (Howmet Coatings) to its cast airfoils."
+    }
+   }
   },
   {
    "name": "Castolin Eutectic",
@@ -26946,7 +26989,21 @@
    "node_id": "thermal-spray-equipment",
    "found_by": [
     "research"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q239",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Northwest Mettech is a Canadian private company that makes axial-injection plasma spray systems (Axial III), a long-standing product. I did not check this against a current company page, so it rests on my own knowledge.",
+    "source": {
+     "says": "Own knowledge: Northwest Mettech (British Columbia) makes Axial III axial-injection plasma spray systems for thermal spray coating.",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Lithoz",
@@ -27031,7 +27088,21 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q246",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Tethon 3D makes ceramic photopolymer resins (Castalite, SiCast) used for casting cores and shells on third-party printers. It does not clearly sell its own core printers, and the node is tooling and printers.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://3dprintingindustry.com/news/new-castalite-3d-printing-resin-tethon3d-can-cast-shape-molten-metal-127486/",
+     "date": "2018",
+     "says": "Tethon launched Castalite ceramic resin for SLA/DLP printers; later pairs SiCast resin with Prodways CERAM PRO printers; own printer plans unconfirmed."
+    }
+   }
   },
   {
    "name": "Prodways Group",
@@ -29850,7 +29921,21 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NYSE:TROX (not contradicted)",
-   "corrections": "Verified only that it sells zircon (raw sand/flour feedstock) for foundry use; investment-casting-grade calcined flour is not confirmed. Upstream raw material, not core/shell product."
+   "corrections": "Verified only that it sells zircon (raw sand/flour feedstock) for foundry use; investment-casting-grade calcined flour is not confirmed. Upstream raw material, not core/shell product.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q228",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Tronox's 10-Q confirms it supplies zircon from mineral sands. Nothing found says it sells investment-casting grade calcined zircon flour or fused silica; Chemours's 10-K does say that for its own zircon.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
+     "date": "2026-11-05",
+     "says": "Mining of titanium bearing mineral sands creates quantities of zircon, which we also supply to customers around the world."
+    }
+   }
   },
   {
    "name": "Iluka Resources",
@@ -32289,7 +32374,21 @@
     "source_type": "news"
    },
    "listing_check": "SSE STAR 688396",
-   "corrections": "Not an SEC filer; only a news snippet. Need CRMicro annual report for 8-inch IGBT."
+   "corrections": "Not an SEC filer; only a news snippet. Need CRMicro annual report for 8-inch IGBT.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q238",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "China Resources Microelectronics (STAR 688396) is an IDM with 6- and 8-inch wafer lines making MOSFET and IGBT. I did not check its volume or whether its IGBT dies reach 1200 V and above.",
+    "source": {
+     "says": "Own knowledge: China Resources Microelectronics runs 6- and 8-inch fabs and sells power MOSFETs and IGBTs.",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Hangzhou Silan Microelectronics",
@@ -33307,7 +33406,21 @@
     "research"
    ],
    "verdict": "not_checked",
-   "cik": "0001996810"
+   "cik": "0001996810",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q240",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "GE Vernova's 10-K says its Gas Power segment offers heavy-duty and aeroderivative gas turbines, and it is listed as NYSE:GEV. The 10-K does not name the LM2500, LM6000 and TM2500 models in the quote I read.",
+    "source": {
+     "says": "Gas Power offers a wide spectrum of heavy-duty and aeroderivative gas turbines for utilities, independent power producers and industrial applications.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-01-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm"
+    }
+   }
   },
   {
    "name": "Baker Hughes",
@@ -33948,7 +34061,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE:603308",
-   "corrections": "Evidence URL is a screener.in page for Azad, irrelevant. Siemens sole-China-supplier claim is from map record only."
+   "corrections": "Evidence URL is a screener.in page for Azad, irrelevant. Siemens sole-China-supplier claim is from map record only.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q234",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Yingliu (SSE:603308) makes high-temperature alloy turbine blades and vanes for gas turbines. A broker note says its clients include Siemens. The 'sole China supplier for Siemens Energy F/H-class' claim and the 'finished' state of the blades are unconfirmed.",
+    "source": {
+     "says": "Sinolink broker note says its thermal-end products were developed for several E/F/H/J-class gas turbine models and that Siemens and Baker Hughes are clients. Market profiles list gas turbine blades and vanes among its products.",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2024-2025",
+     "url": "https://moomoo.com/news/post/47556184/sinolink-the-global-economy-for-gas-turbines-is-improving-and"
+    }
+   }
   },
   {
    "name": "PTC Industries Ltd (Aerolloy)",
@@ -34216,7 +34343,21 @@
     "date": "2026-03-02"
    },
    "listing_check": "Berkshire Hathaway NYSE:BRK.A/BRK.B (subsidiary, unlisted)",
-   "corrections": "Berkshire 10-Q supports aerospace and IGT power sales generally, not Wyman-Gordon forgings specifically; the FY2025 10-K statement (forgings for aerospace and power and energy) is the better source. Listing field was empty; parent is the listing."
+   "corrections": "Berkshire 10-Q supports aerospace and IGT power sales generally, not Wyman-Gordon forgings specifically; the FY2025 10-K statement (forgings for aerospace and power and energy) is the better source. Listing field was empty; parent is the listing.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q225",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "PCC Wyman-Gordon is a Precision Castparts forging business that makes large superalloy and steel forgings, including gas turbine discs. Berkshire's 10-K confirms PCC makes these metal products, but it does not name the discs.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+     "date": "2026-03-02",
+     "says": "Berkshire 10-K discusses PCC products using nickel, titanium, cobalt and hafnium; Wyman-Gordon forgings are from own knowledge."
+    }
+   }
   },
   {
    "name": "SIFCO Industries",
@@ -34542,7 +34683,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q248",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "BHEL builds heavy-duty gas turbines under Siemens licence and has its own forging and rotor machining shops; the claim itself is hedged (forgings mostly bought). NSE:BHEL is correct. Not confirmed from a primary source here.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "BHEL manufactures licensed gas turbines and rotors in-house; not retrieved from a primary page."
+    }
+   }
   },
   {
    "name": "PTC Industries (Aerolloy)",
@@ -35306,7 +35461,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TYO:5480",
-   "corrections": "Turbine-grade superalloy role unconfirmed; high-nickel stainless/alloy maker. Evidence was unchecked knowledge."
+   "corrections": "Turbine-grade superalloy role unconfirmed; high-nickel stainless/alloy maker. Evidence was unchecked knowledge.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q236",
+    "verdict": "partly",
+    "problem": "aspiration_or_rnd",
+    "reason": "Nippon Yakin (TSE:5480) is a stainless and high-nickel alloy maker. I found no evidence that it sells VIM master alloy or remelt ingot in turbine-grade cast or wrought superalloys. The record itself marks the turbine role as unconfirmed.",
+    "source": {
+     "says": "A web search found nothing on Nippon Yakin making VIM superalloy for turbines. Own knowledge: it makes stainless steel and Ni-based corrosion- and heat-resistant alloys.",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Mishra Dhatu Nigam (MIDHANI)",
@@ -36127,7 +36296,19 @@
    "corrections": "Cited Pampa 20-F is a customer statement, so it shows a GE unit in use, not that GE Vernova sells it today; a GE Vernova 10-K should be cited.",
    "class_corrections": [
     "Customer filing only: verified downgraded to hypothesis for maker claim"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q224",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "GE Vernova makes the LM2500 and LM6000 aeroderivative units and the 6B small frame turbine, all within roughly 5-60 MW. It trades as NYSE:GEV. Based on well-known product lines; not re-read in a filing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "GE Vernova gas power portfolio includes LM2500, LM6000 aeroderivatives and 6B heavy-duty units."
+    }
+   }
   },
   {
    "name": "Capstone Green Energy Holdings (Capstone Energy Plus)",
@@ -36154,7 +36335,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q249",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Capstone still makes microturbines (30-1000 kW) but that is below the 1-60 MW class this node covers. The company is now Capstone Energy Plus, Inc. (SEC ticker CEPL), not CGEH.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1009759/000110465926128474/cepl-20260930x10q.htm",
+     "date": "2026-11-16",
+     "says": "10-Q for Sept 30, 2026 filed by Capstone Energy Plus, Inc. (CIK 1009759), with subsidiaries Capstone Turbine Financial Services and Cal Microturbine."
+    }
+   },
+   "listing_check": "Now Capstone Energy Plus, Inc. (SEC ticker CEPL); exchange or OTC status not confirmed"
   },
   {
    "name": "Bharat Forge",
@@ -36664,7 +36860,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q245",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Nooter/Eriksen (St. Louis, part of private Nooter Corporation) is a well-known HRSG manufacturer. I did not retrieve a primary page in this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Nooter/Eriksen designs and builds HRSGs for combined-cycle plants; SEC search found no hits (private)."
+    }
+   }
   },
   {
    "name": "Vogt Power International",
@@ -36685,7 +36895,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q250",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Vogt Power International (Louisville KY, a Babcock Power company) designs and manufactures HRSGs per its company overview and many project press releases. The most recent items found were older, so current activity is unconfirmed.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://www.babcockpower.com/wp-content/uploads/vogt_power_company_overview.pdf",
+     "date": "2022",
+     "says": "Search snippet: Vogt Power International specializes in design, manufacturing, supply and aftermarket of HRSGs."
+    }
+   }
   },
   {
    "name": "John Cockerill / CMI",
@@ -36891,7 +37115,19 @@
     "date": "2026-02-10"
    },
    "listing_check": "NYSE:CMI correct.",
-   "corrections": "The 10-K quote supports data center demand; natural gas genset specifics (QSK) come from knowledge. Cummins' large gas gensets are mainly QSK/QST and C-series gas."
+   "corrections": "The 10-K quote supports data center demand; natural gas genset specifics (QSK) come from knowledge. Cummins' large gas gensets are mainly QSK/QST and C-series gas.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q221",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Cummins does make natural gas gensets (and diesel), but the QSK series is mainly diesel and its gas gensets are about 2 MW or less, not the 5-20 MW block plants the chain describes. Based on own knowledge; no SEC hit confirmed the product line.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Cummins sells diesel and natural-gas gensets for data centers, with gas units at roughly 2 MW or below."
+    }
+   }
   },
   {
    "name": "Rolls-Royce Holdings (Power Systems, mtu)",
@@ -36994,7 +37230,19 @@
     "date": "2026-11-05"
    },
    "listing_check": "Nasdaq:PSIX plausible; exchange not re-verified here.",
-   "corrections": "Weichai America is described as wholly owned by Weichai Power; PSI ownership is a majority holding by Weichai America (filing quote, not full read)."
+   "corrections": "Weichai America is described as wholly owned by Weichai Power; PSI ownership is a majority holding by Weichai America (filing quote, not full read).",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q223",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "PSI makes spark-ignited gas engines and power systems, but only in small sizes (up to about 1 MW, per the claim itself), far from data-center-scale 5-20 MW engine plants. It is Weichai-controlled and trades as Nasdaq:PSIX. Not checked against filings.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "PSI produces industrial spark-ignited engines and power systems; Weichai is the controlling shareholder."
+    }
+   }
   },
   {
    "name": "ERock, Inc.",
@@ -37180,7 +37428,21 @@
    "corrections": "Named only as a Cat competitor. Medium-speed gas engines are plausible but unsourced.",
    "class_corrections": [
     "Competitor mention does not confirm gas engine product"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q235",
+    "verdict": "correct",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "Everllence is the June 2025 rename of MAN Energy Solutions and makes large gas and dual-fuel engines for power plants. The parent note is muddled: it is a Volkswagen Group company (sources say it stays in VW), not a Traton unit. One German headline reports a VW sale that I could not confirm.",
+    "source": {
+     "says": "Everllence is the new name of MAN Energy Solutions from 4 June 2025. It makes large diesel, gas and dual-fuel engines for ships and power plants, and sits within the Volkswagen Group.",
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "date": "2025-06",
+     "url": "https://www.powerprogress.com/news/man-energy-solutions-becomes-everllence/8062470.article"
+    }
+   }
   },
   {
    "name": "Rehlko (formerly Kohler Energy)",
@@ -38872,7 +39134,21 @@
     "source_type": "company_site"
    },
    "listing_check": "Nasdaq Stockholm:NMAN",
-   "corrections": "Company page about a conference; the product is plausible (gas turbine filters) but not confirmed by an annual report."
+   "corrections": "Company page about a conference; the product is plausible (gas turbine filters) but not confirmed by an annual report.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q232",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Nederman's Pneumafil/MikroPul pages say it designs, makes and installs gas turbine inlet filter houses and replacement filters. Nederman Holding is listed on Nasdaq Stockholm as NMAN.",
+    "source": {
+     "says": "Nederman Pneumafil pages describe new inlet filter houses, retrofits and replacement filters for gas turbines.",
+     "class": "verified",
+     "source_type": "company_site",
+     "date": "2026-12",
+     "url": "https://www.nedermanmikropul.com/Products/Gas-Turbine-Inlet-Filters"
+    }
+   }
   },
   {
    "name": "The Environmental Group Ltd (Baltec)",
@@ -38950,7 +39226,21 @@
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "NYSE:PH",
-   "corrections": "Evidence says gas turbine share is not stated. Weak; hypothesis."
+   "corrections": "Evidence says gas turbine share is not stated. Weak; hypothesis.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q233",
+    "verdict": "cannot_tell",
+    "problem": "no_evidence",
+    "reason": "The SEC full-text search found no Parker Hannifin filing that mentions gas turbine inlet filters, and I used no web search on it. Parker (NYSE:PH) does make filtration products, but I could not confirm a gas turbine inlet filter line.",
+    "source": {
+     "says": "No SEC hits for Parker Hannifin and gas turbine inlet filtration; nothing found either way.",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-12-11",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Johnson Matthey",
@@ -40194,7 +40484,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q241",
+    "verdict": "correct",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "Saarschmiede describes making generator shafts, cap (retaining) rings and gas turbine disks. Search results host its material on the GMH Gruppe site, so the named parent (SHS/Saarstahl) looks outdated; I did not confirm current ownership.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.gmh-gruppe.de/en/?p=3264",
+     "date": "2026",
+     "says": "Search snippet of company profile/annual report: materials processed into Generatorwellen, Kappenringen, Dampfturbinenwellen, Gasturbinenscheiben; GMH group hosts Saarschmiede forging pages."
+    }
+   }
   },
   {
    "name": "Scot Forge",
@@ -41352,7 +41656,21 @@
     "date": "2026"
    },
    "listing_check": "Unlisted subsidiary; parent Sumitomo Electric TSE:5802 (unchecked)",
-   "corrections": "Cited Elmet filing does not mention it; knowledge only."
+   "corrections": "Cited Elmet filing does not mention it; knowledge only.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q231",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "A.L.M.T. is Sumitomo Electric's tungsten/molybdenum materials arm and makes tungsten powder; Sumitomo Electric is TSE:5802. I did not check whether it sells the specific grade used for superalloy melting, or whether it makes APT itself.",
+    "source": {
+     "says": "Own knowledge: A.L.M.T. Corp. makes tungsten and molybdenum powder and products; it is a Sumitomo Electric subsidiary. Not checked against a filing in this audit.",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Global Tungsten & Powders",
@@ -43194,7 +43512,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q243",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Solar Manufacturing (Sellersville PA, sister to Solar Atmospheres) is a known builder of large vacuum heat-treat and brazing furnaces. I did not read a primary source in this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Solar Manufacturing builds vacuum furnaces (heat treating, brazing, hot zones); not retrieved from a primary page here."
+    }
+   }
   },
   {
    "name": "Centorr Vacuum Industries",
@@ -44321,7 +44653,19 @@
     "source_type": "company_site"
    },
    "listing_check": "TSE:6361",
-   "corrections": "Dry pumps aimed at semiconductor; Osaka Vacuum link unsourced."
+   "corrections": "Dry pumps aimed at semiconductor; Osaka Vacuum link unsourced.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q227",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Ebara (TSE:6361) does make dry vacuum pumps and turbo pumps, but they are aimed mainly at semiconductor fabs. Whether they are used on VIM and DS/SX casting furnaces was not confirmed, and those furnaces typically use other pump makers.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Ebara Precision Machinery sells dry and turbomolecular pumps mainly for semiconductor processes."
+    }
+   }
   },
   {
    "name": "Shimadzu Corporation",
@@ -45259,7 +45603,21 @@
     "date": "2026-03-30"
    },
    "listing_check": "Nasdaq:CVV",
-   "corrections": "10-K confirms SiC protective coating on OEM components and a roughly $10m coating-system order, but it targets LED/semiconductor OEM parts, not graphite purification for this chain. Company also agreed to sell its SDC unit (closing expected Q2 2026)."
+   "corrections": "10-K confirms SiC protective coating on OEM components and a roughly $10m coating-system order, but it targets LED/semiconductor OEM parts, not graphite purification for this chain. Company also agreed to sell its SDC unit (closing expected Q2 2026).",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q237",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "CVD Equipment (Nasdaq:CVV) mainly makes CVD, PVT and thermal-process equipment, including systems for SiC coating. Its CVD Materials unit does coating work, but I found nothing showing a service that applies CVD SiC to graphite or purifies graphite. The record itself calls the role minor.",
+    "source": {
+     "says": "The 10-K says CVD Equipment designs and manufactures chemical vapor deposition, physical vapor transport and thermal process equipment. Its product list includes CVD production coating systems for SiC coating.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-03-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm"
+    }
+   }
   },
   {
    "name": "Toyo Tanso Co., Ltd.",
@@ -45386,7 +45744,21 @@
    ],
    "verdict": "not_checked",
    "cik": "0001101302",
-   "sec_filer": true
+   "sec_filer": true,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q244",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Entegris owns POCO Graphite and its 10-K exhibit list names Japan Poco Graphite, and ENTG is on NASDAQ. POCO is fine-grain graphite mainly for semiconductor and EDM, and I found no evidence it supplies superalloy casting-furnace heaters or insulation.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-12312025xex211.htm",
+     "date": "2026-02-11",
+     "says": "Entegris 10-K FY2025 Exhibit 21 lists subsidiary Japan Poco Graphite, Inc."
+    }
+   }
   },
   {
    "name": "Ibiden Co., Ltd.",
@@ -46179,7 +46551,19 @@
     "source_type": "company_site"
    },
    "listing_check": "SIX:SUN",
-   "corrections": "Separation internals for the coker fractionator, not coke drums or calciners; peripheral to the node."
+   "corrections": "Separation internals for the coker fractionator, not coke drums or calciners; peripheral to the node.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q230",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Sulzer makes separation and fractionator column internals, so the claim is plausible. But the part is the coker and calciner equipment itself (drums, rotary calciners), which Sulzer does not make. Based on own knowledge, not found in a filing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Sulzer Chemtech supplies tower internals and separation technology to refineries."
+    }
+   }
   },
   {
    "name": "DeltaValve",
@@ -48122,7 +48506,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q247",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Boschman (Duiven, NL) makes Sinterstar silver-sintering presses and Unistar transfer-molding systems for power modules. The evidence is distributor and partner marketing pages.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://ndc-int.com/?p=75328",
+     "date": "2025",
+     "says": "Boschman, specialist in transfer molding and sintering systems, sells the Sinterstar Ag-sintering press for SiC die, IGBT and power modules."
+    }
+   }
   },
   {
    "name": "Hesse Mechatronics (heavy wire bonders)",
@@ -49208,7 +49606,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q242",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "CoorsTek is a technical ceramics maker (mostly monolithic SiC, alumina), but I found no evidence it supplies SiC/SiC CMC hot-section turbine parts. The claim cites the aero-engines chain rather than a turbine source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Web search for CoorsTek SiC/SiC turbine CMC returned nothing company-specific; CoorsTek known for technical ceramics."
+    }
+   }
   },
   {
    "name": "IHI Corporation",

@@ -4209,16 +4209,6 @@
      "class": "hypothesis"
     },
     {
-     "chain": "optical",
-     "node_id": "high-power-fiber-laser",
-     "relation": "shared_maker",
-     "explanation": "TRUMPF supplies the CO2 drive laser for EUV and also appears in the engine as a generic industrial laser maker. The nodes are not the same product; the link is the maker.",
-     "makers_in_common": [
-      "TRUMPF"
-     ],
-     "class": "hypothesis"
-    },
-    {
      "chain": "gas-turbines",
      "node_id": "high-vacuum-pumps-valves",
      "relation": "shared_maker",
@@ -4236,14 +4226,15 @@
     },
     {
      "chain": "optical",
-     "node_id": "cvd-sic-coating-and-purification",
+     "node_id": "cvd-sic-coating-furnaces",
      "relation": "shared_maker",
      "explanation": "Corning and Heraeus make high-purity fused silica that also appears in the optical chain. Corning ULE glass is the EUV substrate class. Check the overlap on fused silica nodes.",
      "makers_in_common": [
       "Corning",
       "Heraeus"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "cvd-sic-coating-and-purification"
     }
    ],
    "added_by": "research",
@@ -4639,7 +4630,20 @@
    },
    "warnings": [],
    "kind": "equipment",
-   "constrained": "yes"
+   "constrained": "yes",
+   "cross_links_unresolved": [
+    {
+     "chain": "optical",
+     "node_id": "high-power-fiber-laser",
+     "relation": "shared_maker",
+     "explanation": "TRUMPF supplies the CO2 drive laser for EUV and also appears in the engine as a generic industrial laser maker. The nodes are not the same product; the link is the maker.",
+     "makers_in_common": [
+      "TRUMPF"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "euv-optics-zeiss",
@@ -4674,14 +4678,15 @@
    "cross_links": [
     {
      "chain": "optical",
-     "node_id": "fused-silica-flour-feed",
+     "node_id": "high-purity-quartz-sand-feed",
      "relation": "shared_input",
      "explanation": "Both depend on high-purity synthetic/fused silica supply, but at very different grades; ULE and synthetic fused silica blanks are a much more demanding niche than flour for crucibles. Weak link, hypothesis.",
      "class": "hypothesis",
      "makers_in_common": [
       "Corning",
       "Heraeus"
-     ]
+     ],
+     "remapped_from": "fused-silica-flour-feed"
     }
    ],
    "added_by": "research",
@@ -7077,10 +7082,11 @@
     },
     {
      "chain": "ai-chips",
-     "node_id": "graphite-hot-zones-cvi",
+     "node_id": "high-purity-graphite-hot-zones",
      "relation": "shared_equipment",
      "explanation": "Siemens reactors use high-purity graphite chucks and electrodes; same graphite makers (Toyo Tanso, Tokai Carbon, SGL) supply hot zones.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "graphite-hot-zones-cvi"
     }
    ],
    "added_by": "research",
@@ -7708,13 +7714,14 @@
     },
     {
      "chain": "optical",
-     "node_id": "pva-tepla-crystal-growth",
+     "node_id": "vgf-crystal-growth-furnaces",
      "relation": "shared_maker",
      "explanation": "PVA TePla also builds VGF/crystal growth systems for InP in the optical chain (node id unverified).",
      "makers_in_common": [
       "PVA TePla"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "pva-tepla-crystal-growth"
     }
    ],
    "added_by": "research",
@@ -7935,10 +7942,11 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "high-purity-argon-helium-atomizing-gas",
+     "node_id": "argon-gas",
      "relation": "competing_use",
      "explanation": "Helium and argon from the same industrial-gas majors are used as atomizing gas for superalloy powder; helium is scarce. Node id approximate.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "high-purity-argon-helium-atomizing-gas"
     },
     {
      "chain": "ai-chips",
@@ -8974,13 +8982,6 @@
       "Ichor Holdings"
      ],
      "class": "hypothesis"
-    },
-    {
-     "chain": "ai-chips",
-     "node_id": "process-control-mfc-cvi",
-     "relation": "same_product",
-     "explanation": "Chain-map node also covers mass flow controllers and process control. Likely overlaps with this part.",
-     "class": "hypothesis"
     }
    ],
    "added_by": "research",
@@ -9141,7 +9142,17 @@
     "unknown": 1
    },
    "warnings": [],
-   "constrained": "yes"
+   "constrained": "yes",
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "process-control-mfc-cvi",
+     "relation": "same_product",
+     "explanation": "Chain-map node also covers mass flow controllers and process control. Likely overlaps with this part.",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "precision-ceramics-esc-quartz-parts",
@@ -9259,7 +9270,7 @@
     },
     {
      "chain": "aero-engines",
-     "node_id": "ceramic-sintering",
+     "node_id": "hip-gps-ceramic-sintering",
      "relation": "shared_equipment",
      "explanation": "Same hot-pressing and sintering equipment and technical-ceramics makers (CoorsTek, Morgan, CeramTec, Saint-Gobain).",
      "class": "hypothesis",
@@ -9268,7 +9279,8 @@
       "Morgan Advanced Materials",
       "CeramTec",
       "Saint-Gobain"
-     ]
+     ],
+     "remapped_from": "ceramic-sintering"
     }
    ],
    "added_by": "research",
@@ -12088,13 +12100,6 @@
      "relation": "shared_maker",
      "explanation": "Resist makers (Merck, Fujifilm, Sumitomo Chemical, Dongjin) also sell developers and solvents.",
      "class": "hypothesis"
-    },
-    {
-     "chain": "ai-chips",
-     "node_id": "potassium-hydroxide-fluoride",
-     "relation": "shared_input",
-     "explanation": "Fluoride/hydroxide chemistry overlaps with high-purity fluorine products.",
-     "class": "hypothesis"
     }
    ],
    "substitution": "No substitute for these chemicals in wet cleaning/etch; alternative chemistries (dry etch, ozone water, megasonic) reduce but do not eliminate use (Low; partial reduction only); Reclaimed/recycled solvents and acids (on-site purification) (Moderate for solvents like PGMEA/IPA; reduces purchased volume)",
@@ -12144,7 +12149,17 @@
     "hypothesis": 9,
     "unknown": 0
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "potassium-hydroxide-fluoride",
+     "relation": "shared_input",
+     "explanation": "Fluoride/hydroxide chemistry overlaps with high-purity fluorine products.",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "resist-coat-develop-track",
@@ -12507,14 +12522,15 @@
     },
     {
      "chain": "optical",
-     "node_id": "hiwin-and-aerotech-motion",
+     "node_id": "bonder-precision-motion-stages",
      "relation": "shared_maker",
      "explanation": "Index file lists Hiwin Mikrosystem (TWSE:4576) and Aerotech in the optical chain; node id guessed, check the index file.",
      "makers_in_common": [
       "Hiwin Mikrosystem",
       "Aerotech"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "hiwin-and-aerotech-motion"
     }
    ],
    "substitution": "In-house stage design by the bonder maker (Hanmi, ASMPT, Besi, Shinkawa and Semes are believed to do some of this) (High for large makers; this is the main alternative to buying.); Crossed-roller or ball-screw stages instead of air bearing or linear motor (Cheaper but cannot reach micron-level speed and accuracy for hybrid bonding; usable for coarser TCB axes.)",
@@ -15553,10 +15569,11 @@
     },
     {
      "chain": "ai-chips",
-     "node_id": "fused-silica-alumina-flours",
+     "node_id": "spherical-silica-filler",
      "relation": "shared_input",
      "explanation": "Competes for fused silica/alumina powder feedstock and processing.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "fused-silica-alumina-flours"
     }
    ],
    "substitution": "Crushed (angular) fused silica (Not feasible for ABF: rough surfaces and wide particle spread cannot support fine lines; used only in coarse epoxy molding compounds.); Spherical alumina or boron nitride (Poor: higher thermal expansion and dielectric constant; used where heat conduction matters, not for ABF insulation.); Glass-core or glass-fabric substrates reducing reliance on ABF fillers (Long-term (2027+) and partial; still needs fillers in build-up layers.)",
@@ -16070,16 +16087,6 @@
      "relation": "shared_input",
      "explanation": "Precision stage and handler motion components overlap.",
      "class": "hypothesis"
-    },
-    {
-     "chain": "optical",
-     "node_id": "Hiwin Mikrosystem (maker overlap)",
-     "relation": "shared_maker",
-     "explanation": "Hiwin Mikrosystem (TWSE:4576) is a known engine company making precision stages and motors.",
-     "makers_in_common": [
-      "Hiwin Mikrosystem"
-     ],
-     "class": "hypothesis"
     }
    ],
    "substitution": "Non-Japanese servo systems (Siemens, Rockwell, Beckhoff, Bosch Rexroth, Moog, Allient, Regal Rexnord, Novanta, Inovance, Estun, Delta, Hiwin) (Feasible but each requires tool redesign, firmware retuning and requalification; high-end encoders and sub-micron stages are the hardest to swap.); Piezo or air-bearing linear stages for finest axes (Only for specific axes; not a general replacement.)",
@@ -16158,7 +16165,20 @@
     "hypothesis": 5,
     "unknown": 2
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "optical",
+     "node_id": "Hiwin Mikrosystem (maker overlap)",
+     "relation": "shared_maker",
+     "explanation": "Hiwin Mikrosystem (TWSE:4576) is a known engine company making precision stages and motors.",
+     "makers_in_common": [
+      "Hiwin Mikrosystem"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "laser-sources-scanners-uv-light",
@@ -18187,13 +18207,14 @@
    "cross_links": [
     {
      "chain": "optical",
-     "node_id": "faraday-rotator-crystals",
+     "node_id": "faraday-rotator-garnet",
      "relation": "shared_maker",
      "explanation": "Castech also makes Faraday rotator crystals for optical isolators. Node id is a guess from a grep of all_nodes.json, so check it.",
      "makers_in_common": [
       "Fujian Castech Crystals"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "faraday-rotator-crystals"
     }
    ],
    "substitution": "CLBO instead of BBO for 193-266 nm (Already used where power and short wavelength matter; CLBO is hygroscopic and shorter-lived); KBBF or other deep-UV borate crystals (Not commercially scaled (KBBF is beryllium-based and restricted)); Excimer laser (193 nm) or direct diode / fiber-laser UV sources (Partial substitute for some inspection light sources, but with different noise and power)",
@@ -24517,7 +24538,21 @@
    "corrections": "Listing text 'ASX' is the NYSE ticker ASX, not the Australian exchange; the node's wording is ambiguous.",
    "class_corrections": [
     "20-F says 'develop' and 'developing', i.e. capability, not shipped CoWoS volume. 'Increasingly chip-on-wafer front end' is trade press: hypothesis."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q058",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "ASE's 20-F says it offers 2.5D/FO-MCM/FO-EB/CoWoS/CoPoS/CoWoP/CPO/3D IC packaging. The listing is TWSE:3711 plus NYSE ADR ticker ASX, which the record garbles but gets right in substance.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+     "date": "2026-04-01",
+     "says": "Expertise in packaging has enabled sophisticated solutions such as 2.5D/FO-MCM/FO-EB/CoWoS/CoPoS/CoWoP/CPO/3D IC, flip chip packaging..."
+    }
+   }
   },
   {
    "name": "Siliconware Precision Industries (SPIL)",
@@ -27941,7 +27976,21 @@
     "date": "2025-03-03"
    },
    "listing_check": "NASDAQ:ACMR",
-   "corrections": "Quote read from 10-K for FY2024 (filed 2025-03); a newer 10-K may exist but product line is confirmed."
+   "corrections": "Quote read from 10-K for FY2024 (filed 2025-03); a newer 10-K may exist but product line is confirmed.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q057",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "ACM's 10-K confirms Ultra ECP plating products for advanced packaging. The TSV-specific Ultra ECP 3d name comes from my own knowledge, not a quote I read. ACM covers TSV fill and wafer clean, not grinding or bonding.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm",
+     "date": "2026-03-02",
+     "says": "Ultra ECP ap (Advanced Packaging) technology was developed for back-end assembly processes; Ultra ECP is listed among ACM trademarks."
+    }
+   }
   },
   {
    "name": "Veeco Instruments",
@@ -28183,7 +28232,21 @@
      "note": "Only a generic 'strategic relations ... outsourcing of interposer production' sentence; no contract, date or value.",
      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000280/tsmctosell81ofvanguardinte.htm"
     }
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q059",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "TSMC's 20-F says it offers CoWoS advanced packaging services, which use silicon interposers. The outsourcing to VIS, UMC and GF was not checked. Listing is TWSE:2330 and NYSE:TSM, slightly garbled in the record.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+     "date": "2026-04-16",
+     "says": "We offer TSMC 3DFabric solutions such as TSMC-SoIC manufacturing services and CoWoS advanced packaging services."
+    }
+   }
   },
   {
    "name": "United Microelectronics Corp (UMC)",
@@ -31733,7 +31796,19 @@
     "date": "2026-11-10"
    },
    "listing_check": "TSE:4004",
-   "corrections": "Irrelevant evidence URL; ceria CMP slurry from knowledge."
+   "corrections": "Irrelevant evidence URL; ceria CMP slurry from knowledge.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q070",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Resonac (formerly Showa Denko and Hitachi Chemical, TSE:4004) is a known maker of CMP slurries, including ceria slurries, and also makes HBM packaging materials; this is from knowledge, not a read primary source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Resonac sells CMP slurries (ceria, silica) for semiconductor planarization."
+    }
+   }
   },
   {
    "name": "Fujimi Incorporated",
@@ -32372,7 +32447,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q077",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "I found no source for EUV Tech in my search. From my own knowledge it sells EUV reflectometers (reflectivity and blank metrology), which is not the same as a tool that finds defects on blanks. The claim itself says it is unverified.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "EUV Tech (Martinez, CA) is known for EUV reflectometry and mask-blank reflectivity metrology; no defect-inspection tool confirmed"
+    }
+   }
   },
   {
    "name": "TRUMPF SE + Co. KG (TRUMPF Lasersystems for Semiconductor Manufacturing)",
@@ -32711,7 +32798,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q083",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Umicore's Precious Metals Engineering site lists bushings in Pt/Rh alloys (FKS quality) and platinum components for fibre glass melting and forming. It describes platinum parts rather than furnaces, but the bushings are the key item.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://pem.umicore.com/",
+     "date": "2026",
+     "says": "Supports fibre glass melting and forming with platinum components: stirrers, tubes, orifices, feeder cells, crucibles, bushings in Pt and Rh alloys (FKS)"
+    }
+   }
   },
   {
    "name": "Johnson Matthey",
@@ -33117,7 +33218,21 @@
     "date": "2026-11-12"
    },
    "listing_check": "NYSE:ROK",
-   "corrections": "Makes servo drives and motors per its 10-K, but it is US not Japanese; a substitute maker, not a Japanese one. Market cap not stated in source read."
+   "corrections": "Makes servo drives and motors per its 10-K, but it is US not Japanese; a substitute maker, not a Japanese one. Market cap not stated in source read.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q056",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Rockwell's 10-K lists servo drives, rotary servo motors, linear actuators and independent cart technology in its Power and Motion portfolio. The node is labelled Japan, but Rockwell is a valid US maker of the same part type.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024478&type=10-K",
+     "date": "2025",
+     "says": "Power and Motion: variable frequency drives as well as servo drives, servo control, rotary servo motors, linear actuators, and independent cart technologies."
+    }
+   }
   },
   {
    "name": "Novanta Inc",
@@ -34602,7 +34717,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q074",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "HIWIN Mikrosystem (TWSE:4576) makes linear motors, direct-drive motors and precision stages for semiconductor tools; this is from knowledge, not a read primary source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "HIWIN Mikrosystem Corp, TWSE 4576, makes linear motors, torque motors and precision positioning stages."
+    }
+   }
   },
   {
    "name": "Yaskawa Electric",
@@ -35462,7 +35589,21 @@
     "source_type": "industry_report"
    },
    "listing_check": "TSE:4043",
-   "corrections": "Excelica sol-gel silica is a known product; own knowledge only."
+   "corrections": "Excelica sol-gel silica is a known product; own knowledge only.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q064",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Tokuyama makes Excelica spherical silica for semiconductor use, but a product listing describes it as vapor-phase fused silica, not sol-gel as the record says. That listing gives particle sizes from several microns, coarser than the sub-micron ABF filler this node needs, and I found no ABF link.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.cognitivemarketresearch.com/company_profile/tokuyama-corporation",
+     "date": "2026",
+     "says": "EXCELICA is a high-purity, fused synthetic spherical silica produced through a vapor phase reaction process, with particles from several microns up to 100 microns, for specialized industrial and semiconductor applications."
+    }
+   }
   },
   {
    "name": "Nippon Shokubai",
@@ -35538,7 +35679,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q079",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Tatsumori sells spherical fused silica filler (PLV grades) for substrates and encapsulants. The grades cited in patents are about 2.8 to 5.2 micron, coarser than the sub-micron surface-treated filler ABF needs, and no ABF supply is shown.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "patent",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7429789",
+     "says": "Silica sold by Tatsumori Ltd. as PLV-6 (5.2 um), PLV-4 (3.4 um), PLV-3 (2.8 um) used in a dielectric composition for circuitized substrates"
+    }
+   }
   },
   {
    "name": "Jiangsu Lianrui New Material (Novoray)",
@@ -36887,7 +37041,21 @@
     "class": "hypothesis",
     "source_type": "web_snippet"
    },
-   "listing_check": "TSE:4042"
+   "listing_check": "TSE:4042",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q067",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Tosoh (TSE:4042) makes fused quartz and synthetic fused silica including optical ES/ESL grades, but the part needs titania-doped ULE or EUV mask-blank glass, which comes from Corning, AGC and Shin-Etsu rather than Tosoh.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://cdn.shopify.com/s/files/1/1090/0622/files/Tosoh-ES-ED-H-Series-Fused-Silica.pdf",
+     "date": "undated",
+     "says": "Tosoh ES grade is for planar optics such as LCD masks and mirror and window substrates; ESL grades are for excimer stepper lenses. No ULE or EUV grade listed."
+    }
+   }
   },
   {
    "name": "S&S Tech",
@@ -38574,7 +38742,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:4061 correct",
-   "corrections": "Aggregator evidence only; FB series is widely known but no primary source opened here."
+   "corrections": "Aggregator evidence only; FB series is widely known but no primary source opened here.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q065",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Denka's own product page describes spherical amorphous fused silica filler for epoxy molding compounds, and patents cite its FB-series grades in semiconductor sealing and underfill resins. The spherical alumina and ABF claims come from my own knowledge, not from a source I read.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://denka.com.sg/products/denka-fused-silica",
+     "date": "2026",
+     "says": "Fused silica is a spherical, amorphous filler for epoxy molding compounds with very low thermal expansion and good flowability."
+    }
+   }
   },
   {
    "name": "Admatechs Co., Ltd.",
@@ -38806,7 +38988,19 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SSE STAR:688733 plausible; not checked",
-   "corrections": "No evidence at all except own knowledge. Its core product is boehmite/alumina; silica filler unverified."
+   "corrections": "No evidence at all except own knowledge. Its core product is boehmite/alumina; silica filler unverified.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q068",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Anhui Estone (Bestry, 688733 on the STAR market) makes spherical alumina and spherical silica fillers, including grades sold for chip packaging fillers; confirmed from my own knowledge, not a read primary source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Estone makes spherical alumina and spherical silica powders for chip packaging, Low-alpha grades, listed STAR 688733."
+    }
+   }
   },
   {
    "name": "Jiangsu Yoke Technology (雅克科技)",
@@ -39786,7 +39980,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Xetra:JEN correct",
-   "corrections": "Evidence dated 2010 and about optics processing, not crystal growth."
+   "corrections": "Evidence dated 2010 and about optics processing, not crystal growth.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q071",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Jenoptik makes finished single-crystal CaF2 micro-optics (homogenizers, diffractive lenses), but the part is raw UV fused silica and CaF2 blanks. Blanks are grown by Corning, Schott and similar firms, and I found no sign Jenoptik grows crystals.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.laserfocusworld.com/optics/article/16568435/jenoptik-shows-off-its-calcium-fluoride-optics-at-semicon-west",
+     "date": "2010",
+     "says": "Jenoptik expanded single-crystal CaF2 micro-optics processing for semiconductor use, with substrates 75-150 mm. This describes optics, not crystal growth."
+    }
+   }
   },
   {
    "name": "Coherent Corp.",
@@ -39988,7 +40196,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q084",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Raicol says it is a manufacturer of nonlinear crystals and publishes datasheets for CLBO (deep-UV conversion below 200 nm), LBO and BBO.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://raicol.com/",
+     "date": "2026-06",
+     "says": "Manufacturer of nonlinear optical crystals; CLBO datasheet (June 2026) for deep-UV harmonic generation below 200 nm; LBO and BBO lines"
+    }
+   }
   },
   {
    "name": "Gamdan Optics, Crystech, Eksma Optics, Cristal Laser, Inrad Optics (private, various)",
@@ -40243,7 +40465,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q085",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Jiangsu Pacific Quartz makes high-purity natural quartz sand for crucibles, which the claim itself admits is not the synthetic SiCl4 or sol-gel silica the node asks for. The listing SSE:603688 is right. I did not search for this one; the verdict rests on my own knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Pacific Quartz (603688.SS) produces high-purity quartz sand from natural sources; no synthetic silica product known"
+    }
+   }
   },
   {
    "name": "Hubei Feilihua Quartz Glass",
@@ -41033,7 +41267,21 @@
    "corrections": "KKR's 10-Q confirms Kokusai Electric is a real listed company whose shares KKR sold in the quarter to 2025-09-30. That is ownership history, not the product. Batch ALD and furnace claims need a primary source.",
    "class_corrections": [
     "the ownership claim about KKR and Applied is history only, not evidence of the product"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q062",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "From my own knowledge, Kokusai Electric (TSE:6525) is a leading maker of batch vertical-furnace ALD, CVD and anneal tools, the deposition and thermal part of this node. I did not read a primary source for this.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12",
+     "says": "Kokusai Electric is a Hitachi Kokusai spin-off that makes batch ALD/CVD/oxidation/diffusion furnaces; listed on TSE Prime as 6525."
+    }
+   }
   },
   {
    "name": "Ebara Corporation",
@@ -43255,7 +43503,19 @@
    ],
    "verdict": "not_checked",
    "cik": "0002120882",
-   "sec_filer": true
+   "sec_filer": true,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q075",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "SK hynix (KRX:000660) fabricates its own HBM-grade DRAM (1b and 1c nodes) and is the HBM3E market leader, so the claim matches the company's public statements and well-known industry record.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "SK hynix makes HBM3E/HBM4 stacks from its own 1b/1c DRAM wafers; KRX 000660."
+    }
+   }
   },
   {
    "name": "Samsung Electronics",
@@ -43847,7 +44107,21 @@
    "listing_check": "KOSDAQ:131290 from knowledge",
    "class_corrections": [
     "Samsung as customer is hypothesis."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q060",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Third-party trade press and analyst notes say TSE makes memory probe cards, including DRAM and HBM-wafer cards, for Samsung and SK hynix. Its DRAM push is recent, and I did not read a company source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.asiae.co.kr/en/article/2026012111202168029",
+     "date": "2026-01-21",
+     "says": "TSE probe card business growing, began supplying HBM4 probe cards to domestic chipmakers; clients include Samsung Electronics and SK hynix (KOSDAQ:131290)."
+    }
+   }
   },
   {
    "name": "Unitest",
@@ -44278,7 +44552,21 @@
    "listing_check": "STAR:688138 from knowledge",
    "class_corrections": [
     "Mostly flat-panel and mature-node IC masks; not leading-edge AI chip masks."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q061",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Qingyi is a real photomask maker, mainly for flat-panel, touch and PCB customers. Its IC masks are reported at about 180nm in volume production and 150nm in testing, with 28nm only in development, far from the EUV and leading-edge DUV masks this node needs.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://stockanalysis.com/quote/sha/688138/company",
+     "date": "2026",
+     "says": "Mainly FPD, semiconductor, touch, PCB masks; investor-survey summary reports 180nm IC mask mass production, 150nm in testing, 28nm in development."
+    }
+   }
   },
   {
    "name": "GlobalFoundries",
@@ -47283,7 +47571,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q076",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Fujifilm's 21 May 2026 release says its ZEMATES line includes polyimide (liquid and film) for RDL and PBO, with PFAS-free PBO shown at ECTC 2026. Commercial launch of the PFAS-free grade is unconfirmed.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_release",
+     "url": "https://www.fujifilm.com/jp/en/news/hq/13602",
+     "date": "2026-05-21",
+     "says": "ZEMATES line: polyimide for redistribution layers (liquid and film) and PBO; PFAS-free PBO formulations developed"
+    }
+   }
   },
   {
    "name": "Asahi Kasei (PIMEL)",
@@ -48918,7 +49220,19 @@
     "class": "hypothesis"
    },
    "listing_check": "SSE:603185 (ticker may be STAR/SSE; not rechecked)",
-   "corrections": "Mainly solar-grade pullers/saws; semiconductor-grade silicon share unverified."
+   "corrections": "Mainly solar-grade pullers/saws; semiconductor-grade silicon share unverified.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q069",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Shangji (603185) makes crystal pullers and wire saws, but mostly for solar silicon. Its semiconductor 300 mm capability is small or unconfirmed, and a search found no primary source on it.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Shangji Automation sells single-crystal furnaces and cutting machines, mainly for solar, with a newer semiconductor-equipment line; not confirmed in search."
+    }
+   }
   },
   {
    "name": "Kokusai Electric",
@@ -49087,7 +49401,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q078",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Saint-Gobain Crystals makes scintillation crystals (NaI, LaBr3, YAG:Ce) but I found nothing showing SEM or e-beam detector supply, and it does not make PMTs or cameras. Euronext Paris:SGO is the right listing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Saint-Gobain Crystals sells NaI(Tl), LaBr3 and YAG scintillators; SEM electron-detector use not documented"
+    }
+   }
   },
   {
    "name": "Thermo Fisher Scientific (in-house)",
@@ -49456,7 +49782,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q080",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Pfeiffer Vacuum makes turbomolecular and dry pumps and UHV systems, and is now owned by Busch and delisted. I could not confirm it sells ion or getter pumps, and the SEC tools returned nothing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Pfeiffer Vacuum: turbo, backing and dry pumps, UHV systems; Busch took it over and delisted it; ion pump line not confirmed"
+    }
+   }
   },
   {
    "name": "Edwards Vacuum",
@@ -49583,7 +49921,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q081",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "From my own knowledge, KYKY (Beijing) makes SEMs and vacuum equipment, including sputter ion pumps. I found no source in this pass and could not check its listing status.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "KYKY Technology (Beijing) sells SEMs, sputter ion pumps and vacuum equipment"
+    }
+   }
   },
   {
    "name": "Advanced Energy Industries",
@@ -51875,7 +52225,19 @@
     "source_type": "company_site"
    },
    "listing_check": "SZSE:002008",
-   "corrections": "Listing right. Laser processing maker; debond source not verified."
+   "corrections": "Listing right. Laser processing maker; debond source not verified.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q066",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Han's Laser (SZSE:002008) is a well-known maker of UV DPSS lasers and laser processing equipment; I found no specific debond-laser or air-bearing spindle product, so the fit to the exact HBM debond use is from knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Han's Laser makes UV/IR DPSS lasers and laser processing systems, listed SZSE 002008."
+    }
+   }
   },
   {
    "name": "Hamamatsu Photonics",
@@ -52547,7 +52909,7 @@
    "name": "SEMES",
    "status": "subsidiary",
    "parent": "Samsung Electronics KRX:005930",
-   "exchange": "KRX",
+   "exchange": null,
    "makes": "Coater/developers, about 4.4%, mainly captive to Samsung",
    "evidence": [
     {
@@ -52565,11 +52927,24 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "listing_check": "Not separately listed: Samsung Electronics subsidiary (KRX:005930 is the parent). Listing should be the parent only.",
+   "listing_check": "Unlisted; majority owned by Samsung Electronics (KRX:005930)",
    "corrections": "Share 4.4% from news only. Captive to Samsung.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q073",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "SEMES, a Samsung Electronics subsidiary, makes coater/developer tracks (mostly for Samsung) and is a real maker. The 'KRX' listing is wrong because SEMES is not itself listed, and only the parent trades.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "SEMES is a Samsung Electronics subsidiary that makes cleaning, track (coater/developer) and other fab equipment; it has no stock listing."
+    }
+   },
+   "ticker": null
   },
   {
    "name": "Kingsemi (Shenyang Kingsemi)",
@@ -52958,7 +53333,19 @@
    ],
    "verdict": "not_checked",
    "cik": "0001049502",
-   "sec_filer": true
+   "sec_filer": true,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q082",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "MKS makes RF generators and matching networks (including the ENI brand), mass flow controllers and valves, and trades as NASDAQ:MKSI. The claim's 'ENI rival' wording is wrong, since ENI is an MKS brand, but the products are right. This is from my own knowledge, as the SEC search returned no hits.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "MKS Instruments product lines: power (ENI RF generators and matches), MFCs, valves, pressure and gas delivery"
+    }
+   }
   },
   {
    "name": "Ichor Holdings",
@@ -53505,7 +53892,21 @@
    "corrections": "Avantor is mainly a lab and life-science distributor and maker; J.T.Baker electronic chemicals sold in large part to labs. Treat as marginal for fab-grade bulk acids. No source read.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q063",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Avantor's 10-K says its J.T.Baker high-purity chemicals serve electronic-materials customers and are made at purity down to one part per trillion. Semiconductor-grade chemicals are a small share of its largely life-science business, and the specific chemicals (PGMEA, TMAH, HF) were not itemised.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1722482/000172248225000015/avtr-20241231.htm",
+     "date": "2025-02-07",
+     "says": "High-purity and ultra-high purity products, such as our J.T.Baker brand chemicals, are trusted by life sciences and electronic materials customers and can be manufactured at purity levels as stringent as one part-per-trillion."
+    }
+   }
   },
   {
    "name": "Entegris",
@@ -54242,7 +54643,21 @@
     "class": "hypothesis"
    },
    "listing_check": "XETRA:JEN (knowledge)",
-   "corrections": "Listing field 'Xetra (Frankfurt):JEN' is fine. Claim is unsourced."
+   "corrections": "Listing field 'Xetra (Frankfurt):JEN' is fine. Claim is unsourced.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q072",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Jenoptik (Xetra:JEN) makes precision UV and DUV optics with coatings for semiconductor equipment makers, shown by its CaF2 and UV optics for semiconductor and inspection customers.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.laserfocusworld.com/optics/article/16568435/jenoptik-shows-off-its-calcium-fluoride-optics-at-semicon-west",
+     "date": "2010",
+     "says": "Jenoptik supplies CaF2 and UV optics for semiconductor and inspection applications; it also supplies coated optics to semiconductor equipment makers (own knowledge)."
+    }
+   }
   },
   {
    "name": "Nikon Corporation",

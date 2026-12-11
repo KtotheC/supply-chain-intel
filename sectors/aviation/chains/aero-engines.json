@@ -749,12 +749,13 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "aeroderivative-gas-turbines",
+     "node_id": "gt-aeroderivative",
      "relation": "derived_product",
      "explanation": "LM6000 (from CF6-80) and LM9000 (from GE90) share hot-section technology and casting supply.",
      "makers_in_common": [
       "GE Aerospace"
-     ]
+     ],
+     "remapped_from": "aeroderivative-gas-turbines"
     },
     {
      "chain": "gas-turbines",
@@ -2057,13 +2058,6 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "competing_use",
-     "relation": "competing_use",
-     "explanation": "Data-center gas turbine demand and jet engine demand compete for scarce airfoil casting capacity (Howmet 2031 IGT sold out).",
-     "class": "hypothesis"
-    },
-    {
-     "chain": "gas-turbines",
      "node_id": "superalloy-master-alloy",
      "relation": "shared_input",
      "explanation": "Both use VIM nickel superalloy remelt stock from Cannon-Muskegon, ATI, Doncasters, Carpenter, PTC.",
@@ -2113,13 +2107,6 @@
       "Linde AMT",
       "Chromalloy"
      ],
-     "class": "hypothesis"
-    },
-    {
-     "chain": "ai-chips",
-     "node_id": "unknown",
-     "relation": "competing_use",
-     "explanation": "Possible indirect link only (AI chip chain not yet indexed): data-center power via gas turbines drives airfoil demand.",
      "class": "hypothesis"
     }
    ],
@@ -2412,7 +2399,25 @@
     "unknown": 1
    },
    "warnings": [],
-   "constrained": "yes"
+   "constrained": "yes",
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "competing_use",
+     "relation": "competing_use",
+     "explanation": "Data-center gas turbine demand and jet engine demand compete for scarce airfoil casting capacity (Howmet 2031 IGT sold out).",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    },
+    {
+     "chain": "ai-chips",
+     "node_id": "unknown",
+     "relation": "competing_use",
+     "explanation": "Possible indirect link only (AI chip chain not yet indexed): data-center power via gas turbines drives airfoil demand.",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "cmc-components",
@@ -3555,36 +3560,15 @@
      ]
     },
     {
-     "chain": "gas-turbines",
-     "node_id": "ati-forgings-or-superalloy",
-     "relation": "shared_maker",
-     "explanation": "ATI and Carpenter appear in the gas-turbine chain for forgings and alloys and also make or supply vacuum-melted specialty steels; node id here is a best guess and must be checked against the index (not verified).",
-     "makers_in_common": [
-      "ATI Inc",
-      "Carpenter Technology"
-     ],
-     "class": "hypothesis"
-    },
-    {
      "chain": "cooling",
-     "node_id": "bearings-seals",
+     "node_id": "mechanical-seals-bearings",
      "relation": "shared_maker",
      "explanation": "SKF (AB SKF) appears in the data center cooling chain; the same company is a major aerospace bearing maker. Bearing steel and ceramic ball makers compete with industrial and EV bearing demand.",
      "makers_in_common": [
       "SKF"
      ],
-     "class": "hypothesis"
-    },
-    {
-     "chain": "electrical-distribution",
-     "node_id": "silicon-nitride-substrates",
-     "relation": "shared_input",
-     "explanation": "Silicon nitride powder and sintered ceramic (CoorsTek, Kyocera) are also used for power-module AMB substrates, so bearing balls share silicon nitride powder and hot-press/sintering capacity with the power-electronics ceramics node (node id approximate; verify against index).",
-     "makers_in_common": [
-      "CoorsTek",
-      "Kyocera"
-     ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "bearings-seals"
     }
    ],
    "added_by": "research",
@@ -3768,7 +3752,33 @@
     "unknown": 2
    },
    "warnings": [],
-   "constrained": "unknown"
+   "constrained": "unknown",
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "ati-forgings-or-superalloy",
+     "relation": "shared_maker",
+     "explanation": "ATI and Carpenter appear in the gas-turbine chain for forgings and alloys and also make or supply vacuum-melted specialty steels; node id here is a best guess and must be checked against the index (not verified).",
+     "makers_in_common": [
+      "ATI Inc",
+      "Carpenter Technology"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    },
+    {
+     "chain": "electrical-distribution",
+     "node_id": "silicon-nitride-substrates",
+     "relation": "shared_input",
+     "explanation": "Silicon nitride powder and sintered ceramic (CoorsTek, Kyocera) are also used for power-module AMB substrates, so bearing balls share silicon nitride powder and hot-press/sintering capacity with the power-electronics ceramics node (node id approximate; verify against index).",
+     "makers_in_common": [
+      "CoorsTek",
+      "Kyocera"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "compressor-airfoils-cases",
@@ -3834,18 +3844,6 @@
       "Howmet Aerospace",
       "ATI",
       "PCC"
-     ]
-    },
-    {
-     "chain": "aero-engines",
-     "node_id": "hot-section-airfoils",
-     "relation": "same_product",
-     "explanation": "Nickel rear-stage compressor airfoils and gas-turbine compressor blades use the same alloys and machining; check node id in the gas-turbines chain.",
-     "class": "hypothesis",
-     "makers_in_common": [
-      "Azad Engineering",
-      "Howmet Aerospace",
-      "Doncasters"
      ]
     }
    ],
@@ -3995,7 +3993,22 @@
     "unknown": 1
    },
    "warnings": [],
-   "constrained": "yes"
+   "constrained": "yes",
+   "cross_links_unresolved": [
+    {
+     "chain": "aero-engines",
+     "node_id": "hot-section-airfoils",
+     "relation": "same_product",
+     "explanation": "Nickel rear-stage compressor airfoils and gas-turbine compressor blades use the same alloys and machining; check node id in the gas-turbines chain.",
+     "class": "hypothesis",
+     "makers_in_common": [
+      "Azad Engineering",
+      "Howmet Aerospace",
+      "Doncasters"
+     ],
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "fuel-control-sensors",
@@ -4244,7 +4257,7 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "vim-var-esr-furnaces",
+     "node_id": "vacuum-remelt-furnaces",
      "relation": "shared_equipment",
      "explanation": "VAR furnaces (Consarc, Retech/SECO-WARWICK, INTECO) melt titanium, nickel and steel; the same few furnace makers serve all.",
      "makers_in_common": [
@@ -4252,7 +4265,8 @@
       "SECO/WARWICK (Retech)",
       "INTECO"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "vim-var-esr-furnaces"
     },
     {
      "chain": "gas-turbines",
@@ -4640,14 +4654,15 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "cobalt-superalloy",
+     "node_id": "cobalt",
      "relation": "shared_input",
      "explanation": "Superalloy-grade cobalt, tantalum and tungsten are shared elements between both chains.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "cobalt-superalloy"
     },
     {
      "chain": "gas-turbines",
-     "node_id": "vim-var-esr-furnaces",
+     "node_id": "vacuum-remelt-furnaces",
      "relation": "shared_equipment",
      "explanation": "Same vacuum induction, arc and electroslag furnace makers (Consarc/Inductotherm, ALD, Retech/SECO-WARWICK, Centorr) supply melters for both chains.",
      "makers_in_common": [
@@ -4656,11 +4671,12 @@
       "Retech Systems",
       "Centorr Vacuum Industries"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "vim-var-esr-furnaces"
     },
     {
      "chain": "gas-turbines",
-     "node_id": "sx-castings",
+     "node_id": "sx-ds-eq-castings",
      "relation": "competing_use",
      "explanation": "Data center gas turbine demand (GE Vernova LM6000/LM9000 and heavy frames) and jet engine ramp compete for the same aerospace-approved melt capacity, cast shops and trace-controlled stock.",
      "makers_in_common": [
@@ -4668,7 +4684,8 @@
       "PCC",
       "Doncasters"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "sx-castings"
     }
    ],
    "added_by": "research",
@@ -7355,26 +7372,15 @@
      "class": "hypothesis"
     },
     {
-     "chain": "electrical-distribution",
-     "node_id": "bearing-steels-si3n4",
-     "relation": "shared_maker",
-     "explanation": "Kyocera, CoorsTek and CeramTec appear in other chains as ceramic suppliers (substrates and structural ceramics); the same silicon nitride powder and sintering capacity serves bearings and power-module substrates.",
-     "makers_in_common": [
-      "Kyocera",
-      "CoorsTek",
-      "CeramTec"
-     ],
-     "class": "hypothesis"
-    },
-    {
      "chain": "cooling",
-     "node_id": "bearings-seals",
+     "node_id": "mechanical-seals-bearings",
      "relation": "shared_maker",
      "explanation": "SKF appears in the data center cooling chain (bearings). It is also a main-shaft bearing and aero-qualified steel producer (Ovako). The cross-link node id is a best guess, so check the index.",
      "makers_in_common": [
       "SKF"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "bearings-seals"
     }
    ],
    "added_by": "research",
@@ -7579,7 +7585,22 @@
     "unknown": 1
    },
    "warnings": [],
-   "constrained": "unknown"
+   "constrained": "unknown",
+   "cross_links_unresolved": [
+    {
+     "chain": "electrical-distribution",
+     "node_id": "bearing-steels-si3n4",
+     "relation": "shared_maker",
+     "explanation": "Kyocera, CoorsTek and CeramTec appear in other chains as ceramic suppliers (substrates and structural ceramics); the same silicon nitride powder and sintering capacity serves bearings and power-module substrates.",
+     "makers_in_common": [
+      "Kyocera",
+      "CoorsTek",
+      "CeramTec"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "titanium-sponge",
@@ -7979,7 +8000,7 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "rolled-rings",
+     "node_id": "seamless-rolled-rings",
      "relation": "shared_maker",
      "explanation": "Howmet rolled rings and ATI Ladish forged products, plus Park-Ohio (Ajax/Erie Press), appear in the gas-turbine chain; aeroderivative and industrial turbines compete with jet engines for the same press and ring-mill time (node id unverified, check index).",
      "makers_in_common": [
@@ -7987,7 +8008,8 @@
       "ATI Inc.",
       "Park-Ohio Holdings"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "rolled-rings"
     }
    ],
    "added_by": "research",
@@ -8739,13 +8761,6 @@
       "PVA TePla"
      ],
      "class": "hypothesis"
-    },
-    {
-     "chain": "ai-chips",
-     "node_id": "unknown",
-     "relation": "shared_equipment",
-     "explanation": "Likely link (AI chips chain not yet indexed): CVD/CVI vacuum furnaces and SiC-coated graphite for wafer processing share vendors and graphite hot zones with the semiconductor chain. Unverified.",
-     "class": "hypothesis"
     }
    ],
    "added_by": "research",
@@ -8909,7 +8924,17 @@
     "cvi-furnaces-cmc.maker CVD Equipment Corp.agreements[0]: class 'purchase orders' is not one of verified, calculated, management_projection, hypothesis, unknown; treated as hypothesis"
    ],
    "kind": "equipment",
-   "constrained": "unknown"
+   "constrained": "unknown",
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "unknown",
+     "relation": "shared_equipment",
+     "explanation": "Likely link (AI chips chain not yet indexed): CVD/CVI vacuum furnaces and SiC-coated graphite for wafer processing share vendors and graphite hot zones with the semiconductor chain. Unverified.",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "composite-tooling-looms",
@@ -9404,7 +9429,7 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "graphite-hot-zones-cvi",
+     "node_id": "high-purity-graphite-hot-zones",
      "relation": "shared_maker",
      "explanation": "The gas-turbine chain lists Toyo Tanso, Tokai Carbon, SGL, Mersen, Ibiden and Fangda as graphite makers, and Entegris (POCO).",
      "class": "hypothesis",
@@ -9414,7 +9439,8 @@
       "SGL Carbon",
       "Mersen",
       "Entegris"
-     ]
+     ],
+     "remapped_from": "graphite-hot-zones-cvi"
     }
    ],
    "substitution": "Carbon/carbon composite heaters and fixtures (in place of monolithic graphite) (Feasible and already used for fixtures. It costs more and needs the same carbon makers.); Refractory metal hot zones (molybdenum, tungsten) or SiC and MoSi2 heaters (Poor for chlorosilane CVI, because the gas corrodes the metals. Graphite is the standard in this chemistry.)",
@@ -10354,7 +10380,8 @@
    "id": "zircon-flour-aero",
    "level": 4,
    "parents": [
-    "ceramic-cores-aero"
+    "ceramic-cores-aero",
+    "core-am-printers"
    ],
    "name": "Calcined zircon flour and sand for shells and cores",
    "kind": "material",
@@ -10589,7 +10616,10 @@
     "hypothesis": 7,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "merged_ids": [
+    "calcined-zircon-flour"
+   ]
   },
   {
    "id": "fused-silica-alumina-flours",
@@ -10777,10 +10807,11 @@
    "cross_links": [
     {
      "chain": "gas-turbines",
-     "node_id": "ceramic-cores-gt",
+     "node_id": "ceramic-cores-shell",
      "relation": "shared_input",
      "explanation": "Land-based gas-turbine blade casting uses the same shell binders; node id unverified, check index.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "ceramic-cores-gt"
     }
    ],
    "substitution": "Ethyl silicate (alcohol-based) binders, and hybrid colloidal silica plus ethyl silicate shells (Already in use; interchangeable by process change, not drop-in); Alumina or zirconia sol binders for reactive alloys (Niche; used for titanium aluminide and special alloys)",
@@ -10888,18 +10919,6 @@
    },
    "cross_links": [
     {
-     "chain": "gas-turbines",
-     "node_id": "investment-wax-binders",
-     "relation": "same_product",
-     "explanation": "Same lost-wax process for industrial gas turbine and aeroderivative blades and vanes. Node id match not confirmed in all_nodes.json grep beyond jet-engine chain; the colloidal-silica-binders node is a sibling shell-input.",
-     "makers_in_common": [
-      "Remet",
-      "Paramelt",
-      "Blayson"
-     ],
-     "class": "hypothesis"
-    },
-    {
      "chain": "aero-engines",
      "node_id": "colloidal-silica-binders",
      "relation": "shared_input",
@@ -10960,7 +10979,22 @@
     "hypothesis": 3,
     "unknown": 2
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "investment-wax-binders",
+     "relation": "same_product",
+     "explanation": "Same lost-wax process for industrial gas turbine and aeroderivative blades and vanes. Node id match not confirmed in all_nodes.json grep beyond jet-engine chain; the colloidal-silica-binders node is a sibling shell-input.",
+     "makers_in_common": [
+      "Remet",
+      "Paramelt",
+      "Blayson"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "core-am-printers",
@@ -11043,7 +11077,7 @@
    "cross_links": [
     {
      "chain": "gas-turbines",
-     "node_id": "core-additive-ceramic-printers",
+     "node_id": "core-3d-printers",
      "relation": "same_product",
      "explanation": "The engine already lists Lithoz, Prodways, Tethon 3D, 3DCeram and XJet in the gas-turbines chain. The same printers serve land-based turbine cores. The node id is a guess, so check it against the index.",
      "makers_in_common": [
@@ -11052,7 +11086,8 @@
       "Prodways",
       "XJet",
       "Tethon 3D"
-     ]
+     ],
+     "remapped_from": "core-additive-ceramic-printers"
     }
    ],
    "substitution": "Conventional injection-moulded ceramic cores (die route) (The incumbent route and far cheaper at volume. Printing wins only for prototypes, short runs and geometries a die cannot make.); Refractory-metal or other core materials (Niche. Used for specific features, not a general substitute.)",
@@ -11157,15 +11192,7 @@
    "terminal": {
     "is_terminal": false
    },
-   "cross_links": [
-    {
-     "chain": "ai-chips",
-     "node_id": "unknown",
-     "relation": "shared_maker",
-     "explanation": "Zeiss (private) and Hamamatsu (TSE:6965) appear in the ai-chips chain, as optics/X-ray detector or tube makers; not verified for this part.",
-     "class": "hypothesis"
-    }
-   ],
+   "cross_links": [],
    "substitution": "2D digital X-ray plus destructive sectioning, ultrasonic wall-thickness gauging (Already used. 2D X-ray shows leftover core but not full 3D wall thickness; ultrasound cannot measure all internal passages. Partial substitutes only.)",
    "suppliers": [
     {
@@ -11192,7 +11219,17 @@
     "hypothesis": 2,
     "unknown": 2
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "unknown",
+     "relation": "shared_maker",
+     "explanation": "Zeiss (private) and Hamamatsu (TSE:6965) appear in the ai-chips chain, as optics/X-ray detector or tube makers; not verified for this part.",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "hafnium-zirconium-separation",
@@ -12452,10 +12489,11 @@
    "cross_links": [
     {
      "chain": "gas-turbines",
-     "node_id": "sic-fibre-precursor-polycarbosilane",
+     "node_id": "sic-fibre",
      "relation": "same_product",
      "explanation": "Same polymer and silane feedstock feeds SiC fibre for GE Vernova turbine CMC parts.",
-     "class": "calculated"
+     "class": "calculated",
+     "remapped_from": "sic-fibre-precursor-polycarbosilane"
     }
    ],
    "substitution": "Alternative SiC fibre routes with no polymer step: CVD SiC monofilament (Specialty Materials / Textron), or fibre from other polymers (Tyranno polytitanocarbosilane, Chinese KD/Zerafiber polymers); all still rely on a preceramic polymer except CVD fibres (CVD monofilament is thick and unsuitable for woven CMC plies in GE's designs; practically low near-term substitutability.); Oxide-oxide CMC fibres (Nextel alumina-silica, 3M) for cooler parts (Works for exhaust and nozzle parts only, not turbine hot-section shrouds and blades.)",
@@ -13584,30 +13622,7 @@
    "terminal": {
     "is_terminal": false
    },
-   "cross_links": [
-    {
-     "chain": "gas-turbines",
-     "node_id": "ald-vacuum-technologies",
-     "relation": "shared_maker",
-     "explanation": "ALD Vacuum Technologies (AMG) builds vacuum induction and remelt furnaces for the same superalloy and casting supply, and is a candidate for large custom vacuum furnaces. Node id not verified against all_nodes.json.",
-     "makers_in_common": [
-      "ALD Vacuum Technologies (AMG Critical Materials)",
-      "Consarc",
-      "Centorr"
-     ],
-     "class": "hypothesis"
-    },
-    {
-     "chain": "optical",
-     "node_id": "cvd-equipment",
-     "relation": "shared_maker",
-     "explanation": "CVD Equipment Corp also appears in the optical chain. Node id is a guess and not verified.",
-     "makers_in_common": [
-      "CVD Equipment Corp"
-     ],
-     "class": "hypothesis"
-    }
-   ],
+   "cross_links": [],
    "substitution": "Melt infiltration (MI) of silicon, used for the GE CMC process, which needs high-temperature vacuum furnaces rather than CVI reactors (same builder base) (Already used in part. GE's CMC route combines CVI and melt infiltration, so furnace demand is a mix.); In-house furnace design and build by GE or the CMC maker (Plausible and believed to occur, but unverified.); Larger-batch or faster rapid-CVI (forced-flow, thermal-gradient) processes, which raise parts per furnace (Early. A patent for rapid phase deposition of porous components exists (US 11981607).)",
    "suppliers": [
     {
@@ -13673,7 +13688,33 @@
     "hypothesis": 6,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "ald-vacuum-technologies",
+     "relation": "shared_maker",
+     "explanation": "ALD Vacuum Technologies (AMG) builds vacuum induction and remelt furnaces for the same superalloy and casting supply, and is a candidate for large custom vacuum furnaces. Node id not verified against all_nodes.json.",
+     "makers_in_common": [
+      "ALD Vacuum Technologies (AMG Critical Materials)",
+      "Consarc",
+      "Centorr"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    },
+    {
+     "chain": "optical",
+     "node_id": "cvd-equipment",
+     "relation": "shared_maker",
+     "explanation": "CVD Equipment Corp also appears in the optical chain. Node id is a guess and not verified.",
+     "makers_in_common": [
+      "CVD Equipment Corp"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "heavy-rare-earth-separation-yttrium",
@@ -14435,10 +14476,11 @@
    "cross_links": [
     {
      "chain": "gas-turbines",
-     "node_id": "zinc-arc-spray",
+     "node_id": "thermal-spray-equipment",
      "relation": "shared_equipment",
      "explanation": "Thermal spray coating shared with power turbines; same coating shops and powder makers serve both. Loose link, not verified.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "zinc-arc-spray"
     }
    ],
    "substitution": "Buy finished powder from Oerlikon Metco, Saint-Gobain or Hoganas instead of building lines (High for coaters; the powder makers already own the equipment); Suspension or solution-precursor plasma spray (SPS/SPPS), which skips agglomerated powder (Low to medium; still developmental for engine hardware)",
@@ -16089,10 +16131,11 @@
     },
     {
      "chain": "gas-turbines",
-     "node_id": "vim-var-esr-furnaces",
+     "node_id": "vacuum-remelt-furnaces",
      "relation": "shared_equipment",
      "explanation": "Same VIM furnace builders.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "vim-var-esr-furnaces"
     },
     {
      "chain": "gas-turbines",
@@ -16235,19 +16278,7 @@
    "terminal": {
     "is_terminal": false
    },
-   "cross_links": [
-    {
-     "chain": "gas-turbines",
-     "node_id": "hoganas",
-     "relation": "shared_maker",
-     "explanation": "Node id not confirmed. Metal powder makers Hoganas and Sandvik Osprey appear in both aero-engine and gas-turbine chains; the same powder screening applies to power turbine disks.",
-     "makers_in_common": [
-      "Sandvik Osprey",
-      "Oerlikon Metco"
-     ],
-     "class": "hypothesis"
-    }
-   ],
+   "cross_links": [],
    "substitution": "Gas-flow density separation of oxide contaminants from superalloy powder (patent US 12703008), electromagnetic separation, CT of loose powder (Complement rather than replacement; emerging, not yet confirmed as qualified in production.); Cast-and-wrought or spray-formed disk alloys (avoid powder entirely) (Used for cooler disks, but hottest-section disks need powder strength; not a drop-in substitute.)",
    "suppliers": [
     {
@@ -16319,14 +16350,29 @@
     "hypothesis": 4,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "hoganas",
+     "relation": "shared_maker",
+     "explanation": "Node id not confirmed. Metal powder makers Hoganas and Sandvik Osprey appear in both aero-engine and gas-turbine chains; the same powder screening applies to power turbine disks.",
+     "makers_in_common": [
+      "Sandvik Osprey",
+      "Oerlikon Metco"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "isothermal-dies-tzm",
    "level": 5,
    "parents": [
     "forging-presses",
-    "compressor-airfoils-cases"
+    "compressor-airfoils-cases",
+    "induction-heating-furnaces-forging"
    ],
    "name": "Isothermal forging dies (TZM molybdenum and nickel alloy)",
    "kind": "component",
@@ -16505,7 +16551,10 @@
     "hypothesis": 5,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "merged_ids": [
+    "isothermal-forging-dies"
+   ]
   },
   {
    "id": "press-fabrication-heavy-castings",
@@ -16747,13 +16796,6 @@
      "relation": "shared_equipment",
      "explanation": "Land-based turbine disks and rotors and aero-engine disks are forged on the same presses fed by the same induction billet heaters.",
      "class": "hypothesis"
-    },
-    {
-     "chain": "gas-turbines",
-     "node_id": "induction-heating-furnaces-forging",
-     "relation": "same_product",
-     "explanation": "The map lists Park-Ohio induction equipment for gas turbine forging as well (unconfirmed there).",
-     "class": "hypothesis"
     }
    ],
    "substitution": "Gas or electric resistance box and rotary-hearth furnaces for billet pre-heating (Feasible for bulk preheat, slower, less efficient, more scale; induction used where speed and precision matter. Class: hypothesis.); Other induction brands or retrofit of existing lines (High: many global suppliers, so not a hard bottleneck. Class: hypothesis.)",
@@ -16804,6 +16846,16 @@
    "warnings": [
     "induction-heating-furnaces-forging.substitutes[0]: no class; treated as hypothesis",
     "induction-heating-furnaces-forging.substitutes[1]: no class; treated as hypothesis"
+   ],
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "induction-heating-furnaces-forging",
+     "relation": "same_product",
+     "explanation": "The map lists Park-Ohio induction equipment for gas turbine forging as well (unconfirmed there).",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
    ]
   },
   {
@@ -17316,17 +17368,6 @@
       "Tronox"
      ],
      "class": "hypothesis"
-    },
-    {
-     "chain": "gas-turbines",
-     "node_id": "rutile-titanium-slag",
-     "relation": "shared_input",
-     "explanation": "Rutile and titanium slag (Rio Tinto, Iluka) feed chlorination; gas turbine map lists the same feedstock makers.",
-     "makers_in_common": [
-      "Rio Tinto",
-      "Iluka Resources"
-     ],
-     "class": "hypothesis"
     }
    ],
    "substitution": "Non-chloride routes (FFC Cambridge, HAMR, hydrogen-assisted reduction, Armstrong) that skip or reduce TiCl4 use; IperionX relies on titanium hydride-dehydride powder and says the Kroll route reduces TiCl4 with magnesium in a costly batch process (Low for rotating engine parts in the near term; niche powder and non-critical uses only); Recycled titanium scrap in place of virgin sponge, which reduces TiCl4 need (Limited for rotating-grade, which restricts scrap content; fine for non-rotating)",
@@ -17382,7 +17423,21 @@
     "hypothesis": 6,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "rutile-titanium-slag",
+     "relation": "shared_input",
+     "explanation": "Rutile and titanium slag (Rio Tinto, Iluka) feed chlorination; gas turbine map lists the same feedstock makers.",
+     "makers_in_common": [
+      "Rio Tinto",
+      "Iluka Resources"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "rutile-titanium-slag",
@@ -17585,7 +17640,8 @@
    "id": "high-current-dc-power-supplies",
    "level": 5,
    "parents": [
-    "vim-var-esr-furnaces"
+    "vim-var-esr-furnaces",
+    "furnace-controls-software-var"
    ],
    "name": "High-current DC power supplies and controls for VAR/ESR arcs",
    "kind": "component",
@@ -17707,7 +17763,10 @@
     "hypothesis": 4,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "merged_ids": [
+    "high-current-dc-power-supplies-var-esr"
+   ]
   },
   {
    "id": "copper-crucibles-electrodes",
@@ -17770,7 +17829,7 @@
    "cross_links": [
     {
      "chain": "gas-turbines",
-     "node_id": "vim-var-furnaces-bearing",
+     "node_id": "vacuum-remelt-furnaces",
      "relation": "shared_maker",
      "explanation": "Same furnace builders (ALD, Consarc, Retech) and same wear parts serve disk-grade superalloy and titanium remelting for power turbines",
      "makers_in_common": [
@@ -17778,7 +17837,8 @@
       "Retech Systems",
       "Consarc"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "vim-var-furnaces-bearing"
     },
     {
      "chain": "aero-engines",
@@ -17905,14 +17965,15 @@
    "cross_links": [
     {
      "chain": "gas-turbines",
-     "node_id": "vim-var-esr-furnaces",
+     "node_id": "vacuum-remelt-furnaces",
      "relation": "shared_equipment",
      "explanation": "Same remelt furnaces and controls serve land-based turbine disks and blades. Node id is a hypothesis; check the gas-turbines chain index.",
      "class": "hypothesis",
      "makers_in_common": [
       "ALD Vacuum Technologies",
       "Consarc"
-     ]
+     ],
+     "remapped_from": "vim-var-esr-furnaces"
     }
    ],
    "substitution": "In-house or university-developed controllers (Sandia and Los Alamos built advanced drip-short and model-based melt-rate controllers licensed to industry) (Feasible, since methods are in open literature and patents, but requalification cost keeps customers with the incumbent.); Electroslag remelting (ESR) controls (resistance-based) (Different process, not a substitute for VAR on critical rotating parts.)",
@@ -18044,13 +18105,14 @@
    "cross_links": [
     {
      "chain": "gas-turbines",
-     "node_id": "vim-var-esr-furnaces",
+     "node_id": "vacuum-remelt-furnaces",
      "relation": "shared_equipment",
      "explanation": "Same furnace families (ALD, Consarc) serve gas-turbine disk and casting alloys; node id name inferred from this chain, verify in the index.",
      "makers_in_common": [
       "ALD Vacuum Technologies",
       "Consarc"
-     ]
+     ],
+     "remapped_from": "vim-var-esr-furnaces"
     }
    ],
    "substitution": "Buy a complete furnace from an OEM rather than separate vessels (This is the normal route); Smaller furnaces (8 to 10 t) with more units (Possible but limited by ingot size needs for large disks)",
@@ -20692,30 +20754,6 @@
    "explain_from": "what"
   },
   {
-   "id": "calcined-zircon-flour",
-   "level": 5,
-   "parents": [
-    "core-am-printers"
-   ],
-   "name": "Calcined zircon flour and sand for shells and cores",
-   "kind": "raw_material",
-   "what": "A ceramic powder feedstock for cores. Reuse the existing node.",
-   "constraint": "Already mapped as a separate node in this chain. Not assessed here.",
-   "known_makers": [],
-   "constrained": "unknown",
-   "researched": false,
-   "added_by": "discovery",
-   "phrases": [],
-   "priority": "medium",
-   "terminal": {
-    "is_terminal": true,
-    "reason": "Mineral raw material"
-   },
-   "recurse": false,
-   "explain": "A ceramic powder feedstock for cores. Reuse the existing node.",
-   "explain_from": "what"
-  },
-  {
    "id": "xray-tubes-detectors",
    "level": 5,
    "parents": [
@@ -21505,26 +21543,6 @@
    "explain_from": "what"
   },
   {
-   "id": "high-current-dc-power-supplies-var-esr",
-   "level": 6,
-   "parents": [
-    "furnace-controls-software-var"
-   ],
-   "name": "High-current DC power supplies and controls for VAR/ESR arcs",
-   "kind": "component",
-   "what": "Controller regulates the arc current; an existing map node already exists",
-   "constraint": "",
-   "known_makers": [],
-   "constrained": "unknown",
-   "researched": false,
-   "added_by": "discovery",
-   "phrases": [],
-   "priority": "medium",
-   "recurse": false,
-   "explain": "Controller regulates the arc current; an existing map node already exists",
-   "explain_from": "what"
-  },
-  {
    "id": "sic-igbt-power-modules",
    "level": 6,
    "parents": [
@@ -21606,26 +21624,6 @@
    },
    "recurse": false,
    "explain": "Induction coils are formed from copper tube.",
-   "explain_from": "what"
-  },
-  {
-   "id": "isothermal-forging-dies",
-   "level": 6,
-   "parents": [
-    "induction-heating-furnaces-forging"
-   ],
-   "name": "Isothermal forging dies (TZM molybdenum and nickel alloy)",
-   "kind": "component",
-   "what": "Dies are the load the heaters keep hot.",
-   "constraint": "Existing node; not evaluated here.",
-   "known_makers": [],
-   "constrained": "unknown",
-   "researched": false,
-   "added_by": "discovery",
-   "phrases": [],
-   "priority": "medium",
-   "recurse": false,
-   "explain": "Dies are the load the heaters keep hot.",
    "explain_from": "what"
   },
   {
@@ -22708,7 +22706,20 @@
     "source_type": "sec_filing"
    },
    "listing_check": "Berkshire Hathaway (NYSE:BRK.B / BRK.A). PCC is a wholly owned subsidiary and has no listing of its own.",
-   "corrections": "The Berkshire 10-K confirms PCC makes forgings and nickel, titanium and cobalt alloys in mill forms for aerospace. The 10-K text I read does not name Wyman-Gordon, so the disk and shaft role is knowledge-based (hypothesis). Do not give a market cap for PCC. Berkshire's would be misleading."
+   "corrections": "The Berkshire 10-K confirms PCC makes forgings and nickel, titanium and cobalt alloys in mill forms for aerospace. The 10-K text I read does not name Wyman-Gordon, so the disk and shaft role is knowledge-based (hypothesis). Do not give a market cap for PCC. Berkshire's would be misleading.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q003",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Wyman-Gordon and Carlton Forge Works (PCC units) make large engine disk and shaft forgings, and Special Metals makes nickel alloy mill products. All are PCC units under Berkshire (BRK-B). I did not read a primary source for this.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "PCC forge and alloy units supply disk and shaft forgings and nickel and titanium alloy products for jet engines; Berkshire 10-Q names PCC as its metal-components business."
+    }
+   }
   },
   {
    "name": "SIFCO Industries",
@@ -24148,7 +24159,20 @@
    "corrections": "Confirmed as maker of FAA-approved jet engine and aircraft component replacement parts. The 10-K text found says 'world's largest manufacturer of FAA-approved jet engine and aircraft component replacement parts, other than the original manufacturers'. The '20,000 PMA parts' and '400-550 a year' figures were not retrieved in my quotes, so mark them unverified. A GE90-specific PMA part was not shown; the claim is generic to jet engines. Market cap null.",
    "class_corrections": [
     "20,000 PMA parts and 400-550 PMAs per year: downgrade to hypothesis until quoted. Generic PMA maker status stays verified; GE90 relevance is hypothesis."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q002",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "HEICO's Flight Support Group is the best-known FAA-PMA jet engine parts maker, and the listing NYSE:HEI and HEI-A is right. SEC search returned no hits, so this rests on my own knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "HEICO FSG designs and makes FAA-approved PMA replacement parts and does repairs; roughly 20,000 PMA parts."
+    }
+   }
   },
   {
    "name": "MTU Aero Engines (MTU Maintenance)",
@@ -25081,7 +25105,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q026",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "GAM, Taniobis (JX), Ningxia Orient Tantalum and AMG are real tantalum producers or processors, and superalloy-grade tantalum is a recognized product of these suppliers. This is a lumped multi-company entry, so the claim is weak. I did not verify it for this review.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "GAM, Taniobis, Ningxia Orient and AMG produce tantalum metal and master alloys for superalloys.",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "ATI Inc.",
@@ -26325,7 +26362,20 @@
    "listing_check": "NYSE:HXL.",
    "class_corrections": [
     "The Decatur, Alabama plant and the supply of specific LEAP or GE programmes are hypothesis (general knowledge). The Q3 2026 +19.3% commercial aerospace figure rests on the 10-Q; I did not re-read it."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q004",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Hexcel makes PAN carbon fibre and HexPly prepreg and supplies composites for LEAP and GE engines, and is listed on NYSE as HXL. SEC search returned no hits, so this is from my own knowledge. The engine-programme detail is flagged as a hypothesis in the claim.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "Hexcel makes carbon fibre, HexPly prepreg and RTM resins for aerospace, including engine fan blades and cases."
+    }
+   }
   },
   {
    "name": "Toray Industries",
@@ -26959,7 +27009,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q021",
+    "verdict": "partly",
+    "problem": "other",
+    "reason": "Proterial (ex-Hitachi Metals) is a known maker of specialty alloys and aerospace forgings, but my web search found no Proterial-specific evidence for PM superalloy powder disks. Its private status after the Bain buyout is consistent with my knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Hitachi Metals/Proterial makes specialty steels, superalloys and forgings for aerospace. Not confirmed for gas-atomized disk powder (web search returned only generic PM disk literature).",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Erasteel (Eramet group)",
@@ -27290,7 +27353,20 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TSE:5631 (not re-verified)",
-   "corrections": "The cited source is an unrelated Air Products 10-K and says nothing about JSW. The claim rests entirely on my knowledge that JSW makes very large forging presses and heavy forgings. It needs a JSW securities report or product page."
+   "corrections": "The cited source is an unrelated Air Products 10-K and says nothing about JSW. The claim rests entirely on my knowledge that JSW makes very large forging presses and heavy forgings. It needs a JSW securities report or product page.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q009",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Japan Steel Works is widely known for very large forging presses and heavy forgings, and TSE:5631 is its listing. My web search returned nothing on JSW and SEC does not cover it, so this is from my own knowledge. The claim says only presses and heavy forgings, which is accurate. Ring mills are not confirmed.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "JSW (Muroran) builds large forging presses and makes heavy forgings."
+    }
+   }
   },
   {
    "name": "Pratt and Whitney (RTX)",
@@ -28059,7 +28135,21 @@
    "corrections": "Plausible aerospace special-melt steel maker; M50NiL supply today unverified. Not an SEC filer, so no filing check possible. Market cap not found.",
    "class_corrections": [
     "VAR furnace expansion from trade press (monoist, 2024-12-24) stays hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q017",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Daido's own technical journal describes M50NiL from its Shibukawa plant using a VIM then VAR melt route, matching the part and grade needed. TSE:5471 is right. I only saw fragments of the Japanese article, and the 2024-25 VAR expansion is unchecked.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2015/86_1/12_products.pdf",
+     "date": "2015",
+     "says": "Daido Steel Technical Journal article on M50NiL produced with VIM then VAR at the Shibukawa plant (seen only as search snippet)."
+    }
+   }
   },
   {
    "name": "voestalpine BÖHLER Edelstahl (voestalpine High Performance Metals)",
@@ -29738,7 +29828,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q030",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Arcast is a private Oxford, Maine maker of vacuum induction melting furnaces and gas atomizers, including VersaMelt and lab-to-production models. The claim says it makes VIM and atomization systems, which matches. The sources do not show it is a supplier to aero-engine powder makers.",
+    "source": {
+     "url": "https://www.arcastinc.com/arcast_gas_atomizers.html",
+     "class": "verified",
+     "source_type": "company_site",
+     "says": "Arcast offers vacuum/inert-atmosphere induction melting furnaces and gas atomizers from 5-10 kg lab units to production units above 1,000 kg.",
+     "date": "2026"
+    }
+   }
   },
   {
    "name": "SMS group / INTECO / Topcast / Italimpianti",
@@ -29759,7 +29863,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q020",
+    "verdict": "partly",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "The record lumps four companies into one. SMS group offers VIGA atomization plants and Topcast offers VIGA/EIGA atomizers, but I found nothing on INTECO or Italimpianti atomizers, and the main VIGA/EIGA makers (ALD, Retech) are not named.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://www.sms-group.com/plants/powder-atomization-plant",
+     "says": "SMS group offers VIGA metal powder atomization plants; Topcast lists T-VIGA/T-EIGA atomizers (seen via search snippets)."
+    }
+   }
   },
   {
    "name": "Zhuzhou ShuangLing Technology; CPIE (Zhuzhou Hanhe); Shenyang Vacuum Technology; Avimetal",
@@ -30279,7 +30396,21 @@
     "date": "2026-03-30"
    },
    "listing_check": "Nasdaq:CVV",
-   "corrections": "10-K (filed 2026-03-30) states an aerospace order for a production CVI system to make CMCs for gas turbine jet engine parts; 10-Q says SiC CVI systems for nuclear cladding. The 14.6M figure is non-affiliate market value at 2025-06-30, not market cap; 6.94M shares x price not found, so null. Small company (revenue about 1.8M per quarter)."
+   "corrections": "10-K (filed 2026-03-30) states an aerospace order for a production CVI system to make CMCs for gas turbine jet engine parts; 10-Q says SiC CVI systems for nuclear cladding. The 14.6M figure is non-affiliate market value at 2025-06-30, not market cap; 6.94M shares x price not found, so null. Small company (revenue about 1.8M per quarter).",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q006",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "CVD Equipment's 10-Q describes SiC chemical vapor infiltration systems, though the quoted use is nuclear cladding. The company is a real CVI furnace builder listed as Nasdaq:CVV. The aero-engine CMC customer use is not confirmed.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-05-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226023044/form10-q.htm",
+     "says": "SiC chemical vapor infiltration systems used in the production of SiC tubing intended to replace zirconium alloy fuel cladding."
+    }
+   }
   },
   {
    "name": "PVA TePla AG",
@@ -30764,7 +30895,19 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:3402",
-   "corrections": "Captive line design; evidence is a trade-press T1100 note, not about oven supply. Toray Engineering (group) does build such lines, but not confirmed as external seller."
+   "corrections": "Captive line design; evidence is a trade-press T1100 note, not about oven supply. Toray Engineering (group) does build such lines, but not confirmed as external seller.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q013",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Toray's group arm Toray Engineering is known to design and supply carbon fibre oxidation/carbonisation lines and prepreg equipment, and Toray runs its own fibre lines. TSE:3402 is right for Toray Industries. Not confirmed here from a primary source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Toray Engineering offers carbon fibre manufacturing and prepreg equipment; Toray Industries is listed as TSE 3402."
+    }
+   }
   },
   {
    "name": "CVD Equipment Corp",
@@ -30899,7 +31042,21 @@
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "Linde plc: Nasdaq:LIN (not NYSE)",
-   "corrections": "Listing corrected to Nasdaq. Product from company page snippet, unopened."
+   "corrections": "Listing corrected to Nasdaq. Product from company page snippet, unopened.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q010",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Linde AMT's site lists TAFA plasma, JP-5000/JP-8000 HVOF and arc spray systems, so thermal spray equipment is correct. I found no EB-PVD equipment from Linde. Linde plc is correctly NYSE:LIN.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "date": "2026-12-11",
+     "url": "https://www.linde-amt.com/equipment/thermal-spray-coating-systems",
+     "says": "Linde AMT sells TAFA HP/HVOF (JP-5000, JP-8000) and plasma spray systems; no EB-PVD equipment shown in the search results."
+    }
+   }
   },
   {
    "name": "CVD Equipment Corp",
@@ -31092,10 +31249,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "TSE:6135",
-   "corrections": "Die and mould machining is a core Makino business, but core-die role unverified."
+   "corrections": "Die and mould machining is a core Makino business, but core-die role unverified. Spot check 2026-12-11: Makino sells machining centres and EDM machines that a toolmaker could use to cut core dies. It does not make the core injection dies, presses or firing/leach equipment, and the claim itself is a hypothesis.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q015",
+    "verdict": "wrong",
+    "problem": "different_grade_or_product",
+    "reason": "Makino sells machining centres and EDM machines that a toolmaker could use to cut core dies. It does not make the core injection dies, presses or firing/leach equipment, and the claim itself is a hypothesis.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Makino Milling Machine is a machine tool builder (machining centres, EDM), not a ceramic core tooling or press maker."
+    }
+   }
   },
   {
    "name": "GF Machining Solutions (Georg Fischer)",
@@ -31217,7 +31386,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q029",
+    "verdict": "cannot_tell",
+    "problem": "no_evidence",
+    "reason": "Prodways (Euronext Paris: PWG) is a 3D-printing group that includes ceramic and dental material activities. I found no evidence it supplies turbine core dies, presses or firing equipment. I did not search this one.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Prodways Group is a listed French 3D-printing group; no source found tying it to aerospace ceramic core tooling.",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "3DCeram Sinto",
@@ -33512,7 +33694,21 @@
     "date": "2026-03-02"
    },
    "listing_check": "Not separately listed; subsidiary of Berkshire Hathaway (NYSE:BRK.A/BRK.B)",
-   "corrections": "Quote is general (castings, forgings); single-crystal airfoils and CMC claims need a PCC source. Do not attribute Berkshire market cap to PCC."
+   "corrections": "Quote is general (castings, forgings); single-crystal airfoils and CMC claims need a PCC source. Do not attribute Berkshire market cap to PCC.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q001",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "PCC Airfoils is a well-known maker of single-crystal turbine airfoils and structural castings, and Berkshire's 10-Q names PCC as its aerospace metal-components business. The CMC claim is unchecked, but the core part matches.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-11-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+     "says": "Berkshire 10-Q: industrial products group includes complex metal components for aerospace, power and industrial markets (Precision Castparts Corp.)."
+    }
+   }
   },
   {
    "name": "DPC Holdings PLC (Doncasters)",
@@ -34385,7 +34581,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q028",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Avio Aero's GE9X role is the low-pressure turbine, and GE's supplier list places compressor airfoils at Bromont and Rutland, not Avio. I found no evidence of Avio compressor work, and the claim itself says it is unconfirmed. Parent listing is NYSE:GE, but GE Aerospace now trades under NYSE:GE after the 2024 spin-off, so that is acceptable.",
+    "source": {
+     "url": "https://www.geaerospace.com/press-release/ge9x-engine-family/forging-global-links-ge9x-supply-chain",
+     "class": "hypothesis",
+     "source_type": "company_release",
+     "says": "GE9X supply-chain page lists Avio Aero for the low-pressure turbine and lists compressor airfoils at Bromont, Canada and Rutland, Vermont (search snippet).",
+     "date": "2023"
+    }
+   }
   },
   {
    "name": "Rolls-Royce / Pratt & Whitney (RTX)",
@@ -34448,7 +34658,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q023",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Woodward makes engine fuel systems, actuation and controls, and has the Convergence Fuel Systems JV with GE and the LEAP fuel system work. NASDAQ:WWD is correct. SEC search returned no hits, so this rests on my own knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Woodward 10-K describes aerospace fuel systems, actuation and engine controls, including the GE JV and LEAP fuel nozzles and systems. I could not retrieve the text through the SEC tool.",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "GE Aerospace",
@@ -35565,7 +35788,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q025",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "MTU makes HPC blisks, for example GTF stages 5 and 6 for Pratt & Whitney. Its GE work is the turbine center frame, not the GE90/GEnx compressor blades. The claim ties compressor parts to the GE90/GEnx share, which is not supported. XETRA:MTX is correct.",
+    "source": {
+     "url": "https://www.mtu.de/fileadmin/EN/7_News_Media/2_Media/Brochures/Company/Engine_Programs.pdf",
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "says": "MTU Engine Programs brochure says MTU handles the GEnx and GE90 turbine center frame. MTU's Munich site makes compressor blisks for the GTF HPC (search snippet).",
+     "date": "2024"
+    }
+   }
   },
   {
    "name": "Safran Aircraft Engines",
@@ -35808,7 +36045,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q022",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Bharat Forge makes forged and machined aero-engine parts, with Rolls-Royce (Trent) and Pratt & Whitney Canada (Oct 2026) contracts, and describes making compressor and turbine parts. NSE/BSE 500493 is correct. The GE link is not shown, and the exact compressor blade/blisk grade is not confirmed.",
+    "source": {
+     "url": "https://www.bharatforge.com/businesses/aerospace",
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "says": "Bharat Forge aerospace page describes aircraft compressor and turbine parts. Press reports (search snippets) cover the Rolls-Royce and Pratt & Whitney Canada engine component contracts.",
+     "date": "2026-10"
+    }
+   }
   },
   {
    "name": "Hindustan Aeronautics",
@@ -36582,7 +36833,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q027",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "IPG Photonics makes high-power fibre lasers that are widely used for cladding and laser metal deposition. It is Nasdaq:IPGP. The claim states it supplies the laser source only, which is accurate. SEC search was unproductive, so this rests on my own knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "IPG Photonics 10-K describes high-power fiber lasers for materials processing, including cladding and additive applications.",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "Coherent Corp.",
@@ -36656,7 +36920,20 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q024",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Nikon sells Lasermeister directed-energy deposition machines, which are used for turbine blade and component repair, and Nikon Metrology industrial CT. TSE:7731 is correct. I did not run a source search on this.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Nikon Advanced Manufacturing sells Lasermeister DED machines and Nikon Metrology sells CT inspection systems.",
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "name": "DMG Mori Co.",
@@ -36712,7 +36989,19 @@
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "Nasdaq:LECO (correct)",
-   "corrections": "SEC search for additive/laser cladding returned nothing; aero repair share unknown. Marginal."
+   "corrections": "SEC search for additive/laser cladding returned nothing; aero repair share unknown. Marginal.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q016",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Lincoln Electric is a welding company with laser cladding and additive cells, but it is not a known supplier of HVOF, brazing furnaces or blade inspection for engine repair. An SEC search for laser cladding found nothing, and aero-repair share is unconfirmed. Listing Nasdaq:LECO is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Lincoln Electric offers laser cladding and additive automation; no filing hits in SEC search for laser cladding."
+    }
+   }
   },
   {
    "name": "Bystronic",
@@ -36765,7 +37054,19 @@
    ],
    "verdict": "not_checked",
    "cik": "0001701605",
-   "sec_filer": true
+   "sec_filer": true,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q019",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Waygate Technologies, part of Baker Hughes, makes industrial CT, X-ray, ultrasonic, eddy-current and borescope inspection equipment used for blade inspection. This covers only the inspection part of the repair-equipment node, not cladding, HVOF or brazing. Nasdaq:BKR is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Waygate Technologies (formerly GE Inspection Technologies) sells NDT and visual inspection equipment; Baker Hughes trades on Nasdaq as BKR."
+    }
+   }
   },
   {
    "name": "Hexagon AB",
@@ -39011,7 +39312,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Euronext Paris:PWG",
-   "corrections": "Cited source is a Sintx 10-K, unrelated. Needs Prodways document."
+   "corrections": "Cited source is a Sintx 10-K, unrelated. Needs Prodways document.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q008",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Prodways' site and trade press describe CERAM PRO DLP ceramic printers built for investment-casting cores and shells for single-crystal turbine blades. Honeywell is cited as an adopter. The Euronext Paris listing under PWG is right.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "date": "2026-04-17",
+     "url": "https://www.prodways.com/2026/04/17/prodways-eicf-2026-ceramic-3d-printing-investment-casting/",
+     "says": "Prodways CERAM PRO printers are suited to producing ceramic cores and shells for SX casting and for turbine components."
+    }
+   }
   },
   {
    "name": "Nano Dimension Ltd.",
@@ -39956,8 +40271,20 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "listing_check": "NYSE:LIN (parent; also Frankfurt)",
-   "corrections": "Exhibit 21 only lists a Sermatech subsidiary, which is not evidence of MCrAlY powders."
+   "listing_check": "Subsidiary of Linde plc, Nasdaq:LIN (moved from NYSE in 2023)",
+   "corrections": "Exhibit 21 only lists a Sermatech subsidiary, which is not evidence of MCrAlY powders.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q011",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Linde AMT is the renamed Praxair Surface Technologies, which supplies MCrAlY powders and aluminide/Pt-aluminide coatings for turbine parts. The parent listing is stale: Linde plc trades on Nasdaq, not NYSE.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Praxair Surface Technologies (now Linde AMT) sells MCrAlY powders and coatings; Linde plc is listed on Nasdaq since 2023. Not checked in a primary source this session."
+    }
+   }
   },
   {
    "name": "Hoganas",
@@ -41229,7 +41556,19 @@
     "source_type": "company_site"
    },
    "listing_check": "LSE:VSVS",
-   "corrections": "Plausible. A vacuum-induction grade needs its own product page or filing."
+   "corrections": "Plausible. A vacuum-induction grade needs its own product page or filing.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q014",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Vesuvius (LSE:VSVS) makes foundry crucibles and refractories, but I found no evidence of a VIM-grade ceramic crucible or liner for superalloy melting. The claim itself says the VIM grade is unverified.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "says": "Web search returned nothing Vesuvius-specific on VIM crucibles; only general VIM crucible literature."
+    }
+   }
   },
   {
    "name": "RHI Magnesita N.V.",
@@ -41408,7 +41747,19 @@
     "says": "No product page was read. VIM crucibles are unverified.",
     "class": "hypothesis"
    },
-   "listing_check": "Euronext Paris:SGO"
+   "listing_check": "Euronext Paris:SGO",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q018",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Saint-Gobain makes alumina and zirconia ceramics and refractories, but I found no Saint-Gobain VIM crucible or liner product. The claim itself marks it unverified. Euronext Paris:SGO is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "says": "Saint-Gobain Performance Ceramics & Refractories lists alumina and zirconia materials; no VIM crucible product found."
+    }
+   }
   },
   {
    "name": "Kyocera Corp",
@@ -41843,7 +42194,21 @@
     "date": "2026-02-24"
    },
    "listing_check": "NYSE: CC",
-   "corrections": "Confirmed maker of calcined zircon aimed at investment casting; zircon is under 5% of Titanium Technologies sales."
+   "corrections": "Confirmed maker of calcined zircon aimed at investment casting; zircon is under 5% of Titanium Technologies sales.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q005",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Chemours' 10-K says it is a major supplier of calcined zircon focused on the precision investment casting industry. The listing NYSE:CC is right.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
+     "says": "We are a major supplier of high-quality calcined zircon in North America, primarily focused on the precision investment casting industry, foundry, specialty applications, and ceramics."
+    }
+   }
   },
   {
    "name": "Tronox Holdings",
@@ -44373,7 +44738,19 @@
    "corrections": "Drop the claim of 61 percent market share: it comes from a paywalled snippet and was not opened. The ticker should be written TSE:6856 without the '.T' suffix.",
    "class_corrections": [
     "Market share figure: hypothesis."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q012",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Horiba (TSE:6856) owns STEC and makes thermal and pressure-based mass flow controllers, a leading brand in semiconductor MFCs; these are standard for CVD/CVI gas metering. The 61 percent market-share figure was not verified.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Horiba STEC product line of mass flow controllers for semiconductor and industrial process gas control."
+    }
+   }
   },
   {
    "name": "Fujikin Inc",
@@ -45215,7 +45592,20 @@
    "corrections": "Nova 20-F only names Ebara as a supplier of semiconductor products; it does not say dry pumps or abatement. 'Verified' class is too generous for the product claim; downgrade to hypothesis. SEC searches found no primary evidence.",
    "class_corrections": [
     "Downgrade from verified to hypothesis for product claim"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q007",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Ebara makes semiconductor dry pumps and abatement units, which is a close product class. I found no evidence of chlorosilane or HCl abatement or pumps sold for CMC CVI furnaces. The Tokyo:6361 listing is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "Ebara Precision Machinery sells dry vacuum pumps and abatement for chip fabs; no CVI-specific evidence found."
+    }
+   }
   },
   {
    "name": "ULVAC, Inc.",
@@ -49416,6 +49806,43 @@
      "note": "Marketing arrangement for Elk Creek products incl. TiCl4; forward-looking, binding terms and value not confirmed here"
     }
    ]
+  },
+  {
+   "name": "Makino Milling Machine",
+   "status": "public",
+   "ticker": "6135",
+   "exchange": "TSE",
+   "makes": "Die and mould machining centres and EDM (hypothesis)",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/cgi-bin/srch-edgar",
+     "says": "Already in engine; role in core dies is unverified.",
+     "class": "hypothesis",
+     "source_type": "web_snippet"
+    }
+   ],
+   "confidence": "low",
+   "new_to_engine": false,
+   "node_id": "core-injection-tooling",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "TSE:6135",
+   "corrections": "Die and mould machining is a core Makino business, but core-die role unverified. Spot check 2026-12-11: Makino sells machining centres and EDM machines that a toolmaker could use to cut core dies. It does not make the core injection dies, presses or firing/leach equipment, and the claim itself is a hypothesis.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q015",
+    "verdict": "wrong",
+    "problem": "different_grade_or_product",
+    "reason": "Makino sells machining centres and EDM machines that a toolmaker could use to cut core dies. It does not make the core injection dies, presses or firing/leach equipment, and the claim itself is a hypothesis.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Makino Milling Machine is a machine tool builder (machining centres, EDM), not a ceramic core tooling or press maker."
+    }
+   }
   }
  ],
  "customer_investments": [

@@ -3827,16 +3827,6 @@
      "makers_in_common": [
       "Suzhou TFC Optical Communication"
      ]
-    },
-    {
-     "chain": "ai-chips",
-     "node_id": "fabrinet",
-     "relation": "shared_maker",
-     "explanation": "Fabrinet (NYSE:FN) makes glass fiber ferrules and capillaries; check actual node id in ai-chips chain, not verified",
-     "class": "hypothesis",
-     "makers_in_common": [
-      "Fabrinet"
-     ]
     }
    ],
    "suppliers": [
@@ -3910,7 +3900,20 @@
     "fiber-arrays-fau.substitutes[1]: no class; treated as hypothesis",
     "fiber-arrays-fau.substitutes[2]: no class; treated as hypothesis"
    ],
-   "constrained": "yes"
+   "constrained": "yes",
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "fabrinet",
+     "relation": "shared_maker",
+     "explanation": "Fabrinet (NYSE:FN) makes glass fiber ferrules and capillaries; check actual node id in ai-chips chain, not verified",
+     "class": "hypothesis",
+     "makers_in_common": [
+      "Fabrinet"
+     ],
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "thermoelectric-coolers",
@@ -10413,16 +10416,6 @@
       "Jabil"
      ],
      "class": "hypothesis"
-    },
-    {
-     "chain": "ai-chips",
-     "node_id": "fabrinet",
-     "relation": "shared_maker",
-     "explanation": "Fabrinet is mapped in the AI chips chain (NVIDIA is a customer, 16.3% of FY2026 revenue). Node id is a guess; check all_nodes.json.",
-     "makers_in_common": [
-      "Fabrinet"
-     ],
-     "class": "hypothesis"
     }
    ],
    "suppliers": [
@@ -10500,6 +10493,19 @@
    },
    "warnings": [
     "optical-module-contract-manufacturing.maker Fabrinet.agreements[0]: class 'customer investment' is not one of verified, calculated, management_projection, hypothesis, unknown; treated as hypothesis"
+   ],
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "fabrinet",
+     "relation": "shared_maker",
+     "explanation": "Fabrinet is mapped in the AI chips chain (NVIDIA is a customer, 16.3% of FY2026 revenue). Node id is a guess; check all_nodes.json.",
+     "makers_in_common": [
+      "Fabrinet"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
    ]
   },
   {
@@ -10610,20 +10616,7 @@
     "is_terminal": false
    },
    "explain": "A laser chip the size of a grain of sand makes heat and must be held precisely. It is soldered onto a small ceramic or metal block called a submount (also chip carrier or heat spreader). The block is usually aluminum nitride, a ceramic that conducts heat almost like metal but does not conduct electricity. Its surface carries thin gold pads, often with a pre-applied gold-tin solder layer so the laser can be attached without flux. The laser-on-submount is then sealed in a hermetic (airtight) metal-ceramic package with electrical feedthroughs and an optical window, so moisture cannot damage the facet. These are the TOSA/ROSA (transmitter/receiver sub-assemblies) inside pluggable transceivers, and the cases of external laser source modules for co-packaged optics. Submounts are made by sintering AlN powder into plates, lapping them, thin-film sputtering Ti/Pt/Au and AuSn, and dicing to chips. HTCC (high-temperature co-fired ceramic) packages are made by screen-printing tungsten circuits on ceramic sheets and firing them together with metal frames brazed on. Japanese ceramic houses (Kyocera, Niterra/NTK, Maruwa) and CETC-linked Sinopack dominate hermetic ceramic packages; thin-film submounts are a fragmented niche of many small firms. It is hard mainly because of tight flatness, metallization and brazing yields and the long qualification of any new package with a laser maker; no source found shows an acute shortage.",
-   "cross_links": [
-    {
-     "chain": "ai-chips",
-     "node_id": "unknown",
-     "relation": "shared_maker",
-     "explanation": "Kyocera, Niterra/NTK, Maruwa and Ibiden are also ceramic package/substrate makers in the AI chips chain; node ids not checked.",
-     "makers_in_common": [
-      "Kyocera",
-      "Niterra",
-      "Maruwa"
-     ],
-     "class": "hypothesis"
-    }
-   ],
+   "cross_links": [],
    "suppliers": [
     {
      "id": "aluminum-nitride-powder-substrates",
@@ -10667,7 +10660,22 @@
     "hypothesis": 6,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "unknown",
+     "relation": "shared_maker",
+     "explanation": "Kyocera, Niterra/NTK, Maruwa and Ibiden are also ceramic package/substrate makers in the AI chips chain; node ids not checked.",
+     "makers_in_common": [
+      "Kyocera",
+      "Niterra",
+      "Maruwa"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "inp-polycrystal-synthesis",
@@ -13208,13 +13216,14 @@
     },
     {
      "chain": "ai-chips",
-     "node_id": "high-purity-quartz-sand-feed",
+     "node_id": "high-purity-quartz-silica-feed",
      "relation": "shared_input",
      "explanation": "Fused quartz depends on high-purity quartz sand (Spruce Pine) or synthetic silica; competes with crucible demand.",
      "makers_in_common": [
       "Sibelco"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "high-purity-quartz-sand-feed"
     },
     {
      "chain": "optical",
@@ -13855,14 +13864,15 @@
    "cross_links": [
     {
      "chain": "ai-chips",
-     "node_id": "mocvd-precursors",
+     "node_id": "deposition-precursors-targets",
      "relation": "shared_input",
      "explanation": "Not verified: AI-chip chain likely uses the same aluminium alkyl (TMA) for ALD alumina films; recorded as a hypothesis only, node id unconfirmed.",
      "makers_in_common": [
       "Nouryon",
       "Merck KGaA"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "mocvd-precursors"
     }
    ],
    "substitution": "Alternative alkyl routes (alkyl halide plus metal, or alkyl-aluminium transfer) at the precursor maker (Feasible; both routes are already used. The alkyl is not scarce, purification is the barrier.); Different precursor chemistry (for example TEGa instead of TMGa) (Possible per growth recipe but epi requalification is slow.)",
@@ -17350,14 +17360,15 @@
    "cross_links": [
     {
      "chain": "ai-chips",
-     "node_id": "sputtering-targets",
+     "node_id": "sputtering-targets-mo-si",
      "relation": "shared_maker",
      "explanation": "Mitsui Mining, JX Advanced Metals and SCI Engineered Materials also make sputtering targets for semiconductors. Node id is a guess and was not checked against the index file.",
      "makers_in_common": [
       "Mitsui Mining & Smelting",
       "JX Advanced Metals",
       "SCI Engineered Materials"
-     ]
+     ],
+     "remapped_from": "sputtering-targets"
     }
    ],
    "substitution": "Primary indium from zinc smelter by-products (Teck, Korea Zinc, Chinese smelters) (High. Primary indium is the main feed; scrap is a supplement.); Other recycled indium from LCD panel glass, solder and CIGS/InP wafer scrap (Moderate; smaller or diffuse streams.)",
@@ -21099,7 +21110,21 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q284",
+    "verdict": "partly",
+    "problem": "aspiration_or_rnd",
+    "reason": "Accelink makes in-house laser chips, but a web search found no source for 100G/200G-per-lane EML mass production. The claim itself says small-batch trial, so it is not a confirmed supplier of this grade yet.",
+    "source": {
+     "says": "No Accelink statement found of 100G/200G EML production; results named Sanan, Source Photonics and Lumentum instead",
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "date": "2026-12",
+     "url": ""
+    }
+   }
   },
   {
    "name": "LuxNet Corporation (華星光通)",
@@ -22159,7 +22184,21 @@
     "research"
    ],
    "product_revenue_share": "Silicon photonics one of six product lines; revenue share not stated; AMF under 1% of 2025 revenue",
-   "new_to_engine": false
+   "new_to_engine": false,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q278",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "GlobalFoundries runs a Fotonix monolithic silicon photonics platform, and it acquired Advanced Micro Foundry (AMF) in Singapore. I could not confirm the SMART Photonics InP service from a primary source. This rests on my own knowledge.",
+    "source": {
+     "says": "GF Fotonix silicon photonics platform; AMF acquisition",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026",
+     "url": ""
+    }
+   }
   },
   {
    "name": "TSMC",
@@ -24615,7 +24654,21 @@
    "node_id": "optical-fiber-preform",
    "found_by": [
     "research"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q276",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "YOFC is a leading Chinese maker of fiber preforms, single-mode/bend-insensitive/PM fiber and cable. This rests on my own knowledge; I did not read a primary source in this run.",
+    "source": {
+     "says": "YOFC makes preforms, optical fibre and cable (601869.SS, 6869.HK)",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Hengtong Optic-Electric",
@@ -26051,7 +26104,19 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q289",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Allring is a Taiwan maker of dispensing and assembly equipment (TPEx 6187). I did not confirm any silicon-photonics coupling or active-alignment product. The claim reads as an extension of its existing tools, not a shipping product.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Allring makes dispensing and semiconductor and optoelectronic assembly equipment; no silicon-photonics active-alignment product found."
+    }
+   }
   },
   {
    "name": "FitTech",
@@ -26270,7 +26335,21 @@
    "node_id": "die-bonders-active-alignment",
    "found_by": [
     "research"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q294",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Weijian Intelligent sells die-attach, eutectic and dual-lens coupling machines for optical modules at 1.5 micron precision. Support is from trade press and show coverage, not its own filings, and its listing status is unknown.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "news",
+     "url": "https://caifuhao.eastmoney.com/news/20260909101922325643770",
+     "date": "2026-09-09",
+     "says": "Show report on Weijian's MV15TPro die bonder, MV15HPro multi-chip eutectic machine and MVDL2002 dual-lens coupler."
+    }
+   }
   },
   {
    "name": "Laile Optoelectronics (来勒光电)",
@@ -27198,7 +27277,19 @@
    "found_by": [
     "research"
    ],
-   "new_to_engine": false
+   "new_to_engine": false,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q290",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Ferrotec makes thermoelectric modules (Peltier coolers), including small ones for optical communications lasers. I did not check the 1.6T-specific claim. TSE:6890 is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Ferrotec manufactures thermoelectric modules for optical communications (not checked against a source in this session)."
+    }
+   }
   },
   {
    "name": "KELK",
@@ -27710,11 +27801,24 @@
     }
    ],
    "confidence": "low",
-   "verdict": "not_checked",
+   "verdict": "drop",
    "node_id": "high-purity-gallium",
    "found_by": [
     "research"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q302",
+    "verdict": "wrong",
+    "problem": "buyer_not_maker",
+    "reason": "Nichia is an LED, laser and phosphor maker that buys high-purity gallium. I know of no public evidence that it refines 6N-7N gallium for sale, and the claim is marked as an unverified task seed.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Nichia is a user of gallium for LED and laser epitaxy; the gallium refiners are firms such as Dowa, Rasa, Recylex and Chinese producers."
+    }
+   },
+   "corrections": "Spot check 2026-12-11: Nichia is an LED, laser and phosphor maker that buys high-purity gallium. I know of no public evidence that it refines 6N-7N gallium for sale, and the claim is marked as an unverified task seed."
   },
   {
    "name": "Nouryon",
@@ -28146,7 +28250,21 @@
    ],
    "verified_on": "2026-12-04",
    "product_revenue_share": "Raw materials (gallium, pBN, B2O3 combined) were $9.7M of $73.4M Q3 2026 revenue, about 13%, and $27.3M for nine months. pBN alone is not broken out.",
-   "new_to_engine": false
+   "new_to_engine": false,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q297",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "AXT's own 10-K says its consolidated raw-material subsidiaries sell pBN crucibles for crystal growth and MBE, plus boron oxide, gallium and germanium. Nasdaq:AXTI is right.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm",
+     "date": "2026-03-17",
+     "says": "Our raw material companies sell ... boron oxide, ... and pyrolytic boron nitride crucibles used in crystal growth processes, epitaxial layer growth in MBE reactors and manufacturing OLED rings."
+    }
+   }
   },
   {
    "name": "Shin-Etsu Chemical (Shin-Etsu MicroSi)",
@@ -28462,7 +28580,21 @@
    "listing_check": "SSE:600497 ok",
    "class_corrections": [
     "verified -> hypothesis for GeCl4 claim"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q292",
+    "verdict": "partly",
+    "problem": "no_evidence",
+    "reason": "Chihong is a major germanium producer. Its own GeCl4 output is only suggested by an opinion article from June 2026, and the same results name Yunnan Germanium's subsidiary as the confirmed GeCl4 maker. 600497 on the SSE is correct.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "news",
+     "url": "https://news.qq.com/rain/a/20260623A067XP00",
+     "date": "2026-06-23",
+     "says": "Commentary says Chihong Germanium makes fiber-grade GeCl4 and supplies preform makers. Not confirmed by a company filing."
+    }
+   }
   },
   {
    "name": "PPM Pure Metals",
@@ -29595,7 +29727,21 @@
     "source_type": "sec_filing",
     "date": "2026-02-26"
    },
-   "listing_check": "NASDAQ:AAOI"
+   "listing_check": "NASDAQ:AAOI",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q280",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "AAOI makes data center transceivers using lasers it grows in-house in Sugar Land, TX, and trades on Nasdaq as AAOI. This rests on my own knowledge. My SEC searches returned no hits.",
+    "source": {
+     "says": "AAOI vertically integrated laser and transceiver maker, Sugar Land TX",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Fabrinet",
@@ -30931,7 +31077,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q300",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Indium Corporation sells 6N and 6N5 indium ingot and shot for InP and says customers react it to make polycrystal, but I found no sign that it sells InP polycrystal or synthesis systems. 7N is not confirmed on current pages.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://www.indium.com/products/high-purity-indium/",
+     "date": "2026",
+     "says": "High-purity indium in 6N and 6N5 grades for III-V compounds including InP; no InP polycrystal product listed."
+    }
+   }
   },
   {
    "name": "Dowa Holdings, JX Advanced Metals, Umicore, 5N Plus, Vital Materials",
@@ -31430,7 +31590,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q299",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Nyrstar's own site says Auby recovers indium (99.998%, about 4N8) as a zinc by-product, which is not the 6N-7N grade or InP polycrystal the chain needs. Auby has also had care-and-maintenance interruptions, and Port Pirie was not confirmed.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://nyrstar.com/products/other-metals/indium",
+     "date": "2026",
+     "says": "Nyrstar Brand high purity indium is produced at Auby's indium recovery plant; refinery output given as 99.998% purity."
+    }
+   }
   },
   {
    "name": "Chinese refiners (Feinan Resources, Yunnan Chihong Zinc and Germanium, Zhuzhou Smelter and others)",
@@ -32588,7 +32762,19 @@
     "source_type": "exchange_filing"
    },
    "listing_check": "SZSE:000711 (not checked; name change and ST status unverified)",
-   "corrections": "Tiny volume, not a refined-indium or precursor maker; high speculative risk."
+   "corrections": "Tiny volume, not a refined-indium or precursor maker; high speculative risk.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q288",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Indium Corporation is a private US firm that offers indium recycling and ITO target reclaim and sells high-purity indium. This is my own knowledge and I did not check it against a source in this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Indium Corp runs a reclaim and recycling service for ITO targets and sells high-purity indium (not checked against a source)."
+    }
+   }
   },
   {
    "name": "Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan)",
@@ -33446,7 +33632,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q301",
+    "verdict": "cannot_tell",
+    "problem": "no_evidence",
+    "reason": "The claim names no specific company and says tickers are unverified. Chinese coal-tar pitch and pitch coke producers certainly exist, but I did not verify Baosteel Chemical or the grades used for isostatic graphite.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Baosteel Chemical (Shanghai Baosteel Chemical) is a coal-tar processor; I did not confirm its isostatic-graphite-grade filler or binder."
+    }
+   }
   },
   {
    "name": "Epsilon Carbon (Epsilon Advanced Materials)",
@@ -34196,7 +34394,21 @@
     "date": "2026-04-01"
    },
    "listing_check": "NYSE:ASX / TWSE:3711",
-   "corrections": "Filing lists CPO processing capabilities; OSAT packager, not an engine designer."
+   "corrections": "Filing lists CPO processing capabilities; OSAT packager, not an engine designer.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q277",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "ASE's own site describes CPO and silicon photonics packaging (2.5D/3D EIC-PIC integration, fiber attach) and a CPO demo. That is OSAT packaging, as the claim says, not PIC or laser making. The ASX / 3711.TW listing is correct.",
+    "source": {
+     "says": "ASE demonstrated a CPO device mounting multiple optical engines on a substrate (<5 pJ/bit); lists laser die bonding and 2.5D/3D packaging for EIC/PIC",
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "date": "2025-04",
+     "url": "https://www.aseglobal.com/press-room/ase-demonstrates-cpo-for-ai-applications/"
+    }
+   }
   },
   {
    "name": "Amkor Technology",
@@ -34582,7 +34794,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q303",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "DiCon announced 300x300 and 64x64 optical circuit switches in March 2026 on its 3D MEMS platform, and says it has 384x384 matrix switches in the field. It is private, so no listing is expected.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_release",
+     "url": "https://www.businesswire.com/news/home/20260311366716/en/DiCon-Fiberoptics-Unveils-Two-Value-Focused-Optical-Circuit-Switches-OCS-for-AI-Data-Centers-and-Celebrates-40-Years-of-Photonics-Excellence",
+     "date": "2026-03-11",
+     "says": "DiCon unveils two optical circuit switches, 300x300 and 64x64, built on its 3D MEMS platform for AI data centers."
+    }
+   }
   },
   {
    "name": "LandMark Optoelectronics (LuxNet)",
@@ -35158,13 +35384,27 @@
    "found_by": [
     "research"
    ],
-   "verdict": "keep_flagged",
+   "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "SSE STAR:688008 (HKEX status unverified)",
-   "corrections": "The Marvell 10-K only lists Montage in a competitor-name list (quote re-read: 'MACOM..., MediaTek, Microchip, Montage Technology, Nvidia, NXP...'). That list covers all Marvell products, so it does not show an optical DSP. Class verified applies only to the fact that Marvell names Montage, not to the product.",
+   "corrections": "The Marvell 10-K only lists Montage in a competitor-name list (quote re-read: 'MACOM..., MediaTek, Microchip, Montage Technology, Nvidia, NXP...'). That list covers all Marvell products, so it does not show an optical DSP. Class verified applies only to the fact that Marvell names Montage, not to the product. Spot check 2026-12-11: I found no evidence Montage sells PAM4 optical DSPs at 800G or 1.6T. It is known for memory interface chips, and the search returned only Marvell, Broadcom, Credo and Qualcomm. The source behind the claim is a competitor list, which does not show that Montage makes this part. STAR 688008 is correct.",
    "class_corrections": [
     "Evidence says verified for a product claim; should be: verified only that Marvell names Montage as a competitor; product itself hypothesis."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q293",
+    "verdict": "wrong",
+    "problem": "aspiration_or_rnd",
+    "reason": "I found no evidence Montage sells PAM4 optical DSPs at 800G or 1.6T. It is known for memory interface chips, and the search returned only Marvell, Broadcom, Credo and Qualcomm. The source behind the claim is a competitor list, which does not show that Montage makes this part. STAR 688008 is correct.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.marvell.com/solutions/data-center/optical-dsp.html",
+     "date": "2026",
+     "says": "Search for Montage optical DSP returned no Montage product; only Marvell, Broadcom, Credo and Qualcomm parts."
+    }
+   }
   },
   {
    "name": "MACOM Technology Solutions",
@@ -37211,7 +37451,21 @@
     "source_type": "news",
     "date": "2026"
    },
-   "listing_check": "SSE:600487"
+   "listing_check": "SSE:600487",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q283",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Hengtong Optic-Electric makes preforms, fiber, cable and MPO connectivity, and is listed as SSE:600487. This rests on my own knowledge.",
+    "source": {
+     "says": "Hengtong vertically integrated preform/fiber/cable/connectivity maker",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Zhongtian Technology (ZTT)",
@@ -37543,7 +37797,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q305",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Senko's site shows SN-MT connectors (8F and 16F) and MPO series products. MMC is Molex's design, though, and Senko offers its own MBMC-MT. The 'MMC-class' wording is loose, but the company does make MT-based multifiber connectors.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://www.senko.com/product/sn-mt-connector/",
+     "date": "2026",
+     "says": "SN-MT multi-fiber connector with up to 16 fibers in an SN footprint, co-designed with Furukawa; Senko also lists MPO and MBMC-MT connectors."
+    }
+   }
   },
   {
    "name": "Zhongji Innolight",
@@ -37672,7 +37940,19 @@
     "source_type": "web_snippet"
    },
    "listing_check": "SZSE:000988",
-   "corrections": "Parent is Wuhan Huagong Technology (000988); module unit is Huagong Zhengyuan."
+   "corrections": "Parent is Wuhan Huagong Technology (000988); module unit is Huagong Zhengyuan.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q291",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "HGTech (Huagong Tech, SZSE 000988) makes optical transceivers through Huagong Zhengyuan, including datacom modules. The top-3 ranking is unverified, and this rests on my own knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Huagong Tech / Huagong Zhengyuan sells optical transceivers up to 800G (not checked against a source)."
+    }
+   }
   },
   {
    "name": "Hisense Broadband",
@@ -38399,7 +38679,21 @@
     "date": ""
    },
    "listing_check": "TSE:4063 ok",
-   "corrections": "Current Faraday rotator/isolator status unverified."
+   "corrections": "Current Faraday rotator/isolator status unverified.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q285",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Shin-Etsu Chemical holds patents on TGG and garnet Faraday rotators and optical isolators, including a recent optical isolator patent, US12066698. A current product catalog was not found, so this rests on patents and my own knowledge.",
+    "source": {
+     "says": "Shin-Etsu patents on Faraday rotators and optical isolators (US10168556B2, US12066698B2)",
+     "class": "hypothesis",
+     "source_type": "patent",
+     "date": "2024",
+     "url": "https://patents.google.com/patent/US12066698"
+    }
+   }
   },
   {
    "name": "Henan Xinyu Guangke",
@@ -39413,7 +39707,21 @@
     "date": "2026"
    },
    "listing_check": "LSE:OXIG",
-   "corrections": "Company page confirms IBD for high-power lasers (equipment). Page content not opened by me; confirmation rests on the supplied page description."
+   "corrections": "Company page confirms IBD for high-power lasers (equipment). Page content not opened by me; confirmation rests on the supplied page description.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q281",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Oxford Instruments Plasma Technology sells Ionfab ion beam deposition tools for laser facet coating, with customer orders from Ferdinand-Braun and nanoplus. The claim correctly calls these equipment, not coating services. The LSE:OXIG listing is correct.",
+    "source": {
+     "says": "Ionfab IBD deposition applications include laser facet coating (HR/AR); Ionfab300 Plus ordered for laser bar facet coating",
+     "class": "verified",
+     "source_type": "company_site",
+     "date": "2026",
+     "url": "https://plasma.oxinst.com/technology/ion-beam-deposition"
+    }
+   }
   },
   {
    "name": "Innolume GmbH",
@@ -41012,7 +41320,21 @@
    "corrections": "ICP-MS and GC-MS are Agilent core products. The cited link is a directory, so the evidence class should be re-checked against a specific 10-K.",
    "class_corrections": [
     "Cited EDGAR directory URL is not a document; keep verified only after quoting the 10-K"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q279",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Agilent sells the 7900/8900 ICP-MS and GC/GC-MS systems used for ppb impurity certification. This rests on my own knowledge.",
+    "source": {
+     "says": "Agilent 7900/8900 ICP-MS, GC and GC-MS product lines",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Thermo Fisher Scientific",
@@ -41667,7 +41989,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q298",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Linton Crystal Technologies is known as a maker of VGF/VB crystal growth furnaces, which is the whole furnace system and not specifically the pressure vessel and multi-zone controls part. I did not verify this and the claim itself says it is unchecked.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Linton Crystal Technologies (Rochester, NY) supplies crystal growth furnaces including VGF; no primary source read."
+    }
+   }
   },
   {
    "name": "Cyberstar",
@@ -41890,7 +42224,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q296",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Dongfang Tanso (832175, Beijing Stock Exchange, Pingdingshan) is a listed specialty graphite maker raising funds for high-end special graphite, but I found no evidence of high-purity isostatic graphite hot zones or heaters for 1,800-2,000 C CVD.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.hpcarbonmachine.com/news/congratulations-to-hwapeng-partner-oriental-carbon-on-its-listing-on-the-beijing-stock-exchange-on-june-30/",
+     "date": "unknown",
+     "says": "Oriental Carbon (832175) listed on the BSE on 30 June; IPO funds go to an 18,000 t/yr high-end special graphite carbon materials project in Pingdingshan."
+    }
+   }
   },
   {
    "name": "Graphite India Limited",
@@ -41953,7 +42301,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q304",
+    "verdict": "partly",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "The claim lumps three companies and calls them all private. Calcarb is a carbon-fiber-felt insulation maker owned by Morgan Advanced Materials, which is LSE-listed, and Americarb and Bay Carbon are graphite suppliers. Whether they supply hot zones for pBN CVD was not verified.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Calcarb (UK) makes rigid and soft carbon-fiber insulation and is part of Morgan Advanced Materials; Americarb and Bay Carbon supply graphite materials and parts."
+    }
+   }
   },
   {
    "name": "Toyo Tanso Co., Ltd.",
@@ -42246,7 +42606,21 @@
     "date": "2024"
    },
    "listing_check": "BSE:832175 (ticker unchecked)",
-   "corrections": "Ticker and listing not confirmed. The 10,000 t/yr line is a claim from a Chinese industry site and is not verified."
+   "corrections": "Ticker and listing not confirmed. The 10,000 t/yr line is a claim from a Chinese industry site and is not verified.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q287",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Dongfang Tanso makes isostatic special graphite and has a 30,000 t/yr project under construction, so the 10,000 t/yr claim is unconfirmed. I found no evidence of hot-zone heaters or felt for InP/GaAs growth furnaces, and its sales are mostly to lithium-battery and PV customers. Listing BJSE:832175 is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202306301591918614_1.pdf",
+     "date": "2023-2025",
+     "says": "Isostatic special graphite is a main product; a 30,000 t/yr high-end graphite project is under construction; downstream is mainly lithium and PV."
+    }
+   }
   },
   {
    "name": "Morgan Advanced Materials plc",
@@ -43424,7 +43798,21 @@
     "source_type": "web_snippet"
    },
    "listing_check": "TSE:6890 (unchecked)",
-   "corrections": "The evidence is the engine's own known list, which is not a source. MOCVD relevance is unknown."
+   "corrections": "The evidence is the engine's own known list, which is not a source. MOCVD relevance is unknown.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q282",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Ferrotec has a quartz and ceramics parts business for semiconductor equipment. My search found nothing confirming MOCVD showerheads or liners for InP/GaAs reactors, and the record itself says MOCVD share is unknown.",
+    "source": {
+     "says": "Search found no Ferrotec MOCVD showerhead evidence; Ferrotec quartz/ceramic parts for semiconductor equipment is from own knowledge",
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "date": "2026",
+     "url": ""
+    }
+   }
   },
   {
    "name": "Heraeus Covantics / Heraeus Quarzglas",
@@ -44131,7 +44519,21 @@
    "corrections": "SEC search found only competitor mentions unrelated to pBN. Knowledge only.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q286",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Shin-Etsu holds patents for PBN crucibles for MBE and its MicroSi unit markets PBN crucibles. TSE:4063 is correct.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "patent",
+     "url": "https://patents.google.com/patent/US5952063",
+     "date": "1999",
+     "says": "Shin-Etsu patent: crucible of pyrolytic boron nitride for molecular beam epitaxy; MicroSi sells PBN crucibles (search snippet)."
+    }
+   }
   },
   {
    "name": "Momentive Technologies (Boralectric PBN)",
@@ -46613,7 +47015,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q295",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "PicoJool launched 200G VCSELs in June 2026, fabbed by WIN Semiconductors, with sampling in Q3 2026 and volume ramp in early 2027. The sources are the company release and trade press, and no independent test results exist.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "news",
+     "url": "https://compoundsemiconductor.net/article/124475/PicoJool_introduces_200G_VCSELs_and_µVCSELs",
+     "date": "2026-06",
+     "says": "PicoJool introduces 200G VCSELs made at WIN; sampling Q3 2026, high-volume ramp early 2027."
+    }
+   }
   },
   {
    "name": "Vertilite (Changzhou)",
@@ -50031,6 +50447,99 @@
    },
    "listing_check": "NASDAQ/NYSE:EMKR/COHR",
    "corrections": "They are buyers of the gases, not makers. Drop them from the maker list, and verify whether Emcore is still listed given its 2025 asset sales."
+  },
+  {
+   "name": "Montage Technology (澜起科技)",
+   "status": "public",
+   "ticker": "688008 (STAR Market; HKEX listing status unverified)",
+   "exchange": "SSE STAR",
+   "country": "China",
+   "makes": "Named as a competitor in Marvell's 10-K; optical DSP/retimer product status not confirmed by sources read. Known for memory interface chips; my knowledge only.",
+   "position": "Unconfirmed entrant",
+   "confidence": "low",
+   "new_to_engine": true,
+   "mentions_ai": "unknown",
+   "market_cap_usd": null,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+     "says": "Marvell's competitor list names Montage Technology (alongside MACOM, MediaTek, Nvidia, Rambus, Ranovus, Lightmatter).",
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "date": "2026-03-11",
+     "class_before": "verified"
+    }
+   ],
+   "node_id": "optical-dsps",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "product_check": "unverified",
+   "listing_check": "SSE STAR:688008 (HKEX status unverified)",
+   "corrections": "The Marvell 10-K only lists Montage in a competitor-name list (quote re-read: 'MACOM..., MediaTek, Microchip, Montage Technology, Nvidia, NXP...'). That list covers all Marvell products, so it does not show an optical DSP. Class verified applies only to the fact that Marvell names Montage, not to the product. Spot check 2026-12-11: I found no evidence Montage sells PAM4 optical DSPs at 800G or 1.6T. It is known for memory interface chips, and the search returned only Marvell, Broadcom, Credo and Qualcomm. The source behind the claim is a competitor list, which does not show that Montage makes this part. STAR 688008 is correct.",
+   "class_corrections": [
+    "Evidence says verified for a product claim; should be: verified only that Marvell names Montage as a competitor; product itself hypothesis."
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q293",
+    "verdict": "wrong",
+    "problem": "aspiration_or_rnd",
+    "reason": "I found no evidence Montage sells PAM4 optical DSPs at 800G or 1.6T. It is known for memory interface chips, and the search returned only Marvell, Broadcom, Credo and Qualcomm. The source behind the claim is a competitor list, which does not show that Montage makes this part. STAR 688008 is correct.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.marvell.com/solutions/data-center/optical-dsp.html",
+     "date": "2026",
+     "says": "Search for Montage optical DSP returned no Montage product; only Marvell, Broadcom, Credo and Qualcomm parts."
+    }
+   }
+  },
+  {
+   "name": "Nichia Corporation",
+   "status": "private",
+   "country": "Japan",
+   "makes": "Gallium refining and recycling, mostly captive for LED/laser epi and TMGa (task seed, unverified)",
+   "position": "Captive or niche",
+   "capacity": "unknown",
+   "market_cap_usd": null,
+   "sec_filer": false,
+   "mentions_ai": "unknown",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm",
+     "source_type": "sec_filing",
+     "date": "2026-07-24",
+     "says": "Japan is named among refined-gallium producer countries; attribution to Nichia comes from the task seed list"
+    },
+    {
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+     "says": "unverified; from map record",
+     "class": "hypothesis",
+     "date": "2026",
+     "source_type": "government"
+    }
+   ],
+   "confidence": "low",
+   "verdict": "drop",
+   "node_id": "high-purity-gallium",
+   "found_by": [
+    "research"
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q302",
+    "verdict": "wrong",
+    "problem": "buyer_not_maker",
+    "reason": "Nichia is an LED, laser and phosphor maker that buys high-purity gallium. I know of no public evidence that it refines 6N-7N gallium for sale, and the claim is marked as an unverified task seed.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Nichia is a user of gallium for LED and laser epitaxy; the gallium refiners are firms such as Dowa, Rasa, Recylex and Chinese producers."
+    }
+   },
+   "corrections": "Spot check 2026-12-11: Nichia is an LED, laser and phosphor maker that buys high-purity gallium. I know of no public evidence that it refines 6N-7N gallium for sale, and the claim is marked as an unverified task seed."
   }
  ],
  "customer_investments": [
