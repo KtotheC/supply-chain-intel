@@ -183,7 +183,12 @@ def _cells(line):
 _REV_HEAD = re.compile(r"^\s*(?:outcome|target|multiple\s+of\s+today)\b", re.I)
 _REV_ROW = re.compile(r"^\s*\d+(?:\.\d+)?\s*[x×]\s*$")
 
+# a table cell "$1.03B (0.3x)": a value with its multiple of today's market cap in brackets
+_CELL_MULT = re.compile(r"((?:US\$|\$|€|£|¥)\s?\d[\d,.]*\s?(?:[KMB]|bn|mn)?\s*)\(\s*~?\d+(?:\.\d+)?\s*[x×]\s*\)")
+
 def _redact_tables(s):
+    if "|" in s and _CELL_MULT.search(s):
+        s = "\n".join(_CELL_MULT.sub(lambda m: m.group(1) + "(" + WITHHELD + ")", l) if l.lstrip().startswith("|") else l for l in s.split("\n"))
     if "|" not in s or not (MKT_COL.search(s) or re.search(r"\|\s*(?:outcome|target)\s*\|", s, re.I)): return s
     lines = s.split("\n")
     i, changed = 0, False
@@ -311,7 +316,7 @@ MKT_SENT = re.compile(MKT_SENT.pattern + "|" + "|".join([
     _MONEY0 + r"\d[\d,.]*\s+(?:price\s+)?target\b|\d+(?:\.\d+)?p\s+(?:price\s+)?target\b",
     # a quoted price, a quote aggregator
     _MONEY0 + r"\d[\d,.]*\s+(?:share\s+)?price\b|\d+(?:\.\d+)?p\s+price\b", r"\baggregator",
-    r"\balready\s+prices?\s+in\b", r"\bvalues?\s+the\s+(?:whole\s+)?company\b",
+    r"\balready\s+prices?\s+in\b", r"\bat\s+(?:today'?s|the\s+current|current)\s+(?:share\s+|stock\s+)?price\b", r"\bvalues?\s+the\s+(?:whole\s+)?company\b",
     r"\btoday'?s\s+" + _MONEY0 + r"\d", r"\bthe\s+current\s+" + _MONEY0 + r"\d[\d.,]*\s?(?:B|bn|billion|M|mn|million)\b",
     r"market\s+caps?\s+(?:is\s+|was\s+)?unknown\b[^.;]{0,40}?(?:above|below|under|over|about|around|near|~|\$)",
     r"(?:above|below|under|over)\s+(?:US\$|\$)\d[\d.]*\s?(?:B|bn|billion)\b[^.;]{0,40}\bscope\b",
@@ -327,11 +332,15 @@ _TICK_CAP = re.compile(r"(\((?:[A-Z]{2,6}:\s?[A-Z0-9.]{1,10}|\d{4,6}(?:\.[A-Z]{2
                        r"(~?(?:" + _CUR3 + r"|US\$|NT\$|HK\$|[$€£¥])\s?~?\d[\d,.]*\s?(?:bn|mn|[kKmMbB])?|~?\d[\d,.]*\s?(?:bn|mn|[kKmMbB])\b)"
                        r"(?=[^()]{0,30}\))")
 
+# "{'field': 'enterprise_value_usd', 'was': '~$14.0B', ...}": a correction to a market-value field, printed in a report
+_MKT_DICT = re.compile(r"\{'field':\s*'[^']*(?:market_cap|enterprise_value|share_price|stock_price|price_target|exit_pe|valuation|market\s+multiple)[^']*'.*?\}")
+
 def redact_text(s):
     """s with the figures of every sentence about market values (or in a market-value table column) replaced by
     [withheld], and money figures next to a share price; s itself when nothing matches."""
     if not isinstance(s, str): return s
     s = _TICK_CAP.sub(lambda m: m.group(1) + WITHHELD, _redact_tables(s))
+    if "{'field'" in s: s = _MKT_DICT.sub(lambda m: _redact_all(m.group(0)), s)
     if not re.search(r"\d", s): return s
     cuts = [0] + [m.end() for m in SENTENCE.finditer(s)] + [len(s)]
     out, carry, changed = [], False, False
