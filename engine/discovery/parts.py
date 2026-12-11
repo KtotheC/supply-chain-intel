@@ -152,6 +152,16 @@ def part_search(phrases, years, top, fallback=()):
     key = lambda a: (-a["hits"], a["name"], a["cik"])
     return sorted(agg.values(), key=key)[:top], sorted(buyers.values(), key=key)[:top], used
 
+QUOTE_MAX = 600
+
+def trim_quote(q, phrase=None, n=QUOTE_MAX):
+    """Cap a filing quote at n characters, centred on the search phrase when it is there.
+    Inline-XBRL documents with no sentence breaks otherwise yield quotes of a megabyte or more."""
+    if not isinstance(q, str) or len(q) <= n: return q
+    i = q.lower().find((phrase or "").strip('"').lower()) if phrase else -1
+    start = 0 if i < 0 else max(0, min(i - n // 2, len(q) - n))
+    return ("..." if start else "") + q[start:start + n].strip() + "..."
+
 def best_quote(a):
     b = a.get("best")
     if not b: return None
@@ -159,7 +169,7 @@ def best_quote(a):
         qs = ps.quotes(b["url"], b["phrase"].strip('"'), 1)
     except Exception:
         return None
-    return qs[0] if qs else None
+    return trim_quote(qs[0], b.get("phrase")) if qs else None
 
 # ---------------------------------------------------------------- build
 def research_suppliers(chain, nid, by_t=None):
@@ -593,9 +603,19 @@ def redact_emails(x):
     if isinstance(x, dict): return {k: redact_emails(v) for k, v in x.items()}
     return x
 
+def trim_quotes(d):
+    """Apply trim_quote to every supplier, rejected and buyer row of a dataset (in place)."""
+    for p in d.get("parts") or []:
+        for key in ("suppliers", "rejected", "buyers"):
+            for r in p.get(key) or []:
+                if isinstance(r, dict) and isinstance(r.get("quote"), str): r["quote"] = trim_quote(r["quote"], r.get("phrase"))
+    for c in d.get("companies") or []:
+        if isinstance(c, dict) and isinstance(c.get("quote"), str): c["quote"] = trim_quote(c["quote"])
+    return d
+
 def write(d, apply=True):
     if apply: d = with_triage(d)
-    d = redact_emails(d)
+    d = redact_emails(trim_quotes(d))
     p = parts_path(d["sector"], d["chain"])
     with open(p, "w") as f: json.dump(d, f, indent=1, ensure_ascii=False, sort_keys=False); f.write("\n")
     r = report_path(d["chain"])
