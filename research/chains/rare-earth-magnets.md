@@ -1469,7 +1469,7 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 | Neo Performance Materials Inc. | Estonia (Narva) and Canada | TSX:NEO | unknown | keep_flagged |  |  |
 | MP Materials Corp. | USA | NYSE:MP | unknown | keep |  | supply_agreement US Department of War 2025-07; supply_agreement General Motors |
 | USA Rare Earth, Inc. | USA | Nasdaq:USAR | unknown | keep |  | award US Department of Commerce 2026-06-03 |
-| Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded) | South Korea operations, US holding | Nasdaq:EMAT | unknown | keep_flagged | Small cap; 10-K states non-affiliate public float about [withheld] at 30 Sep 202 |  |
+| Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded) | South Korea operations, US holding | Nasdaq:EMAT | unknown | keep_flagged | Small cap; 10-K states non-affiliate public float about $7.05M at 30 Sep 2025 (n |  |
 | Vulcan Elements | USA | private | unknown | not_checked |  |  |
 | Noveon Magnetics | USA | private | unknown | not_checked |  |  |
 | Star Group Industrial | South Korea | unknown | unknown | not_checked |  |  |
@@ -1486,7 +1486,7 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 | Company | Country | Listing | Market cap | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Arnold Magnetic Technologies (RECOMA SmCo) | United States (also Switzerland, Thailand, China JV) | NYSE:CODI | unknown | keep | Leading Western SmCo supplier to aerospace and defense. |  |
-| Vacuumschmelze (VAC), owned by Ara Partners, being acquired by Energy Fuels | Germany (plants also Finland, Slovakia, US, China) | NYSE American / TSX:UUUU (buyer) | unknown | not_checked | Largest European magnet maker; major non-Chinese SmCo source. | other Ara Partners 2026-06 about [withheld] ([withheld] cash plus [withheld] Energy Fuels shares at [withheld]); earn-out up to [withheld] preferred if share price be |
+| Vacuumschmelze (VAC), owned by Ara Partners, being acquired by Energy Fuels | Germany (plants also Finland, Slovakia, US, China) | NYSE American / TSX:UUUU (buyer) | unknown | not_checked | Largest European magnet maker; major non-Chinese SmCo source. | other Ara Partners 2026-06 about [withheld] ([withheld] cash plus [withheld] Energy Fuels shares at [withheld]); earn-out up to [withheld] preferred if share pr |
 | Electron Energy Corporation (EEC) | United States | private | unknown | not_checked | One of few US-origin SmCo producers; part of Western defense supply. |  |
 | Shin-Etsu Chemical | Japan | TSE:4063 | unknown | keep_flagged | Large Japanese magnet maker with its own separated rare earths; SmCo is a small  |  |
 | TDK Corporation | Japan | TSE:6762 | unknown | keep_flagged | Large diversified; SmCo minor. |  |

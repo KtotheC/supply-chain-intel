@@ -11,6 +11,7 @@ import json, sys, datetime, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from engine import config
 from engine.ingestion.sec.http import fetch
+from engine.ingestion.market_data import licensing as LIC
 
 START = (datetime.date.today() - datetime.timedelta(days=900)).isoformat()
 END = datetime.date.today().isoformat()
@@ -109,14 +110,14 @@ def main(sector, edges_f, out_f):
         p["anchors"] = anchors_named
         p["metrics"] = metrics(p)
         out.append(p)
-    json.dump(dict(generated=END, window=[START, END], companies=out), open(out_f, "w"), indent=1)
+    LIC.write_split(out_f, dict(generated=END, window=[START, END], companies=out), indent=1)
     print(f"kept {len(out)} operating companies with tickers", file=sys.stderr)
 
 def refresh(out_f, quotes_provider="csv"):
     """Re-read each discovered company's SEC profile (cached) and attach market metrics."""
     from engine.ingestion import market_data
     from engine.valuation.metrics import metrics
-    D = json.load(open(out_f))
+    D = LIC.read_json(out_f)
     with ThreadPoolExecutor(4) as ex:
         profs = list(ex.map(lambda c: profile(c["cik"]), D["companies"]))
     q = market_data.get(quotes_provider).quotes([t for p in profs for t in p.get("tickers", [])])
@@ -128,7 +129,7 @@ def refresh(out_f, quotes_provider="csv"):
     for c, p in zip(D["companies"], profs):
         c.update(p)
         c["metrics"] = metrics(c, next((q[t.upper()] for t in c.get("tickers", []) if t.upper() in q), None))
-    json.dump(D, open(out_f, "w"), indent=1)
+    LIC.write_split(out_f, D, indent=1)
     m = [c["metrics"] for c in D["companies"]]
     print(f"{len(m)} profiles: float {sum(x['public_float'] is not None for x in m)}, shares {sum(x['shares'] is not None for x in m)}, "
           f"cash {sum(x['cash'] is not None for x in m)}, debt {sum(x['debt'] is not None for x in m)}, price {sum(x['price'] is not None for x in m)}", file=sys.stderr)

@@ -1547,7 +1547,7 @@
      "evidence": [
       {
        "url": "https://stock3.com/news/pva-tepla-reitet-auf-der-ki-welle-auftragseingang-164-17061611",
-       "says": "PVA TePla orders 9M 2026 [withheld], book-to-bill 1.50; 2026 revenue guidance [withheld]; no market cap found",
+       "says": "PVA TePla orders 9M 2026 EUR273.4M, book-to-bill 1.50; 2026 revenue guidance EUR255-275M; no market cap found",
        "class": "hypothesis",
        "source_type": "news",
        "date": "2026"
@@ -5519,7 +5519,7 @@
      "product": "unverified",
      "listing": "NYSE:TROX (not contradicted)",
      "market_cap_usd": null,
-     "market_cap_source": "Only non-affiliate float (about [withheld] at 2025-06-30) found; float is not market cap, not used",
+     "market_cap_source": "Only non-affiliate float (about $613M at 2025-06-30) found; float is not market cap, not used",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm",
       "says": "Zircon is used in refractories, as molding sand in foundries; foundry applications use zircon for high-quality castings where accurate sizing is crucial (aerospace etc.). The phrase 'investment casting' does not appear. Tronox sells zircon as a mineral sands co-product.",

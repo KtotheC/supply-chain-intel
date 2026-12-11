@@ -208,9 +208,9 @@
    "none; note the first hisAnnouncement queries with stock=300346 alone returned 0 rows, orgId 9900022326 (from topSearch) was needed; page-2 pagination repeated page 1"
   ],
   "what_changed": [
-   "Revenue conflict resolved: CNY 2,585.46m total (verified); 2,459.82m is main-business revenue (ex CNY 125.64m other business). Net profit [withheld] verified; 653-[withheld] pre-announcement not in the report, drop",
+   "Revenue conflict resolved: CNY 2,585.46m total (verified); 2,459.82m is main-business revenue (ex CNY 125.64m other business). Net profit CNY 319.76m verified; 653-733m pre-announcement not in the report, drop",
    "Share count 691,156,903 verified; the +20% was a 2-for-10 bonus conversion, not a placement; dilution risk low confirmed; buyback is CNY 20-35m (0.05-0.08%), immaterial",
-   "Cash CNY 563m + CNY 1.44bn wealth products vs borrowings CNY 77m (2026-09-30): net cash about [withheld]; added cash_usd and debt_usd",
+   "Cash CNY 563m + CNY 1.44bn wealth products vs borrowings CNY 77m (2026-09-30): net cash about CNY 1.9bn; added cash_usd and debt_usd",
    "TMIn revenue NOT disclosed and MO is not split from ALD/CVD precursors; precursor line CNY 713.8m (27.6%, +23.5%, GM 50.9%); H1 2026 CNY 403.5m (+18%, GM 60%)",
    "Customers: top-5 = 31.75%, largest 12.02%, all unnamed; no InP/optical customer identifiable",
    "[withheld] 2026: revenue [withheld], profit [withheld] ([withheld]); trailing P/E recalculated to about [withheld] (hypothesis cap); incremental TMIn revenue cut to [withheld] (inconsistent TAM removed)",

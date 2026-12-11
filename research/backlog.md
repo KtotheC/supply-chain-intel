@@ -224,7 +224,7 @@ Parts: Deposition precursors and sputter targets [ai-chips, filing]
 - Public float 1.7B as of 2025-06-27 (SEC cover page, not market cap); backlog / float n/a
 - Market cap: not available (no quote)
 - Flags: cancellable, growth_basis_mismatch, jump_suspect, stale_float
-- Backlog covers only 0.05x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Growth above 200% is more likely a data error or a deal than organic demand.
 - The growth the extractor stated does not match the headline backlog's own year-on-year change, or the headline backlog fell while the trend says growing.
 - Backlog grew 456% over the year.
@@ -242,7 +242,7 @@ Parts: Coolant distribution units [cooling, filing]; Rear-door heat exchangers [
 - Public float 15.1B as of 2025-12-31 (SEC cover page, not market cap); backlog / float 0.38x
 - Market cap: not available (no quote)
 - Flags: customer_concentration, dilution, jump_suspect
-- Backlog covers only 0.10x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Growth above 200% is more likely a data error or a deal than organic demand.
 - Backlog grew 451% over the year.
 - Shares outstanding rose 10% in a year (dilution).
@@ -331,7 +331,7 @@ Parts: Medium-voltage switchgear, switchboards, e-houses and power control rooms
 - Public float 11.7B as of 2025-12-31 (SEC cover page, not market cap); backlog / float 0.22x
 - Market cap: not available (no quote)
 - Flags: acquisition_driven, cancellable, growth_other_measure, jump_suspect
-- Backlog covers only 0.49x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Growth above 200% is more likely a data error or a deal than organic demand.
 - The headline backlog has no figure from a year earlier, so the growth shown is measured on another figure or period; check it before relying on it.
 - Part of the growth may come from an acquisition.
@@ -381,7 +381,7 @@ Parts: Hybrid-bond surface prep: CMP planarization, plasma activation, wafer met
 - Public float 132.0M as of 2026-03-31 (SEC cover page, not market cap); backlog / float 0.31x
 - Market cap: not available (no quote)
 - Flags: customer_concentration, dilution
-- Backlog covers only 0.48x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Backlog grew 107% over the year.
 - Shares outstanding rose 22% in a year (dilution).
 - A few customers make up much of the business.
@@ -536,7 +536,7 @@ Parts: Strain-gage load cells for charge/melt weighing [gas-turbines, filing]
 - Public float 346.8M as of 2025-06-28 (SEC cover page, not market cap); backlog / float n/a
 - Market cap: not available (no quote)
 - Flags: cancellable, stale_float
-- Backlog covers only 0.45x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Backlog grew 40% over the year.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
 - Orders may be rescheduled or cancelled.
@@ -552,7 +552,7 @@ Parts: High-voltage transformer bushings [electrical-distribution, filing]
 - Public float 2.7B as of 2025-12-31 (SEC cover page, not market cap); backlog / float 0.16x
 - Market cap: not available (no quote)
 - Flags: cancellable, growth_basis_mismatch
-- Backlog covers only 0.46x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - The growth the extractor stated does not match the headline backlog's own year-on-year change, or the headline backlog fell while the trend says growing.
 - Backlog grew 39% over the year.
 - Orders may be rescheduled or cancelled.
@@ -638,7 +638,7 @@ Parts: Deposition precursors and sputter targets [ai-chips, filing]; ITO target 
 - Public float 16.2M as of 2025-06-30 (SEC cover page, not market cap); backlog / float n/a
 - Market cap: not available (no quote)
 - Flags: customer_concentration, stale_float
-- Backlog covers only 0.23x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Backlog grew 33% over the year.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
 - A few customers make up much of the business.
@@ -754,7 +754,7 @@ Parts: Induction and resistance heating systems for billets and dies [aero-engin
 - Public float 85.4M as of 2025-06-30 (SEC cover page, not market cap); backlog / float n/a
 - Market cap: not available (no quote)
 - Flags: cancellable, stale_float
-- Backlog covers only 0.44x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Backlog grew 21% over the year.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
 - Orders may be rescheduled or cancelled.
@@ -821,7 +821,7 @@ Parts: UHV impulse/dielectric test and impregnation-curing equipment [electrical
 - Market cap: not available (no quote)
 - Flags: acquisition_driven, stale, stale_float
 - Backlog grew 14% over the year, below the 15% bar.
-- Backlog covers only 0.33x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Part of the growth may come from an acquisition.
 - The backlog date is more than nine months old.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
@@ -870,7 +870,7 @@ Parts: Main shaft bearings [aero-engines, company]
 - Market cap: not available (no quote)
 - Flags: stale, stale_float
 - Backlog grew 10% over the year, below the 15% bar.
-- Backlog covers only 0.46x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - The backlog date is more than nine months old.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
 
@@ -886,7 +886,7 @@ Parts: Precision servo motors, drives, linear stages and motion controllers [ai-
 - Market cap: not available (no quote)
 - Flags: acquisition_driven, cancellable, stale, stale_float
 - Backlog grew 8% over the year, below the 15% bar.
-- Backlog covers only 0.44x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - Part of the growth may come from an acquisition.
 - The backlog date is more than nine months old.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
@@ -935,7 +935,7 @@ Parts: Precision ceramic and quartz parts and electrostatic chucks [ai-chips, fi
 - Market cap: not available (no quote)
 - Flags: acquisition_driven, cancellable, customer_concentration, growth_other_measure, stale_float
 - Backlog grew 7% over the year, below the 15% bar.
-- Backlog covers only 0.35x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - The headline backlog has no figure from a year earlier, so the growth shown is measured on another figure or period; check it before relying on it.
 - Part of the growth may come from an acquisition.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
@@ -1023,7 +1023,7 @@ Parts: Data center chillers [cooling, company]
 - Market cap: not available (no quote)
 - Flags: cancellable, stale_float
 - No like-for-like growth figure exists.
-- Backlog covers only 0.37x of trailing revenue, below 0.5x.
+- Backlog covers only [withheld] of trailing revenue, below [withheld].
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
 - Orders may be rescheduled or cancelled.
 

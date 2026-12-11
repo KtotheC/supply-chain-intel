@@ -93,7 +93,7 @@ def save_state(sector, st, today):
     licensing.write_text(licensing.private_twin(pub), json.dumps(dict(sector=sector, updated=today, datasets={k: v for k, v in st["datasets"].items() if k in lic}), indent=1))
 
 def companies(sector, want=None):
-    with open(os.path.join(config.data_dir(sector), "discovered.json")) as fh: D_ = json.load(fh)["companies"]
+    D_ = licensing.read_json(os.path.join(config.data_dir(sector), "discovered.json"))["companies"]
     return [(c["cik"], c["tickers"][0]) for c in D_ if c.get("tickers") and (not want or c["tickers"][0].upper() in want)]
 
 def get_submissions(cos, fetch):

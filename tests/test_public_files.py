@@ -48,6 +48,28 @@ class Scrub(unittest.TestCase):
         self.assertIsNone(p["pe_needed_3x"]); self.assertIsNone(p["revenue_needed_3x_usd"]); self.assertIsNone(p["rev3_basis"])
         self.assertEqual(q["market_cap_usd"], 5e8)                                     # the input is not changed
 
+    def test_market_numbers_from_a_price(self):
+        web = dict(name="X", mcap=2.5e9, ev=1.9e9, pe=11.0, market_source="https://stockanalysis.com/x", ev_list=[1])
+        p = L.scrub(web)
+        self.assertIsNone(p["mcap"]); self.assertIsNone(p["ev"]); self.assertIsNone(p["pe"])
+        # a check of a market-cap claim: its whole note is about market values
+        chk = L.scrub({"checks": [{"item": "Market cap: X as of 2026-11-11", "note": "The arithmetic is right. 118.30bn / 31.50 = 3.756bn."},
+                                  {"item": "Claim 1: a supply agreement", "note": "Orders of $120M in 2026."}]})
+        self.assertNotIn("118.30", json.dumps(chk)); self.assertIn("$120M", json.dumps(chk))
+        typed = dict(name="X", market_cap=2e9, enterprise_value=1.9e9, market_source="csv:research/market_data/quotes.csv (user-supplied)")
+        self.assertEqual(L.scrub(typed), typed)                                        # a quote the user typed stays public
+        scenario = dict(pe=15, equity_value_usd=1.0e9, per_share_usd=9.2)               # an exit multiple, not a market record
+        self.assertEqual(L.scrub(scenario), scenario)
+        vc = dict(market_cap=dict(value_usd=4.06e9, value_local=4.06e9, currency="USD", source=dict(url="https://finance.yahoo.com/q"),
+                                  method="close of 41.17 x 98.5M shares"))
+        m = L.scrub(vc)["market_cap"]
+        self.assertIsNone(m["value_usd"]); self.assertIsNone(m["value_local"]); self.assertEqual(m["currency"], "USD")
+        self.assertNotIn("41.17", m["method"])
+        src = dict(market_cap_source="Edison Investment Research gave EUR 615M in May 2026")
+        self.assertNotIn("615", L.scrub(src)["market_cap_source"])
+        fp = dict(fully_priced=[dict(name="Aehr", why="$1.35B (2026-11-18) against $33.0M of quarterly revenue")])
+        self.assertNotIn("1.35", json.dumps(L.scrub(fp)))
+
     def test_candidate_record_market_block(self):
         r = dict(market=dict(market_cap_usd=dict(value=3.25e9, source="https://www.kapitalmarktexperten.de/aktie/x/", basis="104.20M shares x EUR27.15", **{"class": "hypothesis"}),
                              enterprise_value_usd=dict(value=3.3e9, basis="market cap less net cash"), cash_usd=1e9),
@@ -60,7 +82,28 @@ class Scrub(unittest.TestCase):
     def test_free_text(self):
         cases = {
             "AXT has a market cap of about $1.4B (2026-12-01).": "AXT has a market cap of about [withheld] (2026-12-01).",
-            "Market cap: 104.20M shares x EUR27.15 x 1.15 = $3.25B (hypothesis).": "Market cap: 112.85M shares x [withheld] x 1.15 = [withheld] (hypothesis).",
+            "Market cap: 104.20M shares x EUR27.15 x 1.15 = $3.25B (hypothesis).": "Market cap: [withheld] shares x [withheld] x [withheld] = [withheld] (hypothesis).",
+            # every figure of a sentence about market values goes, whatever its form
+            "Yingliu (SHA:603308) - confirmed; mkt cap ~RMB21.4bn on 2026-09-09": "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld] on 2026-09-09",
+            "Seco/Warwick market cap 180.55M PLN": "Seco/Warwick market cap [withheld]",
+            "Challenger, No. 3 merchant (estimate). Mid-cap ~$3.3B.": "Challenger, No. 3 merchant (estimate). Mid-cap ~[withheld].",
+            "About 38x forward earnings, and the stock jumped 14% on the deal.": "About [withheld] forward earnings, and the stock jumped [withheld] on the deal.",
+            "it trades near 27x run-rate sales.": "it trades near [withheld] run-rate sales.",
+            "Broker report; PE 55/44/36x for 2025-27": "Broker report; PE [withheld] for 2025-27",
+            "Share price fell about 48% from the 63.4p peak to about 31-33p": "Share price fell about [withheld] from the [withheld] peak to about [withheld]",
+            "analysts disagree (Choice Reduce Rs1,750, ICICI Buy Rs2,950)": "analysts disagree (Choice Reduce [withheld] ICICI Buy [withheld])",
+            # a price per share worked out from a market cap, a ticker followed by its cap, pence prices, a dated amount alone
+            "The cover lists 149,393,016 shares, so $3.3B would mean about $22.09 a share.": "The cover lists [withheld] shares, so [withheld] would mean about [withheld] a share.",
+            "- SECO/WARWICK (WSE:SWG; PLN180.55M ~2026-11-07). Its unit has an order.": "- SECO/WARWICK (WSE:SWG; [withheld] ~2026-11-07). Its unit has an order.",
+            "Price 34.20p on 9 Nov; peak 63.4p on 6 Oct": "Price [withheld] on 9 Nov; peak [withheld] on 6 Oct",
+            "PLN 180.55M as of ~2026-11-07 (converted). Two systems on order.": "[withheld] as of ~2026-11-07 (converted). Two systems on order.",
+            "Snippets put the price at NT$1,210-1,450, below NT$1,980.": "Snippets put the price at [withheld], below [withheld].",
+            "Analyst targets are being cut (Citigroup from $260 to $205 on Dec 10).": "Analyst targets are being cut (Citigroup from [withheld] to [withheld] on Dec 10).",
+            "今日收盘价为31.52元，上涨0.41%": "今日收盘价为[withheld]，上涨[withheld]",
+            # the sentence after one that names a market cap loses its money figures
+            "Market cap not verified. The $3.3B (2026-11-06) figure has no source.": "Market cap not verified. The [withheld] (2026-11-06) figure has no source.",
+            # a market-cap column of a table, whose header sits lines away
+            "| Co | Market cap (date) |\n|---|---|\n| A | ~$3.8B (2026-11) |\n| B | unknown (2026-05) |": "| Co | Market cap (date) |\n|---|---|\n| A | ~[withheld] (2026-11) |\n| B | unknown (2026-05) |",
             "Investing.com aggregator: EUR 1.12bn at EUR 52.30": "Investing.com aggregator: [withheld] at [withheld]",
             "Listed on Xetra; a price of EUR31.06 dated 2026-10-29.": "Listed on Xetra; a price of [withheld] dated 2026-10-29.",
             "The stock fell from about $61 to about $19 after the cut.": "The stock fell from about [withheld] to about [withheld] after the cut.",
@@ -73,7 +116,18 @@ class Scrub(unittest.TestCase):
                   "Debt is $710M, about 1.0x EBITDA.",
                   "Dy oxide about $900/kg in Europe; listed producer Lynas.",
                   "Madison Air agreed to acquire ebm-papst for about $5bn.",
-                  "Q3 revenue was $73.4M and net income $20.1M. The company has a market cap of about 1.2 times sales.",
+                  "Q3 revenue was $73.4M and net income $20.1M.",
+                  "Backlog of $141.4M (+16%), 2.95x annual revenue.",
+                  "Facts (XBRL; 10-K FY24, 10-Q Q3'26) hold.", "RPO $250M as of 2026-09-30 grew.",
+                  "The dividend of $0.10 a share was paid.", "Diluted EPS was $0.42 per share in Q3.",
+                  "10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
+                  "PVA TePla orders 9M 2026 EUR273.4M, book-to-bill 1.50; no market cap found",
+                  "Infineon leads EV power modules with over 12% share; calvert plant up to 150,000 t/yr (EV and industrial motors).",
+                  "accelerate them (hundreds of eV to ~8 MeV) into 300 mm wafers",
+                  "converts at the lower of 90% of fair market value and 120% of the 2026-08-05 closing price",
+                  "company_release | https://www.fool.com/earnings/x | Woodward power generation sales rose 22%",
+                  "6,621,166 shares vest with up to $4B of Amazon purchases",
+                  "Yuanjie (688498.SS) signed a RMB1.744B order; TSE 4026 per TipRanks.",
                   "Shares rose 7.2% y/y to 53.2M.",
                   "Ultra-thin NGOES market valued at $1.1B in 2025.",
                   "A $26M valuation allowance on deferred tax assets."):

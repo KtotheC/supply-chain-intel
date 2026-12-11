@@ -124,7 +124,7 @@
   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 ; https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930"
  },
  "financing": {
-  "needs": "Bank-debt free; cash GBP 41.6M (30 Jun) and [withheld] (17 Nov 2026). Going-concern base case minimum liquidity headroom GBP 37.7M (Jul 2026); downside (-8%/-17%/-25% revenue vs base through 2027) minimum GBP 33.8M (Dec 2027). Capex planned only mid/high single-digit GBP M, so the existing cash covers it. H1 2026 reported operating cash flow after interest was GBP -6.4M (interest paid GBP 7.8M included RCF/CLN settlement). MACOM note first repayment GBP 5.0M on 28 May 2029 (33.33%) unless converted.",
+  "needs": "Bank-debt free; cash [withheld] (30 Jun) and [withheld] (17 Nov 2026). Going-concern base case minimum liquidity headroom GBP 37.7M (Jul 2026); downside (-8%/-17%/-25% revenue vs base through 2027) minimum GBP 33.8M (Dec 2027). Capex planned only mid/high single-digit GBP M, so the existing cash covers it. H1 2026 reported operating cash flow after interest was GBP -6.4M (interest paid GBP 7.8M included RCF/CLN settlement). MACOM note first repayment GBP 5.0M on 28 May 2029 (33.33%) unless converted.",
   "instruments": [
    "[withheld] 5-year zero-coupon secured CLN to MACOM (carrying [withheld]; conversion [withheld] -> [withheld] shares)",
    "MACOM warrants [withheld] at [withheld], exercisable only on early redemption without conversion (27 Apr 2026 RNS)",
@@ -133,7 +133,7 @@
   ],
   "dilution_risk": "medium",
   "class": "verified",
-  "basis": "Verified instruments above. Calculated potential: 1,333.1M + [withheld] (note conversion) + 153.9M (existing noteholder warrants, if all outstanding and exercised) = 1,562.8M, +17.2%; the MACOM warrants are an alternative to conversion, not additive. Exercise prices unknown for the 153.9M. No equity raise needed on current plans."
+  "basis": "Verified instruments above. Calculated potential: 1,333.1M + 75.8M (note conversion) + 153.9M (existing noteholder warrants, if all outstanding and exercised) = 1,562.8M, +17.2%; the MACOM warrants are an alternative to conversion, not additive. Exercise prices unknown for the 153.9M. No equity raise needed on current plans."
  },
  "scenarios": {
   "bear": {
@@ -150,7 +150,7 @@
    "net_income_2030_usd": 34500000,
    "shares_2030": 1500000000,
    "class": "hypothesis",
-   "assumptions": "Revenue GBP 260M: FY2026 above GBP 136M (management projection of more than 40% growth), then about 17% a year as InP/SiPh demand from MACOM and Tower grows. Net margin 10% (GBP 26M) with operating leverage. Shares 1.38B including note conversion and employee shares. Management has not published 2030 targets. Shares revised to 1.50B (was 1.38B): 1,333M voting shares + [withheld] note conversion + part of 153.9M existing-noteholder warrants. Bull 1.56B = full dilution (1,562.8M). Bear 1.40B (note conversion only; warrants out of the money). Net income unchanged, so EPS falls versus the prior record."
+   "assumptions": "Revenue GBP 260M: FY2026 above GBP 136M (management projection of more than 40% growth), then about 17% a year as InP/SiPh demand from MACOM and Tower grows. Net margin 10% (GBP 26M) with operating leverage. Shares 1.38B including note conversion and employee shares. Management has not published 2030 targets. Shares revised to 1.50B (was 1.38B): 1,333M voting shares + 75.8M note conversion + part of 153.9M existing-noteholder warrants. Bull 1.56B = full dilution (1,562.8M). Bear 1.40B (note conversion only; warrants out of the money). Net income unchanged, so EPS falls versus the prior record."
   },
   "bull": {
    "revenue_2030_usd": 530000000,
@@ -178,7 +178,7 @@
    "Photonics GBP 57.134M of FY2025 revenue GBP 97.300M (58.7%); H1 2026 Photonics GBP 38.535M of 64.558M; Wireless 26.023M - segment note 7, https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 (2026-09-07)",
    "No InP-vs-GaAs-vs-GaN revenue split disclosed: annual report note 4.3 splits only by segment/timing - https://www.iqep.com/media/ceqnt5tt/iqe-2025-annual-report.pdf (2026-06-03 on iqep.com results page)",
    "Shares with voting rights 1,333,127,889 at 30 Nov 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-total-voting-rights/9902462 (2026-12-01)",
-   "Cash [withheld], 2026 CLN carrying [withheld], no bank debt, leases [withheld], adjusted net cash GBP 30.2M (= cash less CLN carrying) at 30 Jun 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
+   "Cash [withheld], 2026 CLN carrying [withheld], no bank debt, leases [withheld], adjusted net cash [withheld] (= cash less CLN carrying) at 30 Jun 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
    "Cash [withheld], bank-debt free at 17 Nov 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9878181",
    "Cash capex PP&E FY2024 GBP 11.4M, FY2025 GBP 5.1M, H1 2026 GBP 1.1M; planned capex mid-single-digit GBP M 2026, high-single-digit GBP M 2027 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 and https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 note 3",
    "'Existing tooling to be converted to increase Indium Phosphide capacity in H2' - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 operational highlights",
@@ -222,7 +222,7 @@
   "InP share of Photonics undisclosed; H1 2026 Photonics growth is partly US defence funding releases, so AI-datacentre InP exposure is below the 59% headline.",
   "Very thin gross margin (adjusted 10.2% in H1 2026); equity value needs InP volumes and utilisation to lift margins; still loss-making at pre-tax level (H1 adjusted loss before tax GBP 8.2M).",
   "MACOM is shareholder (c.11.4%), two board nominees, secured noteholder with IP escrow/step-in, and customer: LTSA terms undisclosed; a customer-controlled capacity ramp.",
-  "Dilution: 153.9M existing-noteholder warrants plus [withheld] note conversion shares (up to +17%); Lombard Odier (about 15.7%) and Artisan (about 14.0%) hold large blocks and warrants (27 Apr 2026 RNS).",
+  "Dilution: 153.9M existing-noteholder warrants plus 75.8M note conversion shares (up to +17%); Lombard Odier (about 15.7%) and Artisan (about 14.0%) hold large blocks and warrants (27 Apr 2026 RNS).",
   "Share price volatility: [withheld] issue (27 Apr) vs [withheld] prior close, [withheld] on the company site now; sale process ended without a bidder for the whole group.",
   "Customer concentration: largest customer 18% of FY2025 revenue; two largest 32% of receivables.",
   "Capex only mid/high single-digit GBP M and InP expansion is tool conversion: limited capacity growth and ageing equipment (principal risk in H1 RNS).",
@@ -280,7 +280,7 @@
    {
     "field": "commitments[MACOM investment].value_usd / kind",
     "was": "verified, value_usd 60600000, labelled alongside supply commitments",
-    "should_be": "Equity [withheld] + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value $11.7M and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
+    "should_be": "Equity [withheld] + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value [withheld] and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
     "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm"
    },
    {
@@ -298,7 +298,7 @@
    {
     "field": "market.fx",
     "was": "[withheld] at 2026-06-30 applied to 27 Nov valuation and FY2025 P&L",
-    "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ($40.4M/[withheld]; $20.2M/[withheld]).",
+    "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ([withheld]/[withheld]; [withheld]/[withheld]).",
     "source": "MACOM 10-K"
    },
    {
@@ -350,7 +350,7 @@
    "Capex verified: GBP 5.1M FY25, GBP 1.1M H1 26, guide mid-single-digit 2026 and high-single-digit 2027; InP expansion by converting existing tooling in H2 2026.",
    "Guidance: >40% growth, mid-teens GBP M adjusted EBITDA verified from RNS body; 2027 base-case growth >=30%.",
    "Strategic review: verified concluded 27 Apr 2026 after bidder talks for whole group ended; no sale. Main Market move planned H1 2027.",
-   "Dilution: new find, 153.9M existing-noteholder warrants plus [withheld] note shares (up to +17%); scenario share counts raised to 1.40/1.50/1.56B.",
+   "Dilution: new find, 153.9M existing-noteholder warrants plus 75.8M note shares (up to +17%); scenario share counts raised to 1.40/1.50/1.56B.",
    "Market cap downgraded to hypothesis with an undated [withheld] website price (about [withheld]); company stated [withheld] at [withheld] Jun.",
    "MACOM LTSA terms remain undisclosed; sales to MACOM GBP 2.165M in the first 33 days; MACOM holds IP escrow/step-in and secured note."
   ],

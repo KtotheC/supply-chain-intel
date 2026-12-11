@@ -391,13 +391,18 @@ class TestMainSurvivesMissingFacts(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             cos = [dict(cik=f"000000000{i}", tickers=[t]) for i, t in enumerate(["AAA", "BBB", "CCC", "DDD", "EEE"], 1)]
             dump({"companies": cos}, os.path.join(d, "discovered.json"))
+            full, real = {}, H.licensing.write_json
+            def keep(path, obj, **kw):   # the full records, before the public copy withholds price-derived values
+                full.update(json.loads(json.dumps(obj))); return real(path, obj, **kw)
             with mock.patch.object(H.config, "data_dir", return_value=d), mock.patch.object(H.market_data, "get", return_value=Prov()), \
-                 mock.patch.object(H, "fetch", side_effect=fetch):
+                 mock.patch.object(H, "fetch", side_effect=fetch), mock.patch.object(H.licensing, "write_json", side_effect=keep):
                 H.main(["--sector", "x"])
             out = load(os.path.join(d, "valuation.json"))
         self.assertEqual(sorted(out), ["AAA", "BBB", "EEE"])            # BBB: price and liquidity only
-        self.assertEqual(out["AAA"]["now"]["market_cap"], 100e6)
-        self.assertIsNone(out["BBB"]["now"].get("market_cap"))
+        self.assertEqual(sorted(full), ["AAA", "BBB", "EEE"])
+        self.assertEqual(full["AAA"]["now"]["market_cap"], 100e6)
+        self.assertIsNone(full["BBB"]["now"].get("market_cap"))
+        self.assertIsNone(out["AAA"]["now"]["market_cap"])               # a market cap from a price is not in the public copy
 
     def test_results_kept_when_run_stops(self):
         good = Company(debt=0).f

@@ -129,7 +129,7 @@
   "evidence": {
    "verified": [],
    "calculated": [
-    "Implied shares ~112.5M = [withheld] net income / EUR0.76 EPS - https://compoundsemiconductor.net/article/123615/Aixtron_posts_robust_results_in_a_tough_market (2026-02-26)",
+    "Implied shares [withheld] = [withheld] net income / EUR0.76 EPS - https://compoundsemiconductor.net/article/123615/Aixtron_posts_robust_results_in_a_tough_market (2026-02-26)",
     "FY2025 net margin 15.3% = 85.3 / 556.6 - same source (2026-02-26)"
    ],
    "management_projections": [
@@ -416,7 +416,7 @@
     "Constraint not shown. The company itself reports falling vacuum-switch prices and price competition. There are several Chinese competitors, and the evaluation does not enumerate them. There is no shortage, lead-time or allocation evidence, and no qualification with a customer that matters. The 126/252 kV products are still in development.",
     "Market cap is stale and inconsistent. A search found a Dongwu note dated 2026-09-11 with close [withheld] and market cap [withheld] (about [withheld]), and an etnet quote of [withheld] (float cap [withheld]) apparently dated 2026-11-06, which is inferred. The evaluation's [withheld] on 2026-10-22 sits between these. The stock is volatile (about [withheld] from September to November), so there is no current (December 2026) price. One search result also showed an undated RMB 15.39. The valuation is therefore uncertain by roughly +/[withheld] or more.",
     "FX of 7.1 is assumed and unsourced; USD figures inherit that. Shares of 330.2m are consistent with 'total share capital 3.30bn' (3.30 hundred million) in the search results, but they are still a broker figure, not a filing.",
-    "Arithmetic mostly checks: 1.261bn/7.1 = 177.6m; [withheld]/7.1 = 577m; scenario USD conversions are correct; [withheld] 140m = 4.9bn. One error: the incremental block shows 2030 operating profit of $8.5m on $98.6m revenue, which is 8.6%, not the stated 7% (7% gives $6.9m). It also mixes operating profit and net margin labels.",
+    "Arithmetic mostly checks: 1.261bn/7.1 = 177.6m; [withheld]/7.1 = 577m; scenario USD conversions are correct; 35 x 140m = 4.9bn. One error: the incremental block shows 2030 operating profit of $8.5m on $98.6m revenue, which is 8.6%, not the stated 7% (7% gives $6.9m). It also mixes operating profit and net margin labels.",
     "Base-case margin of 7% net is unsupported. Implied FY2024 net margin is about 6.2% (NI 90.4m / revenue 1.464bn, back-calculated from the stated -43.23% and -13.88%). So 7% exceeds the prior-year margin, and 'recovery toward earlier years' is not shown with data. Q1-Q3 2026 margin is 5.8%. Operating cash flow is negative. Implied Q4 2025 net income is only about [withheld] ([withheld] minus [withheld]/1.2059), so the quarterly pattern is very lumpy and trailing P/E is about [withheld] depending on the base.",
     "Scenario outputs: at [withheld]/[withheld]/[withheld] exit P/E on [withheld]/140m/280m RMB net income, bear = about [withheld] ([withheld] versus [withheld]), base = [withheld] ([withheld]), bull = [withheld] ([withheld]). Base is only +20% over five years, which is below a reasonable cost of capital, so even the base case does not support an overlooked-upside thesis. The exit multiple is a hypothesis with no support. Dilution is assumed zero, though the company has negative operating cash flow and 55% debt-to-assets; this is not examined.",
     "Commitments are empty and correctly empty. Capacity expansion is unknown. The 'output above 1.53m interrupters' figure is a broker snippet. The May 2026 sell-off is unverified.",
@@ -521,7 +521,7 @@
     "value_usd": 60600000,
     "term_years": 5,
     "binding": true,
-    "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm (MACOM 10-K, filed 2026-11-12). GBP 30.0M ($40.4M) equity for about 12% plus [withheld] ($20.2M) 5-year zero-coupon convertible note (repayment expected from year 3; warrants in lieu of conversion), two board seats; closed 28 May 2026. The supply agreement's volumes and price are not disclosed."
+    "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm (MACOM 10-K, filed 2026-11-12). [withheld] ([withheld]) equity for about 12% plus [withheld] ([withheld]) 5-year zero-coupon convertible note (repayment expected from year 3; warrants in lieu of conversion), two board seats; closed 28 May 2026. The supply agreement's volumes and price are not disclosed."
    },
    {
     "counterparty": "MACOM (inventory purchases under the supply agreements)",
@@ -548,7 +548,7 @@
    "revenue_usd_2030": 216000000,
    "operating_profit_usd_2030": 33000000,
    "class": "hypothesis",
-   "basis": "Base case 2030 group revenue GBP 260M less FY2025 GBP 97.3M = GBP 162.7M incremental (USD 216M at 1.3259), assumed to come mostly from Photonics and InP for AI. At an assumed 15% incremental operating margin that is about GBP 24M (USD 33M). The assumed 2030 revenue is a reasoned hypothesis: FY2026 guidance of more than 40% growth implies above GBP 136M, and Peel Hunt (mid-2026) had [withheld]. IQE's own 2030 targets were not found."
+   "basis": "Base case 2030 group revenue GBP 260M less FY2025 GBP 97.3M = GBP 162.7M incremental (USD 216M at 1.3259), assumed to come mostly from Photonics and InP for AI. At an assumed 15% incremental operating margin that is about GBP 24M (USD 33M). The assumed 2030 revenue is a reasoned hypothesis: FY2026 guidance of more than 40% growth implies above GBP 136M, and Peel Hunt (mid-2026) had GBP 128M. IQE's own 2030 targets were not found."
   },
   "capacity_expansion": {
    "capex_usd": null,
@@ -609,16 +609,16 @@
   },
   "evidence": {
    "verified": [
-    "MACOM invested GBP 30.0M for about 12% of IQE's shares, plus a [withheld] 5-year zero-coupon convertible note, supply agreements and two board seats, closed 28 May 2026 - https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm (2026-11-12)",
+    "MACOM invested [withheld] for about 12% of IQE's shares, plus a [withheld] 5-year zero-coupon convertible note, supply agreements and two board seats, closed 28 May 2026 - https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm (2026-11-12)",
     "MACOM states it invested in IQE 'to secure access to wafer capacity and critical materials' - same MACOM 10-K (2026-11-12)",
     "MACOM purchased $10.3M of inventory from IQE between 28 May and 2 Oct 2026 - same MACOM 10-K Note 21 (2026-11-12)",
     "Tower-IQE InP epiwafer agreement: Tower minimum purchase in year one, reciprocal IQE supply commitment, minimum volumes thereafter - https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm (2026-06-15)",
-    "MACOM's fair value of IQE stakes was [withheld] equity and $11.7M note at 2 Oct 2026 - MACOM 10-K"
+    "MACOM's fair value of IQE stakes was [withheld] equity and [withheld] note at 2 Oct 2026 - MACOM 10-K"
    ],
    "calculated": [
     "Photonics share of FY2025 revenue: 57.1 / 97.3 = 58.7% - inputs from https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 (2026-05-28)",
     "[removed: a price or value taken from a licensed-provider source]",
-    "EV [withheld] = 371.5 - 41.6 + 15.0 ([withheld]) - H1 RNS excerpt via https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-06-30 balance sheet)",
+    "EV [withheld] = [withheld] + [withheld] ([withheld]) - H1 RNS excerpt via https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-06-30 balance sheet)",
     "MACOM share count at [withheld]: [withheld] / [withheld] = [withheld] shares (about [withheld] of [withheld]); note conversion would add [withheld] shares - derived from MACOM 10-K and discovery notes",
     "Incremental 2030 revenue GBP 162.7M = 260 - 97.3 (base case hypothesis input)"
    ],
@@ -628,7 +628,7 @@
    ],
    "hypotheses": [
     "FY2025 revenue GBP 97.3M (down from 118.0M), Photonics GBP 57.1M, Wireless GBP 40.1M, loss before tax GBP 37.0M, adjusted EBITDA GBP 3.2M, loss after tax GBP 31.5M - search summaries of https://www.iqep.com/media/press-releases/2026/full-year-2025-results/ and Quartr (2026-05-28)",
-    "H1 2026 revenue GBP 64.6M (+43%), Photonics GBP 38.5M, adjusted net cash [withheld], cash GBP 41.6M - discovery notes citing https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-09)",
+    "H1 2026 revenue GBP 64.6M (+43%), Photonics GBP 38.5M, adjusted net cash [withheld], cash [withheld] - discovery notes citing https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf (2026-09)",
     "Price [withheld] on 9 Nov; [withheld] on 27 Nov; [withheld] on 16 Nov; peak [withheld] on 6 Oct - secondary sources, https://kalkine.co.uk/news/technology/iqe-lseiqe-rides-the-ai-and-data-centre-wave-with-a-return-to-ebitda-profit and discovery notes",
     "Analyst coverage: Deutsche Numis [withheld] target, Peel Hunt buy [withheld] (2026 revenue forecast [withheld]), Panmure Liberum hold [withheld], mean target [withheld] at [withheld] Jul 2026 - https://www.proactiveinvestors.co.uk/companies/news/1091435 and https://www.ii.co.uk/analysis-commentary/what-city-thinks-iqe-best-performing-share-2026-ii539171 (2026-07)",
     "Number of InP epi makers and peers - general knowledge, not verified",
@@ -683,7 +683,7 @@
     "Market cap and price are not reliable. The [withheld] (27 Nov) and the claimed [withheld] drop from a [withheld] peak come from unopened secondary snippets. My one web search returned undated snippets showing [withheld] and [withheld] (after a [withheld] fall), which conflicts with [withheld]. MACOM's 10-K fair value for the IQE equity ([withheld], Level 1 marketable) implies about [withheld] at [withheld] Oct 2026 (my calculation: [withheld] / [withheld] shares = [withheld], about [withheld] at [withheld]), so the October peak is plausible. The November level is unverified. Treat the [withheld] cap and [withheld] EV as indicative only, not calculated from verified inputs.",
     "Share count of [withheld] is unverified (TVR RNS not opened) and correctly labelled hypothesis, yet the market cap is labelled 'calculated' from it. That label should be 'hypothesis' because a calculation on unverified inputs is not verified arithmetic.",
     "FX is inconsistent and unsourced. [withheld] is dated 30 Jun 2026 but applied to a 27 Nov valuation, and also to FY2025 income-statement items, which should use an average rate. MACOM's 10-K implies about 1.347 (40.4/30.0 and 20.2/15.0) at the May 2026 closing. No FX source is cited.",
-    "EV mixes a Nov price with a 30 Jun balance sheet. It subtracts GBP 41.6M cash and adds the GBP 15M note at principal. MACOM carries the note at fair value of only [withheld] (10-K), about 58% of the [withheld] principal, so principal overstates the debt-like claim. It is also unclear whether adjusted net cash of [withheld] already includes the note. H1 cash and net cash are unverified (H1 RNS not opened).",
+    "EV mixes a Nov price with a 30 Jun balance sheet. It subtracts [withheld] cash and adds the GBP 15M note at principal. MACOM carries the note at fair value of only [withheld] (10-K), about 58% of the [withheld] principal, so principal overstates the debt-like claim. It is also unclear whether adjusted net cash of [withheld] already includes the note. H1 cash and net cash are unverified (H1 RNS not opened).",
     "Dilution logic is internally inconsistent. The 10-K says warrants are exercisable 'in lieu of conversion' under early-repayment terms. The [withheld] conversion price and the [withheld]-share dilution are therefore not verified from the filing; the [withheld] price itself comes from the same unverified secondary material. The scenario share counts are also inconsistent with it: 1,331M + [withheld] = 1,407M, yet the base case says 1.38B 'including note conversion' and the bull says 1.40B, both below that sum. Dilution is therefore understated in base and bull.",
     "Relevant revenue is overstated as a measure of data-centre InP exposure. The 58.7% share is all of Photonics, which includes GaAs VCSEL and defence IR. The InP/data-centre share is undisclosed. The FY2025 and H1 2026 figures come from search summaries, not an opened IQE RNS, so they should stay hypothesis. They are plausible: 97.3/118.0 = -17.5% (reported as -18%), and 57.1/97.3 = 58.7% is correct arithmetic on those inputs.",
     "Constraint is not evidenced. The MACOM 10-K sentence 'to secure access to wafer capacity and critical materials' is generic supply-chain risk-factor text: 'we have made, and may in the future make, strategic investments in suppliers, such as our investment in Investee (IQE plc), and suppliers may require prepayments, capacity reservation fees or take-or-pay commitments.' It does not say InP epi is scarce or that IQE is capacity-limited. The 4-6 qualified-makers count is general knowledge and unverified. The assessment line that this is 'hard evidence of a customer paying to secure supply' somewhat overreads the filing.",
@@ -696,7 +696,7 @@
     {
      "field": "commitments[MACOM investment].value_usd / kind",
      "was": "verified, value_usd 60600000, labelled alongside supply commitments",
-     "should_be": "Equity [withheld] + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value $11.7M and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
+     "should_be": "Equity [withheld] + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value [withheld] and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
      "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm"
     },
     {
@@ -714,7 +714,7 @@
     {
      "field": "market.fx",
      "was": "[withheld] at 2026-06-30 applied to 27 Nov valuation and FY2025 P&L",
-     "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ($40.4M/GBP 30.0M; $20.2M/[withheld]).",
+     "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ([withheld]/[withheld]; [withheld]/[withheld]).",
      "source": "MACOM 10-K"
     },
     {
@@ -1111,7 +1111,7 @@
     "High-purity red phosphorus capacity +~60% at Fukushima No.2, completion in FY2027 - https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html (2026-08-10, trade press reporting company announcement)"
    ],
    "hypotheses": [
-    "FY2026-03 sales JPY 40.18bn (+3.4%), operating profit JPY 2.415bn (-27.7%), ordinary profit JPY 2.375bn (-25.8%), net income JPY 2.894bn (+13.1%), EPS JPY 331.39, equity ratio 64.1%, total assets [withheld] - web search summary of the TSE tanshin, document not opened - https://www2.jpx.co.jp/disc/40920/081220260513529107_tse-acedjpsm-40920-20260513340920-ixbrl.htm (2026-05-13); likely accurate but not read directly",
+    "FY2026-03 sales JPY 40.18bn (+3.4%), operating profit JPY 2.415bn (-27.7%), ordinary profit JPY 2.375bn (-25.8%), net income [withheld] (+13.1%), EPS JPY 331.39, equity ratio 64.1%, total assets [withheld] - web search summary of the TSE tanshin, document not opened - https://www2.jpx.co.jp/disc/40920/081220260513529107_tse-acedjpsm-40920-20260513340920-ixbrl.htm (2026-05-13); likely accurate but not read directly",
     "Market cap [withheld] - aggregator snippets - https://scouter.monex.co.jp/report/zaimu/4092 (2026-08/09)",
     "Duopoly with Rasa Industries - trade press - https://newswitch.jp/p/30464 (2026-08)",
     "Chinese brokerage calls high-purity red phosphorus a bottleneck - snippet via discovery agent (2026-07)",
@@ -1167,7 +1167,7 @@
     "Constraint is plausible, not shown. Duopoly with Rasa Industries is trade press only; no qualification, customer, lead-time or pricing evidence. No customer commitments. Chinese red phosphorus makers not ruled out.",
     "Market cap is stale and wrong. Evaluation uses [withheld] (Aug-Sep). Search of aggregator pages (kabutan, Google Finance; hypothesis, not opened) shows [withheld] on 2026-11-20, market cap about [withheld]; [withheld] / [withheld] around 2026-11-13; [withheld] / [withheld] on 2026-09-25; [withheld] / [withheld] on 2026-04-28. The [withheld] P/E claim is therefore out of date: at ~[withheld] it is about [withheld] FY2026 net income ([withheld]/2.894), and the stock is about [withheld] book (equity [withheld]).",
     "Shares: evaluation says ~8.7m (calculated from weighted EPS). Kabutan snippet states [withheld] issued shares (aggregator, hypothesis), consistent with 3,[withheld] [withheld] = [withheld]. Weighted average is not period-end count; treasury shares unchecked. No FX rate given, so no USD figures at all (EV, cash, debt, revenue all null); the evaluation is not usable in USD terms.",
-    "Net income [withheld] exceeds ordinary profit JPY 2,375m (+13.1% NI vs -25.8% ordinary profit), implying large extraordinary gains or tax effects. The evaluation uses NI for P/E and scenario margins without examining this; earnings quality is unexamined and the [withheld]/[withheld] multiple is flattered by non-operating items.",
+    "Net income JPY 2,894m exceeds ordinary profit JPY 2,375m (+13.1% NI vs -25.8% ordinary profit), implying large extraordinary gains or tax effects. The evaluation uses NI for P/E and scenario margins without examining this; earnings quality is unexamined and the [withheld]/[withheld] multiple is flattered by non-operating items.",
     "Scenarios are not internally consistent and are almost entirely assumption. Base revenue JPY 45-[withheld] x 7.5% net margin = 3.4-3.6bn (ok arithmetically), but bull 52bn x 10% = 5.2bn and bear is only 'roughly flat' with 6% margin on an unstated revenue; all USD fields null. Net margin of 7.5-10% exceeds FY2026 net margin (2.894/40.18 = 7.2% only because of the non-operating boost; operating margin 6.0%). Nothing links the red phosphorus expansion to the scenario uplift. Base case assumes growth the evidence does not support. Dilution is stated 'low' with no evidence beyond equity ratio.",
     "Overlooked claim is unsupported and probably wrong. The stock moved from [withheld] (Apr) to [withheld] (Sep 25), [withheld], then fell to [withheld] (Nov 20, [withheld] in one day), roughly [withheld] from peak. That is a volatile AI/InP-themed small-cap move, with trade press and Chinese broker coverage tying it to AI optics; the evaluation's 'no sign of a run-up' and 'market cap fell from early Aug' missed this. The current post-spike drawdown may mean the theme is partly priced out rather than uncovered. Not checked: analyst coverage (kabuyoho has an analyst page).",
     "Sources are cited for URLs the analyst did not open (Monoist, Logi-Today, NewsSwitch, Monex). Management projection label for the +60% expansion is relayed through trade press, so should be hypothesis until the company release is read."
@@ -1176,8 +1176,8 @@
     {
      "field": "market.market_cap_usd / market cap JPY",
      "was": "[withheld] (Aug-Sep 2026)",
-     "should_be": "About [withheld] at [withheld] yen on 2026-11-20 (aggregator snippet, class hypothesis; calculated cross-check [withheld] x [withheld] = [withheld]). USD needs an FX source and date; none given.",
-     "source": "Search results: kabutan.jp/stock/?code=[withheld] kabuyoho.jp (snippets, not opened)"
+     "should_be": "About [withheld] at [withheld] on 2026-11-20 (aggregator snippet, class hypothesis; calculated cross-check 3,[withheld] [withheld] = [withheld]). USD needs an FX source and date; none given.",
+     "source": "Search results: kabutan.jp/stock/?code=[withheld], kabuyoho.jp (snippets, not opened)"
     },
     {
      "field": "shares_outstanding",
@@ -2095,9 +2095,9 @@
      "source": "No dated market cap; SEC search 0 hits for ALD Vacuum Technologies"
     },
     {
-     "field": "evidence.hypotheses (Q3 revenue $471.5M, adj. EBITDA $77.5M, NI [withheld], EPS $0.61, net debt $469.4M, liquidity $550M)",
+     "field": "evidence.hypotheses (Q3 revenue $471.5M, adj. EBITDA $77.5M, NI [withheld], EPS $0.61, net debt [withheld], liquidity $550M)",
      "was": "hypothesis (snippet only)",
-     "should_be": "Corroborated by a second secondary source (Quartr summary text in my search: revenue $471.5M up 8%, adj. EBITDA $77.5M vs $64M, NI [withheld] vs $13.1M, EPS +56% to $0.61, net debt $469.4M down $74M YoY, cash $350.2M plus $200M revolver, guidance ~$280M from $230-250M). Still not 'verified' until the company release itself is read; upgrade only after opening it.",
+     "should_be": "Corroborated by a second secondary source (Quartr summary text in my search: revenue $471.5M up 8%, adj. EBITDA $77.5M vs $64M, NI [withheld] vs $13.1M, EPS +56% to $0.61, net debt [withheld] down $74M YoY, cash $350.2M plus $200M revolver, guidance ~[withheld] from $230-250M). Still not 'verified' until the company release itself is read; upgrade only after opening it.",
      "source": "https://quartr.com/events/amg-critical-materials-n-v-amg-q3-2026_3gG9wchz ; https://via.ritzau.dk/pressemeddelelse/15273132/amg-critical-materials-nv?publisherId=90446"
     },
     {
@@ -2109,7 +2109,7 @@
     {
      "field": "market.market_cap_usd / enterprise_value_usd",
      "was": "[withheld] / [withheld] (hypothesis)",
-     "should_be": "null/unresolved until a dated share price x share count with EURUSD rate is obtained; if cap range is [withheld] then EV is [withheld] (net debt [withheld], secondary); EV/2026E adj. EBITDA (~[withheld] guidance) would be [withheld]x, but that is a group multiple, not a furnace multiple.",
+     "should_be": "null/unresolved until a dated share price x share count with EURUSD rate is obtained; if cap range is [withheld] then EV is [withheld] (net debt [withheld], secondary); EV/2026E adj. EBITDA (~[withheld] guidance) would be [withheld], but that is a group multiple, not a furnace multiple.",
      "source": "Arithmetic on stated hypothesis range; guidance ~[withheld] per Quartr/Ideal Investisseur results"
     },
     {
@@ -2258,7 +2258,7 @@
    ],
    "calculated": [
     "Market cap ~[withheld] = [withheld] shares x [withheld] - shares from the 10-Q (2026-10-20), price from a Fox Business snippet (2026-11-06)",
-    "EV ~[withheld] = 6,430 + 7,645 - 77 - arithmetic on the above (2026-09-30)",
+    "EV ~[withheld] = [withheld] + [withheld] - arithmetic on the above (2026-09-30)",
     "GOES-relevant revenue share is not calculable because GOES revenue is not disclosed in the text I read"
    ],
    "management_projections": [
@@ -2318,7 +2318,7 @@
     "Core exposure unquantified: GOES revenue/tonnage never retrieved, so 'relevant revenue share' is null. The hypothesis 'low-single-digit % of revenue' conflicts with the incremental math, which assumes GOES revenue of $0.5-1B (about 3-6% of $15.76B 9M revenue, 2.4-4.8% of ~$21B annualized). The evaluation is internally inconsistent on its own key number.",
     "Sole-US-GOES-producer status, Butler capacity, DOE grant, $200M vs $170M capex, 2028 vs 2029 timing and the Weirton transformer plant all rest on press snippets that were not opened. I re-read the 10-Q: it only lists 'GOES, NOES' in its offering and defines GOES in the glossary. Nothing in the filing text on sole-source status, capacity, or a Weirton transformer plant. The 10-Q does say Weirton tinplate was idled, which shows the Weirton site is not a settled GOES asset.",
     "Constraint is only partly verified: the 'Transformers are in short supply' quote is a tariff-policy statement quoted in the 10-Q. It shows a transformer shortage, not a shortage of qualified GOES makers, lead times or GOES pricing. Qualified maker count and customer qualification (transformer OEMs) are unsourced; the global-peer list is from memory. There are no customer commitments, so the commitments field is empty, not zero-risk.",
-    "Market cap is a 4-week-old unopened aggregator price (2026-11-06, [withheld]) against a 2026-12-04 review date. The arithmetic does reconcile: [withheld] x 11.27 = [withheld]. But the same snippet's [withheld] market cap does not reconcile with it. If [withheld] / [withheld] = [withheld], the price in the snippet may be stale or mismatched. Per the rules, treat the price as hypothesis and the market cap as weak.",
+    "Market cap is a 4-week-old unopened aggregator price (2026-11-06, [withheld]) against a 2026-12-04 review date. The arithmetic does reconcile: 570.585M x 11.27 = [withheld]. But the same snippet's [withheld] market cap does not reconcile with it. If [withheld] / 570.585M = [withheld], the price in the snippet may be stale or mismatched. Per the rules, treat the price as hypothesis and the market cap as weak.",
     "EV is understated and not a like-for-like figure. 10-Q equity shows non-controlling interest of [withheld] at 2025-12-31, plus pension/OPEB and leases, none of which were added. Cash $77M is point-in-time. EV/earnings is meaningless with negative earnings.",
     "Scenarios are arithmetically consistent: 18,000M x -1% = -180M; 21,000M x 1.5% = 315M; 24,000M x 4% = 960M; ~$21B annualized = 15.76B/0.75. But the base case swings from a 9M net loss of $198M to +$315M net income with no sourced driver. The bull 4% margin is unsupported, and the 2030 incremental GOES figure ($200M revenue / $50M operating profit) is excluded from or double-mixed with the net-income lines without a bridge. Weirton +30-40% tonnage is not clearly included in the $125-250M, which is built only from Butler +25%. The exit P/E of 8/12/16 is unsourced and the scenario output never gets converted to a price or return.",
     "Dilution is only lightly handled: share counts of 575-600M against 570.6M now are assertions. With $77M cash, $2.1B of 2028-29 maturities and a loss-making core, a bear case with only +5% shares looks light. The 10-K warrant and equity-shelf check was not done.",
@@ -2551,7 +2551,7 @@
     "Revenue conflict (2,459.82m vs 2.59bn) is unresolved. My one search found 2.59bn (+9.9%) and attributable net profit [withheld] (+18%) quoted from the annual report. Segment shares computed on 2.46bn would differ. The 2.46bn figure was not reproduced.",
     "Net profit conflict is resolved against the evaluation's risk framing. The 653-[withheld] figure is a Feb 2026 article's claimed pre-announcement; the annual report shows [withheld], and the search summary calls the article unreliable. The upper bound [withheld] equals the quoted operating cash flow of [withheld], which suggests a number mix-up. It also implies a prior-year base of about 463m, inconsistent with [withheld]/1.18 = 271m. Treat 653-[withheld] as noise and drop it as a live risk. Open item: confirm the operating cash flow of [withheld]. Also unconfirmed: actual [withheld] vs consensus about 395m (a miss), and non-recurring items (adjusted profit 254m).",
     "The constraint is not established. No qualified-maker count, lead times or pricing evidence was found. The 'over 80% domestic InP TMIn share' and 'booked to 2027' claims come from a third-party article. The evaluation itself concedes that indium metal and InP substrates are the tighter nodes. Global makers were not checked. No customer qualification (Lumentum, Coherent, Chinese epi houses) is verified. A zero-hit SEC search for Nata as a named supplier means there is no primary customer evidence.",
-    "Market cap is a hypothesis built from aggregator inputs. The [withheld] shares is uncertain: the FY2024 distribution base was [withheld], so about +20% shares is unexplained (bonus issue or placement?). If it was a placement, dilution already occurred. The sources are a Sina page plus a Xueqiu snippet. FX of 7.1 is assumed and unsourced. Arithmetic is correct: [withheld] x 37.52 = [withheld]; /7.1 = USD 3.65bn. P/E: [withheld]/0.32 = [withheld]. Net margin: 320/2590 = 12.4%. Net income: 320/7.1 = USD 45.1m. EV is not computed, so cash/debt is missing.",
+    "Market cap is a hypothesis built from aggregator inputs. The [withheld] shares is uncertain: the FY2024 distribution base was 575.96m, so about +20% shares is unexplained (bonus issue or placement?). If it was a placement, dilution already occurred. The sources are a Sina page plus a Xueqiu snippet. FX of 7.1 is assumed and unsourced. Arithmetic is correct: [withheld] x 37.52 = [withheld]; /7.1 = USD 3.65bn. P/E: [withheld]/0.32 = [withheld]. Net margin: 320/2590 = 12.4%. Net income: 320/7.1 = USD 45.1m. EV is not computed, so cash/debt is missing.",
     "Scenarios are arithmetically consistent: bear 3.2bn/7.1 = 450m x 9% = 40.5m; base 4.5bn/7.1 = 634m x 13% = 82m; bull 6.5bn/7.1 = 915m x 17% = 155.6m. CAGRs from 2.59bn over 5 years are about 4.3%, 11.7% and 20.2%. But growth rates are unsupported by any evidence (the evaluation admits no management targets). The base margin is flat while the Q4 2025 margin was only 2.7% (18.97m/701m), so the base's 13% may be generous. Q4 2025 net profit +253% is off a very small base. Share count is flat at [withheld] in all cases with no dilution modelled. The buyback is only a chairman proposal on 2026-11-06, not an executed program, so it does not support the flat-share claim.",
     "Internal inconsistency in the incremental block: it assumes a TMIn market of $100-150M, while the constraint block cites $47-82M. The [withheld] operating profit in 2030 is against a [withheld] cap, so the TMIn thesis is immaterial even if true. The base case values the whole company at about [withheld] ([withheld] x [withheld]), below the current [withheld], so even the evaluation's own base case implies downside.",
     "Not overlooked: it is a known A-share InP/optical-materials concept stock (peak [withheld] on 2026-06-11, [withheld] drawdown since), with price moves tied to InP and indium news. The 'largely not overlooked' judgment is right and the evaluation's own 'promising' label does not follow from it. No evidence of a mispricing the market has missed. The stock is not cheap at about [withheld] trailing earnings.",
@@ -2578,8 +2578,8 @@
     },
     {
      "field": "shares_outstanding / dilution_risk",
-     "was": "[withheld], dilution risk low",
-     "should_be": "[withheld] vs [withheld] (FY2024 base) is a roughly +20% change that is unexplained; dilution risk should be 'unknown' until the cause (bonus share issue or placement) is found. The buyback is a proposal only.",
+     "was": "691m, dilution risk low",
+     "should_be": "[withheld] vs 575.96m (FY2024 base) is a roughly +20% change that is unexplained; dilution risk should be 'unknown' until the cause (bonus share issue or placement) is found. The buyback is a proposal only.",
      "source": "evaluation's own inputs; not verified"
     },
     {
@@ -2792,7 +2792,7 @@
    "problems": [
     "Wrong node: the 10-Q and 10-K say Data Centers sells chillers, air handlers, CRAC, fan walls, rear-door heat exchangers, CDUs and immersion. My 10-K search for 'microchannel' returned nothing. The 'microchannel-coils' tag is unsupported, and the evaluation says so itself.",
     "Constraint not shown. The 10-K says Modine competes with many manufacturers of heat transfer and HVAC&R solutions. No primary source shows few qualified makers, lead times or pricing power. The evaluation lists Vertiv, Trane, Carrier, JCI, Daikin and Stulz as competitors, so this is not a sole-source or two-maker bottleneck. It also does not say whether Modine is qualified with the hyperscalers beyond the one unnamed customer.",
-    "Market cap is stale or wrong. The [withheld] price comes from an undated quote page, and the [withheld] market cap and [withheld] EV are built on it. A search result for a Seeking Alpha page shows [withheld] at 11/16/26 with a market cap of [withheld] (hypothesis; I could not open the page). On that basis the market cap is about [withheld] ([withheld] x [withheld] = [withheld], calculated), and EV is about [withheld] before spin proceeds. The evaluation's range of [withheld] to [withheld] puts its point estimate at the bottom, and the cheap-versus-priced-in framing depends on it. Other cached quotes in the same results ([withheld] [withheld]) are undated or older and conflict, so the current price is still unverified.",
+    "Market cap is stale or wrong. The [withheld] price comes from an undated quote page, and the [withheld] market cap and [withheld] EV are built on it. A search result for a Seeking Alpha page shows [withheld] at 11/16/26 with a market cap of [withheld] (hypothesis; I could not open the page). On that basis the market cap is about [withheld] ([withheld] x [withheld] = [withheld], calculated), and EV is about [withheld] before spin proceeds. The evaluation's range of [withheld] to [withheld] puts its point estimate at the bottom, and the cheap-versus-priced-in framing depends on it. Other cached quotes in the same results ([withheld], [withheld]) are undated or older and conflict, so the current price is still unverified.",
     "Revenue base inconsistent. The FY2026 $3.2B net sales and the 35% Data Centers share are pre-spin and include Performance Technologies. The post-spin FY2027 guide of $3.1-3.2B (press) is a different perimeter. Net income for FY2026 is null, and H1 FY2027 net earnings include the spun business. The 35% share (10-K product-group table) and the +93% H1 growth (10-Q) are verified, so the relevant-revenue figure is directionally right. The 10-Q also says HVAC Technologies sells commercial chillers, so 'chillers' is not entirely inside Data Centers.",
     "Commitment sizing rests on press. The 10-Q only says 'During March 2026, the Company entered into a long-term capacity agreement with one of its strategic data center customers.' My 10-Q search for 'take-or-pay' and 'upfront' found nothing, and the only match for deposits was a generic note that contract liabilities primarily consist of customer deposits. The $4B and $165M figures, binding status and take-or-pay terms are all unverified (hypothesis). The base case leans on this agreement.",
     "Base case assumes more than the evidence supports. It takes 2030 Data Centers revenue of $4B (up from about $1.12B in FY2026, per the 10-K 35% share) from a press-reported 50-70% growth guide and a single-customer agreement. Revenue x margin is internally consistent: 5.0B x 6.5% = $325M, and 7.0B x 8% = $560M. But the 9-10% segment operating margin is an assumption, and it sits against a falling gross margin (20.7% total, 10-Q; 19.7% for Data Centers, press). The bear case still has Data Centers growing. Cash is burning: operating cash flow was -$57.1M and the revolver availability was $84.2M, which supports the evaluation's own financing concerns.",
@@ -2803,7 +2803,7 @@
     {
      "field": "market.market_cap_usd",
      "was": "[withheld] ([withheld] x [withheld], undated Earnings Whispers)",
-     "should_be": "about [withheld] (calculated: [withheld] x [withheld]) if the Seeking Alpha 11/16/26 quote holds. That page also states a market cap of [withheld]. Mark it hypothesis and re-verify with a dated source.",
+     "should_be": "about [withheld] (calculated: [withheld],[withheld] [withheld]) if the Seeking Alpha 11/16/26 quote holds. That page also states a market cap of [withheld]. Mark it hypothesis and re-verify with a dated source.",
      "source": "https://seekingalpha.com/symbol/MOD?ticker=MOD (search result text, not opened)"
     },
     {
@@ -2920,7 +2920,7 @@
     "shares_2030": 12500000
    },
    "base": {
-    "assumptions": "Base revenue is unknown because rotator revenue is undisclosed. Management FY2/2027 guidance (revenue [withheld], net income [withheld], net margin about 6%) is the only anchor and it does not reach 2030. Left null.",
+    "assumptions": "Base revenue is unknown because rotator revenue is undisclosed. Management FY2/2027 guidance (revenue JPY 9,828M, net income [withheld], net margin about 6%) is the only anchor and it does not reach 2030. Left null.",
     "class": "hypothesis",
     "revenue_2030_usd": null,
     "net_income_2030_usd": null,
@@ -2952,7 +2952,7 @@
   "evidence": {
    "verified": [],
    "calculated": [
-    "890,000 shares x [withheld] = [withheld], matching the reported JX investment - https://www.moneypost.jp/1463740 (2026-11)",
+    "890,000 shares x JPY 3,088 = JPY 2,748.32M, matching the reported JX investment - https://www.moneypost.jp/1463740 (2026-11)",
     "Capex JPY 1,455M + JPY 841M = about JPY 2.30B - https://www.logi-today.com/1011115 (2026-10-14)",
     "Implied shares: 890,000 / 7.66% = about [withheld] before; about [withheld] after - https://www.semiconductor-today.com/news_items/2026/nov/jx-oxide-111126.shtml (2026-11-11)",
     "FY2/2027 guided net margin: 597 / 9,828 = about 6.1% - https://finance.yahoo.co.jp/quote/6521.T/financials (search summary, 2026-12)"
@@ -3017,11 +3017,11 @@
     "Core claim (Oxide makes Faraday rotator garnet and is expanding it) rests on secondary press (dempa-digital, semiconductor-today, logi-today, minkabu); no TDnet or exchange filing was read. Nothing is verified, so evidence is weak.",
     "Rotator revenue, unit capacity, price, customers and qualification are all null. Earnings relevance is unproven: semiconductor segment is about 66% of sales, but it is wafer-inspection crystals (the 'about 95% world share' headline appears to refer to a different crystal, not rotators), so most of the earnings come from something other than the AI-isolator constraint.",
     "Constraint is only plausible: no maker count, lead times, shortage or pricing evidence, and no named customer qualification. Fails the 'constraint real and company qualified' test.",
-    "Market cap, EV, shares and FX are all unsourced. Market cap about [withheld] rests on shares inferred from a percentage and a price snippet. If shares are about [withheld] and price [withheld] the figure is arithmetically consistent, but the exit-P/E basis (about [withheld]) is hypothesis. The same 7.12% JX stake figure also implies about [withheld] shares only if the 7.66% dilution is on pre-placement shares; 7.66% and 7.12% are consistent (890,000/[withheld] and 890,000/[withheld]).",
+    "Market cap, EV, shares and FX are all unsourced. Market cap about [withheld] rests on shares inferred from a percentage and a price snippet. If shares are about [withheld] and price [withheld] the figure is arithmetically consistent, but the exit-P/E basis (about [withheld]) is hypothesis. The same 7.12% JX stake figure also implies about 12.5M shares only if the 7.66% dilution is on pre-placement shares; 7.66% and 7.12% are consistent (890,000/11.62M and 890,000/12.51M).",
     "Financing figures conflict across press: net proceeds about JPY 2.723B versus investment JPY 2.748B (likely gross versus net, unresolved). The 'covered' conclusion (capex JPY 2.30B vs JPY 2.75B) assumes the JX placement closed on 2026-11-25, which was not confirmed. The capex sum (1,455 + 841) is two press-quoted numbers; it is calculated only from unverified inputs, and may include non-rotator capex.",
     "Scenarios are not internally usable: bear/base/bull revenue is null, only net margins (4%, null, 12%) and shares are set, so no value or return can be computed. Bull margin of 12% has no basis; dilution beyond one placement is only assumed. Base case is empty, which is honest but means the evaluation has no valuation.",
     "Overlooked label is unsupported or wrong in direction: the search shows the stock hit limit-up (ストップ高) after the JX announcement on 2026-11-09, and the company is covered by Shared Research and mainstream Japanese retail media framing it as 'AI optical communications materials'. The evaluation says there was 'no clear run-up' based on a single 2026-11-13 close versus a June price; the move around the announcement is the relevant event and was missed. The theme is therefore visibly connected to AI by the market already.",
-    "Internal tension unresolved: FY2/2027 guided revenue down 2.1% while 1H grew 19%, and an upward revision was reported but not resolved; the guidance figures used (revenue [withheld], OP [withheld], NI [withheld]) may be stale. Note 1H net income about [withheld] against full-year guide [withheld] implies the guide is very likely stale or conservative, which also makes the [withheld] multiple likely wrong."
+    "Internal tension unresolved: FY2/2027 guided revenue down 2.1% while 1H grew 19%, and an upward revision was reported but not resolved; the guidance figures used (revenue 9,828M, OP 933M, NI [withheld]) may be stale. Note 1H net income about [withheld] against full-year guide [withheld] implies the guide is very likely stale or conservative, which also makes the [withheld] multiple likely wrong."
    ],
    "corrections": [
     {
@@ -3258,7 +3258,7 @@
     "Market cap is stale and mixed in date. The figures run from [withheld] to [withheld] (Jul-Aug 2026) and are about 4 months old. My search found early July at EUR11.34 / [withheld], 31 Jul at about EUR9.40 / [withheld] (abcbourse) and 17 Jul at EUR9.80 / [withheld]. Investing and eToro pages are undated (EUR8.98 and EUR9.90). The 52-week range is [withheld] to [withheld].",
     "The price narrative is internally inconsistent. The evaluation says the share 'passed [withheld] for the first time since 2001' on 24 Aug 2026, while the same sources show [withheld] in early July and a 52-week high of [withheld]. That implies a peak and a fall of roughly [withheld] or more, not a fresh breakout. The 'record +471%' headline must be dated and reconciled.",
     "EUR/USD 1.17 is assumed and unsourced. The USD conversions are therefore not 'calculated', and the 'hypothesis' label is correct. The EV is also unsupported: net debt [withheld] is a snippet, and gross cash, debt and lease figures are missing. EV of [withheld] equals market cap plus about [withheld], which is arithmetically fine but built on hypothesis inputs.",
-    "Arithmetic checks pass. [withheld] shares x [withheld] = [withheld], 30.9/40.3 = 76.7%, and the scenario USD figures equal EUR x 1.17 with margin applied. Scenario construction has gaps. FY2025 net income is left null although the text says 'near breakeven'. The base case grows 6% a year from a guided-flat 2026 with an order book down 3% y/y and over EUR8M blocked, which is more than the evidence supports. Net margin rises from about 0 to 7% with no mechanism. The base 2030 value (USD 74M) is not discounted back, so it overstates present value. Even the bull case at the mid multiple gives [withheld] x 18 = [withheld], below today's [withheld]. The bull case only works at the [withheld] high multiple ([withheld], about [withheld]). The bull's 'AI-optics laser makers order tools' has no evidence behind it.",
+    "Arithmetic checks pass. [withheld] shares x EUR9.80 = [withheld], 30.9/40.3 = 76.7%, and the scenario USD figures equal EUR x 1.17 with margin applied. Scenario construction has gaps. FY2025 net income is left null although the text says 'near breakeven'. The base case grows 6% a year from a guided-flat 2026 with an order book down 3% y/y and over EUR8M blocked, which is more than the evidence supports. Net margin rises from about 0 to 7% with no mechanism. The base 2030 value (USD 74M) is not discounted back, so it overstates present value. Even the bull case at the mid multiple gives [withheld] x 18 = [withheld], below today's [withheld]. The bull case only works at the [withheld] high multiple ([withheld], about [withheld]). The bull's 'AI-optics laser makers order tools' has no evidence behind it.",
     "The 'incremental' block (USD 12M revenue, USD 2M operating profit in 2030) is not linked to the scenarios. It is not clear what it adds to base or bull, and it rests on the analyst's own estimate of EUR5-8M per tool, which is undisclosed.",
     "Commitments are all hypothesis from trade press. There are no values or terms, and 'binding: true' is asserted for the purchase orders without a filing. The Almae order (Jan 2025) is likely already in the FY2025 numbers and the order book, so it is not incremental. The Dec 2025 order is probably in the EUR26.8-26.9M order book too, so there is double-count risk. The EUR6M financing is not a customer commitment, and its type and terms are unread.",
     "Dilution is only assumed through share counts (24M, 22M, 21.5M) with no check of warrants, convertibles or past raises. Note that the bull case has fewer shares than the base, which is internally inconsistent given the higher capital needs of a growth scenario.",
@@ -3273,7 +3273,7 @@
     },
     {
      "field": "market.market_cap_usd",
-     "was": "[withheld] (Aug [withheld] about 4 months old)",
+     "was": "[withheld] (Aug 2026, about 4 months old)",
      "should_be": "Treat as stale hypothesis. Dated points found: [withheld] at [withheld] Jul ([withheld]), [withheld] at [withheld] Jul ([withheld]), about [withheld] at [withheld] Jul ([withheld]). No December 2026 quote exists. The 52-week range is [withheld].",
      "source": "abcbourse.com/cotation/ALRIBp; ideal-investisseur.fr/actions/riber-FR0000075954.html (search snippets)"
     },
@@ -3680,7 +3680,7 @@
    ],
    "hypotheses": [
     "Market cap [withheld] Cr (2026-11-20) - https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price",
-    "Market cap [withheld] Cr, price [withheld] 52-week range [withheld] - https://www.screener.in/company/544310/consolidated/ (2026-11)",
+    "Market cap [withheld] Cr, price [withheld], 52-week range [withheld] - https://www.screener.in/company/544310/consolidated/ (2026-11)",
     "FY26 revenue about INR 235.1 Cr (+57%), PAT INR 37.4 Cr (+75%), EPS 13.08, margin 15.9% (conflicting outlier reports exist) - https://www.pv-magazine-india.com/press-releases/yash-highvoltage-reports-highest-ever-half-year-and-full-year-financial-performance/ (2026)",
     "H1 FY27 revenue INR 194.5 Cr (+95%), EBITDA 54.7 Cr, PAT 36.2 Cr (+165%) - https://powerpeakdigest.com/yash-highvoltage-h1-fy27-results-us-expansion/ (2026-11)",
     "Order book about INR 760 Cr at 2026-09-30; OIP shortage; brownfield autoclave - https://www.freepressjournal.in/business/yash-highvoltage-reports-strong-h1-fy27-results-profit-up-165-revenue-rises-95 (2026-11)",
@@ -3968,7 +3968,7 @@
     "Energy share of Q2 FY27 revenue 1,520/1,909 = 79.6% - https://www.investywise.com/azad-engineering-limited-q2-fy27-earnings-call-transcript (2026-11, secondary figures)",
     "Trailing P/E about [withheld] = [withheld] / [withheld] standalone FY26 PAT - Tickertape and multibagg.ai (2026-11 / 2026-05)",
     "FY26 standalone net margin 22.4% = 132.16/590.38 - https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086 (2026-05)",
-    "Implied shares [withheld]-[withheld] from market cap / price across Screener, Investing.com, Tickertape (2026-11)",
+    "Implied shares [withheld]-66.6M from market cap / price across Screener, Investing.com, Tickertape (2026-11)",
     "Capacity Rs1,300 crore / FY26 Rs603 crore = 2.2x spare capacity - https://insights.dsij.in/markets/reports/report-details/azad-engineering-ltd/46123 (2026-11)"
    ],
    "management_projections": [
@@ -4272,7 +4272,7 @@
     "Market cap = [withheld] x [withheld] = [withheld] (price is unverified snippet, so class is calculated on a hypothesis input) - fool.com snippet (2026-11-27)",
     "Enterprise value = [withheld] + [withheld] = ~[withheld]",
     "Bochum implied customer funding ~80% x >$200M = >$160M; DPC share ~$40M - 10-Q and release",
-    "Base 2030 net income = 1,750 x 9% = [withheld]; exit value [withheld] = [withheld]; bull 2,200 x 12% = [withheld] x 24 = [withheld]"
+    "Base 2030 net income = 1,750 x 9% = [withheld]; exit value 18x = $2.8B; bull 2,200 x 12% = [withheld] x 24 = [withheld]"
    ],
    "management_projections": [
     ">$100M incremental annual revenue from the Bochum contract at full run rate by 2030/31 (10-Q) or by 2032 (release) - https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm (2026-11-12)",
@@ -4495,7 +4495,7 @@
     "shares_2030": 22200000
    },
    "bull": {
-    "assumptions": "Hyperscaler framework expands, US capacity added; revenue about EUR 1.3bn in 2030 (~16% CAGR), net margin 9.5%, shares [withheld]. Net income about EUR 124m. Hypothesis.",
+    "assumptions": "Hyperscaler framework expands, US capacity added; revenue about [withheld] in 2030 (~16% CAGR), net margin 9.5%, shares [withheld]. Net income about EUR 124m. Hypothesis.",
     "class": "hypothesis",
     "revenue_2030_usd": null,
     "net_margin_2030": 0.095,
@@ -4789,7 +4789,7 @@
   "evidence": {
    "verified": [],
    "calculated": [
-    "Implied shares about [withheld] = [withheld] / GBP2.69 - Edison (2026-11-13)",
+    "Implied shares about 277m = [withheld] / GBP2.69 - Edison (2026-11-13)",
     "Upper bound for aerospace and defence revenue in Technical Ceramics about GBP133m = GBP341.6m x 39%, about 13% of GBP1,030m group revenue - search summary (2026-08)"
    ],
    "management_projections": [
@@ -4859,7 +4859,7 @@
     "Relevant revenue is unsized. Technical Ceramics x 39% A&D (about GBP133m) is an upper bound for all aerospace and defence, not for cores. True core share is probably well under 13% of group revenue, so cores do not drive group earnings.",
     "No constraint evidence specific to cores: no count of qualified merchant makers, no price or lead-time data, and the main casters (PCC, Howmet, CPP) have captive core shops. Qualification with customers is unnamed. The pBN link rests on a vendor-report name list and should be dropped.",
     "Market data is incomplete: no USD market cap, EV or FX rate. Shares (about [withheld]) are implied, not read from a filing. The [withheld] price and [withheld] cap come from an Edison snippet. EV of about [withheld] uses stale FY25 net debt.",
-    "Net debt is stale. A search summary reports H1 2026 net debt of GBP253.1m excluding leases (2.0x ND/EBITDA, guided to [withheld] by year-end), against the GBP232.2m used. EV is then about GBP998m on a like-for-like basis ([withheld] + GBP253.1m), though lease treatment differs. This is still hypothesis.",
+    "Net debt is stale. A search summary reports H1 2026 net debt of [withheld] excluding leases (2.0x ND/EBITDA, guided to [withheld] by year-end), against the [withheld] used. EV is then about GBP998m on a like-for-like basis ([withheld] + GBP253.1m), though lease treatment differs. This is still hypothesis.",
     "Commitments table has no sized or binding commitments. The 'multi-year contracts' claim is a company strategy-page summary with no value, term or counterparty. The GBP8.9m take-or-pay is semiconductor and not relevant to the constraint, and it flatters H1 margin.",
     "Scenarios are not internally consistent. Net margin of 3/6/8% on a GBP1.0/1.15/1.3bn base gives GBP30/69/104m, but the stated ~GBP70m and ~GBP105m are rounded and no bear figure is given. All of it is GBP-only and unconverted, and the base case assumes margin recovery from about 2% net with no support. Dilution is assumed zero without reading a balance sheet.",
     "Is it overlooked? The thesis rests on Edison coverage and a 171-288p range, but there is no evidence of an AI-infrastructure narrative, so 'not crowded' is only absence of evidence. The group cannot move on this constraint either way.",
@@ -4869,12 +4869,12 @@
     {
      "field": "net debt (H1 2026)",
      "was": "FY25 [withheld] used; H1 2026 not found",
-     "should_be": "GBP253.1m excl. leases at 30 Jun 2026, 2.0x ND/EBITDA, guided [withheld] at year-end (hypothesis until the release is read)",
+     "should_be": "[withheld] excl. leases at 30 Jun 2026, 2.0x ND/EBITDA, guided [withheld] at year-end (hypothesis until the release is read)",
      "source": "https://www.morganadvancedmaterials.com/en-gb/news-and-events/news/news-archive/half-year-2026-financial-results/"
     },
     {
      "field": "shares_outstanding",
-     "was": "[withheld] implied from [withheld] / 2.69",
+     "was": "277m implied from [withheld] / 2.69",
      "should_be": "Edison lists 276.8m shares in issue, consistent with the implied figure; still hypothesis until read from the annual report or RNS",
      "source": "https://www.edisongroup.com/research/growth-and-self-help-support-margin-recovery/BM-3788/"
     },
@@ -5016,7 +5016,7 @@
    ],
    "calculated": [
     "FY25 revenue USD 268.7m = EUR244.3m x 1.10; net income USD 8.4m = [withheld] x 1.10 - FX 1.10 hypothesis (FXStreet 2026-11-25)",
-    "Market cap [withheld] = [withheld] x [withheld]; EV [withheld] = (520+38.3) x 1.10 - Edison (2026-11-14)",
+    "Market cap [withheld] = [withheld] x [withheld]; EV [withheld] = ([withheld]+[withheld]) x [withheld] - Edison (2026-11-14)",
     "Trailing P/E about [withheld] = [withheld] / [withheld] - Edison data (2026-11-14)",
     "Semiconductor Systems share 156.6/244.3 = 64.1%"
    ],
@@ -5026,7 +5026,7 @@
    ],
    "hypotheses": [
     "Market cap [withheld] at [withheld] on 2026-11-14; [withheld] on 2026-08-05; 52-week range [withheld] - https://www.edisongroup.com/equity/pva-tepla/",
-    "FY25 EBIT EUR15.1m, net profit EUR7.6m (FY24 EUR27.1m), EPS EUR0.37, [withheld] shares, net debt EUR30.5m at end-2025 - https://www.edisongroup.com/research/guiding-for-a-gradual-recovery-in-2026/BM-2779/",
+    "FY25 EBIT EUR15.1m, net profit [withheld] (FY24 EUR27.1m), EPS EUR0.37, [withheld] shares, net debt EUR30.5m at end-2025 - https://www.edisongroup.com/research/guiding-for-a-gradual-recovery-in-2026/BM-2779/",
     "9M 2026: revenue EUR181.8m (+3.6%), gross margin 29.1%, EBIT EUR1.6m, net loss EUR2.0m; net debt [withheld] at 30 Jun 2026 - produktion.de / Edison (2026)",
     "Kronos VGF InP up to 40 bar, 100-150 mm; first InP synthesis systems in Q1 2026 order book; PVA estimate of 510-580 InP furnaces - https://www.pvatepla.com/products-technologies/crystal-growth/vertical-gradient-freeze/ and https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
     "Q3 2026 revenue EUR62.7m; Jefferies cut price target after Q3 - goldesel.de (2026-11)",
@@ -5082,7 +5082,7 @@
    "problems": [
     "Core link unproven: no primary source reads show PVA TePla InP VGF or synthesis furnaces, orders, customers, price or revenue share. All product claims are Edison snippets and company-site search listings that were not opened. InP revenue is unknown, so materiality to earnings is unestablished; the filings the evaluation cites say Semiconductor Systems weakness is silicon pullers, which dominate group results.",
     "Constraint evidence is on the wrong node. I re-quoted the Coherent 10-Q: it verifies an InP capacity shortage, but says nothing about furnaces. The furnace is not shown to be the bottleneck, the count of qualified makers is unknown, and the largest substrate makers reportedly build furnaces in-house (unverified). Qualification with Coherent, AXT, Sumitomo or JX is entirely unverified. The AXT 5-6x furnace-hours claim and the 510-580 furnace estimate are leads only.",
-    "Market-cap date error: 2026-11-14 is a Saturday, so a [withheld] 'close' on that date cannot be a trading-day close (likely 2026-11-13, unconfirmed). The [withheld] figure is secondary, and the share-count cross-check is circular (520/25.42 = 20.46m was used to confirm [withheld] shares, both from Edison). If issued shares are about [withheld], market cap is about [withheld] (calculated, [withheld] [withheld]), about [withheld] higher. The share count is unresolved.",
+    "Market-cap date error: 2026-11-14 is a Saturday, so a [withheld] 'close' on that date cannot be a trading-day close (likely 2026-11-13, unconfirmed). The [withheld] figure is secondary, and the share-count cross-check is circular (520/25.42 = 20.46m was used to confirm 20.4m shares, both from Edison). If issued shares are about [withheld], market cap is about [withheld] (calculated, [withheld] [withheld]), about [withheld] higher. The share count is unresolved.",
     "EV mixes dates: November equity value plus net debt from 30 Jun 2026 (stale; 9M net loss and working-capital build mean the 30 Sep figure is likely higher). Gross cash and debt are unknown. EUR/USD of 1.10 comes from a FXStreet article snippet and a blanket 1.10 is applied to everything, including 2030 scenarios.",
     "Label inflation: the 'verified' evidence list contains only one item actually read from a primary source (Coherent 10-Q, which I confirmed). The FY2025 and 2026 guidance figures are marked verified but were read from search summaries, so they should be hypothesis or at best company-sourced. Calculated items such as the P/E depend on the Edison net income, which is secondary. The 'No SEC filing names PVA' item is a negative search result, not a verified fact.",
     "Scenarios: arithmetic is internally consistent (297 x 3% = 8.9; 396 x 7% = 27.7; 495 x 10% = 49.5; EUR265m growing at 8% for 4 years = EUR360m). But the bear case assumes a 3% margin, equal to FY25, while 9M 2026 was a net loss, so it is not a real bear. The base case has no InP-specific support: it assumes growth and a margin recovery from order momentum with unknown mix. Dilution is zero in all three cases even though the evaluation rates dilution risk 'medium'. No exit price, implied return or P/E-based value is computed despite exit_pe being given.",
@@ -5098,7 +5098,7 @@
     },
     {
      "field": "market.shares_outstanding / market cap cross-check",
-     "was": "20.46m implied shares 'consistent' with Edison [withheld]",
+     "was": "[withheld] implied shares 'consistent' with Edison [withheld]",
      "should_be": "Circular, not a cross-check. Confirm issued and treasury shares from the company's exchange filing or annual report; at [withheld] issued, market cap is about [withheld] (calculated)",
      "source": "calculation: [withheld] x EUR25.42"
     },
@@ -5110,7 +5110,7 @@
     },
     {
      "field": "scenarios.*.shares_2030",
-     "was": "[withheld] flat in all cases",
+     "was": "20.4m flat in all cases",
      "should_be": "Include a dilution case, given net debt rising, a 9M loss and 'medium' dilution risk",
      "source": "evaluation's own financing section"
     },
@@ -5347,10 +5347,10 @@
     "Relevant revenue is unknown: no turbine-casting or CAB share, and order values are undisclosed. The Aluminium Process/CAB segment figure conflicts (+38.5% in the company release vs -49% in Quartr). Whether the constrained product matters to earnings is unestablished; the evaluation's own falsifier (under 10% of revenue) is untested.",
     "Constraint is only plausible: no builder lead time, price rise, prepayment or count of qualified makers was found. The Howmet 2-year lead time is about Howmet's own equipment purchasing and was not re-read. Qualification with the customers that matter is not shown, because every named counterparty is anonymous ('overseas turbine partner', 'Chinese makers').",
     "Valuation inputs are all secondary and inconsistent: shares of [withheld] (implied, not from the register) vs about [withheld] from aggregators. Market cap runs [withheld] (stockanalysis, 2026-11-07) to [withheld] (2026-10-16), and one search result shows about [withheld]. No USD conversion or FX rate, no net debt, and so no EV.",
-    "Arithmetic error: exit_pe basis says 'current P/E about [withheld]' and then computes [withheld] / [withheld] = [withheld]. The mid-case exit P/E of 11 is therefore above the current multiple, which silently builds in re-rating. The EPS of 3.82 and net profit of [withheld] also imply about [withheld] shares, not [withheld] (26.1 / 3.82 = 6.83m). That supports the [withheld] share count over [withheld] and means market cap is overstated if [withheld] is used.",
+    "Arithmetic error: exit_pe basis says 'current P/E about [withheld]' and then computes [withheld] / [withheld] = [withheld]. The mid-case exit P/E of 11 is therefore above the current multiple, which silently builds in re-rating. The EPS of 3.82 and net profit of [withheld] also imply about [withheld] shares, not 8.4m (26.1 / 3.82 = 6.83m). That supports the [withheld] share count over [withheld] and means market cap is overstated if [withheld] is used.",
     "Scenarios are not anchored: base (PLN 900m revenue, 4.5% net margin) assumes margin expansion while 9M 2026 net income is down 44% and gross margin fell to 20.4%. Bear is 'PLN 700m at 2%' with no link to evidence. Share counts are held flat with no dilution analysis. The year is labelled 2030 with no management target, and everything is in PLN with USD null, so the scenarios cannot be compared across the engine.",
     "Commitments are mislabelled: the March 2026 order is marked binding=true with a 'verified' class but its value is null, so it cannot be sized. The 2025 Chinese orders and the Feb 2026 CAB line are hypothesis and may be partly double counted with the backlog. Unlike an anonymous purchase order, the Chinese-customer exposure is also a geopolitical risk.",
-    "'Overlooked' is weakly supported: the text says 5 searches, but the budget allows 3. The absence of AI-narrative coverage was inferred from a flat price. A fresh search shows the stock is covered by at least one analyst (Hold, avg target about [withheld] 52-week range [withheld] an investing.com page dated July 2026, so stale). 'No analyst coverage found' is therefore wrong. A flat price with falling earnings is equally consistent with the market correctly seeing no constraint exposure.",
+    "'Overlooked' is weakly supported: the text says 5 searches, but the budget allows 3. The absence of AI-narrative coverage was inferred from a flat price. A fresh search shows the stock is covered by at least one analyst (Hold, avg target about [withheld], 52-week range [withheld], an investing.com page dated July 2026, so stale). 'No analyst coverage found' is therefore wrong. A flat price with falling earnings is equally consistent with the market correctly seeing no constraint exposure.",
     "No SEC filings exist for this Polish issuer (product_search returns 0 hits), so the primary-source path for customer-side confirmation (US customer filings naming SECO/WARWICK or Retech) is empty. Evidence is secondary throughout.",
     "Status 'promising, needs research' over-credits the thesis: falling earnings, unknown relevant revenue and an unproven constraint node mean there is no demonstrated link to a binding bottleneck."
    ],
@@ -5376,7 +5376,7 @@
     {
      "field": "assessment.overlooked / coverage",
      "was": "no analyst coverage found; search count 5",
-     "should_be": "at least one analyst covers it (Hold, average target about [withheld] 52-week range [withheld]; stale as of July 2026). Search count must be at most 3. Evidence class hypothesis (search summary).",
+     "should_be": "at least one analyst covers it (Hold, average target about [withheld], 52-week range [withheld]; stale as of July 2026). Search count must be at most 3. Evidence class hypothesis (search summary).",
      "source": "https://uk.investing.com/equities/seco-warwick-consensus-estimates"
     },
     {
@@ -5394,7 +5394,7 @@
    ],
    "evidence_strength": "weak",
    "situation": "cheap but no moat",
-   "overlooked": "Probably less overlooked than claimed, and no more connected to the constraint than before. The stock has at least one Polish analyst (Hold). The flat price alongside falling profit is consistent with the market correctly assigning little constraint-driven earnings. What the evaluation missed: it is a small, anonymous-customer, project-based builder with undisclosed order values. Its own EPS and profit imply about [withheld] shares, not [withheld]. The real test, which nobody has done, is segment revenue and prepayments in the annual or Q3 report (RK_2026_III.pdf) and customer-side confirmation of lead times. Until then it is a research lead, not a candidate."
+   "overlooked": "Probably less overlooked than claimed, and no more connected to the constraint than before. The stock has at least one Polish analyst (Hold). The flat price alongside falling profit is consistent with the market correctly assigning little constraint-driven earnings. What the evaluation missed: it is a small, anonymous-customer, project-based builder with undisclosed order values. Its own EPS and profit imply about [withheld] shares, not 8.4m. The real test, which nobody has done, is segment revenue and prepayments in the annual or Q3 report (RK_2026_III.pdf) and customer-side confirmation of lead times. Until then it is a research lead, not a candidate."
   }
  },
  {
@@ -5560,7 +5560,7 @@
   "assessment": {
    "situation": "pass",
    "summary": "A good, high-margin electronics and grid components business, but the filing evidence for the HV bushing constraint is one generic product line with no voltage class, revenue or customer commitment. Grid exposure is mostly LV/MV instrument transformers, and the stock is already richly valued (about [withheld]+ trailing) and well covered. Not a candidate for this constraint; at most a watch item if Standex later discloses HV bushing capacity or grid segment revenue.",
-   "overlooked": "No. The market already connects Standex to the grid theme: [withheld] analysts rate it Buy/Strong Buy, targets sit around [withheld] and the price was about [withheld] in Jul-Sep 2026 (aggregator snippets, class hypothesis). The company itself pitches the grid acquisition and capacity expansion. The HV bushing link specifically is not established, so there is nothing to be overlooked there."
+   "overlooked": "No. The market already connects Standex to the grid theme: [withheld] analysts rate it Buy/Strong Buy, targets sit around [withheld], and the price was about [withheld] in Jul-Sep 2026 (aggregator snippets, class hypothesis). The company itself pitches the grid acquisition and capacity expansion. The HV bushing link specifically is not established, so there is nothing to be overlooked there."
   },
   "id": "standex",
   "name": "Standex International (Grid Technologies)",
@@ -5857,7 +5857,7 @@
     },
     {
      "field": "shares_outstanding cross-check",
-     "was": "[withheld] from Lixinger/Sohu",
+     "was": "653m from Lixinger/Sohu",
      "should_be": "About 654.7m implied by controlling holders' 131m shares = 20.01% of total; still secondary (press on pledge/no-sell commitment)",
      "source": "https://m.cls.cn/detail/2527640"
     },
@@ -5870,7 +5870,7 @@
     {
      "field": "market_cap_usd",
      "was": "[withheld] labelled hypothesis (correct class) but used as calculated in multiples",
-     "should_be": "Keep hypothesis; P/E [withheld]x and [withheld] FY2025 sales inherit that class and the unsourced FY2025 revenue",
+     "should_be": "Keep hypothesis; P/E [withheld] and [withheld] FY2025 sales inherit that class and the unsourced FY2025 revenue",
      "source": "https://www.sohu.com/a/1109376962_122014422"
     }
    ],
