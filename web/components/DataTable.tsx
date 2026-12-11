@@ -5,7 +5,7 @@ import { Badge, Flag } from "./ui";
 
 export type Cell = { v: number | string | null; t?: string; href?: string; title?: string; sub?: string; flag?: string;
   /** Neutral text badge (a research verdict) and, under the row's first cell, what the company makes plus the evidence it was judged on. */
-  badge?: string; badgeTitle?: string; what?: string; says?: string; saysHref?: string };
+  badge?: string; badgeTitle?: string; links?: { t: string; href: string; title?: string }[]; badges?: { t: string; title?: string; warn?: boolean }[]; what?: string; says?: string; saysHref?: string };
 export type Col = { key: string; label: string; num?: boolean; hint?: string; pill?: boolean; sticky?: boolean; clip?: boolean; wide?: boolean };
 export type Row = { id: string; cells: Record<string, Cell>; f?: Record<string, number | boolean | null> };
 export type Filter = { id: string; label: string; type: "bool"; field: string } | { id: string; label: string; type: "max"; field: string; unit: string; scale: number; note?: string };
@@ -16,6 +16,8 @@ function safeHref(h?: string) { return h && (h.startsWith("/") || /^https?:\/\//
 const WEAK_HELP = "The filing mentions this part but does not say the company sells it to others (it may be internal use, a plan, or a mitigation). Read the quote.";
 function CellText({ cell, c }: { cell?: Cell; c: Col }) {
   const t = cell?.t ?? (cell?.v == null ? "" : String(cell.v)); const h = safeHref(cell?.href);
+  if (cell?.links?.length) return <ul className="space-y-1">{cell.links.map((l, i) => <li key={i}><Link href={l.href} title={l.title} className="lnk">{l.t}</Link></li>)}</ul>;
+  if (cell?.badges?.length) return <span className="flex flex-wrap gap-1.5">{cell.badges.map((b, i) => b.warn ? <Flag key={i} title={b.title}>{b.t}</Flag> : <Badge key={i} title={b.title}>{b.t}</Badge>)}</span>;
   if (!h) return <>{t}</>;
   return h.startsWith("/") ? <Link href={h} className="lnk">{t}</Link> : <a className="lnk" href={h} target="_blank" rel="noopener noreferrer">{t}</a>;
 }

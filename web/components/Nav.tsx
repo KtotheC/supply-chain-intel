@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 
 export type NavChain = { chain: string; short: string; color: string };
 const items = [
-  ["/", "Overview"], ["/connections", "Connections"], ["/parts", "Parts explorer"], ["/companies", "Companies"], ["/candidates", "Candidates"],
+  ["/", "Overview"], ["/connections", "Connections"], ["/parts", "Parts explorer"], ["/companies", "Companies"], ["/candidates", "Candidates"], ["/backlog", "Backlogs"],
 ];
 
 export default function Nav({ chains }: { chains: NavChain[] }) {

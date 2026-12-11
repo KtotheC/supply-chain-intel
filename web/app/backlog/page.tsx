@@ -1,0 +1,166 @@
+import { getBacklog, getChains, chainColor, money, BacklogCompany, BacklogQuote } from "@/lib/data";
+import DataTable, { Col, Row } from "@/components/DataTable";
+import { Badge, Callout, Card, Empty, Ext, PageHeader, PillTabs, Section, StatGrid, StatTile } from "@/components/ui";
+
+export const dynamic = "force-dynamic";
+
+const SCREEN_LABEL: Record<string, string> = { pass: "Pass", watch: "Watch", fail: "Not passing" };
+const SCREEN_HELP: Record<string, string> = {
+  pass: "Confirmed supplier, backlog disclosed and growing, covers a real share of a year of sales, no red flags.",
+  watch: "Backlog is growing but something needs a closer look (see the reasons and flags).",
+  fail: "Does not meet the screen: backlog not disclosed, not growing, or too small next to sales.",
+};
+const FLAG_HELP: Record<string, string> = {
+  acquisition_driven: "Part of the growth may come from buying another company, not from more orders.",
+  services_heavy: "A large part of the backlog is services or contracts, not parts.",
+  cancellable: "Customers can cancel or reschedule orders, so backlog is softer than it looks.",
+  customer_concentration: "A few customers make up most of the orders.",
+  going_concern: "The filing doubts the company can keep operating.",
+  dilution: "The share count grew more than 10% in a year, so each share owns less.",
+  jump_suspect: "Growth above 200% in a year is more often a definition change or a deal than real demand. Check it.",
+  stale: "The latest backlog figure is more than 9 months old.",
+  non_usd: "Backlog is not in US dollars, so no ratios are shown.",
+  unchecked: "A second reviewer has not checked this extraction yet.",
+};
+const FLAG_NAME: Record<string, string> = {
+  acquisition_driven: "Bought growth", services_heavy: "Services heavy", cancellable: "Cancellable", customer_concentration: "Few customers", going_concern: "Going concern doubt",
+  dilution: "Dilution", jump_suspect: "Jump to check", stale: "Old figure", non_usd: "Not USD", unchecked: "Unchecked",
+};
+const WARN = new Set(["going_concern", "jump_suspect", "dilution", "acquisition_driven", "cancellable"]);
+const pct = (v: number | null, d = 0) => (v == null ? "" : `${(v * 100).toFixed(d)}%`);
+const times = (v: number | null) => (v == null ? "" : `${v.toFixed(2)}x`);
+const nm = (s: string) => s.replace(/_/g, " ");
+
+/** Backlog next to value: share of market cap when we hold (licensed) market data, otherwise share of the dated public float. */
+function lens(c: BacklogCompany): { v: number | null; t: string; sub?: string; title?: string } {
+  if (c.backlog_to_market_cap != null) return { v: c.backlog_to_market_cap, t: `${pct(c.backlog_to_market_cap)} of market cap`, sub: `market cap ${c.market_cap != null ? money(c.market_cap) : "n/a"}${c.market_cap_date ? ` on ${c.market_cap_date}` : ""}`, title: "Backlog divided by the market value of the shares. Market data is licensed, so this shows only in the private copy." };
+  if (c.backlog_to_float != null) return { v: c.backlog_to_float, t: `${pct(c.backlog_to_float)} of float`, sub: c.public_float_date ? `float as of ${c.public_float_date} (dated)` : "float date unknown", title: "Backlog divided by the value of shares held by the public, as reported on the annual report cover page. It is a dated figure, not today's price." };
+  return { v: null, t: "" };
+}
+
+function Quotes({ items, cls, label }: { items: BacklogQuote[]; cls: string; label: string }) {
+  if (!items.length) return null;
+  return (
+    <div className="mt-4">
+      <h4 className="mb-1.5 flex flex-wrap items-center gap-2 text-base font-semibold text-ink">{label} <Badge tone={cls}>{nm(cls)}</Badge></h4>
+      <ul className="space-y-2">
+        {items.map((q, i) => (
+          <li key={i} className="rounded-lg border-l-[3px] border-line-strong bg-surface-2 px-3 py-2 text-base leading-relaxed text-ink-2 [overflow-wrap:anywhere]">
+            {q.kind && <span className="mr-1.5 text-sm font-medium text-ink">{nm(q.kind)}:</span>}&ldquo;{q.quote}&rdquo; {q.date && <span className="text-sm text-muted">({q.date}) </span>}<Ext href={q.url}>source</Ext>
+          </li>))}
+      </ul>
+    </div>);
+}
+
+export default async function BacklogPage({ searchParams }: { searchParams: Promise<{ chain?: string; screen?: string }> }) {
+  const sp = await searchParams;
+  const data = getBacklog();
+  const lede = "Listed companies that confirmed filings say supply parts in our maps, and whose order backlog is growing. A starting list for finding companies that may be undervalued, not a recommendation.";
+  if (!data) return (
+    <div><PageHeader title="Growing backlogs" lede={lede} />
+      <Empty>The backlog screen has not been built yet. Once the engine has imported backlog records and run the screen, this page will list the results.</Empty></div>);
+
+  const { chains } = getChains();
+  const cn = (id: string) => chains.find((c) => c.chain === id)?.short || id;
+  const chainIds = [...new Set(data.companies.flatMap((c) => c.parts.map((p) => p.chain)))];
+  const chain = sp.chain && chainIds.includes(sp.chain) ? sp.chain : "";
+  const screen = sp.screen && sp.screen in SCREEN_LABEL ? sp.screen : "";
+  const href = (o: { chain?: string; screen?: string }) => { const q = new URLSearchParams(); if (o.chain) q.set("chain", o.chain); if (o.screen) q.set("screen", o.screen); const s = q.toString(); return s ? `/backlog?${s}` : "/backlog"; };
+  const list = data.companies.filter((c) => (!chain || c.parts.some((p) => p.chain === chain)) && (!screen || c.screen === screen));
+  const rank: Record<string, number> = { pass: 3, watch: 2, fail: 1 };
+  const crit = data.criteria;
+  const minGrowth = typeof crit.min_growth === "number" ? crit.min_growth : null, minCover = typeof crit.min_cover === "number" ? crit.min_cover : null;
+
+  const rows: Row[] = list.map((c) => {
+    const b = c.backlog, L = lens(c);
+    const foreign = !!b && !!b.currency && b.currency !== "USD";
+    const bt = b?.value != null ? (foreign ? `${b.currency} ${b.value.toLocaleString("en-US", { notation: "compact" })}` : money(b.value)) : "";
+    return { id: c.cik || c.name, cells: {
+      name: { v: c.name, t: c.name, sub: c.tickers.join(", ") || undefined },
+      parts: { v: c.parts.map((p) => p.part).join("; "), t: c.parts.map((p) => p.part).join("; "), links: c.parts.map((p) => ({ t: `${p.part} (${cn(p.chain)})`, href: `/chains/${encodeURIComponent(p.chain)}/${encodeURIComponent(p.node_id)}`, title: p.level === "filing" ? "Confirmed by a filing" : "Confirmed by the company" })) },
+      backlog: { v: b?.value != null && !foreign ? b.value : null, t: bt, sub: b ? `${nm(b.measure)}, ${b.scope}, as of ${b.as_of || "unknown date"}` : undefined },
+      growth: { v: c.yoy_growth, t: c.yoy_growth != null ? `${c.yoy_growth > 0 ? "+" : ""}${pct(c.yoy_growth)}` : "", title: c.yoy_basis || undefined },
+      cover: { v: c.backlog_to_revenue, t: times(c.backlog_to_revenue), sub: c.backlog_to_revenue != null && c.revenue_ttm_end ? `sales to ${c.revenue_ttm_end}` : undefined },
+      next12: { v: c.next12m_coverage, t: times(c.next12m_coverage) },
+      btb: { v: c.book_to_bill?.value ?? null, t: c.book_to_bill ? `${c.book_to_bill.value.toFixed(2)} (${c.book_to_bill.period})` : "" },
+      lens: { v: L.v, t: L.t, sub: L.sub, title: L.title },
+      flags: { v: c.flags.length, t: c.flags.map((f) => FLAG_NAME[f] || nm(f)).join(", "), badges: c.flags.map((f) => ({ t: FLAG_NAME[f] || nm(f), title: FLAG_HELP[f], warn: WARN.has(f) })) },
+      screen: { v: rank[c.screen], t: SCREEN_LABEL[c.screen], badge: SCREEN_LABEL[c.screen], badgeTitle: SCREEN_HELP[c.screen] },
+    } };
+  });
+  const cols: Col[] = [
+    { key: "name", label: "Company", sticky: true },
+    { key: "parts", label: "Parts it makes", hint: "Parts in our maps this company is confirmed to supply. Click one to see the part." },
+    { key: "backlog", label: "Backlog", num: true, hint: "Orders received but not yet delivered, with the date of the figure" },
+    { key: "growth", label: "Growth over a year", num: true, hint: "How much the backlog grew compared with a year earlier. Hover for how it was worked out." },
+    { key: "cover", label: "Backlog / sales", num: true, hint: "Backlog divided by the last 12 months of sales. 0.5x means half a year of sales is already ordered." },
+    { key: "next12", label: "Next 12 months covered", num: true, hint: "The part of the backlog due within a year, divided by the last 12 months of sales" },
+    { key: "btb", label: "Book-to-bill", num: true, hint: "New orders divided by sales in a period. Above 1.0 means orders are arriving faster than sales." },
+    { key: "lens", label: "Value lens", num: true, hint: "Backlog next to what the market values the company at. A bigger share can mean the market has not priced the orders in. It is a lead, not a verdict." },
+    { key: "flags", label: "Flags", hint: "Reasons to look closer. Hover a badge for what it means." },
+    { key: "screen", label: "Screen", num: true, pill: true, hint: "Pass, Watch or Not passing, against the rules listed above" },
+  ];
+  const tab = (label: string, o: { chain?: string; screen?: string }, active: boolean, color?: string) => ({ label, href: href(o), active, color });
+
+  const detail = list.filter((c) => c.screen !== "fail").sort((a, b) => rank[b.screen] - rank[a.screen] || (b.yoy_growth ?? -1) - (a.yoy_growth ?? -1));
+  return (
+    <div>
+      <PageHeader title="Growing backlogs" lede={lede} />
+      <Card className="mb-6 space-y-3 text-lg leading-relaxed">
+        <p className="prose-measure"><b>What is a backlog?</b> It is the value of orders a company has already won but not yet delivered. It is a rough picture of work booked for the coming months.</p>
+        <p className="prose-measure"><b>Why a growing one matters.</b> If orders pile up faster than sales, revenue is likely to rise later, and the share price may not yet reflect it. That is a reason to look, not a reason to buy.</p>
+        <p className="prose-measure">This is a screen of confirmed suppliers of the parts in our maps. It is research output, not investment advice, and every figure is dated and quoted from a filing.</p>
+        {data.note && <p className="prose-measure text-base text-ink-2">{data.note}</p>}
+        <p className="text-base text-muted">Screen built {data.generated || "on an unknown date"}.</p>
+      </Card>
+
+      <StatGrid>
+        <StatTile label="Pass" value={data.counts.pass} note="meets every rule" />
+        <StatTile label="Watch" value={data.counts.watch} note="growing, but check first" />
+        <StatTile label="Not passing" value={data.counts.fail} note="not disclosed, flat, or too small" />
+        <StatTile label="Rules used" value={`${minGrowth != null ? pct(minGrowth) : "n/a"} / ${minCover != null ? minCover + "x" : "n/a"}`} note="minimum growth / minimum backlog cover" />
+      </StatGrid>
+
+      <Section title="How to read this" className="mt-10">
+        <Card>
+          <dl className="grid gap-x-8 gap-y-3 text-base sm:grid-cols-2">
+            {([["Backlog", "Orders won but not yet delivered, with the date of the figure and what it covers."], ["Growth over a year", "Backlog now compared with a year before. Hover for the working."],
+              ["Backlog / sales", "Backlog divided by the last 12 months of sales. Higher means more is already booked."], ["Next 12 months covered", "The share of the backlog due within a year, divided by the last 12 months of sales."],
+              ["Book-to-bill", "New orders divided by sales. Above 1.0, orders are coming in faster than the company ships."], ["Value lens", "Backlog as a share of market value when we hold market data, otherwise of the public float (a dated figure from the annual report)."],
+              ["Flags", "Reasons to look closer, such as growth from a purchase or orders that can be cancelled."], ["Screen", `Pass needs growth of at least ${pct(minGrowth ?? 0.15)} and cover of at least ${minCover ?? 0.5}x of a year of sales, with no red flags. Watch is growing but needs a closer look.`]] as const).map(([k, v]) => (
+              <div key={k}><dt className="font-semibold text-ink">{k}</dt><dd className="text-ink-2">{v}</dd></div>))}
+          </dl>
+        </Card>
+      </Section>
+
+      <Section title="The screen" className="mt-10">
+        <div className="mb-3 space-y-3">
+          <PillTabs label="Filter by chain" items={[tab("All chains", { screen }, !chain), ...chainIds.map((id) => tab(cn(id), { chain: id, screen }, chain === id, chainColor(chains, id)))]} />
+          <PillTabs label="Filter by screen result" items={[tab("All results", { chain }, !screen), ...(["pass", "watch", "fail"] as const).map((s) => tab(SCREEN_LABEL[s], { chain, screen: s }, screen === s))]} />
+        </div>
+        {rows.length ? <DataTable cols={cols} rows={rows} searchKeys={["name", "parts"]} defaultSort="screen" empty="No companies match." /> : <Empty>No companies match these filters.</Empty>}
+      </Section>
+
+      {detail.length > 0 && <Section title="The evidence, company by company" lede="Only Pass and Watch companies. Quotes are copied from filings; guidance is management's own forecast, not a result.">
+        <div className="space-y-4">
+          {detail.map((c) => (
+            <Card key={c.cik || c.name}>
+              <div className="flex flex-wrap items-center gap-2"><h3 className="!text-xl">{c.name}</h3>{c.tickers.length > 0 && <span className="text-base text-ink-2">{c.tickers.join(", ")}</span>}
+                <Badge title={SCREEN_HELP[c.screen]}>{SCREEN_LABEL[c.screen]}</Badge>
+                {c.flags.map((f) => <Badge key={f} title={FLAG_HELP[f]}>{FLAG_NAME[f] || nm(f)}</Badge>)}</div>
+              {c.summary && <p className="prose-measure mt-2 text-lg">{c.summary}</p>}
+              {c.screen_reasons.length > 0 && <ul className="mt-3 list-disc space-y-1 pl-5 text-base text-ink-2 marker:text-muted">{c.screen_reasons.map((r, i) => <li key={i}>{r}</li>)}</ul>}
+              {c.yoy_basis && <p className="prose-measure mt-3 text-base text-ink-2"><span className="font-medium text-ink">How growth was worked out </span><Badge tone="calculated">calculated</Badge> {c.yoy_basis}</p>}
+              <Quotes cls="verified" label="Backlog figures" items={c.measures.map((m) => ({ kind: `${nm(m.measure)}, ${m.scope}, ${m.currency} ${m.value != null ? m.value.toLocaleString("en-US") : "n/a"}, as of ${m.as_of || "unknown date"}`, quote: m.quote, url: m.url, date: "" }))} />
+              <Quotes cls="verified" label="Capacity signals" items={c.capacity_signals} />
+              <Quotes cls="verified" label="Risks" items={c.risks} />
+              <Quotes cls="management_projection" label="Guidance (management projection)" items={c.guidance} />
+              {c.check_status && <p className="mt-4 text-base text-ink-2"><span className="font-medium text-ink">Second check: </span>{nm(c.check_status)}{c.check_note ? `. ${c.check_note}` : ""}</p>}
+              {c.public_float != null && c.backlog_to_market_cap == null && <p className="mt-2 text-sm text-muted">Public float {money(c.public_float)} as of {c.public_float_date || "an unknown date"}. This is a dated figure from the annual report, not a current price.</p>}
+            </Card>))}
+        </div>
+      </Section>}
+      <div className="mt-10"><Callout>Research output, not investment advice. Backlog can be cancelled, delayed or bought. Always read the filing sentence behind a number.</Callout></div>
+    </div>
+  );
+}
