@@ -1,0 +1,9 @@
+{"title": "Cooling",
+ "map": {"nodes": [
+   {"id": "cold-plate", "level": 1, "name": "Cold plate", "what": "Metal plate carrying coolant."},
+   {"id": "nickel", "level": 2, "parents": ["cold-plate"], "name": "Nickel.", "what": "Metal."},
+   {"id": "pump", "level": 2, "parents": ["cold-plate"], "name": "Pump", "what": "Moves coolant."}]},
+ "node_research": [{"depth": 0, "node": {"id": "cold-plate", "name": "Cold plate"},
+   "makers": [{"name": "ACME Corporation", "ticker": "ACM", "exchange": "NYSE", "status": "public", "makes": "plates"},
+              {"name": "Zeta Holdings N.V.", "status": "private", "makes": "plates"},
+              {"name": "Solo Ltd", "status": "private", "makes": "plates"}], "children": []}]}

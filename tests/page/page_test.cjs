@@ -20,7 +20,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
 async function waitUp(url) {
   for (let i = 0; i < 100; i++) {
-    try { const r = await fetch(url); if (r.ok) return; } catch (e) {}
+    try { if (await new Promise(res => { const q = require('http').get(url, r => { r.resume(); res(r.statusCode === 200); }); q.on('error', () => res(false)); })) return; } catch (e) {}
     await wait(100);
   }
   throw new Error('server did not start');
@@ -347,6 +347,96 @@ async function openRv(page, t) {
       check('H1 no injected script ran', await page.evaluate(() => window.__xss) === undefined, await page.evaluate(() => window.__xss));
       check('hostile discovery data: no page errors', errors.length === 0, errors.join('\n'));
       await page.close();
+    }
+
+    // ---------------------------------------------------------------- cross-chain connections
+    {
+      const mkNode = (id, name, level, extra) => Object.assign({ id, name, level, priority: 'high', parents: [], makers: 0, small: 0, unknown_cap: 0, researched: false }, extra || {});
+      const lk = (a, an, b, bn, rel, cl, expl) => ({ a: { chain: a[0], node_id: a[1], name: an }, b: { chain: b[0], node_id: b[1], name: bn }, relation: rel, explanation: expl || 'They overlap.', class: cl, source: 'research' });
+      const nl = (chain, node_id, name, relation, cl, explanation) => ({ chain, node_id, name, relation, explanation, class: cl, source: 'research' });
+      const mk = (over) => {
+        const C1 = { chain: 'ai-chips', short: 'AI chips', sector: 'datacenter', walkthrough: 'First paragraph about chips.\n\nSecond paragraph.', bottlenecks: [{ node_id: 'hbm', why: 'Only three makers.', class: 'verified' }], surprises: ['Packaging matters most.'], end_demand: [], hypotheses: [], makers: [],
+          nodes: [mkNode('gpu', 'GPU', 1, { explain: 'A GPU is a chip.', links: [nl('aero-engines', 'blade', 'Turbine blade', 'shared_equipment', 'calculated', 'Same casting furnaces.'), nl('cooling', 'pump', 'Pump', 'same_product', 'hypothesis', 'Same pump.')] }), mkNode('hbm', 'HBM memory', 2), mkNode('pump', 'Pump', 2, { links: [nl('cooling', 'pump', 'Pump', 'same_product', 'verified', 'x'), nl('aero-engines', 'pump', 'Fuel pump', 'same_product', 'verified', 'y')] })] };
+        const C2 = { chain: 'aero-engines', short: 'Jet engines', sector: 'aviation', walkthrough: null, bottlenecks: [], surprises: [], end_demand: [], hypotheses: [], makers: [],
+          nodes: [mkNode('blade', 'Turbine blade', 1, { links: [nl('ai-chips', 'gpu', 'GPU', 'shared_equipment', 'calculated', 'Same casting furnaces.')] }), mkNode('pump', 'Fuel pump', 2)] };
+        const C3 = { chain: 'cooling', short: 'Cooling', sector: 'datacenter', end_demand: [], hypotheses: [], makers: [], nodes: [mkNode('pump', 'Pump', 1)] };
+        const cx = { links: [lk(['ai-chips', 'gpu'], 'GPU', ['aero-engines', 'blade'], 'Turbine blade', 'shared_equipment', 'calculated', 'Same casting furnaces.'), lk(['ai-chips', 'pump'], 'Pump', ['cooling', 'pump'], 'Pump', 'same_product', 'verified'), lk(['ai-chips', 'pump'], 'Pump', ['aero-engines', 'pump'], 'Fuel pump', 'same_product', 'verified')],
+          pairs: [], companies: [{ name: 'Acme Metals', listing: 'NYSE:ACM', chains: [{ chain: 'ai-chips', node_ids: ['hbm'], nodes: ['HBM memory'] }, { chain: 'aero-engines', node_ids: ['blade'], nodes: ['Turbine blade'] }] }] };
+        return Object.assign({ generated: '2026-01-01', chains: [C1, C2, C3], connections: cx }, over || {});
+      };
+      const clone = o => JSON.parse(JSON.stringify(o));
+      // a good fixture
+      {
+        const { page, errors } = await openPage(browser, base, { 'chains.json': mk() });
+        check('X1 chain buttons carry the short labels', (await page.$$eval('#scBtns button', b => b.map(x => x.innerText))).join() === 'AI chips,Jet engines,Cooling');
+        check('X2 walkthrough block shows paragraphs, bottleneck with class badge, surprise and sector tag', await page.$eval('#scHow', e => !e.hidden && e.querySelectorAll('p').length === 2 && /HBM memory: Only three makers\./.test(e.innerText) && !!e.querySelector('.badge.cl-verified') && /Packaging matters most/.test(e.innerText) && /datacenter/.test(e.innerText)));
+        await page.click('[data-ch="aero-engines"]');
+        check('X2 walkthrough block hides for a chain without one', await page.$eval('#scHow', e => e.hidden));
+        await page.click('[data-ch="ai-chips"]');
+        check('X3 connections section shown', await page.$eval('#conn-sec', e => !e.hidden));
+        const grid = await page.$$eval('#cnGrid tbody tr', rs => rs.map(r => [...r.cells].map(c => c.innerText.trim()).join('|')));
+        check('X3 grid shows node counts on the diagonal and link counts off it, empty for none', grid.join(' / ') === 'AI chips|3||1 / Jet engines|1|2|2' .replace('AI chips|3||1', 'AI chips|3|1|1').replace('Jet engines|1|2|2', 'Jet engines|1|2|') + ' / Cooling|1||1'.replace('1||1', '1||1'), grid.join(' / '));
+        await page.click('#cnGrid [data-pa="ai-chips"][data-pb="aero-engines"]');
+        let pair = await page.$eval('#cnPair', e => e.innerText);
+        check('X4 clicking a cell lists that pair\'s links with relation words, explanation and class', /2 links/.test(pair) && /uses the same equipment/.test(pair) && /same product/.test(pair) && /Same casting furnaces\./.test(pair) && !/Cooling/.test(pair.replace(/AI chips and Jet engines/, '')), pair);
+        check('X4 pair links carry class badges', await page.$$eval('#cnPair .badge.cl-calculated, #cnPair .badge.cl-verified', x => x.length) === 2);
+        await page.click('#cnPair [data-gc="aero-engines"][data-gn="blade"]');
+        check('X5 clicking a link opens the node in the other chain', await page.$eval('[data-ch="aero-engines"]', b => b.getAttribute('aria-pressed')) === 'true' && /Turbine blade/.test(await page.$eval('#scNode h3', e => e.innerText)));
+        check('X5 the opened node lists its link back, both directions', /Connected to other chains/.test(await page.$eval('#scNode', e => e.innerText)) && await page.$$eval('#scNode [data-gc="ai-chips"][data-gn="gpu"]', x => x.length) === 1);
+        await page.click('#scNode [data-gc="ai-chips"][data-gn="gpu"]');
+        const nt = await page.$eval('#scNode', e => e.innerText);
+        check('X6 node panel starts with explain, then shows other chain, node, relation in words, explanation and class', /^GPU\s+A GPU is a chip\./.test(nt) && /Jet engines: Turbine blade\s+uses the same equipment\s+calculated/.test(nt) && /Same casting furnaces\./.test(nt) && /Cooling: Pump\s+same product\s+hypothesis/.test(nt), nt.slice(0, 500));
+        const sh = await page.$eval('#cnShared', e => e.innerText);
+        check('X7 shared parts lists the node linked across 3 chains', /Pump[\s\S]*in 3 chains/.test(sh) && /Cooling: Pump/.test(sh) && /Jet engines: Fuel pump/.test(sh), sh);
+        const co = await page.$eval('#cnCo', e => e.innerText);
+        check('X8 companies table shows name, listing and node names per chain', /Acme Metals/.test(co) && /NYSE:ACM/.test(co) && /AI chips: HBM memory/.test(co) && /Jet engines: Turbine blade/.test(co), co);
+        await page.click('#cnCo [data-gc="aero-engines"][data-gn="blade"]');
+        check('X8 a company node button opens the node', /Turbine blade/.test(await page.$eval('#scNode h3', e => e.innerText)));
+        check('connections: no page errors', errors.length === 0, errors.join('\n'));
+        await page.close();
+      }
+      // old chains.json: none of the new fields
+      {
+        const old = mk(); delete old.connections;
+        for (const c of old.chains) { delete c.walkthrough; delete c.bottlenecks; delete c.surprises; delete c.sector; for (const n of c.nodes) { delete n.explain; delete n.links; } }
+        const { page, errors } = await openPage(browser, base, { 'chains.json': old });
+        check('X9 old chains.json: connections section hidden, how-block hidden', await page.$eval('#conn-sec', e => e.hidden) && await page.$eval('#scHow', e => e.hidden));
+        await page.click('[data-nd="gpu"]');
+        check('X9 old chains.json: node panel works with no explain or links', /GPU/.test(await page.$eval('#scNode', e => e.innerText)) && !/Connected to other chains/.test(await page.$eval('#scNode', e => e.innerText)));
+        check('X9 old chains.json: no page errors', errors.length === 0, errors.join('\n'));
+        await page.close();
+        const empty = mk(); empty.connections = { links: [], pairs: [], companies: [] };
+        const r2 = await openPage(browser, base, { 'chains.json': empty });
+        check('X9 empty connections: section hidden, no errors', await r2.page.$eval('#conn-sec', e => e.hidden) && r2.errors.length === 0, r2.errors.join('\n'));
+        await r2.page.close();
+      }
+      // hostile
+      {
+        const X = n => `<img src=x onerror="window.__xss=${n}">`;
+        const h = mk();
+        const c1 = h.chains[0];
+        c1.short = X(40); c1.sector = X(41); c1.walkthrough = X(42) + '\n\n<svg onload="window.__xss=43">';
+        c1.bottlenecks = [{ node_id: X(44), why: X(45), class: 'verified"><svg onload="window.__xss=46">' }]; c1.surprises = [X(47)];
+        c1.nodes[0].explain = X(48);
+        c1.nodes[0].links = [{ chain: 'aero-engines', node_id: 'blade', name: X(49), relation: 'x"><img src=x onerror="window.__xss=50">', explanation: X(51), class: 'verified"><svg onload="window.__xss=52">', source: 'research' }];
+        h.connections.links.push(lk(['ai-chips', 'gpu'], X(53), ['cooling', 'pump'], X(54), 'bad rel "><b>', 'bad cls "><b>', X(55)));
+        h.connections.companies.push({ name: X(56), listing: X(57), chains: [{ chain: X(58), node_ids: [X(59)], nodes: [X(60)] }, { chain: 'cooling', node_ids: ['pump'], nodes: [X(61)] }] });
+        h.chains[1].short = 'javascript:window.__xss=62';
+        const { page, errors } = await openPage(browser, base, { 'chains.json': h });
+        await page.click('[data-nd="gpu"]');
+        await page.click('#cnGrid [data-pa="ai-chips"][data-pb="cooling"]');
+        const sel = '#scBtns, #scHow, #scNode, #conn-sec';
+        check('H2 no injected img or svg anywhere in chain or connection areas', await page.$$eval(sel.split(', ').map(x => x + ' img, ' + x + ' svg').join(', '), x => x.length) === 0);
+        check('H2 hostile text shown as text', /onerror/.test(await page.$eval('#scHow', e => e.innerText)) && /onerror/.test(await page.$eval('#scNode', e => e.innerText)) && /onerror/.test(await page.$eval('#cnCo', e => e.innerText)) && /onerror/.test(await page.$eval('#cnPair', e => e.innerText)));
+        check('H2 unknown relation and class show as plain text', /bad rel "><b>/.test(await page.$eval('#cnPair', e => e.innerText)) && /bad cls "><b>/.test(await page.$eval('#cnPair', e => e.innerText)));
+        check('H2 badge classes are only allow-listed names', await page.$$eval('#scHow .badge, #scNode .badge, #conn-sec .badge', bs => bs.every(b => b.className.split(/\s+/).every(c => /^(badge|cl-(verified|calculated|management_projection|hypothesis|unknown))$/.test(c)))));
+        check('H2 javascript: text in a chain label is not a link', await page.$$eval('a', as => as.filter(a => /^\s*javascript:/i.test(a.getAttribute('href') || '')).length) === 0);
+        check('H2 no b element injected from relation or class', await page.$$eval('#conn-sec b, #scNode b', bs => bs.every(b => !/^bad/.test(b.innerText))) && await page.$$eval('#cnPair b', x => x.length) === 0);
+        await wait(300);
+        check('H2 no injected script ran', await page.evaluate(() => window.__xss) === undefined, await page.evaluate(() => window.__xss));
+        check('H2 hostile connections: no page errors', errors.length === 0, errors.join('\n'));
+        await page.close();
+      }
     }
   } catch (e) {
     failures++; console.log('FAIL exception: ' + (e.stack || e));

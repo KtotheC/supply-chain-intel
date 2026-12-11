@@ -317,6 +317,15 @@ def _union(old, new, key="id"):
     for x in new: out[x.get(key)] = x
     return list(out.values())
 
+def _merge_links(n, new):
+    """Merge cross_links into a node: deduplicated by chain + node_id + relation, a newer record replaces the older one."""
+    if not isinstance(new, list): return
+    cur = {(x.get("chain"), x.get("node_id"), x.get("relation")): x for x in n.get("cross_links") or []}
+    for x in new:
+        if isinstance(x, dict) and x.get("chain") and x.get("node_id"):
+            cur[(x["chain"], x["node_id"], x.get("relation"))] = {k: v for k, v in x.items() if v not in (None, "")}
+    if cur: n["cross_links"] = list(cur.values())
+
 def _merge_researched(c, rec, W):
     nd = json.loads(json.dumps(rec.get("node") or {}))
     nid = nd.get("id")
@@ -343,6 +352,8 @@ def _merge_researched(c, rec, W):
         v = nd.get(k)
         if v not in (None, "", [], {}): n[k] = v
     if nd.get("product") and not n.get("what"): n["what"] = nd["product"]
+    if nd.get("explain"): n["explain"] = nd["explain"]; n.pop("explain_from", None)
+    _merge_links(n, nd.get("cross_links"))
     subs = [s for s in nd.get("substitutes") or [] if isinstance(s, dict)]
     if subs and not n.get("substitution"):
         n["substitution"] = "; ".join(f"{s.get('what')} ({s.get('feasibility')})" for s in subs)
@@ -506,7 +517,9 @@ def import_discovery(sector, chain, path):
     if m.get("end_demand"): c["end_demand"] = m["end_demand"]
     if m.get("notes"): c["map_notes"] = m["notes"]
     for n in m.get("nodes", []):
-        add_node(c, dict(n, added_by=n.get("added_by") or "research"))
+        nn = add_node(c, dict(n, added_by=n.get("added_by") or "research"))
+        _merge_links(nn, n.get("cross_links"))
+        if n.get("explain") and nn.get("explain_from"): nn["explain"] = n["explain"]; nn.pop("explain_from")
     for t in r.get("targets") or []:
         if t.get("id") and not any(x.get("id") == t["id"] for x in c["targets"]): c["targets"].append({k: t.get(k) for k in ("id", "name") if t.get(k)})
     recs = sorted(r.get("node_research") or [], key=lambda x: x.get("depth") or 0)
@@ -517,6 +530,11 @@ def import_discovery(sector, chain, path):
     for v in r.get("verify") or []:
         apply_checks(c, v.get("checks") or [], W)
     apply_drops(c)
+    for n in c["nodes"]:          # a node with no research of its own explains itself with its map description
+        if not n.get("explain") or n.get("explain_from") == "what":
+            if n.get("what"): n["explain"] = n["what"]; n["explain_from"] = "what"
+            elif n.get("explain_from") == "what": n.pop("explain"); n.pop("explain_from")
+    if isinstance(r.get("connections"), dict): c["connections"] = r["connections"]
     for u in r.get("unexplored") or []:
         k = u.get("id")
         if k and not (node(c, k) or {}).get("researched"):
@@ -1083,6 +1101,33 @@ def _discovery_sections(c):
     if s.get("chain_findings"): L += ["### Chain findings", ""] + [f"- {x}" for x in s["chain_findings"]] + [""]
     return L
 
+def _connection_sections(c):
+    cn = c.get("connections") or {}
+    L = []
+    if cn.get("walkthrough") or cn.get("bottlenecks") or cn.get("surprises"):
+        L += ["", "## How it fits together", ""]
+        if cn.get("walkthrough"): L += [cn["walkthrough"], ""]
+        if cn.get("bottlenecks"):
+            L += ["### Bottlenecks", ""] + [f"- `{b.get('node_id')}`: {b.get('why')}{_tag(b.get('class'))}" for b in cn["bottlenecks"] if isinstance(b, dict)] + [""]
+        if cn.get("surprises"):
+            L += ["### Surprises", ""] + [f"- {x}" for x in cn["surprises"]] + [""]
+    from engine.discovery import connections as CN
+    try:
+        other = [dict(x, sector=s) for s in config.chain_sectors() for x in chains(s) if x["chain"] != c["chain"]]
+    except OSError: other = []
+    X = CN.compute([c] + other)
+    mine = [(n, X["node_links"].get(f"{c['chain']}/{n['id']}")) for n in c["nodes"]]
+    mine = [(n, ls) for n, ls in mine if ls]
+    if mine:
+        L += ["## Connections to other chains", ""]
+        for n, ls in mine:
+            L.append(f"- **{n['name']}** (`{n['id']}`)")
+            for l in ls:
+                L.append(f"  - {CN.RELATION_TEXT.get(l['relation'], l['relation'])}: {l['name']} in {l['chain']} (`{l['node_id']}`) [{l['class']}, {l['source']}]"
+                         + (f". {l['explanation']}" if l["explanation"] else ""))
+        L.append("")
+    return L
+
 def report(sector, chain):
     c = load(sector, chain)
     L = [f"# {c['title']}", "", f"Chain file `sectors/{sector}/chains/{chain}.json`, updated {c['updated']}. "
@@ -1109,6 +1154,7 @@ def report(sector, chain):
     L += ["## Tree", ""]; walk("L0", 0)
     orphans = [n for n in c["nodes"] if n["id"] not in seen]
     for n in orphans: L.append(f"- L{n.get('level','?')} {n['name']} `{n['id']}` (parent not in tree: {n.get('parents')})")
+    L += _connection_sections(c)
     L += ["", "## Public small and unknown-cap makers (under $2B)", "", "| Company | Listing | Market cap (date) | Node | Verdict | Makes | Evidence |", "|---|---|---|---|---|---|---|"]
     for m in small_caps(c):
         ev = (m.get("product_evidence") or (m.get("evidence") or [{}])[0]) or {}
@@ -1247,7 +1293,8 @@ def _cand_maker(c, cand):
     if not cand: return None
     return next((m for m in c["makers"] if _matches(m, dict(name=cand.get("name"), ticker=cand.get("ticker")))), None)
 
-SHORT = {"optical": "Optical interconnect", "gas-turbines": "Gas turbines"}
+SHORT = {"optical": "Optical interconnect", "gas-turbines": "Gas turbines", "electrical-distribution": "Electrical distribution",
+         "cooling": "Cooling", "ai-chips": "AI chips", "aero-engines": "Jet engines"}
 
 def _agreements(m):
     ag = m.get("agreements") or []
@@ -1256,14 +1303,21 @@ def _agreements(m):
 
 def export_site(sector):
     """Write sectors/<sector>/site/chains.json for the page: nodes, makers and reviewed hypotheses per chain."""
+    from engine.discovery import connections as CN
+    allc = []
+    for s in sorted(set(config.chain_sectors()) | {sector}):
+        allc += [dict(c, sector=s) for c in chains(s)]
+    allc.sort(key=lambda c: CN.chain_rank(c["chain"]))
+    X = CN.compute(allc)
     out = []
-    order = list(SHORT)
-    for c in sorted(chains(sector), key=lambda c: order.index(c["chain"]) if c["chain"] in order else 99):
+    for c in allc:
         mk = [m for m in c["makers"] if m.get("verdict") != "drop"]
         nodes = []
         for n in c["nodes"]:
             ms = [m for m in mk if m.get("node_id") == n["id"]]
-            nodes.append(dict(id=n["id"], name=n["name"], level=n.get("level"), priority=n.get("priority"), parents=n.get("parents"),
+            nodes.append(dict(id=n["id"], name=n["name"], explain=n.get("explain") or n.get("what") or None,
+                              links=X["node_links"].get(f"{c['chain']}/{n['id']}", []),
+ level=n.get("level"), priority=n.get("priority"), parents=n.get("parents"),
                               content_per_parent=n.get("content_per_parent"), constraint=n.get("constraint"), substitution=n.get("substitution"),
                               known_makers=[re.sub(r"\s*\[src\]", "", k) for k in n.get("known_makers") or []],
                               qualified_count=n.get("qualified_count"), makers=len(ms),
@@ -1290,7 +1344,10 @@ def export_site(sector):
                 h["candidate"] = dict(h["candidate"], market_cap_usd=mk["market_cap_usd"], market_cap_date=mk.get("market_cap_date"),
                                       market_cap_checked=mk.get("market_cap_checked"))
             if mk and mk.get("verified_claims"): h["verified_claims"] = mk["verified_claims"]
-        out.append(dict(chain=c["chain"], short=SHORT.get(c["chain"], c["title"]), title=c["title"], updated=c["updated"],
+        cn = c.get("connections") or {}
+        out.append(dict(chain=c["chain"], sector=c["sector"], walkthrough=cn.get("walkthrough") or None,
+                        bottlenecks=[b for b in cn.get("bottlenecks") or [] if isinstance(b, dict)],
+                        surprises=[x for x in cn.get("surprises") or [] if isinstance(x, str)], short=SHORT.get(c["chain"], c["title"]), title=c["title"], updated=c["updated"],
                         end_demand=c.get("end_demand") or [], nodes=nodes, makers=makers, hypotheses=hs,
                         start_company=(H.get("start_company") if isinstance(H, dict) else None),
                         fully_priced=(H.get("fully_priced") if isinstance(H, dict) else None),
@@ -1298,7 +1355,8 @@ def export_site(sector):
                         gaps=c.get("gaps"), customer_investments=c.get("customer_investments")))
     p = os.path.join(config.sector_dir(sector), "site", "chains.json")
     from engine.discovery import candidates as CD      # imported here: candidates imports this module
-    json.dump(dict(generated=TODAY, chains=out, candidates=CD.site_rows()), open(p, "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(generated=TODAY, chains=out, candidates=CD.site_rows(),
+                    connections=dict(links=X["links"], pairs=X["pairs"], companies=X["companies"])), open(p, "w"), indent=1, ensure_ascii=False)
     return p
 
 def main(argv=None):
