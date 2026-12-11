@@ -94,7 +94,8 @@ def main(sector):
         r["conflict"] = conflict
         r["needs_review"] = r["confidence"] != "high" or conflict
     out = sorted(rels.values(), key=lambda r: (-RANK[r["confidence"]], -(r["exposure_pct"] or 0), -r["passages"]))
-    json.dump(dict(relationships=out, candidates=P.get("candidates", [])), open(f"{d}/relationships.json", "w"))
+    from engine.discovery.parts import redact_emails  # SEC exhibit quotes can carry personal contact addresses
+    json.dump(redact_emails(dict(relationships=out, candidates=P.get("candidates", []))), open(f"{d}/relationships.json", "w"))
     c = Counter((r["type"], r["confidence"]) for r in out)
     print(f"{len(out)} relationships;", sum(r['corroborated'] for r in out), "corroborated;",
           sum(1 for r in out if r["exposure_pct"]), "with exposure %;", sum(r["needs_review"] for r in out), "need review", file=sys.stderr)

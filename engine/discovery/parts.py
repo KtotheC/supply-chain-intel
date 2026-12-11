@@ -584,8 +584,18 @@ def with_triage(d):
     t = load_triage(d["sector"], d["chain"])
     return apply_triage(d, t) if t else d
 
+_EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+def redact_emails(x):
+    """Replace email addresses in every string (SEC quotes sometimes carry a person's contact address)."""
+    if isinstance(x, str): return _EMAIL.sub("[email removed]", x)
+    if isinstance(x, list): return [redact_emails(v) for v in x]
+    if isinstance(x, dict): return {k: redact_emails(v) for k, v in x.items()}
+    return x
+
 def write(d, apply=True):
     if apply: d = with_triage(d)
+    d = redact_emails(d)
     p = parts_path(d["sector"], d["chain"])
     with open(p, "w") as f: json.dump(d, f, indent=1, ensure_ascii=False, sort_keys=False); f.write("\n")
     r = report_path(d["chain"])
