@@ -115,6 +115,42 @@ class T(unittest.TestCase):
         d = json.loads(x[0]); self.assertEqual(d["parts"][0]["suppliers"][0]["name"], "Alpha Castings Inc")
         self.assertIn("Gamma Supply Ltd", x[1])
 
+    def set_makers(self, makers):
+        path = os.path.join(config.ROOT, "sectors", "s", "chains", "toy.json")
+        d = json.load(open(path)); d["makers"] = makers; json.dump(d, open(path, "w"))
+
+    def test_subsidiary_with_listed_parent_ticker_gets_no_cik(self):
+        self.set_makers([dict(name="Alpha Unit (Alpha parent)", node_id="castings", verdict="keep", status="subsidiary", exchange="NYSE", ticker="ALPH", makes="Parent-owned.")])
+        d = self.build()
+        sub = next(s for s in self.part(d)["suppliers"] if s["name"].startswith("Alpha Unit"))
+        self.assertIsNone(sub["cik"]); self.assertEqual(sub["source"], "research")
+        alpha = next(s for s in self.part(d)["suppliers"] if s["cik"] == "0000000001")
+        self.assertFalse(alpha["also_research_maker"])        # the parent's EDGAR row is not merged with the subsidiary
+        row = next(c for c in d["companies"] if c["name"].startswith("Alpha Unit"))
+        self.assertIsNone(row["cik"]); self.assertIsNone(row["revenue_usd"]); self.assertTrue(row["key"].startswith("name:"))
+
+    def test_research_duplicates_collapse(self):
+        self.set_makers([dict(name="Oerlikon Metco (OC Oerlikon)", node_id="castings", verdict="keep", listing="SIX:OERL", makes="Powders."),
+                         dict(name="Oerlikon Metco (Oerlikon Surface Solutions)", node_id="castings", verdict="keep", listing="SIX:OERL", makes="Coatings.")])
+        d = self.build()
+        rs = [s for s in self.part(d)["suppliers"] if s["source"] == "research"]
+        self.assertEqual(len(rs), 1); self.assertIn("Powders.", rs[0]["quote"]); self.assertIn("Coatings.", rs[0]["quote"])
+        self.assertEqual(len([c for c in d["companies"] if "OERL" in c["tickers"]]), 1)
+
+    def test_norm_keeps_non_latin_names_apart(self):
+        self.assertNotEqual(P.norm("\u682a\u5f0f\u4f1a\u793e"), P.norm("\u4e1c\u65b9\u7535\u6c14"))
+        self.assertNotEqual(P.norm("\u682a\u5f0f\u4f1a\u793e"), "")
+        self.assertEqual(P.norm("Acme Holdings Inc"), "acme")
+        self.set_makers([dict(name="\u4e1c\u65b9\u7535\u6c14", node_id="castings", verdict="keep", makes="a"), dict(name="\u54c8\u5c14\u6ee8\u7535\u6c14", node_id="castings", verdict="keep", makes="b")])
+        self.assertEqual(len([c for c in self.build()["companies"] if c["source"] == "research"]), 2)
+
+    def test_exchange_casing_and_fixed_date(self):
+        self.set_makers([dict(name="Nas Co", node_id="castings", verdict="keep", exchange="Nasdaq", ticker="NAS", makes="x")])
+        d = P.build("s", "toy", phrases=1, top=10, on="2026-03-01")
+        self.assertEqual(d["generated"], "2026-03-01"); self.assertEqual(d["window"][1], "2026-03-01")
+        self.assertEqual(next(s for s in self.part(d)["suppliers"] if s["name"] == "Nas Co")["exchange"], "NASDAQ")
+        self.assertEqual(d, P.build("s", "toy", phrases=1, top=10, on="2026-03-01"))
+
     def test_list(self):
         P.write(self.build()); self.assertIn("s/toy", P.list_parts()[0])
 

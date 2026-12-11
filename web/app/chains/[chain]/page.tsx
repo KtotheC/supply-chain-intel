@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getChain, chainName, getChains } from "@/lib/data";
-import { Badge, Card, H1, H2 } from "@/components/ui";
+import { Badge, Card, Ext, H1, H2, safeDecode } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
 export default async function ChainPage({ params }: { params: Promise<{ chain: string }> }) {
-  const { chain: id } = await params;
-  const c = getChain(id);
+  const id = safeDecode((await params).chain);
+  const c = id == null ? undefined : getChain(id);
   if (!c) notFound();
   const all = getChains().chains;
   const levels = [...new Set(c.nodes.map((n) => n.level))].sort((a, b) => a - b);
@@ -15,12 +15,18 @@ export default async function ChainPage({ params }: { params: Promise<{ chain: s
   return (
     <div>
       <H1 sub={c.title}>{c.short}</H1>
+      <p className="-mt-3 mb-4 text-sm"><Link className="lnk" href={`/parts?chain=${c.chain}`}>Companies the SEC filings tie to these parts</Link></p>
       {c.walkthrough.length > 0 && <Card className="mb-4 space-y-2 text-sm leading-relaxed">{c.walkthrough.map((p, i) => <p key={i}>{p}</p>)}</Card>}
       <div className="grid gap-4 md:grid-cols-2">
         {c.bottlenecks.length > 0 && <Card><h2 className="mb-2 font-semibold">Bottlenecks</h2><ul className="list-disc space-y-1 pl-5 text-sm">{c.bottlenecks.map((b, i) => <li key={i}>{b}</li>)}</ul></Card>}
         {c.surprises.length > 0 && <Card><h2 className="mb-2 font-semibold">Surprises</h2><ul className="list-disc space-y-1 pl-5 text-sm">{c.surprises.map((b, i) => <li key={i}>{b}</li>)}</ul></Card>}
       </div>
-      {c.end_demand && <><H2>End demand</H2><Card className="text-sm whitespace-pre-line">{c.end_demand}</Card></>}
+      {c.end_demand && <><H2>End demand</H2><p className="mb-2 text-sm text-slate-600">How much the buyers of the finished product are spending or ordering, which is what pulls on every part below.</p>
+        <Card className="text-sm">{typeof c.end_demand === "string" ? <p className="whitespace-pre-line">{c.end_demand}</p> : (
+          <ul className="space-y-2">{c.end_demand.map((d, i) => (
+            <li key={i}><b>{d.metric}</b>{d.value && <>: {d.value}</>}{d.period && <span className="text-slate-500"> ({d.period})</span>}
+              {d.url && <> <Ext href={d.url}>{d.source ? `source: ${d.source.replace(/_/g, " ")}` : "source"}</Ext></>}
+              {d.note && <div className="text-xs text-slate-500">{d.note}</div>}</li>))}</ul>)}</Card></>}
       <H2>The chain, level by level</H2>
       <p className="mb-3 text-sm text-slate-600">Level 0 is the finished product. Each step right is a deeper input. Click any card for the detail.</p>
       <div className="flex gap-4 overflow-x-auto pb-4">

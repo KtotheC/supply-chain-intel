@@ -5,21 +5,50 @@ import path from "node:path";
 
 export const ROOT = path.resolve(process.cwd(), "..");
 
-/** Read JSON; prefers the git-ignored private/ twin (full licensed values) when it is not older than the public file. */
-export function readJson<T>(rel: string, fallback: T): T {
-  const pub = path.join(ROOT, rel);
-  const priv = path.join(ROOT, "private", rel);
-  let use = pub;
-  try {
-    if (fs.existsSync(priv)) {
-      if (!fs.existsSync(pub) || fs.statSync(priv).mtimeMs >= fs.statSync(pub).mtimeMs) use = priv;
-    }
-  } catch {}
-  try {
-    return JSON.parse(fs.readFileSync(use, "utf8")) as T;
-  } catch {
-    return fallback;
+type Json = any;
+const isObj = (v: unknown): v is Record<string, Json> => !!v && typeof v === "object" && !Array.isArray(v);
+/** The date a file or record says it was built (generated / updated / now.date), "" when it has none. */
+function dateOf(v: Json): string {
+  if (!isObj(v)) return "";
+  const d = v.generated ?? v.updated ?? (isObj(v.now) ? v.now.date : undefined);
+  return typeof d === "string" ? d : "";
+}
+const KEYS = ["chain", "id", "key", "ticker", "node_id"];
+function keyOf(r: Json): string | null {
+  if (!isObj(r)) return null;
+  for (const k of KEYS) if (typeof r[k] === "string") return `${k}:${r[k]}`;
+  return null;
+}
+/** Mirrors engine/ingestion/market_data/licensing.read_full: the private (full) copy is used unless the tracked file is dated
+ *  later; lists of records are merged per record, so a partial private file keeps the tracked records it does not hold. */
+function mergeFull(pub: Json, priv: Json): Json {
+  if (!isObj(pub) || !isObj(priv)) return priv;
+  if (dateOf(pub) > dateOf(priv)) return pub;       // a later run without --private: the private copy is stale
+  const out: Record<string, Json> = { ...pub, ...priv };
+  for (const k of Object.keys(pub)) {
+    const a = pub[k], b = priv[k];
+    if (!Array.isArray(a) || !Array.isArray(b) || !a.length || !a.every((r) => keyOf(r)) || !b.every((r) => keyOf(r))) continue;
+    const have = new Map<string, Json>(b.map((r: Json) => [keyOf(r)!, r]));
+    const merged = a.map((r: Json) => {
+      const x = have.get(keyOf(r)!);
+      return x !== undefined && dateOf(x) >= dateOf(r) ? x : r;
+    });
+    const seen = new Set(a.map((r: Json) => keyOf(r)!));
+    out[k] = [...merged, ...b.filter((r: Json) => !seen.has(keyOf(r)!))];
   }
+  return out;
+}
+function readOne(file: string): Json | undefined {
+  try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { return undefined; }
+}
+/** Read JSON; when a git-ignored private/ twin exists (full licensed values) it is merged in the way the Python engine does. */
+export function readJson<T>(rel: string, fallback: T): T {
+  const pub = readOne(path.join(ROOT, rel));
+  const priv = readOne(path.join(ROOT, "private", rel));
+  if (pub === undefined && priv === undefined) return fallback;
+  if (priv === undefined) return pub as T;
+  if (pub === undefined) return priv as T;
+  return mergeFull(pub, priv) as T;
 }
 
 function listSectors(): string[] {
@@ -43,8 +72,10 @@ export type Maker = {
   node_id: string; name: string; country?: string | null; listing?: string | null; status?: string | null; market_cap_usd?: number | null;
   market_cap_date?: string | null; verified?: number | null; verdict?: string | null; makes?: string | null; url?: string | null; agreements?: string | null;
 };
+export type EndDemandItem = { metric: string; value: string; period?: string; source?: string; url?: string | null; note?: string };
+export type EndDemand = string | EndDemandItem[] | null;
 export type Chain = {
-  chain: string; short: string; title: string; sector: string; updated?: string; end_demand?: string | null;
+  chain: string; short: string; title: string; sector: string; updated?: string; end_demand?: EndDemand;
   walkthrough: string[]; bottlenecks: string[]; surprises: string[]; nodes: ChainNode[]; makers: Maker[];
 };
 export type ChainCandidate = Record<string, unknown> & { id: string; name: string; listing?: string; chain?: string; node_ids?: string[]; market_cap_usd?: number | null };
@@ -60,6 +91,21 @@ const arr = <T = unknown>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : [
 const textList = (v: unknown): string[] =>
   arr<unknown>(v).map((x) => (typeof x === "string" ? x : x && typeof x === "object" ? str((x as Record<string, unknown>).text) || str((x as Record<string, unknown>).title) : "")).filter(Boolean);
 const paras = (v: unknown): string[] => (typeof v === "string" ? v.split(/\n{2,}/).map((s) => s.trim()).filter(Boolean) : textList(v));
+
+/** End demand is a list of {metric, value, period, source}; older files hold one string. A source reads "kind | url | summary". */
+function endDemand(v: unknown): EndDemand {
+  if (typeof v === "string") return v.trim() || null;
+  if (!Array.isArray(v)) return null;
+  const out: EndDemandItem[] = [];
+  for (const x of v) {
+    if (typeof x === "string") { if (x.trim()) out.push({ metric: x, value: "" }); continue; }
+    if (!isObj(x)) continue;
+    const src = str(x.source);
+    out.push({ metric: str(x.metric) || str(x.name), value: str(x.value), period: str(x.period) || undefined, source: src.split("|")[0].trim() || undefined,
+      url: src.match(/https?:\/\/[^\s|)]+/)?.[0] ?? null, note: str(x.note) || undefined });
+  }
+  return out.length ? out : null;
+}
 
 /** A short label; some chains store their whole title as "short", so fall back to a tidy version of the chain id. */
 function shortName(short: string, id: string): string {
@@ -80,7 +126,7 @@ export function getChains(): ChainsData {
     for (const c of raw.chains) {
       chains.push({
         chain: str(c.chain), short: shortName(str(c.short), str(c.chain)), title: str(c.title), sector: str(c.sector) || sector, updated: str(c.updated),
-        end_demand: typeof c.end_demand === "string" ? c.end_demand : c.end_demand ? JSON.stringify(c.end_demand) : null,
+        end_demand: endDemand(c.end_demand),
         walkthrough: paras(c.walkthrough), bottlenecks: textList(c.bottlenecks), surprises: textList(c.surprises),
         makers: arr<Maker>(c.makers),
         nodes: arr<any>(c.nodes).map((n) => ({
@@ -154,9 +200,10 @@ const num = (v: unknown): number | null => (typeof v === "number" && isFinite(v)
 export function getPartsDatasets(): PartsDataset[] {
   const out: PartsDataset[] = [];
   for (const sector of listSectors()) {
-    const dir = path.join(ROOT, "sectors", sector, "parts");
-    let files: string[] = [];
-    try { files = fs.readdirSync(dir).filter((f) => f.endsWith(".json")); } catch { continue; }
+    const files = new Set<string>();
+    for (const dir of [path.join(ROOT, "sectors", sector, "parts"), path.join(ROOT, "private", "sectors", sector, "parts")]) {
+      try { fs.readdirSync(dir).filter((f) => f.endsWith(".json")).forEach((f) => files.add(f)); } catch {}
+    }
     for (const f of files) {
       const raw = readJson<Record<string, any>>(`sectors/${sector}/parts/${f}`, {});
       if (!raw || !Array.isArray(raw.parts)) continue;
@@ -212,4 +259,25 @@ export const CHAIN_COLORS = ["#2563eb", "#dc2626", "#059669", "#d97706", "#7c3ae
 export function chainColor(chains: Chain[], id: string) {
   const i = chains.findIndex((c) => c.chain === id);
   return CHAIN_COLORS[(i < 0 ? 0 : i) % CHAIN_COLORS.length];
+}
+
+/* ---------- market caps already known elsewhere on the site ---------- */
+export type CapInfo = { cap: number; date?: string; note: string };
+export const normName = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, " ").replace(/\b(inc|corp|corporation|plc|ltd|limited|co|company|holdings?|group|ag|sa|nv|the)\b/g, "").replace(/[^\p{L}\p{N}]/gu, "");
+export const tickerOf = (listing?: string | null) => (listing || "").match(/:\s*([A-Za-z0-9.\-]+)\s*$/)?.[1]?.toUpperCase();
+/** Market caps the engine holds outside the parts file, by ticker and by company name: scores first, then chain makers, then candidates. */
+export function getCapLookup(): { byTicker: Map<string, CapInfo>; byName: Map<string, CapInfo> } {
+  const byTicker = new Map<string, CapInfo>(), byName = new Map<string, CapInfo>();
+  const put = (names: string[], tickers: string[], info: CapInfo) => {
+    for (const t of tickers) if (t && !byTicker.has(t)) byTicker.set(t, info);
+    for (const n of names) if (normName(n) && !byName.has(normName(n))) byName.set(normName(n), info);
+  };
+  for (const c of getScores().companies) if (typeof c.market_cap === "number") put([c.name], [c.ticker.toUpperCase()], { cap: c.market_cap, date: c.market_cap_date, note: "from the engine's company scores" });
+  for (const ch of getChains().chains) for (const m of ch.makers) if (typeof m.market_cap_usd === "number")
+    put([m.name], [tickerOf(m.listing) || ""], { cap: m.market_cap_usd, date: m.market_cap_date || undefined, note: "from the chain research (not re-checked)" });
+  for (const c of getCandidates().candidates) {
+    const mc = c.market?.market_cap_usd;
+    if (mc && typeof mc.value === "number") put([c.name], [String(c.ticker || "").toUpperCase()], { cap: mc.value, date: mc.date, note: `from candidate research, ${mc.class || "unclassified"}` });
+  }
+  return { byTicker, byName };
 }
