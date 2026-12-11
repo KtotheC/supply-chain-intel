@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getChains, getPartsDatasets, relationText, money, chainName, chainColor, normName, tickerOf } from "@/lib/data";
+import { getChains, getPartsDatasets, relationText, money, chainName, chainColor, normName, tickerOf, confidenceLabel, confidenceRank, isConfirmed } from "@/lib/data";
 import type { Supplier } from "@/lib/data";
-import { Badge, Card, ChainTag, EvidenceBadge, Ext, PageHeader, PriorityBadge, Section, Empty, Muted, Table, Td, safeDecode, verdictText } from "@/components/ui";
+import { Badge, Card, ChainTag, EvidenceBadge, Ext, PageHeader, PriorityBadge, Section, Empty, Muted, Table, Td, safeDecode } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -22,7 +22,10 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
   const n = c?.nodes.find((x) => x.id === nid);
   if (!c || !n) notFound();
   const byId = new Map(c.nodes.map((x) => [x.id, x]));
-  const makers = c.makers.filter((m) => m.node_id === n.id);
+  const isPub = (m: { status?: string | null }) => m.status === "public" ? 0 : 1;
+  const makers = c.makers.filter((m) => m.node_id === n.id && m.verdict !== "drop")
+    .sort((a, b) => confidenceRank(a.confidence) - confidenceRank(b.confidence) || isPub(a) - isPub(b) || a.name.localeCompare(b.name));
+  const nConfirmed = makers.filter((m) => isConfirmed(m.confidence)).length;
   const ds = getPartsDatasets().filter((d) => d.chain === c.chain);
   const parts = ds.map((d) => ({ d, p: d.parts.find((p) => p.node_id === n.id) })).filter((x) => x.p);
   const secFor = (m: { name: string; listing?: string | null }): Supplier | undefined => {
@@ -55,7 +58,7 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
 
       <h2 className="sr-only">At a glance</h2>
       <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <Glance label="Makers"><div className="text-3xl font-bold tabular-nums leading-tight">{makers.length}</div><div className="text-sm text-muted">named in our research</div></Glance>
+        <Glance label="Makers"><div className="text-3xl font-bold tabular-nums leading-tight">{makers.length}</div><div className="text-sm text-muted">{nConfirmed} confirmed</div></Glance>
         <Glance label="What limits supply">{n.constraint ? <><p className="line-clamp-2 text-base font-medium leading-snug text-ink" title={n.constraint}>{shortOf(n.constraint)}</p><a href="#supply" className="lnk tap-link text-[0.9375rem]">Read the full note</a></>  : <Muted>not recorded</Muted>}</Glance>
         <Glance label="Qualification time">{qual ? <p className="line-clamp-3 text-base leading-snug text-ink" title={qual}>{qual}</p> : <Muted>not researched yet</Muted>}</Glance>
         <Glance label="Priority">{n.priority ? <PriorityBadge priority={n.priority} /> : <Muted>not set</Muted>}<div className="mt-2 text-sm text-muted">How much this part matters to the chain.</div></Glance>
@@ -86,15 +89,18 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
       </div>
 
       <Section title={`Makers (${makers.length})`}>
-        {makers.length ? (
+        {makers.length ? (<>
+          <p className="prose-measure mb-3 text-base text-ink-2">{nConfirmed} of {makers.length} makers confirmed (in a filing or by the company). The rest are leads from research that no one has confirmed yet.</p>
           <Table head={[{ label: "Company" }, { label: "Country" }, { label: "Listing" }, { label: "Market cap", num: true }, { label: "SEC filings say", hint: "Whether an SEC filing also ties the company to this part" }, { label: "What it makes" }, { label: "Source" }]}>
-            {makers.map((m, i) => { const x = secFor(m); return (
+            {makers.map((m, i) => { const x = secFor(m); const weak = !isConfirmed(m.confidence); const fq = m.confidence === "filing" && m.confidence_quote ? m : null; return (
               <tr key={i}>
-                <Td first>{m.name}{m.verdict && m.verdict !== "keep" && <div className="text-sm font-normal text-muted">{verdictText(m.verdict)}</div>}</Td><Td>{m.country}</Td><Td className="whitespace-nowrap">{m.listing || m.status}</Td>
+                <Td first>{m.name}<div className="mt-1 flex flex-wrap items-center gap-1.5"><Badge title={m.confidence_basis || undefined}>{confidenceLabel(m.confidence)}</Badge></div>
+                  {m.conflict && <div className="mt-1 text-sm font-normal text-[var(--high-fg)]">Note: {m.conflict}</div>}</Td><Td className={weak ? "text-muted" : undefined}>{m.country}</Td><Td className={"whitespace-nowrap" + (weak ? " text-muted" : "")}>{m.listing || m.status}</Td>
                 <Td num>{m.market_cap_usd != null ? <>{money(m.market_cap_usd)}<div className="text-sm text-muted">{m.market_cap_date}</div></> : <Muted>n/a</Muted>}</Td>
-                <Td className="min-w-[14rem]">{x ? <>{x.hits} sentences{x.quote && <div className="mt-1 border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></> : <Muted>nothing found</Muted>}</Td>
-                <Td className="min-w-[14rem] text-ink-2">{m.makes}</Td><Td><Ext href={m.url} /></Td></tr>); })}
-          </Table>
+                <Td className="min-w-[14rem]">{x ? <>{x.hits} sentences{x.quote && <div className="mt-1 border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></>
+                  : fq ? <>{<div className="border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{fq.confidence_quote!.slice(0, 160)}&rdquo;</div>}<Ext href={fq.confidence_url}>filing</Ext></> : <Muted>nothing found</Muted>}</Td>
+                <Td className={`min-w-[14rem] ${weak ? "" : "text-ink-2"}`}>{m.makes}</Td><Td><Ext href={m.url} /></Td></tr>); })}
+          </Table></>
         ) : <Empty>No makers recorded for this step.{n.known_makers.length > 0 && <> Names mentioned so far: {n.known_makers.join("; ")}.</>}</Empty>}
       </Section>
 

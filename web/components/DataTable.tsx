@@ -6,7 +6,7 @@ import { Badge, Flag } from "./ui";
 export type Cell = { v: number | string | null; t?: string; href?: string; title?: string; sub?: string; flag?: string;
   /** Neutral text badge (a research verdict) and, under the row's first cell, what the company makes plus the evidence it was judged on. */
   badge?: string; badgeTitle?: string; what?: string; says?: string; saysHref?: string };
-export type Col = { key: string; label: string; num?: boolean; hint?: string; sticky?: boolean; clip?: boolean; wide?: boolean };
+export type Col = { key: string; label: string; num?: boolean; hint?: string; pill?: boolean; sticky?: boolean; clip?: boolean; wide?: boolean };
 export type Row = { id: string; cells: Record<string, Cell>; f?: Record<string, number | boolean | null> };
 export type Filter = { id: string; label: string; type: "bool"; field: string } | { id: string; label: string; type: "max"; field: string; unit: string; scale: number; note?: string };
 
@@ -160,7 +160,7 @@ export default function DataTable({ cols, rows, filters = [], searchKeys, defaul
                   return <td key={c.key} title={cell?.title ?? (c.clip ? String(cell?.v ?? "") : undefined)}
                     className={`border-b border-line px-3.5 py-3.5 group-hover:bg-surface-2 ${c.num ? "text-right tabular-nums whitespace-nowrap" : ""} ${first ? "sticky left-0 z-10 min-w-[9rem] max-w-[10rem] bg-surface font-medium text-ink sm:max-w-[16rem]" : "bg-surface"} ${c.clip ? "max-w-[14rem] truncate" : ""} ${c.wide ? "min-w-[24rem] max-w-[34rem]" : ""} ${muted ? "!text-muted font-normal" : ""}`}>
                     {c.wide && (cell?.flag || cell?.badge) && <div className="mb-1 flex flex-wrap items-center gap-1.5">{cell.badge && <Badge title={cell.badgeTitle}>{cell.badge}</Badge>}{cell.flag && (weak ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{cell.flag}</Flag>)}</div>}
-                    <CellText cell={cell} c={c} />
+                    {c.pill && cell?.badge ? <Badge title={cell.badgeTitle}>{cell.badge}</Badge> : <CellText cell={cell} c={c} />}
                     {first && <Under cell={cell} />}
                     {!c.wide && cell?.flag && <span className="ml-1.5 inline-block align-middle">{weak ? <Flag title={WEAK_HELP}>Weak match</Flag> : <Flag>{cell.flag}</Flag>}</span>}
                     {cell?.sub && (c.wide ? <Quote cell={cell} weak={weak} /> : <div className="text-sm font-normal text-muted">{cell.sub}</div>)}</td>;

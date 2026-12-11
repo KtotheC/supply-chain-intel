@@ -66,17 +66,31 @@ export type ChildRef = { id: string; name: string; kind?: string | null; termina
 export type ChainNode = {
   id: string; name: string; level: number; priority?: string | null; parents: string[]; kind?: string | null; terminal?: boolean | null;
   explain?: string | null; constraint?: string | null; substitution?: string | null; known_makers: string[]; qualified_count?: number | null;
-  makers: number; researched: boolean; attrs: Attr[]; children: ChildRef[]; unexplored?: unknown; links: NodeLink[];
+  makers: number; makers_confirmed: number; researched: boolean; attrs: Attr[]; children: ChildRef[]; unexplored?: unknown; links: NodeLink[];
 };
 export type Maker = {
   node_id: string; name: string; country?: string | null; listing?: string | null; status?: string | null; market_cap_usd?: number | null;
   market_cap_date?: string | null; verified?: number | null; verdict?: string | null; makes?: string | null; url?: string | null; agreements?: string | null;
+  confidence: Confidence; confidence_basis?: string | null; confidence_url?: string | null; confidence_quote?: string | null; conflict?: string | null;
 };
+/** How well a "company X makes part Y" claim is backed (see engine/discovery/quality.py). "Unconfirmed" means nobody has shown it yet, not that it is wrong. */
+export type Confidence = "filing" | "company" | "plausible" | "unconfirmed";
+export const CONFIDENCE_LEVELS: Confidence[] = ["filing", "company", "plausible", "unconfirmed"];
+const CONF_LABEL: Record<Confidence, string> = {
+  filing: "Confirmed in an SEC filing", company: "Confirmed from a primary source", plausible: "Plausible, not yet confirmed", unconfirmed: "Unconfirmed lead",
+};
+export const asConfidence = (v: unknown): Confidence => (CONFIDENCE_LEVELS as string[]).includes(v as string) ? (v as Confidence) : "unconfirmed";
+export const confidenceLabel = (level: Confidence | string | null | undefined): string => CONF_LABEL[asConfidence(level)];
+/** Sort rank: 0 is the best (filing) and 3 the weakest. */
+export const confidenceRank = (level: Confidence | string | null | undefined): number => CONFIDENCE_LEVELS.indexOf(asConfidence(level));
+export const isConfirmed = (level: Confidence | string | null | undefined): boolean => confidenceRank(level) <= 1;
+export type AuditRow = { kind?: string; stratum?: string; chain?: string; n: number; correct: number; partly: number; wrong: number; cannot_tell: number };
+export type ChainQuality = { makers: number; makers_by_level: Record<Confidence, number>; public_by_level: Record<Confidence, number>; conflicts: number; researched_nodes_without_confirmed_maker: number; audit: AuditRow[] };
 export type EndDemandItem = { metric: string; value: string; period?: string; source?: string; url?: string | null; note?: string };
 export type EndDemand = string | EndDemandItem[] | null;
 export type Chain = {
   chain: string; short: string; title: string; sector: string; updated?: string; end_demand?: EndDemand;
-  walkthrough: string[]; bottlenecks: string[]; surprises: string[]; nodes: ChainNode[]; makers: Maker[];
+  walkthrough: string[]; bottlenecks: string[]; surprises: string[]; nodes: ChainNode[]; makers: Maker[]; quality: ChainQuality;
 };
 export type ChainCandidate = Record<string, unknown> & { id: string; name: string; listing?: string; chain?: string; node_ids?: string[]; market_cap_usd?: number | null };
 export type Connections = {
@@ -116,6 +130,16 @@ function shortName(short: string, id: string): string {
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
 
+const levelCounts = (v: unknown): Record<Confidence, number> => { const o = isObj(v) ? v : {}; return { filing: Number(o.filing) || 0, company: Number(o.company) || 0, plausible: Number(o.plausible) || 0, unconfirmed: Number(o.unconfirmed) || 0 }; };
+function cleanQuality(q: Json): ChainQuality {
+  const o = isObj(q) ? q : {};
+  return {
+    makers: Number(o.makers) || 0, makers_by_level: levelCounts(o.makers_by_level), public_by_level: levelCounts(o.public_by_level), conflicts: Number(o.conflicts) || 0,
+    researched_nodes_without_confirmed_maker: Number(o.researched_nodes_without_confirmed_maker) || 0,
+    audit: arr<any>(o.audit).filter((r) => isObj(r) && Number(r.n) > 0).map((r) => ({ kind: str(r.kind), stratum: str(r.stratum), chain: str(r.chain), n: Number(r.n) || 0, correct: Number(r.correct) || 0, partly: Number(r.partly) || 0, wrong: Number(r.wrong) || 0, cannot_tell: Number(r.cannot_tell) || 0 })),
+  };
+}
+
 export function getChains(): ChainsData {
   let generated = "";
   const chains: Chain[] = [];
@@ -130,12 +154,14 @@ export function getChains(): ChainsData {
         chain: str(c.chain), short: shortName(str(c.short), str(c.chain)), title: str(c.title), sector: str(c.sector) || sector, updated: str(c.updated),
         end_demand: endDemand(c.end_demand),
         walkthrough: paras(c.walkthrough), bottlenecks: textList(c.bottlenecks), surprises: textList(c.surprises),
-        makers: arr<Maker>(c.makers),
+        makers: arr<any>(c.makers).map((m) => ({ ...m, confidence: asConfidence(m.confidence), conflict: str(m.conflict) || null,
+          confidence_basis: str(m.confidence_basis) || null, confidence_url: str(m.confidence_url) || null, confidence_quote: str(m.confidence_quote) || null }) as Maker),
+        quality: cleanQuality(c.quality),
         nodes: arr<any>(c.nodes).map((n) => ({
           id: str(n.id), name: str(n.name), level: Number(n.level) || 0, priority: n.priority ?? null, parents: arr<string>(n.parents), kind: n.kind ?? null,
           terminal: isTerminal(n.terminal), explain: n.explain ?? null, constraint: n.constraint ?? null, substitution: n.substitution ?? null,
           known_makers: arr<string>(n.known_makers), qualified_count: n.qualified_count ?? null,
-          makers: typeof n.makers === "number" ? n.makers : arr(n.makers).length, researched: !!n.researched,
+          makers: typeof n.makers === "number" ? n.makers : arr(n.makers).length, makers_confirmed: Number(n.makers_confirmed) || 0, researched: !!n.researched,
           attrs: arr<any>(n.attrs).map((a) => ({ n: Number(a.n) || 0, label: str(a.label), items: arr<Item>(a.items) })),
           children: arr<ChildRef>(n.children), unexplored: n.unexplored, links: arr<NodeLink>(n.links),
         })),

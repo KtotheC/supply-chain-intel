@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getChain, chainName, getChains, chainColor, tickerOf } from "@/lib/data";
+import { getChain, chainName, getChains, chainColor, tickerOf, CONFIDENCE_LEVELS, confidenceLabel } from "@/lib/data";
 import { Badge, Card, ChainDot, Ext, PageHeader, PriorityBadge, Section, StatGrid, StatTile, safeDecode } from "@/components/ui";
 import Lanes from "@/components/Lanes";
 
@@ -33,7 +33,19 @@ export default async function ChainPage({ params }: { params: Promise<{ chain: s
         <StatTile color={col} label="High-priority parts" value={high} note={c.bottlenecks.length ? `${c.bottlenecks.length} named as bottlenecks` : "rated high by the research"} />
       </StatGrid>
 
-      <Section className="mt-0" title="The chain, level by level" lede="Level 0 is what the end customer buys. Each lane to the right is a deeper input. Click any card for the detail.">
+      <Section title="How sure are we?" lede="Each maker claim is rated by the best evidence behind it. Unconfirmed does not mean wrong; it means no one has shown it yet.">
+        <Card>
+          <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {CONFIDENCE_LEVELS.map((lv) => (
+              <div key={lv} className="rounded-lg border border-line bg-surface-2 p-3"><dt className="text-[0.9375rem] text-ink-2">{confidenceLabel(lv)}</dt><dd className="mt-1 text-2xl font-bold tabular-nums text-ink">{c.quality.makers_by_level[lv]}</dd></div>))}
+          </dl>
+          {c.quality.conflicts > 0 && <p className="mt-3 text-[0.9375rem] text-muted">{c.quality.conflicts} {c.quality.conflicts === 1 ? "claim conflicts" : "claims conflict"} with what an SEC filing says; they are noted on the part pages.</p>}
+          {c.quality.audit.length > 0 && <ul className="mt-3 space-y-1 text-base text-ink-2">{c.quality.audit.map((r, i) => (
+            <li key={i}>Independent spot check: {r.correct} of {r.n} sampled {r.stratum ? `${r.stratum} ` : ""}{r.kind === "edge" ? "links" : r.kind === "triage" ? "filing judgements" : "claims"} held up{r.partly > 0 ? `, ${r.partly} partly` : ""}.</li>))}</ul>}
+        </Card>
+      </Section>
+
+      <Section title="The chain, level by level" lede="Level 0 is what the end customer buys. Each lane to the right is a deeper input. Click any card for the detail.">
         {levels.length > 1 && (
           <nav aria-label="Jump to level" className="mb-3 flex flex-wrap gap-2">
             {levels.map((lv) => <a key={lv} href={`#lvl-${lv}`} className="tap inline-flex items-center rounded-full border border-line-strong bg-surface px-3 py-1 text-[0.9375rem] font-medium text-ink-2 hover:border-accent hover:text-accent">Level {lv}</a>)}
@@ -63,7 +75,7 @@ export default async function ChainPage({ params }: { params: Promise<{ chain: s
                           <PriorityBadge priority={n.priority} />
                         </div>
                         <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[0.9375rem] text-ink-2">
-                          <span><b className="tabular-nums text-ink">{n.makers}</b> {n.makers === 1 ? "maker" : "makers"}</span>
+                          <span><b className="tabular-nums text-ink">{n.makers}</b> {n.makers === 1 ? "maker" : "makers"}, <b className="tabular-nums text-ink">{n.makers_confirmed}</b> confirmed</span>
                           {n.links.length > 0 && (
                             <span className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface-2 px-2 py-0.5 text-[0.8125rem] font-medium" title={`Also in: ${[...new Set(n.links.map((l) => chainName(all, l.chain)))].join(", ")}`}>
                               <span aria-hidden className="flex -space-x-1">{[...new Set(n.links.map((l) => l.chain))].slice(0, 3).map((x) => <span key={x} className="h-2.5 w-2.5 rounded-full ring-2 ring-surface-2" style={{ background: chainColor(all, x) }} />)}</span>

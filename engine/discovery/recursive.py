@@ -1313,9 +1313,17 @@ def export_site(sector):
             allc.append(dict(c, sector=s))
     allc.sort(key=lambda c: CN.chain_rank(c["chain"]))
     X = CN.compute(allc)
+    from engine.discovery import quality as Q
+    known, audit = Q.known_nodes(allc), Q.load_audit()
     out = []
     for c in allc:
         mk = [m for m in c["makers"] if m.get("verdict") != "drop"]
+        fidx = Q.filing_index(c["sector"], c["chain"])
+        conf = [Q.confidence(m, fidx) for m in mk]
+        met = Q.metrics(c, c["sector"], fidx, known)
+        confirmed = {}
+        for m, r in zip(mk, conf):
+            if r["level"] in ("filing", "company"): confirmed[m.get("node_id")] = confirmed.get(m.get("node_id"), 0) + 1
         nodes = []
         for n in c["nodes"]:
             ms = [m for m in mk if m.get("node_id") == n["id"]]
@@ -1324,7 +1332,7 @@ def export_site(sector):
  level=n.get("level"), priority=n.get("priority"), parents=n.get("parents"),
                               content_per_parent=n.get("content_per_parent"), constraint=n.get("constraint"), substitution=n.get("substitution"),
                               known_makers=[re.sub(r"\s*\[src\]", "", k) for k in n.get("known_makers") or []],
-                              qualified_count=n.get("qualified_count"), makers=len(ms),
+                              qualified_count=n.get("qualified_count"), makers=len(ms), makers_confirmed=confirmed.get(n["id"], 0),
                               researched=bool(n.get("researched")), kind=n.get("kind"), terminal=n.get("terminal"), class_counts=n.get("class_counts"),
                               attrs=node_attrs(c, n) if n.get("researched") else [],
                               children=[dict(id=k["id"], name=k["name"], kind=k.get("kind"), terminal=bool((k.get("terminal") or {}).get("is_terminal")),
@@ -1335,9 +1343,10 @@ def export_site(sector):
                               small=sum(1 for m in ms if m.get("status") == "public" and m.get("market_cap_usd") is not None and m["market_cap_usd"] < 2e9),
                               unknown_cap=sum(1 for m in ms if m.get("status") == "public" and m.get("market_cap_usd") is None)))
         makers = []
-        for m in mk:
+        for m, cf in zip(mk, conf):
             ev = m.get("product_evidence") or (m.get("evidence") or [{}])[0] or {}
-            makers.append(dict(node_id=m.get("node_id"), name=m.get("name"), country=m.get("country"), listing=listing(m),
+            makers.append(dict(confidence=cf["level"], confidence_basis=cf["basis"], confidence_url=cf["url"],
+                               confidence_quote=(cf["quote"] or "")[:300] or None, conflict=cf["conflict"],node_id=m.get("node_id"), name=m.get("name"), country=m.get("country"), listing=listing(m),
                                status=m.get("status"), market_cap_usd=m.get("market_cap_usd"), market_cap_date=m.get("market_cap_date"),
                                market_cap_checked=m.get("market_cap_checked"), verified=len(m.get("verified_claims") or []),
                                verdict=m.get("verdict"), makes=m.get("makes") or m.get("position"), url=ev.get("url"), agreements=_agreements(m)))
@@ -1356,7 +1365,8 @@ def export_site(sector):
                         start_company=(H.get("start_company") if isinstance(H, dict) else None),
                         fully_priced=(H.get("fully_priced") if isinstance(H, dict) else None),
                         cheap_no_moat=(H.get("cheap_no_moat") if isinstance(H, dict) else None),
-                        gaps=c.get("gaps"), customer_investments=c.get("customer_investments")))
+                        gaps=c.get("gaps"), customer_investments=c.get("customer_investments"),
+                        quality=Q.summary(met, Q.audit_rows_for(audit, c["chain"]))))
     p = os.path.join(config.sector_dir(sector), "site", "chains.json")
     from engine.discovery import candidates as CD      # imported here: candidates imports this module
     os.makedirs(os.path.dirname(p), exist_ok=True)
