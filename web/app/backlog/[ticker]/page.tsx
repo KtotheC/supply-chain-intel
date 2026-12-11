@@ -71,7 +71,7 @@ export default async function DeepDivePage({ params }: { params: Promise<{ ticke
       <StatGrid>
         <StatTile label="Backlog" value={money(b.value)} note={`${nm(b.measure)}${b.scope ? `, ${b.scope}` : ""}, as of ${b.as_of || "n/a"}`} />
         <StatTile label="Growth over a year" value={pct(b.growth, true)} note={b.prior_value != null ? `from ${money(b.prior_value)} on ${b.prior_as_of || "n/a"}` : "no year-earlier figure"} />
-        <StatTile label="Sales, last 12 months" value={money(f.revenue_ttm)} note={`${pct(f.revenue_growth_ttm, true)} on a year earlier`} />
+        <StatTile label="Sales, last 12 months" value={money(f.revenue_ttm)} note={f.revenue_growth_ttm != null ? `${pct(f.revenue_growth_ttm, true)} on a year earlier` : "no year-earlier figure"} />
         <StatTile label="Backlog / sales" value={b.value != null && f.revenue_ttm ? `${(b.value / f.revenue_ttm).toFixed(2)}x` : "n/a"} note="years of sales already ordered" />
       </StatGrid>
 
