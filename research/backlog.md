@@ -119,7 +119,7 @@ LightPath reports a backlog of $132.9M at September 2026, up about 54% from $86.
 
 ### ALLIENT INC (ALNT, CIK 46129)
 
-Parts: Precision servo motors, drives, linear stages and motion controllers [ai-chips, filing]; Ultra-precision motion: linear motors, air bearings, granite/ceramic stages and encoders [ai-chips, filing]
+Parts: Precision servo motors, drives, linear stages and motion controllers [ai-chips, filing]; Ultra-precision motion: linear motors, air bearings, granite/ceramic stages and encoders [ai-chips, filing]; Industrial servo, robot and humanoid actuator motors [rare-earth-magnets, filing]
 - Backlog: backlog, total: USD 351.5M as of 2026-09-30 ([filing](https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm)). "Backlog $ 351,489 $ 230,984 $ 120,505 52 %"
 - Growth: 52% (calculated; headline backlog, total: 2025-09-30 to 2026-09-30 (value / prior value - 1)); trend growing; check ok
 - Backlog / trailing revenue: 0.59x; next-12-month cover: n/a; revenue TTM 600.4M to 2026-09-30, growth 13%, gross margin 34%, free cash flow 23.1M, shares 0% y/y
@@ -288,7 +288,7 @@ Accelevation, newly IPO'd, reports backlog of $1.68B, up 329% from $391M a year 
 
 ### Elmet Group Co. (ELMT, CIK 2101698)
 
-Parts: Heavy closed-die, isothermal presses and ring mills [aero-engines, filing]; Isothermal forging dies [aero-engines, filing]; Molybdenum powder and Mo-Mn metallizing paste, Ni plating chemicals [electrical-distribution, filing]; Tungsten [gas-turbines, filing]; Molybdenum and tungsten powder, sintering and rolling capacity [gas-turbines, company]
+Parts: Heavy closed-die, isothermal presses and ring mills [aero-engines, filing]; Isothermal forging dies [aero-engines, filing]; Molybdenum powder and Mo-Mn metallizing paste, Ni plating chemicals [electrical-distribution, filing]; Tungsten [gas-turbines, filing]; Molybdenum and tungsten powder, sintering and rolling capacity [gas-turbines, company]; Tungsten APT and high-purity tungsten powder [rare-earth-magnets, filing]; Molybdenum oxide and hydrogen-reduced Mo powder [rare-earth-magnets, filing]
 - Backlog: backlog, total: USD 347.4M as of 2026-10-02 ([filing](https://www.sec.gov/Archives/edgar/data/2101698/000162828026072288/elmt-2026102xexx991.htm)). "Open order backlog rose to approximately $347.4 million, up 164% from approximately $131.5 million at the end of Q2 2026 and up 298% from approximately $87.3 million at the end of Q3 2025."
 - Growth: 298% (calculated; headline backlog, total: 2025-09-30 to 2026-10-02 (value / prior value - 1)); trend growing; check corrected
 - Backlog / trailing revenue: 1.35x; next-12-month cover: n/a; revenue TTM 257.0M to 2026-10-02, growth n/a, gross margin 25%, free cash flow -58.0M, shares n/a y/y
@@ -1312,7 +1312,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 
 ## What is missing
 
-- 0 confirmed suppliers have no backlog record yet.
+- 1 confirmed suppliers have no backlog record yet: Freeport-McMoRan.
 - 0 records are for companies that are not confirmed suppliers in our maps, so they are left out.
 - Market cap is shown only where research/market_data/quotes.csv (or the chosen provider) has a quote; licensed prices are never written to tracked files.
 - Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.
