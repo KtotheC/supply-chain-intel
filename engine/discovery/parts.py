@@ -7,9 +7,31 @@ Filers that only say they BUY the part ("raw materials", "sole source") are kept
 
 Usage:
   python -m engine.discovery.parts build datacenter gas-turbines [--nodes id,id] [--phrases 3] [--top 15] [--years 3] [--no-profiles]
+  python -m engine.discovery.parts build datacenter gas-turbines --nodes a,b --merge   # rebuild only those parts, keep the rest
+  python -m engine.discovery.parts build datacenter gas-turbines --missing             # search only parts added to the chain since the last build
+  python -m engine.discovery.parts triage datacenter gas-turbines verdicts.json        # merge verdicts, re-apply, no SEC search
   python -m engine.discovery.parts list
 Writes sectors/<sector>/parts/<chain>.json and research/parts/<chain>.md. Everything in them is public SEC
 data; market caps use only unlicensed quotes (see engine.discovery.sec_search.refresh).
+
+Merge mode (--merge, --missing): the listed (or missing) parts are searched again, every other part stays as it is, and the
+companies table is recomputed from ALL parts (SEC profiles come from the http cache). --merge needs an existing dataset.
+Without them, build rebuilds everything.
+
+Triage file, sectors/<sector>/parts/<chain>.triage.json (written by research agents, read here):
+  {"chain": str, "generated": "YYYY-MM-DD", "verdicts": [{"node_id": str, "cik": str|null (10 digits; unpadded is padded), "name": str,
+    "verdict": "maker"|"supplies_input"|"buyer"|"mention"|"unrelated"|"unclear", "what": str,
+    "evidence": {"url": http(s) url, "says": str, "class": "verified"|"hypothesis"} | null, "note": str}]}
+maker = makes the part; supplies_input = makes a material, component, tool or service used to make it; buyer = buys or uses it;
+mention = talks about it with no commercial role; unrelated = the words mean something else; unclear = could not tell.
+A verdict applies to the supplier row with the same node_id and cik (when both have one), else the same node_id and normalised name
+(parts.norm). A bad record (unknown verdict, no node_id, non-http(s) evidence url, no cik and no name) is skipped and reported.
+Every supplier row gets triage, triage_what and triage_evidence. Rows judged "unrelated" move from part["suppliers"] to
+part["rejected"] (the row plus triage_note) and stop counting; a company with no rows left leaves "companies" and is listed in
+d["rejected_companies"] with the reasons. Applying is idempotent and reversible: rejected rows are put back before every
+application, so a changed verdict restores the row. write() applies the triage file automatically, so a rebuild keeps all verdicts.
+Edgar rows carry quote_ok (false = empty quote, XBRL or cover-page text, or no word of the search phrase in it); the site shows
+"Weak match" for those until a verdict exists.
 """
 import argparse, datetime, json, os, re, sys
 from engine import config
@@ -185,10 +207,83 @@ def unlicensed_quotes(tickers):
         return {}
     return {t: x for t, x in q.items() if not x.get("licensed")}
 
-def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles=True, with_quotes=True, on=None):
+BOILER = re.compile(r"(?i)xbrl|false\s*fy|identification\s+no|address\s+of\s+principal|us-gaap:|iso4217|\d{7,}")
+
+def quote_ok(quote, phrase):
+    """False when the quote is empty, looks like XBRL or cover-page boilerplate, or has no word (4+ letters) of the phrase that found it.
+    A phrase with no such word (for example "ABF") must appear whole, as a word, instead."""
+    q = (quote or "").strip()
+    if not q or BOILER.search(q): return False
+    low, ph = q.lower(), (phrase or "").strip().strip('"').lower()
+    if not ph: return True
+    words = [w for w in re.findall(r"\w+", ph) if len(w) >= 4]
+    if words: return any(w in low for w in words)
+    return re.search(r"(?<!\w)" + re.escape(ph) + r"(?!\w)", low) is not None
+
+def row_key(s):
+    return s["cik"] or "name:" + norm(s["name"])
+
+def rows_from_parts(parts, sics=None):
+    """Company rows (before profiles) from the suppliers of all parts. sics: key -> SIC for rows whose suppliers no longer carry one."""
+    rows, sics = {}, sics or {}
+    for p in parts:
+        for s in p["suppliers"]:
+            key = row_key(s)
+            sic = s.get("_sic") or sics.get(key)
+            r = rows.setdefault(key, dict(key=key, cik=s["cik"], name=s["name"], tickers=s["tickers"], exchange=s["exchange"], source=s["source"],
+                                          parts=[], hits=0, sic=sic, sic_desc=None))
+            if p["node_id"] not in r["parts"]: r["parts"].append(p["node_id"])
+            r["hits"] += s["hits"]
+            if s["source"] == "edgar" and r["source"] != "edgar": r.update(source="edgar", tickers=s["tickers"], exchange=s["exchange"], sic=sic)
+    return rows
+
+def build_node(n, chain, by_cik, by_t, phrases, top, years):
+    """One part: search EDGAR, add the research makers and the buyers. Suppliers keep a private _sic until the rows are made."""
+    found, buyers, used = part_search(node_phrases(n, phrases), years, top, node_phrases(n, phrases, extra=True)[:10])
+    sup = []
+    for a in found:
+        ident = by_cik.get(a["cik"], {})
+        b = a["best"] or {}
+        q = best_quote(a)
+        sup.append(dict(cik=a["cik"], name=a["name"], tickers=ident.get("tickers") or sorted(t.upper() for t in a["tickers"]),
+                        exchange=norm_exchange(ident.get("exchange")), source="edgar", cue=a["cue"], hits=a["hits"], doc_url=b.get("url"),
+                        form=b.get("form"), filed=b.get("date"), quote=q, phrase=b.get("phrase"), quote_ok=quote_ok(q, b.get("phrase")),
+                        also_research_maker=False, _sic=a["sic"]))
+    rs = research_suppliers(chain, n["id"], by_t)
+    edgar_ciks = {s["cik"]: s for s in sup}
+    edgar_names = {norm(s["name"]): s for s in sup}
+    for r in rs:
+        hit = (edgar_ciks.get(r["cik"]) if r["cik"] else None) or edgar_names.get(norm(r["name"])) \
+            or next((s for s in sup if not r["_sub"] and r["tickers"] and set(r["tickers"]) & set(s["tickers"])), None)
+        r.pop("_sub", None)
+        if hit: hit["also_research_maker"] = True
+        else: sup.append(r)
+    sup.sort(key=lambda s: (s["source"] != "edgar", -s["hits"], s["name"], s["cik"] or ""))
+    bl = []
+    for b in buyers:
+        ident = by_cik.get(b["cik"], {})
+        bl.append(dict(cik=b["cik"], name=b["name"], tickers=ident.get("tickers") or sorted(t.upper() for t in b["tickers"]),
+                       hits=b["hits"], doc_url=(b["best"] or {}).get("url"), quote=None))
+    print(f"  {n['id']}: {len([s for s in sup if s['source']=='edgar'])} EDGAR suppliers, {len(bl)} buyers", file=sys.stderr, flush=True)
+    return dict(node_id=n["id"], name=n.get("name") or n["id"], level=n.get("level"), kind=n.get("kind"),
+                explain=n.get("explain") or n.get("what"), phrases=used, suppliers=sup, buyers=bl)
+
+def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles=True, with_quotes=True, on=None, merge=False, missing=False):
+    """Search the chain's parts. merge / missing: keep the parts already in the dataset that are not searched again (see the module docstring)."""
     chain = R.load(sector, chain_name)
     if not chain.get("nodes"): raise SystemExit(f"no chain {chain_name!r} in sector {sector!r}")
     want = set(nodes or [])
+    old = None
+    if merge or missing:
+        old = load_dataset(sector, chain_name)      # rejected rows are back among the suppliers
+        if old is None:
+            if merge: raise SystemExit(f"--merge needs an existing dataset; none for {sector}/{chain_name}. Run a plain build first.")
+        else:
+            have = {p["node_id"] for p in old["parts"]}
+            if missing: want |= {n["id"] for n in chain["nodes"] if not is_terminal(n) and n["id"] not in have}
+            if missing and not want and not merge: return old
+            if merge and not want: raise SystemExit("--merge needs --nodes (or --missing)")
+    elif missing: pass
     by_cik, by_t = ticker_tables()
     c_ciks, c_tickers = universe_ids(sector)
     maker_ciks, maker_tickers, maker_names = set(), set(), set()
@@ -196,46 +291,24 @@ def build(sector, chain_name, nodes=None, phrases=3, top=15, years=3.0, profiles
         if m.get("verdict") == "drop": continue
         if m.get("cik"): maker_ciks.add(str(m["cik"]).zfill(10))
         maker_tickers.update(parse_listing(m)[1]); maker_names.add(norm(m.get("name")))
-    parts, rows = [], {}
     day = datetime.date.fromisoformat(today(on))
     start = (day - datetime.timedelta(days=int(365 * years))).isoformat()
+    built = []
     for n in chain["nodes"]:
         if want and n["id"] not in want: continue
         if not want and is_terminal(n): continue
-        found, buyers, used = part_search(node_phrases(n, phrases), years, top, node_phrases(n, phrases, extra=True)[:10])
-        sup = []
-        for a in found:
-            ident = by_cik.get(a["cik"], {})
-            b = a["best"] or {}
-            sup.append(dict(cik=a["cik"], name=a["name"], tickers=ident.get("tickers") or sorted(t.upper() for t in a["tickers"]),
-                            exchange=norm_exchange(ident.get("exchange")), source="edgar", cue=a["cue"], hits=a["hits"], doc_url=b.get("url"),
-                            form=b.get("form"), filed=b.get("date"), quote=best_quote(a), also_research_maker=False, _sic=a["sic"]))
-        rs = research_suppliers(chain, n["id"], by_t)
-        edgar_ciks = {s["cik"]: s for s in sup}
-        edgar_names = {norm(s["name"]): s for s in sup}
-        for r in rs:
-            hit = (edgar_ciks.get(r["cik"]) if r["cik"] else None) or edgar_names.get(norm(r["name"])) \
-                or next((s for s in sup if not r["_sub"] and r["tickers"] and set(r["tickers"]) & set(s["tickers"])), None)
-            r.pop("_sub", None)
-            if hit: hit["also_research_maker"] = True
-            else: sup.append(r)
-        sup.sort(key=lambda s: (s["source"] != "edgar", -s["hits"], s["name"], s["cik"] or ""))
-        bl = []
-        for b in buyers:
-            ident = by_cik.get(b["cik"], {})
-            bl.append(dict(cik=b["cik"], name=b["name"], tickers=ident.get("tickers") or sorted(t.upper() for t in b["tickers"]),
-                           hits=b["hits"], doc_url=(b["best"] or {}).get("url"), quote=None))
-        for s in sup:
-            sic = s.pop("_sic", None)
-            key = s["cik"] or "name:" + norm(s["name"])
-            r = rows.setdefault(key, dict(key=key, cik=s["cik"], name=s["name"], tickers=s["tickers"], exchange=s["exchange"], source=s["source"],
-                                          parts=[], hits=0, sic=sic, sic_desc=None))
-            if n["id"] not in r["parts"]: r["parts"].append(n["id"])
-            r["hits"] += s["hits"]
-            if s["source"] == "edgar" and r["source"] != "edgar": r.update(source="edgar", tickers=s["tickers"], exchange=s["exchange"], sic=sic)
-        parts.append(dict(node_id=n["id"], name=n.get("name") or n["id"], level=n.get("level"), kind=n.get("kind"),
-                          explain=n.get("explain") or n.get("what"), phrases=used, suppliers=sup, buyers=bl))
-        print(f"  {n['id']}: {len([s for s in sup if s['source']=='edgar'])} EDGAR suppliers, {len(bl)} buyers", file=sys.stderr, flush=True)
+        built.append(build_node(n, chain, by_cik, by_t, phrases, top, years))
+    sics = {}
+    if old:
+        sics = {c["key"]: c.get("sic") for c in old["companies"] if c.get("key")}
+        order = {n["id"]: i for i, n in enumerate(chain["nodes"])}
+        new_ids = {p["node_id"] for p in built}
+        parts = sorted([p for p in old["parts"] if p["node_id"] not in new_ids] + built, key=lambda p: order.get(p["node_id"], len(order)))
+    else:
+        parts = built
+    rows = rows_from_parts(parts, sics)
+    for p in parts:
+        for s in p["suppliers"]: s.pop("_sic", None)
     companies = finish_companies(rows, sector, profiles, with_quotes, c_ciks, c_tickers, maker_ciks, maker_tickers, maker_names)
     stats = dict(parts=len(parts), parts_with_edgar_suppliers=sum(any(s["source"] == "edgar" for s in p["suppliers"]) for p in parts),
                  companies=len(companies), with_tickers=sum(bool(c["tickers"]) for c in companies))
