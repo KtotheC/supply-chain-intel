@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11",
- "note": "Research output, not investment advice. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued. [withheld] of [withheld] records had a second-pass check.",
+ "note": "Research output, not investment advice. 176 of 176 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.",
  "criteria": {
   "min_growth": 0.15,
   "min_cover": 0.5,
@@ -1312,7 +1312,7 @@
    ],
    "check_status": "ok",
    "check_note": "The Q3-2026 10-Q quote is verbatim: RPO $5,514.4M at 2026-09-27, about 72% within 12 months. The 10-K figure of $4,611.7M at 2025-12-28 is consistent with the XBRL series. The prior-year $4,569.2M at 2025-09-28 comes from the supplied XBRL series, not a filing I opened. 5514.4/4569.2 = +20.7%, correct. RPO is company-wide (the Digital Imaging parts are not separated) and some growth is likely acquisition-driven (2025 deals). The 10-Q has no segment backlog and no non-RPO backlog text. Missed figures: none.",
-   "summary": "Teledyne's contracted backlog (RPO) rose to [withheld] at Sept 27, 2026, about [withheld] above a year earlier, versus revenue growth of about [withheld] over the same trailing period. [withheld] should convert within 12 months. The figure covers the whole company, not just the imaging parts we track.",
+   "summary": "Teledyne's contracted backlog (RPO) rose to $5.5B at Sept 27, 2026, about 21% above a year earlier, versus revenue growth of about 9% over the same trailing period. 72% should convert within 12 months. The figure covers the whole company, not just the imaging parts we track.",
    "measures": [
     {
      "measure": "rpo",
@@ -5821,6 +5821,24 @@
      "node_id": "induction-heating-furnaces-forging",
      "part": "Induction and resistance heating systems for billets and dies",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "induction-power-supplies",
+     "part": "Induction power supplies and furnace controls",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "mf-induction-power-supplies",
+     "part": "Medium-frequency induction power supplies",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "induction-power-supplies-melt",
+     "part": "Medium-frequency induction power supplies and crucibles for rare-earth melting",
+     "level": "filing"
     }
    ],
    "backlog": {
@@ -8367,6 +8385,24 @@
      "chain": "aero-engines",
      "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
      "part": "Vacuum pumps and corrosive-exhaust abatement for CVI (HCl, chlorosilane)",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "vacuum-pumping-systems-melt",
+     "part": "High-vacuum pumps and hydrogen-safe systems",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "ndfeb-furnace-vacuum-pumps-copper-wheels",
+     "part": "Vacuum pumps, copper casting wheels, crucibles and induction power supplies",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "dry-roots-vacuum-pump-trains",
+     "part": "Dry, oil-sealed and Roots vacuum pump trains",
      "level": "filing"
     }
    ],
@@ -11186,6 +11222,12 @@
      "node_id": "trace-impurity-analytics",
      "part": "ICP-MS/GC and moisture/oxygen analyzers for ppb impurity certification",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "vacuum-pumping-systems-melt",
+     "part": "High-vacuum pumps and hydrogen-safe systems",
+     "level": "filing"
     }
    ],
    "backlog": {
@@ -12893,6 +12935,12 @@
      "node_id": "rhenium",
      "part": "Rhenium (metal pellets, ammonium perrhenate)",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "molybdenum-oxide-powder-rare-earth",
+     "part": "Molybdenum oxide and hydrogen-reduced Mo powder",
+     "level": "filing"
     }
    ],
    "backlog": null,
@@ -13671,6 +13719,12 @@
      "node_id": "sintered-ndfeb-magnets",
      "part": "Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "bonded-hot-deformed-ndfeb",
+     "part": "Bonded NdFeB (rapidly quenched powder) and hot-deformed NdFeB magnets",
+     "level": "company"
     }
    ],
    "backlog": null,
@@ -16249,6 +16303,36 @@
      "node_id": "induction-heating-furnaces-forging",
      "part": "Induction and resistance heating systems for billets and dies",
      "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "induction-power-supplies",
+     "part": "Induction power supplies and furnace controls",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "ndfeb-furnace-vacuum-pumps-copper-wheels",
+     "part": "Vacuum pumps, copper casting wheels, crucibles and induction power supplies",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "mf-induction-power-supplies",
+     "part": "Medium-frequency induction power supplies",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "furnace-controls-power-supplies",
+     "part": "Induction power supplies, PLC controls and oxygen/dew-point sensors",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "induction-power-supplies-melt",
+     "part": "Medium-frequency induction power supplies and crucibles for rare-earth melting",
+     "level": "filing"
     }
    ],
    "backlog": null,
@@ -16658,6 +16742,12 @@
      "chain": "rare-earth-magnets",
      "node_id": "ndpr-metal-alloy",
      "part": "NdPr metal and NdFeB alloy (fluoride molten-salt electrolysis, strip-cast alloy flake)",
+     "level": "filing"
+    },
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "reo-metallization-furnaces",
+     "part": "Dy/Tb oxide-to-metal and alloy metallization (downstream, not an input)",
      "level": "filing"
     }
    ],

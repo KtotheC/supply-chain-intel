@@ -6060,7 +6060,7 @@
    "capacity_signals": [],
    "risks": [],
    "guidance": [],
-   "summary": "Teledyne's contracted backlog (RPO) rose to [withheld] at Sept 27, 2026, about [withheld] above a year earlier, versus revenue growth of about [withheld] over the same trailing period. [withheld] should convert within 12 months. The figure covers the whole company, not just the imaging parts we track.",
+   "summary": "Teledyne's contracted backlog (RPO) rose to $5.5B at Sept 27, 2026, about 21% above a year earlier, versus revenue growth of about 9% over the same trailing period. 72% should convert within 12 months. The figure covers the whole company, not just the imaging parts we track.",
    "problems": "No segment-level RPO; no capacity or lead-time statements found for the Digital Imaging parts; prior-year RPO from XBRL series only.",
    "check": {
     "status": "ok",

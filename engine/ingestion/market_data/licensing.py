@@ -248,7 +248,7 @@ MKT_SENT = re.compile(
     r"\bP\s*/\s*E\b|(?-i:\bPEs?\b)\s*(?:ratio|multiple|of\s+(?:about\s+)?\d|~?\d+(?:\.\d+)?(?:/\d+(?:\.\d+)?)*\s*[x×])|price[- ]to[- ](?:earnings|book|sales)|"
     r"(?-i:\bP/[BS]\b)|(?-i:\bEV\s*/\s*(?:EBITDA|EBIT|[Ss]ales|[Rr]evenue|FCF|OCF)\b)|"
     r"\d(?:\.\d+)?\s*[x×]\s*" + _MULT_OF + r"|\d(?:\.\d+)?\s+times\s+" + _MULT_OF + r"|"
-    r"(?:trailing|forward|current|run-rate)\s+(?:P/?E|multiple|earnings\s+multiple)|(?:valuation|trading|earnings|sales|exit)\s+multiples?|multiple\s+(?:expansion|compression)|"
+    r"(?:trailing|forward|current|run-rate)\s+(?:P/?E\b|multiple|earnings\s+multiple)|(?:valuation|trading|earnings|sales|exit)\s+multiples?|multiple\s+(?:expansion|compression)|"
     r"(?:previous|prior|last|record|latest|dated|day's|daily|session|recent)\s+['\"]?close\b|\bclos(?:e|ed|ing)\s+(?:at|of)\s+(?:about\s+|~)?(?:[A-Z]{2,3}\s?|Rs\.?\s?|NT\$|US\$|\$|€|£|¥|₹)?\d|"
     r"\bclose\s+(?:on\s+)?(?:\d|[A-Z]{3}\s?\d|Rs|NT\$|\$|€|£|¥|₹)|\d['\"]?\s*(?:p|yen|元)?\s*['\"]?close['\"]?\b|\bcloses\b|"
     r"52-week|(?:stock|shares?|price)[^.;]{0,30}(?:all-time|record)\s+highs?|intraday|pre-?market|after-hours|last\s+traded|"
@@ -279,11 +279,20 @@ _LOCAL_CUR = re.compile(r"(?<![A-Za-z])(?:Rs\.?|₹|NT\$|RM|S/|zł|kr)\s?~?\d[\d
 _PCT = re.compile(r"[+-]?~?\d+(?:\.\d+)?(?:\s?[-–]\s?\d+(?:\.\d+)?)?\s?%")
 _MULT = re.compile(r"~?\d+(?:\.\d+)?(?:\s?[-–/]\s?\d+(?:\.\d+)?)*\s?[x×](?![A-Za-z0-9])")
 
+# a whole-number multiple of earnings: "current P/E about 11", "a P/E ratio of 22", "18 times earnings" (an exit P/E,
+# a hypothesis, stays)
+_PE_NUM = re.compile(r"(?<!exit )(?<!exit-)(?<!exit_)((?:\bP\s*/\s*E\b|(?-i:\bPEs?\b)|price[- /]to[- ]earnings|earnings\s+multiple)"
+                     r"(?:\s+(?:ratio|multiple))?(?:\s+(?:of|is|was|at|about|around|near|roughly|nearly|only|just|on|now|still))*\s*[:=~]?\s*~?)"
+                     r"(?!(?:19|20)\d\d\b)\d+(?:\.\d+)?(?:\s?[-–]\s?(?:\d+(?:\.\d+)?|\[withheld\]))?(?:\s?[x×](?![A-Za-z]))?"
+                     r"(?![\d/%.]\d|\d|\s*(?:th|st|nd|rd)\b|\s?(?:[MBKmbk]|bn|mn|million|billion)\b)", re.I)
+_TIMES_EARN = re.compile(r"(?<![\d.])\d+(?:\.\d+)?(?=\s*times\s+(?:(?:trailing|forward|current|TTM|LTM|its|FY\s?\d+|20\d\d)\s+)*"
+                         r"(?:earnings|EBITDA|EBIT|net\s+income|profits?|EPS)\b)", re.I)
 def _redact_all(v):
     """v with every figure cut: money, amounts with or without a currency, percentages and multiples; years, dates,
     small counts and stock codes stay."""
     if not re.search(r"\d", v): return v
     for rx in (FIG, _LOCAL_CUR, _SUFFIX_CUR, _PENCE, _PCT, _MULT): v = rx.sub(WITHHELD, v)
+    v = _TIMES_EARN.sub(WITHHELD, _PE_NUM.sub(lambda m: m.group(1) + WITHHELD, v))
     return _redact_amounts(v)
 
 # "backlog is 2.95x annual revenue" is a coverage ratio, not a multiple of the share price
@@ -363,6 +372,7 @@ _TICK_CAP = re.compile(r"(\((?:[A-Z]{2,6}:\s?[A-Z0-9.]{1,10}|\d{4,6}(?:\.[A-Z]{2
 # "{'field': 'enterprise_value_usd', 'was': '~$14.0B', ...}": a correction to a market-value field, printed in a report
 _MKT_DICT = re.compile(r"\{'field':\s*'[^']*(?:market_cap|enterprise_value|share_price|stock_price|price_target|exit_pe|valuation|market\s+multiple)[^']*'.*?\}")
 
+_PARA = re.compile(r"\n[ \t]*\n\s*$")
 def redact_text(s):
     """s with the figures of every sentence about market values (or in a market-value table column) replaced by
     [withheld], and money figures next to a share price; s itself when nothing matches."""
@@ -374,6 +384,7 @@ def redact_text(s):
     out, carry, changed = [], False, False
     for a, b in zip(cuts, cuts[1:]):
         seg = s[a:b]
+        if carry and _PARA.search(s[max(0, a - 20):a]): carry = False   # a new paragraph does not carry on a market sentence
         if _market_sentence(seg, s[max(0, a - 100):a]): new = _redact_all(seg); nxt = bool(CAPWORDS.search(NOCAP.sub(" ", URL.sub(" ", seg))))
         else:
             new = _weak_price(seg); nxt = False

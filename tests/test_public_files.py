@@ -103,6 +103,10 @@ class Scrub(unittest.TestCase):
     def test_free_text(self):
         cases = {
             "AXT has a market cap of about $1.4B (2026-12-01).": "AXT has a market cap of about [withheld] (2026-12-01).",
+            # a market sentence withholds the figures of the next one, but not across a blank line
+            "Its market cap is $4.2B.\nThat was $3.1B a year ago.": "Its market cap is [withheld].\nThat was [withheld] a year ago.",
+            "Its market cap is $4.2B.\n\nBacklog rose to $5.5B, up 21%.": "Its market cap is [withheld].\n\nBacklog rose to $5.5B, up 21%.",
+            "It sits on a trailing PE of 30x.": "It sits on a trailing PE of [withheld].",
             "Market cap: 104.20M shares x EUR27.15 x 1.15 = $3.25B (hypothesis).": "Market cap: [withheld] shares x [withheld] x [withheld] = [withheld] (hypothesis).",
             # every figure of a sentence about market values goes, whatever its form
             "Yingliu (SHA:603308) - confirmed; mkt cap ~RMB21.4bn on 2026-09-09": "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld] on 2026-09-09",
@@ -167,6 +171,7 @@ class Scrub(unittest.TestCase):
                   "Madison Air agreed to acquire ebm-papst for about $5bn.",
                   "Q3 revenue was $73.4M and net income $20.1M.",
                   "Backlog of $141.4M (+16%), 2.95x annual revenue.",
+                  "RPO rose to $5.5B, about 21% above a year earlier, versus revenue growth of about 9% over the same trailing period.",
                   "Facts (XBRL; 10-K FY24, 10-Q Q3'26) hold.", "RPO $250M as of 2026-09-30 grew.",
                   "The dividend of $0.10 a share was paid.", "Diluted EPS was $0.42 per share in Q3.",
                   "10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
