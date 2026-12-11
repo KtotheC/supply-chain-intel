@@ -33,8 +33,9 @@ CRITERIA = dict(min_growth=0.15,          # backlog growth over about a year, fr
                 float_stale_days=456,     # about 15 months: an older public float is not compared with a current backlog
                 pair_days=(330, 400),     # a prior figure this many days before the headline counts as a year-on-year pair
                 growth_tol=0.05)          # stated growth this far from the headline's own growth is a mismatch
-NOTE = ("Research output, not investment advice. A starting point for further work: backlog is a company's own disclosure, "
-        "extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.")
+NOTE_LEAD = "Research output, not investment advice."
+NOTE = ("A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass "
+        "checks some of the records (see the counts). A growing backlog does not make a company undervalued.")
 # headline preference when dates tie: lower is better
 MEASURE_RANK = dict(firm_backlog=0, funded_backlog=0, total_backlog=0, backlog=1, rpo=2, orders_on_hand=3, unfilled_orders=3)
 FLAG_RISKS = ("acquisition_driven", "services_heavy", "cancellable", "customer_concentration", "going_concern")
@@ -287,7 +288,7 @@ def build(records=None, suppliers=None, provider=None, fetch=None, today=None, q
     comps.sort(key=lambda c: (order[c["screen"]], -(c["yoy_growth"] or -9), c["name"] or ""))
     counts = {k: sum(1 for c in comps if c["screen"] == k) for k in order}
     nchk = sum(1 for c in comps if c["check_status"] != "unchecked")
-    note = NOTE + f" {nchk} of {len(comps)} records had a second-pass check."
+    note = f"{NOTE_LEAD} {nchk} of {len(comps)} records had a second-pass check. {NOTE}"
     out = dict(generated=today.isoformat(), note=note, criteria=dict(CRITERIA), counts=counts, records_date=rd.get("date"), companies=comps)
     missing = sorted((dict(cik=k, name=v["name"]) for k, v in suppliers.items() if k not in by), key=lambda x: x["name"] or "")
     return out, missing, skipped
@@ -296,7 +297,7 @@ def render(d, missing, skipped):
     """The readable report research/backlog.md. d may be the public view: market fields are then simply absent."""
     cr, n = d["criteria"], d["counts"]
     L = ["# Backlog screen", "", f"Generated {d['generated']} from backlog records dated {d.get('records_date') or 'n/a'}.", "",
-         "**Research output, not investment advice.** " + d["note"], "",
+         f"**{NOTE_LEAD}** " + d["note"].removeprefix(NOTE_LEAD).lstrip(), "",
          "## What this is", "",
          "A list of listed companies that our supply-chain maps confirm as makers or suppliers of a part (confidence level filing or company), "
          "whose order backlog (or remaining performance obligations) is growing. Backlog is revenue a company has contracted but not yet "
@@ -348,8 +349,8 @@ def render(d, missing, skipped):
 def run_build(private=False, provider="csv", today=None, **kw):
     d, missing, skipped = build(provider=get_provider(provider), today=today, **kw)
     tw = licensing.write_json(site_path(), d, private=private)
-    pub = licensing.public_view(d)
-    licensing.write_text(report_path(), render(pub, missing, skipped))
+    pub = licensing.scrub(licensing.public_view(d))
+    licensing.write_text_split(report_path(), render(licensing.public_view(d), missing, skipped), render(pub, missing, skipped))
     return d, missing, skipped, tw
 
 def main(argv=None):

@@ -140,7 +140,7 @@
     "FY2025 revenue EUR556.6M, net income [withheld], EBIT EUR100.3M, cash incl. financial assets [withheld] - https://compoundsemiconductor.net/article/123615/Aixtron_posts_robust_results_in_a_tough_market (2026-02-26)",
     "Q3 2026 revenue EUR183.6M, EBIT EUR56.7M, net profit [withheld]; 9M revenue EUR358.1M; orders EUR274.9M; backlog EUR549.4M - https://quartr.com/events/aixtron-se-aixa-q3-2026_oqrHH8Cp (2026-11)",
     "Lumentum multiple G10-AsP orders announced 2026-05-19, value undisclosed - https://live.deutsche-boerse.com/news/AIXTRON-receives-multiple-orders-for-G10-AsP-MOCVD-Systems-from-Lumentum-to-support-expansion-of-High-Speed-Optical-Solutions-for-AI-Networks-12201f09-f0ac-4b41-b535-8991bbb0f139 (2026-05-19)",
-    "Share price [withheld] on 2026-10-29, [withheld] in Jun-Jul 2026; Jefferies target [withheld] (Buy, 2026-06-19); consensus ~[withheld] from 15 analysts, 14 neutral per Lynx; P/E nearly 70 at [withheld] - https://www.lynxbroker.de/aktien/aixtron-aktie and https://www.boerse-express.com/news/articles/aixtron-aktie-jefferies-hebt-kursziel-auf-73-euro-922562",
+    "Share price [withheld] on 2026-10-29, [withheld] in Jun-Jul 2026; Jefferies target [withheld] (Buy, 2026-06-19); consensus ~[withheld] from 15 analysts, 14 neutral per Lynx; P/E nearly [withheld] at [withheld] - https://www.lynxbroker.de/aktien/aixtron-aktie and https://www.boerse-express.com/news/articles/aixtron-aktie-jefferies-hebt-kursziel-auf-73-euro-922562",
     "Optoelectronics ~68% of Q3 orders, backlog EUR257.8M at end-2025 - https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml (2026-11-11)"
    ]
   },
@@ -5271,7 +5271,7 @@
    "low": 8,
    "mid": 11,
    "high": 15,
-   "basis": "Hypothesis: small-cap WSE industrial machinery multiples; the current P/E is about 11 on FY2025 EPS [withheld] ([withheld] / [withheld] = [withheld], calculated). No peer data was sourced."
+   "basis": "Hypothesis: small-cap WSE industrial machinery multiples; the current P/E is about [withheld] on FY2025 EPS [withheld] ([withheld] / [withheld] = [withheld], calculated). No peer data was sourced."
   },
   "constraint": {
    "class": "hypothesis",
@@ -5347,7 +5347,7 @@
     "Relevant revenue is unknown: no turbine-casting or CAB share, and order values are undisclosed. The Aluminium Process/CAB segment figure conflicts (+38.5% in the company release vs -49% in Quartr). Whether the constrained product matters to earnings is unestablished; the evaluation's own falsifier (under 10% of revenue) is untested.",
     "Constraint is only plausible: no builder lead time, price rise, prepayment or count of qualified makers was found. The Howmet 2-year lead time is about Howmet's own equipment purchasing and was not re-read. Qualification with the customers that matter is not shown, because every named counterparty is anonymous ('overseas turbine partner', 'Chinese makers').",
     "Valuation inputs are all secondary and inconsistent: shares of [withheld] (implied, not from the register) vs about [withheld] from aggregators. Market cap runs [withheld] (stockanalysis, 2026-11-07) to [withheld] (2026-10-16), and one search result shows about [withheld]. No USD conversion or FX rate, no net debt, and so no EV.",
-    "Arithmetic error: exit_pe basis says 'current P/E about 11' and then computes [withheld] / [withheld] = [withheld]. The mid-case exit P/E of 11 is therefore above the current multiple, which silently builds in re-rating. The EPS of 3.82 and net profit of [withheld] also imply about [withheld] shares, not [withheld] (26.1 / 3.82 = 6.83m). That supports the [withheld] share count over [withheld] and means market cap is overstated if [withheld] is used.",
+    "Arithmetic error: exit_pe basis says 'current P/E about [withheld]' and then computes [withheld] / [withheld] = [withheld]. The mid-case exit P/E of 11 is therefore above the current multiple, which silently builds in re-rating. The EPS of 3.82 and net profit of [withheld] also imply about [withheld] shares, not [withheld] (26.1 / 3.82 = 6.83m). That supports the [withheld] share count over [withheld] and means market cap is overstated if [withheld] is used.",
     "Scenarios are not anchored: base (PLN 900m revenue, 4.5% net margin) assumes margin expansion while 9M 2026 net income is down 44% and gross margin fell to 20.4%. Bear is 'PLN 700m at 2%' with no link to evidence. Share counts are held flat with no dilution analysis. The year is labelled 2030 with no management target, and everything is in PLN with USD null, so the scenarios cannot be compared across the engine.",
     "Commitments are mislabelled: the March 2026 order is marked binding=true with a 'verified' class but its value is null, so it cannot be sized. The 2025 Chinese orders and the Feb 2026 CAB line are hypothesis and may be partly double counted with the backlog. Unlike an anonymous purchase order, the Chinese-customer exposure is also a geopolitical risk.",
     "'Overlooked' is weakly supported: the text says 5 searches, but the budget allows 3. The absence of AI-narrative coverage was inferred from a flat price. A fresh search shows the stock is covered by at least one analyst (Hold, avg target about [withheld], 52-week range [withheld], an investing.com page dated July 2026, so stale). 'No analyst coverage found' is therefore wrong. A flat price with falling earnings is equally consistent with the market correctly seeing no constraint exposure.",
@@ -5363,7 +5363,7 @@
     },
     {
      "field": "exit_pe.basis / current P/E",
-     "was": "current P/E about 11 on FY2025 EPS [withheld] ([withheld] / [withheld] = [withheld])",
+     "was": "current P/E about [withheld] on FY2025 EPS [withheld] ([withheld] / [withheld] = [withheld])",
      "should_be": "calculated P/E [withheld] (inputs hypothesis). The mid exit P/E of 11 is a re-rating above the current multiple, not a hold-flat assumption.",
      "source": "arithmetic on the evaluation's own inputs"
     },

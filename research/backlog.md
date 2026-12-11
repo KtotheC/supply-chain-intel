@@ -2,7 +2,7 @@
 
 Generated 2026-12-11 from backlog records dated 2026-12-11.
 
-**Research output, not investment advice.** Research output, not investment advice. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued. [withheld] of [withheld] records had a second-pass check.
+**Research output, not investment advice.** 176 of 176 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.
 
 ## What this is
 
@@ -196,7 +196,7 @@ Parts: Machine vision, alignment optics and lasers/cameras [ai-chips, filing]
 - Backlog is 0.85x of trailing twelve-month revenue.
 - The public float is more than 15 months old, so no backlog-to-float ratio is shown.
 
-Teledyne's contracted backlog (RPO) rose to [withheld] at Sept 27, 2026, about [withheld] above a year earlier, versus revenue growth of about [withheld] over the same trailing period. [withheld] should convert within 12 months. The figure covers the whole company, not just the imaging parts we track.
+Teledyne's contracted backlog (RPO) rose to $5.5B at Sept 27, 2026, about 21% above a year earlier, versus revenue growth of about 9% over the same trailing period. 72% should convert within 12 months. The figure covers the whole company, not just the imaging parts we track.
 
 ### ATI INC (ATI, CIK 1018963)
 
@@ -747,7 +747,7 @@ Preformed Line Products reported order backlog of $232.8M at end of 2025, up abo
 
 ### INTEST CORP (INTT, CIK 1036262)
 
-Parts: Induction and resistance heating systems for billets and dies [aero-engines, filing]
+Parts: Induction and resistance heating systems for billets and dies [aero-engines, filing]; Induction power supplies and furnace controls [rare-earth-magnets, filing]; Medium-frequency induction power supplies [rare-earth-magnets, filing]; Medium-frequency induction power supplies and crucibles for rare-earth melting [rare-earth-magnets, filing]
 - Backlog: backlog, total: USD 59.7M as of 2026-09-30 ([filing](https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm)). "At September 30, 2026, our backlog of unfilled orders for all products was $59.7 million compared to $49.3 million at September 30, 2025, and $53.9 million at December 31, 2025."
 - Growth: 21% (calculated; headline backlog, total: 2025-09-30 to 2026-09-30 (value / prior value - 1)); trend growing; check corrected
 - Backlog / trailing revenue: 0.44x; next-12-month cover: 0.43x; revenue TTM 137.1M to 2026-09-30, growth 17%, gross margin 44%, free cash flow -238.0K, shares 3% y/y
@@ -1080,7 +1080,7 @@ INNIO's remaining performance obligations were $10.9B at 2026-09-30, up from $8.
 
 ### Ingersoll Rand (Nash and others) (IR, CIK 1699150)
 
-Parts: Vacuum pumps and corrosive-exhaust abatement for CVI [aero-engines, filing]
+Parts: Vacuum pumps and corrosive-exhaust abatement for CVI [aero-engines, filing]; High-vacuum pumps and hydrogen-safe systems [rare-earth-magnets, filing]; Vacuum pumps, copper casting wheels, crucibles and induction power supplies [rare-earth-magnets, filing]; Dry, oil-sealed and Roots vacuum pump trains [rare-earth-magnets, filing]
 - Backlog: rpo, total (contracts with original duration over one year; next 12 months plus thereafter): USD 1.9B as of 2026-09-30 ([filing](https://www.sec.gov/Archives/edgar/data/1699150/000162828026068577/iri-20260930.htm)). "unsatisfied (or partially satisfied) performance obligations of $ 971.2 million in the next twelve months and $ 900.1 million in periods thereafter."
 - Growth: n/a (calculated; The filings give no total backlog, only partial RPO for contracts over one year. RPO sums (calculated): $1,871.3M at 2026-09-30 versus $1,551.1M at 2025-12-31 = +20.6%, but that is a nine-month fiscal year-end comparison, not like-for-like, so yoy_growth is left null. The only like-for-like pair is segment orders, Q3 2026 vs Q3 2025: +24.7% ($1,897.5M vs $1,522.2M), of which 22.1% organic with several large long-cycle ETO orders and a roughly $195M data center ETO order. Acquisitions added 1.4% in the quarter.); trend growing; check ok
 - Backlog / trailing revenue: n/a; next-12-month cover: n/a; revenue TTM 8.1B to 2026-09-30, growth 8%, gross margin 43%, free cash flow 1.5B, shares -3% y/y
@@ -1288,7 +1288,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 
 ## What is missing
 
-- 3 confirmed suppliers have no backlog record yet: Avantor, Cohu, Sanmina.
+- 7 confirmed suppliers have no backlog record yet: Avantor, BorgWarner Inc., Cohu, Dauch Corp (formerly American Axle and Manufacturing), Lucid Group, Sanmina, Tesla, Inc..
 - 0 records are for companies that are not confirmed suppliers in our maps, so they are left out.
 - Market cap is shown only where research/market_data/quotes.csv (or the chosen provider) has a quote; licensed prices are never written to tracked files.
 - Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.
