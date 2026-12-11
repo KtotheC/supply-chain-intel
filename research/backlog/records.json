@@ -4,7 +4,8 @@
   "run_00_10.result.json",
   "run_10_20.result.json",
   "run_20_30.result.json",
-  "run_7.result.json"
+  "run_7.result.json",
+  "run_fcx.result.json"
  ],
  "companies": [
   {
@@ -3819,6 +3820,50 @@
     "status": "ok",
     "reason": "The Ex 99.1 press release says order backlog was $7.7 million at September 30, 2026, compared to $5.8 million on the same date in 2025 and $7.9 million at June 30, 2026. 7.7/5.8-1 is 32.8%. Backlog is slightly down against the prior quarter. The press release attributes the revenue increase partly to higher raw material input costs, as the extractor noted.",
     "corrections": [],
+    "missed": null
+   }
+  },
+  {
+   "cik": "831259",
+   "name": "Freeport-McMoRan",
+   "disclosed": "no",
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "No backlog, RPO, orders or bookings figure exists in the filings, so no growth calculation is possible.",
+   "measures": [],
+   "book_to_bill": [],
+   "part_segment": "Molybdenum (the confirmed part: molybdenum oxide and Mo powder for rare-earth/magnet uses) is produced by the Molybdenum mines division (Henderson and Climax in Colorado), plus by-product moly from some U.S. copper mines and Cerro Verde. Molybdenum was about 8% of 2025 consolidated revenues (copper 75%, gold 15%). It is sold to outside customers (priced off Platts), not used captively. FCX reports no backlog at all, so no headline backlog belongs to any segment.",
+   "part_segment_backlog": null,
+   "capacity_signals": [],
+   "risks": [
+    {
+     "kind": "customer_concentration",
+     "quote": "the only customer that accounted for 10% or more of our consolidated revenues was Mitsubishi Materials Corporation, PTFI\u2019s joint venture partner in PT Smelting",
+     "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm",
+     "date": "2026-02-13"
+    }
+   ],
+   "guidance": [
+    {
+     "kind": "molybdenum_sales_volume_projection",
+     "quote": "Projected consolidated sales volumes for fourth-quarter 2026 are expected to approximate 875 million pounds of copper, 300 thousand ounces of gold and 22 million pounds of molybdenum.",
+     "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+     "date": "2026-11-06"
+    }
+   ],
+   "summary": "Freeport-McMoRan is a mining company. Its latest 10-Q (quarter ended 2026-09-30) and 10-K (FY2025) contain no backlog, remaining performance obligations, unfilled orders or book-to-bill disclosure. Molybdenum sales are about 8% of revenue and are priced at spot-linked Platts prices, so backlog cannot be used as a signal for this company.",
+   "problems": "Grep for backlog, remaining performance obligations, unfilled orders and order book returned no matches in either the 10-Q or the 10-K. The only forward commitments found are purchase obligations (copper concentrate etc.), which are costs, not sales backlog. No capacity, lead-time, sold-out or allocation language for molybdenum was found beyond production and sales volume projections (see guidance). Customer concentration: only Mitsubishi Materials Corporation reached 10% of revenue, mainly through copper smelter sales, not molybdenum.",
+   "check": {
+    "status": "corrected",
+    "reason": "Confirmed: a backlog/RPO/unfilled orders/book-to-bill/order book/sold-out grep returned no matches in either the 10-Q (fcx-20260930, filed 2026-11-06) or the 10-K (fcx-20251231, filed 2026-02-13). The guidance quote (Q4 2026 sales of ~875M lb copper, 300 koz gold, 22M lb molybdenum) is verbatim in the 10-Q with the right units and date. It is a sales volume projection, not a backlog or order signal. The risk quote is verbatim in the 10-K. The 8% molybdenum, 75% copper and 15% gold revenue split for 2025 is verbatim in the 10-K, and the Platts pricing reference is also there. Primary molybdenum mines produced 32M lb in the 10-Q's 2026 projection, with 61M lb from the U.S. copper mines and Cerro Verde, which is consistent with the part_segment text. No missed backlog figure was found. Trend not_disclosed and yoy_growth null are correct, so FCX gives no backlog signal. I did not look through the 8-K press releases.",
+    "corrections": [
+     {
+      "field": "problems (customer concentration)",
+      "old": "only Mitsubishi Materials Corporation reached 10% of revenue",
+      "new": "MMC reached 10% only in 2024 (17% of revenue; $4.4B). In 2025 sales to MMC were $1.7B, below 10%.",
+      "why": "10-K says the only 10%+ customer over the three years ended 2025 was MMC, in 2024 only. The 10-Q was not checked for its own concentration wording."
+     }
+    ],
     "missed": null
    }
   },
