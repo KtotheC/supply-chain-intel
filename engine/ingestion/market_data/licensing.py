@@ -127,6 +127,9 @@ MKT = re.compile(
 # a record (a correction, a history entry) whose field names a market value: every money figure in its text is one
 MKT_FIELD = re.compile(r"market_cap|enterprise_value|share_price|stock_price|price_target|valuation|exit_pe|market\s+multiple|(?:^|[._])ev(?:[._]|$)", re.I)
 FIELD_KEYS = ("field", "path", "key")
+# such a record loses its numbers too ({"field": "market.market_cap_usd.value", "old": 4100000000}); a target multiple
+# (exit_pe) is a hypothesis, not a market value, so its numbers stay
+MKT_FIELD_NUM = re.compile(r"market_cap|enterprise_value|share_price|stock_price|price_target|valuation|market\s+multiple|(?:^|[._])ev(?:[._]|$)", re.I)
 # a check or claim whose item names a market value ("Market cap: ... as of 2026-11-11, source ...")
 _CAP_ITEM = re.compile(r"\W*(?:market[\s_-]*cap|mkt\.?\s*cap|enterprise\s+value|share\s+price|stock\s+price|price\s+target)", re.I)
 # in such a record, any amount: a money figure, a number with a scale word, a long or decimal number, or a number after
@@ -170,7 +173,10 @@ def _near(spans, a, b, w, cut=None):
     return False
 
 # a markdown table column whose header names a market value: every amount in its cells is one (the header sits lines away)
-MKT_COL = re.compile(r"market\s*cap|mkt\.?\s*cap|enterprise\s+value|^\s*EV\b|\bEV\s*/|(?:share|stock)\s+price|price\s+target|\bP\s*/\s*E\b", re.I)
+# a table column of market values; "Revenue for 3x" is what a multiple of today's cap would need, and a header that
+# already lost a figure to [withheld] was about one
+MKT_COL = re.compile(r"market\s*cap|mkt\.?\s*cap|enterprise\s+value|^\s*EV\b|\bEV\s*/|(?:share|stock)\s+price|price\s+target|\bP\s*/\s*E\b|"
+                     r"\bfor\s+~?\d+(?:\.\d+)?\s*[x×](?![\w])|\[withheld\]", re.I)
 _RULE = re.compile(r"^\s*\|?\s*:?-{2,}:?\s*(?:\|\s*:?-{2,}:?\s*)*\|?\s*$")
 
 def _cells(line):
@@ -418,7 +424,7 @@ def _cut_everywhere(o, cut):
 MKT_KEY = re.compile(r"market_cap|mcap|enterprise_value|share_price|stock_price|price_target|exit_pe|^pe_basis$|^market$|^valuation$|"
                      r"^close$|^price$|fully_priced|cheap_no_moat|priced_in", re.I)
 # numbers of a company's market record that come from a price; kept only when the market cap's source is an SEC filing
-MKT_NUM = ("market_cap", "mcap", "enterprise_value", "ev", "ev_usd", "price", "close", "pe", "pe_ttm", "pe_forward",
+MKT_NUM = ("market_cap", "mcap", "enterprise_value", "enterprise_value_usd", "ev", "ev_usd", "price", "close", "pe", "pe_ttm", "pe_forward",
            "backlog_to_market_cap", "dilution_at_current_price")
 _CAP_SRC = ("market_cap_source", "market_source", "pxSource", "price_source")
 
@@ -428,13 +434,15 @@ def _src_of(o):
     src = o.get("source")
     return src.get("url") if isinstance(src, dict) else src
 
-def _scrub(o, filing=False, mkt=False):
+def _scrub(o, filing=False, mkt=False, nums=False):
     if isinstance(o, list):
-        r = [_scrub(x, filing, mkt) for x in o]
+        r = [_scrub(x, filing, mkt, nums) for x in o]
         return [x for x, _ in r], any(w for _, w in r)
     if isinstance(o, str): return (_redact_all(o) if mkt and not (NONAFF.search(o) and not MKT_SENT.search(URL.sub(" ", o))) else redact_text(o)), False
+    if nums and isinstance(o, (int, float)) and not isinstance(o, bool): return None, True
     if not isinstance(o, dict): return copy.deepcopy(o), False
     filing = filing or _quote_from_filing(o)
+    nums = nums or any(isinstance(o.get(k), str) and MKT_FIELD_NUM.search(o[k]) for k in FIELD_KEYS)
     about_mkt = mkt or any(isinstance(o.get(k), str) and MKT_FIELD.search(o[k]) for k in FIELD_KEYS) \
         or any(isinstance(o.get(k), str) and _CAP_ITEM.match(o[k]) for k in ("item", "claim"))
     out, hit = {}, False
@@ -446,20 +454,20 @@ def _scrub(o, filing=False, mkt=False):
                 out[k] = redact_text(v) if NONAFF.search(v) and not MKT_SENT.search(URL.sub(" ", v)) else _redact_all(v)
             else: out[k] = redact_text(v)
             continue
-        if k == "market_cap_usd" and isinstance(v, dict):
+        if k in ("market_cap_usd", "enterprise_value_usd") and isinstance(v, dict) and not nums:
             if v.get("value") is not None and not _primary(v.get("source")):
-                out[k] = dict(value=None, note=CAP_WITHHELD, **{x: v[x] for x in ("class",) if x in v}); hit = True
-            else: out[k], _ = _scrub(v, filing, km)
+                out[k] = dict(value=None, note=CAP_WITHHELD, **{x: v[x] for x in ("class",) if x in v and k == "market_cap_usd"}); hit = True
+            else: out[k], _ = _scrub(v, filing, km, nums)
             continue
-        if k == "market_cap" and isinstance(v, dict):
+        if k == "market_cap" and isinstance(v, dict) and not nums:
             vals = [x for x in ("value_usd", "value_local", "value") if v.get(x) is not None]
             src = v.get("source")
             if vals and not _primary(src.get("url") if isinstance(src, dict) else src):
                 m, _ = _scrub(v, filing, True)
                 out[k] = dict(m, **{x: None for x in vals}, note=CAP_WITHHELD); hit = True
-            else: out[k], _ = _scrub(v, filing, km)
+            else: out[k], _ = _scrub(v, filing, km, nums)
             continue
-        out[k], w = _scrub(v, filing, km); hit = hit or w
+        out[k], w = _scrub(v, filing, km, nums); hit = hit or (w and not nums)
     if "market_cap_usd" in o and not isinstance(o["market_cap_usd"], dict) and o["market_cap_usd"] is not None \
             and not _primary(o.get("market_cap_source")):
         out["market_cap_usd"] = None; hit = True
@@ -467,7 +475,8 @@ def _scrub(o, filing=False, mkt=False):
             if k in out: out[k] = None
         out["market_cap_source"] = CAP_WITHHELD
     # a company's market record (cap, EV, P/E, price) whose market cap is not from an SEC filing
-    if any(k in o for k in ("market_cap_usd", "market_cap", "mcap") + _CAP_SRC) and not _primary(_src_of(o)):
+    if any(k in o for k in ("market_cap_usd", "market_cap", "mcap") + _CAP_SRC) and not _primary(_src_of(o)) \
+            or isinstance(o.get("enterprise_value_usd"), (int, float)) and not isinstance(o.get("enterprise_value_usd"), bool) and not _primary(_src_of(o)):
         for k in MKT_NUM:
             if isinstance(out.get(k), (int, float)) and not isinstance(out.get(k), bool): out[k] = None; hit = True
     if hit:     # values worked out from a withheld market cap go with it

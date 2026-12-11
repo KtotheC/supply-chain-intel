@@ -84,6 +84,22 @@ class Scrub(unittest.TestCase):
         self.assertIsNone(p["market"]["enterprise_value_usd"]["value"]); self.assertEqual(p["market"]["cash_usd"], 1e9)
         self.assertIsNone(p["computed"]["reverse"]); self.assertIsNone(p["computed"]["pe_needed_3x"]); self.assertEqual(p["computed"]["scenarios"], {"base": 1})
 
+    def test_field_records_and_enterprise_value(self):
+        # a change log or a correction of a market field loses its numbers; other fields and a target multiple keep theirs
+        h = L.scrub(dict(history=[dict(field="market.market_cap_usd.value", old=4.1e9, on="2026-12-04"),
+                                  dict(field="market.enterprise_value_usd", old=dict(value=3.7e9, source="https://quotes.example.com/x")),
+                                  dict(field="total_revenue_usd", old=129000000, on="2026-12-04"), dict(field="exit_pe.mid", old=20)]))["history"]
+        self.assertIsNone(h[0]["old"]); self.assertEqual(h[0]["on"], "2026-12-04"); self.assertIsNone(h[1]["old"]["value"])
+        self.assertEqual(h[2]["old"], 129000000); self.assertEqual(h[3]["old"], 20)
+        # an EV worked out from a cap read off a quote site goes even when the record has no cap field
+        r = L.scrub(dict(market=dict(enterprise_value_usd=dict(value=3.2e8, basis="Market cap GBP 260M - cash", source="https://www.example.com/results.pdf"),
+                                     cash_usd=4.1e7)))
+        self.assertIsNone(r["market"]["enterprise_value_usd"]["value"]); self.assertEqual(r["market"]["cash_usd"], 4.1e7)
+        sec = "https://www.sec.gov/Archives/edgar/data/1/0001.htm"
+        f = dict(market=dict(market_cap_usd=dict(value=5e8, source=sec), enterprise_value_usd=dict(value=4.6e8, source=sec)))
+        self.assertEqual(L.scrub(f), f)
+        self.assertIsNone(L.scrub(dict(name="X", enterprise_value_usd=7.7e8, source="https://quotes.example.com/x"))["enterprise_value_usd"])
+
     def test_free_text(self):
         cases = {
             "AXT has a market cap of about $1.4B (2026-12-01).": "AXT has a market cap of about [withheld] (2026-12-01).",
@@ -117,6 +133,9 @@ class Scrub(unittest.TestCase):
             "| Outcome | Equity value | Net income at 20x |\n|---|---|---|\n| 2x | $5.10B | $255.0M |\n| 3x | $7.65B | $382.5M |":
                 "| Outcome | Equity value | Net income at 20x |\n|---|---|---|\n| 2x | [withheld] | [withheld] |\n| 3x | [withheld] | [withheld] |",
             "| Case | 15x | 20x |\n|---|---|---|\n| base | $2.10B (0.7x) | $2.80B (0.9x) |": "| Case | 15x | 20x |\n|---|---|---|\n| base | $2.10B ([withheld]) | $2.80B ([withheld]) |",
+            # what a multiple of today's cap would need: derived from the cap, so the whole column goes
+            "| # | Company | Base net income 2030 | Revenue for 3x | Review |\n|---|---|---|---|---|\n| 1 | Acme | $42.0M | $2.15B | weak |":
+                "| # | Company | Base net income 2030 | Revenue for 3x | Review |\n|---|---|---|---|---|\n| 1 | Acme | $42.0M | [withheld] | weak |",
             "- Reviewer corrections: {'field': 'enterprise_value_usd', 'was': '~$11.0B', 'should_be': 'Lower bound only'}": "- Reviewer corrections: {'field': 'enterprise_value_usd', 'was': '~[withheld]', 'should_be': 'Lower bound only'}",
             "Adds potential dilution about 3.1% at today's price.": "Adds potential dilution about [withheld] at today's price.",
             "Acme rose about 38% from July to October 2026.": "Acme rose about [withheld] from July to October 2026.",
