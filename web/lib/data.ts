@@ -346,6 +346,61 @@ export function getBacklog(): BacklogData | null {
   return { generated: str(raw.generated), note: str(raw.note), criteria: isObj(raw.criteria) ? (raw.criteria as Record<string, number | string>) : {}, counts: cnt, companies };
 }
 
+/* ---------- backlog deep dives ---------- */
+export type DDQuote = { kind: string; text: string; quote: string; url: string | null; date: string; cls: string };
+export type DDValuation = {
+  price: number | null; price_date: string; price_source: string; market_cap: number | null; market_cap_basis: string; ev: number | null;
+  ev_to_sales: number | null; ev_to_ebitda: number | null; pe_ttm: number | null; pe_forward: number | null; pe_forward_source: string; backlog_to_market_cap: number | null;
+  peers: string; sources: { url: string | null; title: string; date: string }[]; view: string; reasoning: string; final_view: string;
+  review: { valuation_ok: boolean | null; valuation_issue: string; price: number | null; price_date: string; price_source: string; verdict_holds: string; corrected_view: string; corrections: DDCorrection[] };
+};
+export type DDCorrection = { field: string; was: string; should_be: string; url: string | null; quote: string };
+export type DeepDive = {
+  ticker: string; name: string; cik: string; date: string; parts: BacklogPart[]; screen: string; screen_flags: string[];
+  backlog: { measure: string; scope: string; value: number | null; as_of: string; prior_value: number | null; prior_as_of: string; growth: number | null; growth_basis: string; url: string | null; quote: string; prior_url: string | null; prior_quote: string; matches_record: boolean | null; corrections: string; next12m_share: number | null; acquisition_effect: string };
+  relevance: { relevance: string; summary: string; segment: string; segment_revenue_share: number | null; segment_backlog: number | null; evidence: DDQuote[] };
+  capacity: { bottleneck_view: string; signals: DDQuote[] };
+  fundamentals: { revenue_ttm: number | null; revenue_ttm_end: string; revenue_growth_ttm: number | null; gross_margin_ttm: number | null; operating_income_ttm: number | null; ebitda_ttm: number | null; net_income_ttm: number | null; fcf_ttm: number | null; cash: number | null; total_debt: number | null; balance_date: string; shares: number | null; shares_date: string; split_or_dilution_note: string; notes: string };
+  risks: DDQuote[]; thesis: string; open_questions: string[];
+  review: { status: string; backlog_ok: boolean | null; backlog_issue: string; relevance_ok: boolean | null; relevance_issue: string; fundamentals_ok: boolean | null; fundamentals_issue: string; corrections: DDCorrection[]; missed_risks: string[]; notes: string };
+  /** Licensed: present only when the private/ copy exists. */
+  valuation: DDValuation | null;
+};
+const bool = (v: unknown): boolean | null => (typeof v === "boolean" ? v : null);
+const ddq = (v: unknown): DDQuote[] => arr<Record<string, unknown>>(v).filter(isObj).map((q) => ({ kind: str(q.kind), text: str(q.text), quote: str(q.quote), url: safeUrl(q.url), date: str(q.date), cls: str(q.class) }));
+const corr = (v: unknown): DDCorrection[] => arr<Record<string, unknown>>(v).filter(isObj).map((c) => ({ field: str(c.field), was: str(c.was), should_be: str(c.should_be), url: safeUrl(c.url), quote: str(c.quote) }));
+/** Deep dives on shortlisted backlog suppliers (engine/valuation/deepdive.py). The valuation block is merged in from private/ when present. */
+export function getDeepDives(): { generated: string; note: string; companies: DeepDive[] } {
+  const raw = readJson<unknown>("research/backlog/deep-dives.json", null);
+  if (!isObj(raw)) return { generated: "", note: "", companies: [] };
+  const out: DeepDive[] = [];
+  for (const c of arr<Record<string, unknown>>(raw.companies)) {
+    if (!isObj(c) || !str(c.ticker)) continue;
+    const b = isObj(c.backlog_check) ? c.backlog_check : {}, r = isObj(c.part_relevance) ? c.part_relevance : {}, cp = isObj(c.capacity) ? c.capacity : {};
+    const f = isObj(c.fundamentals) ? c.fundamentals : {}, rv = isObj(c.review) ? c.review : {}, v = isObj(c.valuation) ? c.valuation : null, vr = v && isObj(v.review) ? v.review : {};
+    out.push({
+      ticker: str(c.ticker), name: str(c.name) || str(c.ticker), cik: str(c.cik), date: str(c.date), screen: str(c.screen), screen_flags: strs(c.screen_flags),
+      parts: arr<Record<string, unknown>>(c.parts).filter((p) => isObj(p) && str(p.chain) && str(p.node_id)).map((p) => ({ chain: str(p.chain), node_id: str(p.node_id), part: str(p.part) || str(p.node_id), level: str(p.level) })),
+      backlog: { measure: str(b.measure), scope: str(b.scope), value: num(b.value), as_of: str(b.as_of), prior_value: num(b.prior_value), prior_as_of: str(b.prior_as_of), growth: num(b.growth), growth_basis: str(b.growth_basis),
+        url: safeUrl(b.url), quote: str(b.quote), prior_url: safeUrl(b.prior_url), prior_quote: str(b.prior_quote), matches_record: bool(b.matches_record), corrections: str(b.corrections), next12m_share: num(b.next12m_share), acquisition_effect: str(b.acquisition_effect) },
+      relevance: { relevance: str(r.relevance) || "unclear", summary: str(r.summary), segment: str(r.segment), segment_revenue_share: num(r.segment_revenue_share), segment_backlog: num(r.segment_backlog), evidence: ddq(r.evidence) },
+      capacity: { bottleneck_view: str(cp.bottleneck_view), signals: ddq(cp.signals) },
+      fundamentals: { revenue_ttm: num(f.revenue_ttm), revenue_ttm_end: str(f.revenue_ttm_end), revenue_growth_ttm: num(f.revenue_growth_ttm), gross_margin_ttm: num(f.gross_margin_ttm), operating_income_ttm: num(f.operating_income_ttm),
+        ebitda_ttm: num(f.ebitda_ttm), net_income_ttm: num(f.net_income_ttm), fcf_ttm: num(f.fcf_ttm), cash: num(f.cash), total_debt: num(f.total_debt), balance_date: str(f.balance_date), shares: num(f.shares), shares_date: str(f.shares_date),
+        split_or_dilution_note: str(f.split_or_dilution_note), notes: str(f.notes) },
+      risks: ddq(c.risks), thesis: str(c.thesis), open_questions: strs(c.open_questions),
+      review: { status: str(rv.status) || "not_reviewed", backlog_ok: bool(rv.backlog_ok), backlog_issue: str(rv.backlog_issue), relevance_ok: bool(rv.relevance_ok), relevance_issue: str(rv.relevance_issue),
+        fundamentals_ok: bool(rv.fundamentals_ok), fundamentals_issue: str(rv.fundamentals_issue), corrections: corr(rv.corrections), missed_risks: strs(rv.missed_risks), notes: str(rv.notes) },
+      valuation: v ? { price: num(v.price), price_date: str(v.price_date), price_source: str(v.price_source), market_cap: num(v.market_cap), market_cap_basis: str(v.market_cap_basis), ev: num(v.ev),
+        ev_to_sales: num(v.ev_to_sales), ev_to_ebitda: num(v.ev_to_ebitda), pe_ttm: num(v.pe_ttm), pe_forward: num(v.pe_forward), pe_forward_source: str(v.pe_forward_source), backlog_to_market_cap: num(v.backlog_to_market_cap),
+        peers: str(v.peers), sources: arr<Record<string, unknown>>(v.sources).filter(isObj).map((s) => ({ url: safeUrl(s.url), title: str(s.title), date: str(s.date) })),
+        view: str(v.view), reasoning: str(v.reasoning), final_view: str(v.final_view),
+        review: { valuation_ok: bool(vr.valuation_ok), valuation_issue: str(vr.valuation_issue), price: num(vr.price), price_date: str(vr.price_date), price_source: str(vr.price_source), verdict_holds: str(vr.verdict_holds), corrected_view: str(vr.corrected_view), corrections: corr(vr.corrections) } } : null,
+    });
+  }
+  return { generated: str(raw.generated), note: str(raw.note), companies: out };
+}
+
 /* ---------- helpers ---------- */
 export function safeUrl(u: unknown): string | null {
   return typeof u === "string" && /^https?:\/\//i.test(u) ? u : null;
