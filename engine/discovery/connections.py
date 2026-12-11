@@ -15,7 +15,7 @@ Usage:
 import argparse, os, re
 from engine import config
 
-ORDER = ["optical", "gas-turbines", "electrical-distribution", "cooling", "ai-chips", "aero-engines"]
+ORDER = ["optical", "gas-turbines", "electrical-distribution", "cooling", "ai-chips", "aero-engines", "rare-earth-magnets"]
 RELATIONS = ("same_product", "shared_input", "shared_equipment", "shared_maker", "derived_product", "competing_use")
 RELATION_TEXT = {"same_product": "the same product", "shared_input": "a shared input", "shared_equipment": "shared equipment",
                  "shared_maker": "the same makers", "derived_product": "one is made from the other", "competing_use": "competing uses"}

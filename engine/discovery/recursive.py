@@ -1294,7 +1294,8 @@ def _cand_maker(c, cand):
     return next((m for m in c["makers"] if _matches(m, dict(name=cand.get("name"), ticker=cand.get("ticker")))), None)
 
 SHORT = {"optical": "Optical interconnect", "gas-turbines": "Gas turbines", "electrical-distribution": "Electrical distribution",
-         "cooling": "Cooling", "ai-chips": "AI chips", "aero-engines": "Jet engines"}
+         "cooling": "Cooling", "ai-chips": "AI chips", "aero-engines": "Jet engines",
+         "rare-earth-magnets": "Rare-earth magnets"}
 
 def _agreements(m):
     ag = m.get("agreements") or []

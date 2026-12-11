@@ -277,7 +277,7 @@ export function chainName(chains: Chain[], id: string) { return chains.find((c) 
 /** Eight fixed chain colours live in globals.css as --chain-1 .. --chain-8 (light and dark variants). Known chains keep one slot for good;
  *  any other chain takes the next free slot in the order it appears, so adding chains never recolours the existing ones. */
 export const CHAIN_SLOTS: Record<string, number> = {
-  "ai-chips": 1, "aero-engines": 2, optical: 3, power: 4, "gas-turbines": 5, cooling: 6, "electrical-distribution": 7,
+  "ai-chips": 1, "aero-engines": 2, optical: 3, power: 4, "gas-turbines": 5, cooling: 6, "electrical-distribution": 7, "rare-earth-magnets": 8,
 };
 export const CHAIN_COLORS = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `var(--chain-${n})`);
 export function chainSlot(chains: { chain: string }[], id: string): number {
