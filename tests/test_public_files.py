@@ -116,6 +116,9 @@ class Scrub(unittest.TestCase):
             # a reverse-valuation table: multiples of today's market cap
             "| Outcome | Equity value | Net income at 20x |\n|---|---|---|\n| 2x | $5.10B | $255.0M |\n| 3x | $7.65B | $382.5M |":
                 "| Outcome | Equity value | Net income at 20x |\n|---|---|---|\n| 2x | [withheld] | [withheld] |\n| 3x | [withheld] | [withheld] |",
+            "| Case | 15x | 20x |\n|---|---|---|\n| base | $2.10B (0.7x) | $2.80B (0.9x) |": "| Case | 15x | 20x |\n|---|---|---|\n| base | $2.10B ([withheld]) | $2.80B ([withheld]) |",
+            "- Reviewer corrections: {'field': 'enterprise_value_usd', 'was': '~$11.0B', 'should_be': 'Lower bound only'}": "- Reviewer corrections: {'field': 'enterprise_value_usd', 'was': '~[withheld]', 'should_be': 'Lower bound only'}",
+            "Adds potential dilution about 3.1% at today's price.": "Adds potential dilution about [withheld] at today's price.",
             "Acme rose about 38% from July to October 2026.": "Acme rose about [withheld] from July to October 2026.",
             "A tiny builder (cap about PLN 210-240M) with real orders.": "A tiny builder (cap about [withheld]) with real orders.",
             "Net income of about $95M at 28x gives roughly $2.7bn, below the current cap.": "Net income of about [withheld] at [withheld] gives roughly [withheld], below the current cap.",
