@@ -341,3 +341,23 @@ class RedactEmails(unittest.TestCase):
         self.assertEqual(out["parts"][0]["suppliers"][0]["quote"], "Contact [email removed] for the report")
         self.assertEqual(out["parts"][0]["suppliers"][0]["hits"], 3)
         self.assertEqual(out["n"], 1)
+
+
+class TrimQuotes(unittest.TestCase):
+    def test_short_quote_unchanged(self):
+        from engine.discovery.parts import trim_quote
+        self.assertEqual(trim_quote("We make SCR catalysts.", "SCR"), "We make SCR catalysts.")
+
+    def test_long_quote_capped_around_phrase(self):
+        from engine.discovery.parts import trim_quote, QUOTE_MAX
+        q = "x " * 5000 + "we manufacture SCR catalyst modules " + "y " * 5000
+        out = trim_quote(q, "SCR")
+        self.assertLessEqual(len(out), QUOTE_MAX + 6)
+        self.assertIn("SCR catalyst", out)
+
+    def test_trim_quotes_walks_rows(self):
+        from engine.discovery.parts import trim_quotes, QUOTE_MAX
+        d = {"parts": [{"suppliers": [{"quote": "z" * 100000, "phrase": "abc"}], "rejected": [{"quote": "w" * 5000}]}]}
+        trim_quotes(d)
+        self.assertLessEqual(len(d["parts"][0]["suppliers"][0]["quote"]), QUOTE_MAX + 6)
+        self.assertLessEqual(len(d["parts"][0]["rejected"][0]["quote"]), QUOTE_MAX + 6)
