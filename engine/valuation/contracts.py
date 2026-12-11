@@ -30,6 +30,7 @@ Usage: python -m engine.valuation.contracts datacenter
 """
 import json, os, re, sys, datetime
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 
 ACTIVE = {"active", "ramping", "signed_not_billing", "amended"}
 EXCLUDED = {"divested", "cancelled", "canceled", "terminated", "expired", "completed", "prospective"}
@@ -266,7 +267,7 @@ def summarize(contracts, investments, fundamentals=None, market_cap=None, shares
 
 def build(sector):
     rv = load_reviewed()
-    disc = json.load(open(os.path.join(config.data_dir(sector), "discovered.json")))["companies"]
+    disc = LIC.read_json(os.path.join(config.data_dir(sector), "discovered.json"))["companies"]
     prof = {c["cik"]: c for c in disc}
     cik_of = {c["cik"]: (c.get("tickers") or [None])[0] for c in disc}
     auto_p = os.path.join(config.data_dir(sector), "commitments.json")

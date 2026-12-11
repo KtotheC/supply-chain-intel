@@ -9,12 +9,13 @@ Usage: python3 build_chain.py data/sec_edges.json data/relations.json data/disco
 """
 import json, sys
 from engine import config
+from engine.ingestion.market_data import licensing as LIC
 
 def money(f): return f and f.get("val")
 
 def main(sector, edges_f, rel_f, disc_f, out_f):
     TIERS = config.load_sector(sector).TIERS
-    E = json.load(open(edges_f)); R = json.load(open(rel_f)); Dc = json.load(open(disc_f))
+    E = json.load(open(edges_f)); R = json.load(open(rel_f)); Dc = LIC.read_json(disc_f)
     nodes = {}
     for n in E["nodes"]:
         nodes[n["id"]] = dict(id=n["id"], name=n["name"], ticker=n.get("ticker"), cik=n.get("cik"), tier=n["tier"],
@@ -79,8 +80,8 @@ def main(sector, edges_f, rel_f, disc_f, out_f):
         lv2 = [nodes[L["s"]]["level"] for L in out_links if L["c"] == n["id"] and nodes[L["s"]]["level"] is not None]
         n["level"] = max(0, min(lv) - 1) if lv else min(6, max(lv2) + 1) if lv2 else 1
     keep = [n for n in nodes.values() if not n.get("disc") or n["id"] in used]
-    json.dump(dict(generated=E["generated"], window=E["window"], tiers=TIERS, nodes=keep, links=out_links,
-                   candidates=[dict(name=c["name"], n=c["n"], filers=c["filers"], quote=dict(text=c["example"]["passage"], url=c["example"]["url"])) for c in R.get("candidates", []) if c.get("example")], excluded=E.get("excluded", [])), open(out_f, "w"), separators=(",", ":"))
+    LIC.write_split(out_f, dict(generated=E["generated"], window=E["window"], tiers=TIERS, nodes=keep, links=out_links,
+                   candidates=[dict(name=c["name"], n=c["n"], filers=c["filers"], quote=dict(text=c["example"]["passage"], url=c["example"]["url"])) for c in R.get("candidates", []) if c.get("example")], excluded=E.get("excluded", [])), separators=(",", ":"))
     print(f"{len(keep)} nodes ({len(disc_nodes)} discovered), {len(out_links)} links, "
           f"{sum(L['verified'] for L in out_links)} verified, {sum(1 for L in out_links if L['pct'])} with % of revenue", file=sys.stderr)
 

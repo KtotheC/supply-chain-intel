@@ -5416,7 +5416,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Coherent Corp. (euv-light-source): Match was only a zinc selenide keyword hit; EUV supply (the CO2 drive laser is reported to come from Trumpf, private) not stated. Drop from EUV chain.
 - ASML Holding (euv-mask-blanks-pellicles): Listing ok but entry is about pellicles, where ASML is only a technology licensor and no source says it still makes them; the evidence cited (imec-Mitsui) does not support it. ASML belongs on scanner 
 - Nikon Corp. (inspection-optical-subsystems): No source ties Nikon to inspection optical subsystems. Drop for this node unless a Nikon filing or product page is found.
-- Graphene & Solar Technologies (GSTX) / Ausquartz (hpq-quartz-crucibles): A pilot facility and microcap with ambitions, not a commercial supplier into crucibles or wafers. Its own 10-K describes 'ambitions' for polysilicon and wafers. Drop. The [withheld] is non-affiliate s
+- Graphene & Solar Technologies (GSTX) / Ausquartz (hpq-quartz-crucibles): A pilot facility and microcap with ambitions, not a commercial supplier into crucibles or wafers. Its own 10-K describes 'ambitions' for polysilicon and wafers. Drop. The $112,160 is non-affiliate sto
 - Gigaphoton Inc. (with Mitsubishi Electric, CO2 driver) (euv-co2-drive-laser): R&D only, no scanner shipments; not a supplier to the chain. Komatsu is not a driver-laser maker.
 - KLA Corporation (euv-actinic-inspection): No actinic tool found; drop from actinic node.
 - Kulicke & Soffa (hybrid-bond-prep-cmp-plasma): Bonder belongs to the bonder node, not prep/CMP/plasma.

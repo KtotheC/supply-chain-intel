@@ -53,7 +53,7 @@
   "revenue_usd_2030": null,
   "operating_profit_usd_2030": null,
   "class": "hypothesis",
-  "basis": "Neither filing contains a customer commitment, backlog, order award or management 2030 target. The annual report lists 'data centers' only as one of several generic overseas demand drivers (with energy transition, storage, industry, grids). No data-center customer, order or product is named. Management's stated priorities: UHV tap-changer domestic substitution, overseas localisation (Indonesia plant, Turkey plant, Singapore hub), online monitoring and maintenance, H-share raise. Broker forecasts from the earlier record (hypothesis): net income RMB 793m / [withheld] / [withheld] for 2026-28."
+  "basis": "Neither filing contains a customer commitment, backlog, order award or management 2030 target. The annual report lists 'data centers' only as one of several generic overseas demand drivers (with energy transition, storage, industry, grids). No data-center customer, order or product is named. Management's stated priorities: UHV tap-changer domestic substitution, overseas localisation (Indonesia plant, Turkey plant, Singapore hub), online monitoring and maintenance, H-share raise. Broker forecasts from the earlier record (hypothesis): net income [withheld] / [withheld] / [withheld] for 2026-28."
  },
  "capacity_expansion": {
   "capex_usd": null,
@@ -130,7 +130,7 @@
    "Power equipment gross profit 2,102.3 - 849.1 = RMB 1,253.2m in 2025 (59.61% margin), 2,102.3 / 2,426.8 = 86.63% of revenue",
    "2025 net margin 710 / 2,426.8 = 29.3% (net income per the annual report text, rounded to RMB 0.1bn); 9M 2026 net margin 618.5 / 2,005.9 = 30.8%; Q3 2026 net income 228.6 on revenue 724.8 = 31.5%",
    "Net cash at 2026-09-30 at least 1,110.9 - 265.5 - 295.4 - 148.9 = RMB 401.1m treating the whole current portion as debt (before restricted cash and ignoring lease liabilities [withheld]: about RMB 322m after leases)",
-   "Total shares implied by Q3 buyback: 1,328,300 / 0.1482% = about [withheld] (consistent with 896,225,431)",
+   "Total shares implied by Q3 buyback: 1,328,300 / 0.1482% = about 896.3m (consistent with 896,225,431)",
    "Customer concentration: top 5 = 26.79%, so no single customer above 9.89%",
    "Market cap cross-check [withheld] x [withheld] = [withheld] only reproduces the broker figure (price from a broker note, not an exchange source) - hypothesis for the price"
   ],
@@ -207,7 +207,7 @@
   "what_changed": [
    "Upgraded segment data to verified: power equipment RMB 2,102.3m (86.63%), gross margin 59.61%, gross profit 1,253.2m calculated; relevant_revenue.share_pct corrected from 96.7 (included CNC) to 86.63",
    "Vacuum OLTC share and tap-changer-only revenue: NOT disclosed",
-   "Cash [withheld], ST debt [withheld], LT debt [withheld] at 2026-09-30; net cash about 0.3-0.4bn RMB; previous 'dividends RMB 1.9bn' error removed",
+   "Cash 1,110.9m, ST debt 265.5m, LT debt 295.4m at 2026-09-30; net cash about 0.3-0.4bn RMB; previous 'dividends RMB 1.9bn' error removed",
    "Shares 896,225,431 verified as total share capital at 2025-12-31",
    "Top 5 customers 26.79% of sales, largest 9.89%, anonymised",
    "Capex 112.1m in 2025 (60.6m 9M 2026); Indonesia and Turkey plants operating; no capacity numbers",

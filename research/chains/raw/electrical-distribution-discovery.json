@@ -6422,7 +6422,7 @@
      "product": "confirmed",
      "listing": "NYSE:SXI (Standex International Corp, CIK 310354; files 10-K for FY ended 2026-06-30, so still listed)",
      "market_cap_usd": null,
-     "market_cap_source": "none found. The 10-K cover states only non-affiliate float of about [withheld] at 2025-12-31; that is public float, not market cap.",
+     "market_cap_source": "none found. The 10-K cover states only non-affiliate float of about $2,681,246,305 at 2025-12-31; that is public float, not market cap.",
      "market_cap_date": "",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm",

@@ -5707,7 +5707,7 @@
      "makes": "Vertically integrated CVD ZnSe, polycrystalline diamond windows and CO2 laser optics; claims to be the largest supplier of CO2 laser optics for EUV laser systems.",
      "mentions_ai": "yes",
      "market_cap_usd": null,
-     "market_cap_source": "10-K cover: non-affiliate market value about [withheld] at 2025-12-31 (non-affiliate float, not total market cap)",
+     "market_cap_source": "10-K cover: non-affiliate market value about $34.5 billion at 2025-12-31 (non-affiliate float, not total market cap)",
      "market_cap_date": "2025-12-31",
      "product_revenue_share": "Not stated; laser optics sit inside the Materials segment, a small part of revenue (10-K lists 'Engineered materials, laser optics' as one product line)",
      "confidence": "high",
@@ -31641,7 +31641,7 @@
       "date": "2025-03-03"
      },
      "class_corrections": [
-      "Non-affiliate market value of [withheld] is not total market capitalization and is dated 2025-06-30; do not use. The URL is the FY2024 10-K filed 2025-03-03, so the 2026-03-02 date on that figure is inconsistent."
+      "Non-affiliate market value of $1,371.2 million is not total market capitalization and is dated 2025-06-30; do not use. The URL is the FY2024 10-K filed 2025-03-03, so the 2026-03-02 date on that figure is inconsistent."
      ],
      "corrections": "Market cap null."
     },

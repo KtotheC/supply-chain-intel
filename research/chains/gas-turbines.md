@@ -5065,7 +5065,7 @@ Global gas turbine package output is expected to increase: GE Vernova sold 86 ga
 
 ### Cheap, but no moat
 
-- Broadwind (NASDAQ:BWEN): Market cap [withheld] against ~[withheld] of annualized continuing revenue with record gas turbine backlog. But IS kits purchased components and competes with distributors (Gexpro). Sales are cancellable POs, capacity is not scarce, adjusted EBITDA is 2% of revenue, and continuing operations lose money. It has volume exposure without a bottleneck.
+- Broadwind (NASDAQ:BWEN): Market cap [withheld] against ~[withheld] of annualized continuing revenue with record gas turbine backlog. But IS kits purchased components and competes with distributors (Gexpro). Sales are cancellable POs, capacity is not scarce, adjusted EBITDA is [withheld] of revenue, and continuing operations lose money. It has volume exposure without a bottleneck.
 - SIFCO Industries (NYSE American:SIF): A micro-cap forger of IGT and aero components and steam turbine blades. It makes smaller parts, not the large wheels that are scarce, and no IGT agreement or qualification evidence was found. Market cap not retrieved.
 - Centerra Gold (TSX:CG / NYSE:CGAU): It owns one of very few US rhenium roasters (Langeloth), but rhenium is an immaterial by-product to a gold, copper and moly miner. The rhenium squeeze does not move its earnings.
 - Almonty Industries (NASDAQ:ALM): It is an ex-China tungsten source with China-driven APT price upside. But superalloys are a small share of tungsten demand, its concentrate goes to GTP/Plansee, and the gas turbine pull is negligible to its economics.

@@ -584,7 +584,8 @@ def main(argv=None):
     ap.add_argument("--no-crosscheck", action="store_true", help="do not ask the provider for its own market cap and EV")
     a = ap.parse_args(argv)
     d = config.data_dir(a.sector)
-    D_ = _read(f"{d}/discovered.json")["companies"]
+    from engine.ingestion.market_data import licensing as LIC
+    D_ = LIC.read_json(f"{d}/discovered.json")["companies"]
     K = (_read(f"{d}/contracts.json") or {}).get("companies", {})
     want = {t.upper() for t in a.tickers.split(",") if t}
     prov = market_data.get(a.provider)

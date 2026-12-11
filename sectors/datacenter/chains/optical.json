@@ -34205,7 +34205,7 @@
     "date": "2026-03-30"
    },
    "listing_check": "Nasdaq:CVV",
-   "corrections": "Makes custom CVD/CVI systems per 10-K; no pBN furnace mention found (boron nitride search returned nothing). [withheld] is non-affiliate market value, not market cap."
+   "corrections": "Makes custom CVD/CVI systems per 10-K; no pBN furnace mention found (boron nitride search returned nothing). $14.6M is non-affiliate market value, not market cap."
   },
   {
    "name": "AVS, Incorporated",
@@ -50292,7 +50292,7 @@
    "cik": "0001828805",
    "market_cap_usd": null,
    "revenue_usd": 3644000,
-   "revenue_period": "TTM to Sep 30, 2026 (XBRL). The [withheld] figure in its filing is public float, not market cap.",
+   "revenue_period": "TTM to Sep 30, 2026 (XBRL). The $276.2M figure in its filing is public float, not market cap.",
    "evidence": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1828805/000121390026100584/ea0305364-10k_aeluma.htm",
@@ -50311,7 +50311,7 @@
     "date": "2026-09-16"
    },
    "listing_check": "NASDAQ: ALMU",
-   "corrections": "An R&D aspiration, not a CW-DFB product today. The 10-K figure of [withheld] as of Dec 31, 2025 is non-affiliate market value (public float), not market cap."
+   "corrections": "An R&D aspiration, not a CW-DFB product today. The 10-K figure of $276.2M as of Dec 31, 2025 is non-affiliate market value (public float), not market cap."
   },
   {
    "node_id": "photodetectors",
