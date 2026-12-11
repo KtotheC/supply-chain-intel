@@ -268,7 +268,8 @@ async function openRv(page, t) {
       check('F1 hostile rank shown as text', (await page.$eval('#scHyp', e => e.innerText)).includes('#<svg onload'));
       await page.click('[data-nd="n-xss"]');
       const hrefs = await page.$$eval('#scNode a', as => as.map(a => a.getAttribute('href')));
-      check('F1 maker javascript: url is not a link; https url still is', hrefs.length === 1 && hrefs[0] === 'https://example.com/a', JSON.stringify(hrefs));
+      // The node panel also links the node's own sources, so check the makers' links rather than counting every link.
+      check('F1 maker javascript: url is not a link; https url still is', !hrefs.some(h => /^\s*javascript:/i.test(h || '')) && hrefs.includes('https://example.com/a'), JSON.stringify(hrefs));
       await openRv(page, tgt.ticker);
       check('F1 investment javascript: evidence url is not a link', await page.$$eval('#rv a', as => as.filter(a => /^\s*javascript:/i.test(a.getAttribute('href') || '')).length) === 0);
       check('F1 contract term and user rank are escaped', await page.$$eval('#rv img, #prio img', x => x.length) === 0);
