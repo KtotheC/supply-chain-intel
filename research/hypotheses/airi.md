@@ -13,7 +13,7 @@ expected:
 # Air Industries Group (NYSE American: AIRI): distressed turnaround
 
 **Reported figures (unverified, from the earlier discussion):** revenue $47.9M; funded backlog
-[withheld] ([withheld]), [withheld] annual revenue; Pratt & Whitney turbofan program 31.4% of revenue;
+$141.4M (+16%), 2.95x annual revenue; Pratt & Whitney turbofan program 31.4% of revenue;
 RTX and Lockheed Martin together 68.5%.
 
 **Risks:** going-concern warning, operating losses, low cash, debt, a disputed merger termination.

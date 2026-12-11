@@ -10,7 +10,7 @@ A list of listed companies that our supply-chain maps confirm as makers or suppl
 
 ## Criteria
 
-- **pass**: confirmed supplier, check not rejected, backlog disclosed and growing, growth of at least [withheld], backlog (or the part due within 12 months) at least [withheld] trailing twelve-month revenue, and none of: going concern, growth above [withheld] (suspect), stated growth that disagrees with the headline backlog, acquisition-driven or services-heavy backlog, no check, a backlog date older than nine months, or only a segment backlog.
+- **pass**: confirmed supplier, check not rejected, backlog disclosed and growing, growth of at least 15%, backlog (or the part due within 12 months) at least 0.5x trailing twelve-month revenue, and none of: going concern, growth above 200% (suspect), stated growth that disagrees with the headline backlog, acquisition-driven or services-heavy backlog, no check, a backlog date older than nine months, or only a segment backlog.
 - **watch**: backlog growing, but misses one of the above.
 - **fail**: not disclosed, not growing, or rejected by the checker.
 
