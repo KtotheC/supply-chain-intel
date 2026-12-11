@@ -1,0 +1,15 @@
+{"title": "AI chips", "sector": "ignored",
+ "map": {"end_demand": [{"metric": "AI accelerators", "value": "n/a"}],
+  "nodes": [
+   {"id": "chip", "level": 1, "name": "AI accelerator", "what": "The processor that trains models.",
+    "cross_links": [{"chain": "cooling", "node_id": "cold-plate", "relation": "shared_equipment", "explanation": "Hot chips need <script>alert(1)</script> cold plates.", "makers_in_common": ["Acme Corp"], "class": "hypothesis"},
+                    {"chain": "cooling", "node_id": "no-such-node", "relation": "shared_input", "explanation": "dropped", "class": "verified"}]},
+   {"id": "hbm", "level": 2, "parents": ["chip"], "name": "High bandwidth memory", "what": "Stacked memory."},
+   {"id": "nickel", "level": 3, "parents": ["hbm"], "name": "Nickel", "what": "Metal."}]},
+ "node_research": [{"depth": 0, "node": {"id": "chip", "name": "AI accelerator", "explain": "Plain explanation. \"Quoted\" and ' apostrophe.",
+     "cross_links": [{"chain": "cooling", "node_id": "cold-plate", "relation": "shared_equipment", "explanation": "Newer explanation.", "class": "calculated"}]},
+   "makers": [{"name": "Acme Corp.", "ticker": "ACM", "exchange": "NYSE", "status": "public", "makes": "chips"},
+              {"name": "Zeta Holdings NV", "status": "private", "makes": "chips"},
+              {"name": "Dropped Co", "status": "private", "verdict": "drop"}], "children": []}],
+ "connections": {"walkthrough": "Chips need cooling.", "links": [{"node_id": "hbm", "other_chain": "cooling", "other_node_id": "cold-plate", "relation": "shared_input", "explanation": "x", "makers_in_common": [], "class": "bogus"}],
+   "shared_companies": [], "bottlenecks": [{"node_id": "hbm", "why": "Few makers.", "class": "verified"}], "surprises": ["Memory is the limit."]}}

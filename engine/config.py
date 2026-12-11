@@ -34,3 +34,10 @@ def load_sector(name):
     m = importlib.import_module(f"sectors.{name}.universe")
     if not hasattr(m, "EXCLUDE"): m.EXCLUDE = {}
     return m
+
+def chain_sectors():
+    """Names of the sectors that have chain files (sectors/<name>/chains/*.json), sorted."""
+    base = os.path.join(ROOT, "sectors")
+    if not os.path.isdir(base): return []
+    return sorted(n for n in os.listdir(base) if os.path.isdir(os.path.join(base, n, "chains"))
+                  and any(f.endswith(".json") for f in os.listdir(os.path.join(base, n, "chains"))))
