@@ -20,8 +20,8 @@ How well is each claim backed? Every "company X makes part Y" entry is scored by
 | electrical-distribution | 501 | 43 | 8 | 450 | 43 | 8 | 290 | 1 |
 | gas-turbines | 824 | 70 | 18 | 736 | 70 | 15 | 486 | 5 |
 | optical | 681 | 78 | 14 | 589 | 78 | 12 | 423 | 4 |
-| rare-earth-magnets | 570 | 50 | 16 | 504 | 50 | 16 | 326 | 2 |
-| **All** | 4643 | 514 | 98 | 4031 | 514 | 90 | 2754 | 32 |
+| rare-earth-magnets | 570 | 50 | 16 | 504 | 50 | 16 | 326 | 4 |
+| **All** | 4643 | 514 | 98 | 4031 | 514 | 90 | 2754 | 34 |
 
 Public means a listed company or a subsidiary of one. A conflict means the SEC filing suggests the company buys the part rather than making it, or the verifier found the product claim false. Companies listed in the parts dataset only as buyers (no triage) count as buyers.
 
@@ -78,7 +78,7 @@ None.
 - **electrical-distribution**: sf6-free: GE Vernova: SEC filing suggests GE Vernova Inc. buys or uses this part rather than making it
 - **gas-turbines**: ceramic-cores-shell: Howmet Aerospace (captive cores): SEC filing suggests Howmet Aerospace Inc. buys or uses this part rather than making it; inlet-exhaust-emissions: Parker-Hannifin (filtration): SEC filing suggests Parker-Hannifin Corp is unrelated to this part rather than making it; sic-substrates: onsemi: SEC filing suggests ON SEMICONDUCTOR CORP buys or uses this part rather than making it; tungsten: Blue Moon Metals Inc.: SEC filing suggests Blue Moon Metals Inc. buys or uses this part rather than making it; tungsten: Guardian Metal Resources plc: SEC filing suggests Guardian Metal Resources PLC buys or uses this part rather than making it
 - **optical**: cpo-optical-engines: Himax Technologies: SEC filing suggests Himax Technologies, Inc. is unrelated to this part rather than making it; laser-submounts-ceramic-packages: Broadcom, MACOM (buyers only): SEC filing suggests Broadcom Inc. buys or uses this part rather than making it; mocvd-gas-delivery-mfc: CVD Equipment Corp: SEC filing suggests CVD EQUIPMENT CORP buys or uses this part rather than making it; vgf-crystal-growth-furnaces: AXT Inc / Beijing Tongmei Xtal (in-house): SEC filing suggests AXT INC buys or uses this part rather than making it
-- **rare-earth-magnets**: heavy-rare-earths-dy-tb: Critical Metals Corp. (Tanbreez, Greenland): Verifier found the product claim false; heavy-rare-earths-dy-tb: Rare Earths Americas, Inc.: Verifier found the product claim false
+- **rare-earth-magnets**: bonded-hot-deformed-ndfeb: Evolution Metals & Technologies Corp. (Korean operating companies): SEC filing suggests Evolution Metals & Technologies Corp. buys or uses this part rather than making it; heavy-rare-earths-dy-tb: Critical Metals Corp. (Tanbreez, Greenland): Verifier found the product claim false; heavy-rare-earths-dy-tb: Rare Earths Americas, Inc.: Verifier found the product claim false; sintered-ndfeb-magnets: Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded): SEC filing suggests Evolution Metals & Technologies Corp. buys or uses this part rather than making it
 
 ## Researched parts with makers but none confirmed
 
