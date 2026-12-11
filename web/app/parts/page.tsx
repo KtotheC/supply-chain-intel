@@ -1,9 +1,8 @@
-import Link from "next/link";
-import { getPartsDatasets, getChains, getCapLookup, normName, money, fx, safeUrl } from "@/lib/data";
+import { getPartsDatasets, getChains, getCapLookup, normName, money, fx, safeUrl, chainColor } from "@/lib/data";
 import type { Supplier } from "@/lib/data";
 import PartsExplorer from "@/components/PartsExplorer";
 import type { Row } from "@/components/DataTable";
-import { Empty, H1 } from "@/components/ui";
+import { Callout, Empty, PageHeader, PillTabs, StatGrid, StatTile } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -16,12 +15,12 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
   const { chains } = getChains();
   const cn = Object.fromEntries(chains.map((c) => [c.chain, c.short]));
   if (!sets.length) return (
-    <div><H1 sub="Which companies the SEC filings say make or supply each part of a product.">Parts explorer</H1>
+    <div><PageHeader title="Parts explorer" lede="Which companies the SEC filings say make or supply each part of a product." />
       <Empty><p>No parts dataset has been built yet. Build one for a product with:</p>
-        <pre className="mt-2 overflow-x-auto rounded bg-slate-100 p-2 text-xs">python -m engine.discovery.parts build &lt;sector&gt; &lt;chain&gt;</pre>
+        <pre className="scroll-x mt-2 overflow-x-auto rounded-lg border border-line bg-surface-2 p-3 text-sm">python -m engine.discovery.parts build &lt;sector&gt; &lt;chain&gt;</pre>
         <p className="mt-2">For example <code>python -m engine.discovery.parts build datacenter optical</code>. Then refresh this page.</p></Empty></div>);
   const asked = sp.chain && sets.find((s) => s.chain === sp.chain);
-  const d = asked || sets[0];
+  const d = asked || sets.find((x) => x.chain === "ai-chips") || sets[0];   // the AI chips dataset is the starting point when it exists
   const missing = chains.filter((c) => !sets.some((s) => s.chain === c.chain));
   const lookup = getCapLookup();
   const nameOf = new Map(d.parts.map((p) => [p.node_id, p.name]));
@@ -64,15 +63,24 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
       },
     };
   });
+  const withTk = d.companies.filter((c) => c.tickers.length).length;
+  const edgarNamed = companyRows.filter((r) => r.f?.edgar).length;
   return (
     <div>
-      <H1 sub="Which companies the SEC filings say make or supply each part of a product, and what each is worth. This is where to look for value.">
-        Parts explorer: <Link className="lnk" href={`/chains/${d.chain}`}>{cn[d.chain] || d.chain}</Link></H1>
+      <PageHeader title={<>Parts explorer: {cn[d.chain] || d.chain}</>} lede="Which companies the SEC filings say make or supply each part of a product, and what each is worth. This is where to look for value.">
+        <div className="mb-2 text-[0.9375rem] font-medium text-muted" id="pick">Choose a product</div>
+        <PillTabs label="Product" items={sets.map((x) => ({ label: cn[x.chain] || x.chain, href: `/parts?chain=${x.chain}`, active: x.chain === d.chain, color: chainColor(chains, x.chain) }))} />
+        {missing.length > 0 && <p className="mt-3 text-[0.9375rem] text-muted">Not built yet: {missing.map((c) => c.short).join(", ")}.</p>}
+      </PageHeader>
       {sp.chain && !asked && (
-        <p className="mb-4 rounded border border-amber-200 bg-amber-50 p-2 text-sm text-amber-900">There is no parts data for &quot;{sp.chain}&quot; yet, so this shows {cn[d.chain] || d.chain} instead. Build it with <code>python -m engine.discovery.parts build {chains.find((c) => c.chain === sp.chain)?.sector || "&lt;sector&gt;"} {sp.chain}</code>.</p>)}
-      {sets.length > 1 && <div className="mb-4 flex flex-wrap gap-2 text-sm">{sets.map((s) => <Link key={s.sector + s.chain} href={`/parts?chain=${s.chain}`} className={`rounded border px-3 py-1 ${s.chain === d.chain ? "border-blue-500 bg-blue-50" : "border-slate-300 bg-white"}`}>{cn[s.chain] || s.chain}</Link>)}</div>}
-      {missing.length > 0 && <p className="mb-3 text-sm text-slate-600">Chains without parts data yet: {missing.map((c) => c.short).join(", ")}.</p>}
-      <p className="mb-4 text-sm text-slate-600">Built {d.generated || "date unknown"}{d.window.length === 2 && `, filings from ${d.window[0]} to ${d.window[1]}`}: {d.parts.length} parts, {d.companies.length} companies, {d.companies.filter((c) => c.tickers.length).length} with tickers. Refresh with <code>python -m engine.discovery.parts build {d.sector} {d.chain}</code>.</p>
+        <div className="mb-6"><Callout tone="warn">There is no parts data for &quot;{sp.chain}&quot; yet, so this shows {cn[d.chain] || d.chain} instead. Build it with <code>python -m engine.discovery.parts build {chains.find((c) => c.chain === sp.chain)?.sector || "<sector>"} {sp.chain}</code>.</Callout></div>)}
+      <StatGrid>
+        <StatTile color={chainColor(chains, d.chain)} label="Parts" value={d.parts.length} />
+        <StatTile color={chainColor(chains, d.chain)} label="Companies found" value={d.companies.length} />
+        <StatTile color={chainColor(chains, d.chain)} label="With tickers" value={withTk} note="can be bought on an exchange" />
+        <StatTile color={chainColor(chains, d.chain)} label="Named in SEC filings" value={edgarNamed} note="rest: our research only" />
+      </StatGrid>
+      <p className="prose-measure -mt-4 mb-10 text-[0.9375rem] text-muted">Built {d.generated || "date unknown"}{d.window.length === 2 && `, filings from ${d.window[0]} to ${d.window[1]}`}. Refresh with <code>python -m engine.discovery.parts build {d.sector} {d.chain}</code>.</p>
       <PartsExplorer partRows={partRows} companyRows={companyRows} capsKnown={capsKnown} />
     </div>
   );

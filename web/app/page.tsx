@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { getChains } from "@/lib/data";
-import { Card, H1, H2, Empty } from "@/components/ui";
+import { getChains, chainColor, tickerOf } from "@/lib/data";
+import { Card, Empty, PageHeader, Section, StatGrid, StatTile, ChainDot, ChainTag, Muted } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -21,68 +21,87 @@ export default function Overview() {
       : c.nodes.filter((n) => n.priority === "high" && n.constraint).map((n) => ({ text: `${n.name}: ${n.constraint}`, node: n }))),
   })).filter((b) => b.items.length);
   const PER = 4;
+  const totalParts = chains.reduce((s, c) => s + c.nodes.length, 0);
+  const totalMakers = chains.reduce((s, c) => s + c.makers.length, 0);
+  const tickers = new Set(chains.flatMap((c) => c.makers.map((m) => tickerOf(m.listing)).filter(Boolean)));
+  const totalLinks = connections.links.length;
   return (
     <div>
-      <H1 sub="A map of what physical things are made of, who makes each part, and which public companies are worth a closer look.">What the map covers</H1>
+      <PageHeader title="What the map covers" lede="Which physical supply chains we have mapped, which parts are scarce, and which public companies make them." />
       {!chains.length ? <Empty>No chain data found. Run the engine to create <code>sectors/&lt;sector&gt;/site/chains.json</code>, then refresh.</Empty> : (
         <>
-          <p className="mb-4 text-sm text-slate-600">Data generated {generated || "date unknown"}. Refresh the page after re-running the engine.</p>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {chains.map((c) => (
-              <Link key={c.chain} href={`/chains/${c.chain}`} className="block">
-                <Card className="h-full hover:border-blue-400">
-                  <div className="text-lg font-semibold">{c.short}</div>
-                  {c.title !== c.short && <div className="text-sm text-slate-600 line-clamp-3">{c.title}</div>}
-                  <div className="mt-2 text-xs text-slate-500">{c.nodes.length} parts and materials, {c.makers.length} makers</div>
-                  {c.walkthrough[0] && <p className="mt-2 line-clamp-4 text-sm text-slate-700">{c.walkthrough[0]}</p>}
-                </Card>
-              </Link>
-            ))}
-          </div>
+          <StatGrid>
+            <StatTile label="Chains mapped" value={chains.length} note={`Data generated ${generated || "date unknown"}`} />
+            <StatTile label="Parts and materials" value={totalParts.toLocaleString("en-US")} note="across all chains" />
+            <StatTile label="Makers named" value={totalMakers.toLocaleString("en-US")} note={`${tickers.size} with a stock ticker`} />
+            <StatTile label="Links between chains" value={totalLinks} note="shared parts, inputs or equipment" />
+          </StatGrid>
 
-          <H2>How it all connects</H2>
-          {!hasPairs ? <Empty>Links between chains have not been analysed yet, so there is nothing to show here (this does not mean the chains are unrelated). They appear once <code>chains.json</code> has a &quot;connections&quot; block; <code>python -m engine.discovery.connections report</code> prints the analysis in a terminal.</Empty> : <>
-          <p className="mb-3 text-sm text-slate-600">Each number is how many parts or materials two chains have in common. Click a number to see them.</p>
-          <div className="overflow-x-auto">
-            <table className="border-collapse text-sm">
-              <thead><tr><th className="p-2" />{chains.map((c) => <th key={c.chain} className="p-2 text-xs font-medium text-slate-600">{c.short}</th>)}</tr></thead>
-              <tbody>
-                {chains.map((r) => (
-                  <tr key={r.chain}>
-                    <th className="whitespace-nowrap p-2 text-right text-xs font-medium text-slate-600">{r.short}</th>
-                    {chains.map((c) => {
-                      if (r.chain === c.chain) return <td key={c.chain} className="h-12 w-20 border border-slate-200 bg-slate-100" />;
-                      const n = count(r.chain, c.chain);
-                      return (
-                        <td key={c.chain} className="h-12 w-20 border border-slate-200 text-center" style={{ background: n ? `rgba(37,99,235,${0.1 + 0.6 * (n / max)})` : "white" }}>
-                          {n ? <Link className="block py-3 font-semibold" href={`/connections?a=${r.chain}&b=${c.chain}`}>{n}</Link> : <span className="text-slate-300">0</span>}
-                        </td>
-                      );
-                    })}
-                  </tr>))}
-              </tbody>
-            </table>
-          </div>
-          </>}
-
-          <H2>Biggest bottlenecks</H2>
-          <p className="mb-3 text-sm text-slate-600">Where supply is tightest, a few per chain. Each links to the part involved; from there you can see who makes it. See also the <Link className="lnk" href="/parts">parts explorer</Link> for the companies the SEC filings tie to each part.</p>
-          {bottlenecks.length ? (
-            <div className="space-y-5">
-              {bottlenecks.map(({ chain, items }) => (
-                <div key={chain.chain}>
-                  <h3 className="mb-2 font-semibold"><Link className="lnk" href={`/chains/${chain.chain}`}>{chain.short}</Link></h3>
-                  <ul className="space-y-2">
-                    {items.slice(0, PER).map((b, i) => (
-                      <li key={i}><Card className="text-sm">{b.text}
-                        <div className="mt-1 text-xs">{b.node ? <Link className="lnk" href={`/chains/${chain.chain}/${b.node.id}`}>Part: {b.node.name}</Link> : <Link className="lnk" href={`/chains/${chain.chain}`}>See the {chain.short} chain</Link>}</div></Card></li>
-                    ))}
-                  </ul>
-                  {items.length > PER && <p className="mt-1 text-xs text-slate-500">{items.length - PER} more on the <Link className="lnk" href={`/chains/${chain.chain}`}>{chain.short} page</Link>.</p>}
-                </div>
-              ))}
+          <Section title="The chains" lede="Pick one to see it level by level, from the finished product down to raw materials.">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {chains.map((c) => {
+                const col = chainColor(chains, c.chain);
+                const hi = c.nodes.filter((n) => n.priority === "high").length;
+                return (
+                  <Link key={c.chain} href={`/chains/${c.chain}`} className="card-link group block rounded-xl border border-line bg-surface shadow-card" style={{ borderTop: `4px solid ${col}` }}>
+                    <div className="p-5">
+                      <div className="flex items-center gap-2"><ChainDot color={col} size={12} /><h3 className="text-xl font-semibold group-hover:text-accent">{c.short}</h3></div>
+                      {c.title !== c.short && <div className="mt-1 line-clamp-2 text-[0.9375rem] text-muted">{c.title}</div>}
+                      <dl className="mt-4 grid grid-cols-3 gap-2 border-y border-line py-3 text-center">
+                        {[["Parts", c.nodes.length], ["Makers", c.makers.length], ["Bottlenecks", hi]].map(([k, v]) => (
+                          <div key={k}><dd className="text-xl font-bold tabular-nums">{v}</dd><dt className="text-sm text-muted">{k}</dt></div>))}
+                      </dl>
+                      {c.walkthrough[0] && <p className="mt-4 line-clamp-4 text-base text-ink-2">{c.walkthrough[0]}</p>}
+                    </div>
+                  </Link>);
+              })}
             </div>
-          ) : <Empty>No bottlenecks recorded yet.</Empty>}
+          </Section>
+
+          <Section title="How it all connects" lede={hasPairs ? "Each number is how many parts or materials two chains have in common. Click a number to see them." : undefined}>
+            {!hasPairs ? <Empty>Links between chains have not been analysed yet, so there is nothing to show here (this does not mean the chains are unrelated). They appear once <code>chains.json</code> has a &quot;connections&quot; block; <code>python -m engine.discovery.connections report</code> prints the analysis in a terminal.</Empty> : (
+              <div className="scroll-x overflow-x-auto rounded-xl border border-line bg-surface p-3 shadow-card sm:p-4">
+                <table className="border-separate border-spacing-1 text-base">
+                  <thead><tr><td />{chains.map((c) => <th key={c.chain} scope="col" className="w-24 min-w-24 px-1 pb-2 align-bottom text-[0.8125rem] font-semibold leading-tight text-ink-2"><span className="flex flex-col items-center gap-1"><ChainDot color={chainColor(chains, c.chain)} />{c.short}</span></th>)}</tr></thead>
+                  <tbody>
+                    {chains.map((r) => (
+                      <tr key={r.chain}>
+                        <th scope="row" className="sticky left-0 z-10 min-w-28 max-w-40 bg-surface py-1 pr-2 text-right text-[0.8125rem] font-semibold leading-tight text-ink-2"><span className="inline-flex items-center justify-end gap-1.5"><span>{r.short}</span><ChainDot color={chainColor(chains, r.chain)} /></span></th>
+                        {chains.map((c) => {
+                          if (r.chain === c.chain) return <td key={c.chain} className="h-12 rounded-md bg-surface-2" aria-label="same chain" />;
+                          const n = count(r.chain, c.chain);
+                          return (
+                            <td key={c.chain} className="h-12 rounded-md border border-line p-0 text-center" style={{ background: n ? `color-mix(in srgb, var(--accent) ${12 + 30 * (n / max)}%, var(--surface))` : "var(--surface)" }}>
+                              {n ? <Link className="flex h-12 items-center justify-center text-lg font-bold tabular-nums text-ink hover:underline" aria-label={`${r.short} and ${c.short}: ${n} shared`} href={`/connections?a=${r.chain}&b=${c.chain}`}>{n}</Link> : <span className="text-muted">0</span>}
+                            </td>);
+                        })}
+                      </tr>))}
+                  </tbody>
+                </table>
+              </div>)}
+          </Section>
+
+          <Section title="Biggest bottlenecks" lede={<>Where supply is tightest, a few per chain. Each links to the part involved; from there you can see who makes it. See also the <Link className="lnk" href="/parts">parts explorer</Link> for the companies the SEC filings tie to each part.</>}>
+            {bottlenecks.length ? (
+              <div className="space-y-10">
+                {bottlenecks.map(({ chain, items }) => (
+                  <div key={chain.chain}>
+                    <div className="mb-3 flex flex-wrap items-center gap-3">
+                      <h3 className="flex items-center gap-2 text-xl"><ChainDot color={chainColor(chains, chain.chain)} size={12} /><Link className="hover:text-accent" href={`/chains/${chain.chain}`}>{chain.short}</Link></h3>
+                      {items.length > PER && <Muted><span className="text-sm">showing {PER} of {items.length}</span></Muted>}
+                    </div>
+                    <ul className="grid gap-3 md:grid-cols-2">
+                      {items.slice(0, PER).map((b, i) => (
+                        <li key={i}><Card className="flex h-full flex-col !p-4" ><p className="text-base text-ink">{b.text}</p>
+                          <div className="mt-auto pt-3 text-[0.9375rem]">{b.node ? <Link className="lnk font-medium" href={`/chains/${chain.chain}/${b.node.id}`}>Part: {b.node.name}</Link> : <Link className="lnk font-medium" href={`/chains/${chain.chain}`}>See the {chain.short} chain</Link>}</div></Card></li>
+                      ))}
+                    </ul>
+                    {items.length > PER && <p className="mt-2 text-[0.9375rem] text-muted">{items.length - PER} more on the <Link className="lnk" href={`/chains/${chain.chain}`}>{chain.short} page</Link>.</p>}
+                  </div>
+                ))}
+              </div>
+            ) : <Empty>No bottlenecks recorded yet.</Empty>}
+          </Section>
         </>
       )}
     </div>

@@ -1,50 +1,91 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getChain, chainName, getChains } from "@/lib/data";
-import { Badge, Card, Ext, H1, H2, safeDecode } from "@/components/ui";
+import { getChain, chainName, getChains, chainColor, tickerOf } from "@/lib/data";
+import { Badge, Card, ChainDot, Ext, PageHeader, PriorityBadge, Section, StatGrid, StatTile, safeDecode } from "@/components/ui";
+import Lanes from "@/components/Lanes";
 
 export const dynamic = "force-dynamic";
+
+const LEVEL_NAME = (lv: number) => (lv === 0 ? "End demand" : lv === 1 ? "Systems" : `Inputs, tier ${lv - 1}`);
 
 export default async function ChainPage({ params }: { params: Promise<{ chain: string }> }) {
   const id = safeDecode((await params).chain);
   const c = id == null ? undefined : getChain(id);
   if (!c) notFound();
   const all = getChains().chains;
+  const col = chainColor(all, c.chain);
   const levels = [...new Set(c.nodes.map((n) => n.level))].sort((a, b) => a - b);
-  const prio: Record<string, string> = { high: "bg-red-100 text-red-800", medium: "bg-amber-100 text-amber-800", low: "bg-slate-100 text-slate-600" };
+  const tickers = new Set(c.makers.map((m) => tickerOf(m.listing)).filter(Boolean));
+  const high = c.nodes.filter((n) => n.priority === "high").length;
   return (
     <div>
-      <H1 sub={c.title}>{c.short}</H1>
-      <p className="-mt-3 mb-4 text-sm"><Link className="lnk" href={`/parts?chain=${c.chain}`}>Companies the SEC filings tie to these parts</Link></p>
-      {c.walkthrough.length > 0 && <Card className="mb-4 space-y-2 text-sm leading-relaxed">{c.walkthrough.map((p, i) => <p key={i}>{p}</p>)}</Card>}
-      <div className="grid gap-4 md:grid-cols-2">
-        {c.bottlenecks.length > 0 && <Card><h2 className="mb-2 font-semibold">Bottlenecks</h2><ul className="list-disc space-y-1 pl-5 text-sm">{c.bottlenecks.map((b, i) => <li key={i}>{b}</li>)}</ul></Card>}
-        {c.surprises.length > 0 && <Card><h2 className="mb-2 font-semibold">Surprises</h2><ul className="list-disc space-y-1 pl-5 text-sm">{c.surprises.map((b, i) => <li key={i}>{b}</li>)}</ul></Card>}
-      </div>
-      {c.end_demand && <><H2>End demand</H2><p className="mb-2 text-sm text-slate-600">How much the buyers of the finished product are spending or ordering, which is what pulls on every part below.</p>
-        <Card className="text-sm">{typeof c.end_demand === "string" ? <p className="whitespace-pre-line">{c.end_demand}</p> : (
-          <ul className="space-y-2">{c.end_demand.map((d, i) => (
-            <li key={i}><b>{d.metric}</b>{d.value && <>: {d.value}</>}{d.period && <span className="text-slate-500"> ({d.period})</span>}
-              {d.url && <> <Ext href={d.url}>{d.source ? `source: ${d.source.replace(/_/g, " ")}` : "source"}</Ext></>}
-              {d.note && <div className="text-xs text-slate-500">{d.note}</div>}</li>))}</ul>)}</Card></>}
-      <H2>The chain, level by level</H2>
-      <p className="mb-3 text-sm text-slate-600">Level 0 is the finished product. Each step right is a deeper input. Click any card for the detail.</p>
-      <div className="flex gap-4 overflow-x-auto pb-4">
-        {levels.map((lv) => (
-          <div key={lv} className="w-64 shrink-0 space-y-2">
-            <div className="sticky left-0 text-xs font-semibold uppercase tracking-wide text-slate-500">Level {lv}</div>
-            {c.nodes.filter((n) => n.level === lv).map((n) => (
-              <Link key={n.id} href={`/chains/${c.chain}/${n.id}`} className="block rounded-lg border border-slate-200 bg-white p-3 text-sm shadow-sm hover:border-blue-400">
-                <div className="font-medium leading-snug">{n.name}</div>
-                <div className="mt-1.5 flex flex-wrap items-center gap-1 text-xs text-slate-500">
-                  {n.kind && <Badge>{n.kind.replace("_", " ")}</Badge>}
-                  {n.priority && <span className={`rounded px-1.5 py-0.5 font-medium ${prio[n.priority] || prio.low}`}>{n.priority}</span>}
-                  <span>{n.makers} makers</span>
-                  {n.links.length > 0 && <span className="rounded bg-blue-100 px-1.5 py-0.5 font-medium text-blue-800" title={n.links.map((l) => chainName(all, l.chain)).join(", ")}>{n.links.length} links</span>}
-                </div>
-              </Link>))}
-          </div>))}
-      </div>
+      <PageHeader crumbs={[{ label: "Overview", href: "/" }, { label: c.short }]}
+        title={<span className="flex items-center gap-3"><ChainDot color={col} size={18} />{c.short}</span>}
+        lede={c.title !== c.short ? c.title : "Every part of this supply chain, level by level, and who makes it."}>
+        <Link className="lnk text-base" href={`/parts?chain=${c.chain}`}>Companies the SEC filings tie to these parts</Link>
+      </PageHeader>
+
+      <StatGrid>
+        <StatTile color={col} label="Parts and materials" value={c.nodes.length} note={`${levels.length} levels deep`} />
+        <StatTile color={col} label="Makers named" value={c.makers.length} />
+        <StatTile color={col} label="Companies with tickers" value={tickers.size} note="listed makers" />
+        <StatTile color={col} label="Bottlenecks" value={high} note="high-priority parts" />
+      </StatGrid>
+
+      {c.walkthrough.length > 0 && <Section title="How it works"><Card className="space-y-4 text-lg leading-relaxed">{c.walkthrough.map((p, i) => <p key={i} className="prose-measure">{p}</p>)}</Card></Section>}
+
+      {(c.bottlenecks.length > 0 || c.surprises.length > 0) && (
+        <div className="mt-12 grid gap-4 md:grid-cols-2">
+          {c.bottlenecks.length > 0 && <Card><h2 className="mb-3 !text-xl">Bottlenecks</h2><ul className="list-disc space-y-2 pl-5 marker:text-muted">{c.bottlenecks.map((b, i) => <li key={i}>{b}</li>)}</ul></Card>}
+          {c.surprises.length > 0 && <Card><h2 className="mb-3 !text-xl">Surprises</h2><ul className="list-disc space-y-2 pl-5 marker:text-muted">{c.surprises.map((b, i) => <li key={i}>{b}</li>)}</ul></Card>}
+        </div>)}
+
+      {c.end_demand && <Section title="End demand" lede="How much the buyers of the finished product are spending or ordering, which is what pulls on every part below.">
+        <Card>{typeof c.end_demand === "string" ? <p className="prose-measure whitespace-pre-line">{c.end_demand}</p> : (
+          <ul className="divide-y divide-line">{c.end_demand.map((d, i) => (
+            <li key={i} className="py-3 first:pt-0 last:pb-0"><div className="font-semibold">{d.metric}</div>
+              {d.value && <div className="prose-measure text-ink-2">{d.value}{d.period && <span className="text-muted"> ({d.period})</span>}</div>}
+              {d.url && <div className="text-[0.9375rem]"><Ext href={d.url}>{d.source ? `source: ${d.source.replace(/_/g, " ")}` : "source"}</Ext></div>}
+              {d.note && <div className="mt-0.5 text-[0.9375rem] text-muted">{d.note}</div>}</li>))}</ul>)}</Card></Section>}
+
+      <Section title="The chain, level by level" lede="Level 0 is what the end customer buys. Each lane to the right is a deeper input. Click any card for the detail.">
+        {levels.length > 1 && (
+          <nav aria-label="Jump to level" className="mb-3 flex flex-wrap gap-2">
+            {levels.map((lv) => <a key={lv} href={`#lvl-${lv}`} className="tap inline-flex items-center rounded-full border border-line-strong bg-surface px-3 py-1 text-[0.9375rem] font-medium text-ink-2 hover:border-accent hover:text-accent">Level {lv}</a>)}
+          </nav>)}
+        <Lanes levels={levels.length}>
+          {levels.map((lv) => {
+            const ns = c.nodes.filter((n) => n.level === lv);
+            return (
+              <section key={lv} id={`lvl-${lv}`} aria-label={`Level ${lv}`} className="w-72 shrink-0 rounded-xl border border-line bg-surface-2 p-3" style={{ borderTop: `4px solid ${col}` }}>
+                <header className="mb-3 px-1">
+                  <h3 className="text-lg">Level {lv}</h3>
+                  <p className="text-[0.9375rem] text-muted">{LEVEL_NAME(lv)} <span aria-hidden>·</span> {ns.length} {ns.length === 1 ? "part" : "parts"}</p>
+                </header>
+                <ul className="space-y-2.5">
+                  {ns.map((n) => (
+                    <li key={n.id}>
+                      <Link href={`/chains/${c.chain}/${n.id}`} className="card-link block rounded-lg border border-line bg-surface p-3.5 shadow-card">
+                        <div className="text-base font-semibold leading-snug text-ink [overflow-wrap:anywhere]">{n.name}</div>
+                        <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                          {n.kind && <Badge>{n.kind.replace("_", " ")}</Badge>}
+                          <PriorityBadge priority={n.priority} />
+                        </div>
+                        <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[0.9375rem] text-ink-2">
+                          <span><b className="tabular-nums text-ink">{n.makers}</b> {n.makers === 1 ? "maker" : "makers"}</span>
+                          {n.links.length > 0 && (
+                            <span className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface-2 px-2 py-0.5 text-[0.8125rem] font-medium" title={`Also in: ${[...new Set(n.links.map((l) => chainName(all, l.chain)))].join(", ")}`}>
+                              <span aria-hidden className="flex -space-x-1">{[...new Set(n.links.map((l) => l.chain))].slice(0, 3).map((x) => <span key={x} className="h-2.5 w-2.5 rounded-full ring-2 ring-surface-2" style={{ background: chainColor(all, x) }} />)}</span>
+                              {n.links.length} {n.links.length === 1 ? "link" : "links"} to other chains
+                            </span>)}
+                        </div>
+                      </Link>
+                    </li>))}
+                </ul>
+              </section>);
+          })}
+        </Lanes>
+      </Section>
     </div>
   );
 }

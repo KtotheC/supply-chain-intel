@@ -1,6 +1,6 @@
 import { getChains, getScores, getPartsDatasets, money } from "@/lib/data";
 import DataTable, { Col, Row } from "@/components/DataTable";
-import { Empty, H1 } from "@/components/ui";
+import { Empty, PageHeader } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -43,11 +43,11 @@ export default function Companies() {
       cap: { v: m.cap, t: m.cap != null ? money(m.cap) + (m.capDate ? ` (${m.capDate})` : "") : "" },
       business: pct(m.sc.business), investment: pct(m.sc.investment), evidence: pct(m.sc.evidence), situation: { v: m.situation || "" }, src: { v: [...m.sources].join(", ") } },
   }));
-  const cols: Col[] = [{ key: "name", label: "Company" }, { key: "tickers", label: "Ticker" }, { key: "chains", label: "Chains" }, { key: "parts", label: "Parts" }, { key: "cap", label: "Market cap", num: true },
+  const cols: Col[] = [{ key: "name", label: "Company", sticky: true }, { key: "tickers", label: "Ticker" }, { key: "chains", label: "Chains" }, { key: "parts", label: "Parts" }, { key: "cap", label: "Market cap", num: true },
     { key: "business", label: "Business", num: true, hint: "How strong the supply-chain position is" }, { key: "investment", label: "Investment", num: true, hint: "Valuation, profit growth, balance sheet" },
     { key: "evidence", label: "Evidence", num: true, hint: "How well the claims are sourced" }, { key: "situation", label: "Situation" }, { key: "src", label: "Seen in" }];
   return (
-    <div><H1 sub="Every company the engine has met: scored companies, makers named in the chains, and suppliers found in SEC filings, merged by ticker (otherwise by name).">All companies</H1>
+    <div><PageHeader title="All companies" lede="Every company the engine has met: scored companies, makers named in the chains, and suppliers found in SEC filings, merged by ticker (otherwise by name)." />
       {rows.length ? <DataTable cols={cols} rows={rows} searchKeys={["name", "tickers", "chains", "parts", "situation"]} defaultSort="business" /> : <Empty>No company data found yet.</Empty>}</div>
   );
 }
