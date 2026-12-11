@@ -1,4 +1,4 @@
-import { getBacklog, getChains, chainColor, money, BacklogCompany, BacklogQuote } from "@/lib/data";
+import { getBacklog, getChains, getDeepDives, chainColor, money, BacklogCompany, BacklogQuote } from "@/lib/data";
 import DataTable, { Col, Row } from "@/components/DataTable";
 import { Badge, Callout, Card, Empty, Ext, PageHeader, PillTabs, Section, StatGrid, StatTile } from "@/components/ui";
 
@@ -68,6 +68,8 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
       <Empty>The backlog screen has not been built yet. Once the engine has imported backlog records and run the screen, this page will list the results.</Empty></div>);
 
   const { chains } = getChains();
+  const dives = getDeepDives().companies;
+  const diveOf = (c: BacklogCompany) => dives.find((d) => c.tickers.includes(d.ticker));
   const cn = (id: string) => chains.find((c) => c.chain === id)?.short || id;
   const chainIds = [...new Set(data.companies.flatMap((c) => c.parts.map((p) => p.chain)))];
   const chain = sp.chain && chainIds.includes(sp.chain) ? sp.chain : "";
@@ -83,7 +85,7 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
     const foreign = !!b && !!b.currency && b.currency !== "USD";
     const bt = b?.value != null ? (foreign ? `${b.currency} ${b.value.toLocaleString("en-US", { notation: "compact" })}` : money(b.value)) : "";
     return { id: c.cik || c.name, cells: {
-      name: { v: c.name, t: c.name, sub: c.tickers.join(", ") || undefined },
+      name: { v: c.name, t: c.name, sub: [c.tickers.join(", "), diveOf(c) ? "deep dive" : ""].filter(Boolean).join(" · ") || undefined, href: diveOf(c) ? `/backlog/${encodeURIComponent(diveOf(c)!.ticker)}` : undefined },
       parts: { v: c.parts.map((p) => p.part).join("; "), t: c.parts.map((p) => p.part).join("; "), links: c.parts.map((p) => ({ t: `${p.part} (${cn(p.chain)})`, href: `/chains/${encodeURIComponent(p.chain)}/${encodeURIComponent(p.node_id)}`, title: p.level === "filing" ? "Confirmed by a filing" : "Confirmed by the company" })) },
       backlog: { v: b?.value != null && !foreign ? b.value : null, t: bt, sub: b ? `${nm(b.measure)}, ${b.scope}, as of ${b.as_of || "unknown date"}` : undefined },
       growth: { v: c.yoy_growth, t: c.yoy_growth != null ? `${c.yoy_growth > 0 ? "+" : ""}${pct(c.yoy_growth)}` : "", title: c.yoy_basis || undefined },
@@ -129,6 +131,18 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
         <StatTile label="Not passing" value={data.counts.fail} note="not disclosed, flat, or too small" />
         <StatTile label="Rules used" value={`${minGrowth != null ? pct(minGrowth) : "n/a"} / ${minCover != null ? minCover + "x" : "n/a"}`} note="minimum growth / minimum backlog cover" />
       </StatGrid>
+
+      {dives.length > 0 && <Section title="Deep dives" className="mt-10" lede="Shortlisted companies whose backlog was re-checked in the filings, with how much of the business is the mapped part, capacity evidence and an independent review. Click a name to read it.">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {dives.map((d) => (
+            <Card key={d.ticker}>
+              <div className="flex flex-wrap items-baseline gap-2"><a href={`/backlog/${encodeURIComponent(d.ticker)}`} className="lnk text-lg font-semibold">{d.name}</a><span className="text-base text-ink-2">{d.ticker}</span></div>
+              <p className="mt-1 text-base text-ink-2">Backlog {money(d.backlog.value)}{d.backlog.growth != null ? `, ${d.backlog.growth > 0 ? "+" : ""}${(d.backlog.growth * 100).toFixed(0)}% on a year` : ""}. Part relevance: {d.relevance.relevance}.</p>
+              <div className="mt-2 flex flex-wrap gap-1.5"><Badge>{d.review.status === "confirmed" ? "Review confirmed" : d.review.status === "corrected" ? "Review found issues" : "Not reviewed"}</Badge>
+                {d.valuation && <Badge title="After review; private copy only">{({ looks_undervalued: "Looks undervalued", fair: "Fairly valued", looks_expensive: "Looks expensive", cannot_tell: "Cannot tell" } as Record<string, string>)[d.valuation.final_view] || "Cannot tell"}</Badge>}</div>
+            </Card>))}
+        </div>
+      </Section>}
 
       <Section title="How to read this" className="mt-10">
         <Card>
