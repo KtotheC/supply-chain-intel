@@ -1346,7 +1346,7 @@ def export_site(sector):
         for m, cf in zip(mk, conf):
             ev = m.get("product_evidence") or (m.get("evidence") or [{}])[0] or {}
             makers.append(dict(confidence=cf["level"], confidence_basis=cf["basis"], confidence_url=cf["url"],
-                               confidence_quote=(cf["quote"] or "")[:300] or None, conflict=cf["conflict"],node_id=m.get("node_id"), name=m.get("name"), country=m.get("country"), listing=listing(m),
+                               confidence_quote=(cf["quote"] or "")[:300] or None, conflict=cf["conflict"], spot_check=cf.get("spot_check"), node_id=m.get("node_id"), name=m.get("name"), country=m.get("country"), listing=listing(m),
                                status=m.get("status"), market_cap_usd=m.get("market_cap_usd"), market_cap_date=m.get("market_cap_date"),
                                market_cap_checked=m.get("market_cap_checked"), verified=len(m.get("verified_claims") or []),
                                verdict=m.get("verdict"), makes=m.get("makes") or m.get("position"), url=ev.get("url"), agreements=_agreements(m)))

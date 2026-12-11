@@ -1218,7 +1218,7 @@
     },
     {
      "chain": "cooling",
-     "node_id": "cdu-coolant-distribution",
+     "node_id": "cdu",
      "relation": "shared_maker",
      "explanation": "CoolIT, Flex/JetCool, Boyd, AAON/BASX, Delta make both cold plates and CDUs.",
      "makers_in_common": [
@@ -1226,7 +1226,8 @@
       "Flex",
       "Delta Electronics"
      ],
-     "class": "verified"
+     "class": "verified",
+     "remapped_from": "cdu-coolant-distribution"
     },
     {
      "chain": "aero-engines",
@@ -5240,18 +5241,7 @@
     "is_terminal": false
    },
    "explain": "Liquid-cooling parts such as cold plates, quick disconnects, manifolds and microchannel coils must not leak, because a drip over a rack of AI servers is a disaster. Helium leak testing fills or surrounds a part with helium, a gas whose atoms are tiny, and a mass spectrometer 'sniffs' for any escaping. Skiving is a machining method that shaves very thin fins out of a solid copper or aluminium block to make dense cold-plate fin arrays. Microchannel machining forms narrow flow passages in the same way. Leak detectors are made by a small set of specialist vacuum-instrument firms (INFICON of Switzerland, Pfeiffer/Busch, Atlas Copco's Leybold and Edwards); skiving machines come from machine-tool and heat-sink equipment makers. The market is not tight, as the parts are mature industrial tools, though helium itself has been getting more expensive. Pressure-decay testing is a cheaper substitute for coarse leaks.",
-   "cross_links": [
-    {
-     "chain": "aero-engines",
-     "node_id": "vacuum-furnaces",
-     "relation": "shared_maker",
-     "explanation": "Atlas Copco (Leybold/Edwards) vacuum businesses appear in other chains; node id is a guess and should be verified against the index.",
-     "makers_in_common": [
-      "Atlas Copco"
-     ],
-     "class": "hypothesis"
-    }
-   ],
+   "cross_links": [],
    "suppliers": [
     {
      "id": "helium-gas",
@@ -5290,7 +5280,20 @@
     "hypothesis": 4,
     "unknown": 2
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "aero-engines",
+     "node_id": "vacuum-furnaces",
+     "relation": "shared_maker",
+     "explanation": "Atlas Copco (Leybold/Edwards) vacuum businesses appear in other chains; node id is a guess and should be verified against the index.",
+     "makers_in_common": [
+      "Atlas Copco"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "nocolok-flux-fluoroaluminate",
@@ -13153,7 +13156,21 @@
     "source_type": "company_site"
    },
    "listing_check": "Oslo:NHY (not re-verified)",
-   "corrections": "This is an input (tube), not a coil. Large aluminium group; data-center exposure is very small versus total revenue."
+   "corrections": "This is an input (tube), not a coil. Large aluminium group; data-center exposure is very small versus total revenue.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q125",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Hydro's own site shows it makes micro-channel (MPE) tubes and also all-aluminium micro-channel heat exchangers. The record only claims tubes as an input, but the node is coils, so it is a close but different part.",
+    "source": {
+     "url": "https://hydro.com/en/aluminium/products/precision-tubes/micro-channel-tubes",
+     "source_type": "company_site",
+     "date": "2026",
+     "says": "Hydro supplies micro-channel tubes (MPEs) for aluminium heat exchangers, coated and ready for brazing.",
+     "class": "verified"
+    }
+   }
   },
   {
    "name": "Elval Halcor (Viohalco)",
@@ -13894,7 +13911,21 @@
    "listing_check": "Nasdaq:GTX is correct",
    "class_corrections": [
     "The production timeline (H2 2027, per press) is a management_projection and the Multistack selection is a hypothesis."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q123",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Garrett's own site shows an oil-free air-foil-bearing centrifugal E-Cooling compressor for HVAC and chillers (7-500 tons) with data center use, so the compressor claim holds. But the node needs magnetic-bearing motors and drives, and Garrett uses foil bearings, a different product.",
+    "source": {
+     "url": "https://www.garrettmotion.com/zero-emission/e-cooling-compressor-for-hvac/",
+     "source_type": "company_site",
+     "date": "2026",
+     "says": "Oil-free centrifugal compressor with air foil bearings above 90,000 RPM for HVAC, chillers and data centers.",
+     "class": "verified"
+    }
+   }
   },
   {
    "name": "SKF (AB SKF)",
@@ -14407,7 +14438,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q133",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "UBE Machinery makes aluminium extrusion presses (SS series, from 1964), but I found no evidence of presses or precision dies set up for multi-port flat heat-exchanger tube. It was a UBE subsidiary-style private entity (UBE Corp. machinery unit, later spun out), and ownership remains unconfirmed.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://ubemachinery.co.jp/english/product/extrusion/",
+     "date": "2026",
+     "says": "UBE has built aluminium extrusion presses since 1964; the SS series suits high-strength aluminium extrusion; no mention of multi-port tube or dies"
+    }
+   }
   },
   {
    "name": "Taiyuan Heavy Industry Co., Ltd.",
@@ -15197,7 +15242,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q140",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Mysteel reports Shagang rolled its first coil of 0.1 mm high-grade non-oriented steel (SG10WV950) in March 2026, which fits the claim. I could not read the paywalled article, and Shagang is a private group, though a listed Shagang Steel subsidiary exists.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.mysteel.net/news/5116358-shagang-produces-01mm-high-grade-ngo",
+     "date": "2026-03-18",
+     "says": "Shagang produced its first coil of 0.1 mm ultra-thin high-grade NGO, SG10WV950 (search snippet only; paywalled)"
+    }
+   }
   },
   {
    "name": "Worthington Steel",
@@ -16054,7 +16113,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q134",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Gasbarre makes powder compaction presses and, via Sinterite and C.I. Hayes, sintering and vacuum furnaces, but not strip casters or jet mills. The node lists all three, so coverage is only partial, and sintering furnaces for magnets (vacuum) are a plausible fit.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.metal-am.com/?p=91541",
+     "date": "2023",
+     "says": "Gasbarre builds powder compaction presses; Sinterite and C.I. Hayes make sintering, brazing and vacuum furnaces"
+    }
+   }
   },
   {
    "name": "Shenyang Guangtai Vacuum Technology",
@@ -16116,7 +16189,20 @@
     "date": "2026-11-06"
    },
    "listing_check": "NYSE:MP",
-   "corrections": "None. Note the 'NdFeB magnets since Dec 2025' claim was not checked."
+   "corrections": "None. Note the 'NdFeB magnets since Dec 2025' claim was not checked.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q111",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "MP Materials (NYSE:MP) produces NdPr metal and alloy at Independence, Fort Worth, and started NdFeB magnets there; this is from my own knowledge, as the SEC search returned no hits.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "MP Materials Independence facility makes NdPr metal and begins magnet production",
+     "date": "2025"
+    }
+   }
   },
   {
    "name": "Energy Fuels Inc. (Korean Metals Plant via acquired Australian Strategic Materials)",
@@ -17539,7 +17625,20 @@
     "date": "2026-02"
    },
    "listing_check": "NASDAQ:AAON",
-   "corrections": "Not re-quoted this pass."
+   "corrections": "Not re-quoted this pass.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q116",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "AAON (NASDAQ:AAON) owns BASX, which sells data-centre cooling and launched a CDU; I could not retrieve a primary source, so this rests on my own knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "AAON's BASX subsidiary launched a coolant distribution unit for data centers in 2025",
+     "date": "2025"
+    }
+   }
   },
   {
    "name": "CoolIT Systems",
@@ -17842,7 +17941,20 @@
     "date": "2026-11-12"
    },
    "listing_check": "NYSE:JCI",
-   "corrections": "Primary confirmation found in JCI's own 10-K (FY ended 2026-09-30). The JV with Hitachi is not verified here."
+   "corrections": "Primary confirmation found in JCI's own 10-K (FY ended 2026-09-30). The JV with Hitachi is not verified here.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q114",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Johnson Controls (NYSE:JCI) makes YORK YZ oil-free magnetic-bearing centrifugal and YVAA/YVFA air-cooled screw chillers, and has the JCI-Hitachi JV. I confirmed this from my own knowledge, not by finding a source.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "YORK YZ magnetic-bearing centrifugal and YVAA screw chillers are JCI products",
+     "date": "2025"
+    }
+   }
   },
   {
    "name": "Daikin Industries (Daikin Applied, McQuay, Airedale-rival; Smardt)",
@@ -18402,7 +18514,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NSE:VOLTAS",
-   "corrections": "No primary source opened. Voltas has chillers in its project business per own knowledge only."
+   "corrections": "No primary source opened. Voltas has chillers in its project business per own knowledge only.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q122",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Voltas (Tata group, NSE:VOLTAS) is a known Indian maker of screw and centrifugal chillers. I did not read a primary source in this session, so this rests on own knowledge.",
+    "source": {
+     "url": "",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "Voltas sells water-cooled screw and centrifugal chillers in India (not re-checked this session).",
+     "class": "hypothesis"
+    }
+   }
   },
   {
    "name": "Stulz",
@@ -19033,7 +19159,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:002837 (listing field said only SZSE)",
-   "corrections": "Quick disconnect claim from a map record only. Envicool's business is mainly cooling systems; a connector product is unconfirmed."
+   "corrections": "Quick disconnect claim from a map record only. Envicool's business is mainly cooling systems; a connector product is unconfirmed.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q120",
+    "verdict": "partly",
+    "problem": "no_evidence",
+    "reason": "Envicool is a real Shenzhen-listed liquid-cooling company, and a search snippet describing its 2023 brochure lists quick coupling connectors and CDUs. The listing field is incomplete: the code is SZSE:002837. I found no direct product page for UQD/NVQD-type quick disconnects.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "says": "Envicool brochure lists cold plates, quick coupling connectors, cabinets and CDUs; stock code 002837 on SZSE",
+     "url": "https://stockanalysis.com/quote/she/002837/company/",
+     "date": "2026-11"
+    }
+   }
   },
   {
    "name": "Koolance",
@@ -19138,7 +19278,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q131",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "JetCool Technologies is a Flex subsidiary (named in Flex's FY2026 10-K subsidiary list); JetCool's microconvective cold plates and liquid-cooling products are known from my own knowledge, and I found no primary text describing the product. Flex trades on NASDAQ as FLEX.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000012/flex-exx2101_3312026.htm",
+     "date": "2026-05-20",
+     "says": "Subsidiary list includes JETCOOL Technologies Inc. (ownership verified; cold-plate product from own knowledge)"
+    }
+   }
   },
   {
    "name": "CoolIT Systems",
@@ -19962,7 +20116,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q138",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "SWEP International AB is listed as a Dover subsidiary in Dover's 10-K exhibit 21, and SWEP is a leading brazed plate heat exchanger maker from my own knowledge. I did not verify the data center CDU units. Dover trades on NYSE as DOV.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/29905/000002990526000009/a2025123110-kexhibit21.htm",
+     "date": "2026-02-13",
+     "says": "Exhibit 21 lists SWEP International AB (Sweden), SWEP North America and other SWEP entities as Dover subsidiaries; BPHE product from own knowledge"
+    }
+   }
   },
   {
    "name": "Alfa Laval",
@@ -20112,7 +20280,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q132",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Funke's own brochure describes brazed plate heat exchangers (GPL/GPLK/TPL) made of stainless plates vacuum-brazed with copper or nickel, matching the part; it is a private German company at Gronau.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://www.funke.de/media/b_funke/downloads/broschueren/funke_brazed_phe_gplk_gpl_tpl_en.pdf",
+     "date": "2026",
+     "says": "Stainless embossed plates vacuum-brazed with copper or nickel into pressure-resistant unit; Funke Wärmeaustauscher Apparatebau GmbH, Gronau (Leine)"
+    }
+   }
   },
   {
    "name": "ebm-papst Group",
@@ -20240,7 +20422,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TWSE:2308",
-   "corrections": "The cited evidence URL is the Madison Air SPA, which does not support Delta. Delta does make fans, but this is from knowledge only."
+   "corrections": "The cited evidence URL is the Madison Air SPA, which does not support Delta. Delta does make fans, but this is from knowledge only.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q118",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Delta Electronics (TWSE:2308) makes DC and EC fans and blowers, with EC fan lines for HVAC and data centres listed on its own site; the search showed Delta's EC Fans & Blowers catalogue page.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "says": "Delta's catalogue lists EC fans and blowers and DC brushless fans",
+     "url": "https://www.deltaww.com/en-US/products/EC-Fans-Blowers/ALL",
+     "date": "2026"
+    }
+   }
   },
   {
    "name": "Nidec Corporation",
@@ -21034,7 +21230,21 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SIX:SUN",
-   "corrections": "No source opened. Cooling-water pumps are plausible but not confirmed."
+   "corrections": "No source opened. Cooling-water pumps are plausible but not confirmed.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q128",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Sulzer is a major maker of large engineered centrifugal pumps, including for cooling water duties. I did not read a primary source in this session, so this rests on own knowledge. The claim says facility cooling water, not CDU canned-motor pumps.",
+    "source": {
+     "url": "",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "Sulzer Pumps makes large centrifugal pumps for water and cooling duties (not re-checked this session).",
+     "class": "hypothesis"
+    }
+   }
   },
   {
    "name": "Ingersoll Rand (Nash and others)",
@@ -21493,7 +21703,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q139",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Mueller's latest 10-Q says the Domestic Piping Systems Group makes copper tube and line sets, and Great Lakes Copper makes copper tube in Canada. It is listed on NYSE as MLI.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000041/mli-20260926.htm",
+     "date": "2026-10-21",
+     "says": "The Domestic Piping Systems Group manufactures and distributes copper tube, fittings, and line sets; Great Lakes Copper manufactures copper tube and line sets in Canada"
+    }
+   }
   },
   {
    "name": "Jungwoo-Mueller (South Korean JV of Mueller)",
@@ -21905,7 +22129,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q137",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "STMicro's 20-F cites a multi-year deal to supply SiC power modules to Renault, and it makes SiC MOSFETs and STM32 microcontrollers. It is listed on the NYSE and Euronext Paris under STM.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/932787/000093278725000006/stm-20241231.htm",
+     "date": "2025-02-27",
+     "says": "Multi-year agreement with Renault group on the supply of SiC power modules for Ampere"
+    }
+   }
   },
   {
    "name": "onsemi",
@@ -21971,7 +22209,20 @@
     "date": "2026-02-13"
    },
    "listing_check": "NYSE:VSH",
-   "corrections": "The 10-K confirms IGBT or MOSFET power modules. The claim 'via Diodes/MaxPower' in the maker note is wrong. MaxPower is a Vishay acquisition, and Diodes Inc. is a separate company. The module focus is solar and EV, not fan or pump drives, so relevance to cooling drives is a hypothesis."
+   "corrections": "The 10-K confirms IGBT or MOSFET power modules. The claim 'via Diodes/MaxPower' in the maker note is wrong. MaxPower is a Vishay acquisition, and Diodes Inc. is a separate company. The module focus is solar and EV, not fan or pump drives, so relevance to cooling drives is a hypothesis.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q115",
+    "verdict": "partly",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "Vishay (NYSE:VSH) makes MOSFETs, SiC MOSFETs and IGBT modules, but the 'via Diodes/MaxPower' attribution is muddled. MaxPower was acquired by Vishay, and Diodes Inc is an unrelated company. It also has no clear evidence of high-power SiC modules or DSP controllers for chiller VFDs.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Vishay sells IGBT modules and SiC and silicon MOSFETs; it acquired MaxPower Semiconductor in 2024",
+     "date": "2024"
+    }
+   }
   },
   {
    "name": "Littelfuse (IXYS)",
@@ -23216,7 +23467,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q135",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Novelis is Hindalco's wholly owned subsidiary (confirmed in its 10-Q). It is a major producer of aluminium brazing sheet and fin stock from my own knowledge, though I found no filing text mentioning brazing. The node concerns the rolling mills for the cladding step, which Novelis owns and runs, so it is plausible, but the claim is about product, not the mill.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1304280/000130428026000042/nvl-20260930.htm",
+     "date": "2026-11-05",
+     "says": "All outstanding shares held indirectly by Hindalco Industries Ltd. (brazing sheet itself not found in filing text)"
+    }
+   }
   },
   {
    "name": "UACJ Corporation",
@@ -23660,7 +23925,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q129",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Fives (private) developed the DMS 20Hi EcoMill for ultra-thin electrical steel strip. Trade press reports orders from Xinyu Steel and Baowu. The cold mill is covered; the annealing and coating lines in the part name are not checked.",
+    "source": {
+     "url": "https://www.steelorbis.com/steel-news/latest-news/fives-develops-new-cr-mill-technology-for-ultra-thin-electrical-strip-1305357.htm",
+     "source_type": "trade_press",
+     "date": "2023",
+     "says": "Fives developed the DMS 20Hi EcoMill for ultra-thin electrical steel, rolling down to 0.1 mm.",
+     "class": "hypothesis"
+    }
+   }
   },
   {
    "name": "CITIC Heavy Industries",
@@ -23771,7 +24050,20 @@
     "date": "2026-07-30"
    },
    "listing_check": "NYSE:WS",
-   "corrections": "Sitem is a JV, not separately listed; list under parent NYSE:WS. Market cap not found."
+   "corrections": "Sitem is a JV, not separately listed; list under parent NYSE:WS. Market cap not found.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q112",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Worthington Steel (NYSE:WS) makes electrical steel laminations and holds 52% of Sitem, but the node is stamping, bonding and annealing equipment, which a laminations maker does not sell. It is a user of that equipment, not a maker.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Worthington Steel owns 52% of Sitem Group, an electrical steel laminations maker",
+     "date": "2022-2025"
+    }
+   }
   },
   {
    "name": "Sitem Group (Worthington Steel 52% JV)",
@@ -24095,7 +24387,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q130",
+    "verdict": "partly",
+    "problem": "subsidiary_or_parent_mixup",
+    "reason": "The only Chalco-branded microchannel tube pages found (chalcoaluminum.com, chaluminium.com) look like different companies, and I could not tie them to Aluminum Corp of China. No source confirms 3003 billet from the listed Chalco. A large Chinese producer making extrusion billet is plausible, but unverified.",
+    "source": {
+     "url": "https://chaluminium.com/aluminium-micro-channel-tube",
+     "source_type": "web_snippet",
+     "date": "2026",
+     "says": "Chal Aluminium page claims microchannel tube capacity of 20,000 t/yr using aluminum billet, in 3003/3102/1060 alloys; the link to the listed Chalco is unclear.",
+     "class": "hypothesis"
+    }
+   }
   },
   {
    "name": "Constellium SE",
@@ -24442,7 +24748,21 @@
     "class": "hypothesis",
     "source_type": "web_snippet"
    },
-   "listing_check": "Athens/LSE:MTLN plausible; unverified"
+   "listing_check": "Athens/LSE:MTLN plausible; unverified",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q127",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Metlen's Aluminium of Greece casthouse makes billets, but its listed billet alloys are 6xxx series (6060, 6063 and similar). The 1xxx/3xxx alloys appear only as slabs, so 3003-type extrusion billet is unconfirmed.",
+    "source": {
+     "url": "https://www.metlen.com/what-we-do/metallurgy-sector/aluminium-of-greece/about-aluminium/our-products/",
+     "source_type": "company_site",
+     "date": "2026",
+     "says": "Casthouse offers slabs in 1xxx/3xxx/6xxx/8xxx series and billets of 6xxx series; over 120,000 t/yr of billets.",
+     "class": "verified"
+    }
+   }
   },
   {
    "name": "UACJ Corporation",
@@ -24893,7 +25213,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q136",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Electron Energy makes finished SmCo magnets (Sm2Co17, SmCo5), not the samarium and cobalt raw materials the node names. It is a genuine private SmCo magnet maker at Landisville, PA.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://www.electronenergy.com/samarium-cobalt-magnets/",
+     "date": "2026",
+     "says": "EEC manufactures samarium cobalt magnets; Landisville PA; DDTC-registered"
+    }
+   }
   },
   {
    "name": "Shin-Etsu Chemical",
@@ -26052,7 +26386,21 @@
     "source_type": "industry_report"
    },
    "listing_check": "TSE:6135 correct",
-   "corrections": "Aggregator snippet only. Wire EDM current status not confirmed."
+   "corrections": "Aggregator snippet only. Wire EDM current status not confirmed.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q124",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Makino's own pages show a U-series wire EDM line (U3i, U6i) and separate sinker EDM machines (EDAF series). TSE:6135 is right.",
+    "source": {
+     "url": "https://makino.com/machine-technology/machines/wire-edm/U3i",
+     "source_type": "company_site",
+     "date": "2026",
+     "says": "U3i is a high-accuracy variant of Makino's U-Series wire EDM line; Makino also sells sinker EDM and EDM drilling machines.",
+     "class": "verified"
+    }
+   }
   },
   {
    "name": "Fanuc",
@@ -26310,7 +26658,21 @@
     "date": "2026-11-02"
    },
    "listing_check": "NYSE:CC correct",
-   "corrections": "The SEC exhibit confirms launch of one immersion fluid and four two-phase direct-to-chip fluids under the Faizeon brand. The 10-K also says it produces two-phase immersion cooling fluid. The record's 'Opteon-family chemistry' is not confirmed."
+   "corrections": "The SEC exhibit confirms launch of one immersion fluid and four two-phase direct-to-chip fluids under the Faizeon brand. The 10-K also says it produces two-phase immersion cooling fluid. The record's 'Opteon-family chemistry' is not confirmed.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q113",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Chemours (NYSE:CC) launched the Faizeon two-phase fluid line in November 2026, including Faizeon 500 (formerly Opteon 2P50) for immersion; trade-press coverage in the search results confirms it.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "says": "Chemours launches Faizeon two-phase liquid cooling fluids; Faizeon 500 is a two-phase immersion fluid, formerly Opteon 2P50",
+     "url": "https://www.hpcwire.com/off-the-wire/chemours-launches-faizeon-two-phase-liquid-cooling-solutions-for-ai-data-centers",
+     "date": "2026-11"
+    }
+   }
   },
   {
    "name": "Shell plc (Shell Lubricants)",
@@ -26421,7 +26783,21 @@
    "corrections": "The cited evidence URL (Chemours exhibit) does not mention LiquidStack, so the claim has no source.",
    "class_corrections": [
     "evidence mismatch, hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q121",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Trane's 10-Q for Q3 2026 states it acquired all remaining interest in LiquidStack, a data center liquid cooling provider; LiquidStack is known for two-phase immersion tanks (tank type from own knowledge). Parent NYSE:TT is right.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026068122/tt-20260930.htm",
+     "source_type": "sec_filing",
+     "date": "2026-10-29",
+     "says": "Trane acquired all remaining interest in LiquidStack, a provider of advanced liquid cooling solutions for data centers.",
+     "class": "verified"
+    }
+   }
   },
   {
    "name": "Navin Fluorine International",
@@ -26497,7 +26873,21 @@
     "date": "2026-02"
    },
    "listing_check": "Perstorp is not listed. Its parent is PETRONAS Chemicals Group (Bursa Malaysia 5183), per my knowledge. Unverified here.",
-   "corrections": "The cited company release was not opened. Treat the parent as the public entity but only as a hypothesis."
+   "corrections": "The cited company release was not opened. Treat the parent as the public entity but only as a hypothesis.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q119",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Perstorp's own site shows Synmerse DC immersion cooling fluid, launched October 2024 and expanded in February 2026, and Perstorp is a wholly-owned PETRONAS Chemicals Group subsidiary. The parent listing KLSE:5183 is plausible, but I did not verify it.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_release",
+     "says": "Perstorp launches Synmerse DC immersion cooling fluid; it is a PETRONAS Chemicals Group subsidiary",
+     "url": "https://www.perstorp.com/en/news_center/pressreleases/2024/perstorp_launches_synmerse",
+     "date": "2024-10"
+    }
+   }
   },
   {
    "name": "FUCHS SE",
@@ -26565,7 +26955,21 @@
     "date": "2026"
    },
    "listing_check": "BP is LSE:BP and NYSE:BP. I recall BP agreeing in late 2025 to sell a majority of Castrol to Stonepeak. If completed, the parent listing would be wrong. Unverified.",
-   "corrections": "The trade-press snippet shows testing with Submer, not commercial supply. DC20 as a product is unverified."
+   "corrections": "The trade-press snippet shows testing with Submer, not commercial supply. DC20 as a product is unverified.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q117",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Castrol's ON Immersion Cooling Fluid DC 20 is a single-phase dielectric fluid that Submer approved across its portfolio. Castrol is a BP subsidiary and BP is listed on the LSE.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "says": "Castrol ON DC20 immersion fluid fully approved by Submer",
+     "url": "https://www.fuelsandlubes.com/flo-article/castrols-immersion-cooling-fluid-now-fully-approved-by-submer/",
+     "date": "2024"
+    }
+   }
   },
   {
    "name": "Submer",
@@ -27559,7 +27963,21 @@
    "corrections": "Inverters are real. No source was opened.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q126",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Mitsubishi Electric's FR-series inverters (FR-A800, FR-F800 for fans and pumps) are well-known VFDs. I did not read a primary source in this session, so this rests on own knowledge.",
+    "source": {
+     "url": "",
+     "source_type": "own_knowledge",
+     "date": "2026-12-11",
+     "says": "Mitsubishi Electric makes the FR-A/F/D series general-purpose inverters (not re-checked this session).",
+     "class": "hypothesis"
+    }
+   }
   },
   {
    "name": "Fuji Electric",

@@ -95,7 +95,8 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
             {makers.map((m, i) => { const x = secFor(m); const weak = !isConfirmed(m.confidence); const fq = m.confidence === "filing" && m.confidence_quote ? m : null; return (
               <tr key={i}>
                 <Td first>{m.name}<div className="mt-1 flex flex-wrap items-center gap-1.5"><Badge title={m.confidence_basis || undefined}>{confidenceLabel(m.confidence)}</Badge></div>
-                  {m.conflict && <div className="mt-1 text-sm font-normal text-[var(--high-fg)]">Note: {m.conflict}</div>}</Td><Td className={weak ? "text-muted" : undefined}>{m.country}</Td><Td className={"whitespace-nowrap" + (weak ? " text-muted" : "")}>{m.listing || m.status}</Td>
+                  {m.conflict && <div className="mt-1 text-sm font-normal text-[var(--high-fg)]">Note: {m.conflict}</div>}
+                  {m.spot_check && !m.conflict && <div className="mt-1 text-sm font-normal text-ink-2">{m.spot_check}</div>}</Td><Td className={weak ? "text-muted" : undefined}>{m.country}</Td><Td className={"whitespace-nowrap" + (weak ? " text-muted" : "")}>{m.listing || m.status}</Td>
                 <Td num>{m.market_cap_usd != null ? <>{money(m.market_cap_usd)}<div className="text-sm text-muted">{m.market_cap_date}</div></> : <Muted>n/a</Muted>}</Td>
                 <Td className="min-w-[14rem]">{x ? <>{x.hits} sentences{x.quote && <div className="mt-1 border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></>
                   : fq ? <>{<div className="border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{fq.confidence_quote!.slice(0, 160)}&rdquo;</div>}<Ext href={fq.confidence_url}>filing</Ext></> : <Muted>nothing found</Muted>}</Td>

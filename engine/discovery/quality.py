@@ -4,7 +4,9 @@ Confidence levels for a maker claim, highest first:
   filing      the company's own SEC filing says it makes or supplies the part (parts dataset row judged maker / supplies_input
               on the same part, matched by CIK or ticker), or a verified product check that rests on an SEC filing.
   company     the product was confirmed from a primary source with a real link (company site or release, exchange filing, patent,
-              government), or a keep verdict with a verified-class source that has a real link.
+              government), a keep verdict with a verified-class source that has a real link, or an independent spot check
+              (maker["audit"], see research/quality/audit-details.json) that found it right from such a source.
+A spot check that found a near miss or an error adds a note (spot_check); one that found the claim wrong also makes it a conflict.
   unconfirmed everything else: a research lead (checked by a verifier or not), aggregator-only sources, refuted or unsourced.
 "Unconfirmed" does not mean wrong. It means nobody has shown it yet. A separate "plausible" level (verifier kept it, nothing
 confirms it) was dropped after the December 2026 audit: those claims were exactly right 58% of the time against 55% for
@@ -88,6 +90,14 @@ def _lookup(m, side):
             if tk in side["tickers"]: return side["tickers"][tk]
     return None
 
+def _spot_note(au):
+    """A plain sentence for the site when an independent spot check found a problem; None when it found none."""
+    v = au.get("verdict")
+    if v not in ("partly", "wrong"): return None
+    head = "Spot check: a closely related product, not the exact part" if v == "partly" else "Spot check: the company does not appear to make this part"
+    r = _quote(au.get("reason"))
+    return f"{head}. {r[:260]}" if r else head + "."
+
 # ---------------------------------------------------------------- confidence
 def confidence(m, filing_index=None):
     """Score one maker claim. Returns dict(level, basis, url, quote, conflict). Callers filter dropped makers first."""
@@ -96,16 +106,22 @@ def confidence(m, filing_index=None):
     node = (filing_index or {}).get(m.get("node_id"))
     row = _lookup(m, node["yes"]) if node else None
     conflict = None
+    au = m.get("audit") if isinstance(m.get("audit"), dict) else {}
+    spot = _spot_note(au)
     if m.get("product_check") == "refuted":
         return dict(level="unconfirmed", basis="the verifier found the product claim false", url=pe.get("url"),
-                    quote=_quote(pe.get("says")) or None, conflict="Verifier found the product claim false")
+                    quote=_quote(pe.get("says")) or None, conflict="Verifier found the product claim false", spot_check=spot)
+    if au.get("verdict") == "wrong":
+        src = au.get("source") if isinstance(au.get("source"), dict) else {}
+        return dict(level="unconfirmed", basis="an independent spot check found the company does not make this part", url=src.get("url"),
+                    quote=_quote(src.get("says")) or None, conflict="Spot check found the company does not make this part", spot_check=spot)
     if node and not row:
         bad = _lookup(m, node["no"])
         if bad:
             conflict = f"SEC filing suggests {bad.get('name') or 'this company'} {'buys or uses' if bad.get('triage') == 'buyer' else 'is unrelated to'} this part rather than making it"
             if bad.get("triage_what"): conflict += f" ({_quote(bad['triage_what'])[:120]})"
     def out(level, basis, url=None, quote=None):
-        return dict(level=level, basis=basis, url=url, quote=(_quote(quote) or None) if quote else None, conflict=conflict)
+        return dict(level=level, basis=basis, url=url, quote=(_quote(quote) or None) if quote else None, conflict=conflict, spot_check=spot)
     confirmed = m.get("product_check") == "confirmed"
     if row:
         te = row.get("triage_evidence") if isinstance(row.get("triage_evidence"), dict) else {}
@@ -115,6 +131,9 @@ def confidence(m, filing_index=None):
         return out("filing", "product check confirmed from an SEC filing", pe.get("url"), pe.get("says"))
     if confirmed and pe.get("source_type") in PRIMARY_TYPES and _good_url(pe.get("url")):
         return out("company", "product confirmed from a primary source", pe.get("url"), pe.get("says"))
+    asrc = au.get("source") if isinstance(au.get("source"), dict) else {}
+    if au.get("verdict") == "correct" and asrc.get("class") == "verified" and asrc.get("source_type") in PRIMARY_TYPES and _good_url(asrc.get("url")):
+        return out("company", f"an independent spot check ({au.get('date') or 'undated'}) confirmed it from a primary source", asrc.get("url"), asrc.get("says"))
     if m.get("verdict") == "keep":
         for e in ([pe] if pe else []) + ev:
             if e.get("class") == "verified" and _good_url(e.get("url")):

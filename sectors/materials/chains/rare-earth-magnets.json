@@ -3033,28 +3033,31 @@
     },
     {
      "chain": "aero-engines",
-     "node_id": "smco-torque-motors",
+     "node_id": "smco-magnets-torque-motors",
      "relation": "derived_product",
      "explanation": "Jet-engine chain depends on samarium-cobalt torque motors and actuators; this node supplies the samarium in that magnet (node id not verified in index, check all_nodes.json for the exact SmCo node).",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "smco-torque-motors"
     },
     {
      "chain": "cooling",
-     "node_id": "rare-earth-magnets",
+     "node_id": "samarium-cobalt",
      "relation": "competing_use",
      "explanation": "Cooling chain's rare-earth magnet constraint (Chinese metal/alloy makers, Shenghe, China Northern) shares the same Chinese separators and export licensing; node id not verified in index.",
      "makers_in_common": [
       "China Northern Rare Earth",
       "Shenghe Resources"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "rare-earth-magnets"
     },
     {
      "chain": "optical",
-     "node_id": "isolator-magnets",
+     "node_id": "isolator-magnets-polarizers",
      "relation": "shared_input",
      "explanation": "Optical isolator magnets may use SmCo or NdFeB; shares the same China-controlled rare-earth metal supply (node id not verified in index).",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "isolator-magnets"
     }
    ],
    "added_by": "research",
@@ -3422,28 +3425,30 @@
     },
     {
      "chain": "cooling",
-     "node_id": "datacenter-cooling-motors-fans",
+     "node_id": "ec-fans",
      "relation": "competing_use",
      "explanation": "Chiller compressor and pump motors in the cooling chain depend on the same NdPr and Dy/Tb mined supply that EV, wind and defense demand also draw on.",
      "makers_in_common": [
       "MP Materials",
       "Lynas Rare Earths"
-     ]
+     ],
+     "remapped_from": "datacenter-cooling-motors-fans"
     },
     {
      "chain": "aero-engines",
-     "node_id": "zircon-mineral-sands",
+     "node_id": "heavy-mineral-sands-zircon-concentrate",
      "relation": "shared_input",
      "explanation": "Monazite is a by-product of the same titanium/zircon heavy mineral sands operations (Tronox, Chemours, Iluka) that supply zircon to investment casting; node id is a best guess and should be checked against the index.",
      "makers_in_common": [
       "Iluka Resources",
       "Tronox",
       "Chemours"
-     ]
+     ],
+     "remapped_from": "zircon-mineral-sands"
     },
     {
      "chain": "cooling",
-     "node_id": "rare-earth-magnets",
+     "node_id": "ndfeb-magnets",
      "relation": "same_product",
      "explanation": "Earlier chains already list MP, Lynas, Neo, USA Rare Earth and China Northern Rare Earth as rare earth makers; this node is their upstream mining layer (node id is a best guess).",
      "makers_in_common": [
@@ -3452,7 +3457,8 @@
       "China Northern Rare Earth (Group) High-Tech",
       "Neo Performance Materials",
       "USA Rare Earth"
-     ]
+     ],
+     "remapped_from": "rare-earth-magnets"
     }
    ],
    "added_by": "research",
@@ -3827,14 +3833,15 @@
     },
     {
      "chain": "cooling",
-     "node_id": "smco",
+     "node_id": "samarium-cobalt",
      "relation": "derived_product",
      "explanation": "Cooling chain lists Arnold SmCo (RECOMA) and Electron Energy; they consume the cobalt. Exact node id not verified.",
      "makers_in_common": [
       "Arnold Magnetic Technologies",
       "Electron Energy Corporation"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "smco"
     }
    ],
    "added_by": "research",
@@ -6677,17 +6684,6 @@
      "class": "verified"
     },
     {
-     "chain": "electrical-distribution",
-     "node_id": "vacuum-furnaces-heat-treat",
-     "relation": "shared_maker",
-     "explanation": "Ipsen and Centorr appear as vacuum furnace makers in both chains.",
-     "makers_in_common": [
-      "Ipsen",
-      "Centorr Vacuum Industries (AMETEK)"
-     ],
-     "class": "hypothesis"
-    },
-    {
      "chain": "ai-chips",
      "node_id": "linear-planar-motors-magnets",
      "relation": "derived_product",
@@ -6785,7 +6781,21 @@
     "unknown": 1
    },
    "warnings": [],
-   "constrained": "yes"
+   "constrained": "yes",
+   "cross_links_unresolved": [
+    {
+     "chain": "electrical-distribution",
+     "node_id": "vacuum-furnaces-heat-treat",
+     "relation": "shared_maker",
+     "explanation": "Ipsen and Centorr appear as vacuum furnace makers in both chains.",
+     "makers_in_common": [
+      "Ipsen",
+      "Centorr Vacuum Industries (AMETEK)"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "magnet-swarf-recycling-feed",
@@ -10028,28 +10038,23 @@
      "class": "hypothesis"
     },
     {
-     "chain": "gas-turbines",
-     "node_id": "vacuum-hydrogen-furnaces",
-     "relation": "shared_equipment",
-     "explanation": "Vacuum and hydrogen furnace builders overlap with magnet sintering and hydrogen decrepitation equipment.",
-     "class": "hypothesis"
-    },
-    {
      "chain": "ai-chips",
-     "node_id": "vacuum-pumps-and-exhaust-scrubbers",
+     "node_id": "vacuum-pumps-abatement",
      "relation": "competing_use",
      "explanation": "Vacuum pumps are demanded by semiconductor tools and by furnaces alike (ULVAC and others make both).",
      "makers_in_common": [
       "ULVAC"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "vacuum-pumps-and-exhaust-scrubbers"
     },
     {
      "chain": "electrical-distribution",
-     "node_id": "debinding-sintering-furnaces",
+     "node_id": "cucr-sintering-furnaces",
      "relation": "shared_equipment",
      "explanation": "Sintering furnace builders also supply other powder-metal sintering uses.",
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "debinding-sintering-furnaces"
     }
    ],
    "substitution": "Chinese-built equipment (Shenyang Guangtai Vacuum, others) (Technically proven and cheaper, with 1,000+ sets reportedly supplied globally, but excluded for plants that want China-free supply or face export or policy limits.); Retrofitting generic European vacuum heat-treatment or sintering furnaces for magnet use (Possible for sintering and diffusion steps; jet milling and low-oxygen handling are more specialised.)",
@@ -10128,6 +10133,16 @@
     "SECO/WARWICK",
     "PVA TePla",
     "Ipsen"
+   ],
+   "cross_links_unresolved": [
+    {
+     "chain": "gas-turbines",
+     "node_id": "vacuum-hydrogen-furnaces",
+     "relation": "shared_equipment",
+     "explanation": "Vacuum and hydrogen furnace builders overlap with magnet sintering and hydrogen decrepitation equipment.",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
    ]
   },
   {
@@ -10351,14 +10366,15 @@
     },
     {
      "chain": "aero-engines",
-     "node_id": "vacuum-pumps-and-exhaust-scrubbers-cvi",
+     "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
      "relation": "shared_input",
      "explanation": "Same pump vendors serve CVI furnaces for ceramic composites.",
      "makers_in_common": [
       "Atlas Copco (Leybold, Edwards)",
       "Busch Group"
      ],
-     "class": "hypothesis"
+     "class": "hypothesis",
+     "remapped_from": "vacuum-pumps-and-exhaust-scrubbers-cvi"
     }
    ],
    "substitution": "Melt spinning (rapid quench) or atomisation to make powder instead of strip casting for sintered magnets (Low for sintered NdFeB: strip casting is the standard route; melt-spun powder is used for bonded magnets and is also vacuum or inert-gas based, so it does not avoid vacuum vessels. Hypothesis.); Reduction-diffusion or other direct powder routes (HyProMag-style hydrogen processing of scrap, or direct alloying) (Niche; recycling routes bypass strip casting for part of the feed. Hypothesis.); Substituting pump brands (any of Atlas Copco/Leybold/Edwards, Busch/Pfeiffer, Ebara, ULVAC, Chinese makers) (High. Pump trains are largely interchangeable between vendors; furnace builders qualify more than one.)",

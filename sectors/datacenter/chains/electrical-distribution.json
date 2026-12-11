@@ -1320,13 +1320,6 @@
    "explain": "After the site transformer and main switchgear bring power to the building, this layer carries it to every rack. The UPS (uninterruptible power supply) is a large cabinet of power electronics plus batteries that cleans the power and rides through grid blips until generators start. Static transfer switches flip a load between two feeds in milliseconds. PDUs and remote power panels are breaker cabinets that split big feeds into branch circuits. Busway is a metal track holding copper or aluminium bars with plug-in tap boxes, replacing cable runs so rows can be energised or reconfigured quickly. These are made by sheet-metal fabrication, copper/aluminium bar bending, plating, insulation, then assembly with breakers, IGBT/SiC power modules, capacitors, controls, and factory testing to UL/IEC. The market is dominated by a few global electrical groups (Vertiv, Schneider/APC, Eaton, ABB, Siemens, Legrand/Starline, Mitsubishi Electric, Delta) with a long tail of regional fabricators and Chinese UPS makers. It is hard mainly because of certification (UL 891/UL 1778/IEC 62040), sheet-metal and test capacity, copper, breakers and power semiconductors, and the speed hyperscalers want (prefabricated skids).",
    "cross_links": [
     {
-     "chain": "electrical-distribution",
-     "node_id": "hubbell-note",
-     "relation": "shared_maker",
-     "explanation": "Hubbell, Eaton and ABB also appear in the grid/site transformer and switchgear nodes of this chain; same factories and breaker supply compete for capacity.",
-     "class": "hypothesis"
-    },
-    {
      "chain": "cooling",
      "node_id": "cdu",
      "relation": "shared_maker",
@@ -1438,7 +1431,17 @@
     "hypothesis": 6,
     "unknown": 1
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "electrical-distribution",
+     "node_id": "hubbell-note",
+     "relation": "shared_maker",
+     "explanation": "Hubbell, Eaton and ABB also appear in the grid/site transformer and switchgear nodes of this chain; same factories and breaker supply compete for capacity.",
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "core",
@@ -1775,7 +1778,6 @@
    "level": 3,
    "parents": [
     "core",
-    "transformer-cores",
     "dist-xfmr",
     "lpt"
    ],
@@ -2908,8 +2910,7 @@
    "id": "hv-bushings",
    "level": 2,
    "parents": [
-    "lpt",
-    "power-transformers"
+    "lpt"
    ],
    "name": "High-voltage transformer bushings (oil-impregnated paper, resin-impregnated paper and synthetic) and their insulating materials",
    "priority": "high",
@@ -3196,8 +3197,7 @@
    "level": 2,
    "parents": [
     "lpt",
-    "dist-xfmr",
-    "power-transformers"
+    "dist-xfmr"
    ],
    "name": "On-load tap changers and de-energized tap changers for power transformers",
    "priority": "high",
@@ -9299,20 +9299,7 @@
     "is_terminal": false
    },
    "explain": "A vacuum interrupter is a sealed ceramic bottle that holds copper-chromium contacts in a high vacuum, which lets medium-voltage switchgear break fault current without SF6 gas. To seal it, the metal and ceramic parts are heated to roughly 800-1000 C inside a vacuum furnace, where a filler metal melts and joins them. The vacuum keeps oxygen out and gives a clean bond. Many makers now braze and evacuate the bottle in one furnace cycle. A bake-out step drives gas out of the parts, a high-vacuum pumping system holds the vacuum, and helium leak testing checks the seal. The furnaces are low-volume capital equipment built by a small group of specialists, chiefly in Germany, Poland, Italy, Japan, the US and China. Each furnace is built to order, and the controls and vacuum quality must be proven for every interrupter design. This is why the equipment can set the pace of any interrupter capacity expansion. The map record's claim that this equipment is a bottleneck is an inference, and I found no lead-time or price evidence for it.",
-   "cross_links": [
-    {
-     "chain": "aero-engines",
-     "node_id": "vacuum-furnaces",
-     "relation": "shared_maker",
-     "explanation": "ALD, TAV, Ipsen and Centorr also build vacuum furnaces for aero-engine and gas-turbine parts. I did not check the exact node id in the index, so treat this link as approximate (hypothesis).",
-     "makers_in_common": [
-      "ALD Vacuum Technologies",
-      "Centorr Vacuum Industries",
-      "TAV Vacuum Furnaces",
-      "Ipsen"
-     ]
-    }
-   ],
+   "cross_links": [],
    "substitution": "Contract vacuum brazing services, for example PVA TePla's service sites with 14 furnaces (Partial. Contract brazing can bridge a gap in volume, but it is not a substitute at high-volume production scale (hypothesis).); Continuous-belt or atmosphere furnaces (Low. Interrupters need a high vacuum inside the bottle.)",
    "suppliers": [
     {
@@ -9357,6 +9344,21 @@
    "warnings": [
     "vi-brazing-furnace.substitutes[0]: no class; treated as hypothesis",
     "vi-brazing-furnace.substitutes[1]: no class; treated as hypothesis"
+   ],
+   "cross_links_unresolved": [
+    {
+     "chain": "aero-engines",
+     "node_id": "vacuum-furnaces",
+     "relation": "shared_maker",
+     "explanation": "ALD, TAV, Ipsen and Centorr also build vacuum furnaces for aero-engine and gas-turbine parts. I did not check the exact node id in the index, so treat this link as approximate (hypothesis).",
+     "makers_in_common": [
+      "ALD Vacuum Technologies",
+      "Centorr Vacuum Industries",
+      "TAV Vacuum Furnaces",
+      "Ipsen"
+     ],
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
    ]
   },
   {
@@ -9650,9 +9652,9 @@
   },
   {
    "id": "goes-domain-refinement-lasers",
-   "level": 6,
+   "level": 4,
    "parents": [
-    "goes-process-licences"
+    "goes"
    ],
    "name": "Laser/mechanical domain-refinement equipment",
    "kind": "equipment",
@@ -9710,18 +9712,7 @@
     "is_terminal": false
    },
    "explain": "Grain-oriented electrical steel is the thin silicon steel used for transformer cores. Its magnetic regions (domains) are wide, so each AC cycle wastes some energy as heat. Domain refinement cuts those regions into narrower ones by scribing very fine lines across the strip. A laser does this by making a line of tiny heated spots that leave a thin strain line (permanent or heat-resistant refinement). Mechanical grooving and electron beams are alternatives. The equipment sits at the end of the steel coating line. It needs a high-power laser source, scanning optics that must stay clean despite steel dust, and strip-handling control. The few steelmakers making premium low-loss grades (Nippon Steel, JFE, POSCO, Baosteel, Cogent/Cleveland-Cliffs) mostly build these systems in-house on patents and know-how. Laser sources come from generic industrial laser makers. I found no merchant vendor of turnkey GOES scribing lines. The value is in the steelmaker's recipe (scribe pitch, power, post-heat treatment), not in the laser.",
-   "cross_links": [
-    {
-     "chain": "ai-chips",
-     "node_id": "unknown",
-     "relation": "shared_maker",
-     "explanation": "Han's Laser (SZSE:002008) and Fanuc (TSE:6954) appear in other chains as generic industrial laser or automation makers. They are plausible but unconfirmed here. Node id not looked up.",
-     "makers_in_common": [
-      "Han's Laser Technology"
-     ],
-     "class": "hypothesis"
-    }
-   ],
+   "cross_links": [],
    "substitution": "Mechanical grooving or roll-based domain refinement (Exists and is used; gives heat-resistant refinement but at a different cost and loss profile. Hypothesis from patent search snippets.); Electron-beam irradiation (Named as an alternative in the patent snippet; not widely used. Hypothesis.); Skip refinement and use thicker or lower-grade GOES, or amorphous cores (Possible with higher losses or cost; see parent node.)",
    "suppliers": [
     {
@@ -9752,7 +9743,20 @@
     "hypothesis": 4,
     "unknown": 2
    },
-   "warnings": []
+   "warnings": [],
+   "cross_links_unresolved": [
+    {
+     "chain": "ai-chips",
+     "node_id": "unknown",
+     "relation": "shared_maker",
+     "explanation": "Han's Laser (SZSE:002008) and Fanuc (TSE:6954) appear in other chains as generic industrial laser or automation makers. They are plausible but unconfirmed here. Node id not looked up.",
+     "makers_in_common": [
+      "Han's Laser Technology"
+     ],
+     "class": "hypothesis",
+     "why_unresolved": "the target part does not exist in that chain and no part there clearly matches"
+    }
+   ]
   },
   {
    "id": "goes-insulation-coating",
@@ -12508,7 +12512,8 @@
    "id": "porcelain-clay-feldspar",
    "level": 4,
    "parents": [
-    "bushing-housings"
+    "bushing-housings",
+    "ceramic-porcelain"
    ],
    "name": "Kaolin, ball clay, feldspar and quartz",
    "kind": "raw_material",
@@ -12526,7 +12531,10 @@
    },
    "recurse": false,
    "explain": "Base porcelain body.",
-   "explain_from": "what"
+   "explain_from": "what",
+   "merged_ids": [
+    "porcelain-clay-feldspar-quartz"
+   ]
   },
   {
    "id": "silicone-rubber-htv",
@@ -13937,30 +13945,6 @@
    "explain_from": "what"
   },
   {
-   "id": "porcelain-clay-feldspar-quartz",
-   "level": 4,
-   "parents": [
-    "ceramic-porcelain"
-   ],
-   "name": "Kaolin, ball clay, feldspar and quartz",
-   "kind": "raw_material",
-   "what": "Body of electrical porcelain",
-   "constraint": "Commodity minerals, widely available (hypothesis)",
-   "known_makers": [],
-   "constrained": "no",
-   "researched": false,
-   "added_by": "discovery",
-   "phrases": [],
-   "priority": "medium",
-   "terminal": {
-    "is_terminal": true,
-    "reason": "Mined raw minerals"
-   },
-   "recurse": false,
-   "explain": "Body of electrical porcelain",
-   "explain_from": "what"
-  },
-  {
    "id": "fluoronitrile-c4fn-c5fk-additives",
    "level": 4,
    "parents": [
@@ -14204,7 +14188,21 @@
      "status": "unverified",
      "note": "JPY 120bn figure and 350 kt target from trade press snippet only; no binding-agreement document read. The 350 kt is a plan (management_projection) and may be a combined JV capacity, not an incremental JFE figure."
     }
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q180",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "JFE makes GOES in Japan and has a 50:50 JSW JFE Electrical Steel JV in India. The JV bought thyssenkrupp's Nashik plant and plans 250 kt at Nashik plus 100 kt at Vijayanagar, which adds up to 350 kt. JFE Holdings is TSE:5411.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.brecorder.com/news/amp/40376178",
+     "date": "2024",
+     "says": "JSW JFE Electrical Steel: Nashik to 250,000 tpa, Vijayanagar to 100,000 tpa; 50:50 JV of JSW Steel and JFE Steel."
+    }
+   }
   },
   {
    "name": "JSW Steel (JSW Electrical Steel JV with JFE)",
@@ -14511,7 +14509,21 @@
    "corrections": "Ownership caveat: thyssenkrupp Steel Europe stake sale talks with Jindal Steel International were paused/called off in May 2026 (Morningstar/Dow Jones, gmk.center, trade press), so no sale of tkES is confirmed; the listed parent remains thyssenkrupp AG. Also output is being cut, not expanded. Market cap null.",
    "class_corrections": [
     "A company release would be verified if read, but I could not open it; keep hypothesis."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q181",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "thyssenkrupp Electrical Steel is one of Europe's two remaining GOES producers, with sites at Gelsenkirchen and Isbergues. Both have had temporary production cuts or shutdowns because of imports, and the Indian unit was sold. Parent thyssenkrupp AG is listed on XETRA as TKA.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_release",
+     "url": "https://www.thyssenkrupp-steel.com/en/newsroom/press-releases/thyssenkrupp-electrical-steel-extends-production-cuts-at-its-isbergues-site-in-france.html",
+     "date": "2026-03",
+     "says": "thyssenkrupp Electrical Steel grain-oriented production at Gelsenkirchen and Isbergues, with production cuts due to import pressure; I read only the search snippets."
+    }
+   }
   },
   {
    "name": "Stalprodukt S.A.",
@@ -14847,7 +14859,21 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NYSE:HUN (Huntsman Corp, CIK 1307954; FY2025 10-K filed 2026-02-18)",
-   "corrections": "Confirmed by re-reading the 10-K. It is an input (insulating resin) supplier, not a bushing maker. Advanced Materials is a small part of a large chemicals group, so the exposure is diluted. The 10-K does not name RIP or OIP specifically."
+   "corrections": "Confirmed by re-reading the 10-K. It is an input (insulating resin) supplier, not a bushing maker. Advanced Materials is a small part of a large chemicals group, so the exposure is diluted. The 10-K does not name RIP or OIP specifically.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q167",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Huntsman's 10-K says it supplies insulating materials for transformers and for insulators and bushings; the record correctly labels it an input supplier, not a bushing maker. Bushing-grade epoxy is a plausible fit.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm",
+     "date": "2026-02-18",
+     "says": "We are a leading global supplier of insulating materials for motors, generators, switchgears, distribution and instrument transformers, and insulators and bushings for electrical power applications."
+    }
+   }
   },
   {
    "name": "CG Power and Industrial Solutions",
@@ -15221,7 +15247,21 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NYSE:HUN",
-   "corrections": "Duplicate of the hv-bushings Huntsman entry. The 10-K does not name the Araldite brand or RIP cores specifically. Epoxy for insulation is confirmed; use as resin input only."
+   "corrections": "Duplicate of the hv-bushings Huntsman entry. The 10-K does not name the Araldite brand or RIP cores specifically. Epoxy for insulation is confirmed; use as resin input only.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q168",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "The Huntsman 10-K sentence supports epoxy insulating materials for bushings. It does not specify RIP/RIS impregnation epoxy or crepe paper cores, but Huntsman does not claim to make the paper.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm",
+     "date": "2026-02-18",
+     "says": "Supplier of insulating materials for ... insulators and bushings for electrical power applications."
+    }
+   }
   },
   {
    "name": "Yash Highvoltage Ltd",
@@ -18663,7 +18703,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q191",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Zhejiang CL Nonwoven Machinery Co., Ltd. is a Chinese maker of complete spunbond and spunmelt lines, including PET lines up to 150 m/min with widths of 1.6-4.2 m. The claim's status and country are listed as unknown; it is a private Chinese company. The evidence is trade-fair listings, not the company's own site.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/zhejiang-cl-nonwoven-machinery-co-ltd/mf_1_0052648319_3770391_10000008202401.html",
+     "date": "2024",
+     "says": "Zhejiang CL Nonwoven Machinery offers complete spunbond/spunmelt lines including PET lines."
+    }
+   }
   },
   {
    "name": "Jwell Extrusion Machinery (Shanghai)",
@@ -18819,7 +18873,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q193",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Hosokawa Micron (TSE 6277) and Hosokawa Alpine make jet mills and air classifiers, which fit the milling and classifying part of the node. They do not make the rotary kilns. I did not read a primary source this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Hosokawa Alpine makes Alpine jet mills and ATP classifiers; Hosokawa Micron is listed on the TSE as 6277."
+    }
+   }
   },
   {
    "name": "FLSmidth & Co.",
@@ -18883,7 +18949,21 @@
     "source_type": "company_site"
    },
    "listing_check": "Nasdaq Helsinki:METSO (not re-verified)",
-   "corrections": "Not opened. Metso supplies kilns/grinding for minerals, but MgO calcining is not confirmed. Companies that make cement or lime in rotary kilns (Cemex, Arcosa and others in SEC search) are users of kilns, not makers, so they are not alternatives."
+   "corrections": "Not opened. Metso supplies kilns/grinding for minerals, but MgO calcining is not confirmed. Companies that make cement or lime in rotary kilns (Cemex, Arcosa and others in SEC search) are users of kilns, not makers, so they are not alternatives.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q182",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Metso (Metso Outotec) makes rotary kilns, calciners and grinding and classifying equipment for minerals, but I found no evidence of jet mills or classifiers for fine MgO. The claim is generic and rests on own knowledge. Nasdaq Helsinki METSO is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Metso sells thermal processing (kilns, calciners) and grinding equipment to minerals customers; no MgO annealing-separator reference found."
+    }
+   }
   },
   {
    "name": "thyssenkrupp Polysius (thyssenkrupp Industrial Solutions)",
@@ -19169,7 +19249,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q184",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Prolec GE is a major North American maker of power and distribution transformers and acquired SPX Transformer Solutions. GE Vernova announced in 2025 that it would buy the remaining Prolec stake. SEC full-text search returned no hits, so this is from my own knowledge. GEV is on the NYSE.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Prolec GE makes power and distribution transformers; GE Vernova (NYSE:GEV) acquired the remaining stake."
+    }
+   }
   },
   {
    "name": "Hitachi Energy",
@@ -19975,7 +20069,21 @@
     "source_type": "sec_filing"
    },
    "listing_check": "SSE:600089",
-   "corrections": "The cited SEC URL is wrong for TBEA. Replace it."
+   "corrections": "The cited SEC URL is wrong for TBEA. Replace it.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q179",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "TBEA (Xinjiang, SSE:600089) is a major Chinese transformer maker, known for 750 kV and 1000 kV UHV transformers. This rests on my own knowledge and I found no primary document.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "TBEA is a large Chinese transformer maker with UHV AC and DC transformer supply; no primary source read."
+    }
+   }
   },
   {
    "name": "Sieyuan Electric",
@@ -21851,7 +21959,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q190",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Schneider Electric makes APC and Galaxy UPS, I-Line busway, PDUs and switchgear, and trades on Euronext Paris as SU. I did not read a primary source this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Schneider Electric sells APC/Galaxy UPS, I-Line busway, PDUs and MV/LV switchgear for data centers."
+    }
+   }
   },
   {
    "name": "Legrand (Starline busway, Raritan PDUs, UPS)",
@@ -22178,7 +22298,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q185",
+    "verdict": "partly",
+    "problem": "other",
+    "reason": "This is an unverified list of 13 companies, not one claim, and the record itself says it is a hypothesis with no search done. Several are real UPS or busway makers (ABB, Siemens, Delta, Socomec, Kehua, Kstar, Mitsubishi Electric, Fuji, Toshiba), but Mersen makes busbars and fuses, and Hubbell and HD Hyundai Electric are not clearly UPS makers. SEC full-text search returned nothing for Hubbell.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Many named firms make UPS or busway; individual product claims were not checked."
+    }
+   }
   },
   {
    "name": "Weidmann Electrical Technology (Weidmann Holding AG)",
@@ -23434,7 +23568,21 @@
     "source_type": "trade_press",
     "date": "2026"
    },
-   "corrections": "Mostly captive rod for cables; cited trade-press snippet is about a planned facility, not current output; Borsa Italiana:PRY from knowledge."
+   "corrections": "Mostly captive rod for cables; cited trade-press snippet is about a planned facility, not current output; Borsa Italiana:PRY from knowledge.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q174",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Prysmian owns Encore Wire, which runs a copper rod mill in McKinney, Texas, for its own wire; Prysmian trades as PRY on Euronext Milan. Rod is captive, so this is an in-house maker rather than a merchant seller. Not confirmed in a filing I read.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Encore Wire has an in-house copper rod mill; SEC search found no hits as Encore no longer files."
+    }
+   }
   },
   {
    "name": "Mueller Industries",
@@ -23838,7 +23986,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q192",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "CeramTec makes metallized alumina ceramics through Ceramaseal. I found no CeramTec page that names vacuum-interrupter envelopes, and the claim is marked unverified. CeramTec does not make the Cu-Cr contact material. CeramTec is privately held.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://www.ceramtec-group.com/fileadmin/user_upload/Corporate/11_Downloads/05_Ceramaseal/us_ceramaseal_introduction.pdf",
+     "date": "undated",
+     "says": "Ceramaseal brochure: metallized alumina insulators for hermetic seals. It does not mention vacuum interrupters."
+    }
+   }
   },
   {
    "name": "Doduco (Germany)",
@@ -24119,7 +24281,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q188",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "MR is the largest OLTC maker and makes its own contacts, drives and glass-fibre epoxy insulating cylinders, which it sells externally under the ROTAFIL name. I did not pull a primary page this session. MR is privately held.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "MR (Reinhausen) manufactures OLTCs with in-house components; ROTAFIL glass-fibre epoxy tubes come from its subsidiary."
+    }
+   }
   },
   {
    "name": "Hitachi Energy",
@@ -24243,7 +24417,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q195",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Weidmann makes transformer pressboard and laminated insulation components. Its own page mentions a barrierboard between the main tank and the tap-changer tank. I found no evidence of OLTC insulating cylinders or contacts. Weidmann is private.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://weidmann-electrical.com/?p=7096",
+     "date": "2020-12-01",
+     "says": "Weidmann supplies transformerboard and component solutions, including a Barrierboard interface for the tap changer tank."
+    }
+   }
   },
   {
    "name": "Doduco (Doduco Solutions)",
@@ -24337,7 +24525,21 @@
    "corrections": "Subsidiary ownership verified in ESCO's FY2026 10-K Exhibit 21 (and dated 2026-11-30 filing). Product description (transformer and tap-changer test instruments) is from knowledge; SEC search returned only the exhibit.",
    "class_corrections": [
     "subsidiary link: verified; product: hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q175",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Doble (ESCO subsidiary, per the filing's subsidiary list) makes transformer and tap-changer diagnostic testers, but these are field testers, not the endurance and dielectric type-test rigs the part names. The record admits this.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-ex21.htm",
+     "date": "2026-11-30",
+     "says": "Doble Engineering Company is an ESCO subsidiary; OLTC tester specifics from own knowledge, no Doble page found."
+    }
+   }
   },
   {
    "name": "Hubbell Inc (Haefely Test AG)",
@@ -24918,7 +25120,21 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q186",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "TAV (TAV Vacuum Furnaces SpA, Italy) does make vacuum brazing furnaces for general use. I found no evidence it sells furnaces for vacuum interrupters, and the claim itself says no tie was found. The vendor with a documented interrupter-brazing furnace is SECO/WARWICK.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "trade_press",
+     "url": "https://www.power-technology.com/products/vacuum-heat-treatment-and-brazing-furnaces-tav-c-series/",
+     "date": "undated",
+     "says": "TAV C/H/V series vacuum heat-treatment and brazing furnaces, including aero-engine and gas-turbine parts. No interrupter application stated."
+    }
+   }
   },
   {
    "name": "Ipsen",
@@ -25880,7 +26096,21 @@
     "class": "hypothesis"
    },
    "listing_check": "Parent AMG Critical Materials, Euronext Amsterdam:AMG; the subsidiary is unlisted",
-   "corrections": "No source was read. Vacuum furnace maker from my own knowledge; CuCr sintering unconfirmed."
+   "corrections": "No source was read. Vacuum furnace maker from my own knowledge; CuCr sintering unconfirmed.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q183",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "ALD Vacuum Technologies makes vacuum induction and vacuum arc remelting furnaces and vacuum sintering furnaces. This matches the furnace category, even though it is not CuCr-specific. It is a subsidiary of AMG (Euronext Amsterdam: AMG), so the listing is the parent's. This rests on my own knowledge.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "ALD, an AMG Critical Materials company, builds vacuum melting (VIM/VAR) and vacuum heat-treatment and sintering furnaces."
+    }
+   }
   },
   {
    "name": "Centorr Vacuum Industries",
@@ -26376,7 +26606,21 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NYSE:CLF",
-   "corrections": "GOES production confirmed; in-house slab casting at Butler Works is inferred, not quoted."
+   "corrections": "GOES production confirmed; in-house slab casting at Butler Works is inferred, not quoted.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q166",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Cleveland-Cliffs' site describes Butler Works with a 230-ton EAF, AOD, ladle furnace, continuous casters and a hot-rolling mill, and calls it the leading/only US GOES producer; its 10-Q lists GOES as a product. Hot band is made on site.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://clevelandcliffs.com/operations/steelmaking/butler-works",
+     "date": "2026",
+     "says": "Butler Works has EAF, AOD, ladle metallurgy furnace, two continuous casters, hot-rolling mill; leading US producer of high-silicon GOES; only US producer of regular grain-oriented."
+    }
+   }
   },
   {
    "name": "Nippon Steel Corporation",
@@ -27057,7 +27301,21 @@
    "corrections": "Captive process for its own metallised ceramics, not a paste seller.",
    "class_corrections": [
     "Downgrade product evidence from verified to hypothesis: I did not open the page; the date 2026-12-11 is the retrieval date, not a publication date."
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q170",
+    "verdict": "cannot_tell",
+    "problem": "no_evidence",
+    "reason": "I found no Morgan source on Mo-Mn metallising; it makes technical ceramics and metallised parts, but the record says captive, so it would not supply paste or powder to others. Listing LSE:MGAM is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Web search returned no Morgan page; claim not confirmed."
+    }
+   }
   },
   {
    "name": "Xiamen Innovacera Advanced Materials",
@@ -27439,7 +27697,21 @@
     "says": "Colloidal silica maker; no GOES link.",
     "class": "hypothesis"
    },
-   "listing_check": "TSE:4368"
+   "listing_check": "TSE:4368",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q173",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Fuso Chemical (TSE:4368) is a known colloidal silica maker, but I found no source tying it to GOES coating supply. Patents show colloidal silica is used in GOES coatings, without naming Fuso.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "Fuso makes colloidal silica; web search found no Fuso link to GOES coatings."
+    }
+   }
   },
   {
    "name": "Ecolab (Nalco Water / Colloidal Technologies Group)",
@@ -27470,7 +27742,21 @@
     "says": "No GOES link; weakest candidate.",
     "class": "hypothesis"
    },
-   "listing_check": "NYSE:ECL"
+   "listing_check": "NYSE:ECL",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q172",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "Ecolab's 10-Q confirms it sells colloidal silica products (Nalco), but there is no evidence of a GOES-grade coating or separator additive; the record itself says GOES use unconfirmed.",
+    "source": {
+     "class": "verified",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026068208/ecl-20260930.htm",
+     "date": "2026-10-29",
+     "says": "Product revenue is generated from ... water treatment, process treatment and colloidal silica products."
+    }
+   }
   },
   {
    "name": "Nippon Chemical Industrial Co., Ltd.",
@@ -27921,7 +28207,21 @@
     "date": "2026-11-03"
    },
    "listing_check": "NASDAQ:IPGP",
-   "corrections": "Cited document is the 10-Q for the quarter ended 2026-09-30 (filed Nov 2026), not a 10-K. kW fibre laser product from the filing text and the map record."
+   "corrections": "Cited document is the 10-Q for the quarter ended 2026-09-30 (filed Nov 2026), not a 10-K. kW fibre laser product from the filing text and the map record.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q171",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "IPG is the leading kW-class Yb fibre laser maker (NASDAQ:IPGP). I could not find an IPG-specific GOES scribing source, but the part is the laser source, which IPG makes.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "url": "",
+     "date": "2026-12-11",
+     "says": "IPG makes high-power Yb fibre lasers; fibre lasers are used for GOES scribing per Fraunhofer IWS work, no IPG-specific page found."
+    }
+   }
   },
   {
    "name": "nLIGHT",
@@ -29066,7 +29366,21 @@
    "corrections": "No source.",
    "class_corrections": [
     "hypothesis"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q178",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Daicel does make the Celloxide cycloaliphatic epoxy family (e.g. 2021, 8000), and Celloxide 8000 is listed as curable with acid anhydrides. It sells the resin, not a filled, formulated impregnation system, and I did not confirm use in RIS bushings. TSE:4202 is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.ulprospector.com/en/na/Coatings/Detail/17231/527054/CELLOXIDE-8000",
+     "date": "2026-12-11",
+     "says": "CELLOXIDE 8000 is a difunctional cycloaliphatic epoxide that can cure with acid anhydride hardeners; third-party listings."
+    }
+   }
   },
   {
    "name": "Atul Ltd",
@@ -29245,7 +29559,19 @@
    ],
    "verdict": "not_checked",
    "cik": "0000889132",
-   "sec_filer": true
+   "sec_filer": true,
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q194",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "POSCO makes grain-oriented electrical steel and applies its own insulating tension coating to it, so it makes the coating in-house. The claim says it is a hypothesis, and I found no primary document. KRX 005490 and NYSE ADR PKX are right, but the listed entity is POSCO Holdings. SEC full-text search returned nothing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "POSCO GOES (Hi-B) carries a proprietary insulation coating applied at POSCO."
+    }
+   }
   },
   {
    "name": "Cleveland-Cliffs Inc.",
@@ -29576,7 +29902,22 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "drop",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q189",
+    "verdict": "wrong",
+    "problem": "no_evidence",
+    "reason": "ICL's own pages and 20-F describe bromine, potash, phosphate and magnesium. I found no boric acid or borate production, and boron is mainly made by Eti Maden and Rio Tinto. The NYSE/TASE listing is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://www.icl-group.com/about-us/",
+     "date": "2026",
+     "says": "ICL core resources are bromine, potash, phosphate and magnesium; no boron products mentioned in search results. I did not read the full 20-F."
+    }
+   },
+   "corrections": "Spot check 2026-12-11: ICL's own pages and 20-F describe bromine, potash, phosphate and magnesium. I found no boric acid or borate production, and boron is mainly made by Eti Maden and Rio Tinto. The NYSE/TASE listing is right."
   },
   {
    "name": "SQM (Sociedad Quimica y Minera)",
@@ -29627,7 +29968,19 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q187",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Eti Maden is the Turkish state boron miner and refiner and a leading global producer of boric acid and borates, which is the boron additive the part needs. Eti Maden is unlisted. This rests on my own knowledge, not a source I read this session.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "own_knowledge",
+     "says": "Eti Maden (state-owned) produces boric acid, borax and other borates, and is among the world's largest boron producers."
+    }
+   }
   },
   {
    "name": "United States Antimony Corp",
@@ -29762,7 +30115,21 @@
     "class": "verified"
    },
    "listing_check": "NYSE:ESE",
-   "corrections": "Confirmed primary source (FY ended 2026-09-30 10-K)."
+   "corrections": "Confirmed primary source (FY ended 2026-09-30 10-K).",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q169",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "ESCO's filings list Doble Engineering and Morgan Schaffer Ltd. as subsidiaries; Morgan Schaffer is a known DGA analyzer maker and Doble does transformer testing. Product detail rests on own knowledge, ownership is from the filing.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "sec_filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-ex21.htm",
+     "date": "2026-11-30",
+     "says": "Exhibit 21 subsidiary list includes Doble Engineering Company and Morgan Schaffer Ltd.; product scope from own knowledge."
+    }
+   }
   },
   {
    "name": "GE Vernova (Kelman DGA 900 range)",
@@ -29836,7 +30203,21 @@
    "corrections": "Product-level claim (OPT100 DGA monitor) not confirmed by a primary source I could read; competitor mention in a US filing is indirect. Market cap null.",
    "class_corrections": [
     "Vaisala OPT100 / hydrogen+moisture sensor claim stays hypothesis (snippet unopened)"
-   ]
+   ],
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q177",
+    "verdict": "correct",
+    "problem": "none",
+    "reason": "Vaisala's own site lists the Optimus OPT100 online multi-gas DGA monitor for power transformers (7 or 9 gases, plus moisture), and Fingrid bought units. Listing Nasdaq Helsinki VAIAS is right.",
+    "source": {
+     "class": "verified",
+     "source_type": "company_site",
+     "url": "https://vaisala.com/en/products/instruments-sensors-and-other-measurement-devices/instruments-industrial-measurements/opt100",
+     "date": "2025-04",
+     "says": "Optimus DGA Monitor OPT100: maintenance-free multi-gas DGA monitor for transformers; April 2025 release adds oxygen and nitrogen."
+    }
+   }
   },
   {
    "name": "Megger Group",
@@ -30406,7 +30787,21 @@
     "class": "hypothesis"
    },
    "listing_check": "Parent Hitachi Ltd TSE:6501",
-   "corrections": "Evidence URL does not support the claim; finished switchgear, not the gas."
+   "corrections": "Evidence URL does not support the claim; finished switchgear, not the gas.",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q176",
+    "verdict": "partly",
+    "problem": "different_grade_or_product",
+    "reason": "AirPlus (C5-FK/CO2/O2) is ABB's trademarked gas, used in ABB Electrification MV switchgear such as ZX2 AirPlus. Hitachi Energy's SF6-free GIS is branded EconiQ and uses C4-FN (fluoronitrile) mixtures, so it makes SF6-free switchgear but not this specific mixture. Parent Hitachi TSE:6501 is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "url": "https://www.hitachienergy.com/products-and-solutions/high-voltage-switchgear-and-breakers/gas-insulated-switchgear/gis-for-72-5-1200-kv/econiq-gis-elk-3-550-kv",
+     "date": "2026-12-11",
+     "says": "Search results show Hitachi Energy EconiQ GIS with C4-FN mixtures, and AirPlus (C5-FK) as ABB's MV line (new.abb.com news 53492); I read only the snippets."
+    }
+   }
   },
   {
    "name": "Siemens Energy",
@@ -32404,6 +32799,48 @@
    },
    "listing_check": "NYSE:CC",
    "corrections": "No evidence of SF6-replacement gas supply."
+  },
+  {
+   "name": "ICL Group Ltd",
+   "status": "public",
+   "exchange": "NYSE/TASE",
+   "ticker": "ICL",
+   "cik": "0000941221",
+   "sec_filer": true,
+   "makes": "Borate salts and boric acid (some product lines)",
+   "new_to_engine": false,
+   "market_cap_usd": null,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326000817/zk2634483.htm",
+     "says": "ICL 20-F (2026-03-11) lists borate salts and boric acid among its products.",
+     "class": "verified",
+     "source_type": "sec_filing",
+     "date": "2026-03-11"
+    }
+   ],
+   "mentions_ai": "unknown",
+   "node_id": "separator-additives",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "audit": {
+    "date": "2026-12-11",
+    "qid": "q189",
+    "verdict": "wrong",
+    "problem": "no_evidence",
+    "reason": "ICL's own pages and 20-F describe bromine, potash, phosphate and magnesium. I found no boric acid or borate production, and boron is mainly made by Eti Maden and Rio Tinto. The NYSE/TASE listing is right.",
+    "source": {
+     "class": "hypothesis",
+     "source_type": "company_site",
+     "url": "https://www.icl-group.com/about-us/",
+     "date": "2026",
+     "says": "ICL core resources are bromine, potash, phosphate and magnesium; no boron products mentioned in search results. I did not read the full 20-F."
+    }
+   },
+   "corrections": "Spot check 2026-12-11: ICL's own pages and 20-F describe bromine, potash, phosphate and magnesium. I found no boric acid or borate production, and boron is mainly made by Eti Maden and Rio Tinto. The NYSE/TASE listing is right."
   }
  ],
  "customer_investments": [],

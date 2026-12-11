@@ -165,5 +165,25 @@ class AuditRowsTest(unittest.TestCase):
         self.assertIn("8 were right", t); self.assertIn("closely related product", t); self.assertNotIn("wrong", t)
 
 
+class SpotCheckTest(unittest.TestCase):
+    SRC = dict(url="https://www.example-maker.com/products/x", says="We make x.", source_type="company_site", **{"class": "verified"})
+
+    def test_correct_from_primary_source_is_company(self):
+        r = Q.confidence(mk(audit=dict(verdict="correct", date="2026-12-11", source=self.SRC)), {})
+        self.assertEqual(r["level"], "company"); self.assertIn("spot check", r["basis"]); self.assertIsNone(r["spot_check"])
+
+    def test_correct_from_own_knowledge_does_not_upgrade(self):
+        r = Q.confidence(mk(audit=dict(verdict="correct", source=dict(self.SRC, **{"class": "hypothesis"}))), {})
+        self.assertEqual(r["level"], "unconfirmed")
+
+    def test_partly_adds_note_only(self):
+        r = Q.confidence(mk(verdict="keep_flagged", audit=dict(verdict="partly", reason="Makes the powder, not the coating.")), {})
+        self.assertEqual(r["level"], "unconfirmed"); self.assertIn("closely related product", r["spot_check"]); self.assertIsNone(r["conflict"])
+
+    def test_wrong_is_a_conflict(self):
+        r = Q.confidence(mk(audit=dict(verdict="wrong", reason="Buys it.")), {})
+        self.assertEqual(r["level"], "unconfirmed"); self.assertTrue(r["conflict"]); self.assertIn("does not appear", r["spot_check"])
+
+
 if __name__ == "__main__":
     unittest.main()

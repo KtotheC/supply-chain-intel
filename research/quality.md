@@ -14,14 +14,14 @@ How well is each claim backed? Every "company X makes part Y" entry is scored by
 
 | Chain | Makers | filing | company | unconfirmed | Public: filing | company | unconfirmed | Conflicts |
 |---|---|---|---|---|---|---|---|---|
-| aero-engines | 653 | 66 | 8 | 579 | 66 | 8 | 372 | 5 |
-| ai-chips | 943 | 133 | 20 | 790 | 133 | 20 | 598 | 8 |
-| cooling | 454 | 60 | 4 | 390 | 60 | 4 | 263 | 10 |
-| electrical-distribution | 506 | 43 | 6 | 457 | 43 | 6 | 297 | 1 |
-| gas-turbines | 819 | 70 | 17 | 732 | 70 | 14 | 482 | 5 |
-| optical | 677 | 76 | 12 | 589 | 76 | 12 | 420 | 4 |
+| aero-engines | 652 | 66 | 10 | 576 | 66 | 9 | 370 | 5 |
+| ai-chips | 943 | 133 | 25 | 785 | 133 | 24 | 594 | 8 |
+| cooling | 454 | 60 | 7 | 387 | 60 | 6 | 261 | 10 |
+| electrical-distribution | 505 | 43 | 8 | 454 | 43 | 8 | 294 | 1 |
+| gas-turbines | 819 | 70 | 18 | 731 | 70 | 15 | 481 | 5 |
+| optical | 675 | 76 | 14 | 585 | 76 | 12 | 419 | 4 |
 | rare-earth-magnets | 242 | 25 | 15 | 202 | 25 | 15 | 128 | 4 |
-| **All** | 4294 | 473 | 82 | 3739 | 473 | 79 | 2560 | 37 |
+| **All** | 4290 | 473 | 97 | 3720 | 473 | 89 | 2547 | 37 |
 
 Public means a listed company or a subsidiary of one. A conflict means the SEC filing suggests the company buys the part rather than making it, or the verifier found the product claim false. Companies listed in the parts dataset only as buyers (no triage) count as buyers.
 
@@ -29,19 +29,17 @@ Public means a listed company or a subsidiary of one. A conflict means the SEC f
 
 | Chain | Parts | Researched | Missing parents | Unreachable | Level-1 without parents | Duplicate names | Dangling cross-links | Links to unloaded chains |
 |---|---|---|---|---|---|---|---|---|
-| aero-engines | 247 | 82 | 0 | 0 | 0 | 3 | 31 | 1 |
-| ai-chips | 292 | 94 | 0 | 0 | 0 | 0 | 13 | 14 |
-| cooling | 142 | 51 | 0 | 0 | 0 | 0 | 2 | 0 |
-| electrical-distribution | 173 | 59 | 3 | 0 | 0 | 1 | 3 | 0 |
-| gas-turbines | 257 | 77 | 0 | 0 | 0 | 0 | 3 | 2 |
-| optical | 227 | 78 | 0 | 0 | 0 | 0 | 6 | 0 |
-| rare-earth-magnets | 113 | 28 | 0 | 0 | 0 | 0 | 12 | 3 |
+| aero-engines | 244 | 82 | 0 | 0 | 0 | 0 | 0 | 1 |
+| ai-chips | 292 | 94 | 0 | 0 | 0 | 0 | 0 | 14 |
+| cooling | 142 | 51 | 0 | 0 | 0 | 0 | 0 | 0 |
+| electrical-distribution | 172 | 59 | 0 | 0 | 0 | 0 | 0 | 0 |
+| gas-turbines | 257 | 77 | 0 | 0 | 0 | 0 | 0 | 2 |
+| optical | 227 | 78 | 0 | 0 | 0 | 0 | 0 | 0 |
+| rare-earth-magnets | 113 | 28 | 0 | 0 | 0 | 0 | 0 | 3 |
 
 ### Parts that point to a parent that does not exist
 
-(part -> missing parent)
-
-- **electrical-distribution**: goes -> transformer-cores; hv-bushings -> power-transformers; oltc -> power-transformers
+None.
 
 ### Parts that cannot be reached from the top of the chain
 
@@ -53,22 +51,11 @@ None.
 
 ### Parts with the same name
 
-(ids sharing a name)
-
-- **aero-engines**: high-current-dc-power-supplies, high-current-dc-power-supplies-var-esr; isothermal-dies-tzm, isothermal-forging-dies; zircon-flour-aero, calcined-zircon-flour
-- **electrical-distribution**: porcelain-clay-feldspar, porcelain-clay-feldspar-quartz
+None.
 
 ### Cross-links to a part that does not exist in a loaded chain
 
-(part -> chain/part)
-
-- **aero-engines**: bearing-steels-si3n4 -> cooling/bearings-seals; bearing-steels-si3n4 -> electrical-distribution/bearing-steels-si3n4; colloidal-silica-binders -> gas-turbines/ceramic-cores-gt; compressor-airfoils-cases -> aero-engines/hot-section-airfoils; copper-crucibles-electrodes -> gas-turbines/vim-var-furnaces-bearing; core-am-printers -> gas-turbines/core-additive-ceramic-printers; ct-inspection-cores -> ai-chips/unknown; custom-furnace-builders-cvi -> gas-turbines/ald-vacuum-technologies; custom-furnace-builders-cvi -> optical/cvd-equipment; cvi-furnaces-cmc -> ai-chips/unknown; forging-presses -> gas-turbines/rolled-rings; furnace-controls-software-var -> gas-turbines/vim-var-esr-furnaces; high-purity-graphite-hot-zones -> gas-turbines/graphite-hot-zones-cvi; induction-heating-furnaces-forging -> gas-turbines/induction-heating-furnaces-forging; investment-wax-binders -> gas-turbines/investment-wax-binders; large-fabricated-vessels-melt -> gas-turbines/vim-var-esr-furnaces; main-shaft-bearings -> cooling/bearings-seals; main-shaft-bearings -> electrical-distribution/silicon-nitride-substrates; main-shaft-bearings -> gas-turbines/ati-forgings-or-superalloy; mod-hpt -> gas-turbines/aeroderivative-gas-turbines; plasma-spray-powder-agglomeration -> gas-turbines/zinc-arc-spray; polycarbosilane-precursor -> gas-turbines/sic-fibre-precursor-polycarbosilane; powder-screening-inspection -> gas-turbines/hoganas; superalloy-master-alloy -> gas-turbines/vim-var-esr-furnaces; superalloy-melt-stock -> gas-turbines/cobalt-superalloy; superalloy-melt-stock -> gas-turbines/sx-castings; superalloy-melt-stock -> gas-turbines/vim-var-esr-furnaces; sx-turbine-blades-aero -> ai-chips/unknown; sx-turbine-blades-aero -> gas-turbines/competing_use; ticl4-chlorination-feedstock -> gas-turbines/rutile-titanium-slag; titanium-mill-products -> gas-turbines/vim-var-esr-furnaces
-- **ai-chips**: abf-spherical-silica-filler -> ai-chips/fused-silica-alumina-flours; bonder-precision-motion-stages -> optical/hiwin-and-aerotech-motion; crystal-growth-wafering-equipment -> optical/pva-tepla-crystal-growth; electronic-specialty-gases -> gas-turbines/high-purity-argon-helium-atomizing-gas; euv-lithography -> optical/cvd-sic-coating-and-purification; euv-lithography -> optical/high-power-fiber-laser; euv-optics-zeiss -> optical/fused-silica-flour-feed; japanese-servo-motors-controllers -> optical/Hiwin Mikrosystem (maker overlap); polysilicon-feedstock -> ai-chips/graphite-hot-zones-cvi; precision-ceramics-esc-quartz-parts -> aero-engines/ceramic-sintering; rf-power-gas-delivery -> ai-chips/process-control-mfc-cvi; semi-grade-acids-solvents-wet-chem -> ai-chips/potassium-hydroxide-fluoride; uv-nonlinear-crystals -> optical/faraday-rotator-crystals
-- **cooling**: cold-plates -> cooling/cdu-coolant-distribution; leak-test-skiving -> aero-engines/vacuum-furnaces
-- **electrical-distribution**: busway-ups-pdu -> electrical-distribution/hubbell-note; goes-domain-refinement-lasers -> ai-chips/unknown; vi-brazing-furnace -> aero-engines/vacuum-furnaces
-- **gas-turbines**: compressor-airfoils -> aero-engines/airfoil-machining; generator-retaining-rings -> aero-engines/large-forgings; high-temp-thermocouples-pyrometers -> aero-engines/ametek-engine-sensors
-- **optical**: fiber-arrays-fau -> ai-chips/fabrinet; ito-target-makers-scrap-supply -> ai-chips/sputtering-targets; laser-submounts-ceramic-packages -> ai-chips/unknown; mo-synthesis-alkyl-feedstock -> ai-chips/mocvd-precursors; mocvd-quartzware-showerheads -> ai-chips/high-purity-quartz-sand-feed; optical-module-contract-manufacturing -> ai-chips/fabrinet
-- **rare-earth-magnets**: cobalt-for-smco -> cooling/smco; magnet-field-presses-strip-casters -> electrical-distribution/vacuum-furnaces-heat-treat; ndfeb-ex-china-equipment-builders -> ai-chips/vacuum-pumps-and-exhaust-scrubbers; ndfeb-ex-china-equipment-builders -> electrical-distribution/debinding-sintering-furnaces; ndfeb-ex-china-equipment-builders -> gas-turbines/vacuum-hydrogen-furnaces; rare-earth-mining-concentrate -> aero-engines/zircon-mineral-sands; rare-earth-mining-concentrate -> cooling/datacenter-cooling-motors-fans; rare-earth-mining-concentrate -> cooling/rare-earth-magnets; samarium-oxide-metal -> aero-engines/smco-torque-motors; samarium-oxide-metal -> cooling/rare-earth-magnets; samarium-oxide-metal -> optical/isolator-magnets; vacuum-pumping-chambers-strip-caster -> aero-engines/vacuum-pumps-and-exhaust-scrubbers-cvi
+None.
 
 ### Cross-links to chains that are not loaded (not necessarily errors)
 
@@ -95,9 +82,9 @@ None.
 
 These parts were researched and have listed makers, but no maker reaches the filing or company level.
 
-- **aero-engines** (39): bearing-steels-si3n4, carbon-fibre-furnaces-oxidation-ovens, coating-equipment-aero, colloidal-silica-binders, composite-autoclaves, composite-tooling-looms, copper-crucibles-electrodes, core-am-printers, core-injection-tooling, ct-inspection-cores, engine-test-cells, furnace-controls-software-var, fused-silica-alumina-flours, graphite-hot-zones-cvi, heavy-rare-earth-separation-yttrium, high-current-dc-power-supplies, high-purity-graphite-hot-zones, hip-and-extrusion-equipment, hip-gps-ceramic-sintering, investment-wax-binders, jacquard-loom-builders, kroll-reactors-distillation, large-fabricated-vessels-melt, mod-compressor, plasma-spray-powder-agglomeration, polycarbosilane-precursor, powder-screening-inspection, press-fabrication-heavy-castings, repair-equipment, rhenium-moly-roaster-recovery, rtm-presses-moulds, si3n4-powder, sic-fibre, sic-fibre-precursor-polycarbosilane, vacuum-pumping-systems-melt, vim-crucibles-refractories, vim-var-esr-furnaces, vim-var-furnaces-bearing, ytterbium-oxide
-- **ai-chips** (34): abf-coating-lamination-equipment, abf-epoxy-resin-hardener, abf-spherical-silica-filler, arc-fusion-crucible-furnaces, bonder-heater-head-ceramics, cleanroom-test-wafers-reference-standards, cnt-pellicle-membranes, crystal-growth-wafering-equipment, ebeam-electron-detectors-scintillators, ebeam-electron-emitters, ebeam-multibeam-aperture-micro-optics, euv-co2-drive-laser, euv-collector-mirror, euv-mirror-metrology-interferometry, euv-tin-droplet-generator, film-coating-lamination-equipment, glass-yarn-furnace-bushings, high-precision-looms, hpq-quartz-crucibles, low-cte-glass-cloth, mature-node-litho-steppers, polysilicon-feedstock, rdl-dielectrics-polyimide, resist-clean-synthesis-plant, resist-photoacid-generators-monomers, semi-grade-acids-solvents-wet-chem, silane-sizing-chemicals, spherical-silica-filler, spruce-pine-hpq-ore, synthetic-fused-silica-feed, tsv-plating-chemistry, underfill-mold-compounds, uv-nonlinear-crystals, vacuum-pumps-abatement
-- **cooling** (24): brazing-sheet-fin, cab-brazing-furnaces, cab-furnace-components, cladding-rolling-mills, cold-rolling-mills-thin-strip, fluoride-reactors-dryers, heavy-rare-earths-dy-tb, leak-test-skiving, mag-bearing-motors, microchannel-coils, mpe-extrusion-presses, mpe-extrusion-presses-dies, mpe-precision-dies, multiport-tube, nocolok-flux-fluoroaluminate, precision-machining-balancing, pumps, rapid-solidification-ribbon-casting, rotor-balancing-winding-equipment, rotor-sleeve, rotor-sleeve-sensors, thin-gauge-electrical-steel, wire-edm-machines, zinc-arc-spray
+- **aero-engines** (38): bearing-steels-si3n4, carbon-fibre-furnaces-oxidation-ovens, coating-equipment-aero, colloidal-silica-binders, composite-autoclaves, composite-tooling-looms, copper-crucibles-electrodes, core-injection-tooling, ct-inspection-cores, engine-test-cells, furnace-controls-software-var, fused-silica-alumina-flours, graphite-hot-zones-cvi, heavy-rare-earth-separation-yttrium, high-current-dc-power-supplies, high-purity-graphite-hot-zones, hip-and-extrusion-equipment, hip-gps-ceramic-sintering, investment-wax-binders, jacquard-loom-builders, kroll-reactors-distillation, large-fabricated-vessels-melt, mod-compressor, plasma-spray-powder-agglomeration, polycarbosilane-precursor, powder-screening-inspection, press-fabrication-heavy-castings, repair-equipment, rhenium-moly-roaster-recovery, rtm-presses-moulds, si3n4-powder, sic-fibre, sic-fibre-precursor-polycarbosilane, vacuum-pumping-systems-melt, vim-crucibles-refractories, vim-var-esr-furnaces, vim-var-furnaces-bearing, ytterbium-oxide
+- **ai-chips** (29): abf-coating-lamination-equipment, abf-epoxy-resin-hardener, abf-spherical-silica-filler, arc-fusion-crucible-furnaces, bonder-heater-head-ceramics, cleanroom-test-wafers-reference-standards, cnt-pellicle-membranes, crystal-growth-wafering-equipment, ebeam-electron-detectors-scintillators, ebeam-electron-emitters, ebeam-multibeam-aperture-micro-optics, euv-co2-drive-laser, euv-collector-mirror, euv-mirror-metrology-interferometry, euv-tin-droplet-generator, film-coating-lamination-equipment, high-precision-looms, hpq-quartz-crucibles, low-cte-glass-cloth, mature-node-litho-steppers, polysilicon-feedstock, resist-clean-synthesis-plant, resist-photoacid-generators-monomers, silane-sizing-chemicals, spruce-pine-hpq-ore, synthetic-fused-silica-feed, tsv-plating-chemistry, underfill-mold-compounds, vacuum-pumps-abatement
+- **cooling** (23): brazing-sheet-fin, cab-brazing-furnaces, cab-furnace-components, cladding-rolling-mills, cold-rolling-mills-thin-strip, fluoride-reactors-dryers, heavy-rare-earths-dy-tb, leak-test-skiving, mag-bearing-motors, microchannel-coils, mpe-extrusion-presses, mpe-extrusion-presses-dies, mpe-precision-dies, multiport-tube, nocolok-flux-fluoroaluminate, precision-machining-balancing, pumps, rapid-solidification-ribbon-casting, rotor-balancing-winding-equipment, rotor-sleeve, rotor-sleeve-sensors, thin-gauge-electrical-steel, zinc-arc-spray
 - **electrical-distribution** (38): amorphous, bushing-housings, ceramic-forming-sintering-equipment, coil-winding-vpd, core-lines, cr-powder, cu-cr-contact, cucr-contact, cucr-sintering-furnaces, goes-annealing-furnaces, goes-cold-rolling-mills, goes-domain-refinement-lasers, goes-insulation-coating, goes-laser-scribing, goes-mgo-coating, goes-mgo-kilns, high-purity-alumina-powder, hydrogen-atmosphere-and-refractories, insulation-board, metallized-alumina-envelope, mgo-annealing-separator, mgo-calcining-kilns, oltc, oltc-precision-machining, oltc-test-equipment, pet-spunbond-lines, rip-core-paper-foil, rip-synthetic-nonwoven-web, separator-additives, sf6-free, tank-cooling, turnkey-line-vendors, vac-interrupter, vacuum-brazing-furnaces, vacuum-impregnation-curing-equipment, vi-bellows, vi-brazing-furnace, winding-wire
 - **gas-turbines** (32): casings-frames, ceramic-crucibles-and-liquid-metal-bath, chromium-metal-vacuum-grade, cip-graphitization-furnaces, compressor-airfoils, core-3d-printers, core-injection-tooling, cvd-sic-coating-and-purification, delayed-coker-calciner-equipment, eb-pvd-coaters, forging-presses-ring-mills, furnace-control-software-weighing, furnace-hot-zone-graphite-heaters, fused-silica-flour-feed, generator-retaining-rings, graphite-felt-cc-composites, graphite-graphitisation-furnaces-cip-presses, graphite-heaters-insulation, high-purity-graphite-hot-zones, hip-services, hrsg, isostatic-graphite-blocks-purification, large-pressure-vessel-forgings, mcraly-bond-coats, mf-induction-power-supplies, plasma-spray-powder-agglomeration, resonant-capacitors-water-cooled, tantalum, thermal-spray-equipment, turbogenerator, water-cooled-vacuum-chambers, zircon-calcining-milling-equipment
 - **optical** (30): cip-presses-graphite-forming, custom-high-temp-vacuum-furnace-builders, faraday-rotator-garnet, fiber-arrays-fau, furnace-hot-zone-graphite-insulation, furnace-vacuum-pumps-gas-scrubbing, germanium-tetrachloride, graphite-cip-presses, graphite-purification-furnaces, grating-lithography, high-pressure-vessels-controls, high-pressure-vessels-forgings, high-purity-graphite-hot-zones, high-purity-graphite-mandrels, high-purity-indium-6n-7n, high-purity-phosphorus-6n-7n, high-purity-red-phosphorus-arsenic, hot-zone-graphite-insulation, hydride-gases, indium-itos-scrap-recycling, indium-purification-equipment, inp-polycrystal-synthesis, inp-polycrystal-synthesis-furnaces, laser-submounts-ceramic-packages, mocvd-insitu-metrology, mocvd-quartzware-showerheads, ocs-mems-mirror-arrays, pbn-cvd-furnaces, zone-refining-sublimation-equipment, zone-refining-vacuum-distillation-equipment
