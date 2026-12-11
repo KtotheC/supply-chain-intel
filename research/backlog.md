@@ -2,11 +2,11 @@
 
 Generated 2026-12-11 from backlog records dated 2026-12-11.
 
-**Research output, not investment advice.** 183 of 183 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.
+**Research output, not investment advice.** 184 of 184 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.
 
 ## What this is
 
-A list of listed companies that our supply-chain maps confirm as makers or suppliers of a part (confidence level filing or company), whose order backlog (or remaining performance obligations) is growing. Backlog is revenue a company has contracted but not yet recognised. A backlog that grows faster than the share price may point to a company the market has not yet noticed, which is why this is a starting point for further work and nothing more. Backlog figures are extracted from SEC filings (verified, with the filing sentence quoted); a second pass checks some of them (183 of 183 records here). Growth and ratios are calculated from them; management guidance is a projection.
+A list of listed companies that our supply-chain maps confirm as makers or suppliers of a part (confidence level filing or company), whose order backlog (or remaining performance obligations) is growing. Backlog is revenue a company has contracted but not yet recognised. A backlog that grows faster than the share price may point to a company the market has not yet noticed, which is why this is a starting point for further work and nothing more. Backlog figures are extracted from SEC filings (verified, with the filing sentence quoted); a second pass checks some of them (184 of 184 records here). Growth and ratios are calculated from them; management guidance is a projection.
 
 ## Criteria
 
@@ -14,7 +14,7 @@ A list of listed companies that our supply-chain maps confirm as makers or suppl
 - **watch**: backlog growing, but misses one of the above.
 - **fail**: not disclosed, not growing, or rejected by the checker.
 
-Counts: 12 pass, 58 watch, 113 fail.
+Counts: 12 pass, 58 watch, 114 fail.
 
 ## Pass (12)
 
@@ -1194,7 +1194,7 @@ Parts: Deposition precursors and sputter targets [ai-chips, filing]; Low-GWP ref
 
 Solstice's remaining performance obligations rose from about $2.8B at year-end 2025 to $3.3B at September 2026. Roughly 71% will convert after more than a year, and the backlog is mostly nuclear conversion service contracts rather than the semiconductor targets or refrigerants we track. It is a growing but long-dated, services-heavy figure.
 
-## Fail (113)
+## Fail (114)
 
 - Regal Rexnord (RRX): Backlog trend is mixed, not growing.
 - KADANT INC (KAI): Backlog trend is mixed, not growing.
@@ -1252,6 +1252,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 - Evolution Metals & Technologies Corp. (EMAT): The company does not disclose a usable backlog figure.
 - FLEX LTD. (FLEX): The company does not disclose a usable backlog figure.
 - Fabrinet (FN): The company does not disclose a usable backlog figure.
+- Freeport-McMoRan (FCX): The company does not disclose a usable backlog figure.
 - GENERAC HOLDINGS INC. (GNRC): Backlog trend is mixed, not growing.
 - GLOBALFOUNDRIES Inc. (GFS): The company does not disclose a usable backlog figure.
 - GRAFTECH INTERNATIONAL LTD (EAF): The company does not disclose a usable backlog figure.
@@ -1312,7 +1313,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 
 ## What is missing
 
-- 1 confirmed suppliers have no backlog record yet: Freeport-McMoRan.
+- 0 confirmed suppliers have no backlog record yet.
 - 0 records are for companies that are not confirmed suppliers in our maps, so they are left out.
 - Market cap is shown only where research/market_data/quotes.csv (or the chosen provider) has a quote; licensed prices are never written to tracked files.
 - Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.

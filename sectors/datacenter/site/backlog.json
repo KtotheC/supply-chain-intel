@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11",
- "note": "Research output, not investment advice. 183 of 183 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.",
+ "note": "Research output, not investment advice. 184 of 184 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.",
  "criteria": {
   "min_growth": 0.15,
   "min_cover": 0.5,
@@ -17,7 +17,7 @@
  "counts": {
   "pass": 12,
   "watch": 58,
-  "fail": 113
+  "fail": 114
  },
  "records_date": "2026-12-11",
  "companies": [
@@ -14240,6 +14240,71 @@
    "summary": "Fabrinet does not disclose backlog or RPO. It says customer commitments extend about 13 weeks and that backlog is not a reliable indicator. Revenue growth of 43% and ongoing facility expansion point to strong demand, but there is no order-book number to verify it.",
    "measures": [],
    "guidance": [],
+   "screen": "fail",
+   "screen_reasons": [
+    "The company does not disclose a usable backlog figure."
+   ]
+  },
+  {
+   "cik": "831259",
+   "name": "Freeport-McMoRan",
+   "tickers": [
+    "FCX"
+   ],
+   "parts": [
+    {
+     "chain": "rare-earth-magnets",
+     "node_id": "molybdenum-oxide-powder-rare-earth",
+     "part": "Molybdenum oxide and hydrogen-reduced Mo powder",
+     "level": "filing"
+    }
+   ],
+   "backlog": null,
+   "trend": "not_disclosed",
+   "yoy_growth": null,
+   "yoy_basis": "No backlog, RPO, orders or bookings figure exists in the filings, so no growth calculation is possible.",
+   "yoy_stated": null,
+   "backlog_to_revenue": null,
+   "next12m_coverage": null,
+   "book_to_bill": null,
+   "revenue_ttm": 26442000000,
+   "revenue_ttm_end": "2026-09-30",
+   "revenue_growth_ttm": 0.016921775248057935,
+   "gross_margin_ttm": null,
+   "fcf_ttm": null,
+   "shares_yoy": -0.0006926699371402334,
+   "public_float": 61900000000,
+   "public_float_date": "2025-06-30",
+   "backlog_to_float": null,
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_cap_source": null,
+   "backlog_to_market_cap": null,
+   "capacity_signals": [],
+   "risks": [
+    {
+     "kind": "customer_concentration",
+     "quote": "the only customer that accounted for 10% or more of our consolidated revenues was Mitsubishi Materials Corporation, PTFI\u2019s joint venture partner in PT Smelting",
+     "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm",
+     "date": "2026-02-13"
+    }
+   ],
+   "flags": [
+    "customer_concentration",
+    "stale_float"
+   ],
+   "check_status": "corrected",
+   "check_note": "Confirmed: a backlog/RPO/unfilled orders/book-to-bill/order book/sold-out grep returned no matches in either the 10-Q (fcx-20260930, filed 2026-11-06) or the 10-K (fcx-20251231, filed 2026-02-13). The guidance quote (Q4 2026 sales of ~875M lb copper, 300 koz gold, 22M lb molybdenum) is verbatim in the 10-Q with the right units and date. It is a sales volume projection, not a backlog or order signal. The risk quote is verbatim in the 10-K. The 8% molybdenum, 75% copper and 15% gold revenue split for 2025 is verbatim in the 10-K, and the Platts pricing reference is also there. Primary molybdenum mines produced 32M lb in the 10-Q's 2026 projection, with 61M lb from the U.S. copper mines and Cerro Verde, which is consistent with the part_segment text. No missed backlog figure was found. Trend not_disclosed and yoy_growth null are correct, so FCX gives no backlog signal. I did not look through the 8-K press releases.",
+   "summary": "Freeport-McMoRan is a mining company. Its latest 10-Q (quarter ended 2026-09-30) and 10-K (FY2025) contain no backlog, remaining performance obligations, unfilled orders or book-to-bill disclosure. Molybdenum sales are about 8% of revenue and are priced at spot-linked Platts prices, so backlog cannot be used as a signal for this company.",
+   "measures": [],
+   "guidance": [
+    {
+     "kind": "molybdenum_sales_volume_projection",
+     "quote": "Projected consolidated sales volumes for fourth-quarter 2026 are expected to approximate 875 million pounds of copper, 300 thousand ounces of gold and 22 million pounds of molybdenum.",
+     "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+     "date": "2026-11-06"
+    }
+   ],
    "screen": "fail",
    "screen_reasons": [
     "The company does not disclose a usable backlog figure."
