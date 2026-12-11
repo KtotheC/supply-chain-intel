@@ -256772,7 +256772,7 @@
      "confidence_basis": "product check confirmed from an SEC filing",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm",
      "confidence_quote": "'KMMI focuses on the production of sintered magnets, using the NdPr alloy; NS World specializes in the production of bonded magnets, using NdPr alloy; and KCM specializes in ... NdFeb powder.' Korea DRE owns 100% of KMMI, NS World, KCM and Handa Lab.",
-     "conflict": null,
+     "conflict": "SEC filing suggests Evolution Metals & Technologies Corp. buys or uses this part rather than making it",
      "spot_check": null,
      "node_id": "sintered-ndfeb-magnets",
      "name": "Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded)",
@@ -264416,7 +264416,7 @@
      "confidence_basis": "product confirmed from a primary source",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm",
      "confidence_quote": "Pohang: bonded and sintered rare earth magnets; Gunsan: NdFeB alloy and powder; peer table says bonded since 2007, sintered since 2025, eight sintered grades certified, 13 additional furnaces arrived",
-     "conflict": null,
+     "conflict": "SEC filing suggests Evolution Metals & Technologies Corp. buys or uses this part rather than making it",
      "spot_check": null,
      "node_id": "bonded-hot-deformed-ndfeb",
      "name": "Evolution Metals & Technologies Corp. (Korean operating companies)",
@@ -268693,7 +268693,7 @@
      "company": 16,
      "unconfirmed": 326
     },
-    "conflicts": 2,
+    "conflicts": 4,
     "researched_nodes_without_confirmed_maker": 55,
     "audit": [
      {

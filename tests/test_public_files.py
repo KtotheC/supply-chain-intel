@@ -56,6 +56,11 @@ class Scrub(unittest.TestCase):
         chk = L.scrub({"checks": [{"item": "Market cap: X as of 2026-11-11", "note": "The arithmetic is right. 118.30bn / 31.50 = 3.756bn."},
                                   {"item": "Claim 1: a supply agreement", "note": "Orders of $120M in 2026."}]})
         self.assertNotIn("118.30", json.dumps(chk)); self.assertIn("$120M", json.dumps(chk))
+        # in a company evaluation, a figure withheld in one place is withheld everywhere in the record
+        ev = L.scrub(dict(market=dict(market_cap_usd=dict(value=5.8e8, basis="RMB 4.123bn / 7.1; between $2.7bn and $4.2bn")),
+                          assessment=dict(summary="Arithmetic: RMB 4.123bn / 57.9m = 72x FY2025"),
+                          review=dict(problems=["Checks: 4.123bn/7.1 is right.", "Do not use 72x yet.", "Datapoints disagree ($4.2bn vs $2.7bn).", "Orders of $120.5M grew."])))
+        self.assertEqual(ev["review"]["problems"], ["Checks: [withheld]/7.1 is right.", "Do not use [withheld] yet.", "Datapoints disagree ([withheld] vs [withheld]).", "Orders of $120.5M grew."])
         typed = dict(name="X", market_cap=2e9, enterprise_value=1.9e9, market_source="csv:research/market_data/quotes.csv (user-supplied)")
         self.assertEqual(L.scrub(typed), typed)                                        # a quote the user typed stays public
         scenario = dict(pe=15, equity_value_usd=1.0e9, per_share_usd=9.2)               # an exit multiple, not a market record
@@ -98,6 +103,19 @@ class Scrub(unittest.TestCase):
             "Price 34.20p on 9 Nov; peak 63.4p on 6 Oct": "Price [withheld] on 9 Nov; peak [withheld] on 6 Oct",
             "PLN 180.55M as of ~2026-11-07 (converted). Two systems on order.": "[withheld] as of ~2026-11-07 (converted). Two systems on order.",
             "Snippets put the price at NT$1,210-1,450, below NT$1,980.": "Snippets put the price at [withheld], below [withheld].",
+            # price moves as nouns, a figure before "cap" or "target", other forms of a multiple, aggregator snippets
+            "What caused the 9% drop on 2026-12-04?": "What caused the [withheld] drop on 2026-12-04?",
+            "a 4.85% one-day price drop on 2026-12-10 suggests nerves": "a [withheld] one-day price drop on 2026-12-10 suggests nerves",
+            "Euronews gave +430% YTD.": "Euronews gave [withheld] YTD.",
+            "Treat the USD 415M cap and USD 388M EV as indicative.": "Treat the [withheld] cap and [withheld] EV as indicative.",
+            "It rests on a snippet showing HOLD and a $12.75 target.": "It rests on a snippet showing HOLD and a [withheld] target.",
+            "EUR41 / EPS EUR0.82 = about 50x trailing on FY25.": "[withheld] / EPS [withheld] = about [withheld] trailing on FY25.",
+            "Market cap unknown, possibly above $3B.": "Market cap unknown, possibly above [withheld].",
+            "an aggregator showed EUR 16.40bn undated, not used": "an aggregator showed [withheld] undated, not used",
+            "The price rose from about $27 to $30 in November.": "The price rose from about [withheld] to [withheld] in November.",
+            "Acme rose about 38% from July to October 2026.": "Acme rose about [withheld] from July to October 2026.",
+            "A tiny builder (cap about PLN 210-240M) with real orders.": "A tiny builder (cap about [withheld]) with real orders.",
+            "Net income of about $95M at 28x gives roughly $2.7bn, below the current cap.": "Net income of about [withheld] at [withheld] gives roughly [withheld], below the current cap.",
             "Analyst targets are being cut (Citigroup from $260 to $205 on Dec 10).": "Analyst targets are being cut (Citigroup from [withheld] to [withheld] on Dec 10).",
             "今日收盘价为31.52元，上涨0.41%": "今日收盘价为[withheld]，上涨[withheld]",
             # the sentence after one that names a market cap loses its money figures
@@ -130,7 +148,10 @@ class Scrub(unittest.TestCase):
                   "Yuanjie (688498.SS) signed a RMB1.744B order; TSE 4026 per TipRanks.",
                   "Shares rose 7.2% y/y to 53.2M.",
                   "Ultra-thin NGOES market valued at $1.1B in 2025.",
-                  "A $26M valuation allowance on deferred tax assets."):
+                  "A $26M valuation allowance on deferred tax assets.",
+                  "Drawdown of $50M on the revolver in Q3.", "NdPr oxide price in China was about $80/kg.",
+                  "Revenue fell 10% from its 2022 peak.", "Orders rose 22% y/y to $310M.", "Revenue rose 12% from Q1 to Q2.",
+                  "A liability cap of $5M applies."):
             self.assertEqual(L.redact_text(s), s)
 
     def test_filing_quotes_are_kept(self):

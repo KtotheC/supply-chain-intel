@@ -125,7 +125,7 @@ MKT = re.compile(
     r"rallied|declined|tumbled|soared|trades|traded|closed|ended)\b)|"
     r"(?<=\d)\s*[x×]\s*~?\d[\d,.]*\s*(?:m|mn|million|bn|billion|k)?\s+(?:shares|sh)\b", re.I)
 # a record (a correction, a history entry) whose field names a market value: every money figure in its text is one
-MKT_FIELD = re.compile(r"market_cap|enterprise_value|share_price|stock_price|price_target|valuation|(?:^|[._])ev(?:[._]|$)", re.I)
+MKT_FIELD = re.compile(r"market_cap|enterprise_value|share_price|stock_price|price_target|valuation|exit_pe|market\s+multiple|(?:^|[._])ev(?:[._]|$)", re.I)
 FIELD_KEYS = ("field", "path", "key")
 # a check or claim whose item names a market value ("Market cap: ... as of 2026-11-11, source ...")
 _CAP_ITEM = re.compile(r"\W*(?:market[\s_-]*cap|mkt\.?\s*cap|enterprise\s+value|share\s+price|stock\s+price|price\s+target)", re.I)
@@ -205,15 +205,17 @@ def _redact_tables(s):
 # money, plain amounts, percentages and multiples (years, dates and small counts stay). The sentence after one that
 # names a market cap also loses its money figures ("Market cap not verified. The $3.3B figure ...").
 _EVF = r"(?-i:\bEV\b)(?=\s*(?:of|at|about|around|roughly|is|was|~|=|:)?\s*~?(?:US\$|A\$|\$|€|£|¥|[A-Z]{3}\s?~?\d|\d[\d.,]*\s*(?:bn|b|m|mn|billion|million)\b))"
-CAPWORDS = re.compile(r"market[\s_-]*cap(?:itali[sz]ation)?s?\b|mkt\.?\s*caps?\b|\bm-?caps?\b|\b(?:small|mid|large|micro|mega|nano)[- ]?caps?\b|"
+CAPWORDS = re.compile(r"market[\s_-]*cap(?:itali[sz]ation)?s?\b|mkt\.?\s*caps?\b|(?:\b|_)m-?caps?\b|\bfloat\s+cap\b|\bput\s+(?:the|its)\s+cap\b|"
+                      r"\d(?:[\d,]*\d)?(?:\.\d+)?\s?(?:[MBK]|bn|mn|m|million|billion)\+?\s+(?:market\s+)?cap\b|"
+                      r"\d(?:[\d,]*\d)?(?:\.\d+)?\s?(?:[MBK]|bn|mn|m|million|billion)\s+(?-i:EV)\b|(?-i:\bEV\s*=)|\b(?:small|mid|large|micro|mega|nano|unknown)[- ]?caps?\b|\(cap\b|\bcap\s+(?:about|around|near|~)|\bcurrent\s+cap\b|"
                       r"\b(?:on|at)\s+an?\s+\S+\s+cap\b|market\s+value\s+of\s+(?:the\s+|its\s+)?(?:common\s+)?(?:stock|shares|equity|the\s+company)|"
                       r"(?:its|company's|equity|implied|put)\s+market\s+value|enterprise\s+values?|" + _EVF + r"|market\s+capitali[sz]ation|市值|"
                       r"\b(?:sourced|unsourced|stated|quoted|reported|aggregator|implied)\s+caps?\b", re.I)
 # "no market cap found", "not a market cap": a sentence that only says a cap is missing keeps its figures
-NOCAP = re.compile(r"\b(?:no|not|without)\s+(?:an?\s+|the\s+)?(?:total\s+)?market\s+caps?\b|market\s+caps?\s+(?:was\s+|were\s+|is\s+)?(?:not\s+(?:found|stated|read|available|given|computed)|unknown|n/a)\b", re.I)
+NOCAP = re.compile(r"\b(?:no|without)\s+(?:an?\s+|the\s+)?(?:total\s+)?market\s+caps?\b|market\s+caps?\s+(?:was\s+|were\s+|is\s+)?(?:not\s+(?:found|stated|read|available|given|computed)|unknown|n/a)\b", re.I)
 NONAFF = re.compile(r"non-?affiliate|public\s+float|10-K\s+cover", re.I)
 URL = re.compile(r"https?://\S+|\b[\w.-]+\.(?:com|net|org|co\.jp|co\.uk|in|cn|tw|jp|de|pl|fr)/\S*", re.I)
-_MULT_OF = (r"(?:(?:trailing|forward|current|run-?rate|annuali[sz]ed|annual|quarterly|guided|adjusted|blended|normali[sz]ed|"
+_MULT_OF = (r"(?:(?:trailing|forward|future|current|run-?rate|annuali[sz]ed|annual|quarterly|guided|adjusted|blended|normali[sz]ed|"
             r"FY\s?\d+|20\d\d[a-z]?|[12]H\s?\d*|Q[1-4]\s?\d*|9M|TTM|LTM|NTM|its|the|of|on)\s+)*"
             r"(?:earnings|EPS|sales|revenues?|book(?!-to)|EBIT\b|operating\s+(?:income|profit)|net\s+(?:income|profit)|profits?|P/?E\b|FCF|free\s+cash\s+flow)")
 _CUR3 = r"(?:USD|EUR|GBP|JPY|CNY|RMB|KRW|AUD|CAD|CHF|SEK|NOK|DKK|PLN|INR|TWD|HKD|SGD|ZAR|BRL)"
@@ -279,6 +281,37 @@ def _market_sentence(seg):
     return bool(CAPWORDS.search(NOCAP.sub(" ", seg))) and not NONAFF.search(seg)
 
 # "(WSE:SWG; PLN180.55M ~2026-11-07)", "(603308; ~RMB21.4bn 2026-09-09)": a ticker followed by a market cap
+_MONEY0 = r"~?(?:US\$|NT\$|HK\$|A\$|C\$|\$|€|£|¥|₹|(?:USD|EUR|GBP|JPY|CNY|RMB|INR|PLN)\s?)"
+MKT_SENT = re.compile(MKT_SENT.pattern + "|" + "|".join([
+    # moves in a stock's price, as nouns or verbs
+    r"(?:price|share[- ]price|stock)\s+(?:drops?|declines?|falls?|rises?|jumps?|gains?|moves?|moved|slides?|rall(?:y|ies)|path|run|decline)\b",
+    r"(?:one|single|first)[- ]day\s+(?:price\s+)?(?:drop|decline|fall|rise|jump|gain|move|pop|plunge|surge|loss)",
+    r"\d+(?:\.\d+)?\s?%\s+drawdown|drawdown\s+(?:of\s+)?(?:about\s+|~)?\d+(?:\.\d+)?\s?%",
+    r"[+\-−]?\d+(?:\.\d+)?\s?%\s+YTD|\bYTD\s+[+\-−]?\d", r"\bde-?rat(?:ed|ing)\b", r"\bbreakout\b",
+    r"\d+(?:\.\d+)?\s?%\s+(?:one-day\s+)?(?:drop|fall|decline|jump|rise|gain|slide|plunge|surge|move)\s+on\s+(?:(?:19|20)\d\d-|\d{1,2}\s|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\b)",
+    r"(?<!of )(?<!in )\b(?:the\s+)?stock\s+(?:has\s+|had\s+|is\s+|was\s+)?(?:fallen|risen|moved|ran|run|slumped|rebounded|recovered|volatile|now\s+about)\b",
+    r"\b(?:rose|fell|gained|dropped|climbed|jumped|lost|slid|surged|soared|rallied)\s+(?:about\s+|nearly\s+|roughly\s+|~)?\d+(?:\.\d+)?\s?%\s+(?:from|between|since)\s+"
+    r"(?:early\s+|mid-?\s*|late\s+)?(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)",
+    r"\bstock\s+[+\-−]\d", r"^\W*the\s+(?:share\s+)?price\s+(?:rose|fell|dropped|jumped|climbed|gained|moved|ran|was|is|has)\b",
+    # analysts, brokers and their targets
+    r"\bconsensus\s+(?:buy|hold|sell|rating|target)|\b(?:buy|hold|sell)\s+consensus\b", r"\b\d+(?:[-–]\d+)?\s+analysts?\b",
+    r"\b(?:brokers?|analysts?)\b[^.;]{0,30}\btargets?\b",
+    r"\btargets?\s+(?:sit|range|ranged|around|of\s+" + "~?(?:US\\$|\\$|€|£|¥|[A-Z]{3}\\s?)?\\d" + r"|~?(?:US\$|\$|€|£|¥|[A-Z]{3}\s?)\d)",
+    _MONEY0 + r"\d[\d,.]*\s+(?:price\s+)?target\b|\d+(?:\.\d+)?p\s+(?:price\s+)?target\b",
+    # a quoted price, a quote aggregator
+    _MONEY0 + r"\d[\d,.]*\s+(?:share\s+)?price\b|\d+(?:\.\d+)?p\s+price\b", r"\baggregator",
+    r"\balready\s+prices?\s+in\b", r"\bvalues?\s+the\s+(?:whole\s+)?company\b",
+    r"\btoday'?s\s+" + _MONEY0 + r"\d", r"\bthe\s+current\s+" + _MONEY0 + r"\d[\d.,]*\s?(?:B|bn|billion|M|mn|million)\b",
+    r"market\s+caps?\s+(?:is\s+|was\s+)?unknown\b[^.;]{0,40}?(?:above|below|under|over|about|around|near|~|\$)",
+    r"(?:above|below|under|over)\s+(?:US\$|\$)\d[\d.]*\s?(?:B|bn|billion)\b[^.;]{0,40}\bscope\b",
+    # multiples of earnings in other forms: "50x trailing", "72x FY2025", "55x multiple", "25x on $70M", "25x x 70M", "/ EPS"
+    r"\d(?:\.\d+)?\s*[x×]\+?\s+(?:trailing|forward|TTM|LTM|NTM|guided|annuali[sz]ed)\b",
+    r"\d(?:\.\d+)?\s*[x×]\s+(?:FY|CY)\s?'?\d{2,4}E?\b",
+    r"\d(?:\.\d+)?\s*[x×]\+?\s+(?:(?:low|mid|high|target|exit|peer)\s+)?multiples?\b", r"\b(?:low|mid|high)\s+multiple\b",
+    r"\d(?:\.\d+)?\s*[x×]\s+on\s+" + _MONEY0 + r"\d", r"\d(?:\.\d+)?\s*[x×]\s*[x×]\s*\$?\d",
+    r"[/÷]\s*(?:FY\s?\d+\s+)?(?:EPS|PAT|net\s+income|earnings)\b",
+]), re.I)
+
 _TICK_CAP = re.compile(r"(\((?:[A-Z]{2,6}:\s?[A-Z0-9.]{1,10}|\d{4,6}(?:\.[A-Z]{2})?|[A-Z]{1,5}(?:\.[A-Z]{1,2})?)\s*;\s*)"
                        r"(~?(?:" + _CUR3 + r"|US\$|NT\$|HK\$|[$€£¥])\s?~?\d[\d,.]*\s?(?:bn|mn|[kKmMbB])?|~?\d[\d,.]*\s?(?:bn|mn|[kKmMbB])\b)"
                        r"(?=[^()]{0,30}\))")
@@ -330,6 +363,36 @@ def scrub(obj):
     and money figures next to market phrases are cut from free text. Text quoted from an SEC filing is kept."""
     out, _ = _scrub(obj)
     return out
+
+# In a company evaluation (a record with a market block and a review or assessment, or an evaluation and its review), a figure withheld in one place is
+# withheld wherever else it appears in the record ("4.123bn/7.1 = 581m" after "RMB 4.123bn / 57.9m = 72x FY2025").
+_TOKEN = re.compile(r"(?<![\w.])(?:US\$|NT\$|HK\$|\$|€|£|¥|₹|(?:USD|EUR|GBP|JPY|CNY|RMB|INR|PLN|TWD|KRW)\s?)?~?"
+                    r"(\d[\d,]*(?:\.\d+)?(?:\s?(?:bn|mn|billion|million|[mMbBkK])(?![A-Za-z])|[x×](?![A-Za-z0-9])))")
+def _leaves(a, b):
+    """(full, public) pairs of strings at the same place; a string dropped from the public copy pairs with ""."""
+    if isinstance(a, str): yield a, (b if isinstance(b, str) else "")
+    elif isinstance(a, dict):
+        for k in a: yield from _leaves(a[k], b.get(k) if isinstance(b, dict) else None)
+    elif isinstance(a, list):
+        bl = b if isinstance(b, list) and len(b) == len(a) else [None] * len(a)
+        for x, y in zip(a, bl): yield from _leaves(x, y)
+def _cut_tokens(full, pub):
+    cut = set()
+    for a, b in _leaves(full, pub):
+        if a == b: continue
+        for m in _TOKEN.finditer(a):
+            core = m.group(1).replace(" ", "")
+            if (len(core) >= 4 or re.fullmatch(r"\d{2,}(?:\.\d+)?[x×]", core)) and m.group(0) not in b: cut.add(core)
+    return cut
+def _cut_everywhere(o, cut):
+    if isinstance(o, str):
+        for c in cut:
+            base = re.sub(r"[A-Za-z×]+$", "", c); num, suf = re.escape(base), c[len(base):]     # "4.123bn" -> "4.123", "bn"
+            o = re.sub(r"(?<![\d.,])(?:US\$|NT\$|HK\$|\$|€|£|¥|₹|(?:USD|EUR|GBP|JPY|CNY|RMB|INR|PLN|TWD|KRW)\s?)?~?" + num + r"\s?" + re.escape(suf) + r"(?![A-Za-z0-9])", WITHHELD, o)
+        return o
+    if isinstance(o, dict): return {k: _cut_everywhere(v, cut) for k, v in o.items()}
+    if isinstance(o, list): return [_cut_everywhere(v, cut) for v in o]
+    return o
 
 # keys whose text is about market values: every figure in it goes (the whole subtree for a dict or list)
 MKT_KEY = re.compile(r"market_cap|mcap|enterprise_value|share_price|stock_price|price_target|exit_pe|^pe_basis$|^market$|^valuation$|"
@@ -396,6 +459,9 @@ def _scrub(o, filing=False, mkt=False):
         comp = out.get("computed")
         if isinstance(comp, dict):
             out["computed"] = {k: (None if k in DERIVED else v) for k, v in comp.items()}
+    if ("market" in o and ("review" in o or "assessment" in o)) or ("evaluation" in o and "review" in o):
+        cut = _cut_tokens(o, out)
+        if cut: out = _cut_everywhere(out, cut)
     return out, hit
 
 
