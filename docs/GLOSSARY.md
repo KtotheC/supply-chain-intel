@@ -59,6 +59,15 @@ diluted shares. The ten-year reverse DCF is an auxiliary "what does the price im
 power 1/5, minus 1. The year-five price is sustainable year-five EPS times the historical median exit P/E, capped
 at 18x.
 
+**Purchase-commitment cover (customer demand check).** Inventory purchase obligations divided by backlog at the
+same balance-sheet date, both from the same 10-K: `calculated`, NA when either is not disclosed. Kulicke & Soffa
+at FY2026: $608.7M / $720.3M = 0.85x.
+
+**Receivables-to-revenue concentration (customer demand check).** A named customer's share of year-end accounts
+receivable divided by its share of fiscal-year revenue, both from the concentration note: `calculated`, compared
+exactly over the rounding range of the stated percentages. A risk flag shown beside the demand verdict, never part
+of it: it reflects payment terms and year-end shipment timing as much as demand.
+
 **Utilization.** Context only; no pillar uses it. Proxy utilization (from asset turnover, construction in
 progress and similar) is labelled as a proxy and kept out of pillars and verified counts.
 

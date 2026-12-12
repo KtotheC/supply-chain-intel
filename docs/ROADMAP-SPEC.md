@@ -2,7 +2,7 @@
 
 Date: 2026-12-12
 
-This document specifies ten roadmap items and a 24-pillar evaluation system (v1.0) for the supply-chain research engine and its Next.js site. It was assembled from per-item drafts and a critique, and checked against the repository where they disagreed. Everything here is research tooling: thresholds are hypotheses to test, not validated rules, and no output is investment advice. Where a fact about an outside service could not be checked from here it is marked "to confirm". Effort codes: S (days), M (1-2 weeks), L (several weeks).
+This document specifies eleven roadmap items and a 24-pillar evaluation system (v1.0) for the supply-chain research engine and its Next.js site. It was assembled from per-item drafts and a critique, and checked against the repository where they disagreed. Everything here is research tooling: thresholds are hypotheses to test, not validated rules, and no output is investment advice. Where a fact about an outside service could not be checked from here it is marked "to confirm". Effort codes: S (days), M (1-2 weeks), L (several weeks).
 
 Repository facts confirmed while assembling this: `.gitignore` ignores `private/` (plus caches, `.env`, `*.key`, `node_modules/` and `web/.next/`) but not `research/market_data/`; `tests/test_public_files.py` has `EXEMPT = ("tests/", "web/", "research/scores/", "sectors/datacenter/site/scores.json", "research/market_data/")`, so `research/market_data/quotes.csv` is tracked and unscanned (the test reads only `.json` and `.md` files, so a `.csv` is never scanned even without the exemption); `backlog.CRITERIA` has `float_stale_days=456`, `stale_days=274`, growth 15% and cover 0.5x; no code in `engine/` reads `acceptanceDateTime`; `sectors/` holds `aviation, datacenter, energy, materials, water`.
 
@@ -20,6 +20,7 @@ Repository facts confirmed while assembling this: `.gitignore` ignores `private/
 | 8 | Insider purchasing and ownership changes | High | 5 | Form 4 parser and code-P cluster signal for the priority six | M |
 | 9 | Paper portfolio and attribution | High | 1, 4, 5, pillar bands | Hash-chained ledger, rule portfolio, daily mark | M |
 | 10 | Additional industries | Later | 3, stable sector contract | Sector contract test and `sector_ready` gate for the five existing sectors | S-M |
+| 11 | Customer demand check | High (research context) | 6 (backlog series, cancellation tier, contract balances); 5 for 6-K detection and acceptance times (filing date until then); foreign hosts (Decision 29) | Supplier risk flags for the priority six from their 10-Ks; ASE wire-bonder, tester and equipment-capex series from its results 6-Ks; KLIC worked example end to end | S, then M + M |
 | P | 24-pillar evaluation v1.0 (user request) | Critical, opportunity category first | 1 and 2 for price pillars | Frozen `pillars_v1.json`, exact-arithmetic comparators, aggregator, all worked-example tests | S, then M |
 
 ## Build order
@@ -33,14 +34,14 @@ Freeze `engine/scoring/pillars_v1.json` and its hash test; write the exact-arith
 Item 5 core: extend `structural.filings()` (acceptance time, old submission pages), build the global filing-event log, and verify `acceptanceDateTime` on one real submissions file. Item 6 foundation: `fundamentals.py` additions (fourth quarter, PP&E, contract balances, annual series), append-only backlog series. Why: the backtest, the pillars (S1-S4, F-pillars), item 7 and item 8 all need point-in-time filing data, and `records.json` is a latest-view store that cannot give prior-year pairs.
 
 **Phase 2: filing-only pillars on the priority six, then the 41 deep dives.**
-F2-F7, O5, S1-S4, S8 for Powell, Park Aerospace, Allient, AAON, Kulicke & Soffa, LightPath; named deliverable: the Powell 10-K check. Item 3 starts in parallel (not blocked by prices). Why: delivers visible value and exercises the NA-reason system while the price source is still missing.
+F2-F7, O5, S1-S4, S8 for Powell, Park Aerospace, Allient, AAON, Kulicke & Soffa, LightPath; named deliverable: the Powell 10-K check. Item 3 starts in parallel (not blocked by prices). Item 11 steps 1-2 also start here (free filing data): supplier risk flags for the priority six, the ASE 6-K series and the KLIC worked example. Why: delivers visible value and exercises the NA-reason system while the price source is still missing.
 
 **Phase 3: prices and the five-year DCF.**
 Item 1: user adds the key; delisted-ticker pilot first; snapshot, quality checks, `valuation_at`, consensus store (typed CSV). Item 2: five-year DCF for O7/O8, forecast file and review flow; reverse DCF second. Price pillars F1, F8, O1-O3, O7, O8. Why: the user wants the investment-opportunity category first, and it is blocked on this phase.
 
-**Phase 4: structured evidence for S5-S7.** Structured chain fields with `known_from`, filled by items 3 and 6 (capacity facts), starting with the priority six.
+**Phase 4: structured evidence for S5-S7.** Structured chain fields with `known_from`, filled by items 3 and 6 (capacity facts), starting with the priority six. Item 11 steps 3-4 (customer map for the 12 screen passes, readings where linked customers file with the SEC, site section); step 5 waits for Decision 29.
 
-**Phase 5: backtest, then earnings surprise and insiders.** Item 4 (needs 1, 5, 6 and point-in-time pillars). Item 7 and item 8 reuse the same history and event log. A new threshold set is v1.1 and is tested on held-out episodes; v1.0 is never tuned.
+**Phase 5: backtest, then earnings surprise and insiders.** Item 4 (needs 1, 5, 6 and point-in-time pillars). Item 7 and item 8 reuse the same history and event log. A new threshold set is v1.1 and is tested on held-out episodes; v1.0 is never tuned. A demand pillar (v1.1) is proposed only after item 4 tests the item 11 verdict.
 
 **Phase 6: paper portfolio (item 9)**, which needs prices, backtest code and ranked bands.
 
@@ -64,6 +65,8 @@ Exactly four evidence classes everywhere: `verified` (stated in a filing, with a
 - **Stale price:** older than 7 calendar days relative to the evaluation date (one constant in config; item 1's 5-business-day rule is dropped).
 - **Research confidence:** one definition: the evidence score (0-100, existing) plus the count of pillars flagged `estimate_flag` or on an unreviewed input, shown beside, never inside, the pillar score.
 - **Reason codes:** every unavailable value in every module emits a code from the pillar reason-code list, not free text.
+- **Purchase-commitment cover (item 11):** inventory purchase obligations / backlog at the same balance-sheet date, both from the same 10-K, `calculated`; NA when either is undisclosed.
+- **Receivables-to-revenue concentration (item 11):** a named customer's share of year-end accounts receivable / its share of fiscal-year revenue, both from the concentration note, `calculated`, compared exactly over the rounding range of the stated percentages.
 
 ### Price and corporate-actions store (owned by item 1)
 - Module layout: provider code in `engine/ingestion/market_data/` (`tiingo.py`, `quality.py`, `consensus.py`); the snapshot builder and CLI in `engine/valuation/snapshot.py` (`python -m engine.valuation.snapshot`). One entry point for pillars, item 2, item 5 and item 9.
@@ -219,7 +222,7 @@ Offline fixtures in `tests/fixtures/anchor/`: named supplier from sole-source se
 Acceptance: on KLA and Teledyne every row has passage, accession, filing date and form; at least 20 candidates per anchor with at least 80% correct in a hand check of 20 rows (targets are hypotheses); recall check against fab-tool inputs already in `sectors/datacenter/parts/ai-chips.json`; second run byte-identical; universe reproduces existing `new_to_engine` companies in range.
 
 ### Dependencies
-Not blocked by item 1. Item 5 can refresh anchors on new filings. Items 6 and the pillar section consume qualification fields. Item 10 reuses everything.
+Not blocked by item 1. Item 5 can refresh anchors on new filings. Items 6 and the pillar section consume qualification fields. Item 10 reuses everything. Item 11 runs `anchor suppliers` with a customer as the anchor and `reverse` to link customers to suppliers.
 
 ### Phasing and effort
 1. (M) `anchor suppliers` for KLA depth 1, JSON and Markdown, no chain writes. 2. (S) `reverse`, `promote`, Teledyne. 3. (M) universe build and site filter. 4. (M) cross-chain search and anchor links. 5. (M) depth 2, segment tags, qualification fields. 6. (S) site anchor page. 7. (L, later) non-SEC suppliers only if a source with a clear licence is named.
@@ -262,7 +265,7 @@ After-close acceptance goes to next session (cut-off per form to confirm); resta
 `test_backtest_pit` (no row filed after decision date; after-close entry; restatement does not change earlier signal), `test_backtest_universe` (delisted company present before delisting; not today's chain files; coverage under 90% invalid), `test_backtest_returns` (split and dividend total return; reverse split; censoring), `test_backtest_delisting`, `test_backtest_costs`, `test_backtest_signals` (full subset of simple; judgments excluded from headline; S5-S7 NA before `known_from`), `test_backtest_licensing`, `test_backtest_stats`. Checks: a 20-name fixture reproduces hand-computed excess return to 0.01 percentage points; identical results from identical snapshot and params; survivorship control prints a difference; pilot of 40 known delisted tickers at least 90% priced.
 
 ### Dependencies
-Item 1 (hard: prices, delisted coverage, `valuation_at`), item 5 (acceptance times, old filing pages), item 6 (backlog series), item 3 (dated universe; simple screen on all filers runs without it), pillar `known_from`; item 2 for O7/O8 later; items 7 and 8 as later signals.
+Item 1 (hard: prices, delisted coverage, `valuation_at`), item 5 (acceptance times, old filing pages), item 6 (backlog series), item 3 (dated universe; simple screen on all filers runs without it), pillar `known_from`; item 2 for O7/O8 later; items 7, 8 and 11 as later signals.
 
 ### Phasing and effort
 1. (M) PIT, universe from EDGAR index, total return, delisting, costs, `screen_v0` on XBRL RPO only, one episode, coverage report, tests; needs key and pilot. 2. (L) historical backlog extraction for about 60 mapped companies, dry-run first. 3. (M) full strategy, late-move test, float filter, full-vs-simple, failure tags. 4. (M) five episodes, matched control, cost sensitivity. 5. (M) pillar mode and whole-system backtest; v2-weights lens comparison. 6. (S) public methodology page and ledger; private results page.
@@ -281,7 +284,7 @@ Forms: 10-K/10-Q/20-F/40-F/6-K and amendments trigger periodic refresh; 8-K by i
 
 ### Design
 - Cheap broad check (daily index, one request per business day) then narrow check (submissions only for companies with a hit, about 5-40 requests/day), plus a weekly reconciliation over all watched CIKs (about 3 minutes at 7 requests/s).
-- `engine/monitor/{watchlist,daily_index,events,alerts,run}.py`; watchlist is the union of item 3's universe file, `sec_edges.json`, `discovered.json` and `records.json` names, deduplicated by CIK; delisted companies kept as `inactive` so a final Form 15 or 25 is recorded.
+- `engine/monitor/{watchlist,daily_index,events,alerts,run}.py`; watchlist is the union of item 3's universe file, `sec_edges.json`, `discovered.json`, `records.json` names and the customer CIKs in item 11's `research/demand/customers.json`, deduplicated by CIK; delisted companies kept as `inactive` so a final Form 15 or 25 is recorded.
 - Event log (global, keyed by accession): `{accession, cik, ticker, form, items[], filed, accepted_at, report_date, primary_url, index_url, is_amendment, amends, source, category, priority, observed_at, status, flags[]}`; `observed_at` is when we saw it and is not point-in-time truth. All fields `verified` except `category`, `priority`, `flags` (`calculated`).
 - `structural.filings()` gains `accepted`, `size`, `isXBRL`, `isInlineXBRL` (additive) and reads `filings.files` pages.
 - `refresh.py`: new `filings_from_events()` with the same shape as `latest_filings()`; `main()` uses events when newer; `due()` unchanged. Add `filing_events` to `DATASETS` only with the pinned-set test updated.
@@ -302,7 +305,7 @@ Missing index file; SEC block page (non-zero exit, watermark not advanced); mult
 Checks: fewer than 100 requests per normal run; reconciliation finds 0 missed accessions on a clean week; one past week replay finds every 10-K, 10-Q and 8-K that submissions list for the watchlist; under 24 hours from acceptance to digest.
 
 ### Dependencies
-Required by 4 (acceptance times), 8 (ownership events), 6/7 (text triggers), 9 (thesis checks). Item 1 only for the optional price-reaction overlay.
+Required by 4 (acceptance times), 8 (ownership events), 6/7 (text triggers), 9 (thesis checks), 11 (customers' results 6-Ks and 10-Qs, `knowable_at`). Item 1 only for the optional price-reaction overlay.
 
 ### Phasing and effort
 1. (M) watchlist, daily index, events, classification, digest, `structural.filings` changes, tests, local CLI. 2. (S) refresh reads events; `next.config.ts`; `/filings` page. 3. (S) Actions workflow. 4. (M) text fetch and flags; `commitments.py` on new 8-K exhibits. 5. (M) scheduled-task LLM review. 6. (S/M later) Atom intraday, private price reaction, Vercel Ignored Build Step.
@@ -354,7 +357,7 @@ Never mix backlog definitions (firm, funded, RPO) in one series; rounded figures
 Acceptance: quarterly series for all 12 companies passing the screen (the six priority names are among them) with every gap listed; 50 random capacity facts at least 90% correct and no wrong `verified` number; `as_of_view` reproduces the series on 10 past dates against EDGAR acceptance times; `score.py` capacity points computed for those 12.
 
 ### Dependencies
-Item 5 (detection), item 1 (private market-cap items), item 7 (consumes the series; item 6 owns the Q4 and measure functions), item 4 (consumes the series), item 3 (qualified competitors and qualification time), item 2 (factory case).
+Item 5 (detection), item 1 (private market-cap items), item 7 (consumes the series; item 6 owns the Q4 and measure functions), item 4 (consumes the series), item 3 (qualified competitors and qualification time), item 2 (factory case), item 11 (consumes the series, the cancellation tier, contract balances, inventory and customers' `capacity_facts`).
 
 ### Phasing and effort
 1. (M) series, measures, `fundamentals.py` additions, import for the 12 passing companies. 2. (M) `factory.py` with example as test; Powell and AAON pilots (private). 3. (L) capacity facts and tracker. 4. (S) score integration, pillar inputs, site blocks. 5. (M) watch list; optional G.17/M3 context if hosts allowed.
@@ -504,6 +507,188 @@ Item 3 (required), item 1 (private views), items 5 and 6 once a sector passes, i
 ### Phasing and effort
 1. (S-M) contract test and `sector_ready` for five sectors, energy link. 2. (S) template and `new_sector`. 3. (M) semiconductor equipment and materials to the gate. 4. (M) defence electronics. 5. (M each, later) others. 6. (S) readiness badge.
 
+## 11. Customer demand check
+
+### Goal
+Test a supplier's demand story against its customers' own filings. A growing backlog can come from a real shortage of the supplier's product, or from a general capex boom, or from front-loaded orders that a few customers can cancel. The check reads what customers report (equipment capex by type, operated machine counts, prepayments, purchase commitments) and gives one verdict per supplier and product line: **confirmed downstream**, **generic capex boom**, **contradicted**, **inconclusive** or **not checkable**. Beside the verdict, never inside it, it shows the supplier's own risk flags (receivables concentration against revenue concentration, purchase commitments against backlog). It is research context: it changes no v1.0 pillar or ranking rule, never turns a weak candidate into a verified one, and shows a contradiction rather than hiding it.
+
+Worked example, from SEC filings read on 2026-12-12:
+- **Kulicke & Soffa (FY2026 10-K, accession 0000056978-26-000040).** Bookings $1,664.7M against revenue $1,182.9M (book-to-bill 1.41x, calculated). Backlog $720.3M vs $245.3M. Ball-bonding revenue +$475.0M, 89.8% of the +$528.9M growth (calculated). Two 10% customers: Haoseng Industrial, 16.1% of revenue and 32.6% of receivables; Tianshui Huatian, 13.5% and 22.2%. Inventory purchase obligations $608.7M, "a portion" non-cancellable; the FY2025 figure, $177.3M, is from the FY2025 10-K (0000056978-25-000081), because the FY2026 table has no prior-year column. And "a majority of our orders are subject to cancellation or deferral by our customers with limited or no penalties."
+- **KLIC's named customers.** Neither is an EDGAR filer (EDGAR company search, 2026-12-12). The 10-K says nothing else about Haoseng: no location, listing or role. Tianshui Huatian is understood to be listed in Shenzhen (002185), to confirm on cninfo. So KLIC's customer side is **not checkable** from SEC filings alone.
+- **KLIC's risk flags (beside the verdict, not part of it).** One flag is raised: Haoseng's receivables share is 2.02x its revenue share (32.6 / 16.1). Purchase obligations are 0.85x backlog, under the limit. The cancellation wording is shown as a fact.
+- **ASE Technology Holding (CIK 1122411), a category signal.** Its 2025 20-F (0001193125-26-135585) calls it "a leading provider of semiconductor manufacturing services in assembly and testing". The 20-F says "As of January 31, 2026, we operated an aggregate of 25,001 wire bonders" and that the number of bonders "is commonly used as a measure of the packaging capacity". Its quarterly results 6-Ks give:
+  - ATM (assembly, testing and materials) equipment capex: US$2,063M in 3Q26 vs US$736M in 3Q25, +180%. The group figure is US$2,104M vs US$779M, +170%.
+  - "Number of Wirebonders": 24,801 vs 25,120, -1.3%, falling every quarter since 3Q24 (25,373), eight declines in a row.
+  - "Number of Testers": 8,831 vs 7,066, +25%.
+  - Testing's share of group equipment capex: 51% (US$1,067M of 2,104), up from 26% (US$199M of 779).
+  - Sources: results 6-Ks 0000950103-26-016324 (3Q26), -26-011351 (2Q26), -26-006339 (1Q26), -26-001661 (4Q25) and -25-013870 (3Q25).
+
+  Neither KLIC's 10-K nor ASE's 20-F names the other. ASE lists its packaging-equipment suppliers "including" All Ring Tech, Marketech International, Grand Process Technology, Tokyo Electron and Lam Research. So ASE is read-across for the wire-bonder category, not a KLIC customer. Its reading is **boom without the category**: capex is up but wire bonders are not leading, and replacement demand is not ruled out. The reading stays provisional until the window after KLIC's FY2026 bookings closes.
+
+### What exists today
+Little of what this check needs.
+- **Customer concentration** is a free-text quote in `research/backlog/records.json` risks: kind `customer_concentration` in 59 of 184 companies (60 quotes), `cancellable` in 83 companies (87 quotes, the 83 that item 6 cites). Customer name, revenue share, receivables share and period are not fields. KLIC's quote is a broken table row.
+- **`sectors/datacenter/data/relationships.json`** has 3,672 relationships. It already has structured customer fields: `commitment` `customer` on 287 rows, `material_customer` on 14, `exposure_pct` on 17. But none of the 12 backlog-screen passes (the priority six are among them) has a `supplies` row. POWL, KLAC, VSH and PKE appear as subjects only in 14 `competes_with` or `mentions` rows. So no supplier in the screen has a list of its customers.
+- **Chain files.** Every chain file's `buyers` list is empty. The only named counterparties are maker `agreements[].counterparty` and `qualified_with`, and KLIC has neither.
+- **`sec_edges.json`** lists 157 tracked companies in 13 tiers, from raw materials to hyperscalers. 112 have a CIK (among them Amkor 1047127, ASE 1122411, Micron, Intel and TSMC). The engine already fetches their latest annual report and 10-Q.
+- **`docs.json.gz`** already holds ASE's 2025 20-F, Amkor's FY2025 10-K and 3Q26 10-Q, and 57 6-K documents from full-text search, none of them an ASE results release.
+- **`research/customer_investments.json`** covers customers investing in or prepaying suppliers: equity, warrants, convertible notes and prepayments; 36 candidates, 27 confirmed. It does not cover customers' own capex.
+- **SEC tooling:**
+  - `http.fetch` is cached and paced.
+  - `structural.filings()` lists every form, 6-K included, with its primary document; no acceptance time yet.
+  - `filing_text.latest_docs` fetches the latest 10-K/20-F/40-F and 10-Q only.
+  - `evidence_docs.recent_8k` parses index pages for EX-99 exhibits.
+  - `fundamentals.py` reads companyfacts. Its `ifrs-full` fallback covers only revenue and net income, and `_rows` reads only USD units, which for a 20-F filer are convenience translations at each year's own rate. Capex and operating cash flow come only from US-GAAP tags, so Amkor's capex is read and ASE's is not. No inventory, receivables, PP&E, contract-liability or purchase-obligation tags are read.
+- **Extraction** follows one pattern: workflow output JSON carrying quote, URL, class and review status, imported by `backlog.py import` and `deepdive.py import`.
+- **Scoring.** `aggregate._gates` has a `no_open_conflicts` rule, but nothing builds the conflict list yet. `score.customer_confirmation` scores 25 points for a customer investment or a corroborated relationship, 15 for a binding agreement or EX-10 exhibit, and 5 for a customer named only in the company's own releases.
+- **Planned, not built:** item 3's `anchor.py` (`anchor suppliers`, `reverse`), and item 6's `capacity_facts.py` and `backlog_measures.py`.
+
+### Data sources
+- **SEC (allowed hosts, free).**
+  - Supplier 10-K/10-Q: concentration note, receivables concentration, purchase obligations, backlog and cancellation wording, contract liabilities, inventories.
+  - US customers' 10-K/10-Q: capex, PP&E, purchase commitments, prepayments to suppliers.
+  - Foreign customers' 20-F and 6-K: ASE's results 6-K has a three-column table (current, prior and year-ago quarter) with ATM and EMS (electronic manufacturing services) equipment capex, wire-bonder and tester counts. Each table value therefore appears in up to three filings, so it is cross-checked twice. The packaging / testing / EMS split of group capex is given for the current quarter only, in the Liquidity and Capital Resources text, and is not cross-checked.
+  - XBRL companyfacts covers 10-K/10-Q and 20-F facts, not 6-K tables, which are parsed from the HTML.
+- **Foreign exchanges (not reachable from here; each host only when the user allows it, Decision 29).** www.cninfo.com.cn and static.cninfo.com.cn (Shenzhen and Shanghai filings), mops.twse.com.tw (Taiwan), dart.fss.or.kr (Korea), disclosure2.edinet-fsa.go.jp (Japan, EDINET) and www1.hkexnews.hk (Hong Kong). Exact hosts are to confirm when each is first allowed.
+  - Reports are in the local language. The original passage is stored with a translation, marked `translated` with the method.
+  - A figure counts as `verified` only with the exchange's own document id, URL and publication time in place of an SEC accession and acceptance time. Without a publication time it is NA `NOT_KNOWN_YET` in any as-of run.
+- **Not used:** earnings-call transcripts, paid data, and IR pages (an IR figure counts only when the same figure is in a filing).
+
+### Design
+- **Customer map** (`research/demand/customers.json`).
+  - Sources: customers named in the supplier's own filings (10% customers, receivables concentration, MD&A), each with revenue and receivables share, period, accession and quote; customers whose own filing names the supplier (item 3's `reverse`); and counterparties from chain research where they exist, marked `research`, class `hypothesis`, with `known_from`.
+  - Each customer is matched to an SEC CIK, an exchange code or "private".
+  - `role` is `customer`, `distributor` or `in_house` only when a filing says so, else `unknown`. KLIC's 10-K never calls Haoseng a distributor. A distributor or unknown-role customer is not read for a category: its share counts as not checked (`CUSTOMER_ROLE_UNKNOWN`) unless a filing names its end customers.
+  - Every row carries `knowable_at`, the acceptance time of the filing it came from. An as-of run uses only rows knowable by that date, through item 6's `as_of_view`. Example: Haoseng was under 10% in FY2025, so it enters KLIC's map only once the FY2026 10-K was accepted.
+- **Customer signals** (`research/demand/signals.json`, append-only).
+  - Controlled `signal_type`: `equipment_capex_total`, `equipment_capex_by_type` (packaging, testing, EMS, other), `installed_count` (with the filing's own label, e.g. "Number of Wirebonders"), `prepayment_to_suppliers`, `purchase_commitments`.
+  - Capacity, utilization and capex-guidance statements are item 6's `capacity_facts` rows, read for the customer's CIK and linked here, not new types.
+  - Each signal carries: value, unit, label as filed, scope (segment or group), currency, period end, accession, URL, quote, `knowable_at`, `source_kind: filing`, and class `verified`.
+  - Only reported counts and capex decide a reading. Prepayments, commitments and item 6 facts are context.
+  - Series rules:
+    - a value that appears in several filings must agree (ASE's 3Q25 counts appear identically in the 3Q25, 4Q25 and 3Q26 6-Ks);
+    - a revision is a new row from the later filing, never an overwrite;
+    - a 20-F count dated after a quarter end is its own dated point, never used to cross-check a quarter column (testers 7,456 at January 31, 2026 vs 7,359 in the 4Q25 column).
+- **Parsers.**
+  - `engine/ingestion/sec/fpi.py` (foreign-private-issuer forms) lists 6-K and 20-F filings with `structural.filings()` and fetches with `http.fetch`.
+  - On each ASE earnings date there are two 6-Ks: the tables are in the primary document of the text release (e.g. `dp255760_6k.htm`), not in the slide deck. For filers that put results in an EX-99, the index parse in `evidence_docs.recent_8k` is reused.
+  - A table reader keyed on the row label pulls the three columns. One layout per company where needed, ASE first.
+  - Amkor needs no parser: its total capex is tagged in XBRL and read by `fundamentals.py`. It has no breakdown or counts, and includes its Arizona facility, so it is labelled the broader scope.
+  - Readers for non-SEC exchanges go in `engine/ingestion/exchanges/`, one module per host.
+- **Supplier risk flags** (`engine/demand/supplier_risk.py`, all `calculated`, each showing its inputs and filings, with `knowable_at`). Shown beside the verdict; they never set it.
+  - **Receivables-to-revenue concentration** per named customer: Haoseng 2.02x (32.6 / 16.1), Huatian 1.64x, though Huatian was 2.53x in FY2025 (30.3 / 12.0), before the upturn. It is compared exactly over the rounding range of the filing's one-decimal percentages, and a range that straddles the limit is undecided. It reflects payment terms and year-end shipment timing as much as demand.
+  - **Purchase-commitment cover**: purchase obligations / backlog, 0.85x (0.72x a year earlier). Commitment growth is shown against backlog growth (3.43x vs 2.94x).
+  - **Customer deposits**: contract liabilities / backlog, 8.9%, with the first non-current portion.
+  - **Concentration trend**: top-ten customer share and its change (64.5% from 54.8%).
+  - **Inventory growth** against revenue growth.
+  - **Cancellation exposure** is item 6's `backlog_measures` tier, read here, not redefined; the filing's wording is shown as a fact.
+- **Readings and verdict** (`engine/demand/verdict.py`).
+  - Every limit is a hypothesis in `engine/demand/demand_v1.json`: `min_coverage` 20% of the supplier's latest fiscal-year revenue; `min_move` and `min_capex_growth` (four-quarter sums); `window_quarters` 0-3 (from the booking period to three quarters after it); `recv_rev_ratio_max` 2x; purchase-commitment cover limit 1.0x; and the reason codes with a `fetch_hint` each.
+  - The file is frozen with a SHA-256 test before item 4 reads any result, as `tests/test_pillars_config.py` pins `pillars_v1.json`.
+  - Comparisons use `engine/scoring/pillars/compare.py` (exact).
+  - Only customers with a verified link (named in the supplier's filing, or naming the supplier in theirs) are counted. Read-across customers are shown, never counted.
+  - Per customer and product line, a reading:
+    - **leading**: the category (an installed count for that machine type, or capex reported for that machine type) is up by at least `min_move` year on year at two consecutive quarter-ends, and faster than the customer's other reported categories. A broader bucket, such as ASE's packaging capex (+86%, not split by tool type), is context and never confirms. When a count and a bucket disagree, the count decides.
+    - **boom without the category**: equipment capex in the scope holding the category is up by at least `min_capex_growth`, but the category is flat, down, or no faster than the others. Carries `replacement_not_excluded`.
+    - **contradicting**: the category is down by more than `min_move` while capex in that scope is not up, or a filing states a cancellation or deferral of that customer's orders with the supplier.
+  - The supplier verdict per product line is the first rule met:
+    1. `not checkable`: linked customers with readable category data cover less than `min_coverage`;
+    2. `contradicted`: contradicting readings cover at least `min_coverage`;
+    3. `confirmed downstream`: leading readings cover at least `min_coverage`;
+    4. `generic capex boom`: the readings show capex up without the category leading;
+    5. otherwise `inconclusive`.
+
+    Readings pointing both ways are marked `mixed`. Coverage is labelled "share of company revenue", because customer shares are not given per product line.
+  - Until every quarter of the window is knowable at the as-of date, the verdict is provisional with `WINDOW_OPEN`. KLIC's FY2026 window is open: ASE's 4Q26 and 1Q27 results are not filed.
+  - Each customer not checked carries a code: `CUSTOMER_UNNAMED`, `CUSTOMER_HOST_NOT_ALLOWED` (host named), `CUSTOMER_ROLE_UNKNOWN`, `CATEGORY_UNDISCLOSED`, `WINDOW_OPEN`, or the existing `NOT_KNOWN_YET`, `CURRENCY_MISMATCH`, `RELATIONSHIP_UNVERIFIED`.
+  - Verdicts are appended to `research/demand/verdicts.json` with `as_of`, `config_version` and hash, never overwritten.
+- **Scoring plug-in.**
+  - No v1.0 pillar, threshold, rule or code changes; `pillars_v1.json` is untouched.
+  - No verdict or flag enters the conflict list automatically. When a reviewer confirms that a customer's own filing contradicts a specific claim in the supplier's filing (for example, a capex cut at a customer the supplier names as its growth driver), the reviewer records a reviewer note, which is already on the v1.0 conflict list. The note goes on the (company, chain) record of the chain that product line serves.
+  - Verdicts and flags are shown beside S1-S4.
+  - A demand pillar can be proposed for v1.1 only after item 4 reports forward excess return by verdict, each verdict a separate group and `not checkable` included, on episodes not used to motivate it. The limits here were set while reading KLIC and ASE in the AI-infrastructure episode, so that episode cannot be the test. Verdicts resting on one customer's signal are clustered by that signal. With fewer than 15 checkable verdicts the result is "too few to judge" and no pillar is proposed.
+- **Competitor read-across.**
+  - A customer's category signal is evidence about that category at that customer, not about any one supplier: share can move between bonder makers while the fleet shrinks.
+  - Signals are stored once per customer and shown on every supplier page for that category, as `hypothesis` when the supplier has no verified link to the customer.
+  - Read-across never sets a verdict or raises a conflict.
+  - A customer that makes the tool type itself (`in_house`, only when a filing says so) is shown but not counted.
+- **Outputs.** All public, written with `licensing.write_json`, none under an `EXEMPT` path of `tests/test_public_files.py`:
+  - `research/demand/customers.json`;
+  - `signals.json`;
+  - `verdicts.json`;
+  - `research/demand/<sector>.json` and `.md` (flags and verdicts);
+  - `research/demand/todo.md` (customers needing a host or a hand read, grouped by `fetch_hint`);
+  - `sectors/<sector>/site/demand.json`.
+- **CLI.**
+  - `python -m engine.demand --sector datacenter --tickers KLIC [--as-of 2026-12-12]`;
+  - `... customers` builds the map;
+  - `... todo` writes the to-do list.
+- **Site.**
+  - A "Customer demand check" section on `web/app/backlog/[ticker]/page.tsx` (there is no `/companies/[ticker]` route; all 12 screen passes have a deep-dive page), right after "The backlog, re-checked", because it tests that backlog.
+  - It shows the verdict, the linked customers checked and their share of revenue, a small inline-SVG series chart per signal (the site has no chart library; e.g. ASE wire bonders vs testers), the risk flags, read-across signals, and the customers not checked with their codes.
+  - Data comes from `getDemand()` in `web/lib/data.ts`, reading `sectors/<sector>/site/demand.json`, which is added to the `DATA` list in `web/next.config.ts`.
+
+### Outputs and evidence classes
+- **Customer and supplier figures read from filings:** `verified`.
+- **Ratios, growth, coverage shares and flags:** `calculated`.
+- **Capex guidance (via item 6):** `management_projection`.
+- **Chain-research counterparties and read-across links:** `hypothesis`.
+- **Readings and verdicts:** `hypothesis`, labelled as a research reading.
+- **Translated passages** keep the original text and a `translated` flag.
+- Everything here is filing figures only and public; nothing is price-based.
+
+### Edge cases and failure modes
+- **Machine counts.** ASE's 6-K rows carry no definition; the 20-F says "operated". The series is compared only with itself over time, and a label change breaks it.
+- **Segment vs group totals** (ASE ATM US$2,063M vs group US$2,104M): store both and name which one is used.
+- **Broader scopes.** A capex total that includes buildings (Amkor's Arizona facility) is a broader scope.
+- **Distributors and unknown roles** hide the end customer.
+- **Customer listings.** Customers listed in mainland China file on cninfo, H shares on HKEXnews; an unlisted customer files nowhere we can read.
+- **Fiscal calendars.** KLIC's fiscal year ends on a Saturday around 30 September (3 October 2026, 4 October 2025, 28 September 2024); ASE's quarters are calendar quarters. Align by quarter end and show the gap.
+- **Replacement demand** can raise a supplier's sales while the installed count is flat.
+- **Capex by category** may mix new tools with upgrades.
+- **Currency.** ASE's 6-K states equipment capex in US$ and the rest in NT$. In companyfacts, its 20-F facts come in TWD and in USD convenience translations at each year's rate. So growth is computed within one series in its own currency, USD convenience rows are never compared across years, and series in different currencies are never combined (`CURRENCY_MISMATCH`).
+- **Lag.** The lag between booking and installation is a window, not a fixed number (`window_quarters`).
+- **Rounded percentages.** Rounded concentration percentages make boundary cases undecidable; they are left undecided, as in S7.
+
+### Tests and acceptance criteria
+`tests/test_demand.py`, with fixtures from the five ASE results 6-Ks in `tests/fixtures/demand/`:
+- The fixtures parse to the nine-quarter series 3Q24-3Q26, with every overlapping column agreeing:
+  - wire bonders: 25,373, 25,328, 25,222, 25,156, 25,120, 25,001, 24,926, 24,815, 24,801;
+  - testers: 5,966, 6,300, 6,686, 6,797, 7,066, 7,359, 7,585, 8,348, 8,831;
+  - ATM equipment capex (US$M): 588, 616, 869, 942, 736, 704, 963, 1,646, 2,063.
+- A conflicting overlap is flagged.
+- The KLIC concentration note gives Haoseng 16.1% / 32.6% and Huatian 13.5% / 22.2%.
+- Purchase-commitment cover = 0.845.
+- KLIC's verdict is `not checkable`, the Haoseng flag is raised (2.02x), and the verdict is unchanged by it.
+- The ASE wire-bonder reading is `boom without the category`, marked read-across and provisional (`WINDOW_OPEN`).
+- ASE's packaging-capex rise does not confirm, and a 0.06% count move does not confirm.
+- A synthetic linked customer with a leading count above `min_coverage` gives `confirmed downstream`.
+- A distributor gives `CUSTOMER_ROLE_UNKNOWN`.
+- An as-of date before the FY2026 10-K's acceptance excludes Haoseng.
+- A cninfo-only customer gives `CUSTOMER_HOST_NOT_ALLOWED`, with the host named.
+- Translated passages keep the original.
+- No verdict or flag reaches the conflict list without a reviewer note.
+- `demand_v1.json`'s hash is pinned.
+- Files pass the public scan.
+
+Checks: the ASE series hand-checked against all five filings with zero mismatches; the customer map for the 12 screen passes hand-checked against their 10-K concentration notes.
+
+### Dependencies
+- **Item 6:** backlog series, the cancellation tier in `backlog_measures`, contract balances and inventory in `fundamentals.py`, and customers' `capacity_facts`.
+- **Item 5:** 6-K detection and acceptance times for `knowable_at`; until then the filing date is used, flagged.
+- **Item 3:** `anchor suppliers` run with a customer as the anchor reads the suppliers it names (e.g. ASE's 20-F equipment-supplier list); `reverse` finds filers that name a company as a customer.
+- **Item 4:** tests the verdict before any v1.1 pillar.
+- **Pillar section:** reviewer notes on the conflict list.
+- **Decision 29:** foreign exchange hosts are a user decision.
+
+### Phasing and effort
+1. (S) Supplier side for the priority six from their 10-Ks: concentration note, receivables concentration, purchase obligations, contract liabilities, and the risk flags.
+2. (M) `fpi.py` and the ASE 6-K series; `demand_v1.json` frozen; the KLIC worked example end to end.
+3. (M) Customer map for the 12 screen passes (the priority six are among them); readings where linked customers file with the SEC.
+4. (S) Site section.
+5. (M, needs hosts) Foreign exchange filings with translation, starting with cninfo for Tianshui Huatian and an identity check for Haoseng.
+6. (later) A v1.1 demand pillar proposal, once item 4 can test it.
+
 ## The 24-pillar evaluation, version 1.0
 
 ### Goal
@@ -578,7 +763,7 @@ The frozen file is `engine/scoring/pillars_v1.json` (the proposal below was its 
 - Coverage = (passes + failures) / 24 x 100.
 - Overall = (Financial + Supply-chain + Opportunity) / 3, computed only when all three categories have a score, else null and `Incomplete`. Scores rounded half-up to two decimals before banding.
 - Possible final range: low = current passes, high = passes + all NA. Example: Financial 7 pass 1 fail = 87.5; Supply-chain 6 pass 1 fail 1 NA = 85.7; Opportunity 4 pass 2 fail 2 NA = 66.7; overall 79.96 (from the unrounded category scores). Together that is 17 pass, 4 fail, 3 NA, giving coverage 21/24 = 87.5% and a possible final range of 17-20 passes out of 24.
-- Minimum ranking requirements (else `Incomplete` for count rules or `Evidence Review` for evidence rules): at least six assessed pillars in each category; at least 18 assessed overall; verified manufacturer relationship; existing evidence score >= 60/100; S8 assessed; at least one assessed relative or forward valuation metric (O1, O2 or O3; F1 and F8 are history quality checks, Decision 6); at least one assessed intrinsic-value or projected-return metric (O7 or O8); no unresolved material evidence conflict (conflict list: backlog `check.status` rejected, deep-dive review corrected with open issue, `growth_basis_mismatch`, reviewer notes). Consequence stated openly: because O6-O8 are NA until a forecast is reviewed, no company can rank until the first reviewed forecast exists. The user accepts this (Decision 10): the pillars are a quick eye test, so an unranked company still shows its full grid.
+- Minimum ranking requirements (else `Incomplete` for count rules or `Evidence Review` for evidence rules): at least six assessed pillars in each category; at least 18 assessed overall; verified manufacturer relationship; existing evidence score >= 60/100; S8 assessed; at least one assessed relative or forward valuation metric (O1, O2 or O3; F1 and F8 are history quality checks, Decision 6); at least one assessed intrinsic-value or projected-return metric (O7 or O8); no unresolved material evidence conflict (conflict list: backlog `check.status` rejected, deep-dive review corrected with open issue, `growth_basis_mismatch`, reviewer notes; an item 11 customer demand contradiction enters only as a reviewer note, never automatically). Consequence stated openly: because O6-O8 are NA until a forecast is reviewed, no company can rank until the first reviewed forecast exists. The user accepts this (Decision 10): the pillars are a quick eye test, so an unranked company still shows its full grid.
 - Classification bands: 90-100 Exceptional (immediate deep dive); 80-89.99 Strong (prioritize); 75-79.99 Promising (complete thesis); 60-74.99 Watchlist (monitor); 40-59.99 Weak (revisit after material changes); under 40 Low priority (archive); insufficient data Incomplete (acquire missing evidence).
 - **Priority Research** (flag, not a band): ranked, every category >= 60, meaningful bottleneck exposure (S8 Core or Significant), and a passing O7 or O8. v1.0 sets no additional 75 cutoff; it is dropped.
 - **Pattern tags** (several may apply; our own hypotheses on top of the bands, thresholds in config, to backtest): Compounder (Financial >= 75, F2, F3, F4, F5, F6 pass); Bottleneck beneficiary (Supply >= 60, S8 pass, S6 or S7 pass); Deep value (O7 pass, or O3 and O2 both pass, with F7 not failing); Turnaround (at least 4 of 8 F pillars fail and S1 or S3 pass; goes to a separate turnaround research queue, not ranked, not eliminated; Air Industries is the test case); Speculative growth (S1 and F6 pass, F4 or F5 fail); Value trap (at least two of O1-O3 pass, Supply < 40, Financial < 50). Insiders are not an input in v1.0.
@@ -656,7 +841,7 @@ Fewer than six fiscal years: F3-F6 NA; fewer than five: F1, F2, F7, F8 NA. 20-F/
 - Cohort: run all 24 pillars on the six priority names (Powell, Park Aerospace, Allient, AAON, Kulicke & Soffa, LightPath) first, then the 41 deep dives, with no exception and every NA coded; reads the cache with no network request; under 60 seconds for the datacenter sector. The research-priority six are the explicit first test cohort; KLA and Teledyne are used to discover upstream suppliers, not scored as targets.
 
 ### Dependencies
-Item 1 for price pillars (until a key exists, price pillars are NA `NO_PRICE` and every company is `Incomplete`; typed quotes are the only bridge); item 2 for `dcf.py` and forecast file; item 3 for verified suppliers, structured S6/S7 fields, and the small-float universe as an input list to `pillars todo`; item 4 to test thresholds (v1.1 only); item 5 to trigger re-evaluation; item 6 for S1-S5 and capacity facts; item 7 for O6; item 9 consumes bands, queues, tags; item 8 context only; item 10 needs chain files with structured fields.
+Item 1 for price pillars (until a key exists, price pillars are NA `NO_PRICE` and every company is `Incomplete`; typed quotes are the only bridge); item 2 for `dcf.py` and forecast file; item 3 for verified suppliers, structured S6/S7 fields, and the small-float universe as an input list to `pillars todo`; item 4 to test thresholds (v1.1 only); item 5 to trigger re-evaluation; item 6 for S1-S5 and capacity facts; item 7 for O6; item 9 consumes bands, queues, tags; item 8 context only; item 10 needs chain files with structured fields; item 11 verdicts and supplier risk flags shown beside S1-S4, never inside a pillar.
 
 ### Phasing and effort
 1. (S) config, `compare.py`, `aggregate.py`, reason codes, pure O-pillar functions and all worked-example tests. 2. (M) `annual.py`, F2-F7, O5, first real run on the priority six, then 41 deep dives; public JSON and `todo`; Powell check. 3. (M) S1-S4 from the backlog series with paired shares and filing dates; S8 with per-chain exposure. 4. (M) price pillars once the snapshot exists; `dcf.py`, forecast file, review flow (L). 5. (M) S5-S7 structured fields for the priority six. 6. (M) web pages, panels, private export. 7. (L) thesis-review queue, backtest hook, weighted-lens comparison, any v1.1.
@@ -707,6 +892,7 @@ Each has a recommended default; defaults are used if you do not answer.
 26. **Discovery.** Float basis: the 10-K cover float for the public $20M-$500M filter (default); next anchors after KLA and Teledyne: Applied Materials, Lam Research, Amkor; depth 2 with 60-candidate cap; no paid supplier data.
 27. **Industries.** Semiconductor equipment and materials first; fold gas-turbine and electrical chains into `energy` by link, no file moves; leave `water`; start with the gate numbers above; draft sectors may appear publicly labelled "draft" with no ranking or price views.
 28. **Stale price limit.** 7 calendar days (default).
+29. **Customer filings outside the SEC (item 11).** Allow foreign disclosure hosts one at a time, only when a named customer needs them: cninfo first (www.cninfo.com.cn and static.cninfo.com.cn, exact hosts to confirm) for Tianshui Huatian, then mops.twse.com.tw, dart.fss.or.kr, disclosure2.edinet-fsa.go.jp and www1.hkexnews.hk (default: none until you allow one). Passages are stored in the original language with a marked translation and its method; until a host is allowed, those customers stay `not checkable` with the host named. A `contradicted` verdict reaches ranking only through a reviewer note (default), never automatically; no demand pillar in v1.0.
 
 ## Risks and what would make this wrong
 
@@ -722,5 +908,6 @@ Each has a recommended default; defaults are used if you do not answer.
 - **Unverified claims.** Powell's zero debt, $860.8M cash and the +$284.2M contract-balance swing are now verified in the FY2026 10-K (R3.htm, R9.htm); `acceptanceDateTime` is not confirmed in any file; SEC acceptance cut-offs, EDGAR search coverage years, 13D/G schema and deadlines, DERA data layout, GitHub-runner access to SEC, and GitHub scheduled-workflow inactivity rules are all to confirm.
 - **Git history leak.** Quote-site figures already committed stay in history unless purged.
 - **Operational.** SEC blocks or rate-limit pages; scheduled workflows may pause; committing data redeploys the site; a private-folder ledger can be rewritten between head commits.
-- **Scope.** Ten items plus the pillar system are large; the build order puts free-data foundations first so something verifiable ships before any paid data is bought.
+- **Customer demand check sees few customers.** Most screen companies name no customer, and named ones are often outside the SEC (KLIC's two 10% customers are not EDGAR filers), so most verdicts will be `not checkable` until foreign hosts are allowed (Decision 29). A customer's machine count is a category signal, not proof of which supplier sold the machines (ASE's 20-F lists packaging-equipment suppliers without Kulicke & Soffa); counts can change definition without notice; a translation can misread a figure.
+- **Scope.** Eleven items plus the pillar system are large; the build order puts free-data foundations first so something verifiable ships before any paid data is bought.
 - Research output, not investment advice. A paper record is not a track record of real trading.

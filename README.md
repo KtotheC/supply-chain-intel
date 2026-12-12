@@ -23,7 +23,7 @@ hypotheses; the engine does discovery, extraction, classification, verification 
 | 8 | Historical backtesting | not started; research records are the first test cases |
 | 9 | Dashboard | static datacenter page is the prototype |
 
-What comes next, in build order, is specified in [docs/ROADMAP-SPEC.md](docs/ROADMAP-SPEC.md): the ten roadmap items (prices, reverse DCF, cross-industry discovery, point-in-time backtest, daily SEC monitoring, capacity, earnings surprise, insiders, paper portfolio, new industries) and the 24-pillar scoring model v1.0. Every metric the pillars use is defined in [docs/GLOSSARY.md](docs/GLOSSARY.md).
+What comes next, in build order, is specified in [docs/ROADMAP-SPEC.md](docs/ROADMAP-SPEC.md): the eleven roadmap items (prices, reverse DCF, cross-industry discovery, point-in-time backtest, daily SEC monitoring, capacity, earnings surprise, insiders, paper portfolio, new industries, customer demand check) and the 24-pillar scoring model v1.0. Every metric the pillars use is defined in [docs/GLOSSARY.md](docs/GLOSSARY.md).
 
 ## Pipeline (datacenter)
 
