@@ -1,0 +1,709 @@
+# Development roadmap: specification
+
+Date: 2026-12-12
+
+This document specifies ten roadmap items and a 24-pillar evaluation system (v1.0) for the supply-chain research engine and its Next.js site. It was assembled from per-item drafts and a critique, and checked against the repository where they disagreed. Everything here is research tooling: thresholds are hypotheses to test, not validated rules, and no output is investment advice. Where a fact about an outside service could not be checked from here it is marked "to confirm". Effort codes: S (days), M (1-2 weeks), L (several weeks).
+
+Repository facts confirmed while assembling this: `.gitignore` ignores `private/` (plus caches, `.env`, `*.key`, `node_modules/` and `web/.next/`) but not `research/market_data/`; `tests/test_public_files.py` has `EXEMPT = ("tests/", "web/", "research/scores/", "sectors/datacenter/site/scores.json", "research/market_data/")`, so `research/market_data/quotes.csv` is tracked and unscanned (the test reads only `.json` and `.md` files, so a `.csv` is never scanned even without the exemption); `backlog.CRITERIA` has `float_stale_days=456`, `stale_days=274`, growth 15% and cover 0.5x; no code in `engine/` reads `acceptanceDateTime`; `sectors/` holds `aviation, datacenter, energy, materials, water`.
+
+## Summary table
+
+| Pri | Feature | Importance | Depends on | First deliverable | Effort |
+|---|---|---|---|---|---|
+| 1 | Reliable price and valuation integration | Critical | Shared foundations; a price key (user action) | Valuation snapshot on SEC data plus typed quotes; `quotes.csv` quote-site rows moved to `private/`; delisted-ticker pilot | M (MVP), L (consensus feed) |
+| 2 | Reverse DCF valuation | Critical | 1; pillar config | Five-year bear/base/bull FCFF DCF (`dcf.py`, feeds O7/O8) and reverse-DCF `implied_growth`; forecast file format and review flow | M + M |
+| 3 | Cross-industry supplier discovery | Critical | none for MVP (float is a filing figure) | `anchor suppliers` for KLA, then Teledyne; small-float universe file | M |
+| 4 | Historical point-in-time backtesting | Critical | 1 (prices incl. delisted), 5 (acceptance times), 6 (backlog series), pillar `known_from` | Universe from EDGAR index, total-return module, delisting rules, costs, simple screen on one episode, coverage report | M, then L |
+| 5 | Automated daily SEC filing monitoring | High | none | Global filing-event log with acceptance time and old-page reads; daily-index collector | M |
+| 6 | Manufacturing capacity and utilization tracking | High | 5 (detection), fundamentals additions | Append-only backlog series plus backlog measures table; then factory model | M, M, L |
+| 7 | Earnings surprise prediction | High | 6 (series), 1 (consensus store) | Earnings history and guidance/naive-baseline forecast with walk-forward evaluation | M |
+| 8 | Insider purchasing and ownership changes | High | 5 | Form 4 parser and code-P cluster signal for the priority six | M |
+| 9 | Paper portfolio and attribution | High | 1, 4, 5, pillar bands | Hash-chained ledger, rule portfolio, daily mark | M |
+| 10 | Additional industries | Later | 3, stable sector contract | Sector contract test and `sector_ready` gate for the five existing sectors | S-M |
+| P | 24-pillar evaluation v1.0 (user request) | Critical, opportunity category first | 1 and 2 for price pillars | Frozen `pillars_v1.json`, exact-arithmetic comparators, aggregator, all worked-example tests | S, then M |
+
+## Build order
+
+The order follows data dependencies. Anything that needs no paid data goes first, because no Tiingo key is configured and nothing price-based can run until the user adds one.
+
+**Phase 0: definitions and housekeeping (no data cost).**
+Freeze `engine/scoring/pillars_v1.json` and its hash test; write the exact-arithmetic comparator, aggregation, reason codes and the pure O1-O8 functions with every worked-example test. Publish one metric glossary (book-to-bill, backlog coverage, public float, FCF, evidence classes; see Shared foundations). Move quote-site rows out of `research/market_data/quotes.csv` and remove the `research/market_data/` exemption. Why first: every later item reads these definitions, and the test suite can lock them before any data exists.
+
+**Phase 1: filing infrastructure (free data).**
+Item 5 core: extend `structural.filings()` (acceptance time, old submission pages), build the global filing-event log, and verify `acceptanceDateTime` on one real submissions file. Item 6 foundation: `fundamentals.py` additions (fourth quarter, PP&E, contract balances, annual series), append-only backlog series. Why: the backtest, the pillars (S1-S4, F-pillars), item 7 and item 8 all need point-in-time filing data, and `records.json` is a latest-view store that cannot give prior-year pairs.
+
+**Phase 2: filing-only pillars on the priority six, then the 41 deep dives.**
+F2-F7, O5, S1-S4, S8 for Powell, Park Aerospace, Allient, AAON, Kulicke & Soffa, LightPath; named deliverable: the Powell 10-K check. Item 3 starts in parallel (not blocked by prices). Why: delivers visible value and exercises the NA-reason system while the price source is still missing.
+
+**Phase 3: prices and the five-year DCF.**
+Item 1: user adds the key; delisted-ticker pilot first; snapshot, quality checks, `valuation_at`, consensus store (typed CSV). Item 2: five-year DCF for O7/O8, forecast file and review flow; reverse DCF second. Price pillars F1, F8, O1-O3, O7, O8. Why: the user wants the investment-opportunity category first, and it is blocked on this phase.
+
+**Phase 4: structured evidence for S5-S7.** Structured chain fields with `known_from`, filled by items 3 and 6 (capacity facts), starting with the priority six.
+
+**Phase 5: backtest, then earnings surprise and insiders.** Item 4 (needs 1, 5, 6 and point-in-time pillars). Item 7 and item 8 reuse the same history and event log. A new threshold set is v1.1 and is tested on held-out episodes; v1.0 is never tuned.
+
+**Phase 6: paper portfolio (item 9)**, which needs prices, backtest code and ranked bands.
+
+**Phase 7: additional industries (item 10)**, once item 3 and a stable sector contract exist.
+
+Until a price source with a named licence path is configured, items 1, 2, 4 and 9 cannot produce any price-based result. This document does not budget for data it cannot name a licence for.
+
+## Shared foundations
+
+### Evidence classes and source kinds
+Exactly four evidence classes everywhere: `verified` (stated in a filing, with accession, URL, period and quote), `calculated` (arithmetic on verified inputs), `management_projection` (a company-stated future figure), `hypothesis` (our judgement, assumption or inference). A separate field `source_kind` carries where a value came from: `filing`, `market_data`, `consensus`, `research`, `forecast`. Consensus and prices are never `verified`; they are `calculated` or `hypothesis` with `source_kind` set. Words such as `estimate` or `unreviewed` are flags (`estimate_flag`, `review_status`), not classes. A great-looking result backed by weak or unreviewed data stays a research candidate.
+
+### Metric glossary (one definition each)
+- **Book-to-bill (S3):** TTM net orders / TTM revenue. Stated by the company for the TTM: `verified`. Otherwise orders = revenue + change in backlog over the TTM, `calculated`, `derived=true`, marked as an estimate and NA when an acquisition or scope change affects backlog. One function, `backlog_measures.book_to_bill()`, used by pillars, item 7, item 9 exits and the factory model. Latest-quarter and rolling views are extra displays, not the pillar value.
+- **Backlog coverage (S2):** backlog / TTM revenue, company-total backlog only. The old `backlog.py` screen (growth 15%, cover 0.5x, `next12m_coverage`, "first book_to_bill found") is renamed "screen v0 (legacy)" and kept as is; pillars use 20% and 0.75x. "Coverage of consensus revenue" from item 6 is renamed `backlog_to_consensus` (private).
+- **Public float (O5):** one record, `float_usd`, `float_date`, `float_source` = `dei:EntityPublicFloat` from the latest 10-K cover (public, `verified`). Stale after 456 days (the existing `float_stale_days`; one constant, defined in config). A float recomputed at today's price is a separate private field `float_usd_at_price`. Item 3 and item 8 consume this record and never recompute it. The cover float is dated to the end of the second fiscal quarter, so it can be about 20 months old at the next 10-K; stale floats are flagged, not treated as out of range.
+- **FCF:** operating cash flow minus capital expenditures, one definition. Per share = FCF / diluted weighted-average shares. v1.0 pillars score plain figures only. Working-capital-swing variants (whole swing removed; excess over normal removed) are shown as a flag and sensitivity, never as the scored value.
+- **Market cap:** price x latest cover-page share count filed on or before the price date, split-adjusted (the existing `market_cap_series` rule). Fully diluted market cap is shown beside it. F1, F8, O3 use market cap per v1.0; O7 uses fully diluted shares per v1.0.
+- **Intrinsic value:** only the five-year FCFF DCF of O7 (item 2's `dcf.py`). The 10-year reverse DCF is an auxiliary "implied expectations" view and does not feed any pillar.
+- **Utilization:** context and input only; no v1.0 pillar uses it. The factory model's 100% default never feeds S5. Proxy utilization is excluded from pillars and verified counts.
+- **Stale price:** older than 7 calendar days relative to the evaluation date (one constant in config; item 1's 5-business-day rule is dropped).
+- **Research confidence:** one definition: the evidence score (0-100, existing) plus the count of pillars flagged `estimate_flag` or on an unreviewed input, shown beside, never inside, the pillar score.
+- **Reason codes:** every unavailable value in every module emits a code from the pillar reason-code list, not free text.
+
+### Price and corporate-actions store (owned by item 1)
+- Module layout: provider code in `engine/ingestion/market_data/` (`tiingo.py`, `quality.py`, `consensus.py`); the snapshot builder and CLI in `engine/valuation/snapshot.py` (`python -m engine.valuation.snapshot`). One entry point for pillars, item 2, item 5 and item 9.
+- Stores unadjusted close, volume, split factor and cash dividend per ticker and date, keyed by CIK through `research/backtest/ticker_map.csv` (public, no prices). Built so `snapshot --as-of D` uses only facts filed on or before D.
+- Split handling, defined once: a provider split factor or a clean-ratio XBRL split resolves a share series; a share-count jump with no explanation is `SPLIT_UNRESOLVED`, and every pillar or measure needing a split-adjusted share count becomes NA. (A flag alone is not enough for F3, F4, F5, S4.)
+- CSV provider must also read a `div` column so total return is possible.
+- Delisted-name coverage is unconfirmed: Tiingo's coverage of delisted US tickers is believed but not verified. The 40-name pilot is the first task of item 1 phase 3.
+- Consensus store (one, owned by item 1): `private/research/market_data/consensus_snapshots.csv`, append-only, columns `ticker, captured_at, fiscal_period, metric (eps|revenue), basis (gaap|adjusted), mean, high, low, n_analysts, source`. Missing returns None, not zero. A snapshot captured after the release time of its period is rejected. Everything it returns is tagged licensed.
+
+### SEC filing feed and state (owned by item 5)
+- One global event log keyed by accession (not per sector): `research/monitor/filing_events.json`, public, with `filed`, `accepted_at`, forms, 8-K items, CIK. Items 4, 6, 7, 8 and 9 read it; item 8's `--since` path reads it. Add the file to the `DATA` list in `web/next.config.ts` or the site will not see it.
+- `structural.filings()` gains `accepted` (from `acceptanceDateTime`, to confirm on a real file), size and XBRL flags, and reads old pages listed under `filings.files`. This is a prerequisite for item 4's bankruptcy and delisting events.
+- Acceptance cut-off: treat a filing accepted after 17:30 ET as next business day for tests until the SEC rule by form is confirmed (some form types have a later cut-off, to confirm).
+- Any caller needing fresh submissions passes `max_age=0` to `http.fetch` (default cache expiry is one day).
+- Watchlist (`engine/monitor/watchlist.py`) reads the universe from item 3's file plus `sec_edges.json` and `discovered.json`; it does not rebuild one.
+- SEC limits: requests need a declared contact in the User-Agent (`http.py` reads `$SEC_CONTACT` or `~/.config/dc-supply-chain/sec_contact`; with none it sends the generic `DCSupplyChainMap/0.1` and a cloud proxy that holds the contact replaces it), 10 requests per second (`http.py` paces at about 7).
+
+### Scheduler
+- Collector (public SEC data only, no secrets): GitHub Actions on weekdays plus a weekly reconcile, with a `concurrency` group, committing only on change. Whether SEC accepts GitHub runner IPs is untested; fallback is a Claude scheduled task or local cron running the same command. `.github/` does not exist yet. Public-repo logs: print accessions and tickers only.
+- Committing data to `main` is expected to trigger a Vercel redeploy (the git connection is to confirm; there is no `vercel.json`); add an Ignored Build Step so only `web/`, site data and files listed in `next.config.ts` rebuild.
+- Interpreter (optional LLM review of new passages): a Claude scheduled task, output labelled `hypothesis` until checked.
+- Anything licensed or key-dependent (daily marks, price snapshots) runs where `private/` lives (local machine or a session with the key as a network secret). Vercel cron is not used.
+
+### Public/private split
+- Every writer uses `licensing.write_split` / `write_json` / `public_view`. New price-derived key names (for example `pe_5y_total`, `p_fcf_5y_total`, `fcf_yield_ttm`, `ev_fcf`, `implied_*`, `margin_of_safety`, `expected_return`, `intrinsic_value_*`, `float_usd_at_price`, `backlog_to_consensus`, `p_beat_vs_consensus`) are added to `licensing.PRICE_DERIVED`, with a test that walks each new output with a sentinel price and asserts the public view holds none. Filing figures that look like prices (Form 4 `txn_price_per_share`, `dollars_calc`) are public; a test confirms `licensing.scrub(d) == d`.
+- `quotes.csv`: quote-site rows move to `private/research/market_data/quotes.csv`; the reader checks `private/` first. Remove `research/market_data/` from `EXEMPT`. The rows already committed remain in git history; the leak is not closed until the user decides whether to purge history (Decision 3). Also confirm that the POWL `valuation` block (price date, market cap, P/E) in `deep-dives.json` and momentum files are not tracked.
+- Price pillars show as `withheld` (reason `LICENCE_WITHHELD`) in public files; withheld is not NA.
+- Public thesis files (item 9) list company and nodes; this is intended to be disclosed as research theses, or drop the CIK (Decision 22).
+- Item 4's public signal ledger may hold only filing-derived inputs; the price-based "late move" and 52-week-high tests are private.
+
+### Testing
+Pytest tests in `tests/`, unittest-style as in the repo, synthetic fixtures, mocked network. `tests/test_public_files.py` stays green and is extended per item. Every acceptance bar in this document is a hypothesis set before results are read. Tests that restate worked examples use the exact values in the brief.
+
+## 1. Reliable price and valuation integration
+
+### Goal
+Every price-based number (market cap, EV, multiples, FCF yield, percentiles, analyst count, forward P/E) comes from one dated, source-tagged, quality-checked snapshot per company, built on point-in-time SEC figures. Licensed data stays in `private/`. A missing or stale price shows as unavailable with a reason code, never a guess.
+
+### What exists today
+- `engine/ingestion/market_data/__init__.py` (`Provider`, `CSVProvider`, `TiingoProvider`, `adv()`), `tiingo.py` (daily-TTL cache under `private/market_data/tiingo/`, local limits 50/hour and 1000/day, statuses `ok, no_key, not_entitled, unknown_ticker, rate_limited, blocked, error`, `crosscheck()` at 10%), `licensing.py` (`PRICE_DERIVED`, `SPLIT_DERIVED`, `tag`, `public_view`, `write_json`, `read_full`, `scrub`, `redact_text`).
+- `valuation/history.py` (`valuation()`, `market_cap_series()`, percentiles over the comparable window), `fundamentals.py` (`fundamentals_as_of`, TTM fields, `fcf_ttm` None when capex is for a different period), `refresh.py` (`DATASETS`, state files, `--dry-run`), `metrics.py`, `scoring/score.py` (`_valuation_core`, `history_part`), `momentum.py` and `deepdive.py` (private, typed quote-site prices).
+- Tests: `test_market_data_v2.py`, `test_fix_valuation.py`, `test_valuation.py`, `test_public_files.py`.
+- Gaps: no real price run has happened (no `valuation.json` anywhere, no Tiingo key, `private/market_data` absent); no consensus or analyst-count source; `quotes.csv` tracked and unscanned; no price staleness rule; only trailing FCF, no five-year series; share-count basis after splits must be explicit (Powell's 3-for-1 split on 2026-04-02 would make an unadjusted `shares_yoy` read about +202%; the backlog screen adjusts it to +0.5%).
+
+### Data sources
+| Source | Provides | Access | Cost / licence | Shown | Point in time |
+|---|---|---|---|---|---|
+| SEC companyfacts | Statements, shares, debt, cash, contract balances | `http.py`, declared contact in the User-Agent, 10 req/s | Free, public | Public | Yes, by `filed` |
+| SEC submissions | Filing list, acceptance time (to confirm), 8-K items, Forms 15/25 | same | Free | Public | Yes |
+| Tiingo prices (existing plug-in) | Unadjusted close, volume, splits, dividends | key as network secret for `api.tiingo.com`; none today | Paid; individual plans believed to forbid redistribution (to confirm) | Private only | Yes for closes; delisted coverage to confirm |
+| Tiingo fundamentals add-on | Own market cap, as-reported statements | same | Extra add-on | Private; cross-check only | Statement dating undocumented, not used for PIT |
+| Typed quotes (`quotes.csv`) | Dated price or market cap | CSV | Quote-site terms bar redistribution; treated as unlicensed | Private only | As accurate as typed date |
+| Consensus (forward EPS, revenue, analyst count) | none today | typed snapshots from the user's own subscription; paid vendors (FMP, Finnhub, LSEG, FactSet and others) have unverified terms | Unknown; assume private-only | Private only | Only if snapshots are saved when captured |
+
+No paid data is assumed. MVP runs on SEC data plus typed quotes.
+
+### Design
+- `engine/valuation/snapshot.py`: `build_snapshot(ticker, as_of)` returns `price{value,date,source,license_class,age_days,status}`, `shares{cover,balance_sheet,fd,filed,split_basis}`, `market_cap`, `fd_market_cap`, `net_debt`, `ev`, `adv_usd_30d`, `multiples{pe_ttm, pe_5y_total, p_fcf_5y_total, fcf_yield_ttm, ev_ebitda, ev_revenue, ev_fcf}`, `percentiles`, `consensus{analysts, eps_fy1, eps_fy2, basis, captured_at}`, `flags[]`, `licensed[]`. Status per field: `ok, stale, unavailable, conflict`, each unavailable with a reason code.
+- `engine/ingestion/market_data/quality.py`: `check_price` flags `stale` (7 days), `zero_volume_run` (>3 sessions), `unflagged_split` (>40% close jump with no factor), `typed_vs_provider` (>10%, gives `PRICE_CONFLICT`, neither used until resolved), `cap_vs_crosscheck`, `cover_vs_xbrl_shares` (>5%).
+- `engine/valuation/normalise.py`: five-year series as of a date, shared with the pillar `annual.py` (built once, here and in item 6's fundamentals additions): mean net income, mean FCF, ROIC inputs, split-adjusted share CAGR, and `contract_swing` (change in net contract liabilities from the contract asset/liability cash-flow line; Powell reports it under the company custom tag `powl_IncreaseDecreaseInContractWithCustomerAssetAndLiabilityNet`, which the SEC companyfacts API does not include, so the engine must read the filing's financial statements (R pages or the XBRL instance) to see custom-tag lines like this). Five-year figures require all five fiscal years, otherwise NA (`FY_HISTORY_SHORT`).
+- `history.py`: add `ev_fcf` and median series so "valuation below its own median" (O2) can use a median; add all new keys to `PRICE_DERIVED`.
+- `refresh.py`: add `consensus` (manual) and `snapshot` datasets; update `test_table_has_every_dataset_and_cadence`.
+- Formulas: `market_cap = close x shares` (existing rule, unchanged); `ev = fd_market_cap + debt + noncontrolling - cash - short-term investments` (existing). Five-year P/E and P/FCF follow v1.0: market cap / average annual total net income or FCF (not price over average per-share figures).
+- Scoring plug-in: `score.py _valuation_core()` reads the snapshot; `price.status != ok` gives points None (unknown), as today. The existing 30 valuation points are not reduced.
+- CLI: `python -m engine.valuation.snapshot --sector datacenter --provider tiingo|csv [--tickers POWL,PKE] [--as-of DATE] [--private]`; `python -m engine.valuation.refresh --sector datacenter --dry-run`.
+
+### Outputs and evidence classes
+`sectors/<sector>/data/valuation_snapshot.json` (public view: SEC-derived fields and `withheld: price data private`) and the private twin. Prices and consensus carry `source_kind` market_data/consensus and a date; multiples are `calculated`; normalisation choices are `hypothesis` until backtested.
+
+### Edge cases and failure modes
+No key: status `no_key`, typed quote fallback, SEC-only fields still computed. Proxy blocks the host: stale cache marked with `age_days`. Splits: share jump with no factor leaves share pillars NA. Dual-class, convertibles, customer warrants: reuse `history.py`; unreported instruments listed. 20-F filers: IFRS fallback for revenue only; other fields NA. Negative or tiny FCF: yield shown, P/FCF fails or is NA per pillar rules. Working-capital swing (Powell): shown as flag and sensitivity next to the scored value. Delisting: last price kept with `delisted` flag, never forward-filled. Rate limit: dataset marked `partial`.
+
+### Tests and acceptance criteria
+New: `test_snapshot.py`, `test_price_quality.py`, `test_normalise.py`; extend `test_public_files.py` and `test_market_data_v2.py`.
+- stale price marked and scored unknown; no-key snapshot uses typed quote and SEC fields; unflagged split flagged not adjusted and share pillars NA; typed-vs-provider conflict blocks scoring; cover vs balance-sheet mismatch flags; five-year series needs all five years; contract swing fixture (OCF $433.7M, capex $18.5M, swing +$284M, flag set, scored value unchanged); per-share series split-adjusted (3-for-1 fixture); every new price-derived key in `PRICE_DERIVED`; `quotes.csv` quote-site rows absent from tracked files; snapshot `--as-of` uses only facts filed by the date.
+- Acceptance: a run for the 8 priority and anchor tickers (the priority six, KLA, Teledyne) with a key gives zero silent defaults and a reason for every unavailable field; 100% of price-derived fields absent or withheld in public files; for three hand-checked companies including POWL, market cap matches price x cover count within 0.5%.
+- The Powell filing check is owned by the pillar section (named deliverable there); item 1 consumes its result.
+
+### Dependencies
+Feeds items 2, 4 (needs `--as-of` and delisted coverage), 5 (filing triggers snapshot refresh), 7 (consensus store), 9 (daily prices). Item 3 supplies the universe to price.
+
+### Phasing and effort
+1. MVP (M): `snapshot.py`, `quality.py`, `normalise.py`, `quotes.csv` move and exemption removal, tests; no key needed.
+2. (S) User adds the Tiingo key (via `request_credential`, never in chat); delisted-ticker pilot of 40 names first; first real run for the priority six plus KLA and Teledyne.
+3. (M) Daily refresh, partial-run handling, crosscheck report.
+4. (M) Point-in-time price store and `valuation_at(as_of)` for item 4 (moved forward, it gates the backtest).
+5. (S) Typed consensus CSV; (L) paid feed only after licence reading.
+
+## 2. Reverse discounted cash flow valuation
+
+### Goal
+Two views of value. (a) The five-year bear/base/bull FCFF DCF defined by pillar O7/O8 gives intrinsic value, margin of safety and expected return. (b) A reverse DCF shows what growth and margins today's price already implies, compared with history, backlog and the internal forecast.
+
+### What exists today
+`engine/valuation/reverse.py` (`required()`, `grid()`: future market cap needed, no discount rate), `scenarios.py` (`scenario()`, `reverse()`: 2030 EPS and value at exit P/E 10-25, target-return based), candidate bear/base/bull records, `fundamentals.py`, `backlog.py`, `score.py` (`future_earnings()`, valuation worth 30 points of the 100-point investment score), `momentum.py` (private, judgement). Gaps: no discount rate, terminal value, EV-to-equity bridge, intrinsic value, margin of safety or expected return; nothing solves for implied growth.
+
+### Data sources
+Item 1 snapshot (price-derived: private), SEC XBRL and filings (public, PIT by `filed`), backlog and capacity records (items 5/6), management guidance (`management_projection`), consensus (item 1 store, private), assumptions in `research/valuation/assumptions.json` (new, tracked, hypotheses).
+
+### Design
+**Module 1: `engine/valuation/dcf.py` (O7/O8, v1.0).** Per case (bear, base, bull): five explicit years of `FCFF_t = NOPAT + D&A - CapEx - change in working capital`; `TV = FCFF_6 / (WACC - g)`; `EV = sum_{t=1..5} FCFF_t/(1+WACC)^t + TV/(1+WACC)^5`; equity = EV + cash and nonoperating investments - debt - noncontrolling interests - other claims (pensions, customer notes from `contracts.json`); divide by fully diluted shares. Guard: WACC - g at least 4 percentage points, else `DCF_INPUT_MISSING`. One shared EV-to-equity bridge function used here, in reverse DCF and in snapshot.
+`expected_return_5y` uses the O8 definition exactly: exit price = sustainable year-five EPS x min(historical median exit P/E, 18); `((Price_5 + dividends_1..5)/Price_0)^(1/5) - 1`. Worked examples are tests: from $10: $15 = 8.4% fail; $20 = 14.9% fail; $25 = 20.1% pass; $30 = 24.6% pass; $50 = 38.0% pass; tripling needs 24.57%/yr; price 75 vs value 100 = 25% pass; 85 = 15% fail; 110 = -10% fail.
+**Forecast file (owned by item 2):** `research/forecasts/<ticker>.json`, private by default, with `as_of`, never overwritten (new dated file or version), every driver having `source`, `evidence_class`, `source_kind`; must model backlog conversion, capacity, pricing, margins, expenses and dilution (field-list check); `review_status` = `unreviewed | reviewed`. Until a second reviewer marks it `reviewed`, O6/O7/O8 are NA with `FORECAST_UNREVIEWED`. If more than half of base-case revenue growth rests on `hypothesis` drivers, status is `research_candidate`, never "undervalued". This is deliberate: it means zero companies can rank at first (see Risks).
+**Module 2: `engine/valuation/reverse_dcf.py`** (pure functions, auxiliary): ten-year two-stage model, growth fading linearly from `g1` to terminal 2.5%; `implied_growth` by bisection on [-20%, +80%] reporting the equivalent five-year revenue CAGR; `implied_margin`; `implied_years_of_growth`; sensitivity grid (8/10/12% rate, 2/2.5/3% terminal) with terminal share flagged above 75%; refuses `r <= g_T`; no solution returns the bound reached and `no_solution`. It does not feed any pillar.
+**Bottleneck factory-economics overlay:** owned by item 6 `factory.py`; item 2 consumes its output as a scenario input, tagged `hypothesis`. See the worked example under item 6.
+**Scoring weights v2:** not computed here. The 25-point block from the earlier draft is removed; v2 exists only as the secondary lens in the pillar section. The existing 30-point valuation criterion stays.
+- CLI: `python -m engine.valuation.dcf --ticker POWL --explain`; `python -m engine.valuation.reverse_dcf --sector datacenter --tickers POWL,PKE [--private]`.
+
+### Outputs and evidence classes
+Per company: `scenarios.{bear,base,bull}` with `value_per_share` and `drivers[]` each tagged; `margin_of_safety`, `expected_return`, `implied` growth/margin: `calculated`, licensed, private only. Intrinsic values per share are private as well, since a reader with a public price could compute the margin of safety (resolved toward private; Decision 17). Public site may show the assumption list and driver table without per-share values. Output is research, not investment advice.
+
+### Edge cases and failure modes
+Negative or near-zero FCF: start from normalised margin; if still negative, `implied_margin`. Peak margins: show a mean-reversion case at the five-year average. Stale net debt (300-day rule in `score.py`) and share-count uncertainty: per-share value NA, EV-level shown. Acquisitions or recasts: use the post-break comparable window. Backlog with acquired or cancellable orders: organic only, else `hypothesis`. Micro-cap beta unreliable: fixed WACC grid, no CAPM from prices. Overlay above capacity is capped and reported as an error.
+
+### Tests and acceptance criteria
+`tests/test_dcf.py` and `tests/test_reverse_dcf.py`: hand-computed DCF including terminal value and the WACC - g guard; O7/O8 worked examples; reverse/forward round trip within 0.1%; monotonic implied growth; no-solution bound; rate guard; terminal share flag; negative FCF path; dilution scaling; hypothesis-driven gap is `research_candidate`; pillar NA without consensus or with unreviewed forecast; public view holds no implied growth, margin of safety, expected return or intrinsic value; `as_of` uses only facts filed by the date.
+Acceptance: reverse and forward agree within 0.1% on 20 synthetic cases; for POWL the normalised-FCF sensitivity shows a lower margin of safety than trailing FCF and names the contract swing (verified in Powell's FY2026 10-K, accession 0000080420-26-000143, cash flow statement R9.htm: +$284.2M); zero untagged drivers.
+
+### Dependencies
+Item 1 (required), item 6 (factory output, capacity), item 7 (base EPS vs consensus), item 4 (calibration of defaults only; none in v1.0).
+
+### Phasing and effort
+1. (M) `dcf.py`, forecast file, review flow, O7/O8 tests. 2. (M) `reverse_dcf.py`, CLI, tests, priority six. 3. (S) licensing wiring and private-page panel. 4. (M) scenario sources (history, backlog conversion, guidance, overlay). 5. (L) any recalibration after the backtest becomes v1.1.
+
+## 3. Cross-industry supplier discovery
+
+### Goal
+From a named anchor company (KLA, Teledyne) find the smaller listed companies that sell parts, materials or tools into its products; run discovery once across all chains; keep a separate research universe for the original $20M-$500M public-float strategy.
+
+### What exists today
+`engine/discovery/recursive.py` (`discover_sec`, `expand` via `inputs_in`, `FLOOR = 4`, `is_dropped`, `small_caps(c, cap=2e9)` ranking by `market_cap_usd`, which is price-derived), `parts.py` (parts files with `public_float_usd`, `in_universe`, `new_to_engine`, triage), `product_search.py`, `sec_search.py`, `confirm.py`, `quality.py`, `candidates.py`, `customer_investments.py`, `connections.py`. Chains: ai-chips, optical, cooling, electrical-distribution, gas-turbines (datacenter sector folder), aero-engines (aviation), rare-earth-magnets (materials). KLA is in the datacenter universe; Teledyne is in no universe file. Gaps: no "start from company X" command, no ranked supplier list per anchor, searches repeated per chain, size filter on market cap, no small-float universe file, non-SEC makers only through research imports.
+
+### Data sources
+EDGAR full-text search and filing documents (free, public, PIT by filing date; indexed years and result caps to confirm), `data.sec.gov` submissions and companyfacts including `dei:EntityPublicFloat` (a filed number, public), research agents for non-SEC makers (claims with links). Paid supplier-relationship databases: not used, no licence path named.
+
+### Design
+- `engine/discovery/anchor.py`: `suppliers --ticker KLAC [--depth 2] [--forms 10-K,10-Q] [--years 3]` writes `research/anchors/KLAC.json` and `.md`; `reverse` finds EDGAR filers naming the anchor as customer (reuses `sec_search.search`); `promote KLAC --chain ai-chips` adds proposed nodes and makers via `recursive.add_node/add_maker`.
+- Extraction: sentences with input cues plus sole/single-source and supplier-concentration rules; rows `{anchor_cik, input_phrase, supplier_name, supplier_cik, ticker, passage, form, accession, filed, accepted_at, cue, evidence_class, concentration_flag, segment}`; names resolved with `recursive.resolve` and `_same_company`, otherwise `unresolved`; new inputs become proposed child nodes with the existing stop rules; depth 2 repeats on SEC-filing suppliers passing the float filter; cap 60 candidates per anchor.
+- `python -m engine.discovery.cross search --phrase-set all` searches each normalised phrase once and fans out to every chain with it.
+- Universe: `python -m engine.discovery.universe build [--float-min 20e6 --float-max 500e6]` writes `research/universe/small_float.json`, one row per CIK using the shared float record (`float_usd`, `float_date`, `float_source`), SIC, ticker, parts, `confidence`, `new_to_engine`, `last_seen`, `float_state` in {`in_range`, `out_of_range`, `float_stale`, `float_unknown`}. It is a separate research universe, not a gate inside the pillars: out-of-range and stale companies still get a full pillar evaluation (O5 fails or is NA). Stale uses the shared 456-day constant and means "flag", not "exclude". A company that grew into range is missed until its next 10-K; documented.
+- Row additions: `discovered_via[]`, `sectors_seen[]`, and structured qualification fields (see Pillar section schema): item 3 fills `qualified_low/high`, `list_complete`, `months_low/high` where passages state them; it does not define its own schema.
+- `connections.compute` gains anchor links marked `hypothesis`. Site: `web/app/anchors/[ticker]` with public data only; market cap columns only on the private page.
+- Conglomerates (Teledyne): keep the segment word when the passage has one, else `segment: unknown`.
+
+### Outputs and evidence classes
+Anchor says it buys X from a named supplier: `verified` for that statement only (not that the part is scarce). Supplier's own filing says it makes the part: `verified`. Research claims without a primary source read, unresolved names, automatic cross-chain links: `hypothesis`. Nothing becomes a candidate here; it enters `candidates.py` after existing review.
+
+### Edge cases and failure modes
+Parent versus subsidiary float; non-SEC suppliers (`unresolved`/`non_sec`, to research queue); name collisions need legal-name match; suppliers that compete with the anchor labelled `peer`; no 10-K yet means `float_unknown`; shells and financials dropped via SIC filter; search volume capped and cached; re-runs idempotent; EDGAR search caps recorded when hit. Recall is unmeasured until the first test.
+
+### Tests and acceptance criteria
+Offline fixtures in `tests/fixtures/anchor/`: named supplier from sole-source sentence; customer-side sentences ignored; segment tag; unresolved stays unresolved; promote idempotent; dropped maker not re-added; depth-2 stops at floor and filter; float boundaries (20e6 and 500e6 inclusive, missing float unknown, stale flagged); universe uses float not market cap; cross search runs each phrase once; connections mark anchor links `hypothesis`; public files hold no licensed fields.
+Acceptance: on KLA and Teledyne every row has passage, accession, filing date and form; at least 20 candidates per anchor with at least 80% correct in a hand check of 20 rows (targets are hypotheses); recall check against fab-tool inputs already in `sectors/datacenter/parts/ai-chips.json`; second run byte-identical; universe reproduces existing `new_to_engine` companies in range.
+
+### Dependencies
+Not blocked by item 1. Item 5 can refresh anchors on new filings. Items 6 and the pillar section consume qualification fields. Item 10 reuses everything.
+
+### Phasing and effort
+1. (M) `anchor suppliers` for KLA depth 1, JSON and Markdown, no chain writes. 2. (S) `reverse`, `promote`, Teledyne. 3. (M) universe build and site filter. 4. (M) cross-chain search and anchor links. 5. (M) depth 2, segment tags, qualification fields. 6. (S) site anchor page. 7. (L, later) non-SEC suppliers only if a source with a clear licence is named.
+
+## 4. Historical point-in-time backtesting
+
+### Goal
+Show with dated evidence whether the screens would have beaten benchmarks in past shortages, and whether the full strategy beats a simple backlog-growth screen, including losers, takeovers, bankruptcies and costs. Every input must be what was knowable on the day.
+
+### What exists today
+No backtest code (`README` phase 8 not started). Useful base: `fundamentals.facts_as_of`, `fundamentals_as_of`, `structural.build()` (events with `date`, `filed`, `kind`; `comparable_since`, `possible_breaks` take `as_of`), `history.market_cap_series()`, `backlog.CRITERIA`, `licensing`. Gaps: `filed` is a date not an acceptance time; `history.point()` uses quarter-end price with fundamentals filed up to six weeks later (not tradable); no `valuation_at(D)`; `structural.filings()` reads only about the latest 1,000 filings; `records.json` is one snapshot (2026-12-11, 184 companies, 83 without measure, only 3 measure dates before 2025); `confirmed_suppliers()` uses today's chain files; `judgments.json` and chain research contain hindsight; CSV provider drops dividends.
+
+### Data sources
+SEC XBRL facts and submissions (free, public, PIT by `filed`; freeze one snapshot per run in a manifest), EDGAR quarterly form index for the dated universe (reachability from the cloud session untested), full-text search with date range (to verify), historical backlog extraction (LLM, `--dry-run` first), price history including delisted names and benchmark ETFs from 2018 (licensed, private only; no key today; Tiingo delisted coverage unconfirmed; fallback options such as a delisted-inclusive bulk dataset have unverified licences), Treasury bill rate as a config constant first.
+
+### Design
+Package `engine/backtest/`: `pit.py` (decision date = first session after acceptance; guard raising if any input has `filed > date`), `universe.py` (`universe_at(date)` from EDGAR filer lists, keyed by CIK via `ticker_map.csv`; does not use today's chain files), `signals.py`, `prices.py` (`total_return`, delisting terminal rules), `events.py`, `costs.py`, `report.py`, `run.py`.
+- **Backlog history is not a new store.** It uses item 6's append-only `research/backlog/series.json`, extended with item 4's fields (`accn`, `filed`, `accepted_at`, `check_status`, `source`). One store.
+- **Rule sets, named exactly.** `screen_v0` = the legacy `backlog.CRITERIA` rules (15% growth, 0.5x cover, shares change at most 10%, staleness 274 days). `pillar_screen` = S1 and S2 as v1.0 (20%, 0.75x) with S4. The "simple backlog-growth screen" in comparisons is `screen_v0` and, as a second run, S1 alone; the report names which. `full_strategy` = `screen_v0` plus supplier status of a constrained node as of date, filing-only PIT valuation and balance-sheet filters, public float $20M-$500M from the cover as of date, and a mechanical price-based late-move test (private; thresholds frozen in `params.json` with hash before results are read).
+- **Pillar mode.** Replay the pillars with `known_from`: S5, S6, S7 and any chain-research evidence are NA before their `known_from` date, so a 2021 evaluation never uses 2026 knowledge. `judgments.json` criteria form a separately reported hindsight arm, never in the headline.
+- **v1.0 is frozen.** No threshold tuning on any episode. Any change creates v1.1, which is evaluated only on episodes not used to motivate it. (This replaces the earlier "tune on semiconductor and aviation, hold out three" proposal.) The earlier draft's tuning split is dropped.
+- **Episodes** (`research/backtest/episodes.json`, proposals to confirm): semiconductor shortage 2020-09-01 to 2022-09-30; post-COVID aviation 2020-11-01 to 2023-12-31; transformer shortage 2022-01-01 to 2025-12-31; AI infrastructure 2023-01-01 to open; data-center cooling 2023-06-01 to open. The strategy runs monthly across 2019-2026; episodes are slices; signals outside any episode form a control slice. Because three episodes are recent or open-ended, 36-month results exist for the semiconductor and aviation episodes only; unfinished windows are `censored`, never filled.
+- **Horizons** 3/6/12/24/36 months. **Benchmarks** (total return): SPY, IWM, IJR, SMH or SOXX, ITA, XLI, plus a matched control (1,000 random draws of same-universe, same 2-digit SIC, same size tercile, no signal) with permutation percentile.
+- **Costs** (hypotheses): one-way 50 bps above $5M daily dollar volume, 100 bps for $1M-$5M, 200 bps below $1M, plus 50 bps under $5/share; volume cap 10% of ADV per day; entry over 20 sessions marks `not_tradable`; sensitivity at 0x, 1x, 2x.
+- **Survivorship control:** full-universe versus still-listed-only run; coverage report per decision date; if price coverage below 90% of the universe, the run is "not valid for conclusions"; names with no prices get exit `no_price` and are counted.
+- **Exits:** bankruptcy last price else -100% (sensitivity -55%, figure to check before quoting); cash acquisition holds cash at the Treasury rate; stock deals follow the acquirer only if the exchange ratio is read from the filing; other delistings last price then OTC then the no-price rule; keyed by CIK; spin-offs flagged and the window excluded. Cooldown: a company re-enters at most 12 months after its last entry.
+- **Statistics:** n, mean, median, 5% trimmed mean, hit rate versus each benchmark, worst decile, cluster bootstrap by decision month; under 15 observations labelled "too few to judge".
+- **Full versus simple:** three groups (both, simple only, full only which should be empty); also simple screen on the wider all-filers-with-backlog universe to test whether the supply-chain map adds anything. Not beating the simple screen is a valid, reported result.
+- **Failed theses:** every signal kept; later-filing tags (`backlog_fell`, `backlog_cancelled`, `dilution_over_25pct`, `going_concern`, `bankrupt`, `margin_collapse`, `price_down_50pct`) used for analysis only.
+- **Per-pillar view:** forward excess return by pass, fail and NA as three separate groups. Whole-pillar-system backtest (the 24-pillar overall score and bands against benchmarks) is a named deliverable in phase 5. Not testable honestly now: O1, O4, O6 (no consensus history), S5-S7 and S8 before `known_from` (hindsight), O7/O8 (need item 2 with point-in-time forecasts).
+- CLI: `python -m engine.backtest.run --strategy simple|full|pillars|hindsight --start 2019-01-01 --end 2026-12-01 --horizons 3,6,12,24,36 --cost-mult 1 --private`; `--coverage`; `report --private`.
+
+### Outputs and evidence classes
+Signal inputs `verified` (backlog extractions only when `check_status` ok or corrected; unchecked extractions form a separate stratum). Returns, intervals `calculated`. Public: `params.json`, `episodes.json`, `ticker_map.csv`, signal ledger with filing-derived inputs only. Private: results, failures, coverage (`licensing.write_split`). Reports state that past episodes do not predict future ones.
+
+### Edge cases and failure modes
+After-close acceptance goes to next session (cut-off per form to confirm); restatements handled by `filed <= date` with a test; missing backlog disclosure is missing-not-at-random and reported as share of universe with usable backlog; LLM look-ahead limited to quoted figures verified against filing text; bankruptcy events before the last 1,000 filings need the extended `structural.filings()` (prerequisite from item 5); overlapping episodes handled by cluster bootstrap; SEC pacing.
+
+### Tests and acceptance criteria
+`test_backtest_pit` (no row filed after decision date; after-close entry; restatement does not change earlier signal), `test_backtest_universe` (delisted company present before delisting; not today's chain files; coverage under 90% invalid), `test_backtest_returns` (split and dividend total return; reverse split; censoring), `test_backtest_delisting`, `test_backtest_costs`, `test_backtest_signals` (full subset of simple; judgments excluded from headline; S5-S7 NA before `known_from`), `test_backtest_licensing`, `test_backtest_stats`. Checks: a 20-name fixture reproduces hand-computed excess return to 0.01 percentage points; identical results from identical snapshot and params; survivorship control prints a difference; pilot of 40 known delisted tickers at least 90% priced.
+
+### Dependencies
+Item 1 (hard: prices, delisted coverage, `valuation_at`), item 5 (acceptance times, old filing pages), item 6 (backlog series), item 3 (dated universe; simple screen on all filers runs without it), pillar `known_from`; item 2 for O7/O8 later; items 7 and 8 as later signals.
+
+### Phasing and effort
+1. (M) PIT, universe from EDGAR index, total return, delisting, costs, `screen_v0` on XBRL RPO only, one episode, coverage report, tests; needs key and pilot. 2. (L) historical backlog extraction for about 60 mapped companies, dry-run first. 3. (M) full strategy, late-move test, float filter, full-vs-simple, failure tags. 4. (M) five episodes, matched control, cost sensitivity. 5. (M) pillar mode and whole-system backtest; v2-weights lens comparison. 6. (S) public methodology page and ledger; private results page.
+
+## 5. Automated daily SEC filing monitoring
+
+### Goal
+Each business morning learn which watched companies filed what, store each filing once, flag what matters (backlog, offerings, auditor change, late filing), and produce a short digest; trigger refresh of only the stale datasets.
+
+### What exists today
+`valuation/refresh.py` (`DATASETS`, `get_submissions`, `latest_filings`, `is_new`, `due`, `plan`; only valuation datasets self-run; `companies()` reads only `discovered.json`; no filing record, no alerts), `structural.filings()` (has `items`, `doc`, `accn`, no acceptance time), `http.fetch` (cached, rate-limited; submissions expire after one day, so use `max_age=0`), `evidence_docs.recent_8k()`, `filing_text.to_text()`, `commitments.py`, `passages.py`. No `.github/`, no `vercel.json`; `web/next.config.ts` lists shippable files.
+
+### Data sources
+EDGAR daily index `Archives/edgar/daily-index/<year>/QTR<n>/form.<YYYYMMDD>.idx` (filing date only; publication time to test), `data.sec.gov` submissions with `max_age=0` (acceptance time, 8-K items), current-events Atom feed (intraday, optional), full-text search (phrase checks), filing documents (cached forever), quarterly full-index (back-fill). All free and public.
+Forms: 10-K/10-Q/20-F/40-F/6-K and amendments trigger periodic refresh; 8-K by item (2.02, 1.01, 1.02, 2.01, 2.03, 3.02, 3.03, 4.01, 4.02, 5.02, 7.01, 8.01, 9.01; confirm item list against the current form); S-1, S-3, S-3ASR, 424B2/3/5/7, S-8 for dilution; NT 10-K and NT 10-Q late-filing risk; Forms 3/4/5, SC 13D/G, 13F-HR passed to item 8; DEF 14A stored only.
+
+### Design
+- Cheap broad check (daily index, one request per business day) then narrow check (submissions only for companies with a hit, about 5-40 requests/day), plus a weekly reconciliation over all watched CIKs (about 3 minutes at 7 requests/s).
+- `engine/monitor/{watchlist,daily_index,events,alerts,run}.py`; watchlist is the union of item 3's universe file, `sec_edges.json`, `discovered.json` and `records.json` names, deduplicated by CIK; delisted companies kept as `inactive` so a final Form 15 or 25 is recorded.
+- Event log (global, keyed by accession): `{accession, cik, ticker, form, items[], filed, accepted_at, report_date, primary_url, index_url, is_amendment, amends, source, category, priority, observed_at, status, flags[]}`; `observed_at` is when we saw it and is not point-in-time truth. All fields `verified` except `category`, `priority`, `flags` (`calculated`).
+- `structural.filings()` gains `accepted`, `size`, `isXBRL`, `isInlineXBRL` (additive) and reads `filings.files` pages.
+- `refresh.py`: new `filings_from_events()` with the same shape as `latest_filings()`; `main()` uses events when newer; `due()` unchanged. Add `filing_events` to `DATASETS` only with the pinned-set test updated.
+- Algorithm: advance a watermark day by day; a missing weekday file does not advance the watermark for today/yesterday, and older gaps are treated as holidays only if a known US federal holiday, else logged for reconciliation; merge idempotently by accession; fetch up to 40 high-priority documents per run, regex flags first (`backlog`, `book-to-bill`, `at-the-market`, `sales agreement`, `substantial doubt`); write atomically.
+- Alert rules (to tune): results, backlog language with a dollar figure, agreements (1.01/1.02), dilution filings, going-concern/non-reliance (4.02), auditor change, late filing: high; leadership change: normal; proxy: low. Digest shows `verified` facts with link and accession, never "buy", priority companies first (backlog screen passes and the research-priority six).
+- Scheduling: see Shared foundations. Recommendation: GitHub Actions collector, Claude scheduled task for interpretation, local private overlay later.
+- CLI: `python -m engine.monitor.run --sector datacenter [--dry-run] [--since DATE] [--reconcile] [--tickers POWL,PKE]`.
+- Site: `getFilingEvents()` in `web/lib/data.ts`, `/filings` page, strip on `web/app/backlog/[ticker]/page.tsx`, entry in `next.config.ts`. Private page may add price reaction.
+
+### Outputs and evidence classes
+`research/monitor/filing_events.json`, `research/monitor/digest-<date>.md/.json` (public); an LLM summary, if added, is `hypothesis` until checked. No licensed value.
+
+### Edge cases and failure modes
+Missing index file; SEC block page (non-zero exit, watermark not advanced); multiple CIKs and ticker changes; amendments stored with `amends`, full refresh only when financials restated; filings under filer-agent CIK (reconciliation catches); after-cut-off acceptance dated next business day, store both `filed` and `accepted_at`; 8-K without items classified `other`; idempotence and `concurrency`; workflow disabled after inactivity (digest warns after more than 3 business days without a run; the inactivity rule is to verify); public logs.
+
+### Tests and acceptance criteria
+`tests/test_monitor.py`: daily index column parse (names with spaces); watchlist union dedupes by CIK; events idempotent (byte-identical); watermark does not skip a missing weekday; weekend skipped; `--since` back-fill without duplicates; amendment links to original; 8-K items classified; dilution filings high priority; acceptance time kept (and `test_market_data_v2` still passes); refresh uses events when newer without calling submissions fetch; User-Agent header set as in `http.py`; events and digest pass the public scan.
+Checks: fewer than 100 requests per normal run; reconciliation finds 0 missed accessions on a clean week; one past week replay finds every 10-K, 10-Q and 8-K that submissions list for the watchlist; under 24 hours from acceptance to digest.
+
+### Dependencies
+Required by 4 (acceptance times), 8 (ownership events), 6/7 (text triggers), 9 (thesis checks). Item 1 only for the optional price-reaction overlay.
+
+### Phasing and effort
+1. (M) watchlist, daily index, events, classification, digest, `structural.filings` changes, tests, local CLI. 2. (S) refresh reads events; `next.config.ts`; `/filings` page. 3. (S) Actions workflow. 4. (M) text fetch and flags; `commitments.py` on new 8-K exhibits. 5. (M) scheduled-task LLM review. 6. (S/M later) Atom intraday, private price reaction, Vercel Ignored Build Step.
+
+## 6. Manufacturing capacity and utilization tracking
+
+### Goal
+For each confirmed supplier of a constrained part, show how full its factories are, whether it is adding capacity, and when relief arrives; produce the backlog measures table and a factory-economics model, each figure with filing, date and evidence class.
+
+### What exists today
+`backlog.py` (`headline`, `headline_growth` with 330-400 day pairing, `analyse`, `screen`; `import_files` overwrites a company's record), `research/backlog/records.json` (184 companies; measure counts backlog 112, rpo 98, bookings 8, firm_backlog 4, total_backlog 7; 15 with book-to-bill; capacity_signals are quotes without numbers, 92 companies none), `sectors/datacenter/site/backlog.json` (183 companies; 12 pass, 58 watch, 113 fail), `deepdive.py` capacity blocks (free-text signal kinds), `fundamentals.py` (`quarter()` finds only 80-100 day periods so Q4 is never produced; no PP&E, CIP, depreciation, inventory, contract liabilities), `contracts.py`, `scenarios.py`, `commitments.py`, `passages.py`, `llm_classify.py`, `score.py` (capacity criterion of 15 points is a hand judgement), `echo.py` permits. Gaps: no backlog time series, no capacity numbers, no acquired-backlog or cancellation fields beyond a flag, no point-in-time store.
+
+### Data sources
+SEC 10-K/10-Q/8-K text (free, public, PIT by acceptance time; backlog is not required quarterly so gaps are shown as gaps), XBRL companyfacts (PP&E, CIP, depreciation, capex, inventory, contract liabilities, RPO; no standard backlog tag known, so text extraction), submissions (acceptance time to confirm), full-text search, optional context only: Federal Reserve G.17 and Census M3 (public, revised data so label vintage; hosts not allowed in the cloud proxy today; series codes to confirm). Not planned: transcripts, satellite or job-posting data (no licence path). Anything divided by price, market cap or consensus is licensed and private.
+
+### Design
+1. `engine/valuation/backlog_series.py` (owner of the single point-in-time backlog store): append-only `research/backlog/series.json`, one row per `(cik, measure, scope, period_end, vintage)` with `value, currency, next12m_share, acquired_backlog, acquired_note, accession, url, quote, class, supersedes`, plus item 4's `filed`, `accepted_at` (knowable_at), `check_status`, `source`. `as_of_view(series, date)` returns only rows knowable by the date. Needs `shares` paired at each backlog date (store split-adjusted diluted weighted shares and cover shares with the row) for S4.
+2. `engine/valuation/backlog_measures.py`: one function per measure, used everywhere (see glossary). Table: book-to-bill (TTM; derived flagged); backlog / TTM revenue; `backlog_to_consensus` (private); revenue beyond opening backlog (median and range of past four-quarter windows; implied next-12-month revenue public; surprise vs consensus private); quarterly acceleration (needs three quarters); backlog gross-profit estimate (TTM, lowest-of-eight-quarters and best margin cases); organic backlog growth (None when acquisition effect is unquantified); cancellation exposure tier with sensitivity at 0/25/50% cancelled; capacity utilization. Public outputs in `sectors/datacenter/site/backlog_measures.json`; private twin adds consensus-based fields.
+3. `engine/extraction/capacity_facts.py`: rules first, LLM only for unsettled passages (dry-run, per-run budget about $5, `PROMPT_VERSION`, labels keyed by accession and offset). Controlled `fact_type` list: `utilization_pct, capacity_units, capacity_area_sqft, shifts, headcount, lead_time_weeks, allocation_or_sold_out, expansion_announced, expansion_online, expansion_delayed, capex_planned, qualification_months`; `qualified_competitor_count` and `list_complete` facts are filled here and by item 3 into the pillar schema. Each fact: value, unit, scope, site, period, `knowable_at`, accession, URL, quote, class.
+4. `engine/valuation/capacity.py`: capacity state (utilization stated or proxy, constraint type, pending expansion, months to relief, confidence, missing reasons) and project tracker (status history keeps old expected dates so slippage is measurable). Proxies (asset turnover against own best year, CIP / net PP&E, capex / depreciation, revenue per sq ft) are `calculated`, labelled proxy, excluded from pillars and verified counts; no stated figure and no proxy gives None.
+5. `engine/valuation/factory.py` (pure functions, owner of the bottleneck economics; item 2 consumes it). Steps: revenue per unit; fair-share demand growth; overflow from competitors at capacity goes to incumbents with spare capacity (new entrants cannot arrive inside a 24-36 month qualification window); our units = min(capacity after expansion online and ramped, fair share + overflow); extra revenue; extra operating profit at incremental margin; tax at the engine's 21%; extra EPS; value at the market's own multiple; capex and dilution if equity-funded; implied multiple on net income including the expansion.
+6. Other changes: `fundamentals.py` adds PP&E, CIP, depreciation, inventory, contract balances, fourth-quarter derivation (annual minus nine-month year to date), built once and imported by item 7 and the pillar `annual.py`; `score.py` capacity computed when facts exist, judged otherwise; `refresh.py` datasets `capacity_facts`, `backlog_series`; site Capacity block and Measures table.
+
+**Worked example (hypothesis class; one margin, one tax, one owner).** User inputs: market cap $180M, revenue $120M, capacity 40,000 units/yr, industry demand growth 35%, three qualified suppliers, 24-36 month qualification, +50% expansion, 12% operating margin, one analyst. Added assumptions, all stated: utilization 100% (so $3,000 per unit), equal one-third shares (industry 120,000 units), tax 21%, price flat, no net debt, capex $30M placeholder, base-case incremental margin 12% (the given operating margin) with a 25% sensitivity.
+
+- Industry adds 42,000 units; one-third is 14,000. After a 50% expansion capacity is 60,000, so 54,000 units sold (90% utilization): extra revenue $42M, revenue $162M. Without expansion capacity is 40,000, so extra units sold are zero. Upper bound if rivals are full: 20,000 extra units, $60M.
+- Today's NOPAT = $120M x 12% x 0.79 = $11.4M, so $180M is about 15.8x. Extra NOPAT at 12%: $42M x 12% x 0.79 = $4.0M (+35%); value at the same multiple about $63M; less $30M capex about +$33M (+18% of market cap).
+- If the capex were equity-funded at today's price, dilution would be about 17% (30/180), so NOPAT per share rises about 16% rather than 35%.
+
+| Case | Extra units | Extra revenue | Extra NOPAT | Value at 15.8x | Less capex $30M | Gain / market cap |
+|---|---|---|---|---|---|---|
+| Bear (demand fades, +7,000 units, 12%) | 7,000 | $21M | $2.0M | $31.5M | $30M | about +$1.5M (+1%) |
+| Base (14,000 units, 12%) | 14,000 | $42M | $4.0M | $63M | $30M | about +$33M (+18%) |
+| Base, 25% incremental margin (sensitivity) | 14,000 | $42M | $8.3M | $131M | $30M | about +$101M (+56%) |
+| Bull (rivals do not expand, 12%) | 20,000 | $60M | $5.7M | $90M | $30M | about +$60M (+33%) |
+
+Reading: the base case adds 35% revenue; whether the market already prices this is answered only by running the reverse DCF on a real price. One analyst is a neglect signal, not proof of mispricing. Real companies need net debt, interest and actual capex per unit from filings, which stay None until found. This is arithmetic on stated assumptions, `hypothesis`, not a forecast.
+
+Powell example (from the deep dive; to verify in the 10-K): backlog $2.7B and gross margin 31.3% give about $845M estimated backlog gross profit, and about $407M on the $1.3B the company says converts in fiscal 2027. These are not profit forecasts; the company bears cost-overrun risk and new orders may carry other margins.
+
+### Outputs and evidence classes
+Capacity facts `verified` (stated number) or `hypothesis` (inference); utilization `verified` if stated, else `calculated` proxy; `months_to_relief` `calculated` or `management_projection`; measures `verified` inputs and `calculated` ratios; factory model `hypothesis`. All records carry accession, URL, quote and `knowable_at`.
+
+### Edge cases and failure modes
+Never mix backlog definitions (firm, funded, RPO) in one series; rounded figures (Powell $2.7B vs $1.4B) give a rounding range; 52/53-week years and non-USD (no ratios); restatements are new vintages; acquisitions make organic growth None; derived orders flagged lower quality; a quarter without disclosure is a gap, never a zero or interpolation; "capacity" of a credit line excluded by nearby plant words; cancellable backlog (83 of 184 records flagged) always shown with its cancellation tier; unknown competitor capacity uses an equal-share default and is flagged; the factory model's 100% utilization default never feeds S5; public-file test proves no market cap, price, multiple or consensus reaches tracked files.
+
+### Tests and acceptance criteria
+`test_backlog_series` (append-only keeps old vintage; as-of excludes later acceptance; gap is missing not zero), `test_backlog_measures` (reported vs derived book-to-bill; acceleration needs three quarters; organic unknown when acquisition unquantified; gross-profit three cases with Powell inputs about $845M; cancellation tier; `backlog_to_consensus` private only; revenue beyond opening backlog uses only known history), `test_capacity_facts` (stated utilization; credit capacity rejected; LLM only on unsettled passages with mocked client), `test_capacity_state` (stated beats proxy; no evidence gives None; slippage kept; expansion input unavailable when filings not read), `test_factory_economics` (worked example: 14,000 units, $42M, extra NOPAT $4.0M, values above to within rounding; zero extra without expansion; qualification window blocks entrants; unknown input returns None with reason; output feeds `scenarios.scenario`).
+Acceptance: quarterly series for all 12 companies passing the screen (the six priority names are among them) with every gap listed; 50 random capacity facts at least 90% correct and no wrong `verified` number; `as_of_view` reproduces the series on 10 past dates against EDGAR acceptance times; `score.py` capacity points computed for those 12.
+
+### Dependencies
+Item 5 (detection), item 1 (private market-cap items), item 7 (consumes the series; item 6 owns the Q4 and measure functions), item 4 (consumes the series), item 3 (qualified competitors and qualification time), item 2 (factory case).
+
+### Phasing and effort
+1. (M) series, measures, `fundamentals.py` additions, import for the 12 passing companies. 2. (M) `factory.py` with example as test; Powell and AAON pilots (private). 3. (L) capacity facts and tracker. 4. (S) score integration, pillar inputs, site blocks. 5. (M) watch list; optional G.17/M3 context if hosts allowed.
+
+## 7. Earnings surprise prediction
+
+### Goal
+Before a company reports, estimate next-quarter revenue and EPS from backlog, capacity and pricing, compare with expectations, state a calibrated probability of a beat with drivers, and score every prediction against the result.
+
+### What exists today
+`fundamentals.py` (TTM revenue, margins, net income, OCF; no operating income or EPS series, no Q4), `backlog.py` and `records.json` (latest view, guidance quotes), `momentum.py` (private free-text consensus, not usable for a backtest), `refresh.py`, `deepdive.py`, `scenarios.py`, `evidence_docs.recent_8k()`. Nothing stores estimates, earnings dates or predictions. No consensus endpoint is known in the Tiingo plug-in (to confirm).
+
+### Data sources
+SEC filings (10-Q, 10-K, 8-K 2.02 with EX-99.1; free, public, PIT by acceptance time), XBRL actuals including diluted EPS, items 5/6 outputs, prices for reaction (private), consensus (weak point; the SEC does not publish it): typed snapshots from the user's own subscription (private only, per the shared consensus store); quote-site research (rough read only, not for backtest); paid vendors (unverified terms; only some carry point-in-time estimate history); company guidance (public, `management_projection`). Earnings dates are inferred from the company's own history until an announcement confirms them.
+
+### Design
+- `engine/valuation/earnings_history.py`: company-quarter table (`period_end`, `release_acceptance_time`, revenue, operating income, net income, diluted EPS, shares, guidance, backlog open/close, orders), Q4 from item 6's `fundamentals.quarter` derivation; restatements are new vintages and the first-reported actual is scored.
+- Consensus plug-in code is the single store defined in Shared foundations (`engine/ingestion/market_data/consensus.py`); item 7 adds no second store.
+- `earnings_forecast.py`, `surprise_eval.py`. Revenue forecast: backlog conversion at the company's own historical rate plus book-and-ship plus price effects, capped by the capacity ceiling; range from the company's own past forecast errors. EPS from incremental margin (last eight quarters), interest, tax from history, and share count. Beat = surprise above a materiality band (2% revenue, 5% EPS; hypotheses). P(beat): small interpretable logistic model, expanding window, shrinkage to 50%, pre-registered features.
+- Expectation hierarchy never blended: consensus (private), guidance midpoint (public), seasonal naive (public); each statistic within one source.
+- **O6 definition:** v1.0 O6 is EPS against consensus EPS, so the first version targets next-fiscal-year EPS with a basis check (GAAP vs adjusted, matching periods); revenue-only versions are supplementary and never satisfy O6. Output stays NA until O6 conditions (two independent analysts, matching definitions, reviewed internal forecast) hold.
+- **Pillar gate:** the item 7 forecast feeds O6 only when both gates pass: the acceptance bars below are met and the forecast file is `reviewed`.
+- Prediction record (append-only, committed before the report date): `ticker, fiscal_period, predicted_at, est_report_date, forecast, expectation{source, basis, n_analysts, captured_at}, gap_pct, p_beat_*, drivers[with quotes], model_version, knowable_inputs_as_of`; scoring row after release.
+- Site: public next-report block (guidance and naive baselines); private page adds consensus columns, P(beat) and reaction.
+
+### Outputs and evidence classes
+Forecast `hypothesis` until backtested (inputs keep their classes); consensus `source_kind: consensus`, private, never `verified`; actuals `verified`; weak-input predictions shown as research candidates with missing inputs listed. Files: public `earnings_outlook.json`, private twin with consensus items, `research/earnings/predictions.jsonl`, `track_record.md`.
+
+### Edge cases and failure modes
+Look-ahead (use acceptance time; consensus snapshots after release rejected); GAAP vs adjusted or pre-split basis mismatches refused; fewer than two analysts means no P(beat) against consensus; lumpy long-cycle names get wide ranges; structural breaks suppress or widen forecasts; report dates frozen at least 24 hours before; selection bias (priority names chosen with backlog growth known) addressed by walk-forward plus evaluation outside the priority list; predict revenue and EPS only, not cash flow.
+
+### Tests and acceptance criteria
+`test_earnings_history` (Q4 = annual minus nine months; restatement new vintage; release time from acceptance), `test_consensus` (post-release snapshot rejected; all values licensed; basis mismatch refused; missing is None), `test_earnings_forecast` (capacity cap; backlog conversion uses known history only; guidance is `management_projection`; sources never mixed; no series gives no prediction with reasons), `test_surprise_eval` (no future rows; calibration and Brier; seasonal naive baseline), public file contains no consensus, price or P(beat) against consensus.
+Acceptance (hypotheses set before results): on at least 150 company-quarters revenue MAPE at least 10% lower than seasonal naive; against guidance, hit rate 95% lower bound above 50% on at least 100 company-quarters else "experimental"; Brier beats base rate; consensus accuracy unmeasured until 8 saved snapshots per company or a point-in-time vendor history; predictions committed before each report date, checked in git history.
+
+### Dependencies
+Item 6 (hard), item 1 (consensus store, prices), item 5, item 4 (shared PIT tools), item 8 (share count), item 2 (near-term forecast anchors DCF), item 9.
+
+### Phasing and effort
+1. (M) earnings history, naive and guidance expectations, backlog-conversion revenue forecast, walk-forward evaluation, public outputs only. 2. (M) typed consensus snapshots, private columns, analyst count. 3. (M) EPS model, P(beat), track record. 4. (L, optional) point-in-time estimate vendor after licence check, only if step 1 shows signal. 5. (S) refresh and site block.
+
+## 8. Insider purchasing and ownership changes
+
+### Goal
+Show who inside each company is buying or selling with their own money, who owns more than 5%, and how it changed, all from SEC filings, with real open-market buying clusters marked as an unproven research signal. It never turns a weak candidate into a verified one.
+
+### What exists today
+No code reads Forms 3, 4, 5, 13D/G or 13F. `fundamentals.py` gives share counts and dilution; `score.py` has `dilution`, `customer_confirmation`, `primary_source` and no ownership part; `sec_search.profile()` reads `EntityPublicFloat`; `licensing.py` and `test_public_files.py` define tracked-file rules; web has no ownership view.
+
+### Data sources
+Form 4 (due within 2 business days; XML in the accession folder), Form 3, Form 5, Schedule 13D/13G (structured XML since a 2024 rule change and shortened deadlines: schema and deadlines to verify), Form 13F-HR (about 45 days late, long positions only; reverse lookup deferred), DERA bulk insider and 13F data sets (cross-check and back-fill; URLs and layout to verify), all free and public, PIT by acceptance time. The raw XML path (the `primaryDocument` may be an `xsl...` rendering; raw XML sits in the same folder) must be confirmed on a real filing as the first MVP task. Commercial vendors: not used.
+
+### Design
+- `engine/ingestion/sec/ownership.py`: `parse_form4`, `parse_13dg`, `parse_13f_info_table`. Routing comes from item 5's global event log (`category=ownership`); `--since` runs read that log.
+- `engine/valuation/insiders.py`: window default 90 days by `filed` (not `txn_date`). Code P non-derivative purchases only count as buying; A, M, F, G, exercise-and-sell same day, purchases in an offering (check same-week S-1/S-3/424B), and 10%-holder fund purchases are excluded or labelled. Signals `cluster_buying` (at least 3 distinct buyers, at least 2 officers or directors, within 30 days, $5,000 floor), `single_insider_buying`, `none`, `heavy_selling` (never presented as bearish). Thresholds are hypotheses tested by item 4.
+- Data: `sectors/<sector>/data/insider_transactions.json` (txn rows with `txn_price_per_share` and `source: "filing"`, `dollars_calc`, `plan_10b5_1`, `amends`, footnotes), `ownership.json`, `site/insiders.json`, all public. Price-based ratios (purchase as share of market cap, versus current price, dollar float) go only to the private twin.
+- **Scoring plug-in.** Insiders are not a pillar in v1.0 and change no threshold. They enter as (1) a research-confidence note (`calculated`, never `verified`), (2) an optional classification hint shown beside pattern tags (not an input to tag rules in v1.0), (3) a "pending dilution" note beside F3 from item 5 filings and Form 4 grants (F3 stays computed from share counts), (4) a filings-based affiliate share fraction as context for O5. This fraction is a proxy: the SEC "non-affiliate" definition is the issuer's and is not the same as officers, directors and 10% holders from Form 4; O5 itself uses the cover float.
+- CLI: `python -m engine.ingestion.sec.ownership --sector datacenter --since 2026-01-01|--backfill 2023-01-01`; `python -m engine.valuation.insiders --sector datacenter [--tickers POWL,PKE] [--window 90] [--private]`.
+- Site: "Insiders and owners" panel on the company page; `getInsiders()` and a `next.config.ts` entry.
+
+### Outputs and evidence classes
+Rows, holders, percents: `verified`. Dollars, counts, ratios: `calculated`. "Management is confident": `hypothesis`, labelled unproven. Price ratios: `calculated`, private. A cluster buy on weakly evidenced company stays a research candidate.
+
+### Edge cases and failure modes
+Joint filers and double counting; 4/A supersedes originals; indirect holdings; foreign private issuers exempt from Section 16 (show "not applicable"); penny-stock share counts (dollar floor); splits (use `shares_after` in the same filing); parse error budget (fail run above 2%); 13F incomplete and late; 13D/G prose limited to numbers and a short quote; person identity by owner CIK; acceptance time is the knowable date.
+
+### Tests and acceptance criteria
+`tests/test_ownership.py` with fixtures: single open-market buy; joint filers no double count; amendment supersedes; codes A/M/F/G excluded; exercise-and-sell not counted; cluster rules (one less of each fails); signal by filed date not trade date; dollars from filed price; shares as of filing; 13D/G new and exit; foreign filer marked not applicable; missing affiliate data gives NA (`AFFILIATE_DATA_INCOMPLETE`); files pass the public scan; private fields only under `private/`; parser error budget; idempotent rerun.
+Checks: at least 99% row match against the DERA data set for 5 companies in a quarter (if layout confirmed); 20 random rows hand-checked with zero mismatches; all 10 hand-labelled clusters found with no false positive from option exercises.
+
+### Dependencies
+Item 5 (hard for daily running), item 4 (back-fill and tests of signal value), item 1 (private ratios), item 9 (attribution factor later), pillar section (context only).
+
+### Phasing and effort
+1. (M) confirm XML paths, `parse_form4`, code-P signal for the priority six (KLA and Teledyne are upstream discovery aids, not targets). 2. (S) site panel. 3. (M) 13D/G parser. 4. (M) back-fill from 2019. 5. (S) item 5 alerts. 6. (M) private overlay. 7. (L later) 13F reverse lookup.
+
+## 9. Paper portfolio and performance attribution
+
+### Goal
+Keep an honest, time-stamped record of hypothetical entries and exits chosen by the project's rules and separately by the user, marked daily against benchmarks, with attribution of results and checks of whether theses came true. It is the only real out-of-sample test.
+
+### What exists today
+Nothing (no portfolio code). Seeds: `backlog.screen()` (12 pass, 58 watch, 113 fail in `sectors/datacenter/site/backlog.json`; the 12 pass: KLIC, PKE, POWL, VSH, KLAC, LPTH, ALNT, AAON, ESE, SIF, TDY, ATI), `score.py` scores and situations, `momentum.py` private calls (2026-12-12), `structural.py` events, `refresh.py` datasets, market-data providers, `licensing.write_split`. Gaps: CSV provider drops dividends, no `valuation_at`, no cost model, no benchmark series.
+
+### Data sources
+Provider daily prices (private, no key today), SEC facts (public), rule outputs, Treasury bill constant, the ledger itself (private; hash heads public).
+
+### Design
+Package `engine/portfolio/`: `ledger.py`, `rules.py`, `sizing.py`, `mark.py`, `exits.py`, `theses.py`, `attribution.py` (reuse item 4's `prices.total_return`, `costs`, exit rules).
+- **Ledger** `private/research/portfolio/<id>.jsonl`, append-only, hash-chained, with licensed fields (fill price, shares, notional, cost) and `inputs_ref[{path, sha256}]`; corrections are new entries. Tracked: `research/portfolio/ledger-heads.txt` (latest hash and date only).
+- **Persistence.** The ledger lives in `private/` and a fresh cloud session has no copy. Define it as living on the user's local machine (or a private storage location the user chooses); `verify-ledger` runs there against the tracked heads. A cloud session without the ledger cannot append. Who commits heads: the user, weekly, or a scheduled local job; stated as a decision (Decision 21).
+- **Entry rule for `sys-v1`** (replaces "full strategy only"): company is ranked (not `Incomplete` or `Evidence Review`), band Promising or better, thesis file `reviewed` by an independent pass, not a `research_candidate`, plus eligibility under the legacy screen as a secondary filter if the user wants it. With zero ranked companies initially (reviewed forecasts do not exist yet), `sys-v1` stays in cash until the first reviewed name; this is expected.
+- Sizing defaults (hypotheses): $1,000,000 notional, equal weight, at most 15 positions and 10% per name, cash at the Treasury rate below 5 names, fills at the next session's close, 10% of 30-day average dollar volume cap, entry cancelled after 20 sessions.
+- Exits: kill criteria (backlog fell for two filings; book-to-bill under 1.0 using the single S3 function, once supplied; shares up more than 25% in a year; going-concern language; bankruptcy or change-of-control event), price reaching item 2 value (optional), 36 months held with review at 12.
+- Theses `research/portfolio/theses/<thesis_id>.json` (public, no prices or weights; wording "research thesis"), claims with class and `due_date`, status history checked against later filings.
+- Attribution: total return less costs; market leg (beta from 2 years of weekly returns before entry, shrunk 0.67 x beta + 0.33; under a year of history beta 1, stated); sector leg; revenue-per-share versus re-rating split (`ln(P1/P0) = ln(RPS1/RPS0) + ln(PS1/PS0)`), margin split only where TTM income positive at both ends, else "not separated"; costs; group attribution by entry score, situation, momentum call, pillar band and counts, pattern tag, part node and theme. Groups under 8 positions or under 12 months of history show numbers but no ranking. All attribution is private.
+- CLI: `python -m engine.portfolio run-rules|open|mark|check-theses|report|verify-ledger`. Refresh datasets `paper_portfolio` (daily, licensed) and `thesis_checks` (on new filing).
+- Seeding: first `run-rules` on the first session after a price source works; no back-fill; the 12 current pass names are recorded as qualifying or "screened out" with reasons.
+
+### Outputs and evidence classes
+Entries and exits `calculated` with input references; thesis claims `management_projection` or `hypothesis` until a filing confirms (`verified`); returns and attribution `calculated`, private. Reports end with: research output, not investment advice; a paper record is not a track record of real trading.
+
+### Edge cases and failure modes
+Hindsight edits (append-only plus hashes; an owner of the private folder could rewrite before the next head commit, so heads are committed at least weekly); same-day filings (only filings accepted before decision time; fill next close); illiquid fills; corporate actions (unexplained share jump freezes the mark and flags); takeover and bankruptcy per item 4 rules; provider outage carries last mark flagged stale, never estimated; concentration shown when two names share a node or customer.
+
+### Tests and acceptance criteria
+`test_portfolio_ledger` (hash chain detects edit; correction preserves history; heads match), `test_portfolio_rules` (filings before decision only; research candidate and unranked ineligible; cash below five names), `test_portfolio_mark`, `test_portfolio_exits`, `test_portfolio_attribution` (legs sum to total within 1e-9; beta uses prior data; negative income leaves split unavailable; small group not ranked), `test_portfolio_theses`, `test_portfolio_licensing`. Checks: 5-position synthetic book over 120 days matches a hand value to the cent; `verify-ledger` fails on one changed byte; daily mark under 2 minutes for 15 names and 6 benchmarks.
+
+### Dependencies
+Items 1 and 4 (hard), 5 (thesis checks), pillar bands and review flow, item 2 (optional exit), items 6/7/8 (later signals), 3 and 10 (new candidates, sectors).
+
+### Phasing and effort
+1. (M) ledger, `sys-v1`, cost model, mark, benchmarks, report. 2. (M) theses and exits. 3. (M) attribution. 4. (S) group attribution and private page file. 5. (S) refresh and weekly head commit. 6. (S) manual book and public thesis page. 7. (S) comparison with backtest after 12 months.
+
+## 10. Additional industries
+
+### Goal
+Add an industry by filling a template and running the same pipeline without engine code changes; each ships only when it passes the same quality gate as the current seven chains.
+
+### What exists today
+`engine/config.py` (`load_sector`, `chain_sectors`), sectors `datacenter` (157 companies, five chains), `aviation` (13 companies, `aero-engines` 244 nodes), `materials` (empty `COMPANIES`, `rare-earth-magnets`), `energy` and `water` (empty stubs, no chains). `gas-turbines` and `electrical-distribution` chains live in the datacenter folder. Tools are sector-parameterised (`recursive`, `parts`, `connections`, `quality`, `confirm`, `candidates`); datacenter-only steps exist (co-mentions, relationships, permits, site build); which steps run for aviation and materials end to end was not verified. Gaps: no template, no readiness gate, some datacenter path assumptions.
+
+### Data sources
+SEC (as item 3). Possible regulator sources per industry, licence unconfirmed until checked: FAA PMA database (named in `research/README.md`, to build), EPA ECHO (already used), DOE/NRC lists. Prices and consensus belong to item 1, private only.
+
+### Design
+- `sectors/_template/` (`universe.py` with `TIERS, ANCHOR_TIERS, COMPANIES, EXCLUDE`; `chains/README.md`; `brief.json`) and `python -m engine.orchestration.new_sector <name> --anchors TICKER,TICKER --end-demand "..."`. `brief.json`: name, end demand, constraint hypothesis, anchors, `excluded_sic` overrides, seed phrases, regulator sources, licence notes, start date.
+- Steps: brief; chain research and `recursive import/discovery`; `recursive sec/expand/grow`; `parts build/triage`, `confirm`, `quality report`; item 3 `anchor suppliers` and `universe build` (the watchlist and universe come from item 3's file, no second CLI); `connections report`; `candidates import` for reviewed shortlist only; backlog and scoring where backlog is reported.
+- `python -m engine.orchestration.sector_ready <name>`: gate (initial hypotheses): at least 3 chains or one chain with at least 40 nodes and depth 3; at least 70% of public makers with `quality.confidence` of `filing` or `company`; zero chain-validation errors; at least 15 SEC-filing companies with float and SIC; recall of 3 hand-picked known suppliers. Below the gate a sector is "draft": shown publicly if the user allows, with no ranking, no scoring and no price views.
+- Energy stub: link, do not move. Make `energy` reference the existing `gas-turbines` and `electrical-distribution` chains by link while files stay where they are, so datacenter, aviation and materials output stays byte-identical.
+- Sector rule: price-derived files go through `licensing.write_split`; the contract test fails if a sector writes a licensed field to a tracked path.
+- Site lists sectors from exported `chains.json` with a readiness badge, no web code change.
+- Proposed first industries (my judgement): semiconductor equipment and materials (KLA anchor), then defence electronics and sensors (Teledyne anchor), then nuclear fuel and components, grid and transformers, water treatment.
+
+### Outputs and evidence classes
+Per sector: chains, parts, quality report, connections, readiness report, reviewed candidates. Unreviewed research claims stay `hypothesis`; below-gate sectors are draft.
+
+### Edge cases and failure modes
+A company in two sectors has one record with sectors listed; near-duplicate nodes need manual `cross_link`; few SEC filers keep a sector at draft; SIC filter overrides must be explicit; foreign filers without float tag; defence and export-controlled data (public filings only, restricted programs flagged); datacenter-specific code paths caught by the fixture-sector contract test.
+
+### Tests and acceptance criteria
+`test_sector_contract_loads_every_sector`, `test_new_sector_creates_template_and_is_idempotent`, `test_sector_ready_fails_on_empty_chain` and `..._passes_on_fixture_chain`, `test_pipeline_runs_on_fixture_sector_offline`, `test_cross_sector_company_has_one_record`, `test_no_licensed_field_in_sector_public_output`, `test_site_export_lists_new_sector_without_code_change`. Acceptance: a fixture sector goes from template to gate report with no code change; existing sectors produce byte-identical output; the report lists each failed rule with its number.
+
+### Dependencies
+Item 3 (required), item 1 (private views), items 5 and 6 once a sector passes, item 4 (adds no episodes by itself).
+
+### Phasing and effort
+1. (S-M) contract test and `sector_ready` for five sectors, energy link. 2. (S) template and `new_sector`. 3. (M) semiconductor equipment and materials to the gate. 4. (M) defence electronics. 5. (M each, later) others. 6. (S) readiness badge.
+
+## The 24-pillar evaluation, version 1.0
+
+### Goal
+Each company gets pass, fail or NA on 24 fixed pillars: eight for financial health, eight for supply-chain strength and eight for investment opportunity, three independent equal-weight categories (33.33% each). Every pillar needs a reproducible calculation or documented evidence, every NA stores a reason code that says what to fetch next, and thresholds are frozen as v1.0 before any backtest. They are research hypotheses, not validated rules. The user's detailed v1.0 supersedes the rough list wherever they differ. The user's note that a specification file and JSON config exist on another service is not usable; the config below is proposed by us. Development focuses on the investment-opportunity category first. Research output, not investment advice.
+
+### What exists today
+- `engine/scoring/score.py`: three 0-100 scores (business, investment, evidence), `tally()` with unknown never zero, `situation()` labels, `scores_public`/`situation_public` via `licensing.public_view`, helpers (`stale_shares`, `balance_inputs`, `cached_companyfacts`, `chain_makers`). Gap: `chain_makers` takes the first integer in text `qualified_count`, so "3-5" becomes 3; unsafe for S6.
+- `fundamentals.py` (TTM and one-year only; `fundamentals_as_of`, `split_tags`, `split_between`; no multi-year series, diluted EPS, tax, equity, contract-balance tags), `history.py` (quarter-end points, `debt_at`, `shares_at`; no median or valid-observation count), `structural.py`, `metrics.py` (`public_float`), `backlog.py`, `deepdive.py` (41 deep dives; `part_relevance` one value per company; Powell note on working-capital flattering of FCF), chain files (free text `qualified_count`, `qualification`, `capacity`), `licensing.py`, web (`getScores()`, no pillar component or route).
+- Not in the repo: consensus or analyst-count source, WACC or beta source, forecast file format, XBRL reads of `EarningsPerShareDiluted`, `IncomeTaxExpenseBenefit`, `ContractWithCustomerLiability`, contract asset tags or `IncreaseDecreaseInContractWithCustomerLiability`.
+
+### Data sources
+SEC companyfacts and filing text (public; date-only PIT, so treat a fact as known at the next market open, or at acceptance time once confirmed); chain research and `judgments.json` (own work, not PIT: add `known_from`); prices (item 1, private); typed consensus store (item 1, private); forecast files (item 2, private by default); fixed documented WACC grid in config (public); no beta from prices.
+
+### Frozen config and modules
+`engine/scoring/pillars_v1.json` holds `version: "1.0"`, `frozen_on`, the 24 definitions, thresholds with named operators (`gt, ge, lt, le`), windows, band edges, minimum-ranking rules, pattern rules, reason codes with `fetch_hint`, DCF defaults (flagged hypotheses), `public_pillars` and `private_pillars`. A test stores its SHA-256; any edit needs a version bump; every output carries `config_version` and hash. Package `engine/scoring/pillars/`: `compare.py` (Fraction/Decimal; no float comparisons, so 1.10 and 22.5 never flip), `annual.py` (fiscal-year series as of a date, shared with item 1's `normalise.py`), `financial.py`, `supply.py` (takes a chain id), `opportunity.py`, `aggregate.py`, `run.py`, `render.py`. CLI: `python -m engine.scoring.pillars --sector datacenter [--chain gas-turbines] [--tickers POWL,PKE] [--as-of 2026-12-12] [--private]`; `... todo` writes the research queue grouped by `fetch_hint`.
+
+Period and per-share rules (all pillars): a fiscal year is a 330-400 day 10-K duration deduplicated by `(start, end)` keeping the latest filing, tolerance 12 days for 52/53-week years; a year-end change or transition period gives NA `FY_GAP`. "Current" = latest completed fiscal year FY0 (Decision 5); five-year averages use FY-4..FY0; "five years ago" is FY-5 (F3, F4, F5, F6 need six annual rows). TTM is used only for S-pillars, O2 and O3. Per share = diluted weighted-average shares, older values put on the latest basis with `split_tags`/`split_between`; unexplained jump gives `SPLIT_UNRESOLVED`. Restated or recast revenue with endpoints on different bases gives `REVENUE_RECAST`. Capex not reported for the same year gives `CAPEX_UNKNOWN`, never zero. Each pillar has plausibility bounds (for example diluted shares within 0.1x-1.5x of basic) giving `IMPLAUSIBLE_INPUT`.
+
+### Pillar definitions (v1.0)
+Status per pillar: PASS (1 point, in denominator), FAIL (0, in denominator), NA (excluded). All boundaries are exact.
+
+| ID | Formula | Threshold | Exceptions | Data source | Public/private |
+|---|---|---|---|---|---|
+| F1 | Five-year normalized P/E = market cap / average annual net income (5 fiscal years) | Pass < 22.5x (22.5 fails) | Negative average earnings FAIL; no earnings data NA; no or stale price NA | Market cap from snapshot (price x cover shares, split-adjusted); `NetIncomeLoss` FY-4..FY0 | Private |
+| F2 | Five-year ROIC = average annual NOPAT / average invested capital, computed annually. NOPAT = operating income x (1 - normalized tax rate). IC = book equity + interest-bearing debt - cash and nonoperating investments | Pass > 12% (12% fails) | Mean IC <= 0: NA `IC_NONPOSITIVE` (our documented choice); missing equity or operating income NA. Tax rate config hypothesis: five-year total tax / total pre-tax income when both positive, clamped 15%-30%, else 21%. Operating leases excluded. Non-scored display: ROIC keeping cash in | Filings | Public |
+| F3 | Share dilution = five-year split-adjusted share-count CAGR | Pass < 2% a year (2% fails; negative passes) | Splits and reverse splits removed; unresolved split NA | Year-end or cover share counts | Public |
+| F4 | FCF per share growth = current FCF/share - FCF/share five years ago. FCF = OCF - capex; per share on diluted weighted-average shares | Pass if difference > 0 AND current value > 0 | Capex unknown, split unresolved, short history NA; `wc_swing_flag` shown | Filings | Public |
+| F5 | EPS growth = current diluted EPS - diluted EPS five years ago | Pass if difference > 0 AND current > 0 | Diluted EPS vs NI / diluted shares must agree within 5% else NA `EPS_INCONSISTENT`; split-adjusted | Filings | Public |
+| F6 | Revenue CAGR = (end/begin)^(1/5) - 1, endpoints exactly five years apart | Pass > 5% (5% fails) | Recast endpoints NA; `acquisition_driven` flagged, not corrected | Filings | Public |
+| F7 | Debt coverage = long-term debt / five-year average annual FCF | Pass < 4x (4x fails) | Average FCF <= 0 FAILS; confirmed zero debt with positive average FCF PASSES (needs explicit zero or reviewer note; missing debt tags alone give NA `DEBT_UNKNOWN`). Long-term debt per v1.0; total interest-bearing debt shown as sensitivity | Filings | Public |
+| F8 | Normalized price/FCF = market cap / five-year average annual FCF | Pass < 20x (20x fails) | Average FCF <= 0 FAILS; no or stale price NA | Snapshot plus filings | Private |
+| S1 | Backlog growth = current backlog / prior-year backlog - 1 | Pass > 20% (20% fails) | No disclosure NA; pair 330-400 days apart; organic figure used when stated, else reported with `inorganic` flag | Backlog series | Public |
+| S2 | Backlog coverage = backlog / TTM revenue | Pass > 0.75x (0.75 fails) | Company-total backlog only; segment-only NA | Backlog series, revenue | Public |
+| S3 | Book-to-bill = TTM net orders / TTM revenue | Pass > 1.10x (1.10 fails) | Derived orders flagged estimate; NA when acquisition effect nonzero or scope changed | Backlog series | Public |
+| S4 | Backlog per share growth = current backlog/share - prior-year backlog/share | Pass if > 0 | Split-adjusted at both dates; unresolved split NA. Example: backlog 100M to 154M with shares 100M to 157M: S1 pass, S4 fail at -1.9% | Backlog series with paired shares | Public |
+| S5 | Capacity expansion | PASS if new productive capacity commissioned within 12 months, or funded expansion scheduled within 24 months, or relevant facility under construction within that window | FAIL if confirmed flat or declining capacity without qualifying expansion; NA if only considering expansion or no reliable information; stated plans are `management_projection`; NA before `known_from` | Capacity facts, filings | Public |
+| S6 | Qualified competitors = independent manufacturers able to make the product at required spec and volume | PASS if five or fewer verified alternatives with adequate market coverage | FAIL if six or more verified; NA if the landscape is incomplete (a partial list of three proves nothing); needs `list_complete` | Chain node fields | Public |
+| S7 | Supplier replacement time = qualification plus production ramp | Pass > 12 months | PASS if `months_low` > 12; FAIL if `months_high` <= 12; range straddling 12 NA | Chain node fields | Public |
+| S8 | Bottleneck exposure = relevant backlog / total backlog | Core >= 50% PASS; Significant 20% to < 50% PASS (20% passes); Minor < 20% FAIL; Unknown NA | Documented revenue-mix proxy allowed when product-level backlog undisclosed and evidence supports comparable order mix; flagged `estimate_flag`, `hypothesis` | `segment_backlog`, deep dives, per chain | Public |
+| O1 | Forward P/E = price / next-12-month consensus EPS | Pass < 18x (18x fails) | NTM EPS <= 0 FAILS; no consensus NA; stale price NA; analyst count stored (one is enough) | Price, consensus store | Private |
+| O2 | Historical valuation = current EV/EBITDA / five-year median EV/EBITDA | Pass < 1.0x | Previous 20 completed fiscal quarters; at least 12 valid comparable observations else NA (11 NA, 12 ok); exclude periods before major structural changes; current EBITDA <= 0 FAILS | History, `structural.comparable_since` | Private |
+| O3 | FCF yield = TTM FCF / market cap | Pass > 5% (5% fails) | Negative FCF FAILS; `wc_swing_flag` shown | Snapshot, filings | Private |
+| O4 | Analyst coverage = active independent analyst firms | Pass <= 5 | Confirmed zero PASSES; no analyst provider NA | Consensus store or provider | Private (depends on provider licence) |
+| O5 | Public float = market value of non-affiliate common equity | Pass from $20M to $500M inclusive | Cover float (`dei:EntityPublicFloat`, `verified`); older than 456 days NA `FLOAT_STALE`; no tag NA | Filings | Public |
+| O6 | Earnings expectations gap = internal forecast EPS / consensus EPS - 1 | Pass >= 15% (15% passes) | Internal forecast must model backlog conversion, capacity, pricing, margins, expenses and dilution; at least two independent analysts; matching fiscal periods and accounting definitions; no consensus NA; unreviewed forecast NA. Example: consensus $4.00, internal $5.10, +27.5% pass | Forecast file, consensus store | Private |
+| O7 | Margin of safety = 1 - price / intrinsic value (base case) | Pass >= 25% (25% passes) | Five-year DCF bear/base/bull per item 2 formulas; unreviewed forecast NA. Examples: $75 vs $100 = 25% pass; $85 = 15% fail; $110 = -10% fail | `dcf.py`, price | Private |
+| O8 | Expected annualized return = ((Price_5 + Dividends_1..5) / Price_0)^(1/5) - 1 | Pass > 15% (15% fails) | Exit price = sustainable year-five EPS x historical median exit P/E capped at 18x. Examples from $10: $15 = 8.4% fail; $20 = 14.9% fail; $25 = 20.1% pass; $30 = 24.6% pass; $50 = 38.0% pass; tripling in five years needs about 24.57%/yr. Dividends from the forecast; no dividend tag in five years is a confirmed non-payer | `dcf.py`, price history | Private |
+
+Notes. The supplier relationship is not a pillar; if it is unverified (maker verdict level below `filing` or `company`, the `backlog.CONFIRMED` rule), S5-S8 are NA `RELATIONSHIP_UNVERIFIED`. F1 and F8 use market cap per v1.0 (fully diluted shown); O7 uses fully diluted shares per v1.0.
+
+**Powell check (named deliverable, owned here; item 1 consumes the result).** Verified from the FY2026 10-K (accession 0000080420-26-000143, cash flow statement R9.htm): operating cash flow $433.7M (433,690 thousand), capex $18.5M, receivables -$135.4M, and "Contract assets and liabilities, net" +$284.2M (284,199 thousand), a large favourable swing in operating cash flow. The deep dive shows FY2026 FCF about $415M against net income $221M. The line uses the company custom tag `powl_IncreaseDecreaseInContractWithCustomerAssetAndLiabilityNet`. Remaining deliverable: store the R9.htm passage with the pillar input. Rule: if the swing exceeds 25% of OCF (config), set `wc_swing_flag` on F4, F7, F8 and O3 and show it in the explanation. Scores stay on plain v1.0 values; five-year averages in F7/F8 are the stated defence against the swing. The deep-dive `total_debt: 0` and $861M cash are confirmed by the same 10-K's balance sheet (R3.htm): no borrowings and cash $860.8M; equity is $836.9M, so FY2026 invested capital is about -$23.9M (see F2).
+
+### NA reason codes
+`NO_PRICE, STALE_PRICE, PRICE_CONFLICT, LICENCE_WITHHELD (status withheld, not NA), FY_HISTORY_SHORT, FY_GAP, TAG_MISSING, CAPEX_UNKNOWN, SPLIT_UNRESOLVED, SHARES_STALE, REVENUE_RECAST, EPS_INCONSISTENT, IC_NONPOSITIVE, DEBT_UNKNOWN, NO_BACKLOG_DISCLOSURE, NO_PRIOR_BACKLOG, BACKLOG_SCOPE_MISMATCH, BACKLOG_ACQUISITION_EFFECT, SEGMENT_BACKLOG_UNDISCLOSED, NO_CAPACITY_INFO, CAPACITY_ONLY_CONSIDERED, COMPETITOR_LIST_INCOMPLETE, QUALIFICATION_UNKNOWN, QUALIFICATION_STRADDLES_THRESHOLD, RELATIONSHIP_UNVERIFIED, EBITDA_HISTORY_THIN, STRUCTURAL_BREAK_UNSIZED, NO_ANALYST_PROVIDER, NO_CONSENSUS, CONSENSUS_THIN, CONSENSUS_MISMATCH, NO_FORECAST, FORECAST_UNREVIEWED, DCF_INPUT_MISSING, NO_PE_HISTORY, FLOAT_STALE, NO_FLOAT_TAG, CURRENCY_MISMATCH, IMPLAUSIBLE_INPUT, AFFILIATE_DATA_INCOMPLETE, NOT_KNOWN_YET (before `known_from`)`. Every code has a `fetch_hint` in the config (what to fetch, from where). Statuses follow the rules: negative earnings fail F1; no earnings data NA; no backlog disclosure NA; unverified supplier relationship NA for affected pillars; stale market price NA for dependent valuations; unresolved split NA for share metrics; never award or deduct points for missing information.
+
+### Scoring, coverage and ranking
+- Category score = passes / (passes + failures) x 100 over assessed pillars; no assessed pillar gives null.
+- Coverage = (passes + failures) / 24 x 100.
+- Overall = (Financial + Supply-chain + Opportunity) / 3, computed only when all three categories have a score, else null and `Incomplete`. Scores rounded half-up to two decimals before banding.
+- Possible final range: low = current passes, high = passes + all NA. Example: Financial 7 pass 1 fail = 87.5; Supply-chain 6 pass 1 fail 1 NA = 85.7; Opportunity 4 pass 2 fail 2 NA = 66.7; overall 79.96 (from the unrounded category scores). Together that is 17 pass, 4 fail, 3 NA, giving coverage 21/24 = 87.5% and a possible final range of 17-20 passes out of 24.
+- Minimum ranking requirements (else `Incomplete` for count rules or `Evidence Review` for evidence rules): at least six assessed pillars in each category; at least 18 assessed overall; verified manufacturer relationship; existing evidence score >= 60/100; S8 assessed; at least one assessed relative or forward valuation metric (O1, O2 or O3; F1 and F8 are history quality checks, Decision 6); at least one assessed intrinsic-value or projected-return metric (O7 or O8); no unresolved material evidence conflict (conflict list: backlog `check.status` rejected, deep-dive review corrected with open issue, `growth_basis_mismatch`, reviewer notes). Consequence stated openly: because O6-O8 are NA until a forecast is reviewed, no company can rank until the first reviewed forecast exists.
+- Classification bands: 90-100 Exceptional (immediate deep dive); 80-89.99 Strong (prioritize); 75-79.99 Promising (complete thesis); 60-74.99 Watchlist (monitor); 40-59.99 Weak (revisit after material changes); under 40 Low priority (archive); insufficient data Incomplete (acquire missing evidence).
+- **Priority Research** (flag, not a band): ranked, every category >= 60, meaningful bottleneck exposure (S8 Core or Significant), and a passing O7 or O8. v1.0 sets no additional 75 cutoff; it is dropped.
+- **Pattern tags** (several may apply; our own hypotheses on top of the bands, thresholds in config, to backtest): Compounder (Financial >= 75, F2, F3, F4, F5, F6 pass); Bottleneck beneficiary (Supply >= 60, S8 pass, S6 or S7 pass); Deep value (O7 pass, or O3 and O2 both pass, with F7 not failing); Turnaround (at least 4 of 8 F pillars fail and S1 or S3 pass; goes to a separate turnaround research queue, not ranked, not eliminated; Air Industries is the test case); Speculative growth (S1 and F6 pass, F4 or F5 fail); Value trap (at least two of O1-O3 pass, Supply < 40, Financial < 50). Insiders are not an input in v1.0.
+
+### Per-chain supply-chain scoring
+Financial health and opportunity are computed once per company. The supply-chain category is scored against one chain: a company has one S-record per (company, chain), using that chain's node and a per-chain `chain_exposure` block (relevant backlog or revenue in the chain's mapped parts over total). The same manufacturer can be core to aviation and minor to AI infrastructure; the overall score and band are per (company, chain), the company page shows the best chain and links the rest, and unreviewed chain mapping gives NA. Structured node fields (single schema, owned here; items 3 and 6 fill): `qualified_low, qualified_high, list_complete, names[], months_low, months_high, known_from, evidence[{accession, url, passage, class}]`. `score.py` `chain_makers` stops parsing the first integer from text for S6.
+
+### Display
+Per company and per chain: overall score; three rows of 8 dots (green pass, red fail, grey NA, hatched withheld) with category scores; "17 passing - 4 failing - 3 unavailable"; data coverage; possible final range; evidence score; margin of safety (O7); expected annualized return (O8); bear/base/bull values; research confidence; classification (band, queue, pattern tags, Priority Research flag). Every pillar is clickable and opens: calculation with numbers, historical values, filing passage, source URL, reporting period, verification status, explanation. Components `web/components/Pillars.tsx`, routes `/pillars` and `/pillars/[ticker]`, `getPillars()` in `web/lib/data.ts`, reusing `Badge`, `Callout`, `Ext`, `Quotes` patterns.
+Public site shows only public pillars (F2-F7, S1-S8, O5 = 15) with tallies labelled "public view". The public Financial row has six pillars (the minimum), Opportunity has one; no public overall score or band, and the page says why. Private page holds all 24, overall, bands, margin of safety, expected return, bear/base/bull, research confidence and the weighted lens. Private (or public if a licence allows): F1, F8, O1, O2, O3, O6, O7, O8, and O4/O5-from-a-licensed-provider; filing-only pillars public. Public files must pass `tests/test_public_files.py`; pillar output must not go under the `research/scores/` exemption (use `research/pillars/<sector>.json` and `.md`, `sectors/<sector>/site/pillars.json`, `research/pillars/todo.md`, history under `research/pillars/history/<as_of>.json`, private twins via `licensing.write_split`).
+Flow: discovery (item 3) -> verified supplier -> 24-pillar evaluation -> combined scoring -> sufficient evidence and coverage? (no: `pillars todo` research queue, re-evaluate when item 5 detects new filings or data arrives) -> rank -> independent thesis review -> paper portfolio (item 9) and monitoring (item 5).
+
+### Relation to existing scores, scoring weights v2 and evidence confidence
+- Existing business, investment and evidence scores in `score.py` stay unchanged and sit beside the pillars. `situation()` labels are shown as "situation" so they are not confused with bands.
+- **Recommendation:** the equal-weight pillar score is the primary ranking. Scoring weights v2 (25/20/20/15/10/10) is not a second data pipeline: it regroups the same 24 results into six factors and appears as a secondary "weighted lens", used only to order companies inside one band, never added to the pillar score and never a headline. Mapping, each pillar in exactly one factor: valuation and implied expectations 25%: F1, F8, O1, O2, O3, O7, O8; supply bottleneck and competitive advantage 20%: S5, S6, S7, S8; earnings growth potential 20%: F4, F5, F6, O6; financial health and dilution 15%: F2, F3, F7; backlog quality and conversion 10%: S1, S2, S3, S4; market neglect and analyst coverage 10%: O4, O5. Lens = sum of weight x factor pass rate, renormalised over factors with at least one assessed pillar. The mapping is judgemental (our own). Item 2 no longer builds a separate 25-point block. If item 4 later shows v2 ranks better, the primary can switch via v1.1. Never run both as headline scores.
+- **Evidence confidence** is not a pillar and not a v2 factor. It stays the existing 0-100 evidence score, acts as a ranking gate (>= 60) and is shown beside the score; some overlap with coverage exists but it is never added in, so nothing is counted twice. One fact feeds one pillar (S1 and S4 use the same backlog for different tests; F1 and F8 use the same market cap with different denominators).
+
+### Proposed JSON config format
+```json
+{
+  "version": "1.0",
+  "frozen_on": "2026-12-12",
+  "hypothesis_notice": "thresholds are research hypotheses to backtest, not validated rules",
+  "categories": ["financial", "supply_chain", "opportunity"],
+  "pillars": [
+    {"id": "F1", "category": "financial", "name": "five_year_normalized_pe",
+     "op": "lt", "threshold": "22.5", "unit": "x",
+     "inputs": ["market_cap", "net_income_5y_mean"],
+     "negative_denominator": "fail", "licensed": true,
+     "na_codes": ["NO_PRICE", "STALE_PRICE", "FY_HISTORY_SHORT", "TAG_MISSING"]},
+    {"id": "S8", "category": "supply_chain", "name": "bottleneck_exposure",
+     "bands": [{"label": "core", "ge": "0.50", "status": "pass"},
+               {"label": "significant", "ge": "0.20", "lt": "0.50", "status": "pass"},
+               {"label": "minor", "lt": "0.20", "status": "fail"}],
+     "per_chain": true, "licensed": false}
+  ],
+  "bands": [{"label": "Exceptional", "ge": "90"}, {"label": "Strong", "ge": "80"},
+            {"label": "Promising", "ge": "75"}, {"label": "Watchlist", "ge": "60"},
+            {"label": "Weak", "ge": "40"}, {"label": "Low priority", "ge": "0"}],
+  "minimum_ranking": {"per_category_assessed": 6, "overall_assessed": 18,
+     "evidence_score_ge": 60, "verified_relationship": true, "require": ["S8"], "any_of_valuation": ["O1","O2","O3"],
+     "any_of_intrinsic": ["O7","O8"], "no_open_conflicts": true},
+  "priority_research": {"each_category_ge": 60, "s8_in": ["core","significant"], "any_pass": ["O7","O8"]},
+  "limits": {"price_max_age_days": 7, "float_stale_days": 456, "wc_swing_flag_pct_of_ocf": 25},
+  "tax": {"min": "0.15", "max": "0.30", "default": "0.21"},
+  "dcf": {"wacc_grid": "hypothesis, set with item 2", "terminal_growth_max": "0.03", "min_wacc_minus_g": "0.04"},
+  "reason_codes": {"NO_PRICE": {"fetch_hint": "add dated price to the snapshot"}},
+  "patterns": {"compounder": {"financial_ge": 75, "all_pass": ["F2","F3","F4","F5","F6"]}},
+  "public_pillars": ["F2","F3","F4","F5","F6","F7","S1","S2","S3","S4","S5","S6","S7","S8","O5"],
+  "private_pillars": ["F1","F8","O1","O2","O3","O4","O6","O7","O8"]
+}
+```
+Thresholds are strings parsed to Fraction/Decimal. Result record per pillar: `id, category, status (pass|fail|na|withheld), value, threshold, op, unit, reason_code, explanation, inputs[{field, tag, value, fy, period_start, period_end, filed, accession, form, url, passage}], history[{fy, value}], evidence_class, source_kind, review_status, estimate_flag, known_from, as_of, licensed, config_version`.
+
+### Outputs and evidence classes
+F2-F7, S1, S2, S4 `calculated` from `verified` inputs; S3 `verified` when stated else `calculated` with estimate flag; S5-S7 `verified` from a filing, `management_projection` for plans, `hypothesis` for judgement; S8 `calculated` or `hypothesis` with flag for proxy; F1, F8, O1-O3 `calculated` (`source_kind` market_data/consensus); O5 `verified`; O6-O8 `hypothesis` (our forecast, even with exact arithmetic). A pass resting on a hypothesis or unreviewed input never reads as verified; the explanation states what it rests on.
+
+### Edge cases and failure modes
+Fewer than six fiscal years: F3-F6 NA; fewer than five: F1, F2, F7, F8 NA. 20-F/40-F: IFRS fallbacks only for revenue and net income; other pillars NA `TAG_MISSING`. Cash-rich firms: IC can be tiny or negative. Powell is one: its FY2026 10-K shows equity $836.9M, cash $860.8M and no borrowings, so FY2026 IC is about -$23.9M; F2 stays assessable only if the five-year mean IC is positive (earlier years not yet computed). F4/F5 compare differences, not percentages; show percentage in the explanation. Cover float up to about 20 months old: stale (over 456 days) means NA. Several share classes: summed (`cover_counts`). Acquisitions inflate S1 and F6 (flagged). Going-concern, bankruptcy, delisting: computed but conflict list blocks ranking; item 4 keeps delisted names. Two price sources disagree by more than 10%: `PRICE_CONFLICT`. Look-ahead: S5-S7 and forecasts NA before `known_from`; backlog needs filing dates.
+
+### Tests and acceptance criteria
+`tests/test_pillars.py` and `tests/test_pillars_config.py`, all brief examples reproduced exactly:
+- Config: SHA-256 frozen, all 24 ids present.
+- Boundaries: F1 22.5 fails, 22.4 passes, negative average fails; F2 exactly 12% fails; F3 exactly 2% fails; F6 exactly 5% fails; F7 4x fails, zero debt passes, non-positive average FCF fails, untagged debt NA; F8 20x fails; S1 exactly 20% fails; S2 0.75 fails; S3 1.10 fails; S8 50% core, 20% significant, 19.99% minor; O1 18x fails; O3 5% fails and negative FCF fails; O5 $20M and $500M pass; O6 exactly 15% passes; O7 exactly 25% passes; O2 exactly 1.0x fails; O4 five analysts passes and six fails; O8 exactly 15% fails; S7 exactly 12 months fails; F4, F5 and S4 zero difference fails.
+- Worked examples: S4 issuance example (S1 pass, S4 fail, -1.9%); O6 $4.00 vs $5.10 = +27.5% pass; O7 75/100, 85, 110; O8 from $10: $15 = 8.4% fail, $20 = 14.9% fail, $25 = 20.1% pass, $30 = 24.6% pass, $50 = 38.0% pass, 24.57% tripling, with dividends; F6 CAGR endpoints; 17/4/3 example with categories 87.5, 85.7 and 66.7, overall 79.96, coverage 87.5 and range 17-20.
+- NA rules: NA never counted (same category score as with those pillars absent); no backlog NA for S1-S4; stale price NA for dependent pillars; unresolved split NA for share pillars; S6 partial list NA and six verified FAIL; S7 straddle NA; S5 "considered only" NA; unverified supplier NA for S5-S8; O4 no provider NA and zero confirmed pass; O6 needs two analysts and matching periods; O2 11 observations NA and 12 ok; unreviewed forecast NA for O6-O8; every NA has a code in the config.
+- DCF hand-computed case including the WACC - g guard.
+- Aggregation: overall null when a category is unscored; band edges (89.99, 90, 79.99, 80, 74.99, 75, 59.99, 60, 39.99, 40); each ranking gate routes to `Incomplete` or `Evidence Review`; Priority Research needs all conditions; one test per pattern tag; turnaround queue with an Air-Industries-like fixture.
+- Point in time: as-of ignores later filings; S5-S7 NA before `known_from`.
+- Public/private: price pillars withheld in tracked files; public totals use public pillars only; no public overall; `test_public_files.py` green with new files; no `research/market_data/` exemption.
+- Powell: `test_wc_swing_flag_fixture` on a synthetic fixture, plus the manual 10-K check above as a named deliverable.
+- Cohort: run all 24 pillars on the six priority names (Powell, Park Aerospace, Allient, AAON, Kulicke & Soffa, LightPath) first, then the 41 deep dives, with no exception and every NA coded; reads the cache with no network request; under 60 seconds for the datacenter sector. The research-priority six are the explicit first test cohort; KLA and Teledyne are used to discover upstream suppliers, not scored as targets.
+
+### Dependencies
+Item 1 for price pillars (until a key exists, price pillars are NA `NO_PRICE` and every company is `Incomplete`; typed quotes are the only bridge); item 2 for `dcf.py` and forecast file; item 3 for verified suppliers, structured S6/S7 fields, and the small-float universe as an input list to `pillars todo`; item 4 to test thresholds (v1.1 only); item 5 to trigger re-evaluation; item 6 for S1-S5 and capacity facts; item 7 for O6; item 9 consumes bands, queues, tags; item 8 context only; item 10 needs chain files with structured fields.
+
+### Phasing and effort
+1. (S) config, `compare.py`, `aggregate.py`, reason codes, pure O-pillar functions and all worked-example tests. 2. (M) `annual.py`, F2-F7, O5, first real run on the priority six, then 41 deep dives; public JSON and `todo`; Powell check. 3. (M) S1-S4 from the backlog series with paired shares and filing dates; S8 with per-chain exposure. 4. (M) price pillars once the snapshot exists; `dcf.py`, forecast file, review flow (L). 5. (M) S5-S7 structured fields for the priority six. 6. (M) web pages, panels, private export. 7. (L) thesis-review queue, backtest hook, weighted-lens comparison, any v1.1.
+
+## Folded-in earlier priorities (where each earlier item now lives)
+
+| Earlier item | Lives in |
+|---|---|
+| Backlog measures table: book-to-bill, backlog coverage of consensus revenue, historical revenue beyond opening backlog, quarterly acceleration, backlog gross-profit estimate, organic backlog growth, cancellation exposure, capacity utilization | Item 6, `backlog_measures.py` (one owner, one definition each). Pillar-facing versions: S1 (growth), S2 (coverage), S3 (book-to-bill), S4 (per share). Coverage of consensus renamed `backlog_to_consensus`, private. Utilization is context only |
+| Quantify the bottleneck: factory economics ($180M cap, $120M revenue, 40,000 units, 35% demand growth, three suppliers, 24-36 month qualification, 50% expansion, 12% margin, one analyst) | Item 6 `factory.py` with the worked example; consumed by item 2 as a `hypothesis` scenario; qualification and competitor inputs from the pillar schema (S6/S7) |
+| Point-in-time backtest over five episodes with 3/6/12/24/36-month returns, benchmarks, bankruptcies, acquisitions, delistings, costs, failed theses, full vs simple | Item 4 |
+| Scoring weights v2 (25/20/20/15/10/10), evidence confidence separate | Pillar section: secondary weighted lens over the 24 pass/fail results; evidence score stays separate and gates ranking; no separate 25-point block in item 2 |
+| Research priority: Powell, Park Aerospace, Allient, AAON, Kulicke & Soffa, LightPath; KLA and Teledyne for upstream discovery; separate $20M-$500M universe | The six are the first test cohort for the pillars (pillar phase 2), item 6 acceptance, items 7 and 8 MVP; KLA and Teledyne are item 3 anchors; the small-float universe is item 3's `small_float.json`, an input list to `pillars todo` and item 9 candidates |
+| Classifications (compounder, bottleneck beneficiary, deep value, turnaround, speculative growth, value trap) | Pillar section pattern tags; item 9 attribution groups by them |
+| Display of pillar rows, counts, bear/base/bull, margin of safety, research confidence, clickable pillars | Pillar section display; bear/base/bull and margin of safety from item 2 (private) |
+| Concentrate development on investment opportunity first | Build order phase 0 and 3; pure O functions and tests first, price pillars when item 1 has a key |
+| Roadmap priority 10 additional industries | Item 10 |
+
+## Decisions for the user
+
+Each has a recommended default; defaults are used if you do not answer.
+
+1. **Price source.** (a) Buy a Tiingo plan and save the key as a network secret, (b) keep typing prices, (c) another provider. Default: (a) after you confirm that private-page-only display fits the plan terms (not verifiable here), starting with (b). First step: a pilot on 40 delisted tickers; if delisted names are missing, consider a delisted-inclusive bulk dataset (licence to read first).
+2. **Consensus and analyst-count data.** Typed dated snapshots from your own subscription into a private CSV (default) versus a paid feed later. Buy a feed only after the item 7 MVP shows signal.
+3. **Quote-site rows already committed.** Move them to `private/` now (default). Whether to purge git history is your call; until then the leak is not closed.
+4. **Working-capital swing.** Scored values stay plain v1.0; the swing is shown as a flag and sensitivity (default), when it exceeds 25% of OCF.
+5. **"Current" meaning.** Latest completed fiscal year for F2-F8 (default) rather than TTM.
+6. **Valuation gate metrics.** O1, O2, O3 (default); F1 and F8 do not count.
+7. **Negative or zero values.** O1 NTM EPS <= 0 and O2 EBITDA <= 0 FAIL (default) versus NA.
+8. **Analyst thresholds.** One analyst is enough for O1 and O4; O6 needs two (default).
+9. **Primary score.** Equal-weight pillars primary; weights v2 only as a secondary lens inside a band (default); switch only if the backtest favours v2 (via v1.1).
+10. **Forecast review.** O6-O8 stay NA until a second reviewer marks the forecast file `reviewed` (default). This means no company ranks at first; the alternative (counting unreviewed forecasts) is not recommended.
+11. **Verified manufacturer level.** `company` or `filing` (default, as `backlog.py` does), level shown.
+12. **Priority Research.** v1.0 conditions only, no 75 cutoff (default).
+13. **v1.0 freeze.** No threshold tuning on any episode; changes create v1.1 tested on held-out episodes (default).
+14. **Episode dates.** Use the proposals (default); confirm them.
+15. **Delisting without a price.** -100% for bankruptcy with a -55% sensitivity (default); other delistings use the last price. Cost tiers as given with 0x and 2x sensitivity.
+16. **Backtest numbers public?** Private only; public gets method and signal ledger (default).
+17. **Intrinsic values and margin of safety public?** No; private page only (default); assumptions and driver tables may be public.
+18. **Public O5 and O4.** O5 public (cover figure), O4 private (default); public Financial row shown with no public overall (default).
+19. **Discount rate.** Fixed documented WACC grid per case and terminal growth capped at 3%, no beta from prices (default; exact numbers set when item 2 is built). Reverse DCF uses 10% with 8% and 12% sensitivity and 2.5% terminal growth.
+20. **Where the SEC collector runs.** GitHub Actions collector plus Claude scheduled task for interpretation (default); commit to `main` only when data changed with a Vercel Ignored Build Step; alerts through the committed digest plus email or push from the scheduled task, no public GitHub issues. Watchlist: the union defined in item 5 (default) with alerts ranked by candidate status.
+21. **Paper-portfolio ledger home and head commits.** Ledger on your local machine (default); you or a local job commit hash heads at least weekly. `sys-v1` entry requires ranked, band Promising or better, reviewed thesis (default). Size rules: $1M, equal weight, 15 positions, 10% cap, 10% of daily volume. Manual book separate and never in rule statistics.
+22. **Public thesis files.** Include CIK and part nodes (shows what the paper book holds) or drop the CIK (default: keep, wording "research thesis").
+23. **Insider rules.** Open-market purchases by officers and directors only; 10% holders shown separately; cluster thresholds 3 buyers, 2 officers or directors, 30 days, $5,000 floor (hypotheses); show sales without scoring; skip 13F; back-fill from 2019.
+24. **Capacity.** First companies: the 12 screen passes (the six priority names are among them); allow federalreserve.gov and census.gov as context only (default yes); proxy utilization shown publicly labelled and excluded from pillars; "confirmed capacity expansion" with no mention is NA (`NO_CAPACITY_INFO`); S5 FAILS only when flat or declining capacity is confirmed without a qualifying expansion; LLM budget about $5 per run with dry-run first.
+25. **Earnings predictions.** Publish public predictions (against guidance and naive baseline) committed before each report date, consensus-based numbers private; accuracy bars as stated; minimum two analysts for a consensus comparison.
+26. **Discovery.** Float basis: the 10-K cover float for the public $20M-$500M filter (default); next anchors after KLA and Teledyne: Applied Materials, Lam Research, Amkor; depth 2 with 60-candidate cap; no paid supplier data.
+27. **Industries.** Semiconductor equipment and materials first; fold gas-turbine and electrical chains into `energy` by link, no file moves; leave `water`; start with the gate numbers above; draft sectors may appear publicly labelled "draft" with no ranking or price views.
+28. **Stale price limit.** 7 calendar days (default).
+
+## Risks and what would make this wrong
+
+- **No price key.** Nothing price-based runs: F1, F8, O1-O3, O7, O8 are NA, so every company is `Incomplete` and the user's priority category cannot be scored. Mitigation: typed quotes as a bridge and the key as the first user action.
+- **Zero ranked companies initially.** Ranking requires O7 or O8, which require a reviewed forecast. Expect an empty ranked list until the first forecast is reviewed. This is intended but may surprise.
+- **Delisted-name coverage.** If the price provider lacks delisted tickers, the backtest is survivorship-biased and flagged invalid below 90% coverage. Provider terms and coverage are unverified.
+- **Licence terms.** Provider plans may not allow even private-page use; consensus vendor terms are unknown. Nothing here assumes a licence we cannot name.
+- **Backlog data thin and non-random.** Quarterly backlog exists only for companies that disclose it; missing disclosure correlates with outcomes. `records.json` is a latest view with few prior dates; a backtest on it would be small and biased.
+- **Hindsight in supply-chain evidence.** S5-S7 and `judgments.json` come from 2026 research. Without `known_from` discipline, a historical test leaks the future. The hindsight arm is reported separately.
+- **Small samples and overlap.** About 12 priority companies and few episodes; 36-month windows exist only for two episodes; results may be statistically indistinguishable from chance. "Too few to judge" labels are mandatory.
+- **Thresholds are hypotheses.** F2 > 12%, F7 < 4x, S2 > 0.75x and others may not predict anything. A backtest can show a pillar is noise; the design allows that result. Equal weights may rank worse than v2 weights.
+- **Definitions that bite.** F2's invested capital subtracts all cash, so cash-rich firms can show negative or tiny IC (NA by our rule when the five-year mean is not positive; Powell's FY2026 IC is about -$23.9M). F4/F5 compare differences, not percentages. The cover float can be about 20 months old. Working-capital swings (Powell) can flatter TTM FCF; five-year averages reduce but do not eliminate it.
+- **Unverified claims.** Powell's zero debt, $860.8M cash and the +$284.2M contract-balance swing are now verified in the FY2026 10-K (R3.htm, R9.htm); `acceptanceDateTime` is not confirmed in any file; SEC acceptance cut-offs, EDGAR search coverage years, 13D/G schema and deadlines, DERA data layout, GitHub-runner access to SEC, and GitHub scheduled-workflow inactivity rules are all to confirm.
+- **Git history leak.** Quote-site figures already committed stay in history unless purged.
+- **Operational.** SEC blocks or rate-limit pages; scheduled workflows may pause; committing data redeploys the site; a private-folder ledger can be rewritten between head commits.
+- **Scope.** Ten items plus the pillar system are large; the build order puts free-data foundations first so something verifiable ships before any paid data is bought.
+- Research output, not investment advice. A paper record is not a track record of real trading.
