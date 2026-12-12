@@ -1,7 +1,8 @@
 # supply-chain-intel
 
-Find overlooked small public suppliers by starting from an economic bottleneck and following the
-money upstream through verified commercial relationships.
+An investment research and portfolio selection engine. Research starts either from a company that a
+private value + momentum ranking puts in its top 30, or from an economic bottleneck, following the
+money upstream through verified commercial relationships to overlooked small public suppliers.
 
 The engine is industry-agnostic. A **sector** supplies the starting companies, search terms and
 hypotheses; the engine does discovery, extraction, classification, verification and screening.
@@ -21,9 +22,9 @@ hypotheses; the engine does discovery, extraction, classification, verification 
 | 6 | News and bottleneck discovery | not started |
 | 7 | Sector expansion | aviation starter universe; energy and water stubs |
 | 8 | Historical backtesting | not started; research records are the first test cases |
-| 9 | Dashboard | static datacenter page is the prototype |
+| 9 | Dashboard | the Next.js supply-chain explorer is live; the investment research dashboard is specified in [docs/ROADMAP-SPEC.md](docs/ROADMAP-SPEC.md) (Website plan), with private pages served locally only |
 
-What comes next, in build order, is specified in [docs/ROADMAP-SPEC.md](docs/ROADMAP-SPEC.md): the eleven roadmap items (prices, reverse DCF, cross-industry discovery, point-in-time backtest, daily SEC monitoring, capacity, earnings surprise, insiders, paper portfolio, new industries, customer demand check) and the 24-pillar scoring model v1.0. Every metric the pillars use is defined in [docs/GLOSSARY.md](docs/GLOSSARY.md).
+What comes next, in build order, is specified in [docs/ROADMAP-SPEC.md](docs/ROADMAP-SPEC.md). Since the December 2026 pivot, research starts from a private value + momentum ranking (dated screener snapshots, a research queue, one research record per company) beside supply-chain discovery, and paper books A, B and C test whether the research helps; the spec has fifteen items and a first deliverable of ticker and share-dilution fixes, with the reverse DCF, new industries and new pillars deprioritized. Every pillar, screen and paper-book metric is defined in [docs/GLOSSARY.md](docs/GLOSSARY.md).
 
 ## Pipeline (datacenter)
 
@@ -249,6 +250,7 @@ engine/      ingestion (sec, permits, market_data, news), discovery, extraction,
 sectors/     datacenter (universe, permits, site, data), aviation, energy, water
 database/    Postgres migrations and the JSON-to-table map
 research/    hypotheses (manual research kept as test cases) and candidate leads
-apps/        dashboard (phase 9)
+apps/        dashboard (phase 9; placeholder)
+web/         Next.js site: the public supply-chain explorer
 tests/
 ```
