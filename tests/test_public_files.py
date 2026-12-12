@@ -8,8 +8,9 @@ from unittest import mock
 from engine import config
 from engine.ingestion.market_data import licensing as L
 
-# fixtures are synthetic; the score files use market caps the user typed into research/market_data/quotes.csv
-EXEMPT = ("tests/", "web/", "research/scores/", "sectors/datacenter/site/scores.json", "research/market_data/")
+# fixtures are synthetic; the score files use market caps the user typed into research/market_data/quotes.csv;
+# docs/ holds design documents (pillar thresholds such as 22.5x and hypothetical worked examples), checked by hand
+EXEMPT = ("tests/", "web/", "docs/", "research/scores/", "sectors/datacenter/site/scores.json", "research/market_data/")
 
 def tracked():
     try:

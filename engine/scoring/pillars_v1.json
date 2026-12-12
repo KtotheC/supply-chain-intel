@@ -198,9 +198,9 @@
      "na_codes": ["NO_FORECAST", "FORECAST_UNREVIEWED", "DCF_INPUT_MISSING", "NO_PRICE", "STALE_PRICE", "PRICE_CONFLICT"],
      "evidence_class": "hypothesis", "source_kind": "forecast", "licensed": true},
     {"id": "O8", "category": "opportunity", "name": "expected_return", "label": "Five-year expected return",
-     "formula": "((price in year five + dividends years 1-5) / price today) ^ (1/5) - 1; price in year five = sustainable year-five EPS x min(historical median exit P/E, 18), floored at zero",
+     "formula": "((price in year five + dividends paid in years one to five) / price today) ^ (1/5) - 1; price in year five = sustainable year-five EPS x the lower of the historical median exit P/E and valuation_constants.exit_pe_cap, floored at zero",
      "op": "gt", "threshold": "0.15", "unit": "ratio", "compare": "(price_5 + dividends) / price_0 against (1 + threshold) ^ 5",
-     "rules": ["exit P/E capped at 18x", "dividends from the forecast; a confirmed non-payer has none", "unreviewed forecast is NA"],
+     "rules": ["exit P/E capped at valuation_constants.exit_pe_cap", "dividends from the forecast; a confirmed non-payer has none", "unreviewed forecast is NA"],
      "example": "from $10: $15 = 8.4% fails; $20 = 14.9% fails; $25 = 20.1% passes; $30 = 24.6% passes; $50 = 38.0% passes; tripling needs 24.57% a year",
      "na_codes": ["NO_FORECAST", "FORECAST_UNREVIEWED", "DCF_INPUT_MISSING", "NO_PE_HISTORY", "NO_PRICE", "STALE_PRICE", "PRICE_CONFLICT", "IMPLAUSIBLE_INPUT"],
      "evidence_class": "hypothesis", "source_kind": "forecast", "licensed": true}
