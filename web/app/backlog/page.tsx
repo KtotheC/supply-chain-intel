@@ -183,7 +183,9 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
               <Quotes cls="verified" label="Risks" items={c.risks} />
               <Quotes cls="management_projection" label="Guidance (management projection)" items={c.guidance} />
               {c.check_status && <p className="mt-4 text-base text-ink-2"><span className="font-medium text-ink">Second check: </span>{nm(c.check_status)}{c.check_note ? `. ${c.check_note}` : ""}</p>}
-              {c.public_float != null && c.backlog_to_market_cap == null && <p className="mt-2 text-sm text-muted">Public float {money(c.public_float)} as of {c.public_float_date || "an unknown date"}. This is a dated figure from the annual report, not a current price.</p>}
+              {c.public_float != null && c.backlog_to_market_cap == null && (c.public_float > 0
+                ? <p className="mt-2 text-sm text-muted">Public float {money(c.public_float)} as of {c.public_float_date || "an unknown date"}. This is a dated figure from the annual report, not a current price.</p>
+                : <p className="mt-2 text-sm text-muted">The annual report gives no public float as of {c.public_float_date || "its float date"}, most likely because the shares were not yet listed then.</p>)}
             </Card>))}
         </div>
       </Section>}

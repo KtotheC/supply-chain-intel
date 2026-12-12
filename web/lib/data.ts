@@ -3,7 +3,17 @@ import path from "node:path";
 
 /* Typed, forgiving data access. Every reader returns an empty value when a file or field is missing. */
 
-export const ROOT = path.resolve(process.cwd(), "..");
+/** The repository root: the folder that holds sectors/. SCI_ROOT overrides it. The site runs from web/, so it is normally the
+ *  parent folder; a host that starts the server elsewhere (Vercel runs it from the traced copy) falls back to the next match. */
+function findRoot(): string {
+  const cwd = /* turbopackIgnore: true */ process.cwd();
+  const tries = [process.env.SCI_ROOT, path.resolve(cwd, ".."), cwd, path.resolve(cwd, "..", "..")].filter((p): p is string => !!p);
+  const hasSectors = (p: string) => { try { return fs.statSync(path.join(/* turbopackIgnore: true */ p, "sectors")).isDirectory(); } catch { return false; } };
+  return tries.find(hasSectors) ?? path.resolve(cwd, "..");
+}
+export const ROOT = findRoot();
+/** A path under the repository root. Not traced by the bundler: next.config.ts lists the public files the site reads. */
+const at = (...parts: string[]) => path.join(/* turbopackIgnore: true */ ROOT, ...parts);
 
 type Json = any;
 const isObj = (v: unknown): v is Record<string, Json> => !!v && typeof v === "object" && !Array.isArray(v);
@@ -43,8 +53,8 @@ function readOne(file: string): Json | undefined {
 }
 /** Read JSON; when a git-ignored private/ twin exists (full licensed values) it is merged in the way the Python engine does. */
 export function readJson<T>(rel: string, fallback: T): T {
-  const pub = readOne(path.join(ROOT, rel));
-  const priv = readOne(path.join(ROOT, "private", rel));
+  const pub = readOne(at(rel));
+  const priv = readOne(at("private", rel));
   if (pub === undefined && priv === undefined) return fallback;
   if (priv === undefined) return pub as T;
   if (pub === undefined) return priv as T;
@@ -53,7 +63,7 @@ export function readJson<T>(rel: string, fallback: T): T {
 
 function listSectors(): string[] {
   try {
-    return fs.readdirSync(path.join(ROOT, "sectors"), { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith("__")).map((d) => d.name);
+    return fs.readdirSync(at("sectors"), { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith("__")).map((d) => d.name);
   } catch {
     return [];
   }
@@ -262,7 +272,7 @@ export function getPartsDatasets(): PartsDataset[] {
   const out: PartsDataset[] = [];
   for (const sector of listSectors()) {
     const files = new Set<string>();
-    for (const dir of [path.join(ROOT, "sectors", sector, "parts"), path.join(ROOT, "private", "sectors", sector, "parts")]) {
+    for (const dir of [at("sectors", sector, "parts"), at("private", "sectors", sector, "parts")]) {
       try { fs.readdirSync(dir).filter((f) => f.endsWith(".json") && !f.endsWith(".triage.json")).forEach((f) => files.add(f)); } catch {}
     }
     for (const f of files) {
@@ -418,7 +428,7 @@ const mnum = (v: unknown): MNumber => { const o = isObj(v) ? v : {}; return { va
 /** The private "are we late on the move?" file (engine/valuation/momentum.py). Read only from private/: there is no public copy,
  *  because every price in it comes from a quote site. null when it is not on this machine. */
 export function getMomentum(): MomentumFile | null {
-  const raw = readOne(path.join(ROOT, "private", "research", "backlog", "momentum.json"));
+  const raw = readOne(at("private", "research", "backlog", "momentum.json"));
   if (!isObj(raw)) return null;
   const companies: Momentum[] = [];
   for (const c of arr<Record<string, unknown>>(raw.companies)) {
