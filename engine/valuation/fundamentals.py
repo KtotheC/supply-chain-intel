@@ -13,7 +13,12 @@ Everything here comes from the filer's own tagged statements (data.sec.gov compa
                                                        there is no operating cash flow: unknown capex is not zero, and
                                                        an old figure is not a current one)
   runway_years                                         cash / annual free-cash-flow burn (None if FCF >= 0)
-  shares, shares_yoy                                   change in shares outstanding over about a year (dilution)
+  shares, shares_yoy                                   change in shares outstanding over about a year (dilution),
+                                                       with any stock split in between taken out
+  shares_yoy_raw, split                                the change before that, and the split: {ratio, date, how}
+  shares_yoy_weighted                                  weighted average shares, latest period over a year earlier, as the latest filing
+                                                       restates them (a split does not move it)
+                                                       (ratio 3 = 3-for-1; 0.1 = 1-for-10 reverse; how tagged or inferred)
   rpo, rpo_date, rpo_to_revenue                        remaining performance obligations: revenue contracted, not yet
                                                        recognised. The clearest "committed but not yet in the
                                                        income statement" number a filer reports.
@@ -24,7 +29,7 @@ Point in time: fundamentals_as_of(f, date) is the same set as known on `date`: o
 share count from the latest cover page filed on or before it. A backtest calls it with the date it is standing on.
 Share classes: cover_counts() sums the classes a cover page reports for one date and filing.
 """
-import datetime
+import datetime, math
 
 D = datetime.date.fromisoformat
 REV_TAGS = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
@@ -99,6 +104,54 @@ def cover_counts(f, as_of=None):
         c["val"] += r["val"]; c["classes"] += 1
     return sorted(g.values(), key=lambda c: (c["end"], c["filed"]))
 
+SPLIT_RATIOS = (1.5, 2, 3, 4, 5, 6, 8, 10, 15, 20, 25, 30, 40, 50)
+
+def split_tags(f, as_of=None):
+    """Stock splits the filer tagged (us-gaap StockholdersEquityNoteStockSplitConversionRatio1): {date: [ratios]}.
+    Values outside 1/50..50 are left out: some filers scale the ratio wrongly (10,000 for a 10-for-1)."""
+    out = {}
+    for u, rs in f.get("us-gaap", {}).get("StockholdersEquityNoteStockSplitConversionRatio1", {}).get("units", {}).items():
+        for r in rs:
+            v = r.get("val")
+            if not _known(r, as_of) or not r.get("end") or not isinstance(v, (int, float)) or not (0.02 <= v <= 50) or v == 1: continue
+            out.setdefault(r["end"], set()).add(float(v))
+    return {d: sorted(v) for d, v in out.items()}
+
+def restated_share_ratio(f, as_of=None):
+    """Weighted average basic shares for the latest period over the same period a year earlier, both as the latest
+    filing reports them. Filings restate earlier periods for a split, so this ratio moves only with real issuance."""
+    rows = [r for u, rs in f.get("us-gaap", {}).get("WeightedAverageNumberOfSharesOutstandingBasic", {}).get("units", {}).items()
+            if u == "shares" for r in rs if _known(r, as_of) and r.get("start") and r.get("val")]
+    if not rows: return None
+    acc = max(rows, key=lambda r: (r.get("filed", ""), r["end"])).get("accn")
+    same = [r for r in rows if r.get("accn") == acc]
+    cur = max(same, key=lambda r: (r["end"], -_days(r)))
+    prior = [r for r in same if abs(_days(r) - _days(cur)) <= 20 and 300 <= (D(cur["end"]) - D(r["end"])).days <= 430]
+    return cur["val"] / prior[0]["val"] if prior and prior[0]["val"] else None
+
+def split_between(f, start, end, raw_ratio, as_of=None):
+    """The stock split between two share-count dates that explains a raw count ratio: {ratio, date, how} or None.
+    tagged: a split the filer tagged, dated after start and on or before end, that brings the change closer to flat and
+    leaves one between -40% and +60% (a tagged ratio that does not explain the jump, such as a spin-off adjustment, is ignored).
+    inferred: no tagged split, but the raw ratio is within 6% of a usual split ratio (or its inverse) while the
+    weighted average shares the latest filing restates for both years moved less than 15%."""
+    if not raw_ratio or raw_ratio <= 0: return None
+    best = None
+    for d, ks in split_tags(f, as_of).items():
+        if not (start < d <= end): continue
+        for k in ks:
+            left = raw_ratio / k
+            if not abs(math.log(left)) < abs(math.log(raw_ratio)): continue
+            if 0.6 <= left <= 1.6 and (best is None or abs(math.log(left)) < abs(math.log(raw_ratio / best["ratio"]))):
+                best = dict(ratio=k, date=d, how="tagged")
+    if best: return best
+    w = restated_share_ratio(f, as_of)
+    if w is None or abs(w - 1) > 0.15: return None
+    for k in SPLIT_RATIOS:
+        for r in (k, 1 / k):
+            if abs(raw_ratio / r - 1) <= 0.06: return dict(ratio=r, date=None, how="inferred")
+    return None
+
 def facts_as_of(f, date):
     """Company facts reduced to the rows filed on or before date (a row with no filing date is not known)."""
     return {ns: {t: {**tv, "units": {u: [r for r in rs if r.get("filed") and r["filed"] <= date] for u, rs in tv.get("units", {}).items()}}
@@ -144,12 +197,18 @@ def fundamentals(f, cash=None):
     out["fcf_ttm"] = (ocf["val"] - capex["val"]) if ocf and capex else None
     c = cash.get("val") if isinstance(cash, dict) else cash
     out["runway_years"] = (c / -out["fcf_ttm"]) if c is not None and out["fcf_ttm"] is not None and out["fcf_ttm"] < 0 else None
+    w = restated_share_ratio(f)
+    out["shares_yoy_weighted"] = w - 1 if w else None
     sh = cover_counts(f)
     if sh:
         last = sh[-1]; target = D(_year_before(last["end"]))
         old = min((r for r in sh if 300 <= (D(last["end"]) - D(r["end"])).days <= 430), key=lambda r: abs((D(r["end"]) - target).days), default=None)
         out["shares"], out["shares_date"] = last["val"], last["end"]
-        out["shares_yoy"] = (last["val"] / old["val"] - 1) if old and old["val"] else None
+        raw = (last["val"] / old["val"]) if old and old["val"] else None
+        sp = split_between(f, old["end"], last["end"], raw) if raw else None
+        out["shares_yoy_raw"] = raw - 1 if raw else None
+        out["split"] = sp
+        out["shares_yoy"] = (raw / sp["ratio"] - 1) if sp else out["shares_yoy_raw"]
     rpo = _instants(f, "RevenueRemainingPerformanceObligation", "USD")
     if rpo and t0 and rpo[-1]["end"] >= _year_before(t0["end"]) or rpo and not t0 and out.get("revenue_q_end") and rpo[-1]["end"] >= _year_before(out["revenue_q_end"]):
         out["rpo"], out["rpo_date"] = rpo[-1]["val"], rpo[-1]["end"]

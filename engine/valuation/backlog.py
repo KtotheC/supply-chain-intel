@@ -23,6 +23,7 @@ import argparse, datetime, json, os, sys
 from engine import config
 from engine.ingestion.market_data import get as get_provider, licensing
 from engine.valuation import fundamentals as F, metrics as M
+from engine.scoring.score import stale_shares
 
 SITE_SECTOR = "datacenter"
 CRITERIA = dict(min_growth=0.15,          # backlog growth over about a year, from the checked extraction
@@ -193,13 +194,14 @@ def analyse(rec, supplier, fu, quote, today, provider_licensed=True):
     c["next12m_coverage"] = _div(hm["value"] * share, rev) if usd and total and share is not None else None
     btb = next((b for b in rec.get("book_to_bill") or [] if b.get("value") is not None), None)
     c["book_to_bill"] = btb and dict(value=btb["value"], period=btb.get("period"), url=btb.get("url"))
-    for k in ("revenue_ttm", "revenue_ttm_end", "revenue_growth_ttm", "gross_margin_ttm", "fcf_ttm", "shares_yoy"): c[k] = fu.get(k)
+    for k in ("revenue_ttm", "revenue_ttm_end", "revenue_growth_ttm", "gross_margin_ttm", "fcf_ttm"): c[k] = fu.get(k)
+    c["shares_yoy"], c["shares_basis"], c["split"] = share_change(fu)
     c["public_float"], c["public_float_date"] = fu.get("public_float"), fu.get("public_float_date")
     fd = _date(c["public_float_date"])
     float_old = bool(fd) and (today - fd).days > CRITERIA["float_stale_days"]
     if float_old and c["public_float"] is not None: flags.append("stale_float")
     c["backlog_to_float"] = _div(hm["value"], c["public_float"]) if usd and total and not float_old else None
-    if (fu.get("shares_yoy") or 0) > CRITERIA["max_shares_yoy"]: flags.append("dilution")
+    if (c["shares_yoy"] or 0) > CRITERIA["max_shares_yoy"]: flags.append("dilution")
     if (growth or 0) > CRITERIA["jump_growth"]: flags.append("jump_suspect")
     asof, tdy = _date(hm and hm["as_of"]), today
     if asof and (tdy - asof).days > CRITERIA["stale_days"]: flags.append("stale")
@@ -219,6 +221,25 @@ def analyse(rec, supplier, fu, quote, today, provider_licensed=True):
              check_status=status, check_note=(rec.get("check") or {}).get("reason"), summary=rec.get("summary"),
              measures=rec.get("measures") or [], guidance=rec.get("guidance") or [], _disclosed=rec.get("disclosed"))
     return c
+
+def split_text(sp):
+    """'3-for-1 stock split on 2026-04-02', '1-for-10 reverse stock split'."""
+    r = sp["ratio"]; x = r if r >= 1 else 1 / r
+    x = round(x) if abs(x - round(x)) < 0.02 else round(x, 2)
+    t = f"{x:g}-for-1 stock split" if r >= 1 else f"1-for-{x:g} reverse stock split"
+    return t + (f" on {sp['date']}" if sp.get("date") else "")
+
+def share_change(fu):
+    """(change, basis, split) for the dilution test. The cover-page share count change over a year, with a stock split
+    in between taken out; when that count is missing or more than 300 days older than the latest reported period
+    (some filers stopped tagging it years ago), the change in weighted average shares, latest period over a year
+    earlier, as the latest filing restates them. (None, None, None) when neither is known."""
+    if fu.get("shares_yoy") is not None and not stale_shares(fu):
+        sp = fu.get("split")
+        return fu["shares_yoy"], "cover-page share counts" + (f", adjusted for a {split_text(sp)}" if sp else ""), sp
+    if fu.get("shares_yoy_weighted") is not None:
+        return fu["shares_yoy_weighted"], "weighted average shares, latest period against a year earlier, as restated in the latest filing", None
+    return None, None, None
 
 def _pct(x): return "n/a" if x is None else f"{100 * x:.0f}%"
 def _x(x): return "n/a" if x is None else f"{x:.2f}x"
@@ -260,6 +281,7 @@ def screen(c, crit=CRITERIA):
     if b and str(b.get("scope") or "").strip().lower() != "total": miss.append(f"Only a segment backlog ({b['scope']}) is disclosed, not a company total.")
     if "stale_float" in fl: why.append("The public float is more than 15 months old, so no backlog-to-float ratio is shown.")
     if "dilution" in fl: why.append(f"Shares outstanding rose {_pct(c['shares_yoy'])} in a year (dilution).")
+    if c.get("split"): why.append(f"A {split_text(c['split'])} is not dilution: adjusted for it, shares changed {_pct(c['shares_yoy'])} in a year.")
     if "cancellable" in fl: why.append("Orders may be rescheduled or cancelled.")
     if "customer_concentration" in fl: why.append("A few customers make up much of the business.")
     return ("watch", miss + why) if miss else ("pass", why)
@@ -321,7 +343,8 @@ def render(d, missing, skipped):
             s.append(f"- Backlog: {b['measure'].replace('_', ' ')}, {b['scope']}: {b['currency']} {_money(b['value'])} as of {b['as_of']} ([filing]({b['url']})). \"{(b.get('quote') or '')[:200]}\"")
         s.append(f"- Growth: {_pct(c['yoy_growth'])} (calculated; {c['yoy_basis'] or 'basis not stated'}); trend {c['trend']}; check {c['check_status']}")
         s.append(f"- Backlog / trailing revenue: {_x(c['backlog_to_revenue'])}; next-12-month cover: {_x(c['next12m_coverage'])}; revenue TTM {_money(c['revenue_ttm'])} to {c['revenue_ttm_end'] or 'n/a'}, "
-                 f"growth {_pct(c['revenue_growth_ttm'])}, gross margin {_pct(c['gross_margin_ttm'])}, free cash flow {_money(c['fcf_ttm'])}, shares {_pct(c['shares_yoy'])} y/y")
+                 f"growth {_pct(c['revenue_growth_ttm'])}, gross margin {_pct(c['gross_margin_ttm'])}, free cash flow {_money(c['fcf_ttm'])}, shares {_pct(c['shares_yoy'])} y/y"
+                 + (f" ({c['shares_basis']})" if c.get("shares_basis") else ""))
         s.append(f"- Public float {_money(c['public_float'])} as of {c['public_float_date'] or 'n/a'} (SEC cover page, not market cap); backlog / float {_x(c['backlog_to_float'])}")
         if c.get("market_cap") is not None:
             s.append(f"- Market cap {_money(c['market_cap'])} on {c['market_cap_date']} ({c['market_cap_source']}); backlog / market cap {_x(c['backlog_to_market_cap'])}")
