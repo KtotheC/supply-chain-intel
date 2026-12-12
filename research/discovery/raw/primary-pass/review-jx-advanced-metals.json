@@ -1,0 +1,25 @@
+{
+ "verdict": "weak",
+ "problems": [
+  "Market-cap proxy is internally unsafe: tanshin equity statement shows treasury-share cancellation of [withheld] and issued shares rising [withheld] -> [withheld] (+[withheld], share capital unchanged at [withheld], unexplained). Net treasury delta (52.8M) therefore understates shares actually bought, so the [withheld] 'average buyback price' is overstated; [withheld] market cap and [withheld] P/E are unreliable (already hypothesis, but EV and exit_pe reasoning lean on it).",
+  "incremental block is inconsistent with its own text: text says incremental ~JPY 65bn revenue / ~JPY 20bn op profit, but revenue_usd_2030 (509.6M = JPY 80bn) and operating_profit_usd_2030 (152.9M = JPY 24bn) are the TOTAL 2030 InP figures, not incremental. Also '80bn is about 5x my 15bn' is 5.3x only roughly (5x = 75bn).",
+  "JPY 120bn vs 150bn is probably not a discrepancy: deck p.31 ladder 15 + 33 + 200 + 1,200 = JPY 1,448M-equivalent ~ JPY 145bn, i.e. cumulative ~ 'up to JPY 150bn over four years'. Record treats them as conflicting and 'uses the later one', and open_questions asks to reconcile; the reconciliation is available in the deck itself. capex_usd (JPY 150bn) is the cumulative, fine, but the 'larger figure' framing is misleading.",
+  "InP revenue ~JPY 15bn (1.4%) rests on 'a substrate line turns over ~1x its capex' - unsupported; it is correctly labelled hypothesis and described as having no filing behind it. But primary_pass/summary repeat '1.4%' and '50-70x dilution' as headline numbers; they should always carry the hypothesis tag. 'volume +13% for 1H' is wrong or unclear: deck p.5 table shows +11% / +13% / +13% (1H vs FY Aug vs FY Nov columns), so 1H appears to be +11%.",
+  "capacity_expansion.class and constraint.class are 'verified' but 'timing: ~3x from FY2027' and the 40% share are company estimates from the deck (the 40% is labelled so) - ok; the 'constraint' conclusion (scale of response is evidence) is inference and should be management_projection/hypothesis rather than verified."
+ ],
+ "corrections": [
+  "Fix incremental.revenue_usd_2030/operating_profit_usd_2030 to match the stated JPY 65bn / JPY 20bn (JPY 65bn/157 = 414.0M; JPY 20bn/157 = 127.4M) or relabel as total InP 2030 and state both.",
+  "Reword the 120bn vs 150bn point: deck ladder items sum to ~JPY 145bn, consistent with Oxide release 'up to JPY 150bn over four years'; remove it from open_questions.",
+  "Add to market_cap basis: shares cancelled during 1H are unknown and the +[withheld] increase in issued shares is unexplained, so the buyback-price proxy is upward-biased; weighted-average shares [withheld] (tanshin p.1) is a cross-check available. Consider dropping the proxy.",
+  "Change InP volume wording to 1H +11% (verify column), FY3/2027 +13%.",
+  "Reclassify constraint.class to hypothesis (inference from capex scale)."
+ ],
+ "checked_ok": [
+  "Capex ladder (deck p.31): Jul 2025 +20% ~JPY 1.5bn; Oct 2025 ~+50% ~JPY 3.3bn; Feb 2026 ~3x (from FY2027) ~JPY 20bn; Jun 2026 7-10x up to JPY 120bn - matches; Oxide release s.1 '4か年で最大1,500億円' matches; Oxide JPY 2,748M, 7.66%/7.12% matches.",
+  "Thin-film: FY3/2027 sales JPY 200.0bn (2,000億, deck p.19), 1H 93.5bn (935億, p.12); 200/1,050 = 19.0% ok.",
+  "Cash JPY 79,025M, borrowings 46,954 + 401,866 = 448.8bn, net debt 369.8bn (+111.9bn), buyback JPY 194,891M (deck 1,949億), CB conversion 4,860.0 -> 4,847.1 (separate TDnet notice), shares 949,183,210 - 55,142,203 = 894,041,007; USD conversions at 157 and scenario arithmetic all recompute correctly. Dividend JPY 10 interim adjustment cause confirmed. CB size not in documents (correctly open)."
+ ],
+ "evidence_strength": "moderate",
+ "situation": "pass",
+ "overlooked": "Not overlooked at all as a group (JPY ~3tn, widely followed); the InP lever is a 1-2% (hypothetical) slice, so the vehicle is not a clean InP constraint play. Worth keeping the facts (7-10x ramp, ~JPY 145-150bn cumulative capex, ~40% share) as a signal about InP substrate tightness for other names (Sumitomo Electric, AXT)."
+}

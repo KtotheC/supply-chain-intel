@@ -1,0 +1,224 @@
+{
+ "country": "China",
+ "currency": "CNY",
+ "parent": null,
+ "listing_status": "Listed and trading on SZSE (002270). 2025 annual report filed 2026-02-27 and 2026 Q3 report filed 2026-10-27, both opened on cninfo (primary). Applied for an H-share listing on the HKEX Main Board on 2026-03-06 (Q3 report, section 3).",
+ "what_it_makes": "Core business is on-load and de-energized transformer tap changers, other transmission equipment and lifecycle maintenance ('power equipment'), plus CNC equipment, and a power-engineering segment being wound down. OLTC lines include oil-immersed, embedded vacuum (embedded vacuum OLTC) and external vacuum OLTC (HWFV, HWDK, HWV) types. Source: https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (annual report section 3, product table). 2025 was the first year of batch UHV tap-changer operation (section on strategy).",
+ "total_revenue_usd": null,
+ "net_income_usd": null,
+ "financial_period": "FY2025 (audited annual report) and 9M 2026 (unaudited Q3 report, period to 2026-09-30). RMB; no USD conversion (no FX rate in a filing).",
+ "market": {
+  "market_cap_usd": {
+   "value": null,
+   "class": "hypothesis",
+   "basis": "No sourced USD FX rate, so no USD conversion. [withheld] (market cap stated by Guosen on 2026-11-11 at a close of [withheld]) is a broker-stated figure, not a primary source. Cross-check: [withheld] shares x [withheld] = [withheld]. A later broker (Huaxin) gave about [withheld] at [withheld] on 2026-11-06. Stale by about 3 weeks.",
+   "date": "2026-11-11",
+   "source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf"
+  },
+  "enterprise_value_usd": {
+   "value": null,
+   "class": "hypothesis",
+   "basis": "No USD FX rate from a filing, so no USD EV. In RMB at 2026-09-30 (Q3 balance sheet): cash [withheld]; short-term borrowings [withheld]; long-term borrowings [withheld]; current portion of non-current liabilities [withheld] (includes long-term loans and leases, split not read); lease liabilities [withheld]. Net cash is about [withheld] even if all of the [withheld] is treated as debt ([withheld]-295.4-148.9 = [withheld], calculated). Includes restricted cash ([withheld] restricted at 2025 year-end per the annual report, not updated for Q3), so net cash is lower on a free-cash basis. Market cap still broker-based (hypothesis), so EV is not computed.",
+   "date": "2026-09-30",
+   "source": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF"
+  },
+  "shares_outstanding": {
+   "value": 896225431,
+   "class": "verified",
+   "basis": "Total share capital at 2025-12-31 per annual report note: 'the company's total share capital is [withheld] shares' (the annual report dividend text uses the same number as total capital, before deducting the buyback account). Q3 report: first 2026 buyback of [withheld] shares = [withheld] of total capital, implying about [withheld], so unchanged by 2026-10-16 (calculated). Not an up-to-date cover-page count.",
+   "date": "2025-12-31",
+   "source": "https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF"
+  },
+  "cash_usd": null,
+  "debt_usd": null,
+  "fx": {
+   "pair": "CNY/USD",
+   "rate": null,
+   "date": ""
+  }
+ },
+ "relevant_revenue": {
+  "amount_usd": null,
+  "share_pct": 86.63,
+  "class": "calculated",
+  "period": "FY2025",
+  "basis": "Power equipment (tap changers, other transmission equipment, maintenance) revenue RMB 2,102,323,782 / total revenue RMB 2,426,794,600 = 86.63% (the annual report itself states this share). Power-equipment gross margin 59.61%: cost 849,101,859, so gross profit 1,253.2m (calculated). The report does not split tap changers from other power equipment or oil from vacuum OLTC, so the vacuum OLTC share is NOT disclosed. CNC equipment 244.4m (10.07%, gross margin 21.40%), power engineering 28.9m (1.19%, gross margin -27.95%), other 51.2m (2.11%, 48.64%). 2025 net income attributable RMB 710m (+15.54%), operating cash flow RMB 604.0m. Overseas revenue (recognised by region) RMB 478.8m = 19.73% (+55.65%, gross margin 58.45%); direct plus indirect exports of power equipment RMB 714m (+47.37%), management's incomplete count. 9M 2026: revenue 2,005.9m (+10.50%), power equipment 1,743m (+13.55%, = 86.9% of revenue, calculated), power-equipment overseas users 709m (+45.91%), net income attributable 618.5m (+6.45%).",
+  "sources": [
+   "https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF",
+   "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF"
+  ]
+ },
+ "commitments": [],
+ "incremental": {
+  "revenue_usd_2030": null,
+  "operating_profit_usd_2030": null,
+  "class": "hypothesis",
+  "basis": "Neither filing contains a customer commitment, backlog, order award or management 2030 target. The annual report lists 'data centers' only as one of several generic overseas demand drivers (with energy transition, storage, industry, grids). No data-center customer, order or product is named. Management's stated priorities: UHV tap-changer domestic substitution, overseas localisation (Indonesia plant, Turkey plant, Singapore hub), online monitoring and maintenance, H-share raise. Broker forecasts from the earlier record (hypothesis): net income [withheld] / [withheld] / [withheld] for 2026-28."
+ },
+ "capacity_expansion": {
+  "capex_usd": null,
+  "capacity_added": "Not quantified in tonnes, units or output. Annual report: Indonesia factory formally in production in 2025; Turkey factory operating; Singapore regional HQ set up; Shanghai base for UHV batch production, Zunyi base for general products. 2025 construction-in-progress 132.1m, including a 62.5m Neixiang PV station (a captive/leased solar asset, not tap-changer capacity) and a 42.7m Nanning Road plant renovation (94.86% complete).",
+  "timing": "Plant renovations completed or near completion in 2025; 2026 9M CIP fell to 54.2m as the PV station was transferred to fixed assets.",
+  "funded_by": "Internal cash flow plus bank borrowings; the PV station was financed by leasing, repaid early in 2026 (lease liabilities 336.4m to [withheld]). H-share issuance planned (not yet completed).",
+  "class": "verified",
+  "source": "https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (section 22 construction in progress; section 6 strategy). Cash paid for fixed and intangible assets: 112.1m in 2025 (113.8m in 2024) and 60.6m in 9M 2026 (86.1m in 9M 2025), https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF."
+ },
+ "financing": {
+  "needs": "Low operating need: 2025 operating cash flow 604.0m, 9M 2026 550.0m (+52.7%), cash [withheld] at 2026-09-30. Capex about 112m/yr (about 5% of revenue). Equity raise is nevertheless planned: board approved an H-share listing on 2026-02-12, shareholders approved 2026-03-02, application filed with HKEX 2026-03-06; needs CSRC and HKEX approval. Size not disclosed in either document.",
+  "class": "verified",
+  "basis": "Balance sheet 2025-12-31: cash 1,292.4m, short-term borrowings 220.0m (incl. 180m bill financing), long-term borrowings 392.7m, lease liabilities 336.4m. 2026-09-30: cash [withheld], short-term [withheld], long-term [withheld], current portion [withheld], lease liabilities [withheld]. Cash fell partly because of dividends (other payables up 211m for a dividend payable) and early lease repayment. Ongoing buyback: [withheld] authorised 2026-10-08 (price cap 22.70), first purchase 1,328,300 shares for RMB 25.0m on 2026-10-16. Source: https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF and https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF.",
+  "instruments": [
+   "H-share issuance (planned, application filed 2026-03-06, not completed)",
+   "bank loans (guaranteed and pledged)",
+   "share buyback RMB [withheld] (2026-10-08)"
+  ],
+  "dilution_risk": "moderate: an H-share issue is pending (size unknown, typically up to 10-15% of enlarged capital for HK secondary listings - hypothesis); employee share plans use buybacks rather than new shares"
+ },
+ "scenarios": {
+  "bear": {
+   "assumptions": "Hypothesis. Domestic grid capex stalls, price competition, and export growth fades. Revenue RMB 2.8bn (about 3% CAGR from RMB 2.43bn), net margin 24%, so net income about RMB 0.67bn. Shares 0.90bn. USD left null for lack of an FX source.",
+   "class": "hypothesis",
+   "revenue_2030_usd": null,
+   "net_margin_2030": 0.24,
+   "net_income_2030_usd": null,
+   "shares_2030": 900000000
+  },
+  "base": {
+   "assumptions": "Hypothesis. Revenue RMB 4.0bn (about 10.5% CAGR from RMB 2.43bn; 9M 2026 growth was 10.5%), net margin 30% (2025 was 29.3%), so net income about RMB 1.2bn. This is below the Guosen 2028 forecast of RMB 1.27bn. Shares 0.90bn. No management target exists. USD left null for lack of an FX source. Update after primary read: 9M 2026 net margin is 30.8% but growth in net income (+6.45%) trails revenue (+10.50%) because of equity-incentive cost and FX, so a rising margin is not supported; H-share dilution is pending.",
+   "class": "hypothesis",
+   "revenue_2030_usd": null,
+   "net_margin_2030": 0.3,
+   "net_income_2030_usd": null,
+   "shares_2030": 900000000
+  },
+  "bull": {
+   "assumptions": "Hypothesis. Exports above 50% of power equipment revenue and a vacuum OLTC upcycle. Revenue RMB 5.0bn (about 15.5% CAGR), net margin 31%, so net income about RMB 1.55bn. Shares 0.91bn. USD left null for lack of an FX source.",
+   "class": "hypothesis",
+   "revenue_2030_usd": null,
+   "net_margin_2030": 0.31,
+   "net_income_2030_usd": null,
+   "shares_2030": 910000000
+  }
+ },
+ "exit_pe": {
+  "low": 14,
+  "mid": 20,
+  "high": 26,
+  "basis": "Hypothesis. Guosen cites forward P/E of about [withheld] / [withheld] / [withheld] for 2026-28 at [withheld] (calculated check: [withheld] / [withheld] = [withheld]). The stock traded at a 52-week high of [withheld], roughly double the current price, so the market has de-rated.",
+  "class": "hypothesis"
+ },
+ "constraint": {
+  "node": "oltc",
+  "class": "hypothesis",
+  "qualified_makers": "About 3 global-scale makers (MR, which is private, leads; Huaming is #2; another is the third). Top 3 hold about 82.5% of revenue per a prospectus-derived figure, and Huaming has a 17.9% global share in 2024 (broker). All hypothesis-class.",
+  "evidence": "Stable gross margin above 50% over 2016-2025 implies pricing power (broker). Vacuum OLTC lead times of 65-90 weeks come from a single third-party estimate, which conflicts with MR marketing of 10-16 weeks. Unresolved. Huaming acquired its largest domestic competitor in 2018 (broker). No primary source read."
+ },
+ "evidence": {
+  "verified": [
+   "2025 power equipment revenue RMB 2,102.3m (86.63% of RMB 2,426.8m total), cost 849.1m, gross margin 59.61%; CNC 244.4m at 21.40%; power engineering 28.9m at -27.95%; net income attributable RMB 710m (+15.54%); operating cash flow RMB 604.0m - https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (section on revenue and cost, 'revenue composition' table, p.19-20). Quote: '电力设备 2,102,323,782.45 86.63% ... 毛利率 59.61%'",
+   "Overseas revenue by region RMB 478.8m (19.73%, +55.65%), gross margin 58.45%; direct plus indirect power equipment exports RMB 714m (+47.37%) - same document, p.18-19; management notes indirect exports are an incomplete internal count",
+   "Top-5 customers RMB 650.1m = 26.79% of sales; largest customer RMB 239.9m = 9.89%; names withheld ('first customer' etc.); no related parties - same document, section 8. Management says it is 'deeply tied to large domestic transformer makers'",
+   "Balance sheet 2025-12-31: cash 1,292.4m, short-term borrowings 220.0m, long-term borrowings 392.7m, lease liabilities 336.4m; restricted cash [withheld] - same document, consolidated balance sheet and sections 1, 32, 44",
+   "Balance sheet 2026-09-30: cash [withheld], short-term borrowings [withheld], long-term borrowings [withheld], current portion of non-current liabilities [withheld], lease liabilities [withheld], total assets 5,315.7m - https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF (section 4, balance sheet)",
+   "9M 2026: revenue 2,005.9m (+10.50%), parent net income 618.5m (+6.45%), power equipment 1,743m (+13.55%), power-equipment overseas users 709m (+45.91%), equity incentive cost 62.05m, FX loss up about 20.1m, operating cash flow 550.0m (+52.7%) - https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF (section 1). Quote: 'net income 6.18 bn, +6.45%; excluding share payments 6.63 bn, +11.73%'",
+   "Total share capital 896,225,431 at 2025-12-31; of which restricted 14,362 shares - https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (note 1, company overview)",
+   "Capital projects and capacity: Indonesia plant in production, Turkey plant, Singapore hub, Shanghai UHV base and Zunyi base; construction in progress 132.1m (PV station 62.5m, Nanning Road renovation 42.7m); capex 112.1m in 2025 - https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (sections 4, 6, 22)",
+   "H-share listing: approved by the board 2026-02-12 and shareholders 2026-03-02; HKEX application submitted 2026-03-06, subject to CSRC, HKEX and SFC approval - https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF (section 3) and https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (post-balance-sheet events)",
+   "Annual report mentions 'data centers' only inside generic lists of overseas demand drivers and in an IEA quote; no data-center customer or order is named - https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (business overview, 'performance drivers')"
+  ],
+  "calculated": [
+   "Power equipment gross profit 2,102.3 - 849.1 = RMB 1,253.2m in 2025 (59.61% margin), 2,102.3 / 2,426.8 = 86.63% of revenue",
+   "2025 net margin 710 / 2,426.8 = 29.3% (net income per the annual report text, rounded to RMB 0.1bn); 9M 2026 net margin 618.5 / 2,005.9 = 30.8%; Q3 2026 net income 228.6 on revenue 724.8 = 31.5%",
+   "Net cash at 2026-09-30 at least 1,110.9 - 265.5 - 295.4 - 148.9 = RMB 401.1m treating the whole current portion as debt (before restricted cash and ignoring lease liabilities [withheld]: about RMB 322m after leases)",
+   "Total shares implied by Q3 buyback: 1,328,300 / 0.1482% = about [withheld] (consistent with 896,225,431)",
+   "Customer concentration: top 5 = 26.79%, so no single customer above 9.89%",
+   "Market cap cross-check [withheld] x [withheld] = [withheld] only reproduces the broker figure (price from a broker note, not an exchange source) - hypothesis for the price"
+  ],
+  "management_projections": [
+   "Management strategy statements (not numeric targets): push UHV and EHV import substitution, localise overseas production (Indonesia, Turkey, Singapore), roll out online monitoring and maintenance services, complete an A+H listing; CNC business to launch composite products; power engineering to exit - https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF (section 6)"
+  ],
+  "hypotheses": [
+   "Global #2 in tap changers with 17.9% share, top-3 about 82.5%, oil-versus-vacuum mix, lead times of 65-90 weeks versus 10-16 weeks: broker or third-party only, not in the annual report or Q3 report as read",
+   "Market cap about [withheld] at close [withheld] on 2026-11-11 (Guosen), 52-week high [withheld]; forward P/E [withheld]/[withheld]/[withheld]; broker net income forecasts [withheld]/1,[withheld]/1,[withheld] for 2026-28 - https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
+   "Data-center and grid-upgrade narrative from brokers - https://m.gelonghui.com/news/5354621",
+   "H-share issue size and dilution (pending, undisclosed)"
+  ]
+ },
+ "risks": [
+  "Vacuum OLTC share and tap-changer-only revenue and profit are not disclosed in the annual report or Q3 report, so the OLTC constraint thesis cannot be sized from primary data (power equipment 86.6% of revenue is the closest line)",
+  "No data-center customer, order, backlog or capacity figure in either filing: the AI link is a generic demand-driver mention only",
+  "Margin pressure in 2026: 9M net income +6.45% against revenue +10.50%, from 62.1m equity-incentive cost and FX loss; Q3 net income +7.59%",
+  "Pending H-share issue (size unknown) is a dilution and governance event; 2026-03-06 application still needs CSRC and HKEX approval",
+  "Dependence on large domestic transformer makers and grid capex; top customer 9.89% of sales",
+  "Receivables rose to RMB 1,124.7m at 2026-09-30 from 536.9m at 2025-12-31 (+109%, 'not yet due for settlement'); watch collection",
+  "Domestic revenue fell 3.31% in 2025; growth depends on exports (+47-56%)",
+  "Loss-making power-engineering and low-margin CNC segments (CNC 21.4% margin)"
+ ],
+ "falsifiers": [
+  "A later filing or the H-share prospectus shows tap-changer or vacuum OLTC revenue well below the 86.6% power-equipment line, or a share of export growth that is not OLTC",
+  "Export growth (+45.9% in 9M 2026) reverses or FX losses continue to erode margin (9M net income growth was +6.45%)",
+  "The H-share issue is large (more than about 10% of capital) or proceeds go to non-core uses",
+  "Receivables build (+109% since year-end) turns into bad debts or cash-flow deterioration",
+  "No data-center-driven transformer demand shows up in disclosed orders by FY2026, keeping growth near 10%"
+ ],
+ "open_questions": [
+  "Tap-changer-only revenue and gross profit, and the vacuum share of OLTC: not in the annual report; look in the H-share prospectus (HKEX application filed 2026-03-06; hkexnews not tried)",
+  "Total-share count and free float at the H-share issue; size of issue and use of proceeds",
+  "Capacity (units, utilisation) of Shanghai, Zunyi, Indonesia and Turkey plants: not disclosed in the annual report",
+  "Named customers (top 5 are anonymised) and any long-term supply agreements",
+  "Current exchange close from an exchange source and CNY/USD from a filing to compute a market cap and USD values",
+  "Split of the [withheld] current portion between loans and leases; restricted cash at 2026-09-30",
+  "Real global share and number of qualified makers (broker only)"
+ ],
+ "assessment": {
+  "situation": "promising, needs research",
+  "summary": "Primary filings confirm a highly profitable tap-changer-led business (power equipment 86.6% of RMB 2.43bn revenue, 59.6% gross margin, net income RMB 710m, net cash about RMB 0.3-0.4bn at 2026-09-30, capex about 5% of revenue). Exports are growing 45-56%. But neither the annual report nor the Q3 report discloses vacuum OLTC share, tap-changer-only profit, capacity, named customers or any data-center order, so the AI-supply-chain link remains a generic demand-driver mention and a broker narrative. A pending H-share issue adds dilution risk. 2026 earnings growth (+6.45% for 9M) lags revenue.",
+  "overlooked": "Not overlooked: covered by several Chinese brokers and de-rated about [withheld] from its 52-week high; a China/export grid-equipment trade with an unproven data-center link."
+ },
+ "id": "shanghai-huaming",
+ "name": "Shanghai Huaming Power Equipment",
+ "exchange": "SZSE",
+ "ticker": "002270",
+ "chain": "electrical-distribution",
+ "chains": [
+  "electrical-distribution"
+ ],
+ "node_ids": [
+  "oltc"
+ ],
+ "new_to_engine": true,
+ "review": {
+  "verdict": "improved",
+  "problems": [
+   "Previous record flagged as weak because no primary document had been opened; annual report and Q3 report now read. Vacuum share, tap-changer-only profit, capacity and named customers are still undisclosed."
+  ],
+  "evidence_strength": "medium",
+  "situation": "promising, needs research",
+  "overlooked": "Already covered by Chinese brokers; primary data shows a real and highly profitable OLTC/power equipment maker (59.6% gross margin, net cash) but no data-center link."
+ },
+ "primary_pass": {
+  "documents_read": [
+   "https://static.cninfo.com.cn/finalpage/2026-02-27/1224986242.PDF - 2025 annual report (full, filed 2026-02-27): segment revenue and margin, regions, top 5 customers, balance sheet, cash flow, CIP, shares, strategy, H-share event",
+   "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF - 2026 Q3 report (filed 2026-10-27): 9M results, balance sheet at 2026-09-30, buyback, ESOP, H-share application"
+  ],
+  "hosts_blocked": [
+   "hkexnews not tried (H-share application proof not opened); disc.static.szse.cn not needed - cninfo hisAnnouncement query worked with orgId 9900005198 and static.cninfo.com.cn served the PDFs"
+  ],
+  "what_changed": [
+   "Upgraded segment data to verified: power equipment RMB 2,102.3m (86.63%), gross margin 59.61%, gross profit 1,253.2m calculated; relevant_revenue.share_pct corrected from 96.7 (included CNC) to 86.63",
+   "Vacuum OLTC share and tap-changer-only revenue: NOT disclosed",
+   "Cash [withheld], ST debt [withheld], LT debt [withheld] at 2026-09-30; net cash about 0.3-0.4bn RMB; previous 'dividends RMB 1.9bn' error removed",
+   "Shares 896,225,431 verified as total share capital at 2025-12-31",
+   "Top 5 customers 26.79% of sales, largest 9.89%, anonymised",
+   "Capex 112.1m in 2025 (60.6m 9M 2026); Indonesia and Turkey plants operating; no capacity numbers",
+   "New: H-share listing application filed 2026-03-06, a dilution risk (moderate)",
+   "New: receivables up 109% to 1,124.7m at 2026-09-30",
+   "Data center: only generic mention in annual report, no order or customer"
+  ],
+  "open_after": [
+   "H-share prospectus for tap-changer split, vacuum share, customers, capacity",
+   "Exchange close and filing FX for USD conversion",
+   "Restricted cash and debt split at 2026-09-30"
+  ]
+ }
+}

@@ -1,0 +1,223 @@
+"""Tests for engine.valuation.backlog: headline choice, ratios, flags, screen, import merge, licensing. Offline.
+Run: python -m unittest discover -s tests -t ."""
+import datetime, json, os, tempfile, unittest
+from unittest import mock
+from engine import config
+from engine.valuation import backlog as B
+
+TODAY = datetime.date(2026, 12, 11)
+
+def rd(p):
+    with open(p) as f: return f.read()
+def wr(p, o):
+    with open(p, "w") as f: json.dump(o, f)
+
+def meas(value=1e9, as_of="2026-09-30", measure="backlog", scope="total", currency="USD", **kw):
+    return dict(dict(measure=measure, scope=scope, value=value, currency=currency, as_of=as_of, url="http://sec/x", quote="q", next12m_share=None), **kw)
+
+def paired(value=1e9, growth=0.4, **kw):
+    """A headline with its own figure a year earlier, so its growth is measured on itself."""
+    return meas(value, prior_value=value / (1 + growth), prior_as_of="2025-09-30", **kw)
+
+def rec(cik="100", measures=None, trend="growing", yoy=0.4, risks=(), check="ok", disclosed="yes", **kw):
+    return dict(dict(cik=cik, name="Acme", disclosed=disclosed, trend=trend, yoy_growth=yoy, yoy_basis="9/2026 vs 9/2025",
+                     measures=[meas()] if measures is None else measures, book_to_bill=[], capacity_signals=[],
+                     risks=[dict(kind=k, quote="q", url="u") for k in risks], guidance=[], summary="s",
+                     check=dict(status=check, reason="r", corrections=[], missed=None)), **kw)
+
+SUP = dict(name="Acme", tickers=["ACM"], parts=[dict(chain="c", node_id="n", part="Part", level="filing")])
+FU = dict(revenue_ttm=1.0e9, revenue_ttm_end="2026-09-30", revenue_growth_ttm=0.2, gross_margin_ttm=0.4, fcf_ttm=5e7,
+          shares_yoy=0.02, shares=1e8, shares_date="2026-10-30", public_float=4e9, public_float_date="2026-06-30")
+
+def run(r, fu=FU, quote=None, prov_lic=True):
+    c = B.analyse(r, SUP, fu, quote, TODAY, prov_lic)
+    c["screen"], c["screen_reasons"] = B.screen(c)
+    return c
+
+class TestHeadline(unittest.TestCase):
+    def test_latest_total_wins_then_preference(self):
+        m, seg = B.headline([meas(1, "2026-06-30"), meas(2, "2026-09-30", measure="rpo"), meas(3, "2026-09-30", measure="firm_backlog"),
+                             meas(4, "2026-09-30", measure="backlog")])
+        self.assertEqual((m["value"], seg), (3, False))
+    def test_latest_beats_preference(self):
+        m, _ = B.headline([meas(1, "2026-03-31", measure="firm_backlog"), meas(2, "2026-09-30", measure="rpo")])
+        self.assertEqual(m["measure"], "rpo")
+    def test_segments_only_largest_latest(self):
+        m, seg = B.headline([meas(5, "2026-06-30", scope="A"), meas(7, "2026-09-30", scope="B"), meas(9, "2026-09-30", scope="C"), meas(99, "2025-09-30", scope="D")])
+        self.assertEqual((m["scope"], seg), ("C", True))
+    def test_bookings_ignored_and_none(self):
+        self.assertEqual(B.headline([meas(measure="bookings")]), (None, False))
+        self.assertEqual(B.headline([]), (None, False))
+
+class TestRatios(unittest.TestCase):
+    def test_ratios(self):
+        c = run(rec(measures=[meas(6e8, next12m_share=0.5)]))
+        self.assertAlmostEqual(c["backlog_to_revenue"], 0.6); self.assertAlmostEqual(c["next12m_coverage"], 0.3)
+        self.assertAlmostEqual(c["backlog_to_float"], 0.15); self.assertEqual(c["public_float_date"], "2026-06-30")
+    def test_non_usd(self):
+        c = run(rec(measures=[meas(6e8, currency="EUR")]))
+        self.assertIsNone(c["backlog_to_revenue"]); self.assertIn("non_usd", c["flags"]); self.assertEqual(c["screen"], "watch")
+    def test_no_revenue_is_unknown(self):
+        c = run(rec(), fu=dict(FU, revenue_ttm=None))
+        self.assertIsNone(c["backlog_to_revenue"]); self.assertEqual(c["screen"], "watch")
+    def test_no_fundamentals(self):
+        c = run(rec(), fu=None)
+        self.assertIsNone(c["revenue_ttm"]); self.assertIsNone(c["backlog_to_float"])
+
+class TestFlags(unittest.TestCase):
+    def test_flags(self):
+        c = run(rec(yoy=2.5, check="unchecked", risks=("going_concern", "cancellable", "customer_concentration")),
+                fu=dict(FU, shares_yoy=0.2), quote=None)
+        for f in ("jump_suspect", "going_concern", "cancellable", "customer_concentration", "dilution", "unchecked"): self.assertIn(f, c["flags"])
+    def test_stale(self):
+        self.assertIn("stale", run(rec(measures=[meas(as_of="2026-02-28")]))["flags"])
+        self.assertNotIn("stale", run(rec(measures=[meas(as_of="2026-03-31")]))["flags"])
+    def test_dilution_boundary(self):
+        self.assertNotIn("dilution", run(rec(), fu=dict(FU, shares_yoy=0.10))["flags"])
+
+class TestGrowthBasis(unittest.TestCase):
+    def test_growth_from_headline_pair(self):
+        c = run(rec(yoy=2.14, measures=[meas(1.11e9, prior_value=1e9, prior_as_of="2025-09-30")]))
+        self.assertAlmostEqual(c["yoy_growth"], 0.11); self.assertEqual(c["yoy_stated"], 2.14)
+        self.assertIn("growth_basis_mismatch", c["flags"]); self.assertNotIn("jump_suspect", c["flags"]); self.assertEqual(c["screen"], "watch")
+    def test_shrinking_headline_with_growing_trend(self):
+        c = run(rec(yoy=0.61, measures=[meas(6.5e8, prior_value=1e9, prior_as_of="2025-09-30")]))
+        self.assertIn("growth_basis_mismatch", c["flags"]); self.assertEqual(c["screen"], "watch")
+    def test_matching_pair_passes(self):
+        c = run(rec(yoy=0.40, measures=[meas(1.4e9, prior_value=1e9, prior_as_of="2025-09-30")]))
+        self.assertNotIn("growth_basis_mismatch", c["flags"]); self.assertEqual(c["screen"], "pass")
+    def test_pair_not_a_year_apart_keeps_stated(self):
+        c = run(rec(yoy=0.4, measures=[meas(1.4e9, prior_value=1e9, prior_as_of="2026-06-30")]))
+        self.assertEqual(c["yoy_growth"], 0.4); self.assertNotIn("growth_basis_mismatch", c["flags"])
+
+class TestScopeAndFloat(unittest.TestCase):
+    def test_segment_has_no_company_ratios(self):
+        c = run(rec(measures=[meas(6e8, scope="Segment A", next12m_share=0.5)]))
+        for k in ("backlog_to_revenue", "next12m_coverage", "backlog_to_float"): self.assertIsNone(c[k])
+        self.assertEqual(c["screen"], "watch")
+    def test_old_float_gives_no_ratio(self):
+        c = run(rec(measures=[paired()]), fu=dict(FU, public_float_date="2025-06-30"))
+        self.assertIsNone(c["backlog_to_float"]); self.assertIn("stale_float", c["flags"]); self.assertEqual(c["screen"], "pass")
+
+class TestScreen(unittest.TestCase):
+    def test_pass(self):
+        c = run(rec(measures=[paired()]))
+        self.assertEqual(c["screen"], "pass"); self.assertTrue(any("grew 40%" in r for r in c["screen_reasons"]))
+    def test_pass_on_next12m_cover(self):
+        c = run(rec(measures=[meas(4e8, next12m_share=1.0)]), fu=dict(FU, revenue_ttm=1e9))
+        self.assertEqual(c["screen"], "watch")      # 0.4 < 0.5
+        self.assertEqual(run(rec(measures=[paired(6e8, next12m_share=1.0)]))["screen"], "pass")
+    def test_watch_cases(self):
+        for r in (rec(yoy=0.05), rec(yoy=None), rec(yoy=2.5), rec(risks=("going_concern",)), rec(risks=("acquisition_driven",)),
+                  rec(risks=("services_heavy",)), rec(check="unchecked"), rec(measures=[meas(as_of="2025-12-31")]),
+                  rec(measures=[meas(scope="Segment A")]), rec(disclosed="unclear")):
+            c = run(r); self.assertEqual(c["screen"], "watch", r); self.assertTrue(c["screen_reasons"])
+    def test_fail_cases(self):
+        for r in (rec(check="rejected"), rec(disclosed="no", trend="not_disclosed", measures=[]), rec(trend="flat"), rec(trend="shrinking"), rec(trend="mixed")):
+            self.assertEqual(run(r)["screen"], "fail", r)
+    def test_corrected_still_passes(self):
+        self.assertEqual(run(rec(check="corrected", measures=[paired()]))["screen"], "pass")
+    def test_stated_growth_without_headline_pair_is_watch(self):
+        c = run(rec())
+        self.assertIn("growth_other_measure", c["flags"]); self.assertEqual(c["screen"], "watch")
+
+class TestImport(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp(); self.out = os.path.join(self.d, "records.json")
+    def wf(self, name, companies, checks=None):
+        p = os.path.join(self.d, name)
+        wr(p, dict(batches=[dict(batch=0, extract=dict(companies=companies), check=None if checks is None else dict(checks=checks))], missing=[]))
+        return p
+    def co(self, cik="100", **kw):
+        return dict(dict(cik=cik, name="Acme", disclosed="yes", measures=[meas()], trend="growing", yoy_growth=0.3, yoy_basis="b", part_segment="p", summary="s"), **kw)
+    def test_without_check(self):
+        d = B.import_files([self.wf("a.json", [self.co()])], self.out, TODAY)
+        r = d["companies"][0]
+        self.assertEqual(r["check"]["status"], "unchecked"); self.assertEqual(r["trend"], "growing"); self.assertEqual(d["date"], "2026-12-11")
+    def test_check_replaces_trend_and_growth(self):
+        chk = [dict(cik="0000000100", status="corrected", corrections=[dict(field="f", old="1", new="2", why="w")], trend="flat", yoy_growth=0.01, reason="r")]
+        r = B.import_files([self.wf("a.json", [self.co()], chk)], self.out, TODAY)["companies"][0]
+        self.assertEqual((r["trend"], r["yoy_growth"], r["check"]["status"]), ("flat", 0.01, "corrected")); self.assertEqual(len(r["check"]["corrections"]), 1)
+    def test_reimport_replaces_and_keeps_others(self):
+        B.import_files([self.wf("a.json", [self.co("100"), self.co("200", name="Other")])], self.out, TODAY)
+        d = B.import_files([self.wf("b.json", [self.co("100", name="New", trend="shrinking")])], self.out, TODAY)
+        by = {c["cik"]: c for c in d["companies"]}
+        self.assertEqual(by["100"]["name"], "New"); self.assertEqual(by["200"]["name"], "Other"); self.assertEqual(d["runs"], ["a.json", "b.json"])
+        self.assertEqual(len(d["companies"]), 2)
+
+class TestBuildAndLicensing(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.d, "sectors", "datacenter", "site"))
+        self.patches = [mock.patch.object(config, "ROOT", self.d), mock.patch.object(config, "PRIVATE_DIR", os.path.join(self.d, "private"))]
+        for p in self.patches: p.start()
+        self.addCleanup(lambda: [p.stop() for p in self.patches])
+    def facts(self):
+        row = dict(end="2026-06-30", val=4e9, filed="2026-08-01")
+        return json.dumps(dict(facts={"dei": {"EntityPublicFloat": {"units": {"USD": [row]}}}})).encode()
+    def provider(self, licensed, qlic):
+        prov = mock.Mock(licensed=licensed)
+        prov.quotes.return_value = {"ACM": dict(ticker="ACM", price=None, market_cap=2e9, date="2026-12-02", source="csv:q", licensed=qlic)}
+        return prov
+    def build(self, licensed, qlic, private=False):
+        with mock.patch.object(B, "get_provider", return_value=self.provider(licensed, qlic)):
+            return B.run_build(private=private, today=TODAY, records=dict(date="2026-12-11", companies=[rec(), rec("999")]),
+                               suppliers={"100": SUP}, fetch=lambda url: self.facts())
+    def test_licensed_market_cap_not_public(self):
+        d, missing, skipped, tw = self.build(True, True, private=True)
+        pub = rd(B.site_path()); priv = rd(tw)
+        self.assertNotIn("market_cap", json.dumps(json.loads(pub)["companies"][0].get("market_cap_date")))
+        c = json.loads(pub)["companies"][0]
+        for k in ("market_cap", "backlog_to_market_cap", "market_cap_source", "licensed"): self.assertNotIn(k, c)
+        self.assertEqual(c["withheld"], "price data private")
+        self.assertNotIn("2000000000", pub); self.assertNotIn("2e9", pub)
+        pc = json.loads(priv)["companies"][0]
+        self.assertEqual(pc["market_cap"], 2e9); self.assertAlmostEqual(pc["backlog_to_market_cap"], 0.5)
+        self.assertNotIn("2000000000", rd(B.report_path())); self.assertNotIn("2.0B", rd(B.report_path()))
+        self.assertEqual(len(skipped), 1)
+    def test_typed_quote_is_public(self):
+        self.build(True, False)
+        c = json.loads(rd(B.site_path()))["companies"][0]
+        self.assertEqual(c["market_cap"], 2e9); self.assertNotIn("withheld", c)
+    def test_no_quote_stays_none(self):
+        prov = mock.Mock(licensed=True); prov.quotes.return_value = {}
+        with mock.patch.object(B, "get_provider", return_value=prov):
+            B.run_build(today=TODAY, records=dict(date="d", companies=[rec()]), suppliers={"100": SUP}, fetch=lambda u: self.facts())
+        c = json.loads(rd(B.site_path()))["companies"][0]
+        self.assertIsNone(c["market_cap"]); self.assertIsNone(c["backlog_to_market_cap"])
+        self.assertEqual(c["public_float"], 4e9)
+        self.assertIn("not investment advice", rd(B.report_path()).lower())
+    def test_fetch_failure_leaves_unknowns(self):
+        def bad(u): raise IOError("x")
+        prov = mock.Mock(licensed=True); prov.quotes.return_value = {}
+        with mock.patch.object(B, "get_provider", return_value=prov):
+            d, *_ = B.run_build(today=TODAY, records=dict(date="d", companies=[rec()]), suppliers={"100": SUP}, fetch=bad)
+        self.assertIsNone(d["companies"][0]["revenue_ttm"]); self.assertEqual(d["companies"][0]["screen"], "watch")
+
+class TestConfirmed(unittest.TestCase):
+    def test_levels_and_cik(self):
+        chain = dict(chain="c", sector="s", nodes=[dict(id="n", name="Part (x)")], makers=[
+            dict(name="A", ticker="AAA", node_id="n", verdict="keep", product_check="confirmed",
+                 product_evidence=dict(source_type="sec_filing", **{"class": "verified"}, url="http://sec/x", says="makes it")),
+            dict(name="B", ticker="BBB", node_id="n", verdict="not_checked", evidence=[]),
+            dict(name="C", ticker="CCC", node_id="n", verdict="drop")])
+        res = lambda m: dict(m, cik={"A": "0000000100", "B": "0000000200", "C": "0000000300"}[m["name"]])
+        out = B.confirmed_suppliers([chain], filing_index=lambda c: {}, resolve=res)
+        self.assertEqual(list(out), ["100"]); self.assertEqual(out["100"]["parts"][0]["part"], "Part (x)"); self.assertEqual(out["100"]["tickers"], ["AAA"])
+
+class TestHeadlineEdgeCases(unittest.TestCase):
+    def test_zero_rpo_is_never_the_headline(self):
+        ms = [dict(measure="backlog", scope="total", value=684.2e6, currency="USD", as_of="2026-07-31"),
+              dict(measure="rpo", scope="total", value=0, currency="USD", as_of="2026-10-31")]
+        hm, seg = B.headline(ms)
+        self.assertEqual(hm["value"], 684.2e6); self.assertFalse(seg)
+
+    def test_growth_from_another_measure_is_flagged(self):
+        hm = dict(measure="firm_backlog", scope="total", value=78.1e9, currency="USD", as_of="2026-09-30", prior_value=51.2e9, prior_as_of="2025-12-31")
+        rec = dict(cik="18230", measures=[hm], trend="growing", yoy_growth=1.2, yoy_basis="RPO", disclosed="yes", check=dict(status="ok"))
+        c = B.analyse(rec, dict(name="X", tickers=["X"], parts=[]), dict(revenue_ttm=70e9), None, datetime.date(2026, 12, 11))
+        self.assertIn("growth_other_measure", c["flags"])
+
+
+if __name__ == "__main__":
+    unittest.main()

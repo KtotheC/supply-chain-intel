@@ -1,0 +1,365 @@
+{
+ "country": "United Kingdom",
+ "currency": "GBP",
+ "parent": "None (MACOM holds about 11-12% and two board seats)",
+ "listing_status": "Listed and trading on AIM; 2026 strategic review concluded 27 Apr 2026 with no sale. Intends to move to the LSE Main Market, targeted H1 2027 (H1 2026 RNS, 7 Sep 2026). Last RNS seen: Total Voting Rights 1 Dec 2026.",
+ "what_it_makes": "IQE is a merchant epitaxy house (compound-semiconductor wafers). Reports two segments: Wireless and Photonics (plus a nil CMOS++ tail). Material systems per H1 2026 RNS: InP (AI/datacentre, defence, comms), GaAs (VCSEL, optical interconnect), GaN (power, microLED, RF), GaSb/InSb (defence infrared). Photonics (GBP 57.1M FY2025) mixes InP datacom/telecom, GaAs VCSEL 3D-sensing, defence IR and GaSb. Revenue by wafer type (InP vs GaAs vs GaN) is NOT disclosed in the RNS or the 2025 annual report (note 4.3 splits only by segment and timing). Tower InP epiwafer agreement verified at https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-tower-semiconductor-inp-supply-agreement/9617032",
+ "total_revenue_usd": 130382000,
+ "net_income_usd": -49171300,
+ "financial_period": "FY2025 (to 31 Dec 2025, audited) and H1 2026 (six months to 30 Jun 2026, unaudited); FY2026 guided in trading update of 17 Nov 2026. USD figures use 1.34 (H1 2026 RNS going-concern forecast rate, 2026-09-07), not an average rate.",
+ "market": {
+  "market_cap_usd": {
+   "value": null,
+   "note": "withheld: not from a filing (full value in private/)",
+   "class": "hypothesis"
+  },
+  "shares_outstanding": {
+   "value": 1333127889,
+   "class": "verified",
+   "date": "2026-11-30",
+   "basis": "TVR RNS 1 Dec 2026: [withheld] ordinary shares in issue, [withheld] in treasury, [withheld] with voting rights. Excludes unexercised warrants and the MACOM note (see financing).",
+   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-total-voting-rights/9902462"
+  },
+  "enterprise_value_usd": {
+   "value": null,
+   "note": "withheld: not from a filing (full value in private/)"
+  },
+  "cash_usd": 55738640,
+  "debt_usd": 15290740,
+  "cash_debt_basis": "Cash [withheld] and 2026 CLN carrying [withheld] at [withheld] Jun 2026 (H1 RNS balance sheet/note 12), x [withheld]. Note principal [withheld] ([withheld]). Leases [withheld] extra ([withheld]); total borrowings incl leases [withheld], net debt incl leases [withheld]. Bank debt nil (HSBC RCF repaid). Restricted cash [withheld] inside cash. 17 Nov 2026: cash [withheld].",
+  "fx": {
+   "pair": "GBP/USD",
+   "rate": 1.34,
+   "date": "2026-09-07",
+   "class": "verified",
+   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 (note 3: 'A GBP:USD exchange rate of [withheld] applied throughout the forecast period'); a company forecast assumption, not a market rate"
+  }
+ },
+ "relevant_revenue": {
+  "amount_usd": 76559560,
+  "share_pct": 58.7,
+  "period": "FY2025",
+  "class": "calculated",
+  "basis": "Photonics GBP 57.134M / group GBP 97.300M = 58.7% (segment note 7, H1 2026 RNS FY column; annual report note 4.3), x 1.34 = USD 76.6M. This is an UPPER BOUND for InP optical-interconnect revenue: InP share of Photonics is not disclosed anywhere read (RNS, H1 presentation, annual report). Photonics also holds GaAs VCSEL (3D sensing, Lumentum supply deal), GaSb and defence IR; FY25 Photonics growth (+15%) was attributed to 'funding releases for certain US military and defence programmes in H2 2025 and continued growth in AI and data centre-related markets'. H1 2026: Photonics GBP 38.535M of 64.558M = 59.7%, +45% (+GBP 11.9M), again 'funding releases ... US military and defence programmes' plus AI/datacentre. Photonics 'standard customer products' (point-in-time) FY25 GBP 10.3M, the rest bespoke. Wireless FY25 GBP 40.1M (-40%), H1 2026 GBP 26.0M (+40%).",
+  "sources": [
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930",
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
+   "https://www.iqep.com/media/ceqnt5tt/iqe-2025-annual-report.pdf"
+  ]
+ },
+ "commitments": [
+  {
+   "counterparty": "MACOM Technology Solutions",
+   "kind": "customer_investment plus long-term supply agreements (LTSAs)",
+   "class": "verified",
+   "date": "2026-05-28",
+   "value_usd": 60300000,
+   "term_years": 5,
+   "binding": true,
+   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-conclusion-of-strategic-review/9540220 and https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 notes 12, 14, 15. [withheld] equity ([withheld] shares at [withheld], c.[withheld] at completion) plus [withheld] secured zero-coupon CLN (28 May 2031 maturity, repayable [withheld] on 28 May 2029, 28 May 2030 and balance 2031; convertible at [withheld] on a redemption notice after a change of control, [withheld] asset sale or IPO; company may redeem from 28 May 2028; warrants over [withheld] shares at [withheld] exercisable only if the company redeems early without conversion). Notes secured on specific assets used to make LTSA products plus IP escrow with MACOM step-in right on insolvency/step-in. MACOM may nominate 2 NEDs for 30 months. LTSA volumes, prices, exclusivity and term are NOT disclosed in any IQE RNS. This is investment into IQE, not a revenue floor. Value = GBP 45.0M x 1.34."
+  },
+  {
+   "counterparty": "MACOM (sales to MACOM post-completion)",
+   "kind": "purchases",
+   "class": "verified",
+   "date": "2026-06-30",
+   "value_usd": 2901100,
+   "term_years": null,
+   "binding": false,
+   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 note 15: sales of compound semiconductor materials to MACOM GBP 2.165M from completion (28 May) to 30 Jun 2026; trade receivable GBP 1.195M. About GBP 2.2M in 33 days. MACOM's own 10-K (prior record) says USD 10.3M to 2 Oct 2026."
+  },
+  {
+   "counterparty": "Tower Semiconductor",
+   "kind": "supply_agreement (InP epiwafers for silicon photonics)",
+   "class": "verified",
+   "date": "2026-06-15",
+   "value_usd": null,
+   "term_years": null,
+   "binding": true,
+   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-tower-semiconductor-inp-supply-agreement/9617032 'multi-year agreement ... minimum purchase commitment by Tower in the first year, a reciprocal supply commitment from IQE, and minimum volume commitments thereafter'; 200G/lane pluggables, 400G/lane modulator prototyping, optical circuit switches; porous-silicon patent licence settles litigation. Values undisclosed."
+  },
+  {
+   "counterparty": "Strategic global technology customer (storage / AI datacentre)",
+   "kind": "production_order",
+   "class": "verified",
+   "date": "2026-07-14",
+   "value_usd": 14000000,
+   "term_years": null,
+   "binding": true,
+   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-14m-ai-datacentre-production-order/9666603 'multi-year production order valued at $14 million ... manufactured at IQE's Newport foundry'; storage technologies, so likely not InP optical (not stated)."
+  },
+  {
+   "counterparty": "Quintessent Inc.",
+   "kind": "purchase_agreement (GaAs 6-inch quantum-dot-laser epiwafers)",
+   "class": "verified",
+   "date": "2026-09-03",
+   "value_usd": null,
+   "term_years": null,
+   "binding": true,
+   "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-quintessent-qdl-purchase-agreement/9752876 GaAs not InP; customer sampling stage; value undisclosed."
+  },
+  {
+   "counterparty": "Lumentum Holdings",
+   "kind": "supply_agreement extension (VCSEL epiwafers, sensing)",
+   "class": "verified",
+   "date": "2025-12-01",
+   "value_usd": null,
+   "term_years": null,
+   "binding": null,
+   "source": "https://www.iqep.com/media/ceqnt5tt/iqe-2025-annual-report.pdf Chair/CEO statement: Dec 2025 multi-year extension of supply agreement for epiwafers supporting advanced sensing; GaAs VCSEL, not InP datacom."
+  }
+ ],
+ "incremental": {
+  "revenue_usd_2030": 216000000,
+  "operating_profit_usd_2030": 33000000,
+  "class": "hypothesis",
+  "basis": "Base case 2030 group revenue GBP 260M less FY2025 GBP 97.3M = GBP 162.7M incremental (USD 216M at 1.3259), assumed to come mostly from Photonics and InP for AI. At an assumed 15% incremental operating margin that is about GBP 24M (USD 33M). The assumed 2030 revenue is a reasoned hypothesis: FY2026 guidance of more than 40% growth implies above GBP 136M, and Peel Hunt (mid-2026) had GBP 128M. IQE's own 2030 targets were not found. Update: FY2026 guidance >40% growth implies revenue above GBP 136.2M (97.3 x 1.4, calculated), and the H1 2026 going-concern base case assumes at least 30% growth in 2026 and in 2027 (>= GBP 177M in 2027, calculated at 30% on 136.2M; the company's own forecast assumption)."
+ },
+ "capacity_expansion": {
+  "capex_usd": 6834000,
+  "capacity_added": "No reactor counts or wafer-start figures disclosed. H1 2026 RNS: 'Existing tooling to be converted to increase Indium Phosphide capacity in H2 and meet significant demand for AI and data centre markets' (conversion of existing tooling, not new build). Cash PP&E capex: FY2024 GBP 11.4M, FY2025 GBP 5.1M (USD 6.8M; mostly GaN capacity for power/microLED), H1 2026 GBP 1.1M. Guidance (going-concern base case, H1 2026 note 3): capex 'mid-single digit GBP millions in 2026 and high-single digit GBP millions in 2027'. Capitalised development FY25 GBP 3.1M, H1 2026 GBP 0.8M.",
+  "timing": "InP tooling conversion in H2 2026; 2027 capex high-single-digit GBP M",
+  "funded_by": "May 2026 GBP 80.8M fundraise (net cash inflow after RCF repayment GBP 27.9M per FY25 RNS) plus operating cash",
+  "class": "verified",
+  "source": "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 ; https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930"
+ },
+ "financing": {
+  "needs": "Bank-debt free; cash GBP 41.6M (30 Jun) and [withheld] (17 Nov 2026). Going-concern base case minimum liquidity headroom GBP 37.7M (Jul 2026); downside (-8%/-17%/-25% revenue vs base through 2027) minimum GBP 33.8M (Dec 2027). Capex planned only mid/high single-digit GBP M, so the existing cash covers it. H1 2026 reported operating cash flow after interest was GBP -6.4M (interest paid GBP 7.8M included RCF/CLN settlement). MACOM note first repayment GBP 5.0M on 28 May 2029 (33.33%) unless converted.",
+  "instruments": [
+   "[withheld] 5-year zero-coupon secured CLN to MACOM (carrying [withheld]; conversion [withheld] -> [withheld] shares)",
+   "MACOM warrants [withheld] at [withheld], exercisable only on early redemption without conversion (27 Apr 2026 RNS)",
+   "Existing-noteholder warrants over 153,882,343 shares issued on redemption of the 2025 CLNs; exercise price subject to an anti-dilution adjustment (27 Apr 2026 RNS; adjusted price and number still outstanding not found; H1 note 14 shows [withheld] warrant exercises in H1 and a 22 Oct 2026 exercise at [withheld] belongs to the earlier warrants)",
+   "HSBC RCF [withheld] repaid May 2026; 2025 CLNs [withheld] ([withheld] premium) redeemed, [withheld] reinvested at [withheld]"
+  ],
+  "dilution_risk": "medium",
+  "class": "verified",
+  "basis": "Verified instruments above. Calculated potential: 1,333.1M + [withheld] (note conversion) + 153.9M (existing noteholder warrants, if all outstanding and exercised) = 1,562.8M, +17.2%; the MACOM warrants are an alternative to conversion, not additive. Exercise prices unknown for the 153.9M. No equity raise needed on current plans."
+ },
+ "scenarios": {
+  "bear": {
+   "revenue_2030_usd": 199000000,
+   "net_margin_2030": 0.02,
+   "net_income_2030_usd": 4000000,
+   "shares_2030": 1400000000,
+   "class": "hypothesis",
+   "assumptions": "Revenue GBP 150M: the AI InP ramp stalls, Wireless stays weak, US defence funding fades. Net margin 2% on price pressure and under-utilised fixed cost. Shares rise about [withheld] from a further raise plus note conversion. Hypothesis."
+  },
+  "base": {
+   "revenue_2030_usd": 345000000,
+   "net_margin_2030": 0.1,
+   "net_income_2030_usd": 34500000,
+   "shares_2030": 1500000000,
+   "class": "hypothesis",
+   "assumptions": "Revenue GBP 260M: FY2026 above GBP 136M (management projection of more than 40% growth), then about 17% a year as InP/SiPh demand from MACOM and Tower grows. Net margin 10% (GBP 26M) with operating leverage. Shares 1.38B including note conversion and employee shares. Management has not published 2030 targets. Shares revised to 1.50B (was 1.38B): 1,333M voting shares + [withheld] note conversion + part of 153.9M existing-noteholder warrants. Bull 1.56B = full dilution (1,562.8M). Bear 1.40B (note conversion only; warrants out of the money). Net income unchanged, so EPS falls versus the prior record."
+  },
+  "bull": {
+   "revenue_2030_usd": 530000000,
+   "net_margin_2030": 0.15,
+   "net_income_2030_usd": 79500000,
+   "shares_2030": 1560000000,
+   "class": "hypothesis",
+   "assumptions": "Revenue GBP 400M: InP epi is allocated like a scarce input, and IQE wins 300mm-class and 400G/lane share. Net margin 15%. Shares 1.40B. Hypothesis."
+  }
+ },
+ "exit_pe": {
+  "low": 10,
+  "mid": 15,
+  "high": 22,
+  "basis": "Hypothesis. Compound-semiconductor peers and IQE's own history are not sourced here. Cyclical, small-cap AIM epi supplier; [withheld] for a bear market, [withheld] if AI optical scarcity is recognised."
+ },
+ "constraint": {
+  "node": "inp-epiwafers",
+  "class": "hypothesis",
+  "qualified_makers": "Roughly 4 to 6 merchant or captive InP epi sources worldwide at transceiver-laser qualification (IQE, Sumitomo Electric, LandMark Optoelectronics, VPEC, IntelliEPI; Coherent and Lumentum have in-house epi). The count is from general knowledge and was not verified in this session.",
+  "evidence": "Mixed. For: IQE's H1 2026 RNS says it will convert existing tooling in H2 to expand InP capacity 'to meet significant demand', and states InP demand 'continuing to accelerate' (21 Jul 2026 RNS); MACOM took a secured stake with step-in/IP escrow rights tied to LTSA products. Against: the 2025 annual report objective was to 'service re-emerging InP datacom market', i.e. InP datacom had been depressed and IQE had spare capacity; adjusted gross margin H1 2026 only 10.2% (6.564/64.558), so no scarcity pricing yet; H1 2026 capex GBP 1.1M. Number of qualified InP makers still not from a primary source."
+ },
+ "evidence": {
+  "verified": [
+   "Photonics GBP 57.134M of FY2025 revenue GBP 97.300M (58.7%); H1 2026 Photonics GBP 38.535M of 64.558M; Wireless 26.023M - segment note 7, https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 (2026-09-07)",
+   "No InP-vs-GaAs-vs-GaN revenue split disclosed: annual report note 4.3 splits only by segment/timing - https://www.iqep.com/media/ceqnt5tt/iqe-2025-annual-report.pdf (2026-06-03 on iqep.com results page)",
+   "Shares with voting rights 1,333,127,889 at 30 Nov 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-total-voting-rights/9902462 (2026-12-01)",
+   "Cash [withheld], 2026 CLN carrying [withheld], no bank debt, leases [withheld], adjusted net cash [withheld] (= cash less CLN carrying) at 30 Jun 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
+   "Cash [withheld], bank-debt free at 17 Nov 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9878181",
+   "Cash capex PP&E FY2024 GBP 11.4M, FY2025 GBP 5.1M, H1 2026 GBP 1.1M; planned capex mid-single-digit GBP M 2026, high-single-digit GBP M 2027 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 and https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 note 3",
+   "'Existing tooling to be converted to increase Indium Phosphide capacity in H2' - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 operational highlights",
+   "MACOM terms: [withheld] equity at [withheld] ([withheld] shares, c.[withheld]), [withheld] secured zero-coupon CLN (repayments 2029/2030/2031, conversion [withheld]), warrants [withheld] on early redemption, security over LTSA assets and IP escrow with step-in; LTSA volumes/prices undisclosed - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-conclusion-of-strategic-review/9540220 (2026-04-27) and https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 notes 12 and 15",
+   "Sales to MACOM GBP 2.165M from 28 May to 30 Jun 2026 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 note 15",
+   "Strategic review: started 18 Nov 2024 (Taiwan), widened 8 Sep 2025 to a full sale; 'discussions with a number of potential bidders'; 'All discussions with third parties for the whole of the Group have now been terminated'; ceased 27 Apr 2026, no longer in a Takeover Code offer period - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-conclusion-of-strategic-review/9540220",
+   "Intention to move to the LSE Main Market, targeted H1 2027 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
+   "Guidance: FY2026 revenue growth >40% and adjusted EBITDA 'mid-teens (GBP m)' (17 Nov 2026), up from >30%/low-teens (21 Jul and 7 Sep) and >20%/high-single to low-double-digit (28 May) - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9878181; strong order book cover for 2027",
+   "FY2025 audited loss after tax GBP 36.695M (prior record's GBP 31.5M was wrong), adjusted EBITDA GBP 3.237M, loss before tax GBP 37.034M - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930",
+   "Tower multi-year InP epiwafer supply agreement with first-year minimum purchase and later minimum volumes (15 Jun 2026) - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-tower-semiconductor-inp-supply-agreement/9617032",
+   "Largest customer 18% of FY2025 revenue (Wireless); two largest customers 32% of receivables - https://www.iqep.com/media/ceqnt5tt/iqe-2025-annual-report.pdf notes 4.3 and financial risk",
+   "Market cap [withheld] stated by IQE at [withheld] Jun 2026 (impairment assessment) - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 note [withheld]"
+  ],
+  "calculated": [
+   "Photonics share FY2025 57.134/97.300 = 58.7%; H1 2026 38.535/64.558 = 59.7%; Photonics H1 growth 38.535-26.593 = GBP 11.9M of group growth 19.3M (inputs verified, H1 RNS)",
+   "FY2026 revenue implied above 97.3 x 1.40 = GBP 136.2M; H2 2026 implied above 136.2-64.6 = GBP 71.6M (inputs verified)",
+   "Adjusted net cash 41.596 - 11.411 = GBP 30.185M, matching the company's [withheld], so the MACOM note IS netted at carrying value (H1 RNS notes 12)",
+   "MACOM stake 151,515,151 / 1,333,127,889 = 11.4% (c.11.5% at completion per RNS)",
+   "Dilution ceiling 1,333.1 + 75.8 (15.0/0.198) + 153.9 = 1,562.8M shares (+17.2%); exercise price of the 153.9M warrants not verified",
+   "Adjusted gross margin H1 2026 6.564/64.558 = 10.2%; reported 5.993/64.558 = 9.3% (H1 RNS note 8)",
+   "Annualised sales to MACOM 2.165 x 365/33 = about GBP 24M (one month of data, rough)",
+   "USD conversions at 1.34 (company forecast rate): revenue USD 130.4M, net loss USD 49.2M, cash USD 55.7M, CLN carrying USD 15.3M"
+  ],
+  "management_projections": [
+   "FY2026 revenue growth >40% YoY and adjusted EBITDA mid-teens GBP M; bank-debt free; strong 2027 order book coverage - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9878181 (2026-11-17)",
+   "At least 30% revenue growth in both 2026 and 2027 and capex mid-single-digit GBP M (2026) / high-single-digit GBP M (2027) assumed in going-concern base case, GBP:USD 1.34 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 note 3 (2026-09-07)",
+   "Upside opportunities in optical communications for data centre and AI 'underpinned by recently signed supply agreements' - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485",
+   "Main Market admission targeted H1 2027 - https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485"
+  ],
+  "hypotheses": [
+   "Price [withheld]: iqep.com header widget 'LSE [withheld]2GBX at [withheld]:25 GMT' on pages fetched 2026-12-04; date not shown on widget",
+   "Earlier snippets ([withheld], [withheld], [withheld], [withheld] peak, [withheld]) are secondary and unverified; [withheld] close on 24 Apr 2026 and 30 Jun cap [withheld] are primary but old",
+   "InP share of Photonics: not disclosed; any estimate is a hypothesis",
+   "Analyst targets and coverage - secondary snippets from prior pass, not reopened",
+   "Qualified InP epi maker count - general knowledge",
+   "2030 scenario revenue/margin/exit P/E - reasoned hypotheses",
+   "MACOM 10-K figures ($10.3M inventory, fair values) carried from prior pass; not reopened in this pass (SEC avoided)"
+  ]
+ },
+ "risks": [
+  "InP share of Photonics undisclosed; H1 2026 Photonics growth is partly US defence funding releases, so AI-datacentre InP exposure is below the 59% headline.",
+  "Very thin gross margin (adjusted 10.2% in H1 2026); equity value needs InP volumes and utilisation to lift margins; still loss-making at pre-tax level (H1 adjusted loss before tax GBP 8.2M).",
+  "MACOM is shareholder (c.11.4%), two board nominees, secured noteholder with IP escrow/step-in, and customer: LTSA terms undisclosed; a customer-controlled capacity ramp.",
+  "Dilution: 153.9M existing-noteholder warrants plus [withheld] note conversion shares (up to +17%); Lombard Odier (about 15.7%) and Artisan (about 14.0%) hold large blocks and warrants (27 Apr 2026 RNS).",
+  "Share price volatility: [withheld] issue (27 Apr) vs [withheld] prior close, [withheld] on the company site now; sale process ended without a bidder for the whole group.",
+  "Customer concentration: largest customer 18% of FY2025 revenue; two largest 32% of receivables.",
+  "Capex only mid/high single-digit GBP M and InP expansion is tool conversion: limited capacity growth and ageing equipment (principal risk in H1 RNS).",
+  "Larger integrated players and Asian epi houses can compete for InP; no pricing or share data."
+ ],
+ "falsifiers": [
+  "FY2026 results (spring 2027) show Photonics growth mainly from defence/VCSEL, with InP disclosed as small.",
+  "Adjusted gross margin stays near 10% despite revenue growth above 40%.",
+  "MACOM purchases stay near GBP 2M a month while LTSA minimums are not disclosed or are small.",
+  "InP tooling conversion in H2 2026 not followed by a stated capacity figure or further capex step-up in 2027.",
+  "Exercise of the 153.9M warrants at prices well below market, or another equity raise.",
+  "2027 growth of at least 30% (going-concern base case) not delivered."
+ ],
+ "open_questions": [
+  "InP revenue and share of Photonics (not in RNS, H1 presentation or annual report; may appear in FY2026 results or a Main Market prospectus in H1 2027).",
+  "MACOM LTSA volumes, prices, term, exclusivity and minimums (the 27 Apr circular on iqep.com sits behind a jurisdiction gate that was not passed).",
+  "Remaining number and adjusted exercise price of the 153.9M existing-noteholder warrants.",
+  "InP reactor count, wafer capacity and utilisation before/after the H2 2026 tool conversion.",
+  "Dated exchange close for a reliable market cap (iqep.com widget undated).",
+  "Primary count of qualified InP epi makers."
+ ],
+ "assessment": {
+  "situation": "promising, needs research",
+  "summary": "Primary documents confirm a real AI-optical angle but not an InP-sized one. Verified: Photonics is 58.7% of FY2025 and 59.7% of H1 2026 revenue, FY2026 guidance now >40% growth and mid-teens GBP M adjusted EBITDA, bank-debt free with [withheld] cash, MACOM GBP 45M secured investment plus undisclosed LTSAs, Tower InP minimum-volume agreement, InP tooling conversion in H2. Not verified: any InP split (Photonics includes defence and VCSEL; H1 growth was partly defence funding), capacity numbers, LTSA economics. The sale process ended without a whole-company bid, and adjusted gross margin is about 10%. Thesis stays moderate and unresolved on the InP share.",
+  "overlooked": "Largely already connected. Brokers (Deutsche Numis, Peel Hunt, Panmure) link IQE to AI data-centre InP demand, ii.co.uk calls it the best-performing share of 2026, and a Proactive piece ties it to Nvidia. Evidence: https://www.ii.co.uk/analysis-commentary/what-city-thinks-iqe-best-performing-share-2026-ii539171 and https://www.proactiveinvestors.co.uk/companies/news/1091435. Coverage is thin (few brokers) and the post-peak drawdown suggests the narrative is not fully priced at the current level; this is hypothesis from search snippets. Research, not investment advice."
+ },
+ "id": "iqe",
+ "name": "IQE plc",
+ "exchange": "LSE AIM",
+ "ticker": "IQE",
+ "chain": "optical",
+ "chains": [
+  "optical"
+ ],
+ "node_ids": [
+  "inp-epiwafers"
+ ],
+ "new_to_engine": true,
+ "review": {
+  "verdict": "weak",
+  "problems": [
+   "Market cap and price are not reliable. The [withheld] (27 Nov) and the claimed [withheld] drop from a [withheld] peak come from unopened secondary snippets. My one web search returned undated snippets showing [withheld] and [withheld] (after a [withheld] fall), which conflicts with [withheld]. MACOM's 10-K fair value for the IQE equity ([withheld], Level 1 marketable) implies about [withheld] at [withheld] Oct 2026 (my calculation: [withheld] / [withheld] shares = [withheld], about [withheld] at [withheld]), so the October peak is plausible. The November level is unverified. Treat the [withheld] cap and [withheld] EV as indicative only, not calculated from verified inputs.",
+   "Share count of [withheld] is unverified (TVR RNS not opened) and correctly labelled hypothesis, yet the market cap is labelled 'calculated' from it. That label should be 'hypothesis' because a calculation on unverified inputs is not verified arithmetic.",
+   "FX is inconsistent and unsourced. [withheld] is dated 30 Jun 2026 but applied to a 27 Nov valuation, and also to FY2025 income-statement items, which should use an average rate. MACOM's 10-K implies about 1.347 (40.4/30.0 and 20.2/15.0) at the May 2026 closing. No FX source is cited.",
+   "EV mixes a Nov price with a 30 Jun balance sheet. It subtracts GBP 41.6M cash and adds the GBP 15M note at principal. MACOM carries the note at fair value of only [withheld] (10-K), about 58% of the [withheld] principal, so principal overstates the debt-like claim. It is also unclear whether adjusted net cash of [withheld] already includes the note. H1 cash and net cash are unverified (H1 RNS not opened).",
+   "Dilution logic is internally inconsistent. The 10-K says warrants are exercisable 'in lieu of conversion' under early-repayment terms. The [withheld] conversion price and the [withheld]-share dilution are therefore not verified from the filing; the [withheld] price itself comes from the same unverified secondary material. The scenario share counts are also inconsistent with it: 1,331M + [withheld] = 1,407M, yet the base case says 1.38B 'including note conversion' and the bull says 1.40B, both below that sum. Dilution is therefore understated in base and bull.",
+   "Relevant revenue is overstated as a measure of data-centre InP exposure. The 58.7% share is all of Photonics, which includes GaAs VCSEL and defence IR. The InP/data-centre share is undisclosed. The FY2025 and H1 2026 figures come from search summaries, not an opened IQE RNS, so they should stay hypothesis. They are plausible: 97.3/118.0 = -17.5% (reported as -18%), and 57.1/97.3 = 58.7% is correct arithmetic on those inputs.",
+   "Constraint is not evidenced. The MACOM 10-K sentence 'to secure access to wafer capacity and critical materials' is generic supply-chain risk-factor text: 'we have made, and may in the future make, strategic investments in suppliers, such as our investment in Investee (IQE plc), and suppliers may require prepayments, capacity reservation fees or take-or-pay commitments.' It does not say InP epi is scarce or that IQE is capacity-limited. The 4-6 qualified-makers count is general knowledge and unverified. The assessment line that this is 'hard evidence of a customer paying to secure supply' somewhat overreads the filing.",
+   "Commitments are partly overstated. The $60.6M MACOM figure is investment in IQE equity and a note, not a purchase commitment to IQE. It is MACOM's cash into the company, not a take-or-pay revenue contract. Supply-agreement volumes, price and exclusivity are undisclosed, so no binding revenue commitment is evidenced from MACOM. 'binding: true' for the investment is fine, but the entry should not be read as a revenue floor. The Tower 6-K minimums are verified but their size is unknown. The $10.3M inventory purchase (28 May to 2 Oct) is verified. MACOM is an equity-method investor with two board seats, so the customer and shareholder roles are entangled.",
+   "Scenarios are arithmetically consistent (GBP 150M x 2% = 3.0M = $4.0M; 260 x 10% = 26M = $34.5M; 400 x 15% = 60M = $79.5M; 162.7 x 15% = 24.4M = $32-33M). The assumptions are weak. The base case jumps from a FY2025 net loss of about -32% (31.5/97.3) to a 10% net margin, with no cost or capacity evidence and no capex or capacity data. Revenue growth of about 17% a year after 2026 rests on management's >40% 2026 guidance, which was seen only as a headline. No valuation (price/EPS/IRR) is produced from the exit P/Es, and the P/Es are unsourced.",
+   "Overlooked claim is weak. The evaluation itself concedes broker coverage (Deutsche Numis, Peel Hunt, Panmure), 'best-performing share of 2026' press, and a Proactive Nvidia link. A MACOM investment, a Tower deal and a roughly [withheld] move from [withheld] to the Oct peak mean the AI-optics link is already well known, at least to UK investors. The drawdown reason is not established.",
+   "Primary evidence covers the counterparties, not IQE. Nothing from an IQE RNS, annual report or IQE-owned page was opened, so IQE's own revenue mix, capacity, customers and guidance are all secondary. Qualification with the customers that matter (Lumentum, Coherent, hyperscale transceiver makers) is not shown beyond MACOM and Tower."
+  ],
+  "corrections": [
+   {
+    "field": "commitments[MACOM investment].value_usd / kind",
+    "was": "verified, value_usd 60600000, labelled alongside supply commitments",
+    "should_be": "Equity $40.4M + note principal [withheld] = $60.6M is verified, but it is investment in IQE, not a purchase commitment. Supply volumes undisclosed. MACOM carries the note at fair value [withheld] and the equity at [withheld] (2 Oct 2026, Level 1 marketable equity; 10-K says equity-method investment) and describes warrants exercisable 'in lieu of conversion'.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm"
+   },
+   {
+    "field": "constraint.evidence",
+    "was": "MACOM invested 'to secure access to wafer capacity' (treated as evidence of constraint)",
+    "should_be": "Quote is generic risk-factor language: 'To secure access to wafer capacity and critical materials, we have made, and may in the future make, strategic investments in suppliers, such as our investment in Investee (IQE plc), and suppliers may require prepayments...'. It supports MACOM securing supply, not that InP epi is scarce. Constraint stays hypothesis.",
+    "source": "MACOM 10-K (read via product_search quotes)"
+   },
+   {
+    "field": "financing.instruments / dilution",
+    "was": "Note conversion at [withheld] adds about [withheld] shares ([withheld])",
+    "should_be": "Conversion price and share count not verified. The 10-K says warrants are exercisable in lieu of conversion under early-repayment terms. Scenario share counts (1.38B base, 1.40B bull) are below 1,331M + [withheld] = 1,407M, so are internally inconsistent with the stated dilution.",
+    "source": "MACOM 10-K Note 5; evaluation arithmetic"
+   },
+   {
+    "field": "market.fx",
+    "was": "[withheld] at 2026-06-30 applied to 27 Nov valuation and FY2025 P&L",
+    "should_be": "Use a sourced rate dated to the valuation date, and an average rate for FY2025 P&L. The MACOM 10-K implies roughly 1.347 at the May 2026 closing ($40.4M/[withheld]; [withheld]/[withheld]).",
+    "source": "MACOM 10-K"
+   },
+   {
+    "field": "enterprise_value_usd.basis",
+    "was": "Note at principal [withheld] added as debt",
+    "should_be": "MACOM fair value is [withheld] (about [withheld] at [withheld], calculated), vs principal [withheld]. State whether adjusted net cash of [withheld] already nets the note. Unresolved.",
+    "source": "MACOM 10-K fair value table"
+   },
+   {
+    "field": "evidence.verified (Tower)",
+    "was": "verified",
+    "should_be": "Confirmed verified: the Tower 6-K (2026-06-15) contains a multi-year InP epiwafer supply agreement for AI data-centre optical connectivity, a first-year minimum purchase by Tower, a reciprocal IQE supply commitment, minimum volumes thereafter, and a royalty-free porous-silicon licence to IQE. No value or term is disclosed.",
+    "source": "https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm"
+   },
+   {
+    "field": "evidence.verified (MACOM inventory)",
+    "was": "verified",
+    "should_be": "Confirmed verified: MACOM purchased $10.3M of inventory from IQE after 28 May 2026 during FY ended 2 Oct 2026. These are actual purchases, not a commitment, and not annualised in the filing.",
+    "source": "MACOM 10-K"
+   }
+  ],
+  "evidence_strength": "moderate",
+  "situation": "promising, needs research",
+  "overlooked": "Not overlooked in the UK. The evaluation's own sources show ii.co.uk calling IQE the best-performing share of 2026, a Proactive piece linking it to Nvidia, three brokers with targets of [withheld], MACOM taking a roughly [withheld] stake, and two guidance upgrades. The possibly overlooked angle is for US and global investors, where it is an AIM small cap and the InP epiwafer link to MACOM and Tower may be less followed. The InP-specific share of IQE's revenue is undisclosed, and the October drawdown is unexplained, so this is not shown to be overlooked. What the filings do show, and the evaluation underplays, is that IQE sells epi into MACOM and Tower. Tower is a silicon-photonics foundry customer, not a transceiver maker, and MACOM's $10.3M of purchases in about 18 weeks is small against IQE's roughly GBP 100M+ revenue base."
+ },
+ "primary_pass": {
+  "documents_read": [
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9878181 - trading update 17 Nov 2026 (guidance)",
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-total-voting-rights/9902462 - total voting rights 1 Dec 2026 (share count)",
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-h1-2026-interim-results/9757485 - H1 2026 interim results RNS incl. full financials and notes 3,4,7,8,12,14,15",
+   "https://www.iqep.com/media/srpbef4q/iqe-h1-2026-results-presentation-final.pdf - H1 2026 presentation (pdftotext)",
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-fy-2025-financial-results/9588930 - FY2025 results RNS 28 May 2026",
+   "https://www.iqep.com/media/ceqnt5tt/iqe-2025-annual-report.pdf - 2025 annual report (pdftotext, 7,610 lines): note 4.3 segment/customer disaggregation, strategic review, viability",
+   "https://www.iqep.com/media/ezkdsnne/iqe-fy-2025-results-presentation-28-may-2026.pdf - FY2025 presentation",
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-conclusion-of-strategic-review/9540220 - 27 Apr 2026 conclusion of strategic review, MACOM terms, appendix",
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-trading-update/9678424 (21 Jul 2026), https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-14m-ai-datacentre-production-order/9666603, https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-quintessent-qdl-purchase-agreement/9752876, https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-plc-tower-semiconductor-inp-supply-agreement/9617032",
+   "https://www.investegate.co.uk/announcement/rns/iqe--iqe/iqe-exercise-of-warrants-issue-of-equity-and-tvr/9837024 (22 Oct 2026), https://www.investegate.co.uk/company/IQE (RNS list)",
+   "https://www.iqep.com/investors/ and /results-reports-presentations/ (price widget, PDF links; PDFs open after following the disclaimer redirect with a cookie jar)"
+  ],
+  "hosts_blocked": [
+   "https://www.iqep.com/investors/events/capital-raise-2026/ and /investors/strategic-review/ (302 to a jurisdiction disclaimer gate; circular/prospectus not read)",
+   "www.sec.gov not used (instruction); MACOM 10-K figures carried from earlier pass"
+  ],
+  "what_changed": [
+   "Shares: verified 1,333,127,889 voting shares at 30 Nov 2026 (was hypothesis 1,331.36M).",
+   "FY2025 loss after tax corrected to GBP 36.7M (USD 49.2M at 1.34) from GBP 31.5M.",
+   "Net cash: [withheld] adjusted net cash includes the MACOM note at carrying value (41.596-11.411); EV note-at-principal treatment replaced.",
+   "Cash/debt/leases now from the H1 balance sheet; USD at the filing's 1.34 rate (verified as a company forecast rate).",
+   "Capex verified: GBP 5.1M FY25, GBP 1.1M H1 26, guide mid-single-digit 2026 and high-single-digit 2027; InP expansion by converting existing tooling in H2 2026.",
+   "Guidance: >40% growth, mid-teens GBP M adjusted EBITDA verified from RNS body; 2027 base-case growth >=30%.",
+   "Strategic review: verified concluded 27 Apr 2026 after bidder talks for whole group ended; no sale. Main Market move planned H1 2027.",
+   "Dilution: new find, 153.9M existing-noteholder warrants plus [withheld] note shares (up to +17%); scenario share counts raised to 1.40/1.50/1.56B.",
+   "Market cap downgraded to hypothesis with an undated [withheld] website price (about [withheld]); company stated [withheld] at [withheld] Jun.",
+   "MACOM LTSA terms remain undisclosed; sales to MACOM GBP 2.165M in the first 33 days; MACOM holds IP escrow/step-in and secured note."
+  ],
+  "open_after": [
+   "InP share of Photonics / revenue by wafer type (not disclosed)",
+   "LTSA volumes and pricing",
+   "outstanding warrant count and strike",
+   "InP capacity figures",
+   "dated close for market cap"
+  ]
+ }
+}

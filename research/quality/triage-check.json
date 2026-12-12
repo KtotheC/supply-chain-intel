@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-12",
+ "note": "A second agent re-read the filing behind every SEC verdict that counts as a confirmation (maker or input supplier): 982 in all. Where it disagreed or was unsure, a third agent read the filing and settled it; a confirmation that two reviewers doubted no longer counts. 798 were upheld as labelled. The magnet chain was checked on 2026-12-11 and its disputes were settled on 2026-12-12. To measure how reliable this pass was, a fourth reviewer that saw no earlier label re-labelled a random 60 of these verdicts (40 that changed, 20 that were upheld). It agreed on whether the verdict counts as a confirmation for 34 of the 40 changed and 18 of the 20 upheld (52 of 60, 87%). Where the four reviewers split two against two, the verdict does not count as a confirmation.",
+ "rows": [
+  {
+   "chain": "aero-engines",
+   "checked": 138,
+   "upheld": 111,
+   "relabelled": 5,
+   "removed": 22,
+   "removed_as": {
+    "unclear": 10,
+    "mention": 12
+   }
+  },
+  {
+   "chain": "ai-chips",
+   "checked": 233,
+   "upheld": 191,
+   "relabelled": 6,
+   "removed": 36,
+   "removed_as": {
+    "mention": 17,
+    "unclear": 9,
+    "unrelated": 10
+   }
+  },
+  {
+   "chain": "cooling",
+   "checked": 103,
+   "upheld": 84,
+   "relabelled": 0,
+   "removed": 19,
+   "removed_as": {
+    "mention": 11,
+    "unclear": 3,
+    "buyer": 1,
+    "unrelated": 4
+   }
+  },
+  {
+   "chain": "electrical-distribution",
+   "checked": 75,
+   "upheld": 61,
+   "relabelled": 1,
+   "removed": 13,
+   "removed_as": {
+    "unclear": 9,
+    "mention": 4
+   }
+  },
+  {
+   "chain": "gas-turbines",
+   "checked": 122,
+   "upheld": 97,
+   "relabelled": 2,
+   "removed": 23,
+   "removed_as": {
+    "mention": 13,
+    "buyer": 3,
+    "unclear": 3,
+    "unrelated": 4
+   }
+  },
+  {
+   "chain": "optical",
+   "checked": 180,
+   "upheld": 155,
+   "relabelled": 3,
+   "removed": 22,
+   "removed_as": {
+    "mention": 14,
+    "unclear": 7,
+    "unrelated": 1
+   }
+  },
+  {
+   "chain": "rare-earth-magnets",
+   "checked": 131,
+   "upheld": 99,
+   "relabelled": 7,
+   "removed": 25,
+   "removed_as": {
+    "mention": 18,
+    "unclear": 7
+   }
+  }
+ ],
+ "blind_check": {
+  "sample": 60,
+  "changed": 40,
+  "changed_agree": 34,
+  "upheld": 20,
+  "upheld_agree": 18
+ }
+}

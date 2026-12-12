@@ -1,0 +1,3634 @@
+{
+ "chain": "aero-engines",
+ "generated": "2026-12-11",
+ "verdicts": [
+  {
+   "node_id": "mod-fan",
+   "cik": "0000819793",
+   "name": "ALBANY INTERNATIONAL CORP /DE/",
+   "verdict": "maker",
+   "what": "composite fan blades and fan cases for the CFM LEAP engine",
+   "note": "Albany Engineered Composites sells fan blades and cases to Safran for LEAP; a different engine than GE90/GE9X but the same part type.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026068150/ain-20260930.htm",
+    "says": "sales to SAFRAN (consisting primarily of fan blades and cases for CFM International's LEAP engine) were $ 53.8 million",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "mod-fan",
+   "cik": "0000717605",
+   "name": "HEXCEL CORP /DE/",
+   "verdict": "supplies_input",
+   "what": "carbon prepreg composite material used for engine fan blades and cases",
+   "note": "Hexcel sells prepregs that others turn into fan blades and cases.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
+    "says": "Prepregs are used in primary and secondary structural aerospace applications such as wing components, ... engine fan blades and cases, engine nacelles",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "mod-compressor",
+   "cik": "0001166708",
+   "name": "Brownie's Marine Group, Inc",
+   "verdict": "unrelated",
+   "note": "Makes scuba and industrial air compressor packages, not jet engine compressors.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-compressor",
+   "cik": "0000101829",
+   "name": "RTX Corp",
+   "verdict": "maker",
+   "what": "high pressure compressor parts for Pratt & Whitney engines",
+   "note": "Pratt & Whitney is an engine maker; the filing refers to its own HPC parts, though no sentence states directly that it sells them.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+    "says": "This updated plan requires a combination of part inspections and retirements for some high pressure turbine and high pressure compressor parts made from affected raw material.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "mod-compressor",
+   "cik": "0001846084",
+   "name": "Global Crossing Airlines Group Inc.",
+   "verdict": "buyer",
+   "note": "Airline; the exhibit is an aircraft operating lease that mentions engine core modules including the HPC.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-compressor",
+   "cik": "0001232384",
+   "name": "TC ENERGY CORP",
+   "verdict": "unrelated",
+   "note": "Pipeline compressor stations, not aero engine compressors.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-combustor",
+   "cik": "0000108312",
+   "name": "Woodward, Inc.",
+   "verdict": "maker",
+   "what": "fuel nozzles for turbine engines",
+   "note": "Woodward's own product list includes fuel nozzles for turbine engines.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
+    "says": "These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "mod-combustor",
+   "cik": "0001260221",
+   "name": "TransDigm Group INC",
+   "verdict": "unclear",
+   "note": "Only a bare sentence on applications including aircraft engine fuel nozzles; the filing does not say what TransDigm product is involved or that it makes nozzles.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001051627",
+   "name": "AXT INC",
+   "verdict": "unrelated",
+   "note": "Single crystal means semiconductor ingots (pBN crucibles for crystal growth), not turbine blades.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001884072",
+   "name": "Adamas One Corp.",
+   "verdict": "unrelated",
+   "note": "Lab-grown single crystal diamonds.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001117171",
+   "name": "CBAK Energy Technology, Inc.",
+   "verdict": "unrelated",
+   "note": "Single-crystal battery cathode materials.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0000830616",
+   "name": "SCI Engineered Materials, Inc.",
+   "verdict": "unrelated",
+   "note": "Single crystal substrates and sputtering targets for electronics, not turbine alloys.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001109354",
+   "name": "BRUKER CORP",
+   "verdict": "unrelated",
+   "note": "Single crystal X-ray diffraction instruments.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0000101829",
+   "name": "RTX Corp",
+   "verdict": "maker",
+   "what": "high pressure turbine parts for Pratt & Whitney engines",
+   "note": "Pratt & Whitney is an engine maker; the filing refers to its own HPT parts, though no sentence states directly that it sells them.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+    "says": "This updated plan requires a combination of part inspections and retirements for some high pressure turbine and high pressure compressor parts made from affected raw material.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001804176",
+   "name": "Butterfly Network, Inc.",
+   "verdict": "unrelated",
+   "note": "Single crystal piezoelectric ultrasound materials.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001846084",
+   "name": "Global Crossing Airlines Group Inc.",
+   "verdict": "buyer",
+   "note": "Airline; aircraft lease exhibit mentions the HPT module in engine terms, no sign it makes it.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001584754",
+   "name": "Akoustis Technologies, Inc.",
+   "verdict": "unrelated",
+   "note": "RF filters and crystal resonators.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001015155",
+   "name": "CHARLES & COLVARD LTD",
+   "verdict": "unrelated",
+   "note": "Silicon carbide gemstones (moissanite).",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0000820318",
+   "name": "COHERENT CORP.",
+   "verdict": "unrelated",
+   "note": "Single crystals for optics and photonics, not turbine blades.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0002107018",
+   "name": "DPC Holdings PLC",
+   "verdict": "maker",
+   "what": "turbine airfoils (blades and vanes) for aerospace engines",
+   "note": "Its own filing says it produces turbine airfoils for aerospace and gas turbines.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
+    "says": "The Group produces a broad range of products including turbine airfoils and structural components for the aerospace market, as well as Industrial Gas Turbine (“IGT”) power systems for the energy market",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0000040545",
+   "name": "GENERAL ELECTRIC CO",
+   "verdict": "maker",
+   "what": "GEnx high-pressure turbine blades",
+   "note": "GE Aerospace designs and builds the GEnx engine and its HPT blade; the sentence does not literally say 'we make'.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+    "says": "in November 2025, the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times in hot and harsh environments, surpassed 4,000 cycles.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0001945415",
+   "name": "HUHUTECH International Group Inc.",
+   "verdict": "unrelated",
+   "note": "Semiconductor gas supply systems; single crystal wafers.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-hpt",
+   "cik": "0000719494",
+   "name": "Inrad Optics, Inc.",
+   "verdict": "unrelated",
+   "note": "Single crystal optical substrates for photonics.",
+   "evidence": null
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0000880807",
+   "name": "AMERICAN SUPERCONDUCTOR CORP /DE/",
+   "verdict": "unrelated",
+   "note": "Wind turbine blade pitch control, not jet engine LPT."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001140625",
+   "name": "EQUINOR ASA",
+   "verdict": "unrelated",
+   "note": "Recycling of wind turbine blades."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001922641",
+   "name": "Enlight Renewable Energy Ltd.",
+   "verdict": "unrelated",
+   "note": "Wind project operator; wind turbine blade failures."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001050915",
+   "name": "QUANTA SERVICES, INC.",
+   "verdict": "unrelated",
+   "note": "Quote is XBRL boilerplate."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0000090168",
+   "name": "SIFCO INDUSTRIES INC",
+   "verdict": "supplies_input",
+   "what": "forgings and machined components for aircraft and gas turbine engines (also steam turbine blades)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/sif-20260930.htm",
+    "says": "SIFCO’s product offerings include: OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades; structural airframe components;",
+    "class": "hypothesis"
+   },
+   "note": "Forging maker with engine components, but does not state it makes jet LPT blades."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001828536",
+   "name": "Energy Vault Holdings, Inc.",
+   "verdict": "unrelated",
+   "note": "Uses retired wind turbine blades as feedstock."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001996810",
+   "name": "GE Vernova Inc.",
+   "verdict": "unrelated",
+   "note": "Quote is about wind turbine blades (LM Wind Power), not aero engine LPT."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001111928",
+   "name": "IPG PHOTONICS CORP",
+   "verdict": "unrelated",
+   "note": "Quote is XBRL boilerplate."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001306965",
+   "name": "Shell plc",
+   "verdict": "unrelated",
+   "note": "Quote is XBRL boilerplate."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001455684",
+   "name": "TPI COMPOSITES, INC",
+   "verdict": "unrelated",
+   "note": "Wind blade maker; quote is XBRL boilerplate."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0000783325",
+   "name": "WEC ENERGY GROUP, INC.",
+   "verdict": "unrelated",
+   "note": "Icing on wind turbine blades."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0000863436",
+   "name": "BENCHMARK ELECTRONICS INC",
+   "verdict": "supplies_input",
+   "what": "contract precision machining and robotic grinding for applications such as turbine blades",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm",
+    "says": "Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments;",
+    "class": "hypothesis"
+   },
+   "note": "Generic manufacturing process mention; not clearly aero LPT blades."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001144800",
+   "name": "TRANSALTA CORP",
+   "verdict": "unrelated",
+   "note": "Ice on wind turbine blades."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001717161",
+   "name": "CENTRAL PUERTO S.A.",
+   "verdict": "buyer",
+   "note": "Power generator that has gas turbine blades overhauled; industrial, not aero."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0001770561",
+   "name": "Coronado Global Resources Inc.",
+   "verdict": "unrelated",
+   "note": "Coal miner; steel used in wind turbine blades."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001968915",
+   "name": "PHINIA INC.",
+   "verdict": "unrelated",
+   "note": "Automotive fuel injection and engine control modules, not aero engines."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0000908255",
+   "name": "BORGWARNER INC",
+   "verdict": "unrelated",
+   "note": "Automotive engine control units."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001474735",
+   "name": "GENERAC HOLDINGS INC.",
+   "verdict": "unrelated",
+   "note": "Gas-engine controls for generators."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001024795",
+   "name": "HELIOS TECHNOLOGIES, INC.",
+   "verdict": "unrelated",
+   "note": "Engine control products for off-highway and industrial uses, no aero engine sign."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0000050292",
+   "name": "IEH Corp",
+   "verdict": "supplies_input",
+   "what": "high-reliability connectors used in engine control systems",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/50292/000121390026068122/ea0292779-10k_iehcorp.htm",
+    "says": "On avionics platforms, military and commercial aerospace equipment, engine control systems, missiles and torpedoes, ... Hyperboloid aims to be the highest reliability connector available.",
+    "class": "hypothesis"
+   },
+   "note": "Connector maker listing engine control systems among applications."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001828102",
+   "name": "Karooooo Ltd.",
+   "verdict": "unrelated",
+   "note": "Vehicle telematics reading CANBUS ECU data."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001622345",
+   "name": "Polar Power, Inc.",
+   "verdict": "unrelated",
+   "note": "DC generators with Bosch engine controls."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001944013",
+   "name": "Crane Co",
+   "verdict": "maker",
+   "what": "pressure sensors for aircraft engine control",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1944013/000194401326000095/cr-20251231.htm",
+    "says": "We provide mission critical systems that require high reliability and high accuracy, such as pressure sensors for aircraft engine control, aircraft braking systems for commercial aircraft and fighter jets,",
+    "class": "verified"
+   },
+   "note": "Makes engine control sensors, one element of the module."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001034670",
+   "name": "AUTOLIV INC",
+   "verdict": "unrelated",
+   "note": "Executive bio mentioning combustion engine control."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0000101829",
+   "name": "RTX Corp",
+   "verdict": "maker",
+   "what": "engine control systems (Collins) and engines",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+    "says": "Collins designs, manufactures, and supplies electric power generation, management and distribution systems, environmental control systems, flight control systems, air data and aircraft sensing systems, engine control systems, engine components,",
+    "class": "verified"
+   },
+   "note": "States it makes engine control systems."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0000793733",
+   "name": "SKYWEST INC",
+   "verdict": "buyer",
+   "note": "Airline; exhibit is an engine warranty clause naming the FADEC."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001021162",
+   "name": "TRIUMPH GROUP INC",
+   "verdict": "maker",
+   "what": "fuel pumps, fuel metering units and FADEC fuel systems",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1021162/000095017025078408/tgi-20250331.htm",
+    "says": "Capabilities include hydraulic, mechanical and electromechanical actuation, power and control; ... fuel pumps, fuel metering units, and Full Authority Digital Electronic Control fuel systems;",
+    "class": "verified"
+   },
+   "note": "Own filing lists these products."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0000836690",
+   "name": "INNOVATIVE SOLUTIONS & SUPPORT INC",
+   "verdict": "mention",
+   "note": "Avionics maker whose autothrottle works with FADEC engines; does not make the engine control."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0001694028",
+   "name": "Liberty Energy Inc.",
+   "verdict": "unrelated",
+   "note": "Contract clause on a Bergen industrial engine control cabinet."
+  },
+  {
+   "node_id": "mod-controls-fuel",
+   "cik": "0000715153",
+   "name": "HONDA MOTOR CO LTD",
+   "verdict": "unrelated",
+   "note": "Motorcycle ECU."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0001846084",
+   "name": "Global Crossing Airlines Group Inc.",
+   "verdict": "buyer",
+   "note": "Airline; quote is an aircraft lease exhibit."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000015847",
+   "name": "BUTLER NATIONAL CORP",
+   "verdict": "maker",
+   "what": "PMA parts and subassemblies for aircraft (not engine-specific)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000042/buks-20260731.htm",
+    "says": "The companies in Aerospace Products have authority, pursuant to Federal Aviation Administration Supplemental Type Certificates (“STCs”) and Parts Manufacturer Approval (“PMA”), to build required parts and subassemblies and to make applicable installations.",
+    "class": "hypothesis"
+   },
+   "note": "Builds PMA parts but filing does not tie them to jet engines."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0001018164",
+   "name": "WILLIS LEASE FINANCE CORP",
+   "verdict": "buyer",
+   "note": "Engine lessor; exhibit is a trust indenture."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0001158463",
+   "name": "JETBLUE AIRWAYS CORP",
+   "verdict": "buyer",
+   "note": "Airline sending engines for shop visits."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000808439",
+   "name": "TAT TECHNOLOGIES LTD",
+   "verdict": "maker",
+   "what": "OEM heat transfer components and MRO of aviation components (APU, landing gear)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326001363/zk2634525.htm",
+    "says": "The Company operates four operational units: (i) original equipment manufacturing (“OEM”) of heat transfer solutions and aviation accessories through its Kiryat Gat facility (“TAT Israel”); (ii) maintenance repair and overhaul (“MRO”) services for heat transfer components",
+    "class": "hypothesis"
+   },
+   "note": "Component repair and OEM, mostly not engine core; PMA only as a quality standard."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000040545",
+   "name": "GENERAL ELECTRIC CO",
+   "verdict": "maker",
+   "what": "engine shop visits, spare parts and repairs",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+    "says": "Services revenue increased due to growth in internal shop visit volume with heavier workscopes, higher spare parts volume and pricing .",
+    "class": "verified"
+   },
+   "note": "GE performs shop visits and sells spare parts."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0001432364",
+   "name": "AZUL SA",
+   "verdict": "buyer",
+   "note": "Airline; engine overhaul mention."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0001260221",
+   "name": "TransDigm Group INC",
+   "verdict": "maker",
+   "what": "proprietary PMA aftermarket parts",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm",
+    "says": "VSA is a leading designer, manufacturer, and distributor of proprietary PMA and other aftermarket parts serving the commercial aerospace end market",
+    "class": "verified"
+   },
+   "note": "Makes PMA parts (JPE, VSA); not specifically engine, but PMA aftermarket."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000046619",
+   "name": "HEICO CORP",
+   "verdict": "maker",
+   "what": "FAA-approved PMA jet engine replacement parts, repair and overhaul",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
+    "says": "HEICO ... believes it is the world’s largest manufacturer of Federal Aviation Administration (“FAA”)-approved jet engine and aircraft component replacement parts, other than the original equipment manufacturers (“OEMs”) and their subcontractors.",
+    "class": "verified"
+   },
+   "note": "Direct PMA engine parts maker."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0001498710",
+   "name": "Spirit Airlines, Inc.",
+   "verdict": "buyer",
+   "note": "Airline; exhibit on engine maintenance contract."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000027904",
+   "name": "DELTA AIR LINES, INC.",
+   "verdict": "buyer",
+   "note": "Airline; exhibit is an aircraft purchase agreement."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000810332",
+   "name": "MESA AIR GROUP INC",
+   "verdict": "buyer",
+   "note": "Regional airline; no engine MRO product in its filing."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000001750",
+   "name": "AAR CORP",
+   "verdict": "maker",
+   "what": "PMA parts and engine/aircraft MRO",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926085459/air-20260531x10k.htm",
+    "says": "Our Repair, Engineering, and Software segment also develops PMA parts for aftermarket applications.",
+    "class": "verified"
+   },
+   "note": "Develops PMA parts and runs MRO."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0001754170",
+   "name": "AerSale Corp",
+   "verdict": "maker",
+   "what": "engine and component repair, PMA and Engineered Solutions, used serviceable material",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1754170/000110465926025574/asle-20251231x10k.htm",
+    "says": "We use our FAA-approved Parts Manufacturing Authority (“PMA”) to integrate third party components in developing our STC solutions.",
+    "class": "hypothesis"
+   },
+   "note": "Aftermarket repair and PMA holder; engine focus is mostly sale/lease and USM."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000009984",
+   "name": "BARNES GROUP INC",
+   "verdict": "maker",
+   "what": "aerospace aftermarket spare parts and engine component MRO",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000051/b-20231231.htm",
+    "says": "The Aerospace Aftermarket business provides aircraft engine component MRO services, including services performed under our Component Repair Programs (“CRPs”), for many of the world’s major turbine engine manufacturers, commercial airlines and the defense market.",
+    "class": "verified"
+   },
+   "note": "Provides engine component repair and spares."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001051627",
+   "name": "AXT INC",
+   "verdict": "unrelated",
+   "note": "Semiconductor single crystal ingots."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001884072",
+   "name": "Adamas One Corp.",
+   "verdict": "unrelated",
+   "note": "Lab-grown single crystal diamonds."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001117171",
+   "name": "CBAK Energy Technology, Inc.",
+   "verdict": "unrelated",
+   "note": "Battery maker; single crystal cathode context, no aero."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "maker",
+   "what": "investment-cast airfoils for aircraft engines",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm",
+    "says": "Engine Products produces investment castings, including airfoils, and seamless rolled rings primarily for aircraft engines and gas turbine applications.",
+    "class": "verified"
+   },
+   "note": "Own filing says it makes airfoil castings."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0000830616",
+   "name": "SCI Engineered Materials, Inc.",
+   "verdict": "unrelated",
+   "note": "Sputtering targets and single crystal substrates."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001109354",
+   "name": "BRUKER CORP",
+   "verdict": "unrelated",
+   "note": "Single crystal X-ray diffraction instruments."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001804176",
+   "name": "Butterfly Network, Inc.",
+   "verdict": "unrelated",
+   "note": "Ultrasound piezoelectric single crystals."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001584754",
+   "name": "Akoustis Technologies, Inc.",
+   "verdict": "unrelated",
+   "note": "RF filter maker; single crystal piezo material, no turbine content found."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001015155",
+   "name": "CHARLES & COLVARD LTD",
+   "verdict": "unrelated",
+   "note": "Moissanite gem from SiC single crystal boule."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0000820318",
+   "name": "COHERENT CORP.",
+   "verdict": "unrelated",
+   "note": "Optical and laser single crystals, not turbine blades."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "2107018",
+   "name": "DPC Holdings PLC",
+   "verdict": "maker",
+   "what": "turbine airfoils (blades and vanes) and investment castings for aerospace engines",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
+    "says": "The Group produces a broad range of products including turbine airfoils and structural components for the aerospace market, as well as Industrial Gas Turbine (“IGT”) power systems for the energy market and turbocharger wheels for the automotive market.",
+    "class": "verified"
+   },
+   "note": "Own filing says it produces turbine airfoils."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001945415",
+   "name": "HUHUTECH International Group Inc.",
+   "verdict": "unrelated",
+   "note": "Gas supply systems for semiconductor single crystal wafers."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0000719494",
+   "name": "Inrad Optics, Inc.",
+   "verdict": "unrelated",
+   "note": "Optical single crystal substrates."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0000771266",
+   "name": "KOPIN CORP",
+   "verdict": "unrelated",
+   "note": "Microdisplays; no turbine content found."
+  },
+  {
+   "node_id": "sx-turbine-blades-aero",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "unrelated",
+   "note": "Rare earth miner; exhibit is a technical report, no turbine blade product."
+  },
+  {
+   "node_id": "cmc-components",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "supplies_input",
+   "note": "Sintx says its primary technologies include low-cost fabrication of fiber reinforced CMCs and environmental barrier coatings for CMCs, but no engine customer or SiC/SiC engine part is shown.",
+   "what": "CMC fabrication process and environmental barrier coatings (R&D-stage, not engine parts)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm",
+    "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "cmc-components",
+   "cik": "0001333274",
+   "name": "MERCER INTERNATIONAL INC.",
+   "verdict": "unrelated",
+   "note": "Mercer is a pulp and lumber producer; the hit has no quote and no CMC or SiC text was found in the filing (likely XBRL boilerplate).",
+   "what": "",
+   "evidence": null
+  },
+  {
+   "node_id": "cmc-components",
+   "cik": "0000040545",
+   "name": "GENERAL ELECTRIC CO",
+   "verdict": "maker",
+   "note": "GE Aerospace's 10-K says its own investments in ceramic matrix composites apply across its narrowbody and widebody engines, so it develops CMC engine parts, but the sentence does not say it sells them.",
+   "what": "CMC hot-section engine components (inferred from its own CMC investments)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+    "says": "For example, our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "rotating-disks-llp",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "supplies_input",
+   "note": "Howmet makes seamless rolled rings for aircraft engines (rings and casings, not disks specifically). It is an engine-ring supplier adjacent to disks, and the filing does not mention disks.",
+   "what": "seamless rolled rings for aircraft engines",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm",
+    "says": "Engine Products produces investment castings, including airfoils, and seamless rolled rings primarily for aircraft engines and gas turbine applications.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "rotating-disks-llp",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "maker",
+   "note": "ATI states it supplies disc-quality mill products and isothermal and conventional forgings for jet engines to Rolls-Royce and Pratt & Whitney, and lists jet engine disks and shafts among applications for its alloys.",
+   "what": "disc-quality mill products and isothermal/conventional forgings for jet engine disks",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+    "says": "In addition, we have LTAs with Rolls-Royce plc for the supply of disc-quality mill products and precision forgings for commercial jet engine applications and with Pratt & Whitney to provide isothermal and conventional forgings for use in jet engines.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "composite-fan-blades",
+   "cik": "0000717605",
+   "name": "HEXCEL CORP /DE/",
+   "verdict": "supplies_input",
+   "note": "Hexcel sells carbon fibre prepreg and composite materials used for engine fan blades and fan cases; it makes the material, not the blade.",
+   "what": "carbon fibre prepreg and composite materials for engine fan blades and fan cases",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
+    "says": "Prepregs are used in primary and secondary structural aerospace applications such as wing components, horizontal and vertical stabilizer components, fairings, radomes, engine fan blades and cases, engine nacelles as well as overhead storage bins and other interior components.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "composite-fan-blades",
+   "cik": "0001875016",
+   "name": "J-Star Holding Co., Ltd.",
+   "verdict": "unclear",
+   "note": "J-Star makes carbon fiber prepreg composite products (bicycle parts, walkers) with no sign of engine or aerospace sales; it only mentions a possible aerospace acquisition, and the hit quote is XBRL boilerplate.",
+   "what": "",
+   "evidence": null
+  },
+  {
+   "node_id": "main-shaft-bearings",
+   "cik": "0001324948",
+   "name": "RBC Bearings INC",
+   "verdict": "supplies_input",
+   "note": "RBC makes aerospace bearings, but its filing does not say it makes jet engine main shaft bearings; its aerospace products are mostly airframe, so this is an adjacent bearing maker.",
+   "what": "aerospace bearings and precision components (engine main shaft use not confirmed)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm",
+    "says": "Many of our aerospace bearings and engineered component products are designed and certified during the original development of the aircraft being served, which often makes us the primary bearing supplier for the life of that aircraft.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "main-shaft-bearings",
+   "cik": "0001958399",
+   "name": "Huachen AI Parking Management Technology Holding Co., Ltd",
+   "verdict": "unrelated",
+   "note": "Parking-equipment structural parts and load-bearing steel plates; nothing to do with engine bearings.",
+   "what": "",
+   "evidence": null
+  },
+  {
+   "node_id": "main-shaft-bearings",
+   "cik": "0001961847",
+   "name": "INNO HOLDINGS INC.",
+   "verdict": "unrelated",
+   "note": "Light-gauge steel framing; 'wall bearing steel framing' is a construction term, not bearing steel.",
+   "what": "",
+   "evidence": null
+  },
+  {
+   "node_id": "compressor-airfoils-cases",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "maker",
+   "what": "titanium forgings and mill products for aero-engine components",
+   "note": "Own 10-Q says Engineered Structures makes titanium forgings and ingots/mill products for aero-engine components.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm",
+    "says": "Engineered Structures produces titanium ingots and mill products for aerospace and defense applications and is vertically integrated to produce titanium forgings, titanium extrusions, and machining services for airframe, wing, aero-engine, and landing gear components.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0001551182",
+   "name": "Eaton Corp plc",
+   "verdict": "maker",
+   "what": "aerospace fuel systems",
+   "note": "Aerospace segment supplies fuel, hydraulic and pneumatic systems; fuel pumps not named specifically, and the first quote is XBRL boilerplate.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm",
+    "says": "The Aerospace segment is a leading global supplier of aerospace fuel, hydraulics, and pneumatic systems for commercial and military use",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000058492",
+   "name": "LEGGETT & PLATT INC",
+   "verdict": "unrelated",
+   "note": "Seat motors and actuators for automotive, not engine parts."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0001260221",
+   "name": "TransDigm Group INC",
+   "verdict": "maker",
+   "what": "engine-related pumps, valves, actuators and sensors",
+   "note": "Own 10-K lists specialized pumps and valves, actuators, ignition and engine technology, and sensors among its aircraft components.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm",
+    "says": "Major product offerings include mechanical/electromechanical actuators and controls, ignition systems and engine technology, specialized pumps and valves, power conditioning devices, ... advanced sensor products",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000026058",
+   "name": "CTS CORP",
+   "verdict": "unclear",
+   "note": "Makes sensors and actuators for A&D among other markets, but nothing found tying them to jet engine fuel control or engine sensors."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0001822928",
+   "name": "Holley Inc.",
+   "verdict": "unrelated",
+   "note": "Automotive performance fuel pumps, not aero-engine parts."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000046619",
+   "name": "HEICO CORP",
+   "verdict": "supplies_input",
+   "what": "overhaul of fuel pumps, fuel controls and actuators; FAA-PMA replacement parts",
+   "note": "Filing says it overhauls these components and makes FAA-approved jet engine replacement parts; does not say it makes OEM fuel pumps.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
+    "says": "Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators, turbo compressors and constant speed drives, hydraulic pumps, valves and actuators",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000216228",
+   "name": "ITT INC.",
+   "verdict": "unrelated",
+   "note": "Industrial valve actuators; aerospace unit makes connectors and energy absorption parts, not engine fuel controls."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000749098",
+   "name": "MAGNA INTERNATIONAL INC",
+   "verdict": "unrelated",
+   "note": "Automotive supplier exhibit; no aero-engine link."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0001043337",
+   "name": "STONERIDGE INC",
+   "verdict": "unrelated",
+   "note": "Vehicle actuators and sensors for road vehicles."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000108312",
+   "name": "Woodward, Inc.",
+   "verdict": "maker",
+   "what": "fuel pumps, metering units, actuators, fuel nozzles and sensors for turbine engines",
+   "note": "Own 10-K states it makes these products.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
+    "says": "These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles, as well as flight deck controls, actuators, servocontrols, motors, and sensors for aircraft.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0001846084",
+   "name": "Global Crossing Airlines Group Inc.",
+   "verdict": "unrelated",
+   "note": "Aircraft lease return-condition exhibit listing landing gear records; not a fuel control product."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000032604",
+   "name": "EMERSON ELECTRIC CO",
+   "verdict": "unrelated",
+   "note": "Industrial process valves and actuators."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0001943444",
+   "name": "Tungray Technologies Inc",
+   "verdict": "unrelated",
+   "note": "Welding machine actuators in industrial equipment."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0001345126",
+   "name": "Compass Diversified Holdings",
+   "verdict": "unrelated",
+   "note": "Magnetic assemblies for solenoid actuators in general devices, no engine link."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000082811",
+   "name": "REGAL REXNORD CORP",
+   "verdict": "unrelated",
+   "note": "Factory automation motors and actuators."
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001530804",
+   "name": "Tronox Holdings plc",
+   "verdict": "supplies_input",
+   "what": "titanium tetrachloride (TiCl4) feedstock for titanium sponge",
+   "note": "Supplies TiCl4 by pipeline to the ATTM sponge plant.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
+    "says": "ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001898601",
+   "name": "IPERIONX Ltd",
+   "verdict": "maker",
+   "what": "titanium powder, forged products and mill products (early ramp-up, about 200 tpa target)",
+   "note": "Says it makes titanium powder and mill products for aerospace use, but it is small, and sponge/ingot for engine-grade rotating parts is not shown.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm",
+    "says": "Our titanium powders, near-net-shape components, forged products and other titanium products are intended for use in performance-sensitive applications, including aerospace, defense, consumer electronics, medical, automotive and industrial applications.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "maker",
+   "what": "titanium mill products and titanium melting (VAR)",
+   "note": "Own 10-K reports titanium mill products sales and titanium melting operations.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+    "says": "The margin increase compared to the prior year was primarily due to favorable pricing for exotic alloys and improved sales mix on higher demand for nickel-based alloys and titanium mill products.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0000866706",
+   "name": "ESCO TECHNOLOGIES INC",
+   "verdict": "buyer",
+   "note": "Uses aerospace-grade titanium as a raw material and flags shortage risk."
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "maker",
+   "what": "titanium ingots and mill products",
+   "note": "Own 10-K says Engineered Structures produces titanium ingots and mill products for aerospace.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+    "says": "Engineered Structures produces titanium ingots and mill products for aerospace and defense applications and is vertically integrated to produce titanium forgings, titanium extrusions, and machining services for airframe, wing, aero-engine, and landing gear components.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001739016",
+   "name": "Elevra Lithium Ltd",
+   "verdict": "mention",
+   "note": "Only recalls RTI as a former titanium mill products supplier in history text."
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001819810",
+   "name": "Redwire Corp",
+   "verdict": "mention",
+   "note": "Says its in-space 3D printer can work aerospace-grade titanium; no titanium supply."
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001728205",
+   "name": "Piedmont Lithium Inc.",
+   "verdict": "mention",
+   "note": "Only recalls RTI as a former titanium mill products supplier in history text."
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001684688",
+   "name": "ATLAS CRITICAL MINERALS Corp",
+   "verdict": "mention",
+   "note": "Market commentary on import dependence for titanium sponge."
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001334933",
+   "name": "URANIUM ENERGY CORP",
+   "verdict": "mention",
+   "note": "Policy commentary on reliance on imported titanium sponge."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001444406",
+   "name": "ECOPETROL S.A.",
+   "verdict": "unrelated",
+   "note": "Oil and gas block tables with VIM (Valle Inferior del Magdalena) basin names."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0000931584",
+   "name": "UNIVERSAL STAINLESS & ALLOY PRODUCTS INC",
+   "verdict": "maker",
+   "what": "vacuum induction melted (VIM) premium alloy products",
+   "note": "Reports VIM premium alloy sales; 2024 filing, and nickel superalloy grades not shown in this excerpt.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/931584/000143774924032576/usap20240930_10q.htm",
+    "says": "Premium alloys represent all vacuum induction melted (VIM) products.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001158463",
+   "name": "JETBLUE AIRWAYS CORP",
+   "verdict": "unrelated",
+   "note": "Airbus purchase agreement exhibit; VIM is not a melting term here."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0000001750",
+   "name": "AAR CORP",
+   "verdict": "unrelated",
+   "note": "Hit is XBRL cover-page boilerplate."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "maker",
+   "what": "nickel and titanium alloys melted by VIM, VAR, ESR",
+   "note": "Own 10-K lists its melting operations including VIM and VAR for nickel superalloys.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+    "says": "Nickel melting operations are located in Lockport, NY (vacuum induction melting, vacuum arc re-melt, and electro-slag re-melt)",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0002107018",
+   "name": "DPC Holdings PLC",
+   "verdict": "maker",
+   "what": "superalloy materials, mainly for its own precision cast components",
+   "note": "Doncasters says it produces superalloys in-house for its castings, mostly for industrial gas turbines with some aerospace; it is not a merchant melt stock supplier.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
+    "says": "The Group is vertically integrated with the production of advanced superalloy materials, which are used to supply the Group's key end markets.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001799011",
+   "name": "Lucid Diagnostics Inc.",
+   "verdict": "unrelated",
+   "note": "VIM is the Vimentin gene."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001498710",
+   "name": "Spirit Airlines, Inc.",
+   "verdict": "unrelated",
+   "note": "VIM means Vendor Information Manual in an aircraft purchase exhibit."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001464591",
+   "name": "GeoPark Ltd",
+   "verdict": "unrelated",
+   "note": "VIM-3 is an oil exploration block."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001624326",
+   "name": "PAVmed Inc.",
+   "verdict": "unrelated",
+   "note": "VIM is the Vimentin gene."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001492674",
+   "name": "T2 Biosystems, Inc.",
+   "verdict": "unrelated",
+   "note": "VIM is a carbapenem resistance gene."
+  },
+  {
+   "node_id": "superalloy-melt-stock",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "unrelated",
+   "note": "Vacuum induction melting is for rare-earth magnet alloys, not nickel superalloy."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0000925261",
+   "name": "ANDINA BOTTLING CO INC",
+   "verdict": "unrelated",
+   "note": "Atomization of accounts receivable is a finance term."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "maker",
+   "what": "advanced metallic powder alloys for jet engines",
+   "note": "HPMC says it produces powder alloys and ties nickel-based superalloy and powder alloys to next-generation jet engines.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+    "says": "HPMC produces a wide range of high performance materials, components, and advanced metallic powder alloys.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001367644",
+   "name": "Emergent BioSolutions Inc.",
+   "verdict": "unrelated",
+   "note": "XBRL boilerplate only."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001898601",
+   "name": "IPERIONX Ltd",
+   "verdict": "mention",
+   "note": "Makes titanium powder (HAMR), not nickel superalloy powder for disks; the atomization quote is a process remark."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001376231",
+   "name": "VPR Brands, LP.",
+   "verdict": "unrelated",
+   "note": "Vaporizer atomization patents."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001106644",
+   "name": "CHINA PHARMA HOLDINGS, INC.",
+   "verdict": "unrelated",
+   "note": "Medical nebuliser atomization therapy apparatus."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001948455",
+   "name": "Ispire Technology Inc.",
+   "verdict": "unrelated",
+   "note": "E-liquid vaporizer atomizers."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0000076334",
+   "name": "PARKER HANNIFIN CORP",
+   "verdict": "unrelated",
+   "note": "Executive bio mentioning an atomization (fuel nozzle) joint venture, not metal powder."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001828365",
+   "name": "RLX Technology Inc.",
+   "verdict": "unrelated",
+   "note": "E-cigarette atomization regulation."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0002141616",
+   "name": "Amaero Inc.",
+   "verdict": "maker",
+   "what": "gas-atomized metal alloy powder (grade for this chain unconfirmed)",
+   "note": "Runs atomization capacity and sells atomized powder, with PM-HIP components; the filing excerpts do not say nickel superalloy, so the grade is inferred.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm",
+    "says": "Powder produced through the atomization process that does not currently meet customer particle size specifications is not assigned inventory value, and the associated production costs are absorbed into the cost of saleable powder, consistent with the absorption of normal production losses under ASC 330.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0001757097",
+   "name": "Centogene N.V.",
+   "verdict": "unrelated",
+   "note": "Laboratory automation grant wording."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0000096943",
+   "name": "TELEFLEX INC",
+   "verdict": "unrelated",
+   "note": "Medical nasal atomization devices."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001287750",
+   "name": "ARES CAPITAL CORP",
+   "verdict": "unrelated",
+   "note": "XBRL boilerplate."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001681622",
+   "name": "Varex Imaging Corp",
+   "verdict": "buyer",
+   "note": "Buys rhenium, tungsten and nickel for X-ray tubes, with no sign it supplies them."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001104657",
+   "name": "MATERION Corp",
+   "verdict": "mention",
+   "note": "Only lists rhenium among volatile precious-metal costs; no own rhenium, hafnium or cobalt product shown."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001038277",
+   "name": "INTERNATIONAL ISOTOPES INC",
+   "verdict": "unrelated",
+   "note": "XBRL header; matches are not superalloy elements."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001847986",
+   "name": "Dragonfly Energy Holdings Corp.",
+   "verdict": "unrelated",
+   "note": "Battery maker commenting on NMC and NCA cobalt/nickel shortages."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001770121",
+   "name": "Sana Biotechnology, Inc.",
+   "verdict": "unrelated",
+   "note": "Cobalt Biomedicine is a company name."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001899287",
+   "name": "Amprius Technologies, Inc.",
+   "verdict": "unrelated",
+   "note": "Cobalt as a battery raw material, not a superalloy use."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001828318",
+   "name": "Enovix Corp",
+   "verdict": "unrelated",
+   "note": "Battery raw material risk."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001884082",
+   "name": "Polestar Automotive Holding UK PLC",
+   "verdict": "unrelated",
+   "note": "EV battery raw material risk."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001425287",
+   "name": "Workhorse Group Inc.",
+   "verdict": "unrelated",
+   "note": "EV truck commodity cost risk."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0000017843",
+   "name": "CARPENTER TECHNOLOGY CORP",
+   "verdict": "buyer",
+   "note": "Melts nickel, cobalt and other elements into specialty alloys, so it buys these elements; it does not supply them.",
+   "evidence": null
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001811210",
+   "name": "Lucid Group, Inc.",
+   "verdict": "unrelated",
+   "note": "EV battery materials list."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0000749098",
+   "name": "MAGNA INTERNATIONAL INC",
+   "verdict": "unclear",
+   "note": "Hit is an exhibit PDF with no quote, and an auto parts maker is an unlikely source of these elements."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001117171",
+   "name": "CBAK Energy Technology, Inc.",
+   "verdict": "unrelated",
+   "note": "Makes NCM battery cathode materials, not superalloy elements."
+  },
+  {
+   "node_id": "sx-alloy-elements",
+   "cik": "0001419612",
+   "name": "SOLAREDGE TECHNOLOGIES, INC.",
+   "verdict": "unrelated",
+   "note": "Commodity price risk for solar electronics."
+  },
+  {
+   "node_id": "sic-fibre",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "supplies_input",
+   "what": "CVD/CVI coating systems for multi-layer CMC coatings on SiC fibre preforms (the interface-coating step)",
+   "note": "Sells the equipment, not the fibre.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "Chemical Vapor Deposition/ Chemical Vapor Infiltration production coating system for multi-layer CMC coatings on SiC fiber preforms.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0000717605",
+   "name": "HEXCEL CORP /DE/",
+   "verdict": "maker",
+   "what": "carbon fibre and prepregs",
+   "note": "Own filing lists carbon fibre and prepregs as its products.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526427907/hxl-20260930.htm",
+    "says": "The Composite Materials segment is comprised of our carbon fiber, specialty reinforcements, resin systems, prepregs and other fiber-reinforced matrix materials, and honeycomb core product lines and pultruded profiles.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001997403",
+   "name": "ZenaTech, Inc.",
+   "verdict": "buyer",
+   "note": "Drone made of carbon fibre."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001934245",
+   "name": "Newton Golf Company, Inc.",
+   "verdict": "buyer",
+   "note": "Makes carbon fibre golf shafts from the material."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0000076267",
+   "name": "PARK AEROSPACE CORP",
+   "verdict": "maker",
+   "what": "aerospace epoxy and other thermoset prepregs (buys PAN carbon fibre)",
+   "note": "Makes prepreg; carbon fibre is its raw material.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/76267/000143774926018900/pke20260301_10k.htm",
+    "says": "The aerospace composite materials products manufactured by the Company are primarily thermoset curing prepregs.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001455684",
+   "name": "TPI COMPOSITES, INC",
+   "verdict": "buyer",
+   "note": "Wind blade maker that buys carbon fibre and resin."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0000058492",
+   "name": "LEGGETT & PLATT INC",
+   "verdict": "mention",
+   "note": "Automotive lightweighting commentary."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0000819793",
+   "name": "ALBANY INTERNATIONAL CORP /DE/",
+   "verdict": "buyer",
+   "note": "Its AEC segment lists carbon fibre and resin as primary raw materials."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001675149",
+   "name": "Alcoa Corp",
+   "verdict": "mention",
+   "note": "Carbon fibre named as a substitute competitor."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001860805",
+   "name": "Algoma Steel Group Inc.",
+   "verdict": "mention",
+   "note": "Market commentary on lighter materials."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001616862",
+   "name": "Axalta Coating Systems Ltd.",
+   "verdict": "mention",
+   "note": "Coatings for vehicles using carbon fibre substrates."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0000764065",
+   "name": "CLEVELAND-CLIFFS INC.",
+   "verdict": "mention",
+   "note": "Carbon fibre named as a steel substitute."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001759783",
+   "name": "EHang Holdings Ltd",
+   "verdict": "buyer",
+   "note": "Builds carbon fibre composite airframes."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0001648416",
+   "name": "Ferrari N.V.",
+   "verdict": "buyer",
+   "note": "Cars with visible carbon fibre."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0000903129",
+   "name": "Gentherm Inc",
+   "verdict": "buyer",
+   "note": "Carbon fibre heating elements in seat heaters, a different use."
+  },
+  {
+   "node_id": "carbon-fibre-prepreg",
+   "cik": "0000886346",
+   "name": "KADANT INC",
+   "verdict": "mention",
+   "note": "Lists carbon fibre as one of the process industries it serves."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001674862",
+   "name": "ASHLAND INC.",
+   "verdict": "unrelated",
+   "note": "Generic ceramics word in additives list (capacitor and catalytic-converter ceramics); no investment-casting cores."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001117171",
+   "name": "CBAK Energy Technology, Inc.",
+   "verdict": "unrelated",
+   "note": "Fine ceramics for lithium battery cathode producers at an unrelated third party."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "mention",
+   "note": "Makes silicon nitride medical/industrial ceramics; no sign of casting cores or shells."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001529628",
+   "name": "Smart Sand, Inc.",
+   "verdict": "unrelated",
+   "note": "Frac sand; ceramics only in a list of industrial end uses."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0000055242",
+   "name": "KENNAMETAL INC",
+   "verdict": "unrelated",
+   "note": "Makes ceramic cutting/wear components, not casting cores; hit was XBRL boilerplate."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0000059255",
+   "name": "VALHI INC /DE/",
+   "verdict": "unrelated",
+   "note": "TiO2 pigment sold into ceramics as a generic end use."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0000720500",
+   "name": "AMTECH SYSTEMS INC",
+   "verdict": "unrelated",
+   "note": "Lapping/polishing equipment lists technical ceramics as a market; not core making."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001385849",
+   "name": "ENERGY FUELS INC",
+   "verdict": "mention",
+   "note": "Zirconium end-use commentary (jet engine parts, ceramics); no core product."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0000814676",
+   "name": "CPS TECHNOLOGIES CORP/DE/",
+   "verdict": "unrelated",
+   "note": "Hit is its former name Ceramics Process Systems; products are metal-matrix composites, not casting cores."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001888654",
+   "name": "5E Advanced Materials, Inc.",
+   "verdict": "unrelated",
+   "note": "Boron project; ceramics only a traditional boron use."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001049659",
+   "name": "NATIONAL STEEL CO",
+   "verdict": "unrelated",
+   "note": "Steel maker listing ceramics as a substitute material."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001377789",
+   "name": "AVIAT NETWORKS, INC.",
+   "verdict": "unrelated",
+   "note": "Executive biography mentioning a ceramics engineering degree."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001675149",
+   "name": "Alcoa Corp",
+   "verdict": "unrelated",
+   "note": "Competition list of substitute materials."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001221029",
+   "name": "CEMENTOS PACASMAYO SAA",
+   "verdict": "unrelated",
+   "note": "Cement substitute materials list."
+  },
+  {
+   "node_id": "ceramic-cores-aero",
+   "cik": "0001076378",
+   "name": "CEMEX SAB DE CV",
+   "verdict": "unrelated",
+   "note": "Cement substitute materials list."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001001902",
+   "name": "INTEVAC INC",
+   "verdict": "unrelated",
+   "note": "Hit is restructuring/XBRL boilerplate; thin-film equipment for disks and displays, no TBC found."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001377789",
+   "name": "AVIAT NETWORKS, INC.",
+   "verdict": "unrelated",
+   "note": "Director biography mentioning Soleras Advanced Coatings board seat."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "supplies_input",
+   "what": "Silicon bond coat environmental barrier depositing system (CVD equipment for aerospace Si bond coat)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "Silicon bond coat environmental barrier depositing system.",
+    "class": "verified"
+   },
+   "note": "Sells deposition equipment and does Si bond coat R&D; equipment maker, not a coating applicator."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001101302",
+   "name": "ENTEGRIS INC",
+   "verdict": "unrelated",
+   "note": "Semiconductor materials; hit was XBRL boilerplate."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0000889971",
+   "name": "LIGHTPATH TECHNOLOGIES INC",
+   "verdict": "unrelated",
+   "note": "Optical diamond-like-carbon coatings for chalcogenide glass, not engine coatings."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "unrelated",
+   "note": "Hit was XBRL boilerplate; rare earth producer."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "maker",
+   "what": "Advanced coatings (and coated airfoils) for aero engine hot sections",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+    "says": "The Company produces a range of high performance multi-materials, highly engineered products, and vertically integrated machined solutions for aero engines and airframe structures, ranging from investment castings, advanced coatings, seamless rings, forgings, titanium extrusions, and titanium mill products, to fasteners that hold aircraft together.",
+    "class": "verified"
+   },
+   "note": "Own filing says it produces advanced coatings for extreme temperature applications; TBC specifically not named."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001666700",
+   "name": "DuPont de Nemours, Inc.",
+   "verdict": "unrelated",
+   "note": "Advanced coatings for semiconductor lithography."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001164863",
+   "name": "Enpro Inc.",
+   "verdict": "unrelated",
+   "note": "Semiconductor equipment component coatings and optical thin films, not engine TBC."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001104657",
+   "name": "MATERION Corp",
+   "verdict": "unrelated",
+   "note": "Optical coating R&D remark; no thermal barrier coating found."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001923891",
+   "name": "Nano Nuclear Energy Inc.",
+   "verdict": "buyer",
+   "note": "Reactor design needs advanced coatings; no sign it makes them."
+  },
+  {
+   "node_id": "tbc-bond-coatings-aero",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "note": "Yttrium market commentary (yttrium used in TBCs); no coating product."
+  },
+  {
+   "node_id": "bearing-steels-si3n4",
+   "cik": "0001958399",
+   "name": "Huachen AI Parking Management Technology Holding Co., Ltd",
+   "verdict": "unrelated",
+   "note": "Load-bearing steel plates for parking equipment."
+  },
+  {
+   "node_id": "bearing-steels-si3n4",
+   "cik": "0001961847",
+   "name": "INNO HOLDINGS INC.",
+   "verdict": "unrelated",
+   "note": "Wall bearing steel framing for construction."
+  },
+  {
+   "node_id": "bearing-steels-si3n4",
+   "cik": "0001144800",
+   "name": "TRANSALTA CORP",
+   "verdict": "unrelated",
+   "note": "M50 is a page number in the report, not the steel grade."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0001530804",
+   "name": "Tronox Holdings plc",
+   "verdict": "supplies_input",
+   "what": "TiCl4 (titanium tetrachloride) supplied by pipeline to ATTM for titanium sponge production",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
+    "says": "ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.",
+    "class": "verified"
+   },
+   "note": "Supplies the TiCl4 feedstock, not the sponge itself."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0001898601",
+   "name": "IPERIONX Ltd",
+   "verdict": "mention",
+   "note": "States the US has no commercial sponge production; it is a titanium powder/metal developer, no sponge product."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "buyer",
+   "note": "Lists titanium sponge as a purchased raw material sourced from foreign countries."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "buyer",
+   "note": "Buys titanium sponge from limited-source third-party suppliers."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0001512228",
+   "name": "NIOCORP DEVELOPMENTS LTD",
+   "verdict": "mention",
+   "note": "Development-stage project expected to produce TiCl4 byproduct; not yet producing, and no sponge."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0001684688",
+   "name": "ATLAS CRITICAL MINERALS Corp",
+   "verdict": "mention",
+   "note": "Market commentary that the US imports about all of its titanium sponge."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0001334933",
+   "name": "URANIUM ENERGY CORP",
+   "verdict": "mention",
+   "note": "Policy commentary on US reliance on imported titanium sponge."
+  },
+  {
+   "node_id": "forging-presses",
+   "cik": "0001540684",
+   "name": "Atlas Lithium Corp",
+   "verdict": "unrelated",
+   "note": "'ring mill' is a lab sample pulverizer in a lithium assay report, not a forging ring mill."
+  },
+  {
+   "node_id": "forging-presses",
+   "cik": "0001848309",
+   "name": "Sigma Lithium Corp",
+   "verdict": "unrelated",
+   "note": "'ring mill' is a lab sample pulverizer in a lithium technical report."
+  },
+  {
+   "node_id": "forging-presses",
+   "cik": "0000915913",
+   "name": "ALBEMARLE CORP",
+   "verdict": "unrelated",
+   "note": "'ring mill' is a lab sample pulverizer in a Greenbushes lithium report."
+  },
+  {
+   "node_id": "vim-var-esr-furnaces",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "buyer",
+   "note": "ATI operates VIM/VAR/ESR melting to make alloys; it uses these furnaces and there is no sign it builds them."
+  },
+  {
+   "node_id": "vim-var-esr-furnaces",
+   "cik": "0000931584",
+   "name": "UNIVERSAL STAINLESS & ALLOY PRODUCTS INC",
+   "verdict": "buyer",
+   "note": "It produces specialty steel using VIM/VAR/ESR processes (a furnace user), not a furnace maker."
+  },
+  {
+   "node_id": "vim-var-esr-furnaces",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "unrelated",
+   "note": "VIM systems are used for rare-earth magnet alloys, not aero-engine remelting; it is a user not a maker."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0001847986",
+   "name": "Dragonfly Energy Holdings Corp.",
+   "verdict": "unrelated",
+   "note": "Battery electrode coating equipment for lithium cells, not aero engine coating."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0000889971",
+   "name": "LIGHTPATH TECHNOLOGIES INC",
+   "verdict": "unrelated",
+   "note": "Optical lens AR/IR coating equipment used in-house; not aero engine coating."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0000063296",
+   "name": "MATTHEWS INTERNATIONAL CORP",
+   "verdict": "unrelated",
+   "note": "Its coating equipment is for lithium-ion battery electrodes, not aero engine coatings."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0001904501",
+   "name": "Zentek Ltd.",
+   "verdict": "unrelated",
+   "note": "Coating equipment for mask/filter fabric, unrelated to aero engines."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0001828318",
+   "name": "Enovix Corp",
+   "verdict": "unrelated",
+   "note": "Battery electrode coating capacity in its own factory, unrelated."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0000806172",
+   "name": "SONO TEK CORP",
+   "verdict": "unclear",
+   "note": "Makes ultrasonic spray coating equipment but for electronics/medical/energy; no filing sign of EB-PVD or thermal spray for turbine parts."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0001001902",
+   "name": "INTEVAC INC",
+   "verdict": "unrelated",
+   "note": "Thin-film coating systems for hard disks and consumer device glass, not aero engine thermal barrier coating."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0000924717",
+   "name": "SURMODICS INC",
+   "verdict": "unrelated",
+   "note": "Medical device coatings and coating equipment for its customers, not aero."
+  },
+  {
+   "node_id": "coating-equipment-aero",
+   "cik": "0001649752",
+   "name": "Nouveau Monde Graphite Inc.",
+   "verdict": "unrelated",
+   "note": "Graphite anode material coating equipment depreciation item, unrelated."
+  },
+  {
+   "node_id": "cvi-furnaces-cmc",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "maker",
+   "what": "production chemical vapor infiltration (CVI) systems for CMC jet engine components",
+   "note": "Its own 10-K says it builds CVI/CVD production systems and received an aerospace order for CMC engine parts.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "During 2022, we also received an order from an aerospace company for a production chemical vapor infiltration (CVI) system that will be used to manufacture CMCs for gas turbine jet engine components.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "composite-tooling-looms",
+   "cik": "0000819793",
+   "name": "ALBANY INTERNATIONAL CORP /DE/",
+   "verdict": "buyer",
+   "note": "Albany Engineered Composites uses 3D weaving and RTM to make woven composite parts; no sign it sells looms or presses."
+  },
+  {
+   "node_id": "composite-tooling-looms",
+   "cik": "0001026655",
+   "name": "CORE MOLDING TECHNOLOGIES INC",
+   "verdict": "buyer",
+   "note": "Operates its own RTM presses to mold products; a user of presses, not a maker."
+  },
+  {
+   "node_id": "composite-tooling-looms",
+   "cik": "0000042888",
+   "name": "GRACO INC",
+   "verdict": "supplies_input",
+   "what": "resin transfer molding dispense/injection systems and applicators (equipment used in RTM)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/42888/000004288825000011/ggg-20241227.htm",
+    "says": "Advanced fluid dispense equipment includes gel-coat equipment, chop and wet-out systems, resin transfer molding systems and applicators and precision dispensing solutions.",
+    "class": "hypothesis"
+   },
+   "note": "Sells RTM resin dispensing systems, an input to RTM, though not the presses or looms themselves and not aero-specific."
+  },
+  {
+   "node_id": "composite-tooling-looms",
+   "cik": "0000717605",
+   "name": "HEXCEL CORP /DE/",
+   "verdict": "mention",
+   "note": "Notes its resins suit RTM processes at customers; it makes resins and fibre, not looms or presses."
+  },
+  {
+   "node_id": "composite-tooling-looms",
+   "cik": "0001604028",
+   "name": "ADVANCED DRAINAGE SYSTEMS, INC.",
+   "verdict": "buyer",
+   "note": "Orenco Composites uses RTM to make FRP parts for water products; unrelated to aero engines."
+  },
+  {
+   "node_id": "high-purity-graphite-hot-zones",
+   "cik": "0001904501",
+   "name": "Zentek Ltd.",
+   "verdict": "mention",
+   "note": "Holds a graphite deposit and graphene coating work; no graphite heaters, insulation or tooling for furnaces."
+  },
+  {
+   "node_id": "high-purity-graphite-hot-zones",
+   "cik": "0001728205",
+   "name": "Piedmont Lithium Inc.",
+   "verdict": "unrelated",
+   "note": "Lithium developer; no quote and the phrase is not found in the filing."
+  },
+  {
+   "node_id": "high-purity-graphite-hot-zones",
+   "cik": "0001649752",
+   "name": "Nouveau Monde Graphite Inc.",
+   "verdict": "mention",
+   "note": "Plans battery anode and other high-purity graphite products from its mine, not furnace hot-zone parts."
+  },
+  {
+   "node_id": "high-purity-graphite-hot-zones",
+   "cik": "0000839470",
+   "name": "WESTWATER RESOURCES, INC.",
+   "verdict": "mention",
+   "note": "Battery-grade graphite processing development; no hot-zone heaters or tooling."
+  },
+  {
+   "node_id": "pan-acrylonitrile-precursor",
+   "cik": "0000717605",
+   "name": "HEXCEL CORP /DE/",
+   "verdict": "maker",
+   "what": "PAN precursor (polyacrylonitrile) made in-house and converted into carbon fiber",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
+    "says": "We manufacture high performance carbon fiber from polyacrylonitrile precursor (\"PAN\").",
+    "class": "verified"
+   },
+   "note": "Original quote was XBRL boilerplate; the filing text shows Hexcel makes PAN-based carbon fibre and buys acrylonitrile, so its own PAN production is inferred from that sentence."
+  },
+  {
+   "node_id": "engine-test-cells",
+   "cik": "0000866706",
+   "name": "ESCO TECHNOLOGIES INC",
+   "verdict": "unrelated",
+   "note": "ETS-Lindgren RF/EMC test cells, not engine test cells."
+  },
+  {
+   "node_id": "engine-test-cells",
+   "cik": "0001537435",
+   "name": "TECOGEN INC.",
+   "verdict": "unrelated",
+   "note": "Equipment test cells in its own factory for cogeneration units."
+  },
+  {
+   "node_id": "engine-test-cells",
+   "cik": "0001828318",
+   "name": "Enovix Corp",
+   "verdict": "unrelated",
+   "note": "Battery test cells (small test batteries)."
+  },
+  {
+   "node_id": "engine-test-cells",
+   "cik": "0002049662",
+   "name": "Factorial Energy Inc.",
+   "verdict": "unrelated",
+   "note": "Battery test cells for Stellantis validation, not engine test stands."
+  },
+  {
+   "node_id": "engine-test-cells",
+   "cik": "0001649752",
+   "name": "Nouveau Monde Graphite Inc.",
+   "verdict": "unrelated",
+   "note": "Mine tailings co-disposal test cells."
+  },
+  {
+   "node_id": "engine-test-cells",
+   "cik": "0001440972",
+   "name": "Lithium Americas (Argentina) Corp.",
+   "verdict": "unrelated",
+   "note": "Geotechnical test cells for soil samples."
+  },
+  {
+   "node_id": "engine-test-cells",
+   "cik": "0001498710",
+   "name": "Spirit Airlines, Inc.",
+   "verdict": "buyer",
+   "note": "Exhibit is an IAE services agreement where a third party consults on engine test cell development for Spirit's maintenance; Spirit is a customer, not a maker."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0000277509",
+   "name": "FEDERAL SIGNAL CORP /DE/",
+   "verdict": "unrelated",
+   "note": "Makes street sweepers and safety vehicles; the phrase 'repair equipment' is generic and no matching text found."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0000723125",
+   "name": "MICRON TECHNOLOGY INC",
+   "verdict": "unrelated",
+   "note": "Risk-factor sentence about procuring components to repair its own fab equipment."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001000228",
+   "name": "HENRY SCHEIN INC",
+   "verdict": "unrelated",
+   "note": "Regulatory text on businesses that repair X-ray machines; medical, not engine repair."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0000810136",
+   "name": "PHOTRONICS INC",
+   "verdict": "unrelated",
+   "note": "Risk factor about its own semiconductor photomask tool availability."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001881487",
+   "name": "ProFrac Holding Corp.",
+   "verdict": "unrelated",
+   "note": "Oilfield frac fleet cost risk factor; generic 'repair equipment'."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001604778",
+   "name": "Qorvo, Inc.",
+   "verdict": "unrelated",
+   "note": "RF semiconductor maker; no relevant repair-equipment text found."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001622536",
+   "name": "Talen Energy Corp",
+   "verdict": "unrelated",
+   "note": "Power generator; cyber-risk sentence about costs to repair equipment."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001409171",
+   "name": "Titan Machinery Inc.",
+   "verdict": "unrelated",
+   "note": "Ag/construction dealer; customers repair farm equipment."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0000019745",
+   "name": "CHESAPEAKE UTILITIES CORP",
+   "verdict": "unrelated",
+   "note": "Gas utility infrastructure replacement project text."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001699136",
+   "name": "Cactus, Inc.",
+   "verdict": "unrelated",
+   "note": "Oilfield wellhead maker; no relevant repair-equipment text found."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001657853",
+   "name": "HERTZ GLOBAL HOLDINGS, INC",
+   "verdict": "unrelated",
+   "note": "Car rental maintenance centers with vehicle diagnostic equipment."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001807887",
+   "name": "Laser Photonics Corp",
+   "verdict": "unclear",
+   "note": "Makes laser cleaning/blasting systems marketed to aerospace MRO, but no filing text mentions laser cladding, HVOF, brazing or blade inspection for engine repair."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0001679268",
+   "name": "MAMMOTH ENERGY SERVICES, INC.",
+   "verdict": "unrelated",
+   "note": "Oilfield services risk factor about fleet equipment costs."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0000074046",
+   "name": "Oil-Dri Corp of America",
+   "verdict": "unrelated",
+   "note": "Sorbent minerals maker; risk factor on procuring components to repair its own equipment."
+  },
+  {
+   "node_id": "repair-equipment",
+   "cik": "0000091440",
+   "name": "Snap-on Inc",
+   "verdict": "unrelated",
+   "note": "Lists vehicle collision/service equipment; automotive, not engine blade repair."
+  },
+  {
+   "node_id": "zircon-flour-aero",
+   "cik": "0001627223",
+   "name": "Chemours Co",
+   "verdict": "maker",
+   "what": "calcined zircon for precision investment casting",
+   "note": "Own 10-K says it is a major supplier of calcined zircon for investment casting.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
+    "says": "We are a major supplier of high-quality calcined zircon in North America, primarily focused on the precision investment casting industry, foundry, specialty applications, and ceramics.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "fused-silica-alumina-flours",
+   "cik": "0001408710",
+   "name": "Fabrinet",
+   "verdict": "unrelated",
+   "note": "Contract maker of optical glass components; fused silica optics, not casting flours."
+  },
+  {
+   "node_id": "fused-silica-alumina-flours",
+   "cik": "0000024741",
+   "name": "CORNING INC /NY",
+   "verdict": "unrelated",
+   "note": "Makes HPFS fused silica glass for optics and semiconductors, not shell/core flours or grains."
+  },
+  {
+   "node_id": "fused-silica-alumina-flours",
+   "cik": "0001809987",
+   "name": "Mirion Technologies, Inc.",
+   "verdict": "unrelated",
+   "note": "Buys fused silica for radiation detectors; not casting flours."
+  },
+  {
+   "node_id": "fused-silica-alumina-flours",
+   "cik": "0001396814",
+   "name": "Pacira BioSciences, Inc.",
+   "verdict": "unrelated",
+   "note": "Patent text on fused silica tubing in a cryotherapy device."
+  },
+  {
+   "node_id": "fused-silica-alumina-flours",
+   "cik": "0001584754",
+   "name": "Akoustis Technologies, Inc.",
+   "verdict": "unrelated",
+   "note": "RF filter foundry service processing fused silica wafers; not casting flours."
+  },
+  {
+   "node_id": "fused-silica-alumina-flours",
+   "cik": "0000719494",
+   "name": "Inrad Optics, Inc.",
+   "verdict": "unrelated",
+   "note": "Optics maker fabricating components from fused silica; not casting flours."
+  },
+  {
+   "node_id": "colloidal-silica-binders",
+   "cik": "0000031462",
+   "name": "ECOLAB INC.",
+   "verdict": "unclear",
+   "note": "Own 10-K says it sells colloidal silica products, but they go to water/process treatment and no filing text ties them to investment casting shell binders.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465926018357/ecl-20251231x10k.htm",
+    "says": "Product revenue is generated from sales of cleaning, sanitizing, water treatment, process treatment and colloidal silica products.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "colloidal-silica-binders",
+   "cik": "0001879016",
+   "name": "Ivanhoe Electric Inc.",
+   "verdict": "unrelated",
+   "note": "Mining company using colloidal silica grouting for mine water inflow."
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001627223",
+   "name": "Chemours Co",
+   "verdict": "mention",
+   "note": "Sells calcined zircon to investment casters, a shell/ceramic material, not wax or core binder.",
+   "what": ""
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001517396",
+   "name": "STRATASYS LTD.",
+   "verdict": "supplies_input",
+   "note": "Sells printers whose output is investment casting patterns, an alternative to wax patterns, not wax itself.",
+   "what": "stereolithography systems for investment casting patterns",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm",
+    "says": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001825079",
+   "name": "Velo3D, Inc.",
+   "verdict": "mention",
+   "note": "Hit is only a cited third-party investment casting market report in a source list.",
+   "what": ""
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0000818479",
+   "name": "DENTSPLY SIRONA Inc.",
+   "verdict": "unrelated",
+   "note": "Only says it disposed of a dental-related investment casting business in 2021.",
+   "what": ""
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0000031462",
+   "name": "ECOLAB INC.",
+   "verdict": "unclear",
+   "note": "Sells silica binder for investment casting slurries (shell binder), which is adjacent to but not the wax or organic core binder of this part.",
+   "what": ""
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "buyer",
+   "note": "Makes investment castings for jet engines, so it uses waxes and binders; no sign it makes them.",
+   "what": ""
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001643303",
+   "name": "Nano Dimension Ltd.",
+   "verdict": "supplies_input",
+   "note": "Sells DLP printers whose parts serve investment casting uses (pattern route replacing wax), not wax itself.",
+   "what": "DLP 3D printing systems for investment casting patterns",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm",
+    "says": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0000095029",
+   "name": "STURM RUGER & CO INC",
+   "verdict": "buyer",
+   "note": "Makes steel investment castings for firearms, a user of casting waxes, not a producer of them.",
+   "what": ""
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001754820",
+   "name": "Desktop Metal, Inc.",
+   "verdict": "supplies_input",
+   "note": "Sells binder-jet systems that print molds, cores and investment casting patterns; equipment, not wax or binder material.",
+   "what": "binder-jetting systems printing mold cores and investment casting patterns",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm",
+    "says": "Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001770450",
+   "name": "Xerox Holdings Corp",
+   "verdict": "unrelated",
+   "note": "Hit on 'CT' is an exhibit/boilerplate or state abbreviation; no inspection product.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001287750",
+   "name": "ARES CAPITAL CORP",
+   "verdict": "unrelated",
+   "note": "Business development company; 'CT' matches state abbreviations in investment schedules.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001681622",
+   "name": "Varex Imaging Corp",
+   "verdict": "supplies_input",
+   "note": "Makes X-ray tubes and detectors sold for non-destructive inspection of castings, the equipment side of CT/X-ray casting inspection.",
+   "what": "X-ray tubes and detectors for industrial inspection of castings",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm",
+    "says": "Non-destructive testing and inspection verticals utilize X-ray imaging to scan items for inspection of manufacturing defects and product integrity in a wide range of industries including aerospace, automotive, electronics, oil and gas, food packaging, metal castings, and additive manufacturing.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0000216228",
+   "name": "ITT INC.",
+   "verdict": "unrelated",
+   "note": "No CT inspection product found; 'CT' is a state abbreviation or boilerplate.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001009891",
+   "name": "AIR INDUSTRIES GROUP",
+   "verdict": "unrelated",
+   "note": "Aerospace machining company; 'CT' hits are Connecticut or XBRL boilerplate, no inspection service shown.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001324948",
+   "name": "RBC Bearings INC",
+   "verdict": "unrelated",
+   "note": "Bearings maker; 'CT' is Connecticut/boilerplate, no CT inspection product found.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001521036",
+   "name": "Lantheus Holdings, Inc.",
+   "verdict": "unrelated",
+   "note": "Medical imaging agents; CT here is medical scanning.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0000889971",
+   "name": "LIGHTPATH TECHNOLOGIES INC",
+   "verdict": "unrelated",
+   "note": "Infrared and precision optics maker; no casting or core CT inspection found.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0000355948",
+   "name": "RICHARDSON ELECTRONICS, LTD.",
+   "verdict": "unclear",
+   "note": "Sells electron tubes and imaging components, but no CT or casting inspection passage could be retrieved.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001768267",
+   "name": "Cerence Inc.",
+   "verdict": "unrelated",
+   "note": "Automotive voice software; 'CT' is boilerplate.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0000707388",
+   "name": "STAR EQUITY HOLDINGS, INC.",
+   "verdict": "unrelated",
+   "note": "Holding company; 'CT' is a state abbreviation (Connecticut).",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0000105770",
+   "name": "WEST PHARMACEUTICAL SERVICES INC",
+   "verdict": "unrelated",
+   "note": "Pharma packaging; no industrial CT inspection.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001345126",
+   "name": "Compass Diversified Holdings",
+   "verdict": "unrelated",
+   "note": "Diversified holding company; 'CT' is boilerplate or a state abbreviation.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0000899460",
+   "name": "MANNKIND CORP",
+   "verdict": "unrelated",
+   "note": "Inhaled insulin drug developer; CT is a medical or state term.",
+   "what": ""
+  },
+  {
+   "node_id": "ct-inspection-cores",
+   "cik": "0001127537",
+   "name": "Pulmonx Corp",
+   "verdict": "unrelated",
+   "note": "Medical device; CT refers to patient lung scans.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0000082020",
+   "name": "UNITED STATES LIME & MINERALS INC",
+   "verdict": "unrelated",
+   "note": "Lime for general flue gas treatment; no molybdenum roaster or rhenium link.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0000783325",
+   "name": "WEC ENERGY GROUP, INC.",
+   "verdict": "unrelated",
+   "note": "Utility acronym glossary listing flue gas desulfurization; unrelated to rhenium.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0000886128",
+   "name": "FUELCELL ENERGY INC",
+   "verdict": "unrelated",
+   "note": "Carbon capture from power-plant flue gas, not rhenium recovery.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0000066756",
+   "name": "ALLETE INC",
+   "verdict": "unrelated",
+   "note": "Utility discussing FGD wastewater rules.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001002910",
+   "name": "AMEREN CORP",
+   "verdict": "unrelated",
+   "note": "Utility glossary on coal combustion residuals.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001047127",
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "verdict": "unrelated",
+   "note": "Semiconductor packaging environmental note about flue gas byproducts.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001704715",
+   "name": "Alpha Metallurgical Resources, Inc.",
+   "verdict": "unrelated",
+   "note": "Coal miner citing FGD wastewater regulation.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001081316",
+   "name": "BERKSHIRE HATHAWAY ENERGY CO",
+   "verdict": "unrelated",
+   "note": "Utility describing EPA FGD wastewater rule.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0000846913",
+   "name": "FUEL TECH, INC.",
+   "verdict": "unrelated",
+   "note": "Flue gas conditioning and NOx control for power plants; no rhenium or molybdenum roaster product.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001514705",
+   "name": "SunCoke Energy, Inc.",
+   "verdict": "unrelated",
+   "note": "Cokemaker using flue gas for heat recovery.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0000107815",
+   "name": "WISCONSIN ELECTRIC POWER CO",
+   "verdict": "unrelated",
+   "note": "Utility discussing FGD wastewater rule.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001324404",
+   "name": "CF Industries Holdings, Inc.",
+   "verdict": "unrelated",
+   "note": "Ammonia producer capturing process CO2 from flue gas.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001329606",
+   "name": "Clean Energy Technologies, Inc.",
+   "verdict": "unrelated",
+   "note": "Waste-to-energy risk text about incineration flue gas residues.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001434524",
+   "name": "ClearSign Technologies Corp",
+   "verdict": "unrelated",
+   "note": "Burner combustion technology; flue gas recirculation is a different matter.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-moly-roaster-recovery",
+   "cik": "0001770561",
+   "name": "Coronado Global Resources Inc.",
+   "verdict": "unrelated",
+   "note": "Coal miner citing FGD wastewater regulation.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0001681622",
+   "name": "Varex Imaging Corp",
+   "verdict": "buyer",
+   "note": "Lists rhenium as a raw material for X-ray tubes; a user of rhenium, not refining equipment.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0001104657",
+   "name": "MATERION Corp",
+   "verdict": "buyer",
+   "note": "Mentions rhenium among volatile precious metal input costs; user of the metal, not refining equipment.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0000101829",
+   "name": "RTX Corp",
+   "verdict": "buyer",
+   "note": "Depends on foreign sources of rhenium as a raw material.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0001854640",
+   "name": "Centerra Gold Inc.",
+   "verdict": "mention",
+   "note": "Says it produces rhenium as a byproduct of moly processing; a metal producer, not refining equipment maker.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0001095981",
+   "name": "PLUS THERAPEUTICS, INC.",
+   "verdict": "unrelated",
+   "note": "Rhenium-186 radiopharmaceutical drug candidate.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0002141616",
+   "name": "Amaero Inc.",
+   "verdict": "buyer",
+   "note": "Sells refractory alloy powders incl. rhenium alloys; uses rhenium, no refining equipment.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0000909037",
+   "name": "CHEMICAL & MINING CO OF CHILE INC",
+   "verdict": "unrelated",
+   "note": "Director biography listing rhenium expertise.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0001670061",
+   "name": "Almonty Industries Inc.",
+   "verdict": "mention",
+   "note": "Geology note that rhenium is present at sub-economic levels.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0000004281",
+   "name": "Howmet Aerospace Inc.",
+   "verdict": "buyer",
+   "note": "Lists rhenium as a raw material cost for its products.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0001879016",
+   "name": "Ivanhoe Electric Inc.",
+   "verdict": "unrelated",
+   "note": "Glossary definition of the symbol Re.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0002039273",
+   "name": "Jaguar Uranium Corp.",
+   "verdict": "unrelated",
+   "note": "Royalty schedule listing rhenium among commodities.",
+   "what": ""
+  },
+  {
+   "node_id": "rhenium-hafnium-refining-equipment",
+   "cik": "0002007191",
+   "name": "Telix Pharmaceuticals Ltd",
+   "verdict": "unrelated",
+   "note": "Rhenium-188 radiopharmaceutical research.",
+   "what": ""
+  },
+  {
+   "node_id": "polycarbosilane-precursor",
+   "cik": "0000016040",
+   "name": "CABOT CORP",
+   "verdict": "buyer",
+   "note": "Cabot buys chlorosilane feedstock to make fumed silica; no sign it makes polycarbosilane or sells chlorosilane."
+  },
+  {
+   "node_id": "electron-beam-curing-sic",
+   "cik": "0001923780",
+   "name": "Northann Corp.",
+   "verdict": "unrelated",
+   "note": "Electron beam curing here cures flooring coatings and 3D printing, not SiC fibre."
+  },
+  {
+   "node_id": "electron-beam-curing-sic",
+   "cik": "0001243429",
+   "name": "ArcelorMittal",
+   "verdict": "unrelated",
+   "note": "E-beam curing of solvent-free color-coated steel, not fibre curing."
+  },
+  {
+   "node_id": "graphite-hot-zones-cvi",
+   "cik": "0001904501",
+   "name": "Zentek Ltd.",
+   "verdict": "mention",
+   "note": "Holds a graphite mining claim (Albany) with plans for licensing; no furnace-grade graphite product sold."
+  },
+  {
+   "node_id": "graphite-hot-zones-cvi",
+   "cik": "0001728205",
+   "name": "Piedmont Lithium Inc.",
+   "verdict": "unrelated",
+   "note": "Hit is XBRL boilerplate; lithium company with no graphite product."
+  },
+  {
+   "node_id": "graphite-hot-zones-cvi",
+   "cik": "0001649752",
+   "name": "Nouveau Monde Graphite Inc.",
+   "verdict": "mention",
+   "note": "Makes battery-anode spherical graphite and plans high-purity graphite for batteries and fuel cells; not furnace hot-zone graphite or C/C parts."
+  },
+  {
+   "node_id": "graphite-hot-zones-cvi",
+   "cik": "0000839470",
+   "name": "WESTWATER RESOURCES, INC.",
+   "verdict": "mention",
+   "note": "Developing battery-grade graphite anode material; says its approach supports high-purity graphite but no hot-zone product."
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0001090872",
+   "name": "AGILENT TECHNOLOGIES, INC.",
+   "verdict": "maker",
+   "what": "vacuum pumps",
+   "note": "Its filing lists vacuum pumps among products it sells.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm",
+    "says": "Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0001699150",
+   "name": "Ingersoll Rand Inc.",
+   "verdict": "maker",
+   "what": "industrial vacuum pumps (chemical processing incl. chlorine)",
+   "note": "Own filing describes its vacuum pumps used in chemical processing.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
+    "says": "Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper, and chlorine compression in petrochemical operations.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0000832101",
+   "name": "IDEX CORP /DE/",
+   "verdict": "maker",
+   "what": "vacuum pumps (Gast, fractional horsepower)",
+   "note": "Its Gast business makes vacuum pumps.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
+    "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0000706698",
+   "name": "UTAH MEDICAL PRODUCTS INC",
+   "verdict": "unrelated",
+   "note": "Hand-held medical vacuum pumps for assisted childbirth."
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0000091142",
+   "name": "SMITH A O CORP",
+   "verdict": "unrelated",
+   "note": "Hit is an executive's former employer (Gardner Denver) in a biography; A. O. Smith makes water heaters and boilers."
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0001848731",
+   "name": "Glass House Brands Inc.",
+   "verdict": "unrelated",
+   "note": "Cannabis grower using lab vacuum pumps for solvent processing; not an industrial CVI buyer or maker."
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0000937966",
+   "name": "ASML HOLDING NV",
+   "verdict": "buyer",
+   "note": "Uses pre-vacuum pumps from suppliers in its tools; no sign it makes them."
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0001786909",
+   "name": "Sibanye Stillwater Ltd",
+   "verdict": "buyer",
+   "note": "Mining technical report lists vacuum pumps as plant equipment it operates; no sign it makes them."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000319201",
+   "name": "KLA CORP",
+   "verdict": "unrelated",
+   "note": "Semiconductor 'Process Control' is a wafer metrology/inspection segment name, not gas flow or furnace control."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0001001907",
+   "name": "ASTROTECH Corp",
+   "verdict": "unrelated",
+   "note": "Pro-Control licenses AMS mass-spectrometer tech for chemical distillation process control, not MFCs for CVI."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000006951",
+   "name": "APPLIED MATERIALS INC /DE",
+   "verdict": "unrelated",
+   "note": "'Process control' refers to wafer-fab patterning/metrology R&D, not mass flow controllers or furnace software."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000927003",
+   "name": "ADVANCED ENERGY INDUSTRIES INC",
+   "verdict": "unrelated",
+   "note": "Generic phrase about power conversion; searches of the filing show no mass flow controller or furnace control product."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000021535",
+   "name": "COHU INC",
+   "verdict": "unrelated",
+   "note": "Tignis is AI process-control analytics for semiconductor test, not gas flow or furnace control."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0001408710",
+   "name": "Fabrinet",
+   "verdict": "unrelated",
+   "note": "Quote is a manufacturing quality certification (ESD, manufacturing process control), not the part."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000828146",
+   "name": "INTERLINK ELECTRONICS INC",
+   "verdict": "unrelated",
+   "note": "Force sensors used in a list of end markets that includes process control; not MFC or furnace control."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000707549",
+   "name": "LAM RESEARCH CORP",
+   "verdict": "unrelated",
+   "note": "'Process control' here means wafer-processing capability in semiconductor etch/deposition tools, not an MFC or furnace-control product."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0001034670",
+   "name": "AUTOLIV INC",
+   "verdict": "unrelated",
+   "note": "Statistical process control as a quality method in airbag manufacturing."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0001109354",
+   "name": "BRUKER CORP",
+   "verdict": "unrelated",
+   "note": "Semiconductor defect-detection and metrology instruments, not gas flow or furnace control."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000933972",
+   "name": "374Water Inc.",
+   "verdict": "unrelated",
+   "note": "Risk-factor boilerplate about managing 'process control issues' of growth."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0001394832",
+   "name": "ATS Corp /ATS",
+   "verdict": "unrelated",
+   "note": "Factory automation integrator; process controls development is a generic service line, not MFC or CVI furnace control."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0001396536",
+   "name": "DUOS TECHNOLOGIES GROUP, INC.",
+   "verdict": "unrelated",
+   "note": "Machine vision market description; not related to gas flow or furnace control."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0000704532",
+   "name": "ONTO INNOVATION INC.",
+   "verdict": "unrelated",
+   "note": "Semiconductor optical metrology/inspection 'process control' tools, a different meaning."
+  },
+  {
+   "node_id": "process-control-mfc-cvi",
+   "cik": "0001404804",
+   "name": "Omnitek Engineering Corp",
+   "verdict": "unrelated",
+   "note": "Risk-factor boilerplate about 'process control issues' of rapid expansion."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001963685",
+   "name": "RICHTECH ROBOTICS INC.",
+   "verdict": "unrelated",
+   "note": "Semiconductor 'fabrication capacity' risk-factor wording for robot components, not furnace building."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001428439",
+   "name": "ROKU, INC",
+   "verdict": "unrelated",
+   "note": "Supplier fabrication capacity risk factor; unrelated to furnaces."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001282631",
+   "name": "NETLIST INC",
+   "verdict": "unrelated",
+   "note": "Semiconductor memory fabrication capacity commentary."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0000015847",
+   "name": "BUTLER NATIONAL CORP",
+   "verdict": "unrelated",
+   "note": "Acquired KC Machine to expand aircraft parts fabrication capacity; not a furnace builder."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0000723125",
+   "name": "MICRON TECHNOLOGY INC",
+   "verdict": "unrelated",
+   "note": "Semiconductor memory fabrication capacity commentary."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001821769",
+   "name": "Navitas Semiconductor Corp",
+   "verdict": "unrelated",
+   "note": "Quote is XBRL cover boilerplate; company is a chip maker."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0000866291",
+   "name": "ALLEGRO MICROSYSTEMS, INC.",
+   "verdict": "unrelated",
+   "note": "Wafer fabrication capacity for chips, not furnace building."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001387467",
+   "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
+   "verdict": "unrelated",
+   "note": "Semiconductor fabrication capacity risk factor."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001500412",
+   "name": "Ambiq Micro, Inc.",
+   "verdict": "unrelated",
+   "note": "Third-party wafer fabrication capacity risk factor."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0000029002",
+   "name": "DIODES INC /DEL/",
+   "verdict": "unrelated",
+   "note": "Bought a wafer fab for analog chips; not furnace building."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001709048",
+   "name": "GLOBALFOUNDRIES Inc.",
+   "verdict": "unrelated",
+   "note": "Semiconductor foundry market commentary on Chinese fabrication capacity."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001126741",
+   "name": "GSI TECHNOLOGY INC",
+   "verdict": "unrelated",
+   "note": "Wafer fabrication capacity from TSMC; chip company."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001006837",
+   "name": "INNOVATE Corp.",
+   "verdict": "unrelated",
+   "note": "Quote is XBRL cover boilerplate; diversified holding company."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0001290109",
+   "name": "LG Display Co., Ltd.",
+   "verdict": "unrelated",
+   "note": "Display panel fabrication capacity commentary."
+  },
+  {
+   "node_id": "custom-furnace-builders-cvi",
+   "cik": "0000073309",
+   "name": "NUCOR CORP",
+   "verdict": "unrelated",
+   "note": "Rebar fabrication capacity of a steel company, not furnace building."
+  },
+  {
+   "node_id": "heavy-rare-earth-separation-yttrium",
+   "cik": "0001385849",
+   "name": "ENERGY FUELS INC",
+   "verdict": "unrelated",
+   "note": "The matched text is XBRL header boilerplate; the filing's separation text covers NdPr, Dy and Tb, and searches find no yttrium product."
+  },
+  {
+   "node_id": "heavy-rare-earth-separation-yttrium",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "mention",
+   "note": "Only says its TREO definition excludes the heavier rare earth oxides and yttrium oxide; no yttrium product."
+  },
+  {
+   "node_id": "heavy-rare-earth-separation-yttrium",
+   "cik": "0001990950",
+   "name": "Semilux International Ltd.",
+   "verdict": "buyer",
+   "note": "Lists yttrium oxide powder as a raw material for its optical components; it buys it and does not make it."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001627223",
+   "name": "Chemours Co",
+   "verdict": "unrelated",
+   "note": "Only hit is a PFAS lawsuit involving a firm named General Spray Drying Services."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001847986",
+   "name": "Dragonfly Energy Holdings Corp.",
+   "verdict": "buyer",
+   "note": "Uses off-the-shelf spray drying in battery electrode manufacturing; it makes no spray-drying equipment."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "buyer",
+   "note": "Its facility uses spray drying equipment to make silicon nitride ceramic products; it does not sell the equipment or YSZ/EBC powder."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001708331",
+   "name": "Virpax Pharmaceuticals, Inc.",
+   "verdict": "unrelated",
+   "note": "Drug product made using spray drying; pharma, not ceramic powder equipment."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001660046",
+   "name": "Immuron Ltd",
+   "verdict": "unrelated",
+   "note": "Spray-dries colostrum for an oral drug ingredient."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001596783",
+   "name": "Catalent, Inc.",
+   "verdict": "unrelated",
+   "note": "Pharma contract manufacturer whose spray drying is a drug formulation service, not YSZ/EBC powder or equipment."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001958133",
+   "name": "Decent Holding Inc.",
+   "verdict": "unrelated",
+   "note": "Spray drying used to make edible protein products."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0002029039",
+   "name": "Nasus Pharma Ltd",
+   "verdict": "unrelated",
+   "note": "Spray drying and blending of a nasal drug powder."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001008848",
+   "name": "Acorda Therapeutics, Inc.",
+   "verdict": "unrelated",
+   "note": "Contract spray-drying capacity for a drug (Inbrija); pharma."
+  },
+  {
+   "node_id": "plasma-spray-powder-agglomeration",
+   "cik": "0001809122",
+   "name": "CureVac N.V.",
+   "verdict": "mention",
+   "note": "Patent-opposition list names spray-drying of RNA; no commercial role for this part."
+  },
+  {
+   "node_id": "pan-precursor-acrylonitrile",
+   "cik": "0000717605",
+   "name": "HEXCEL CORP /DE/",
+   "verdict": "maker",
+   "what": "PAN precursor made in-house for its carbon fibre",
+   "note": "Hexcel buys acrylonitrile and makes carbon fibre from PAN in vertically integrated operations, which implies it makes PAN precursor itself; the filing hit quote was XBRL boilerplate.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
+    "says": "We manufacture high performance carbon fiber from polyacrylonitrile precursor (“PAN”). ... The primary raw material for PAN is acrylonitrile. ... Our manufacturing operations are in many cases vertically integrated.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "aerospace-epoxy-resin-systems",
+   "cik": "0000074303",
+   "name": "OLIN Corp",
+   "verdict": "supplies_input",
+   "what": "liquid and solid epoxy resins, epichlorohydrin and formulated epoxy (base resins for epoxy systems)",
+   "note": "Olin sells general-purpose epoxy resins and precursors but its filing names no aerospace grades, so it is an input supplier rather than an aerospace-system maker.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/74303/000007430326000093/oln-20260930.htm",
+    "says": "The Epoxy segment produces and sells a full range of epoxy materials and precursors, including aromatics (acetone and phenol), allyl chloride, epichlorohydrin, liquid epoxy resins, solid epoxy resins and formulated solutions products such as converted epoxy resins and additives.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "aerospace-epoxy-resin-systems",
+   "cik": "0001262823",
+   "name": "WESTLAKE CORP",
+   "verdict": "supplies_input",
+   "what": "liquid and solid epoxy resins (base resins; filing lists aerospace among end uses of epoxy)",
+   "note": "Westlake sells commodity epoxy resins described mainly for industrial coatings; aerospace is only named as a general end market for epoxy, so it is an input supplier at most.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1262823/000126282326000016/wlk-20251231.htm",
+    "says": "We are a leading supplier of liquid and solid epoxy resins that are used in a wide variety of industrial coating applications.",
+    "class": "hypothesis"
+   }
+  },
+  {
+   "node_id": "aerospace-epoxy-resin-systems",
+   "cik": "0001307954",
+   "name": "Huntsman CORP",
+   "verdict": "maker",
+   "what": "advanced epoxy formulations for aerospace adhesives and composites (Advanced Materials)",
+   "note": "Huntsman's own filing lists epoxy formulations sold for aerospace adhesives and composites.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm",
+    "says": "Technologically- advanced epoxy, phenoxy, acrylic, polyurethane and acrylonitrile-butadiene-based polymer formulations Aerospace and industrial adhesives; composites for aerospace, automotive, sport equipment and infrastructures; electrical power transmission and electric vehicles; automotive industrial and consumer electronics.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "aerospace-epoxy-resin-systems",
+   "cik": "0000110621",
+   "name": "RPM INTERNATIONAL INC/DE/",
+   "verdict": "unrelated",
+   "note": "The hit quote is financial-statement schedule text; RPM's epoxy products are construction flooring, grouts and coatings with no aerospace use shown."
+  },
+  {
+   "node_id": "aerospace-epoxy-resin-systems",
+   "cik": "0001934245",
+   "name": "Sacks Parente Golf, Inc.",
+   "verdict": "buyer",
+   "note": "A golf club maker that lists epoxy resins and carbon fibre among raw materials it uses; it makes no epoxy."
+  },
+  {
+   "node_id": "aerospace-epoxy-resin-systems",
+   "cik": "0001673985",
+   "name": "AdvanSix Inc.",
+   "verdict": "mention",
+   "note": "It sells acetone and the filing only says acetone's end uses include epoxy resins; it does not make epoxy."
+  },
+  {
+   "node_id": "carbon-fibre-furnaces-oxidation-ovens",
+   "cik": "0001004156",
+   "name": "ARAUCO & CONSTITUTION PULP INC",
+   "verdict": "unrelated",
+   "note": "Wood-panel and resin impregnation lines at a forest-products company; unrelated to carbon-fibre furnaces or prepreg lines."
+  },
+  {
+   "node_id": "composite-autoclaves",
+   "cik": "0001913510",
+   "name": "VinFast Auto Ltd.",
+   "verdict": "unrelated",
+   "note": "Paint cure ovens in a car factory, used by the carmaker for its own energy use; not aerospace autoclaves."
+  },
+  {
+   "node_id": "hip-and-extrusion-equipment",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "buyer",
+   "note": "Sintx is a silicon nitride ceramics maker whose filing mentions a patent on hot-isostatic pressing to raise nitrogen content in silicon nitride; it uses HIP as a process and does not sell presses."
+  },
+  {
+   "node_id": "hip-and-extrusion-equipment",
+   "cik": "0002141616",
+   "name": "Amaero Inc.",
+   "verdict": "buyer",
+   "note": "Amaero produces powders and PM-HIP components, so it uses HIP consolidation; nothing in the filing says it builds or sells HIP or extrusion equipment."
+  },
+  {
+   "node_id": "vigaeiga-atomizers",
+   "cik": "0000931584",
+   "name": "UNIVERSAL STAINLESS & ALLOY PRODUCTS INC",
+   "verdict": "unrelated",
+   "note": "The hit is XBRL boilerplate saying premium alloys are vacuum induction melted (VIM) products; it is about melting, not gas atomizers."
+  },
+  {
+   "node_id": "vigaeiga-atomizers",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "unrelated",
+   "note": "The quote lists vacuum induction melting among ATI's melt shops (melting furnaces); it does not say ATI makes VIGA/EIGA atomizers, and a search of the filing for atomization found nothing."
+  },
+  {
+   "node_id": "vigaeiga-atomizers",
+   "cik": "0001842279",
+   "name": "OPAL Fuels Inc.",
+   "verdict": "unrelated",
+   "note": "'Vacuum induction system' here is landfill gas collection piping and blowers, which has nothing to do with atomizers."
+  },
+  {
+   "node_id": "vigaeiga-atomizers",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "unrelated",
+   "note": "The filing mentions vacuum induction melting furnaces for rare-earth alloys, not gas atomizers, and a search for atomization found nothing."
+  },
+  {
+   "node_id": "powder-screening-inspection",
+   "cik": "0002141616",
+   "name": "Amaero Inc.",
+   "verdict": "buyer",
+   "note": "Amaero commissioned a custom titanium powder sieving system for its own plant, which makes it a user of sieving equipment, and it does not say it sells one."
+  },
+  {
+   "node_id": "isothermal-dies-tzm",
+   "cik": "0002101698",
+   "name": "Elmet Group Co.",
+   "verdict": "maker",
+   "what": "isothermal forging dies for aerospace (molybdenum and tungsten products)",
+   "note": "Elmet's CMC division reports revenue growth driven by isothermal forging dies for aerospace; the filing does not name TZM, but it is a refractory molybdenum producer.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/elmt-20260703.htm",
+    "says": "Our CMC division revenues for the three months ended July 3, 2026, increased $15.3 million, or 36.8%, compared to the three months ended June 30, 2025, driven by increases in isothermal forging dies for aerospace applications, molybdenum powder products in our medical end market",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001036262",
+   "name": "INTEST CORP",
+   "verdict": "maker",
+   "what": "induction heating systems (Ambrell)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm",
+    "says": "Process Technologies (consisting of Ambrell and Videology, whose products include our induction heating and video imaging products).",
+    "class": "hypothesis"
+   },
+   "note": "Makes induction heating products, but sells mainly to semiconductor customers, so billet/die heating is not confirmed."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001841387",
+   "name": "Candel Therapeutics, Inc.",
+   "verdict": "unrelated",
+   "note": "Induction of immune response in oncology."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001159036",
+   "name": "HALOZYME THERAPEUTICS, INC.",
+   "verdict": "unrelated",
+   "note": "Induction treatment of myeloma, a medical term."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0000355948",
+   "name": "RICHARDSON ELECTRONICS, LTD.",
+   "verdict": "supplies_input",
+   "what": "power microwave tubes (PMT) used in induction heating applications",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/355948/000035594826000019/rell-20260829.htm",
+    "says": "PMT focuses on various applications including broadcast transmission, CO2 laser cutting, diagnostic imaging, dielectric and induction heating, high energy transfer, high voltage switching, plasma, power conversion, radar and radiation oncology.",
+    "class": "hypothesis"
+   },
+   "note": "Sells tubes and components for induction heating power supplies, not billet heating systems."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001232524",
+   "name": "Jazz Pharmaceuticals plc",
+   "verdict": "unrelated",
+   "note": "Induction therapy in cancer treatment."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001737953",
+   "name": "Replimune Group, Inc.",
+   "verdict": "unrelated",
+   "note": "Immune induction in oncology."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001479915",
+   "name": "CQENS Technologies Inc.",
+   "verdict": "unrelated",
+   "note": "Induction heating of an inhalable aerosol device, not metal billets."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001388320",
+   "name": "Actinium Pharmaceuticals, Inc.",
+   "verdict": "unrelated",
+   "note": "Leukemia induction regimen."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001649094",
+   "name": "Vaxcyte, Inc.",
+   "verdict": "unrelated",
+   "note": "Antibody response induction in vaccines."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001422143",
+   "name": "Kura Oncology, Inc.",
+   "verdict": "unrelated",
+   "note": "Induction of cell differentiation in leukemia models."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0000076282",
+   "name": "PARK OHIO HOLDINGS CORP",
+   "verdict": "maker",
+   "what": "induction heating and melting systems for forging and foundry",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm",
+    "says": "Our induction heating and melting business utilizes proprietary technology and specializes in the engineering, construction, service and repair of induction heating and melting systems, primarily for the ferrous and non-ferrous metals, silicon, coatings, forging, foundry, automotive and construction equipment industries.",
+    "class": "verified"
+   },
+   "note": "Its own filing says it builds induction heating systems for forging."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001068148",
+   "name": "PARK OHIO INDUSTRIES INC/OH",
+   "verdict": "maker",
+   "what": "induction heating and melting systems for forging and foundry",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm",
+    "says": "Our induction heating and melting business utilizes proprietary technology and specializes in the engineering, construction, service and repair of induction heating and melting systems, primarily for the ferrous and non-ferrous metals, silicon, coatings, forging, foundry, automotive and construction equipment industries.",
+    "class": "verified"
+   },
+   "note": "Wholly-owned subsidiary of Park-Ohio Holdings; same business, evidence from the parent's 10-K (the subsidiary's own 10-K lists the same products)."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001943444",
+   "name": "Tungray Technologies Inc",
+   "verdict": "unrelated",
+   "note": "Makes induction welding equipment, and the hit is a competitor named Xiamen Inker Induction; not billet heating."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001974640",
+   "name": "Apogee Therapeutics, Inc.",
+   "verdict": "unrelated",
+   "note": "Induction dosing regimen in a clinical trial."
+  },
+  {
+   "node_id": "induction-heating-furnaces-forging",
+   "cik": "0001117171",
+   "name": "CBAK Energy Technology, Inc.",
+   "verdict": "unrelated",
+   "note": "Backward induction in a warrant valuation model."
+  },
+  {
+   "node_id": "magnesium-metal",
+   "cik": "0001487718",
+   "name": "AMERICAN BATTERY MATERIALS, INC.",
+   "verdict": "mention",
+   "note": "Aims to become a US magnesium producer and comments on import dependence; no current magnesium production."
+  },
+  {
+   "node_id": "kroll-reactors-distillation",
+   "cik": "0000886128",
+   "name": "FUELCELL ENERGY INC",
+   "verdict": "unrelated",
+   "note": "Solid oxide electrolysis cells for hydrogen, unrelated to MgCl2 electrolysis."
+  },
+  {
+   "node_id": "kroll-reactors-distillation",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "buyer",
+   "note": "Operates electrolysis cells to make NdPr metal; a user of such equipment, not a maker for the Kroll chain."
+  },
+  {
+   "node_id": "kroll-reactors-distillation",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "buyer",
+   "note": "Installs molten salt electrolysis cells and reduction furnaces for rare-earth metals; a user, not a maker or Kroll titanium equipment."
+  },
+  {
+   "node_id": "ticl4-chlorination-feedstock",
+   "cik": "0001530804",
+   "name": "Tronox Holdings plc",
+   "verdict": "maker",
+   "what": "titanium tetrachloride, including metal-grade TiCl4 (MGT) from Yanbu",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm",
+    "says": "Titanium Tetrachloride We sell titanium tetrachloride (\"TiCl 4\") from our facilities in Thann, France and Yanbu, KSA.",
+    "class": "verified"
+   },
+   "note": "Also states the Yanbu assets it acquired produce metal grade TiCl4."
+  },
+  {
+   "node_id": "vacuum-pumping-systems-melt",
+   "cik": "0000764065",
+   "name": "CLEVELAND-CLIFFS INC.",
+   "verdict": "mention",
+   "note": "Quote is about GHG plans using electric melting furnaces in steelmaking; no vacuum pump product."
+  },
+  {
+   "node_id": "vacuum-pumping-systems-melt",
+   "cik": "0000812074",
+   "name": "O-I Glass, Inc. /DE/",
+   "verdict": "unrelated",
+   "note": "Glass melting furnaces (MAGMA program), not vacuum metal melting."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000875657",
+   "name": "ULTRALIFE CORP",
+   "verdict": "unrelated",
+   "note": "Batteries and uninterruptible power supplies, not high-current arc DC supplies."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0001387467",
+   "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
+   "verdict": "unrelated",
+   "note": "Power semiconductors for consumer electronics; not arc power supplies."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0001117171",
+   "name": "CBAK Energy Technology, Inc.",
+   "verdict": "unrelated",
+   "note": "Battery maker; quote is 10-Q cover boilerplate; no furnace or high-current hits."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000747540",
+   "name": "SURGE COMPONENTS INC",
+   "verdict": "unrelated",
+   "note": "Match is XBRL boilerplate; distributor of capacitors and discrete components."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0001596532",
+   "name": "Arista Networks, Inc.",
+   "verdict": "buyer",
+   "note": "Buys power supplies as components for network switches; does not make them."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000833640",
+   "name": "POWER INTEGRATIONS INC",
+   "verdict": "unrelated",
+   "note": "Makes ICs for low-voltage AC-DC adapters, not high-current arc supplies."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000895419",
+   "name": "WOLFSPEED, INC.",
+   "verdict": "unrelated",
+   "note": "SiC materials and devices; power supplies only listed as end applications."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000880807",
+   "name": "AMERICAN SUPERCONDUCTOR CORP /DE/",
+   "verdict": "unrelated",
+   "note": "Ship power supplies and protection systems for the Navy; not metallurgical arc supplies."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000033533",
+   "name": "ESPEY MFG & ELECTRONICS CORP",
+   "verdict": "unclear",
+   "note": "Makes power supplies and converters (mostly military), but no sign of high-current DC supplies for VAR/ESR; searches for furnace/high current/welding found nothing."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0001289308",
+   "name": "EnerSys",
+   "verdict": "unrelated",
+   "note": "Batteries and energy systems; UPS listed as end market."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000889331",
+   "name": "LITTELFUSE INC /DE",
+   "verdict": "unrelated",
+   "note": "Power semiconductors and fuses; power supplies mentioned only as end markets."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0001398805",
+   "name": "Beam Global",
+   "verdict": "unrelated",
+   "note": "Solar EV charging products; small power electronics are not arc supplies."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0001375365",
+   "name": "Super Micro Computer, Inc.",
+   "verdict": "unrelated",
+   "note": "Sells server power supplies as accessories to servers; not furnace power."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0000729580",
+   "name": "BEL FUSE INC /NJ",
+   "verdict": "unclear",
+   "note": "Makes AC/DC power supplies and DC/DC converters, but they are electronics-grade; no high-current or furnace evidence found."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies",
+   "cik": "0001826600",
+   "name": "Montauk Renewables, Inc.",
+   "verdict": "unrelated",
+   "note": "Quote is about electric utility power suppliers (NCUC regulation)."
+  },
+  {
+   "node_id": "copper-crucibles-electrodes",
+   "cik": "0001795251",
+   "name": "Nano-X Imaging Ltd.",
+   "verdict": "unrelated",
+   "note": "Electron guns here are for field emission displays and X-ray imaging, not EB melting."
+  },
+  {
+   "node_id": "large-fabricated-vessels-melt",
+   "cik": "0001477641",
+   "name": "DAQO NEW ENERGY CORP.",
+   "verdict": "unrelated",
+   "note": "Silicon ingot casting furnaces for polysilicon/solar, not 20 t VAR/ESR vessels."
+  },
+  {
+   "node_id": "large-fabricated-vessels-melt",
+   "cik": "0001481513",
+   "name": "JinkoSolar Holding Co., Ltd.",
+   "verdict": "unrelated",
+   "note": "Buys silicon ingot furnaces for solar wafers; unrelated to heavy VAR/ESR chambers."
+  },
+  {
+   "node_id": "vim-var-furnaces-bearing",
+   "cik": "0000931584",
+   "name": "UNIVERSAL STAINLESS & ALLOY PRODUCTS INC",
+   "verdict": "buyer",
+   "note": "It sells vacuum induction melted premium alloys, so it operates VIM equipment, but nothing says it makes the furnaces.",
+   "what": ""
+  },
+  {
+   "node_id": "vim-var-furnaces-bearing",
+   "cik": "0001018963",
+   "name": "ATI INC",
+   "verdict": "buyer",
+   "note": "It operates VIM, VAR and ESR melting shops, which makes it a user of the furnaces; no sign it builds them.",
+   "what": ""
+  },
+  {
+   "node_id": "vim-var-furnaces-bearing",
+   "cik": "0001842279",
+   "name": "OPAL Fuels Inc.",
+   "verdict": "unrelated",
+   "note": "'Vacuum induction system' here means landfill gas collection with a blower.",
+   "what": ""
+  },
+  {
+   "node_id": "vim-var-furnaces-bearing",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "buyer",
+   "note": "It uses vacuum induction melting systems to make rare-earth alloys for magnets; it is a user of the equipment, not a furnace maker.",
+   "what": ""
+  },
+  {
+   "node_id": "si3n4-powder",
+   "cik": "0001639877",
+   "name": "Ferroglobe PLC",
+   "verdict": "supplies_input",
+   "what": "high-purity silicon powder, sold for ceramics such as silicon nitride (a precursor, not Si3N4 powder itself)",
+   "note": "It sells silicon powder as a feedstock for silicon nitride ceramics.",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1639877/000110465926034859/gsm-20251231x20f.htm",
+    "says": "we have commenced the production and validation of silicon powder for cutting-edge ceramics (such as silicon carbide and silicon nitride), specialized alloys, and fillers for semiconductors.",
+    "class": "verified"
+   }
+  },
+  {
+   "node_id": "si3n4-powder",
+   "cik": "0000103730",
+   "name": "VISHAY INTERTECHNOLOGY INC",
+   "verdict": "unrelated",
+   "note": "The hit is about semiconductor silicon wafers, not silicon nitride powder.",
+   "what": ""
+  },
+  {
+   "node_id": "si3n4-powder",
+   "cik": "0001375877",
+   "name": "Canadian Solar Inc.",
+   "verdict": "unrelated",
+   "note": "The hit is XBRL boilerplate; it buys polysilicon for solar cells and has no silicon nitride role.",
+   "what": ""
+  },
+  {
+   "node_id": "si3n4-powder",
+   "cik": "0001477641",
+   "name": "DAQO NEW ENERGY CORP.",
+   "verdict": "unrelated",
+   "note": "It makes polysilicon for solar use; the 'high-purity silicon' match has nothing to do with silicon nitride.",
+   "what": ""
+  },
+  {
+   "node_id": "si3n4-powder",
+   "cik": "0000034067",
+   "name": "DMC Global Inc.",
+   "verdict": "unrelated",
+   "note": "It makes clad alloys used in polysilicon plants; no silicon nitride role.",
+   "what": ""
+  },
+  {
+   "node_id": "hip-gps-ceramic-sintering",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "buyer",
+   "note": "It makes silicon nitride ceramics with its own sintering furnaces and holds a hot-isostatic-pressing patent for silicon nitride, but it does not sell HIP or GPS equipment.",
+   "what": ""
+  },
+  {
+   "node_id": "hip-gps-ceramic-sintering",
+   "cik": "0002141616",
+   "name": "Amaero Inc.",
+   "verdict": "buyer",
+   "note": "It makes PM-HIP metal components and uses hot isostatic pressing, partly through third-party processing, so it is a user of HIP, not an equipment maker or a ceramics sintering firm.",
+   "what": ""
+  }
+ ]
+}

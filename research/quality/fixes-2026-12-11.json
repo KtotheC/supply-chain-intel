@@ -1,0 +1,1537 @@
+{
+ "date": "2026-12-11",
+ "changes": [
+  {
+   "fix": "drop_wrong_maker",
+   "chain": "aero-engines",
+   "node": "core-injection-tooling",
+   "company": "Makino Milling Machine",
+   "why": "Makino sells machining centres and EDM machines that a toolmaker could use to cut core dies. It does not make the core injection dies, presses or firing/leach equipment, and the claim itself is a hypothesis."
+  },
+  {
+   "fix": "drop_wrong_maker",
+   "chain": "electrical-distribution",
+   "node": "separator-additives",
+   "company": "ICL Group Ltd",
+   "why": "ICL's own pages and 20-F describe bromine, potash, phosphate and magnesium. I found no boric acid or borate production, and boron is mainly made by Eti Maden and Rio Tinto. The NYSE/TASE listing is right."
+  },
+  {
+   "fix": "drop_wrong_maker",
+   "chain": "optical",
+   "node": "optical-dsps",
+   "company": "Montage Technology (澜起科技)",
+   "why": "I found no evidence Montage sells PAM4 optical DSPs at 800G or 1.6T. It is known for memory interface chips, and the search returned only Marvell, Broadcom, Credo and Qualcomm. The source behind the claim is a competitor list, which does not show that Montage makes this part. STAR 688008 is correct."
+  },
+  {
+   "fix": "drop_wrong_maker",
+   "chain": "optical",
+   "node": "high-purity-gallium",
+   "company": "Nichia Corporation",
+   "why": "Nichia is an LED, laser and phosphor maker that buys high-purity gallium. I know of no public evidence that it refines 6N-7N gallium for sale, and the claim is marked as an unverified task seed."
+  },
+  {
+   "fix": "listing",
+   "chain": "aero-engines",
+   "node": "mcraly-bond-coats",
+   "company": "Linde Advanced Material Technologies",
+   "before": {
+    "listing_check": "NYSE:LIN (parent; also Frankfurt)"
+   },
+   "after": {
+    "listing_check": "Subsidiary of Linde plc, Nasdaq:LIN (moved from NYSE in 2023)"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "ai-chips",
+   "node": "resist-coat-develop-track",
+   "company": "SEMES",
+   "before": {
+    "status": "subsidiary",
+    "exchange": "KRX",
+    "ticker": null,
+    "listing_check": "Not separately listed: Samsung Electronics subsidiary (KRX:005930 is the parent). Listing should be the parent only."
+   },
+   "after": {
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "listing_check": "Unlisted; majority owned by Samsung Electronics (KRX:005930)"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "gas-turbines",
+   "node": "gt-industrial-midsize",
+   "company": "Capstone Green Energy Holdings (Capstone Energy Plus)",
+   "before": {
+    "listing_check": null
+   },
+   "after": {
+    "listing_check": "Now Capstone Energy Plus, Inc. (SEC ticker CEPL); exchange or OTC status not confirmed"
+   }
+  },
+  {
+   "fix": "reparent",
+   "chain": "electrical-distribution",
+   "node": "goes-domain-refinement-lasers",
+   "before": [
+    "goes-process-licences"
+   ],
+   "after": [
+    "goes"
+   ],
+   "level_before": 6,
+   "level_after": 4
+  },
+  {
+   "fix": "remove_missing_parent",
+   "chain": "electrical-distribution",
+   "node": "goes",
+   "removed": "transformer-cores"
+  },
+  {
+   "fix": "remove_missing_parent",
+   "chain": "electrical-distribution",
+   "node": "hv-bushings",
+   "removed": "power-transformers"
+  },
+  {
+   "fix": "remove_missing_parent",
+   "chain": "electrical-distribution",
+   "node": "oltc",
+   "removed": "power-transformers"
+  },
+  {
+   "fix": "merge_duplicate",
+   "chain": "aero-engines",
+   "kept": "high-current-dc-power-supplies",
+   "merged": "high-current-dc-power-supplies-var-esr",
+   "parents_after": [
+    "vim-var-esr-furnaces",
+    "furnace-controls-software-var"
+   ]
+  },
+  {
+   "fix": "merge_duplicate",
+   "chain": "aero-engines",
+   "kept": "isothermal-dies-tzm",
+   "merged": "isothermal-forging-dies",
+   "parents_after": [
+    "forging-presses",
+    "compressor-airfoils-cases",
+    "induction-heating-furnaces-forging"
+   ]
+  },
+  {
+   "fix": "merge_duplicate",
+   "chain": "aero-engines",
+   "kept": "zircon-flour-aero",
+   "merged": "calcined-zircon-flour",
+   "parents_after": [
+    "ceramic-cores-aero",
+    "core-am-printers"
+   ]
+  },
+  {
+   "fix": "merge_duplicate",
+   "chain": "electrical-distribution",
+   "kept": "porcelain-clay-feldspar",
+   "merged": "porcelain-clay-feldspar-quartz",
+   "parents_after": [
+    "bushing-housings",
+    "ceramic-porcelain"
+   ]
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "mod-hpt",
+   "to": "gas-turbines/gt-aeroderivative",
+   "was": "aeroderivative-gas-turbines"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "sx-turbine-blades-aero",
+   "to": "gas-turbines/competing_use"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "sx-turbine-blades-aero",
+   "to": "ai-chips/unknown"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "main-shaft-bearings",
+   "to": "gas-turbines/ati-forgings-or-superalloy"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "main-shaft-bearings",
+   "to": "cooling/mechanical-seals-bearings",
+   "was": "bearings-seals"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "main-shaft-bearings",
+   "to": "electrical-distribution/silicon-nitride-substrates"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "compressor-airfoils-cases",
+   "to": "aero-engines/hot-section-airfoils"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "titanium-mill-products",
+   "to": "gas-turbines/vacuum-remelt-furnaces",
+   "was": "vim-var-esr-furnaces"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "superalloy-melt-stock",
+   "to": "gas-turbines/cobalt",
+   "was": "cobalt-superalloy"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "superalloy-melt-stock",
+   "to": "gas-turbines/vacuum-remelt-furnaces",
+   "was": "vim-var-esr-furnaces"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "superalloy-melt-stock",
+   "to": "gas-turbines/sx-ds-eq-castings",
+   "was": "sx-castings"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "bearing-steels-si3n4",
+   "to": "electrical-distribution/bearing-steels-si3n4"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "bearing-steels-si3n4",
+   "to": "cooling/mechanical-seals-bearings",
+   "was": "bearings-seals"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "forging-presses",
+   "to": "gas-turbines/seamless-rolled-rings",
+   "was": "rolled-rings"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "cvi-furnaces-cmc",
+   "to": "ai-chips/unknown"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "high-purity-graphite-hot-zones",
+   "to": "gas-turbines/high-purity-graphite-hot-zones",
+   "was": "graphite-hot-zones-cvi"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "colloidal-silica-binders",
+   "to": "gas-turbines/ceramic-cores-shell",
+   "was": "ceramic-cores-gt"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "investment-wax-binders",
+   "to": "gas-turbines/investment-wax-binders"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "core-am-printers",
+   "to": "gas-turbines/core-3d-printers",
+   "was": "core-additive-ceramic-printers"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "ct-inspection-cores",
+   "to": "ai-chips/unknown"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "polycarbosilane-precursor",
+   "to": "gas-turbines/sic-fibre",
+   "was": "sic-fibre-precursor-polycarbosilane"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "custom-furnace-builders-cvi",
+   "to": "gas-turbines/ald-vacuum-technologies"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "custom-furnace-builders-cvi",
+   "to": "optical/cvd-equipment"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "plasma-spray-powder-agglomeration",
+   "to": "gas-turbines/thermal-spray-equipment",
+   "was": "zinc-arc-spray"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "superalloy-master-alloy",
+   "to": "gas-turbines/vacuum-remelt-furnaces",
+   "was": "vim-var-esr-furnaces"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "powder-screening-inspection",
+   "to": "gas-turbines/hoganas"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "induction-heating-furnaces-forging",
+   "to": "gas-turbines/induction-heating-furnaces-forging"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "aero-engines",
+   "node": "ticl4-chlorination-feedstock",
+   "to": "gas-turbines/rutile-titanium-slag"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "copper-crucibles-electrodes",
+   "to": "gas-turbines/vacuum-remelt-furnaces",
+   "was": "vim-var-furnaces-bearing"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "furnace-controls-software-var",
+   "to": "gas-turbines/vacuum-remelt-furnaces",
+   "was": "vim-var-esr-furnaces"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "aero-engines",
+   "node": "large-fabricated-vessels-melt",
+   "to": "gas-turbines/vacuum-remelt-furnaces",
+   "was": "vim-var-esr-furnaces"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "ai-chips",
+   "node": "euv-lithography",
+   "to": "optical/high-power-fiber-laser"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "euv-lithography",
+   "to": "optical/cvd-sic-coating-furnaces",
+   "was": "cvd-sic-coating-and-purification"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "euv-optics-zeiss",
+   "to": "optical/high-purity-quartz-sand-feed",
+   "was": "fused-silica-flour-feed"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "polysilicon-feedstock",
+   "to": "ai-chips/high-purity-graphite-hot-zones",
+   "was": "graphite-hot-zones-cvi"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "crystal-growth-wafering-equipment",
+   "to": "optical/vgf-crystal-growth-furnaces",
+   "was": "pva-tepla-crystal-growth"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "electronic-specialty-gases",
+   "to": "gas-turbines/argon-gas",
+   "was": "high-purity-argon-helium-atomizing-gas"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "ai-chips",
+   "node": "rf-power-gas-delivery",
+   "to": "ai-chips/process-control-mfc-cvi"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "precision-ceramics-esc-quartz-parts",
+   "to": "aero-engines/hip-gps-ceramic-sintering",
+   "was": "ceramic-sintering"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "ai-chips",
+   "node": "semi-grade-acids-solvents-wet-chem",
+   "to": "ai-chips/potassium-hydroxide-fluoride"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "bonder-precision-motion-stages",
+   "to": "optical/bonder-precision-motion-stages",
+   "was": "hiwin-and-aerotech-motion"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "abf-spherical-silica-filler",
+   "to": "ai-chips/spherical-silica-filler",
+   "was": "fused-silica-alumina-flours"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "ai-chips",
+   "node": "japanese-servo-motors-controllers",
+   "to": "optical/Hiwin Mikrosystem (maker overlap)"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "ai-chips",
+   "node": "uv-nonlinear-crystals",
+   "to": "optical/faraday-rotator-garnet",
+   "was": "faraday-rotator-crystals"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "cooling",
+   "node": "cold-plates",
+   "to": "cooling/cdu",
+   "was": "cdu-coolant-distribution"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "cooling",
+   "node": "leak-test-skiving",
+   "to": "aero-engines/vacuum-furnaces"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "electrical-distribution",
+   "node": "busway-ups-pdu",
+   "to": "electrical-distribution/hubbell-note"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "electrical-distribution",
+   "node": "vi-brazing-furnace",
+   "to": "aero-engines/vacuum-furnaces"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "electrical-distribution",
+   "node": "goes-domain-refinement-lasers",
+   "to": "ai-chips/unknown"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "gas-turbines",
+   "node": "compressor-airfoils",
+   "to": "aero-engines/compressor-airfoils-cases",
+   "was": "airfoil-machining"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "gas-turbines",
+   "node": "generator-retaining-rings",
+   "to": "aero-engines/large-steel-castings-forgings-heavy",
+   "was": "large-forgings"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "gas-turbines",
+   "node": "high-temp-thermocouples-pyrometers",
+   "to": "aero-engines/fuel-control-sensors",
+   "was": "ametek-engine-sensors"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "optical",
+   "node": "fiber-arrays-fau",
+   "to": "ai-chips/fabrinet"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "optical",
+   "node": "optical-module-contract-manufacturing",
+   "to": "ai-chips/fabrinet"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "optical",
+   "node": "laser-submounts-ceramic-packages",
+   "to": "ai-chips/unknown"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "optical",
+   "node": "mocvd-quartzware-showerheads",
+   "to": "ai-chips/high-purity-quartz-silica-feed",
+   "was": "high-purity-quartz-sand-feed"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "optical",
+   "node": "mo-synthesis-alkyl-feedstock",
+   "to": "ai-chips/deposition-precursors-targets",
+   "was": "mocvd-precursors"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "optical",
+   "node": "ito-target-makers-scrap-supply",
+   "to": "ai-chips/sputtering-targets-mo-si",
+   "was": "sputtering-targets"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "to": "aero-engines/smco-magnets-torque-motors",
+   "was": "smco-torque-motors"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "to": "cooling/samarium-cobalt",
+   "was": "rare-earth-magnets"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "to": "optical/isolator-magnets-polarizers",
+   "was": "isolator-magnets"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "to": "cooling/ec-fans",
+   "was": "datacenter-cooling-motors-fans"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "to": "aero-engines/heavy-mineral-sands-zircon-concentrate",
+   "was": "zircon-mineral-sands"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "to": "cooling/ndfeb-magnets",
+   "was": "rare-earth-magnets"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "cobalt-for-smco",
+   "to": "cooling/samarium-cobalt",
+   "was": "smco"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-field-presses-strip-casters",
+   "to": "electrical-distribution/vacuum-furnaces-heat-treat"
+  },
+  {
+   "fix": "set_aside_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-ex-china-equipment-builders",
+   "to": "gas-turbines/vacuum-hydrogen-furnaces"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-ex-china-equipment-builders",
+   "to": "ai-chips/vacuum-pumps-abatement",
+   "was": "vacuum-pumps-and-exhaust-scrubbers"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-ex-china-equipment-builders",
+   "to": "electrical-distribution/cucr-sintering-furnaces",
+   "was": "debinding-sintering-furnaces"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-pumping-chambers-strip-caster",
+   "to": "aero-engines/vacuum-pumps-exhaust-scrubbers-cvi",
+   "was": "vacuum-pumps-and-exhaust-scrubbers-cvi"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "hdd-motors",
+   "to": "rare-earth-magnets/sintered-ndfeb-magnets",
+   "was": "rare-earth-magnets/sintered-ndfeb",
+   "why": "the sintered NdFeB part in this chain"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "hdd-motors",
+   "to": "cooling/ec-fans",
+   "was": "cooling/nidec-motors",
+   "why": "Nidec is a listed maker of this part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "defense-aerospace-actuators",
+   "to": "cooling/rotor-balancing-winding-equipment",
+   "was": "cooling/motor-winding-machines",
+   "why": "the cooling chain's motor winding equipment part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "bonded-hot-deformed-ndfeb",
+   "to": "cooling/ec-fans",
+   "was": "cooling/datacenter-cooling-motors-fans",
+   "why": "the cooling chain's fan and motor part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "jet-mill-classifier-systems",
+   "to": "cooling/magnet-furnaces-strip-caster",
+   "was": "gas-turbines/spheroidizing-furnaces",
+   "why": "Hosokawa Micron (Alpine jet mills) is a listed maker there; no gas-turbines part lists it"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-distillation-furnaces",
+   "to": "aero-engines/vim-var-esr-furnaces",
+   "was": "aero-engines/vacuum-melting-furnaces",
+   "why": "ALD, Consarc, Centorr and SECO/WARWICK are listed makers"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-induction-melting-furnaces",
+   "to": "aero-engines/vim-var-esr-furnaces",
+   "was": "aero-engines/vacuum-induction-melting-furnaces",
+   "why": "ALD, Consarc and Retech are listed makers"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-pumping-systems-melt",
+   "to": "ai-chips/high-vacuum-pumps-valves",
+   "was": "ai-chips/vacuum-pumps",
+   "why": "Ebara, Edwards and ULVAC are named for that part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-cobalt-alloy-melting",
+   "to": "cooling/samarium-cobalt",
+   "was": "cooling/arnold-magnetic-technologies",
+   "why": "Arnold (RECOMA SmCo) is a listed maker"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "ndfeb-equipment-non-chinese-vendors",
+   "to": "optical/custom-high-temp-vacuum-furnace-builders",
+   "was": "optical/custom-furnace-builders-cvi",
+   "why": "Centorr (AMETEK) is a listed maker"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "furnace-controls-power-supplies",
+   "to": "rare-earth-magnets/induction-power-supplies-melt",
+   "was": "electrical-distribution/induction-power-supplies-melt",
+   "why": "the overlapping part is in this chain, not electrical-distribution"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "furnace-controls-power-supplies",
+   "to": "aero-engines/induction-heating-furnaces-forging",
+   "was": "electrical-distribution/park-ohio-ajax-tocco",
+   "why": "Park-Ohio (Ajax Tocco) is a listed maker; no electrical-distribution part lists it as confirmed"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-line-fabrication-capacity",
+   "to": "aero-engines/vacuum-hydrogen-furnaces",
+   "was": "aero-engines/vacuum-furnaces",
+   "why": "Ipsen, Centorr and ALD are named for that part"
+  },
+  {
+   "fix": "remap_cross_link",
+   "chain": "rare-earth-magnets",
+   "node": "strip-caster-furnace-builders-capacity",
+   "to": "cooling/magnet-furnaces-strip-caster",
+   "was": "cooling/vim-furnaces",
+   "why": "Consarc is a listed maker; same equipment"
+  },
+  {
+   "fix": "drop_wrong_maker",
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Critical Metals Corp. (Tanbreez, Greenland)",
+   "why": "Tanbreez is an eudialyte-hosted deposit that is not producing, so Critical Metals supplies no ionic-clay or xenotime heavy-REE feed today. The claim itself says 'not producing'."
+  },
+  {
+   "fix": "listing",
+   "chain": "aero-engines",
+   "node": "rhenium-hafnium-refining-equipment",
+   "company": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMETEK/PVA); Carbolite Gero (Verder); Nabertherm; Ipsen",
+   "before": {
+    "name": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMETEK/PVA); Carbolite Gero (Verder); Nabertherm; Ipsen",
+    "status": "private",
+    "exchange": "",
+    "ticker": "",
+    "parent": null
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries; ALD Vacuum Technologies (AMG); Carbolite Gero (Verder); Nabertherm; Ipsen",
+    "status": "private",
+    "exchange": "",
+    "ticker": "",
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "electrical-distribution",
+   "node": "vacuum-brazing-furnaces",
+   "company": "Centorr Vacuum Industries (AMETEK)",
+   "before": {
+    "name": "Centorr Vacuum Industries (AMETEK)",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "NYSE:AME"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "electrical-distribution",
+   "node": "vi-brazing-furnace",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "electrical-distribution",
+   "node": "cucr-sintering-furnaces",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "optical",
+   "node": "custom-high-temp-vacuum-furnace-builders",
+   "company": "Centorr Vacuum Industries (AMETEK)",
+   "before": {
+    "name": "Centorr Vacuum Industries (AMETEK)",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "NYSE:AME"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-manufacturing-equipment",
+   "company": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK)",
+   "before": {
+    "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK)",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "after": {
+    "name": "Ipsen; Netzsch; Nabertherm; Centorr Vacuum",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "custom-furnace-builders",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE: AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-furnace-makers-strip-caster",
+   "company": "Centorr Vacuum Industries (AMETEK)",
+   "before": {
+    "name": "Centorr Vacuum Industries (AMETEK)",
+    "status": "subsidiary",
+    "exchange": "NYSE",
+    "ticker": "AME",
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "hydrogen-processing-hpms-equipment",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "NYSE:AME (AMETEK)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-line-fabrication-capacity",
+   "company": "Centorr Vacuum Industries",
+   "before": {
+    "name": "Centorr Vacuum Industries",
+    "status": "subsidiary",
+    "exchange": null,
+    "ticker": null,
+    "parent": "AMETEK (NYSE:AME)"
+   },
+   "after": {
+    "name": "Centorr Vacuum Industries",
+    "status": "private",
+    "exchange": null,
+    "ticker": null,
+    "parent": null
+   },
+   "why": "Private (Nashua, NH). AMETEK's FY2025 10-K subsidiary list (Exhibit 21) does not name Centorr, and the 2026-12-11 audit found a 1997 management buyout and no later owner."
+  },
+  {
+   "fix": "listing",
+   "chain": "aero-engines",
+   "node": "zircon-flour-aero",
+   "company": "Energy Fuels (incl. former Base Resources assets)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ndpr-metal-alloy",
+   "company": "Energy Fuels Inc. (Korean Metals Plant via acquired Australian Strategic Materials)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ree-metallization-reduction",
+   "company": "Energy Fuels Inc. (Korean Metals Plant via ASM)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "cooling",
+   "node": "ree-solvent-extraction-separation",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "gas-turbines",
+   "node": "calcined-zircon-flour",
+   "company": "Energy Fuels Inc (Base Resources Toliara/Kwale, Donald JV)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "gas-turbines",
+   "node": "yttria-ysz-powder",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "gas-turbines",
+   "node": "heavy-rare-earth-separation-yttrium",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "ndpr-metal-alloy",
+   "company": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-mining-concentrate",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-reduction-distillation",
+   "company": "Energy Fuels Inc. (Korean Metals Plant via ASM, pending)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earth-separation-ex-china",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "pilot-demo-plants-sx",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-ree-feedstock-ionic-clay-monazite",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-radioactive-residue-management",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "thorium-uranium-licensing",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "recycling-hydromet-reagents-equipment",
+   "company": "Energy Fuels Inc.",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "listing",
+   "chain": "rare-earth-magnets",
+   "node": "reo-metallization-furnaces",
+   "company": "Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials)",
+   "before": {
+    "exchange": "NYSE American / TSX",
+    "ticker": "UUUU"
+   },
+   "after": {
+    "exchange": "NYSE American",
+    "ticker": "UUUU"
+   }
+  },
+  {
+   "fix": "remove_wrong_link",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-solvent-extraction-reagents",
+   "removed": "rare-earth-mining-concentrate",
+   "parents_after": [
+    "rare-earth-separation",
+    "heavy-rare-earths-dy-tb",
+    "samarium-oxide-metal"
+   ],
+   "why": "Solvent extraction separates individual rare earths after the concentrate is made, so it is downstream of mining and concentrate rather than an input to it. The explanation itself is accurate."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ev-traction-motors",
+   "company": "USA Rare Earth, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote is a plan; the 10-Q says the Stillwater facility has not begun commercial production or sales of NdFeB magnets, so it does not yet make the input in evidenced commercial terms."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ev-traction-motors",
+   "company": "REALLOYS INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "REalloys describes itself as a development-stage company 'building' a magnet materials supply chain; the quote shows no current production of the input."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "wind-turbine-generators",
+   "company": "USA Rare Earth, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote is a plan, and the 10-Q says commercial magnet production and sales have not started, so no current supply of the input is shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "wind-turbine-generators",
+   "company": "REALLOYS INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "REalloys is a development-stage company 'building' a supply chain; the filing excerpt shows no current production of magnets or wind-generator inputs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "industrial-servo-robot-motors",
+   "company": "USA Rare Earth, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote is a plan, and the 10-Q says magnet commercial production has not commenced, so supplying inputs to servo motors is not shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "industrial-servo-robot-motors",
+   "company": "REALLOYS INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "REalloys is development-stage and only 'building' a magnet materials chain; no evidence it currently supplies servo-motor inputs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "sintered-ndfeb-magnets",
+   "company": "USA Rare Earth, Inc.",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote says the Stillwater facility is commissioned but has not started commercial production or sales of sintered NdFeB magnets, and the company has no magnet-making history. It is a planned maker, not a current one."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "MP only says it expects to begin producing separated Tb and Dy by end of 2026, a plan not current production; the mixed heavy product sold is not separated Dy/Tb."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "heavy-rare-earths-dy-tb",
+   "company": "ENERGY FUELS INC",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote only describes what Tb and Dy are used for; it does not say Energy Fuels makes them, though it has pilot work elsewhere in the filing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote is about planned recycling-linked separation capacity under an Apple partnership; MP does produce separated NdPr oxide at Mountain Pass, but this sentence does not show it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-oxide-metal",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "MP only says it has committed to extend refining to include samarium oxide separation, which is a future plan and not production."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-recycling-alternatives",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "why": "The sentence describes a recycling line under construction (will enable), so it is planned capacity and not current production of magnets from recycled feedstock."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-radioactive-residue-management",
+   "company": "ENERGY FUELS INC",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote describes REE solvent-extraction separation, not thorium or uranium residue handling or waste permits. The filing does say monazite contains uranium and thorium, but I did not find a sentence about residue management."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "furnace-hot-zones-graphite-moly",
+   "company": "ENTEGRIS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Entegris makes POCO graphite for EDM electrodes, glass contact and similar uses. I found no mention of vacuum-furnace hot zones, so the supplies_input link to this part is unsupported."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "Hewlett Packard Enterprise Co",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "The quote only names HPE's ITAD competitors, which implies HPE offers ITAD services. It says nothing about hard-drive shredding or pre-sorting for magnet recovery, so supplies_input is a stretch."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "Envela Corp",
+   "before": "supplies_input",
+   "after": "maker",
+   "why": "The quote says Envela de-manufactures end-of-life electronics and does ITAD, which is the e-scrap processing step itself, so it is a maker of the node rather than a supplier of an input. I judged from the quote only and did not read further in the filing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "EPLUS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "ePlus lists ITAD, data destruction and recycling among its lifecycle services. The sentence does not show it does the shredding itself rather than reselling a partner's service, and supplies_input does not fit."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "dry-roots-vacuum-pump-trains",
+   "company": "Ingersoll Rand Inc.",
+   "before": "supplies_input",
+   "after": "maker",
+   "why": "Ingersoll Rand states it makes screw, claw, rotary vane and liquid ring vacuum pumps and rotary lobe blowers. That is direct manufacture of the pump types in the node, not an input to them. The quote does not name rare-earth casting use."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "AMTECH SYSTEMS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Amtech makes equipment used to fabricate SiC devices. That is tooling for semiconductor makers, not an input to inverter modules, so supplies_input is a stretch."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "VEECO INSTRUMENTS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Veeco sells SiC CVD deposition tools to device makers. That is process equipment, not an input to the inverter modules, and the sentence is only a product-market list."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "ONTO INNOVATION INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Onto sells process-control and inspection tools for many device markets, SiC power devices among them. It does not make an input to inverter modules."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "generator-core-electrical-steel",
+   "company": "POSCO HOLDINGS INC.",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quote is only a subsidiary or JV name in an affiliate table (POSCO-Poggenamp Electrical Steel, India). It does not state that POSCO makes electrical steel."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "power-semiconductors-drives",
+   "company": "AMTECH SYSTEMS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "Amtech makes equipment for processing SiC substrates. The sentence links that activity to power-module demand but does not say Amtech supplies an input to the modules."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "CLEVELAND-CLIFFS INC.",
+   "before": "maker",
+   "after": "supplies_input",
+   "why": "Cliffs produces electrical steel (the feedstock), not stator laminations; the part is laminations, so steel is an input."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "ArcelorMittal",
+   "before": "maker",
+   "after": "supplies_input",
+   "why": "ArcelorMittal markets electrical steel for traction motors; that is the steel input, not stamped stator laminations."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "UNITED STATES STEEL CORP",
+   "before": "maker",
+   "after": "supplies_input",
+   "why": "US Steel produces electrical steel sheet, which is feedstock for laminations rather than the laminations themselves."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "POSCO HOLDINGS INC.",
+   "before": "maker",
+   "after": "mention",
+   "why": "The quoted text is only a joint-venture name in a subsidiary/affiliate table and does not say POSCO makes electrical steel or laminations."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "fluorspar-hydrofluoric-acid",
+   "company": "ESGL Holdings Ltd",
+   "before": "maker",
+   "after": "unrelated",
+   "why": "ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "pump-rotor-housing-castings",
+   "company": "DPC Holdings PLC",
+   "before": "supplies_input",
+   "after": "mention",
+   "why": "DPC makes precision cast components and superalloys for gas turbines and aerospace. Nothing in the quote connects them to pump housings or rotors, so supplies_input is not supported."
+  }
+ ],
+ "notes": [
+  "rare-earth-magnets triage: a second agent re-checked all 131 maker/supplies_input verdicts against the filings; 94 were upheld as labelled (72%) and 29 were changed (triage_second_check)."
+ ]
+}

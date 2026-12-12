@@ -1,0 +1,33 @@
+{
+ "verdict": "weak",
+ "problems": [
+  "All re-checked verified/calculated figures reproduce from the tanshin and buyback notice (sales 21,155, OP 1,367, ordinary 1,338, NI 2,029, EPS 234.00, guidance 40,800/2,800/2,700/4,500/518.63, securities gain 1,498, cash 6,169, ST/LT borrowings 11,150/3,062, equity ratio 65.5%, FCF -1,236, shares 8,922,775/271,741, avg 8,673,244, buyback 27,400/142,759,000 and 62,200/330,271,000; arithmetic 5,210, 5,310, 8,651,034, 14,212, 8,043, 45.8%, 51.3% all correct). No quote errors found.",
+  "Unproven mapping: record treats red phosphorus as inside 燐製品 (flat) and concludes the expansion 'has not yet shown'. Tanshin never says where red phosphorus sits. 6N red phosphorus for InP could equally be in 高純度電子材料 (Functional, 'sharply up, mainly AI-server semiconductors'). The 'flat' inference is unsupported either way.",
+  "Omission: Functional segment sales FELL JPY 451m YoY (11,307 -> 10,856) despite 'sharp' growth in sub-lines, and Chemicals rose JPY 603m (9,079 -> 9,682) although all three listed sub-lines are described as 'flat'. Tanshin text does not reconcile these; segment-level AI exposure is not demonstrated.",
+  "Unsourced: 'FY2026 operating profit fell 27.7%' (scenario bear) is not in the cited tanshin; only implied by +15.9% guidance (prior OP ~2,416m, i.e. not a -27.7% check).",
+  "Share-count nuance: buyback through 9-30 was 34,800 sh (62,200-27,400; [withheld] matches CF -187m) but treasury shares rose only [withheld] ([withheld]->[withheld]); [withheld] sh disposed or otherwise moved unexplained. Oct-31 net share estimate ~8.62m is therefore approximate.",
+  "Net debt of JPY 8,043m ignores balance sheet items: investment securities rose JPY 2,896m (deferred tax liability +945m), JPY 314m buyback deposit, current portion of LT debt not itemised. Gross borrowing figure is fine; 'net' is rough. P/B (equity [withheld] vs cap [withheld]) not stated.",
+  "Core thesis (constraint, +60% capacity, duopoly, customers) remains 100% trade-press hypothesis; record labels it so correctly. Financing class 'verified' is fine for group figures but says nothing about the expansion."
+ ],
+ "corrections": [
+  {
+   "field": "relevant_revenue.basis",
+   "should_be": "State that tanshin does not say whether red phosphorus is in 燐製品 (Chemicals, flat) or 高純度電子材料 (Functional, sharply up); drop implication that the expansion is not showing."
+  },
+  {
+   "field": "scenarios.bear.assumptions",
+   "should_be": "Remove or source 'FY2026 operating profit fell 27.7%' (not in tanshin)."
+  },
+  {
+   "field": "evidence.verified / segments",
+   "should_be": "Add: Functional sales -451m YoY, Chemicals +602m YoY (tanshin pp.2-3, segment note)."
+  },
+  {
+   "field": "market.shares_outstanding.basis",
+   "should_be": "Note 34,800 shares bought by 9-30 vs +25,717 treasury; treasury movement not reconciled."
+  }
+ ],
+ "evidence_strength": "weak",
+ "situation": "promising, needs research",
+ "overlooked": "Market has already traded the AI/InP theme (aggregator path [withheld] -> [withheld] -> [withheld], unverified) and company's own buyback prices (avg [withheld] Aug-Sep, [withheld] Oct) are primary datapoints. Investment-securities holdings (JPY 1.5bn sold, +2.9bn mark-up) mean cap vs book is flattered by non-operating assets. Decisive unread: 2026-08-10 release, securities report/segment-level product lines, EDINET not reachable."
+}

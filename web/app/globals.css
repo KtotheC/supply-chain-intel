@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/* ---------- Design tokens: light (default) and dark (follows the system) ---------- */
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f1f3f6;
+  --border: #dde2e9;
+  --border-strong: #c3cbd6;
+  --ink: #0f172a;          /* 17:1 on bg */
+  --ink-2: #334155;        /* body secondary, 10:1 */
+  --muted: #4b5668;        /* 7:1 on white */
+  --accent: #3730a3;       /* the one accent: links and actions, 10:1 on white */
+  --accent-hover: #28227a;
+  --accent-soft: #eceafc;
+  --accent-ink: #ffffff;
+  --focus: #4f46e5;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 8px 24px rgba(15, 23, 42, 0.12);
+
+  /* evidence classes: soft background, strong text (all >= 4.5:1) */
+  --ev-verified-bg: #dcf5e6;     --ev-verified-fg: #0b5a2b;     --ev-verified-bd: #a7e0bf;
+  --ev-calculated-bg: #dbeafe;   --ev-calculated-fg: #1e3a8a;   --ev-calculated-bd: #aac8f7;
+  --ev-projection-bg: #fdf0c8;   --ev-projection-fg: #6b4300;   --ev-projection-bd: #f0d27c;
+  --ev-hypothesis-bg: #e6e9ee;   --ev-hypothesis-fg: #3a4556;   --ev-hypothesis-bd: #cdd3dc;
+  --ev-unknown-fg: #4a5568;      --ev-unknown-bd: #8c97a8;
+  --warn-bg: #fff4d6; --warn-fg: #6b4300; --warn-bd: #f0d27c;
+  --high-bg: #fde2e0; --high-fg: #8a1c14; --high-bd: #f5b5b0;
+
+  /* 8 chain colours (Okabe-Ito based, colour-blind friendly), fixed by slot */
+  /* chosen to stay away from the status hues (green verified, blue calculated, amber projection) */
+  --chain-1: #0e7c86; --chain-2: #c2397f; --chain-3: #d9480f; --chain-4: #6d4fd6;
+  --chain-5: #8a5a2b; --chain-6: #64748b; --chain-7: #7d8a1f; --chain-8: #1f2a6b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1119;
+    --surface: #162030;
+    --surface-2: #1d2a3b;
+    --border: #2f3d51;
+    --border-strong: #4a5b73;
+    --ink: #f1f5f9;
+    --ink-2: #cbd5e1;
+    --muted: #9aa9bd;       /* 7:1 on surface */
+    --accent: #a5b4fc;
+    --accent-hover: #c7d2fe;
+    --accent-soft: #232a4d;
+    --accent-ink: #0b1119;
+    --focus: #a5b4fc;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+    --ev-verified-bg: #123b27;   --ev-verified-fg: #9be3b9;   --ev-verified-bd: #1f6a45;
+    --ev-calculated-bg: #172f57; --ev-calculated-fg: #b4d0fb; --ev-calculated-bd: #2a5192;
+    --ev-projection-bg: #47340a; --ev-projection-fg: #f6d78a; --ev-projection-bd: #7d5c12;
+    --ev-hypothesis-bg: #28313d; --ev-hypothesis-fg: #cdd5e0; --ev-hypothesis-bd: #3f4b5b;
+    --ev-unknown-fg: #b4bfce;    --ev-unknown-bd: #6b7a8f;
+    --warn-bg: #47340a; --warn-fg: #f6d78a; --warn-bd: #7d5c12;
+    --high-bg: #4a1c19; --high-fg: #fbb9b3; --high-bd: #7d2e29;
+
+    --chain-1: #3cc3cf; --chain-2: #ee7fb4; --chain-3: #f2845a; --chain-4: #a99af2;
+    --chain-5: #c9955e; --chain-6: #9fb0c6; --chain-7: #bfcd5a; --chain-8: #8a9be0;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --shadow-card: var(--shadow);
+}
+
+/* ---------- Base typography ---------- */
+html { overflow-x: clip; -webkit-text-size-adjust: 100%; scroll-padding-top: 6rem; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font-sans);
+  font-size: 1.0625rem; line-height: 1.6; font-feature-settings: "cv11", "ss03"; -webkit-font-smoothing: antialiased;
+  overflow-x: clip; overflow-wrap: break-word;
+}
+h1, h2, h3, h4 { color: var(--ink); text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.375rem); line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.5rem; line-height: 1.3; font-weight: 650; letter-spacing: -0.015em; }
+h3 { font-size: 1.125rem; line-height: 1.4; font-weight: 600; }
+.prose-measure { max-width: 70ch; }
+.num { font-variant-numeric: tabular-nums; }
+code { font-family: var(--font-mono); font-size: 0.875em; background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px; padding: 0.1em 0.4em; overflow-wrap: anywhere; }
+pre { font-family: var(--font-mono); }
+::selection { background: var(--accent-soft); }
+
+/* links: one accent colour */
+a.lnk { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); overflow-wrap: anywhere; }
+a.lnk:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+
+/* focus: always visible */
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+summary:focus-visible { outline-offset: 3px; }
+
+/* touch targets */
+@media (max-width: 639px) {
+  .tap { min-height: 44px; min-width: 44px; }
+  input[type="text"], input:not([type]), input[inputmode], select { min-height: 44px; font-size: 16px; }
+}
+
+/* inline links that must be easy to tap on a phone */
+.tap-link { display: inline-flex; align-items: center; }
+@media (max-width: 639px) { .tap-link { min-height: 44px; } }
+
+/* cards that are links */
+.card-link { transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+.card-link:hover { border-color: var(--accent); box-shadow: var(--shadow-lg); }
+
+/* horizontal scrollers: visible scrollbar */
+.scroll-x { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+.scroll-x::-webkit-scrollbar { height: 10px; width: 10px; }
+.scroll-x::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}

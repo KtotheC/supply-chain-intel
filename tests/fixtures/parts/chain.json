@@ -1,0 +1,8 @@
+{"chain":"toy","title":"Toy chain","nodes":[
+ {"id":"castings","name":"Investment castings","level":3,"kind":"component","explain":"Metal parts cast in ceramic molds.","phrases":["investment castings","single crystal castings"]},
+ {"id":"gold","name":"Gold","level":3,"terminal":{"is_terminal":true,"reason":"commodity"}}],
+ "makers":[
+ {"name":"Alpha Castings Inc","node_id":"castings","verdict":"keep","exchange":"NYSE","ticker":"ALPH","cik":"0000000001","makes":"Cast blades.","evidence":[{"url":"https://example.com/a"}]},
+ {"name":"Intl Foundry","node_id":"castings","verdict":"keep","listing":"NSE:INTLF","makes":"Foundry in India."},
+ {"name":"Sub Unit (Alpha parent)","node_id":"castings","verdict":"keep","status":"subsidiary","cik":"0000000001","makes":"Parent-owned."},
+ {"name":"Bad Co","node_id":"castings","verdict":"drop","exchange":"NYSE","ticker":"BAD"}]}

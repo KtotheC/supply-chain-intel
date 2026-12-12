@@ -1,1 +1,6 @@
-ticker,price,date,adv_usd_30d
+ticker,price,date,adv_usd_30d,market_cap,source
+BWEN,,2026-12-02,,57570000,user-supplied (stockanalysis.com)
+TGEN,,2026-12-02,,80600000,user-supplied (stockanalysis.com)
+AOSL,,2026-12-03,,840000000,user-supplied (approximate)
+BLZE,,2026-12-02,,541000000,user-supplied (stockanalysis.com)
+AXTI,,2026-12-01,,2500000000,user-supplied (approximate)

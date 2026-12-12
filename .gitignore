@@ -7,6 +7,17 @@ __pycache__/
 sectors/*/data/*.log
 sectors/*/data/echo_raw.json
 sectors/*/data/docs.json.gz
+# licensed provider data (prices and values computed from them): private copies only
+private/
 # never commit credentials or contact details
 .env
 *.key
+# local Next.js site
+web/node_modules/
+web/.next/
+web/next-env.d.ts
+
+# local Next.js site
+web/node_modules
+web/.next
+web/next-env.d.ts

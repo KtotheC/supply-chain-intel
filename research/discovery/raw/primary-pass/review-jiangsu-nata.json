@@ -1,0 +1,18 @@
+{
+ "verdict": "pass",
+ "problems": [
+  "relevant_revenue.class is 'verified' while amount_usd and share_pct are null; the verified item is the 713.8m line, not TMIn revenue. Should read hypothesis/not_disclosed for the TMIn quantity.",
+  "Subsidiary bound (MO <= ~CNY 206m) is weak: the same AR subsidiary table lists Quanjiao Nata (optoelectronic/microelectronic materials) with revenue CNY 701.8m and operating profit CNY 259.7m, and the AR does not say which subsidiary makes MO sources vs gases. The 507.8m ALD/CVD attribution is unconfirmed; correctly labelled hypothesis but the 'probably low single digits' conclusion is judgement, not evidence.",
+  "'Far below any 6N+ TMIn price' (CNY 1,457/kg) is an unsourced price comparison; the average is a blend, so it only shows ALD/CVD volume dominates by kg, not that MO value is small.",
+  "'Full series TMGa/TMIn/TMAl' is a paraphrase: AR says MO series is 10+ products, mainly four (TMGa, TMIn, TEGa, TMAl) and >=6N; fine but the quote should be literal.",
+  "Q3 note on CNY 288.5m FX term deposits not re-checked by me (excluded from cash anyway)."
+ ],
+ "corrections": [
+  "Set relevant_revenue.class to hypothesis (or add a not_disclosed marker) and keep the 713.8m line as a separate verified sub-fact.",
+  "Add Quanjiao Nata revenue 701.8m / op profit 259.7m to the subsidiary discussion and soften the 206m bound to 'no reliable bound'.",
+  "Q4 2025 profit 18.97m and 9M25 profit 300.79m confirmed; no change needed to arithmetic."
+ ],
+ "evidence_strength": "strong",
+ "situation": "promising, needs research",
+ "overlooked": "I re-opened all four cninfo PDFs and every verified number reproduces: revenue 2,585,462,641.18; precursor line 713,846,189.87 (27.61%, +23.46%, GM 50.88%); 489,791.72 kg; capacity 534,900 / output 392,526 / 73%; top-5 820.89m = 31.75%; shares 691,156,903 and the 575,964,086 bonus-conversion history; cash 563.27m, trading financial assets 1,439.36m, ST borrowings 5.20m, current non-current liabilities 71.57m, LT nil; H1 precursor 403.5m, 308,580 kg, 252,825 kg capacity; buyback 20-35m at 61.70 (324,150-567,260 shares). The claim that TMIn is not disclosed holds (only the product table names it; no TMIn grep hits in H1/Q3). MD&A quotes (LED price/profit decline; bulk supply to semiconductor customers) are accurate. Calculated items (net cash [withheld], [withheld] P/E, scenario USD conversions) check out. The record's 'primary data weakens thesis' framing is slightly one-sided: MO share is undisclosed, not shown small; the AR itself says MO is shifting to compound-semiconductor/VCSEL/laser uses. Situation 'promising, needs research' is retained only as the thesis is unsizable; economically it is closer to 'exceptional but probably priced in' at [withheld] trailing."
+}
