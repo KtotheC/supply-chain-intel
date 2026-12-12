@@ -296,7 +296,7 @@ Buyers (they say they purchase it): CoreWeave, Inc. (CRWV); Rackspace Technology
 
 A transformer core is the iron backbone that channels magnetic flux between the input and output windings. To keep energy losses low it is not one block of iron but a stack of hundreds of very thin sheets (laminations) of grain-oriented electrical steel (GOES), each coated with insulation. A core shop slits wide coils of steel into strips, cuts them to length at precise angles (mitred and step-lap joints, which let magnetic flux cross the joints with little loss), and stacks them into limbs and yokes, or winds amorphous ribbon into wound cores. The cutting machines are fast, but the work is exacting. Steel supply, cutting-line capacity and skilled labour all limit output, and a poor core makes the transformer noisy and lossy. Production is split between the transformer OEMs' own captive core shops and independent processors such as Worthington/Tempel and Indian and Mexican cutters. Because the steel is scarce, the core is hard to scale quickly, though it is less scarce than GOES itself.
 
-- Worthington Steel, Inc. (WS) 6 hits, also in our research, 10-K filed 2026-07-30 [makes it]
+- Worthington Steel, Inc. (WS) 6 hits, also in our research, 10-K filed 2026-07-30 [supplies inputs or tools]
   Checked: electrical steel laminations for transformer cores
   > We are a value-added processor of carbon flat-rolled steel and a producer of laser welded solutions and electrical steel laminations.
   https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm
@@ -628,8 +628,7 @@ Copper and aluminum conductor stock is the metal that carries current inside tra
 - ITT INC. (ITT) 23 hits, 10-Q filed 2026-11-05 [only mentions it]
   > and its trading partners, political and social unrest, and the availability and fluctuations in prices of energy and commodities, including steel, oil, copper and tin; • the imposition of new or increased tariffs by the U.S.
   https://www.sec.gov/Archives/edgar/data/216228/000021622826000076/itt-20261003.htm
-- KAISER ALUMINUM CORP (KALU) 21 hits, 10-Q filed 2026-10-22 [makes it]
-  Checked: aluminum rod and bar (extruded/drawn)
+- KAISER ALUMINUM CORP (KALU) 21 hits, 10-Q filed 2026-10-22 [unclear]
   > ...d EBITDA Earnings before interest, taxes, depreciation and amortization adjusted for non-run-rate items Aero/HS Products 2000, 7000 and certain 6000 series alloy products used in the Aerospace, Defense, Space and other end markets requiring high strength applications Alloy(s) Certain metals such as copper, zinc, magnesium, manganese and silicon added to primary aluminum to obtain certain attributes AOCI Accumulated other comprehensive income (loss) ASC Accounting Standards Codification ASU Accounting Standards Update Automotive Extrusions 6000 series extruded aluminum products used in automoti...
   https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm
 - Shoals Technologies Group, Inc. (SHLS) 20 hits, 10-Q filed 2026-11-04 [buys it]
@@ -737,8 +736,7 @@ A large power transformer is filled with insulating oil. When it starts to fail 
   Checked: dissolved gas analysis / transformer oil monitoring (Morgan Schaffer)
   > Morgan Schaffer designs, develops, manufactures and markets an integrated offering of dissolved gas analysis, oil testing and data management solutions which enhance the ability of electric utilities to accurately monitor the health of critical power transformers.
   https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm
-- FRANKLIN ELECTRIC CO INC (FELE) 3 hits, 10-K filed 2025-02-21 [supplies inputs or tools]
-  Checked: distribution transformer monitoring antenna and trip signature monitor (wireless/monitoring components)
+- FRANKLIN ELECTRIC CO INC (FELE) 3 hits, 10-K filed 2025-02-21 [unclear]
   > 2024 Energy Systems research and development expenditures were primarily related to the following activities: • Developed new overfill protection valve for the Indian market with a more robust valve design • Developed Distribution Transformer Monitoring antenna, which allows for improved wireless monitoring transmission • Developed new fiberglass tank sump and cover to withstand increased weight and side compression • Developed Remote Integration Panel to allow remote control and power cycling of breakers at fueling stations • Developed Trip Signature Monitor for continuous monitoring of subst...
   https://www.sec.gov/Archives/edgar/data/38725/000003872525000026/fele-20241231.htm
 - CENTRAL PUERTO S.A. (CEPU) 2 hits, 20-F filed 2026-04-22 [buys it]
@@ -1205,8 +1203,7 @@ Transformer cores are made of grain-oriented electrical steel, a thin silicon st
   Checked: titanium dioxide pigment
   > The Company’s principal products include refrigerants, titanium dioxide (“TiO 2 ”) pigment and industrial fluoropolymer resins.
   https://www.sec.gov/Archives/edgar/data/1627223/000162722326000035/cc-20260930.htm
-- NL INDUSTRIES INC (NL) 12 hits, 10-Q filed 2026-11-05 [makes it]
-  Checked: titanium dioxide pigments (via Kronos affiliate)
+- NL INDUSTRIES INC (NL) 12 hits, 10-Q filed 2026-11-05 [only mentions it]
   > Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).
   https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm
 - VALHI INC /DE/ (VHI) 12 hits, 10-Q filed 2026-11-05 [makes it]
@@ -1222,8 +1219,7 @@ Transformer cores are made of grain-oriented electrical steel, a thin silicon st
 - MOSAIC CO (MOS) 7 hits, 10-K filed 2026-02-27 [only mentions it]
   > Since 1978, Titanium Dioxide (TiO 2 ) bearing material, mainly in the form of anatase, has been stockpiled, with more than 130,000 tonnes awaiting the implementation of an economical beneficiation method.
   https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/mos-20251231.htm
-- Largo Inc. (LGO) 6 hits, 40-F filed 2026-04-01 [makes it]
-  Checked: titanium dioxide pigment (and ilmenite)
+- Largo Inc. (LGO) 6 hits, 40-F filed 2026-04-01 [only mentions it]
   > ...roducts, ilmenite and TiO 2 ; the timing and amount of estimated future production and sales; costs of future activities and operations; the extent of capital and operating expenditures; eventual production from the ilmenite plant and/or the titanium project; the Company's ability to sell ilmenite, titanium dioxide pigment, V 2 O 5 or other vanadium commodities on a profitable basis; the Company's ability to produce V 2 O 5 , FeV and V 2 O 3 according to customer specifications; expectations regarding the continuity of mineral deposits; future prices of V 2 O 5 , V 2 O 3 , TiO 2 , FeV, and ilm...
   https://www.sec.gov/Archives/edgar/data/1400438/000106299326001778/exhibit99-1.htm
 - LyondellBasell Industries N.V. (LYB) 6 hits, 10-K filed 2026-02-20 [buys it]
@@ -1996,8 +1992,7 @@ Feed for mineral transformer oil
 - CLEAN HARBORS INC (CLH) 6 hits, 10-K filed 2026-02-18 [unclear]
   > At these facilities, we manufacture base oil and vacuum gas oil, or VGO, and also formulate and package high quality lubricants which are returned to the marketplace to provide our customers with sustainable solutions to meet their oil and lubricant demands.
   https://www.sec.gov/Archives/edgar/data/822818/000082281826000009/clh-20251231.htm
-- Calumet, Inc. /DE (CLMT) 6 hits, 10-Q filed 2026-11-06 [makes it]
-  Checked: specialty base oils incl. naphthenic/transformer oil feed (successor of Calumet Specialty Products)
+- Calumet, Inc. /DE (CLMT) 6 hits, 10-Q filed 2026-11-06 [unclear]
   > With a significant portion of global Group III base oils supply trapped within the Persian gulf or having been removed from the market, we are experiencing increased demand as consumers substitute into Group I and Group II base oils where possible.
   https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm
 - Cosan S.A. (CSANY) 6 hits, 20-F filed 2026-04-10 [buys it]
@@ -2125,8 +2120,7 @@ They are consumable parts of a vacuum furnace.
 - COMMERCIAL METALS Co (CMC) 6 hits, 10-K filed 2026-10-16 [buys it]
   > We depend on ferrous scrap, the primary raw material used by our steel mills, and other inputs such as graphite electrodes and alloys for our steel mill operations.
   https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm
-- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [supplies inputs or tools]
-  Checked: POCO premium specialty graphite (material from which machined graphite furnace parts such as hot-zone components can be made)
+- ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [unclear]
   > AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications, including aerospace, optical, medical devices, air bearings and printing.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
 - Enpro Inc. (NPO) 6 hits, 10-K filed 2026-02-19 [buys it]
@@ -2267,22 +2261,19 @@ Buyers (they say they purchase it): KIMBERLY CLARK CORP (KMB)
 
 Main additive named in separator patents.
 
-- Tronox Holdings plc (TROX) 24 hits, 10-Q filed 2026-11-05 [makes it]
-  Checked: TiO2 pigment (grade not specified)
+- Tronox Holdings plc (TROX) 24 hits, 10-Q filed 2026-11-05 [unclear]
   > ...NDENSED CONSOLIDATED FINANCIAL STATEMENTS (Unaudited) (Millions of U.S. dollars, except share, per share and metric tons data or unless otherwise noted) 1. The Company Tronox Holdings plc (referred to herein as "Tronox", the "Company", "we", "us", or "our") operates titanium-bearing mineral sand mines and beneficiation operations in Australia and South Africa to produce feedstock materials that can be processed into TiO 2 for pigment, high purity titanium chemicals, including titanium tetrachloride, and Ultrafine© titanium dioxide used in certain specialty applications............................
   https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm
 - Quanex Building Products CORP (NX) 20 hits, 10-Q filed 2026-09-04 [buys it]
   > Several commodities in our business are subject to pricing fluctuations, including polyvinyl resin (PVC), titanium dioxide (TiO2), petroleum products, stainless steel, zinc, aluminum and wood.
   https://www.sec.gov/Archives/edgar/data/1423221/000142322126000048/nx-20260731.htm
-- Chemours Co (CC) 15 hits, 10-Q filed 2026-11-05 [makes it]
-  Checked: TiO2 pigment (Ti-Pure)
+- Chemours Co (CC) 15 hits, 10-Q filed 2026-11-05 [unclear]
   > The Company’s principal products include refrigerants, titanium dioxide (“TiO 2 ”) pigment and industrial fluoropolymer resins.
   https://www.sec.gov/Archives/edgar/data/1627223/000162722326000035/cc-20260930.htm
 - NL INDUSTRIES INC (NL) 12 hits, 10-Q filed 2026-11-05 [only mentions it]
   > Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).
   https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm
-- VALHI INC /DE/ (VHI) 12 hits, 10-Q filed 2026-11-05 [makes it]
-  Checked: TiO2 pigment via consolidated subsidiary Kronos
+- VALHI INC /DE/ (VHI) 12 hits, 10-Q filed 2026-11-05 [unclear]
   > Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).
   https://www.sec.gov/Archives/edgar/data/59255/000110465926123367/vhl-20260930x10q.htm
 - ENERGY FUELS INC (UUUU) 11 hits, 10-Q filed 2026-05-06 [only mentions it]
@@ -2303,8 +2294,7 @@ Main additive named in separator patents.
 - LyondellBasell Industries N.V. (LYB) 6 hits, 10-K filed 2026-02-20 [buys it]
   > Raw Materials —The principal materials used in the production of our products are polypropylene, polyethylene, polystyrene, nylon and titanium dioxide.
   https://www.sec.gov/Archives/edgar/data/1489393/000148939326000012/lyb-20251231.htm
-- SOLESENCE, INC. (SLSN) 6 hits, 10-K filed 2026-03-31 [makes it]
-  Checked: surface-engineered TiO2 ingredients for sunscreen/personal care (different grade use)
+- SOLESENCE, INC. (SLSN) 6 hits, 10-K filed 2026-03-31 [unclear]
   > We continue to manufacture and supply hundreds of metric tons of surface engineered zinc oxide and titanium dioxide ingredients to our customers annually, and these are used by major global consumer products companies for sunscreens and skin health-focused personal care products.
   https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm
 
@@ -2480,8 +2470,7 @@ Buyers (they say they purchase it): CENTURY ALUMINUM CO (CENX); DIAGEO PLC (DEO,
   Checked: TiO2 pigment (Ti-Pure)
   > The Company’s principal products include refrigerants, titanium dioxide (“TiO 2 ”) pigment and industrial fluoropolymer resins.
   https://www.sec.gov/Archives/edgar/data/1627223/000162722326000035/cc-20260930.htm
-- NL INDUSTRIES INC (NL) 12 hits, 10-Q filed 2026-11-05 [makes it]
-  Checked: TiO2 pigment via its Kronos affiliate
+- NL INDUSTRIES INC (NL) 12 hits, 10-Q filed 2026-11-05 [only mentions it]
   > Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).
   https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm
 - VALHI INC /DE/ (VHI) 12 hits, 10-Q filed 2026-11-05 [makes it]
@@ -2529,8 +2518,7 @@ No suppliers found.
 - INTERLINK ELECTRONICS INC (LINK) 15 hits, 10-Q filed 2026-11-12 [makes it]
   Checked: electrochemical gas and environmental sensors
   https://www.sec.gov/Archives/edgar/data/828146/000110465926126198/link-20260930x10q.htm
-- MAGNA INTERNATIONAL INC (MGA) 8 hits, 40-F filed 2025-03-28 [makes it]
-  Checked: infrared gas sensors via Senseair
+- MAGNA INTERNATIONAL INC (MGA) 8 hits, 40-F filed 2025-03-28 [only mentions it]
   > The integrated solution combines key elements of the interior sensing system, which utilizes camera technology to detect driver distraction, drowsiness and intoxication through pupillary signals, with infrared sensor technology developed by Senseair, a leader in air and gas sensing.
   https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm
 - LIGHTPATH TECHNOLOGIES INC (LPTH) 2 hits, 10-K filed 2024-09-19 [supplies inputs or tools]
@@ -2563,8 +2551,7 @@ No suppliers found.
 
 Needed to blend and fill switchgear tanks; makers unknown
 
-- VEECO INSTRUMENTS INC (VECO) 6 hits, 10-K filed 2026-02-25 [makes it]
-  Checked: gas-mixing systems (sold to semiconductor market, not specifically switchgear gas)
+- VEECO INSTRUMENTS INC (VECO) 6 hits, 10-K filed 2026-02-25 [unclear]
   https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm
 - HUHUTECH International Group Inc. (HUHU) 2 hits, 20-F filed 2026-04-28 [unclear]
   > ...automatic control system for pipe insulation Effective ZL202120097085.5 2021.01.14 2021.09.10 2031.01.13 A kind of positioning sensing module for engineering installation Effective 65 Patent Number File Date Issue Date Expiration Date Title Status ZL202120096838.0 2021.01.14 2021.10.01 2031.01.13 A gas mixing device for semiconductor process Effective ZL202120097382.X 2021.01.14 2021.10.22 2031.01.13 An electrochemical sensor for semiconductor gas detection Effective ZL202010032952.7 2020.01.13 2022.2.22 2042.02.21 A control method of cleaning equipment for semiconductor manufacturing piping E...
@@ -2583,8 +2570,8 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | Quanex Building Products CORP | NX | 7 | 0 | 94 | $1.8B | n/a | yes |
 | Eaton Corporation plc (Cooper Power Systems) | ETN | 5 | 2 | 8 | $27.4B | n/a | no |
 | Hubbell Inc (Systems Control) | HUBB | 5 | 0 | 0 | $5.8B | n/a | no |
-| Chemours Co | CC | 5 | 4 | 49 | $5.8B | n/a | no |
-| Tronox Holdings plc | TROX | 5 | 3 | 80 | $2.9B | n/a | no |
+| Chemours Co | CC | 5 | 3 | 49 | $5.8B | n/a | no |
+| Tronox Holdings plc | TROX | 5 | 2 | 80 | $2.9B | n/a | no |
 | Forgent Power Solutions, Inc. | FPS | 5 | 3 | 34 | $1.4B | n/a | no |
 | Andritz (Andritz Metals) | ANDR | 5 | 0 | 0 | n/a | n/a | no |
 | CG Power and Industrial Solutions | CGPOWER | 5 | 0 | 0 | n/a | n/a | no |
@@ -2612,18 +2599,18 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | EVERSOURCE ENERGY | ES | 3 | 0 | 18 | $13.5B | n/a | yes |
 | MOSAIC CO | MOS | 3 | 0 | 21 | $12.1B | n/a | yes |
 | ICL Group Ltd. | ICL | 3 | 0 | 0 | $7.2B | n/a | no |
-| KAISER ALUMINUM CORP | KALU | 3 | 1 | 47 | $3.4B | n/a | yes |
+| KAISER ALUMINUM CORP | KALU | 3 | 0 | 47 | $3.4B | n/a | yes |
 | TTM TECHNOLOGIES INC | TTMI | 3 | 0 | 18 | $2.9B | n/a | no |
-| VALHI INC /DE/ | VHI | 3 | 3 | 36 | $2.1B | n/a | yes |
+| VALHI INC /DE/ | VHI | 3 | 2 | 36 | $2.1B | n/a | yes |
 | Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) | PKOH | 3 | 0 | 2 | $1.6B | n/a | no |
 | ESCO TECHNOLOGIES INC | ESE | 3 | 1 | 12 | $1.3B | n/a | no |
 | Powell Industries | POWL | 3 | 1 | 3 | $1.3B | n/a | no |
 | GRAFTECH INTERNATIONAL LTD | EAF | 3 | 0 | 27 | $504.1M | n/a | yes |
 | AMERICAN SUPERCONDUCTOR CORP /DE/ | AMSC | 3 | 2 | 14 | $299.2M | n/a | no |
-| NL INDUSTRIES INC | NL | 3 | 2 | 36 | $158.3M | n/a | yes |
+| NL INDUSTRIES INC | NL | 3 | 0 | 36 | $158.3M | n/a | yes |
 | XINXU COPPER INDUSTRY TECHNOLOGY Ltd | XXC | 3 | 2 | 2 | $113.3M | n/a | no |
-| Largo Inc. | LGO | 3 | 1 | 18 | $109.9M | n/a | yes |
-| SOLESENCE, INC. | SLSN | 3 | 2 | 18 | $62.1M | n/a | yes |
+| Largo Inc. | LGO | 3 | 0 | 18 | $109.9M | n/a | yes |
+| SOLESENCE, INC. | SLSN | 3 | 1 | 18 | $62.1M | n/a | yes |
 | Baoshan Iron & Steel (Baosteel, China Baowu) | 600019 | 3 | 0 | 0 | n/a | n/a | no |
 | Bharat Heavy Electricals | BHEL | 3 | 0 | 0 | n/a | n/a | no |
 | Chengdu Xuguang Electronics (旭光电子) | 600353 | 3 | 0 | 0 | n/a | n/a | no |
@@ -2653,7 +2640,7 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | AGILENT TECHNOLOGIES, INC. | A | 2 | 2 | 6 | $6.9B | n/a | yes |
 | OLIN Corp | OLN | 2 | 2 | 30 | $6.8B | n/a | no |
 | Martin Marietta Materials (Magnesia Specialties; Premier Magnesia) | MLM | 2 | 0 | 0 | $6.2B | n/a | no |
-| Calumet, Inc. | CLMT | 2 | 1 | 6 | $4.1B | n/a | no |
+| Calumet, Inc. | CLMT | 2 | 0 | 6 | $4.1B | n/a | no |
 | ITT INC. | ITT | 2 | 0 | 46 | $3.9B | n/a | yes |
 | nVent Electric (Electrical Products Group) | NVT | 2 | 0 | 0 | $3.9B | n/a | no |
 | MODINE MANUFACTURING CO | MOD | 2 | 1 | 21 | $3.2B | n/a | no |
@@ -2665,7 +2652,7 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | IPG Photonics | IPGP | 2 | 1 | 13 | $1.0B | n/a | no |
 | ICHOR HOLDINGS, LTD. | ICHR | 2 | 0 | 6 | $947.7M | n/a | yes |
 | Kenon Holdings Ltd. | KEN | 2 | 0 | 4 | $871.9M | n/a | yes |
-| VEECO INSTRUMENTS INC | VECO | 2 | 1 | 13 | $664.3M | n/a | yes |
+| VEECO INSTRUMENTS INC | VECO | 2 | 0 | 13 | $664.3M | n/a | yes |
 | Riot Platforms (ESS Metron) | RIOT | 2 | 0 | 0 | $647.4M | n/a | no |
 | Shoals Technologies Group, Inc. | SHLS | 2 | 0 | 40 | $475.3M | n/a | yes |
 | VICOR CORP | VICR | 2 | 0 | 21 | $452.7M | n/a | no |
@@ -2716,7 +2703,7 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | Phillips 66 | PSX | 1 | 0 | 3 | $132.4B | n/a | yes |
 | EQUINOR ASA | EQNR, STOHF | 1 | 0 | 4 | $106.5B | n/a | yes |
 | GENERAL ELECTRIC CO | GE | 1 | 1 | 4 | $45.9B | n/a | yes |
-| MAGNA INTERNATIONAL INC | MGA | 1 | 1 | 8 | $42.0B | n/a | yes |
+| MAGNA INTERNATIONAL INC | MGA | 1 | 0 | 8 | $42.0B | n/a | yes |
 | Linde plc / Air Liquide / Air Products | AI, APD, LIN | 1 | 0 | 0 | $34.0B | n/a | no |
 | Smurfit Westrock plc | SW | 1 | 0 | 5 | $31.2B | n/a | yes |
 | PBF Energy Inc. | PBF | 1 | 0 | 3 | $29.3B | n/a | yes |
@@ -2751,7 +2738,7 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | MKS Instruments (Spectra-Physics) | MKSI | 1 | 0 | 0 | $3.9B | n/a | no |
 | EnerSys | ENS | 1 | 1 | 10 | $3.8B | n/a | no |
 | Worthington Steel, Inc. | WS | 1 | 1 | 6 | $3.4B | n/a | no |
-| ENTEGRIS INC | ENTG | 1 | 1 | 6 | $3.2B | n/a | no |
+| ENTEGRIS INC | ENTG | 1 | 0 | 6 | $3.2B | n/a | no |
 | CARPENTER TECHNOLOGY CORP | CRS | 1 | 1 | 12 | $3.1B | n/a | yes |
 | VISHAY INTERTECHNOLOGY INC | VSH | 1 | 1 | 6 | $3.1B | n/a | no |
 | MRC GLOBAL INC. | MRC | 1 | 0 | 10 | $3.0B | n/a | yes |
@@ -2760,7 +2747,7 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | CHINA YUCHAI INTERNATIONAL LTD | CYD | 1 | 0 | 1 | $2.7B | n/a | yes |
 | Element Solutions Inc | ESI | 1 | 1 | 6 | $2.6B | n/a | yes |
 | WATTS WATER TECHNOLOGIES INC | WTS | 1 | 0 | 24 | $2.4B | n/a | yes |
-| FRANKLIN ELECTRIC CO INC | FELE | 1 | 1 | 3 | $2.1B | n/a | yes |
+| FRANKLIN ELECTRIC CO INC | FELE | 1 | 0 | 3 | $2.1B | n/a | yes |
 | Minerals Technologies Inc (Minteq refractories) | MTX | 1 | 0 | 0 | $2.1B | n/a | no |
 | Ultra Clean Holdings, Inc. | UCTT | 1 | 0 | 6 | $2.1B | n/a | yes |
 | CORPORACION AMERICA AIRPORTS S.A. | CAAP | 1 | 0 | 2 | $2.0B | n/a | yes |

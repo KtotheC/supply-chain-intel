@@ -2,7 +2,7 @@
 
 Built 2026-12-11 from SEC EDGAR filings made 2023-12-12 to 2026-12-11. A filer is listed when its reports use the part's name near wording such as "we manufacture" or "we supply". "Hits" counts matching filings: more hits means the company talks about the part more often, not that it is bigger. Companies marked [research] come from our own research, which also covers firms that do not file with the SEC. Companies that only say they buy the part are listed separately as buyers.
 
-119 parts searched, 71 with at least one SEC filer, 488 companies, 351 with a ticker.
+119 parts searched, 70 with at least one SEC filer, 485 companies, 349 with a ticker.
 
 ## Data center chillers (air-cooled and water-cooled; centrifugal incl. oil-free magnetic-bearing, screw, scroll)
 
@@ -250,16 +250,14 @@ Buyers (they say they purchase it): Stark Focus Group, Inc. (SKFG)
 
 Immersion cooling dunks whole servers in a tank of liquid that does not conduct electricity, so the liquid pulls heat straight off chips instead of air or cold plates doing it. Single-phase fluids (oil-like) stay liquid and are pumped through a heat exchanger; two-phase fluids boil on hot chips and condense on a coil, carrying more heat. Tanks are built by systems companies (GRC, Submer, LiquidStack/Trane, Iceotope, Asperitas, Modine) from fabricated steel, pumps and heat exchangers. Fluids come from large oil and chemical groups: Shell (GTL-based), Castrol/BP, Fuchs, Petronas, Perstorp for single-phase; Chemours, Navin Fluorine and formerly 3M for two-phase. It is hard because fluid must be certified with server and chip makers, and fluorinated fluids face PFAS regulation. Cold plates dominate current AI racks, so immersion is a small niche today.
 
-- Chemours Co (CC) 9 hits, also in our research, 10-K filed 2026-02-24 [supplies inputs or tools]
-  Checked: fluorochemical fluids (Opteon) for immersion cooling
+- Chemours Co (CC) 9 hits, also in our research, 10-K filed 2026-02-24 [only mentions it]
   > We maintain a large fluorochemicals patent portfolio covering compositions, methods of making, and applications for refrigeration and air conditioning, foam expansion agents and propellants, specialty fluids, immersion cooling, and fluorochemical recycling, among other applications.
   https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm
 - MODINE MANUFACTURING CO (MOD) 7 hits, also in our research, 10-K filed 2026-05-27 [makes it]
   Checked: immersion cooling systems (TMGcore IP)
   > intellectual property In January 2024, the Company purchased intellectual property and other related assets from TMGcore, Inc., a specialist in single- and two-phase liquid immersion cooling technology for data centers for $ 12.0 million.
   https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm
-- ONE STOP SYSTEMS, INC. (OSS) 6 hits, 10-K filed 2026-03-18 [makes it]
-  Checked: rugged systems with immersion cooling designs
+- ONE STOP SYSTEMS, INC. (OSS) 6 hits, 10-K filed 2026-03-18 [only mentions it]
   > We engineer cooling for extremely high power heat generation, including heat from GPUs and Field Programmable Gate Arrays (“FPGAs”), utilizing differentiated methods for conduction, convection, liquid, and immersion cooling.
   https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/oss-20251231.htm
 - Shell plc (RYDAF, SHEL) 6 hits, also in our research, 20-F filed 2026-03-12 [makes it]
@@ -354,8 +352,7 @@ All-aluminium coils of flat multiport tubes, folded fins and headers brazed in a
 
 A fin-tube coil is a radiator. Rows of thin copper tubes carry chilled water (or refrigerant) through a stack of thin aluminium fins, and fans blow air across the fins so heat moves between the air and the water. In a data center it is the part inside CRAH units and fan walls that cools room air, and the part of dry coolers and air-cooled chillers that throws heat to outside air. It is made by punching fins from aluminium foil in high-speed progressive presses, stacking them, pushing copper tubes through the holes, mechanically expanding the tubes so they grip the fins, then brazing return bends and headers and pressure-testing. The technology is mature and many firms make it, but the large HVAC groups (Modine, LU-VE, AAON, Lennox, Carrier, Trane, Vertiv) keep much of the volume in-house. The difficulty is scale, fin-press tooling lead time, copper tube price and availability, and the size of coils needed for dry coolers, not design.
 
-- KAISER ALUMINUM CORP (KALU) 21 hits, 10-Q filed 2026-10-22 [supplies inputs or tools]
-  Checked: aluminum mill products (sheet/coil stock) that can be used for fins
+- KAISER ALUMINUM CORP (KALU) 21 hits, 10-Q filed 2026-10-22 [unclear]
   > Business, Product, and Geographical Area Information Our primary line of business is the production of semi-fabricated specialty aluminum mill products, such as plate and sheet, bare and coated coils, and extruded and drawn products, primarily used in our Aero/HS Products, Packaging, GE Products, and Automotive Extrusions end markets.
   https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm
 - AAON, INC. (AAON) 14 hits, also in our research, 10-Q filed 2026-11-09 [makes it]
@@ -739,8 +736,7 @@ These are the working fluids in data center cooling. In a chiller, a refrigerant
 - MODINE MANUFACTURING CO (MOD) 6 hits, 10-K filed 2026-05-27 [buys it]
   > Our data center cooling solutions feature low global warming potential refrigerants, free cooling technology, and lower water consumption products, enabling our customers and end-users to meet their environmental and sustainability goals.
   https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm
-- HUDSON TECHNOLOGIES INC /NY (HDSN) 3 hits, 10-K filed 2026-03-16 [makes it]
-  Checked: reclaimed and resold HFC/HFO refrigerants
+- HUDSON TECHNOLOGIES INC /NY (HDSN) 3 hits, 10-K filed 2026-03-16 [buys it]
   > ...other refrigerants that are approved by the EPA as alternatives for CFC and HCFC refrigerants (the “608 Rule”). 3 Table of Contents HFC refrigerants are used as substitutes for CFC and HCFC refrigerants in certain applications. As a result of the increasing restrictions and limitations on the production and use of CFC and HCFC refrigerants, various sectors of the air conditioning and refrigeration industry have been replacing or modifying equipment that utilize CFC and HCFC refrigerants and have been transitioning to equipment that utilize HFC or HFO refrigerants..................................
   https://www.sec.gov/Archives/edgar/data/925528/000110465926028445/hdsn-20251231x10k.htm
 - Solstice Advanced Materials Inc. (SOLS) 2 hits, also in our research, 10-K filed 2026-02-19 [makes it]
@@ -876,8 +872,7 @@ Magnets for PM motors and EC fans.
 - Tronox Holdings plc (TROX) 6 hits, 10-K filed 2026-02-20 [only mentions it]
   > These REOs can then be metallized and formed into permanent magnets, particularly NdFeB magnets, that are needed to manufacture electric vehicle motors, wind turbines and other green economy applications.
   https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm
-- USA Rare Earth, Inc. (USAR) 5 hits, also in our research, 10-Q filed 2026-05-14 [makes it]
-  Checked: sintered NdFeB magnets (Stillwater, OK), pre-commercial
+- USA Rare Earth, Inc. (USAR) 5 hits, also in our research, 10-Q filed 2026-05-14 [only mentions it]
   > • Our magnet manufacturing facility in Stillwater, Oklahoma (“Stillwater Facility”) has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (“NdFeB”) permanent magnets (also referred to as neo magnets), and we have no history in commercial magnet-making operations and the lack of commercial operations limits the accuracy of any forward-looking forecasts, prospects or business outlook or plans.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
 - Lucid Group, Inc. (LCID) 3 hits, 10-K filed 2026-02-24 [buys it]
@@ -1120,8 +1115,7 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 
 This is the raw aluminium stick that is pushed through a die to make the flat, multi-channel aluminium tubes inside dry coolers and condenser coils in data center cooling. It is made in a cast house: primary metal or clean scrap is melted, manganese and other additions are made, the metal is filtered and degassed, then cast as long round logs. The logs are held at high temperature for many hours (homogenisation) so that manganese and iron particles dissolve or reshape; this controls how well the metal extrudes into very thin walls, how it brazes in the furnace and how it resists corrosion. The logs are sawn into billets with tight impurity and grain-structure limits. Dozens of smelters and remelters worldwide make billet, so capacity is not the constraint; the difficulty is consistent quality for thin-wall porthole extrusion. No shortage was found. Price follows LME aluminium plus a fabrication premium. Large integrated producers (Hydro, Chalco, Constellium, Alcoa) dominate, and many tube makers cast or buy billet in-house.
 
-- KAISER ALUMINUM CORP (KALU) 21 hits, also in our research, 10-Q filed 2026-10-22 [makes it]
-  Checked: cast aluminium extrusion billet (in-house remelt casting)
+- KAISER ALUMINUM CORP (KALU) 21 hits, also in our research, 10-Q filed 2026-10-22 [unclear]
   > Copper, zinc, magnesium, and certain other metals are used in our remelt operations to cast rolling ingot and extrusion billet with the proper chemistry for our products.
   https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm
 - CONSTELLIUM SE (CSTM) 6 hits, also in our research, 10-K filed 2026-02-25 [makes it]
@@ -1211,8 +1205,7 @@ A power module is a sealed brick containing several silicon-IGBT or silicon-carb
   Checked: IGBTs and integrated power modules (home appliance focus)
   > We also developed new technologies and products designed to penetrate into markets beyond our MOSFET computing base, including the consumer, communications and industrial markets, Insulated Gate Bipolar Transistors, or IGBTs and integrated power modules for the home appliance market, as well as power integrated circuits (“ICs”) for personal computing (“PC”), advanced computing and gaming applications.
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026059261/aosl-20260630.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
-  Checked: outsourced packaging/assembly of SiC power modules (developing high-power SiC modules)
+- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [only mentions it]
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
 - STMicroelectronics N.V. (STM, STMEF) 6 hits, also in our research, 20-F filed 2026-02-26 [makes it]
@@ -1658,8 +1651,7 @@ Dysprosium and terbium are 'heavy' rare earths added in small amounts to neodymi
 
 Alternative feed route.
 
-- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [makes it]
-  Checked: generates sintered NdFeB magnet swarf in its own finishing operations (planned captive recycling)
+- USA Rare Earth, Inc. (USAR) 1 hits, 10-K filed 2026-03-30 [only mentions it]
   > Swarf Recycling We intend to recycle the sintered NdFeB permanent magnet swarf generated during our finishing operations.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 
@@ -1793,14 +1785,8 @@ No suppliers found.
 
 Needed to add remelting and forging capacity for large clean blocks.
 
-- PARK OHIO HOLDINGS CORP (PKOH) 6 hits, 10-K filed 2026-03-05 [makes it]
-  Checked: induction melting systems and mechanical forging presses (not ESR/VAR, not large open-die)
-  > ...oses • Wire harnesses • Clamps and fittings • Rubber and plastic components • Other Class C and MRO products • Fuel rails • Fuel filler assemblies • Extruded rubber and plastics • Molded rubber and plastics • Induction heating and melting systems • Pipe threading systems • Industrial oven systems • Forging presses • Forged steel and machined products • Generators and transformers • Forming machines • Inverters SELECTED INDUSTRIES SERVED • Heavy-duty truck • Power sports and recreational equipment • Aerospace and defense • Semiconductor equipment • Electrical distribution and controls • Consume...
-  https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm
-- PARK OHIO INDUSTRIES INC/OH (no ticker) 6 hits, 10-K filed 2026-03-05 [makes it]
-  Checked: induction melting systems and mechanical forging presses (not ESR/VAR, not large open-die)
-  > ...oses • Wire harnesses • Clamps and fittings • Rubber and plastic components • Other Class C and MRO products • Fuel rails • Fuel filler assemblies • Extruded rubber and plastics • Molded rubber and plastics • Induction heating and melting systems • Pipe threading systems • Industrial oven systems • Forging presses • Forged steel and machined products • Generators and transformers • Forming machines • Inverters SELECTED INDUSTRIES SERVED • Heavy-duty truck • Power sports and recreational equipment • Aerospace and defense • Semiconductor equipment • Electrical distribution and controls • Consume...
-  https://www.sec.gov/Archives/edgar/data/1068148/000106814826000003/pkoh-20251231.htm
+No suppliers found.
+
 
 ## 5-axis milling, wire/sinker EDM and jig grinders for micron die making
 
@@ -1819,10 +1805,6 @@ Factory witness testing gates shipments
 - MATRIX SERVICE CO (MTRX) 10 hits, 10-Q filed 2026-05-07 [only mentions it]
   > We also engineer and construct thermal vacuum test chambers for aerospace and defense industries and other infrastructure for industries including chemicals, petrochemical, sulfur, mining and minerals, cement, agriculture, wastewater treatment facilities and other industrial customers.
   https://www.sec.gov/Archives/edgar/data/866273/000086627326000029/mtrx-20260331.htm
-- INTEST CORP (INTT) 6 hits, 10-K filed 2026-03-12 [supplies inputs or tools]
-  Checked: thermal test chambers / industrial process chillers
-  > Our EV solutions include, but are not limited to, induction heating solutions for motor manufacturing, automated test equipment for battery cells, and industrial process chillers and thermal test chambers for inverter and battery testing and automated test solutions for automotive infotainment systems (for EVs, Hybrids and internal combustion engine vehicles) in both production and quality control.
-  https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm
 - AAON, INC. (AAON) 3 hits, 10-K filed 2026-03-02 [buys it]
   > This facility currently consists of twelve test chambers, allowing AAON to meet and maintain industry certifications.
   https://www.sec.gov/Archives/edgar/data/824142/000082414226000005/aaon-20251231.htm
@@ -1833,8 +1815,7 @@ Buyers (they say they purchase it): Distribution Solutions Group, Inc. (DSGR)
 
 Coupling bodies and manifolds are machined metal; not researched.
 
-- CLEVELAND-CLIFFS INC. (CLF) 24 hits, 10-Q filed 2026-10-20 [supplies inputs or tools]
-  Checked: stainless steel tubing
+- CLEVELAND-CLIFFS INC. (CLF) 24 hits, 10-Q filed 2026-10-20 [only mentions it]
   > Our Other Businesses primarily include the operating segments that provide customer solutions with carbon and stainless steel tubing products, advanced-engineered solutions, tool design and build, hot- and cold-stamped steel components, and complex assemblies.
   https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm
 - WATTS WATER TECHNOLOGIES INC (WTS) 24 hits, 10-Q filed 2026-11-05 [only mentions it]
@@ -1882,12 +1863,10 @@ Seal compounds named in map constraint; supply not checked.
 - Quanex Building Products CORP (NX) 5 hits, 10-K filed 2025-12-12 [buys it]
   > Raw Materials and Supplies We purchase a diverse range of raw materials, which include PVC resin, epoxy resin, butyl, titanium dioxide (TiO2) desiccant powder, silicone and EPDM rubber compounds, polypropylene, coated and uncoated aluminum sheet, steel, stainless steel, zinc and wood (both hardwood and softwood).
   https://www.sec.gov/Archives/edgar/data/1423221/000142322125000100/nx-20251031.htm
-- MAGNA INTERNATIONAL INC (MGA) 4 hits, 40-F filed 2025-03-28 [supplies inputs or tools]
-  Checked: EPDM molding service
+- MAGNA INTERNATIONAL INC (MGA) 4 hits, 40-F filed 2025-03-28 [only mentions it]
   > ....MOLDING ● Up to 4,000-ton capability ● Structural & insert molding ● Robotic sequencing ● Flaming ∎ COMPRESSION MOLDING ● 1,500 to 2,500 ton compression capability ● Thermoplastic, thermoset, carbon fiber & glass-reinforced materials ∎ SPECIALTY MOLDING ● MulitShot ● Overmolding ● Insert Molding ● EPDM Molding ● PUR Painting ∎ 1K & 2K solvent or water technology ∎ High & low bake capability ∎ Electrostatic rotary bell application Assembly, Joining, & Sequencing processes: ∎ Just-in-time assembly & sequencing ∎ Flexible assembly line implementation ∎ Joining technologies ● Resistive implant we...
   https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm
-- Cooper-Standard Holdings Inc. (CPS) 3 hits, 10-K filed 2026-02-13 [makes it]
-  Checked: EPDM-based sealing systems
+- Cooper-Standard Holdings Inc. (CPS) 3 hits, 10-K filed 2026-02-13 [unclear]
   > ...ore eco-friendly, lightweight plastic; FlushSeal™, an advanced integrated solution for frame-under-glass static sealing systems offering better appearance, improved aerodynamics, quieter ride and reduced weight; TPE body seal, a next generation body seal that replaces traditionally less sustainable EPDM and metal with recyclable thermoplastic materials which save significant component weight; eCoFlow™ switch pump, a solution that offers features of both an electric water pump and electronically driven valve in a single integrated coolant control module; plastic coolant hub, a solution that com...
   https://www.sec.gov/Archives/edgar/data/1320461/000132046126000012/cps-20260213.htm
 - ENI SPA (E, EIPAF) 1 hits, 20-F filed 2025-04-04 [supplies inputs or tools]
@@ -2101,8 +2080,7 @@ Where IGBT chips are made
 - COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [only mentions it]
   > We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry’s first 200 mm semi-insulating SiC substrates.
   https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
-- ASML HOLDING NV (ASML, ASMLF) 4 hits, 20-F filed 2025-03-05 [supplies inputs or tools]
-  Checked: lithography systems used in wafer fabs
+- ASML HOLDING NV (ASML, ASMLF) 4 hits, 20-F filed 2025-03-05 [only mentions it]
   > We expect our TWINSCAN EXE platform to start supporting high-volume manufacturing in 2026 and have received purchase orders from all our major EUV customers for the delivery of the TWINSCAN EXE:5200B systems – high-volume EUV production systems with 0.55 NA and a higher number of wafers per hour.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
 - TOWER SEMICONDUCTOR LTD (TSEM) 4 hits, 20-F filed 2026-04-30 [makes it]
@@ -2142,10 +2120,6 @@ Assembles die onto substrate and baseplate
 - STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [buys it]
   > We combine a full range of packaging options with innovative die bonding technologies, utilizing both 36 silicon and wide bandgap materials Our portfolio includes silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules as well as a wide range of power bipolar transistors.
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
-- CPS TECHNOLOGIES CORP/DE/ (CPSH) 3 hits, 10-K filed 2026-03-03 [supplies inputs or tools]
-  Checked: hermetic packaging products used in power modules (inferred)
-  > Hermetic Packaging products, the Company’s second product category, are used in high reliability communications and power modules for avionics and satellite applications, including GPS systems.
-  https://www.sec.gov/Archives/edgar/data/814676/000143774926006687/cpsh20251227_10k.htm
 - Li Auto Inc. (LAAOF, LI) 3 hits, 20-F filed 2026-04-10 [buys it]
   > Our HPC solution includes an 800-volt electric drive system based on third-generation silicon carbide power modules, batteries with 5C charging capabilities, an advanced, wide temperature range thermal management system, and a proprietary nationwide 5C supercharging network .
   https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/li-20251231x20f.htm
@@ -2213,8 +2187,7 @@ Standard industrial automation parts; no shortage evidence found.
 
 Not researched.
 
-- AIR INDUSTRIES GROUP (AIRI) 2 hits, 10-K filed 2025-04-15 [makes it]
-  Checked: precision spindles (via EDAC)
+- AIR INDUSTRIES GROUP (AIRI) 2 hits, 10-K filed 2025-04-15 [only mentions it]
   > EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities, whose shares were then listed on the Nasdaq Capital Market.
   https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm
 
@@ -2368,8 +2341,7 @@ No suppliers found.
 
 Samarium is a minor rare earth; metal-making is the Chinese-dominated step.
 
-- MP Materials Corp. / DE (MP) 10 hits, 10-Q filed 2026-11-06 [makes it]
-  Checked: samarium oxide separation (committed, being built) at Mountain Pass; already sells a mixed heavy rare earth product containing samarium
+- MP Materials Corp. / DE (MP) 10 hits, 10-Q filed 2026-11-06 [only mentions it]
   > As part of our partnership with the United States Department of War (the “DoW”), we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
 
@@ -2491,8 +2463,7 @@ Large cost and reliability item in drives.
 - Navitas Semiconductor Corp (NVTS) 4 hits, 10-K filed 2025-03-19 [only mentions it]
   > As the electronic content and functionality of systems have increased over time, existing silicon-based solutions have struggled to achieve high energy efficiency and fast charging, and they require large heat sinks or other thermal management methods, and large or complex form factors.
   https://www.sec.gov/Archives/edgar/data/1821769/000182176925000021/nvts-20241231.htm
-- Qnity Electronics, Inc. (Q) 1 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
-  Checked: thermal gap-filler materials used between heat-generating components and heat sinks
+- Qnity Electronics, Inc. (Q) 1 hits, 10-K filed 2026-02-26 [only mentions it]
   > Our portfolio addresses these needs through the following solutions: ◦ Gap Fillers: Available as die cut parts or dispensable liquid materials, gap fillers eliminate air pockets between heat generating components and heat sinks.
   https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm
 
@@ -2514,10 +2485,10 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
 | Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
 |---|---|---|---|---|---|---|---|
-| MP Materials Corp. / DE | MP | 12 | 6 | 119 | $224.4M | n/a | no |
+| MP Materials Corp. / DE | MP | 12 | 5 | 119 | $224.4M | n/a | no |
 | MODINE MANUFACTURING CO | MOD | 11 | 7 | 81 | $3.2B | n/a | no |
 | AAON, INC. | AAON | 9 | 4 | 41 | $1.4B | n/a | no |
-| USA Rare Earth, Inc. | USAR | 9 | 2 | 14 | $1.6M | n/a | no |
+| USA Rare Earth, Inc. | USAR | 9 | 0 | 14 | $1.6M | n/a | no |
 | Compass Diversified Holdings | CODI, CODI-PA, CODI-PB, CODI-PC | 8 | 1 | 86 | $1.9B | n/a | no |
 | ENERGY FUELS INC | UUUU | 8 | 4 | 68 | $65.9M | n/a | no |
 | Vertiv Holdings | VRT | 5 | 0 | 0 | $10.2B | n/a | no |
@@ -2525,23 +2496,22 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Mitsubishi Electric (incl. Climaveneta / Mitsubishi Electric Hydronics & IT Cooling Systems) | 6503 | 5 | 0 | 0 | n/a | n/a | no |
 | Proterial, Ltd. (Metglas Inc., Conway SC) | - | 5 | 0 | 0 | n/a | n/a | no |
 | UACJ Corp | - | 5 | 0 | 0 | n/a | n/a | no |
-| MAGNA INTERNATIONAL INC | MGA | 4 | 1 | 42 | $42.0B | n/a | yes |
+| MAGNA INTERNATIONAL INC | MGA | 4 | 0 | 42 | $42.0B | n/a | yes |
 | Johnson Controls (York) | JCI | 4 | 1 | 2 | $25.7B | n/a | no |
 | Constellium SE | CSTM | 4 | 1 | 14 | $8.4B | n/a | no |
-| KAISER ALUMINUM CORP | KALU | 4 | 2 | 48 | $3.4B | n/a | no |
+| KAISER ALUMINUM CORP | KALU | 4 | 0 | 48 | $3.4B | n/a | no |
 | Kelvion | - | 4 | 0 | 0 | n/a | n/a | no |
 | ArcelorMittal | AMSYF, ARCXF, MT | 3 | 0 | 8 | $68.7B | n/a | no |
 | Super Micro Computer | SMCI, SMCIP | 3 | 0 | 2 | $39.1B | n/a | no |
 | HONEYWELL INTERNATIONAL INC | HON | 3 | 0 | 4 | $37.4B | n/a | no |
 | Carrier Global | CARR | 3 | 0 | 0 | $21.7B | n/a | no |
 | Trane Technologies | TT | 3 | 0 | 0 | $21.3B | n/a | no |
-| Cleveland-Cliffs Inc. | CLF | 3 | 1 | 34 | $18.6B | n/a | no |
-| AMKOR TECHNOLOGY, INC. | AMKR | 3 | 1 | 42 | $6.7B | n/a | no |
+| Cleveland-Cliffs Inc. | CLF | 3 | 0 | 34 | $18.6B | n/a | no |
+| AMKOR TECHNOLOGY, INC. | AMKR | 3 | 0 | 42 | $6.7B | n/a | no |
 | CHART INDUSTRIES INC | GTLS, GTLS-PB | 3 | 0 | 12 | $4.3B | n/a | no |
 | LEGGETT & PLATT INC | LEG | 3 | 0 | 28 | $4.1B | n/a | yes |
 | Tronox Holdings plc | TROX | 3 | 1 | 36 | $2.9B | n/a | yes |
 | WATTS WATER TECHNOLOGIES INC | WTS | 3 | 1 | 52 | $2.4B | n/a | yes |
-| CPS TECHNOLOGIES CORP/DE/ | CPSH | 3 | 2 | 6 | $32.6M | n/a | yes |
 | Critical Metals Corp. | CRML, CRMLW, CRTMF | 3 | 0 | 5 | n/a | n/a | yes |
 | Daido Steel | 5471 | 3 | 0 | 0 | n/a | n/a | no |
 | Danfoss Turbocor | - | 3 | 0 | 0 | n/a | n/a | no |
@@ -2574,7 +2544,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Marvell Technology, Inc. | MRVL | 2 | 0 | 4 | $8.2B | n/a | no |
 | DOVER Corp | DOV | 2 | 2 | 23 | $8.1B | n/a | no |
 | Regal Rexnord | RRX | 2 | 1 | 9 | $5.9B | n/a | no |
-| Chemours Co | CC | 2 | 2 | 25 | $5.8B | n/a | no |
+| Chemours Co | CC | 2 | 1 | 25 | $5.8B | n/a | no |
 | Lennox International | LII | 2 | 0 | 0 | $5.2B | n/a | no |
 | ALBEMARLE CORP | ALB, ALB-PA | 2 | 0 | 3 | $5.1B | n/a | no |
 | Mueller Industries | MLI | 2 | 1 | 12 | $4.2B | n/a | no |
@@ -2593,12 +2563,13 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | TAT TECHNOLOGIES LTD | TATT | 2 | 2 | 12 | $178.0M | n/a | no |
 | AMTECH SYSTEMS INC | ASYS | 2 | 2 | 14 | $85.7M | n/a | yes |
 | Navitas Semiconductor Corp | NVTS | 2 | 0 | 14 | $45.9M | n/a | yes |
+| CPS TECHNOLOGIES CORP/DE/ | CPSH | 2 | 1 | 3 | $32.6M | n/a | yes |
 | SuperX AI Technology | SUPX | 2 | 0 | 2 | $20.3M | n/a | no |
 | Innventure (Accelsius) | INV | 2 | 0 | 0 | $2.1M | n/a | no |
 | EvoAir Holdings Inc. | EVOH | 2 | 0 | 16 | $319,052 | n/a | yes |
 | ATLAS CRITICAL MINERALS Corp | ATCX | 2 | 0 | 2 | $92,491 | n/a | yes |
 | M2i Global, Inc. | MTWO | 2 | 0 | 4 | $3,400 | n/a | yes |
-| ASML HOLDING NV | ASML, ASMLF | 2 | 1 | 6 | n/a | n/a | no |
+| ASML HOLDING NV | ASML, ASMLF | 2 | 0 | 6 | n/a | n/a | no |
 | Abbott Furnace Company | - | 2 | 0 | 0 | n/a | n/a | no |
 | AirJoule Technologies Corp. | AIRJ, AIRJW | 2 | 1 | 2 | n/a | n/a | no |
 | Arnold Magnetic Technologies (Compass Diversified) | CODI | 2 | 0 | 0 | n/a | n/a | no |
@@ -2651,7 +2622,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | TELEDYNE TECHNOLOGIES INC | TDY | 1 | 0 | 6 | $6.1B | n/a | yes |
 | onsemi | ON | 1 | 0 | 0 | $6.0B | n/a | no |
 | CARLISLE COMPANIES INC | CSL | 1 | 0 | 23 | $5.0B | n/a | yes |
-| Qnity Electronics, Inc. | Q | 1 | 1 | 1 | $4.8B | n/a | yes |
+| Qnity Electronics, Inc. | Q | 1 | 0 | 1 | $4.8B | n/a | yes |
 | Microchip Technology | MCHP | 1 | 0 | 0 | $4.7B | n/a | no |
 | SiteOne Landscape Supply, Inc. | SITE | 1 | 0 | 1 | $4.7B | n/a | yes |
 | ATI INC | ATI | 1 | 0 | 3 | $4.6B | n/a | yes |
@@ -2669,7 +2640,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | PHINIA INC. | PHIN | 1 | 0 | 6 | $3.5B | n/a | yes |
 | VISHAY INTERTECHNOLOGY INC | VSH | 1 | 1 | 6 | $3.1B | n/a | no |
 | TTM TECHNOLOGIES INC | TTMI | 1 | 0 | 6 | $2.9B | n/a | no |
-| Cooper-Standard Holdings Inc. | CPS | 1 | 1 | 3 | $2.7B | n/a | yes |
+| Cooper-Standard Holdings Inc. | CPS | 1 | 0 | 3 | $2.7B | n/a | yes |
 | RADIUS RECYCLING, INC. | RDUS | 1 | 0 | 2 | $2.7B | n/a | yes |
 | Element Solutions Inc | ESI | 1 | 0 | 24 | $2.6B | n/a | yes |
 | Century Aluminum | CENX | 1 | 0 | 0 | $2.5B | n/a | no |
@@ -2683,8 +2654,6 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Bloom Energy Corp | BE | 1 | 0 | 10 | $2.0B | n/a | no |
 | DXP ENTERPRISES INC | DXPE | 1 | 1 | 4 | $2.0B | n/a | yes |
 | Ferroglobe PLC | GSM | 1 | 1 | 4 | $1.7B | n/a | yes |
-| PARK OHIO HOLDINGS CORP | PKOH | 1 | 1 | 6 | $1.6B | n/a | yes |
-| PARK OHIO INDUSTRIES INC/OH | - | 1 | 1 | 6 | $1.6B | n/a | yes |
 | TOWER SEMICONDUCTOR LTD | TSEM | 1 | 1 | 4 | $1.6B | n/a | yes |
 | Mueller Water Products, Inc. | MWA | 1 | 1 | 4 | $1.5B | n/a | yes |
 | Lucid Group, Inc. | LCID | 1 | 0 | 3 | $1.4B | n/a | yes |
@@ -2721,7 +2690,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | NN Inc | NNBR | 1 | 0 | 0 | $422.2M | n/a | no |
 | GENCO SHIPPING & TRADING LTD | GNK | 1 | 0 | 2 | $342.1M | n/a | yes |
 | AMERICAN SUPERCONDUCTOR CORP /DE/ | AMSC | 1 | 0 | 6 | $299.2M | n/a | yes |
-| HUDSON TECHNOLOGIES INC /NY | HDSN | 1 | 1 | 3 | $246.6M | n/a | yes |
+| HUDSON TECHNOLOGIES INC /NY | HDSN | 1 | 0 | 3 | $246.6M | n/a | yes |
 | GRAHAM CORP | GHM | 1 | 0 | 5 | $245.3M | n/a | yes |
 | CBAK Energy Technology, Inc. | CBAT | 1 | 0 | 6 | $195.2M | n/a | yes |
 | NCS Multistage Holdings, Inc. | NCSM | 1 | 0 | 4 | $183.6M | n/a | yes |
@@ -2731,7 +2700,6 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Seanergy Maritime Holdings Corp. | SHIP | 1 | 0 | 3 | $158.1M | n/a | yes |
 | Energy Recovery, Inc. | ERII | 1 | 1 | 3 | $135.0M | n/a | yes |
 | Acorda Therapeutics, Inc. | - | 1 | 0 | 1 | $117.6M | n/a | yes |
-| INTEST CORP | INTT | 1 | 1 | 6 | $113.8M | n/a | yes |
 | ImmunityBio, Inc. | IBRX | 1 | 0 | 14 | $113.3M | n/a | yes |
 | Capstone Energy Plus, Inc. | CEPL | 1 | 0 | 1 | $106.0M | n/a | no |
 | FTC Solar, Inc. | FTCI | 1 | 0 | 12 | $99.7M | n/a | yes |
@@ -2743,9 +2711,9 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | Nikola Corp | NKLA | 1 | 0 | 7 | $50.8M | n/a | yes |
 | AEHR TEST SYSTEMS | AEHR | 1 | 1 | 12 | $50.0M | n/a | yes |
 | FST Corp. | FSTWF, KBSX | 1 | 0 | 2 | $48.0M | n/a | yes |
-| AIR INDUSTRIES GROUP | AIRI | 1 | 1 | 2 | $47.9M | n/a | yes |
+| AIR INDUSTRIES GROUP | AIRI | 1 | 0 | 2 | $47.9M | n/a | yes |
 | United Maritime Corp | USEA | 1 | 0 | 2 | $37.8M | n/a | yes |
-| ONE STOP SYSTEMS, INC. | OSS | 1 | 1 | 6 | $32.2M | n/a | yes |
+| ONE STOP SYSTEMS, INC. | OSS | 1 | 0 | 6 | $32.2M | n/a | yes |
 | Enovix Corp | ENVX, ENVXW | 1 | 0 | 14 | $31.8M | n/a | yes |
 | TECHPRECISION CORP | TPCS | 1 | 0 | 6 | $31.6M | n/a | yes |
 | Tecogen | TGEN | 1 | 0 | 0 | $27.1M | n/a | no |
@@ -3005,7 +2973,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
 ## Judged unrelated
 
-226 filings used the part's words with another meaning and are left out above:
+230 filings used the part's words with another meaning and are left out above:
 
 - Energy Vault Holdings, Inc., Coolant distribution units (liquid-to-liquid and liquid-to-air, in-rack and row): 'Snyder CDU' is a 'Commercial demonstration unit' asset in the property table, not a coolant distribution unit.
 - DANA INC, Direct-to-chip cold plates and loop manifolds: Battery cold plates for EV vehicles, not data-center chip cold plates.
@@ -3093,7 +3061,10 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 - BEL FUSE INC /NJ, Medium-frequency induction power supplies: AC/DC power supplies and converters for electronics; no induction mention in filing.
 - Montauk Renewables, Inc., Medium-frequency induction power supplies: 'Power supplies' means electricity suppliers under North Carolina REC rules.
 - OPAL Fuels Inc., Vacuum induction, arc and electroslag furnaces: 'Vacuum induction system' is a landfill gas collection blower, not a furnace.
+- PARK OHIO HOLDINGS CORP, ESR/VAR remelting furnaces and large open-die forging presses: Second check 2026-12-12 (tie-break): Park-Ohio engineers mechanical forging presses and induction melting systems. The filing shows no ESR/VAR remelting furnaces or large open-die presses, so it is a different kind of equipment.
+- PARK OHIO INDUSTRIES INC/OH, ESR/VAR remelting furnaces and large open-die forging presses: Second check 2026-12-12 (tie-break): This is only a bullet-list item, 'Forging presses', next to induction melting systems. Elsewhere the same company's filing describes them as mechanical presses, not ESR/VAR furnaces or large open-die presses.
 - ESCO TECHNOLOGIES INC, Factory chiller test chambers and load banks (at rated load and ambient): Test segment builds on-site shielded rooms and electronic test chambers (EMC/secure rooms), different product.
+- INTEST CORP, Factory chiller test chambers and load banks (at rated load and ambient): Second check 2026-12-12 (tie-break): inTEST's thermal chambers and process chillers are for semiconductor, inverter and battery test. The filing says nothing about chiller factory test stands or load banks, so the part does not match.
 - Talis Biomedical Corp, Factory chiller test chambers and load banks (at rated load and ambient): Diagnostic test cartridge structures, not equipment.
 - COMPX INTERNATIONAL INC, Precision-machined stainless steel (316L), brass and aluminium coupling bodies: CompX makes marine stainless exhaust and security locks, not coupling bodies.
 - NL INDUSTRIES INC, Precision-machined stainless steel (316L), brass and aluminium coupling bodies: Holding company reporting CompX marine stainless exhaust systems; not this part.
@@ -3165,6 +3136,7 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 - Ballard Power Systems Inc., Power module packaging equipment (silver sintering, wire/ribbon bonding, vacuum soldering, die attach): Fuel cell power modules; different meaning.
 - Clean Energy Technologies, Inc., Power module packaging equipment (silver sintering, wire/ribbon bonding, vacuum soldering, die attach): Integrated power module in a Clean Cycle generator; different meaning.
 - Energys Group Ltd, Power module packaging equipment (silver sintering, wire/ribbon bonding, vacuum soldering, die attach): POWER is a software or energy-usage module of the company; different meaning.
+- CPS TECHNOLOGIES CORP/DE/, Power module packaging equipment (silver sintering, wire/ribbon bonding, vacuum soldering, die attach): Second check 2026-12-12 (tie-break): The part is power module assembly equipment (sintering, bonding, die attach). CPS's hermetic packaging products are enclosures for avionics and satellite modules, not equipment. The only 'sinter' hit is about its own ceramic and alloy process.
 - Fusion Fuel Green PLC, Power module packaging equipment (silver sintering, wire/ribbon bonding, vacuum soldering, die attach): Electrolyser power module life in a warranty estimate.
 - Ivanhoe Electric Inc., Power module packaging equipment (silver sintering, wire/ribbon bonding, vacuum soldering, die attach): VRB flow battery 1MW power module; different meaning.
 - VEECO INSTRUMENTS INC, Wafer-level and module burn-in and test systems for SiC and IGBT: Wafer-level only appears in advanced packaging market text; no burn-in product.

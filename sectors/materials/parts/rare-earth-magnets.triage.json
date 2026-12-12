@@ -1,6 +1,6 @@
 {
  "chain": "rare-earth-magnets",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "verdicts": [
   {
    "node_id": "ev-traction-motors",
@@ -3531,19 +3531,6 @@
   },
   {
    "node_id": "vacuum-pumping-systems-melt",
-   "cik": "0000832101",
-   "name": "IDEX CORP /DE/",
-   "verdict": "maker",
-   "what": "fractional-horsepower vacuum pumps (Gast)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
-    "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
-    "class": "verified"
-   },
-   "note": "Small low-vacuum pumps, likely a poor fit for high-vacuum melt duty."
-  },
-  {
-   "node_id": "vacuum-pumping-systems-melt",
    "cik": "0000706698",
    "name": "UTAH MEDICAL PRODUCTS INC",
    "verdict": "unrelated",
@@ -4680,19 +4667,6 @@
   },
   {
    "node_id": "samarium-cobalt-alloy-melting",
-   "cik": "0001345126",
-   "name": "Compass Diversified Holdings",
-   "verdict": "maker",
-   "what": "samarium cobalt (RECOMA) magnets and blocks via Arnold Magnetic Technologies",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1345126/codi-20251231.htm",
-    "says": "The joint venture manufactures RECOMA ® Samarium Cobalt blocks for select markets.",
-    "class": "verified"
-   },
-   "note": "Its Arnold subsidiary develops and a joint venture makes SmCo products."
-  },
-  {
-   "node_id": "samarium-cobalt-alloy-melting",
    "cik": "0001970622",
    "name": "USA Rare Earth, Inc.",
    "verdict": "buyer",
@@ -4861,32 +4835,6 @@
    "what": "",
    "evidence": null,
    "note": "Its Reldan unit processes e-scrap into metals, so it consumes the e-scrap rather than pre-sorting it."
-  },
-  {
-   "node_id": "ewaste-hdd-shredding-presorting",
-   "cik": "0001897762",
-   "name": "Ingram Micro Holding Corp",
-   "verdict": "supplies_input",
-   "what": "ITAD and electronics recycling services",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1897762/ingm-20241228.htm",
-    "says": "Our IT Asset Disposition (\"ITAD\") and Reverse Logistics and Repairs businesses play an important role in advancing environmental sustainability and bridging the digital divide through electronic device reverse logistics, refurbishment, recycling, reuse and resale",
-    "class": "verified"
-   },
-   "note": "Its filing describes its own ITAD and recycling businesses."
-  },
-  {
-   "node_id": "ewaste-hdd-shredding-presorting",
-   "cik": "0002030522",
-   "name": "Marwynn Holdings, Inc.",
-   "verdict": "supplies_input",
-   "what": "e-waste supply chain brokering between generators and recyclers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2030522/ea0298653-10k_marwynn.htm",
-    "says": "EcoLoopX currently functions as an asset-light supply chain integrator that connects upstream e-waste generators, such as electronics distributors, IT asset disposition providers, and enterprise users, with licensed downstream processors, recyclers, and refiners in the United States and Asia.",
-    "class": "hypothesis"
-   },
-   "note": "It connects e-waste generators to processors; it does not shred or sort itself."
   },
   {
    "node_id": "eol-motor-wind-ev-takeback",
@@ -6399,19 +6347,6 @@
   },
   {
    "node_id": "igbt-sic-power-modules-inverters",
-   "cik": "0001821769",
-   "name": "Navitas Semiconductor Corp",
-   "verdict": "supplies_input",
-   "what": "SiC power devices",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926052971/nvts-20251231x10ka.htm",
-    "says": "Singh as previously a member of Navitas' senior management team following the Company's acquisition of GeneSiC Semiconductor Inc.",
-    "class": "hypothesis"
-   },
-   "note": "Quote is a director bio; Navitas sells SiC power devices (GeneSiC) used in modules, but no sentence verified."
-  },
-  {
-   "node_id": "igbt-sic-power-modules-inverters",
    "cik": "0000814676",
    "name": "CPS TECHNOLOGIES CORP/DE/",
    "verdict": "unclear",
@@ -6497,19 +6432,6 @@
     "class": "hypothesis"
    },
    "note": "Sells isolated gate drivers and sensors used in xEV power conversion."
-  },
-  {
-   "node_id": "igbt-sic-power-modules-inverters",
-   "cik": "0001047127",
-   "name": "AMKOR TECHNOLOGY, INC.",
-   "verdict": "supplies_input",
-   "what": "SiC/GaN power module packaging service",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
-    "says": "In addition, we are developing high power modules involving SiC-based devices.",
-    "class": "verified"
-   },
-   "note": "Provides packaging/assembly service for SiC power modules."
   },
   {
    "node_id": "generator-core-electrical-steel",
@@ -6782,19 +6704,6 @@
     "class": "verified"
    },
    "note": "Sells IGBTs and integrated power modules."
-  },
-  {
-   "node_id": "power-semiconductors-drives",
-   "cik": "0001047127",
-   "name": "AMKOR TECHNOLOGY, INC.",
-   "verdict": "supplies_input",
-   "what": "power module packaging service",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
-    "says": "In addition, we are developing high power modules involving SiC-based devices.",
-    "class": "verified"
-   },
-   "note": "Packages SiC/GaN power modules for chip makers (service)."
   },
   {
    "node_id": "power-semiconductors-drives",
@@ -9393,19 +9302,6 @@
    "note": "Second check 2026-12-11: The quote only describes what Tb and Dy are used for; it does not say Energy Fuels makes them, though it has pilot work elsewhere in the filing."
   },
   {
-   "node_id": "rare-earth-separation",
-   "cik": "0001801368",
-   "name": "MP Materials Corp. / DE",
-   "verdict": "mention",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-    "says": "we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.",
-    "class": "hypothesis"
-   },
-   "note": "Second check 2026-12-11: The quote is about planned recycling-linked separation capacity under an Apple partnership; MP does produce separated NdPr oxide at Mountain Pass, but this sentence does not show it."
-  },
-  {
    "node_id": "samarium-oxide-metal",
    "cik": "0001801368",
    "name": "MP Materials Corp. / DE",
@@ -9430,19 +9326,6 @@
     "class": "hypothesis"
    },
    "note": "Second check 2026-12-11: The sentence describes a recycling line under construction (will enable), so it is planned capacity and not current production of magnets from recycled feedstock."
-  },
-  {
-   "node_id": "rare-earth-radioactive-residue-management",
-   "cik": "0001385849",
-   "name": "ENERGY FUELS INC",
-   "verdict": "mention",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm",
-    "says": "After removal of the uranium, this solution is cleaned of any remaining deleterious elements (including remaining radioactive elements) and sent to SX circuits that have the primary role to separate the REEs into separate individual REEs by extraction, scrubbing stripping and washing.",
-    "class": "hypothesis"
-   },
-   "note": "Second check 2026-12-11: The quote describes REE solvent-extraction separation, not thorium or uranium residue handling or waste permits. The filing does say monazite contains uranium and thorium, but I did not find a sentence about residue management."
   },
   {
    "node_id": "furnace-hot-zones-graphite-moly",
@@ -9484,19 +9367,6 @@
    "note": "Second check 2026-12-11: The quote says Envela de-manufactures end-of-life electronics and does ITAD, which is the e-scrap processing step itself, so it is a maker of the node rather than a supplier of an input. I judged from the quote only and did not read further in the filing."
   },
   {
-   "node_id": "ewaste-hdd-shredding-presorting",
-   "cik": "0001022408",
-   "name": "EPLUS INC",
-   "verdict": "mention",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1022408/ef20047615_10k.htm",
-    "says": "Asset Lifecycle Management Services provides the real-time visibility customers need to manage, measure, and govern their IT assets as well as IT asset disposition/management, data destruction, and end-of-life recycling.",
-    "class": "verified"
-   },
-   "note": "Second check 2026-12-11: ePlus lists ITAD, data destruction and recycling among its lifecycle services. The sentence does not show it does the shredding itself rather than reselling a partner's service, and supplies_input does not fit."
-  },
-  {
    "node_id": "dry-roots-vacuum-pump-trains",
    "cik": "0001699150",
    "name": "Ingersoll Rand Inc.",
@@ -9508,19 +9378,6 @@
     "class": "hypothesis"
    },
    "note": "Second check 2026-12-11: Ingersoll Rand states it makes screw, claw, rotary vane and liquid ring vacuum pumps and rotary lobe blowers. That is direct manufacture of the pump types in the node, not an input to them. The quote does not name rare-earth casting use."
-  },
-  {
-   "node_id": "igbt-sic-power-modules-inverters",
-   "cik": "0000720500",
-   "name": "AMTECH SYSTEMS INC",
-   "verdict": "mention",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
-    "says": "Our products are used to fabricate and package semiconductor devices, such as graphic processing units (GPUs) used in artificial intelligence (AI) applications, silicon carbide (SiC) and silicon (Si) power devices and other optical, analog and digital devices.",
-    "class": "verified"
-   },
-   "note": "Second check 2026-12-11: Amtech makes equipment used to fabricate SiC devices. That is tooling for semiconductor makers, not an input to inverter modules, so supplies_input is a stretch."
   },
   {
    "node_id": "igbt-sic-power-modules-inverters",
@@ -9547,32 +9404,6 @@
     "class": "hypothesis"
    },
    "note": "Second check 2026-12-11: Onto sells process-control and inspection tools for many device markets, SiC power devices among them. It does not make an input to inverter modules."
-  },
-  {
-   "node_id": "generator-core-electrical-steel",
-   "cik": "0000889132",
-   "name": "POSCO HOLDINGS INC.",
-   "verdict": "mention",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
-    "says": "POSCO-Poggenamp Electrical Steel Pvt.",
-    "class": "hypothesis"
-   },
-   "note": "Second check 2026-12-11: The quote is only a subsidiary or JV name in an affiliate table (POSCO-Poggenamp Electrical Steel, India). It does not state that POSCO makes electrical steel."
-  },
-  {
-   "node_id": "power-semiconductors-drives",
-   "cik": "0000720500",
-   "name": "AMTECH SYSTEMS INC",
-   "verdict": "mention",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm",
-    "says": "In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.",
-    "class": "hypothesis"
-   },
-   "note": "Second check 2026-12-11: Amtech makes equipment for processing SiC substrates. The sentence links that activity to power-module demand but does not say Amtech supplies an input to the modules."
   },
   {
    "node_id": "thin-gauge-electrical-steel",
@@ -9614,32 +9445,6 @@
    "note": "Second check 2026-12-11: US Steel produces electrical steel sheet, which is feedstock for laminations rather than the laminations themselves."
   },
   {
-   "node_id": "thin-gauge-electrical-steel",
-   "cik": "0000889132",
-   "name": "POSCO HOLDINGS INC.",
-   "verdict": "mention",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
-    "says": "POSCO-Poggenamp Electrical Steel Pvt.",
-    "class": "hypothesis"
-   },
-   "note": "Second check 2026-12-11: The quoted text is only a joint-venture name in a subsidiary/affiliate table and does not say POSCO makes electrical steel or laminations."
-  },
-  {
-   "node_id": "fluorspar-hydrofluoric-acid",
-   "cik": "0001957538",
-   "name": "ESGL Holdings Ltd",
-   "verdict": "unrelated",
-   "what": "",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
-    "says": "ESA’s primary business focus is the conversion and processing of industrial waste ... into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium",
-    "class": "hypothesis"
-   },
-   "note": "Second check 2026-12-11: ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing."
-  },
-  {
    "node_id": "pump-rotor-housing-castings",
    "cik": "0002107018",
    "name": "DPC Holdings PLC",
@@ -9651,6 +9456,201 @@
     "class": "hypothesis"
    },
    "note": "Second check 2026-12-11: DPC makes precision cast components and superalloys for gas turbines and aerospace. Nothing in the quote connects them to pump housings or rotors, so supplies_input is not supported."
+  },
+  {
+   "node_id": "rare-earth-separation",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "maker",
+   "what": "separated NdPr oxide and, planned, heavy rare earth separation",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+    "says": "NdPr oxide and metal revenue was primarily generated from sales made under the Company’s distribution agreement with Sumitomo Corporation of Americas",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quoted sentence is about planned capacity, but the same 10-Q shows MP sells NdPr oxide and metal from Mountain Pass. That is current separated-oxide production outside China, which is what the part asks for."
+  },
+  {
+   "node_id": "rare-earth-radioactive-residue-management",
+   "cik": "0001385849",
+   "name": "ENERGY FUELS INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm",
+    "says": "After removal of the uranium, this solution is cleaned of any remaining deleterious elements (including remaining radioactive elements) and sent to SX circuits that have the primary role to separate the REEs into separate individual REEs by extraction, scrubbing stripping and washing.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quote and the surrounding text describe REE solvent-extraction separation and uranium removal, not thorium or uranium residue handling or waste permits. The filing does not say who manages thorium residue, so it neither confirms the role nor rules it out."
+  },
+  {
+   "node_id": "vacuum-pumping-systems-melt",
+   "cik": "0000832101",
+   "name": "IDEX CORP /DE/",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
+    "says": "Gast products are used in a variety of long-life applications requiring a quiet, clean source of moderate vacuum or pressure",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): IDEX's Gast makes vacuum pumps, but the filing says they supply only a 'moderate vacuum' for medical, printing and packaging uses. That is not the high-vacuum, hydrogen-safe version the magnet chain needs."
+  },
+  {
+   "node_id": "samarium-cobalt-alloy-melting",
+   "cik": "0001345126",
+   "name": "Compass Diversified Holdings",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1345126/codi-20251231.htm",
+    "says": "The joint venture manufactures RECOMA ® Samarium Cobalt blocks for select markets.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says a joint venture makes RECOMA samarium cobalt blocks, so this is a finished-form SmCo product. I could not re-read the filing (SEC fetch was refused), and the quoted sentence does not show vacuum induction melting or alloy making."
+  },
+  {
+   "node_id": "ewaste-hdd-shredding-presorting",
+   "cik": "0001897762",
+   "name": "Ingram Micro Holding Corp",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1897762/ingm-20241228.htm",
+    "says": "Our IT Asset Disposition (\"ITAD\") and Reverse Logistics and Repairs businesses play an important role in advancing environmental sustainability and bridging the digital divide through electronic device reverse logistics, refurbishment, recycling, reuse and resale",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Ingram Micro says it runs ITAD and recycling businesses, so it does the work itself and supplies_input is the wrong category. The sentence does not say it shreds or pre-sorts drives, and I could not re-read the filing (SEC fetch was refused)."
+  },
+  {
+   "node_id": "ewaste-hdd-shredding-presorting",
+   "cik": "0001022408",
+   "name": "EPLUS INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1022408/ef20047615_10k.htm",
+    "says": "Asset Lifecycle Management Services provides the real-time visibility customers need to manage, measure, and govern their IT assets as well as IT asset disposition/management, data destruction, and end-of-life recycling.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): ePlus lists ITAD, data destruction and end-of-life recycling among its services. The sentence does not show whether it does the shredding or pre-sorting itself or resells a partner's service, and supplies_input does not fit either way."
+  },
+  {
+   "node_id": "ewaste-hdd-shredding-presorting",
+   "cik": "0002030522",
+   "name": "Marwynn Holdings, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2030522/ea0298653-10k_marwynn.htm",
+    "says": "EcoLoopX currently functions as an asset-light supply chain integrator that connects upstream e-waste generators, such as electronics distributors, IT asset disposition providers, and enterprise users, with licensed downstream processors, recyclers, and refiners in the United States and Asia.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Marwynn's EcoLoopX describes itself as an asset-light integrator that connects e-waste generators to licensed processors. It brokers the material and does not shred or pre-sort it, so it is neither a maker nor an input supplier."
+  },
+  {
+   "node_id": "igbt-sic-power-modules-inverters",
+   "cik": "0000720500",
+   "name": "AMTECH SYSTEMS INC",
+   "verdict": "supplies_input",
+   "what": "SiC/Si power-device fabrication equipment",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
+    "says": "Our products are used to fabricate and package semiconductor devices, such as graphic processing units (GPUs) used in artificial intelligence (AI) applications, silicon carbide (SiC) and silicon (Si) power devices and other optical, analog and digital devices.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amtech says its equipment is used to fabricate and package SiC and Si power devices. A tool used to make and package the devices in the modules fits the supplies_input definition."
+  },
+  {
+   "node_id": "igbt-sic-power-modules-inverters",
+   "cik": "0001821769",
+   "name": "Navitas Semiconductor Corp",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926052971/nvts-20251231x10ka.htm",
+    "says": "Singh as previously a member of Navitas' senior management team following the Company's acquisition of GeneSiC Semiconductor Inc.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quoted sentence is a management biography that mentions the GeneSiC acquisition. It does not say Navitas sells SiC devices. I could not re-read the filing (SEC fetch was refused), so nothing I read settles it."
+  },
+  {
+   "node_id": "igbt-sic-power-modules-inverters",
+   "cik": "0001047127",
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+    "says": "In addition, we are developing high power modules involving SiC-based devices.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amkor says it is 'developing' SiC high-power modules and co-developing with partners; the filing does not state it currently packages SiC/IGBT traction inverter modules, so the role is not settled."
+  },
+  {
+   "node_id": "generator-core-electrical-steel",
+   "cik": "0000889132",
+   "name": "POSCO HOLDINGS INC.",
+   "verdict": "supplies_input",
+   "what": "electrical steel",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+    "says": "We, through POSCO and our other steel-producing subsidiaries, manufacture and sell a broad line of steel products, including the following: • cold rolled products; • hot rolled products; • stainless steel products; • plates; • wire rods; and • silicon steel sheets.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quoted JV name proves little, but the filing says POSCO manufactures and sells silicon steel sheets (electrical steel), which is the input to stator laminations."
+  },
+  {
+   "node_id": "power-semiconductors-drives",
+   "cik": "0000720500",
+   "name": "AMTECH SYSTEMS INC",
+   "verdict": "supplies_input",
+   "what": "SiC substrate processing equipment",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm",
+    "says": "Our Thermal Processing Solutions segment has multiple intersections with EV and HEV production, including the use of our diffusion furnaces and surface-mount technology reflow products to manufacture power semiconductors and our high-temp furnaces used in DBC applications used in HEV power modules.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amtech's filing says its diffusion furnaces and reflow products are used to manufacture power semiconductors and its high-temp furnaces are used in DBC applications for HEV power modules, so it supplies tools used to make the part."
+  },
+  {
+   "node_id": "power-semiconductors-drives",
+   "cik": "0001047127",
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+    "says": "In addition, we are developing high power modules involving SiC-based devices.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing only says Amkor is developing high power modules involving SiC devices and offers power packaging in general terms; a present-tense packaging role for these modules is not shown."
+  },
+  {
+   "node_id": "thin-gauge-electrical-steel",
+   "cik": "0000889132",
+   "name": "POSCO HOLDINGS INC.",
+   "verdict": "supplies_input",
+   "what": "electrical steel",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+    "says": "We, through POSCO and our other steel-producing subsidiaries, manufacture and sell a broad line of steel products, including the following: • cold rolled products; • hot rolled products; • stainless steel products; • plates; • wire rods; and • silicon steel sheets.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The JV name alone is weak, but the filing shows POSCO manufactures silicon steel sheets, which is the electrical steel input to stator laminations; it does not make the laminations."
+  },
+  {
+   "node_id": "fluorspar-hydrofluoric-acid",
+   "cik": "0001957538",
+   "name": "ESGL Holdings Ltd",
+   "verdict": "maker",
+   "what": "fluorspar (calcium fluoride) recovered from industrial waste",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
+    "says": "In line with our circularity mission, we treat and process the collected waste into circular products, which include but are not limited to, pyrolysis oil, fluorspar, regenerated acid, base metals and nickel carbonate, and sell them to local and international end users, traders or overseas refiners",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): ESGL's filing says it produces fluorspar (calcium fluoride) from waste and sells it, with an offtake agreement for 500 tons monthly; the words do not mean something else, though the grade for HF or fluoride use is not stated."
   }
  ]
 }

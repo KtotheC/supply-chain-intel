@@ -1720,12 +1720,12 @@
      "filed": "2026-04-01",
      "quote": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "2.5D (silicon interposer) packaging",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
       "says": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -3519,12 +3519,12 @@
      "filed": "2026-04-01",
      "quote": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "3D IC with TSV packaging and assembly (OSAT)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
       "says": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -4594,12 +4594,12 @@
      "filed": "2026-10-22",
      "quote": "Semiconductor Solutions As a global supplier to the semiconductor industry, we provide advanced copper interconnects, die attachment, sintered silver material, adhesives, wafer bump processes and photomask technologies to our customers for integrated circuit fabrication and semiconductor packaging.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "photomask-related process technologies (unspecified)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1590714/000159071426000073/esi-20260930.htm",
       "says": "we provide advanced copper interconnects, die attachment, sintered silver material, adhesives, wafer bump processes and photomask technologies to our customers for integrated circuit fabrication and semiconductor packaging.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -5316,8 +5316,8 @@
      "filed": "2026-10-29",
      "quote": "• The Materials Solutions segment, or MS, provides materials-based solutions, such as chemical vapor and atomic layer deposition materials, chemical mechanical planarization (“CMP”) slurries and pads, ion implantation specialty gases, formulated etch and clean materials, and other specialty materials that enable our customers to achieve better device performance and faster time to yield, while providing for lower total cost of ownership.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CVD/ALD deposition materials, CMP slurries and pads, etch and clean materials",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926.htm",
       "says": "The Materials Solutions segment, or MS, provides materials-based solutions, such as chemical vapor and atomic layer deposition materials, chemical mechanical planarization (\"CMP\") slurries and pads, ion implantation specialty gases, formulated etch and clean materials",
@@ -5381,8 +5381,8 @@
      "filed": "2026-11-12",
      "quote": "One of these consolidated companies produces pyrolytic boron nitride (pBN) crucibles used in the high temperature (typically in the range 500 °C to 1,500 °C) growth process of single crystal ingots, effusion rings when growing OLED (Organic Light Emitting Diode) tools, epitaxial layer growth in MOCVD (Metal-Organic Chemical Vapor Deposition) reactors and MBE (Molecular Beam Epitaxy) reactors.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "pBN crucibles and high-purity raw materials for MOCVD/MBE crystal and epi growth",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
       "says": "One of these consolidated companies produces pyrolytic boron nitride (pBN) crucibles used in the high temperature (typically in the range 500 °C to 1,500 °C) growth process of single crystal ingots, effusion rings when growing OLED (Organic Light Emitting Diode) tools, epitaxial layer growth in MOCVD (Metal-Organic Chemical Vapor Deposition) reactors and MBE (Molecular Beam Epitaxy) reactors.",
@@ -6093,7 +6093,7 @@
      "filed": "2026-08-07",
      "quote": "lrcx-20260628 false 2026 FY 0000707549 P3Y P3Y P1Y P2Y http://xbrl.sec.gov/country/2026#US http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent 367 350 iso4217:USD xbrli:shares iso4217:USD xbrli:shares lrcx:segment lrcx:primary_market xbrli:pure lrcx:day lrcx:purchase_date lrcx:financial_institution lrcx:region lrcx:employee 00...",
      "also_research_maker": false,
-     "triage": "maker",
+     "triage": "supplies_input",
      "triage_what": "dry photoresist deposition/develop technology (a dry-resist version for EUV patterning)",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
@@ -6884,8 +6884,8 @@
      "filed": "2026-02-25",
      "quote": "Ausquartz specializes in the processing of high-purity quartz, a key upstream material for solar manufacturing.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "processed high-purity quartz (Ausquartz subsidiary, pilot-scale, solar focus)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm",
       "says": "Ausquartz specializes in the processing of high-purity quartz, a key upstream material for solar manufacturing.",
@@ -11521,12 +11521,12 @@
      "filed": "2026-02-13",
      "quote": "In the energy storage field, we focus on technologies related to the structuring of copper foil for current collectors, equipment for fuel cell production, and support for business partners in the vanadium redox flow battery (VRFB) segment for large-scale energy storage applications.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "electroplating equipment for substrate/PCB copper wiring",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1987240/000110465926014740/shmd-20241231x20f.htm",
       "says": "The Infinity P+ Line are machines for high-end single panel electroplating tools.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -13092,12 +13092,12 @@
      "filed": "2026-11-16",
      "quote": "It designed, developed, deployed and supported machine vision and artificial intelligence technologies for the inspection of moving railcars, principally the Railcar Inspection Portal, together with related technology systems and support services, and for much of the Company’s history represented the substantial majority of the Company’s operations, revenues and workforce.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "machine vision and AI railcar inspection systems",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
-      "says": "It designed, developed, deployed and supported machine vision and artificial intelligence technologies for the inspection of moving railcars, principally the Railcar Inspection Portal",
-      "class": "hypothesis"
+      "says": "effective August 5, 2026, the Company completed the transfer of all the issued and outstanding shares of DTI to new ownership, and the results of the DTI business are presented as discontinued operations for all periods presented.",
+      "class": "verified"
      }
     },
     {
@@ -14165,8 +14165,8 @@
      "filed": "2026-11-23",
      "quote": "Lyocon Acquisition On January 15, 2026 (the “Lyocon Closing Date”), the Company consummated the acquisition of all of the ownership interests in Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms (the “Lyocon Acquisition”).",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "laser sources and customized laser platforms (via Lyocon acquisition)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
       "says": "Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms",
@@ -14189,7 +14189,7 @@
      "filed": "2026-11-09",
      "quote": "Automation Enabling Technologies The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.",
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "laser sources and bearing spindles",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm",
@@ -14231,7 +14231,7 @@
      "filed": "2026-08-14",
      "quote": "Our products include CW lasers for microscopy, advanced ultrafast-pulsed laser sources, and high-energy pulsed excimer gas lasers.",
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "ultrafast pulsed laser sources and excimer lasers",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
@@ -14254,7 +14254,7 @@
      "filed": "2026-02-23",
      "quote": "Systems In addition to selling laser sources, we also offer a range of integrated and custom-developed laser systems designed to meet specific customer manufacturing requirements.",
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "fiber and solid-state laser sources, including green and UV wavelengths for micro processing",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1111928/000111192826000040/ipgp-20251231.htm",
@@ -14779,8 +14779,8 @@
      "filed": "2026-11-23",
      "quote": "Lyocon Acquisition On January 15, 2026 (the “Lyocon Closing Date”), the Company consummated the acquisition of all of the ownership interests in Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms (the “Lyocon Acquisition”).",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "blue laser sources; acquired Lyocon laser sources",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
       "says": "Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms",
@@ -16255,12 +16255,12 @@
      "filed": "2026-11-20",
      "quote": "Our conductive additives consist of conductive carbons, carbon nanotubes and carbon nano structures, and blends of these materials, each of which offers different levels of conductivity and formulation flexibility for battery manufacturers to address performance (energy density, cycle life, fast charging), cost and safety.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "carbon nanotubes (sold as battery conductive additives); a possible CNT feedstock",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/16040/000119312526469897/cbt-20260930.htm",
-      "says": "Our conductive additives consist of conductive carbons, carbon nanotubes and carbon nano structures, and blends of these materials",
-      "class": "hypothesis"
+      "says": "Our conductive additives consist of conductive carbons, carbon nanotubes and carbon nano structures, and blends of these materials, each of which offers different levels of conductivity and formulation flexibility for battery manufacturers",
+      "class": "verified"
      }
     },
     {
@@ -16278,12 +16278,12 @@
      "filed": "2026-03-30",
      "quote": "EV Battery Materials / Energy Storage We have experienced interest and demand for nanotechnology materials including carbon nanotubes (CNTs), graphene and silicon nanowires (Si-NWs) to support the development and manufacturing for battery materials used in electric vehicles.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CVD systems and gas delivery equipment for carbon nanotube growth",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
       "says": "SDC - designs and manufactures ultra-high purity gas and chemical delivery control systems for state-of-the-art semiconductor fabrication processes, aerospace, solar cells, LEDs, carbon nanotubes, nanowires, and a number of industrial applications.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -16301,12 +16301,12 @@
      "filed": "2026-02-18",
      "quote": "hun20251231_10k.htm 0001307954 false --12-31 FY 2024 true true true false true true false false false false true true 8 8 281 233 0.01 0.01 1,200,000,000 1,200,000,000 263,229,465 262,751,907 172,622,337 172,144,779 90,607,128 90,607,128 0.95 1 0.8375 8 8 281 233 2,728 2,728 2,728 2,728 3 3 3 0 9 49 49 30 30 50 50 50 50 http://fasb.org/us-gaap/2025#AccountsPayableCurrent 1 1 40 40 http://www.huntsman.com/20251231#RestructuringSettlementAndImpairmentProvisionsCredits 750 744 400 398 350 346 December 31, 2028 0.85 July 31, 2027 1.45 118 59 3 316 315 0 0 2 0 1 1 2024 2025 2015 2016 2017 2018 2019...",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "carbon nanotube materials (aerospace CNT technologies)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm",
       "says": "We supply leading aerospace companies with innovations in composites, adhesives, laminating and repair systems, alongside innovative carbon nanotube technologies.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -16634,8 +16634,8 @@
      "filed": "2026-09-11",
      "quote": "6 Table of Contents Along those lines, we continue to focus on developing, acquiring and licensing new, innovative capabilities and technologies in all of our engineering and manufacturing groups, including systems design and testing, optical fabrication of components, material production, optical coatings, and electro mechanical design and production such as the following: ● Infrared Imaging Technologies.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "optical coatings and optical fabrication of components",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm",
       "says": "...optical fabrication of components, material production, optical coatings, and electro mechanical design and production...",
@@ -16862,8 +16862,8 @@
      "filed": "2026-08-14",
      "quote": "• VCSELs, EELs, pump lasers, and other components, optics and ICs for datacenter and communication applications.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "GaAs pump lasers and InP Raman pumps (telecom pump lasers, not UV)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
       "says": "Pump lasers Continue to invest in our next-generation GaAs pump laser portfolio and our InP based Raman pumps to address evolving terrestrial and undersea markets.",
@@ -16885,8 +16885,8 @@
      "filed": "2026-08-17",
      "quote": "Our portfolio also includes pump lasers for optical amplifiers and passive components such as switches, attenuators, and wavelength-division multiplexing (WDM) systems.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "diode lasers used as pump sources and pump lasers for optical amplifiers (IR, not UV)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
       "says": "Within the industrial market, our diode lasers serve as pump sources for high-power fiber lasers used in metal fabrication and other demanding applications.",
@@ -17391,11 +17391,11 @@
      "phrase": "CMP polishing",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CMP slurries, polishing pads, post-CMP cleaning chemistries, filtration and slurry monitoring",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
-      "says": "Our offerings include: CMP slurries for polishing semiconductor materials ... CMP polishing pads used with slurries across a range of polishing tools ... Formulated cleaning chemistries that remove residues from wafer surfaces after the CMP process",
+      "says": "CMP polishing pads used with slurries across a range of polishing tools, wafers, technology nodes and applications",
       "class": "verified"
      }
     },
@@ -17416,11 +17416,11 @@
      "phrase": "CMP polishing",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CMP slurries, consumables and CMP head testers/services",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
-      "says": "Within the fabrication consumables and services market our Semiconductor Fabrication Solutions business segment provides proprietary consumables, including CMP slurries, as well as equipment and services for wafer manufacturing and precision surface processing.",
+      "says": "Entrepix provides replacement parts, engineered assemblies, upgrades, and support for current and legacy CMP and cleaning platforms.",
       "class": "verified"
      }
     },
@@ -17441,11 +17441,11 @@
      "phrase": "CMP polishing",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CMP slurries and post-CMP cleaning chemistries",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
-      "says": "We are a leading provider of CMP slurries and specialty cleaning chemistries for liquid and dry film photoresist removal, post-CMP cleaning, selective etching and post-etch residue cleaning.",
+      "says": "CMP pads, or polishing pads, are consumables that are placed onto a platen on a CMP polishing tool",
       "class": "verified"
      }
     }
@@ -18062,12 +18062,12 @@
      "phrase": "Neodymium-iron-boron permanent",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "ferroboron (boron source for NdFeB magnets), still in R&D",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526219331/feam-20260331.htm",
-      "says": "We are advancing research and development to produce ferroboron, an iron-boron alloy used in specialty steel and as a boron source in neodymium-iron-boron permanent magnet manufacturing.",
-      "class": "hypothesis"
+      "says": "We have not executed any definitive commercial agreements relating to ferroboron, and there can be no assurance that the current trial program will result in a commercial product",
+      "class": "verified"
      }
     },
     {
@@ -18218,8 +18218,8 @@
      "phrase": "power modules",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "outsourced packaging and assembly of multi-die SiC/GaN power modules",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
       "says": "In addition, we are developing high power modules involving SiC-based devices.",
@@ -18923,12 +18923,12 @@
      "phrase": "Optical",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "incremental and absolute optical encoders (type, linear vs rotary, not stated)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm",
-      "says": "The Company's products include brushed and brushless DC motors, brushless servo and torque motors, coreless DC motors, integrated brushless motor-drives, gearmotors, gearing, modular digital servo drives, motion controllers, incremental and absolute optical encoders, active and passive filters for power quality and harmonic issues, transformers, and other controlled motion-related products.",
-      "class": "hypothesis"
+      "says": "incremental and absolute optical encoders, active and passive filters for power quality and harmonic issues",
+      "class": "verified"
      }
     }
    ],
@@ -19508,7 +19508,9 @@
     "Large-field projection",
     "projection lenses"
    ],
-   "suppliers": [
+   "suppliers": [],
+   "buyers": [],
+   "rejected": [
     {
      "cik": "0001866816",
      "name": "SYNTEC OPTICS HOLDINGS, INC.",
@@ -19527,16 +19529,16 @@
      "phrase": "projection lenses",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "precision optical components sold to customers who use them in projection lenses (not stepper-grade i-line/KrF lenses)",
+     "triage": "unrelated",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm",
       "says": "Our customers primarily utilize our products for defense and security, optical diagnosis and imaging and projection lenses and heads-up displays.",
-      "class": "hypothesis"
-     }
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): The filing's 'projection lenses' are a generic customer end-use alongside heads-up displays. I found no mention of steppers, lithography, i-line or KrF, and semiconductor is only a segment Syntec hopes to enter."
     }
-   ],
-   "buyers": []
+   ]
   },
   {
    "node_id": "precision-wafer-stage",
@@ -23814,86 +23816,11 @@
      "phrase": "Precision machined",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision machined parts and fabricated metal parts as part of build-to-order system manufacturing",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm",
       "says": "Key system components we manufacture include high-technology PCBs, PCB assemblies, backplanes and backplane assemblies, cable assemblies, fabricated metal parts, precision machined parts, plastic injected molded parts, memory modules, and optical, RF microelectronics modules.",
-      "class": "hypothesis"
-     }
-    },
-    {
-     "cik": "0001120370",
-     "name": "BROADWIND, INC.",
-     "tickers": [
-      "BWEN"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 12,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
-     "form": "10-Q",
-     "filed": "2026-11-12",
-     "quote": "The Company’s segments and their product and service offerings are summarized below: Gearing The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.",
-     "phrase": "Precision machined",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "gearing and precision machined components for wind, mining and oil and gas",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
-      "says": "The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.",
-      "class": "hypothesis"
-     }
-    },
-    {
-     "cik": "0001879726",
-     "name": "Sidus Space Inc.",
-     "tickers": [
-      "SIDU"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 11,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm",
-     "form": "10-Q",
-     "filed": "2026-08-13",
-     "quote": "We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.",
-     "phrase": "Precision machined",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision machined and electrical parts for launch and satellite ground systems",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm",
-      "says": "We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.",
-      "class": "hypothesis"
-     }
-    },
-    {
-     "cik": "0001024795",
-     "name": "HELIOS TECHNOLOGIES, INC.",
-     "tickers": [
-      "HLIO"
-     ],
-     "exchange": "NYSE",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 6,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm",
-     "form": "10-K",
-     "filed": "2026-03-03",
-     "quote": "Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.",
-     "phrase": "Precision machined",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision machined components and assemblies (Schultes subsidiary), general industrial",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm",
-      "says": "Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.",
       "class": "hypothesis"
      }
     },
@@ -23917,81 +23844,6 @@
      "triage": "unclear",
      "triage_what": "",
      "triage_evidence": null
-    },
-    {
-     "cik": "0000073309",
-     "name": "NUCOR CORP",
-     "tickers": [
-      "NUE"
-     ],
-     "exchange": "NYSE",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 6,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
-     "form": "10-K",
-     "filed": "2026-02-25",
-     "quote": "These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.",
-     "phrase": "Precision machined",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "steel bar stock for precision machined applications",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
-      "says": "These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.",
-      "class": "hypothesis"
-     }
-    },
-    {
-     "cik": "0000009984",
-     "name": "BARNES GROUP INC",
-     "tickers": [
-      "B"
-     ],
-     "exchange": null,
-     "source": "edgar",
-     "cue": "make",
-     "hits": 5,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm",
-     "form": "10-Q",
-     "filed": "2024-10-29",
-     "quote": "Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.",
-     "phrase": "Precision machined",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision machined components and assemblies for aircraft engines and structures",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm",
-      "says": "Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.",
-      "class": "hypothesis"
-     }
-    },
-    {
-     "cik": "0001826681",
-     "name": "Palladyne AI Corp.",
-     "tickers": [
-      "PDYN"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 5,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm",
-     "form": "10-Q",
-     "filed": "2026-11-10",
-     "quote": "Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.",
-     "phrase": "Precision machined",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision machined and fabricated components and subassemblies for defense and commercial customers",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm",
-      "says": "Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.",
-      "class": "hypothesis"
-     }
     },
     {
      "cik": "0001030894",
@@ -24042,31 +23894,6 @@
       "says": "Our precision machined products can be used in both wet and dry applications and include both small- and large-format machining applications.",
       "class": "verified"
      }
-    },
-    {
-     "cik": "0000788920",
-     "name": "PRO DEX INC",
-     "tickers": [
-      "PDEX"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 3,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm",
-     "form": "10-Q",
-     "filed": "2026-10-29",
-     "quote": "Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (“APM”).",
-     "phrase": "Precision machined",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision machined parts and assemblies for aerospace and defense",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm",
-      "says": "Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (APM).",
-      "class": "hypothesis"
-     }
     }
    ],
    "buyers": [
@@ -24103,6 +23930,162 @@
      "triage_what": "",
      "triage_evidence": null,
      "triage_note": "BDC loan schedule describing a portfolio company that makes precision machined components; Ares is a lender, not a maker."
+    },
+    {
+     "cik": "0001120370",
+     "name": "BROADWIND, INC.",
+     "tickers": [
+      "BWEN"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 12,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
+     "form": "10-Q",
+     "filed": "2026-11-12",
+     "quote": "The Company’s segments and their product and service offerings are summarized below: Gearing The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.",
+     "phrase": "Precision machined",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
+      "says": "The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Broadwind machines components for power, oil and gas, wind, mining and similar markets. The filing has no semiconductor reference."
+    },
+    {
+     "cik": "0001879726",
+     "name": "Sidus Space Inc.",
+     "tickers": [
+      "SIDU"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 11,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm",
+     "form": "10-Q",
+     "filed": "2026-08-13",
+     "quote": "We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.",
+     "phrase": "Precision machined",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm",
+      "says": "We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Sidus machines parts for launch vehicles, ground and satellite systems. The filing has no semiconductor reference."
+    },
+    {
+     "cik": "0001024795",
+     "name": "HELIOS TECHNOLOGIES, INC.",
+     "tickers": [
+      "HLIO"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 6,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm",
+     "form": "10-K",
+     "filed": "2026-03-03",
+     "quote": "Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.",
+     "phrase": "Precision machined",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm",
+      "says": "Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Schultes machines components for general high-tolerance industrial customers. The only semiconductor mention in the filing is a macro industrial-production statistic."
+    },
+    {
+     "cik": "0000073309",
+     "name": "NUCOR CORP",
+     "tickers": [
+      "NUE"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 6,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
+     "form": "10-K",
+     "filed": "2026-02-25",
+     "quote": "These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.",
+     "phrase": "Precision machined",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
+      "says": "These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Nucor sells generic cold-drawn steel bar for shafting and machined applications. The sentence does not tie it to wafer fab tool modules."
+    },
+    {
+     "cik": "0000009984",
+     "name": "BARNES GROUP INC",
+     "tickers": [
+      "B"
+     ],
+     "exchange": null,
+     "source": "edgar",
+     "cue": "make",
+     "hits": 5,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm",
+     "form": "10-Q",
+     "filed": "2024-10-29",
+     "quote": "Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.",
+     "phrase": "Precision machined",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm",
+      "says": "Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Barnes Aerospace machines components for turbine engines, nacelles and aircraft structures, not wafer fab tools."
+    },
+    {
+     "cik": "0001826681",
+     "name": "Palladyne AI Corp.",
+     "tickers": [
+      "PDYN"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 5,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm",
+     "form": "10-Q",
+     "filed": "2026-11-10",
+     "quote": "Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.",
+     "phrase": "Precision machined",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm",
+      "says": "Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Palladyne sells machined components for defense and commercial customers. The filing has no semiconductor reference."
     },
     {
      "cik": "0001001902",
@@ -24169,6 +24152,32 @@
      "triage_what": "",
      "triage_evidence": null,
      "triage_note": "Precision machined honeycomb parts for aerospace composites."
+    },
+    {
+     "cik": "0000788920",
+     "name": "PRO DEX INC",
+     "tickers": [
+      "PDEX"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 3,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm",
+     "form": "10-Q",
+     "filed": "2026-10-29",
+     "quote": "Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (“APM”).",
+     "phrase": "Precision machined",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm",
+      "says": "Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (APM).",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Pro Dex's APM subsidiary sells precision machined parts to aerospace and defense. The filing has no semiconductor reference."
     }
    ]
   },
@@ -24220,7 +24229,21 @@
       "says": "Our GateKeeper® gas purifiers and large, facility-wide gas purification systems provide continuous purified gas supply to customer fabs from the point of creation on the gas pads to the point-of-use at the wafer by chemically reacting and absorbing contaminants, effectively removing gaseous contaminants down to part-per-trillion levels.",
       "class": "verified"
      }
-    },
+    }
+   ],
+   "buyers": [
+    {
+     "cik": "0000029644",
+     "name": "DONALDSON Co INC",
+     "tickers": [
+      "DCI"
+     ],
+     "hits": 3,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000085/dci-20260731.htm",
+     "quote": null
+    }
+   ],
+   "rejected": [
     {
      "cik": "0001515156",
      "name": "Arq, Inc.",
@@ -24238,28 +24261,15 @@
      "phrase": "Gas purification",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "activated carbon, a sorbent used in industrial and renewable gas purification",
+     "triage": "unrelated",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1515156/000151515626000021/arq-20251231.htm",
       "says": "Key markets for AC products include treatment of drinking and waste waters, industrial and renewable gas purification and odor removal, automotive gasoline emission control, soil and ground water remediation, food and beverage process and product purification and removal of pollutants from emissions produced by coal-fired electrical generation and other industrial processes.",
       "class": "hypothesis"
-     }
-    }
-   ],
-   "buyers": [
-    {
-     "cik": "0000029644",
-     "name": "DONALDSON Co INC",
-     "tickers": [
-      "DCI"
-     ],
-     "hits": 3,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000085/dci-20260731.htm",
-     "quote": null
-    }
-   ],
-   "rejected": [
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Arq's filing describes activated carbon for water treatment, odor removal and emissions control. Nothing in it concerns semiconductor gas purifiers, high-purity cylinders, valves or fluorine cells."
+    },
     {
      "cik": "0001307579",
      "name": "LIQTECH INTERNATIONAL INC",
@@ -25204,8 +25214,8 @@
      "phrase": "Deposition",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "electrochemical deposition chemistry (ViaForm)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1590714/000159071426000018/esi-20251231.htm",
       "says": "ViaForm Distribution Rights The rights to sell the Company's ViaForm® electrochemical deposition products directly to customers.",
@@ -25574,8 +25584,8 @@
      "phrase": "test systems",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "semiconductor test systems, handlers and interface solutions used in chip test, with HBM inspection; memory-specific ATE not stated",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
       "says": "For example, we depend upon Jabil to manufacture most of our semiconductor test systems from its facility located in Malaysia.",
@@ -25599,7 +25609,7 @@
      "phrase": "test systems",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "probe cards plus probe stations used in wafer test (not memory ATE itself)",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
@@ -30077,7 +30087,7 @@
      "phrase": "Vibration isolation",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "optical tables and vibration isolation systems (Newport) used in precision metrology setups",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
@@ -31289,8 +31299,8 @@
      "phrase": "Orbital welding",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "fiber laser systems for orbital welding",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1111928/000111192824000019/ipgp-20231231.htm",
       "says": "IPG also develops and sells specialized fiber laser systems for unique material processing applications as requested by customers desiring a complete laser-based solution, including orbital welding, pipe welding and remote welding.",
@@ -31639,31 +31649,6 @@
      "triage_evidence": null
     },
     {
-     "cik": "0000021535",
-     "name": "COHU INC",
-     "tickers": [
-      "COHU"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 2,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
-     "form": "10-K",
-     "filed": "2026-02-17",
-     "quote": "These cycles have consistently influenced the timing and magnitude of customer investments in semiconductor test, automation, inspection and metrology equipment.",
-     "phrase": "metrology equipment",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "inspection and metrology equipment for packaged devices",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
-      "says": "Inspection and Metrology : Equipment used to provide advanced quality inspection and metrology of molded leaded and leadless devices, post-singulated wafer level chip scale packages (WLCSP), and bare dies.",
-      "class": "hypothesis"
-     }
-    },
-    {
      "cik": "0000719494",
      "name": "Inrad Optics, Inc.",
      "tickers": [],
@@ -31717,6 +31702,32 @@
      "triage_what": "",
      "triage_evidence": null,
      "triage_note": "Kopin makes microdisplays; its customers use them in headsets and 3D metrology equipment, so it has no role in polishing or metrology tools."
+    },
+    {
+     "cik": "0000021535",
+     "name": "COHU INC",
+     "tickers": [
+      "COHU"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 2,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+     "form": "10-K",
+     "filed": "2026-02-17",
+     "quote": "These cycles have consistently influenced the timing and magnitude of customer investments in semiconductor test, automation, inspection and metrology equipment.",
+     "phrase": "metrology equipment",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+      "says": "Inspection and Metrology : Equipment used to provide advanced quality inspection and metrology of molded leaded and leadless devices, post-singulated wafer level chip scale packages (“WLCSP”), and bare dies.",
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Cohu's metrology is back-end inspection of molded devices, WLCSP and bare dies. The filing has no mention of polishing, grinding or surface roughness, so it does not make the ultra-precision polishing and surface-metrology equipment the node needs. The shared word metrology means something different here."
     }
    ]
   },
@@ -32950,7 +32961,6 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "cmp-consumables",
-    "cmp-polishing-tools",
     "dram-deposition-etch-equipment",
     "euv-photoresist-chemicals",
     "gas-purifiers-cylinders-valves",
@@ -32959,13 +32969,13 @@
     "membrane-casting-lines",
     "photomasks",
     "precision-ceramics-esc-quartz-parts",
-    "probe-cards-wafer-sort",
-    "wfe-deposition-etch-cmp"
+    "probe-cards-wafer-sort"
    ],
    "triage_counts": {
     "buyer": 1,
     "maker": 4,
-    "supplies_input": 8
+    "mention": 2,
+    "supplies_input": 6
    }
   },
   {
@@ -33006,14 +33016,12 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "accelerator-final-test",
-    "cowos-advanced-packaging",
-    "silicon-interposer",
-    "wafer-thinning-grinding-dicing"
+    "cowos-advanced-packaging"
    ],
    "triage_counts": {
     "buyer": 5,
-    "maker": 4,
-    "mention": 3
+    "maker": 2,
+    "mention": 5
    }
   },
   {
@@ -33202,15 +33210,14 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "accelerator-final-test",
-    "power-semiconductors-drives",
     "wafer-thinning-grinding-dicing"
    ],
    "triage_counts": {
     "buyer": 5,
     "maker": 2,
     "mention": 1,
-    "supplies_input": 1,
-    "unchecked": 2
+    "unchecked": 2,
+    "unclear": 1
    }
   },
   {
@@ -33255,9 +33262,9 @@
    ],
    "triage_counts": {
     "buyer": 2,
-    "maker": 1,
+    "maker": 2,
     "mention": 4,
-    "supplies_input": 3
+    "supplies_input": 2
    }
   },
   {
@@ -33299,13 +33306,12 @@
     "laser-debond-sources",
     "laser-sources-scanners-uv-light",
     "uv-ir-laser-sources-spindles-stages",
-    "uv-optical-coatings",
-    "uv-pump-diodes"
+    "uv-optical-coatings"
    ],
    "triage_counts": {
     "maker": 4,
-    "mention": 1,
-    "supplies_input": 2,
+    "mention": 2,
+    "supplies_input": 1,
     "unchecked": 1,
     "unclear": 2
    }
@@ -33445,9 +33451,9 @@
     "wfe-deposition-etch-cmp"
    ],
    "triage_counts": {
-    "maker": 5,
+    "maker": 4,
     "mention": 1,
-    "supplies_input": 2
+    "supplies_input": 3
    }
   },
   {
@@ -33485,14 +33491,13 @@
    "confirmed_parts": [
     "laser-debond-sources",
     "laser-sources-scanners-uv-light",
-    "orbital-welding-equipment",
     "stabilised-laser-sources",
     "uv-ir-laser-sources-spindles-stages"
    ],
    "triage_counts": {
     "maker": 4,
     "mention": 3,
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -33579,50 +33584,6 @@
     "maker": 3,
     "supplies_input": 1,
     "unchecked": 1
-   }
-  },
-  {
-   "key": "0000021535",
-   "cik": "0000021535",
-   "name": "COHU INC",
-   "tickers": [
-    "COHU"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "burn-in-slt-handlers",
-    "ceramic-lapping-grinding-equipment",
-    "memory-ate-tester",
-    "mems-wafer-foundry-for-multibeam",
-    "optical-polishing-metrology",
-    "probe-cards-wafer-sort",
-    "soc-automatic-test-equipment"
-   ],
-   "hits": 39,
-   "sic": "3825",
-   "sic_desc": "Instruments For Meas & Testing of  Electricity & Elec Signals",
-   "revenue_usd": 452956000,
-   "net_income_usd": -74273000,
-   "public_float_usd": 879400000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-27",
-   "in_universe": false,
-   "new_to_engine": false,
-   "confirmed_parts": [
-    "burn-in-slt-handlers",
-    "memory-ate-tester",
-    "optical-polishing-metrology",
-    "probe-cards-wafer-sort",
-    "soc-automatic-test-equipment"
-   ],
-   "triage_counts": {
-    "maker": 4,
-    "mention": 2,
-    "supplies_input": 1
    }
   },
   {
@@ -33789,8 +33750,48 @@
     "uv-ir-laser-sources-spindles-stages"
    ],
    "triage_counts": {
-    "maker": 4,
-    "supplies_input": 1,
+    "maker": 5,
+    "unclear": 1
+   }
+  },
+  {
+   "key": "0000021535",
+   "cik": "0000021535",
+   "name": "COHU INC",
+   "tickers": [
+    "COHU"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "burn-in-slt-handlers",
+    "ceramic-lapping-grinding-equipment",
+    "memory-ate-tester",
+    "mems-wafer-foundry-for-multibeam",
+    "probe-cards-wafer-sort",
+    "soc-automatic-test-equipment"
+   ],
+   "hits": 37,
+   "sic": "3825",
+   "sic_desc": "Instruments For Meas & Testing of  Electricity & Elec Signals",
+   "revenue_usd": 452956000,
+   "net_income_usd": -74273000,
+   "public_float_usd": 879400000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-27",
+   "in_universe": false,
+   "new_to_engine": false,
+   "confirmed_parts": [
+    "burn-in-slt-handlers",
+    "probe-cards-wafer-sort",
+    "soc-automatic-test-equipment"
+   ],
+   "triage_counts": {
+    "maker": 3,
+    "mention": 2,
     "unclear": 1
    }
   },
@@ -33825,14 +33826,13 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "bonder-vision-optics",
-    "uv-optical-coatings"
+    "bonder-vision-optics"
    ],
    "triage_counts": {
     "buyer": 3,
-    "maker": 1,
     "mention": 1,
-    "supplies_input": 1
+    "supplies_input": 1,
+    "unclear": 1
    }
   },
   {
@@ -33867,15 +33867,14 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "cmp-consumables",
-    "cmp-polishing-tools",
     "cowos-advanced-packaging",
     "power-semiconductors-drives",
     "wet-process-grinding-equipment"
    ],
    "triage_counts": {
     "maker": 2,
-    "mention": 1,
-    "supplies_input": 3
+    "mention": 2,
+    "supplies_input": 2
    }
   },
   {
@@ -33952,13 +33951,12 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "bonder-vision-optics",
-    "gaas-laser-epiwafers",
-    "wfe-deposition-etch-cmp"
+    "gaas-laser-epiwafers"
    ],
    "triage_counts": {
     "maker": 1,
-    "mention": 2,
-    "supplies_input": 2
+    "mention": 3,
+    "supplies_input": 1
    },
    "market_cap_source": "withheld: not from a filing (full value in private/)"
   },
@@ -33993,15 +33991,13 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "laser-debond-sources",
-    "laser-sources-scanners-uv-light",
     "uv-ir-laser-sources-spindles-stages"
    ],
    "triage_counts": {
     "buyer": 1,
-    "maker": 2,
+    "maker": 1,
     "mention": 1,
-    "supplies_input": 1
+    "unclear": 2
    }
   },
   {
@@ -34189,13 +34185,12 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "laser-sources-scanners-uv-light",
-    "uv-ir-laser-sources-spindles-stages",
-    "uv-pump-diodes"
+    "uv-ir-laser-sources-spindles-stages"
    ],
    "triage_counts": {
-    "maker": 3,
+    "maker": 2,
     "mention": 1,
-    "unclear": 1
+    "unclear": 2
    }
   },
   {
@@ -34308,13 +34303,13 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "cowos-advanced-packaging",
-    "substrate-copper-foil-chemicals",
     "wet-process-grinding-equipment"
    ],
    "triage_counts": {
     "buyer": 1,
     "maker": 1,
-    "supplies_input": 2,
+    "mention": 1,
+    "supplies_input": 1,
     "unchecked": 1
    }
   },
@@ -34420,12 +34415,12 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "bonder-precision-motion-stages",
-    "linear-encoders-scales",
     "linear-motors-encoders-interferometers",
     "position-encoders-interferometers"
    ],
    "triage_counts": {
-    "maker": 4
+    "maker": 3,
+    "unclear": 1
    }
   },
   {
@@ -34494,13 +34489,12 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "carbon-nanotube-films",
-    "cnt-pellicle-membranes",
     "wfe-deposition-etch-cmp"
    ],
    "triage_counts": {
     "maker": 1,
-    "mention": 1,
-    "supplies_input": 2
+    "mention": 2,
+    "supplies_input": 1
    }
   },
   {
@@ -34533,13 +34527,12 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "carbon-nanotube-films",
-    "cnt-pellicle-membranes",
     "electronic-epoxy-resins-hardeners"
    ],
    "triage_counts": {
     "buyer": 1,
     "maker": 2,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -34786,13 +34779,12 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "dram-deposition-etch-equipment",
-    "photomasks",
     "plating-chemistry-desmear"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 2
+    "mention": 1,
+    "unclear": 1
    }
   },
   {
@@ -35037,8 +35029,7 @@
     "vibration-isolation-metrology-enclosures"
    ],
    "triage_counts": {
-    "maker": 1,
-    "supplies_input": 1,
+    "maker": 2,
     "unchecked": 1
    }
   },
@@ -35108,42 +35099,6 @@
     "buyer": 1,
     "maker": 1,
     "mention": 1
-   }
-  },
-  {
-   "key": "0001866816",
-   "cik": "0001866816",
-   "name": "SYNTEC OPTICS HOLDINGS, INC.",
-   "tickers": [
-    "OPTX",
-    "OPTXW"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "ceramic-lapping-grinding-equipment",
-    "optical-polishing-metrology",
-    "projection-lens-optics"
-   ],
-   "hits": 9,
-   "sic": "3827",
-   "sic_desc": "Optical Instruments & Lenses",
-   "revenue_usd": 28083985,
-   "net_income_usd": -1793227,
-   "public_float_usd": 8016116,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "projection-lens-optics"
-   ],
-   "triage_counts": {
-    "mention": 2,
-    "supplies_input": 1
    }
   },
   {
@@ -35632,11 +35587,9 @@
    "fiscal_end": "2026-09-30",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "cnt-pellicle-membranes"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1,
+    "mention": 1,
     "unclear": 1
    }
   },
@@ -36007,6 +35960,38 @@
    }
   },
   {
+   "key": "0001866816",
+   "cik": "0001866816",
+   "name": "SYNTEC OPTICS HOLDINGS, INC.",
+   "tickers": [
+    "OPTX",
+    "OPTXW"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "ceramic-lapping-grinding-equipment",
+    "optical-polishing-metrology"
+   ],
+   "hits": 6,
+   "sic": "3827",
+   "sic_desc": "Optical Instruments & Lenses",
+   "revenue_usd": 28083985,
+   "net_income_usd": -1793227,
+   "public_float_usd": 8016116,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [],
+   "triage_counts": {
+    "mention": 2
+   }
+  },
+  {
    "key": "0001333822",
    "cik": "0001333822",
    "name": "SemiLEDs Corp",
@@ -36163,12 +36148,11 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "cmp-consumables",
-    "cmp-polishing-tools"
+    "cmp-consumables"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -36777,11 +36761,9 @@
    "fiscal_end": "2026-10-03",
    "in_universe": true,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -36845,39 +36827,6 @@
    "triage_counts": {
     "mention": 1
    }
-  },
-  {
-   "key": "0001120370",
-   "cik": "0001120370",
-   "name": "BROADWIND, INC.",
-   "tickers": [
-    "BWEN"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "hits": 12,
-   "sic": "3360",
-   "sic_desc": "Nonferrous Foundries (Castings)",
-   "revenue_usd": 158052000,
-   "net_income_usd": 5242000,
-   "public_float_usd": 32310000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "triage_counts": {
-    "maker": 1
-   },
-   "market_cap_source": "withheld: not from a filing (full value in private/)"
   },
   {
    "key": "0000315374",
@@ -36966,11 +36915,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "bonder-vision-optics"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -37000,38 +36947,6 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "bonder-vision-optics"
-   ],
-   "triage_counts": {
-    "maker": 1
-   }
-  },
-  {
-   "key": "0001879726",
-   "cik": "0001879726",
-   "name": "Sidus Space Inc.",
-   "tickers": [
-    "SIDU"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "hits": 11,
-   "sic": "4812",
-   "sic_desc": "Radiotelephone Communications",
-   "revenue_usd": 3383878,
-   "net_income_usd": -29474304,
-   "public_float_usd": 31493756,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
    ],
    "triage_counts": {
     "maker": 1
@@ -37467,38 +37382,6 @@
    }
   },
   {
-   "key": "0001515156",
-   "cik": "0001515156",
-   "name": "Arq, Inc.",
-   "tickers": [
-    "ARQ"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "gas-purifiers-cylinders-valves"
-   ],
-   "hits": 6,
-   "sic": "2890",
-   "sic_desc": "Miscellaneous Chemical Products",
-   "revenue_usd": 120336000,
-   "net_income_usd": -52610000,
-   "public_float_usd": 213400000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "gas-purifiers-cylinders-valves"
-   ],
-   "triage_counts": {
-    "supplies_input": 1
-   }
-  },
-  {
    "key": "0000892553",
    "cik": "0000892553",
    "name": "CHART INDUSTRIES INC",
@@ -37774,38 +37657,6 @@
    }
   },
   {
-   "key": "0001024795",
-   "cik": "0001024795",
-   "name": "HELIOS TECHNOLOGIES, INC.",
-   "tickers": [
-    "HLIO"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "hits": 6,
-   "sic": "3490",
-   "sic_desc": "Miscellaneous Fabricated Metal Products",
-   "revenue_usd": 839000000,
-   "net_income_usd": 48400000,
-   "public_float_usd": 1111893953,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2026-01-03",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "triage_counts": {
-    "maker": 1
-   }
-  },
-  {
    "key": "0000828146",
    "cik": "0000828146",
    "name": "INTERLINK ELECTRONICS INC",
@@ -37893,38 +37744,6 @@
    "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1
-   }
-  },
-  {
-   "key": "0000073309",
-   "cik": "0000073309",
-   "name": "NUCOR CORP",
-   "tickers": [
-    "NUE"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "hits": 6,
-   "sic": "3312",
-   "sic_desc": "Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",
-   "revenue_usd": 32494000000,
-   "net_income_usd": 1744000000,
-   "public_float_usd": 31440000000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": true,
-   "new_to_engine": false,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "triage_counts": {
-    "supplies_input": 1
    }
   },
   {
@@ -38323,38 +38142,6 @@
    }
   },
   {
-   "key": "0000009984",
-   "cik": "0000009984",
-   "name": "BARNES GROUP INC",
-   "tickers": [
-    "B"
-   ],
-   "exchange": null,
-   "source": "edgar",
-   "parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "hits": 5,
-   "sic": "3490",
-   "sic_desc": "Miscellaneous Fabricated Metal Products",
-   "revenue_usd": 1450871000,
-   "net_income_usd": 15996000,
-   "public_float_usd": 2054055778,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2023-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "triage_counts": {
-    "maker": 1
-   }
-  },
-  {
    "key": "0001081316",
    "cik": "0001081316",
    "name": "BERKSHIRE HATHAWAY ENERGY CO",
@@ -38501,38 +38288,6 @@
    "confirmed_parts": [],
    "triage_counts": {
     "mention": 1
-   }
-  },
-  {
-   "key": "0001826681",
-   "cik": "0001826681",
-   "name": "Palladyne AI Corp.",
-   "tickers": [
-    "PDYN"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "hits": 5,
-   "sic": "7372",
-   "sic_desc": "Services-Prepackaged Software",
-   "revenue_usd": 5246000,
-   "net_income_usd": 10039000,
-   "public_float_usd": 315500000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "triage_counts": {
-    "maker": 1
    }
   },
   {
@@ -39361,38 +39116,6 @@
    }
   },
   {
-   "key": "0000788920",
-   "cik": "0000788920",
-   "name": "PRO DEX INC",
-   "tickers": [
-    "PDEX"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "hits": 3,
-   "sic": "3841",
-   "sic_desc": "Surgical & Medical Instruments & Apparatus",
-   "revenue_usd": 77548000,
-   "net_income_usd": 13662000,
-   "public_float_usd": 67800000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2026-06-30",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "wfe-precision-machined-modules"
-   ],
-   "triage_counts": {
-    "maker": 1
-   }
-  },
-  {
    "key": "0001060391",
    "cik": "0001060391",
    "name": "REPUBLIC SERVICES, INC.",
@@ -39508,11 +39231,9 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "rare-earth-magnets-ndfeb"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -39999,11 +39720,9 @@
    "fiscal_end": "2020-09-30",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "hpq-quartz-crucibles"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -42899,12 +42618,12 @@
  ],
  "stats": {
   "parts": 236,
-  "parts_with_edgar_suppliers": 140,
-  "companies": 312,
-  "with_tickers": 266,
+  "parts_with_edgar_suppliers": 139,
+  "companies": 304,
+  "with_tickers": 258,
   "triaged": 1032,
-  "makers_confirmed": 233,
-  "rejected": 510
+  "makers_confirmed": 197,
+  "rejected": 520
  },
  "rejected_companies": [
   {
@@ -44002,6 +43721,45 @@
    ]
   },
   {
+   "key": "0001515156",
+   "cik": "0001515156",
+   "name": "Arq, Inc.",
+   "tickers": [
+    "ARQ"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "gas-purifiers-cylinders-valves"
+   ],
+   "hits": 6,
+   "sic": "2890",
+   "sic_desc": "Miscellaneous Chemical Products",
+   "revenue_usd": 120336000,
+   "net_income_usd": -52610000,
+   "public_float_usd": 213400000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "gas-purifiers-cylinders-valves"
+   ],
+   "triage_counts": {
+    "supplies_input": 1
+   },
+   "reasons": [
+    {
+     "node_id": "gas-purifiers-cylinders-valves",
+     "part": "Gas purification, high-purity cylinders, valves and fluorine electrolysis cells",
+     "note": "Second check 2026-12-12 (tie-break): Arq's filing describes activated carbon for water treatment, odor removal and emissions control. Nothing in it concerns semiconductor gas purifiers, high-purity cylinders, valves or fluorine cells."
+    }
+   ]
+  },
+  {
    "key": "0001593899",
    "cik": "0001593899",
    "name": "Atea Pharmaceuticals, Inc.",
@@ -44173,6 +43931,50 @@
      "node_id": "cleanroom-test-wafers-reference-standards",
      "part": "Calibration wafers, defect standards and reference materials",
      "note": "Mining QA/QC certified reference materials."
+    }
+   ]
+  },
+  {
+   "key": "0000009984",
+   "cik": "0000009984",
+   "name": "BARNES GROUP INC",
+   "tickers": [
+    "B"
+   ],
+   "exchange": null,
+   "source": "edgar",
+   "parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "hits": 5,
+   "sic": "3490",
+   "sic_desc": "Miscellaneous Fabricated Metal Products",
+   "revenue_usd": 1450871000,
+   "net_income_usd": 15996000,
+   "public_float_usd": 2054055778,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2023-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "fused-silica-ule-substrates",
+     "part": "Ultra-low-expansion glass and synthetic fused silica for masks and optics",
+     "note": "XBRL boilerplate."
+    },
+    {
+     "node_id": "wfe-precision-machined-modules",
+     "part": "Precision machined modules, weldments and frame assemblies outsourced by tool makers",
+     "note": "Second check 2026-12-12 (tie-break): Barnes Aerospace machines components for turbine engines, nacelles and aircraft structures, not wafer fab tools."
     }
    ]
   },
@@ -44391,6 +44193,46 @@
      "note": "Ozone precursors in air regulation."
     }
    ]
+  },
+  {
+   "key": "0001120370",
+   "cik": "0001120370",
+   "name": "BROADWIND, INC.",
+   "tickers": [
+    "BWEN"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "hits": 12,
+   "sic": "3360",
+   "sic_desc": "Nonferrous Foundries (Castings)",
+   "revenue_usd": 158052000,
+   "net_income_usd": 5242000,
+   "public_float_usd": 32310000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "wfe-precision-machined-modules",
+     "part": "Precision machined modules, weldments and frame assemblies outsourced by tool makers",
+     "note": "Second check 2026-12-12 (tie-break): Broadwind machines components for power, oil and gas, wind, mining and similar markets. The filing has no semiconductor reference."
+    }
+   ],
+   "market_cap_source": "withheld: not from a filing (full value in private/)"
   },
   {
    "key": "0001748797",
@@ -47670,6 +47512,45 @@
    ]
   },
   {
+   "key": "0001024795",
+   "cik": "0001024795",
+   "name": "HELIOS TECHNOLOGIES, INC.",
+   "tickers": [
+    "HLIO"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "hits": 6,
+   "sic": "3490",
+   "sic_desc": "Miscellaneous Fabricated Metal Products",
+   "revenue_usd": 839000000,
+   "net_income_usd": 48400000,
+   "public_float_usd": 1111893953,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2026-01-03",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "wfe-precision-machined-modules",
+     "part": "Precision machined modules, weldments and frame assemblies outsourced by tool makers",
+     "note": "Second check 2026-12-12 (tie-break): Schultes machines components for general high-tolerance industrial customers. The only semiconductor mention in the filing is a macro industrial-production statistic."
+    }
+   ]
+  },
+  {
    "key": "0001657853",
    "cik": "0001657853",
    "name": "HERTZ GLOBAL HOLDINGS, INC",
@@ -49902,6 +49783,45 @@
    ]
   },
   {
+   "key": "0000073309",
+   "cik": "0000073309",
+   "name": "NUCOR CORP",
+   "tickers": [
+    "NUE"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "hits": 6,
+   "sic": "3312",
+   "sic_desc": "Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",
+   "revenue_usd": 32494000000,
+   "net_income_usd": 1744000000,
+   "public_float_usd": 31440000000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": true,
+   "new_to_engine": false,
+   "confirmed_parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "triage_counts": {
+    "supplies_input": 1
+   },
+   "reasons": [
+    {
+     "node_id": "wfe-precision-machined-modules",
+     "part": "Precision machined modules, weldments and frame assemblies outsourced by tool makers",
+     "note": "Second check 2026-12-12 (tie-break): Nucor sells generic cold-drawn steel bar for shafting and machined applications. The sentence does not tie it to wafer fab tool modules."
+    }
+   ]
+  },
+  {
    "key": "0001932737",
    "cik": "0001932737",
    "name": "NWTN, Inc.",
@@ -50553,6 +50473,45 @@
    ]
   },
   {
+   "key": "0000788920",
+   "cik": "0000788920",
+   "name": "PRO DEX INC",
+   "tickers": [
+    "PDEX"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "hits": 3,
+   "sic": "3841",
+   "sic_desc": "Surgical & Medical Instruments & Apparatus",
+   "revenue_usd": 77548000,
+   "net_income_usd": 13662000,
+   "public_float_usd": 67800000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2026-06-30",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "wfe-precision-machined-modules",
+     "part": "Precision machined modules, weldments and frame assemblies outsourced by tool makers",
+     "note": "Second check 2026-12-12 (tie-break): Pro Dex's APM subsidiary sells precision machined parts to aerospace and defense. The filing has no semiconductor reference."
+    }
+   ]
+  },
+  {
    "key": "0001289636",
    "cik": "0001289636",
    "name": "PROFIRE ENERGY INC",
@@ -50640,6 +50599,45 @@
      "node_id": "polysilicon-sin-membrane-wafers",
      "part": "Polysilicon/SiN thin-film membrane wafers and etch release processing",
      "note": "Quote is accounts-receivable service boilerplate from a pharma filing; nothing about membrane wafers."
+    }
+   ]
+  },
+  {
+   "key": "0001826681",
+   "cik": "0001826681",
+   "name": "Palladyne AI Corp.",
+   "tickers": [
+    "PDYN"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "hits": 5,
+   "sic": "7372",
+   "sic_desc": "Services-Prepackaged Software",
+   "revenue_usd": 5246000,
+   "net_income_usd": 10039000,
+   "public_float_usd": 315500000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "wfe-precision-machined-modules",
+     "part": "Precision machined modules, weldments and frame assemblies outsourced by tool makers",
+     "note": "Second check 2026-12-12 (tie-break): Palladyne sells machined components for defense and commercial customers. The filing has no semiconductor reference."
     }
    ]
   },
@@ -51529,6 +51527,45 @@
      "node_id": "lapping-grinding-machines",
      "part": "Precision grinding and lapping machines and metrology for stage parts",
      "note": "Grinding of raw materials in its own process; not a machine supplier."
+    }
+   ]
+  },
+  {
+   "key": "0001879726",
+   "cik": "0001879726",
+   "name": "Sidus Space Inc.",
+   "tickers": [
+    "SIDU"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "hits": 11,
+   "sic": "4812",
+   "sic_desc": "Radiotelephone Communications",
+   "revenue_usd": 3383878,
+   "net_income_usd": -29474304,
+   "public_float_usd": 31493756,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "wfe-precision-machined-modules"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "wfe-precision-machined-modules",
+     "part": "Precision machined modules, weldments and frame assemblies outsourced by tool makers",
+     "note": "Second check 2026-12-12 (tie-break): Sidus machines parts for launch vehicles, ground and satellite systems. The filing has no semiconductor reference."
     }
    ]
   },

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11",
- "note": "Research output, not investment advice. 184 of 184 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.",
+ "generated": "2026-12-12",
+ "note": "Research output, not investment advice. 183 of 183 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.",
  "criteria": {
   "min_growth": 0.15,
   "min_cover": 0.5,
@@ -17,7 +17,7 @@
  "counts": {
   "pass": 12,
   "watch": 58,
-  "fail": 114
+  "fail": 113
  },
  "records_date": "2026-12-11",
  "companies": [
@@ -6095,12 +6095,6 @@
    "parts": [
     {
      "chain": "aero-engines",
-     "node_id": "cmc-components",
-     "part": "Ceramic matrix composite (CMC) hot-section parts and SiC fibre",
-     "level": "filing"
-    },
-    {
-     "chain": "aero-engines",
      "node_id": "engine-aftermarket-mro",
      "part": "Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts",
      "level": "filing"
@@ -8254,12 +8248,6 @@
      "chain": "aero-engines",
      "node_id": "engine-aftermarket-mro",
      "part": "Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts",
-     "level": "filing"
-    },
-    {
-     "chain": "aero-engines",
-     "node_id": "fuel-control-sensors",
-     "part": "Fuel pumps, metering units, actuators and engine sensors",
      "level": "filing"
     }
    ],
@@ -11527,12 +11515,6 @@
      "node_id": "cpo-advanced-packaging",
      "part": "CPO advanced packaging / OSAT integration (PIC+EIC stacking, CoWoS/SoIC/FOCoS-class co-packaging with switch ASICs)",
      "level": "filing"
-    },
-    {
-     "chain": "optical",
-     "node_id": "cpo-optical-engines",
-     "part": "Co-packaged / near-packaged optics engines and external laser source (ELS) modules",
-     "level": "filing"
     }
    ],
    "backlog": null,
@@ -11855,12 +11837,6 @@
      "chain": "ai-chips",
      "node_id": "cowos-advanced-packaging",
      "part": "2.5D advanced packaging (CoWoS-class: silicon interposers, chip-on-wafer bonding)",
-     "level": "filing"
-    },
-    {
-     "chain": "ai-chips",
-     "node_id": "silicon-interposer",
-     "part": "Silicon interposers (passive silicon wafers with fine wiring and TSVs) and redistribution layers",
      "level": "filing"
     },
     {
@@ -13086,69 +13062,6 @@
    ]
   },
   {
-   "cik": "1009759",
-   "name": "Capstone Energy Plus (Tecogen group)",
-   "tickers": [
-    "CGEH"
-   ],
-   "parts": [
-    {
-     "chain": "gas-turbines",
-     "node_id": "gt-industrial-midsize",
-     "part": "Small and medium industrial gas turbines and gensets",
-     "level": "filing"
-    }
-   ],
-   "backlog": null,
-   "trend": "not_disclosed",
-   "yoy_growth": null,
-   "yoy_basis": "No dollar backlog or order figure in the 10-K (FY to March 2026), the Sep 2026 10-Q, or the Nov 2026 earnings release. The supplied RPO series of $4.0M to $5.3M matches service-contract and deferred-revenue balances, not product backlog, so it is not a pair for backlog.",
-   "yoy_stated": null,
-   "backlog_to_revenue": null,
-   "next12m_coverage": null,
-   "book_to_bill": null,
-   "revenue_ttm": 97095000,
-   "revenue_ttm_end": "2026-09-30",
-   "revenue_growth_ttm": -0.06148507578100837,
-   "gross_margin_ttm": 0.3203666512178794,
-   "fcf_ttm": -4493000,
-   "shares_yoy": null,
-   "public_float": 52141534,
-   "public_float_date": "2025-09-30",
-   "backlog_to_float": null,
-   "market_cap": null,
-   "market_cap_date": null,
-   "market_cap_source": null,
-   "backlog_to_market_cap": null,
-   "capacity_signals": [],
-   "risks": [
-    {
-     "kind": "execution",
-     "date": "2026-11-16",
-     "quote": "Revenue was $22.4 million, compared with $28.4 million in the comparable prior-year quarter, reflecting timing of large product orders and shipments and lower rental utilization.",
-     "url": "https://www.sec.gov/Archives/edgar/data/1009759/000110465926128485/cepl-ex99d1.htm"
-    },
-    {
-     "kind": "cancellable",
-     "date": "2026-11-16",
-     "quote": "Service contracts, while often exceeding one year in duration, are cancellable without significant penalty",
-     "url": "https://www.sec.gov/Archives/edgar/data/1009759/000110465926128474/cepl-20260930x10q.htm"
-    }
-   ],
-   "flags": [
-    "cancellable"
-   ],
-   "check_status": "ok",
-   "check_note": "The 10-K and 10-Q have no dollar backlog. The 10-K says only that a significant portion of backlog may not ship within 12 months. The only obligations are service and deferred-revenue RPO of about $5-6M, which is not product backlog. No missed figure.",
-   "summary": "Capstone does not disclose a dollar backlog. The 10-K says only that a significant part of the backlog may not ship within 12 months. The latest quarter's revenue fell to $22.4M from $28.4M, which management blames on timing of large product orders and lower rental use. Nothing here shows a growing backlog.",
-   "measures": [],
-   "guidance": [],
-   "screen": "fail",
-   "screen_reasons": [
-    "The company does not disclose a usable backlog figure."
-   ]
-  },
-  {
    "cik": "1854640",
    "name": "Centerra Gold (Langeloth Metallurgical Facility)",
    "tickers": [
@@ -13890,12 +13803,6 @@
      "node_id": "resist-purification-filtration",
      "part": "Ultra-pure filtration, purification and contamination-free packaging for resists",
      "level": "company"
-    },
-    {
-     "chain": "optical",
-     "node_id": "mocvd-precursors",
-     "part": "Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn)",
-     "level": "filing"
     },
     {
      "chain": "optical",
@@ -16277,7 +16184,7 @@
      "chain": "rare-earth-magnets",
      "node_id": "rare-earth-separation",
      "part": "Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides)",
-     "level": "company"
+     "level": "filing"
     },
     {
      "chain": "rare-earth-magnets",
@@ -17125,12 +17032,6 @@
      "chain": "optical",
      "node_id": "photodetectors",
      "part": "InP PIN/APD photodetectors (100G/200G per lane) and Ge-on-Si PDs",
-     "level": "filing"
-    },
-    {
-     "chain": "optical",
-     "node_id": "tfln-modulators",
-     "part": "Thin-film lithium niobate (TFLN) modulators/PICs for 400G per lane",
      "level": "filing"
     }
    ],

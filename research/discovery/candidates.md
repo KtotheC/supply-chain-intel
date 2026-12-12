@@ -1,6 +1,6 @@
 # Candidate evaluations
 
-Generated 2026-12-11 from `research/discovery/candidates.json`. Research output, not investment advice. Ranked by evidence strength, then by the lowest P/E at which the base case reaches [withheld] today's market cap (unknown last). Net income, EPS and what each outcome needs are computed from the record's inputs by `engine.valuation.scenarios`; an input that is missing leaves its output unknown. Market caps come from free public sources with their date.
+Generated 2026-12-12 from `research/discovery/candidates.json`. Research output, not investment advice. Ranked by evidence strength, then by the lowest P/E at which the base case reaches [withheld] today's market cap (unknown last). Net income, EPS and what each outcome needs are computed from the record's inputs by `engine.valuation.scenarios`; an input that is missing leaves its output unknown. Market caps come from free public sources with their date.
 
 | # | Company | Listing | Market cap (date) | Nodes | Evidence | Base net income 2030 | P/E for [withheld] | Revenue for [withheld] | Review |
 |---|---|---|---|---|---|---|---|---|---|

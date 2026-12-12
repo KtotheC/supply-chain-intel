@@ -1,6 +1,6 @@
 {
  "chain": "cooling",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "verdicts": [
   {
    "node_id": "chillers",
@@ -258,19 +258,6 @@
   },
   {
    "node_id": "immersion",
-   "cik": "0001627223",
-   "name": "Chemours Co",
-   "verdict": "supplies_input",
-   "what": "fluorochemical fluids (Opteon) for immersion cooling",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
-    "says": "We maintain a large fluorochemicals patent portfolio covering compositions, methods of making, and applications for refrigeration and air conditioning, foam expansion agents and propellants, specialty fluids, immersion cooling, and fluorochemical recycling, among other applications.",
-    "class": "hypothesis"
-   },
-   "note": "Only a patent portfolio mention covers immersion cooling; no sentence found saying it sells immersion fluids, so inferred."
-  },
-  {
-   "node_id": "immersion",
    "cik": "0000067347",
    "name": "MODINE MANUFACTURING CO",
    "verdict": "maker",
@@ -281,19 +268,6 @@
     "class": "verified"
    },
    "note": "Bought single- and two-phase immersion IP and lists immersion solutions among its data center products."
-  },
-  {
-   "node_id": "immersion",
-   "cik": "0001394056",
-   "name": "ONE STOP SYSTEMS, INC.",
-   "verdict": "maker",
-   "what": "rugged systems with immersion cooling designs",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/oss-20251231.htm",
-    "says": "We engineer cooling for extremely high power heat generation, including heat from GPUs and Field Programmable Gate Arrays (\"FPGAs\"), utilizing differentiated methods for conduction, convection, liquid, and immersion cooling.",
-    "class": "hypothesis"
-   },
-   "note": "Says it engineers cooling including single and dual phase immersion; system-level design, not tanks or fluids."
   },
   {
    "node_id": "immersion",
@@ -442,19 +416,6 @@
    "what": "",
    "evidence": null,
    "note": "Chart makes brazed aluminum plate-fin heat exchangers (cryogenic/LNG) and air cooled heat exchangers, but the filing never says microchannel coils, so it is not shown to make this part."
-  },
-  {
-   "node_id": "fin-tube-coils",
-   "cik": "0000811596",
-   "name": "KAISER ALUMINUM CORP",
-   "verdict": "supplies_input",
-   "what": "aluminum mill products (sheet/coil stock) that can be used for fins",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
-    "says": "Our primary line of business is the production of semi-fabricated specialty aluminum mill products, such as plate and sheet, bare and coated coils, and extruded and drawn products",
-    "class": "hypothesis"
-   },
-   "note": "Coils here are rolled metal coils; Kaiser makes semi-fabricated aluminum mill products, with no stated fin stock for heat exchangers."
   },
   {
    "node_id": "fin-tube-coils",
@@ -1205,19 +1166,6 @@
   },
   {
    "node_id": "refrigerants",
-   "cik": "0000925528",
-   "name": "HUDSON TECHNOLOGIES INC /NY",
-   "verdict": "maker",
-   "what": "reclaimed and resold HFC/HFO refrigerants",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926028445/hdsn-20251231x10k.htm",
-    "says": "Currently the Company purchases virgin and reclaimable hydrofluoro-olefin (“HFO”) and hydrofluorocarbon (“HFC”) refrigerants and reclaimable, primarily hydrochlorofluorocarbon (“HCFC”) and chlorofluorocarbon (“CFC”) refrigerants from suppliers and its customers.",
-    "class": "hypothesis"
-   },
-   "note": "Refrigerant reclaimer and distributor; it buys virgin and reclaimable refrigerants, and it sells reclaimed grades. It does not synthesize HFOs."
-  },
-  {
-   "node_id": "refrigerants",
    "cik": "0001759425",
    "name": "Mirum Pharmaceuticals, Inc.",
    "verdict": "unrelated",
@@ -1370,19 +1318,6 @@
    "what": "",
    "evidence": null,
    "note": "Market commentary on rare earth oxides and NdFeB magnets in a 10-K; Tronox is a TiO2 and mineral-sands company with no magnet product."
-  },
-  {
-   "node_id": "ndfeb-magnets",
-   "cik": "0001970622",
-   "name": "USA Rare Earth, Inc.",
-   "verdict": "maker",
-   "what": "sintered NdFeB magnets (Stillwater, OK), pre-commercial",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-    "says": "Our magnet manufacturing facility in Stillwater, Oklahoma (\"Stillwater Facility\") has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (\"NdFeB\") permanent magnets",
-    "class": "hypothesis"
-   },
-   "note": "The filing says the plant is commissioned but commercial production and sales have not started, so this is a maker only on a forward basis."
   },
   {
    "node_id": "ndfeb-magnets",
@@ -1767,19 +1702,6 @@
   },
   {
    "node_id": "mpe-billet-3003",
-   "cik": "0000811596",
-   "name": "KAISER ALUMINUM CORP",
-   "verdict": "maker",
-   "what": "cast aluminium extrusion billet (in-house remelt casting)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
-    "says": "Copper, zinc, magnesium, and certain other metals are used in our remelt operations to cast rolling ingot and extrusion billet with the proper chemistry for our products.",
-    "class": "verified"
-   },
-   "note": "Its own filing says it casts extrusion billet; 3003 grade not confirmed in the quote."
-  },
-  {
-   "node_id": "mpe-billet-3003",
    "cik": "0001563411",
    "name": "CONSTELLIUM SE",
    "verdict": "maker",
@@ -1852,19 +1774,6 @@
     "class": "verified"
    },
    "note": "Own products; appliance-class rather than SiC/high-power, but IGBT modules are in scope."
-  },
-  {
-   "node_id": "power-semis-sic-igbt",
-   "cik": "0001047127",
-   "name": "AMKOR TECHNOLOGY, INC.",
-   "verdict": "supplies_input",
-   "what": "outsourced packaging/assembly of SiC power modules (developing high-power SiC modules)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
-    "says": "In addition, we are developing high power modules involving SiC-based devices.",
-    "class": "hypothesis"
-   },
-   "note": "Packaging service provider, not a module designer or seller."
   },
   {
    "node_id": "power-semis-sic-igbt",
@@ -2305,19 +2214,6 @@
    "note": "Copper ore flotation with gravity and magnetic separation circuits, not REE."
   },
   {
-   "node_id": "magnet-swarf-recycling-feed",
-   "cik": "0001970622",
-   "name": "USA Rare Earth, Inc.",
-   "verdict": "maker",
-   "what": "generates sintered NdFeB magnet swarf in its own finishing operations (planned captive recycling)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
-    "says": "Swarf Recycling We intend to recycle the sintered NdFeB permanent magnet swarf generated during our finishing operations.",
-    "class": "hypothesis"
-   },
-   "note": "It generates the swarf itself and intends to recycle it in-house, so it is a captive source rather than a seller; inferred, not an explicit sale."
-  },
-  {
    "node_id": "vacuum-furnace-hot-zones",
    "cik": "0001379006",
    "name": "NANOVIRICIDES, INC.",
@@ -2668,32 +2564,6 @@
    "note": "Risk factor on restrictions on rare earth minerals."
   },
   {
-   "node_id": "esr-furnaces-forging-presses",
-   "cik": "0000076282",
-   "name": "PARK OHIO HOLDINGS CORP",
-   "verdict": "maker",
-   "what": "induction melting systems and mechanical forging presses (not ESR/VAR, not large open-die)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm",
-    "says": "We also engineer and install mechanical forging presses, sell spare parts and provide field service for the large existing base of mechanical forging presses and hammers in North America.",
-    "class": "hypothesis"
-   },
-   "note": "Sells forging presses and induction melting systems, but they are mechanical presses and induction systems, not ESR/VAR or large open-die; a loose fit."
-  },
-  {
-   "node_id": "esr-furnaces-forging-presses",
-   "cik": "0001068148",
-   "name": "PARK OHIO INDUSTRIES INC/OH",
-   "verdict": "maker",
-   "what": "induction melting systems and mechanical forging presses (not ESR/VAR, not large open-die)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1068148/000106814826000003/pkoh-20251231.htm",
-    "says": "Induction heating and melting systems • Pipe threading systems • Industrial oven systems • Forging presses",
-    "class": "hypothesis"
-   },
-   "note": "Subsidiary filing the same combined 10-K as Park-Ohio Holdings; same loose fit."
-  },
-  {
    "node_id": "tool-steel-edm-5axis-machines",
    "cik": "0001648416",
    "name": "Ferrari N.V.",
@@ -2731,19 +2601,6 @@
   },
   {
    "node_id": "chiller-test-stands",
-   "cik": "0001036262",
-   "name": "INTEST CORP",
-   "verdict": "supplies_input",
-   "what": "thermal test chambers / industrial process chillers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
-    "says": "Our EV solutions include ... industrial process chillers and thermal test chambers for inverter and battery testing",
-    "class": "hypothesis"
-   },
-   "note": "Sells industrial process chillers and thermal test chambers, which could serve as chamber equipment for chiller testing; inferred, not stated for chiller factory tests."
-  },
-  {
-   "node_id": "chiller-test-stands",
    "cik": "0000824142",
    "name": "AAON, INC.",
    "verdict": "buyer",
@@ -2759,19 +2616,6 @@
    "what": "",
    "evidence": null,
    "note": "Diagnostic test cartridge structures, not equipment."
-  },
-  {
-   "node_id": "stainless-brass-machined-bodies",
-   "cik": "0000764065",
-   "name": "CLEVELAND-CLIFFS INC.",
-   "verdict": "supplies_input",
-   "what": "stainless steel tubing",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm",
-    "says": "Our Other Businesses primarily include the operating segments that provide customer solutions with carbon and stainless steel tubing products, advanced-engineered solutions...",
-    "class": "hypothesis"
-   },
-   "note": "Producer of carbon and stainless steel tubing, a metal input for machined bodies; inferred from segment description."
   },
   {
    "node_id": "stainless-brass-machined-bodies",
@@ -2942,32 +2786,6 @@
    "what": "",
    "evidence": null,
    "note": "Buys EPDM rubber compounds as a raw material for window components."
-  },
-  {
-   "node_id": "epdm-fkm-seals",
-   "cik": "0000749098",
-   "name": "MAGNA INTERNATIONAL INC",
-   "verdict": "supplies_input",
-   "what": "EPDM molding service",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm",
-    "says": "SPECIALTY MOLDING ... EPDM Molding",
-    "class": "hypothesis"
-   },
-   "note": "Offers EPDM molding as a manufacturing process (service); inferred from capability list."
-  },
-  {
-   "node_id": "epdm-fkm-seals",
-   "cik": "0001320461",
-   "name": "Cooper-Standard Holdings Inc.",
-   "verdict": "maker",
-   "what": "EPDM-based sealing systems",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1320461/000132046126000012/cps-20260213.htm",
-    "says": "TPE body seal, a next generation body seal that replaces traditionally less sustainable EPDM and metal with recyclable thermoplastic materials",
-    "class": "hypothesis"
-   },
-   "note": "Makes automotive sealing systems that include EPDM seals; filing cites TPE replacing EPDM, so EPDM is part of its seal range; hypothesis for this chain."
   },
   {
    "node_id": "epdm-fkm-seals",
@@ -3747,19 +3565,6 @@
   },
   {
    "node_id": "8-inch-silicon-wafer-foundry",
-   "cik": "0000937966",
-   "name": "ASML HOLDING NV",
-   "verdict": "supplies_input",
-   "what": "lithography systems used in wafer fabs",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
-    "says": "We expect our TWINSCAN EXE platform to start supporting high-volume manufacturing in 2026 and have received purchase orders from all our major EUV customers for the delivery of the TWINSCAN EXE:5200B systems.",
-    "class": "hypothesis"
-   },
-   "note": "It sells lithography tools to chipmakers; the quote is about EUV, so the link to 200 mm IGBT fabs is inferred."
-  },
-  {
-   "node_id": "8-inch-silicon-wafer-foundry",
    "cik": "0001468642",
    "name": "Aura Minerals Inc.",
    "verdict": "unrelated",
@@ -3944,19 +3749,6 @@
    "what": "",
    "evidence": null,
    "note": "POWER is a software or energy-usage module of the company; different meaning."
-  },
-  {
-   "node_id": "power-module-packaging-equipment",
-   "cik": "0000814676",
-   "name": "CPS TECHNOLOGIES CORP/DE/",
-   "verdict": "supplies_input",
-   "what": "hermetic packaging products used in power modules (inferred)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/814676/000143774926006687/cpsh20251227_10k.htm",
-    "says": "Hermetic Packaging products, the Company’s second product category, are used in high reliability communications and power modules for avionics and satellite applications, including GPS systems.",
-    "class": "hypothesis"
-   },
-   "note": "Hermetic packaging used in power modules; a package component, not equipment."
   },
   {
    "node_id": "power-module-packaging-equipment",
@@ -4198,19 +3990,6 @@
    "what": "",
    "evidence": null,
    "note": "The quote is about hydrostatic servo drives (HMS), a hydraulic product not used for wire-tension electric servo control."
-  },
-  {
-   "node_id": "precision-machine-castings-spindles",
-   "cik": "0001009891",
-   "name": "AIR INDUSTRIES GROUP",
-   "verdict": "maker",
-   "what": "precision spindles (via EDAC)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm",
-    "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities",
-    "class": "verified"
-   },
-   "note": "Its subsidiary EDAC makes precision spindles."
   },
   {
    "node_id": "carbon-fibre-prepreg",
@@ -4574,19 +4353,6 @@
    "what": "",
    "evidence": null,
    "note": "Uses hydrogen annealing furnaces in its own golf shaft plant; no sign it sells furnaces."
-  },
-  {
-   "node_id": "samarium-oxide-metal",
-   "cik": "0001801368",
-   "name": "MP Materials Corp. / DE",
-   "verdict": "maker",
-   "what": "samarium oxide separation (committed, being built) at Mountain Pass; already sells a mixed heavy rare earth product containing samarium",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-    "says": "we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.",
-    "class": "hypothesis"
-   },
-   "note": "Planned samarium oxide separation with DoW funding plus a sale of samarium-bearing mixed product; oxide production itself is not yet confirmed as running."
   },
   {
    "node_id": "nickel-chromium-alloy-wire",
@@ -4988,19 +4754,6 @@
    "note": "Heat sinks appear only as a comparison to traditional burn-in sockets; it makes semiconductor test equipment."
   },
   {
-   "node_id": "drive-dc-link-capacitors",
-   "cik": "0002058873",
-   "name": "Qnity Electronics, Inc.",
-   "verdict": "supplies_input",
-   "what": "thermal gap-filler materials used between heat-generating components and heat sinks",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
-    "says": "Gap Fillers: Available as die cut parts or dispensable liquid materials, gap fillers eliminate air pockets between heat generating components and heat sinks.",
-    "class": "hypothesis"
-   },
-   "note": "Sells interface materials used with heat sinks, not the heat sink itself; the role is inferred from the product description."
-  },
-  {
    "node_id": "mass-spectrometer-vacuum-pumps",
    "cik": "0001090872",
    "name": "AGILENT TECHNOLOGIES, INC.",
@@ -5075,6 +4828,253 @@
    "what": "",
    "evidence": null,
    "note": "Mine equipment inventory table listing 4 vacuum pumps in a technical report; ordinary industrial use."
+  },
+  {
+   "node_id": "immersion",
+   "cik": "0001627223",
+   "name": "Chemours Co",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
+    "says": "We maintain a large fluorochemicals patent portfolio covering compositions, methods of making, and applications for refrigeration and air conditioning, foam expansion agents and propellants, specialty fluids, immersion cooling, and fluorochemical recycling, among other applications.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The only immersion cooling reference in the 10-K is a patent portfolio sentence listing it as an application. The filing does not say Chemours sells immersion fluids; Opteon is described for refrigerants, specialty fluids and data center air conditioning, not immersion."
+  },
+  {
+   "node_id": "immersion",
+   "cik": "0001394056",
+   "name": "ONE STOP SYSTEMS, INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/oss-20251231.htm",
+    "says": "We have expertise in power distribution, redundant power, and complex chassis cooling design, including materials selection, airflow simulation, fan technology, and various liquid cooling options including direct to chip conductive cooling and single and dual phase immersion cooling.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says One Stop Systems has design expertise in single and dual phase immersion cooling for its own rugged compute chassis. It does not say the company sells immersion tanks or dielectric fluids."
+  },
+  {
+   "node_id": "fin-tube-coils",
+   "cik": "0000811596",
+   "name": "KAISER ALUMINUM CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
+    "says": "Our primary line of business is the production of semi-fabricated specialty aluminum mill products, such as plate and sheet, bare and coated coils, and extruded and drawn products",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The \"coils\" in the quote are rolled aluminum coil stock. Searches of the filing for fin stock, HVAC, heat exchangers and air conditioning found no sale of fin stock or any input to HVAC or cooling coils. The filing does not settle it, and a supplies_input label would rest on outside knowledge."
+  },
+  {
+   "node_id": "refrigerants",
+   "cik": "0000925528",
+   "name": "HUDSON TECHNOLOGIES INC /NY",
+   "verdict": "buyer",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926028445/hdsn-20251231x10k.htm",
+    "says": "Currently the Company purchases virgin and reclaimable hydrofluoro-olefin (“HFO”) and hydrofluorocarbon (“HFC”) refrigerants and reclaimable, primarily hydrochlorofluorocarbon (“HCFC”) and chlorofluorocarbon (“CFC”) refrigerants from suppliers and its customers.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says Hudson purchases HFO/HFC and other refrigerants from suppliers and customers, then reclaims and resells them. That is buying and reselling, and it shows no manufacture of the low-GWP fluids."
+  },
+  {
+   "node_id": "ndfeb-magnets",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
+    "says": "Our magnet manufacturing facility in Stillwater, Oklahoma (\"Stillwater Facility\") has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (\"NdFeB\") permanent magnets",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says the Stillwater facility is commissioned but has not begun commercial production or sales of NdFeB magnets. Under the label rules, a plant that is not yet producing counts as mention, not unclear."
+  },
+  {
+   "node_id": "mpe-billet-3003",
+   "cik": "0000811596",
+   "name": "KAISER ALUMINUM CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
+    "says": "Copper, zinc, magnesium, and certain other metals are used in our remelt operations to cast rolling ingot and extrusion billet with the proper chemistry for our products.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Kaiser casts extrusion billet in its own remelt operations for its own products. The filing never mentions 3003 or low-impurity billet, and shows no sale of billet to others."
+  },
+  {
+   "node_id": "power-semis-sic-igbt",
+   "cik": "0001047127",
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+    "says": "In addition, we are developing high power modules involving SiC-based devices.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amkor says it is only 'developing' high-power SiC modules and that future power applications 'will use' its packaging. That is a plan, not a shipping product, so it counts as mention."
+  },
+  {
+   "node_id": "magnet-swarf-recycling-feed",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
+    "says": "Swarf Recycling We intend to recycle the sintered NdFeB permanent magnet swarf generated during our finishing operations.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): USA Rare Earth only 'intends' to recycle its own finishing swarf. It does not sell swarf as feed, and its finishing plant is not shown to be producing, so this is a plan and counts as mention."
+  },
+  {
+   "node_id": "esr-furnaces-forging-presses",
+   "cik": "0000076282",
+   "name": "PARK OHIO HOLDINGS CORP",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm",
+    "says": "We also engineer and install mechanical forging presses, sell spare parts and provide field service for the large existing base of mechanical forging presses and hammers in North America.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Park-Ohio engineers mechanical forging presses and induction melting systems. The filing shows no ESR/VAR remelting furnaces or large open-die presses, so it is a different kind of equipment."
+  },
+  {
+   "node_id": "esr-furnaces-forging-presses",
+   "cik": "0001068148",
+   "name": "PARK OHIO INDUSTRIES INC/OH",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1068148/000106814826000003/pkoh-20251231.htm",
+    "says": "Induction heating and melting systems • Pipe threading systems • Industrial oven systems • Forging presses",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): This is only a bullet-list item, 'Forging presses', next to induction melting systems. Elsewhere the same company's filing describes them as mechanical presses, not ESR/VAR furnaces or large open-die presses."
+  },
+  {
+   "node_id": "chiller-test-stands",
+   "cik": "0001036262",
+   "name": "INTEST CORP",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
+    "says": "Our EV solutions include, but are not limited to, induction heating solutions for motor manufacturing, automated test equipment for battery cells, and industrial process chillers and thermal test chambers for inverter and battery testing",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): inTEST's thermal chambers and process chillers are for semiconductor, inverter and battery test. The filing says nothing about chiller factory test stands or load banks, so the part does not match."
+  },
+  {
+   "node_id": "stainless-brass-machined-bodies",
+   "cik": "0000764065",
+   "name": "CLEVELAND-CLIFFS INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm",
+    "says": "Our Other Businesses primarily include the operating segments that provide customer solutions with carbon and stainless steel tubing products, advanced-engineered solutions, tool design and build, hot- and cold-stamped steel components, and complex assemblies.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Cleveland-Cliffs only lists carbon and stainless steel tubing in its Other Businesses segment. Nothing links this to stock for precision-machined 316L, brass or aluminium coupling bodies, so it is not an input supplier."
+  },
+  {
+   "node_id": "epdm-fkm-seals",
+   "cik": "0000749098",
+   "name": "MAGNA INTERNATIONAL INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm",
+    "says": "SPECIALTY MOLDING ● MulitShot ● Overmolding ● Insert Molding ● EPDM Molding ● PUR Painting",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The Magna AIF only lists 'EPDM Molding' among molding processes and 'sealing' among exterior products. It does not say Magna makes EPDM/FKM seals or hose compound, and a molding process is not an input to the compound."
+  },
+  {
+   "node_id": "epdm-fkm-seals",
+   "cik": "0001320461",
+   "name": "Cooper-Standard Holdings Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1320461/000132046126000012/cps-20260213.htm",
+    "says": "TPE body seal, a next generation body seal that replaces traditionally less sustainable EPDM and metal with recyclable thermoplastic materials",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Cooper-Standard says it is the largest global producer of sealing systems and makes heater/coolant hoses. But the filing never says its seals or hoses are EPDM or fluoroelastomer. The only EPDM sentence is about a TPE seal replacing EPDM."
+  },
+  {
+   "node_id": "8-inch-silicon-wafer-foundry",
+   "cik": "0000937966",
+   "name": "ASML HOLDING NV",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
+    "says": "We expect our TWINSCAN EXE platform to start supporting high-volume manufacturing in 2026 and have received purchase orders from all our major EUV customers for the delivery of the TWINSCAN EXE:5200B systems",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quote is about EUV TWINSCAN EXE tools for leading-edge fabs, not 200 mm IGBT fab capacity. ASML makes lithography tools, not wafer fab capacity, and nothing in the filing ties this sentence to 200 mm or IGBT production."
+  },
+  {
+   "node_id": "power-module-packaging-equipment",
+   "cik": "0000814676",
+   "name": "CPS TECHNOLOGIES CORP/DE/",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/814676/000143774926006687/cpsh20251227_10k.htm",
+    "says": "Hermetic Packaging products, the Company’s second product category, are used in high reliability communications and power modules for avionics and satellite applications, including GPS systems.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The part is power module assembly equipment (sintering, bonding, die attach). CPS's hermetic packaging products are enclosures for avionics and satellite modules, not equipment. The only 'sinter' hit is about its own ceramic and alloy process."
+  },
+  {
+   "node_id": "precision-machine-castings-spindles",
+   "cik": "0001009891",
+   "name": "AIR INDUSTRIES GROUP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm",
+    "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities, whose shares were then listed on the Nasdaq Capital Market.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The sentence is from an executive biography and describes EDAC Technologies as his former employer (the filing only says Melluzzo worked at EDAC). It does not say Air Industries makes precision spindles."
+  },
+  {
+   "node_id": "samarium-oxide-metal",
+   "cik": "0001801368",
+   "name": "MP Materials Corp. / DE",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+    "says": "we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says MP has only committed to extend refining to separate samarium oxide. Its sale was a mixed heavy rare earth product containing samarium, not separated samarium oxide or metal."
+  },
+  {
+   "node_id": "drive-dc-link-capacitors",
+   "cik": "0002058873",
+   "name": "Qnity Electronics, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
+    "says": "Gap Fillers: Available as die cut parts or dispensable liquid materials, gap fillers eliminate air pockets between heat generating components and heat sinks.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Gap fillers are thermal interface materials applied between heat-generating components and heat sinks. They are not an input to making heat sinks or DC-link capacitors. The filing shows no capacitor or heat sink production by Qnity."
   }
  ]
 }

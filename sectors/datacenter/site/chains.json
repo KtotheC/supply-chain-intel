@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "chains": [
   {
    "chain": "optical",
@@ -524,7 +524,7 @@
      ],
      "qualified_count": "Few: about 2 engine platforms in 2026 (Nvidia/TSMC COUPE, Broadcom), with Marvell and Celestica programs emerging.",
      "makers": 20,
-     "makers_confirmed": 8,
+     "makers_confirmed": 7,
      "researched": true,
      "kind": "component",
      "terminal": {
@@ -4188,7 +4188,7 @@
      ],
      "qualified_count": "unknown; only HyperLight (with UMC/Wavetek) has publicly claimed a qualified 6-inch volume TFLN line",
      "makers": 7,
-     "makers_confirmed": 1,
+     "makers_confirmed": 0,
      "researched": true,
      "kind": "component",
      "terminal": {
@@ -5683,7 +5683,7 @@
      ],
      "qualified_count": "Not found in any primary source. Engine map lists about 6 TMIn makers.",
      "makers": 14,
-     "makers_confirmed": 1,
+     "makers_confirmed": 0,
      "researched": true,
      "kind": null,
      "terminal": {
@@ -25451,9 +25451,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-Q, 2026-11-06)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
-     "confidence_quote": "The Company ... develops and manufactures test and burn-in equipment used in the semiconductor industry.",
+     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-11-06)",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
+     "confidence_quote": "The FOX-XP and FOX-NP systems are full wafer contact and singulated die/module test and burn-in systems that can test, burn-in, and stabilize a wide range of devices such as ... photonics and integrated optical devices used in AI.",
      "conflict": null,
      "spot_check": null,
      "node_id": "laser-burn-in-test",
@@ -26608,10 +26608,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2026-02-11)",
+     "confidence": "unconfirmed",
+     "confidence_basis": "the verifier marked it keep flagged; no primary source confirms the product",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
-     "confidence_quote": "Our SDS® cylinders safely store and deliver hazardous gases, such as arsine, phosphine, germanium tetrafluoride and boron trifluoride, at sub-atmospheric pressure using our proprietary carbon-based adsorbent materials.",
+     "confidence_quote": "Quote read: SDS cylinders store and deliver arsine, phosphine, GeF4 and BF3 at sub-atmospheric pressure using a carbon adsorbent. This is packaging and delivery, not gas manufacture.",
      "conflict": null,
      "spot_check": null,
      "node_id": "mocvd-precursors",
@@ -29744,10 +29744,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2026-02-20)",
+     "confidence": "unconfirmed",
+     "confidence_basis": "a lead from research that no verifier has checked yet",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
-     "confidence_quote": "We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (\"WLFO\"), Silicon Photonics (\"SiPh\"), Co-Packaged Optics (\"CPO\") and high-power modules",
+     "confidence_quote": "Co-develop WLFO, SiPh, CPO packaging.",
      "conflict": null,
      "spot_check": null,
      "node_id": "cpo-optical-engines",
@@ -37010,10 +37010,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-11-09)",
+     "confidence": "unconfirmed",
+     "confidence_basis": "the verifier marked it keep flagged; no primary source confirms the product",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1758009/000162828026072119/qubt-20260930.htm",
-     "confidence_quote": "we expect to continue investing in our TFLN chip manufacturing capabilities, including our Foundry Services offering at our Arizona Chips Facility",
+     "confidence_quote": "NHanced strengthens QCi's production infrastructure for nanophotonics and TFLN technologies; plan to migrate designs to TFLN optical integrated circuits on TFLN wafers.",
      "conflict": null,
      "spot_check": null,
      "node_id": "tfln-modulators",
@@ -39242,17 +39242,17 @@
     "dangling_cross_links": 0,
     "makers": 681,
     "makers_by_level": {
-     "filing": 78,
+     "filing": 75,
      "company": 14,
-     "unconfirmed": 589
+     "unconfirmed": 592
     },
     "public_by_level": {
-     "filing": 78,
+     "filing": 75,
      "company": 12,
-     "unconfirmed": 422
+     "unconfirmed": 425
     },
     "conflicts": 4,
-    "researched_nodes_without_confirmed_maker": 30,
+    "researched_nodes_without_confirmed_maker": 32,
     "audit": [
      {
       "kind": "maker",
@@ -40242,7 +40242,7 @@
      ],
      "qualified_count": "Unknown",
      "makers": 14,
-     "makers_confirmed": 4,
+     "makers_confirmed": 3,
      "researched": true,
      "kind": "equipment",
      "terminal": {
@@ -68069,9 +68069,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-11-19)",
+     "confidence_basis": "product check confirmed from an SEC filing",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
-     "confidence_quote": "These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles",
+     "confidence_quote": "Products used on industrial gas turbines (heavy frame, aeroderivative, small); power generation sales up on data center demand for base and backup power",
      "conflict": null,
      "spot_check": null,
      "node_id": "combustion-hardware",
@@ -70028,9 +70028,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (40-F, 2026-03-19)",
+     "confidence_basis": "SEC filing says the company supplies an input to it this part (40-F, 2026-03-19)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm",
-     "confidence_quote": "Almonty is a leading producer of tungsten concentrate, primarily for the defense industry, with plans to vertically integrate into oxide production, and Almonty holds an additional deposit of molybdenum.",
+     "confidence_quote": "Almonty is a leading producer of tungsten concentrate, primarily for the defense industry, with plans to vertically integrate into oxide production",
      "conflict": null,
      "spot_check": null,
      "node_id": "tungsten",
@@ -74923,11 +74923,11 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K/A, 2024-06-13)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1009759/000155837024009107/tmb-20220331x10ka.htm",
-     "confidence_quote": "In addition to our existing microturbine products, we offer additional energy conversion products in the form of Baker Hughes 5 MW, 12 MW, and 16 MW industrial gas turbines, where we will purchase and resell their product.",
-     "conflict": null,
+     "confidence": "unconfirmed",
+     "confidence_basis": "a lead from research that no verifier has checked yet",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1009759/000110465926128474/cepl-20260930x10q.htm",
+     "confidence_quote": "Capstone Energy Plus 10-Q for quarter ended September 30, 2026; microturbine energy systems",
+     "conflict": "SEC filing suggests Capstone Green Energy Holdings, Inc. buys or uses this part rather than making it",
      "spot_check": "Spot check: a closely related product, not the exact part. Capstone still makes microturbines (30-1000 kW) but that is below the 1-60 MW class this node covers. The company is now Capstone Energy Plus, Inc. (SEC ticker CEPL), not CGEH.",
      "node_id": "gt-industrial-midsize",
      "name": "Capstone Green Energy Holdings (Capstone Energy Plus)",
@@ -78473,9 +78473,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-Q, 2026-11-09)",
+     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-11-09)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm",
-     "confidence_quote": "We are proud to be the only U.S.-owned and U.S.-based manufacturer of highly engineered tungsten and molybdenum products through our CMC division.",
+     "confidence_quote": "an expected five-fold increase in tungsten powder production capacity, which is the key input for our downstream CMC products",
      "conflict": null,
      "spot_check": null,
      "node_id": "tungsten",
@@ -85476,16 +85476,16 @@
     "dangling_cross_links": 0,
     "makers": 824,
     "makers_by_level": {
-     "filing": 70,
+     "filing": 69,
      "company": 18,
-     "unconfirmed": 736
+     "unconfirmed": 737
     },
     "public_by_level": {
-     "filing": 70,
+     "filing": 69,
      "company": 15,
-     "unconfirmed": 486
+     "unconfirmed": 487
     },
-    "conflicts": 5,
+    "conflicts": 6,
     "researched_nodes_without_confirmed_maker": 32,
     "audit": [
      {
@@ -106861,9 +106861,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-07-30)",
+     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2026-07-30)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm",
-     "confidence_quote": "Electrical Steel Laminations : We manufacture precision magnetic steel laminations for the automotive (including applications for electrified vehicles), industrial motor, generator and transformer industries.",
+     "confidence_quote": "Sitem Group is a 52%-owned joint venture that designs, manufactures and distributes high-precision mechanical steel components, including electric motor laminations, transformer laminations and die-cast components",
      "conflict": null,
      "spot_check": null,
      "node_id": "core",
@@ -130055,9 +130055,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-05-14)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-     "confidence_quote": "Our magnet manufacturing facility in Stillwater, Oklahoma (\"Stillwater Facility\") has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (\"NdFeB\") permanent magnets",
+     "confidence_basis": "product check confirmed from an SEC filing",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm",
+     "confidence_quote": "Q3 2026 release: 'Our magnet facility in Stillwater, Oklahoma, achieved a major milestone with its first commercial magnet sales.' The release is a company-issued 8-K exhibit.",
      "conflict": null,
      "spot_check": null,
      "node_id": "ndfeb-magnets",
@@ -136041,9 +136041,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-10-22)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
-     "confidence_quote": "Copper, zinc, magnesium, and certain other metals are used in our remelt operations to cast rolling ingot and extrusion billet with the proper chemistry for our products.",
+     "confidence_basis": "product check confirmed from an SEC filing",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526059575/kalu-20251231.htm",
+     "confidence_quote": "Aero/HS products include billet; Newark casting unit can cast full-size billets for production extrusion presses",
      "conflict": null,
      "spot_check": null,
      "node_id": "mpe-billet-3003",
@@ -137385,9 +137385,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2026-02-24)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
-     "confidence_quote": "We maintain a large fluorochemicals patent portfolio covering compositions, methods of making, and applications for refrigeration and air conditioning, foam expansion agents and propellants, specialty fluids, immersion cooling, and fluorochemical recycling, among other applications.",
+     "confidence_basis": "product check confirmed from an SEC filing",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1627223/000162722326000032/cc-ex99_1.htm",
+     "confidence_quote": "Formally launching Chemours' liquid cooling portfolio, including four two-phase direct-to-chip and one immersion cooling fluid under the Faizeon liquid cooling brand.",
      "conflict": null,
      "spot_check": null,
      "node_id": "immersion",
@@ -140308,7 +140308,7 @@
      ],
      "qualified_count": null,
      "makers": 9,
-     "makers_confirmed": 4,
+     "makers_confirmed": 3,
      "researched": true,
      "kind": "component",
      "terminal": {
@@ -169118,10 +169118,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (20-F, 2026-04-01)",
+     "confidence": "unconfirmed",
+     "confidence_basis": "the verifier marked it keep flagged; no primary source confirms the product",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
-     "confidence_quote": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
+     "confidence_quote": "we are developing cost-effective solutions to 3D packages, such as FOCoS and 2.5D (silicon interposer)",
      "conflict": null,
      "spot_check": null,
      "node_id": "silicon-interposer",
@@ -184282,7 +184282,7 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2026-08-14)",
+     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-08-14)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
      "confidence_quote": "Our products include CW lasers for microscopy, advanced ultrafast-pulsed laser sources, and high-energy pulsed excimer gas lasers.",
      "conflict": null,
@@ -184324,7 +184324,7 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-Q, 2026-11-09)",
+     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-11-09)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm",
      "confidence_quote": "The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.",
      "conflict": null,
@@ -186046,9 +186046,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-08-17)",
+     "confidence_basis": "product check confirmed from an SEC filing",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
-     "confidence_quote": "Within the industrial market, our diode lasers serve as pump sources for high-power fiber lasers used in metal fabrication and other demanding applications.",
+     "confidence_quote": "Read: 'our diode lasers serve as pump sources for high-power fiber lasers'; also pump lasers for optical amplifiers",
      "conflict": null,
      "spot_check": null,
      "node_id": "uv-pump-diodes",
@@ -186067,9 +186067,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-08-14)",
+     "confidence_basis": "product check confirmed from an SEC filing",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
-     "confidence_quote": "Pump lasers Continue to invest in our next-generation GaAs pump laser portfolio and our InP based Raman pumps to address evolving terrestrial and undersea markets.",
+     "confidence_quote": "Read: lists pump lasers and an investment in next-generation GaAs pump laser portfolio",
      "conflict": null,
      "spot_check": null,
      "node_id": "uv-pump-diodes",
@@ -187327,14 +187327,14 @@
     "dangling_cross_links": 0,
     "makers": 958,
     "makers_by_level": {
-     "filing": 137,
+     "filing": 136,
      "company": 25,
-     "unconfirmed": 796
+     "unconfirmed": 797
     },
     "public_by_level": {
-     "filing": 137,
+     "filing": 136,
      "company": 24,
-     "unconfirmed": 605
+     "unconfirmed": 606
     },
     "conflicts": 8,
     "researched_nodes_without_confirmed_maker": 29,
@@ -189961,7 +189961,7 @@
      ],
      "qualified_count": "Fibre: roughly 2 sources qualified for LEAP (NGS and GE Huntsville). Parts: GE principally; PCC and Safran developing or supplying.",
      "makers": 7,
-     "makers_confirmed": 2,
+     "makers_confirmed": 1,
      "researched": true,
      "kind": "component",
      "terminal": {
@@ -191404,7 +191404,7 @@
      ],
      "qualified_count": "At least 3 named GE90 fuel-system suppliers: Woodward for the HMU, Argo-Tech (Eaton) for the pump and Parker for nozzles. The GE9X FADEC is from FADEC Alliance.",
      "makers": 11,
-     "makers_confirmed": 4,
+     "makers_confirmed": 3,
      "researched": true,
      "kind": null,
      "terminal": {
@@ -215804,10 +215804,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-01-29)",
+     "confidence": "unconfirmed",
+     "confidence_basis": "the verifier marked it keep flagged; no primary source confirms the product",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-     "confidence_quote": "For example, our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.",
+     "confidence_quote": "Past and ongoing investments in ceramic matrix composites and additive manufacturing have applications across narrowbody and widebody engines.",
      "conflict": null,
      "spot_check": null,
      "node_id": "cmc-components",
@@ -216435,9 +216435,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-Q, 2026-10-30)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm",
-     "confidence_quote": "Many of our aerospace bearings and engineered component products are designed and certified during the original development of the aircraft being served, which often makes us the primary bearing supplier for the life of that aircraft.",
+     "confidence_basis": "product check confirmed from an SEC filing",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1324948/000121390026057626/ea0288814-10k_rbcbear.htm",
+     "confidence_quote": "Supplies bearings and engineered components for aircraft and aircraft engines; A&D 42% of net sales FY ended March 28, 2026; often primary bearing supplier for life of aircraft. 'Main shaft' search returned nothing.",
      "conflict": null,
      "spot_check": null,
      "node_id": "main-shaft-bearings",
@@ -218284,7 +218284,7 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-Q, 2026-11-05)",
+     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-11-05)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
      "confidence_quote": "ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.",
      "conflict": null,
@@ -223470,10 +223470,10 @@
      "agreements": ""
     },
     {
-     "confidence": "filing",
-     "confidence_basis": "SEC filing says the company supplies an input to it this part (10-K, 2025-12-22)",
+     "confidence": "unconfirmed",
+     "confidence_basis": "a lead from research that no verifier has checked yet",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
-     "confidence_quote": "Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators, turbo compressors and constant speed drives, hydraulic pumps, valves and actuators",
+     "confidence_quote": "Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators.",
      "conflict": null,
      "spot_check": null,
      "node_id": "fuel-control-sensors",
@@ -229527,14 +229527,14 @@
     "dangling_cross_links": 0,
     "makers": 659,
     "makers_by_level": {
-     "filing": 70,
+     "filing": 68,
      "company": 10,
-     "unconfirmed": 579
+     "unconfirmed": 581
     },
     "public_by_level": {
-     "filing": 70,
+     "filing": 68,
      "company": 9,
-     "unconfirmed": 373
+     "unconfirmed": 375
     },
     "conflicts": 3,
     "researched_nodes_without_confirmed_maker": 38,
@@ -257506,10 +257506,10 @@
      "agreements": "supply_agreement Japanese partner (unnamed in summary) 2026-04-21"
     },
     {
-     "confidence": "company",
-     "confidence_basis": "product confirmed from a primary source",
+     "confidence": "filing",
+     "confidence_basis": "SEC filing says the company makes it this part (10-Q, 2026-11-06)",
      "confidence_url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-     "confidence_quote": "Mountain Pass is a fully integrated mining and refining facility producing refined rare earth oxides; PPA price floor for NdPr products to 31 Dec 2035; agreed to extend HREE refining capability at Mountain Pass",
+     "confidence_quote": "NdPr oxide and metal revenue was primarily generated from sales made under the Company’s distribution agreement with Sumitomo Corporation of Americas",
      "conflict": null,
      "spot_check": null,
      "node_id": "rare-earth-separation",
@@ -267587,9 +267587,9 @@
     },
     {
      "confidence": "filing",
-     "confidence_basis": "SEC filing says the company makes it this part (10-K, 2026-02-27)",
-     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1345126/codi-20251231.htm",
-     "confidence_quote": "The joint venture manufactures RECOMA ® Samarium Cobalt blocks for select markets.",
+     "confidence_basis": "product check confirmed from an SEC filing",
+     "confidence_url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm",
+     "confidence_quote": "RECOMA SmCo magnets; the JV manufactures RECOMA SmCo blocks for select markets.",
      "conflict": null,
      "spot_check": null,
      "node_id": "samarium-cobalt-alloy-melting",
@@ -268876,13 +268876,13 @@
     "dangling_cross_links": 0,
     "makers": 569,
     "makers_by_level": {
-     "filing": 60,
-     "company": 14,
+     "filing": 61,
+     "company": 13,
      "unconfirmed": 495
     },
     "public_by_level": {
-     "filing": 60,
-     "company": 14,
+     "filing": 61,
+     "company": 13,
      "unconfirmed": 315
     },
     "conflicts": 12,

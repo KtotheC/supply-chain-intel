@@ -609,7 +609,8 @@ Dysprosium (Dy) and terbium (Tb) are two 'heavy' rare earth elements. A plain ne
 
 Rare-earth ore is mined as a mixture of 15 or so chemically near-identical elements. Magnet makers need only a few of them (neodymium and praseodymium, plus small amounts of dysprosium and terbium, and samarium for samarium-cobalt magnets), each pure to 99.5% or better. Separation is the step that pulls them apart. The concentrate is dissolved in acid, then pushed through hundreds of mixer-settler tanks in a row, where an oily organic liquid (the extractant) pulls one element slightly more than its neighbour at every stage. After the last stage the pure elements are precipitated as oxalate and baked into oxide powder. The chemistry is textbook, but building a plant that runs stably takes years of tuning, large volumes of acid and extractant, and permits to handle low-level radioactive residues (thorium and uranium in monazite). China does the large majority of the world's separation, helped by cheap operating cost and decades of accumulated know-how. Outside China the commercial-scale separators are few: Lynas (Malaysia), MP Materials (California), Neo Performance's Silmet plant (Estonia), Solvay's La Rochelle plant (France) and a small number of others. Energy Fuels (Utah) is a small-scale NdPr separator. Only Lynas has produced separated heavy rare earths (Dy, Tb) outside China at commercial pace, and its volume is small, about 23 tonnes of Dy plus Tb in the September 2026 quarter. China's controls on Dy and Tb export and on separation technology make this the tightest step in the magnet chain.
 
-- MP Materials Corp. / DE (MP) 21 hits, also in our research, 10-Q filed 2026-11-06 [only mentions it]
+- MP Materials Corp. / DE (MP) 21 hits, also in our research, 10-Q filed 2026-11-06 [makes it]
+  Checked: separated NdPr oxide and, planned, heavy rare earth separation
   > (NASDAQ: AAPL) (“Apple”), we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
 - ENERGY FUELS INC (UUUU) 16 hits, also in our research, 10-Q filed 2026-05-06 [makes it]
@@ -1333,7 +1334,7 @@ Rare-earth magnets need small amounts of dysprosium (Dy) and terbium (Tb), the '
 
 Monazite, one of the main rare-earth ores, contains naturally radioactive thorium and uranium. When the ore is cracked with acid and the rare earths are pulled out one by one, the thorium and uranium end up in leftover solids and liquids that cannot be dumped like ordinary waste. A plant therefore needs a radioactive-materials licence, a licensed place to store or dispose of the residue, and a route for the recovered uranium. This is a permitting and compliance capability more than a product. The licence holder decides who can process monazite. In the US the standout asset is Energy Fuels' White Mesa Mill in Utah, an already-licensed uranium mill that also runs rare-earth separation circuits and takes byproduct disposal from other uranium plants. Lynas in Malaysia and Iluka in Australia face the same issue under their own regulators. It is hard because licences take years, local opposition is common (Energy Fuels reports a tribal appeal against a licence amendment), and a new site must win approval for permanent residue storage. Bastnaesite ore, as at Mountain Pass, carries far less thorium, which is why monazite is the harder feedstock. Web search was unavailable in this pass, so non-SEC makers are unconfirmed.
 
-- ENERGY FUELS INC (UUUU) 11 hits, also in our research, 10-Q filed 2026-05-06 [only mentions it]
+- ENERGY FUELS INC (UUUU) 11 hits, also in our research, 10-Q filed 2026-05-06 [unclear]
   > Monazite Concentrates Monazite concentrates are an excellent source of REEs, uranium and thorium, and particularly the magnetic REEs (NdPr, Sm, Tb and Dy) when compared to other REE-bearing minerals.
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm
 - US NUCLEAR CORP. (UCLE) 10 hits, 10-Q filed 2026-10-13 [only mentions it]
@@ -1680,8 +1681,7 @@ A vacuum pump removes air from a sealed chamber. Rare-earth metals such as neody
   Checked: vacuum pumps (liquid ring, screw, claw, rotary vane, turbo)
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper, and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric....
   https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm
-- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [makes it]
-  Checked: fractional-horsepower vacuum pumps (Gast)
+- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [only mentions it]
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
 - Atlas Copco AB (Edwards Vacuum, Leybold) (ATCO-A, ATCO-B) [research]
@@ -2110,8 +2110,7 @@ Buyers (they say they purchase it): GRAPHIC PACKAGING HOLDING CO (GPK)
 
 Samarium-cobalt (SmCo) magnets are the heat-tolerant, corrosion-resistant permanent magnets used where neodymium magnets would weaken: missile and aircraft actuators, radar tubes, satellites, downhole oil tools, high-speed motors. They start as an alloy of roughly 50-60% cobalt, 20-25% samarium, plus iron, copper and zirconium (Sm2Co17), or a simpler samarium-cobalt blend (SmCo5). The alloy is made by melting refined cobalt, samarium metal and the other metals in a vacuum induction furnace (a ceramic crucible heated by a coil's magnetic field, in vacuum or argon so the reactive samarium does not oxidise), then casting ingots or strip. The ingot is crushed and jet-milled to a fine powder, pressed in a magnetic field, sintered and heat-treated (those steps are separate parts). Samarium evaporates easily, so melt control and extra-samarium make-up are the craft. Chinese vertically integrated magnet makers dominate volume (hypothesis: no primary source read). Outside China the known producers are Arnold Magnetic Technologies (US, RECOMA), VAC/Vacuumschmelze (Germany, now owned by Apollo-linked investors, private), Electron Energy Corporation (US, private), and Japan's Daido Electronics/TDK/Shin-Etsu-type makers (hypothesis). It is hard because feed (samarium metal, alloy-grade cobalt) is controlled by China and few qualified plants exist outside it. Which makers melt their own alloy versus buying it is largely unconfirmed.
 
-- Compass Diversified Holdings (CODI, CODI-PA, CODI-PB, CODI-PC) 16 hits, 10-K filed 2026-02-27 [makes it]
-  Checked: samarium cobalt (RECOMA) magnets and blocks via Arnold Magnetic Technologies
+- Compass Diversified Holdings (CODI, CODI-PA, CODI-PB, CODI-PC) 16 hits, 10-K filed 2026-02-27 [unclear]
   > The joint venture manufactures RECOMA ® Samarium Cobalt blocks for select markets.
   https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm
 - USA Rare Earth, Inc. (USAR) 2 hits, 10-Q filed 2026-05-14 [buys it]
@@ -2203,15 +2202,13 @@ When data centres and companies retire computers, specialist recyclers (called I
   Checked: de-manufacturing of end-of-life electronics and ITAD
   > Commercial Segment Our commercial segment specializes in the de-manufacturing of end-of-life electronic assets to reclaim commodities and other materials, while also engaging in the Information Technology (“IT”) asset disposition (“ITAD”) industry.
   https://www.sec.gov/Archives/edgar/data/701719/000070171925000020/ela-20250331x10q.htm
-- Ingram Micro Holding Corp (INGM) 2 hits, 10-K filed 2025-03-05 [supplies inputs or tools]
-  Checked: ITAD and electronics recycling services
+- Ingram Micro Holding Corp (INGM) 2 hits, 10-K filed 2025-03-05 [unclear]
   > In addition, our IT Asset Disposition (“ITAD”) and Reverse Logistics and Repairs businesses play an important role in advancing environmental sustainability and bridging the digital divide through electronic device reverse logistics, refurbishment, recycling, reuse and resale for organizations, including the world’s largest mobile telecommunication providers. By helping to enable a circular economy, we help our customers in achieving their sustainability goals and enable consumers to access high-quality, affordable smartphones, computers and other devices. We categorize our product and service...
   https://www.sec.gov/Archives/edgar/data/1897762/000162828025010298/ingm-20241228.htm
-- EPLUS INC (PLUS) 1 hits, 10-K filed 2025-05-22 [only mentions it]
+- EPLUS INC (PLUS) 1 hits, 10-K filed 2025-05-22 [unclear]
   > o Asset Lifecycle Management Services provides the real-time visibility customers need to manage, measure, and govern their IT assets as well as IT asset disposition/management, data destruction, and end-of-life recycling.
   https://www.sec.gov/Archives/edgar/data/1022408/000114036125020204/ef20047615_10k.htm
-- Marwynn Holdings, Inc. (MWYN) 1 hits, 10-K filed 2026-07-30 [supplies inputs or tools]
-  Checked: e-waste supply chain brokering between generators and recyclers
+- Marwynn Holdings, Inc. (MWYN) 1 hits, 10-K filed 2026-07-30 [only mentions it]
   > EcoLoopX currently functions as an asset-light supply chain integrator thatconnects upstream e-waste generators, such as electronics distributors, IT asset disposition providers, and enterprise users, with licensed downstream processors, recyclers, and refiners in the United States and Asia.
   https://www.sec.gov/Archives/edgar/data/2030522/000121390026083383/ea0298653-10k_marwynn.htm
 - ERI (Electronic Recyclers International) (no ticker) [research]
@@ -2672,15 +2669,15 @@ Inverter driving the motor
   Checked: SiC power modules
   > ...( 5.7 ) Restructuring and other expenses 14.3 20.4 Total operating expense 78.8 84.3 Operating loss ( 112.8 ) ( 161.4 ) Reorganization items, net — 503.8 Interest expense, net 40.0 0.7 Non-operating income, net ( 9.1 ) ( 22.4 ) Loss before income taxes ( 143.7 ) ( 643.5 ) Income tax expense 0.1 0.1 Net loss ($ 143.8 ) ($ 643.6 ) Basic and diluted loss per share Net loss ($ 2.61 ) ($ 4.12 ) Weighted average shares (in thousands) Basic and diluted 55,000 156,185 The accompanying notes are an integral part of the consolidated financial statements 5 Table of Contents WOLFSPEED, INC...................
   https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm
-- AMTECH SYSTEMS INC (ASYS) 17 hits, 10-K filed 2026-12-09 [only mentions it]
+- AMTECH SYSTEMS INC (ASYS) 17 hits, 10-K filed 2026-12-09 [supplies inputs or tools]
+  Checked: SiC/Si power-device fabrication equipment
   > ROU Right-of-use RSU Restricted stock unit SEC Securities and Exchange Commission Securities Act Securities Act of 1933, as amended SG&A Selling, general and administrative expenses Si Silicon SiC Silicon carbide SSP Standalone selling price Subsidiaries Subsidiaries of Amtech Systems, Inc.
   https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
 - ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 15 hits, 10-Q filed 2026-11-06 [makes it]
   Checked: IGBT/SiC power devices and modules
   > ...1 ( 548 ) 2,468 Interest income 899 892 Interest expenses ( 101 ) ( 360 ) Net loss before income taxes and equity method investment income ( 8,758 ) ( 1,584 ) Income tax expense 1,536 1,927 Net loss before equity method investment income ( 10,294 ) ( 3,511 ) Equity method investment income 4,150 1,389 Net loss $ ( 6,144 ) $ ( 2,122 ) Net loss per common share Basic $ ( 0.20 ) $ ( 0.07 ) Diluted $ ( 0.20 ) $ ( 0.07 ) Weighted average number of common shares used to compute net loss per share Basic 30,286 30,036 Diluted 30,286 30,036 (1) Amounts include related party transactions...................
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm
-- Navitas Semiconductor Corp (NVTS) 14 hits, 10-K/A filed 2026-04-30 [supplies inputs or tools]
-  Checked: SiC power devices
+- Navitas Semiconductor Corp (NVTS) 14 hits, 10-K/A filed 2026-04-30 [unclear]
   > Moxam holds graduate diplomas in Physics and Business Administration from Laurentian University in Canada and has participated in corporate executive programs with INSEAD, an international business school in France.
   https://www.sec.gov/Archives/edgar/data/1821769/000110465926052971/nvts-20251231x10ka.htm
 - CPS TECHNOLOGIES CORP/DE/ (CPSH) 12 hits, 10-Q filed 2026-11-10 [unclear]
@@ -2711,8 +2708,7 @@ Inverter driving the motor
   Checked: isolated gate driver ICs for power conversion
   > We continue to advance this technology to support high-voltage gallium nitride (“GaN”) and silicon carbide (“SiC”) solutions used in xEV power conversion systems.
   https://www.sec.gov/Archives/edgar/data/866291/000119312526233537/algm-20260327.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
-  Checked: SiC/GaN power module packaging service
+- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [unclear]
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
 
@@ -2748,7 +2744,8 @@ Stator core
   Checked: electrical steel (NGO)
   > The Mini Mill segment produces hot-rolled, cold-rolled, coated sheets and electrical steels.
   https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm
-- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [only mentions it]
+- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [supplies inputs or tools]
+  Checked: electrical steel
   > Pipeline construction and management 25.04 25.04 Myanmar GLOBAL KOMSCO Daewoo LLC Cotton celluloid manufacturing and sales 35.00 35.00 Uzbekistan POSCO-Poggenamp Electrical Steel Pvt.
   https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm
 - M2i Global, Inc. (MTWO) 1 hits, 10-K filed 2025-02-27 [only mentions it]
@@ -2784,15 +2781,15 @@ No suppliers found.
 
 Drive electronics.
 
-- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [only mentions it]
+- AMTECH SYSTEMS INC (ASYS) 9 hits, 10-K filed 2024-12-12 [supplies inputs or tools]
+  Checked: SiC substrate processing equipment
   > In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.
   https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm
 - ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 6 hits, 10-K filed 2026-08-27 [makes it]
   Checked: IGBT and integrated power modules
   > We also developed new technologies and products designed to penetrate into markets beyond our MOSFET computing base, including the consumer, communications and industrial markets, Insulated Gate Bipolar Transistors, or IGBTs and integrated power modules for the home appliance market, as well as power integrated circuits (“ICs”) for personal computing (“PC”), advanced computing and gaming applications.
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026059261/aosl-20260630.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
-  Checked: power module packaging service
+- AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [unclear]
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
 - STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [makes it]
@@ -2846,7 +2843,8 @@ Stator cores for high-frequency motors.
   Checked: electrical steel (NGO)
   > The Mini Mill segment produces hot-rolled, cold-rolled, coated sheets and electrical steels.
   https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm
-- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [only mentions it]
+- POSCO HOLDINGS INC. (PKX) 3 hits, 20-F filed 2026-04-29 [supplies inputs or tools]
+  Checked: electrical steel
   > Pipeline construction and management 25.04 25.04 Myanmar GLOBAL KOMSCO Daewoo LLC Cotton celluloid manufacturing and sales 35.00 35.00 Uzbekistan POSCO-Poggenamp Electrical Steel Pvt.
   https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm
 - M2i Global, Inc. (MTWO) 1 hits, 10-K filed 2025-02-27 [only mentions it]
@@ -3015,6 +3013,10 @@ HF is the fluorine source for NdF3 and LiF. Orbia/Koura, Dongyue and Sinochem ar
 - HONEYWELL INTERNATIONAL INC (HON) 4 hits, 10-K filed 2025-02-14 [buys it]
   > The cost of raw materials is a key element in the cost of our products, particularly in Energy and Sustainability Solutions (copper, fluorspar, tungsten salts, ethylene, aluminum, and molybdenum) and in Aerospace Technologies (nickel, steel, titanium, and other metals).
   https://www.sec.gov/Archives/edgar/data/773840/000077384025000010/hon-20241231.htm
+- ESGL Holdings Ltd (OIO, OIOWW) 3 hits, 20-F filed 2026-04-30 [makes it]
+  Checked: fluorspar (calcium fluoride) recovered from industrial waste
+  > ...A’s business operations where it utilizes renewable energy and by-products produced from ESA’s waste treatment process to reduce its own operating costs. In line with this mindset, ESA’s primary business focus is the conversion and processing of industrial waste (that would otherwise be unused in the waste recycling process) into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium fluoride), and chemicals such as hydrochloric acid, sulfuric acid, and calcium chloride...................
+  https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm
 - Snow Lake Resources Ltd. (FNUC) 3 hits, 20-F/A filed 2026-05-04 [only mentions it]
   > ...to contribute to Kadmos an aggregate of US$8,000,000 over time in, at our sole option and discretion, either cash or our shares. We also hold investments in a number of companies with critical mineral assets. From July 1, 2024 to date, we have made the following investments in other companies: (i) An amount of C$1.1 million (approximately US$806,000), in the form of a secured convertible note, in Commerce Resources Corp, a Canadian junior mineral resource company focused on the exploration and development of the Ashram Rare Earth and Fluorspar Deposit located in Quebec, Canada...................
   https://www.sec.gov/Archives/edgar/data/1769697/000175392626000763/g085703_20f.htm
@@ -3529,12 +3531,12 @@ Gating equipment for new alloy plants
 
 | Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
 |---|---|---|---|---|---|---|---|
-| MP Materials Corp. / DE | MP | 45 | 14 | 442 | $224.4M | n/a | no |
+| MP Materials Corp. / DE | MP | 45 | 15 | 442 | $224.4M | n/a | no |
 | ENERGY FUELS INC | UUUU | 32 | 6 | 165 | $65.9M | n/a | no |
 | USA Rare Earth, Inc. | USAR | 26 | 5 | 53 | $1.6M | n/a | no |
 | REALLOYS INC. | ALOY | 18 | 2 | 48 | $2.4M | n/a | no |
 | ULVAC, Inc. | 6728 | 18 | 0 | 0 | n/a | n/a | no |
-| Compass Diversified Holdings | CODI, CODI-PA, CODI-PB, CODI-PC | 12 | 9 | 208 | $1.9B | n/a | no |
+| Compass Diversified Holdings | CODI, CODI-PA, CODI-PB, CODI-PC | 12 | 8 | 208 | $1.9B | n/a | no |
 | SECO/WARWICK S.A. | SWG | 11 | 0 | 0 | n/a | n/a | no |
 | Lynas Rare Earths | LYC | 10 | 0 | 0 | n/a | n/a | no |
 | IPERIONX Ltd | IPX | 9 | 0 | 42 | n/a | n/a | no |
@@ -3571,14 +3573,14 @@ Gating equipment for new alloy plants
 | Toyo Tanso Co., Ltd. | 5310 | 5 | 0 | 0 | n/a | n/a | no |
 | Honeywell, RTX (Collins), Safran | HON | 4 | 0 | 22 | $37.4B | n/a | no |
 | AGILENT TECHNOLOGIES, INC. | A | 4 | 4 | 39 | $6.9B | n/a | no |
-| AMKOR TECHNOLOGY, INC. | AMKR | 4 | 4 | 24 | $6.7B | n/a | yes |
+| AMKOR TECHNOLOGY, INC. | AMKR | 4 | 2 | 24 | $6.7B | n/a | yes |
 | VISHAY INTERTECHNOLOGY INC | VSH | 4 | 4 | 26 | $3.1B | n/a | yes |
 | Centerra Gold Inc. | CGAU | 4 | 0 | 7 | $1.1B | n/a | no |
 | WOLFSPEED, INC. | WOLF | 4 | 4 | 37 | $757.6M | n/a | yes |
 | ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 4 | 4 | 33 | $678.9M | n/a | yes |
 | POWER INTEGRATIONS INC | POWI | 4 | 1 | 26 | $443.5M | n/a | yes |
 | inTEST Corp (Ambrell) | INTT | 4 | 0 | 0 | $113.8M | n/a | no |
-| AMTECH SYSTEMS INC | ASYS | 4 | 1 | 44 | $85.7M | n/a | yes |
+| AMTECH SYSTEMS INC | ASYS | 4 | 3 | 44 | $85.7M | n/a | yes |
 | Aclara Resources Inc. | ARA | 4 | 0 | 0 | n/a | n/a | no |
 | Arnold Magnetic Technologies | - | 4 | 0 | 0 | n/a | n/a | no |
 | Busch Group (incl. Pfeiffer Vacuum Technology) | - | 4 | 0 | 0 | n/a | n/a | no |
@@ -3600,7 +3602,7 @@ Gating equipment for new alloy plants
 | Chemours Co | CC | 3 | 1 | 14 | $5.8B | n/a | no |
 | CHEMICAL & MINING CO OF CHILE INC | SQM | 3 | 0 | 18 | $4.5B | n/a | yes |
 | LEGGETT & PLATT INC | LEG | 3 | 0 | 33 | $4.1B | n/a | yes |
-| IDEX CORP /DE/ | IEX | 3 | 3 | 18 | $3.5B | n/a | yes |
+| IDEX CORP /DE/ | IEX | 3 | 2 | 18 | $3.5B | n/a | yes |
 | Bloom Energy Corp | BE | 3 | 0 | 31 | $2.0B | n/a | yes |
 | Lucid Group | LCID | 3 | 0 | 15 | $1.4B | n/a | no |
 | ALLEGRO MICROSYSTEMS, INC. | ALGM | 3 | 3 | 16 | $890.1M | n/a | yes |
@@ -3657,6 +3659,7 @@ Gating equipment for new alloy plants
 | Piedmont Lithium Inc. | PLL, PLLTL | 2 | 0 | 7 | $99.9M | n/a | yes |
 | GEOSPACE TECHNOLOGIES CORP | GEOS | 2 | 0 | 18 | $80.7M | n/a | yes |
 | Polar Power, Inc. | POLA | 2 | 0 | 30 | $6.3M | n/a | yes |
+| ESGL Holdings Ltd | OIO, OIOWW | 2 | 1 | 6 | $6.1M | n/a | yes |
 | ATLAS CRITICAL MINERALS Corp | ATCX | 2 | 0 | 2 | $92,491 | n/a | yes |
 | 5E Advanced Materials, Inc. | FEAM, FEAV | 2 | 0 | 18 | n/a | n/a | yes |
 | AMG Critical Materials (ALD Vacuum Technologies) | AMG | 2 | 0 | 0 | n/a | n/a | no |
@@ -3687,7 +3690,7 @@ Gating equipment for new alloy plants
 | MinebeaMitsumi | 6479 | 2 | 0 | 0 | n/a | n/a | no |
 | Mkango Rare Earths (via Crown PropTech SPAC, pending) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Nouveau Monde Graphite Inc. | NMG | 2 | 0 | 3 | n/a | n/a | yes |
-| POSCO HOLDINGS INC. | PKX | 2 | 0 | 6 | n/a | n/a | yes |
+| POSCO HOLDINGS INC. | PKX | 2 | 2 | 6 | n/a | n/a | yes |
 | SCANDIUM INTERNATIONAL MINING CORP. | SCYYF | 2 | 0 | 6 | n/a | n/a | yes |
 | Shenghe Resources Holding | 600392 | 2 | 0 | 0 | n/a | n/a | no |
 | Shenzhen Inovance Technology (Inovance Automotive) | 300124 | 2 | 0 | 0 | n/a | n/a | no |
@@ -3708,7 +3711,7 @@ Gating equipment for new alloy plants
 | TotalEnergies SE | TTE | 1 | 0 | 2 | $149.1B | n/a | yes |
 | Tesla, Inc. | TSLA | 1 | 0 | 0 | $94.8B | n/a | no |
 | Broadcom Inc. | AVGO | 1 | 0 | 4 | $63.9B | n/a | yes |
-| Ingram Micro Holding Corp | INGM | 1 | 1 | 2 | $52.6B | n/a | yes |
+| Ingram Micro Holding Corp | INGM | 1 | 0 | 2 | $52.6B | n/a | yes |
 | Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic) | DOW, OLN, WLK | 1 | 0 | 0 | $40.0B | n/a | no |
 | GE Vernova (wind segment) | GEV | 1 | 0 | 0 | $38.1B | n/a | no |
 | Hewlett Packard Enterprise Co | HPE, HPE-PC | 1 | 0 | 6 | $34.3B | n/a | yes |
@@ -3761,7 +3764,7 @@ Gating equipment for new alloy plants
 | INTEVAC INC | IVAC | 1 | 0 | 10 | $64.0M | n/a | yes |
 | Nikola Corp | NKLA | 1 | 0 | 7 | $50.8M | n/a | yes |
 | AEHR TEST SYSTEMS | AEHR | 1 | 0 | 4 | $50.0M | n/a | yes |
-| Navitas Semiconductor Corp | NVTS | 1 | 1 | 14 | $45.9M | n/a | yes |
+| Navitas Semiconductor Corp | NVTS | 1 | 0 | 14 | $45.9M | n/a | yes |
 | Servotronics Inc | SVT | 1 | 0 | 0 | $44.9M | n/a | no |
 | enCore Energy Corp. | EU | 1 | 0 | 8 | $43.2M | n/a | yes |
 | Idaho Strategic Resources, Inc. | IDR | 1 | 0 | 1 | $42.4M | n/a | yes |
@@ -3777,9 +3780,8 @@ Gating equipment for new alloy plants
 | Unusual Machines, Inc. | UMAC | 1 | 1 | 7 | $11.2M | n/a | yes |
 | BIOLARGO, INC. | BLGO | 1 | 0 | 3 | $7.8M | n/a | yes |
 | Chijet Motor Company, Inc. | DCX | 1 | 0 | 3 | $6.9M | n/a | yes |
-| ESGL Holdings Ltd | OIO, OIOWW | 1 | 0 | 3 | $6.1M | n/a | yes |
 | Envirotech Vehicles, Inc. | AZIO | 1 | 0 | 2 | $5.9M | n/a | yes |
-| Marwynn Holdings, Inc. | MWYN | 1 | 1 | 1 | $4.2M | n/a | yes |
+| Marwynn Holdings, Inc. | MWYN | 1 | 0 | 1 | $4.2M | n/a | yes |
 | US NUCLEAR CORP. | UCLE | 1 | 0 | 10 | $2.2M | n/a | yes |
 | Clean Energy Technologies, Inc. | CETY | 1 | 0 | 2 | $2.2M | n/a | yes |
 | NWTN, Inc. | AIIO, AIIOW | 1 | 0 | 3 | $950,000 | n/a | yes |
@@ -3965,7 +3967,7 @@ Gating equipment for new alloy plants
 
 ## Judged unrelated
 
-564 filings used the part's words with another meaning and are left out above:
+563 filings used the part's words with another meaning and are left out above:
 
 - AUTOLIV INC, EV and hybrid traction motors (permanent-magnet synchronous): Only match is a director biography in an exhibit mentioning USA Rare Earth
 - HURCO COMPANIES INC, Direct-drive and medium-speed wind turbine generators: Machine tool spindle; direct drive means something else
@@ -4429,7 +4431,6 @@ Gating equipment for new alloy plants
 - Sibanye Stillwater Ltd, Leach, thickener, filter and mixer-settler equipment for clay and monazite plants: Gold carbon-in-leach plant at its own mine.
 - Sintx Technologies, Inc., Isostatic presses and high-temperature kilns for oxide ceramics: Silicon nitride spine implants; 'oxide ceramics' is a competing implant material.
 - MATERION Corp, Isostatic presses and high-temperature kilns for oxide ceramics: Sells beryllium oxide ceramic parts, not presses or kilns.
-- ESGL Holdings Ltd, Fluorspar and anhydrous hydrofluoric acid: Second check 2026-12-11: ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing.
 - AngloGold Ashanti PLC, Fluorspar and anhydrous hydrofluoric acid: Place name Fluorspar Canyon.
 - Ballard Power Systems Inc., High-current IGBT and SiC power modules: Fuel cell power modules, not semiconductor modules.
 - Eaton Corp plc, High-current IGBT and SiC power modules: Data-center power modules (NordicEPOD), not semiconductor modules.

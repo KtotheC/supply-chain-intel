@@ -1,6 +1,6 @@
 {
  "chain": "gas-turbines",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "verdicts": [
   {
    "node_id": "gt-heavy-duty",
@@ -264,38 +264,12 @@
   },
   {
    "node_id": "gt-industrial-midsize",
-   "cik": "0000030625",
-   "name": "FLOWSERVE CORP",
-   "verdict": "supplies_input",
-   "what": "aftermarket products and services",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/30625/000003062526000003/fls-20251231.htm",
-    "says": "(\"Greenray\"), a comprehensive provider of aftermarket products and services for industrial gas turbines, for a purchase price of $ 72.4 million",
-    "class": "verified"
-   },
-   "note": "Acquired Greenray, which provides aftermarket products and services for industrial gas turbines."
-  },
-  {
-   "node_id": "gt-industrial-midsize",
    "cik": "0001725964",
    "name": "Nutrien Ltd.",
    "verdict": "unrelated",
    "what": "",
    "evidence": null,
    "note": "The hit is a director biography that describes Caterpillar."
-  },
-  {
-   "node_id": "gt-industrial-midsize",
-   "cik": "0001009759",
-   "name": "Capstone Green Energy Holdings, Inc.",
-   "verdict": "maker",
-   "what": "microturbines; resold Baker Hughes industrial gas turbines",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1009759/000155837024009107/tmb-20220331x10ka.htm",
-    "says": "In addition to our existing microturbine products, we offer additional energy conversion products in the form of Baker Hughes 5 MW, 12 MW, and 16 MW industrial gas turbines, where we will purchase and resell their product.",
-    "class": "hypothesis"
-   },
-   "note": "Makes microturbines and also buys and resells Baker Hughes 5 to 16 MW industrial gas turbines."
   },
   {
    "node_id": "gt-industrial-midsize",
@@ -621,19 +595,6 @@
     "class": "verified"
    },
    "note": "Doncasters, a precision-casting manufacturer, lists turbine airfoils for IGTs among its products and has a 10-year IGT OEM blades and vanes contract."
-  },
-  {
-   "node_id": "combustion-hardware",
-   "cik": "0000108312",
-   "name": "Woodward, Inc.",
-   "verdict": "maker",
-   "what": "fuel nozzles and fuel control products for turbine engines, including industrial gas turbines",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
-    "says": "These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles",
-    "class": "hypothesis"
-   },
-   "note": "Woodward's own filing says its products include fuel nozzles for turbine engines, and its Industrial segment products are used on heavy-frame and small industrial gas turbines; the nozzle sentence itself sits in the aerospace context."
   },
   {
    "node_id": "combustion-hardware",
@@ -1308,19 +1269,6 @@
   },
   {
    "node_id": "large-forgings",
-   "cik": "0000047307",
-   "name": "CRAWFORD UNITED Corp",
-   "verdict": "maker",
-   "what": "engineered forgings for industrial gas turbines (via Komtek Forge)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/crawa20250930_10q.htm",
-    "says": "Komtek Forge LLC is a supplier of highly engineered forgings for the aerospace, industrial gas turbine, medical prosthetics, alternative energy, petrochemical and defense industries.",
-    "class": "verified"
-   },
-   "note": "Its own filing says its subsidiary Komtek Forge supplies forgings to industrial gas turbine makers, though the size class is not stated."
-  },
-  {
-   "node_id": "large-forgings",
    "cik": "0001140625",
    "name": "EQUINOR ASA",
    "verdict": "mention",
@@ -1574,19 +1522,6 @@
    "note": "Project study only speaks of the ability to pair zircon production with yttrium supply for YSZ applications; a prospective development project with no YSZ product."
   },
   {
-   "node_id": "mcraly-bond-coats",
-   "cik": "0000766792",
-   "name": "CVD EQUIPMENT CORP",
-   "verdict": "supplies_input",
-   "what": "CVD deposition systems for silicon bond coat in CMC environmental barrier coatings (not MCrAlY or aluminide)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-    "says": "- Silicon bond coat environmental barrier depositing system.",
-    "class": "hypothesis"
-   },
-   "note": "Equipment maker for a silicon bond coat on CMCs, a different bond coat family than MCrAlY or aluminide, so only a loose fit."
-  },
-  {
    "node_id": "ceramic-cores-shell",
    "cik": "0001627223",
    "name": "Chemours Co",
@@ -1598,19 +1533,6 @@
     "class": "verified"
    },
    "note": "Sells zircon flour used in investment casting shell and core materials."
-  },
-  {
-   "node_id": "ceramic-cores-shell",
-   "cik": "0001517396",
-   "name": "STRATASYS LTD.",
-   "verdict": "supplies_input",
-   "what": "3D printers (stereolithography) that make investment casting patterns",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm",
-    "says": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
-    "class": "hypothesis"
-   },
-   "note": "Sells equipment that can make casting patterns, a peripheral input, not cores or shells."
   },
   {
    "node_id": "ceramic-cores-shell",
@@ -1654,51 +1576,12 @@
   },
   {
    "node_id": "ceramic-cores-shell",
-   "cik": "0001643303",
-   "name": "Nano Dimension Ltd.",
-   "verdict": "supplies_input",
-   "what": "DLP 3D printers whose parts are used for investment casting",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm",
-    "says": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
-    "class": "hypothesis"
-   },
-   "note": "Printers (jewelry-type) used for casting patterns; a weak, peripheral input."
-  },
-  {
-   "node_id": "ceramic-cores-shell",
    "cik": "0000095029",
    "name": "STURM RUGER & CO INC",
    "verdict": "unrelated",
    "what": "",
    "evidence": null,
    "note": "Makes steel investment castings for its own firearms; has no link to turbine cores or shells."
-  },
-  {
-   "node_id": "ceramic-cores-shell",
-   "cik": "0001754820",
-   "name": "Desktop Metal, Inc.",
-   "verdict": "supplies_input",
-   "what": "binder-jet printers that print mold cores and investment casting patterns (sand, for foundries)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm",
-    "says": "Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications",
-    "class": "verified"
-   },
-   "note": "Sells equipment that prints sand cores and patterns, not leachable ceramic turbine cores."
-  },
-  {
-   "node_id": "cmc-components",
-   "cik": "0001269026",
-   "name": "Sintx Technologies, Inc.",
-   "verdict": "maker",
-   "what": "fiber-reinforced ceramic matrix composites (R&D and small-scale fabrication)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm",
-    "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.",
-    "class": "hypothesis"
-   },
-   "note": "Lists CMC fabrication as a core technology; it is not shown to make SiC/SiC turbine parts at scale."
   },
   {
    "node_id": "cmc-components",
@@ -1804,19 +1687,6 @@
    "note": "Thermal barrier technology in a hard hat; a different meaning of the phrase."
   },
   {
-   "node_id": "eb-pvd-coaters",
-   "cik": "0001970622",
-   "name": "USA Rare Earth, Inc.",
-   "verdict": "supplies_input",
-   "what": "yttrium metal, the key material in yttria-stabilized zirconia thermal barrier coatings (inferred link to coating feedstock)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-    "says": "Yttrium is a key material in thermal barrier coatings used on turbine blades and other high-temperature aerospace components, where it enhances oxidation resistance and improves adhesion, helping extend component life under intense thermal and mechanical stress.",
-    "class": "hypothesis"
-   },
-   "note": "Says yttrium is key in turbine-blade TBCs and that it has commercially poured yttrium metal; it does not say it makes coating systems."
-  },
-  {
    "node_id": "thermal-spray-equipment",
    "cik": "0000766792",
    "name": "CVD EQUIPMENT CORP",
@@ -1902,19 +1772,6 @@
    "note": "Digital radiography here is veterinary diagnostic imaging, not industrial NDT."
   },
   {
-   "node_id": "forging-presses-ring-mills",
-   "cik": "0002101698",
-   "name": "Elmet Group Co.",
-   "verdict": "supplies_input",
-   "what": "isothermal forging dies (tooling) for aerospace",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/elmt-20260703.htm",
-    "says": "Our CMC division revenues for the three months ended July 3, 2026, increased $15.3 million, or 36.8%, ... driven by increases in isothermal forging dies for aerospace applications",
-    "class": "verified"
-   },
-   "note": "Sells isothermal forging dies (tooling), not forging presses or ring mills."
-  },
-  {
    "node_id": "hip-services",
    "cik": "0001269026",
    "name": "Sintx Technologies, Inc.",
@@ -1922,19 +1779,6 @@
    "what": "",
    "evidence": null,
    "note": "Silicon nitride ceramics maker; its hot-isostatic pressing is a patented in-house process, with no sign it sells HIP presses or services."
-  },
-  {
-   "node_id": "hip-services",
-   "cik": "0002141616",
-   "name": "Amaero Inc.",
-   "verdict": "maker",
-   "what": "PM-HIP (powder metallurgy hot isostatic pressing) near-net-shape components",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm",
-    "says": "production and sale of large, near-net-shape powder metallurgy components manufactured through Powder Metallurgy Hot Isostatic Pressing (\"PM-HIP\").",
-    "class": "hypothesis"
-   },
-   "note": "Sells HIP-made components rather than HIP of customers' castings, so this is an adjacent version of the service."
   },
   {
    "node_id": "hot-gas-path-repair",
@@ -2055,19 +1899,6 @@
   },
   {
    "node_id": "tungsten",
-   "cik": "0002101698",
-   "name": "Elmet Group Co.",
-   "verdict": "supplies_input",
-   "what": "tungsten powder and tungsten/molybdenum products; JV to restart Springer APT plant",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm",
-    "says": "We are proud to be the only U.S.-owned and U.S.-based manufacturer of highly engineered tungsten and molybdenum products through our CMC division.",
-    "class": "hypothesis"
-   },
-   "note": "Makes tungsten powder for its own products and plans an APT plant JV; its products are defense-focused, so superalloy-grade APT supply is not shown."
-  },
-  {
-   "node_id": "tungsten",
    "cik": "0001604778",
    "name": "Qorvo, Inc.",
    "verdict": "unrelated",
@@ -2083,19 +1914,6 @@
    "what": "",
    "evidence": null,
    "note": "Cover-page boilerplate."
-  },
-  {
-   "node_id": "tungsten",
-   "cik": "0001670061",
-   "name": "Almonty Industries Inc.",
-   "verdict": "maker",
-   "what": "tungsten concentrate",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm",
-    "says": "Almonty is a leading producer of tungsten concentrate, primarily for the defense industry, with plans to vertically integrate into oxide production, and Almonty holds an additional deposit of molybdenum.",
-    "class": "verified"
-   },
-   "note": "Mines and sells tungsten concentrate (Panasqueira, Sangdong), the feed for APT."
   },
   {
    "node_id": "tantalum",
@@ -2807,19 +2625,6 @@
    "note": "Contract electronics manufacturer; 'digital print' refers to customer industries, and no ceramic additive text found in the filing."
   },
   {
-   "node_id": "core-3d-printers",
-   "cik": "0001269026",
-   "name": "Sintx Technologies, Inc.",
-   "verdict": "supplies_input",
-   "what": "ceramic 3D printing (additive manufacturing) services and ceramic materials",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224011546/form10-k.htm",
-    "says": "TA&T also provides a host of services that include 3D printing, PVD-CVD coatings, material processing-CMCs, CIP, PS, HP, HIP, and material characterization for powders and finished parts-TGA/DSC, PSD.",
-    "class": "hypothesis"
-   },
-   "note": "Does ceramic 3D printing services and ceramics, but does not say it sells printers or slurries."
-  },
-  {
    "node_id": "water-cooled-vacuum-chambers",
    "cik": "0000866273",
    "name": "MATRIX SERVICE CO",
@@ -3317,19 +3122,6 @@
    "note": "Oilfield equipment (HPHT drilling, high-pressure fracturing pumps and line pipe), not large vessel forgings for CIP."
   },
   {
-   "node_id": "isostatic-graphite-blocks-purification",
-   "cik": "0001904501",
-   "name": "Zentek Ltd.",
-   "verdict": "supplies_input",
-   "what": "high-purity natural graphite raw material (Albany project, pre-production)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-1.htm",
-    "says": "graphite bricks made with Albany material met the key benchmarks currently used for nuclear-grade graphite blocks, including strength, density, electrical performance and extremely low impurity levels",
-    "class": "hypothesis"
-   },
-   "note": "Exploration-stage graphite deposit owner; tested ultra-high-purity graphite as feedstock for nuclear-grade blocks, but does not make blocks itself."
-  },
-  {
    "node_id": "graphite-graphitisation-furnaces-cip-presses",
    "cik": "0000830616",
    "name": "SCI Engineered Materials, Inc.",
@@ -3461,19 +3253,6 @@
   },
   {
    "node_id": "sic-substrates",
-   "cik": "0001113232",
-   "name": "AXCELIS TECHNOLOGIES INC",
-   "verdict": "supplies_input",
-   "what": "ion implanters for SiC wafer device fabrication",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm",
-    "says": "The Purion Power Series is comprised of a group of high current, medium current and high energy implanters that optimize semiconductor devices created on SiC wafers",
-    "class": "hypothesis"
-   },
-   "note": "Ion implanters used by device makers to process SiC wafers; equipment for downstream device fabrication, not substrate production."
-  },
-  {
-   "node_id": "sic-substrates",
    "cik": "0001101302",
    "name": "ENTEGRIS INC",
    "verdict": "supplies_input",
@@ -3532,32 +3311,6 @@
     "class": "hypothesis"
    },
    "note": "Operates its own SiC substrate plant in Catania, in service since Dec 2023, so makes substrates (at least for internal use)."
-  },
-  {
-   "node_id": "8-inch-silicon-wafer-foundry",
-   "cik": "0000766792",
-   "name": "CVD EQUIPMENT CORP",
-   "verdict": "supplies_input",
-   "what": "CVD/PVT crystal growth systems for silicon carbide wafers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-    "says": "We design, develop, and manufacture a broad range of equipment used to develop and produce materials and coatings for the aerospace, compound semiconductor, semiconductor, aerospace, battery energy storage markets",
-    "class": "hypothesis"
-   },
-   "note": "Makes SiC growth equipment; the 200 mm hit is market commentary on SiC overcapacity, and it does not run a fab itself."
-  },
-  {
-   "node_id": "8-inch-silicon-wafer-foundry",
-   "cik": "0000820318",
-   "name": "COHERENT CORP.",
-   "verdict": "supplies_input",
-   "what": "200 mm silicon carbide substrates (wafers) for power device fabs",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
-    "says": "We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry's first 200 mm semi-insulating SiC substrates.",
-    "class": "hypothesis"
-   },
-   "note": "Sells 200 mm SiC substrates, an input to power-device fabs, but they are semi-insulating, not the silicon IGBT wafers this part is about."
   },
   {
    "node_id": "8-inch-silicon-wafer-foundry",
@@ -4216,19 +3969,6 @@
   },
   {
    "node_id": "si3n4-powder",
-   "cik": "0001477641",
-   "name": "DAQO NEW ENERGY CORP.",
-   "verdict": "supplies_input",
-   "what": "polysilicon (high-purity silicon) for solar",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm",
-    "says": "inventoriable costs relating to production of polysilicon divided by the production volume in the period",
-    "class": "hypothesis"
-   },
-   "note": "Produces polysilicon, a silicon input; no quote ties it to silicon nitride powder, so weak."
-  },
-  {
-   "node_id": "si3n4-powder",
    "cik": "0000034067",
    "name": "DMC Global Inc.",
    "verdict": "mention",
@@ -4815,19 +4555,6 @@
   },
   {
    "node_id": "hrsg-welding-finning-equipment",
-   "cik": "0001020710",
-   "name": "DXP ENTERPRISES INC",
-   "verdict": "supplies_input",
-   "what": "distributes welding equipment and supplies (distributor, not maker)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1020710/000162828026012382/dxpe-20251231.htm",
-    "says": "We offer a broad range of industrial supplies, such as abrasives, tapes and adhesive products, coatings and lubricants, fasteners, hand tools, janitorial products, pneumatic tools, welding supplies and welding equipment.",
-    "class": "hypothesis"
-   },
-   "note": "Industrial distributor that resells welding equipment; does not make it."
-  },
-  {
-   "node_id": "hrsg-welding-finning-equipment",
    "cik": "0000716314",
    "name": "GRAHAM CORP",
    "verdict": "buyer",
@@ -5020,19 +4747,6 @@
     "class": "verified"
    },
    "note": "Makes copper busbars and describes switchgear as an application; it does not make switchgear."
-  },
-  {
-   "node_id": "engine-machining-centers",
-   "cik": "0000315374",
-   "name": "HURCO COMPANIES INC",
-   "verdict": "maker",
-   "what": "CNC vertical machining centers and turning centers (not specifically large)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/hurc-20260731x10q.htm",
-    "says": "We design, manufacture, and sell computerized (i.e., Computer Numeric Control (\"CNC\")) machine tools, consisting primarily of vertical machining centers (mills) and turning centers (lathes), to companies in the metal cutting industry",
-    "class": "verified"
-   },
-   "note": "Own filing says it designs, manufactures and sells machining centers."
   },
   {
    "node_id": "engine-machining-centers",
@@ -7385,19 +7099,6 @@
    "note": "Uses high-purity alumina to machine its own ceramic PX parts in-house; does not sell the powder."
   },
   {
-   "node_id": "precision-spindles-scales-controls",
-   "cik": "0001009891",
-   "name": "AIR INDUSTRIES GROUP",
-   "verdict": "maker",
-   "what": "precision spindles (via EDAC)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm",
-    "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities",
-    "class": "hypothesis"
-   },
-   "note": "Its filing describes subsidiary EDAC as a manufacturer of precision spindles; description of the acquired business, so inferred for the parent."
-  },
-  {
    "node_id": "fused-silica-melting-furnaces",
    "cik": "0000764065",
    "name": "CLEVELAND-CLIFFS INC.",
@@ -7414,19 +7115,6 @@
    "what": "",
    "evidence": null,
    "note": "Steelmaker operating EAF mills; uses furnaces, does not make them."
-  },
-  {
-   "node_id": "fused-silica-melting-furnaces",
-   "cik": "0000931148",
-   "name": "GRAFTECH INTERNATIONAL LTD",
-   "verdict": "supplies_input",
-   "what": "graphite electrodes consumed by electric arc furnaces",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm",
-    "says": "our dependence on the global steel industry generally and the electric arc furnace (\"EAF\") steel industry in particular",
-    "class": "hypothesis"
-   },
-   "note": "Graphite electrode maker whose customers are EAF steelmakers; electrodes are consumed by electric arc furnaces, quote is a generic risk-factor line."
   },
   {
    "node_id": "fused-silica-melting-furnaces",
@@ -7679,19 +7367,6 @@
    "what": "",
    "evidence": null,
    "note": "Electronics manufacturing services list precision machining as a service, not equipment."
-  },
-  {
-   "node_id": "rotor-balancing-5-axis-machining",
-   "cik": "0001037868",
-   "name": "AMETEK INC/",
-   "verdict": "supplies_input",
-   "what": "high-precision machining systems via acquired Kern Microtechnik (machine tools, not shown to be for turbo rotors or balancing)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm",
-    "says": "In January 2025, AMETEK acquired Kern Microtechnik (\"Kern\"), a leading manufacturer of high-precision machining and optical inspection solutions.",
-    "class": "hypothesis"
-   },
-   "note": "Subsidiary makes precision machining solutions, a plausible tool for rotor machining, but turbo rotors and balancing are not mentioned."
   },
   {
    "node_id": "rotor-balancing-5-axis-machining",
@@ -9138,6 +8813,331 @@
     "class": "verified"
    },
    "note": "HEICO makes power supplies used in x-ray systems, not the tubes or detectors themselves."
+  },
+  {
+   "node_id": "gt-industrial-midsize",
+   "cik": "0000030625",
+   "name": "FLOWSERVE CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/30625/000003062526000003/fls-20251231.htm",
+    "says": "(\"Greenray\"), a comprehensive provider of aftermarket products and services for industrial gas turbines, for a purchase price of $ 72.4 million, including cash acquired of $ 5.8 million.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing only says Flowserve bought Greenray, an aftermarket products and services provider for industrial gas turbines (closed Dec 2025). It shows no input used to build new 1-60 MW turbines or gensets."
+  },
+  {
+   "node_id": "gt-industrial-midsize",
+   "cik": "0001009759",
+   "name": "Capstone Green Energy Holdings, Inc.",
+   "verdict": "buyer",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1009759/000155837024009107/tmb-20220331x10ka.htm",
+    "says": "In addition to our existing microturbine products, we offer additional energy conversion products in the form of Baker Hughes 5 MW, 12 MW, and 16 MW industrial gas turbines, where we will purchase and resell their product.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Capstone says it will purchase and resell Baker Hughes 5, 12 and 16 MW turbines, and that filing reports no revenue from them for the year. That makes it a reseller, not a maker. Its own microturbines are a different, smaller product."
+  },
+  {
+   "node_id": "combustion-hardware",
+   "cik": "0000108312",
+   "name": "Woodward, Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
+    "says": "These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles, as well as flight deck controls, actuators, servocontrols, motors, and sensors for aircraft.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The only fuel nozzle mention is for aircraft turbine engines and nacelles. The industrial gas turbine text says Woodward's products improve combustion and fuel flow on industrial turbines, but never names DLN fuel nozzles or combustion hardware such as liners or transition pieces there."
+  },
+  {
+   "node_id": "large-forgings",
+   "cik": "0000047307",
+   "name": "CRAWFORD UNITED Corp",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/crawa20250930_10q.htm",
+    "says": "Komtek Forge LLC is a supplier of highly engineered forgings for the aerospace, industrial gas turbine, medical prosthetics, alternative energy, petrochemical and defense industries.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Crawford's filing says Komtek Forge supplies engineered forgings to several industries including industrial gas turbine, but nothing shows large rotor wheels, discs or shafts."
+  },
+  {
+   "node_id": "mcraly-bond-coats",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "- Silicon bond coat environmental barrier depositing system.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): CVD Equipment lists a silicon bond coat deposition system for CMC environmental barriers; the filing shows no MCrAlY or aluminide bond coat material or coating service."
+  },
+  {
+   "node_id": "ceramic-cores-shell",
+   "cik": "0001517396",
+   "name": "STRATASYS LTD.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm",
+    "says": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The sentence only says stereolithography systems are used for investment casting patterns among other uses; Stratasys sells printers, not core or shell materials or wax."
+  },
+  {
+   "node_id": "ceramic-cores-shell",
+   "cik": "0001643303",
+   "name": "Nano Dimension Ltd.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm",
+    "says": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Nano Dimension mentions investment casting only as one use of a third party's printers; no ceramic core or shell input is shown."
+  },
+  {
+   "node_id": "ceramic-cores-shell",
+   "cik": "0001754820",
+   "name": "Desktop Metal, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm",
+    "says": "Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Desktop Metal sells binder-jet printers that print sand molds, cores and casting patterns for foundries; this is equipment for sand casting, not ceramic cores or investment shell for turbine blades."
+  },
+  {
+   "node_id": "cmc-components",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm",
+    "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Sintx lists low-cost CMC fabrication only as an R&D technology, with no SiC/SiC hot-section parts or turbine application shown (no turbine hits in the filing)."
+  },
+  {
+   "node_id": "eb-pvd-coaters",
+   "cik": "0001970622",
+   "name": "USA Rare Earth, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
+    "says": "Yttrium is a key material in thermal barrier coatings used on turbine blades and other high-temperature aerospace components",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says USA Rare Earth makes yttrium metal and that yttrium is used in thermal barrier coatings. It does not show it supplies anything used to make EB-PVD coating systems, which are the part, so this is a mention."
+  },
+  {
+   "node_id": "forging-presses-ring-mills",
+   "cik": "0002101698",
+   "name": "Elmet Group Co.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/elmt-20260703.htm",
+    "says": "driven by increases in isothermal forging dies for aerospace applications",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Elmet sells isothermal forging dies, which are tooling used in forging. Nothing shows it makes presses or ring mills, or inputs used to build them, so it is a mention rather than input supply."
+  },
+  {
+   "node_id": "hip-services",
+   "cik": "0002141616",
+   "name": "Amaero Inc.",
+   "verdict": "buyer",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm",
+    "says": "third-party hot isostatic pressing processing, materials used in canister design and fabrication, and feedstock for our PM-HIP components products",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amaero uses HIP as a step in making its own PM-HIP components. It says it relies on third-party hot isostatic pressing processing such as Bodycote, so it buys HIP services and does not sell them or HIP presses."
+  },
+  {
+   "node_id": "tungsten",
+   "cik": "0002101698",
+   "name": "Elmet Group Co.",
+   "verdict": "maker",
+   "what": "tungsten powder and tungsten/molybdenum products; JV to restart Springer APT plant",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm",
+    "says": "an expected five-fold increase in tungsten powder production capacity, which is the key input for our downstream CMC products",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Elmet describes tungsten powder as the key input for its CMC products and plans a five-fold increase in its tungsten powder production capacity, so it already makes tungsten powder, which is part of the node."
+  },
+  {
+   "node_id": "tungsten",
+   "cik": "0001670061",
+   "name": "Almonty Industries Inc.",
+   "verdict": "supplies_input",
+   "what": "tungsten concentrate",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm",
+    "says": "Almonty is a leading producer of tungsten concentrate, primarily for the defense industry, with plans to vertically integrate into oxide production",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Almonty produces tungsten concentrate, the ore feedstock for APT and tungsten powder. Oxide production is still only planned, so it does not make APT or powder itself."
+  },
+  {
+   "node_id": "core-3d-printers",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224011546/form10-k.htm",
+    "says": "TA&T also provides a host of services that include 3D printing, PVD-CVD coatings, material processing-CMCs, CIP, PS, HP, HIP",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Sintx's TA&T unit offers ceramic 3D printing as a service. The filing does not show Sintx makes or sells ceramic printers or slurries, so supplies_input is not supported."
+  },
+  {
+   "node_id": "isostatic-graphite-blocks-purification",
+   "cik": "0001904501",
+   "name": "Zentek Ltd.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-1.htm",
+    "says": "graphite bricks made with Albany material met the key benchmarks currently used for nuclear-grade graphite blocks, including strength, density, electrical performance and extremely low impurity levels",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Zentek's filing describes Albany graphite as an undeveloped project, with lab tests on bricks and use of the material only 'if and when' it is cost-effective. It does not show Zentek producing graphite or supplying an input to isostatic blocks today."
+  },
+  {
+   "node_id": "sic-substrates",
+   "cik": "0001113232",
+   "name": "AXCELIS TECHNOLOGIES INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm",
+    "says": "The Purion Power Series is comprised of a group of high current, medium current and high energy implanters that optimize semiconductor devices created on SiC wafers",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Axcelis implanters dope devices built on finished SiC wafers, which is a downstream device step and not an input to making substrates. The filing treats SiC wafers as the customer's starting material."
+  },
+  {
+   "node_id": "8-inch-silicon-wafer-foundry",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "We design, develop, and manufacture a broad range of equipment used to develop and produce materials and coatings for the aerospace, compound semiconductor, semiconductor, aerospace, battery energy storage markets",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): CVD Equipment's '200 mm' refers to silicon carbide wafers and its PVT crystal-growth systems. The part is silicon fab capacity for IGBT dies, so the filing does not show any link to it."
+  },
+  {
+   "node_id": "8-inch-silicon-wafer-foundry",
+   "cik": "0000820318",
+   "name": "COHERENT CORP.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+    "says": "We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry's first 200 mm semi-insulating SiC substrates.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Coherent makes 200 mm semi-insulating SiC substrates, which are not 200 mm silicon fab capacity for IGBT dies. The matching '200 mm' words describe a different material."
+  },
+  {
+   "node_id": "si3n4-powder",
+   "cik": "0001477641",
+   "name": "DAQO NEW ENERGY CORP.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm",
+    "says": "inventoriable costs relating to production of polysilicon divided by the production volume in the period",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quote is a polysilicon production-cost definition from a solar polysilicon maker. The filing never mentions silicon nitride, so nothing ties its polysilicon to the powder."
+  },
+  {
+   "node_id": "hrsg-welding-finning-equipment",
+   "cik": "0001020710",
+   "name": "DXP ENTERPRISES INC",
+   "verdict": "buyer",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1020710/000162828026012382/dxpe-20251231.htm",
+    "says": "We offer a broad range of industrial supplies, such as abrasives, tapes and adhesive products, coatings and lubricants, fasteners, hand tools, janitorial products, pneumatic tools, welding supplies and welding equipment.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): DXP describes itself as a first-tier distributor that buys from manufacturers for resale, and it offers welding equipment among many supplies. Under the label definitions, buying to resell is buyer, not maker, input supplier or a bare mention."
+  },
+  {
+   "node_id": "engine-machining-centers",
+   "cik": "0000315374",
+   "name": "HURCO COMPANIES INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/hurc-20260731x10q.htm",
+    "says": "We design, manufacture, and sell computerized (i.e., Computer Numeric Control (\"CNC\")) machine tools, consisting primarily of vertical machining centers (mills) and turning centers (lathes), to companies in the metal cutting industry",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing shows Hurco makes general-purpose CNC vertical machining centers and lathes, with only a passing mention of 'larger, higher-performance vertical milling machines'. Nothing in it says they are the large machining centers an engine plant needs, and crankshaft grinders are not mentioned (CNC grinders appear only among non-Hurco products it distributes), so maker is not settled."
+  },
+  {
+   "node_id": "precision-spindles-scales-controls",
+   "cik": "0001009891",
+   "name": "AIR INDUSTRIES GROUP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm",
+    "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities, whose shares were then listed on the Nasdaq Capital Market.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The only spindle sentence in the 10-K is a biographical note about EDAC as it was when it was listed on Nasdaq, in an executive's history. Nothing in the filing says Air Industries makes precision spindles now."
+  },
+  {
+   "node_id": "fused-silica-melting-furnaces",
+   "cik": "0000931148",
+   "name": "GRAFTECH INTERNATIONAL LTD",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm",
+    "says": "our dependence on the global steel industry generally and the electric arc furnace (\"EAF\") steel industry in particular",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The 10-Q only mentions steel-industry electric arc furnaces as the market for graphite electrodes. It has no mention of fused silica or arc fusion furnaces, mills or classifiers, so 'electric arc' means something different here."
+  },
+  {
+   "node_id": "rotor-balancing-5-axis-machining",
+   "cik": "0001037868",
+   "name": "AMETEK INC/",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm",
+    "says": "Kern is a leading manufacturer of high-precision machining and optical inspection solutions supporting a wide range of applications within the medical, semiconductor, research, and space markets.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Kern is described only as a maker of high-precision machining and optical inspection solutions for medical, semiconductor, research and space markets. The filing does not mention turbo rotors or balancing equipment, so it does not show a maker or input-supplier role for this part."
   }
  ]
 }

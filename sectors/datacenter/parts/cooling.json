@@ -1930,12 +1930,12 @@
      "phrase": "immersion cooling",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "supplies_input",
-     "triage_what": "fluorochemical fluids (Opteon) for immersion cooling",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
       "says": "We maintain a large fluorochemicals patent portfolio covering compositions, methods of making, and applications for refrigeration and air conditioning, foam expansion agents and propellants, specialty fluids, immersion cooling, and fluorochemical recycling, among other applications.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -1980,12 +1980,12 @@
      "phrase": "immersion cooling",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "rugged systems with immersion cooling designs",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/oss-20251231.htm",
-      "says": "We engineer cooling for extremely high power heat generation, including heat from GPUs and Field Programmable Gate Arrays (\"FPGAs\"), utilizing differentiated methods for conduction, convection, liquid, and immersion cooling.",
-      "class": "hypothesis"
+      "says": "We have expertise in power distribution, redundant power, and complex chassis cooling design, including materials selection, airflow simulation, fan technology, and various liquid cooling options including direct to chip conductive cooling and single and dual phase immersion cooling.",
+      "class": "verified"
      }
     },
     {
@@ -3042,12 +3042,12 @@
      "phrase": "coils",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "aluminum mill products (sheet/coil stock) that can be used for fins",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
       "says": "Our primary line of business is the production of semi-fabricated specialty aluminum mill products, such as plate and sheet, bare and coated coils, and extruded and drawn products",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -6408,12 +6408,12 @@
      "phrase": "HFO refrigerants",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "reclaimed and resold HFC/HFO refrigerants",
+     "triage": "buyer",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926028445/hdsn-20251231x10k.htm",
       "says": "Currently the Company purchases virgin and reclaimable hydrofluoro-olefin (“HFO”) and hydrofluorocarbon (“HFC”) refrigerants and reclaimable, primarily hydrochlorofluorocarbon (“HCFC”) and chlorofluorocarbon (“CFC”) refrigerants from suppliers and its customers.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -7690,12 +7690,12 @@
      "phrase": "NdFeB",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "sintered NdFeB magnets (Stillwater, OK), pre-commercial",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
       "says": "Our magnet manufacturing facility in Stillwater, Oklahoma (\"Stillwater Facility\") has recently been commissioned; however, we have not commenced commercial production and selling sintered neodymium-iron-boron (\"NdFeB\") permanent magnets",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -9781,8 +9781,8 @@
      "phrase": "extrusion billet",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "cast aluminium extrusion billet (in-house remelt casting)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
       "says": "Copper, zinc, magnesium, and certain other metals are used in our remelt operations to cast rolling ingot and extrusion billet with the proper chemistry for our products.",
@@ -10500,12 +10500,12 @@
      "phrase": "Power modules",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "outsourced packaging/assembly of SiC power modules (developing high-power SiC modules)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
       "says": "In addition, we are developing high power modules involving SiC-based devices.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -14247,12 +14247,12 @@
      "phrase": "Magnet swarf",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "generates sintered NdFeB magnet swarf in its own finishing operations (planned captive recycling)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm",
       "says": "Swarf Recycling We intend to recycle the sintered NdFeB permanent magnet swarf generated during our finishing operations.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     }
    ],
@@ -15560,7 +15560,9 @@
     "remelting furnaces",
     "forging presses"
    ],
-   "suppliers": [
+   "suppliers": [],
+   "buyers": [],
+   "rejected": [
     {
      "cik": "0000076282",
      "name": "PARK OHIO HOLDINGS CORP",
@@ -15578,13 +15580,14 @@
      "phrase": "forging presses",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "induction melting systems and mechanical forging presses (not ESR/VAR, not large open-die)",
+     "triage": "unrelated",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm",
       "says": "We also engineer and install mechanical forging presses, sell spare parts and provide field service for the large existing base of mechanical forging presses and hammers in North America.",
-      "class": "hypothesis"
-     }
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Park-Ohio engineers mechanical forging presses and induction melting systems. The filing shows no ESR/VAR remelting furnaces or large open-die presses, so it is a different kind of equipment."
     },
     {
      "cik": "0001068148",
@@ -15601,16 +15604,16 @@
      "phrase": "forging presses",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "induction melting systems and mechanical forging presses (not ESR/VAR, not large open-die)",
+     "triage": "unrelated",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1068148/000106814826000003/pkoh-20251231.htm",
       "says": "Induction heating and melting systems • Pipe threading systems • Industrial oven systems • Forging presses",
-      "class": "hypothesis"
-     }
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): This is only a bullet-list item, 'Forging presses', next to induction melting systems. Elsewhere the same company's filing describes them as mechanical presses, not ESR/VAR furnaces or large open-die presses."
     }
-   ],
-   "buyers": []
+   ]
   },
   {
    "node_id": "tool-steel-edm-5axis-machines",
@@ -15703,31 +15706,6 @@
      "triage_evidence": null
     },
     {
-     "cik": "0001036262",
-     "name": "INTEST CORP",
-     "tickers": [
-      "INTT"
-     ],
-     "exchange": "NYSE",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 6,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
-     "form": "10-K",
-     "filed": "2026-03-12",
-     "quote": "Our EV solutions include, but are not limited to, induction heating solutions for motor manufacturing, automated test equipment for battery cells, and industrial process chillers and thermal test chambers for inverter and battery testing and automated test solutions for automotive infotainment systems (for EVs, Hybrids and internal combustion engine vehicles) in both production and quality control.",
-     "phrase": "test chambers",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "thermal test chambers / industrial process chillers",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
-      "says": "Our EV solutions include ... industrial process chillers and thermal test chambers for inverter and battery testing",
-      "class": "hypothesis"
-     }
-    },
-    {
      "cik": "0000824142",
      "name": "AAON, INC.",
      "tickers": [
@@ -15785,6 +15763,32 @@
      "triage_note": "Test segment builds on-site shielded rooms and electronic test chambers (EMC/secure rooms), different product."
     },
     {
+     "cik": "0001036262",
+     "name": "INTEST CORP",
+     "tickers": [
+      "INTT"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 6,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
+     "form": "10-K",
+     "filed": "2026-03-12",
+     "quote": "Our EV solutions include, but are not limited to, induction heating solutions for motor manufacturing, automated test equipment for battery cells, and industrial process chillers and thermal test chambers for inverter and battery testing and automated test solutions for automotive infotainment systems (for EVs, Hybrids and internal combustion engine vehicles) in both production and quality control.",
+     "phrase": "test chambers",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
+      "says": "Our EV solutions include, but are not limited to, induction heating solutions for motor manufacturing, automated test equipment for battery cells, and industrial process chillers and thermal test chambers for inverter and battery testing",
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): inTEST's thermal chambers and process chillers are for semiconductor, inverter and battery test. The filing says nothing about chiller factory test stands or load banks, so the part does not match."
+    },
+    {
      "cik": "0001584751",
      "name": "Talis Biomedical Corp",
      "tickers": [
@@ -15838,12 +15842,12 @@
      "phrase": "stainless steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "stainless steel tubing",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm",
-      "says": "Our Other Businesses primarily include the operating segments that provide customer solutions with carbon and stainless steel tubing products, advanced-engineered solutions...",
-      "class": "hypothesis"
+      "says": "Our Other Businesses primarily include the operating segments that provide customer solutions with carbon and stainless steel tubing products, advanced-engineered solutions, tool design and build, hot- and cold-stamped steel components, and complex assemblies.",
+      "class": "verified"
      }
     },
     {
@@ -16405,12 +16409,12 @@
      "phrase": "EPDM",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "EPDM molding service",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm",
-      "says": "SPECIALTY MOLDING ... EPDM Molding",
-      "class": "hypothesis"
+      "says": "SPECIALTY MOLDING ● MulitShot ● Overmolding ● Insert Molding ● EPDM Molding ● PUR Painting",
+      "class": "verified"
      }
     },
     {
@@ -16430,12 +16434,12 @@
      "phrase": "EPDM",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "EPDM-based sealing systems",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1320461/000132046126000012/cps-20260213.htm",
       "says": "TPE body seal, a next generation body seal that replaces traditionally less sustainable EPDM and metal with recyclable thermoplastic materials",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -19289,12 +19293,12 @@
      "phrase": "200 mm",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "lithography systems used in wafer fabs",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
-      "says": "We expect our TWINSCAN EXE platform to start supporting high-volume manufacturing in 2026 and have received purchase orders from all our major EUV customers for the delivery of the TWINSCAN EXE:5200B systems.",
-      "class": "hypothesis"
+      "says": "We expect our TWINSCAN EXE platform to start supporting high-volume manufacturing in 2026 and have received purchase orders from all our major EUV customers for the delivery of the TWINSCAN EXE:5200B systems",
+      "class": "verified"
      }
     },
     {
@@ -19609,31 +19613,6 @@
      "triage_evidence": null
     },
     {
-     "cik": "0000814676",
-     "name": "CPS TECHNOLOGIES CORP/DE/",
-     "tickers": [
-      "CPSH"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 3,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/814676/000143774926006687/cpsh20251227_10k.htm",
-     "form": "10-K",
-     "filed": "2026-03-03",
-     "quote": "Hermetic Packaging products, the Company’s second product category, are used in high reliability communications and power modules for avionics and satellite applications, including GPS systems.",
-     "phrase": "Power module",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "hermetic packaging products used in power modules (inferred)",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/814676/000143774926006687/cpsh20251227_10k.htm",
-      "says": "Hermetic Packaging products, the Company’s second product category, are used in high reliability communications and power modules for avionics and satellite applications, including GPS systems.",
-      "class": "hypothesis"
-     }
-    },
-    {
      "cik": "0001791706",
      "name": "Li Auto Inc.",
      "tickers": [
@@ -19918,6 +19897,32 @@
      "triage_what": "",
      "triage_evidence": null,
      "triage_note": "POWER is a software or energy-usage module of the company; different meaning."
+    },
+    {
+     "cik": "0000814676",
+     "name": "CPS TECHNOLOGIES CORP/DE/",
+     "tickers": [
+      "CPSH"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 3,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/814676/000143774926006687/cpsh20251227_10k.htm",
+     "form": "10-K",
+     "filed": "2026-03-03",
+     "quote": "Hermetic Packaging products, the Company’s second product category, are used in high reliability communications and power modules for avionics and satellite applications, including GPS systems.",
+     "phrase": "Power module",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/814676/000143774926006687/cpsh20251227_10k.htm",
+      "says": "Hermetic Packaging products, the Company’s second product category, are used in high reliability communications and power modules for avionics and satellite applications, including GPS systems.",
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): The part is power module assembly equipment (sintering, bonding, die attach). CPS's hermetic packaging products are enclosures for avionics and satellite modules, not equipment. The only 'sinter' hit is about its own ceramic and alloy process."
     },
     {
      "cik": "0001819794",
@@ -20531,11 +20536,11 @@
      "phrase": "Precision spindles",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision spindles (via EDAC)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm",
-      "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities",
+      "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities, whose shares were then listed on the Nasdaq Capital Market.",
       "class": "verified"
      }
     }
@@ -21850,12 +21855,12 @@
      "phrase": "Samarium oxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "samarium oxide separation (committed, being built) at Mountain Pass; already sells a mixed heavy rare earth product containing samarium",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
       "says": "we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     }
    ],
@@ -23109,12 +23114,12 @@
      "phrase": "heat sinks",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "thermal gap-filler materials used between heat-generating components and heat sinks",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
       "says": "Gap Fillers: Available as die cut parts or dispensable liquid materials, gap fillers eliminate air pockets between heat generating components and heat sinks.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     }
    ],
@@ -23417,13 +23422,12 @@
     "ndfeb-magnets",
     "ndpr-metal-alloy",
     "ndpr-oxide",
-    "pump-motors-and-drives",
-    "samarium-oxide-metal"
+    "pump-motors-and-drives"
    ],
    "triage_counts": {
     "buyer": 2,
-    "maker": 4,
-    "mention": 2,
+    "maker": 3,
+    "mention": 3,
     "supplies_input": 2,
     "unchecked": 2
    }
@@ -23557,14 +23561,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "magnet-swarf-recycling-feed",
-    "ndfeb-magnets"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 4,
-    "maker": 2,
-    "mention": 1,
+    "mention": 3,
     "unchecked": 2
    }
   },
@@ -23858,14 +23858,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "fin-tube-coils",
-    "mpe-billet-3003"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 2,
-    "maker": 1,
-    "supplies_input": 1
+    "unclear": 2
    }
   },
   {
@@ -23896,12 +23892,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "epdm-fkm-seals"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 1,
+    "mention": 2,
     "unclear": 2
    }
   },
@@ -24072,13 +24065,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": true,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "power-semis-sic-igbt"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "mention": 1,
-    "supplies_input": 1
+    "mention": 2
    }
   },
   {
@@ -24143,12 +24133,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": true,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "stainless-brass-machined-bodies"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 1,
+    "mention": 2,
     "unchecked": 1
    }
   },
@@ -24285,43 +24272,6 @@
     "buyer": 1,
     "mention": 1,
     "unchecked": 1
-   }
-  },
-  {
-   "key": "0000814676",
-   "cik": "0000814676",
-   "name": "CPS TECHNOLOGIES CORP/DE/",
-   "tickers": [
-    "CPSH"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "alsic-baseplates-dbc-amb-substrates",
-    "bearing-steels-si3n4",
-    "power-module-packaging-equipment"
-   ],
-   "hits": 6,
-   "sic": "3260",
-   "sic_desc": "Pottery & Related Products",
-   "revenue_usd": 32596314,
-   "net_income_usd": 420354,
-   "public_float_usd": 52000000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-27",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "alsic-baseplates-dbc-amb-substrates",
-    "power-module-packaging-equipment"
-   ],
-   "triage_counts": {
-    "maker": 1,
-    "mention": 1,
-    "supplies_input": 1
    }
   },
   {
@@ -25088,12 +25038,11 @@
    "in_universe": true,
    "new_to_engine": false,
    "confirmed_parts": [
-    "immersion",
     "refrigerants"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -25688,12 +25637,10 @@
    "fiscal_end": null,
    "in_universe": true,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "8-inch-silicon-wafer-foundry"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -26019,6 +25966,40 @@
    "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
+    "mention": 1
+   }
+  },
+  {
+   "key": "0000814676",
+   "cik": "0000814676",
+   "name": "CPS TECHNOLOGIES CORP/DE/",
+   "tickers": [
+    "CPSH"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "alsic-baseplates-dbc-amb-substrates",
+    "bearing-steels-si3n4"
+   ],
+   "hits": 3,
+   "sic": "3260",
+   "sic_desc": "Pottery & Related Products",
+   "revenue_usd": 32596314,
+   "net_income_usd": 420354,
+   "public_float_usd": 52000000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-27",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "alsic-baseplates-dbc-amb-substrates"
+   ],
+   "triage_counts": {
+    "maker": 1,
     "mention": 1
    }
   },
@@ -28745,38 +28726,6 @@
    }
   },
   {
-   "key": "0001036262",
-   "cik": "0001036262",
-   "name": "INTEST CORP",
-   "tickers": [
-    "INTT"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "chiller-test-stands"
-   ],
-   "hits": 6,
-   "sic": "3825",
-   "sic_desc": "Instruments For Meas & Testing of  Electricity & Elec Signals",
-   "revenue_usd": 113825000,
-   "net_income_usd": -2527000,
-   "public_float_usd": 85351987,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "chiller-test-stands"
-   ],
-   "triage_counts": {
-    "supplies_input": 1
-   }
-  },
-  {
    "key": "0001489393",
    "cik": "0001489393",
    "name": "LyondellBasell Industries N.V.",
@@ -28891,73 +28840,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "immersion"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
-   }
-  },
-  {
-   "key": "0000076282",
-   "cik": "0000076282",
-   "name": "PARK OHIO HOLDINGS CORP",
-   "tickers": [
-    "PKOH"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "esr-furnaces-forging-presses"
-   ],
-   "hits": 6,
-   "sic": "3460",
-   "sic_desc": "Metal Forgings & Stampings",
-   "revenue_usd": 1599100000,
-   "net_income_usd": 23800000,
-   "public_float_usd": 272035804,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "esr-furnaces-forging-presses"
-   ],
-   "triage_counts": {
-    "maker": 1
-   }
-  },
-  {
-   "key": "0001068148",
-   "cik": "0001068148",
-   "name": "PARK OHIO INDUSTRIES INC/OH",
-   "tickers": [],
-   "exchange": null,
-   "source": "edgar",
-   "parts": [
-    "esr-furnaces-forging-presses"
-   ],
-   "hits": 6,
-   "sic": "3460",
-   "sic_desc": "Metal Forgings & Stampings",
-   "revenue_usd": 1599100000,
-   "net_income_usd": 24100000,
-   "public_float_usd": 0,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "esr-furnaces-forging-presses"
-   ],
-   "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -29882,11 +29767,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "epdm-fkm-seals"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "unclear": 1
    }
   },
   {
@@ -29946,11 +29829,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "refrigerants"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "buyer": 1
    }
   },
   {
@@ -30287,11 +30168,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "precision-machine-castings-spindles"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -31046,11 +30925,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "drive-dc-link-capacitors"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -38245,12 +38122,12 @@
  ],
  "stats": {
   "parts": 119,
-  "parts_with_edgar_suppliers": 71,
-  "companies": 488,
-  "with_tickers": 351,
+  "parts_with_edgar_suppliers": 70,
+  "companies": 485,
+  "with_tickers": 349,
   "triaged": 518,
-  "makers_confirmed": 103,
-  "rejected": 226
+  "makers_confirmed": 84,
+  "rejected": 230
  },
  "rejected_companies": [
   {
@@ -40628,6 +40505,50 @@
    ]
   },
   {
+   "key": "0001036262",
+   "cik": "0001036262",
+   "name": "INTEST CORP",
+   "tickers": [
+    "INTT"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "chiller-test-stands"
+   ],
+   "hits": 6,
+   "sic": "3825",
+   "sic_desc": "Instruments For Meas & Testing of  Electricity & Elec Signals",
+   "revenue_usd": 113825000,
+   "net_income_usd": -2527000,
+   "public_float_usd": 85351987,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "chiller-test-stands"
+   ],
+   "triage_counts": {
+    "supplies_input": 1
+   },
+   "reasons": [
+    {
+     "node_id": "chiller-test-stands",
+     "part": "Factory chiller test chambers and load banks (at rated load and ambient)",
+     "note": "Second check 2026-12-12 (tie-break): inTEST's thermal chambers and process chillers are for semiconductor, inverter and battery test. The filing says nothing about chiller factory test stands or load banks, so the part does not match."
+    },
+    {
+     "node_id": "power-device-burn-in-test",
+     "part": "Wafer-level and module burn-in and test systems for SiC and IGBT",
+     "note": "Its wafer-level tester WALOT is for passive optical components, not power-device burn-in."
+    }
+   ]
+  },
+  {
    "key": "0001742692",
    "cik": "0001742692",
    "name": "InMode Ltd.",
@@ -42038,6 +41959,82 @@
      "node_id": "fluorinated-two-phase-fluids",
      "part": "Fluorinated two-phase fluids (HFE/fluoroketone) and fluorspar feedstock",
      "note": "'Two-phase fluids' here means geothermal steam/brine in patent subject lists, not fluorinated coolants."
+    }
+   ]
+  },
+  {
+   "key": "0000076282",
+   "cik": "0000076282",
+   "name": "PARK OHIO HOLDINGS CORP",
+   "tickers": [
+    "PKOH"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "esr-furnaces-forging-presses"
+   ],
+   "hits": 6,
+   "sic": "3460",
+   "sic_desc": "Metal Forgings & Stampings",
+   "revenue_usd": 1599100000,
+   "net_income_usd": 23800000,
+   "public_float_usd": 272035804,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "esr-furnaces-forging-presses"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "esr-furnaces-forging-presses",
+     "part": "ESR/VAR remelting furnaces and large open-die forging presses",
+     "note": "Second check 2026-12-12 (tie-break): Park-Ohio engineers mechanical forging presses and induction melting systems. The filing shows no ESR/VAR remelting furnaces or large open-die presses, so it is a different kind of equipment."
+    }
+   ]
+  },
+  {
+   "key": "0001068148",
+   "cik": "0001068148",
+   "name": "PARK OHIO INDUSTRIES INC/OH",
+   "tickers": [],
+   "exchange": null,
+   "source": "edgar",
+   "parts": [
+    "esr-furnaces-forging-presses"
+   ],
+   "hits": 6,
+   "sic": "3460",
+   "sic_desc": "Metal Forgings & Stampings",
+   "revenue_usd": 1599100000,
+   "net_income_usd": 24100000,
+   "public_float_usd": 0,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "esr-furnaces-forging-presses"
+   ],
+   "triage_counts": {
+    "maker": 1
+   },
+   "reasons": [
+    {
+     "node_id": "esr-furnaces-forging-presses",
+     "part": "ESR/VAR remelting furnaces and large open-die forging presses",
+     "note": "Second check 2026-12-12 (tie-break): This is only a bullet-list item, 'Forging presses', next to induction melting systems. Elsewhere the same company's filing describes them as mechanical presses, not ESR/VAR furnaces or large open-die presses."
     }
    ]
   },

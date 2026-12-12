@@ -5557,12 +5557,12 @@
      "phrase": "rare earth separation",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "mention",
-     "triage_what": "",
+     "triage": "maker",
+     "triage_what": "separated NdPr oxide and, planned, heavy rare earth separation",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
-      "says": "we will develop and install scaled magnet recycling capabilities at Mountain Pass with dedicated capacity for both NdPr and heavy rare earth separation.",
-      "class": "hypothesis"
+      "says": "NdPr oxide and metal revenue was primarily generated from sales made under the Company’s distribution agreement with Sumitomo Corporation of Americas",
+      "class": "verified"
      }
     },
     {
@@ -14449,7 +14449,7 @@
      "phrase": "Thorium",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "mention",
+     "triage": "unclear",
      "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm",
@@ -18591,11 +18591,11 @@
      "phrase": "vacuum pumps",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "fractional-horsepower vacuum pumps (Gast)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
-      "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
+      "says": "Gast products are used in a variety of long-life applications requiring a quiet, clean source of moderate vacuum or pressure",
       "class": "verified"
      }
     },
@@ -23962,8 +23962,8 @@
      "phrase": "samarium cobalt",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "samarium cobalt (RECOMA) magnets and blocks via Arnold Magnetic Technologies",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1345126/codi-20251231.htm",
       "says": "The joint venture manufactures RECOMA ® Samarium Cobalt blocks for select markets.",
@@ -24791,8 +24791,8 @@
      "phrase": "IT asset disposition",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "ITAD and electronics recycling services",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1897762/ingm-20241228.htm",
       "says": "Our IT Asset Disposition (\"ITAD\") and Reverse Logistics and Repairs businesses play an important role in advancing environmental sustainability and bridging the digital divide through electronic device reverse logistics, refurbishment, recycling, reuse and resale",
@@ -24816,7 +24816,7 @@
      "phrase": "IT asset disposition",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "mention",
+     "triage": "unclear",
      "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1022408/ef20047615_10k.htm",
@@ -24841,8 +24841,8 @@
      "phrase": "IT asset disposition",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "e-waste supply chain brokering between generators and recyclers",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2030522/ea0298653-10k_marwynn.htm",
       "says": "EcoLoopX currently functions as an asset-light supply chain integrator that connects upstream e-waste generators, such as electronics distributors, IT asset disposition providers, and enterprise users, with licensed downstream processors, recyclers, and refiners in the United States and Asia.",
@@ -31568,8 +31568,8 @@
      "phrase": "SiC",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "mention",
-     "triage_what": "",
+     "triage": "supplies_input",
+     "triage_what": "SiC/Si power-device fabrication equipment",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
       "says": "Our products are used to fabricate and package semiconductor devices, such as graphic processing units (GPUs) used in artificial intelligence (AI) applications, silicon carbide (SiC) and silicon (Si) power devices and other optical, analog and digital devices.",
@@ -31618,12 +31618,12 @@
      "phrase": "SiC",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "SiC power devices",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926052971/nvts-20251231x10ka.htm",
       "says": "Singh as previously a member of Navitas' senior management team following the Company's acquisition of GeneSiC Semiconductor Inc.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -31835,8 +31835,8 @@
      "phrase": "SiC",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "SiC/GaN power module packaging service",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
       "says": "In addition, we are developing high power modules involving SiC-based devices.",
@@ -32211,12 +32211,12 @@
      "phrase": "Electrical steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "mention",
-     "triage_what": "",
+     "triage": "supplies_input",
+     "triage_what": "electrical steel",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
-      "says": "POSCO-Poggenamp Electrical Steel Pvt.",
-      "class": "hypothesis"
+      "says": "We, through POSCO and our other steel-producing subsidiaries, manufacture and sell a broad line of steel products, including the following: • cold rolled products; • hot rolled products; • stainless steel products; • plates; • wire rods; and • silicon steel sheets.",
+      "class": "verified"
      }
     },
     {
@@ -32912,12 +32912,12 @@
      "phrase": "power modules",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "mention",
-     "triage_what": "",
+     "triage": "supplies_input",
+     "triage_what": "SiC substrate processing equipment",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/720500/000095017024135825/asys-20240930.htm",
-      "says": "In the Semiconductor Fabrication Solutions segment, processing of SiC substrates is directly tied to the production of power modules used in electric vehicles and in other green technology applications such as wind and solar power.",
-      "class": "hypothesis"
+      "says": "Our Thermal Processing Solutions segment has multiple intersections with EV and HEV production, including the use of our diffusion furnaces and surface-mount technology reflow products to manufacture power semiconductors and our high-temp furnaces used in DBC applications used in HEV power modules.",
+      "class": "verified"
      }
     },
     {
@@ -32962,8 +32962,8 @@
      "phrase": "power modules",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "power module packaging service",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
       "says": "In addition, we are developing high power modules involving SiC-based devices.",
@@ -33465,12 +33465,12 @@
      "phrase": "Electrical steel",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "mention",
-     "triage_what": "",
+     "triage": "supplies_input",
+     "triage_what": "electrical steel",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
-      "says": "POSCO-Poggenamp Electrical Steel Pvt.",
-      "class": "hypothesis"
+      "says": "We, through POSCO and our other steel-producing subsidiaries, manufacture and sell a broad line of steel products, including the following: • cold rolled products; • hot rolled products; • stainless steel products; • plates; • wire rods; and • silicon steel sheets.",
+      "class": "verified"
      }
     },
     {
@@ -35002,6 +35002,32 @@
      "triage_evidence": null
     },
     {
+     "cik": "0001957538",
+     "name": "ESGL Holdings Ltd",
+     "tickers": [
+      "OIO",
+      "OIOWW"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 3,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
+     "form": "20-F",
+     "filed": "2026-04-30",
+     "quote": "...A’s business operations where it utilizes renewable energy and by-products produced from ESA’s waste treatment process to reduce its own operating costs. In line with this mindset, ESA’s primary business focus is the conversion and processing of industrial waste (that would otherwise be unused in the waste recycling process) into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium fluoride), and chemicals such as hydrochloric acid, sulfuric acid, and calcium chloride...................",
+     "phrase": "Fluorspar",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "maker",
+     "triage_what": "fluorspar (calcium fluoride) recovered from industrial waste",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
+      "says": "In line with our circularity mission, we treat and process the collected waste into circular products, which include but are not limited to, pyrolysis oil, fluorspar, regenerated acid, base metals and nickel carbonate, and sell them to local and international end users, traders or overseas refiners",
+      "class": "verified"
+     }
+    },
+    {
      "cik": "0001769697",
      "name": "Snow Lake Resources Ltd.",
      "tickers": [
@@ -35131,33 +35157,6 @@
     }
    ],
    "rejected": [
-    {
-     "cik": "0001957538",
-     "name": "ESGL Holdings Ltd",
-     "tickers": [
-      "OIO",
-      "OIOWW"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 3,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
-     "form": "20-F",
-     "filed": "2026-04-30",
-     "quote": "...A’s business operations where it utilizes renewable energy and by-products produced from ESA’s waste treatment process to reduce its own operating costs. In line with this mindset, ESA’s primary business focus is the conversion and processing of industrial waste (that would otherwise be unused in the waste recycling process) into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium fluoride), and chemicals such as hydrochloric acid, sulfuric acid, and calcium chloride...................",
-     "phrase": "Fluorspar",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "unrelated",
-     "triage_what": "",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1957538/000149315226020594/form20-f.htm",
-      "says": "ESA’s primary business focus is the conversion and processing of industrial waste ... into circular products such as pyrolysis oil, diesel, metals such as nickel, zinc, copper, silver, gold, minerals such as lime (calcium hydroxide) and fluorspar (calcium",
-      "class": "hypothesis"
-     },
-     "triage_note": "Second check 2026-12-11: ESGL is a waste processor whose by-product is calcium-based fluorspar; this is not fluorspar or anhydrous HF supply for rare-earth fluoride processing."
-    },
     {
      "cik": "0001973832",
      "name": "AngloGold Ashanti PLC",
@@ -41494,14 +41493,15 @@
     "ndpr-metal-alloy",
     "neodymium-praseodymium-oxide",
     "rare-earth-mining-concentrate",
+    "rare-earth-separation",
     "samarium-metal",
     "sintered-ndfeb-magnets",
     "wind-turbine-generators"
    ],
    "triage_counts": {
     "buyer": 14,
-    "maker": 7,
-    "mention": 11,
+    "maker": 8,
+    "mention": 10,
     "supplies_input": 7,
     "unchecked": 6
    }
@@ -41573,8 +41573,9 @@
    "triage_counts": {
     "buyer": 13,
     "maker": 6,
-    "mention": 9,
-    "unchecked": 4
+    "mention": 8,
+    "unchecked": 4,
+    "unclear": 1
    }
   },
   {
@@ -41789,15 +41790,15 @@
     "hdd-motors",
     "industrial-servo-robot-motors",
     "pump-motors-and-drives",
-    "samarium-cobalt-alloy-melting",
     "smco-magnets",
     "wind-turbine-generators"
    ],
    "triage_counts": {
     "buyer": 2,
-    "maker": 4,
+    "maker": 3,
     "mention": 1,
-    "supplies_input": 5
+    "supplies_input": 5,
+    "unclear": 1
    }
   },
   {
@@ -43049,11 +43050,13 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
+    "igbt-sic-power-modules-inverters",
+    "power-semiconductors-drives",
     "sic-igbt-power-modules"
    ],
    "triage_counts": {
-    "mention": 3,
-    "supplies_input": 1
+    "mention": 1,
+    "supplies_input": 3
    }
   },
   {
@@ -43275,12 +43278,11 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "igbt-power-modules-inverters",
-    "igbt-sic-power-modules-inverters",
-    "power-semiconductors-drives",
     "sic-igbt-power-modules"
    ],
    "triage_counts": {
-    "supplies_input": 4
+    "supplies_input": 2,
+    "unclear": 2
    }
   },
   {
@@ -44199,11 +44201,11 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "vacuum-furnace-pumps-and-heaters",
-    "vacuum-pumping-systems-melt",
     "vacuum-pumps-and-exhaust-scrubbers"
    ],
    "triage_counts": {
-    "maker": 3
+    "maker": 2,
+    "mention": 1
    }
   },
   {
@@ -45789,6 +45791,41 @@
    }
   },
   {
+   "key": "0001957538",
+   "cik": "0001957538",
+   "name": "ESGL Holdings Ltd",
+   "tickers": [
+    "OIO",
+    "OIOWW"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "fluorspar-hydrofluoric-acid",
+    "oxalate-filter-presses-candle-filters"
+   ],
+   "hits": 6,
+   "sic": "4953",
+   "sic_desc": "Refuse Systems",
+   "revenue_usd": 6099777,
+   "net_income_usd": -633257,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2024-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "fluorspar-hydrofluoric-acid"
+   ],
+   "triage_counts": {
+    "buyer": 1,
+    "maker": 1
+   }
+  },
+  {
    "key": "0001322422",
    "cik": "0001322422",
    "name": "Hudbay Minerals Inc.",
@@ -45877,9 +45914,12 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [],
+   "confirmed_parts": [
+    "generator-core-electrical-steel",
+    "thin-gauge-electrical-steel"
+   ],
    "triage_counts": {
-    "mention": 2
+    "supplies_input": 2
    }
   },
   {
@@ -47601,11 +47641,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "igbt-sic-power-modules-inverters"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -49061,37 +49099,6 @@
    }
   },
   {
-   "key": "0001957538",
-   "cik": "0001957538",
-   "name": "ESGL Holdings Ltd",
-   "tickers": [
-    "OIO",
-    "OIOWW"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "oxalate-filter-presses-candle-filters"
-   ],
-   "hits": 3,
-   "sic": "4953",
-   "sic_desc": "Refuse Systems",
-   "revenue_usd": 6099777,
-   "net_income_usd": -633257,
-   "public_float_usd": null,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2024-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [],
-   "triage_counts": {
-    "buyer": 1
-   }
-  },
-  {
    "key": "0000037785",
    "cik": "0000037785",
    "name": "FMC CORP",
@@ -49542,11 +49549,9 @@
    "fiscal_end": "2025-12-27",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "ewaste-hdd-shredding-presorting"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -49636,7 +49641,7 @@
    "new_to_engine": true,
    "confirmed_parts": [],
    "triage_counts": {
-    "mention": 1
+    "unclear": 1
    }
   },
   {
@@ -49786,11 +49791,9 @@
    "fiscal_end": "2026-04-30",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "ewaste-hdd-shredding-presorting"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -54971,8 +54974,8 @@
   "companies": 433,
   "with_tickers": 311,
   "triaged": 1013,
-  "makers_confirmed": 107,
-  "rejected": 564
+  "makers_confirmed": 106,
+  "rejected": 563
  },
  "rejected_companies": [
   {

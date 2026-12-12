@@ -627,8 +627,8 @@
      "filed": "2026-12-09",
      "quote": "SIFCO’s product offerings include: OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades; structural airframe components; aircraft landing gear components; aircraft wheels and brakes; critical rotating components for helicopters; and commercial/industrial products.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "forgings and machined components for aircraft and gas turbine engines (also steam turbine blades)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/sif-20260930.htm",
       "says": "SIFCO’s product offerings include: OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades; structural airframe components;",
@@ -650,8 +650,8 @@
      "filed": "2026-02-24",
      "quote": "4 The processes supporting these include: ▪ Complex small / medium / large precision machining; ▪ Advanced metal joining, including vacuum chamber welding, electron beam welding, and brazing; ▪ Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments; ▪ Complex clean room assembly and functional testing; ▪ Integration of major electromechanical assemblies; ▪ Large precision and industrial frame fabrication, welding, grinding, bead blasting, and powder coating; and ▪ Sheet metal forming, powder coating, and painting.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "contract precision machining and robotic grinding for applications such as turbine blades",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm",
       "says": "Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments;",
@@ -1397,8 +1397,8 @@
      "filed": "2026-09-11",
      "quote": "The companies in Aerospace Products have authority, pursuant to Federal Aviation Administration Supplemental Type Certificates (“STCs”) and Parts Manufacturer Approval (“PMA”), to build required parts and subassemblies and to make applicable installations.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "PMA parts and subassemblies for aircraft (not engine-specific)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000042/buks-20260731.htm",
       "says": "The companies in Aerospace Products have authority, pursuant to Federal Aviation Administration Supplemental Type Certificates (“STCs”) and Parts Manufacturer Approval (“PMA”), to build required parts and subassemblies and to make applicable installations.",
@@ -2304,12 +2304,12 @@
      "filed": "2024-11-12",
      "quote": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CMC fabrication process and environmental barrier coatings (R&D-stage, not engine parts)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm",
-      "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.",
-      "class": "hypothesis"
+      "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings...",
+      "class": "verified"
      }
     },
     {
@@ -2327,12 +2327,12 @@
      "filed": "2026-01-29",
      "quote": "For example, our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.",
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "CMC hot-section engine components (inferred from its own CMC investments)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-      "says": "For example, our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.",
-      "class": "hypothesis"
+      "says": "our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.",
+      "class": "verified"
      }
     },
     {
@@ -2871,12 +2871,12 @@
      "filed": "2026-10-30",
      "quote": "Many of our aerospace bearings and engineered component products are designed and certified during the original development of the aircraft being served, which often makes us the primary bearing supplier for the life of that aircraft.",
      "also_research_maker": true,
-     "triage": "supplies_input",
-     "triage_what": "aerospace bearings and precision components (engine main shaft use not confirmed)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm",
       "says": "Many of our aerospace bearings and engineered component products are designed and certified during the original development of the aircraft being served, which often makes us the primary bearing supplier for the life of that aircraft.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -3167,12 +3167,12 @@
      "filed": "2025-12-22",
      "quote": "Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators, turbo compressors and constant speed drives, hydraulic pumps, valves and actuators, wheels and brakes, composite flight controls, electro-mechanical equipment, auxiliary power unit accessories and thrust reverse actuation systems.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "overhaul of fuel pumps, fuel controls and actuators; FAA-PMA replacement parts",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
       "says": "Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators, turbo compressors and constant speed drives, hydraulic pumps, valves and actuators",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -3593,12 +3593,12 @@
      "filed": "2026-09-29",
      "quote": "no longer has commercial titanium sponge production and remains dependent on imports for a metal critical to national security and industrial resilience.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "titanium powder, forged products and mill products (early ramp-up, about 200 tpa target)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm",
-      "says": "Our titanium powders, near-net-shape components, forged products and other titanium products are intended for use in performance-sensitive applications, including aerospace, defense, consumer electronics, medical, automotive and industrial applications.",
-      "class": "hypothesis"
+      "says": "has no commercial titanium sponge production and depends on imported primary titanium for defense and advanced industries.",
+      "class": "verified"
      }
     },
     {
@@ -4371,12 +4371,12 @@
      "filed": "2026-11-09",
      "quote": "These conditions reflect the Company’s capital investment in production infrastructure during the early stage of commercialization, with production volumes during the periods presented below installed atomization capacity.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "gas-atomized metal alloy powder (grade for this chain unconfirmed)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm",
-      "says": "Powder produced through the atomization process that does not currently meet customer particle size specifications is not assigned inventory value, and the associated production costs are absorbed into the cost of saleable powder, consistent with the absorption of normal production losses under ASC 330.",
-      "class": "hypothesis"
+      "says": "production and sale of high-purity, spherical refractory and titanium alloy powders for additive and advanced manufacturing applications",
+      "class": "verified"
      }
     },
     {
@@ -7308,7 +7308,7 @@
      "filed": "2026-11-05",
      "quote": "ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.",
      "also_research_maker": true,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "TiCl4 (titanium tetrachloride) supplied by pipeline to ATTM for titanium sponge production",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
@@ -8327,12 +8327,12 @@
      "filed": "2025-02-18",
      "quote": "Advanced fluid dispense equipment includes gel-coat equipment, chop and wet-out systems, resin transfer molding systems and applicators and precision dispensing solutions.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "resin transfer molding dispense/injection systems and applicators (equipment used in RTM)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/42888/000004288825000011/ggg-20241227.htm",
       "says": "Advanced fluid dispense equipment includes gel-coat equipment, chop and wet-out systems, resin transfer molding systems and applicators and precision dispensing solutions.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -9446,12 +9446,12 @@
      "filed": "2026-03-05",
      "quote": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "stereolithography systems for investment casting patterns",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm",
       "says": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -9526,12 +9526,12 @@
      "filed": "2024-03-21",
      "quote": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "DLP 3D printing systems for investment casting patterns",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm",
       "says": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -9568,12 +9568,12 @@
      "filed": "2024-03-15",
      "quote": "Digital Casting Additive Manufacturing Systems Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications to enable our customers to innovate through enhanced design solutions and improved turnaround times for their clients.",
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "binder-jetting systems printing mold cores and investment casting patterns",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm",
       "says": "Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications",
-      "class": "hypothesis"
+      "class": "verified"
      }
     }
    ],
@@ -11113,8 +11113,8 @@
      "filed": "2026-09-01",
      "quote": "Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "vacuum pumps",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm",
       "says": "Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.",
@@ -11159,8 +11159,8 @@
      "filed": "2026-02-19",
      "quote": "Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "vacuum pumps (Gast, fractional horsepower)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
       "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
@@ -18986,12 +18986,12 @@
      "phrase": "Environmental test",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "thermal test chambers and temperature forcing systems (environmental test equipment)",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1036262/000143774925007520/intt20241231_10k.htm",
       "says": "In our Thermonics® and Sigma Systems product line we released several new industrial process chillers and thermal test chambers.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -20276,12 +20276,12 @@
      "phrase": "load cells",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "digital load cells (Crosby Straightpoint load monitoring)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1005229/cmco-20260331.htm",
-      "says": "Our product lineup includes lifting chain, wire rope fittings, shackles, blocks and sheaves, load monitoring, wind and industrial tools, traction chain, shackles, digital load cells, crane camera systems and wind tools and other lifting products",
-      "class": "hypothesis"
+      "url": "https://www.sec.gov/Archives/edgar/data/1005229/000100522926000022/cmco-20260331.htm",
+      "says": "These include digital load cells, crane camera systems and wind tools from key brands such as Crosby BlokCam camera and alert systems, Crosby Airpes wind energy solutions and Crosby Straightpoint load monitoring systems.",
+      "class": "verified"
      }
     }
    ],
@@ -20524,8 +20524,8 @@
      "phrase": "Precision machined",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision machined components for capital equipment customers",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1030894/cls-20241231.htm",
       "says": "We provide systems integration and precision machined components to our Capital Equipment customers.",
@@ -21425,8 +21425,8 @@
      "phrase": "X-ray tubes",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "X-ray tubes (repaired/replacement CT tubes, medical imaging grade)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/355948/000035594826000002/rell-20260530.htm",
       "says": "Richardson will supply DirectMed with repaired Siemens CT X-ray tubes.",
@@ -22252,8 +22252,8 @@
      "phrase": "Industrial X-ray",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "high voltage power supplies for CT scanners and industrial X-ray systems",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
       "says": "We also produce high voltage power supplies found in satellite communications, CT scanners and in medical and industrial x-ray systems.",
@@ -24043,7 +24043,7 @@
      "phrase": "vacuum pumps",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "vacuum pumps",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm",
@@ -24068,11 +24068,11 @@
      "phrase": "vacuum pumps",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "vacuum pumps",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
-      "says": "Our vacuum products and blowers also cover the full technology spectrum; vacuum technologies include side channel, liquid ring, claw vacuum, screw, turbo and rotary vane vacuum pumps among others",
+      "says": "Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications",
       "class": "verified"
      }
     },
@@ -24093,7 +24093,7 @@
      "phrase": "vacuum pumps",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "vacuum pumps",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
@@ -24436,12 +24436,12 @@
      "phrase": "power supplies",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "power semiconductors (MOSFET/IGBT) used in power supplies",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm",
-      "says": "The Company’s portfolio of products targets high-volume applications, including personal computers, graphic cards, game consoles, home appliances, power tools, smart phones, battery packs, consumer and industrial motor controls and power supplies for computers, servers and telecommunications equipment.",
-      "class": "hypothesis"
+      "says": "The Company's portfolio of products targets high-volume applications, including personal computers, graphic cards, game consoles, home appliances, power tools, smart phones, battery packs, consumer and industrial motor controls and power supplies for computers, servers and telecommunications equipment.",
+      "class": "verified"
      }
     },
     {
@@ -24503,8 +24503,8 @@
      "phrase": "power supplies",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "SiC power devices and modules used in industrial power supplies",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
       "says": "Power products are sold to customers and distributors for use in applications such as electric vehicles, including charging infrastructure, server power supplies, solar inverters, uninterruptible power supplies, industrial power supplies, AI data centers, grid modernization and other applications.",
@@ -24570,12 +24570,12 @@
      "phrase": "power supplies",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "power semiconductors for power supplies",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/889331/000162828026009585/lfus-20251227.htm",
-      "says": "The Dortmund Fab enhances the resilience and reliability of our power semiconductor supply chain thereby strengthening our ability to support a broad base of industrial end markets, including energy storage, automation, motor drives, renewables, power supplies, and charging infrastructure.",
-      "class": "hypothesis"
+      "says": "including energy storage, automation, motor drives, renewables, power supplies, and charging infrastructure.",
+      "class": "verified"
      }
     },
     {
@@ -27291,13 +27291,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "cmc-components"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 4,
-    "mention": 1,
-    "supplies_input": 1
+    "mention": 2
    }
   },
   {
@@ -27331,12 +27328,12 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "cmc-components",
     "engine-aftermarket-mro",
     "mod-hpt"
    ],
    "triage_counts": {
-    "maker": 3,
+    "maker": 2,
+    "mention": 1,
     "unchecked": 3
    }
   },
@@ -27370,12 +27367,10 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "pm-superalloy-powder"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 5,
-    "maker": 1
+    "unclear": 1
    }
   },
   {
@@ -27446,14 +27441,13 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "engine-aftermarket-mro",
-    "fuel-control-sensors",
-    "powder-ct-xray-inspection",
-    "xray-tubes-detectors"
+    "powder-ct-xray-inspection"
    ],
    "triage_counts": {
     "maker": 1,
-    "mention": 1,
-    "supplies_input": 3
+    "mention": 2,
+    "supplies_input": 1,
+    "unclear": 1
    }
   },
   {
@@ -27852,8 +27846,8 @@
     "titanium-sponge"
    ],
    "triage_counts": {
-    "maker": 1,
-    "supplies_input": 2
+    "maker": 2,
+    "supplies_input": 1
    }
   },
   {
@@ -27917,11 +27911,10 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "induction-heating-furnaces-forging",
-    "industrial-ct-xray-sources"
+    "induction-heating-furnaces-forging"
    ],
    "triage_counts": {
-    "maker": 1,
+    "mention": 1,
     "supplies_input": 1,
     "unclear": 1
    }
@@ -27955,12 +27948,11 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "autoclave-controls-instrumentation",
-    "vacuum-pumps-and-exhaust-scrubbers",
-    "vacuum-pumps-exhaust-scrubbers-cvi"
+    "vacuum-pumps-and-exhaust-scrubbers"
    ],
    "triage_counts": {
     "maker": 2,
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -27990,12 +27982,10 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "titanium-mill-products"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1,
-    "mention": 2
+    "mention": 2,
+    "unclear": 1
    }
   },
   {
@@ -28097,8 +28087,7 @@
     "vacuum-pumps-exhaust-scrubbers-cvi"
    ],
    "triage_counts": {
-    "maker": 2,
-    "supplies_input": 1
+    "maker": 3
    }
   },
   {
@@ -28302,12 +28291,11 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "autoclave-controls-instrumentation",
-    "vacuum-pumps-and-exhaust-scrubbers",
-    "vacuum-pumps-exhaust-scrubbers-cvi"
+    "vacuum-pumps-and-exhaust-scrubbers"
    ],
    "triage_counts": {
     "maker": 2,
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -28542,12 +28530,10 @@
    "fiscal_end": "2026-09-30",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "mod-lpt"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1,
-    "unchecked": 2
+    "unchecked": 2,
+    "unclear": 1
    }
   },
   {
@@ -28674,8 +28660,7 @@
     "induction-heating-furnaces-forging"
    ],
    "triage_counts": {
-    "maker": 1,
-    "supplies_input": 1
+    "maker": 2
    }
   },
   {
@@ -28736,12 +28721,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "high-current-dc-power-supplies-var-esr",
     "sic-igbt-power-modules"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    },
    "market_cap_source": "withheld: not from a filing (full value in private/)"
   },
@@ -28934,12 +28918,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "high-current-dc-power-supplies-var-esr",
     "sic-igbt-power-modules"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -29000,12 +28983,10 @@
    "fiscal_end": "2026-04-30",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "engine-aftermarket-mro"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "maker": 1
+    "unclear": 1
    }
   },
   {
@@ -29359,12 +29340,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "investment-wax-binders"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 1
+    "mention": 2
    }
   },
   {
@@ -29393,12 +29371,10 @@
    "fiscal_end": "2025-12-26",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "composite-tooling-looms"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -29590,12 +29566,11 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "investment-wax-binders",
     "metal-am-powder-bed-machines"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -29624,12 +29599,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "mod-lpt"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -29691,12 +29664,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "investment-wax-binders",
     "metal-am-powder-bed-machines"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -30405,11 +30377,9 @@
    "fiscal_end": "2026-03-28",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "main-shaft-bearings"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -30810,11 +30780,9 @@
    "fiscal_end": "2025-12-27",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "high-current-dc-power-supplies-var-esr"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -32236,11 +32204,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "precision-machined-steel-alloy-housings"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "unclear": 1
    }
   },
   {
@@ -33556,11 +33522,9 @@
    "fiscal_end": "2026-03-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "thrust-load-cells-data-acquisition"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "unclear": 1
    }
   },
   {
@@ -36191,7 +36155,7 @@
   "companies": 291,
   "with_tickers": 242,
   "triaged": 844,
-  "makers_confirmed": 138,
+  "makers_confirmed": 116,
   "rejected": 487
  },
  "rejected_companies": [

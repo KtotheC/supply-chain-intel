@@ -1,6 +1,6 @@
 {
  "chain": "optical",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "verdicts": [
   {
    "node_id": "pluggable-transceivers",
@@ -157,19 +157,6 @@
   },
   {
    "node_id": "cpo-optical-engines",
-   "cik": "0000103145",
-   "name": "VEECO INSTRUMENTS INC",
-   "verdict": "supplies_input",
-   "what": "MOCVD epitaxy and ion beam deposition equipment for InP laser diodes used in optical connectivity",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm",
-    "says": "Our portfolio includes our Spector IBD for the laser diode facet coatings, WaferEtch and WaferStorm systems for etching, cleaning, surface preparation and metal lift-off; and our Lumina and Lumina+ MOCVD arsenide phosphide batch platform for the epitaxy.",
-    "class": "hypothesis"
-   },
-   "note": "Equipment for making the lasers; CPO use is inferred from the AI optical connectivity context."
-  },
-  {
-   "node_id": "cpo-optical-engines",
    "cik": "0001676163",
    "name": "SS Innovations International, Inc.",
    "verdict": "unrelated",
@@ -185,19 +172,6 @@
    "what": "",
    "evidence": null,
    "note": "Quote is 10-K/A cover-page boilerplate with no CPO content."
-  },
-  {
-   "node_id": "cpo-optical-engines",
-   "cik": "0001047127",
-   "name": "AMKOR TECHNOLOGY, INC.",
-   "verdict": "supplies_input",
-   "what": "advanced packaging and assembly for silicon photonics and CPO",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
-    "says": "We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (\"WLFO\"), Silicon Photonics (\"SiPh\"), Co-Packaged Optics (\"CPO\") and high-power modules",
-    "class": "hypothesis"
-   },
-   "note": "Says it co-develops CPO packaging solutions with customers; inferred packaging role."
   },
   {
    "node_id": "cpo-optical-engines",
@@ -554,19 +528,6 @@
   },
   {
    "node_id": "siph-pics",
-   "cik": "0001866816",
-   "name": "SYNTEC OPTICS HOLDINGS, INC.",
-   "verdict": "supplies_input",
-   "what": "precision optical components/optics",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1866816/000149315226051866/form10-q.htm",
-    "says": "Syntec Optics is able to deliver products to our clients that are lighter, smaller, and suitable for cutting edge technology products, including the newly evolving silicon photonics industry.",
-    "class": "hypothesis"
-   },
-   "note": "Precision optics maker says its products suit the silicon photonics industry; no sign it makes PICs."
-  },
-  {
-   "node_id": "siph-pics",
    "cik": "0000932787",
    "name": "STMicroelectronics N.V.",
    "verdict": "maker",
@@ -619,19 +580,6 @@
   },
   {
    "node_id": "siph-pics",
-   "cik": "0000046129",
-   "name": "ALLIENT INC",
-   "verdict": "supplies_input",
-   "what": "nano-positioning motion systems used in silicon photonics assembly/test",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm",
-    "says": "nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics",
-    "class": "hypothesis"
-   },
-   "note": "Motion-control maker; mention is a market-served list, so inference only."
-  },
-  {
-   "node_id": "siph-pics",
    "cik": "0001122411",
    "name": "ASE Technology Holding Co., Ltd.",
    "verdict": "supplies_input",
@@ -655,19 +603,6 @@
     "class": "verified"
    },
    "note": "Test equipment vendor expecting growth from silicon photonics."
-  },
-  {
-   "node_id": "siph-pics",
-   "cik": "0000898293",
-   "name": "JABIL INC",
-   "verdict": "supplies_input",
-   "what": "contract design/assembly services incl. silicon photonics and co-packaged optics R&D",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
-    "says": "Optical sensors across wavelengths • Co-packaged optics • Silicon photonics • Sterilization, device filling, and fluid management • Outsourced semiconductor assembly and test (“OSAT”) capabilities",
-    "class": "hypothesis"
-   },
-   "note": "EMS firm listing silicon photonics among R&D areas; no sign it fabricates PICs."
   },
   {
    "node_id": "siph-pics",
@@ -950,19 +885,6 @@
   },
   {
    "node_id": "tfln-modulators",
-   "cik": "0001758009",
-   "name": "Quantum Computing Inc.",
-   "verdict": "maker",
-   "what": "TFLN photonic chips / foundry services (quantum and nanophotonics focus)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1758009/000162828026072119/qubt-20260930.htm",
-    "says": "we expect to continue investing in our TFLN chip manufacturing capabilities, including our Foundry Services offering at our Arizona Chips Facility",
-    "class": "hypothesis"
-   },
-   "note": "Runs a TFLN chip foundry (Arizona Chips Facility) offering Foundry Services, so it makes TFLN photonic chips, though not clearly 400G datacom modulators."
-  },
-  {
-   "node_id": "tfln-modulators",
    "cik": "0002097163",
    "name": "Xanadu Quantum Technologies Ltd",
    "verdict": "buyer",
@@ -1204,19 +1126,6 @@
   },
   {
    "node_id": "mocvd-precursors",
-   "cik": "0001101302",
-   "name": "ENTEGRIS INC",
-   "verdict": "supplies_input",
-   "what": "SDS sub-atmospheric cylinders for delivering arsine and phosphine (packaging, not the gas itself)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
-    "says": "Our SDS® cylinders safely store and deliver hazardous gases, such as arsine, phosphine, germanium tetrafluoride and boron trifluoride, at sub-atmospheric pressure using our proprietary carbon-based adsorbent materials.",
-    "class": "hypothesis"
-   },
-   "note": "Entegris sells storage and delivery cylinders for hydride gases but does not say it makes the gases or the metalorganic precursors."
-  },
-  {
-   "node_id": "mocvd-precursors",
    "cik": "0000808326",
    "name": "EMCORE CORP",
    "verdict": "buyer",
@@ -1375,19 +1284,6 @@
     "class": "verified"
    },
    "note": "Its 10-K lists its own single-mode fibers (SMF-28e+, ClearCurve ultra-bendable fiber) in its product portfolio."
-  },
-  {
-   "node_id": "germanium-tetrachloride",
-   "cik": "0001051627",
-   "name": "AXT INC",
-   "verdict": "supplies_input",
-   "what": "germanium dioxide, the precursor for GeCl4, produced by its invested China raw-material companies (mainly for its own germanium substrates)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
-    "says": "We have invested in raw material companies in China that produce materials, including 99.99% pure gallium (4N Ga), high purity gallium (6N and 7N Ga), arsenic, germanium, germanium dioxide, pyrolytic boron nitride (pBN) crucibles and boron oxide (B 2 O 3 ).",
-    "class": "hypothesis"
-   },
-   "note": "The filing never mentions GeCl4 or fiber-grade material; the link is only that GeO2 is the starting material for GeCl4, so this is inferred."
   },
   {
    "node_id": "mocvd-reactors",
@@ -1582,19 +1478,6 @@
    "note": "Veeco sells IBD tools and lists optical coatings (laser mirrors, anti-reflective) as an application, so it supplies coating equipment, not the coated facets."
   },
   {
-   "node_id": "laser-burn-in-test",
-   "cik": "0001040470",
-   "name": "AEHR TEST SYSTEMS",
-   "verdict": "supplies_input",
-   "what": "wafer-level and package-level burn-in test systems (FOX-XP/NP/CP) used to screen lasers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
-    "says": "The Company ... develops and manufactures test and burn-in equipment used in the semiconductor industry.",
-    "class": "verified"
-   },
-   "note": "Aehr makes burn-in equipment and its 10-K names VCSELs and optical devices as burn-in targets; it is a tool supplier, not a laser maker."
-  },
-  {
    "node_id": "die-bonders-active-alignment",
    "cik": "0001814215",
    "name": "Nuburu, Inc.",
@@ -1638,19 +1521,6 @@
    "what": "",
    "evidence": null,
    "note": "ASE is an OSAT that offers packaging and testing services including silicon photonics and CPO test development; it provides test services rather than prober equipment, and the quote is about memory known good die."
-  },
-  {
-   "node_id": "siph-wafer-test",
-   "cik": "0001040470",
-   "name": "AEHR TEST SYSTEMS",
-   "verdict": "supplies_input",
-   "what": "wafer-level test and burn-in systems that also test photonic devices (FOX-CP)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
-    "says": "The FOX-CP system is a low-cost single-wafer compact test solution for logic, memory and photonic devices and the newest addition to the FOX-P product family.",
-    "class": "verified"
-   },
-   "note": "Aehr says its FOX-CP wafer test system covers photonic devices, so it supplies wafer test equipment; no specific silicon photonics optical probing is stated."
   },
   {
    "node_id": "siph-wafer-test",
@@ -1834,19 +1704,6 @@
    "what": "",
    "evidence": null,
    "note": "Composites molder; 'low pressure' molding wording, no CVD."
-  },
-  {
-   "node_id": "pbn-cvd-furnaces",
-   "cik": "0000766792",
-   "name": "CVD EQUIPMENT CORP",
-   "verdict": "maker",
-   "what": "CVD, CVI and PVT deposition systems and high-temperature tube furnaces (incl. nitrides, SiC coating)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-    "says": "CVD Equipment that designs and manufactures chemical vapor deposition, physical vapor transport and thermal process equipment",
-    "class": "hypothesis"
-   },
-   "note": "Own filing says it builds CVD furnaces and nitride CVD tube furnaces; pBN-specific build is inferred, not stated."
   },
   {
    "node_id": "pbn-cvd-furnaces",
@@ -3692,19 +3549,6 @@
   },
   {
    "node_id": "cowos-advanced-packaging",
-   "cik": "0001039399",
-   "name": "FORMFACTOR INC",
-   "verdict": "supplies_input",
-   "what": "probe cards and test for HBM and advanced-packaged stacks",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
-    "says": "We believe that this high-frequency capability also enables us to compete favorably in HBM testing, which is a stack of eight, twelve, or even sixteen individual DRAM die assembled with advanced packaging processes like through-silicon-vias and thermo-compression bonding.",
-    "class": "hypothesis"
-   },
-   "note": "Test supplier; it makes no packages, and the filing has no CoWoS mention."
-  },
-  {
-   "node_id": "cowos-advanced-packaging",
    "cik": "0001910139",
    "name": "Mobileye Global Inc.",
    "verdict": "buyer",
@@ -4099,19 +3943,6 @@
   },
   {
    "node_id": "euv-lithography",
-   "cik": "0000704532",
-   "name": "ONTO INNOVATION INC.",
-   "verdict": "supplies_input",
-   "what": "wafer backside defect inspection used before EUV lithography",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
-    "says": "For instance, it is critical that the wafer backside be free of defects prior to the EUV lithography process to prevent focus and exposure problems on the wafer frontside.",
-    "class": "hypothesis"
-   },
-   "note": "Inferred: its inspection tools address defects ahead of the EUV step; not an EUV tool maker."
-  },
-  {
-   "node_id": "euv-lithography",
    "cik": "0001101302",
    "name": "ENTEGRIS INC",
    "verdict": "supplies_input",
@@ -4144,19 +3975,6 @@
    "what": "",
    "evidence": null,
    "note": "Quantum software firm doing EUV simulation research with a partner; no EUV product."
-  },
-  {
-   "node_id": "euv-lithography",
-   "cik": "0001652535",
-   "name": "ICHOR HOLDINGS, LTD.",
-   "verdict": "supplies_input",
-   "what": "gas delivery subsystems for semiconductor process tools incl. lithography",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm",
-    "says": "Our gas delivery subsystems are primarily used in \"dry\" manufacturing process tools, such as etch, chemical vapor deposition, physical vapor deposition, epitaxy, strip, and lithography.",
-    "class": "hypothesis"
-   },
-   "note": "Makes gas delivery subsystems; EUV is only cited as driving gas-control needs, so the link to EUV tools is inferred."
   },
   {
    "node_id": "euv-lithography",
@@ -5135,19 +4953,6 @@
   },
   {
    "node_id": "aluminum-nitride-powder-substrates",
-   "cik": "0000766792",
-   "name": "CVD EQUIPMENT CORP",
-   "verdict": "supplies_input",
-   "what": "crystal-growth/CVD systems configured for AlN",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-    "says": "Some of the standard systems we offer are for SiC, GaN, Aluminum Nitride (AlN), CMCs, silicon (Si), CNT, graphene, silicon nanowires.",
-    "class": "verified"
-   },
-   "note": "Sells equipment for producing AlN material, not the powder or substrates itself."
-  },
-  {
-   "node_id": "aluminum-nitride-powder-substrates",
    "cik": "0001269026",
    "name": "Sintx Technologies, Inc.",
    "verdict": "unrelated",
@@ -5378,19 +5183,6 @@
    "what": "",
    "evidence": null,
    "note": "Hit is a joint-venture exhibit that carves nanoimprint master/replica templates out of a photomask supply definition; it names nanoimprint but sells photomasks, not nanoimprint tools."
-  },
-  {
-   "node_id": "mems-wafer-foundry-for-multibeam",
-   "cik": "0001584754",
-   "name": "Akoustis Technologies, Inc.",
-   "verdict": "maker",
-   "what": "MEMS wafer manufacturing with a foundry business model (XBAW RF filters)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1584754/000121390024097800/ea0218907-10q_akoustis.htm",
-    "says": "The Company leverages its integrated device manufacturing (\"IDM\") and recently introduced foundry business model to develop and sell high performance RF filters using its XBAW technology.",
-    "class": "hypothesis"
-   },
-   "note": "Runs its own MEMS wafer process and says it has introduced a foundry model, but for BAW RF filters, with no SOI mirror or multibeam work shown, so this is an inference."
   },
   {
    "node_id": "mems-wafer-foundry-for-multibeam",
@@ -5681,19 +5473,6 @@
    "what": "",
    "evidence": null,
    "note": "Annual information form is about a graphite mining claim and graphene/antimicrobial materials; no isostatic graphite blocks, and the quote is a table of contents."
-  },
-  {
-   "node_id": "high-purity-quartz-crucibles",
-   "cik": "0001051627",
-   "name": "AXT INC",
-   "verdict": "maker",
-   "what": "pyrolytic boron nitride (pBN) crucibles for crystal growth (not fused quartz)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
-    "says": "We use these pBN crucibles in our own ingot growth processes and they are also sold in the open market to other companies.",
-    "class": "verified"
-   },
-   "note": "Sells pBN crucibles for crystal growth on the open market; material differs from fused quartz, so it is a crucible maker for the InP/GaAs growth step, not quartz."
   },
   {
    "node_id": "high-purity-quartz-crucibles",
@@ -6136,19 +5915,6 @@
   },
   {
    "node_id": "inp-silicon-photonics-chips",
-   "cik": "0000046129",
-   "name": "ALLIENT INC",
-   "verdict": "supplies_input",
-   "what": "nano-motion systems used in silicon photonics assembly",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm",
-    "says": "nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics",
-    "class": "hypothesis"
-   },
-   "note": "Motion-control maker whose served-market list names nano motion systems in silicon photonics; weak inference, the first quote was XBRL noise."
-  },
-  {
-   "node_id": "inp-silicon-photonics-chips",
    "cik": "0001122411",
    "name": "ASE Technology Holding Co., Ltd.",
    "verdict": "supplies_input",
@@ -6194,19 +5960,6 @@
     "class": "verified"
    },
    "note": "Lists SiPho as a fabrication technology and says it addresses cloud-optical interconnect with it."
-  },
-  {
-   "node_id": "inp-silicon-photonics-chips",
-   "cik": "0001040470",
-   "name": "AEHR TEST SYSTEMS",
-   "verdict": "supplies_input",
-   "what": "wafer-level test and burn-in systems for silicon photonics devices",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
-    "says": "Demand for our products is influenced by conditions in the semiconductor industry and in the end markets served by our customers, including demand related to generative AI, silicon photonics and power semiconductors",
-    "class": "hypothesis"
-   },
-   "note": "Test-equipment maker whose demand is linked to silicon photonics; the filing does not name a SiPh product."
   },
   {
    "node_id": "inp-silicon-photonics-chips",
@@ -6361,19 +6114,6 @@
    "what": "",
    "evidence": null,
    "note": "Uses tunable laser sources as a tool to write holographic gratings; no sign it sells them."
-  },
-  {
-   "node_id": "fiber-array-units",
-   "cik": "0001342338",
-   "name": "Himax Technologies, Inc.",
-   "verdict": "maker",
-   "what": "fiber array units (FAU) for co-packaged optics, offered with FOCI",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm",
-    "says": "FAU (Fiber Array Unit) in CPO - Collaborated with FOCI to offer FAU, enabling silicon photonic-to-fiber connections for high-speed optical links",
-    "class": "hypothesis"
-   },
-   "note": "20-F says Himax collaborated with FOCI to offer FAU for silicon-photonic-to-fiber links; the FAU may be built by FOCI, so the maker claim is inferred."
   },
   {
    "node_id": "fiber-array-units",
@@ -6731,19 +6471,6 @@
     "class": "verified"
    },
    "note": "Own filing says it manufactures and sells fiber lasers."
-  },
-  {
-   "node_id": "optical-sensor-components",
-   "cik": "0001814215",
-   "name": "Nuburu, Inc.",
-   "verdict": "maker",
-   "what": "blue and high-power lasers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
-    "says": "Goodwill is primarily attributable to Lyocon's assembled workforce and expected synergies from integrating Lyocon's high-power laser design and manufacturing capabilities with the Company's existing blue laser technology platform.",
-    "class": "verified"
-   },
-   "note": "Filing describes its laser design and manufacturing capability and blue laser platform."
   },
   {
    "node_id": "optical-sensor-components",
@@ -7156,19 +6883,6 @@
   },
   {
    "node_id": "pump-motors-and-drives",
-   "cik": "0001956955",
-   "name": "Unusual Machines, Inc.",
-   "verdict": "maker",
-   "what": "electric motors and propulsion systems (UAS, via Rotor Lab)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826008349/umac_i10q-093026.htm",
-    "says": "Rotor Lab is an Australian developer and manufacturer of electric motors and propulsion systems for unmanned aerial systems (UAS).",
-    "class": "verified"
-   },
-   "note": "Subsidiary makes electric motors, but for drones rather than pumps."
-  },
-  {
-   "node_id": "pump-motors-and-drives",
    "cik": "0001117171",
    "name": "CBAK Energy Technology, Inc.",
    "verdict": "unrelated",
@@ -7233,19 +6947,6 @@
    "what": "",
    "evidence": null,
    "note": "Parking equipment maker that owns gantry machining centers for its own production."
-  },
-  {
-   "node_id": "high-pressure-vessel-forgings",
-   "cik": "0001190723",
-   "name": "TENARIS SA",
-   "verdict": "maker",
-   "what": "large high-pressure vessels (seamless steel) for hydrogen storage; also gas cylinders",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm",
-    "says": "a large vessels plant inside the Dalmine facility, with a production capacity of around 2,500 finished pieces per year",
-    "class": "verified"
-   },
-   "note": "Filing describes a large vessels plant and demand for large high-pressure vessels; not stated to be forged and wire-wound, so a related version."
   },
   {
    "node_id": "high-pressure-vessel-forgings",
@@ -7645,19 +7346,6 @@
   },
   {
    "node_id": "hf-probe-test-equipment",
-   "cik": "0001036262",
-   "name": "INTEST CORP",
-   "verdict": "supplies_input",
-   "what": "tester interface and docking hardware linking testers to wafer probers and handlers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
-    "says": "Our tester interface products provide the electrical connections between the tester and the wafer prober or IC handler to carry the electrical signals between the tester and the probe card on the prober or the test socket on the handler.",
-    "class": "hypothesis"
-   },
-   "note": "Sells interface products for wafer test, but not the probers or probe cards and not >50GHz; the supply role is inferred."
-  },
-  {
-   "node_id": "hf-probe-test-equipment",
    "cik": "0000889331",
    "name": "LITTELFUSE INC /DE",
    "verdict": "buyer",
@@ -7684,17 +7372,329 @@
    "note": "Lists wafer probe among its own manufacturing operations; user of the equipment."
   },
   {
+   "node_id": "cpo-optical-engines",
+   "cik": "0000103145",
+   "name": "VEECO INSTRUMENTS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm",
+    "says": "Hyperscalers and their suppliers are advancing higher-speed pluggable transceivers and, over the longer term, near-package and co-packaged optics.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Veeco sells deposition, etch and MOCVD tools for InP laser diodes used in optical connectivity. The filing never ties these to CPO engines or ELS modules, and it mentions co-packaged optics only as a market trend, so the link is too indirect to count."
+  },
+  {
+   "node_id": "cpo-optical-engines",
+   "cik": "0001047127",
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+    "says": "Co-Packaged Optics: Advancing CPO technologies to participate in the scaling of the datacenter and artificial intelligence industries.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amkor only says it co-develops SiPh and CPO solutions with customers and is \"advancing CPO technologies\". That is development work, not production packaging of CPO engines."
+  },
+  {
+   "node_id": "siph-pics",
+   "cik": "0001866816",
+   "name": "SYNTEC OPTICS HOLDINGS, INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1866816/000149315226051866/form10-q.htm",
+    "says": "Syntec Optics is able to deliver products to our clients that are lighter, smaller, and suitable for cutting edge technology products, including the newly evolving silicon photonics industry.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing only says Syntec's precision optics suit products 'including the newly evolving silicon photonics industry'. It names no silicon photonics PIC, foundry or PIC input that Syntec makes, and the other photonics sentences are about general optics and acquisitions."
+  },
+  {
+   "node_id": "siph-pics",
+   "cik": "0000046129",
+   "name": "ALLIENT INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm",
+    "says": "nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Allient only lists silicon photonics among the fields its motion systems serve. The filing does not say they are used to build or test PICs."
+  },
+  {
+   "node_id": "siph-pics",
+   "cik": "0000898293",
+   "name": "JABIL INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
+    "says": "Optical sensors across wavelengths • Co-packaged optics • Silicon photonics • Sterilization, device filling, and fluid management",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Silicon photonics is one bullet in a long list of Jabil capabilities. The filing does not show Jabil making PICs or an input to them."
+  },
+  {
+   "node_id": "tfln-modulators",
+   "cik": "0001758009",
+   "name": "Quantum Computing Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1758009/000162828026072119/qubt-20260930.htm",
+    "says": "we expect to continue investing in our TFLN chip manufacturing capabilities, including our Foundry Services offering at our Arizona Chips Facility",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): QCi describes TFLN chip manufacturing and a Foundry Services offering. It also calls its TFLN PIC platforms still moving toward commercial readiness and never mentions 400G datacom modulators. The filing does not settle whether it makes the part today."
+  },
+  {
+   "node_id": "mocvd-precursors",
+   "cik": "0001101302",
+   "name": "ENTEGRIS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+    "says": "Our SDS® cylinders safely store and deliver hazardous gases, such as arsine, phosphine, germanium tetrafluoride and boron trifluoride, at sub-atmospheric pressure using our proprietary carbon-based adsorbent materials.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing only shows Entegris SDS cylinders storing and delivering arsine and phosphine, and its precursor text is about semiconductor deposition films. Searches for metalorganic and trimethyl returned nothing, so nothing shows it makes TMIn, TMGa or similar precursors."
+  },
+  {
+   "node_id": "germanium-tetrachloride",
+   "cik": "0001051627",
+   "name": "AXT INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
+    "says": "We have invested in raw material companies in China that produce materials, including 99.99% pure gallium (4N Ga), high purity gallium (6N and 7N Ga), arsenic, germanium, germanium dioxide, pyrolytic boron nitride (pBN) crucibles and boron oxide (B 2 O 3 ).",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): AXT only says its invested China raw-material companies produce germanium dioxide, mainly for its own substrates. Nothing in the filing links this to GeCl4 or fiber-optic supply, and a search for optical fiber found nothing."
+  },
+  {
+   "node_id": "laser-burn-in-test",
+   "cik": "0001040470",
+   "name": "AEHR TEST SYSTEMS",
+   "verdict": "maker",
+   "what": "wafer-level and package-level burn-in test systems (FOX-XP/NP/CP) used to screen lasers",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
+    "says": "The FOX-XP and FOX-NP systems are full wafer contact and singulated die/module test and burn-in systems that can test, burn-in, and stabilize a wide range of devices such as ... photonics and integrated optical devices used in AI.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Aehr develops and manufactures the burn-in systems themselves (FOX-XP/NP), and the filing names VCSELs and photonics devices among the devices screened. The part is the burn-in system, so Aehr is the maker rather than an input supplier."
+  },
+  {
+   "node_id": "siph-wafer-test",
+   "cik": "0001040470",
+   "name": "AEHR TEST SYSTEMS",
+   "verdict": "maker",
+   "what": "wafer-level test and burn-in systems that also test photonic devices (FOX-CP)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
+    "says": "The FOX-CP system is a low-cost single-wafer compact test solution for logic, memory and photonic devices and the newest addition to the FOX-P product family.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Aehr makes the FOX-CP wafer-level test system, which has an integrated prober and tests photonic devices on the wafer. The filing does not mention optical probes or known-good-die, so this is a moderately confident maker call."
+  },
+  {
+   "node_id": "pbn-cvd-furnaces",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "ET-6000: Multi-Tube Chemical Vapor Deposition Tube furnace (metals, oxides and nitrides).",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The 10-K shows CVD Equipment builds custom CVD/CVI furnaces, including an ET-6000 CVD tube furnace for metals, oxides and nitrides. It never mentions boron nitride or pBN, graphite-heated hot-wall reactors, BCl3 or ammonia, so it does not settle that they make the pBN-specific furnace. That is too much for mention and too little for maker."
+  },
+  {
+   "node_id": "cowos-advanced-packaging",
+   "cik": "0001039399",
+   "name": "FORMFACTOR INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
+    "says": "We believe that this high-frequency capability also enables us to compete favorably in HBM testing, which is a stack of eight, twelve, or even sixteen individual DRAM die assembled with advanced packaging processes like through-silicon-vias and thermo-compression bonding.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): FormFactor's filing shows it makes probe cards and says it competes in HBM testing; it never mentions CoWoS, COUPE or package integration, so it is not an input to this part."
+  },
+  {
+   "node_id": "euv-lithography",
+   "cik": "0000704532",
+   "name": "ONTO INNOVATION INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
+    "says": "For instance, it is critical that the wafer backside be free of defects prior to the EUV lithography process to prevent focus and exposure problems on the wafer frontside.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Onto describes wafer inspection for wafers entering the EUV process. That is yield control for chipmakers, not an input to making EUV lithography or masks. Its own lithography steppers are not described as EUV."
+  },
+  {
+   "node_id": "euv-lithography",
+   "cik": "0001652535",
+   "name": "ICHOR HOLDINGS, LTD.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm",
+    "says": "Additionally, as semiconductor devices become more complex, atomic layer deposition (“ALD”), etch, and chemical vapor deposition (“CVD”), and extreme ultraviolet (“EUV”) lithography require more precise gas control, with faster response times, tighter repeatability, and cleaner, more corrosion-resistant systems.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Ichor says EUV lithography needs precise gas control and that its subsystems go into dry process tools including lithography. It never says it supplies EUV scanners or masks, so the link to the part is not shown."
+  },
+  {
+   "node_id": "aluminum-nitride-powder-substrates",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "The PVT system platform is also being considered to process other WBG materials such as aluminum nitride (AlN)",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): CVD Equipment only lists AlN among materials its systems can be configured for, and says PVT is 'being considered' for AlN. It does not make AlN powder or sintered substrates, and a growth tool is not a clear input to sintered AlN."
+  },
+  {
+   "node_id": "mems-wafer-foundry-for-multibeam",
+   "cik": "0001584754",
+   "name": "Akoustis Technologies, Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1584754/000121390024097800/ea0218907-10q_akoustis.htm",
+    "says": "The Company leverages its integrated device manufacturing (\"IDM\") and recently introduced foundry business model to develop and sell high performance RF filters using its XBAW technology.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Akoustis runs its own MEMS wafer process (XBAW) and has a foundry model with foundry-services revenue. Nothing in the filing mentions SOI wafers or silicon deep-etch work, so it does not settle whether it makes the mirror-wafer processing the node needs."
+  },
+  {
+   "node_id": "high-purity-quartz-crucibles",
+   "cik": "0001051627",
+   "name": "AXT INC",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
+    "says": "One of these consolidated companies produces pyrolytic boron nitride (pBN) crucibles used in the high temperature (typically in the range 500 °C to 1,500 °C) growth process of single crystal ingots",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The crucibles AXT makes and sells are pyrolytic boron nitride, not fused quartz. Quartz tubing appears only as a raw material it buys, so the quote does not concern the fused-quartz crucible node."
+  },
+  {
+   "node_id": "inp-silicon-photonics-chips",
+   "cik": "0000046129",
+   "name": "ALLIENT INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm",
+    "says": "nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing only lists silicon photonics among end markets for Allient's motion systems and does not say it supplies equipment or inputs for making the chips."
+  },
+  {
+   "node_id": "inp-silicon-photonics-chips",
+   "cik": "0001040470",
+   "name": "AEHR TEST SYSTEMS",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
+    "says": "Demand for our products is influenced by conditions in the semiconductor industry and in the end markets served by our customers, including demand related to generative AI, silicon photonics and power semiconductors",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The sentence only names silicon photonics as one demand driver among customer end markets. It does not say Aehr's systems test or burn in silicon photonics devices."
+  },
+  {
+   "node_id": "fiber-array-units",
+   "cik": "0001342338",
+   "name": "Himax Technologies, Inc.",
+   "verdict": "supplies_input",
+   "what": "fiber array units (FAU) for co-packaged optics, offered with FOCI",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm",
+    "says": "In June 2024, Himax, in partnership with FOCI, a world leader in silicon photonics connector, unveiled an industry-leading co-packaged optics (CPO) technology, leveraging Himax WLO technology.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Filing says Himax partnered with FOCI, the connector specialist, on CPO using Himax WLO; Himax's own role is the wafer-level optics, and the filing does not show it makes the fiber array units itself."
+  },
+  {
+   "node_id": "optical-sensor-components",
+   "cik": "0001814215",
+   "name": "Nuburu, Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
+    "says": "given that it will not be conducting full-scale manufacturing or laser design or development that would involve the prior patent portfolio",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says Lyocon brings high-power laser design and manufacturing capability and lists high-powered laser sales as revenue. It also says Nuburu will not be doing full-scale manufacturing or laser design, and it does not tie any product to sensor-head lasers, so it does not settle that Nuburu makes the part."
+  },
+  {
+   "node_id": "pump-motors-and-drives",
+   "cik": "0001956955",
+   "name": "Unusual Machines, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826008349/umac_i10q-093026.htm",
+    "says": "Rotor Lab is an Australian developer and manufacturer of electric motors and propulsion systems for unmanned aerial systems (UAS).",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Rotor Lab makes electric motors and propulsion for drones (UAS). The filing shows no industrial motors or drives for dry vacuum pumps, so it is not a maker of this part. The words are not used in a different sense, so unrelated is too strong."
+  },
+  {
+   "node_id": "high-pressure-vessel-forgings",
+   "cik": "0001190723",
+   "name": "TENARIS SA",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm",
+    "says": "a large vessels plant inside the Dalmine facility, with a production capacity of around 2,500 finished pieces per year",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says Tenaris has a large vessels plant at Dalmine (about 2,500 pieces a year). It also says Tenaris sees demand for large high-pressure vessels for hydrogen refueling. Nothing shows forged or wire-wound vessels of the kind a cold isostatic press needs, so the filing does not settle it."
+  },
+  {
+   "node_id": "hf-probe-test-equipment",
+   "cik": "0001036262",
+   "name": "INTEST CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
+    "says": "Therefore, our tester interfaces can be used with high speed, high frequency, digital or mixed signal testers used in testing more complex ICs.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): inTEST makes tester interfaces and docking hardware that connect testers to wafer probers, and says they work with high-frequency testers. The filing gives no figure above 50 GHz and does not describe probe equipment for that range, so supplies_input is not shown."
+  },
+  {
    "node_id": "hf-probe-test-equipment",
    "cik": "0001040470",
    "name": "AEHR TEST SYSTEMS",
-   "verdict": "supplies_input",
-   "what": "wafer-level test and burn-in systems with full-wafer contactors (FOX-P, WaferPak)",
+   "verdict": "unclear",
+   "what": "",
    "evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
     "says": "The FOX WaferPak Contactor contains a unique full wafer contactor capable of testing wafers up to 300mm that enables integrated circuits (\"ICs\"), manufacturers to perform test, burn-in, and stabilization of full wafers on the FOX-P systems.",
-    "class": "hypothesis"
+    "class": "verified"
    },
-   "note": "Makes wafer-level test equipment, but it is burn-in, not shown as >50GHz probing, so it is not a clear maker of this part."
+   "note": "Second check 2026-12-12 (tie-break): Aehr makes full-wafer contactors and wafer-level burn-in and test systems. These replace probe cards and probers but are not shown to be high-frequency (>50 GHz) probe equipment, and the filing has no GHz references."
   }
  ]
 }

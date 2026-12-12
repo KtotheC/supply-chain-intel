@@ -2,7 +2,7 @@
 
 Built 2026-12-11 from SEC EDGAR filings made 2023-12-12 to 2026-12-11. A filer is listed when its reports use the part's name near wording such as "we manufacture" or "we supply". "Hits" counts matching filings: more hits means the company talks about the part more often, not that it is bigger. Companies marked [research] come from our own research, which also covers firms that do not file with the SEC. Companies that only say they buy the part are listed separately as buyers.
 
-193 parts searched, 122 with at least one SEC filer, 718 companies, 468 with a ticker.
+193 parts searched, 122 with at least one SEC filer, 717 companies, 467 with a ticker.
 
 ## Heavy-duty frame gas turbines (F/H class, simple and combined cycle)
 
@@ -135,12 +135,10 @@ These are gas-burning, jet-engine-like machines of roughly 1 to 60 megawatts tha
   Checked: precision turbine components (blades, vanes)
   > Doncasters is a vertically integrated manufacturer of high-quality engineered precision components for aeroengines, industrial gas turbines and other specialist high performance applications.
   https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm
-- FLOWSERVE CORP (FLS) 2 hits, 10-K filed 2026-02-17 [supplies inputs or tools]
-  Checked: aftermarket products and services
+- FLOWSERVE CORP (FLS) 2 hits, 10-K filed 2026-02-17 [only mentions it]
   > ("Greenray"), a comprehensive provider of aftermarket products and services for industrial gas turbines, for a purchase price of $ 72.4 million, including cash acquired of $ 5.8 million.
   https://www.sec.gov/Archives/edgar/data/30625/000003062526000003/fls-20251231.htm
-- Capstone Green Energy Holdings, Inc. (CEPL) 1 hits, also in our research, 10-K/A filed 2024-06-13 [makes it]
-  Checked: microturbines; resold Baker Hughes industrial gas turbines
+- Capstone Green Energy Holdings, Inc. (CEPL) 1 hits, also in our research, 10-K/A filed 2024-06-13 [buys it]
   > In addition to our existing microturbine products, we offer additional energy conversion products in the form of Baker Hughes 5 MW, 12 MW, and 16 MW industrial gas turbines, where we will purchase and resell their product.
   https://www.sec.gov/Archives/edgar/data/1009759/000155837024009107/tmb-20220331x10ka.htm
 - Loar Holdings Inc. (LOAR) 1 hits, 10-Q filed 2026-05-07 [supplies inputs or tools]
@@ -401,8 +399,7 @@ A gas turbine burns fuel and sends gas at well above the melting point of its me
 
 The combustor is the part of a gas turbine where fuel burns in compressed air to make the hot gas that spins the turbine. The liner is a thin metal can that contains the flame, the transition piece is the curved duct that carries hot gas to the first turbine stage, and the fuel nozzles mix fuel and air so the flame burns cool and clean enough to meet NOx limits (dry low NOx). Liners and transition pieces are rolled, welded and brazed from thin nickel or cobalt alloy sheet and coated with a ceramic heat shield; nozzles are precision cast, machined or 3D printed. They are consumables replaced at each combustion inspection, so every installed turbine buys sets repeatedly. The OEMs (GE Vernova, Siemens Energy, Mitsubishi Heavy, Ansaldo, Solar) design them and make or source them, with a large aftermarket of repair and copy-part shops. It is hard because designs are proprietary and tuned to each engine, skilled welders and brazers are scarce, and alloy sheet comes from a few mills. It is less castings-limited than turbine blades, so shortage risk is moderate; the main pressure is the surge in new units plus higher-firing-temperature fleets.
 
-- Woodward, Inc. (WWD) 6 hits, also in our research, 10-K filed 2026-11-19 [makes it]
-  Checked: fuel nozzles and fuel control products for turbine engines, including industrial gas turbines
+- Woodward, Inc. (WWD) 6 hits, also in our research, 10-K filed 2026-11-19 [unclear]
   > These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles, as well as flight deck controls, actuators, servocontrols, motors, and sensors for aircraft.
   https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm
 - TransDigm Group INC (TDG) 2 hits, 10-K filed 2026-11-10 [unclear]
@@ -720,8 +717,7 @@ A gas turbine is built around a heavy spinning shaft assembly: wheels or discs t
 - BROADWIND, INC. (BWEN) 12 hits, 10-Q filed 2026-11-12 [only mentions it]
   > Industrial Solutions The Company provides supply chain solutions, light fabrication, inventory management and kitting and assembly services, primarily serving the combined cycle natural gas turbine market.
   https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm
-- CRAWFORD UNITED Corp (CRAWA) 11 hits, 10-Q filed 2025-11-04 [makes it]
-  Checked: engineered forgings for industrial gas turbines (via Komtek Forge)
+- CRAWFORD UNITED Corp (CRAWA) 11 hits, 10-Q filed 2025-11-04 [only mentions it]
   > Komtek Forge LLC is a supplier of highly engineered forgings for the aerospace, industrial gas turbine, medical prosthetics, alternative energy, petrochemical and defense industries.
   https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/crawa20250930_10q.htm
 - EQUINOR ASA (EQNR, STOHF) 8 hits, 20-F filed 2025-03-20 [only mentions it]
@@ -953,8 +949,7 @@ Buyers (they say they purchase it): Scage Future (SCAG, SCAGW)
 
 A turbine blade runs hotter than its own metal can survive for long, so it is protected by layers. Underneath the white ceramic heat shield (the thermal barrier coating) sits a thin metal 'bond coat' that does two jobs: it glues the ceramic on, and it grows a microscopically thin aluminium-oxide skin that stops the blade rusting at high temperature. There are two families. MCrAlY (nickel/cobalt, chromium, aluminium, yttrium) is bought as a fine metal powder and sprayed on with plasma or high-velocity flame guns. Aluminide and platinum-aluminide coatings are instead grown into the blade surface by heating it in aluminium-rich vapour or powder packs (often after electroplating a thin platinum layer). Powder is made by gas atomising a melted alloy into tiny spheres, then sieving to tight size bands. Powder makers (Oerlikon Metco, Linde AMT, Hoganas, Sandvik Osprey, Carpenter/Praxair-type atomisers) are plentiful. The harder part is the coating line: each blade or vane design, and each coater, must be qualified by the turbine OEM (GE Vernova, Siemens Energy, MHI), so the scarce thing is approved coating capacity, mostly inside Howmet, PCC, Chromalloy, Doncasters, OEM shops and big heat-treat and coating job-shops (Bodycote, Praxair/Linde, Sulzer, Curtiss-Wright, Sermatech). The cost is small relative to the blade, so it is a gating process rather than a pricing-power product. Searches found no detailed public-company evidence; the map is largely drawn from knowledge and needs primary-source follow-up.
 
-- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [supplies inputs or tools]
-  Checked: CVD deposition systems for silicon bond coat in CMC environmental barrier coatings (not MCrAlY or aluminide)
+- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [only mentions it]
   > - Silicon bond coat environmental barrier depositing system.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
 - Bodycote (BOY) [research]
@@ -996,8 +991,7 @@ Leachable silica/alumina cores that form internal cooling passages in hollow bla
   Checked: calcined zircon for investment casting shells
   > We are a major supplier of high-quality calcined zircon in North America, primarily focused on the precision investment casting industry, foundry, specialty applications, and ceramics.
   https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm
-- STRATASYS LTD. (SSYS) 6 hits, 20-F filed 2026-03-05 [supplies inputs or tools]
-  Checked: 3D printers (stereolithography) that make investment casting patterns
+- STRATASYS LTD. (SSYS) 6 hits, 20-F filed 2026-03-05 [only mentions it]
   > Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.
   https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm
 - Velo3D, Inc. (VELO) 4 hits, 10-K filed 2025-03-31 [only mentions it]
@@ -1010,12 +1004,10 @@ Leachable silica/alumina cores that form internal cooling passages in hollow bla
 - Howmet Aerospace Inc. (HWM) 2 hits, also in our research, 10-K filed 2025-02-14 [buys it]
   > Its products and solutions include investment castings for jet engines and industrial gas turbines (nickel superalloys, titanium, and aluminum), including airfoils and structural parts; seamless rolled rings for jet engines (mostly nickel superalloys); fastening systems for aerospace, industrial and commercial transportation applications (titanium, steel, and nickel superalloys); forged jet engine components (e.g., jet engine disks); machined and forged aircraft parts (titanium and aluminum); and forged aluminum commercial vehicle wheels, all of which are sold directly to customers or through....
   https://www.sec.gov/Archives/edgar/data/4281/000000428125000011/hwm-20241231.htm
-- Nano Dimension Ltd. (NNDM) 2 hits, 20-F filed 2024-03-21 [supplies inputs or tools]
-  Checked: DLP 3D printers whose parts are used for investment casting
+- Nano Dimension Ltd. (NNDM) 2 hits, 20-F filed 2024-03-21 [only mentions it]
   > Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.
   https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm
-- Desktop Metal, Inc. (DM) 1 hits, 10-K filed 2024-03-15 [supplies inputs or tools]
-  Checked: binder-jet printers that print mold cores and investment casting patterns (sand, for foundries)
+- Desktop Metal, Inc. (DM) 1 hits, 10-K filed 2024-03-15 [only mentions it]
   > Digital Casting Additive Manufacturing Systems Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications to enable our customers to innovate through enhanced design solutions and improved turnaround times for their clients.
   https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm
 - DPC Holdings (Doncasters, captive cores) (DPC) [research]
@@ -1035,8 +1027,7 @@ Leachable silica/alumina cores that form internal cooling passages in hollow bla
 
 A ceramic matrix composite (CMC) is a ceramic part reinforced with fibres, like rebar in concrete, so it does not shatter like ordinary ceramic. In gas turbines the SiC/SiC type (silicon carbide fibres inside a silicon carbide body) is made into stationary shrouds, nozzles and combustor liners. It tolerates metal-melting gas temperatures with far less cooling air than superalloy, which raises efficiency, and weighs about a third as much. It is made in a chain: spin and fire SiC fibre from a polymer precursor, coat the fibre with a thin boron-nitride layer, weave or lay it into the part shape, then fill the gaps with SiC by chemical vapor infiltration (CVI, a slow gas-phase process in furnaces) or by melting silicon in. GE (with Safran) dominates in jet engines. The fibre is made by very few firms, mainly Nippon Carbon (Hi-Nicalon) and UBE (Tyranno). Land-based power turbines mostly still use superalloy plus thermal barrier coatings, so CMC is a future pull on aerospace-captive capacity more than a present bottleneck for data-centre power. It is hard because fibre, coating and CVI take weeks per batch and every part needs long certification.
 
-- Sintx Technologies, Inc. (SINT) 7 hits, 10-Q filed 2024-11-12 [makes it]
-  Checked: fiber-reinforced ceramic matrix composites (R&D and small-scale fabrication)
+- Sintx Technologies, Inc. (SINT) 7 hits, 10-Q filed 2024-11-12 [only mentions it]
   > Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.
   https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm
 - CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [supplies inputs or tools]
@@ -1140,8 +1131,7 @@ A turbine blade in the hot section runs in gas hotter than its metal can survive
 - MP Materials Corp. / DE (MP) 4 hits, 10-K filed 2026-02-26 [only mentions it]
   > ...phones, tablets, laptops, hard disk drives, audio speakers, microphones, cameras, printers, cordless power tools as well as fiber optics, laser crystals, x-ray equipment, prostheses, dental crowns and more; • Critical Defense Systems: guidance and control systems, communications, avionics, global positioning systems, radar and sonar, drones, thermal barrier coatings and firearms; and • Catalysts and Phosphors: catalysts for vehicle emissions reduction and fuel refining, as well as phosphors for energy-efficient lighting, backlighting and counterfeit currency detection............................
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
-- USA Rare Earth, Inc. (USAR) 1 hits, 10-Q filed 2026-05-14 [supplies inputs or tools]
-  Checked: yttrium metal, the key material in yttria-stabilized zirconia thermal barrier coatings (inferred link to coating feedstock)
+- USA Rare Earth, Inc. (USAR) 1 hits, 10-Q filed 2026-05-14 [only mentions it]
   > Yttrium is a key material in thermal barrier coatings used on turbine blades and other high-temperature aerospace components, where it enhances oxidation resistance and improves adhesion, helping extend component life under intense thermal and mechanical stress.
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
 - ALD Vacuum Technologies GmbH (AMG) [research]
@@ -1313,8 +1303,7 @@ Buyers (they say they purchase it): Legacy Education Inc. (LGCY)
 
 A forging press is a giant hydraulic machine that squeezes red-hot metal billets into shape, like a blacksmith's hammer but with tens of thousands of tonnes of force. A manipulator is the huge mechanical arm that holds and turns the glowing workpiece between squeezes. A ring-rolling mill spins a hot donut-shaped blank between rollers to stretch it into a seamless ring, the form used for turbine casings, seal rings and disc rims. In a gas turbine these machines make the large wheels, shafts, discs and rings, which must be dense and flaw-free because they spin fast under heat. Press size sets the largest part a forgemaster can make, and very few presses of 30,000 t and above exist. The machines are custom-built by a handful of firms: SMS group (Germany), Danieli (Italy), Schuler (Andritz, Austria), Siempelkamp and Lasco (Germany), plus Chinese state builders. Order to production takes 2 to 4 years, and a press only pays off when matched with vacuum remelting furnaces that supply clean ingots. Most equipment makers are private or inside conglomerates, so investable exposure is mainly the forgemasters that buy and run the presses (ATI, Japan Steel Works, Kobe Steel, PTC, Doosan Enerbility) and the listed equipment arms of Andritz and Danieli.
 
-- Elmet Group Co. (ELMT) 1 hits, 10-Q filed 2026-08-13 [supplies inputs or tools]
-  Checked: isothermal forging dies (tooling) for aerospace
+- Elmet Group Co. (ELMT) 1 hits, 10-Q filed 2026-08-13 [only mentions it]
   > Our CMC division revenues for the three months ended July 3, 2026, increased $15.3 million, or 36.8%, compared to the three months ended June 30, 2025, driven by increases in isothermal forging dies for aerospace applications, molybdenum powder products in our medical end market, increased shipments with key missile programs Javelin and Hellfire and favorable pricing impacts associated with tungsten products in general.
   https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/elmt-20260703.htm
 - CITIC Heavy Industries / China First Heavy Industries / Taiyuan Heavy Industry (no ticker) [research]
@@ -1344,8 +1333,7 @@ Hot isostatic pressing puts a part inside a thick-walled steel pressure vessel, 
 
 - Sintx Technologies, Inc. (SINT) 4 hits, 10-K filed 2026-03-20 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1269026/000149315226011924/form10-k.htm
-- Amaero Inc. (AMRO) 2 hits, 10-Q filed 2026-11-09 [makes it]
-  Checked: PM-HIP (powder metallurgy hot isostatic pressing) near-net-shape components
+- Amaero Inc. (AMRO) 2 hits, 10-Q filed 2026-11-09 [buys it]
   > The Company operates two product lines: the production and sale of high-purity, spherical refractory and titanium alloy powders for additive and advanced manufacturing applications, and the production and sale of large, near-net-shape powder metallurgy components manufactured through Powder Metallurgy Hot Isostatic Pressing (“PM-HIP”).
   https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm
 - American Isostatic Presses (AIP) (no ticker) [research]
@@ -1404,11 +1392,11 @@ A gas turbine burns fuel in a combustor and the hot gas flows over rows of vanes
 
 Tungsten is a very dense metal with the highest melting point of any metal (3,422 C). A few percent of it is dissolved in the nickel superalloys used for turbine blades and vanes. There it slows creep, the slow stretching of metal under heat and load, so the blade keeps its shape in gas hotter than the metal would normally survive. It is made from ore concentrates (scheelite and wolframite), which are chemically converted to ammonium paratungstate (APT, a white crystalline salt and the global trading benchmark). APT is heated to tungsten oxide and then reduced with hydrogen to a fine grey metal powder. Superalloy melters buy the powder or a master alloy made from it and add it to the melt. China mines and refines most of the world's tungsten and tightened export controls in February 2025, and APT prices rose several-fold. Superalloys use only a small share of world tungsten, since most goes to carbide tools and mill products, so the turbine risk is cost and China dependence rather than the metal being unobtainable.
 
-- Elmet Group Co. (ELMT) 4 hits, also in our research, 10-Q filed 2026-11-09 [supplies inputs or tools]
+- Elmet Group Co. (ELMT) 4 hits, also in our research, 10-Q filed 2026-11-09 [makes it]
   Checked: tungsten powder and tungsten/molybdenum products; JV to restart Springer APT plant
   > The proposed transactions include, among other matters, the formation of a joint venture to restart, expand and operate the Springer ammonium paratungstate plant (“APT Plant”), an equity investment by the Company in Blue Moon, tungsten concentrate supply arrangements, a tungsten prepayment facility, board representation rights and related commercial arrangements.
   https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm
-- Almonty Industries Inc. (ALM) 3 hits, also in our research, 40-F filed 2026-03-19 [makes it]
+- Almonty Industries Inc. (ALM) 3 hits, also in our research, 40-F filed 2026-03-19 [supplies inputs or tools]
   Checked: tungsten concentrate
   > During the process, AKTC proposes to invest approximately 100 billion won (approximately US$72 million) in the construction of the Tungsten Oxide Facility, and an additional 40 billion won (approximately US$29 million) in processing plant facility upgrades required to increase tungsten concentrate production at the Sangdong Mine.
   https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm
@@ -1901,8 +1889,7 @@ Buyers (they say they purchase it): QVC Group, Inc. (QVCGA, QVCGB, QVCGP); QVC G
 
 Hollow turbine blades and vanes are cast around a ceramic core, a fragile fired shape that is later dissolved away to leave the internal cooling passages. Normally each core needs a precision steel injection die that takes months to make. Ceramic 3D printers, mostly photopolymer (stereolithography or digital light processing) machines, build the core directly from a slurry of silica, alumina or zircon powder in light-curing resin. The printed part is then debound and fired. This skips the die, so prototypes and very complex cores arrive in weeks. Lithoz (Austria) is the best-known machine maker; Prodways and Tethon 3D also supply. Most printing is done in-house by casters or by service bureaus, so the market is small and specialist. The hard parts are shrinkage control, strength and leachability of the fired core, and qualifying it against the casting alloy. Evidence is thin: SEC search found no filer making this equipment and only one web search was available.
 
-- Sintx Technologies, Inc. (SINT) 2 hits, 10-K filed 2024-03-27 [supplies inputs or tools]
-  Checked: ceramic 3D printing (additive manufacturing) services and ceramic materials
+- Sintx Technologies, Inc. (SINT) 2 hits, 10-K filed 2024-03-27 [unclear]
   > This partnership is expected to leverage the strengths of both organizations in the areas of ceramic additive manufacturing (ceramic 3D printing) and ceramic matrix composites (CMCs).
   https://www.sec.gov/Archives/edgar/data/1269026/000149315224011546/form10-k.htm
 - Lithoz GmbH (no ticker) [research]
@@ -2369,8 +2356,7 @@ Buyers (they say they purchase it): Equitrans Midstream Corp (EQTNP)
 
 Isostatic graphite is a very fine-grained, uniform, man-made carbon block. It is made by milling petroleum or coal-tar coke into fine powder, mixing it with pitch, squeezing the powder in a rubber mould under liquid pressure from all sides (cold isostatic pressing) so strength is the same in every direction, baking it, re-soaking it in pitch, then heating it to roughly 2,800-3,000 C (graphitisation) so the carbon turns into graphite. For high-purity use the block is then heated in halogen gas (chlorine or fluorine-bearing) to strip out metal impurities. In a turbine-blade casting furnace, parts machined from these blocks form the electrical heaters and heat shields that keep the mould above 1,500 C in vacuum. The block cannot be larger than the press and furnaces, so equipment size limits heater size. A batch takes months (several bake and graphitise cycles) and mastering fine grain at large format is hard; Japan (Toyo Tanso, Tokai Carbon), Germany (SGL), France (Mersen), the US (Entegris POCO) and a fast-growing group of Chinese makers dominate. Turbine casting is a small user compared with semiconductor, solar, EDM and glass-forming markets, which set capacity and price.
 
-- Zentek Ltd. (ZTEKF) 2 hits, 40-F/A filed 2026-06-26 [supplies inputs or tools]
-  Checked: high-purity natural graphite raw material (Albany project, pre-production)
+- Zentek Ltd. (ZTEKF) 2 hits, 40-F/A filed 2026-06-26 [only mentions it]
   > ...nnounced that AGC had received final, positive results indicating that its ultra-high purity Albany graphite meets the threshold for applications in a range of high-return markets, including nuclear energy, defense and national security infrastructure, advanced aerospace and hypersonic, and premium lithium-ion batteries, with independent laboratory testing confirming that graphite bricks made with Albany material met the key benchmarks currently used for nuclear-grade graphite blocks, including strength, density, electrical performance and extremely low impurity levels............................
   https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-1.htm
 - Dongfang Tanso (Dongfang Carbon) (832175) [research]
@@ -2482,8 +2468,7 @@ A 4H-SiC substrate is a thin polished disc of silicon carbide crystal on which c
   Checked: processing equipment for SiC wafers
   > Common applications for this technology are silicon wafers used for semiconductor digital and analog devices, SiC wafers for power devices, optics and ceramics.
   https://www.sec.gov/Archives/edgar/data/720500/000119312525314147/asys-20250930.htm
-- AXCELIS TECHNOLOGIES INC (ACLS) 6 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
-  Checked: ion implanters for SiC wafer device fabrication
+- AXCELIS TECHNOLOGIES INC (ACLS) 6 hits, 10-K filed 2026-02-26 [only mentions it]
   > The Purion Power Series is comprised of a group of high current, medium current and high energy implanters that optimize semiconductor devices created on SiC wafers, which is advantageous for certain power devices.
   https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm
 - ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [supplies inputs or tools]
@@ -2529,14 +2514,6 @@ Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON)
 
 An IGBT is a silicon switch that turns large electric currents on and off. Inside the induction-furnace power supplies that melt superalloy for turbine castings, modules full of IGBT chips do that switching. The chips (dies) are printed on 200 mm (8-inch) silicon wafers in older-generation fabs, through hundreds of steps: implants, trench gates, metal layers, then grinding the wafer very thin and processing the back side. High-power IGBT makers mostly run their own 200 mm lines (Infineon, Mitsubishi Electric, Fuji Electric, Chinese IDMs). Foundries such as Hua Hong, Vanguard and Powerchip sell capacity to fabless firms. Expansion is hard because 200 mm tools are no longer made in volume, TSMC and Samsung are closing 8-inch fabs, and AI data-center power chips compete for the same lines.
 
-- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [supplies inputs or tools]
-  Checked: CVD/PVT crystal growth systems for silicon carbide wafers
-  > ...ell as energy storage, power conversion and power transmission. We have observed continued weakness in the demand for our PVT product line and general reduced demand for silicon carbide which has negatively impacted sales of our PVT systems. In addition, the recent global overcapacity of 150 mm and 200 mm silicon carbide wafers has reduced the market for our silicon carbide growth systems. We have generally gained new customers through our industry reputation, as well as limited print advertising and trade show attendance. We have increased the number of trade shows and industry conferences at...
-  https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
-- COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [supplies inputs or tools]
-  Checked: 200 mm silicon carbide substrates (wafers) for power device fabs
-  > We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry’s first 200 mm semi-insulating SiC substrates.
-  https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
 - ASML HOLDING NV (ASML, ASMLF) 4 hits, 20-F filed 2025-03-05 [only mentions it]
   > We expect our TWINSCAN EXE platform to start supporting high-volume manufacturing in 2026 and have received purchase orders from all our major EUV customers for the delivery of the TWINSCAN EXE:5200B systems – high-volume EUV production systems with 0.55 NA and a higher number of wafers per hour.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
@@ -2686,9 +2663,6 @@ Buyers (they say they purchase it): AMBARELLA INC (AMBA); SolarMax Technology, I
 - Canadian Solar Inc. (CSIQ) 5 hits, 20-F filed 2026-04-10 [buys it]
   > ...a number of factors, many of which are beyond our control. Factors contributing to these variations include, among others, changes in the average selling prices of our solar modules, fluctuations in shipment volume and customer demand, timing of revenue recognition for battery energy storage products and services, timing and pricing of project sales, loss or addition of significant customers, availability of government incentives, regulatory changes, and variations in manufacturing and material costs, including high-purity silicon, lithium cells, solar cells and wafers............................
   https://www.sec.gov/Archives/edgar/data/1375877/000110465926041976/csiq-20251231x20f.htm
-- DAQO NEW ENERGY CORP. (DQ) 2 hits, 20-F filed 2025-04-29 [supplies inputs or tools]
-  Checked: polysilicon (high-purity silicon) for solar
-  https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm
 - DMC Global Inc. (BOOM) 1 hits, 10-K filed 2026-02-23 [only mentions it]
   > Processes for manufacturing high-purity silicon utilize a broad range of highly corrosion-resistant clad alloys.
   https://www.sec.gov/Archives/edgar/data/34067/000003406726000009/boom-20251231.htm
@@ -2828,8 +2802,7 @@ Needed to expand fabrication shops.
 - EvoAir Holdings Inc. (EVOH) 8 hits, 10-K filed 2026-10-14 [only mentions it]
   > It also offers electronic components, mounting machines, welding equipment, PCs and tablets, projectors, batteries, electric motors, electronic components, electronic materials, semiconductors and LCD panels.
   https://www.sec.gov/Archives/edgar/data/1700844/000149315226046942/form10-k.htm
-- DXP ENTERPRISES INC (DXPE) 6 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
-  Checked: distributes welding equipment and supplies (distributor, not maker)
+- DXP ENTERPRISES INC (DXPE) 6 hits, 10-K filed 2026-02-26 [buys it]
   > We offer a broad range of industrial supplies, such as abrasives, tapes and adhesive products, coatings and lubricants, fasteners, hand tools, janitorial products, pneumatic tools, welding supplies and welding equipment.
   https://www.sec.gov/Archives/edgar/data/1020710/000162828026012382/dxpe-20251231.htm
 - GRAHAM CORP (GHM) 6 hits, 10-K filed 2026-06-08 [buys it]
@@ -2902,8 +2875,7 @@ Existing electrical-distribution node
 
 Needed to expand engine and component output
 
-- HURCO COMPANIES INC (HURC) 12 hits, 10-Q filed 2026-09-04 [makes it]
-  Checked: CNC vertical machining centers and turning centers (not specifically large)
+- HURCO COMPANIES INC (HURC) 12 hits, 10-Q filed 2026-09-04 [unclear]
   > ​ We design, manufacture, and sell computerized (i.e., Computer Numeric Control (“CNC”)) machine tools, consisting primarily of vertical machining centers (mills) and turning centers (lathes), to companies in the metal cutting industry through a worldwide sales, service, and distribution network.
   https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/hurc-20260731x10q.htm
 - TECHPRECISION CORP (TPCS) 7 hits, 10-K filed 2026-06-25 [buys it]
@@ -3599,8 +3571,7 @@ No suppliers found.
 
 ## Precision spindles, linear scales, ballscrews and CNC controls
 
-- AIR INDUSTRIES GROUP (AIRI) 2 hits, 10-K filed 2025-04-15 [makes it]
-  Checked: precision spindles (via EDAC)
+- AIR INDUSTRIES GROUP (AIRI) 2 hits, 10-K filed 2025-04-15 [only mentions it]
   > EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities, whose shares were then listed on the Nasdaq Capital Market.
   https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm
 
@@ -3617,10 +3588,6 @@ No suppliers found.
 - COMMERCIAL METALS Co (CMC) 15 hits, 10-K filed 2026-10-16 [buys it]
   > To execute our strategy, we seek to (i) obtain inputs at the lowest possible cost, including materials procured from our recycling facilities, which are operated to generate attractive returns on capital deployed and provide low-cost scrap to our steel mills, (ii) operate modern, efficient electric arc furnace ("EAF") steel mills and (iii) enhance operational efficiency by utilizing our fabrication operations to generate attractive returns on capital deployed and optimize our steel mill volumes and obtain the highest possible selling prices to maximize metal margin.
   https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm
-- GRAFTECH INTERNATIONAL LTD (EAF) 15 hits, 10-Q filed 2026-10-23 [supplies inputs or tools]
-  Checked: graphite electrodes consumed by electric arc furnaces
-  > We believe that these factors include, but are not limited to: • our dependence on the global steel industry generally and the electric arc furnace (“EAF”) steel industry in particular; • the cyclical nature of our business and the selling prices of our products, which may remain at depressed levels or further decline in the future, and may continue to experience prolonged periods of reduced profitability and net losses or adversely impact liquidity; • the sensitivity of our business and operating results to economic conditions, including any recession, and the possibility that others may not....
-  https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm
 - Metallus Inc. (MTUS) 15 hits, 10-Q filed 2026-11-03 [buys it]
   > Overview Business Overview We manufacture alloy steel, as well as carbon and micro-alloy steel, using electric arc furnace ("EAF") technology.
   https://www.sec.gov/Archives/edgar/data/1598428/000119312526444884/mtus-20260930.htm
@@ -3691,8 +3658,7 @@ Needed to expand turbo pump output
 - CELESTICA INC (CLS) 9 hits, 10-Q filed 2026-10-26 [only mentions it]
   > We offer a comprehensive range of products and services that cover the entire technology product lifecycle, including hardware design and development, new product introduction, engineering services, supply chain management and logistics, electronics manufacturing and assembly, complex mechanical assembly, precision machining, systems integration, testing, product licensing, software enablement solutions, and services, including asset management and disposition services.
   https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/cls-20260930.htm
-- AMETEK INC/ (AME) 7 hits, 10-K filed 2026-02-17 [supplies inputs or tools]
-  Checked: high-precision machining systems via acquired Kern Microtechnik (machine tools, not shown to be for turbo rotors or balancing)
+- AMETEK INC/ (AME) 7 hits, 10-K filed 2026-02-17 [only mentions it]
   > Recent Acquisitions AMETEK spent $933.2 million in cash, net of cash acquired, to purchase two businesses: In January 2025, AMETEK acquired Kern Microtechnik ("Kern"), a leading manufacturer of high-precision machining and optical inspection solutions.
   https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm
 - Lumentum Holdings Inc. (LITE) 6 hits, 10-K filed 2026-08-17 [only mentions it]
@@ -4059,19 +4025,19 @@ Core CT/DR parts; reuse existing node
 | Mitsubishi Heavy Industries (Mitsubishi Power) | 7011 | 11 | 0 | 0 | n/a | n/a | no |
 | ATI Inc. | ATI | 9 | 1 | 14 | $4.6B | n/a | no |
 | MP Materials Corp. / DE | MP | 9 | 0 | 49 | $224.4M | n/a | no |
-| CVD EQUIPMENT CORP | CVV | 8 | 5 | 40 | $25.8M | n/a | no |
 | Chromalloy | - | 8 | 0 | 0 | n/a | n/a | no |
 | ENTEGRIS INC | ENTG | 7 | 1 | 12 | $3.2B | n/a | no |
+| CVD EQUIPMENT CORP | CVV | 7 | 3 | 34 | $25.8M | n/a | no |
 | CENTRAL PUERTO S.A. | CEPU | 7 | 0 | 40 | n/a | n/a | yes |
 | Siemens Energy AG | ENR | 7 | 0 | 0 | n/a | n/a | no |
 | SCI Engineered Materials, Inc. | SCIA | 6 | 0 | 48 | $19.6M | n/a | yes |
-| USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) | USAR | 6 | 2 | 4 | $1.6M | n/a | no |
+| USA Rare Earth, Inc. (incl. Serra Verde and Less Common Metals) | USAR | 6 | 1 | 4 | $1.6M | n/a | no |
 | Kobe Steel | 5406 | 6 | 0 | 0 | n/a | n/a | no |
 | SGL Carbon SE | SGL | 6 | 0 | 0 | n/a | n/a | no |
 | Toyo Tanso Co., Ltd. | 5310 | 6 | 0 | 0 | n/a | n/a | no |
-| Sintx Technologies, Inc. | SINT | 5 | 2 | 21 | $1.0M | n/a | yes |
+| Sintx Technologies, Inc. | SINT | 5 | 0 | 21 | $1.0M | n/a | yes |
 | Bodycote | BOY | 5 | 0 | 0 | n/a | n/a | no |
-| FLOWSERVE CORP | FLS | 5 | 1 | 8 | $0 | n/a | no |
+| FLOWSERVE CORP | FLS | 5 | 0 | 8 | $0 | n/a | no |
 | Japan Steel Works | 5631 | 5 | 0 | 0 | n/a | n/a | no |
 | Mersen S.A. | MRN | 5 | 0 | 0 | n/a | n/a | no |
 | Morgan Advanced Materials (Technical Ceramics / Certech) | MGAM | 5 | 0 | 0 | n/a | n/a | no |
@@ -4082,14 +4048,13 @@ Core CT/DR parts; reuse existing node
 | CATERPILLAR INC | CAT | 4 | 2 | 7 | $67.6B | n/a | no |
 | Baker Hughes Co | BKR | 4 | 2 | 6 | $27.7B | n/a | no |
 | Ternium S.A. | TX | 4 | 0 | 24 | $15.6B | n/a | yes |
-| COHERENT CORP. | COHR | 4 | 3 | 12 | $7.1B | n/a | no |
 | HEICO CORP | HEI, HEI-A | 4 | 1 | 18 | $4.5B | n/a | no |
 | CARPENTER TECHNOLOGY CORP | CRS | 4 | 2 | 31 | $3.1B | n/a | no |
 | VISHAY INTERTECHNOLOGY INC | VSH | 4 | 0 | 6 | $3.1B | n/a | no |
 | Park-Ohio Holdings (Ajax-CECO-Erie Press, Ajax Tocco) | PKOH | 4 | 1 | 6 | $1.6B | n/a | no |
 | Varex Imaging | VREX | 4 | 1 | 72 | $856.1M | n/a | no |
 | BROADWIND, INC. | BWEN | 4 | 2 | 71 | $158.1M | n/a | no |
-| Capstone Green Energy Holdings, Inc. | CEPL | 4 | 1 | 10 | $106.0M | n/a | no |
+| Capstone Green Energy Holdings, Inc. | CEPL | 4 | 0 | 10 | $106.0M | n/a | no |
 | AMTECH SYSTEMS INC | ASYS | 4 | 2 | 24 | $85.7M | n/a | no |
 | ENERGY FUELS INC | UUUU | 4 | 0 | 20 | $65.9M | n/a | no |
 | TECHPRECISION CORP | TPCS | 4 | 0 | 41 | $31.6M | n/a | yes |
@@ -4099,7 +4064,7 @@ Core CT/DR parts; reuse existing node
 | Aubert & Duval | - | 4 | 0 | 0 | n/a | n/a | no |
 | Azad Engineering | AZAD | 4 | 0 | 0 | n/a | n/a | no |
 | Dongfang Electric Corp | 600875 | 4 | 0 | 0 | n/a | n/a | no |
-| Elmet Group Co. | ELMT | 4 | 2 | 6 | n/a | n/a | no |
+| Elmet Group Co. | ELMT | 4 | 1 | 6 | n/a | n/a | no |
 | Fuji Electric | 6504 | 4 | 0 | 0 | n/a | n/a | no |
 | IPERIONX Ltd | IPX | 4 | 0 | 6 | n/a | n/a | yes |
 | Kawasaki Heavy Industries | 7012 | 4 | 0 | 0 | n/a | n/a | no |
@@ -4111,22 +4076,23 @@ Core CT/DR parts; reuse existing node
 | SECO/WARWICK S.A. | SWG | 4 | 0 | 0 | n/a | n/a | no |
 | Saarschmiede (Saarstahl group) | - | 4 | 0 | 0 | n/a | n/a | no |
 | Shanghai Electric Group | 601727 | 4 | 0 | 0 | n/a | n/a | no |
-| Zentek Ltd. | ZTEKF | 4 | 1 | 14 | n/a | n/a | yes |
+| Zentek Ltd. | ZTEKF | 4 | 0 | 14 | n/a | n/a | yes |
 | MEXICAN PETROLEUM | - | 3 | 0 | 10 | $82.5B | n/a | yes |
 | BHP Group Ltd | BHP, BHPLF | 3 | 1 | 14 | $51.3B | n/a | yes |
 | GENERAL ELECTRIC CO | GE | 3 | 2 | 10 | $45.9B | n/a | no |
 | CLEVELAND-CLIFFS INC. | CLF | 3 | 1 | 72 | $18.6B | n/a | no |
 | Illinois Tool Works (North Star Imaging, Magnaflux) | ITW | 3 | 1 | 24 | $16.0B | n/a | no |
 | STMicroelectronics | STM, STMEF | 3 | 1 | 2 | $11.8B | n/a | no |
+| COHERENT CORP. | COHR | 3 | 2 | 7 | $7.1B | n/a | no |
 | AGILENT TECHNOLOGIES, INC. | A | 3 | 3 | 18 | $6.9B | n/a | no |
-| Woodward, Inc. | WWD | 3 | 3 | 18 | $4.4B | n/a | no |
+| Woodward, Inc. | WWD | 3 | 2 | 18 | $4.4B | n/a | no |
 | LEGGETT & PLATT INC | LEG | 3 | 0 | 24 | $4.1B | n/a | yes |
 | Nexa Resources S.A. | NEXA | 3 | 0 | 18 | $3.0B | n/a | yes |
 | Ferroglobe PLC | GSM | 3 | 1 | 16 | $1.7B | n/a | yes |
 | WOLFSPEED, INC. | WOLF | 3 | 1 | 17 | $757.6M | n/a | no |
 | UNIVERSAL STAINLESS & ALLOY PRODUCTS INC | USAP | 3 | 1 | 3 | $285.9M | n/a | no |
-| Hurco Companies | HURC | 3 | 2 | 15 | $178.6M | n/a | no |
-| Crawford United (Komtek Forge) | CRAWA | 3 | 2 | 18 | $150.2M | n/a | no |
+| Hurco Companies | HURC | 3 | 1 | 15 | $178.6M | n/a | no |
+| Crawford United (Komtek Forge) | CRAWA | 3 | 1 | 18 | $150.2M | n/a | no |
 | SIFCO Industries | SIF | 3 | 1 | 8 | $106.8M | n/a | no |
 | Ellomay Capital Ltd. | ELLO | 3 | 0 | 18 | $42.1M | n/a | yes |
 | Brenmiller Energy Ltd. | BRNX | 3 | 0 | 18 | $387,000 | n/a | yes |
@@ -4170,7 +4136,7 @@ Core CT/DR parts; reuse existing node
 | TENARIS SA | TNRSF, TS | 2 | 0 | 12 | $12.0B | n/a | yes |
 | COMMERCIAL METALS Co | CMC | 2 | 0 | 27 | $9.4B | n/a | yes |
 | Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) | IR | 2 | 1 | 10 | $7.7B | n/a | no |
-| AMETEK (Land Instruments International, UK) | AME | 2 | 1 | 7 | $7.4B | n/a | no |
+| AMETEK (Land Instruments International, UK) | AME | 2 | 0 | 7 | $7.4B | n/a | no |
 | Spirit AeroSystems Holdings, Inc. | SPR | 2 | 0 | 8 | $6.3B | n/a | yes |
 | Chemours Co | CC | 2 | 1 | 6 | $5.8B | n/a | no |
 | TIMKEN CO | TKR | 2 | 1 | 5 | $4.6B | n/a | no |
@@ -4194,13 +4160,12 @@ Core CT/DR parts; reuse existing node
 | CECO ENVIRONMENTAL CORP | CECO | 2 | 1 | 15 | $774.4M | n/a | no |
 | Mistras Group | MG | 2 | 0 | 6 | $724.0M | n/a | no |
 | DMC Global Inc. | BOOM | 2 | 1 | 2 | $609.8M | n/a | yes |
-| STRATASYS LTD. | SSYS | 2 | 1 | 12 | $551.1M | n/a | yes |
-| GrafTech International Ltd | EAF | 2 | 1 | 15 | $504.1M | n/a | no |
+| STRATASYS LTD. | SSYS | 2 | 0 | 12 | $551.1M | n/a | yes |
 | Vishay Precision Group, Inc. | VPG | 2 | 1 | 15 | $307.2M | n/a | no |
 | GRAHAM CORP | GHM | 2 | 0 | 11 | $245.3M | n/a | yes |
-| Desktop Metal, Inc. | DM | 2 | 2 | 5 | $189.7M | n/a | yes |
+| Desktop Metal, Inc. | DM | 2 | 1 | 5 | $189.7M | n/a | yes |
 | TAT TECHNOLOGIES LTD | TATT | 2 | 0 | 6 | $178.0M | n/a | no |
-| Nano Dimension Ltd. | NNDM | 2 | 2 | 7 | $102.4M | n/a | yes |
+| Nano Dimension Ltd. | NNDM | 2 | 1 | 7 | $102.4M | n/a | yes |
 | AXT INC | AXTI | 2 | 1 | 30 | $88.3M | n/a | yes |
 | Markforged Holding Corp | MKFG, MKFG-WT | 2 | 2 | 10 | $85.1M | n/a | yes |
 | ESPEY MFG & ELECTRONICS CORP | ESP | 2 | 0 | 20 | $46.1M | n/a | yes |
@@ -4209,7 +4174,7 @@ Core CT/DR parts; reuse existing node
 | Fenbo Holdings Ltd | FEBO | 2 | 0 | 6 | $10.9M | n/a | yes |
 | A.L.M.T. Corp. | - | 2 | 0 | 0 | n/a | n/a | no |
 | Almonty Industries Inc. | ALM | 2 | 2 | 5 | n/a | n/a | no |
-| Amaero Inc. | AMRO | 2 | 1 | 4 | n/a | n/a | yes |
+| Amaero Inc. | AMRO | 2 | 0 | 4 | n/a | n/a | yes |
 | American Isostatic Presses (AIP) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Bharat Forge | 500493 | 2 | 0 | 0 | n/a | n/a | no |
 | Castolin Eutectic | - | 2 | 0 | 0 | n/a | n/a | no |
@@ -4327,7 +4292,7 @@ Core CT/DR parts; reuse existing node
 | KENNAMETAL INC | KMT | 1 | 0 | 12 | $2.4B | n/a | yes |
 | Hudbay Minerals Inc. | HBM | 1 | 0 | 3 | $2.2B | n/a | yes |
 | Alpha Metallurgical Resources, Inc. | AMR | 1 | 0 | 12 | $2.1B | n/a | yes |
-| DXP ENTERPRISES INC | DXPE | 1 | 1 | 6 | $2.0B | n/a | yes |
+| DXP ENTERPRISES INC | DXPE | 1 | 0 | 6 | $2.0B | n/a | yes |
 | Mativ Holdings, Inc. | MATV | 1 | 1 | 2 | $2.0B | n/a | yes |
 | ProFrac Holding Corp. | ACDC | 1 | 0 | 4 | $1.9B | n/a | yes |
 | OLYMPIC STEEL INC | ZEUS | 1 | 0 | 2 | $1.9B | n/a | yes |
@@ -4351,17 +4316,17 @@ Core CT/DR parts; reuse existing node
 | Team Inc (TISI) | TISI | 1 | 0 | 0 | $896.5M | n/a | no |
 | STANDEX INTERNATIONAL CORP/DE/ | SXI | 1 | 0 | 2 | $891.6M | n/a | yes |
 | MATRIX SERVICE CO | MTRX | 1 | 0 | 10 | $873.6M | n/a | yes |
-| AXCELIS TECHNOLOGIES INC | ACLS | 1 | 1 | 6 | $839.0M | n/a | yes |
+| AXCELIS TECHNOLOGIES INC | ACLS | 1 | 0 | 6 | $839.0M | n/a | yes |
 | Rogers Corporation (curamik) | ROG | 1 | 0 | 0 | $810.8M | n/a | no |
 | SILICON LABORATORIES INC. | SLAB | 1 | 0 | 12 | $784.8M | n/a | yes |
 | Power Solutions International | PSIX | 1 | 0 | 0 | $722.4M | n/a | no |
 | ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 1 | 0 | 0 | $678.9M | n/a | no |
-| DAQO NEW ENERGY CORP. | DQ | 1 | 1 | 2 | $665.4M | n/a | yes |
 | VEECO INSTRUMENTS INC | VECO | 1 | 0 | 16 | $664.3M | n/a | yes |
 | TRIMAS CORP | TRS | 1 | 0 | 5 | $645.7M | n/a | yes |
 | FIGS, Inc. | FIGS | 1 | 0 | 10 | $631.1M | n/a | yes |
 | Babcock & Wilcox Enterprises | BW | 1 | 0 | 0 | $587.7M | n/a | no |
 | Thermon Group Holdings, Inc. | THR | 1 | 0 | 3 | $536.3M | n/a | yes |
+| GrafTech International Ltd | EAF | 1 | 0 | 0 | $504.1M | n/a | no |
 | Loar Holdings Inc. | LOAR | 1 | 1 | 1 | $496.3M | n/a | yes |
 | MAXLINEAR, INC | MXL | 1 | 0 | 10 | $467.6M | n/a | yes |
 | POWER INTEGRATIONS INC | POWI | 1 | 0 | 11 | $443.5M | n/a | yes |
@@ -4389,7 +4354,7 @@ Core CT/DR parts; reuse existing node
 | SILICOM LTD. | SILC | 1 | 0 | 5 | $61.9M | n/a | yes |
 | Ten-League International Holdings Ltd | TLIH | 1 | 0 | 4 | $59.2M | n/a | yes |
 | Aehr Test Systems | AEHR | 1 | 0 | 0 | $50.0M | n/a | no |
-| AIR INDUSTRIES GROUP | AIRI | 1 | 1 | 2 | $47.9M | n/a | yes |
+| AIR INDUSTRIES GROUP | AIRI | 1 | 0 | 2 | $47.9M | n/a | yes |
 | E-Power Inc. | EPOW | 1 | 0 | 2 | $46.4M | n/a | yes |
 | Optex Systems Holdings Inc | OPXS | 1 | 0 | 2 | $41.3M | n/a | yes |
 | Luda Technology Group Ltd | LUD | 1 | 0 | 4 | $33.5M | n/a | yes |
@@ -4773,7 +4738,7 @@ Core CT/DR parts; reuse existing node
 
 ## Judged unrelated
 
-538 filings used the part's words with another meaning and are left out above:
+542 filings used the part's words with another meaning and are left out above:
 
 - LITTELFUSE INC /DE, Small and medium industrial gas turbines and gensets: The hit is an executive biography that describes his earlier employer Caterpillar.
 - TRINITY INDUSTRIES INC, Small and medium industrial gas turbines and gensets: The hit is a board biography that describes Caterpillar.
@@ -4954,6 +4919,8 @@ Core CT/DR parts; reuse existing node
 - Xanadu Quantum Technologies Ltd, Silicon nitride AMB and alumina/AlN DBC ceramic substrates: Silicon nitride photonic platform for quantum computing.
 - CPS TECHNOLOGIES CORP/DE/, Silicon nitride AMB and alumina/AlN DBC ceramic substrates: Lists silicon nitride as a ceramic its metal-matrix/joining process can handle; not a substrate maker.
 - POET TECHNOLOGIES INC., Silicon nitride AMB and alumina/AlN DBC ceramic substrates: Photonics platform with silicon nitride waveguides from an acquired startup.
+- CVD EQUIPMENT CORP, 200 mm silicon wafer fab capacity for IGBT dies: Second check 2026-12-12 (tie-break): CVD Equipment's '200 mm' refers to silicon carbide wafers and its PVT crystal-growth systems. The part is silicon fab capacity for IGBT dies, so the filing does not show any link to it.
+- COHERENT CORP., 200 mm silicon wafer fab capacity for IGBT dies: Second check 2026-12-12 (tie-break): Coherent makes 200 mm semi-insulating SiC substrates, which are not 200 mm silicon fab capacity for IGBT dies. The matching '200 mm' words describe a different material.
 - Aura Minerals Inc., 200 mm silicon wafer fab capacity for IGBT dies: Gold miner; the quote is Sarbanes-Oxley boilerplate.
 - Atlas Lithium Corp, 200 mm silicon wafer fab capacity for IGBT dies: Lithium mining technical report; the match is a cover page, not wafers.
 - Invivyd, Inc., 200 mm silicon wafer fab capacity for IGBT dies: Biotech; the quote is XBRL header boilerplate.
@@ -5003,6 +4970,7 @@ Core CT/DR parts; reuse existing node
 - APPLIED OPTOELECTRONICS, INC., Used and refurbished 200 mm fab tools (implant, etch, furnace, backgrinding, backside process): Match is the word 'used' in the income statement; optical modules maker.
 - Builders FirstSource, Inc., Used and refurbished 200 mm fab tools (implant, etch, furnace, backgrinding, backside process): Match is cash flow statement boilerplate; building products.
 - VISHAY INTERTECHNOLOGY INC, High-purity silicon nitride powder: Sentence is generic background on how silicon wafers are made; Vishay is a discrete-semiconductor buyer.
+- DAQO NEW ENERGY CORP., High-purity silicon nitride powder: Second check 2026-12-12 (tie-break): The quote is a polysilicon production-cost definition from a solar polysilicon maker. The filing never mentions silicon nitride, so nothing ties its polysilicon to the powder.
 - Sintx Technologies, Inc., High-purity aluminium nitride powder: Makes silicon nitride powder for biomedical ceramics, not aluminium nitride powder.
 - FEDERAL SIGNAL CORP /DE/, Vacuum and controlled-atmosphere brazing and DBC belt furnaces: Hit is an XBRL tag (GlobalVacuumSystemsMember); Federal Signal makes vacuum trucks and street sweepers.
 - KLA CORP, Vacuum and controlled-atmosphere brazing and DBC belt furnaces: Vacuum deposition and etch tools for semiconductor fabs, not brazing furnaces.
@@ -5195,6 +5163,7 @@ Core CT/DR parts; reuse existing node
 - NATIONAL GRID PLC, High-pressure gas quench blowers, motors and heat exchangers: Gas network utility describing pipeline pressure tiers.
 - NATURAL GAS SERVICES GROUP INC, High-pressure gas quench blowers, motors and heat exchangers: Rents and sells wellsite gas compressors; not quench blowers.
 - Vista Energy, S.A.B. de C.V., High-pressure gas quench blowers, motors and heat exchangers: Oil and gas producer; empty quote and no sign of any quench equipment.
+- GRAFTECH INTERNATIONAL LTD, Electric arc fusion furnaces, mills and classifiers: Second check 2026-12-12 (tie-break): The 10-Q only mentions steel-industry electric arc furnaces as the market for graphite electrodes. It has no mention of fused silica or arc fusion furnaces, mills or classifiers, so 'electric arc' means something different here.
 - LIQUIDMETAL TECHNOLOGIES INC, Precision cast pump housings and rotors: Hit is an exhibit listing a warrant issued to Visser Precision Cast, LLC, not a product.
 - META MATERIALS INC., Precision cast pump housings and rotors: Precision cast lens fabrication tools for AR glasses, unrelated to pump castings.
 - Latch, Inc., Helium leak detectors and clean-assembly test benches: Smart-home water leak detector sensors connected to its hub, not helium leak test equipment.

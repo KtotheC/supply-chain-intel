@@ -1,6 +1,6 @@
 {
  "chain": "ai-chips",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "verdicts": [
   {
    "node_id": "leading-edge-logic-fab",
@@ -608,19 +608,6 @@
   },
   {
    "node_id": "silicon-interposer",
-   "cik": "0001122411",
-   "name": "ASE Technology Holding Co., Ltd.",
-   "verdict": "maker",
-   "what": "2.5D (silicon interposer) packaging",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
-    "says": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
-    "class": "hypothesis"
-   },
-   "note": "ASE says it is developing 2.5D silicon-interposer packaging; development not yet stated as sold, so inferred."
-  },
-  {
-   "node_id": "silicon-interposer",
    "cik": "0001033767",
    "name": "UNITED MICROELECTRONICS CORP",
    "verdict": "maker",
@@ -957,19 +944,6 @@
   },
   {
    "node_id": "wafer-thinning-grinding-dicing",
-   "cik": "0001122411",
-   "name": "ASE Technology Holding Co., Ltd.",
-   "verdict": "maker",
-   "what": "3D IC with TSV packaging and assembly (OSAT)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
-    "says": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
-    "class": "hypothesis"
-   },
-   "note": "Develops TSV 3D packaging; the thinning step is implied, not stated."
-  },
-  {
-   "node_id": "wafer-thinning-grinding-dicing",
    "cik": "0001039399",
    "name": "FORMFACTOR INC",
    "verdict": "mention",
@@ -1174,19 +1148,6 @@
    "what": "",
    "evidence": null,
    "note": "The multilayer coating is a steel line-pipe coating facility, nothing to do with EUV mask blanks."
-  },
-  {
-   "node_id": "photomasks",
-   "cik": "0001590714",
-   "name": "Element Solutions Inc",
-   "verdict": "supplies_input",
-   "what": "photomask-related process technologies (unspecified)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1590714/000159071426000073/esi-20260930.htm",
-    "says": "we provide advanced copper interconnects, die attachment, sintered silver material, adhesives, wafer bump processes and photomask technologies to our customers for integrated circuit fabrication and semiconductor packaging.",
-    "class": "hypothesis"
-   },
-   "note": "Sells photomask technologies to semiconductor customers; exact product unclear."
   },
   {
    "node_id": "photomasks",
@@ -1445,19 +1406,6 @@
   },
   {
    "node_id": "wfe-deposition-etch-cmp",
-   "cik": "0001101302",
-   "name": "ENTEGRIS INC",
-   "verdict": "supplies_input",
-   "what": "CVD/ALD deposition materials, CMP slurries and pads, etch and clean materials",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926.htm",
-    "says": "The Materials Solutions segment, or MS, provides materials-based solutions, such as chemical vapor and atomic layer deposition materials, chemical mechanical planarization (\"CMP\") slurries and pads, ion implantation specialty gases, formulated etch and clean materials",
-    "class": "verified"
-   },
-   "note": "Sells consumable materials used by deposition, CMP and etch steps, not the tools."
-  },
-  {
-   "node_id": "wfe-deposition-etch-cmp",
    "cik": "0000103145",
    "name": "VEECO INSTRUMENTS INC",
    "verdict": "maker",
@@ -1477,19 +1425,6 @@
    "what": "",
    "evidence": null,
    "note": "Uses MBE/MOCVD processes in-house to make lasers; a user of deposition, not a toolmaker."
-  },
-  {
-   "node_id": "wfe-deposition-etch-cmp",
-   "cik": "0001051627",
-   "name": "AXT INC",
-   "verdict": "supplies_input",
-   "what": "pBN crucibles and high-purity raw materials for MOCVD/MBE crystal and epi growth",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
-    "says": "One of these consolidated companies produces pyrolytic boron nitride (pBN) crucibles used in the high temperature (typically in the range 500 °C to 1,500 °C) growth process of single crystal ingots, effusion rings when growing OLED (Organic Light Emitting Diode) tools, epitaxial layer growth in MOCVD (Metal-Organic Chemical Vapor Deposition) reactors and MBE (Molecular Beam Epitaxy) reactors.",
-    "class": "verified"
-   },
-   "note": "Consumables for deposition/crystal growth reactors; its main product is substrates."
   },
   {
    "node_id": "wfe-deposition-etch-cmp",
@@ -1807,19 +1742,6 @@
   },
   {
    "node_id": "euv-photoresist-chemicals",
-   "cik": "0000707549",
-   "name": "LAM RESEARCH CORP",
-   "verdict": "maker",
-   "what": "dry photoresist deposition/develop technology (a dry-resist version for EUV patterning)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
-    "says": "Lam's dry photoresist technologies support the patterning process from resist application and stack formation through pattern transfer, integrating with subsequent etch and cleaning steps used in device fabrication.",
-    "class": "hypothesis"
-   },
-   "note": "Sells dry photoresist technology integrated with its tools; it is a process/equipment form of resist rather than a chemical resist, so inferred."
-  },
-  {
-   "node_id": "euv-photoresist-chemicals",
    "cik": "0000103145",
    "name": "VEECO INSTRUMENTS INC",
    "verdict": "mention",
@@ -1983,19 +1905,6 @@
    "what": "",
    "evidence": null,
    "note": "Spruce Pine is just the location of a BRP engine-component plant (Rotax)."
-  },
-  {
-   "node_id": "hpq-quartz-crucibles",
-   "cik": "0001497649",
-   "name": "Graphene & Solar Technologies Ltd",
-   "verdict": "maker",
-   "what": "processed high-purity quartz (Ausquartz subsidiary, pilot-scale, solar focus)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm",
-    "says": "Ausquartz specializes in the processing of high-purity quartz, a key upstream material for solar manufacturing.",
-    "class": "hypothesis"
-   },
-   "note": "Own subsidiary specializes in HPQ processing but operates only a test/pilot facility and targets solar, so fit to semiconductor crucible grade is inferred."
   },
   {
    "node_id": "hpq-quartz-crucibles",
@@ -3339,19 +3248,6 @@
   },
   {
    "node_id": "substrate-copper-foil-chemicals",
-   "cik": "0001987240",
-   "name": "SCHMID Group N.V.",
-   "verdict": "supplies_input",
-   "what": "electroplating equipment for substrate/PCB copper wiring",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1987240/000110465926014740/shmd-20241231x20f.htm",
-    "says": "The Infinity P+ Line are machines for high-end single panel electroplating tools.",
-    "class": "hypothesis"
-   },
-   "note": "Quote is about battery copper-foil structuring, but the filing also sells single-panel electroplating tools."
-  },
-  {
-   "node_id": "substrate-copper-foil-chemicals",
    "cik": "0001786909",
    "name": "Sibanye Stillwater Ltd",
    "verdict": "mention",
@@ -3879,19 +3775,6 @@
   },
   {
    "node_id": "bonder-vision-optics",
-   "cik": "0001396536",
-   "name": "DUOS TECHNOLOGIES GROUP, INC.",
-   "verdict": "maker",
-   "what": "machine vision and AI railcar inspection systems",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
-    "says": "It designed, developed, deployed and supported machine vision and artificial intelligence technologies for the inspection of moving railcars, principally the Railcar Inspection Portal",
-    "class": "hypothesis"
-   },
-   "note": "Builds machine vision systems (rail inspection), the filing speaks of it in the past tense; not a bonder-grade alignment product."
-  },
-  {
-   "node_id": "bonder-vision-optics",
    "cik": "0000278165",
    "name": "OMNIQ Corp.",
    "verdict": "maker",
@@ -4236,32 +4119,6 @@
   },
   {
    "node_id": "laser-debond-sources",
-   "cik": "0001814215",
-   "name": "Nuburu, Inc.",
-   "verdict": "supplies_input",
-   "what": "laser sources and customized laser platforms (via Lyocon acquisition)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
-    "says": "Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms",
-    "class": "hypothesis"
-   },
-   "note": "Acquired a firm specializing in advanced laser sources; no sign of UV/IR sources specifically for debond, so inferred."
-  },
-  {
-   "node_id": "laser-debond-sources",
-   "cik": "0001076930",
-   "name": "NOVANTA INC",
-   "verdict": "supplies_input",
-   "what": "laser sources and bearing spindles",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm",
-    "says": "The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.",
-    "class": "verified"
-   },
-   "note": "Its filing says it makes laser sources and bearing spindles, both inputs named by this part."
-  },
-  {
-   "node_id": "laser-debond-sources",
    "cik": "0001633978",
    "name": "Lumentum Holdings Inc.",
    "verdict": "unclear",
@@ -4277,32 +4134,6 @@
    "what": "",
    "evidence": null,
    "note": "Match is an executive biography."
-  },
-  {
-   "node_id": "laser-debond-sources",
-   "cik": "0000820318",
-   "name": "COHERENT CORP.",
-   "verdict": "supplies_input",
-   "what": "ultrafast pulsed laser sources and excimer lasers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
-    "says": "Our products include CW lasers for microscopy, advanced ultrafast-pulsed laser sources, and high-energy pulsed excimer gas lasers.",
-    "class": "verified"
-   },
-   "note": "Its filing lists laser sources and excimer lasers it sells, which are industrial lasers of the kind used in debond."
-  },
-  {
-   "node_id": "laser-debond-sources",
-   "cik": "0001111928",
-   "name": "IPG PHOTONICS CORP",
-   "verdict": "supplies_input",
-   "what": "fiber and solid-state laser sources, including green and UV wavelengths for micro processing",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1111928/000111192826000040/ipgp-20251231.htm",
-    "says": "We produce hybrid fiber-solid state lasers at green and ultraviolet wavelengths for a range of micro processing applications and in the mid-IR spectrum for sensing, imaging and spectroscopy applications.",
-    "class": "verified"
-   },
-   "note": "It sells laser sources and says it produces UV lasers for micro processing."
   },
   {
    "node_id": "laser-debond-sources",
@@ -4424,19 +4255,6 @@
     "class": "verified"
    },
    "note": "Own 10-K says it sells high-precision servo motors, drives and controls (not Japanese, and precision grade vs sub-micron stages unconfirmed)."
-  },
-  {
-   "node_id": "laser-sources-scanners-uv-light",
-   "cik": "0001814215",
-   "name": "Nuburu, Inc.",
-   "verdict": "maker",
-   "what": "blue laser sources; acquired Lyocon laser sources",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
-    "says": "Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms",
-    "class": "hypothesis"
-   },
-   "note": "Makes laser sources (blue, plus Lyocon), but not shown to be CO2/UV grade for via drilling."
   },
   {
    "node_id": "laser-sources-scanners-uv-light",
@@ -4940,45 +4758,6 @@
   },
   {
    "node_id": "cnt-pellicle-membranes",
-   "cik": "0000016040",
-   "name": "CABOT CORP",
-   "verdict": "supplies_input",
-   "what": "carbon nanotubes (sold as battery conductive additives); a possible CNT feedstock",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/16040/000119312526469897/cbt-20260930.htm",
-    "says": "Our conductive additives consist of conductive carbons, carbon nanotubes and carbon nano structures, and blends of these materials",
-    "class": "hypothesis"
-   },
-   "note": "Makes carbon nanotubes but sells them for batteries; no pellicle link in the filing."
-  },
-  {
-   "node_id": "cnt-pellicle-membranes",
-   "cik": "0000766792",
-   "name": "CVD EQUIPMENT CORP",
-   "verdict": "supplies_input",
-   "what": "CVD systems and gas delivery equipment for carbon nanotube growth",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-    "says": "SDC - designs and manufactures ultra-high purity gas and chemical delivery control systems for state-of-the-art semiconductor fabrication processes, aerospace, solar cells, LEDs, carbon nanotubes, nanowires, and a number of industrial applications.",
-    "class": "hypothesis"
-   },
-   "note": "Equipment maker serving CNT production, not a pellicle maker."
-  },
-  {
-   "node_id": "cnt-pellicle-membranes",
-   "cik": "0001307954",
-   "name": "Huntsman CORP",
-   "verdict": "supplies_input",
-   "what": "carbon nanotube materials (aerospace CNT technologies)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm",
-    "says": "We supply leading aerospace companies with innovations in composites, adhesives, laminating and repair systems, alongside innovative carbon nanotube technologies.",
-    "class": "hypothesis"
-   },
-   "note": "Sells CNT technologies to aerospace; no pellicle link, so the input role is inferred."
-  },
-  {
-   "node_id": "cnt-pellicle-membranes",
    "cik": "0001881551",
    "name": "Solidion Technology Inc.",
    "verdict": "mention",
@@ -5107,19 +4886,6 @@
   },
   {
    "node_id": "uv-optical-coatings",
-   "cik": "0000889971",
-   "name": "LIGHTPATH TECHNOLOGIES INC",
-   "verdict": "maker",
-   "what": "optical coatings and optical fabrication of components",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm",
-    "says": "...optical fabrication of components, material production, optical coatings, and electro mechanical design and production...",
-    "class": "verified"
-   },
-   "note": "Lists optical coatings among its own manufacturing capabilities; UV low-damage grade not shown."
-  },
-  {
-   "node_id": "uv-optical-coatings",
    "cik": "0001164863",
    "name": "Enpro Inc.",
    "verdict": "maker",
@@ -5214,32 +4980,6 @@
    "what": "",
    "evidence": null,
    "note": "Hit is history of lamp-pumped lasers; Nuburu makes blue laser diode based lasers, not UV pump diodes for this chain."
-  },
-  {
-   "node_id": "uv-pump-diodes",
-   "cik": "0000820318",
-   "name": "COHERENT CORP.",
-   "verdict": "maker",
-   "what": "GaAs pump lasers and InP Raman pumps (telecom pump lasers, not UV)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
-    "says": "Pump lasers Continue to invest in our next-generation GaAs pump laser portfolio and our InP based Raman pumps to address evolving terrestrial and undersea markets.",
-    "class": "verified"
-   },
-   "note": "Makes pump laser diodes; wavelength is telecom/IR, so only a loose match for UV pump diodes."
-  },
-  {
-   "node_id": "uv-pump-diodes",
-   "cik": "0001633978",
-   "name": "Lumentum Holdings Inc.",
-   "verdict": "maker",
-   "what": "diode lasers used as pump sources and pump lasers for optical amplifiers (IR, not UV)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
-    "says": "Within the industrial market, our diode lasers serve as pump sources for high-power fiber lasers used in metal fabrication and other demanding applications.",
-    "class": "verified"
-   },
-   "note": "Makes pump diodes; wavelength is IR so a loose match for UV pump diodes."
   },
   {
    "node_id": "ebeam-uhv-vacuum-and-hv-supplies",
@@ -5374,45 +5114,6 @@
    "what": "",
    "evidence": null,
    "note": "Molded and thermal imaging optics (IR lenses); the phrase 'imaging optics' is generic and has nothing to do with EUV mirrors."
-  },
-  {
-   "node_id": "cmp-polishing-tools",
-   "cik": "0001101302",
-   "name": "ENTEGRIS INC",
-   "verdict": "supplies_input",
-   "what": "CMP slurries, polishing pads, post-CMP cleaning chemistries, filtration and slurry monitoring",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
-    "says": "Our offerings include: CMP slurries for polishing semiconductor materials ... CMP polishing pads used with slurries across a range of polishing tools ... Formulated cleaning chemistries that remove residues from wafer surfaces after the CMP process",
-    "class": "verified"
-   },
-   "note": "Sells consumables and process control for CMP tools, not the polishing tool itself."
-  },
-  {
-   "node_id": "cmp-polishing-tools",
-   "cik": "0000720500",
-   "name": "AMTECH SYSTEMS INC",
-   "verdict": "supplies_input",
-   "what": "CMP slurries, consumables and CMP head testers/services",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
-    "says": "Within the fabrication consumables and services market our Semiconductor Fabrication Solutions business segment provides proprietary consumables, including CMP slurries, as well as equipment and services for wafer manufacturing and precision surface processing.",
-    "class": "verified"
-   },
-   "note": "Sells CMP slurries and CMP equipment services and test tools via Entrepix; no sign it makes new integrated CMP polish-and-clean tools."
-  },
-  {
-   "node_id": "cmp-polishing-tools",
-   "cik": "0002058873",
-   "name": "Qnity Electronics, Inc.",
-   "verdict": "supplies_input",
-   "what": "CMP slurries and post-CMP cleaning chemistries",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
-    "says": "We are a leading provider of CMP slurries and specialty cleaning chemistries for liquid and dry film photoresist removal, post-CMP cleaning, selective etching and post-etch residue cleaning.",
-    "class": "verified"
-   },
-   "note": "Chemicals supplier for CMP, not a tool maker."
   },
   {
    "node_id": "plasma-activation-modules",
@@ -5569,19 +5270,6 @@
   },
   {
    "node_id": "rare-earth-magnets-ndfeb",
-   "cik": "0001888654",
-   "name": "5E Advanced Materials, Inc.",
-   "verdict": "supplies_input",
-   "what": "ferroboron (boron source for NdFeB magnets), still in R&D",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526219331/feam-20260331.htm",
-    "says": "We are advancing research and development to produce ferroboron, an iron-boron alloy used in specialty steel and as a boron source in neodymium-iron-boron permanent magnet manufacturing.",
-    "class": "hypothesis"
-   },
-   "note": "Only developing ferroboron, not yet a supplier."
-  },
-  {
-   "node_id": "rare-earth-magnets-ndfeb",
    "cik": "0001801368",
    "name": "MP Materials Corp. / DE",
    "verdict": "supplies_input",
@@ -5658,19 +5346,6 @@
     "class": "verified"
    },
    "note": "Develops and sells IGBTs and power modules, though not SiC servo-drive grade specifically."
-  },
-  {
-   "node_id": "power-semiconductors-drives",
-   "cik": "0001047127",
-   "name": "AMKOR TECHNOLOGY, INC.",
-   "verdict": "supplies_input",
-   "what": "outsourced packaging and assembly of multi-die SiC/GaN power modules",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
-    "says": "In addition, we are developing high power modules involving SiC-based devices.",
-    "class": "verified"
-   },
-   "note": "Packaging service provider for power modules, still developing high-power SiC modules."
   },
   {
    "node_id": "power-semiconductors-drives",
@@ -5949,19 +5624,6 @@
   },
   {
    "node_id": "linear-encoders-scales",
-   "cik": "0000046129",
-   "name": "ALLIENT INC",
-   "verdict": "maker",
-   "what": "incremental and absolute optical encoders (type, linear vs rotary, not stated)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm",
-    "says": "The Company's products include brushed and brushless DC motors, brushless servo and torque motors, coreless DC motors, integrated brushless motor-drives, gearmotors, gearing, modular digital servo drives, motion controllers, incremental and absolute optical encoders, active and passive filters for power quality and harmonic issues, transformers, and other controlled motion-related products.",
-    "class": "hypothesis"
-   },
-   "note": "Lists optical encoders among its products; linear or glass-scale grade not confirmed."
-  },
-  {
-   "node_id": "linear-encoders-scales",
    "cik": "0001158114",
    "name": "APPLIED OPTOELECTRONICS, INC.",
    "verdict": "unrelated",
@@ -6058,19 +5720,6 @@
    "what": "",
    "evidence": null,
    "note": "Magnet maker grinding its own products; not a grinding machine supplier."
-  },
-  {
-   "node_id": "projection-lens-optics",
-   "cik": "0001866816",
-   "name": "SYNTEC OPTICS HOLDINGS, INC.",
-   "verdict": "supplies_input",
-   "what": "precision optical components sold to customers who use them in projection lenses (not stepper-grade i-line/KrF lenses)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm",
-    "says": "Our customers primarily utilize our products for defense and security, optical diagnosis and imaging and projection lenses and heads-up displays.",
-    "class": "hypothesis"
-   },
-   "note": "Quote says customers use its optics for projection lenses among other uses; it makes optical components, but no sign of large-field lithography lenses."
   },
   {
    "node_id": "precision-wafer-stage",
@@ -7400,103 +7049,12 @@
   },
   {
    "node_id": "wfe-precision-machined-modules",
-   "cik": "0000897723",
-   "name": "SANMINA CORP",
-   "verdict": "maker",
-   "what": "precision machined parts and fabricated metal parts as part of build-to-order system manufacturing",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm",
-    "says": "Key system components we manufacture include high-technology PCBs, PCB assemblies, backplanes and backplane assemblies, cable assemblies, fabricated metal parts, precision machined parts, plastic injected molded parts, memory modules, and optical, RF microelectronics modules.",
-    "class": "hypothesis"
-   },
-   "note": "Own filing lists precision machined parts among components it manufactures; semiconductor-tool use is not confirmed."
-  },
-  {
-   "node_id": "wfe-precision-machined-modules",
-   "cik": "0001120370",
-   "name": "BROADWIND, INC.",
-   "verdict": "maker",
-   "what": "gearing and precision machined components for wind, mining and oil and gas",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
-    "says": "The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.",
-    "class": "hypothesis"
-   },
-   "note": "Makes precision machined components, but no semiconductor-tool customers are shown."
-  },
-  {
-   "node_id": "wfe-precision-machined-modules",
-   "cik": "0001879726",
-   "name": "Sidus Space Inc.",
-   "verdict": "maker",
-   "what": "precision machined and electrical parts for launch and satellite ground systems",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm",
-    "says": "We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.",
-    "class": "hypothesis"
-   },
-   "note": "Makes machined parts for aerospace, not for wafer tools."
-  },
-  {
-   "node_id": "wfe-precision-machined-modules",
-   "cik": "0001024795",
-   "name": "HELIOS TECHNOLOGIES, INC.",
-   "verdict": "maker",
-   "what": "precision machined components and assemblies (Schultes subsidiary), general industrial",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm",
-    "says": "Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.",
-    "class": "hypothesis"
-   },
-   "note": "Own subsidiary makes precision machined components; end markets are not semiconductor tools."
-  },
-  {
-   "node_id": "wfe-precision-machined-modules",
    "cik": "0000828146",
    "name": "INTERLINK ELECTRONICS INC",
    "verdict": "unclear",
    "what": "",
    "evidence": null,
    "note": "Match has no quote and further checks found no relevant passage; Interlink makes force sensors."
-  },
-  {
-   "node_id": "wfe-precision-machined-modules",
-   "cik": "0000073309",
-   "name": "NUCOR CORP",
-   "verdict": "supplies_input",
-   "what": "steel bar stock for precision machined applications",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
-    "says": "These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.",
-    "class": "hypothesis"
-   },
-   "note": "Supplies raw steel bars that others machine."
-  },
-  {
-   "node_id": "wfe-precision-machined-modules",
-   "cik": "0000009984",
-   "name": "BARNES GROUP INC",
-   "verdict": "maker",
-   "what": "precision machined components and assemblies for aircraft engines and structures",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm",
-    "says": "Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.",
-    "class": "hypothesis"
-   },
-   "note": "Aerospace machined parts; no semiconductor link shown."
-  },
-  {
-   "node_id": "wfe-precision-machined-modules",
-   "cik": "0001826681",
-   "name": "Palladyne AI Corp.",
-   "verdict": "maker",
-   "what": "precision machined and fabricated components and subassemblies for defense and commercial customers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm",
-    "says": "Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.",
-    "class": "hypothesis"
-   },
-   "note": "Sells machined components, but no semiconductor-tool link."
   },
   {
    "node_id": "wfe-precision-machined-modules",
@@ -7552,19 +7110,6 @@
    "note": "Own filing says it makes precision machined products and gas and chemical delivery subsystems for wafer-tool makers."
   },
   {
-   "node_id": "wfe-precision-machined-modules",
-   "cik": "0000788920",
-   "name": "PRO DEX INC",
-   "verdict": "maker",
-   "what": "precision machined parts and assemblies for aerospace and defense",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm",
-    "says": "Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (APM).",
-    "class": "hypothesis"
-   },
-   "note": "Sells machined parts through its APM subsidiary; the market is aerospace and defense, not semiconductor tools."
-  },
-  {
    "node_id": "gas-purifiers-cylinders-valves",
    "cik": "0001101302",
    "name": "ENTEGRIS INC",
@@ -7576,19 +7121,6 @@
     "class": "verified"
    },
    "note": "Own filing says it sells gas purifiers and purification systems to fabs."
-  },
-  {
-   "node_id": "gas-purifiers-cylinders-valves",
-   "cik": "0001515156",
-   "name": "Arq, Inc.",
-   "verdict": "supplies_input",
-   "what": "activated carbon, a sorbent used in industrial and renewable gas purification",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1515156/000151515626000021/arq-20251231.htm",
-    "says": "Key markets for AC products include treatment of drinking and waste waters, industrial and renewable gas purification and odor removal, automotive gasoline emission control, soil and ground water remediation, food and beverage process and product purification and removal of pollutants from emissions produced by coal-fired electrical generation and other industrial processes.",
-    "class": "hypothesis"
-   },
-   "note": "Sells activated carbon for gas purification among other uses; no fab-grade purifier shown."
   },
   {
    "node_id": "gas-purifiers-cylinders-valves",
@@ -7931,19 +7463,6 @@
   },
   {
    "node_id": "dram-deposition-etch-equipment",
-   "cik": "0001590714",
-   "name": "Element Solutions Inc",
-   "verdict": "supplies_input",
-   "what": "electrochemical deposition chemistry (ViaForm)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1590714/000159071426000018/esi-20251231.htm",
-    "says": "ViaForm Distribution Rights The rights to sell the Company's ViaForm® electrochemical deposition products directly to customers.",
-    "class": "hypothesis"
-   },
-   "note": "It sells ViaForm electrochemical deposition chemistry to electronics and semiconductor customers. This is a plating chemistry, not a tool, and its use in DRAM is inferred."
-  },
-  {
-   "node_id": "dram-deposition-etch-equipment",
    "cik": "0000707549",
    "name": "LAM RESEARCH CORP",
    "verdict": "maker",
@@ -8075,32 +7594,6 @@
    "what": "",
    "evidence": null,
    "note": "Laboratory animal test systems."
-  },
-  {
-   "node_id": "memory-ate-tester",
-   "cik": "0000021535",
-   "name": "COHU INC",
-   "verdict": "supplies_input",
-   "what": "semiconductor test systems, handlers and interface solutions used in chip test, with HBM inspection; memory-specific ATE not stated",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
-    "says": "For example, we depend upon Jabil to manufacture most of our semiconductor test systems from its facility located in Malaysia.",
-    "class": "hypothesis"
-   },
-   "note": "Cohu sells semiconductor test equipment, but the filing stresses processor and mixed-signal test and HBM inspection rather than memory ATE."
-  },
-  {
-   "node_id": "memory-ate-tester",
-   "cik": "0001039399",
-   "name": "FORMFACTOR INC",
-   "verdict": "supplies_input",
-   "what": "probe cards plus probe stations used in wafer test (not memory ATE itself)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
-    "says": "Products We design, manufacture and sell multiple product lines, including probe cards, analytical probes, probe stations, thermal systems, cryogenic systems, and related services.",
-    "class": "verified"
-   },
-   "note": "Makes probe cards and probe stations, which sit beside memory ATE and wafer probers; the probe stations are analytical, not memory-specific."
   },
   {
    "node_id": "memory-ate-tester",
@@ -9336,19 +8829,6 @@
   },
   {
    "node_id": "vibration-isolation-metrology-enclosures",
-   "cik": "0001049502",
-   "name": "MKS INSTRUMENTS INC",
-   "verdict": "supplies_input",
-   "what": "optical tables and vibration isolation systems (Newport) used in precision metrology setups",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
-    "says": "Photonics Products, which include precision motion control, optical tables and vibration isolation systems, photonic instruments, high-performance optics and optical assemblies...",
-    "class": "verified"
-   },
-   "note": "Its own filing lists vibration isolation systems as a product, but it does not claim thermally stabilised metrology enclosures."
-  },
-  {
-   "node_id": "vibration-isolation-metrology-enclosures",
    "cik": "0001901305",
    "name": "Forza X1, Inc.",
    "verdict": "unrelated",
@@ -9707,19 +9187,6 @@
    "note": "'RF Power (Watts)' is a spec column in its wireless modem table; it resells radio modems."
   },
   {
-   "node_id": "orbital-welding-equipment",
-   "cik": "0001111928",
-   "name": "IPG PHOTONICS CORP",
-   "verdict": "maker",
-   "what": "fiber laser systems for orbital welding",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1111928/000111192824000019/ipgp-20231231.htm",
-    "says": "IPG also develops and sells specialized fiber laser systems for unique material processing applications as requested by customers desiring a complete laser-based solution, including orbital welding, pipe welding and remote welding.",
-    "class": "verified"
-   },
-   "note": "Its filing says it sells laser-based orbital welding systems."
-  },
-  {
    "node_id": "copper-sulfate-msa-electrolyte",
    "cik": "0001408146",
    "name": "SCANDIUM INTERNATIONAL MINING CORP.",
@@ -9842,19 +9309,6 @@
    "what": "",
    "evidence": null,
    "note": "The quote only says metrology equipment was installed and tested in a fab, with no statement that ASML makes ultra-precision polishing or surface metrology tools."
-  },
-  {
-   "node_id": "optical-polishing-metrology",
-   "cik": "0000021535",
-   "name": "COHU INC",
-   "verdict": "maker",
-   "what": "inspection and metrology equipment for packaged devices",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
-    "says": "Inspection and Metrology : Equipment used to provide advanced quality inspection and metrology of molded leaded and leadless devices, post-singulated wafer level chip scale packages (WLCSP), and bare dies.",
-    "class": "hypothesis"
-   },
-   "note": "Cohu sells inspection and metrology equipment, but for molded devices and WLCSP rather than ultra-precision surfaces, so this is a weak fit."
   },
   {
    "node_id": "optical-polishing-metrology",
@@ -10221,6 +9675,552 @@
    "what": "",
    "evidence": null,
    "note": "Mining technical report listing 4 vacuum pumps in a concentrator equipment table; the company is a user of the equipment."
+  },
+  {
+   "node_id": "silicon-interposer",
+   "cik": "0001122411",
+   "name": "ASE Technology Holding Co., Ltd.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+    "says": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing says ASE is 'developing' 2.5D (silicon interposer) packaging and describes the 2.5D structure generically. It never says ASE makes silicon interposers, so this is a mention, not a maker."
+  },
+  {
+   "node_id": "wafer-thinning-grinding-dicing",
+   "cik": "0001122411",
+   "name": "ASE Technology Holding Co., Ltd.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+    "says": "Meanwhile, we are developing cost-effective solutions to 3D packages, such as FOCoS (Fan-out Chip-on-Substrate) and 2.5D (silicon interposer), to fulfill current low-cost and high-performance requirements in parallel with 3D IC with TSV (Through Silicon Via) technology.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing only says ASE is developing 3D IC with TSV and lists TSV-based 2.5D/3D IC among its technologies. Searches for thinning, grinding, backgrind, dicing and wafer bonding found nothing, and no HBM stack TSV or thinning work is shown."
+  },
+  {
+   "node_id": "photomasks",
+   "cik": "0001590714",
+   "name": "Element Solutions Inc",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1590714/000159071426000073/esi-20260930.htm",
+    "says": "we provide advanced copper interconnects, die attachment, sintered silver material, adhesives, wafer bump processes and photomask technologies to our customers for integrated circuit fabrication and semiconductor packaging.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing mentions \"photomask technologies\" only once, in a list of offerings to chipmakers, and never says what they are. It doesn't show whether they are inputs used to make masks (supplies_input), mask-making itself (maker), or something else. The second reviewer's \"mention\" is also not settled by the text."
+  },
+  {
+   "node_id": "wfe-deposition-etch-cmp",
+   "cik": "0001101302",
+   "name": "ENTEGRIS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926.htm",
+    "says": "The Materials Solutions segment, or MS, provides materials-based solutions, such as chemical vapor and atomic layer deposition materials, chemical mechanical planarization (\"CMP\") slurries and pads, ion implantation specialty gases, formulated etch and clean materials",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Entegris sells process materials (deposition precursors, CMP slurries and pads, etch and clean chemistries) that fabs consume while running the tools. The filing does not show it making the deposition, etch or CMP tools or any component of them, so it is not unrelated (the words mean the same thing) and not an input to the tool."
+  },
+  {
+   "node_id": "wfe-deposition-etch-cmp",
+   "cik": "0001051627",
+   "name": "AXT INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
+    "says": "One of these consolidated companies produces pyrolytic boron nitride (pBN) crucibles used in the high temperature (typically in the range 500 °C to 1,500 °C) growth process of single crystal ingots, effusion rings when growing OLED (Organic Light Emitting Diode) tools, epitaxial layer growth in MOCVD (Metal-Organic Chemical Vapor Deposition) reactors and MBE (Molecular Beam Epitaxy) reactors.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): AXT's subsidiary makes pBN crucibles and sells them on the open market for use in MOCVD and MBE reactors and ingot growth. These are consumables used inside such tools, and the filing does not show AXT supplying a component to make the deposition tools, which here means silicon fab equipment, so it is neither a maker nor an input supplier of this part."
+  },
+  {
+   "node_id": "euv-photoresist-chemicals",
+   "cik": "0000707549",
+   "name": "LAM RESEARCH CORP",
+   "verdict": "supplies_input",
+   "what": "dry photoresist deposition/develop technology (a dry-resist version for EUV patterning)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "says": "Lam's dry photoresist technologies support the patterning process from resist application and stack formation through pattern transfer, integrating with subsequent etch and cleaning steps used in device fabrication.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Lam's filing lists Dry Resist (Aether) as deposition and dry-development equipment for resist films and pattern transfer, so it is a tool used to make patterned resist layers, not a photoresist or process-chemical product."
+  },
+  {
+   "node_id": "hpq-quartz-crucibles",
+   "cik": "0001497649",
+   "name": "Graphene & Solar Technologies Ltd",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm",
+    "says": "Ausquartz specializes in the processing of high-purity quartz, a key upstream material for solar manufacturing.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Ausquartz runs only a test and pilot facility, with no revenue reported, and the crucibles are described as planned production, so the filing shows no commercial production of the part."
+  },
+  {
+   "node_id": "substrate-copper-foil-chemicals",
+   "cik": "0001987240",
+   "name": "SCHMID Group N.V.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1987240/000110465926014740/shmd-20241231x20f.htm",
+    "says": "The Infinity P+ Line are machines for high-end single panel electroplating tools.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): SCHMID sells electroplating, etching and CMP machines for PCB and substrate makers. The filing shows no copper foil for substrates, no plating chemistry and no drill or laser consumables, and a plating tool is not an input to those consumables. The words do mean the same thing here, so unrelated is too strong, but SCHMID has no maker or input role for this part."
+  },
+  {
+   "node_id": "bonder-vision-optics",
+   "cik": "0001396536",
+   "name": "DUOS TECHNOLOGIES GROUP, INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+    "says": "effective August 5, 2026, the Company completed the transfer of all the issued and outstanding shares of DTI to new ownership, and the results of the DTI business are presented as discontinued operations for all periods presented.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing shows Duos sold its rail machine-vision business (DTI) on Aug 5, 2026 and reports it as discontinued operations. That product was railcar inspection, not sub-micron bonder alignment optics, so the filing does not show Duos makes the version the chain needs."
+  },
+  {
+   "node_id": "laser-debond-sources",
+   "cik": "0001814215",
+   "name": "Nuburu, Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
+    "says": "Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The 10-Q says Lyocon specializes in laser sources and combines high-power laser design with Nuburu's blue laser platform. It never gives UV or IR wavelengths or any debond or grinder use. A laser source is the part itself, so supplies_input does not fit, and maker is not shown for UV/IR."
+  },
+  {
+   "node_id": "laser-debond-sources",
+   "cik": "0001076930",
+   "name": "NOVANTA INC",
+   "verdict": "maker",
+   "what": "laser sources and bearing spindles",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm",
+    "says": "The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Novanta's own segment description says it designs, manufactures and markets laser sources and bearing spindles. Both are the part named in this node, so this is maker, not input supplier."
+  },
+  {
+   "node_id": "laser-debond-sources",
+   "cik": "0000820318",
+   "name": "COHERENT CORP.",
+   "verdict": "maker",
+   "what": "ultrafast pulsed laser sources and excimer lasers",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+    "says": "Our products include CW lasers for microscopy, advanced ultrafast-pulsed laser sources, and high-energy pulsed excimer gas lasers.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The 10-K lists ultrafast-pulsed laser sources and excimer lasers as Coherent's products. It also says excimer and solid-state lasers serve semiconductor equipment and CO2 lasers serve wafer annealing. These are UV laser sources for this node, so Coherent is a maker."
+  },
+  {
+   "node_id": "laser-debond-sources",
+   "cik": "0001111928",
+   "name": "IPG PHOTONICS CORP",
+   "verdict": "maker",
+   "what": "fiber and solid-state laser sources, including green and UV wavelengths for micro processing",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1111928/000111192826000040/ipgp-20251231.htm",
+    "says": "We produce hybrid fiber-solid state lasers at green and ultraviolet wavelengths for a range of micro processing applications and in the mid-IR spectrum for sensing, imaging and spectroscopy applications.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): IPG states it produces hybrid fiber-solid state lasers at green and ultraviolet wavelengths for micro processing and sells laser sources. That is the UV laser source itself, so maker."
+  },
+  {
+   "node_id": "laser-sources-scanners-uv-light",
+   "cik": "0001814215",
+   "name": "Nuburu, Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
+    "says": "Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing shows only that Nuburu acquired Lyocon, a laser-sources company, and has a blue laser platform. It shows no CO2 or UV sources, galvo scanners or UV exposure lights, so the match to this node is not settled and maker is not supported."
+  },
+  {
+   "node_id": "cnt-pellicle-membranes",
+   "cik": "0000016040",
+   "name": "CABOT CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/16040/000119312526469897/cbt-20260930.htm",
+    "says": "Our conductive additives consist of conductive carbons, carbon nanotubes and carbon nano structures, and blends of these materials, each of which offers different levels of conductivity and formulation flexibility for battery manufacturers",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Cabot sells carbon nanotubes as battery conductive additives, and the 10-K never mentions pellicles, EUV or membranes. Nothing shows its nanotubes go into pellicle membranes."
+  },
+  {
+   "node_id": "cnt-pellicle-membranes",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+    "says": "SDC - designs and manufactures ultra-high purity gas and chemical delivery control systems for state-of-the-art semiconductor fabrication processes, aerospace, solar cells, LEDs, carbon nanotubes, nanowires, and a number of industrial applications.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): CVD Equipment's gas delivery systems list carbon nanotubes among many applications. The filing has no pellicle, EUV or membrane text, so no input role for pellicle membranes is shown."
+  },
+  {
+   "node_id": "cnt-pellicle-membranes",
+   "cik": "0001307954",
+   "name": "Huntsman CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm",
+    "says": "We supply leading aerospace companies with innovations in composites, adhesives, laminating and repair systems, alongside innovative carbon nanotube technologies.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Huntsman's carbon nanotube technologies are sold to aerospace, composites and adhesives customers. The filing has no pellicle, EUV or membrane text, so there is no link to pellicle membranes."
+  },
+  {
+   "node_id": "uv-optical-coatings",
+   "cik": "0000889971",
+   "name": "LIGHTPATH TECHNOLOGIES INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm",
+    "says": "...optical fabrication of components, material production, optical coatings, and electro mechanical design and production...",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): LightPath's coatings are anti-reflective and infrared coatings on IR and visible optics, and polishing is generic CNC grinding of lenses. The filing never mentions ultraviolet, so low-damage UV coatings are not shown (the maker label is too strong)."
+  },
+  {
+   "node_id": "uv-pump-diodes",
+   "cik": "0000820318",
+   "name": "COHERENT CORP.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+    "says": "Pump lasers Continue to invest in our next-generation GaAs pump laser portfolio and our InP based Raman pumps to address evolving terrestrial and undersea markets.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quoted GaAs pump lasers and InP Raman pumps are for terrestrial and undersea telecom, not DPSS UV lasers. Diode-pumped solid-state lasers appear only as an R&D investment area, with no sale of pump diodes for them."
+  },
+  {
+   "node_id": "uv-pump-diodes",
+   "cik": "0001633978",
+   "name": "Lumentum Holdings Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
+    "says": "Within the industrial market, our diode lasers serve as pump sources for high-power fiber lasers used in metal fabrication and other demanding applications.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Lumentum's diode pump sources serve fiber lasers and optical amplifiers. The filing shows no 1064/532 nm DPSS pumping or UV laser link, though Lumentum does make solid-state lasers, so the filing does not settle it."
+  },
+  {
+   "node_id": "cmp-polishing-tools",
+   "cik": "0001101302",
+   "name": "ENTEGRIS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+    "says": "CMP polishing pads used with slurries across a range of polishing tools, wafers, technology nodes and applications",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Entegris sells CMP slurries, pads and cleaning chemistries that are consumed in CMP processes on tools. The filing shows no CMP tool and no input used to build one, and Entegris does not buy tools, so buyer is wrong too."
+  },
+  {
+   "node_id": "cmp-polishing-tools",
+   "cik": "0000720500",
+   "name": "AMTECH SYSTEMS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm",
+    "says": "Entrepix provides replacement parts, engineered assemblies, upgrades, and support for current and legacy CMP and cleaning platforms.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amtech sells CMP slurries, head testers, and parts and service for current and legacy CMP platforms. The filing does not show it making CMP tools or an input to building them; aftermarket parts and refurbishment support do not count as supplying inputs."
+  },
+  {
+   "node_id": "cmp-polishing-tools",
+   "cik": "0002058873",
+   "name": "Qnity Electronics, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
+    "says": "CMP pads, or polishing pads, are consumables that are placed onto a platen on a CMP polishing tool",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Qnity sells CMP slurries, pads and post-CMP cleaning chemistries, which are consumables used in the CMP process. They are not inputs to building the tool, and Qnity is not a buyer of tools."
+  },
+  {
+   "node_id": "rare-earth-magnets-ndfeb",
+   "cik": "0001888654",
+   "name": "5E Advanced Materials, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526219331/feam-20260331.htm",
+    "says": "We have not executed any definitive commercial agreements relating to ferroboron, and there can be no assurance that the current trial program will result in a commercial product",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): 5E is only advancing research on ferroboron and says it has no definitive commercial agreements and no assurance of a commercial product. A product still in R&D counts as mention."
+  },
+  {
+   "node_id": "power-semiconductors-drives",
+   "cik": "0001047127",
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+    "says": "In addition, we are developing high power modules involving SiC-based devices.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amkor says it is 'developing' high power SiC modules and describes copper-clip multi-die power module packaging in general terms. The filing does not show it currently making these modules or supplying an input to them."
+  },
+  {
+   "node_id": "linear-encoders-scales",
+   "cik": "0000046129",
+   "name": "ALLIENT INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm",
+    "says": "incremental and absolute optical encoders, active and passive filters for power quality and harmonic issues",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Allient lists incremental and absolute optical encoders, but the filing never says linear encoders or glass scales. They appear alongside motors and drives, so they are probably rotary."
+  },
+  {
+   "node_id": "projection-lens-optics",
+   "cik": "0001866816",
+   "name": "SYNTEC OPTICS HOLDINGS, INC.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm",
+    "says": "Our customers primarily utilize our products for defense and security, optical diagnosis and imaging and projection lenses and heads-up displays.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing's 'projection lenses' are a generic customer end-use alongside heads-up displays. I found no mention of steppers, lithography, i-line or KrF, and semiconductor is only a segment Syntec hopes to enter."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0000897723",
+   "name": "SANMINA CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm",
+    "says": "Key system components we manufacture include high-technology PCBs, PCB assemblies, backplanes and backplane assemblies, cable assemblies, fabricated metal parts, precision machined parts, plastic injected molded parts, memory modules, and optical, RF microelectronics modules.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Sanmina lists precision machined parts among components it builds, but the filing's only semiconductor line is a market-segment note ('Semiconductor emulation and fabrication equipment supporting AI infrastructure'). It does not say it supplies machined modules to tool makers."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0001120370",
+   "name": "BROADWIND, INC.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
+    "says": "The Company provides gearing, gearboxes and precision machined components to a broad set of customers in diverse markets including: power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense, and other industrial markets.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Broadwind machines components for power, oil and gas, wind, mining and similar markets. The filing has no semiconductor reference."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0001879726",
+   "name": "Sidus Space Inc.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm",
+    "says": "We have manufactured various products including fluid, hydraulic and pneumatic systems, electrical control systems, cable harnesses, hardware lifting frames, umbilical plates, purge and hazardous gas disconnects, frangible bolts, reef cutters, wave guides, customized platforms, and other precision machined and electrical component parts for all types of launch vehicles, ground, flight and satellite systems.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Sidus machines parts for launch vehicles, ground and satellite systems. The filing has no semiconductor reference."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0001024795",
+   "name": "HELIOS TECHNOLOGIES, INC.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526087747/hlio-20260103.htm",
+    "says": "Schultes is a highly trusted specialist in manufacturing precision machined components and assemblies for customers requiring very tight tolerances, superior quality, and exceptional value-added manufacturing processes.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Schultes machines components for general high-tolerance industrial customers. The only semiconductor mention in the filing is a macro industrial-production statistic."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0000073309",
+   "name": "NUCOR CORP",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
+    "says": "These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Nucor sells generic cold-drawn steel bar for shafting and machined applications. The sentence does not tie it to wafer fab tool modules."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0000009984",
+   "name": "BARNES GROUP INC",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm",
+    "says": "Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Barnes Aerospace machines components for turbine engines, nacelles and aircraft structures, not wafer fab tools."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0001826681",
+   "name": "Palladyne AI Corp.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm",
+    "says": "Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Palladyne sells machined components for defense and commercial customers. The filing has no semiconductor reference."
+  },
+  {
+   "node_id": "wfe-precision-machined-modules",
+   "cik": "0000788920",
+   "name": "PRO DEX INC",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/788920/000107997326001410/pdex_10q-093026.htm",
+    "says": "Beginning in fiscal 2026, we began selling precision machined parts and assemblies for the aerospace and defense industries through our newly acquired subsidiary, Advanced Precision Machining, LLC (APM).",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Pro Dex's APM subsidiary sells precision machined parts to aerospace and defense. The filing has no semiconductor reference."
+  },
+  {
+   "node_id": "gas-purifiers-cylinders-valves",
+   "cik": "0001515156",
+   "name": "Arq, Inc.",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1515156/000151515626000021/arq-20251231.htm",
+    "says": "Key markets for AC products include treatment of drinking and waste waters, industrial and renewable gas purification and odor removal, automotive gasoline emission control, soil and ground water remediation, food and beverage process and product purification and removal of pollutants from emissions produced by coal-fired electrical generation and other industrial processes.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Arq's filing describes activated carbon for water treatment, odor removal and emissions control. Nothing in it concerns semiconductor gas purifiers, high-purity cylinders, valves or fluorine cells."
+  },
+  {
+   "node_id": "dram-deposition-etch-equipment",
+   "cik": "0001590714",
+   "name": "Element Solutions Inc",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1590714/000159071426000018/esi-20251231.htm",
+    "says": "ViaForm Distribution Rights The rights to sell the Company's ViaForm® electrochemical deposition products directly to customers.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quote is about the right to sell ViaForm electrochemical deposition products. It does not show an input to DRAM deposition or etch tools or to capacitor processing."
+  },
+  {
+   "node_id": "memory-ate-tester",
+   "cik": "0000021535",
+   "name": "COHU INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+    "says": "For example, we depend upon Jabil to manufacture most of our semiconductor test systems from its facility located in Malaysia.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Cohu makes semiconductor test systems that Jabil manufactures. The filing does not mention memory ATE or wafer probers, so the fit to this part is not settled, and supplies_input is the wrong label for a company that makes the systems."
+  },
+  {
+   "node_id": "memory-ate-tester",
+   "cik": "0001039399",
+   "name": "FORMFACTOR INC",
+   "verdict": "maker",
+   "what": "probe cards plus probe stations used in wafer test (not memory ATE itself)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
+    "says": "Products We design, manufacture and sell multiple product lines, including probe cards, analytical probes, probe stations, thermal systems, cryogenic systems, and related services.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): FormFactor says it designs, manufactures and sells probe stations, which are wafer probers. That matches the part's wafer-prober half directly, though the filing does not tie it to memory ATE."
+  },
+  {
+   "node_id": "vibration-isolation-metrology-enclosures",
+   "cik": "0001049502",
+   "name": "MKS INSTRUMENTS INC",
+   "verdict": "maker",
+   "what": "optical tables and vibration isolation systems (Newport) used in precision metrology setups",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+    "says": "Photonics Products, which include precision motion control, optical tables and vibration isolation systems, photonic instruments, high-performance optics and optical assemblies...",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing lists optical tables and vibration isolation systems among MKS's own Photonics Products, so MKS makes vibration isolation itself rather than an input to it. The filing does not mention thermally stabilised enclosures, but vibration isolation is the core of this part."
+  },
+  {
+   "node_id": "orbital-welding-equipment",
+   "cik": "0001111928",
+   "name": "IPG PHOTONICS CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1111928/000111192824000019/ipgp-20231231.htm",
+    "says": "IPG also develops and sells specialized fiber laser systems for unique material processing applications as requested by customers desiring a complete laser-based solution, including orbital welding, pipe welding and remote welding.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): IPG sells fiber laser systems for orbital welding, so this is a real product and not a mere mention. Nothing in the filing ties it to ultra-high-purity (UHP) orbital welding or gas panel assembly equipment, and a search for gas panel found nothing, so it does not settle that IPG makes this part."
+  },
+  {
+   "node_id": "optical-polishing-metrology",
+   "cik": "0000021535",
+   "name": "COHU INC",
+   "verdict": "unrelated",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm",
+    "says": "Inspection and Metrology : Equipment used to provide advanced quality inspection and metrology of molded leaded and leadless devices, post-singulated wafer level chip scale packages (“WLCSP”), and bare dies.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Cohu's metrology is back-end inspection of molded devices, WLCSP and bare dies. The filing has no mention of polishing, grinding or surface roughness, so it does not make the ultra-precision polishing and surface-metrology equipment the node needs. The shared word metrology means something different here."
   }
  ]
 }

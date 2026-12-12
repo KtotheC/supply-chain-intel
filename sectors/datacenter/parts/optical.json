@@ -406,12 +406,12 @@
      "phrase": "co-packaged optics",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "MOCVD epitaxy and ion beam deposition equipment for InP laser diodes used in optical connectivity",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm",
-      "says": "Our portfolio includes our Spector IBD for the laser diode facet coatings, WaferEtch and WaferStorm systems for etching, cleaning, surface preparation and metal lift-off; and our Lumina and Lumina+ MOCVD arsenide phosphide batch platform for the epitaxy.",
-      "class": "hypothesis"
+      "says": "Hyperscalers and their suppliers are advancing higher-speed pluggable transceivers and, over the longer term, near-package and co-packaged optics.",
+      "class": "verified"
      }
     },
     {
@@ -431,12 +431,12 @@
      "phrase": "co-packaged optics",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "supplies_input",
-     "triage_what": "advanced packaging and assembly for silicon photonics and CPO",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
-      "says": "We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (\"WLFO\"), Silicon Photonics (\"SiPh\"), Co-Packaged Optics (\"CPO\") and high-power modules",
-      "class": "hypothesis"
+      "says": "Co-Packaged Optics: Advancing CPO technologies to participate in the scaling of the datacenter and artificial intelligence industries.",
+      "class": "verified"
      }
     },
     {
@@ -3249,12 +3249,12 @@
      "phrase": "silicon photonics",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "precision optical components/optics",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1866816/000149315226051866/form10-q.htm",
       "says": "Syntec Optics is able to deliver products to our clients that are lighter, smaller, and suitable for cutting edge technology products, including the newly evolving silicon photonics industry.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -3375,12 +3375,12 @@
      "phrase": "silicon photonics",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "nano-positioning motion systems used in silicon photonics assembly/test",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm",
       "says": "nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -3450,12 +3450,12 @@
      "phrase": "silicon photonics",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "contract design/assembly services incl. silicon photonics and co-packaged optics R&D",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
-      "says": "Optical sensors across wavelengths • Co-packaged optics • Silicon photonics • Sterilization, device filling, and fluid management • Outsourced semiconductor assembly and test (“OSAT”) capabilities",
-      "class": "hypothesis"
+      "says": "Optical sensors across wavelengths • Co-packaged optics • Silicon photonics • Sterilization, device filling, and fluid management",
+      "class": "verified"
      }
     },
     {
@@ -5391,12 +5391,12 @@
      "phrase": "thin-film lithium niobate",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "TFLN photonic chips / foundry services (quantum and nanophotonics focus)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1758009/000162828026072119/qubt-20260930.htm",
       "says": "we expect to continue investing in our TFLN chip manufacturing capabilities, including our Foundry Services offering at our Arizona Chips Facility",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -7176,8 +7176,8 @@
      "phrase": "arsine",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "supplies_input",
-     "triage_what": "SDS sub-atmospheric cylinders for delivering arsine and phosphine (packaging, not the gas itself)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
       "says": "Our SDS® cylinders safely store and deliver hazardous gases, such as arsine, phosphine, germanium tetrafluoride and boron trifluoride, at sub-atmospheric pressure using our proprietary carbon-based adsorbent materials.",
@@ -8703,12 +8703,12 @@
      "phrase": "germanium dioxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "germanium dioxide, the precursor for GeCl4, produced by its invested China raw-material companies (mainly for its own germanium substrates)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
       "says": "We have invested in raw material companies in China that produce materials, including 99.99% pure gallium (4N Ga), high purity gallium (6N and 7N Ga), arsenic, germanium, germanium dioxide, pyrolytic boron nitride (pBN) crucibles and boron oxide (B 2 O 3 ).",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -10028,11 +10028,11 @@
      "phrase": "wafer level burn-in",
      "quote_ok": false,
      "also_research_maker": true,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "wafer-level and package-level burn-in test systems (FOX-XP/NP/CP) used to screen lasers",
      "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
-      "says": "The Company ... develops and manufactures test and burn-in equipment used in the semiconductor industry.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
+      "says": "The FOX-XP and FOX-NP systems are full wafer contact and singulated die/module test and burn-in systems that can test, burn-in, and stabilize a wide range of devices such as ... photonics and integrated optical devices used in AI.",
       "class": "verified"
      }
     },
@@ -10766,7 +10766,7 @@
      "phrase": "known good die",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "wafer-level test and burn-in systems that also test photonic devices (FOX-CP)",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
@@ -12133,12 +12133,12 @@
      "phrase": "low pressure)",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "CVD, CVI and PVT deposition systems and high-temperature tube furnaces (incl. nitrides, SiC coating)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-      "says": "CVD Equipment that designs and manufactures chemical vapor deposition, physical vapor transport and thermal process equipment",
-      "class": "hypothesis"
+      "says": "ET-6000: Multi-Tube Chemical Vapor Deposition Tube furnace (metals, oxides and nitrides).",
+      "class": "verified"
      }
     },
     {
@@ -22399,8 +22399,8 @@
      "phrase": "advanced packaging",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "probe cards and test for HBM and advanced-packaged stacks",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
       "says": "We believe that this high-frequency capability also enables us to compete favorably in HBM testing, which is a stack of eight, twelve, or even sixteen individual DRAM die assembled with advanced packaging processes like through-silicon-vias and thermo-compression bonding.",
@@ -23569,12 +23569,12 @@
      "phrase": "EUV lithography",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "wafer backside defect inspection used before EUV lithography",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
       "says": "For instance, it is critical that the wafer backside be free of defects prior to the EUV lithography process to prevent focus and exposure problems on the wafer frontside.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -23665,12 +23665,12 @@
      "phrase": "EUV lithography",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "gas delivery subsystems for semiconductor process tools incl. lithography",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm",
-      "says": "Our gas delivery subsystems are primarily used in \"dry\" manufacturing process tools, such as etch, chemical vapor deposition, physical vapor deposition, epitaxy, strip, and lithography.",
-      "class": "hypothesis"
+      "says": "Additionally, as semiconductor devices become more complex, atomic layer deposition (“ALD”), etch, and chemical vapor deposition (“CVD”), and extreme ultraviolet (“EUV”) lithography require more precise gas control, with faster response times, tighter repeatability, and cleaner, more corrosion-resistant systems.",
+      "class": "verified"
      }
     },
     {
@@ -26941,11 +26941,11 @@
      "phrase": "Aluminum nitride",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "crystal-growth/CVD systems configured for AlN",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-      "says": "Some of the standard systems we offer are for SiC, GaN, Aluminum Nitride (AlN), CMCs, silicon (Si), CNT, graphene, silicon nanowires.",
+      "says": "The PVT system platform is also being considered to process other WBG materials such as aluminum nitride (AlN)",
       "class": "verified"
      }
     },
@@ -27676,8 +27676,8 @@
      "phrase": "MEMS wafer",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "MEMS wafer manufacturing with a foundry business model (XBAW RF filters)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1584754/000121390024097800/ea0218907-10q_akoustis.htm",
       "says": "The Company leverages its integrated device manufacturing (\"IDM\") and recently introduced foundry business model to develop and sell high performance RF filters using its XBAW technology.",
@@ -28771,31 +28771,6 @@
    ],
    "suppliers": [
     {
-     "cik": "0001051627",
-     "name": "AXT INC",
-     "tickers": [
-      "AXTI"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 15,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
-     "form": "10-Q",
-     "filed": "2026-11-12",
-     "quote": "By December 31, 2019, we had ceased all crystal growth for gallium arsenide in our original manufacturing facility in Beijing and transferred 100% of our ingot production to the new manufacturing facility of our PRC subsidiary, ChaoYang Tongmei Xtal Technology Co., Ltd., (“ChaoYang Tongmei”), in Kazuo, a city approximately 250 miles from Beijing.",
-     "phrase": "crystal growth",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "pyrolytic boron nitride (pBN) crucibles for crystal growth (not fused quartz)",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
-      "says": "We use these pBN crucibles in our own ingot growth processes and they are also sold in the open market to other companies.",
-      "class": "verified"
-     }
-    },
-    {
      "cik": "0000766792",
      "name": "CVD EQUIPMENT CORP",
      "tickers": [
@@ -28977,6 +28952,32 @@
     }
    ],
    "rejected": [
+    {
+     "cik": "0001051627",
+     "name": "AXT INC",
+     "tickers": [
+      "AXTI"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 15,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
+     "form": "10-Q",
+     "filed": "2026-11-12",
+     "quote": "By December 31, 2019, we had ceased all crystal growth for gallium arsenide in our original manufacturing facility in Beijing and transferred 100% of our ingot production to the new manufacturing facility of our PRC subsidiary, ChaoYang Tongmei Xtal Technology Co., Ltd., (“ChaoYang Tongmei”), in Kazuo, a city approximately 250 miles from Beijing.",
+     "phrase": "crystal growth",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
+      "says": "One of these consolidated companies produces pyrolytic boron nitride (pBN) crucibles used in the high temperature (typically in the range 500 °C to 1,500 °C) growth process of single crystal ingots",
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): The crucibles AXT makes and sells are pyrolytic boron nitride, not fused quartz. Quartz tubing appears only as a raw material it buys, so the quote does not concern the fused-quartz crucible node."
+    },
     {
      "cik": "0001787306",
      "name": "Arcutis Biotherapeutics, Inc.",
@@ -30201,8 +30202,8 @@
      "phrase": "Silicon photonics",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "nano-motion systems used in silicon photonics assembly",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm",
       "says": "nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics",
@@ -30323,8 +30324,8 @@
      "phrase": "Silicon photonics",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "wafer-level test and burn-in systems for silicon photonics devices",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
       "says": "Demand for our products is influenced by conditions in the semiconductor industry and in the end markets served by our customers, including demand related to generative AI, silicon photonics and power semiconductors",
@@ -30787,12 +30788,12 @@
      "phrase": "Fiber array",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "maker",
+     "triage": "supplies_input",
      "triage_what": "fiber array units (FAU) for co-packaged optics, offered with FOCI",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm",
-      "says": "FAU (Fiber Array Unit) in CPO - Collaborated with FOCI to offer FAU, enabling silicon photonic-to-fiber connections for high-speed optical links",
-      "class": "hypothesis"
+      "says": "In June 2024, Himax, in partnership with FOCI, a world leader in silicon photonics connector, unveiled an industry-leading co-packaged optics (CPO) technology, leveraging Himax WLO technology.",
+      "class": "verified"
      }
     },
     {
@@ -32078,11 +32079,11 @@
      "phrase": "Lasers",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "blue and high-power lasers",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm",
-      "says": "Goodwill is primarily attributable to Lyocon's assembled workforce and expected synergies from integrating Lyocon's high-power laser design and manufacturing capabilities with the Company's existing blue laser technology platform.",
+      "says": "given that it will not be conducting full-scale manufacturing or laser design or development that would involve the prior patent portfolio",
       "class": "verified"
      }
     },
@@ -33320,8 +33321,8 @@
      "phrase": "Electric motors",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "electric motors and propulsion systems (UAS, via Rotor Lab)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826008349/umac_i10q-093026.htm",
       "says": "Rotor Lab is an Australian developer and manufacturer of electric motors and propulsion systems for unmanned aerial systems (UAS).",
@@ -33716,8 +33717,8 @@
      "phrase": "Large high-pressure",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "large high-pressure vessels (seamless steel) for hydrogen storage; also gas cylinders",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm",
       "says": "a large vessels plant inside the Dalmine facility, with a production capacity of around 2,500 finished pieces per year",
@@ -34859,12 +34860,12 @@
      "phrase": "wafer probe",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "tester interface and docking hardware linking testers to wafer probers and handlers",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm",
-      "says": "Our tester interface products provide the electrical connections between the tester and the wafer prober or IC handler to carry the electrical signals between the tester and the probe card on the prober or the test socket on the handler.",
-      "class": "hypothesis"
+      "says": "Therefore, our tester interfaces can be used with high speed, high frequency, digital or mixed signal testers used in testing more complex ICs.",
+      "class": "verified"
      }
     },
     {
@@ -34948,12 +34949,12 @@
      "phrase": "wafer probe",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "wafer-level test and burn-in systems with full-wafer contactors (FOX-P, WaferPak)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm",
       "says": "The FOX WaferPak Contactor contains a unique full wafer contactor capable of testing wafers up to 300mm that enables integrated circuits (\"ICs\"), manufacturers to perform test, burn-in, and stabilization of full wafers on the FOX-P systems.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     }
    ],
@@ -35083,7 +35084,6 @@
     "germanium-metal-and-dioxide",
     "germanium-tetrachloride",
     "high-purity-gallium",
-    "high-purity-quartz-crucibles",
     "high-purity-quartz-graphite-crucibles-indium",
     "high-purity-red-phosphorus-arsenic",
     "indium-and-inp-polycrystal",
@@ -35100,7 +35100,7 @@
     "siph-pics",
     "vgf-crystal-growth-furnaces"
    ],
-   "hits": 297,
+   "hits": 282,
    "sic": "3674",
    "sic_desc": "Semiconductors & Related Devices",
    "revenue_usd": 88326000,
@@ -35116,9 +35116,7 @@
    "confirmed_parts": [
     "gaas-substrates",
     "germanium-metal-and-dioxide",
-    "germanium-tetrachloride",
     "high-purity-gallium",
-    "high-purity-quartz-crucibles",
     "inp-silicon-photonics-chips",
     "inp-substrates",
     "optical-sensor-components",
@@ -35130,9 +35128,9 @@
    ],
    "triage_counts": {
     "buyer": 1,
-    "maker": 9,
-    "mention": 1,
-    "supplies_input": 4,
+    "maker": 8,
+    "mention": 2,
+    "supplies_input": 3,
     "unchecked": 3,
     "unclear": 2
    },
@@ -35178,7 +35176,6 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "cowos-advanced-packaging",
-    "cpo-optical-engines",
     "cw-dfb-lasers",
     "eml-lasers",
     "euv-lithography",
@@ -35191,8 +35188,8 @@
    ],
    "triage_counts": {
     "maker": 3,
-    "mention": 2,
-    "supplies_input": 8,
+    "mention": 3,
+    "supplies_input": 7,
     "unchecked": 1
    }
   },
@@ -35287,12 +35284,12 @@
    "confirmed_parts": [
     "euv-lithography",
     "mo-cylinders-valves-purifiers",
-    "mocvd-precursors",
     "probe-cards-wafer-sort"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 3,
+    "mention": 1,
+    "supplies_input": 2,
     "unchecked": 8
    }
   },
@@ -35504,7 +35501,6 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "cowos-advanced-packaging",
     "cpo-optical-engines",
     "inp-silicon-photonics-chips",
     "mems-probe-pins-substrates",
@@ -35513,8 +35509,8 @@
    ],
    "triage_counts": {
     "maker": 2,
-    "mention": 1,
-    "supplies_input": 4,
+    "mention": 2,
+    "supplies_input": 3,
     "unchecked": 1
    }
   },
@@ -35553,16 +35549,16 @@
    "confirmed_parts": [
     "burn-in-slt-handlers",
     "burn-in-sockets-boards",
-    "hf-probe-test-equipment",
-    "inp-silicon-photonics-chips",
     "laser-burn-in-test",
     "probe-cards-wafer-sort",
     "siph-pics",
     "siph-wafer-test"
    ],
    "triage_counts": {
-    "maker": 3,
-    "supplies_input": 5
+    "maker": 5,
+    "mention": 1,
+    "supplies_input": 1,
+    "unclear": 1
    }
   },
   {
@@ -35710,15 +35706,14 @@
    "confirmed_parts": [
     "cowos-advanced-packaging",
     "cpo-advanced-packaging",
-    "cpo-optical-engines",
     "inp-silicon-photonics-chips",
     "siph-pics"
    ],
    "triage_counts": {
     "buyer": 1,
     "maker": 2,
-    "mention": 1,
-    "supplies_input": 3
+    "mention": 2,
+    "supplies_input": 2
    }
   },
   {
@@ -35794,15 +35789,13 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "aluminum-nitride-powder-substrates",
-    "mocvd-quartzware-showerheads",
-    "pbn-cvd-furnaces"
+    "mocvd-quartzware-showerheads"
    ],
    "triage_counts": {
-    "maker": 2,
-    "mention": 1,
-    "supplies_input": 1,
-    "unchecked": 3
+    "maker": 1,
+    "mention": 2,
+    "unchecked": 3,
+    "unclear": 1
    }
   },
   {
@@ -36805,14 +36798,14 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "hf-probe-test-equipment",
     "micro-optics-lenses",
     "thermal-chambers-burn-in"
    ],
    "triage_counts": {
     "maker": 1,
     "mention": 1,
-    "supplies_input": 2
+    "supplies_input": 1,
+    "unclear": 1
    }
   },
   {
@@ -36845,12 +36838,11 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "cowos-advanced-packaging",
-    "euv-lithography",
     "vcsels"
    ],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 3
+    "mention": 2,
+    "supplies_input": 2
    }
   },
   {
@@ -37029,7 +37021,8 @@
     "micro-optics-lenses"
    ],
    "triage_counts": {
-    "maker": 2,
+    "maker": 1,
+    "supplies_input": 1,
     "unchecked": 2
    }
   },
@@ -37672,12 +37665,9 @@
    "fiscal_end": "2026-08-31",
    "in_universe": true,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "siph-pics"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 1,
+    "mention": 2,
     "unchecked": 1
    }
   },
@@ -37740,13 +37730,11 @@
    "fiscal_end": "2024-06-30",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "mems-wafer-foundry-for-multibeam"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "maker": 1,
-    "mention": 1
+    "mention": 1,
+    "unclear": 1
    }
   },
   {
@@ -37882,13 +37870,11 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "tfln-modulators"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "maker": 1,
-    "unchecked": 1
+    "unchecked": 1,
+    "unclear": 1
    }
   },
   {
@@ -38369,11 +38355,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "inp-silicon-photonics-chips",
-    "siph-pics"
+    "inp-silicon-photonics-chips"
    ],
    "triage_counts": {
-    "supplies_input": 2
+    "mention": 1,
+    "supplies_input": 1
    }
   },
   {
@@ -38434,12 +38420,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "optical-sensor-components"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "maker": 1
+    "unclear": 1
    }
   },
   {
@@ -38627,12 +38611,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "inp-silicon-photonics-chips",
-    "siph-pics"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 2
+    "mention": 2
    }
   },
   {
@@ -38891,12 +38872,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "high-pressure-vessel-forgings"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1,
-    "mention": 1
+    "mention": 1,
+    "unclear": 1
    }
   },
   {
@@ -39414,12 +39393,11 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "euv-lithography",
     "mocvd-gas-delivery-mfc"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -42566,11 +42544,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "pump-motors-and-drives"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -52207,8 +52183,8 @@
   "companies": 554,
   "with_tickers": 391,
   "triaged": 774,
-  "makers_confirmed": 180,
-  "rejected": 341
+  "makers_confirmed": 158,
+  "rejected": 342
  },
  "rejected_companies": [
   {

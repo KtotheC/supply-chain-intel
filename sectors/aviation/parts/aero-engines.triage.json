@@ -1,6 +1,6 @@
 {
  "chain": "aero-engines",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "verdicts": [
   {
    "node_id": "mod-fan",
@@ -275,19 +275,6 @@
   },
   {
    "node_id": "mod-lpt",
-   "cik": "0000090168",
-   "name": "SIFCO INDUSTRIES INC",
-   "verdict": "supplies_input",
-   "what": "forgings and machined components for aircraft and gas turbine engines (also steam turbine blades)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/sif-20260930.htm",
-    "says": "SIFCO’s product offerings include: OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades; structural airframe components;",
-    "class": "hypothesis"
-   },
-   "note": "Forging maker with engine components, but does not state it makes jet LPT blades."
-  },
-  {
-   "node_id": "mod-lpt",
    "cik": "0001828536",
    "name": "Energy Vault Holdings, Inc.",
    "verdict": "unrelated",
@@ -339,19 +326,6 @@
    "what": "",
    "evidence": null,
    "note": "Icing on wind turbine blades."
-  },
-  {
-   "node_id": "mod-lpt",
-   "cik": "0000863436",
-   "name": "BENCHMARK ELECTRONICS INC",
-   "verdict": "supplies_input",
-   "what": "contract precision machining and robotic grinding for applications such as turbine blades",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm",
-    "says": "Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments;",
-    "class": "hypothesis"
-   },
-   "note": "Generic manufacturing process mention; not clearly aero LPT blades."
   },
   {
    "node_id": "mod-lpt",
@@ -539,19 +513,6 @@
    "what": "",
    "evidence": null,
    "note": "Airline; quote is an aircraft lease exhibit."
-  },
-  {
-   "node_id": "engine-aftermarket-mro",
-   "cik": "0000015847",
-   "name": "BUTLER NATIONAL CORP",
-   "verdict": "maker",
-   "what": "PMA parts and subassemblies for aircraft (not engine-specific)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000042/buks-20260731.htm",
-    "says": "The companies in Aerospace Products have authority, pursuant to Federal Aviation Administration Supplemental Type Certificates (“STCs”) and Parts Manufacturer Approval (“PMA”), to build required parts and subassemblies and to make applicable installations.",
-    "class": "hypothesis"
-   },
-   "note": "Builds PMA parts but filing does not tie them to jet engines."
   },
   {
    "node_id": "engine-aftermarket-mro",
@@ -843,38 +804,12 @@
   },
   {
    "node_id": "cmc-components",
-   "cik": "0001269026",
-   "name": "Sintx Technologies, Inc.",
-   "verdict": "supplies_input",
-   "what": "CMC fabrication process and environmental barrier coatings (R&D-stage, not engine parts)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm",
-    "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.",
-    "class": "hypothesis"
-   },
-   "note": "Sintx says its primary technologies include low-cost fabrication of fiber reinforced CMCs and environmental barrier coatings for CMCs, but no engine customer or SiC/SiC engine part is shown."
-  },
-  {
-   "node_id": "cmc-components",
    "cik": "0001333274",
    "name": "MERCER INTERNATIONAL INC.",
    "verdict": "unrelated",
    "what": "",
    "evidence": null,
    "note": "Mercer is a pulp and lumber producer; the hit has no quote and no CMC or SiC text was found in the filing (likely XBRL boilerplate)."
-  },
-  {
-   "node_id": "cmc-components",
-   "cik": "0000040545",
-   "name": "GENERAL ELECTRIC CO",
-   "verdict": "maker",
-   "what": "CMC hot-section engine components (inferred from its own CMC investments)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-    "says": "For example, our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.",
-    "class": "hypothesis"
-   },
-   "note": "GE Aerospace's 10-K says its own investments in ceramic matrix composites apply across its narrowbody and widebody engines, so it develops CMC engine parts, but the sentence does not say it sells them."
   },
   {
    "node_id": "rotating-disks-llp",
@@ -923,19 +858,6 @@
    "what": "",
    "evidence": null,
    "note": "J-Star makes carbon fiber prepreg composite products (bicycle parts, walkers) with no sign of engine or aerospace sales; it only mentions a possible aerospace acquisition, and the hit quote is XBRL boilerplate."
-  },
-  {
-   "node_id": "main-shaft-bearings",
-   "cik": "0001324948",
-   "name": "RBC Bearings INC",
-   "verdict": "supplies_input",
-   "what": "aerospace bearings and precision components (engine main shaft use not confirmed)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm",
-    "says": "Many of our aerospace bearings and engineered component products are designed and certified during the original development of the aircraft being served, which often makes us the primary bearing supplier for the life of that aircraft.",
-    "class": "hypothesis"
-   },
-   "note": "RBC makes aerospace bearings, but its filing does not say it makes jet engine main shaft bearings; its aerospace products are mostly airframe, so this is an adjacent bearing maker."
   },
   {
    "node_id": "main-shaft-bearings",
@@ -1020,19 +942,6 @@
    "what": "",
    "evidence": null,
    "note": "Automotive performance fuel pumps, not aero-engine parts."
-  },
-  {
-   "node_id": "fuel-control-sensors",
-   "cik": "0000046619",
-   "name": "HEICO CORP",
-   "verdict": "supplies_input",
-   "what": "overhaul of fuel pumps, fuel controls and actuators; FAA-PMA replacement parts",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
-    "says": "Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators, turbo compressors and constant speed drives, hydraulic pumps, valves and actuators",
-    "class": "hypothesis"
-   },
-   "note": "Filing says it overhauls these components and makes FAA-approved jet engine replacement parts; does not say it makes OEM fuel pumps."
   },
   {
    "node_id": "fuel-control-sensors",
@@ -1131,19 +1040,6 @@
     "class": "verified"
    },
    "note": "Supplies TiCl4 by pipeline to the ATTM sponge plant."
-  },
-  {
-   "node_id": "titanium-mill-products",
-   "cik": "0001898601",
-   "name": "IPERIONX Ltd",
-   "verdict": "maker",
-   "what": "titanium powder, forged products and mill products (early ramp-up, about 200 tpa target)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm",
-    "says": "Our titanium powders, near-net-shape components, forged products and other titanium products are intended for use in performance-sensitive applications, including aerospace, defense, consumer electronics, medical, automotive and industrial applications.",
-    "class": "hypothesis"
-   },
-   "note": "Says it makes titanium powder and mill products for aerospace use, but it is small, and sponge/ingot for engine-grade rotating parts is not shown."
   },
   {
    "node_id": "titanium-mill-products",
@@ -1429,19 +1325,6 @@
    "what": "",
    "evidence": null,
    "note": "E-cigarette atomization regulation."
-  },
-  {
-   "node_id": "pm-superalloy-powder",
-   "cik": "0002141616",
-   "name": "Amaero Inc.",
-   "verdict": "maker",
-   "what": "gas-atomized metal alloy powder (grade for this chain unconfirmed)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm",
-    "says": "Powder produced through the atomization process that does not currently meet customer particle size specifications is not assigned inventory value, and the associated production costs are absorbed into the cost of saleable powder, consistent with the absorption of normal production losses under ASC 330.",
-    "class": "hypothesis"
-   },
-   "note": "Runs atomization capacity and sells atomized powder, with PM-HIP components; the filing excerpts do not say nickel superalloy, so the grade is inferred."
   },
   {
    "node_id": "pm-superalloy-powder",
@@ -2032,19 +1915,6 @@
   },
   {
    "node_id": "titanium-sponge",
-   "cik": "0001530804",
-   "name": "Tronox Holdings plc",
-   "verdict": "supplies_input",
-   "what": "TiCl4 (titanium tetrachloride) supplied by pipeline to ATTM for titanium sponge production",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
-    "says": "ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.",
-    "class": "verified"
-   },
-   "note": "Supplies the TiCl4 feedstock, not the sponge itself."
-  },
-  {
-   "node_id": "titanium-sponge",
    "cik": "0001898601",
    "name": "IPERIONX Ltd",
    "verdict": "mention",
@@ -2262,19 +2132,6 @@
    "what": "",
    "evidence": null,
    "note": "Operates its own RTM presses to mold products; a user of presses, not a maker."
-  },
-  {
-   "node_id": "composite-tooling-looms",
-   "cik": "0000042888",
-   "name": "GRACO INC",
-   "verdict": "supplies_input",
-   "what": "resin transfer molding dispense/injection systems and applicators (equipment used in RTM)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/42888/000004288825000011/ggg-20241227.htm",
-    "says": "Advanced fluid dispense equipment includes gel-coat equipment, chop and wet-out systems, resin transfer molding systems and applicators and precision dispensing solutions.",
-    "class": "hypothesis"
-   },
-   "note": "Sells RTM resin dispensing systems, an input to RTM, though not the presses or looms themselves and not aero-specific."
   },
   {
    "node_id": "composite-tooling-looms",
@@ -2641,19 +2498,6 @@
   },
   {
    "node_id": "investment-wax-binders",
-   "cik": "0001517396",
-   "name": "STRATASYS LTD.",
-   "verdict": "supplies_input",
-   "what": "stereolithography systems for investment casting patterns",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm",
-    "says": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
-    "class": "hypothesis"
-   },
-   "note": "Sells printers whose output is investment casting patterns, an alternative to wax patterns, not wax itself."
-  },
-  {
-   "node_id": "investment-wax-binders",
    "cik": "0001825079",
    "name": "Velo3D, Inc.",
    "verdict": "mention",
@@ -2690,38 +2534,12 @@
   },
   {
    "node_id": "investment-wax-binders",
-   "cik": "0001643303",
-   "name": "Nano Dimension Ltd.",
-   "verdict": "supplies_input",
-   "what": "DLP 3D printing systems for investment casting patterns",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm",
-    "says": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
-    "class": "hypothesis"
-   },
-   "note": "Sells DLP printers whose parts serve investment casting uses (pattern route replacing wax), not wax itself."
-  },
-  {
-   "node_id": "investment-wax-binders",
    "cik": "0000095029",
    "name": "STURM RUGER & CO INC",
    "verdict": "buyer",
    "what": "",
    "evidence": null,
    "note": "Makes steel investment castings for firearms, a user of casting waxes, not a producer of them."
-  },
-  {
-   "node_id": "investment-wax-binders",
-   "cik": "0001754820",
-   "name": "Desktop Metal, Inc.",
-   "verdict": "supplies_input",
-   "what": "binder-jetting systems printing mold cores and investment casting patterns",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm",
-    "says": "Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications",
-    "class": "hypothesis"
-   },
-   "note": "Sells binder-jet systems that print molds, cores and investment casting patterns; equipment, not wax or binder material."
   },
   {
    "node_id": "ct-inspection-cores",
@@ -3170,19 +2988,6 @@
   },
   {
    "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
-   "cik": "0001090872",
-   "name": "AGILENT TECHNOLOGIES, INC.",
-   "verdict": "maker",
-   "what": "vacuum pumps",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm",
-    "says": "Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.",
-    "class": "verified"
-   },
-   "note": "Its filing lists vacuum pumps among products it sells."
-  },
-  {
-   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
    "cik": "0001699150",
    "name": "Ingersoll Rand Inc.",
    "verdict": "maker",
@@ -3193,19 +2998,6 @@
     "class": "verified"
    },
    "note": "Own filing describes its vacuum pumps used in chemical processing."
-  },
-  {
-   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
-   "cik": "0000832101",
-   "name": "IDEX CORP /DE/",
-   "verdict": "maker",
-   "what": "vacuum pumps (Gast, fractional horsepower)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
-    "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
-    "class": "verified"
-   },
-   "note": "Its Gast business makes vacuum pumps."
   },
   {
    "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
@@ -5624,19 +5416,6 @@
   },
   {
    "node_id": "avionics-test-equipment",
-   "cik": "0001036262",
-   "name": "INTEST CORP",
-   "verdict": "supplies_input",
-   "what": "thermal test chambers and temperature forcing systems (environmental test equipment)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000143774925007520/intt20241231_10k.htm",
-    "says": "In our Thermonics® and Sigma Systems product line we released several new industrial process chillers and thermal test chambers.",
-    "class": "hypothesis"
-   },
-   "note": "Sells thermal test chambers and environmental test solutions, mainly for semiconductors; use for FADEC/valve acceptance testing is inferred."
-  },
-  {
-   "node_id": "avionics-test-equipment",
    "cik": "0000033533",
    "name": "ESPEY MFG & ELECTRONICS CORP",
    "verdict": "unclear",
@@ -6018,19 +5797,6 @@
    "note": "Its 10-K says it designs and manufactures strain-gage load cells and force measurement systems."
   },
   {
-   "node_id": "thrust-load-cells-data-acquisition",
-   "cik": "0001005229",
-   "name": "COLUMBUS MCKINNON CORP",
-   "verdict": "maker",
-   "what": "digital load cells (Crosby Straightpoint load monitoring)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1005229/cmco-20260331.htm",
-    "says": "Our product lineup includes lifting chain, wire rope fittings, shackles, blocks and sheaves, load monitoring, wind and industrial tools, traction chain, shackles, digital load cells, crane camera systems and wind tools and other lifting products",
-    "class": "hypothesis"
-   },
-   "note": "It sells digital load cells, but they are crane and lifting load monitors, so fit to engine thrust measurement is inferred."
-  },
-  {
    "node_id": "precision-machined-steel-alloy-housings",
    "cik": "0001287750",
    "name": "ARES CAPITAL CORP",
@@ -6138,19 +5904,6 @@
     "class": "hypothesis"
    },
    "note": "It sells precision machined components for defense and commercial customers, but this is a minor legacy line, so the match to hardened housings is inferred."
-  },
-  {
-   "node_id": "precision-machined-steel-alloy-housings",
-   "cik": "0001030894",
-   "name": "CELESTICA INC",
-   "verdict": "maker",
-   "what": "precision machined components for capital equipment customers",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1030894/cls-20241231.htm",
-    "says": "We provide systems integration and precision machined components to our Capital Equipment customers.",
-    "class": "hypothesis"
-   },
-   "note": "It provides precision machined components within mechanical assembly services. These are for semiconductor capital equipment, so fit is inferred."
   },
   {
    "node_id": "precision-machined-steel-alloy-housings",
@@ -6397,19 +6150,6 @@
     "class": "verified"
    },
    "note": "Its own 10-K says it designs and manufactures X-ray tubes and flat panel detectors including for Industrial applications."
-  },
-  {
-   "node_id": "industrial-ct-xray-sources",
-   "cik": "0000355948",
-   "name": "RICHARDSON ELECTRONICS, LTD.",
-   "verdict": "maker",
-   "what": "X-ray tubes (repaired/replacement CT tubes, medical imaging grade)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/355948/000035594826000002/rell-20260530.htm",
-    "says": "Richardson will supply DirectMed with repaired Siemens CT X-ray tubes.",
-    "class": "verified"
-   },
-   "note": "Makes tubes for diagnostic imaging and supplies repaired CT X-ray tubes; medical rather than industrial CT, so grade fit is partial."
   },
   {
    "node_id": "industrial-ct-xray-sources",
@@ -6672,19 +6412,6 @@
     "class": "verified"
    },
    "note": "Its 10-K says it manufactures X-ray tubes and detectors, including industrial ones."
-  },
-  {
-   "node_id": "xray-tubes-detectors",
-   "cik": "0000046619",
-   "name": "HEICO CORP",
-   "verdict": "supplies_input",
-   "what": "high voltage power supplies for CT scanners and industrial X-ray systems",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
-    "says": "We also produce high voltage power supplies found in satellite communications, CT scanners and in medical and industrial x-ray systems.",
-    "class": "verified"
-   },
-   "note": "Makes power supplies for X-ray systems, not the tubes or detectors; a search of the filing for 'X-ray tube' found nothing."
   },
   {
    "node_id": "fused-silica-melting-furnaces",
@@ -7225,45 +6952,6 @@
   },
   {
    "node_id": "autoclave-controls-instrumentation",
-   "cik": "0001090872",
-   "name": "AGILENT TECHNOLOGIES, INC.",
-   "verdict": "supplies_input",
-   "what": "vacuum pumps",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm",
-    "says": "Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.",
-    "class": "verified"
-   },
-   "note": "It sells vacuum pumps as part of its non-instrumentation revenue."
-  },
-  {
-   "node_id": "autoclave-controls-instrumentation",
-   "cik": "0001699150",
-   "name": "Ingersoll Rand Inc.",
-   "verdict": "supplies_input",
-   "what": "vacuum pumps",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
-    "says": "Our vacuum products and blowers also cover the full technology spectrum; vacuum technologies include side channel, liquid ring, claw vacuum, screw, turbo and rotary vane vacuum pumps among others",
-    "class": "verified"
-   },
-   "note": "It makes vacuum pumps and blowers for industrial use."
-  },
-  {
-   "node_id": "autoclave-controls-instrumentation",
-   "cik": "0000832101",
-   "name": "IDEX CORP /DE/",
-   "verdict": "supplies_input",
-   "what": "vacuum pumps",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
-    "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
-    "class": "verified"
-   },
-   "note": "Its Gast business makes small vacuum pumps and air compressors."
-  },
-  {
-   "node_id": "autoclave-controls-instrumentation",
    "cik": "0000706698",
    "name": "UTAH MEDICAL PRODUCTS INC",
    "verdict": "unrelated",
@@ -7371,19 +7059,6 @@
   },
   {
    "node_id": "high-current-dc-power-supplies-var-esr",
-   "cik": "0001387467",
-   "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
-   "verdict": "supplies_input",
-   "what": "power semiconductors (MOSFET/IGBT) used in power supplies",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm",
-    "says": "The Company’s portfolio of products targets high-volume applications, including personal computers, graphic cards, game consoles, home appliances, power tools, smart phones, battery packs, consumer and industrial motor controls and power supplies for computers, servers and telecommunications equipment.",
-    "class": "hypothesis"
-   },
-   "note": "Sells power semiconductors for power supplies generally, not arc-class supplies."
-  },
-  {
-   "node_id": "high-current-dc-power-supplies-var-esr",
    "cik": "0001117171",
    "name": "CBAK Energy Technology, Inc.",
    "verdict": "unrelated",
@@ -7420,19 +7095,6 @@
   },
   {
    "node_id": "high-current-dc-power-supplies-var-esr",
-   "cik": "0000895419",
-   "name": "WOLFSPEED, INC.",
-   "verdict": "supplies_input",
-   "what": "SiC power devices and modules used in industrial power supplies",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
-    "says": "Power products are sold to customers and distributors for use in applications such as electric vehicles, including charging infrastructure, server power supplies, solar inverters, uninterruptible power supplies, industrial power supplies, AI data centers, grid modernization and other applications.",
-    "class": "verified"
-   },
-   "note": "Sells power products for use in industrial power supplies."
-  },
-  {
-   "node_id": "high-current-dc-power-supplies-var-esr",
    "cik": "0000880807",
    "name": "AMERICAN SUPERCONDUCTOR CORP /DE/",
    "verdict": "unrelated",
@@ -7457,19 +7119,6 @@
    "what": "",
    "evidence": null,
    "note": "UPS and power conversion for telecom; not arc supplies."
-  },
-  {
-   "node_id": "high-current-dc-power-supplies-var-esr",
-   "cik": "0000889331",
-   "name": "LITTELFUSE INC /DE",
-   "verdict": "supplies_input",
-   "what": "power semiconductors for power supplies",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/889331/000162828026009585/lfus-20251227.htm",
-    "says": "The Dortmund Fab enhances the resilience and reliability of our power semiconductor supply chain thereby strengthening our ability to support a broad base of industrial end markets, including energy storage, automation, motor drives, renewables, power supplies, and charging infrastructure.",
-    "class": "hypothesis"
-   },
-   "note": "Power semiconductor maker serving power supply markets."
   },
   {
    "node_id": "high-current-dc-power-supplies-var-esr",
@@ -8153,6 +7802,357 @@
    "what": "",
    "evidence": null,
    "note": "'very large parts' refers to 6-axis robot additive builds, not lathes or boring mills."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0000090168",
+   "name": "SIFCO INDUSTRIES INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/sif-20260930.htm",
+    "says": "SIFCO’s product offerings include: OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades; structural airframe components;",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): SIFCO's filing says it forges components for turbine engines and steam turbine blades, but nothing ties this to the low-pressure turbine module of an aero engine (no 'low-pressure' hit in the filing)."
+  },
+  {
+   "node_id": "mod-lpt",
+   "cik": "0000863436",
+   "name": "BENCHMARK ELECTRONICS INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm",
+    "says": "Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments;",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Turbine blades appear only as an example application of Benchmark's robotic grinding capability. The filing does not show it supplying anything to aero-engine low-pressure turbines."
+  },
+  {
+   "node_id": "engine-aftermarket-mro",
+   "cik": "0000015847",
+   "name": "BUTLER NATIONAL CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000042/buks-20260731.htm",
+    "says": "The companies in Aerospace Products have authority, pursuant to Federal Aviation Administration Supplemental Type Certificates (“STCs”) and Parts Manufacturer Approval (“PMA”), to build required parts and subassemblies and to make applicable installations.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Butler's Aerospace Products companies build aircraft parts and subassemblies, but the filing never mentions engines, GE90, shop visits or engine PMA parts, so a maker role for the engine aftermarket is not shown. It is not clearly a mention of the part either."
+  },
+  {
+   "node_id": "cmc-components",
+   "cik": "0001269026",
+   "name": "Sintx Technologies, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm",
+    "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings...",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Sintx lists low-cost CMC fabrication and CMC coatings among its R&D technologies. The filing shows no CMC engine parts or SiC fibre made or sold, and its aerospace revenue is silicon nitride components and grants. A passing line about CMC material-processing services does not make it an input supplier for engine CMC parts."
+  },
+  {
+   "node_id": "cmc-components",
+   "cik": "0000040545",
+   "name": "GENERAL ELECTRIC CO",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+    "says": "our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The GE 10-K's only CMC sentence speaks of past and ongoing investments in the technology having applications across engines. It never says GE makes CMC components or SiC fibre, and the filing's other engine passages do not mention CMC parts."
+  },
+  {
+   "node_id": "main-shaft-bearings",
+   "cik": "0001324948",
+   "name": "RBC Bearings INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm",
+    "says": "Many of our aerospace bearings and engineered component products are designed and certified during the original development of the aircraft being served, which often makes us the primary bearing supplier for the life of that aircraft.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): RBC says it makes aerospace bearings for aircraft, but the filing never mentions engines or main shafts, so it does not tie them to this part. supplies_input fits poorly, since bearings are the part itself."
+  },
+  {
+   "node_id": "fuel-control-sensors",
+   "cik": "0000046619",
+   "name": "HEICO CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
+    "says": "Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators, turbo compressors and constant speed drives, hydraulic pumps, valves and actuators",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The sentence is about overhaul of fuel pumps, fuel controls and actuators, which is repair, not manufacture, so it is not maker or supplies_input. HEICO does say it makes PMA jet engine replacement parts, but nothing ties those to fuel pumps, metering units or sensors. The word fuel appears only for auxiliary fuel systems and fuel level sensing for aircraft."
+  },
+  {
+   "node_id": "titanium-mill-products",
+   "cik": "0001898601",
+   "name": "IPERIONX Ltd",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm",
+    "says": "has no commercial titanium sponge production and depends on imported primary titanium for defense and advanced industries.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): IperionX is ramping titanium powder (target about 200 tpa) and forged and near-net-shape products. The filing says the US has no commercial sponge production and discusses ingot and mill products only as the conventional chain. It shows no sponge, ingot or billet output, so maker is not supported."
+  },
+  {
+   "node_id": "pm-superalloy-powder",
+   "cik": "0002141616",
+   "name": "Amaero Inc.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm",
+    "says": "production and sale of high-purity, spherical refractory and titanium alloy powders for additive and advanced manufacturing applications",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Amaero does make gas-atomized powder, but the filing only names refractory and titanium alloy powders. I found no nickel or superalloy powder, so the filing does not show it makes the disk-grade part."
+  },
+  {
+   "node_id": "titanium-sponge",
+   "cik": "0001530804",
+   "name": "Tronox Holdings plc",
+   "verdict": "maker",
+   "what": "TiCl4 (titanium tetrachloride) supplied by pipeline to ATTM for titanium sponge production",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
+    "says": "ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The part is named as titanium sponge and TiCl4, and Tronox states that it supplies TiCl4 by pipeline to the joint venture that makes sponge. The filing shows it makes TiCl4 itself, which is half of the named part."
+  },
+  {
+   "node_id": "composite-tooling-looms",
+   "cik": "0000042888",
+   "name": "GRACO INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/42888/000004288825000011/ggg-20241227.htm",
+    "says": "Advanced fluid dispense equipment includes gel-coat equipment, chop and wet-out systems, resin transfer molding systems and applicators and precision dispensing solutions.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Graco sells fluid dispense and resin transfer molding applicator equipment, which is not a 3D loom, RTM press or autoclave. I found no aerospace or engine link in the sentence."
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001517396",
+   "name": "STRATASYS LTD.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm",
+    "says": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Stratasys sells stereolithography printers, and the filing lists investment casting patterns as one use. A search for 'wax' in the filing found nothing, so it does not show Stratasys makes casting wax or core binder."
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001643303",
+   "name": "Nano Dimension Ltd.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm",
+    "says": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The sentence describes other companies' DLP printers and lists investment casting as one of several uses. A search for 'wax' in the filing found nothing, so it does not show Nano Dimension makes wax or binder."
+  },
+  {
+   "node_id": "investment-wax-binders",
+   "cik": "0001754820",
+   "name": "Desktop Metal, Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm",
+    "says": "Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Desktop Metal makes binder-jetting printers that print sand molds, cores and casting patterns. A search for 'wax' in the filing found nothing, so it does not show the company makes casting wax or core binder."
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0001090872",
+   "name": "AGILENT TECHNOLOGIES, INC.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm",
+    "says": "Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Agilent's 10-Q only lists vacuum pumps among non-instrumentation revenue lines. It does not say Agilent makes them, or that they are dry pumps or abatement suited to corrosive CVI exhaust."
+  },
+  {
+   "node_id": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "cik": "0000832101",
+   "name": "IDEX CORP /DE/",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
+    "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Gast is stated to manufacture vacuum pumps, but they are fractional-horsepower air-moving units. Nothing in the filing shows they handle HCl or chlorosilane exhaust, so the version CVI needs is not shown."
+  },
+  {
+   "node_id": "avionics-test-equipment",
+   "cik": "0001036262",
+   "name": "INTEST CORP",
+   "verdict": "maker",
+   "what": "thermal test chambers and temperature forcing systems (environmental test equipment)",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000143774925007520/intt20241231_10k.htm",
+    "says": "In our Thermonics® and Sigma Systems product line we released several new industrial process chillers and thermal test chambers.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): inTEST's Environmental Technologies segment manufactures and sells thermal test chambers and temperature forcing systems under Temptronic, Sigma and Thermonics, which are the environmental test chambers named in the part. They are the part itself, not an input to it."
+  },
+  {
+   "node_id": "thrust-load-cells-data-acquisition",
+   "cik": "0001005229",
+   "name": "COLUMBUS MCKINNON CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1005229/000100522926000022/cmco-20260331.htm",
+    "says": "These include digital load cells, crane camera systems and wind tools from key brands such as Crosby BlokCam camera and alert systems, Crosby Airpes wind energy solutions and Crosby Straightpoint load monitoring systems.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing shows Columbus McKinnon sells digital load cells under Crosby Straightpoint, but only for lifting and crane load monitoring. Nothing shows thrust-measurement or engine test-cell instruments or data acquisition systems, so the filing does not settle that the company makes the version this chain needs. (The second reviewer's unclear verdict is right; its correct_label of maker contradicts that verdict.)"
+  },
+  {
+   "node_id": "precision-machined-steel-alloy-housings",
+   "cik": "0001030894",
+   "name": "CELESTICA INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/cls-20241231.htm",
+    "says": "We provide systems integration and precision machined components to our Capital Equipment customers.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): I could not open the filing (SEC fetch needs a declared contact and I did not invent one), so I judged from the matched sentence only. It says Celestica supplies precision machined components to Capital Equipment customers, but it does not mention aerospace or hydraulic pump and valve bodies, spools or sleeves. That does not settle whether Celestica makes this part, so maker is not supported and unclear is the honest label."
+  },
+  {
+   "node_id": "industrial-ct-xray-sources",
+   "cik": "0000355948",
+   "name": "RICHARDSON ELECTRONICS, LTD.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/355948/000035594826000002/rell-20260530.htm",
+    "says": "Richardson will supply DirectMed with repaired Siemens CT X-ray tubes.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The only evidence I could read is the matched sentence, because the filing fetch was blocked. It shows Richardson supplying repaired Siemens medical CT tubes to DirectMed under a supply agreement made when it sold its Healthcare business. That does not show it makes industrial CT X-ray tubes or detectors for inspecting engine blades."
+  },
+  {
+   "node_id": "xray-tubes-detectors",
+   "cik": "0000046619",
+   "name": "HEICO CORP",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
+    "says": "We also produce high voltage power supplies found in satellite communications, CT scanners and in medical and industrial x-ray systems.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): HEICO says it makes high voltage power supplies used in CT and x-ray systems; the filing does not say it makes x-ray tubes or detectors, or an input to them. A power supply is a system component, not a manufacturing input to the tube."
+  },
+  {
+   "node_id": "autoclave-controls-instrumentation",
+   "cik": "0001090872",
+   "name": "AGILENT TECHNOLOGIES, INC.",
+   "verdict": "maker",
+   "what": "vacuum pumps",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm",
+    "says": "Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Agilent's filing lists vacuum pumps among its own sales, and vacuum pumps are part of the named part, so it sells the pumps itself. The evidence is only a revenue-category line, but it is the filer's own product."
+  },
+  {
+   "node_id": "autoclave-controls-instrumentation",
+   "cik": "0001699150",
+   "name": "Ingersoll Rand Inc.",
+   "verdict": "maker",
+   "what": "vacuum pumps",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
+    "says": "Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Ingersoll Rand describes its own vacuum products and pumps across several technologies, so it makes vacuum pumps, which are part of the named part."
+  },
+  {
+   "node_id": "autoclave-controls-instrumentation",
+   "cik": "0000832101",
+   "name": "IDEX CORP /DE/",
+   "verdict": "maker",
+   "what": "vacuum pumps",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
+    "says": "Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): IDEX names its Gast business as a leading manufacturer of vacuum pumps, so it makes the pump itself, not an input to it."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies-var-esr",
+   "cik": "0001387467",
+   "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm",
+    "says": "The Company's portfolio of products targets high-volume applications, including personal computers, graphic cards, game consoles, home appliances, power tools, smart phones, battery packs, consumer and industrial motor controls and power supplies for computers, servers and telecommunications equipment.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The sentence only lists broad consumer and industrial end markets for AOSL's power semiconductors. Nothing ties them to high-current DC supplies for VAR/ESR arcs, and the filing does not show AOSL makes the part or an input to it."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies-var-esr",
+   "cik": "0000895419",
+   "name": "WOLFSPEED, INC.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
+    "says": "Power products are sold to customers and distributors for use in applications such as electric vehicles, including charging infrastructure, server power supplies, solar inverters, uninterruptible power supplies, industrial power supplies, AI data centers, grid modernization and other applications.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Wolfspeed sells SiC power devices into generic server, industrial and other power supplies. Nothing ties them to high-current DC supplies for VAR/ESR arcs."
+  },
+  {
+   "node_id": "high-current-dc-power-supplies-var-esr",
+   "cik": "0000889331",
+   "name": "LITTELFUSE INC /DE",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/889331/000162828026009585/lfus-20251227.htm",
+    "says": "including energy storage, automation, motor drives, renewables, power supplies, and charging infrastructure.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Littelfuse only lists power supplies as an end market for its power semiconductors. Nothing in the filing ties them to high-current VAR/ESR arc supplies, and no arc-furnace or vacuum remelt use turns up in a search."
   }
  ]
 }

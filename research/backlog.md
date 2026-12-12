@@ -1,12 +1,12 @@
 # Backlog screen
 
-Generated 2026-12-11 from backlog records dated 2026-12-11.
+Generated 2026-12-12 from backlog records dated 2026-12-11.
 
-**Research output, not investment advice.** 184 of 184 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.
+**Research output, not investment advice.** 183 of 183 records had a second-pass check. A starting point for further work: backlog is a company's own disclosure, extracted from SEC filings; a second pass checks some of the records (see the counts). A growing backlog does not make a company undervalued.
 
 ## What this is
 
-A list of listed companies that our supply-chain maps confirm as makers or suppliers of a part (confidence level filing or company), whose order backlog (or remaining performance obligations) is growing. Backlog is revenue a company has contracted but not yet recognised. A backlog that grows faster than the share price may point to a company the market has not yet noticed, which is why this is a starting point for further work and nothing more. Backlog figures are extracted from SEC filings (verified, with the filing sentence quoted); a second pass checks some of them (184 of 184 records here). Growth and ratios are calculated from them; management guidance is a projection.
+A list of listed companies that our supply-chain maps confirm as makers or suppliers of a part (confidence level filing or company), whose order backlog (or remaining performance obligations) is growing. Backlog is revenue a company has contracted but not yet recognised. A backlog that grows faster than the share price may point to a company the market has not yet noticed, which is why this is a starting point for further work and nothing more. Backlog figures are extracted from SEC filings (verified, with the filing sentence quoted); a second pass checks some of them (183 of 183 records here). Growth and ratios are calculated from them; management guidance is a projection.
 
 ## Criteria
 
@@ -14,7 +14,7 @@ A list of listed companies that our supply-chain maps confirm as makers or suppl
 - **watch**: backlog growing, but misses one of the above.
 - **fail**: not disclosed, not growing, or rejected by the checker.
 
-Counts: 12 pass, 58 watch, 114 fail.
+Counts: 12 pass, 58 watch, 113 fail.
 
 ## Pass (12)
 
@@ -779,7 +779,7 @@ Flowserve backlog is about $3.5B, up about 21% on a year ago and accelerating in
 
 ### GE Aerospace (GE, CIK 40545)
 
-Parts: Ceramic matrix composite [aero-engines, filing]; Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts [aero-engines, filing]; Fan module [aero-engines, filing]; Ceramic matrix composites [gas-turbines, company]
+Parts: Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts [aero-engines, filing]; Fan module [aero-engines, filing]; Ceramic matrix composites [gas-turbines, company]
 - Backlog: rpo, total: USD 212.1B as of 2026-09-30 ([filing](https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm)). "As of September 30, 2026, the aggregate amount of the contracted revenue allocated to our unsatisfied (or partially unsatisfied) performance obligations was $ 212,084 million."
 - Growth: 20% (calculated; headline rpo, total: 2025-09-30 to 2026-09-30 (value / prior value - 1)); trend growing; check ok
 - Backlog / trailing revenue: 4.03x; next-12-month cover: n/a; revenue TTM 52.6B to 2026-09-30, growth 20%, gross margin n/a, free cash flow 8.0B, shares -2% y/y
@@ -1065,7 +1065,7 @@ ERock reports contracted backlog of about $1.6B at the end of September 2026, up
 
 ### HEICO CORP (HEI, HEI-A, CIK 46619)
 
-Parts: Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts [aero-engines, filing]; Fuel pumps, metering units, actuators and engine sensors [aero-engines, filing]
+Parts: Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts [aero-engines, filing]
 - Backlog: rpo, total: USD 2.8B as of 2026-07-31 ([filing](https://www.sec.gov/Archives/edgar/data/46619/000004661926000020/hei-20260731.htm)). "As of July 31, 2026, the Company had $ 2,824.8 million of remaining performance obligations associated with firm contracts pertaining to many of the products offered by the FSG and ETG."
 - Growth: n/a (calculated; The filings opened give no RPO at 2025-07-31, so no like-for-like 12-month pair. Fiscal year-end comparison: 2,107.6M at 2025-10-31 to 2,824.8M at 2026-07-31 is +34.0% in 9 months (calculated). It includes backlog from acquisitions in fiscal 2026 (Rockmart, Ethos), which are not split out.); trend growing; check ok
 - Backlog / trailing revenue: 0.55x; next-12-month cover: n/a; revenue TTM 5.2B to 2026-07-31, growth 21%, gross margin n/a, free cash flow 1.0B, shares n/a y/y
@@ -1194,7 +1194,7 @@ Parts: Deposition precursors and sputter targets [ai-chips, filing]; Low-GWP ref
 
 Solstice's remaining performance obligations rose from about $2.8B at year-end 2025 to $3.3B at September 2026. Roughly 71% will convert after more than a year, and the backlog is mostly nuclear conversion service contracts rather than the semiconductor targets or refrigerants we track. It is a growing but long-dated, services-heavy figure.
 
-## Fail (114)
+## Fail (113)
 
 - Regal Rexnord (RRX): Backlog trend is mixed, not growing.
 - KADANT INC (KAI): Backlog trend is mixed, not growing.
@@ -1238,7 +1238,6 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 - CORNING INC /NY (GLW): The company does not disclose a usable backlog figure.
 - CRAWFORD UNITED Corp (CRAWA): The company does not disclose a usable backlog figure.
 - Calumet, Inc. (CLMT): The company does not disclose a usable backlog figure.
-- Capstone Energy Plus (Tecogen group) (CGEH): The company does not disclose a usable backlog figure.
 - Centerra Gold (Langeloth Metallurgical Facility) (CG, CGAU): The company does not disclose a usable backlog figure.
 - Century Aluminum (CENX): The company does not disclose a usable backlog figure.
 - Credo Technology (DustPhotonics acquisition) (CRDO): The company does not disclose a usable backlog figure.
@@ -1314,7 +1313,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 ## What is missing
 
 - 0 confirmed suppliers have no backlog record yet.
-- 0 records are for companies that are not confirmed suppliers in our maps, so they are left out.
+- 1 records are for companies that are not confirmed suppliers in our maps, so they are left out: Capstone Energy Plus (Tecogen group).
 - Market cap is shown only where research/market_data/quotes.csv (or the chosen provider) has a quote; licensed prices are never written to tracked files.
 - Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.
 

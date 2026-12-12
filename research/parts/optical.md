@@ -63,12 +63,10 @@ Today an AI switch sends data to a pluggable optical module at the front panel t
   Checked: optical and electrical probing and test systems for silicon photonics and CPO devices
   > We are collaborating with certain customers to transition from the lab to the fab with co-packaged optics, which is poised to revolutionize chip-to-chip communication in the data center by significantly reducing power consumption at high data rates.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
-- VEECO INSTRUMENTS INC (VECO) 4 hits, 10-Q filed 2026-11-04 [supplies inputs or tools]
-  Checked: MOCVD epitaxy and ion beam deposition equipment for InP laser diodes used in optical connectivity
+- VEECO INSTRUMENTS INC (VECO) 4 hits, 10-Q filed 2026-11-04 [only mentions it]
   > Hyperscalers and their suppliers are advancing higher-speed pluggable transceivers and, over the longer term, near-package and co-packaged optics.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- AMKOR TECHNOLOGY, INC. (AMKR) 2 hits, also in our research, 10-K filed 2026-02-20 [supplies inputs or tools]
-  Checked: advanced packaging and assembly for silicon photonics and CPO
+- AMKOR TECHNOLOGY, INC. (AMKR) 2 hits, also in our research, 10-K filed 2026-02-20 [only mentions it]
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
 - Aeluma, Inc. (ALMU) 2 hits, 10-K filed 2026-09-16 [only mentions it]
@@ -389,8 +387,7 @@ A silicon photonics PIC is a chip that steers and switches light the way an elec
   Checked: indium phosphide and GaAs substrates for PICs
   > ....and Wafer Diameter Sample of Applications Indium Phosphide •Data center connectivity using light/lasers (InP) •High-speed data transfer in data centers to support AI applications 2”, 3”, 4”, 6” •5G communications •Fiber optic lasers and detectors •Consumer devices •Passive Optical Networks (PONs) •Silicon photonics •Photonic Integrated circuits (PICs) •Thermo-Photovoltaics (TPVs) •RF amplifier and switching (military wireless & 5G) •Infrared light-emitting diode (LEDs) motion control •Lidar for robotics and autonomous vehicles •Infrared thermal imaging Gallium Arsenide •Wi-Fi devices (GaAs -....
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 12 hits, 10-Q filed 2026-11-13 [supplies inputs or tools]
-  Checked: precision optical components/optics
+- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 12 hits, 10-Q filed 2026-11-13 [only mentions it]
   > For all these reasons, Syntec Optics is able to deliver products to our clients that are lighter, smaller, and suitable for cutting edge technology products, including the newly evolving silicon photonics industry.
   https://www.sec.gov/Archives/edgar/data/1866816/000149315226051866/form10-q.htm
 - STMicroelectronics N.V. (STM, STMEF) 10 hits, also in our research, 20-F filed 2026-02-26 [makes it]
@@ -409,8 +406,7 @@ A silicon photonics PIC is a chip that steers and switches light the way an elec
   Checked: silicon photonics foundry products
   > Our portfolio includes six differentiated product lines: power, ultra-low power Complementary Metal-Oxide Semiconductor (“CMOS”), silicon photonics, radio frequency (“RF”), and feature-rich CMOS, and in 2025, we’ve expanded our customizable Intellectual Property (“IP”) offerings and RISC-V expertise, with the acquisition of MIPS Holding, Inc.
   https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm
-- ALLIENT INC (ALNT) 6 hits, 10-K filed 2026-03-05 [supplies inputs or tools]
-  Checked: nano-positioning motion systems used in silicon photonics assembly/test
+- ALLIENT INC (ALNT) 6 hits, 10-K filed 2026-03-05 [only mentions it]
   > ...llers and assembly tools, the handling, inspection, and testing of components and final products such as PCs, high definition printers, tunable lasers and spectrum analyzers for the fiber optic industry, test and processing equipment for the semiconductor manufacturing industry, power quality products to filter distortion caused by variable frequency drives and other power electronic equipment, nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics, PLC manufacturers and distributors.........................
   https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm
 - ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [supplies inputs or tools]
@@ -421,8 +417,7 @@ A silicon photonics PIC is a chip that steers and switches light the way an elec
   Checked: electrical and optical wafer test equipment (probe cards/stations)
   > As silicon photonics matures and moves to high-volume-production in the coming years, we expect that our leadership positions in combined electrical and optical test may provide new growth.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
-- JABIL INC (JBL) 6 hits, 10-K filed 2026-10-23 [supplies inputs or tools]
-  Checked: contract design/assembly services incl. silicon photonics and co-packaged optics R&D
+- JABIL INC (JBL) 6 hits, 10-K filed 2026-10-23 [only mentions it]
   > ...njection molding • In-mold mechanical & electrical assembly solutions • Advanced coating solutions for plastics, metals, and lenses • Thermal-plastic composite formation • Advanced thermal management solutions • Advanced sensor integration • Optical sensors across wavelengths • Co-packaged optics • Silicon photonics • Sterilization, device filling, and fluid management • Outsourced semiconductor assembly and test (“OSAT”) capabilities • Sustainable materials and design • Artificial intelligence and machine learning Our R&D efforts span the markets we serve to provide our customers leading edge...
   https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm
 - AEHR TEST SYSTEMS (AEHR) 5 hits, 10-Q filed 2026-11-06 [supplies inputs or tools]
@@ -633,8 +628,7 @@ An optical circuit switch (OCS) moves a beam of light from one fiber to another 
 
 A modulator is the part of an optical link that imprints data onto laser light by switching it on and off or shifting its phase extremely fast. Lithium niobate is a crystal whose optical properties change cleanly and linearly when voltage is applied. In thin-film form (a sub-micron crystal layer bonded onto a silicon wafer with an oxide layer, called LNOI) it can drive a modulator at 100+ GHz bandwidth with low voltage and low loss, which silicon modulators struggle to do at 400G per lane. In a transceiver or co-packaged optics engine it would sit between a continuous-wave laser and the fiber, replacing InP EMLs or silicon modulators for 1.6T and 3.2T links and coherent data-center interconnect. It is made by bonding or ion-slicing (smart-cut) a thin LN layer onto a carrier wafer, then etching waveguides and adding electrodes in a semiconductor-style fab; lithium niobate etching is the hard step. The field is early: HyperLight (private, US) is the best-known platform company, with UMC/Wavetek announced as volume foundry in March 2026; Japanese incumbents (Sumitomo Osaka Cement, Fujitsu Optical Components) make bulk-LN modulators for telecom; Chinese firms are active. Volume 400G/lane data-center shipments are not yet established, so this is mainly an option on future capacity. Most claims here are hypothesis-class because only SEC-filing evidence could be opened and the web search budget was one query.
 
-- Quantum Computing Inc. (QUBT) 2 hits, also in our research, 10-Q filed 2026-11-09 [makes it]
-  Checked: TFLN photonic chips / foundry services (quantum and nanophotonics focus)
+- Quantum Computing Inc. (QUBT) 2 hits, also in our research, 10-Q filed 2026-11-09 [unclear]
   > NHanced strengthens QCi’s production infrastructure for nanophotonics and thin-film lithium niobate (“TFLN”) technologies while increasing production capacity, operational flexibility and U.S.-based manufacturing capabilities.
   https://www.sec.gov/Archives/edgar/data/1758009/000162828026072119/qubt-20260930.htm
 - Xanadu Quantum Technologies Ltd (XNDU) 2 hits, 20-F filed 2026-04-09 [buys it]
@@ -809,8 +803,7 @@ Gallium is a soft silvery metal that melts near hand temperature. It is not mine
 
 Ultra-high-purity organometallics for MOCVD growth of InP-based laser and PD structures. Solid TMIn is the key indium source.
 
-- ENTEGRIS INC (ENTG) 6 hits, also in our research, 10-K filed 2026-02-11 [supplies inputs or tools]
-  Checked: SDS sub-atmospheric cylinders for delivering arsine and phosphine (packaging, not the gas itself)
+- ENTEGRIS INC (ENTG) 6 hits, also in our research, 10-K filed 2026-02-11 [only mentions it]
   > Our SDS® cylinders safely store and deliver hazardous gases, such as arsine, phosphine, germanium tetrafluoride and boron trifluoride, at sub-atmospheric pressure using our proprietary carbon-based adsorbent materials.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
 - EMCORE CORP (EMKR) 4 hits, 10-K filed 2025-01-14 [buys it]
@@ -978,8 +971,7 @@ Optical fiber is a hair-thin strand of ultra-pure glass that carries light signa
 
 Germanium tetrachloride is a clear, fuming liquid made by reacting germanium (a rare metal or its oxide) with chlorine or hydrochloric acid, then distilling it to extreme purity. Inside an optical fiber maker, it is vaporised together with silicon tetrachloride and burned or reacted in a glass-making process (MCVD, OVD or VAD) so that a little germanium oxide ends up in the glass core. That raises the core's refractive index above the surrounding cladding, which is what keeps light trapped inside the fiber. The glass rod it forms (the preform) is later drawn into the fiber that links AI servers, switches and data centers. Only a small amount goes into each kilometre of fiber, but there is no cheap drop-in replacement for most fiber designs. Supply sits upstream of a metal that China dominates (about 60-68% of germanium output) and licenses for export. Western supply of the chemical rests on a few refiners, such as Umicore (Quapaw, Oklahoma, per USGS) and Teck, who must buy or recycle germanium feedstock. It is hard because the product must be ultra-pure (ppb-level metal and hydrogen-containing impurities), is toxic and corrosive, and the feedstock is scarce, licensed and expensive.
 
-- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [supplies inputs or tools]
-  Checked: germanium dioxide, the precursor for GeCl4, produced by its invested China raw-material companies (mainly for its own germanium substrates)
+- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [only mentions it]
   > Our raw material companies produce materials, including raw gallium (4N Ga), high purity gallium (6N and 7N Ga), starting material for InP, arsenic, germanium, germanium dioxide, pyrolytic boron nitride (pBN) crucibles, quartz tubing and boron oxide (B 2 O 3 ).
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
 - 5N Plus (VNP) [research]
@@ -1121,7 +1113,7 @@ A semiconductor laser is a tiny chip whose two cleaved end faces (facets) act as
 
 Every laser that goes into an optical transceiver must prove it will not fade or die early, because a failed laser in a data center means pulling a module out of a rack. Burn-in is the screening step: lasers are run hot, at elevated current, for hours to days while light output and voltage are logged, and weak parts that degrade fast are thrown away. Traditionally this is done on bars or single chips mounted on small carriers in racks of ovens with many electrical and optical measurement channels (LIV means light-current-voltage curves). The newer approach is wafer-level burn-in: the whole wafer, including silicon photonics wafers with lasers attached, is contacted at once through a disposable probe plate and stressed in a chamber, so bad devices are found before expensive dicing, packaging and assembly. The machines combine thermal chambers, many-channel precision power supplies, optical power sensors, contactors and test software. Aehr Test Systems (FOX-XP) is the one listed pure-play with a commercial wafer-level system targeted at photonics; Chroma ATE (Taiwan) sells laser-diode aging and LIV systems; other makers are mostly private or in-house at the laser makers. It is hard because each channel must hold precise current and temperature for days, optical measurement must repeat across thousands of devices, and a new test method must be qualified with each laser maker, which takes quarters.
 
-- AEHR TEST SYSTEMS (AEHR) 5 hits, also in our research, 10-Q filed 2026-11-06 [supplies inputs or tools]
+- AEHR TEST SYSTEMS (AEHR) 5 hits, also in our research, 10-Q filed 2026-11-06 [makes it]
   Checked: wafer-level and package-level burn-in test systems (FOX-XP/NP/CP) used to screen lasers
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm
 - Advantest (6857) [research]
@@ -1204,7 +1196,7 @@ Before a silicon photonics chip (a chip that carries light on tiny waveguides) i
 - ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [buys it]
   > By using this technology, the memory known good die issue can be mitigated and the development cycle time and cost can be reduced.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- AEHR TEST SYSTEMS (AEHR) 3 hits, 10-K filed 2026-07-27 [supplies inputs or tools]
+- AEHR TEST SYSTEMS (AEHR) 3 hits, 10-K filed 2026-07-27 [makes it]
   Checked: wafer-level test and burn-in systems that also test photonic devices (FOX-CP)
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm
 - ONTO INNOVATION INC. (ONTO) 3 hits, 10-K filed 2026-02-24 [only mentions it]
@@ -1377,8 +1369,7 @@ Wafer carriers (susceptors, satellite discs, planetary-reactor ceiling/cover par
 
 Batch hot-wall CVD reactor: vacuum-tight water-cooled chamber, graphite heater and insulation, 1,500-2,000 C operation at low pressure (torr range), mandrels/graphite tooling, BCl3 (or other B-halide) and NH3 gas delivery, vacuum pumping, and HCl/NH4Cl scrubbing. Output is free-standing pyrolytic boron nitride (typically wall <=3 mm) shaped on mandrels into VGF/LEC/MBE crucibles. Largely custom-built, high-temperature vacuum furnace engineering.
 
-- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [makes it]
-  Checked: CVD, CVI and PVT deposition systems and high-temperature tube furnaces (incl. nitrides, SiC coating)
+- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [unclear]
   > Chemical vapor infiltration (CVI) is a variant of a chemical vapor deposition process that is performed at low pressures to allow for coating the internal surfaces of a porous material.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
 - Acme furnace (marketplace listing: 'BN coating boron nitride deposition furnace') (no ticker) [research]
@@ -2397,8 +2388,7 @@ Package integration
   Checked: design and analysis software for advanced packaging and 3D-IC
   > System Innovation: Building on our Design Excellence foundation, this pillar applies our AI-driven computational expertise to multiphysics-based analysis of systems containing electronic devices, such as printed circuit boards ("PCBs"), advanced packaging technologies, and 3D-ICs.
   https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm
-- FORMFACTOR INC (FORM) 9 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
-  Checked: probe cards and test for HBM and advanced-packaged stacks
+- FORMFACTOR INC (FORM) 9 hits, 10-K filed 2026-02-20 [only mentions it]
   > We believe that this high-frequency capability also enables us to compete favorably in HBM testing, which is a stack of eight, twelve, or even sixteen individual DRAM die assembled with advanced packaging processes like through-silicon-vias and thermo-compression bonding.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
 - Mobileye Global Inc. (MBLY) 9 hits, 10-K filed 2026-02-12 [buys it]
@@ -2559,8 +2549,7 @@ Equipment to expand 3nm wafer capacity, not DSP-specific.
   Checked: patterning simulation software and process control for EUV patterning
   > Patterning simulation software allows researchers to evaluate advanced patterning technologies, such as EUV lithography and multiple patterning techniques.
   https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm
-- ONTO INNOVATION INC. (ONTO) 3 hits, 10-K filed 2026-02-24 [supplies inputs or tools]
-  Checked: wafer backside defect inspection used before EUV lithography
+- ONTO INNOVATION INC. (ONTO) 3 hits, 10-K filed 2026-02-24 [only mentions it]
   > For instance, it is critical that the wafer backside be free of defects prior to the EUV lithography process to prevent focus and exposure problems on the wafer frontside.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
 - ENTEGRIS INC (ENTG) 2 hits, 10-K filed 2024-02-15 [supplies inputs or tools]
@@ -2574,8 +2563,7 @@ Equipment to expand 3nm wafer capacity, not DSP-specific.
 - Xanadu Quantum Technologies Ltd (XNDU) 2 hits, 20-F filed 2026-04-09 [only mentions it]
   > In collaboration with Mitsubishi Chemical Group, we are advancing EUV lithography simulations to improve photoresist performance at the nanoscale, potentially unlocking major efficiencies in semiconductor fabrication.
   https://www.sec.gov/Archives/edgar/data/2097163/000121390026042080/ea0285152-20f_xanadu.htm
-- ICHOR HOLDINGS, LTD. (ICHR) 1 hits, 10-K filed 2026-02-20 [supplies inputs or tools]
-  Checked: gas delivery subsystems for semiconductor process tools incl. lithography
+- ICHOR HOLDINGS, LTD. (ICHR) 1 hits, 10-K filed 2026-02-20 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm
 - Qnity Electronics, Inc. (Q) 1 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
   Checked: lithography materials (photoresists and related) for EUV
@@ -2933,8 +2921,7 @@ Buyers (they say they purchase it): Custom Truck One Source, Inc. (CTOS); Uniti 
 
 Base material of submounts; makers include Tokuyama, Toyo Aluminium, Maruwa, Kyocera (hypothesis)
 
-- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [supplies inputs or tools]
-  Checked: crystal-growth/CVD systems configured for AlN
+- CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [only mentions it]
   > Some of the standard systems we offer are for SiC, GaN, Aluminum Nitride (AlN), CMCs, silicon (Si), CNT, graphene, silicon nanowires.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
 - Aeluma, Inc. (ALMU) 2 hits, 10-K filed 2026-09-16 [only mentions it]
@@ -3036,8 +3023,7 @@ Wafer-level lens production
 
 Mirrors are etched from silicon-on-insulator wafers. Reused node id from the ai-chips chain.
 
-- Akoustis Technologies, Inc. (AKTS) 7 hits, 10-Q filed 2024-11-14 [makes it]
-  Checked: MEMS wafer manufacturing with a foundry business model (XBAW RF filters)
+- Akoustis Technologies, Inc. (AKTS) 7 hits, 10-Q filed 2024-11-14 [unclear]
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024097800/ea0218907-10q_akoustis.htm
 - Knowles Corp (KN) 3 hits, 10-Q filed 2024-07-31 [only mentions it]
   > 24 Table of Contents Gain on Sale of Fixed Assets As a result of transitioning to our next generation of MEMS wafer manufacturing technology, we sold certain machinery and equipment related to the CMM segment in the second quarter of 2023 and recorded a gain of $4.8 million.
@@ -3172,10 +3158,6 @@ No suppliers found.
 
 Same fused quartz supply as ai-chips node.
 
-- AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [makes it]
-  Checked: pyrolytic boron nitride (pBN) crucibles for crystal growth (not fused quartz)
-  > By December 31, 2019, we had ceased all crystal growth for gallium arsenide in our original manufacturing facility in Beijing and transferred 100% of our ingot production to the new manufacturing facility of our PRC subsidiary, ChaoYang Tongmei Xtal Technology Co., Ltd., (“ChaoYang Tongmei”), in Kazuo, a city approximately 250 miles from Beijing.
-  https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
 - CVD EQUIPMENT CORP (CVV) 6 hits, 10-K filed 2026-03-30 [only mentions it]
   > 5 In October 2025, we received an order for two PVT150™ Physical Vapor Transport Systems (“PVT”) from Stony Brook University (“SBU”) for their new semiconductor research center - onsemi Silicon Carbide Crystal Growth Center.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
@@ -3285,8 +3267,7 @@ Core chips placed on the module board.
   Checked: silicon photonics wafers (foundry product line)
   > Our portfolio includes six differentiated product lines: power, ultra-low power Complementary Metal-Oxide Semiconductor (“CMOS”), silicon photonics, radio frequency (“RF”), and feature-rich CMOS, and in 2025, we’ve expanded our customizable Intellectual Property (“IP”) offerings and RISC-V expertise, with the acquisition of MIPS Holding, Inc.
   https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm
-- ALLIENT INC (ALNT) 6 hits, 10-K filed 2026-03-05 [supplies inputs or tools]
-  Checked: nano-motion systems used in silicon photonics assembly
+- ALLIENT INC (ALNT) 6 hits, 10-K filed 2026-03-05 [only mentions it]
   > ...llers and assembly tools, the handling, inspection, and testing of components and final products such as PCs, high definition printers, tunable lasers and spectrum analyzers for the fiber optic industry, test and processing equipment for the semiconductor manufacturing industry, power quality products to filter distortion caused by variable frequency drives and other power electronic equipment, nano technology motion systems in silicon photonics, micro assembly, digital pathology, genome sequencing, laser processing and microelectronics, PLC manufacturers and distributors.........................
   https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm
 - ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [supplies inputs or tools]
@@ -3304,8 +3285,7 @@ Core chips placed on the module board.
   Checked: silicon photonics (SiPho) chips on its own SiPho technology
   > ...rete products PCB printed circuit board PQC post-quantum cryptography QFN quad-flat package QFP quad-flat no-leads package RAM random access memory RF radio frequency RFOC RF Optical Communications RF COT RF optical communication technology SAM serviceable available market SiC silicon carbide SiPho silicon photonics SMDs surface-mounted devices SoC system on a chip SOI silicon on insulator SOIC small-outline integrated circuit TAM total available market Thyristor four-layer semiconductor device, consisting of alternating P-type and N-type materials Transil transient-voltage-suppression diode T...
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
-- AEHR TEST SYSTEMS (AEHR) 5 hits, 10-Q filed 2026-11-06 [supplies inputs or tools]
-  Checked: wafer-level test and burn-in systems for silicon photonics devices
+- AEHR TEST SYSTEMS (AEHR) 5 hits, 10-Q filed 2026-11-06 [only mentions it]
   > 18 Table of Contents Demand for our products is influenced by conditions in the semiconductor industry and in the end markets served by our customers, including demand related to generative AI, silicon photonics and power semiconductors such as silicon carbide and gallium nitride.
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm
 - COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [makes it]
@@ -3365,7 +3345,7 @@ Buyers (they say they purchase it): Quantum Computing Inc. (QUBT)
 
 ## Fiber array units and alignment stages
 
-- Himax Technologies, Inc. (HIMX) 2 hits, 20-F filed 2026-03-27 [makes it]
+- Himax Technologies, Inc. (HIMX) 2 hits, 20-F filed 2026-03-27 [supplies inputs or tools]
   Checked: fiber array units (FAU) for co-packaged optics, offered with FOCI
   > ...e customized solution for specific application integral NIR Laser (830/850/940nm), and high precise active alignment assembly solution ● module design for smartphone and other mobile devices ● the smallest form factor and reflowable device ● including active eye safety solution (Class-1) ​ ​ ​ FAU (Fiber Array Unit) in CPO ​ ● Collaborated with FOCI to offer FAU, enabling silicon photonic-to-fiber connections for high-speed optical links, replacing metal wire transmission to enhance bandwidth, boost data rates, reduce signal loss, latency, energy use, and MCM module size and cost ● WLO offers....
   https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm
@@ -3480,8 +3460,7 @@ Standard industrial components. No scarcity found.
   Checked: fiber lasers and optical components
   > ...ber 2025-01-01 2025-09-30 0001111928 ipgp:AdvancedSolutionsMember 2026-07-01 2026-09-30 0001111928 ipgp:AdvancedSolutionsMember 2025-07-01 2025-09-30 0001111928 ipgp:AdvancedSolutionsMember 2026-01-01 2026-09-30 0001111928 ipgp:AdvancedSolutionsMember 2025-01-01 2025-09-30 0001111928 ipgp:AmplifiersLaserSystemsServicePartsAccessoriesMember ipgp:RevisionOfPriorPeriodReclassificationAdjustmentLasersAndComponentsMember 2025-07-01 2025-09-30 0001111928 ipgp:LasersAndComponentsMember srt:RevisionOfPriorPeriodReclassificationAdjustmentMember 2025-07-01 2025-09-30 0001111928 ipgp:AmplifiersLaserSyste...
   https://www.sec.gov/Archives/edgar/data/1111928/000111192826000182/ipgp-20260930.htm
-- Nuburu, Inc. (BURU, BURUW) 15 hits, 10-Q filed 2026-11-23 [makes it]
-  Checked: blue and high-power lasers
+- Nuburu, Inc. (BURU, BURUW) 15 hits, 10-Q filed 2026-11-23 [unclear]
   > ...services and professional services from Orbit. We had no revenue during the three and nine months ended September 30, 2025. For additional information, refer to Notes 2 and 9 to the condensed consolidated financial statements included herein. Cost of Revenue Cost of revenue primarily consists of materials, direct labor, direct job costs and manufacturing overhead associated with the products and services sold by Lyocon and Orbit, as well as, historically, the cost of materials, overhead and employee compensation associated with the manufacturing of our high-powered lasers.........................
   https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm
 - Lumentum Holdings Inc. (LITE) 14 hits, 10-K filed 2026-08-17 [makes it]
@@ -3594,8 +3573,7 @@ Standard industrial motors.
 - Nikola Corp (NKLA) 7 hits, 10-K filed 2025-10-09 [buys it]
   > Nikola's Class 8 FCEV - Nikola Tre FCEV trucks use hydrogen fuel cells on-board to convert hydrogen into electricity supplying power to both the electric motors to propel the truck or to charge the high voltage battery.
   https://www.sec.gov/Archives/edgar/data/1731289/000173128925000065/nkla-20241231.htm
-- Unusual Machines, Inc. (UMAC) 7 hits, 10-Q filed 2026-11-05 [makes it]
-  Checked: electric motors and propulsion systems (UAS, via Rotor Lab)
+- Unusual Machines, Inc. (UMAC) 7 hits, 10-Q filed 2026-11-05 [only mentions it]
   > Rotor Lab is an Australian developer and manufacturer of electric motors and propulsion systems for unmanned aerial systems (“UAS”).
   https://www.sec.gov/Archives/edgar/data/1956955/000168316826008349/umac_i10q-093026.htm
 - COLUMBUS MCKINNON CORP (CMCO) 6 hits, 10-K filed 2026-06-08 [buys it]
@@ -3643,8 +3621,7 @@ No suppliers found.
 
 Forms the CIP vessel.
 
-- TENARIS SA (TNRSF, TS) 6 hits, 20-F filed 2026-03-31 [makes it]
-  Checked: large high-pressure vessels (seamless steel) for hydrogen storage; also gas cylinders
+- TENARIS SA (TNRSF, TS) 6 hits, 20-F filed 2026-03-31 [unclear]
   https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm
 - TRIMAS CORP (TRS) 5 hits, 10-K filed 2026-03-02 [makes it]
   Checked: large high-pressure forged steel seamless cylinders (Norris Cylinder)
@@ -3818,8 +3795,7 @@ Known-good-die testing of 200G/lane analog parts.
 - ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [buys it]
   > Wafer Probe Each individual die is electrically tested, or probed, for defects.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- INTEST CORP (INTT) 6 hits, 10-K filed 2026-03-12 [supplies inputs or tools]
-  Checked: tester interface and docking hardware linking testers to wafer probers and handlers
+- INTEST CORP (INTT) 6 hits, 10-K filed 2026-03-12 [unclear]
   > This testing step has several names, including “ front-end test ,” “ wafer test ,” “ wafer probe ” or “ wafer sort .” In front-end testing, an electronic handling device known as a wafer prober automatically positions the wafer under a probe card that is electronically connected to a “test head,” which connects electrically to a test system.
   https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm
 - LITTELFUSE INC /DE (LFUS) 6 hits, 10-K filed 2026-02-19 [buys it]
@@ -3831,8 +3807,7 @@ Known-good-die testing of 200G/lane analog parts.
 - MICROCHIP TECHNOLOGY INC (MCHP, MCHPP) 5 hits, 10-K filed 2026-05-21 [buys it]
   > Manufacturing Our manufacturing operations include wafer fabrication, wafer probe, assembly, test and systems builds.
   https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm
-- AEHR TEST SYSTEMS (AEHR) 3 hits, 10-K filed 2026-07-27 [supplies inputs or tools]
-  Checked: wafer-level test and burn-in systems with full-wafer contactors (FOX-P, WaferPak)
+- AEHR TEST SYSTEMS (AEHR) 3 hits, 10-K filed 2026-07-27 [unclear]
   > This “wafer probe” testing can be performed on one or many die at a time, including testing the entire wafer at once.
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm
 
@@ -3857,23 +3832,23 @@ No suppliers found.
 | Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
 |---|---|---|---|---|---|---|---|
 | COHERENT CORP. | COHR | 23 | 12 | 80 | $7.1B | n/a | no |
-| AXT INC | AXTI | 20 | 13 | 297 | $88.3M | n/a | no |
+| AXT INC | AXTI | 19 | 11 | 282 | $88.3M | n/a | no |
 | Lumentum Holdings Inc. | LITE | 14 | 5 | 64 | $3.0B | n/a | no |
-| VEECO INSTRUMENTS INC | VECO | 14 | 11 | 125 | $664.3M | n/a | no |
-| ENTEGRIS INC | ENTG | 12 | 4 | 20 | $3.2B | n/a | no |
+| VEECO INSTRUMENTS INC | VECO | 14 | 10 | 125 | $664.3M | n/a | no |
+| ENTEGRIS INC | ENTG | 12 | 3 | 20 | $3.2B | n/a | no |
 | ASE Technology Holding Co., Ltd. | ASX | 11 | 5 | 66 | $20.6B | n/a | no |
 | Broadcom | AVGO | 10 | 1 | 18 | $63.9B | n/a | no |
 | Sumitomo Electric Industries | 5802 | 10 | 0 | 0 | n/a | n/a | no |
 | Tower Semiconductor | TSEM | 9 | 2 | 26 | $1.6B | n/a | no |
-| FORMFACTOR INC | FORM | 8 | 6 | 44 | $785.0M | n/a | no |
-| AEHR TEST SYSTEMS | AEHR | 8 | 8 | 41 | $50.0M | n/a | no |
+| FORMFACTOR INC | FORM | 8 | 5 | 44 | $785.0M | n/a | no |
+| AEHR TEST SYSTEMS | AEHR | 8 | 6 | 41 | $50.0M | n/a | no |
 | PVA TePla | TPE | 8 | 0 | 0 | n/a | n/a | no |
 | Tokai Carbon Co., Ltd. | 5301 | 8 | 0 | 0 | n/a | n/a | no |
 | Toyo Tanso Co., Ltd. | 5310 | 8 | 0 | 0 | n/a | n/a | no |
 | Marvell Technology, Inc. | MRVL | 7 | 2 | 12 | $8.2B | n/a | no |
-| AMKOR TECHNOLOGY, INC. | AMKR | 7 | 5 | 57 | $6.7B | n/a | no |
+| AMKOR TECHNOLOGY, INC. | AMKR | 7 | 4 | 57 | $6.7B | n/a | no |
 | APPLIED OPTOELECTRONICS, INC. | AAOI | 7 | 2 | 24 | $455.7M | n/a | no |
-| CVD Equipment Corp | CVV | 7 | 3 | 24 | $25.8M | n/a | no |
+| CVD Equipment Corp | CVV | 7 | 1 | 24 | $25.8M | n/a | no |
 | Furukawa Electric | 5801.T | 7 | 0 | 0 | n/a | n/a | no |
 | Indium Corporation | - | 7 | 0 | 0 | n/a | n/a | no |
 | SGL Carbon SE | SGL | 7 | 0 | 0 | n/a | n/a | no |
@@ -3898,12 +3873,12 @@ No suppliers found.
 | JX Advanced Metals | 5016.T | 5 | 0 | 0 | n/a | n/a | no |
 | Fabrinet | FN | 4 | 2 | 51 | $4.6B | n/a | no |
 | Kennametal (Sintec Ceramics, PBN components) | KMT | 4 | 0 | 12 | $2.4B | n/a | no |
-| ONTO INNOVATION INC. | ONTO | 4 | 3 | 22 | $1.0B | n/a | yes |
+| ONTO INNOVATION INC. | ONTO | 4 | 2 | 22 | $1.0B | n/a | yes |
 | PHOTRONICS INC | PLAB | 4 | 2 | 17 | $849.3M | n/a | yes |
 | Himax Technologies, Inc. | HIMX | 4 | 2 | 5 | $685.2M | n/a | no |
 | MaxLinear, Inc. | MXL | 4 | 0 | 12 | $467.6M | n/a | no |
 | SITIME Corp | SITM | 4 | 0 | 60 | $326.7M | n/a | yes |
-| INTEST CORP | INTT | 4 | 3 | 22 | $113.8M | n/a | yes |
+| INTEST CORP | INTT | 4 | 2 | 22 | $113.8M | n/a | yes |
 | AMTECH SYSTEMS INC | ASYS | 4 | 2 | 43 | $85.7M | n/a | yes |
 | LIGHTPATH TECHNOLOGIES INC | LPTH | 4 | 1 | 14 | $71.7M | n/a | no |
 | DOWA Holdings (Dowa Metals & Mining) | 5714 | 4 | 0 | 0 | n/a | n/a | no |
@@ -3916,7 +3891,7 @@ No suppliers found.
 | Shin-Etsu Chemical (Shin-Etsu MicroSi) | 4063 | 4 | 0 | 0 | n/a | n/a | no |
 | Vital Materials (先导) | - | 4 | 0 | 0 | n/a | n/a | no |
 | TSMC (COUPE) | TSM, TSMWF | 3 | 1 | 6 | $88.3B | n/a | no |
-| JABIL INC | JBL | 3 | 1 | 12 | $36.0B | n/a | no |
+| JABIL INC | JBL | 3 | 0 | 12 | $36.0B | n/a | no |
 | LAM RESEARCH CORP | LRCX | 3 | 3 | 27 | $23.2B | n/a | no |
 | Ingersoll Rand Inc. | IR | 3 | 3 | 26 | $7.7B | n/a | yes |
 | AGILENT TECHNOLOGIES, INC. | A | 3 | 3 | 29 | $6.9B | n/a | no |
@@ -3926,10 +3901,10 @@ No suppliers found.
 | Kulicke & Soffa | KLIC | 3 | 2 | 13 | $1.2B | n/a | no |
 | GRAHAM CORP | GHM | 3 | 0 | 15 | $245.3M | n/a | yes |
 | EMCORE Corp | EMKR | 3 | 0 | 6 | $85.9M | n/a | no |
-| Akoustis Technologies, Inc. | AKTS | 3 | 1 | 11 | $27.4M | n/a | yes |
+| Akoustis Technologies, Inc. | AKTS | 3 | 0 | 11 | $27.4M | n/a | yes |
 | SCI Engineered Materials, Inc. | SCIA | 3 | 0 | 23 | $19.6M | n/a | no |
 | POET TECHNOLOGIES INC. | POET | 3 | 1 | 4 | $1.1M | n/a | no |
-| Quantum Computing Inc. (LSI photonic foundry) | QUBT | 3 | 1 | 4 | $682,000 | n/a | no |
+| Quantum Computing Inc. (LSI photonic foundry) | QUBT | 3 | 0 | 4 | $682,000 | n/a | no |
 | 5N Plus | VNP | 3 | 0 | 0 | n/a | n/a | no |
 | Advantest | 6857 | 3 | 0 | 0 | n/a | n/a | no |
 | Aixtron | AIXA.DE | 3 | 0 | 0 | n/a | n/a | no |
@@ -3949,7 +3924,7 @@ No suppliers found.
 | Analog Devices | ADI | 2 | 0 | 6 | $15.2B | n/a | no |
 | KLA CORP | KLAC | 2 | 2 | 27 | $13.6B | n/a | no |
 | Celestica | CLS | 2 | 0 | 0 | $12.4B | n/a | no |
-| TENARIS SA | TNRSF, TS | 2 | 1 | 12 | $12.0B | n/a | yes |
+| TENARIS SA | TNRSF, TS | 2 | 0 | 12 | $12.0B | n/a | yes |
 | CF Industries Holdings, Inc. | CF | 2 | 0 | 23 | $7.1B | n/a | yes |
 | Chemours Co | CC | 2 | 0 | 12 | $5.8B | n/a | no |
 | Albemarle | ALB | 2 | 0 | 0 | $5.1B | n/a | no |
@@ -3961,9 +3936,9 @@ No suppliers found.
 | INNOVATE Corp. | VATE | 2 | 2 | 12 | $1.2B | n/a | yes |
 | ADTRAN Holdings, Inc. | ADTN | 2 | 0 | 8 | $1.1B | n/a | yes |
 | Semtech Corporation | SMTC | 2 | 0 | 0 | $1.0B | n/a | no |
-| ICHOR HOLDINGS, LTD. | ICHR | 2 | 2 | 2 | $947.7M | n/a | no |
+| ICHOR HOLDINGS, LTD. | ICHR | 2 | 1 | 2 | $947.7M | n/a | no |
 | FORUM ENERGY TECHNOLOGIES, INC. | FET | 2 | 2 | 12 | $791.5M | n/a | yes |
-| ALLIENT INC | ALNT | 2 | 2 | 12 | $554.5M | n/a | yes |
+| ALLIENT INC | ALNT | 2 | 0 | 12 | $554.5M | n/a | yes |
 | Cohu | COHU | 2 | 1 | 2 | $453.0M | n/a | no |
 | POWER INTEGRATIONS INC | POWI | 2 | 0 | 22 | $443.5M | n/a | yes |
 | SkyWater Technology | SKYT | 2 | 0 | 3 | $442.1M | n/a | no |
@@ -3974,7 +3949,7 @@ No suppliers found.
 | TRIO-TECH INTERNATIONAL | TRT | 2 | 2 | 21 | $62.6M | n/a | yes |
 | EVERSPIN TECHNOLOGIES INC | MRAM | 2 | 0 | 18 | $55.2M | n/a | yes |
 | E-Power Inc. | EPOW | 2 | 0 | 4 | $46.4M | n/a | yes |
-| SYNTEC OPTICS HOLDINGS, INC. | OPTX, OPTXW | 2 | 2 | 24 | $28.1M | n/a | yes |
+| SYNTEC OPTICS HOLDINGS, INC. | OPTX, OPTXW | 2 | 1 | 24 | $28.1M | n/a | yes |
 | Wisekey International Holding S.A. | WQEY, WSKEF | 2 | 0 | 3 | $19.3M | n/a | yes |
 | SEALSQ Corp | LAES | 2 | 0 | 3 | $18.3M | n/a | yes |
 | NOVONIX Ltd | NVNXF, NVX | 2 | 0 | 12 | $8.1M | n/a | yes |
@@ -4016,7 +3991,7 @@ No suppliers found.
 | Morgan Advanced Materials | MGAM | 2 | 0 | 0 | n/a | n/a | no |
 | Nippon Sanso Holdings (Taiyo Nippon Sanso / Matheson) | 4091 | 2 | 0 | 0 | n/a | n/a | no |
 | Nouryon | - | 2 | 0 | 0 | n/a | n/a | no |
-| Nuburu, Inc. | BURU, BURUW | 2 | 1 | 23 | $0 | n/a | yes |
+| Nuburu, Inc. | BURU, BURUW | 2 | 0 | 23 | $0 | n/a | yes |
 | Oxford Instruments (Plasma Technology) | OXIG | 2 | 0 | 0 | n/a | n/a | no |
 | PPM Pure Metals | - | 2 | 0 | 0 | n/a | n/a | no |
 | Polatis (HUBER+SUHNER) | HUBN | 2 | 0 | 0 | n/a | n/a | no |
@@ -4151,7 +4126,7 @@ No suppliers found.
 | Cepton, Inc. | CPTN, CPTNW | 1 | 0 | 4 | $13.1M | n/a | yes |
 | Inrad Optics, Inc. | - | 1 | 0 | 2 | $12.9M | n/a | yes |
 | Mingteng International Corp Inc. | MTEN | 1 | 0 | 6 | $11.7M | n/a | yes |
-| Unusual Machines, Inc. | UMAC | 1 | 1 | 7 | $11.2M | n/a | yes |
+| Unusual Machines, Inc. | UMAC | 1 | 0 | 7 | $11.2M | n/a | yes |
 | UTStarcom Holdings Corp. | UTSI | 1 | 0 | 0 | $9.0M | n/a | no |
 | Huachen AI Parking Management Technology Holding Co., Ltd | HCAI | 1 | 0 | 1 | $6.6M | n/a | yes |
 | MultiSensor AI Holdings, Inc. | MSAI, MSAIW | 1 | 1 | 3 | $5.6M | n/a | yes |
@@ -4413,7 +4388,7 @@ No suppliers found.
 
 ## Judged unrelated
 
-341 filings used the part's words with another meaning and are left out above:
+342 filings used the part's words with another meaning and are left out above:
 
 - LIGHTPATH TECHNOLOGIES INC, Co-packaged / near-packaged optics engines and external laser source (ELS) modules: Quote is XBRL cover boilerplate; the company makes infrared lenses, cameras and optical assemblies, with no CPO link found.
 - Infinera Corp, Co-packaged / near-packaged optics engines and external laser source (ELS) modules: Its 'coherent optical engines' are telecom line-side modules, not co-packaged optics for switches.
@@ -4668,6 +4643,7 @@ No suppliers found.
 - Blue Owl Technology Finance Corp., ABF / FC-BGA package substrates: ABF means asset-based finance, as the quote states.
 - Blue Owl Technology Income Corp., ABF / FC-BGA package substrates: ABF means asset-based finance (specialty finance and leasing portfolio).
 - Zentek Ltd., Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification): Annual information form is about a graphite mining claim and graphene/antimicrobial materials; no isostatic graphite blocks, and the quote is a table of contents.
+- AXT INC, Fused-quartz crucibles for crystal growth: Second check 2026-12-12 (tie-break): The crucibles AXT makes and sells are pyrolytic boron nitride, not fused quartz. Quartz tubing appears only as a raw material it buys, so the quote does not concern the fused-quartz crucible node.
 - Arcutis Biotherapeutics, Inc., Fused-quartz crucibles for crystal growth: Crystal growth in a drug formulation patent.
 - Clene Inc., Fused-quartz crucibles for crystal growth: XBRL boilerplate in the quote; Clene is a clinical-stage nanotherapeutics company.
 - Fabrinet, Fused-quartz crucibles for crystal growth: Quote is XBRL cover-page boilerplate; Fabrinet is an optical contract manufacturer.

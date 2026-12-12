@@ -1011,11 +1011,11 @@
      "phrase": "industrial gas turbines",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "aftermarket products and services",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/30625/000003062526000003/fls-20251231.htm",
-      "says": "(\"Greenray\"), a comprehensive provider of aftermarket products and services for industrial gas turbines, for a purchase price of $ 72.4 million",
+      "says": "(\"Greenray\"), a comprehensive provider of aftermarket products and services for industrial gas turbines, for a purchase price of $ 72.4 million, including cash acquired of $ 5.8 million.",
       "class": "verified"
      }
     },
@@ -1036,12 +1036,12 @@
      "phrase": "industrial gas turbines",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "microturbines; resold Baker Hughes industrial gas turbines",
+     "triage": "buyer",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1009759/000155837024009107/tmb-20220331x10ka.htm",
       "says": "In addition to our existing microturbine products, we offer additional energy conversion products in the form of Baker Hughes 5 MW, 12 MW, and 16 MW industrial gas turbines, where we will purchase and resell their product.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -3280,12 +3280,12 @@
      "phrase": "fuel nozzles",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
-     "triage_what": "fuel nozzles and fuel control products for turbine engines, including industrial gas turbines",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
-      "says": "These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles",
-      "class": "hypothesis"
+      "says": "These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles, as well as flight deck controls, actuators, servocontrols, motors, and sensors for aircraft.",
+      "class": "verified"
      }
     },
     {
@@ -7251,8 +7251,8 @@
      "phrase": "gas turbine",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "engineered forgings for industrial gas turbines (via Komtek Forge)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/crawa20250930_10q.htm",
       "says": "Komtek Forge LLC is a supplier of highly engineered forgings for the aerospace, industrial gas turbine, medical prosthetics, alternative energy, petrochemical and defense industries.",
@@ -9291,8 +9291,8 @@
      "phrase": "bond coat",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CVD deposition systems for silicon bond coat in CMC environmental barrier coatings (not MCrAlY or aluminide)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
       "says": "- Silicon bond coat environmental barrier depositing system.",
@@ -9633,8 +9633,8 @@
      "phrase": "investment casting",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "3D printers (stereolithography) that make investment casting patterns",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm",
       "says": "Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.",
@@ -9725,8 +9725,8 @@
      "phrase": "investment casting",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "DLP 3D printers whose parts are used for investment casting",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm",
       "says": "Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.",
@@ -9750,8 +9750,8 @@
      "phrase": "investment casting",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "binder-jet printers that print mold cores and investment casting patterns (sand, for foundries)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm",
       "says": "Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications",
@@ -9944,8 +9944,8 @@
      "phrase": "ceramic matrix composites",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "fiber-reinforced ceramic matrix composites (R&D and small-scale fabrication)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm",
       "says": "Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.",
@@ -10762,12 +10762,12 @@
      "phrase": "thermal barrier",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "yttrium metal, the key material in yttria-stabilized zirconia thermal barrier coatings (inferred link to coating feedstock)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm",
-      "says": "Yttrium is a key material in thermal barrier coatings used on turbine blades and other high-temperature aerospace components, where it enhances oxidation resistance and improves adhesion, helping extend component life under intense thermal and mechanical stress.",
-      "class": "hypothesis"
+      "says": "Yttrium is a key material in thermal barrier coatings used on turbine blades and other high-temperature aerospace components",
+      "class": "verified"
      }
     },
     {
@@ -12342,11 +12342,11 @@
      "phrase": "isothermal forging",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "isothermal forging dies (tooling) for aerospace",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/elmt-20260703.htm",
-      "says": "Our CMC division revenues for the three months ended July 3, 2026, increased $15.3 million, or 36.8%, ... driven by increases in isothermal forging dies for aerospace applications",
+      "says": "driven by increases in isothermal forging dies for aerospace applications",
       "class": "verified"
      }
     },
@@ -12581,12 +12581,12 @@
      "phrase": "hot isostatic pressing",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "PM-HIP (powder metallurgy hot isostatic pressing) near-net-shape components",
+     "triage": "buyer",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm",
-      "says": "production and sale of large, near-net-shape powder metallurgy components manufactured through Powder Metallurgy Hot Isostatic Pressing (\"PM-HIP\").",
-      "class": "hypothesis"
+      "says": "third-party hot isostatic pressing processing, materials used in canister design and fabrication, and feedstock for our PM-HIP components products",
+      "class": "verified"
      }
     },
     {
@@ -13106,12 +13106,12 @@
      "phrase": "tungsten concentrate",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "supplies_input",
+     "triage": "maker",
      "triage_what": "tungsten powder and tungsten/molybdenum products; JV to restart Springer APT plant",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm",
-      "says": "We are proud to be the only U.S.-owned and U.S.-based manufacturer of highly engineered tungsten and molybdenum products through our CMC division.",
-      "class": "hypothesis"
+      "says": "an expected five-fold increase in tungsten powder production capacity, which is the key input for our downstream CMC products",
+      "class": "verified"
      }
     },
     {
@@ -13131,11 +13131,11 @@
      "phrase": "tungsten concentrate",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
+     "triage": "supplies_input",
      "triage_what": "tungsten concentrate",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm",
-      "says": "Almonty is a leading producer of tungsten concentrate, primarily for the defense industry, with plans to vertically integrate into oxide production, and Almonty holds an additional deposit of molybdenum.",
+      "says": "Almonty is a leading producer of tungsten concentrate, primarily for the defense industry, with plans to vertically integrate into oxide production",
       "class": "verified"
      }
     },
@@ -18779,12 +18779,12 @@
      "phrase": "Ceramic additive",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "ceramic 3D printing (additive manufacturing) services and ceramic materials",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315224011546/form10-k.htm",
-      "says": "TA&T also provides a host of services that include 3D printing, PVD-CVD coatings, material processing-CMCs, CIP, PS, HP, HIP, and material characterization for powders and finished parts-TGA/DSC, PSD.",
-      "class": "hypothesis"
+      "says": "TA&T also provides a host of services that include 3D printing, PVD-CVD coatings, material processing-CMCs, CIP, PS, HP, HIP",
+      "class": "verified"
      }
     },
     {
@@ -23157,8 +23157,8 @@
      "phrase": "graphite blocks",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "high-purity natural graphite raw material (Albany project, pre-production)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1904501/000106299326003371/exhibit99-1.htm",
       "says": "graphite bricks made with Albany material met the key benchmarks currently used for nuclear-grade graphite blocks, including strength, density, electrical performance and extremely low impurity levels",
@@ -24188,12 +24188,12 @@
      "phrase": "SiC wafers",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "ion implanters for SiC wafer device fabrication",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm",
       "says": "The Purion Power Series is comprised of a group of high current, medium current and high energy implanters that optimize semiconductor devices created on SiC wafers",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -24508,56 +24508,6 @@
     "200 mm"
    ],
    "suppliers": [
-    {
-     "cik": "0000766792",
-     "name": "CVD EQUIPMENT CORP",
-     "tickers": [
-      "CVV"
-     ],
-     "exchange": "NASDAQ",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 6,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-     "form": "10-K",
-     "filed": "2026-03-30",
-     "quote": "...ell as energy storage, power conversion and power transmission. We have observed continued weakness in the demand for our PVT product line and general reduced demand for silicon carbide which has negatively impacted sales of our PVT systems. In addition, the recent global overcapacity of 150 mm and 200 mm silicon carbide wafers has reduced the market for our silicon carbide growth systems. We have generally gained new customers through our industry reputation, as well as limited print advertising and trade show attendance. We have increased the number of trade shows and industry conferences at...",
-     "phrase": "200 mm",
-     "quote_ok": false,
-     "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "CVD/PVT crystal growth systems for silicon carbide wafers",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
-      "says": "We design, develop, and manufacture a broad range of equipment used to develop and produce materials and coatings for the aerospace, compound semiconductor, semiconductor, aerospace, battery energy storage markets",
-      "class": "hypothesis"
-     }
-    },
-    {
-     "cik": "0000820318",
-     "name": "COHERENT CORP.",
-     "tickers": [
-      "COHR"
-     ],
-     "exchange": "NYSE",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 5,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
-     "form": "10-K",
-     "filed": "2026-08-14",
-     "quote": "We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry’s first 200 mm semi-insulating SiC substrates.",
-     "phrase": "200 mm",
-     "quote_ok": true,
-     "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "200 mm silicon carbide substrates (wafers) for power device fabs",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
-      "says": "We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry's first 200 mm semi-insulating SiC substrates.",
-      "class": "hypothesis"
-     }
-    },
     {
      "cik": "0000937966",
      "name": "ASML HOLDING NV",
@@ -24902,6 +24852,58 @@
     }
    ],
    "rejected": [
+    {
+     "cik": "0000766792",
+     "name": "CVD EQUIPMENT CORP",
+     "tickers": [
+      "CVV"
+     ],
+     "exchange": "NASDAQ",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 6,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+     "form": "10-K",
+     "filed": "2026-03-30",
+     "quote": "...ell as energy storage, power conversion and power transmission. We have observed continued weakness in the demand for our PVT product line and general reduced demand for silicon carbide which has negatively impacted sales of our PVT systems. In addition, the recent global overcapacity of 150 mm and 200 mm silicon carbide wafers has reduced the market for our silicon carbide growth systems. We have generally gained new customers through our industry reputation, as well as limited print advertising and trade show attendance. We have increased the number of trade shows and industry conferences at...",
+     "phrase": "200 mm",
+     "quote_ok": false,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
+      "says": "We design, develop, and manufacture a broad range of equipment used to develop and produce materials and coatings for the aerospace, compound semiconductor, semiconductor, aerospace, battery energy storage markets",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): CVD Equipment's '200 mm' refers to silicon carbide wafers and its PVT crystal-growth systems. The part is silicon fab capacity for IGBT dies, so the filing does not show any link to it."
+    },
+    {
+     "cik": "0000820318",
+     "name": "COHERENT CORP.",
+     "tickers": [
+      "COHR"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 5,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+     "form": "10-K",
+     "filed": "2026-08-14",
+     "quote": "We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry’s first 200 mm semi-insulating SiC substrates.",
+     "phrase": "200 mm",
+     "quote_ok": true,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+      "says": "We are a market leader in the technology development and large-volume manufacturing of 100 mm, 150 mm, and the industry's first 200 mm semi-insulating SiC substrates.",
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): Coherent makes 200 mm semi-insulating SiC substrates, which are not 200 mm silicon fab capacity for IGBT dies. The matching '200 mm' words describe a different material."
+    },
     {
      "cik": "0001468642",
      "name": "Aura Minerals Inc.",
@@ -27018,31 +27020,6 @@
      "triage_evidence": null
     },
     {
-     "cik": "0001477641",
-     "name": "DAQO NEW ENERGY CORP.",
-     "tickers": [
-      "DQ"
-     ],
-     "exchange": "NYSE",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 2,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm",
-     "form": "20-F",
-     "filed": "2025-04-29",
-     "quote": null,
-     "phrase": "High-purity silicon",
-     "quote_ok": false,
-     "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "polysilicon (high-purity silicon) for solar",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm",
-      "says": "inventoriable costs relating to production of polysilicon divided by the production volume in the period",
-      "class": "hypothesis"
-     }
-    },
-    {
      "cik": "0000034067",
      "name": "DMC Global Inc.",
      "tickers": [
@@ -27087,6 +27064,32 @@
      "triage_what": "",
      "triage_evidence": null,
      "triage_note": "Sentence is generic background on how silicon wafers are made; Vishay is a discrete-semiconductor buyer."
+    },
+    {
+     "cik": "0001477641",
+     "name": "DAQO NEW ENERGY CORP.",
+     "tickers": [
+      "DQ"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 2,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm",
+     "form": "20-F",
+     "filed": "2025-04-29",
+     "quote": null,
+     "phrase": "High-purity silicon",
+     "quote_ok": false,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1477641/000141057825000968/dq-20241231x20f.htm",
+      "says": "inventoriable costs relating to production of polysilicon divided by the production volume in the period",
+      "class": "hypothesis"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): The quote is a polysilicon production-cost definition from a solar polysilicon maker. The filing never mentions silicon nitride, so nothing ties its polysilicon to the powder."
     }
    ]
   },
@@ -29188,8 +29191,8 @@
      "phrase": "welding equipment",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "distributes welding equipment and supplies (distributor, not maker)",
+     "triage": "buyer",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1020710/000162828026012382/dxpe-20251231.htm",
       "says": "We offer a broad range of industrial supplies, such as abrasives, tapes and adhesive products, coatings and lubricants, fasteners, hand tools, janitorial products, pneumatic tools, welding supplies and welding equipment.",
@@ -29762,8 +29765,8 @@
      "phrase": "machining centers",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "CNC vertical machining centers and turning centers (not specifically large)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/hurc-20260731x10q.htm",
       "says": "We design, manufacture, and sell computerized (i.e., Computer Numeric Control (\"CNC\")) machine tools, consisting primarily of vertical machining centers (mills) and turning centers (lathes), to companies in the metal cutting industry",
@@ -37532,12 +37535,12 @@
      "phrase": "Precision spindles",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "precision spindles (via EDAC)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390025031944/ea0237423-10k_air.htm",
-      "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities",
-      "class": "hypothesis"
+      "says": "EDAC is a designer, manufacturer and distributor of precision aerospace components and assemblies, precision spindles and complex fixturing, tooling and gauging with design and build capabilities, whose shares were then listed on the Nasdaq Capital Market.",
+      "class": "verified"
      }
     }
    ],
@@ -37610,31 +37613,6 @@
      "triage": "buyer",
      "triage_what": "",
      "triage_evidence": null
-    },
-    {
-     "cik": "0000931148",
-     "name": "GRAFTECH INTERNATIONAL LTD",
-     "tickers": [
-      "EAF"
-     ],
-     "exchange": "NYSE",
-     "source": "edgar",
-     "cue": "make",
-     "hits": 15,
-     "doc_url": "https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm",
-     "form": "10-Q",
-     "filed": "2026-10-23",
-     "quote": "We believe that these factors include, but are not limited to: • our dependence on the global steel industry generally and the electric arc furnace (“EAF”) steel industry in particular; • the cyclical nature of our business and the selling prices of our products, which may remain at depressed levels or further decline in the future, and may continue to experience prolonged periods of reduced profitability and net losses or adversely impact liquidity; • the sensitivity of our business and operating results to economic conditions, including any recession, and the possibility that others may not....",
-     "phrase": "Electric arc",
-     "quote_ok": false,
-     "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "graphite electrodes consumed by electric arc furnaces",
-     "triage_evidence": {
-      "url": "https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm",
-      "says": "our dependence on the global steel industry generally and the electric arc furnace (\"EAF\") steel industry in particular",
-      "class": "hypothesis"
-     }
     },
     {
      "cik": "0001598428",
@@ -37911,6 +37889,34 @@
      "hits": 1,
      "doc_url": "https://www.sec.gov/Archives/edgar/data/1798562/000110465924038505/tmc-20231231x10k.htm",
      "quote": null
+    }
+   ],
+   "rejected": [
+    {
+     "cik": "0000931148",
+     "name": "GRAFTECH INTERNATIONAL LTD",
+     "tickers": [
+      "EAF"
+     ],
+     "exchange": "NYSE",
+     "source": "edgar",
+     "cue": "make",
+     "hits": 15,
+     "doc_url": "https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm",
+     "form": "10-Q",
+     "filed": "2026-10-23",
+     "quote": "We believe that these factors include, but are not limited to: • our dependence on the global steel industry generally and the electric arc furnace (“EAF”) steel industry in particular; • the cyclical nature of our business and the selling prices of our products, which may remain at depressed levels or further decline in the future, and may continue to experience prolonged periods of reduced profitability and net losses or adversely impact liquidity; • the sensitivity of our business and operating results to economic conditions, including any recession, and the possibility that others may not....",
+     "phrase": "Electric arc",
+     "quote_ok": false,
+     "also_research_maker": false,
+     "triage": "unrelated",
+     "triage_what": "",
+     "triage_evidence": {
+      "url": "https://www.sec.gov/Archives/edgar/data/931148/000093114826000087/gti-20260930.htm",
+      "says": "our dependence on the global steel industry generally and the electric arc furnace (\"EAF\") steel industry in particular",
+      "class": "verified"
+     },
+     "triage_note": "Second check 2026-12-12 (tie-break): The 10-Q only mentions steel-industry electric arc furnaces as the market for graphite electrodes. It has no mention of fused silica or arc fusion furnaces, mills or classifiers, so 'electric arc' means something different here."
     }
    ]
   },
@@ -38270,12 +38276,12 @@
      "phrase": "Precision machining",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "high-precision machining systems via acquired Kern Microtechnik (machine tools, not shown to be for turbo rotors or balancing)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm",
-      "says": "In January 2025, AMETEK acquired Kern Microtechnik (\"Kern\"), a leading manufacturer of high-precision machining and optical inspection solutions.",
-      "class": "hypothesis"
+      "says": "Kern is a leading manufacturer of high-precision machining and optical inspection solutions supporting a wide range of applications within the medical, semiconductor, research, and space markets.",
+      "class": "verified"
      }
     },
     {
@@ -43595,52 +43601,6 @@
    }
   },
   {
-   "key": "0000766792",
-   "cik": "0000766792",
-   "name": "CVD EQUIPMENT CORP",
-   "tickers": [
-    "CVV"
-   ],
-   "exchange": "NASDAQ",
-   "source": "edgar",
-   "parts": [
-    "8-inch-silicon-wafer-foundry",
-    "cmc-components",
-    "coating-equipment-aero",
-    "cvd-sic-coating-and-purification",
-    "large-forgings",
-    "mcraly-bond-coats",
-    "tbc-specialty-coatings",
-    "thermal-spray-equipment"
-   ],
-   "hits": 40,
-   "sic": "3559",
-   "sic_desc": "Special Industry Machinery, NEC",
-   "revenue_usd": 25786000,
-   "net_income_usd": -1585000,
-   "public_float_usd": 14612028,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": false,
-   "confirmed_parts": [
-    "8-inch-silicon-wafer-foundry",
-    "cmc-components",
-    "coating-equipment-aero",
-    "mcraly-bond-coats",
-    "tbc-specialty-coatings"
-   ],
-   "triage_counts": {
-    "maker": 1,
-    "mention": 2,
-    "supplies_input": 4,
-    "unchecked": 1
-   }
-  },
-  {
    "key": "name:chromalloy",
    "cik": null,
    "name": "Chromalloy",
@@ -43710,6 +43670,49 @@
    "triage_counts": {
     "buyer": 6,
     "mention": 1
+   }
+  },
+  {
+   "key": "0000766792",
+   "cik": "0000766792",
+   "name": "CVD EQUIPMENT CORP",
+   "tickers": [
+    "CVV"
+   ],
+   "exchange": "NASDAQ",
+   "source": "edgar",
+   "parts": [
+    "cmc-components",
+    "coating-equipment-aero",
+    "cvd-sic-coating-and-purification",
+    "large-forgings",
+    "mcraly-bond-coats",
+    "tbc-specialty-coatings",
+    "thermal-spray-equipment"
+   ],
+   "hits": 34,
+   "sic": "3559",
+   "sic_desc": "Special Industry Machinery, NEC",
+   "revenue_usd": 25786000,
+   "net_income_usd": -1585000,
+   "public_float_usd": 14612028,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": false,
+   "confirmed_parts": [
+    "cmc-components",
+    "coating-equipment-aero",
+    "tbc-specialty-coatings"
+   ],
+   "triage_counts": {
+    "maker": 1,
+    "mention": 3,
+    "supplies_input": 2,
+    "unchecked": 1
    }
   },
   {
@@ -43854,12 +43857,12 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "eb-pvd-coaters",
     "tbc-bond-coatings-aero"
    ],
    "triage_counts": {
     "buyer": 2,
-    "supplies_input": 2,
+    "mention": 1,
+    "supplies_input": 1,
     "unchecked": 2
    }
   },
@@ -43997,15 +44000,11 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "cmc-components",
-    "core-3d-printers"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "maker": 1,
-    "mention": 2,
-    "supplies_input": 1
+    "mention": 3,
+    "unclear": 1
    }
   },
   {
@@ -44037,12 +44036,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "gt-industrial-midsize"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 1,
-    "supplies_input": 1,
+    "mention": 2,
     "unchecked": 3
    }
   },
@@ -44639,51 +44635,9 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "isostatic-graphite-blocks-purification"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "mention": 3,
-    "supplies_input": 1
-   }
-  },
-  {
-   "key": "0000820318",
-   "cik": "0000820318",
-   "name": "COHERENT CORP.",
-   "tickers": [
-    "COHR"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "8-inch-silicon-wafer-foundry",
-    "furnace-controls-software-var",
-    "laser-sources-drilling",
-    "sic-substrates"
-   ],
-   "hits": 12,
-   "sic": "3827",
-   "sic_desc": "Optical Instruments & Lenses",
-   "revenue_usd": 7118181000,
-   "net_income_usd": 804998000,
-   "public_float_usd": 34498305389,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2026-06-30",
-   "in_universe": true,
-   "new_to_engine": false,
-   "confirmed_parts": [
-    "8-inch-silicon-wafer-foundry",
-    "laser-sources-drilling",
-    "sic-substrates"
-   ],
-   "triage_counts": {
-    "buyer": 1,
-    "maker": 2,
-    "supplies_input": 1
+    "mention": 4
    }
   },
   {
@@ -44714,12 +44668,9 @@
    "fiscal_end": "2026-03-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "gt-industrial-midsize"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "buyer": 1,
-    "maker": 1,
+    "buyer": 2,
     "mention": 1,
     "unclear": 1
    }
@@ -44828,12 +44779,12 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "forging-presses-ring-mills",
     "tungsten"
    ],
    "triage_counts": {
     "buyer": 1,
-    "supplies_input": 2,
+    "maker": 1,
+    "mention": 1,
     "unchecked": 1
    }
   },
@@ -45693,11 +45644,11 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "large-forgings",
     "ndt-ct-inspection"
    ],
    "triage_counts": {
-    "maker": 2,
+    "maker": 1,
+    "mention": 1,
     "unchecked": 1
    }
   },
@@ -45795,13 +45746,12 @@
    "in_universe": true,
    "new_to_engine": false,
    "confirmed_parts": [
-    "combustion-hardware",
     "gt-industrial-midsize",
     "recip-gas-gensets"
    ],
    "triage_counts": {
-    "maker": 1,
-    "supplies_input": 2
+    "supplies_input": 2,
+    "unclear": 1
    }
   },
   {
@@ -45904,12 +45854,12 @@
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [
-    "cnc-controls-spindles",
-    "engine-machining-centers"
+    "cnc-controls-spindles"
    ],
    "triage_counts": {
-    "maker": 2,
-    "unchecked": 1
+    "maker": 1,
+    "unchecked": 1,
+    "unclear": 1
    }
   },
   {
@@ -46083,6 +46033,42 @@
    "triage_counts": {
     "supplies_input": 1,
     "unchecked": 2
+   }
+  },
+  {
+   "key": "0000820318",
+   "cik": "0000820318",
+   "name": "COHERENT CORP.",
+   "tickers": [
+    "COHR"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "furnace-controls-software-var",
+    "laser-sources-drilling",
+    "sic-substrates"
+   ],
+   "hits": 7,
+   "sic": "3827",
+   "sic_desc": "Optical Instruments & Lenses",
+   "revenue_usd": 7118181000,
+   "net_income_usd": 804998000,
+   "public_float_usd": 34498305389,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2026-06-30",
+   "in_universe": true,
+   "new_to_engine": false,
+   "confirmed_parts": [
+    "laser-sources-drilling",
+    "sic-substrates"
+   ],
+   "triage_counts": {
+    "buyer": 1,
+    "maker": 2
    }
   },
   {
@@ -47145,40 +47131,6 @@
    }
   },
   {
-   "key": "0000931148",
-   "cik": "0000931148",
-   "name": "GrafTech International Ltd",
-   "tickers": [
-    "EAF"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "fused-silica-melting-furnaces",
-    "needle-coke-pitch-isographite"
-   ],
-   "hits": 15,
-   "sic": "3620",
-   "sic_desc": "Electrical Industrial Apparatus",
-   "revenue_usd": 504134000,
-   "net_income_usd": -219835000,
-   "public_float_usd": 250300000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": false,
-   "confirmed_parts": [
-    "fused-silica-melting-furnaces"
-   ],
-   "triage_counts": {
-    "supplies_input": 1,
-    "unchecked": 1
-   }
-  },
-  {
    "key": "0001633978",
    "cik": "0001633978",
    "name": "Lumentum Holdings Inc.",
@@ -47500,11 +47452,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "ceramic-cores-shell"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1,
+    "mention": 1,
     "unclear": 1
    }
   },
@@ -47957,11 +47907,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "rotor-balancing-5-axis-machining"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1,
+    "mention": 1,
     "unchecked": 1
    }
   },
@@ -47992,12 +47940,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "ceramic-cores-shell",
     "metal-am-powder-bed-machines"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -48318,8 +48265,7 @@
     "tungsten"
    ],
    "triage_counts": {
-    "maker": 1,
-    "supplies_input": 1
+    "supplies_input": 2
    }
   },
   {
@@ -48349,12 +48295,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "ceramic-cores-shell",
     "metal-am-powder-bed-machines"
    ],
    "triage_counts": {
     "maker": 1,
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -48512,12 +48457,9 @@
    "fiscal_end": null,
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "hip-services"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "buyer": 1,
-    "maker": 1
+    "buyer": 2
    }
   },
   {
@@ -51550,11 +51492,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "sic-substrates"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "mention": 1
    }
   },
   {
@@ -51853,11 +51793,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "hrsg-welding-finning-equipment"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "buyer": 1
    }
   },
   {
@@ -53709,11 +53647,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "precision-spindles-scales-controls"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -53863,38 +53799,6 @@
    "confirmed_parts": [],
    "triage_counts": {
     "mention": 1
-   }
-  },
-  {
-   "key": "0001477641",
-   "cik": "0001477641",
-   "name": "DAQO NEW ENERGY CORP.",
-   "tickers": [
-    "DQ"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "si3n4-powder"
-   ],
-   "hits": 2,
-   "sic": "3674",
-   "sic_desc": "Semiconductors & Related Devices",
-   "revenue_usd": 665415000,
-   "net_income_usd": -170514000,
-   "public_float_usd": null,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": true,
-   "confirmed_parts": [
-    "si3n4-powder"
-   ],
-   "triage_counts": {
-    "supplies_input": 1
    }
   },
   {
@@ -58351,6 +58255,36 @@
    "ev_revenue": null,
    "pe": null,
    "fiscal_end": null,
+   "in_universe": false,
+   "new_to_engine": false,
+   "confirmed_parts": [],
+   "triage_counts": {
+    "unchecked": 1
+   }
+  },
+  {
+   "key": "0000931148",
+   "cik": "0000931148",
+   "name": "GrafTech International Ltd",
+   "tickers": [
+    "EAF"
+   ],
+   "exchange": "NYSE",
+   "source": "research",
+   "parts": [
+    "needle-coke-pitch-isographite"
+   ],
+   "hits": 0,
+   "sic": "3620",
+   "sic_desc": "Electrical Industrial Apparatus",
+   "revenue_usd": 504134000,
+   "net_income_usd": -219835000,
+   "public_float_usd": 250300000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
    "confirmed_parts": [],
@@ -65176,11 +65110,11 @@
  "stats": {
   "parts": 193,
   "parts_with_edgar_suppliers": 122,
-  "companies": 718,
-  "with_tickers": 468,
+  "companies": 717,
+  "with_tickers": 467,
   "triaged": 961,
-  "makers_confirmed": 122,
-  "rejected": 538
+  "makers_confirmed": 99,
+  "rejected": 542
  },
  "rejected_companies": [
   {
@@ -68117,6 +68051,45 @@
      "node_id": "ceramic-crucibles-and-liquid-metal-bath",
      "part": "Zirconia/alumina melt crucibles and liquid tin or aluminum cooling baths",
      "note": "LMC is Landmark Medical Centre."
+    }
+   ]
+  },
+  {
+   "key": "0001477641",
+   "cik": "0001477641",
+   "name": "DAQO NEW ENERGY CORP.",
+   "tickers": [
+    "DQ"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "si3n4-powder"
+   ],
+   "hits": 2,
+   "sic": "3674",
+   "sic_desc": "Semiconductors & Related Devices",
+   "revenue_usd": 665415000,
+   "net_income_usd": -170514000,
+   "public_float_usd": null,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": true,
+   "confirmed_parts": [
+    "si3n4-powder"
+   ],
+   "triage_counts": {
+    "supplies_input": 1
+   },
+   "reasons": [
+    {
+     "node_id": "si3n4-powder",
+     "part": "High-purity silicon nitride powder",
+     "note": "Second check 2026-12-12 (tie-break): The quote is a polysilicon production-cost definition from a solar polysilicon maker. The filing never mentions silicon nitride, so nothing ties its polysilicon to the powder."
     }
    ]
   },

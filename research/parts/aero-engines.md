@@ -65,12 +65,10 @@ Buyers (they say they purchase it): ARTELO BIOSCIENCES, INC. (ARTL); Spirit Airl
 
 Several stages of large turbine blades behind the HPT that drive the fan (and booster) through a long shaft. Blades see lower temperatures, so lighter materials are used: titanium aluminide (TiAl) on later GE engines, nickel alloy elsewhere.
 
-- SIFCO INDUSTRIES INC (SIF) 5 hits, 10-K filed 2026-12-09 [supplies inputs or tools]
-  Checked: forgings and machined components for aircraft and gas turbine engines (also steam turbine blades)
+- SIFCO INDUSTRIES INC (SIF) 5 hits, 10-K filed 2026-12-09 [unclear]
   > SIFCO’s product offerings include: OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades; structural airframe components; aircraft landing gear components; aircraft wheels and brakes; critical rotating components for helicopters; and commercial/industrial products.
   https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/sif-20260930.htm
-- BENCHMARK ELECTRONICS INC (BHE) 3 hits, 10-K filed 2026-02-24 [supplies inputs or tools]
-  Checked: contract precision machining and robotic grinding for applications such as turbine blades
+- BENCHMARK ELECTRONICS INC (BHE) 3 hits, 10-K filed 2026-02-24 [only mentions it]
   > 4 The processes supporting these include: ▪ Complex small / medium / large precision machining; ▪ Advanced metal joining, including vacuum chamber welding, electron beam welding, and brazing; ▪ Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments; ▪ Complex clean room assembly and functional testing; ▪ Integration of major electromechanical assemblies; ▪ Large precision and industrial frame fabrication, welding, grinding, bead blasting, and powder coating; and ▪ Sheet metal forming, powder coating, and painting.
   https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm
 - CENTRAL PUERTO S.A. (CEPU) 2 hits, 20-F filed 2026-04-22 [buys it]
@@ -115,8 +113,7 @@ The aftermarket is everything done to keep a jet engine flying after delivery. E
 - Global Crossing Airlines Group Inc. (JETBF, JETMF) 32 hits, 10-Q filed 2026-11-05 [buys it]
   > EX-10.2 3 jetmf-ex10_2.htm EX-10.2 EX-10.2 Exhibit 10.2 UMB Bank, N.A., not in its individual capacity but solely as owner trustee (Lessor) and Global Crossing Airlines, Inc. (Lessee) Operating Lease Agreement (MSN 6014) relating to one (1) Airbus aircraft bearing Manufacturer’s Serial Number 6014 Dated March 6, 2026 This Agreement has been executed in several counterparts. To the extent, if any, that this Lease Agreement constitutes chattel paper (as such term is defined in the Uniform Commercial Code as in effect in any applicable jurisdiction), no security interest in Lease Agreement may be...
   https://www.sec.gov/Archives/edgar/data/1846084/000119312526449445/jetmf-ex10_2.htm
-- BUTLER NATIONAL CORP (BUKS) 15 hits, 10-Q filed 2026-09-11 [makes it]
-  Checked: PMA parts and subassemblies for aircraft (not engine-specific)
+- BUTLER NATIONAL CORP (BUKS) 15 hits, 10-Q filed 2026-09-11 [unclear]
   > The companies in Aerospace Products have authority, pursuant to Federal Aviation Administration Supplemental Type Certificates (“STCs”) and Parts Manufacturer Approval (“PMA”), to build required parts and subassemblies and to make applicable installations.
   https://www.sec.gov/Archives/edgar/data/15847/000001584726000042/buks-20260731.htm
 - WILLIS LEASE FINANCE CORP (WLFC) 11 hits, 10-K/A filed 2026-03-30 [buys it]
@@ -205,12 +202,10 @@ Buyers (they say they purchase it): ARTELO BIOSCIENCES, INC. (ARTL)
 
 A ceramic matrix composite is a ceramic reinforced with ceramic fibres so that it behaves like a tough, crack-tolerant material instead of shattering like a plate. In jet engines the version that matters is silicon carbide fibre embedded in a silicon carbide matrix. It is used for stationary hot parts such as the turbine shrouds (the ring around the turbine blades), nozzles and combustor liners. It weighs about a third as much as nickel superalloy and survives hotter gas with far less cooling air, so the engine burns less fuel. Making it is slow. Silicon carbide fibre is spun from a polymer precursor and fired, then coated with a thin boron-nitride layer in a vacuum furnace. The fibres are laid into tape, shaped into parts, and the matrix is grown in by chemical vapour infiltration or melt infiltration, then finished with an environmental barrier coating against steam. GE and its partners dominate. GE's CFM LEAP was the first commercial engine to put CMC in the hot section, and GE9X and the military XA100 followed. The hard parts are that only a few makers can produce aerospace-grade fibre, the yields are low, and every part must be certified to a specific engine.
 
-- Sintx Technologies, Inc. (SINT) 7 hits, 10-Q filed 2024-11-12 [supplies inputs or tools]
-  Checked: CMC fabrication process and environmental barrier coatings (R&D-stage, not engine parts)
+- Sintx Technologies, Inc. (SINT) 7 hits, 10-Q filed 2024-11-12 [only mentions it]
   > Primary technologies include Additive Manufacturing (3D Printing) of ceramics and metals, low-cost fabrication of fiber reinforced ceramic matrix composites (CMCs) and refractory chemical vapor deposited (CVD) coatings, transparent ceramics for ballistic armor and optical applications, and magnetron sputtered (PVD) coatings for lubrication, wear resistance and environmental barrier coatings for CMCs.
   https://www.sec.gov/Archives/edgar/data/1269026/000149315224044728/form10-q.htm
-- GENERAL ELECTRIC CO (GE) 4 hits, also in our research, 10-K filed 2026-01-29 [makes it]
-  Checked: CMC hot-section engine components (inferred from its own CMC investments)
+- GENERAL ELECTRIC CO (GE) 4 hits, also in our research, 10-K filed 2026-01-29 [only mentions it]
   > For example, our past and ongoing investments in advanced technologies such as ceramic matrix composites and additive manufacturing for components have applications across a range of narrowbody and widebody engine applications.
   https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm
 - Free Form Fibers; COI Ceramics; Specialty Materials; Starfire Systems; IHI; Suzhou Saifei (China) (no ticker) [research]
@@ -283,8 +278,7 @@ The fan is the huge front propeller of a jet engine; it moves most of the air an
 
 Main shaft bearings are the few very large, very precise bearings that hold the spinning shafts of a jet engine in place. A GE90 or GE9X has two or three concentric shafts (fan/low-pressure and high-pressure) turning at thousands of RPM, and these bearings carry the shaft weight and the thrust load while sitting next to hot gas and oil-mist air. They are rolling-element bearings: hardened steel rings with steel or silicon-nitride ceramic balls or rollers, lubricated by oil jets. The rings are cut from special vacuum-melted steels (for example M50, M50NiL, and carburizing grades such as CBS-600/Pyrowear) that stay hard at high temperature and are extremely clean inside, because a single tiny inclusion can start a fatigue crack. The ceramic balls are made by hot-pressing silicon nitride powder and then grinding them to near-perfect spheres. The business is dominated by engine-maker-qualified suppliers: Timken, RBC Bearings, Schaeffler (FAG), SKF, NSK and similar, with GE, Rolls-Royce and Pratt and Whitney each approving particular suppliers for specific bearing positions. It is hard because the part is flight-critical, the steel and ceramic must be traceable to the heat or lot, the grinding is slow and specialised, and qualification of a new source for an engine position takes years. In my research, specific engine-position supplier assignments for GE90/GE9X were not found in a primary source, so they are stated only as hypothesis.
 
-- RBC Bearings INC (RBC) 16 hits, also in our research, 10-Q filed 2026-10-30 [supplies inputs or tools]
-  Checked: aerospace bearings and precision components (engine main shaft use not confirmed)
+- RBC Bearings INC (RBC) 16 hits, also in our research, 10-Q filed 2026-10-30 [unclear]
   > Many of our aerospace bearings and engineered component products are designed and certified during the original development of the aircraft being served, which often makes us the primary bearing supplier for the life of that aircraft.
   https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm
 - 3M (Ceradyne silicon nitride bearing components) (MMM) [research]
@@ -324,8 +318,7 @@ Gear pumps and valves that deliver exact fuel flow and move variable vanes, plus
 - CTS CORP (CTS) 15 hits, 10-Q filed 2026-10-27 [unclear]
   > NOTE 2 – Revenue Recognition CTS designs and manufactures sensors, actuators, and electronic components for original equipment manufacturers and the U.S.
   https://www.sec.gov/Archives/edgar/data/26058/000119312526433661/cts-20260930.htm
-- HEICO CORP (HEI, HEI-A) 12 hits, 10-K filed 2025-12-22 [supplies inputs or tools]
-  Checked: overhaul of fuel pumps, fuel controls and actuators; FAA-PMA replacement parts
+- HEICO CORP (HEI, HEI-A) 12 hits, 10-K filed 2025-12-22 [unclear]
   > Components overhauled include fuel pumps, generators, fuel controls, pneumatic valves, starters and actuators, turbo compressors and constant speed drives, hydraulic pumps, valves and actuators, wheels and brakes, composite flight controls, electro-mechanical equipment, auxiliary power unit accessories and thrust reverse actuation systems.
   https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
 - Woodward, Inc. (WWD) 12 hits, 10-K filed 2026-11-19 [makes it]
@@ -343,8 +336,7 @@ Titanium is the light, strong metal used in the cold front half of a jet engine:
   Checked: titanium tetrachloride (TiCl4) feedstock for titanium sponge
   > ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.
   https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm
-- IPERIONX Ltd (IPX) 14 hits, 20-F filed 2026-09-29 [makes it]
-  Checked: titanium powder, forged products and mill products (early ramp-up, about 200 tpa target)
+- IPERIONX Ltd (IPX) 14 hits, 20-F filed 2026-09-29 [unclear]
   > no longer has commercial titanium sponge production and remains dependent on imports for a metal critical to national security and industrial resilience.
   https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm
 - ATI INC (ATI) 9 hits, also in our research, 10-K filed 2026-02-20 [makes it]
@@ -430,8 +422,7 @@ Powder-metal superalloy is nickel alloy turned into a fine metal 'dust' (grains 
 - IPERIONX Ltd (IPX) 6 hits, 20-F filed 2026-09-29 [only mentions it]
   > Spherical titanium powders may require additional conversion of mill products into wire followed by atomization.
   https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm
-- Amaero Inc. (AMRO) 2 hits, 10-Q filed 2026-11-09 [makes it]
-  Checked: gas-atomized metal alloy powder (grade for this chain unconfirmed)
+- Amaero Inc. (AMRO) 2 hits, 10-Q filed 2026-11-09 [unclear]
   > These conditions reflect the Company’s capital investment in production infrastructure during the early stage of commercialization, with production volumes during the periods presented below installed atomization capacity.
   https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm
 - Aubert & Duval (no ticker) [research]
@@ -671,7 +662,7 @@ Jet-engine main shaft bearings carry the spinning shafts at very high speed, hea
 
 Titanium sponge is the first solid form of titanium metal, a grey porous lump made by taking titanium tetrachloride (TiCl4, a liquid made by chlorinating rutile or titanium slag) and reacting it with molten magnesium in a sealed steel retort. Magnesium takes the chlorine away and leaves titanium behind; the leftover magnesium chloride is removed by vacuum distillation. The sponge is then crushed, pressed into electrodes and melted several times under vacuum into ingot, which is forged into billet for jet-engine fan blades, compressor blades and disks. Because engine rotating parts can break catastrophically if a tiny flaw or contamination (for example hard alpha inclusions) is present, only sponge from sources each engine maker has approved is allowed in rotor-grade material. The process is a slow batch process (days per batch), very energy and capital intensive, and the chlorine and magnesium handling is hazardous. Japan (Toho, Osaka Titanium), Kazakhstan (UKTMP), Russia (VSMPO) and China dominate. The US has had no commercial sponge production since 2020 (ATI idled Rowley in 2016) and imports most of its sponge. Saudi Arabia is a new producer (ATTM, Toho JV). Both ATI and Howmet state in SEC filings that they depend on limited or sole source suppliers for titanium sponge.
 
-- Tronox Holdings plc (TROX) 66 hits, also in our research, 10-Q filed 2026-11-05 [supplies inputs or tools]
+- Tronox Holdings plc (TROX) 66 hits, also in our research, 10-Q filed 2026-11-05 [makes it]
   Checked: TiCl4 (titanium tetrachloride) supplied by pipeline to ATTM for titanium sponge production
   > ATTM uses the TiCl4, which we supply by pipeline, for the production of titanium sponge, a precursor material used in the production of titanium metal.
   https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm
@@ -783,8 +774,7 @@ A composite fan blade or fan case starts as a dry three-dimensional woven carbon
 - CORE MOLDING TECHNOLOGIES INC (CMT) 6 hits, 10-K filed 2026-03-10 [buys it]
   > Molded Products The Company manufactures structural products using compression molding (54 presses), resin transfer molding (4 presses), and injection molding processes (24 presses).
   https://www.sec.gov/Archives/edgar/data/1026655/000102665526000009/cmt-20251231.htm
-- GRACO INC (GGG) 4 hits, 10-K filed 2025-02-18 [supplies inputs or tools]
-  Checked: resin transfer molding dispense/injection systems and applicators (equipment used in RTM)
+- GRACO INC (GGG) 4 hits, 10-K filed 2025-02-18 [only mentions it]
   > Advanced fluid dispense equipment includes gel-coat equipment, chop and wet-out systems, resin transfer molding systems and applicators and precision dispensing solutions.
   https://www.sec.gov/Archives/edgar/data/42888/000004288825000011/ggg-20241227.htm
 - HEXCEL CORP /DE/ (HXL) 3 hits, 10-K filed 2026-02-11 [only mentions it]
@@ -895,8 +885,7 @@ Wax forms the pattern and organic binder carries the ceramic during injection.
 - Chemours Co (CC) 6 hits, 10-K filed 2026-02-24 [only mentions it]
   > We are a major supplier of high-quality calcined zircon in North America, primarily focused on the precision investment casting industry, foundry, specialty applications, and ceramics.
   https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm
-- STRATASYS LTD. (SSYS) 6 hits, 20-F filed 2026-03-05 [supplies inputs or tools]
-  Checked: stereolithography systems for investment casting patterns
+- STRATASYS LTD. (SSYS) 6 hits, 20-F filed 2026-03-05 [only mentions it]
   > Industrial stereolithography systems are well-established in the 3D printing industry for applications such as large prototypes, tooling, investment casting patterns, and orthodontic clear aligner molds.
   https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm
 - Velo3D, Inc. (VELO) 4 hits, 10-K filed 2025-03-31 [only mentions it]
@@ -908,15 +897,13 @@ Wax forms the pattern and organic binder carries the ceramic during injection.
 - Howmet Aerospace Inc. (HWM) 2 hits, 10-K filed 2025-02-14 [buys it]
   > Its products and solutions include investment castings for jet engines and industrial gas turbines (nickel superalloys, titanium, and aluminum), including airfoils and structural parts; seamless rolled rings for jet engines (mostly nickel superalloys); fastening systems for aerospace, industrial and commercial transportation applications (titanium, steel, and nickel superalloys); forged jet engine components (e.g., jet engine disks); machined and forged aircraft parts (titanium and aluminum); and forged aluminum commercial vehicle wheels, all of which are sold directly to customers or through....
   https://www.sec.gov/Archives/edgar/data/4281/000000428125000011/hwm-20241231.htm
-- Nano Dimension Ltd. (NNDM) 2 hits, 20-F filed 2024-03-21 [supplies inputs or tools]
-  Checked: DLP 3D printing systems for investment casting patterns
+- Nano Dimension Ltd. (NNDM) 2 hits, 20-F filed 2024-03-21 [only mentions it]
   > Their industry-grade systems - powered by digital light processing technology - use materials with superior mechanical, electrical, thermal, biological, and chemical properties to produce an array of parts for medical, jewelry, industrial, and investment casting uses.
   https://www.sec.gov/Archives/edgar/data/1643303/000121390024024783/ea0201615-20f_nanodimen.htm
 - STURM RUGER & CO INC (RGR) 2 hits, 10-K filed 2026-03-02 [buys it]
   > The Company manufactures and sells investment castings made from steel alloys and metal injection molding (“MIM”) parts for internal use in the firearms segment and has minimal sales to outside customers.
   https://www.sec.gov/Archives/edgar/data/95029/000117494726000243/rgr-20251231.htm
-- Desktop Metal, Inc. (DM) 1 hits, 10-K filed 2024-03-15 [supplies inputs or tools]
-  Checked: binder-jetting systems printing mold cores and investment casting patterns
+- Desktop Metal, Inc. (DM) 1 hits, 10-K filed 2024-03-15 [only mentions it]
   > Digital Casting Additive Manufacturing Systems Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications to enable our customers to innovate through enhanced design solutions and improved turnaround times for their clients.
   https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm
 
@@ -1032,16 +1019,14 @@ Buyers (they say they purchase it): ATLAS CRITICAL MINERALS Corp (ATCX); Graphen
 
 CVI releases hydrochloric acid and chlorosilane by-products that need dry pumps, cold traps and scrubbers.
 
-- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [makes it]
-  Checked: vacuum pumps
+- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [unclear]
   > Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.
   https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm
 - Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [makes it]
   Checked: industrial vacuum pumps (chemical processing incl. chlorine)
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper, and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric....
   https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm
-- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [makes it]
-  Checked: vacuum pumps (Gast, fractional horsepower)
+- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [unclear]
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
 - ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
@@ -1824,7 +1809,7 @@ Needed to expand servo valve and pump part production
 
 Acceptance testing
 
-- INTEST CORP (INTT) 4 hits, 10-K filed 2025-03-13 [supplies inputs or tools]
+- INTEST CORP (INTT) 4 hits, 10-K filed 2025-03-13 [makes it]
   Checked: thermal test chambers and temperature forcing systems (environmental test equipment)
   > Our acquisition strategy focuses on adding to our current solutions by expanding capabilities within our three divisions, such as broadening our induction heating frequencies, adding additional environmental test and process solutions such as vibration and humidity, or bringing a larger customer base for our automated test solutions that can expand our geographic presence.
   https://www.sec.gov/Archives/edgar/data/1036262/000143774925007520/intt20241231_10k.htm
@@ -1886,8 +1871,7 @@ Calibrated instrumentation needed for certified tests; public suppliers may exis
   Checked: strain gage based load cells and force measurement systems (Stress-Tek)
   > Stress-Tek designs and manufactures state-of-the-art, rugged and reliable strain gage-based load cells and force measurement systems.
   https://www.sec.gov/Archives/edgar/data/1487952/000143774926005982/vpg20251231_10k.htm
-- COLUMBUS MCKINNON CORP (CMCO) 2 hits, 10-K filed 2026-06-08 [makes it]
-  Checked: digital load cells (Crosby Straightpoint load monitoring)
+- COLUMBUS MCKINNON CORP (CMCO) 2 hits, 10-K filed 2026-06-08 [unclear]
   > Our product lineup includes lifting chain, wire rope fittings, shackles, blocks and sheaves, load monitoring, wind and industrial tools, traction chain, shackles, digital load cells, crane camera systems and wind tools and other lifting products, which are essential tools in environments like warehouses, factories and construction sites.
   https://www.sec.gov/Archives/edgar/data/1005229/000100522926000022/cmco-20260331.htm
 
@@ -1928,8 +1912,7 @@ Housings and lapped spools are what the pumps and metering valves are made of.
   Checked: precision machined and fabricated components, subassemblies and structures
   > Product revenue also includes the sale of current and legacy hardware products, including the BRAIN family of guidance and navigation computer chips, and the sale of precision machined and fabricated components, subassemblies and structures and integrated assembly services for both defense and commercial customers in a variety of industries.
   https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm
-- CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [makes it]
-  Checked: precision machined components for capital equipment customers
+- CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [unclear]
   > 10 Complex Mechanical Assembly We provide systems integration and precision machined components to our Capital Equipment customers.
   https://www.sec.gov/Archives/edgar/data/1030894/000103089425000014/cls-20241231.htm
 - INTEVAC INC (IVAC) 4 hits, 10-K filed 2025-02-14 [only mentions it]
@@ -2004,8 +1987,7 @@ Core of CT inspection of repaired blades.
   Checked: X-ray tubes, flat panel detectors and industrial X-ray systems
   > Business Overview Varex Imaging Corporation is a leading innovator, designer and manufacturer of X-ray imaging components including X-ray tubes, flat panel and photon counting detectors and accessories, linear accelerators, image software processing solutions, and stand-alone X-ray based systems for Industrial applications.
   https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- RICHARDSON ELECTRONICS, LTD. (RELL) 8 hits, 10-K filed 2026-08-03 [makes it]
-  Checked: X-ray tubes (repaired/replacement CT tubes, medical imaging grade)
+- RICHARDSON ELECTRONICS, LTD. (RELL) 8 hits, 10-K filed 2026-08-03 [only mentions it]
   > On January 24, 2025, the Company sold a substantial portion of the assets of its Healthcare business to DirectMed Imaging, LLC (“DirectMed”), a Delaware limited liability company, and entered into an exclusive 10-year global supply agreement in which Richardson will supply DirectMed with repaired Siemens CT X-ray tubes.
   https://www.sec.gov/Archives/edgar/data/355948/000035594826000002/rell-20260530.htm
 - Sensus Healthcare, Inc. (SRTS) 6 hits, 10-K filed 2026-03-04 [buys it]
@@ -2166,8 +2148,7 @@ The core parts of any CT scanner.
   Checked: X-ray tubes and flat panel detectors
   > The Company conducts an active research and development program to focus on new technologies and applications in both medical and industrial X-ray imaging.
   https://www.sec.gov/Archives/edgar/data/1681622/000168162226000086/var-20261002.htm
-- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [supplies inputs or tools]
-  Checked: high voltage power supplies for CT scanners and industrial X-ray systems
+- HEICO CORP (HEI, HEI-A) 6 hits, 10-K filed 2025-12-22 [only mentions it]
   > We also produce high voltage power supplies found in satellite communications, CT scanners and in medical and industrial x-ray systems.
   https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
 
@@ -2336,15 +2317,15 @@ No suppliers found.
 
 The autoclave needs a cure-recipe controller and data logging for qualification.
 
-- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [supplies inputs or tools]
+- AGILENT TECHNOLOGIES, INC. (A) 12 hits, 10-Q filed 2026-09-01 [makes it]
   Checked: vacuum pumps
   > Non-instrumentation revenue includes sales from contract and per incident services, companion diagnostics, contract development and manufacturing, spare parts, consumables, reagents, vacuum pumps, subscriptions, software licenses and associated services.
   https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm
-- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [supplies inputs or tools]
+- Ingersoll Rand Inc. (IR) 10 hits, 10-K filed 2026-02-17 [makes it]
   Checked: vacuum pumps
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper, and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric....
   https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm
-- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [supplies inputs or tools]
+- IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [makes it]
   Checked: vacuum pumps
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
@@ -2390,8 +2371,7 @@ Buyers (they say they purchase it): VISTA GOLD CORP (VGZ)
 
 Controller regulates the arc current; an existing map node already exists
 
-- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 15 hits, 10-Q filed 2026-11-06 [supplies inputs or tools]
-  Checked: power semiconductors (MOSFET/IGBT) used in power supplies
+- ALPHA & OMEGA SEMICONDUCTOR Ltd (AOSL) 15 hits, 10-Q filed 2026-11-06 [only mentions it]
   > The Company’s portfolio of products targets high-volume applications, including personal computers, graphic cards, game consoles, home appliances, power tools, smart phones, battery packs, consumer and industrial motor controls and power supplies for computers, servers and telecommunications equipment.
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm
 - Arista Networks, Inc. (ANET) 14 hits, 10-K filed 2026-02-17 [buys it]
@@ -2400,8 +2380,7 @@ Controller regulates the arc current; an existing map node already exists
 - POWER INTEGRATIONS INC (POWI) 11 hits, 10-K filed 2026-02-06 [only mentions it]
   > A large percentage of our products are ICs used in AC-DC power supplies, which convert the high-voltage AC from a wall outlet to the low-voltage DC required by most electronic devices.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- WOLFSPEED, INC. (WOLF) 11 hits, 10-K filed 2026-08-20 [supplies inputs or tools]
-  Checked: SiC power devices and modules used in industrial power supplies
+- WOLFSPEED, INC. (WOLF) 11 hits, 10-K filed 2026-08-20 [only mentions it]
   > Power products are sold to customers and distributors for use in applications such as electric vehicles, including charging infrastructure, server power supplies, solar inverters, uninterruptible power supplies, industrial power supplies, AI data centers, grid modernization and other applications.
   https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm
 - ESPEY MFG & ELECTRONICS CORP (ESP) 10 hits, 10-Q filed 2026-11-13 [unclear]
@@ -2410,8 +2389,7 @@ Controller regulates the arc current; an existing map node already exists
 - EnerSys (ENS) 10 hits, 10-K filed 2026-05-20 [only mentions it]
   > Energy Systems, which combine power conversion, power distribution, energy storage, and enclosures, are used in the telecommunication, broadband, data center, and utility industries, uninterruptible power supplies, and numerous applications requiring stored energy solutions.
   https://www.sec.gov/Archives/edgar/data/1289308/000162828026036900/ens-20260331.htm
-- LITTELFUSE INC /DE (LFUS) 10 hits, 10-K filed 2026-02-19 [supplies inputs or tools]
-  Checked: power semiconductors for power supplies
+- LITTELFUSE INC /DE (LFUS) 10 hits, 10-K filed 2026-02-19 [only mentions it]
   > The Dortmund Fab enhances the resilience and reliability of our power semiconductor supply chain thereby strengthening our ability to support a broad base of industrial end markets, including energy storage, automation, motor drives, renewables, power supplies, and charging infrastructure.
   https://www.sec.gov/Archives/edgar/data/889331/000162828026009585/lfus-20251227.htm
 - Beam Global (BEEM) 9 hits, 10-Q filed 2026-11-18 [only mentions it]
@@ -2600,12 +2578,12 @@ No suppliers found.
 | Carpenter Technology | CRS | 7 | 0 | 24 | $3.1B | n/a | no |
 | HEXCEL CORP /DE/ | HXL | 7 | 5 | 45 | $1.9B | n/a | no |
 | Varex Imaging Corp | VREX | 7 | 4 | 168 | $856.1M | n/a | yes |
-| GENERAL ELECTRIC CO | GE | 6 | 3 | 15 | $45.9B | n/a | no |
+| GENERAL ELECTRIC CO | GE | 6 | 2 | 15 | $45.9B | n/a | no |
 | USA Rare Earth, Inc. | USAR | 6 | 0 | 6 | $1.6M | n/a | no |
-| Sintx Technologies, Inc. | SINT | 6 | 1 | 38 | $1.0M | n/a | yes |
-| Amaero Inc. | AMRO | 6 | 1 | 12 | n/a | n/a | yes |
+| Sintx Technologies, Inc. | SINT | 6 | 0 | 38 | $1.0M | n/a | yes |
+| Amaero Inc. | AMRO | 6 | 0 | 12 | n/a | n/a | yes |
 | Ecolab (Colloidal Technologies Group, Nalco) | ECL | 5 | 2 | 12 | $16.1B | n/a | no |
-| HEICO CORP | HEI, HEI-A | 5 | 4 | 36 | $4.5B | n/a | no |
+| HEICO CORP | HEI, HEI-A | 5 | 2 | 36 | $4.5B | n/a | no |
 | MP Materials Corp. / DE | MP | 5 | 1 | 23 | $224.4M | n/a | yes |
 | RTX Corp | RTX | 4 | 3 | 16 | $88.6B | n/a | no |
 | 3M (Ceradyne silicon nitride bearing components) | MMM | 4 | 0 | 4 | $24.9B | n/a | no |
@@ -2618,16 +2596,16 @@ No suppliers found.
 | SOUTHERN COPPER CORP/ | SCCO | 3 | 1 | 21 | $13.4B | n/a | yes |
 | TransDigm Group INC | TDG | 3 | 2 | 28 | $10.6B | n/a | no |
 | Ingersoll Rand Inc. | IR | 3 | 3 | 30 | $7.7B | n/a | no |
-| AGILENT TECHNOLOGIES, INC. | A | 3 | 3 | 36 | $6.9B | n/a | yes |
+| AGILENT TECHNOLOGIES, INC. | A | 3 | 2 | 36 | $6.9B | n/a | yes |
 | Chemours (calcined zircon for investment casting) | CC | 3 | 1 | 12 | $5.8B | n/a | no |
 | Spirit Airlines, Inc. | SAVE | 3 | 0 | 8 | $4.9B | n/a | yes |
-| IDEX CORP /DE/ | IEX | 3 | 3 | 18 | $3.5B | n/a | yes |
+| IDEX CORP /DE/ | IEX | 3 | 2 | 18 | $3.5B | n/a | yes |
 | Tronox Holdings plc | TROX | 3 | 3 | 96 | $2.9B | n/a | no |
 | MATERION Corp | MTRN | 3 | 0 | 33 | $1.8B | n/a | yes |
 | Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic) | PKOH | 3 | 2 | 15 | $1.6B | n/a | no |
 | Global Crossing Airlines Group Inc. | JETBF, JETMF | 3 | 0 | 38 | $246.3M | n/a | yes |
-| RICHARDSON ELECTRONICS, LTD. | RELL | 3 | 2 | 38 | $228.6M | n/a | yes |
-| SIFCO INDUSTRIES INC | SIF | 3 | 1 | 5 | $106.8M | n/a | no |
+| RICHARDSON ELECTRONICS, LTD. | RELL | 3 | 1 | 38 | $228.6M | n/a | yes |
+| SIFCO INDUSTRIES INC | SIF | 3 | 0 | 5 | $106.8M | n/a | no |
 | Park Aerospace Corp. | PKE | 3 | 1 | 12 | $73.3M | n/a | no |
 | ESPEY MFG & ELECTRONICS CORP | ESP | 3 | 0 | 23 | $46.1M | n/a | yes |
 | CVD EQUIPMENT CORP | CVV | 3 | 3 | 18 | $25.8M | n/a | no |
@@ -2636,7 +2614,7 @@ No suppliers found.
 | Chromalloy | - | 3 | 0 | 0 | n/a | n/a | no |
 | CoorsTek (Cerbec) | - | 3 | 0 | 0 | n/a | n/a | no |
 | Ferrari N.V. | RACE | 3 | 0 | 18 | n/a | n/a | yes |
-| IPERIONX Ltd | IPX | 3 | 1 | 36 | n/a | n/a | yes |
+| IPERIONX Ltd | IPX | 3 | 0 | 36 | n/a | n/a | yes |
 | Nouveau Monde Graphite Inc. | NMG | 3 | 0 | 3 | n/a | n/a | yes |
 | Zentek Ltd. | ZTEKF | 3 | 0 | 10 | n/a | n/a | yes |
 | MAGNA INTERNATIONAL INC | MGA | 2 | 0 | 20 | $42.0B | n/a | yes |
@@ -2648,22 +2626,22 @@ No suppliers found.
 | LEGGETT & PLATT INC | LEG | 2 | 0 | 16 | $4.1B | n/a | yes |
 | SMITH A O CORP | AOS | 2 | 0 | 8 | $3.8B | n/a | yes |
 | CABOT CORP | CBT | 2 | 0 | 8 | $3.7B | n/a | yes |
-| BENCHMARK ELECTRONICS INC | BHE | 2 | 1 | 6 | $2.7B | n/a | yes |
-| GRACO INC | GGG | 2 | 1 | 10 | $2.2B | n/a | no |
+| BENCHMARK ELECTRONICS INC | BHE | 2 | 0 | 6 | $2.7B | n/a | yes |
+| GRACO INC | GGG | 2 | 0 | 10 | $2.2B | n/a | no |
 | PARK OHIO INDUSTRIES INC/OH | - | 2 | 2 | 15 | $1.6B | n/a | yes |
 | BARNES GROUP INC | B | 2 | 2 | 7 | $1.5B | n/a | yes |
 | Centerra Gold (Langeloth Metallurgical Facility) | CGAU | 2 | 0 | 3 | $1.1B | n/a | no |
 | MATRIX SERVICE CO | MTRX | 2 | 0 | 20 | $873.6M | n/a | yes |
-| WOLFSPEED, INC. | WOLF | 2 | 2 | 17 | $757.6M | n/a | yes |
-| ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 2 | 2 | 21 | $678.9M | n/a | yes |
+| WOLFSPEED, INC. | WOLF | 2 | 1 | 17 | $757.6M | n/a | yes |
+| ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 2 | 1 | 21 | $678.9M | n/a | yes |
 | BEL FUSE INC /NJ | BELFA, BELFB | 2 | 0 | 16 | $675.5M | n/a | yes |
-| STRATASYS LTD. | SSYS | 2 | 1 | 12 | $551.1M | n/a | no |
+| STRATASYS LTD. | SSYS | 2 | 0 | 12 | $551.1M | n/a | no |
 | STURM RUGER & CO INC | RGR | 2 | 0 | 4 | $546.1M | n/a | yes |
 | POWER INTEGRATIONS INC | POWI | 2 | 0 | 16 | $443.5M | n/a | yes |
-| Desktop Metal, Inc. | DM | 2 | 2 | 5 | $189.7M | n/a | yes |
+| Desktop Metal, Inc. | DM | 2 | 1 | 5 | $189.7M | n/a | yes |
 | INTEST CORP | INTT | 2 | 2 | 30 | $113.8M | n/a | no |
-| Nano Dimension Ltd. | NNDM | 2 | 2 | 7 | $102.4M | n/a | no |
-| BUTLER NATIONAL CORP | BUKS | 2 | 1 | 16 | $98.0M | n/a | yes |
+| Nano Dimension Ltd. | NNDM | 2 | 1 | 7 | $102.4M | n/a | no |
+| BUTLER NATIONAL CORP | BUKS | 2 | 0 | 16 | $98.0M | n/a | yes |
 | AMTECH SYSTEMS INC | ASYS | 2 | 2 | 15 | $85.7M | n/a | yes |
 | ENERGY FUELS INC | UUUU | 2 | 0 | 20 | $65.9M | n/a | no |
 | Velo3D, Inc. | VELO | 2 | 1 | 19 | $46.0M | n/a | yes |
@@ -2702,7 +2680,7 @@ No suppliers found.
 | Ternium S.A. | TX | 1 | 1 | 4 | $15.6B | n/a | yes |
 | SANMINA CORP | SANM | 1 | 1 | 13 | $14.5B | n/a | yes |
 | Alcoa Corp | AA | 1 | 0 | 6 | $12.8B | n/a | yes |
-| CELESTICA INC | CLS | 1 | 1 | 4 | $12.4B | n/a | yes |
+| CELESTICA INC | CLS | 1 | 0 | 4 | $12.4B | n/a | yes |
 | STMicroelectronics N.V. | STM, STMEF | 1 | 1 | 6 | $11.8B | n/a | yes |
 | AUTOLIV INC | ALV | 1 | 0 | 3 | $10.8B | n/a | yes |
 | JETBLUE AIRWAYS CORP | JBLU | 1 | 0 | 10 | $9.1B | n/a | yes |
@@ -2729,12 +2707,12 @@ No suppliers found.
 | ADVANCED DRAINAGE SYSTEMS, INC. | WMS | 1 | 0 | 2 | $3.1B | n/a | yes |
 | Nexa Resources S.A. | NEXA | 1 | 0 | 6 | $3.0B | n/a | yes |
 | NEWMARKET CORP | NEU | 1 | 0 | 4 | $2.7B | n/a | yes |
-| LITTELFUSE INC /DE | LFUS | 1 | 1 | 10 | $2.4B | n/a | yes |
+| LITTELFUSE INC /DE | LFUS | 1 | 0 | 10 | $2.4B | n/a | yes |
 | KENNAMETAL INC | KMT | 1 | 1 | 12 | $2.4B | n/a | yes |
 | Fluence Energy, Inc. | FLNC | 1 | 0 | 1 | $2.3B | n/a | yes |
 | Crane Co | CR | 1 | 1 | 5 | $2.3B | n/a | no |
 | Hudbay Minerals Inc. | HBM | 1 | 0 | 3 | $2.2B | n/a | yes |
-| RBC Bearings INC | RBC | 1 | 1 | 16 | $1.9B | n/a | no |
+| RBC Bearings INC | RBC | 1 | 0 | 16 | $1.9B | n/a | no |
 | ADVANCED ENERGY INDUSTRIES INC | AEIS | 1 | 1 | 2 | $1.8B | n/a | yes |
 | Ferroglobe PLC | GSM | 1 | 1 | 6 | $1.7B | n/a | yes |
 | Zurn Elkay Water Solutions Corp | ZWS | 1 | 0 | 1 | $1.7B | n/a | yes |
@@ -2746,7 +2724,7 @@ No suppliers found.
 | Otter Tail Corp | OTTR | 1 | 0 | 2 | $1.3B | n/a | yes |
 | TRIUMPH GROUP INC | TGI | 1 | 1 | 3 | $1.3B | n/a | no |
 | INNOVATE Corp. | VATE | 1 | 1 | 6 | $1.2B | n/a | yes |
-| COLUMBUS MCKINNON CORP | CMCO | 1 | 1 | 2 | $1.2B | n/a | yes |
+| COLUMBUS MCKINNON CORP | CMCO | 1 | 0 | 2 | $1.2B | n/a | yes |
 | SOLAREDGE TECHNOLOGIES, INC. | SEDG | 1 | 0 | 2 | $1.2B | n/a | yes |
 | KADANT INC | KAI | 1 | 0 | 6 | $1.1B | n/a | yes |
 | ICHOR HOLDINGS, LTD. | ICHR | 1 | 1 | 3 | $947.7M | n/a | no |

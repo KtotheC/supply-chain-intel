@@ -1,0 +1,1678 @@
+{
+ "date": "2026-12-12",
+ "changes": [
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "mod-lpt",
+   "company": "SIFCO INDUSTRIES INC",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "SIFCO's filing says it forges components for turbine engines and steam turbine blades, but nothing ties this to the low-pressure turbine module of an aero engine (no 'low-pressure' hit in the filing)."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "mod-lpt",
+   "company": "BENCHMARK ELECTRONICS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Turbine blades appear only as an example application of Benchmark's robotic grinding capability. The filing does not show it supplying anything to aero-engine low-pressure turbines."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "engine-aftermarket-mro",
+   "company": "BUTLER NATIONAL CORP",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Butler's Aerospace Products companies build aircraft parts and subassemblies, but the filing never mentions engines, GE90, shop visits or engine PMA parts, so a maker role for the engine aftermarket is not shown. It is not clearly a mention of the part either."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "cmc-components",
+   "company": "Sintx Technologies, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Sintx lists low-cost CMC fabrication and CMC coatings among its R&D technologies. The filing shows no CMC engine parts or SiC fibre made or sold, and its aerospace revenue is silicon nitride components and grants. A passing line about CMC material-processing services does not make it an input supplier for engine CMC parts."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "cmc-components",
+   "company": "GENERAL ELECTRIC CO",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The GE 10-K's only CMC sentence speaks of past and ongoing investments in the technology having applications across engines. It never says GE makes CMC components or SiC fibre, and the filing's other engine passages do not mention CMC parts."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "main-shaft-bearings",
+   "company": "RBC Bearings INC",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "RBC says it makes aerospace bearings for aircraft, but the filing never mentions engines or main shafts, so it does not tie them to this part. supplies_input fits poorly, since bearings are the part itself."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "fuel-control-sensors",
+   "company": "HEICO CORP",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The sentence is about overhaul of fuel pumps, fuel controls and actuators, which is repair, not manufacture, so it is not maker or supplies_input. HEICO does say it makes PMA jet engine replacement parts, but nothing ties those to fuel pumps, metering units or sensors. The word fuel appears only for auxiliary fuel systems and fuel level sensing for aircraft."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "titanium-mill-products",
+   "company": "IPERIONX Ltd",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "IperionX is ramping titanium powder (target about 200 tpa) and forged and near-net-shape products. The filing says the US has no commercial sponge production and discusses ingot and mill products only as the conventional chain. It shows no sponge, ingot or billet output, so maker is not supported."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "pm-superalloy-powder",
+   "company": "Amaero Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Amaero does make gas-atomized powder, but the filing only names refractory and titanium alloy powders. I found no nickel or superalloy powder, so the filing does not show it makes the disk-grade part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "titanium-sponge",
+   "company": "Tronox Holdings plc",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "The part is named as titanium sponge and TiCl4, and Tronox states that it supplies TiCl4 by pipeline to the joint venture that makes sponge. The filing shows it makes TiCl4 itself, which is half of the named part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "composite-tooling-looms",
+   "company": "GRACO INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Graco sells fluid dispense and resin transfer molding applicator equipment, which is not a 3D loom, RTM press or autoclave. I found no aerospace or engine link in the sentence."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "investment-wax-binders",
+   "company": "STRATASYS LTD.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Stratasys sells stereolithography printers, and the filing lists investment casting patterns as one use. A search for 'wax' in the filing found nothing, so it does not show Stratasys makes casting wax or core binder."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "investment-wax-binders",
+   "company": "Nano Dimension Ltd.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The sentence describes other companies' DLP printers and lists investment casting as one of several uses. A search for 'wax' in the filing found nothing, so it does not show Nano Dimension makes wax or binder."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "investment-wax-binders",
+   "company": "Desktop Metal, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Desktop Metal makes binder-jetting printers that print sand molds, cores and casting patterns. A search for 'wax' in the filing found nothing, so it does not show the company makes casting wax or core binder."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "company": "AGILENT TECHNOLOGIES, INC.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Agilent's 10-Q only lists vacuum pumps among non-instrumentation revenue lines. It does not say Agilent makes them, or that they are dry pumps or abatement suited to corrosive CVI exhaust."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "vacuum-pumps-exhaust-scrubbers-cvi",
+   "company": "IDEX CORP /DE/",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Gast is stated to manufacture vacuum pumps, but they are fractional-horsepower air-moving units. Nothing in the filing shows they handle HCl or chlorosilane exhaust, so the version CVI needs is not shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "avionics-test-equipment",
+   "company": "INTEST CORP",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "inTEST's Environmental Technologies segment manufactures and sells thermal test chambers and temperature forcing systems under Temptronic, Sigma and Thermonics, which are the environmental test chambers named in the part. They are the part itself, not an input to it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "thrust-load-cells-data-acquisition",
+   "company": "COLUMBUS MCKINNON CORP",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The filing shows Columbus McKinnon sells digital load cells under Crosby Straightpoint, but only for lifting and crane load monitoring. Nothing shows thrust-measurement or engine test-cell instruments or data acquisition systems, so the filing does not settle that the company makes the version this chain needs. (The second reviewer's unclear verdict is right; its correct_label of maker contradicts"
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "precision-machined-steel-alloy-housings",
+   "company": "CELESTICA INC",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "I could not open the filing (SEC fetch needs a declared contact and I did not invent one), so I judged from the matched sentence only. It says Celestica supplies precision machined components to Capital Equipment customers, but it does not mention aerospace or hydraulic pump and valve bodies, spools or sleeves. That does not settle whether Celestica makes this part, so maker is not supported and u"
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "industrial-ct-xray-sources",
+   "company": "RICHARDSON ELECTRONICS, LTD.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The only evidence I could read is the matched sentence, because the filing fetch was blocked. It shows Richardson supplying repaired Siemens medical CT tubes to DirectMed under a supply agreement made when it sold its Healthcare business. That does not show it makes industrial CT X-ray tubes or detectors for inspecting engine blades."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "xray-tubes-detectors",
+   "company": "HEICO CORP",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "HEICO says it makes high voltage power supplies used in CT and x-ray systems; the filing does not say it makes x-ray tubes or detectors, or an input to them. A power supply is a system component, not a manufacturing input to the tube."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "autoclave-controls-instrumentation",
+   "company": "AGILENT TECHNOLOGIES, INC.",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "Agilent's filing lists vacuum pumps among its own sales, and vacuum pumps are part of the named part, so it sells the pumps itself. The evidence is only a revenue-category line, but it is the filer's own product."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "autoclave-controls-instrumentation",
+   "company": "Ingersoll Rand Inc.",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "Ingersoll Rand describes its own vacuum products and pumps across several technologies, so it makes vacuum pumps, which are part of the named part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "autoclave-controls-instrumentation",
+   "company": "IDEX CORP /DE/",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "IDEX names its Gast business as a leading manufacturer of vacuum pumps, so it makes the pump itself, not an input to it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "high-current-dc-power-supplies-var-esr",
+   "company": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The sentence only lists broad consumer and industrial end markets for AOSL's power semiconductors. Nothing ties them to high-current DC supplies for VAR/ESR arcs, and the filing does not show AOSL makes the part or an input to it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "high-current-dc-power-supplies-var-esr",
+   "company": "WOLFSPEED, INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Wolfspeed sells SiC power devices into generic server, industrial and other power supplies. Nothing ties them to high-current DC supplies for VAR/ESR arcs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "aero-engines",
+   "node": "high-current-dc-power-supplies-var-esr",
+   "company": "LITTELFUSE INC /DE",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Littelfuse only lists power supplies as an end market for its power semiconductors. Nothing in the filing ties them to high-current VAR/ESR arc supplies, and no arc-furnace or vacuum remelt use turns up in a search."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "ASE Technology Holding Co., Ltd.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing says ASE is 'developing' 2.5D (silicon interposer) packaging and describes the 2.5D structure generically. It never says ASE makes silicon interposers, so this is a mention, not a maker."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wafer-thinning-grinding-dicing",
+   "company": "ASE Technology Holding Co., Ltd.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing only says ASE is developing 3D IC with TSV and lists TSV-based 2.5D/3D IC among its technologies. Searches for thinning, grinding, backgrind, dicing and wafer bonding found nothing, and no HBM stack TSV or thinning work is shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "photomasks",
+   "company": "Element Solutions Inc",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The filing mentions \"photomask technologies\" only once, in a list of offerings to chipmakers, and never says what they are. It doesn't show whether they are inputs used to make masks (supplies_input), mask-making itself (maker), or something else. The second reviewer's \"mention\" is also not settled by the text."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "ENTEGRIS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Entegris sells process materials (deposition precursors, CMP slurries and pads, etch and clean chemistries) that fabs consume while running the tools. The filing does not show it making the deposition, etch or CMP tools or any component of them, so it is not unrelated (the words mean the same thing) and not an input to the tool."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-deposition-etch-cmp",
+   "company": "AXT INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "AXT's subsidiary makes pBN crucibles and sells them on the open market for use in MOCVD and MBE reactors and ingot growth. These are consumables used inside such tools, and the filing does not show AXT supplying a component to make the deposition tools, which here means silicon fab equipment, so it is neither a maker nor an input supplier of this part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "euv-photoresist-chemicals",
+   "company": "LAM RESEARCH CORP",
+   "before": "maker",
+   "after": "supplies_input",
+   "how": "tie:second",
+   "why": "Lam's filing lists Dry Resist (Aether) as deposition and dry-development equipment for resist films and pattern transfer, so it is a tool used to make patterned resist layers, not a photoresist or process-chemical product."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "hpq-quartz-crucibles",
+   "company": "Graphene & Solar Technologies Ltd",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Ausquartz runs only a test and pilot facility, with no revenue reported, and the crucibles are described as planned production, so the filing shows no commercial production of the part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "substrate-copper-foil-chemicals",
+   "company": "SCHMID Group N.V.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "SCHMID sells electroplating, etching and CMP machines for PCB and substrate makers. The filing shows no copper foil for substrates, no plating chemistry and no drill or laser consumables, and a plating tool is not an input to those consumables. The words do mean the same thing here, so unrelated is too strong, but SCHMID has no maker or input role for this part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "bonder-vision-optics",
+   "company": "DUOS TECHNOLOGIES GROUP, INC.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing shows Duos sold its rail machine-vision business (DTI) on Aug 5, 2026 and reports it as discontinued operations. That product was railcar inspection, not sub-micron bonder alignment optics, so the filing does not show Duos makes the version the chain needs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "laser-debond-sources",
+   "company": "Nuburu, Inc.",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The 10-Q says Lyocon specializes in laser sources and combines high-power laser design with Nuburu's blue laser platform. It never gives UV or IR wavelengths or any debond or grinder use. A laser source is the part itself, so supplies_input does not fit, and maker is not shown for UV/IR."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "laser-debond-sources",
+   "company": "NOVANTA INC",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "Novanta's own segment description says it designs, manufactures and markets laser sources and bearing spindles. Both are the part named in this node, so this is maker, not input supplier."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "laser-debond-sources",
+   "company": "COHERENT CORP.",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "The 10-K lists ultrafast-pulsed laser sources and excimer lasers as Coherent's products. It also says excimer and solid-state lasers serve semiconductor equipment and CO2 lasers serve wafer annealing. These are UV laser sources for this node, so Coherent is a maker."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "laser-debond-sources",
+   "company": "IPG PHOTONICS CORP",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "IPG states it produces hybrid fiber-solid state lasers at green and ultraviolet wavelengths for micro processing and sells laser sources. That is the UV laser source itself, so maker."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "laser-sources-scanners-uv-light",
+   "company": "Nuburu, Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The filing shows only that Nuburu acquired Lyocon, a laser-sources company, and has a blue laser platform. It shows no CO2 or UV sources, galvo scanners or UV exposure lights, so the match to this node is not settled and maker is not supported."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "cnt-pellicle-membranes",
+   "company": "CABOT CORP",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Cabot sells carbon nanotubes as battery conductive additives, and the 10-K never mentions pellicles, EUV or membranes. Nothing shows its nanotubes go into pellicle membranes."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "cnt-pellicle-membranes",
+   "company": "CVD EQUIPMENT CORP",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "CVD Equipment's gas delivery systems list carbon nanotubes among many applications. The filing has no pellicle, EUV or membrane text, so no input role for pellicle membranes is shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "cnt-pellicle-membranes",
+   "company": "Huntsman CORP",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Huntsman's carbon nanotube technologies are sold to aerospace, composites and adhesives customers. The filing has no pellicle, EUV or membrane text, so there is no link to pellicle membranes."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "uv-optical-coatings",
+   "company": "LIGHTPATH TECHNOLOGIES INC",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "LightPath's coatings are anti-reflective and infrared coatings on IR and visible optics, and polishing is generic CNC grinding of lenses. The filing never mentions ultraviolet, so low-damage UV coatings are not shown (the maker label is too strong)."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "uv-pump-diodes",
+   "company": "COHERENT CORP.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The quoted GaAs pump lasers and InP Raman pumps are for terrestrial and undersea telecom, not DPSS UV lasers. Diode-pumped solid-state lasers appear only as an R&D investment area, with no sale of pump diodes for them."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "uv-pump-diodes",
+   "company": "Lumentum Holdings Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Lumentum's diode pump sources serve fiber lasers and optical amplifiers. The filing shows no 1064/532 nm DPSS pumping or UV laser link, though Lumentum does make solid-state lasers, so the filing does not settle it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "cmp-polishing-tools",
+   "company": "ENTEGRIS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Entegris sells CMP slurries, pads and cleaning chemistries that are consumed in CMP processes on tools. The filing shows no CMP tool and no input used to build one, and Entegris does not buy tools, so buyer is wrong too."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "cmp-polishing-tools",
+   "company": "AMTECH SYSTEMS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Amtech sells CMP slurries, head testers, and parts and service for current and legacy CMP platforms. The filing does not show it making CMP tools or an input to building them; aftermarket parts and refurbishment support do not count as supplying inputs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "cmp-polishing-tools",
+   "company": "Qnity Electronics, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Qnity sells CMP slurries, pads and post-CMP cleaning chemistries, which are consumables used in the CMP process. They are not inputs to building the tool, and Qnity is not a buyer of tools."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "rare-earth-magnets-ndfeb",
+   "company": "5E Advanced Materials, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "5E is only advancing research on ferroboron and says it has no definitive commercial agreements and no assurance of a commercial product. A product still in R&D counts as mention."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "power-semiconductors-drives",
+   "company": "AMKOR TECHNOLOGY, INC.",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Amkor says it is 'developing' high power SiC modules and describes copper-clip multi-die power module packaging in general terms. The filing does not show it currently making these modules or supplying an input to them."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "linear-encoders-scales",
+   "company": "ALLIENT INC",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Allient lists incremental and absolute optical encoders, but the filing never says linear encoders or glass scales. They appear alongside motors and drives, so they are probably rotary."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "projection-lens-optics",
+   "company": "SYNTEC OPTICS HOLDINGS, INC.",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "The filing's 'projection lenses' are a generic customer end-use alongside heads-up displays. I found no mention of steppers, lithography, i-line or KrF, and semiconductor is only a segment Syntec hopes to enter."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "SANMINA CORP",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Sanmina lists precision machined parts among components it builds, but the filing's only semiconductor line is a market-segment note ('Semiconductor emulation and fabrication equipment supporting AI infrastructure'). It does not say it supplies machined modules to tool makers."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "BROADWIND, INC.",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Broadwind machines components for power, oil and gas, wind, mining and similar markets. The filing has no semiconductor reference."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "Sidus Space Inc.",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Sidus machines parts for launch vehicles, ground and satellite systems. The filing has no semiconductor reference."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "HELIOS TECHNOLOGIES, INC.",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Schultes machines components for general high-tolerance industrial customers. The only semiconductor mention in the filing is a macro industrial-production statistic."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "NUCOR CORP",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Nucor sells generic cold-drawn steel bar for shafting and machined applications. The sentence does not tie it to wafer fab tool modules."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "BARNES GROUP INC",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Barnes Aerospace machines components for turbine engines, nacelles and aircraft structures, not wafer fab tools."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "Palladyne AI Corp.",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Palladyne sells machined components for defense and commercial customers. The filing has no semiconductor reference."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "wfe-precision-machined-modules",
+   "company": "PRO DEX INC",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Pro Dex's APM subsidiary sells precision machined parts to aerospace and defense. The filing has no semiconductor reference."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "gas-purifiers-cylinders-valves",
+   "company": "Arq, Inc.",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Arq's filing describes activated carbon for water treatment, odor removal and emissions control. Nothing in it concerns semiconductor gas purifiers, high-purity cylinders, valves or fluorine cells."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "dram-deposition-etch-equipment",
+   "company": "Element Solutions Inc",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The quote is about the right to sell ViaForm electrochemical deposition products. It does not show an input to DRAM deposition or etch tools or to capacitor processing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "memory-ate-tester",
+   "company": "COHU INC",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Cohu makes semiconductor test systems that Jabil manufactures. The filing does not mention memory ATE or wafer probers, so the fit to this part is not settled, and supplies_input is the wrong label for a company that makes the systems."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "memory-ate-tester",
+   "company": "FORMFACTOR INC",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "FormFactor says it designs, manufactures and sells probe stations, which are wafer probers. That matches the part's wafer-prober half directly, though the filing does not tie it to memory ATE."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "vibration-isolation-metrology-enclosures",
+   "company": "MKS INSTRUMENTS INC",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "The filing lists optical tables and vibration isolation systems among MKS's own Photonics Products, so MKS makes vibration isolation itself rather than an input to it. The filing does not mention thermally stabilised enclosures, but vibration isolation is the core of this part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "orbital-welding-equipment",
+   "company": "IPG PHOTONICS CORP",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "IPG sells fiber laser systems for orbital welding, so this is a real product and not a mere mention. Nothing in the filing ties it to ultra-high-purity (UHP) orbital welding or gas panel assembly equipment, and a search for gas panel found nothing, so it does not settle that IPG makes this part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "ai-chips",
+   "node": "optical-polishing-metrology",
+   "company": "COHU INC",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Cohu's metrology is back-end inspection of molded devices, WLCSP and bare dies. The filing has no mention of polishing, grinding or surface roughness, so it does not make the ultra-precision polishing and surface-metrology equipment the node needs. The shared word metrology means something different here."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "immersion",
+   "company": "Chemours Co",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The only immersion cooling reference in the 10-K is a patent portfolio sentence listing it as an application. The filing does not say Chemours sells immersion fluids; Opteon is described for refrigerants, specialty fluids and data center air conditioning, not immersion."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "immersion",
+   "company": "ONE STOP SYSTEMS, INC.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing says One Stop Systems has design expertise in single and dual phase immersion cooling for its own rugged compute chassis. It does not say the company sells immersion tanks or dielectric fluids."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "fin-tube-coils",
+   "company": "KAISER ALUMINUM CORP",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The \"coils\" in the quote are rolled aluminum coil stock. Searches of the filing for fin stock, HVAC, heat exchangers and air conditioning found no sale of fin stock or any input to HVAC or cooling coils. The filing does not settle it, and a supplies_input label would rest on outside knowledge."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "refrigerants",
+   "company": "HUDSON TECHNOLOGIES INC /NY",
+   "before": "maker",
+   "after": "buyer",
+   "how": "tie:second",
+   "why": "The filing says Hudson purchases HFO/HFC and other refrigerants from suppliers and customers, then reclaims and resells them. That is buying and reselling, and it shows no manufacture of the low-GWP fluids."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "ndfeb-magnets",
+   "company": "USA Rare Earth, Inc.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "The filing says the Stillwater facility is commissioned but has not begun commercial production or sales of NdFeB magnets. Under the label rules, a plant that is not yet producing counts as mention, not unclear."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "mpe-billet-3003",
+   "company": "KAISER ALUMINUM CORP",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Kaiser casts extrusion billet in its own remelt operations for its own products. The filing never mentions 3003 or low-impurity billet, and shows no sale of billet to others."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "power-semis-sic-igbt",
+   "company": "AMKOR TECHNOLOGY, INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Amkor says it is only 'developing' high-power SiC modules and that future power applications 'will use' its packaging. That is a plan, not a shipping product, so it counts as mention."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "magnet-swarf-recycling-feed",
+   "company": "USA Rare Earth, Inc.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "USA Rare Earth only 'intends' to recycle its own finishing swarf. It does not sell swarf as feed, and its finishing plant is not shown to be producing, so this is a plan and counts as mention."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "esr-furnaces-forging-presses",
+   "company": "PARK OHIO HOLDINGS CORP",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Park-Ohio engineers mechanical forging presses and induction melting systems. The filing shows no ESR/VAR remelting furnaces or large open-die presses, so it is a different kind of equipment."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "esr-furnaces-forging-presses",
+   "company": "PARK OHIO INDUSTRIES INC/OH",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "This is only a bullet-list item, 'Forging presses', next to induction melting systems. Elsewhere the same company's filing describes them as mechanical presses, not ESR/VAR furnaces or large open-die presses."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "chiller-test-stands",
+   "company": "INTEST CORP",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "inTEST's thermal chambers and process chillers are for semiconductor, inverter and battery test. The filing says nothing about chiller factory test stands or load banks, so the part does not match."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "stainless-brass-machined-bodies",
+   "company": "CLEVELAND-CLIFFS INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Cleveland-Cliffs only lists carbon and stainless steel tubing in its Other Businesses segment. Nothing links this to stock for precision-machined 316L, brass or aluminium coupling bodies, so it is not an input supplier."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "epdm-fkm-seals",
+   "company": "MAGNA INTERNATIONAL INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The Magna AIF only lists 'EPDM Molding' among molding processes and 'sealing' among exterior products. It does not say Magna makes EPDM/FKM seals or hose compound, and a molding process is not an input to the compound."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "epdm-fkm-seals",
+   "company": "Cooper-Standard Holdings Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Cooper-Standard says it is the largest global producer of sealing systems and makes heater/coolant hoses. But the filing never says its seals or hoses are EPDM or fluoroelastomer. The only EPDM sentence is about a TPE seal replacing EPDM."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "8-inch-silicon-wafer-foundry",
+   "company": "ASML HOLDING NV",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The quote is about EUV TWINSCAN EXE tools for leading-edge fabs, not 200 mm IGBT fab capacity. ASML makes lithography tools, not wafer fab capacity, and nothing in the filing ties this sentence to 200 mm or IGBT production."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "power-module-packaging-equipment",
+   "company": "CPS TECHNOLOGIES CORP/DE/",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "The part is power module assembly equipment (sintering, bonding, die attach). CPS's hermetic packaging products are enclosures for avionics and satellite modules, not equipment. The only 'sinter' hit is about its own ceramic and alloy process."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "precision-machine-castings-spindles",
+   "company": "AIR INDUSTRIES GROUP",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The sentence is from an executive biography and describes EDAC Technologies as his former employer (the filing only says Melluzzo worked at EDAC). It does not say Air Industries makes precision spindles."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "samarium-oxide-metal",
+   "company": "MP Materials Corp. / DE",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing says MP has only committed to extend refining to separate samarium oxide. Its sale was a mixed heavy rare earth product containing samarium, not separated samarium oxide or metal."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "cooling",
+   "node": "drive-dc-link-capacitors",
+   "company": "Qnity Electronics, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Gap fillers are thermal interface materials applied between heat-generating components and heat sinks. They are not an input to making heat sinks or DC-link capacitors. The filing shows no capacitor or heat sink production by Qnity."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "core",
+   "company": "Worthington Steel, Inc.",
+   "before": "maker",
+   "after": "supplies_input",
+   "how": "tie:second",
+   "why": "Worthington makes precision laminations for the transformer industry, and its 52%-owned Sitem JV makes transformer laminations. These are the sheets that go into a core, not the stacked or step-lap core itself."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "copper-bar",
+   "company": "KAISER ALUMINUM CORP",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Kaiser makes extruded and drawn aluminum rod and bar, but the filing ties them to aerospace, packaging, automotive and general engineering, not electrical conductor or busbar use. I found no sentence on electrical use or copper stock."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "gas-monitoring",
+   "company": "FRANKLIN ELECTRIC CO INC",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The filing lists the transformer monitoring antenna and a substation breaker Trip Signature Monitor as 2024 R&D items. It also says the segment includes intelligent electronic devices for online monitoring for utilities. It never says Franklin sells a transformer monitoring, DGA or relay product, so neither supplies_input nor a plain mention is settled."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "goes-mgo-additives",
+   "company": "NL INDUSTRIES INC",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The 10-Q says NL owns about 31% of Kronos Worldwide and accounts for it by the equity method. Kronos is an affiliate, not a subsidiary, so the TiO2 sentence describes Kronos and not NL as a maker."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "goes-mgo-additives",
+   "company": "Largo Inc.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Largo's AIF says it sells ilmenite concentrate and is only exploring TiO2 pigment production in the future. The quoted sentence is forward-looking risk language, so it shows no pigment production."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "naphthenic-base-oil",
+   "company": "Calumet, Inc. /DE",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The quote covers Group I/II/III base oils. A search of the Calumet filing for naphthenic and transformer found nothing, so it does not show naphthenic base oil."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "graphite-moly-hot-zone",
+   "company": "ENTEGRIS INC",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Entegris makes POCO graphite, sold for EDM electrodes, hot glass contact and other consumable uses. The filing never mentions furnaces or hot-zone parts, so it does not settle whether the graphite feeds this part. That is not a plain mention either."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "titanium-dioxide-anatase-fine",
+   "company": "Tronox Holdings plc",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Tronox makes TiO2 pigment and Ultrafine TiO2 for specialty uses. The filing never mentions anatase or a battery separator grade, so it does not confirm this part. The quote cited only describes mining feedstock."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "titanium-dioxide-anatase-fine",
+   "company": "Chemours Co",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Chemours makes TiO2 pigment, but the filing has no mention of anatase or a fine grade, so the specific part is not settled."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "titanium-dioxide-anatase-fine",
+   "company": "VALHI INC /DE/",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Kronos makes TiO2 pigments, but the filing has no mention of anatase or a fine grade, so the specific part is not settled."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "titanium-dioxide-anatase-fine",
+   "company": "SOLESENCE, INC.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The filing shows Solesence makes surface-engineered titanium dioxide for sunscreens and personal care. It never mentions anatase or battery separators, and that grade is not shown to be the part the chain needs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "titanium-dioxide-fine-grade",
+   "company": "NL INDUSTRIES INC",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing describes Kronos as a company NL owns about 31% of, accounted for by the equity method, with dividends received. Kronos is an affiliate rather than a subsidiary of NL, so NL itself does not make the TiO2."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "gas-sensors",
+   "company": "MAGNA INTERNATIONAL INC",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The exhibit only says the integrated solution uses infrared sensor technology developed by Senseair. It does not say Magna makes gas sensors or owns Senseair, and Magna appears to use the sensor technology in an interior sensing system."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "electrical-distribution",
+   "node": "gas-handling-filling-equipment",
+   "company": "VEECO INSTRUMENTS INC",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Veeco says it sells gas-mixing systems mainly to semiconductor customers. The filing does not mention switchgear or SF6, so it does not show these systems can blend and fill switchgear tanks."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "gt-industrial-midsize",
+   "company": "FLOWSERVE CORP",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing only says Flowserve bought Greenray, an aftermarket products and services provider for industrial gas turbines (closed Dec 2025). It shows no input used to build new 1-60 MW turbines or gensets."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "gt-industrial-midsize",
+   "company": "Capstone Green Energy Holdings, Inc.",
+   "before": "maker",
+   "after": "buyer",
+   "how": "tie:second",
+   "why": "Capstone says it will purchase and resell Baker Hughes 5, 12 and 16 MW turbines, and that filing reports no revenue from them for the year. That makes it a reseller, not a maker. Its own microturbines are a different, smaller product."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "combustion-hardware",
+   "company": "Woodward, Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The only fuel nozzle mention is for aircraft turbine engines and nacelles. The industrial gas turbine text says Woodward's products improve combustion and fuel flow on industrial turbines, but never names DLN fuel nozzles or combustion hardware such as liners or transition pieces there."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "large-forgings",
+   "company": "CRAWFORD UNITED Corp",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Crawford's filing says Komtek Forge supplies engineered forgings to several industries including industrial gas turbine, but nothing shows large rotor wheels, discs or shafts."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "mcraly-bond-coats",
+   "company": "CVD EQUIPMENT CORP",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "CVD Equipment lists a silicon bond coat deposition system for CMC environmental barriers; the filing shows no MCrAlY or aluminide bond coat material or coating service."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "ceramic-cores-shell",
+   "company": "STRATASYS LTD.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The sentence only says stereolithography systems are used for investment casting patterns among other uses; Stratasys sells printers, not core or shell materials or wax."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "ceramic-cores-shell",
+   "company": "Nano Dimension Ltd.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Nano Dimension mentions investment casting only as one use of a third party's printers; no ceramic core or shell input is shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "ceramic-cores-shell",
+   "company": "Desktop Metal, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Desktop Metal sells binder-jet printers that print sand molds, cores and casting patterns for foundries; this is equipment for sand casting, not ceramic cores or investment shell for turbine blades."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "cmc-components",
+   "company": "Sintx Technologies, Inc.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Sintx lists low-cost CMC fabrication only as an R&D technology, with no SiC/SiC hot-section parts or turbine application shown (no turbine hits in the filing)."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "eb-pvd-coaters",
+   "company": "USA Rare Earth, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing says USA Rare Earth makes yttrium metal and that yttrium is used in thermal barrier coatings. It does not show it supplies anything used to make EB-PVD coating systems, which are the part, so this is a mention."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "forging-presses-ring-mills",
+   "company": "Elmet Group Co.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Elmet sells isothermal forging dies, which are tooling used in forging. Nothing shows it makes presses or ring mills, or inputs used to build them, so it is a mention rather than input supply."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "hip-services",
+   "company": "Amaero Inc.",
+   "before": "maker",
+   "after": "buyer",
+   "how": "tie:second",
+   "why": "Amaero uses HIP as a step in making its own PM-HIP components. It says it relies on third-party hot isostatic pressing processing such as Bodycote, so it buys HIP services and does not sell them or HIP presses."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "tungsten",
+   "company": "Elmet Group Co.",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "Elmet describes tungsten powder as the key input for its CMC products and plans a five-fold increase in its tungsten powder production capacity, so it already makes tungsten powder, which is part of the node."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "tungsten",
+   "company": "Almonty Industries Inc.",
+   "before": "maker",
+   "after": "supplies_input",
+   "how": "tie:second",
+   "why": "Almonty produces tungsten concentrate, the ore feedstock for APT and tungsten powder. Oxide production is still only planned, so it does not make APT or powder itself."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "core-3d-printers",
+   "company": "Sintx Technologies, Inc.",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Sintx's TA&T unit offers ceramic 3D printing as a service. The filing does not show Sintx makes or sells ceramic printers or slurries, so supplies_input is not supported."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "isostatic-graphite-blocks-purification",
+   "company": "Zentek Ltd.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Zentek's filing describes Albany graphite as an undeveloped project, with lab tests on bricks and use of the material only 'if and when' it is cost-effective. It does not show Zentek producing graphite or supplying an input to isostatic blocks today."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "sic-substrates",
+   "company": "AXCELIS TECHNOLOGIES INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Axcelis implanters dope devices built on finished SiC wafers, which is a downstream device step and not an input to making substrates. The filing treats SiC wafers as the customer's starting material."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "8-inch-silicon-wafer-foundry",
+   "company": "CVD EQUIPMENT CORP",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "CVD Equipment's '200 mm' refers to silicon carbide wafers and its PVT crystal-growth systems. The part is silicon fab capacity for IGBT dies, so the filing does not show any link to it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "8-inch-silicon-wafer-foundry",
+   "company": "COHERENT CORP.",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "Coherent makes 200 mm semi-insulating SiC substrates, which are not 200 mm silicon fab capacity for IGBT dies. The matching '200 mm' words describe a different material."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "si3n4-powder",
+   "company": "DAQO NEW ENERGY CORP.",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "The quote is a polysilicon production-cost definition from a solar polysilicon maker. The filing never mentions silicon nitride, so nothing ties its polysilicon to the powder."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "hrsg-welding-finning-equipment",
+   "company": "DXP ENTERPRISES INC",
+   "before": "supplies_input",
+   "after": "buyer",
+   "how": "tie:neither",
+   "why": "DXP describes itself as a first-tier distributor that buys from manufacturers for resale, and it offers welding equipment among many supplies. Under the label definitions, buying to resell is buyer, not maker, input supplier or a bare mention."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "engine-machining-centers",
+   "company": "HURCO COMPANIES INC",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The filing shows Hurco makes general-purpose CNC vertical machining centers and lathes, with only a passing mention of 'larger, higher-performance vertical milling machines'. Nothing in it says they are the large machining centers an engine plant needs, and crankshaft grinders are not mentioned (CNC grinders appear only among non-Hurco products it distributes), so maker is not settled."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "precision-spindles-scales-controls",
+   "company": "AIR INDUSTRIES GROUP",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The only spindle sentence in the 10-K is a biographical note about EDAC as it was when it was listed on Nasdaq, in an executive's history. Nothing in the filing says Air Industries makes precision spindles now."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "fused-silica-melting-furnaces",
+   "company": "GRAFTECH INTERNATIONAL LTD",
+   "before": "supplies_input",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "The 10-Q only mentions steel-industry electric arc furnaces as the market for graphite electrodes. It has no mention of fused silica or arc fusion furnaces, mills or classifiers, so 'electric arc' means something different here."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "gas-turbines",
+   "node": "rotor-balancing-5-axis-machining",
+   "company": "AMETEK INC/",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Kern is described only as a maker of high-precision machining and optical inspection solutions for medical, semiconductor, research and space markets. The filing does not mention turbo rotors or balancing equipment, so it does not show a maker or input-supplier role for this part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "cpo-optical-engines",
+   "company": "VEECO INSTRUMENTS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Veeco sells deposition, etch and MOCVD tools for InP laser diodes used in optical connectivity. The filing never ties these to CPO engines or ELS modules, and it mentions co-packaged optics only as a market trend, so the link is too indirect to count."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "cpo-optical-engines",
+   "company": "AMKOR TECHNOLOGY, INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Amkor only says it co-develops SiPh and CPO solutions with customers and is \"advancing CPO technologies\". That is development work, not production packaging of CPO engines."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "SYNTEC OPTICS HOLDINGS, INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing only says Syntec's precision optics suit products 'including the newly evolving silicon photonics industry'. It names no silicon photonics PIC, foundry or PIC input that Syntec makes, and the other photonics sentences are about general optics and acquisitions."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "ALLIENT INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Allient only lists silicon photonics among the fields its motion systems serve. The filing does not say they are used to build or test PICs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "JABIL INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Silicon photonics is one bullet in a long list of Jabil capabilities. The filing does not show Jabil making PICs or an input to them."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "tfln-modulators",
+   "company": "Quantum Computing Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "QCi describes TFLN chip manufacturing and a Foundry Services offering. It also calls its TFLN PIC platforms still moving toward commercial readiness and never mentions 400G datacom modulators. The filing does not settle whether it makes the part today."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "mocvd-precursors",
+   "company": "ENTEGRIS INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing only shows Entegris SDS cylinders storing and delivering arsine and phosphine, and its precursor text is about semiconductor deposition films. Searches for metalorganic and trimethyl returned nothing, so nothing shows it makes TMIn, TMGa or similar precursors."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "germanium-tetrachloride",
+   "company": "AXT INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "AXT only says its invested China raw-material companies produce germanium dioxide, mainly for its own substrates. Nothing in the filing links this to GeCl4 or fiber-optic supply, and a search for optical fiber found nothing."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "laser-burn-in-test",
+   "company": "AEHR TEST SYSTEMS",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "Aehr develops and manufactures the burn-in systems themselves (FOX-XP/NP), and the filing names VCSELs and photonics devices among the devices screened. The part is the burn-in system, so Aehr is the maker rather than an input supplier."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "siph-wafer-test",
+   "company": "AEHR TEST SYSTEMS",
+   "before": "supplies_input",
+   "after": "maker",
+   "how": "tie:second",
+   "why": "Aehr makes the FOX-CP wafer-level test system, which has an integrated prober and tests photonic devices on the wafer. The filing does not mention optical probes or known-good-die, so this is a moderately confident maker call."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "pbn-cvd-furnaces",
+   "company": "CVD EQUIPMENT CORP",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The 10-K shows CVD Equipment builds custom CVD/CVI furnaces, including an ET-6000 CVD tube furnace for metals, oxides and nitrides. It never mentions boron nitride or pBN, graphite-heated hot-wall reactors, BCl3 or ammonia, so it does not settle that they make the pBN-specific furnace. That is too much for mention and too little for maker."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "cowos-advanced-packaging",
+   "company": "FORMFACTOR INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "FormFactor's filing shows it makes probe cards and says it competes in HBM testing; it never mentions CoWoS, COUPE or package integration, so it is not an input to this part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "euv-lithography",
+   "company": "ONTO INNOVATION INC.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Onto describes wafer inspection for wafers entering the EUV process. That is yield control for chipmakers, not an input to making EUV lithography or masks. Its own lithography steppers are not described as EUV."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "euv-lithography",
+   "company": "ICHOR HOLDINGS, LTD.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "Ichor says EUV lithography needs precise gas control and that its subsystems go into dry process tools including lithography. It never says it supplies EUV scanners or masks, so the link to the part is not shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "aluminum-nitride-powder-substrates",
+   "company": "CVD EQUIPMENT CORP",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "CVD Equipment only lists AlN among materials its systems can be configured for, and says PVT is 'being considered' for AlN. It does not make AlN powder or sintered substrates, and a growth tool is not a clear input to sintered AlN."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "mems-wafer-foundry-for-multibeam",
+   "company": "Akoustis Technologies, Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Akoustis runs its own MEMS wafer process (XBAW) and has a foundry model with foundry-services revenue. Nothing in the filing mentions SOI wafers or silicon deep-etch work, so it does not settle whether it makes the mirror-wafer processing the node needs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "high-purity-quartz-crucibles",
+   "company": "AXT INC",
+   "before": "maker",
+   "after": "unrelated",
+   "how": "tie:second",
+   "why": "The crucibles AXT makes and sells are pyrolytic boron nitride, not fused quartz. Quartz tubing appears only as a raw material it buys, so the quote does not concern the fused-quartz crucible node."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "inp-silicon-photonics-chips",
+   "company": "ALLIENT INC",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The filing only lists silicon photonics among end markets for Allient's motion systems and does not say it supplies equipment or inputs for making the chips."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "inp-silicon-photonics-chips",
+   "company": "AEHR TEST SYSTEMS",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:second",
+   "why": "The sentence only names silicon photonics as one demand driver among customer end markets. It does not say Aehr's systems test or burn in silicon photonics devices."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "fiber-array-units",
+   "company": "Himax Technologies, Inc.",
+   "before": "maker",
+   "after": "supplies_input",
+   "how": "tie:second",
+   "why": "Filing says Himax partnered with FOCI, the connector specialist, on CPO using Himax WLO; Himax's own role is the wafer-level optics, and the filing does not show it makes the fiber array units itself."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "optical-sensor-components",
+   "company": "Nuburu, Inc.",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The filing says Lyocon brings high-power laser design and manufacturing capability and lists high-powered laser sales as revenue. It also says Nuburu will not be doing full-scale manufacturing or laser design, and it does not tie any product to sensor-head lasers, so it does not settle that Nuburu makes the part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "pump-motors-and-drives",
+   "company": "Unusual Machines, Inc.",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Rotor Lab makes electric motors and propulsion for drones (UAS). The filing shows no industrial motors or drives for dry vacuum pumps, so it is not a maker of this part. The words are not used in a different sense, so unrelated is too strong."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "high-pressure-vessel-forgings",
+   "company": "TENARIS SA",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The filing says Tenaris has a large vessels plant at Dalmine (about 2,500 pieces a year). It also says Tenaris sees demand for large high-pressure vessels for hydrogen refueling. Nothing shows forged or wire-wound vessels of the kind a cold isostatic press needs, so the filing does not settle it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "hf-probe-test-equipment",
+   "company": "INTEST CORP",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "inTEST makes tester interfaces and docking hardware that connect testers to wafer probers, and says they work with high-frequency testers. The filing gives no figure above 50 GHz and does not describe probe equipment for that range, so supplies_input is not shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "optical",
+   "node": "hf-probe-test-equipment",
+   "company": "AEHR TEST SYSTEMS",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Aehr makes full-wafer contactors and wafer-level burn-in and test systems. These replace probe cards and probers but are not shown to be high-frequency (>50 GHz) probe equipment, and the filing has no GHz references."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "MP Materials Corp. / DE",
+   "before": "mention",
+   "after": "maker",
+   "how": "tie:first",
+   "why": "The quoted sentence is about planned capacity, but the same 10-Q shows MP sells NdPr oxide and metal from Mountain Pass. That is current separated-oxide production outside China, which is what the part asks for."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-radioactive-residue-management",
+   "company": "ENERGY FUELS INC",
+   "before": "mention",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The quote and the surrounding text describe REE solvent-extraction separation and uranium removal, not thorium or uranium residue handling or waste permits. The filing does not say who manages thorium residue, so it neither confirms the role nor rules it out."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "vacuum-pumping-systems-melt",
+   "company": "IDEX CORP /DE/",
+   "before": "maker",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "IDEX's Gast makes vacuum pumps, but the filing says they supply only a 'moderate vacuum' for medical, printing and packaging uses. That is not the high-vacuum, hydrogen-safe version the magnet chain needs."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "samarium-cobalt-alloy-melting",
+   "company": "Compass Diversified Holdings",
+   "before": "maker",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The filing says a joint venture makes RECOMA samarium cobalt blocks, so this is a finished-form SmCo product. I could not re-read the filing (SEC fetch was refused), and the quoted sentence does not show vacuum induction melting or alloy making."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "Ingram Micro Holding Corp",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "Ingram Micro says it runs ITAD and recycling businesses, so it does the work itself and supplies_input is the wrong category. The sentence does not say it shreds or pre-sorts drives, and I could not re-read the filing (SEC fetch was refused)."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "EPLUS INC",
+   "before": "mention",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "ePlus lists ITAD, data destruction and end-of-life recycling among its services. The sentence does not show whether it does the shredding or pre-sorting itself or resells a partner's service, and supplies_input does not fit either way."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "ewaste-hdd-shredding-presorting",
+   "company": "Marwynn Holdings, Inc.",
+   "before": "supplies_input",
+   "after": "mention",
+   "how": "tie:neither",
+   "why": "Marwynn's EcoLoopX describes itself as an asset-light integrator that connects e-waste generators to licensed processors. It brokers the material and does not shred or pre-sort it, so it is neither a maker nor an input supplier."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "AMTECH SYSTEMS INC",
+   "before": "mention",
+   "after": "supplies_input",
+   "how": "tie:first",
+   "why": "Amtech says its equipment is used to fabricate and package SiC and Si power devices. A tool used to make and package the devices in the modules fits the supplies_input definition."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "Navitas Semiconductor Corp",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:neither",
+   "why": "The quoted sentence is a management biography that mentions the GeneSiC acquisition. It does not say Navitas sells SiC devices. I could not re-read the filing (SEC fetch was refused), so nothing I read settles it."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "igbt-sic-power-modules-inverters",
+   "company": "AMKOR TECHNOLOGY, INC.",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "Amkor says it is 'developing' SiC high-power modules and co-developing with partners; the filing does not state it currently packages SiC/IGBT traction inverter modules, so the role is not settled."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "generator-core-electrical-steel",
+   "company": "POSCO HOLDINGS INC.",
+   "before": "mention",
+   "after": "supplies_input",
+   "how": "tie:neither",
+   "why": "The quoted JV name proves little, but the filing says POSCO manufactures and sells silicon steel sheets (electrical steel), which is the input to stator laminations."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "power-semiconductors-drives",
+   "company": "AMTECH SYSTEMS INC",
+   "before": "mention",
+   "after": "supplies_input",
+   "how": "tie:first",
+   "why": "Amtech's filing says its diffusion furnaces and reflow products are used to manufacture power semiconductors and its high-temp furnaces are used in DBC applications for HEV power modules, so it supplies tools used to make the part."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "power-semiconductors-drives",
+   "company": "AMKOR TECHNOLOGY, INC.",
+   "before": "supplies_input",
+   "after": "unclear",
+   "how": "tie:second",
+   "why": "The filing only says Amkor is developing high power modules involving SiC devices and offers power packaging in general terms; a present-tense packaging role for these modules is not shown."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "thin-gauge-electrical-steel",
+   "company": "POSCO HOLDINGS INC.",
+   "before": "mention",
+   "after": "supplies_input",
+   "how": "tie:neither",
+   "why": "The JV name alone is weak, but the filing shows POSCO manufactures silicon steel sheets, which is the electrical steel input to stator laminations; it does not make the laminations."
+  },
+  {
+   "fix": "triage_second_check",
+   "chain": "rare-earth-magnets",
+   "node": "fluorspar-hydrofluoric-acid",
+   "company": "ESGL Holdings Ltd",
+   "before": "unrelated",
+   "after": "maker",
+   "how": "tie:first",
+   "why": "ESGL's filing says it produces fluorspar (calcium fluoride) from waste and sells it, with an offtake agreement for 500 tons monthly; the words do not mean something else, though the grade for HF or fluoride use is not stated."
+  }
+ ],
+ "notes": [
+  "Second check of positive SEC triage verdicts, all seven chains: 798 of 982 upheld as labelled; 167 triage records changed (triage_second_check). Magnet records changed on 2026-12-11 and settled again by the tie-break are logged here with their state before this pass."
+ ]
+}

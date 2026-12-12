@@ -1,6 +1,6 @@
 {
  "chain": "electrical-distribution",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "verdicts": [
   {
    "node_id": "L0",
@@ -540,19 +540,6 @@
     "class": "hypothesis"
    },
    "note": "Makes copper busbar, a conductor input to busway and switchgear."
-  },
-  {
-   "node_id": "core",
-   "cik": "0001968487",
-   "name": "Worthington Steel, Inc.",
-   "verdict": "maker",
-   "what": "electrical steel laminations for transformer cores",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm",
-    "says": "Electrical Steel Laminations : We manufacture precision magnetic steel laminations for the automotive (including applications for electrified vehicles), industrial motor, generator and transformer industries.",
-    "class": "verified"
-   },
-   "note": "Says it manufactures magnetic steel laminations for transformer industry."
   },
   {
    "node_id": "core",
@@ -1413,19 +1400,6 @@
   },
   {
    "node_id": "copper-bar",
-   "cik": "0000811596",
-   "name": "KAISER ALUMINUM CORP",
-   "verdict": "maker",
-   "what": "aluminum rod and bar (extruded/drawn)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
-    "says": "We manufacture and sell semi-fabricated specialty aluminum mill products, including flat-rolled (plate, sheet, and coil), extruded (rod, bar, hollows, and shapes), drawn (rod, bar, pipe, tube, and wire), and certain cast aluminum products.",
-    "class": "hypothesis"
-   },
-   "note": "Sells aluminum rod and bar, but as specialty aerospace and industrial products, not clearly electrical conductor grade."
-  },
-  {
-   "node_id": "copper-bar",
    "cik": "0001535778",
    "name": "MSC INCOME FUND, INC.",
    "verdict": "unrelated",
@@ -1616,19 +1590,6 @@
     "class": "verified"
    },
    "note": "Its own 10-K says Morgan Schaffer designs, manufactures and markets DGA solutions for utility transformers."
-  },
-  {
-   "node_id": "gas-monitoring",
-   "cik": "0000038725",
-   "name": "FRANKLIN ELECTRIC CO INC",
-   "verdict": "supplies_input",
-   "what": "distribution transformer monitoring antenna and trip signature monitor (wireless/monitoring components)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/38725/000003872525000026/fele-20241231.htm",
-    "says": "Developed Distribution Transformer Monitoring antenna, which allows for improved wireless monitoring transmission",
-    "class": "hypothesis"
-   },
-   "note": "R&D list says it developed a Distribution Transformer Monitoring antenna; it is not a DGA sensor, so only a peripheral component."
   },
   {
    "node_id": "gas-monitoring",
@@ -2179,19 +2140,6 @@
   },
   {
    "node_id": "goes-mgo-additives",
-   "cik": "0000072162",
-   "name": "NL INDUSTRIES INC",
-   "verdict": "maker",
-   "what": "titanium dioxide pigments (via Kronos affiliate)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm",
-    "says": "Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).",
-    "class": "hypothesis"
-   },
-   "note": "Kronos is a TiO2 producer; separator-additive grade not stated."
-  },
-  {
-   "node_id": "goes-mgo-additives",
    "cik": "0000059255",
    "name": "VALHI INC /DE/",
    "verdict": "maker",
@@ -2265,19 +2213,6 @@
    "what": "",
    "evidence": null,
    "note": "Graphite electrode maker listing TiO2 production as an end use, not a separator-additive link."
-  },
-  {
-   "node_id": "goes-mgo-additives",
-   "cik": "0001400438",
-   "name": "Largo Inc.",
-   "verdict": "maker",
-   "what": "titanium dioxide pigment (and ilmenite)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1400438/000106299326001778/exhibit99-1.htm",
-    "says": "the Company's ability to sell ilmenite, titanium dioxide pigment, V 2 O 5 or other vanadium commodities on a profitable basis",
-    "class": "hypothesis"
-   },
-   "note": "Forward-looking statement about selling TiO2 pigment; grade fit inferred."
   },
   {
    "node_id": "goes-mgo-additives",
@@ -3817,19 +3752,6 @@
   },
   {
    "node_id": "naphthenic-base-oil",
-   "cik": "0002013745",
-   "name": "Calumet, Inc. /DE",
-   "verdict": "maker",
-   "what": "specialty base oils incl. naphthenic/transformer oil feed (successor of Calumet Specialty Products)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
-    "says": "With a significant portion of global Group III base oils supply trapped within the Persian gulf or having been removed from the market, we are experiencing increased demand as consumers substitute into Group I and Group II base oils where possible.",
-    "class": "hypothesis"
-   },
-   "note": "Quote is Group I/II market commentary; naphthenic status is inferred from the predecessor's filing."
-  },
-  {
-   "node_id": "naphthenic-base-oil",
    "cik": "0001430162",
    "name": "Cosan S.A.",
    "verdict": "buyer",
@@ -4168,19 +4090,6 @@
    "what": "",
    "evidence": null,
    "note": "Steel mill risk factor naming graphite electrodes as an input it buys."
-  },
-  {
-   "node_id": "graphite-moly-hot-zone",
-   "cik": "0001101302",
-   "name": "ENTEGRIS INC",
-   "verdict": "supplies_input",
-   "what": "POCO premium specialty graphite (material from which machined graphite furnace parts such as hot-zone components can be made)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
-    "says": "AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications",
-    "class": "hypothesis"
-   },
-   "note": "Sells fine-grain graphite for EDM electrodes and hot glass contact; furnace hot-zone use is inferred, not stated."
   },
   {
    "node_id": "graphite-moly-hot-zone",
@@ -4606,19 +4515,6 @@
   },
   {
    "node_id": "titanium-dioxide-anatase-fine",
-   "cik": "0001530804",
-   "name": "Tronox Holdings plc",
-   "verdict": "maker",
-   "what": "TiO2 pigment (grade not specified)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
-    "says": "Tronox ... operates titanium-bearing mineral sand mines and beneficiation operations in Australia and South Africa to produce feedstock materials that can be processed into TiO 2 for pigment",
-    "class": "hypothesis"
-   },
-   "note": "Produces TiO2 feedstock and pigment; anatase grade not confirmed."
-  },
-  {
-   "node_id": "titanium-dioxide-anatase-fine",
    "cik": "0001423221",
    "name": "Quanex Building Products CORP",
    "verdict": "buyer",
@@ -4628,38 +4524,12 @@
   },
   {
    "node_id": "titanium-dioxide-anatase-fine",
-   "cik": "0001627223",
-   "name": "Chemours Co",
-   "verdict": "maker",
-   "what": "TiO2 pigment (Ti-Pure)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1627223/000162722326000035/cc-20260930.htm",
-    "says": "The Company’s principal products include refrigerants, titanium dioxide (“TiO 2 ”) pigment and industrial fluoropolymer resins.",
-    "class": "verified"
-   },
-   "note": "Principal products include TiO2 pigment; anatase grade not confirmed."
-  },
-  {
-   "node_id": "titanium-dioxide-anatase-fine",
    "cik": "0000072162",
    "name": "NL INDUSTRIES INC",
    "verdict": "mention",
    "what": "",
    "evidence": null,
    "note": "Holding company that describes affiliate Kronos as a TiO2 producer; NL itself does not make it."
-  },
-  {
-   "node_id": "titanium-dioxide-anatase-fine",
-   "cik": "0000059255",
-   "name": "VALHI INC /DE/",
-   "verdict": "maker",
-   "what": "TiO2 pigment via consolidated subsidiary Kronos",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/59255/000110465926123367/vhl-20260930x10q.htm",
-    "says": "Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).",
-    "class": "verified"
-   },
-   "note": "Valhi's filing states Kronos, its subsidiary, is a leading TiO2 producer; anatase grade not confirmed."
   },
   {
    "node_id": "titanium-dioxide-anatase-fine",
@@ -4741,19 +4611,6 @@
    "what": "",
    "evidence": null,
    "note": "Lists TiO2 as a raw material used in its products."
-  },
-  {
-   "node_id": "titanium-dioxide-anatase-fine",
-   "cik": "0000883107",
-   "name": "SOLESENCE, INC.",
-   "verdict": "maker",
-   "what": "surface-engineered TiO2 ingredients for sunscreen/personal care (different grade use)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm",
-    "says": "We continue to manufacture and supply hundreds of metric tons of surface engineered zinc oxide and titanium dioxide ingredients to our customers annually",
-    "class": "hypothesis"
-   },
-   "note": "Makes TiO2 ingredients, but for cosmetics; suitability as the fine anatase additive is inferred."
   },
   {
    "node_id": "rare-earth-oxides-additive",
@@ -5613,19 +5470,6 @@
   },
   {
    "node_id": "titanium-dioxide-fine-grade",
-   "cik": "0000072162",
-   "name": "NL INDUSTRIES INC",
-   "verdict": "maker",
-   "what": "TiO2 pigment via its Kronos affiliate",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm",
-    "says": "Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).",
-    "class": "verified"
-   },
-   "note": "Reports Kronos as a producer; NL holds an equity stake."
-  },
-  {
-   "node_id": "titanium-dioxide-fine-grade",
    "cik": "0000059255",
    "name": "VALHI INC /DE/",
    "verdict": "maker",
@@ -5746,19 +5590,6 @@
   },
   {
    "node_id": "gas-sensors",
-   "cik": "0000749098",
-   "name": "MAGNA INTERNATIONAL INC",
-   "verdict": "maker",
-   "what": "infrared gas sensors via Senseair",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm",
-    "says": "The integrated solution combines key elements of the interior sensing system, which utilizes camera technology to detect driver distraction, drowsiness and intoxication through pupillary signals, with infrared sensor technology developed by Senseair, a leader in air and gas sensing.",
-    "class": "hypothesis"
-   },
-   "note": "The quote names Senseair, a gas-sensing specialist, as the source of the infrared sensor technology in Magna's product; ownership is inferred."
-  },
-  {
-   "node_id": "gas-sensors",
    "cik": "0000889971",
    "name": "LIGHTPATH TECHNOLOGIES INC",
    "verdict": "supplies_input",
@@ -5835,19 +5666,6 @@
   },
   {
    "node_id": "gas-handling-filling-equipment",
-   "cik": "0000103145",
-   "name": "VEECO INSTRUMENTS INC",
-   "verdict": "maker",
-   "what": "gas-mixing systems (sold to semiconductor market, not specifically switchgear gas)",
-   "evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm",
-    "says": "Finally, we have Gas-mixing systems primarily sold to the semiconductor market.",
-    "class": "verified"
-   },
-   "note": "Veeco sells gas-mixing systems itself, but for semiconductor use; applicability to switchgear gas blending is not shown."
-  },
-  {
-   "node_id": "gas-handling-filling-equipment",
    "cik": "0000886977",
    "name": "METHANEX CORP",
    "verdict": "unrelated",
@@ -5863,6 +5681,188 @@
    "what": "",
    "evidence": null,
    "note": "Lists a Chinese patent for a gas mixing device for semiconductor process and says a subsidiary focuses on high-purity gas supply systems, but no sentence says it makes or sells gas mixing equipment, and none shows switchgear use."
+  },
+  {
+   "node_id": "core",
+   "cik": "0001968487",
+   "name": "Worthington Steel, Inc.",
+   "verdict": "supplies_input",
+   "what": "electrical steel laminations for transformer cores",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm",
+    "says": "Sitem Group is a 52%-owned joint venture that designs, manufactures and distributes high-precision mechanical steel components, including electric motor laminations, transformer laminations and die-cast components",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Worthington makes precision laminations for the transformer industry, and its 52%-owned Sitem JV makes transformer laminations. These are the sheets that go into a core, not the stacked or step-lap core itself."
+  },
+  {
+   "node_id": "copper-bar",
+   "cik": "0000811596",
+   "name": "KAISER ALUMINUM CORP",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
+    "says": "We manufacture and sell semi-fabricated specialty aluminum mill products, including flat-rolled (plate, sheet, and coil), extruded (rod, bar, hollows, and shapes), drawn (rod, bar, pipe, tube, and wire), and certain cast aluminum products.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Kaiser makes extruded and drawn aluminum rod and bar, but the filing ties them to aerospace, packaging, automotive and general engineering, not electrical conductor or busbar use. I found no sentence on electrical use or copper stock."
+  },
+  {
+   "node_id": "gas-monitoring",
+   "cik": "0000038725",
+   "name": "FRANKLIN ELECTRIC CO INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/38725/000003872525000026/fele-20241231.htm",
+    "says": "Developed Distribution Transformer Monitoring antenna, which allows for improved wireless monitoring transmission",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing lists the transformer monitoring antenna and a substation breaker Trip Signature Monitor as 2024 R&D items. It also says the segment includes intelligent electronic devices for online monitoring for utilities. It never says Franklin sells a transformer monitoring, DGA or relay product, so neither supplies_input nor a plain mention is settled."
+  },
+  {
+   "node_id": "goes-mgo-additives",
+   "cik": "0000072162",
+   "name": "NL INDUSTRIES INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm",
+    "says": "We also own approximately 31 % of Kronos Worldwide, Inc.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The 10-Q says NL owns about 31% of Kronos Worldwide and accounts for it by the equity method. Kronos is an affiliate, not a subsidiary, so the TiO2 sentence describes Kronos and not NL as a maker."
+  },
+  {
+   "node_id": "goes-mgo-additives",
+   "cik": "0001400438",
+   "name": "Largo Inc.",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1400438/000106299326001778/exhibit99-1.htm",
+    "says": "The Company is in the process of developing and increasing additional revenue streams from the deposit, including increasing its ilmenite concentrate sales, exploring the potential of TiO2 pigment production in the future",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Largo's AIF says it sells ilmenite concentrate and is only exploring TiO2 pigment production in the future. The quoted sentence is forward-looking risk language, so it shows no pigment production."
+  },
+  {
+   "node_id": "naphthenic-base-oil",
+   "cik": "0002013745",
+   "name": "Calumet, Inc. /DE",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+    "says": "With a significant portion of global Group III base oils supply trapped within the Persian gulf or having been removed from the market, we are experiencing increased demand as consumers substitute into Group I and Group II base oils where possible.",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The quote covers Group I/II/III base oils. A search of the Calumet filing for naphthenic and transformer found nothing, so it does not show naphthenic base oil."
+  },
+  {
+   "node_id": "graphite-moly-hot-zone",
+   "cik": "0001101302",
+   "name": "ENTEGRIS INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+    "says": "AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Entegris makes POCO graphite, sold for EDM electrodes, hot glass contact and other consumable uses. The filing never mentions furnaces or hot-zone parts, so it does not settle whether the graphite feeds this part. That is not a plain mention either."
+  },
+  {
+   "node_id": "titanium-dioxide-anatase-fine",
+   "cik": "0001530804",
+   "name": "Tronox Holdings plc",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
+    "says": "Tronox ... operates titanium-bearing mineral sand mines and beneficiation operations in Australia and South Africa to produce feedstock materials that can be processed into TiO 2 for pigment",
+    "class": "hypothesis"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Tronox makes TiO2 pigment and Ultrafine TiO2 for specialty uses. The filing never mentions anatase or a battery separator grade, so it does not confirm this part. The quote cited only describes mining feedstock."
+  },
+  {
+   "node_id": "titanium-dioxide-anatase-fine",
+   "cik": "0001627223",
+   "name": "Chemours Co",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1627223/000162722326000035/cc-20260930.htm",
+    "says": "The Company’s principal products include refrigerants, titanium dioxide (“TiO 2 ”) pigment and industrial fluoropolymer resins.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Chemours makes TiO2 pigment, but the filing has no mention of anatase or a fine grade, so the specific part is not settled."
+  },
+  {
+   "node_id": "titanium-dioxide-anatase-fine",
+   "cik": "0000059255",
+   "name": "VALHI INC /DE/",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59255/000110465926123367/vhl-20260930x10q.htm",
+    "says": "Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Kronos makes TiO2 pigments, but the filing has no mention of anatase or a fine grade, so the specific part is not settled."
+  },
+  {
+   "node_id": "titanium-dioxide-anatase-fine",
+   "cik": "0000883107",
+   "name": "SOLESENCE, INC.",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm",
+    "says": "We continue to manufacture and supply hundreds of metric tons of surface engineered zinc oxide and titanium dioxide ingredients to our customers annually",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing shows Solesence makes surface-engineered titanium dioxide for sunscreens and personal care. It never mentions anatase or battery separators, and that grade is not shown to be the part the chain needs."
+  },
+  {
+   "node_id": "titanium-dioxide-fine-grade",
+   "cik": "0000072162",
+   "name": "NL INDUSTRIES INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm",
+    "says": "We also own approximately 31 % of Kronos Worldwide, Inc.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The filing describes Kronos as a company NL owns about 31% of, accounted for by the equity method, with dividends received. Kronos is an affiliate rather than a subsidiary of NL, so NL itself does not make the TiO2."
+  },
+  {
+   "node_id": "gas-sensors",
+   "cik": "0000749098",
+   "name": "MAGNA INTERNATIONAL INC",
+   "verdict": "mention",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm",
+    "says": "The integrated solution combines key elements of the interior sensing system, which utilizes camera technology to detect driver distraction, drowsiness and intoxication through pupillary signals, with infrared sensor technology developed by Senseair, a leader in air and gas sensing.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): The exhibit only says the integrated solution uses infrared sensor technology developed by Senseair. It does not say Magna makes gas sensors or owns Senseair, and Magna appears to use the sensor technology in an interior sensing system."
+  },
+  {
+   "node_id": "gas-handling-filling-equipment",
+   "cik": "0000103145",
+   "name": "VEECO INSTRUMENTS INC",
+   "verdict": "unclear",
+   "what": "",
+   "evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm",
+    "says": "Finally, we have Gas-mixing systems primarily sold to the semiconductor market.",
+    "class": "verified"
+   },
+   "note": "Second check 2026-12-12 (tie-break): Veeco says it sells gas-mixing systems mainly to semiconductor customers. The filing does not mention switchgear or SF6, so it does not show these systems can blend and fill switchgear tanks."
   }
  ]
 }

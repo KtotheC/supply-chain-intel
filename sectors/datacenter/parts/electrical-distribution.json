@@ -2868,11 +2868,11 @@
      "phrase": "electrical steel laminations",
      "quote_ok": true,
      "also_research_maker": true,
-     "triage": "maker",
+     "triage": "supplies_input",
      "triage_what": "electrical steel laminations for transformer cores",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm",
-      "says": "Electrical Steel Laminations : We manufacture precision magnetic steel laminations for the automotive (including applications for electrified vehicles), industrial motor, generator and transformer industries.",
+      "says": "Sitem Group is a 52%-owned joint venture that designs, manufactures and distributes high-precision mechanical steel components, including electric motor laminations, transformer laminations and die-cast components",
       "class": "verified"
      }
     },
@@ -7265,12 +7265,12 @@
      "phrase": "copper",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "aluminum rod and bar (extruded/drawn)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm",
       "says": "We manufacture and sell semi-fabricated specialty aluminum mill products, including flat-rolled (plate, sheet, and coil), extruded (rod, bar, hollows, and shapes), drawn (rod, bar, pipe, tube, and wire), and certain cast aluminum products.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -8649,12 +8649,12 @@
      "phrase": "transformer monitoring",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "distribution transformer monitoring antenna and trip signature monitor (wireless/monitoring components)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/38725/000003872525000026/fele-20241231.htm",
       "says": "Developed Distribution Transformer Monitoring antenna, which allows for improved wireless monitoring transmission",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -13245,12 +13245,12 @@
      "phrase": "titanium dioxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "titanium dioxide pigments (via Kronos affiliate)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm",
-      "says": "Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).",
-      "class": "hypothesis"
+      "says": "We also own approximately 31 % of Kronos Worldwide, Inc.",
+      "class": "verified"
      }
     },
     {
@@ -13358,12 +13358,12 @@
      "phrase": "titanium dioxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "titanium dioxide pigment (and ilmenite)",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1400438/000106299326001778/exhibit99-1.htm",
-      "says": "the Company's ability to sell ilmenite, titanium dioxide pigment, V 2 O 5 or other vanadium commodities on a profitable basis",
-      "class": "hypothesis"
+      "says": "The Company is in the process of developing and increasing additional revenue streams from the deposit, including increasing its ilmenite concentrate sales, exploring the potential of TiO2 pigment production in the future",
+      "class": "verified"
      }
     },
     {
@@ -21228,8 +21228,8 @@
      "phrase": "base oil",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "specialty base oils incl. naphthenic/transformer oil feed (successor of Calumet Specialty Products)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
       "says": "With a significant portion of global Group III base oils supply trapped within the Persian gulf or having been removed from the market, we are experiencing increased demand as consumers substitute into Group I and Group II base oils where possible.",
@@ -22067,8 +22067,8 @@
      "phrase": "Graphite",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "supplies_input",
-     "triage_what": "POCO premium specialty graphite (material from which machined graphite furnace parts such as hot-zone components can be made)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
       "says": "AMM includes our POCO® premium graphite products for precision consumable electrodes for electrical discharge machining, hot glass contact materials for glass product manufacturing and forming and other consumable products for various industrial applications",
@@ -24038,8 +24038,8 @@
      "phrase": "titanium dioxide",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "TiO2 pigment (grade not specified)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm",
       "says": "Tronox ... operates titanium-bearing mineral sand mines and beneficiation operations in Australia and South Africa to produce feedstock materials that can be processed into TiO 2 for pigment",
@@ -24084,8 +24084,8 @@
      "phrase": "titanium dioxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "TiO2 pigment (Ti-Pure)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1627223/000162722326000035/cc-20260930.htm",
       "says": "The Company’s principal products include refrigerants, titanium dioxide (“TiO 2 ”) pigment and industrial fluoropolymer resins.",
@@ -24130,8 +24130,8 @@
      "phrase": "titanium dioxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "TiO2 pigment via consolidated subsidiary Kronos",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/59255/000110465926123367/vhl-20260930x10q.htm",
       "says": "Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).",
@@ -24281,12 +24281,12 @@
      "phrase": "titanium dioxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "surface-engineered TiO2 ingredients for sunscreen/personal care (different grade use)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm",
       "says": "We continue to manufacture and supply hundreds of metric tons of surface engineered zinc oxide and titanium dioxide ingredients to our customers annually",
-      "class": "hypothesis"
+      "class": "verified"
      }
     }
    ],
@@ -27533,11 +27533,11 @@
      "phrase": "Titanium dioxide",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "TiO2 pigment via its Kronos affiliate",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/72162/000110465926123356/nl-20260930x10q.htm",
-      "says": "Kronos is a leading global producer and marketer of value-added titanium dioxide pigments (“TiO 2 ”).",
+      "says": "We also own approximately 31 % of Kronos Worldwide, Inc.",
       "class": "verified"
      }
     },
@@ -27909,12 +27909,12 @@
      "phrase": "Gas sensing",
      "quote_ok": true,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "infrared gas sensors via Senseair",
+     "triage": "mention",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/749098/000119312525066935/d939990dex1.htm",
       "says": "The integrated solution combines key elements of the interior sensing system, which utilizes camera technology to detect driver distraction, drowsiness and intoxication through pupillary signals, with infrared sensor technology developed by Senseair, a leader in air and gas sensing.",
-      "class": "hypothesis"
+      "class": "verified"
      }
     },
     {
@@ -28159,8 +28159,8 @@
      "phrase": "Gas mixing",
      "quote_ok": false,
      "also_research_maker": false,
-     "triage": "maker",
-     "triage_what": "gas-mixing systems (sold to semiconductor market, not specifically switchgear gas)",
+     "triage": "unclear",
+     "triage_what": "",
      "triage_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm",
       "says": "Finally, we have Gas-mixing systems primarily sold to the semiconductor market.",
@@ -28460,13 +28460,13 @@
    "new_to_engine": false,
    "confirmed_parts": [
     "goes-mgo-additives",
-    "titanium-dioxide-anatase-fine",
     "titanium-dioxide-fine-grade"
    ],
    "triage_counts": {
-    "maker": 3,
+    "maker": 2,
     "mention": 1,
-    "unchecked": 1
+    "unchecked": 1,
+    "unclear": 1
    }
   },
   {
@@ -28501,13 +28501,13 @@
    "confirmed_parts": [
     "goes-mgo-additives",
     "rare-earth-oxides-additive",
-    "titanium-dioxide-anatase-fine",
     "titanium-dioxide-fine-grade"
    ],
    "triage_counts": {
-    "maker": 3,
+    "maker": 2,
     "supplies_input": 1,
-    "unchecked": 1
+    "unchecked": 1,
+    "unclear": 1
    }
   },
   {
@@ -29320,13 +29320,11 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "copper-bar"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
     "buyer": 1,
-    "maker": 1,
-    "mention": 1
+    "mention": 1,
+    "unclear": 1
    }
   },
   {
@@ -29356,13 +29354,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "goes-mgo-additives",
-    "titanium-dioxide-fine-grade"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 2,
-    "mention": 1
+    "mention": 3
    }
   },
   {
@@ -29394,11 +29388,11 @@
    "new_to_engine": true,
    "confirmed_parts": [
     "goes-mgo-additives",
-    "titanium-dioxide-anatase-fine",
     "titanium-dioxide-fine-grade"
    ],
    "triage_counts": {
-    "maker": 3
+    "maker": 2,
+    "unclear": 1
    }
   },
   {
@@ -29559,12 +29553,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "goes-mgo-additives"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1,
-    "mention": 2
+    "mention": 3
    }
   },
   {
@@ -29627,12 +29618,11 @@
    "in_universe": false,
    "new_to_engine": true,
    "confirmed_parts": [
-    "titanium-dioxide-anatase-fine",
     "titanium-dioxide-fine-grade"
    ],
    "triage_counts": {
-    "maker": 2,
-    "unclear": 1
+    "maker": 1,
+    "unclear": 2
    }
   },
   {
@@ -30762,12 +30752,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "gas-handling-filling-equipment"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1,
-    "mention": 1
+    "mention": 1,
+    "unclear": 1
    }
   },
   {
@@ -31023,12 +31011,10 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "naphthenic-base-oil"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1,
-    "unchecked": 1
+    "unchecked": 1,
+    "unclear": 1
    }
   },
   {
@@ -33108,11 +33094,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "gas-sensors"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "maker": 1
+    "mention": 1
    }
   },
   {
@@ -33385,11 +33369,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": true,
    "new_to_engine": false,
-   "confirmed_parts": [
-    "graphite-moly-hot-zone"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -33762,7 +33744,7 @@
     "core"
    ],
    "triage_counts": {
-    "maker": 1
+    "supplies_input": 1
    }
   },
   {
@@ -34312,11 +34294,9 @@
    "fiscal_end": "2025-12-31",
    "in_universe": false,
    "new_to_engine": true,
-   "confirmed_parts": [
-    "gas-monitoring"
-   ],
+   "confirmed_parts": [],
    "triage_counts": {
-    "supplies_input": 1
+    "unclear": 1
    }
   },
   {
@@ -42280,7 +42260,7 @@
   "companies": 463,
   "with_tickers": 308,
   "triaged": 618,
-  "makers_confirmed": 75,
+  "makers_confirmed": 62,
   "rejected": 365
  },
  "rejected_companies": [
