@@ -61,7 +61,7 @@ at 18x.
 
 **Purchase-commitment cover (customer demand check).** Inventory purchase obligations divided by backlog at the
 same balance-sheet date, both from the same 10-K: `calculated`, NA when either is not disclosed. Kulicke & Soffa
-at FY2026: $608.7M / $720.3M = 0.85x.
+at FY2026: $608,650K / $720,306K = 0.845x.
 
 **Receivables-to-revenue concentration (customer demand check).** A named customer's share of year-end accounts
 receivable divided by its share of fiscal-year revenue, both from the concentration note: `calculated`, compared
@@ -77,8 +77,8 @@ progress and similar) is labelled as a proxy and kept out of pillars and verifie
 or an unreviewed input. It is shown beside the pillar score, never inside it.
 
 **Reason codes.** Every unavailable value carries a code from the list in `pillars_v1.json` (for example
-`NO_PRICE`, `FY_HISTORY_SHORT`, `RELATIONSHIP_UNVERIFIED`), each with a hint saying what to fetch next. Free text
-never stands in for a code. `LICENCE_WITHHELD` is different: the value exists but is shown on the private page
+`NO_PRICE`, `FY_HISTORY_SHORT`, `RELATIONSHIP_UNVERIFIED`), each with a hint saying what to fetch next. The customer
+demand check's codes live in its own frozen `demand_v1.json`, in the same format. Free text never stands in for a code. `LICENCE_WITHHELD` is different: the value exists but is shown on the private page
 only, so public files show the status "withheld", which is not the same as unavailable.
 
 ## Fiscal periods

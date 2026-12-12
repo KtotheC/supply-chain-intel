@@ -64,7 +64,7 @@ Exactly four evidence classes everywhere: `verified` (stated in a filing, with a
 - **Utilization:** context and input only; no v1.0 pillar uses it. The factory model's 100% default never feeds S5. Proxy utilization is excluded from pillars and verified counts.
 - **Stale price:** older than 7 calendar days relative to the evaluation date (one constant in config; item 1's 5-business-day rule is dropped).
 - **Research confidence:** one definition: the evidence score (0-100, existing) plus the count of pillars flagged `estimate_flag` or on an unreviewed input, shown beside, never inside, the pillar score.
-- **Reason codes:** every unavailable value in every module emits a code from the pillar reason-code list, not free text.
+- **Reason codes:** every unavailable value in every module emits a code from the pillar reason-code list, or for item 11 from the frozen list in `demand_v1.json` (same `fetch_hint` format), not free text.
 - **Purchase-commitment cover (item 11):** inventory purchase obligations / backlog at the same balance-sheet date, both from the same 10-K, `calculated`; NA when either is undisclosed.
 - **Receivables-to-revenue concentration (item 11):** a named customer's share of year-end accounts receivable / its share of fiscal-year revenue, both from the concentration note, `calculated`, compared exactly over the rounding range of the stated percentages.
 
@@ -347,7 +347,7 @@ Reading: the base case adds 35% revenue; whether the market already prices this 
 Powell example (from the deep dive; to verify in the 10-K): backlog $2.7B and gross margin 31.3% give about $845M estimated backlog gross profit, and about $407M on the $1.3B the company says converts in fiscal 2027. These are not profit forecasts; the company bears cost-overrun risk and new orders may carry other margins.
 
 ### Outputs and evidence classes
-Capacity facts `verified` (stated number) or `hypothesis` (inference); utilization `verified` if stated, else `calculated` proxy; `months_to_relief` `calculated` or `management_projection`; measures `verified` inputs and `calculated` ratios; factory model `hypothesis`. All records carry accession, URL, quote and `knowable_at`.
+Capacity facts `verified` (stated number) or `hypothesis` (inference); stated plans (`capex_planned`, `expansion_announced`) are `management_projection`, as in the glossary and S5-S7; utilization `verified` if stated, else `calculated` proxy; `months_to_relief` `calculated` or `management_projection`; measures `verified` inputs and `calculated` ratios; factory model `hypothesis`. All records carry accession, URL, quote and `knowable_at`.
 
 ### Edge cases and failure modes
 Never mix backlog definitions (firm, funded, RPO) in one series; rounded figures (Powell $2.7B vs $1.4B) give a rounding range; 52/53-week years and non-USD (no ratios); restatements are new vintages; acquisitions make organic growth None; derived orders flagged lower quality; a quarter without disclosure is a gap, never a zero or interpolation; "capacity" of a credit line excluded by nearby plant words; cancellable backlog (83 of 184 records flagged) always shown with its cancellation tier; unknown competitor capacity uses an equal-share default and is flagged; the factory model's 100% utilization default never feeds S5; public-file test proves no market cap, price, multiple or consensus reaches tracked files.
@@ -515,7 +515,7 @@ Test a supplier's demand story against its customers' own filings. A growing bac
 Worked example, from SEC filings read on 2026-12-12:
 - **Kulicke & Soffa (FY2026 10-K, accession 0000056978-26-000040).** Bookings $1,664.7M against revenue $1,182.9M (book-to-bill 1.41x, calculated). Backlog $720.3M vs $245.3M. Ball-bonding revenue +$475.0M, 89.8% of the +$528.9M growth (calculated). Two 10% customers: Haoseng Industrial, 16.1% of revenue and 32.6% of receivables; Tianshui Huatian, 13.5% and 22.2%. Inventory purchase obligations $608.7M, "a portion" non-cancellable; the FY2025 figure, $177.3M, is from the FY2025 10-K (0000056978-25-000081), because the FY2026 table has no prior-year column. And "a majority of our orders are subject to cancellation or deferral by our customers with limited or no penalties."
 - **KLIC's named customers.** Neither is an EDGAR filer (EDGAR company search, 2026-12-12). The 10-K says nothing else about Haoseng: no location, listing or role. Tianshui Huatian is understood to be listed in Shenzhen (002185), to confirm on cninfo. So KLIC's customer side is **not checkable** from SEC filings alone.
-- **KLIC's risk flags (beside the verdict, not part of it).** One flag is raised: Haoseng's receivables share is 2.02x its revenue share (32.6 / 16.1). Purchase obligations are 0.85x backlog, under the limit. The cancellation wording is shown as a fact.
+- **KLIC's risk flags (beside the verdict, not part of it).** One flag is raised: Haoseng's receivables share is 2.02x its revenue share (32.6 / 16.1). Purchase obligations are 0.845x backlog (608,650 / 720,306, in thousands), under the limit. The cancellation wording is shown as a fact.
 - **ASE Technology Holding (CIK 1122411), a category signal.** Its 2025 20-F (0001193125-26-135585) calls it "a leading provider of semiconductor manufacturing services in assembly and testing". The 20-F says "As of January 31, 2026, we operated an aggregate of 25,001 wire bonders" and that the number of bonders "is commonly used as a measure of the packaging capacity". Its quarterly results 6-Ks give:
   - ATM (assembly, testing and materials) equipment capex: US$2,063M in 3Q26 vs US$736M in 3Q25, +180%. The group figure is US$2,104M vs US$779M, +170%.
   - "Number of Wirebonders": 24,801 vs 25,120, -1.3%, falling every quarter since 3Q24 (25,373), eight declines in a row.
@@ -528,7 +528,7 @@ Worked example, from SEC filings read on 2026-12-12:
 ### What exists today
 Little of what this check needs.
 - **Customer concentration** is a free-text quote in `research/backlog/records.json` risks: kind `customer_concentration` in 59 of 184 companies (60 quotes), `cancellable` in 83 companies (87 quotes, the 83 that item 6 cites). Customer name, revenue share, receivables share and period are not fields. KLIC's quote is a broken table row.
-- **`sectors/datacenter/data/relationships.json`** has 3,672 relationships. It already has structured customer fields: `commitment` `customer` on 287 rows, `material_customer` on 14, `exposure_pct` on 17. But none of the 12 backlog-screen passes (the priority six are among them) has a `supplies` row. POWL, KLAC, VSH and PKE appear as subjects only in 14 `competes_with` or `mentions` rows. So no supplier in the screen has a list of its customers.
+- **`sectors/datacenter/data/relationships.json`** has 3,672 relationships. It already has structured customer fields: `commitment` `customer` on 287 rows, `material_customer` on 14, `exposure_pct` on 17. But none of the 12 backlog-screen passes (the priority six are among them) has a `supplies` row. POWL, KLAC, VSH and PKE appear as subjects only in 14 `competes_with` or `mentions` rows. The only customer-side rows are two filers that `purchases_from` VSH (plus one `contract_with` VSH), so no priority-six supplier has a list of its customers.
 - **Chain files.** Every chain file's `buyers` list is empty. The only named counterparties are maker `agreements[].counterparty` and `qualified_with`, and KLIC has neither.
 - **`sec_edges.json`** lists 157 tracked companies in 13 tiers, from raw materials to hyperscalers. 112 have a CIK (among them Amkor 1047127, ASE 1122411, Micron, Intel and TSMC). The engine already fetches their latest annual report and 10-Q.
 - **`docs.json.gz`** already holds ASE's 2025 20-F, Amkor's FY2025 10-K and 3Q26 10-Q, and 57 6-K documents from full-text search, none of them an ASE results release.
@@ -547,7 +547,7 @@ Little of what this check needs.
 - **SEC (allowed hosts, free).**
   - Supplier 10-K/10-Q: concentration note, receivables concentration, purchase obligations, backlog and cancellation wording, contract liabilities, inventories.
   - US customers' 10-K/10-Q: capex, PP&E, purchase commitments, prepayments to suppliers.
-  - Foreign customers' 20-F and 6-K: ASE's results 6-K has a three-column table (current, prior and year-ago quarter) with ATM and EMS (electronic manufacturing services) equipment capex, wire-bonder and tester counts. Each table value therefore appears in up to three filings, so it is cross-checked twice. The packaging / testing / EMS split of group capex is given for the current quarter only, in the Liquidity and Capital Resources text, and is not cross-checked.
+  - Foreign customers' 20-F and 6-K: ASE's results 6-K has a three-column table (current, prior and year-ago quarter) with ATM and EMS (electronic manufacturing services) equipment capex, wire-bonder and tester counts. Each table value therefore appears in up to three filings, so it is cross-checked up to twice (in the five fixtures only 3Q25 appears three times; 3Q24, 4Q24, 1Q25 and 3Q26 appear once). The packaging / testing / EMS split of group capex is given for the current quarter only, in the Liquidity and Capital Resources text, and is not cross-checked.
   - XBRL companyfacts covers 10-K/10-Q and 20-F facts, not 6-K tables, which are parsed from the HTML.
 - **Foreign exchanges (not reachable from here; each host only when the user allows it, Decision 29).** www.cninfo.com.cn and static.cninfo.com.cn (Shenzhen and Shanghai filings), mops.twse.com.tw (Taiwan), dart.fss.or.kr (Korea), disclosure2.edinet-fsa.go.jp (Japan, EDINET) and www1.hkexnews.hk (Hong Kong). Exact hosts are to confirm when each is first allowed.
   - Reports are in the local language. The original passage is stored with a translation, marked `translated` with the method.
@@ -558,8 +558,8 @@ Little of what this check needs.
 - **Customer map** (`research/demand/customers.json`).
   - Sources: customers named in the supplier's own filings (10% customers, receivables concentration, MD&A), each with revenue and receivables share, period, accession and quote; customers whose own filing names the supplier (item 3's `reverse`); and counterparties from chain research where they exist, marked `research`, class `hypothesis`, with `known_from`.
   - Each customer is matched to an SEC CIK, an exchange code or "private".
-  - `role` is `customer`, `distributor` or `in_house` only when a filing says so, else `unknown`. KLIC's 10-K never calls Haoseng a distributor. A distributor or unknown-role customer is not read for a category: its share counts as not checked (`CUSTOMER_ROLE_UNKNOWN`) unless a filing names its end customers.
-  - Every row carries `knowable_at`, the acceptance time of the filing it came from. An as-of run uses only rows knowable by that date, through item 6's `as_of_view`. Example: Haoseng was under 10% in FY2025, so it enters KLIC's map only once the FY2026 10-K was accepted.
+  - `role` is `customer`, `distributor` or `in_house` only when a filing says what the counterparty does with the product; being listed in a 10% customer table sets `role: unknown`. Haoseng is `unknown` (`CUSTOMER_ROLE_UNKNOWN`) until a filing says what it does; KLIC's 10-K never calls it a distributor. A distributor or unknown-role customer is not read for a category: its share counts as not checked (`CUSTOMER_ROLE_UNKNOWN`) unless a filing names its end customers.
+  - Every row carries `knowable_at`, the acceptance time of the filing it came from. An as-of run uses only rows knowable by that date, through item 6's `as_of_view`. Example: Haoseng first appears in KLIC's FY2025 10-K (0000056978-25-000081), as 13.0% of receivables at 4 October 2025 while under 10% of revenue; it enters the map at that filing's acceptance, and its revenue share (16.1%) arrives only with the FY2026 10-K.
 - **Customer signals** (`research/demand/signals.json`, append-only).
   - Controlled `signal_type`: `equipment_capex_total`, `equipment_capex_by_type` (packaging, testing, EMS, other), `installed_count` (with the filing's own label, e.g. "Number of Wirebonders"), `prepayment_to_suppliers`, `purchase_commitments`.
   - Capacity, utilization and capex-guidance statements are item 6's `capacity_facts` rows, read for the customer's CIK and linked here, not new types.
@@ -577,13 +577,13 @@ Little of what this check needs.
   - Readers for non-SEC exchanges go in `engine/ingestion/exchanges/`, one module per host.
 - **Supplier risk flags** (`engine/demand/supplier_risk.py`, all `calculated`, each showing its inputs and filings, with `knowable_at`). Shown beside the verdict; they never set it.
   - **Receivables-to-revenue concentration** per named customer: Haoseng 2.02x (32.6 / 16.1), Huatian 1.64x, though Huatian was 2.53x in FY2025 (30.3 / 12.0), before the upturn. It is compared exactly over the rounding range of the filing's one-decimal percentages, and a range that straddles the limit is undecided. It reflects payment terms and year-end shipment timing as much as demand.
-  - **Purchase-commitment cover**: purchase obligations / backlog, 0.85x (0.72x a year earlier). Commitment growth is shown against backlog growth (3.43x vs 2.94x).
+  - **Purchase-commitment cover**: purchase obligations / backlog, 0.845x (0.723x a year earlier). Commitment growth is shown against backlog growth (3.43x vs 2.94x).
   - **Customer deposits**: contract liabilities / backlog, 8.9%, with the first non-current portion.
   - **Concentration trend**: top-ten customer share and its change (64.5% from 54.8%).
   - **Inventory growth** against revenue growth.
   - **Cancellation exposure** is item 6's `backlog_measures` tier, read here, not redefined; the filing's wording is shown as a fact.
 - **Readings and verdict** (`engine/demand/verdict.py`).
-  - Every limit is a hypothesis in `engine/demand/demand_v1.json`: `min_coverage` 20% of the supplier's latest fiscal-year revenue; `min_move` and `min_capex_growth` (four-quarter sums); `window_quarters` 0-3 (from the booking period to three quarters after it); `recv_rev_ratio_max` 2x; purchase-commitment cover limit 1.0x; and the reason codes with a `fetch_hint` each.
+  - Every limit is a hypothesis in `engine/demand/demand_v1.json`: `min_coverage` 20% of the supplier's latest fiscal-year revenue; `min_move` (year-on-year change at a quarter-end for counts, four-quarter sums for capex reported by machine type) and `min_capex_growth` (four-quarter sums); `window_quarters` 0-3 (from the booking period to three quarters after it); `recv_rev_ratio_max` 2x; purchase-commitment cover limit 1.0x; and the reason codes with a `fetch_hint` each.
   - The file is frozen with a SHA-256 test before item 4 reads any result, as `tests/test_pillars_config.py` pins `pillars_v1.json`.
   - Comparisons use `engine/scoring/pillars/compare.py` (exact).
   - Only customers with a verified link (named in the supplier's filing, or naming the supplier in theirs) are counted. Read-across customers are shown, never counted.
@@ -599,7 +599,7 @@ Little of what this check needs.
     5. otherwise `inconclusive`.
 
     Readings pointing both ways are marked `mixed`. Coverage is labelled "share of company revenue", because customer shares are not given per product line.
-  - Until every quarter of the window is knowable at the as-of date, the verdict is provisional with `WINDOW_OPEN`. KLIC's FY2026 window is open: ASE's 4Q26 and 1Q27 results are not filed.
+  - Until every quarter of the window is knowable at the as-of date, the verdict is provisional with `WINDOW_OPEN`. KLIC's FY2026 window is open until ASE's 2Q27 results are filed (4Q26, 1Q27 and 2Q27 are not yet filed).
   - Each customer not checked carries a code: `CUSTOMER_UNNAMED`, `CUSTOMER_HOST_NOT_ALLOWED` (host named), `CUSTOMER_ROLE_UNKNOWN`, `CATEGORY_UNDISCLOSED`, `WINDOW_OPEN`, or the existing `NOT_KNOWN_YET`, `CURRENCY_MISMATCH`, `RELATIONSHIP_UNVERIFIED`.
   - Verdicts are appended to `research/demand/verdicts.json` with `as_of`, `config_version` and hash, never overwritten.
 - **Scoring plug-in.**
@@ -631,7 +631,7 @@ Little of what this check needs.
 ### Outputs and evidence classes
 - **Customer and supplier figures read from filings:** `verified`.
 - **Ratios, growth, coverage shares and flags:** `calculated`.
-- **Capex guidance (via item 6):** `management_projection`.
+- **Capex guidance (item 6 `capex_planned` rows):** `management_projection`.
 - **Chain-research counterparties and read-across links:** `hypothesis`.
 - **Readings and verdicts:** `hypothesis`, labelled as a research reading.
 - **Translated passages** keep the original text and a `translated` flag.
@@ -661,10 +661,10 @@ Little of what this check needs.
 - Purchase-commitment cover = 0.845.
 - KLIC's verdict is `not checkable`, the Haoseng flag is raised (2.02x), and the verdict is unchanged by it.
 - The ASE wire-bonder reading is `boom without the category`, marked read-across and provisional (`WINDOW_OPEN`).
-- ASE's packaging-capex rise does not confirm, and a 0.06% count move does not confirm.
+- ASE's packaging-capex rise does not confirm, and a +0.06% year-on-year count rise at two consecutive quarter-ends does not confirm.
 - A synthetic linked customer with a leading count above `min_coverage` gives `confirmed downstream`.
 - A distributor gives `CUSTOMER_ROLE_UNKNOWN`.
-- An as-of date before the FY2026 10-K's acceptance excludes Haoseng.
+- An as-of date before the FY2025 10-K's acceptance excludes Haoseng; a date between the FY2025 and FY2026 acceptances includes it with a receivables share (13.0%) and no revenue share.
 - A cninfo-only customer gives `CUSTOMER_HOST_NOT_ALLOWED`, with the host named.
 - Translated passages keep the original.
 - No verdict or flag reaches the conflict list without a reviewer note.
