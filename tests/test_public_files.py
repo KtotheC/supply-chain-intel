@@ -8,9 +8,12 @@ from unittest import mock
 from engine import config
 from engine.ingestion.market_data import licensing as L
 
-# fixtures are synthetic; the score files use market caps the user typed into research/market_data/quotes.csv;
-# docs/ holds design documents (pillar thresholds such as 22.5x and hypothetical worked examples), checked by hand
-EXEMPT = ("tests/", "web/", "docs/", "research/scores/", "sectors/datacenter/site/scores.json", "research/market_data/")
+# fixtures are synthetic; docs/ holds design documents (pillar thresholds such as 22.5x and hypothetical worked examples),
+# checked by hand. research/scores/ and the site scores.json stay exempt for now: with the five quote-site caps withheld
+# they still trip the scrub on SEC-derived text (three valuation or commitment 'why' fields and one contract purpose).
+# research/market_data/ is no longer exempt: the quote-site rows moved to private/research/market_data/quotes.csv.
+EXEMPT = ("tests/", "web/", "docs/", "research/scores/", "sectors/datacenter/site/scores.json")
+SCANNED = (".json", ".md", ".csv")
 
 def tracked():
     try:
@@ -18,7 +21,19 @@ def tracked():
     except (OSError, subprocess.CalledProcessError):
         out = [os.path.relpath(os.path.join(r, f), config.ROOT) for top in ("research", "sectors")
                for r, _, fs in os.walk(os.path.join(config.ROOT, top)) for f in fs]
-    return [f for f in out if f.endswith((".json", ".md")) and not f.startswith(EXEMPT)]
+    return [f for f in out if f.endswith(SCANNED) and not f.startswith(EXEMPT)]
+
+def quote_rows(text):
+    """The rows of a CSV with a market_cap, price or close column (a price history is licensed too) that hold a value there and a source that is not an SEC filing.
+    A row with no source at all counts as non-SEC."""
+    import csv, io
+    rows = list(csv.DictReader(io.StringIO(text)))
+    out = []
+    for r in rows:
+        r = {(k or "").strip().lower(): (v or "").strip() for k, v in r.items() if isinstance(v, (str, type(None)))}
+        if not any(r.get(c) for c in ("market_cap", "price", "close")): continue
+        if not L.SEC_URL.match(r.get("source", "")): out.append(r)
+    return out
 
 
 class TrackedFiles(unittest.TestCase):
@@ -27,7 +42,10 @@ class TrackedFiles(unittest.TestCase):
         for f in tracked():
             p = os.path.join(config.ROOT, f)
             if not os.path.exists(p): continue
-            with open(p) as fh: text = fh.read()
+            with open(p, newline="") as fh: text = fh.read()
+            if f.endswith(".csv"):
+                if quote_rows(text): bad.append(f)
+                continue
             if f.endswith(".md"):
                 if L.redact_text(text) != text: bad.append(f)
                 continue
@@ -35,6 +53,47 @@ class TrackedFiles(unittest.TestCase):
             except ValueError: continue
             if L.scrub(d) != d: bad.append(f)
         self.assertEqual(bad, [], "tracked files with market figures from quote sites; write them with licensing.write_split")
+
+
+class TestCsvScan(unittest.TestCase):
+    def test_a_quote_csv_with_a_value_and_a_non_sec_source_fails(self):
+        self.assertEqual(len(quote_rows("ticker,price,date,market_cap,source\nAAA,,2026-12-01,5000000,user-supplied (stockanalysis.com)\n")), 1)
+        self.assertEqual(len(quote_rows("ticker,price,date,source\nAAA,12.5,2026-12-01,typed\n")), 1)
+        self.assertEqual(len(quote_rows("ticker,market_cap\nAAA,5000000\n")), 1)                      # no source column: not an SEC source
+
+    def test_an_sec_sourced_or_empty_or_other_csv_passes(self):
+        sec = "https://www.sec.gov/Archives/edgar/data/1/0001.htm"
+        self.assertEqual(quote_rows(f"ticker,market_cap,source\nAAA,5000000,{sec}\n"), [])
+        self.assertEqual(quote_rows("ticker,price,market_cap,source\nAAA,,,typed\n"), [])             # a row with no value
+        self.assertEqual(quote_rows("ticker,revenue\nAAA,5\n"), [])                                  # no market_cap or price column
+        self.assertEqual(quote_rows(""), [])
+
+    def test_csv_files_are_scanned_and_market_data_is_not_exempt(self):
+        self.assertIn(".csv", SCANNED); self.assertNotIn("research/market_data/", EXEMPT)
+        self.assertNotIn("research/market_data/quotes.csv", tracked())                               # the quote-site file is not tracked (and would fail)
+
+    def test_the_old_public_quotes_file_would_have_been_caught(self):
+        old = "ticker,price,date,adv_usd_30d,market_cap,source\nAAA,,2026-12-02,,1234500,user-supplied (stockanalysis.com)\n"
+        self.assertTrue(quote_rows(old))
+
+
+class TestPrivateQuoteValuesAreNotTracked(unittest.TestCase):
+    """When this machine has private/research/market_data/quotes.csv, none of its figures may sit in a tracked file as a
+    market cap. Skipped where the private file does not exist."""
+    def test_no_private_market_cap_in_tracked_json(self):
+        import csv, re
+        pq = L.private_twin(os.path.join(config.ROOT, "research", "market_data", "quotes.csv"), create=False)
+        if not os.path.exists(pq): self.skipTest("no private quotes on this machine")
+        with open(pq, newline="") as fh:
+            caps = sorted({int(float(r["market_cap"])) for r in csv.DictReader(fh) if r.get("market_cap")})
+        pat = re.compile(r'"(?:market_cap|enterprise_value|mcap|market_cap_usd)"\s*:\s*(?:%s)(?:\.0)?\b' % "|".join(str(c) for c in caps))
+        leaks = []
+        for f in tracked() + [x for x in ("research/scores/datacenter.json", "sectors/datacenter/site/scores.json")]:
+            p = os.path.join(config.ROOT, f)
+            if f.endswith(".json") and os.path.exists(p):
+                with open(p) as fh:
+                    if pat.search(fh.read()): leaks.append(f)
+        self.assertEqual(sorted(set(leaks)), [], "a private quote-site market cap sits in a tracked file")
 
 
 class Scrub(unittest.TestCase):
@@ -50,7 +109,7 @@ class Scrub(unittest.TestCase):
         self.assertEqual(q["market_cap_usd"], 5e8)                                     # the input is not changed
 
     def test_market_numbers_from_a_price(self):
-        web = dict(name="X", mcap=2.5e9, ev=1.9e9, pe=11.0, market_source="https://stockanalysis.com/x", ev_list=[1])
+        web = dict(name="X", mcap=3.0e9, ev=2.1e9, pe=11.0, market_source="https://stockanalysis.com/x", ev_list=[1])
         p = L.scrub(web)
         self.assertIsNone(p["mcap"]); self.assertIsNone(p["ev"]); self.assertIsNone(p["pe"])
         # a check of a market-cap claim: its whole note is about market values

@@ -403,5 +403,76 @@ class Validation(unittest.TestCase):
         self.assertEqual(A.summarize(list(reversed(recs)))["tally"], A.summarize(recs)["tally"])
 
 
+class Adversarial(unittest.TestCase):
+    """Review additions: unusable evidence inputs, and randomized invariants against an independent oracle."""
+
+    def test_unusable_evidence_score_fails_the_gate_without_raising(self):
+        for bad in (float("nan"), "abc", float("inf")):
+            c = A.summarize(build(), relationship_verified=True, evidence_score=bad)
+            self.assertFalse(c["ranked"], bad)
+            self.assertEqual(c["label"], "Evidence Review", bad)
+
+    def test_evidence_score_threshold_exact(self):
+        self.assertTrue(A.summarize(build(), relationship_verified=True, evidence_score="60")["ranked"])
+        self.assertFalse(A.summarize(build(), relationship_verified=True, evidence_score=59.99999999999999)["ranked"])
+
+    def test_open_conflicts_string_counts_as_one(self):
+        c = A.summarize(build(), relationship_verified=True, evidence_score=80, open_conflicts="rejected backlog")
+        gate = [g for g in c["gates"] if g["rule"] == "no_open_conflicts"][0]
+        self.assertFalse(gate["ok"])
+        self.assertIn("1 open conflict", gate["detail"])
+        c = A.summarize(build(), relationship_verified=True, evidence_score=80, open_conflicts="")
+        self.assertTrue(c["ranked"])
+
+    def test_randomized_invariants(self):
+        import random
+        rnd = random.Random(11)
+        bands = K.cfg()["bands"]
+        for _ in range(1500):
+            spec = {pid: rnd.choice("PPFFN") for pid in ALL}
+            c = A.summarize(build(spec, s8band=rnd.choice(["core", "significant", "minor"])),
+                            evidence_score=rnd.choice([None, 59, 60, 95]),
+                            relationship_verified=rnd.choice([True, True, False, None]),
+                            open_conflicts=rnd.choice([(), (), ["x"]]))
+            P = sum(v == "P" for v in spec.values())
+            F = sum(v == "F" for v in spec.values())
+            N = sum(v == "N" for v in spec.values())
+            self.assertEqual(c["tally"], dict(passes=P, fails=F, na=N, withheld=0))
+            self.assertEqual(c["possible_range"], dict(low=P, high=P + N, of=24))
+            from decimal import Decimal, ROUND_HALF_UP
+            self.assertEqual(c["coverage"], float((Decimal(100 * (P + F)) / 24).quantize(Decimal("0.01"), ROUND_HALF_UP)))
+            scores = []
+            for cat in ("financial", "supply_chain", "opportunity"):
+                ids = K.ids(cat)
+                p = sum(spec[i] == "P" for i in ids)
+                f = sum(spec[i] == "F" for i in ids)
+                self.assertEqual((c["categories"][cat]["passes"], c["categories"][cat]["fails"]), (p, f))
+                scores.append(None if p + f == 0 else Fraction(100 * p, p + f))
+            if None in scores:
+                self.assertIsNone(c["overall"])
+                self.assertIsNone(c["band"])
+                self.assertFalse(c["ranked"])
+                self.assertIn(c["label"], ("Evidence Review", "Incomplete", "Turnaround queue"))
+            else:
+                ov = sum(scores) / 3
+                want = float((Decimal(ov.numerator) / Decimal(ov.denominator)).quantize(Decimal("0.01"), ROUND_HALF_UP))
+                self.assertEqual(c["overall"], want)
+                label = [b["label"] for b in bands if Fraction(str(want)) >= Fraction(b["ge"])][0]
+                self.assertEqual(c["band"], label)
+            if c["ranked"]:
+                self.assertEqual(c["label"], c["band"])
+                self.assertTrue(all(g["ok"] for g in c["gates"]))
+                self.assertEqual(c["queue"], "ranked")
+            if c["priority_research"]:
+                self.assertTrue(c["ranked"])
+            self.assertEqual(c["queue"] == "turnaround", "turnaround" in c["patterns"])
+            if c["lens_v2"] is not None:
+                self.assertTrue(0 <= c["lens_v2"] <= 100)
+            pub = A.public_card(build(spec))
+            self.assertIsNone(pub["overall"])
+            self.assertEqual(pub["tally"]["withheld"], 9)
+            self.assertEqual(sum(pub["tally"].values()), 24)
+
+
 if __name__ == "__main__":
     unittest.main()

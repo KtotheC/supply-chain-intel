@@ -540,7 +540,7 @@ def valuation(f, prices, conversion_usd=0, converted_debt_usd=0, events=None, st
         out["series"] = compact_series(market_cap_series(f, prices, customer, splits_given, start=max(start, prices[0]["date"])), splits_given)
     if licensed:
         derived = licensing.PRICE_DERIVED + (licensing.SPLIT_DERIVED if any(p.get("split") for p in prices) else ())
-        for h in hist + [now]: licensing.tag(h, derived)
+        for h in hist + [now]: licensing.tag(h, derived + tuple(licensing.price_keys(h)))
         licensing.tag(out, ["series"])
     return out
 

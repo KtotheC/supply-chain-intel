@@ -8,10 +8,19 @@ from fractions import Fraction
 import math
 
 OPS = ("gt", "ge", "lt", "le")
+MAX_EXPONENT = 60   # |decimal exponent| allowed on input: 1e60 dwarfs any company figure, and Fraction(Decimal("1e999999999")) would hang
+
+
+def _bounded(d):
+    """Decimal d, refused when its exponent is outside +-MAX_EXPONENT (zero is always fine)."""
+    if d and abs(d.adjusted()) > MAX_EXPONENT:
+        raise ValueError(f"number out of range: {d!r}")
+    return d
 
 
 def exact(x):
-    """int, str, Decimal, Fraction or float -> Fraction; None -> None. Bools, NaN and infinities raise."""
+    """int, str, Decimal, Fraction or float -> Fraction; None -> None. Bools, NaN, infinities, unparsable text and
+    magnitudes beyond 10^+-MAX_EXPONENT raise ValueError or TypeError (callers turn that into IMPLAUSIBLE_INPUT)."""
     if x is None:
         return None
     if isinstance(x, bool):
@@ -19,21 +28,26 @@ def exact(x):
     if isinstance(x, Fraction):
         return x
     if isinstance(x, int):
+        if x and len(str(abs(x))) - 1 > MAX_EXPONENT:
+            raise ValueError("number out of range")
         return Fraction(x)
     if isinstance(x, float):
         if not math.isfinite(x):
             raise ValueError(f"not a finite number: {x!r}")
-        return Fraction(Decimal(repr(x)))
+        return Fraction(_bounded(Decimal(repr(x))))
     if isinstance(x, Decimal):
         if not x.is_finite():
             raise ValueError(f"not a finite number: {x!r}")
-        return Fraction(x)
+        return Fraction(_bounded(x))
     if isinstance(x, str):
         s = x.strip().replace(",", "").replace("_", "")
-        d = Decimal(s)
+        try:
+            d = Decimal(s)
+        except ArithmeticError:
+            raise ValueError(f"not a number: {x!r}") from None
         if not d.is_finite():
             raise ValueError(f"not a finite number: {x!r}")
-        return Fraction(d)
+        return Fraction(_bounded(d))
     raise TypeError(f"not a number: {type(x).__name__}")
 
 
@@ -100,8 +114,12 @@ def cagr_check(begin, end, years, op, rate):
 
 def cagr_display(begin, end, years):
     """The CAGR as a float, for display only (never for a decision)."""
-    b, e = exact(begin), exact(end)
-    return float(e / b) ** (1.0 / years) - 1.0
+    try:
+        b, e = exact(begin), exact(end)
+        v = float(e / b) ** (1.0 / years) - 1.0
+    except (ArithmeticError, ValueError):
+        return None
+    return v if math.isfinite(v) else None
 
 
 def round_half_up(x, places=2):
@@ -115,10 +133,14 @@ def round_half_up(x, places=2):
 
 
 def display(x, places=6):
-    """A float for JSON display, rounded; None stays None."""
+    """A float for JSON display, rounded; None stays None, and so does a value too large for a float."""
     if x is None:
         return None
-    return round(float(exact(x)), places)
+    try:
+        v = float(exact(x))
+    except OverflowError:
+        return None
+    return round(v, places) if math.isfinite(v) else None
 
 
 def text(x):

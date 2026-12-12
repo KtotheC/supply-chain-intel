@@ -671,6 +671,11 @@ def main(sector, tickers=None, private=False):
     for r in rels: by_subj.setdefault(r["subject"], []).append(r)
     has_rel = {s for s, rs in by_subj.items() if any(r["confidence"] == "high" and r["type"] in ("supplies", "purchases_from", "contract_with", "licenses_to") for r in rs)}
     want = {t.upper() for t in tickers} if tickers else None
+    # quote-site market caps are typed into private/research/market_data/quotes.csv: licensed, so tracked files never hold them
+    from engine.ingestion import market_data
+    from engine.valuation.metrics import metrics as market_metrics
+    QUOTES = {t: x for t, x in market_data.CSVProvider().quotes(
+        [x for c in D for x in (c.get("tickers") or [])]).items() if x.get("licensed")}
     rows = []
     for c in D:
         cik = c["cik"]; t = (c.get("tickers") or [""])[0]
@@ -685,6 +690,12 @@ def main(sector, tickers=None, private=False):
             # price history beats a one-off quote: market cap, EV and fully diluted values computed from SEC filings
             m.update(market_cap=v["market_cap"], fd_market_cap=v.get("fd_market_cap"), enterprise_value=v.get("ev"), price_date=v["date"],
                      market_source=V[t].get("source"), market_cap_licensed="market_cap" in (v.get("licensed") or []))
+        q = QUOTES.get(t.upper())
+        if q and (q.get("date") or "") >= (m.get("price_date") or ""):
+            mm = market_metrics(c, q)   # the discovered file's own market figures (if any) are older or the same quote
+            if mm["market_cap"] is not None:
+                m.update(market_cap=mm["market_cap"], fd_market_cap=None, enterprise_value=mm["enterprise_value"], price=mm["price"],
+                         price_date=mm["price_date"], market_source=mm["market_source"], market_cap_licensed=True)
         f = dict(c.get("fundamentals") or {})
         if "pretax_income_ttm" not in f:   # fundamentals built without the pre-tax breakdown: take it from cached company facts
             facts = cached_companyfacts(cik)
@@ -707,11 +718,11 @@ def main(sector, tickers=None, private=False):
                          public_float=ctx["m"].get("public_float"), public_float_date=ctx["m"].get("public_float_date"),
                          fundamentals=ctx["f"], judged_by=ctx["j"].get("by"), theme=ctx["j"].get("theme"), user_rank=ctx["j"].get("user_rank"),
                          chains=sorted({m["chain"] for m in ctx["makers"]}))
-        if ctx["m"].get("market_cap_licensed"):   # a typed quote (quotes.csv) is not licensed
+        if ctx["m"].get("market_cap_licensed"):   # a quote-site cap (private quotes.csv) or a provider price
             pp = {k: dict(p, points=None) if k == "valuation" else p for k, p in parts.items()}
             s_pub = {g: tally(pp, g) for g in SCORES}
             row.update(scores_public=s_pub, situation_public=situation(s_pub, pp))
-            licensing.tag(row, ["market_cap", "scores", "situation"])
+            licensing.tag(row, ["market_cap", "market_cap_date", "market_source", "scores", "situation"])
         rows.append(row)
     rows.sort(key=lambda r: (-(r["scores"]["business"]["earned"] + r["scores"]["investment"]["earned"]), -r["scores"]["evidence"]["earned"]))
     write(sector, rows, K, private)

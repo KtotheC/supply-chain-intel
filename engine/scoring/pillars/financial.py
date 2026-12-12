@@ -7,7 +7,11 @@ where a number belongs) are programmer errors and raise.
 
 Decision precedence (v1.0, brief): missing or implausible inputs other than price, then a FAIL that the
 definition makes certain without the price, then price problems, then the threshold."""
+from decimal import Decimal
 from . import compare as C, config as K, model as M
+
+_MAX = 10 ** 60          # no dollar, share or ratio input is plausibly larger; also keeps float display finite
+_MAX_EXP = 400           # a decimal string with a bigger exponent is rejected before it is expanded (exponent bomb)
 
 
 class _Na(Exception):
@@ -17,11 +21,23 @@ class _Na(Exception):
 
 
 def _ex(v):
-    """Exact value, None stays None; unparsable or non-finite input is IMPLAUSIBLE_INPUT, a bool raises."""
+    """Exact value, None stays None; unparsable, non-finite or absurdly large/small input is IMPLAUSIBLE_INPUT,
+    a bool raises."""
     try:
-        return C.exact(v)
+        if isinstance(v, (str, Decimal)):
+            d = v if isinstance(v, Decimal) else Decimal(v.strip().replace(",", "").replace("_", ""))
+            if d.is_finite() and d != 0 and abs(d.adjusted()) > _MAX_EXP:
+                raise ValueError("exponent out of range")
+        f = C.exact(v)
+        if f is not None and (abs(f) > _MAX or (f != 0 and abs(f) < 1 / _MAX)):
+            raise ValueError("magnitude out of range")
+        return f
     except (ValueError, ArithmeticError):
-        raise _Na("IMPLAUSIBLE_INPUT", f"{v!r} is not a usable number") from None
+        raise _Na("IMPLAUSIBLE_INPUT", f"{str(v)[:40]!r} is not a usable number") from None
+
+
+def _overflow(pid, c):
+    return M.na(pid, "IMPLAUSIBLE_INPUT", "a value is out of range, unparsable or not finite, or a computed value is too large or too small to represent", **c)
 
 
 def _rows(rows, n):
@@ -48,12 +64,31 @@ def _m(x):
     return f"{s}${a:,.0f}"
 
 
-def _ps(x):
-    return f"${float(C.exact(x)):.2f}"
+def _dp(x, refs=(), places=1, scale=1, maxp=8):
+    """x * scale rounded to `places` decimals, with more places added until the rounded text does not land on a
+    reference value (a threshold) that x itself is not equal to: an explanation never says "22.5x < 22.5x"."""
+    v = C.exact(x) * scale
+    rs = [C.exact(r) * scale for r in refs]
+    q = round(v, places)
+    d = places
+    while d < maxp and not all(v == r or q != r for r in rs):
+        d += 1
+        q = round(v, d)
+    return f"{float(q):.{d}f}"
 
 
-def _pct(x):
-    return f"{float(C.exact(x)) * 100:.1f}%"
+def _ps(x, refs=()):
+    t = _dp(x, refs, 2)
+    return f"${t}"
+
+
+def _pct(x, refs=()):
+    return _dp(x, refs, 1, 100) + "%"
+
+
+def _cagr_txt(shown, pid):
+    """The CAGR for an explanation; None (too large or small to display as a float) is said plainly."""
+    return "not displayable (see growth_factor)" if shown is None else _pct(shown, [K.threshold(pid)])
 
 
 def _fcf_rows(rows):
@@ -74,6 +109,7 @@ def _fcf_rows(rows):
 
 def _swing(wc_swing, ocf0, flags):
     """Add the wc_swing flag; return the explanation clause."""
+    wc_swing = _ex(wc_swing)
     if M.wc_swing_flag(wc_swing, ocf0):
         flags.append("wc_swing")
         return (f" Working-capital swing {_m(wc_swing)} is over "
@@ -114,10 +150,12 @@ def f1(market_cap, net_income, *, price_age_days=None, price_conflict=False, as_
         if g:
             return g
         pe = mc / avg
-        return M.decide("F1", pe, f"5-yr average net income {_m(avg)}; market cap {_m(mc)}; P/E {float(pe):.1f}x "
+        return M.decide("F1", pe, f"5-yr average net income {_m(avg)}; market cap {_m(mc)}; P/E {_dp(pe, [K.threshold('F1')])}x "
                         f"{'<' if C.check(pe, 'lt', K.threshold('F1')) else '>='} {float(K.threshold('F1')):g}x", **c)
     except _Na as e:
         return M.na("F1", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F1", c)
 
 
 def f2(rows, *, as_of=None, inputs=None, history=None):
@@ -159,10 +197,12 @@ def f2(rows, *, as_of=None, inputs=None, history=None):
                         f"ROIC not meaningful. Latest-year IC {_m(ic[-1])}.", flags=flags, extra=ex, **c)
         roic = mn / mic
         return M.decide("F2", roic, f"5-yr mean NOPAT {_m(mn)}; 5-yr mean invested capital {_m(mic)}; {tax_txt}; "
-                        f"ROIC {_pct(roic)} {'>' if C.check(roic, 'gt', K.threshold('F2')) else '<='} "
+                        f"ROIC {_pct(roic, [K.threshold('F2')])} {'>' if C.check(roic, 'gt', K.threshold('F2')) else '<='} "
                         f"{_pct(K.threshold('F2'))}", flags=flags, extra=ex, **c)
     except _Na as e:
         return M.na("F2", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F2", c)
 
 
 def f3(shares, *, split_resolved=True, shares_stale=False, as_of=None, inputs=None, history=None):
@@ -182,11 +222,14 @@ def f3(shares, *, split_resolved=True, shares_stale=False, as_of=None, inputs=No
             raise _Na("IMPLAUSIBLE_INPUT", "share count is not positive")
         ok = C.cagr_check(b, e, 5, K.op("F3"), K.threshold("F3"))
         cg = C.cagr_display(b, e, 5)
-        return M.result("F3", M.PASS if ok else M.FAIL, value=cg, extra=dict(growth_factor=C.text(e / b)),
-                        explanation=f"shares {float(b):,.0f} -> {float(e):,.0f} over 5 years; CAGR {_pct(cg)} "
+        shown = K.threshold("F3") if e / b == C.growth_factor(K.threshold("F3"), 5) else cg
+        return M.result("F3", M.PASS if ok else M.FAIL, value=cg, display_only=True, extra=dict(growth_factor=C.text(e / b)),
+                        explanation=f"shares {float(b):,.0f} -> {float(e):,.0f} over 5 years; CAGR {_cagr_txt(shown, 'F3')} "
                         f"{'<' if ok else '>='} {_pct(K.threshold('F3'))} a year", **c)
     except _Na as e:
         return M.na("F3", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F3", c)
 
 
 def f4(rows, *, split_resolved=True, wc_swing=None, as_of=None, inputs=None, history=None):
@@ -214,10 +257,12 @@ def f4(rows, *, split_resolved=True, wc_swing=None, as_of=None, inputs=None, his
         ok = C.check(diff, K.op("F4"), K.threshold("F4")) and now > 0
         return M.result("F4", M.PASS if ok else M.FAIL, value=diff, flags=flags,
                         extra=dict(fcf_per_share_now=C.display(now), fcf_per_share_then=C.display(then)),
-                        explanation=f"FCF/share {_ps(then)} (FY-5) -> {_ps(now)} (FY0), change {_ps(diff)}"
+                        explanation=f"FCF/share {_ps(then)} (FY-5) -> {_ps(now)} (FY0), change {_ps(diff, [0])}"
                         + ("" if now > 0 else "; FY0 FCF/share is not positive") + "." + sw, **c)
     except _Na as e:
         return M.na("F4", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F4", c)
 
 
 def f5(rows, *, split_resolved=True, as_of=None, inputs=None, history=None):
@@ -229,11 +274,13 @@ def f5(rows, *, split_resolved=True, as_of=None, inputs=None, history=None):
             raise _Na("SPLIT_UNRESOLVED", "share counts are not on one split basis")
         eps = []
         tol = K.limit("eps_consistency_tolerance")
-        for label, r in (("FY-5", rs[0]), ("FY0", rs[-1])):
+        picked = []
+        for label, r in (("FY-5", rs[0]), ("FY0", rs[-1])):     # missing data is reported before any inconsistency
             e, ni, sh = _get(r, "eps_diluted"), _get(r, "net_income"), _get(r, "diluted_shares")
             if e is None or ni is None or sh is None:
                 raise _Na("TAG_MISSING", f"EPS, net income or diluted shares missing at {label}")
-            e, ni, sh = _ex(e), _ex(ni), _ex(sh)
+            picked.append((label, _ex(e), _ex(ni), _ex(sh)))
+        for label, e, ni, sh in picked:
             if sh <= 0:
                 raise _Na("IMPLAUSIBLE_INPUT", "diluted share count is not positive")
             implied = ni / sh
@@ -245,10 +292,12 @@ def f5(rows, *, split_resolved=True, as_of=None, inputs=None, history=None):
         ok = C.check(diff, K.op("F5"), K.threshold("F5")) and eps[1] > 0
         return M.result("F5", M.PASS if ok else M.FAIL, value=diff,
                         extra=dict(eps_now=C.display(eps[1]), eps_then=C.display(eps[0])),
-                        explanation=f"diluted EPS {_ps(eps[0])} (FY-5) -> {_ps(eps[1])} (FY0), change {_ps(diff)}"
+                        explanation=f"diluted EPS {_ps(eps[0])} (FY-5) -> {_ps(eps[1])} (FY0), change {_ps(diff, [0])}"
                         + ("" if eps[1] > 0 else "; FY0 EPS is not positive") + ".", **c)
     except _Na as e:
         return M.na("F5", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F5", c)
 
 
 def f6(revenue, *, recast=False, acquisition_driven=False, currency_mismatch=False,
@@ -269,14 +318,18 @@ def f6(revenue, *, recast=False, acquisition_driven=False, currency_mismatch=Fal
             raise _Na("IMPLAUSIBLE_INPUT", "revenue start is not positive or end is negative")
         ok = C.cagr_check(b, e, 5, K.op("F6"), K.threshold("F6"))
         cg = C.cagr_display(b, e, 5)
+        shown = K.threshold("F6") if e / b == C.growth_factor(K.threshold("F6"), 5) else cg
         flags = ["acquisition_driven"] if acquisition_driven else []
-        return M.result("F6", M.PASS if ok else M.FAIL, value=cg, flags=flags, extra=dict(growth_factor=C.text(e / b)),
-                        explanation=f"revenue {_m(b)} -> {_m(e)} over 5 years; CAGR {_pct(cg)} "
+        return M.result("F6", M.PASS if ok else M.FAIL, value=cg, display_only=True, flags=flags,
+                        extra=dict(growth_factor=C.text(e / b)),
+                        explanation=f"revenue {_m(b)} -> {_m(e)} over 5 years; CAGR {_cagr_txt(shown, 'F6')} "
                         f"{'>' if ok else '<='} {_pct(K.threshold('F6'))} a year"
                         + ("; growth may come from acquisitions (flagged, not corrected)" if acquisition_driven else ""),
                         **c)
     except _Na as e:
         return M.na("F6", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F6", c)
 
 
 def f7(long_term_debt, rows, *, total_debt=None, wc_swing=None, as_of=None, inputs=None, history=None):
@@ -301,11 +354,13 @@ def f7(long_term_debt, rows, *, total_debt=None, wc_swing=None, as_of=None, inpu
         if debt is None:
             raise _Na("DEBT_UNKNOWN", f"long-term debt not known (5-yr average FCF {_m(avg)})")
         cov = debt / avg
-        return M.decide("F7", cov, f"long-term debt {_m(debt)}; 5-yr average FCF {_m(avg)}; coverage {float(cov):.2f}x "
+        return M.decide("F7", cov, f"long-term debt {_m(debt)}; 5-yr average FCF {_m(avg)}; coverage {_dp(cov, [K.threshold('F7')], 2)}x "
                         f"{'<' if C.check(cov, 'lt', K.threshold('F7')) else '>='} {float(K.threshold('F7')):g}x." + sw,
                         flags=flags, extra=ex, **c)
     except _Na as e:
         return M.na("F7", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F7", c)
 
 
 def f8(market_cap, rows, *, price_age_days=None, price_conflict=False, wc_swing=None,
@@ -329,11 +384,13 @@ def f8(market_cap, rows, *, price_age_days=None, price_conflict=False, wc_swing=
             g["flags"] = sorted(set(g["flags"]) | set(flags))
             return g
         r = mc / avg
-        return M.decide("F8", r, f"market cap {_m(mc)}; 5-yr average FCF {_m(avg)}; P/FCF {float(r):.1f}x "
+        return M.decide("F8", r, f"market cap {_m(mc)}; 5-yr average FCF {_m(avg)}; P/FCF {_dp(r, [K.threshold('F8')])}x "
                         f"{'<' if C.check(r, 'lt', K.threshold('F8')) else '>='} {float(K.threshold('F8')):g}x." + sw,
                         flags=flags, **c)
     except _Na as e:
         return M.na("F8", e.code, e.msg, **c)
+    except (ValueError, ArithmeticError):
+        return _overflow("F8", c)
 
 
 EVALUATORS = {"F1": f1, "F2": f2, "F3": f3, "F4": f4, "F5": f5, "F6": f6, "F7": f7, "F8": f8}

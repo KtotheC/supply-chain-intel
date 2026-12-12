@@ -99,6 +99,25 @@ class O2Test(unittest.TestCase):
         self.assertEqual(r["reason_code"], "EBITDA_HISTORY_THIN")
         self.assertEqual(O.o2(900, 100, h, comparable_since=datetime.date.fromisoformat(cut), **AGE)["status"], M.PASS)
 
+    def test_comparable_since_drops_undated_items(self):
+        h = quarters(20)
+        undated = [dict(ev=1000, ebitda=100) for _ in range(5)] + [dict(date="bad", ev=1000, ebitda=100)]
+        mixed = undated + h[8:]                             # 12 dated items on or after the cut, 6 undated
+        cut = h[8]["date"]
+        self.assertEqual(O.o2(900, 100, mixed, **AGE)["extra"]["n_valid"], 18)          # no cut: undated items count
+        r = O.o2(900, 100, mixed, comparable_since=cut, **AGE)
+        self.assertEqual(r["extra"]["n_valid"], 12)
+        self.assertTrue(all(x.get("date") not in (None, "bad") for x in r["history"]))
+        r = note(O.o2(900, 100, undated + h[9:], comparable_since=cut, **AGE))          # 11 dated remain
+        self.assertEqual(r["reason_code"], "EBITDA_HISTORY_THIN")
+
+    def test_thin_history_is_na_before_nonpositive_ebitda_fails(self):
+        # pinned decision: thin history is NA even when current EBITDA <= 0 (which would otherwise FAIL)
+        for ebitda in (0, -5):
+            r = note(O.o2(900, ebitda, quarters(11), **AGE))
+            self.assertEqual((r["status"], r["reason_code"]), (M.NA, "EBITDA_HISTORY_THIN"))
+            self.assertEqual(O.o2(900, ebitda, quarters(12), **AGE)["status"], M.FAIL)
+
     def test_other_na(self):
         h = quarters(20)
         self.assertEqual(note(O.o2(900, 100, h, structural_break_unsized=True, **AGE))["reason_code"],
@@ -163,8 +182,10 @@ class O4Test(unittest.TestCase):
     def test_na(self):
         self.assertEqual(note(O.o4(None))["reason_code"], "NO_ANALYST_PROVIDER")
         self.assertEqual(note(O.o4(0, provider=False))["reason_code"], "NO_ANALYST_PROVIDER")
-        self.assertEqual(note(O.o4(-1))["reason_code"], "NO_ANALYST_PROVIDER")
-        self.assertEqual(note(O.o4(2.5))["reason_code"], "NO_ANALYST_PROVIDER")
+        self.assertEqual(note(O.o4(-1))["reason_code"], "IMPLAUSIBLE_INPUT")
+        self.assertEqual(note(O.o4(2.5))["reason_code"], "IMPLAUSIBLE_INPUT")
+        self.assertEqual(note(O.o4("many"))["reason_code"], "IMPLAUSIBLE_INPUT")
+        self.assertEqual(note(O.o4(10 ** 80))["reason_code"], "IMPLAUSIBLE_INPUT")
 
 
 class O5Test(unittest.TestCase):
@@ -205,6 +226,13 @@ class O5Test(unittest.TestCase):
         self.assertEqual(note(O.o5(100 * M_, None, as_of=self.AS_OF))["reason_code"], "FLOAT_STALE")
         self.assertEqual(note(self.call("junk"))["reason_code"], "IMPLAUSIBLE_INPUT")
 
+    def test_no_float_date_is_float_stale(self):
+        # pinned decision: a float with no date cannot be aged, so it is FLOAT_STALE (not NO_FLOAT_TAG)
+        r = note(O.o5(100 * M_, None, as_of=self.AS_OF))
+        self.assertEqual((r["status"], r["reason_code"]), (M.NA, "FLOAT_STALE"))
+        r = note(O.o5(100 * M_, "", as_of=self.AS_OF))
+        self.assertEqual(r["reason_code"], "FLOAT_STALE")
+
     def test_as_of_required(self):
         with self.assertRaises(TypeError):
             O.o5(100 * M_, "2026-01-01")
@@ -215,7 +243,7 @@ class O5Test(unittest.TestCase):
 
 class O6Test(unittest.TestCase):
     def call(self, ie=5.10, ce=4.00, **kw):
-        base = dict(n_analysts=3, forecast_reviewed=True)
+        base = dict(n_analysts=3, forecast_reviewed=True, forecast_drivers=list(K.pillar("O6")["required_forecast_drivers"]))
         base.update(kw)
         return O.o6(ie, ce, **base)
 
@@ -263,6 +291,15 @@ class O6Test(unittest.TestCase):
         # drivers are checked before review status
         self.assertEqual(self.call(forecast_drivers=[], forecast_reviewed=False)["reason_code"], "NO_FORECAST")
 
+    def test_drivers_not_shown_is_no_forecast(self):
+        r = note(self.call(forecast_drivers=None))                  # None = the drivers were not shown
+        self.assertEqual(r["reason_code"], "NO_FORECAST")
+        self.assertIn("not shown", r["explanation"])
+        self.assertEqual(O.o6(5.10, 4.00, n_analysts=3, forecast_reviewed=True)["reason_code"], "NO_FORECAST")
+
+    def test_drivers_are_the_config_list(self):
+        self.assertEqual(sorted(DRIVERS), sorted(K.pillar("O6")["required_forecast_drivers"]))
+
     def test_evidence(self):
         r = self.call()
         self.assertEqual(r["evidence_class"], "hypothesis")
@@ -309,7 +346,7 @@ class O7Test(unittest.TestCase):
         self.assertEqual(note(self.call(75, price_age_days=8))["reason_code"], "STALE_PRICE")
         self.assertEqual(note(self.call(75, price_age_days=None))["reason_code"], "STALE_PRICE")
         self.assertEqual(note(self.call(75, price_conflict=True))["reason_code"], "PRICE_CONFLICT")
-        self.assertEqual(note(self.call(0))["reason_code"], "NO_PRICE")
+        self.assertEqual(note(self.call(0))["reason_code"], "IMPLAUSIBLE_INPUT")
         # forecast gate precedes the certain fail; the fail precedes price problems
         self.assertEqual(O.o7(None, 0, forecast_reviewed=False)["status"], M.NA)
         self.assertEqual(O.o7(None, 0, forecast_reviewed=True, dcf_ok=False)["status"], M.NA)
@@ -344,6 +381,13 @@ class O8Test(unittest.TestCase):
         r = self.prices(25)
         self.assertEqual(r["extra"]["growth_factor"], "2.5")
         self.assertEqual(r["extra"]["price_5"], 25)
+
+    def test_cagr_is_display_only(self):
+        for r in (self.prices(25), O.o8(10, 2, 15, 0, forecast_reviewed=True, price_age_days=0)):
+            self.assertIsNone(r["value_exact"])
+            self.assertIsNotNone(r["value"])
+            self.assertIn("growth_factor", r["extra"])
+        self.assertEqual(self.prices(25)["extra"]["growth_factor"], "2.5")
 
     def test_dividends(self):
         self.assertEqual(self.prices(15, dividends=5.2)["status"], M.PASS)    # 20.2 / 10 > 2.0113...
@@ -406,6 +450,112 @@ class O8Test(unittest.TestCase):
         self.assertAlmostEqual(O.expected_return(10, 20, 5), O.expected_return(10, 25), places=12)
 
 
+class RobustnessTest(unittest.TestCase):
+    """Adversarial review: no exception and no NA code outside na_codes on hostile inputs."""
+    VALS = [None, 0, -1, 1, 5, 18, 0.1, 1e-300, 1e300, 10 ** 40, "abc", "", "1e500", "1,000", Decimal("1.5"),
+            Decimal("NaN"), Decimal("Infinity"), float("inf"), float("nan"), Fraction(1, 3), "0.15", 2 ** 70, 1e308]
+
+    def check(self, fn, *a, **k):
+        try:
+            r = fn(*a, **k)
+        except TypeError:
+            return None                      # wrong types are programmer errors by contract
+        except Exception as e:               # noqa: BLE001
+            self.fail(f"{fn.__name__}{a}{k} raised {type(e).__name__}: {e}")
+        if r["status"] == M.NA:
+            self.assertIn(r["reason_code"], K.pillar(r["id"])["na_codes"], f"{fn.__name__}{a}{k}")
+        return r
+
+    def test_sweep(self):
+        import random
+        rnd = random.Random(7)
+        V = self.VALS
+        pick = lambda: rnd.choice(V)
+        for _ in range(6000):
+            age = rnd.choice([None, 0, 7, 8])
+            self.check(O.o1, pick(), pick(), n_analysts=pick(), price_age_days=age)
+            self.check(O.o3, pick(), pick(), pick(), wc_swing=pick(), price_age_days=age)
+            self.check(O.o4, pick(), provider=rnd.random() < .8)
+            self.check(O.o5, pick(), rnd.choice([None, "2026-01-01", "bad", datetime.date(2026, 1, 1),
+                                                 datetime.datetime(2026, 1, 1), "2027-01-01"]),
+                       as_of=rnd.choice([None, "2026-06-01", "bad", datetime.date(2026, 6, 1)]))
+            self.check(O.o6, pick(), pick(), n_analysts=pick(), forecast_reviewed=rnd.random() < .8,
+                       forecast_drivers=rnd.choice([None, DRIVERS]))
+            self.check(O.o7, pick(), pick(), forecast_reviewed=rnd.random() < .8, price_age_days=age)
+            self.check(O.o8, pick(), pick(), pick(), rnd.choice([pick(), [pick(), pick()], [], [1] * 6]),
+                       forecast_reviewed=rnd.random() < .8, price_age_days=age)
+            self.check(O.o8_from_prices, pick(), pick(), pick(), price_age_days=0)
+            h = [dict(date=rnd.choice([None, "2020-01-01", "bad"]), ev=pick(), ebitda=pick())
+                 for _ in range(rnd.choice([0, 5, 12, 25]))]
+            self.check(O.o2, pick(), pick(), h, comparable_since=rnd.choice([None, "2021-01-01", "bad"]),
+                       price_age_days=age)
+
+    def test_o6_unparsable_is_implausible(self):
+        ok = dict(n_analysts=3, forecast_reviewed=True, forecast_drivers=DRIVERS)
+        for a, b in (("abc", 4), (5, "abc"), (float("nan"), 4), (5, float("inf")), ("1e500", 4)):
+            self.assertEqual(note(O.o6(a, b, **ok))["reason_code"], "IMPLAUSIBLE_INPUT", (a, b))
+        self.assertEqual(note(O.o6(5, 4, n_analysts="abc", forecast_reviewed=True,
+                                   forecast_drivers=DRIVERS))["reason_code"], "IMPLAUSIBLE_INPUT")
+        # the forecast gate still comes first
+        self.assertEqual(O.o6("abc", 4, n_analysts=3, forecast_reviewed=False,
+                              forecast_drivers=DRIVERS)["reason_code"], "FORECAST_UNREVIEWED")
+
+    def test_o7_unparsable_is_implausible(self):
+        self.assertEqual(note(O.o7(80, "abc", forecast_reviewed=True, **AGE))["reason_code"], "IMPLAUSIBLE_INPUT")
+        self.assertEqual(note(O.o7("abc", 100, forecast_reviewed=True, **AGE))["reason_code"], "IMPLAUSIBLE_INPUT")
+        self.assertEqual(note(O.o7(0, 100, forecast_reviewed=True, **AGE))["reason_code"], "IMPLAUSIBLE_INPUT")
+        self.assertEqual(note(O.o7(-5, 100, forecast_reviewed=True, **AGE))["reason_code"], "IMPLAUSIBLE_INPUT")
+        self.assertEqual(note(O.o7(float("nan"), 100, forecast_reviewed=True, **AGE))["reason_code"], "IMPLAUSIBLE_INPUT")
+        # the gates still come first; a missing price is still NO_PRICE
+        self.assertEqual(O.o7(80, None, forecast_reviewed=True, **AGE)["reason_code"], "NO_FORECAST")
+        self.assertEqual(O.o7(None, 100, forecast_reviewed=True, **AGE)["reason_code"], "NO_PRICE")
+
+    def test_huge_values_do_not_overflow(self):
+        self.assertEqual(O.o1("1e500", 1, **AGE)["status"], M.NA)
+        r = O.o8(10, "1e50", 15, 0, forecast_reviewed=True, **AGE)
+        self.assertEqual(r["status"], M.PASS)
+        r = O.o3(10 ** 50, 0, 1, **AGE)
+        self.assertEqual(r["status"], M.PASS)
+        # beyond compare's 10^+-60 range: NA IMPLAUSIBLE_INPUT, never an exception
+        for r in (O.o8(10, "1e90", 15, 0, forecast_reviewed=True, **AGE), O.o3(10 ** 90, 0, 1, **AGE),
+                  O.o1(10 ** 90, 1, **AGE), O.o2(10 ** 90, 100, quarters(20), **AGE)):
+            self.assertEqual((r["status"], r["reason_code"]), (M.NA, "IMPLAUSIBLE_INPUT"))
+
+    def test_bad_dates_are_na_not_crashes(self):
+        self.assertEqual(O.o5(100 * M_, "bad", as_of="2026-06-01")["status"], M.NA)
+        self.assertEqual(O.o5(100 * M_, "2026-01-01", as_of="bad")["status"], M.NA)
+        r = O.o5(100 * M_, datetime.datetime(2026, 1, 1, 12), as_of=datetime.date(2026, 6, 1))
+        self.assertEqual(r["status"], M.PASS)
+        h = quarters(20)
+        h[0]["date"] = "bad"
+        self.assertEqual(O.o2(900, 100, h, **AGE)["status"], M.PASS)
+        self.assertEqual(O.o2(900, 100, quarters(20), comparable_since="bad", **AGE)["reason_code"],
+                         "STRUCTURAL_BREAK_UNSIZED")
+
+    def test_bad_wc_swing_is_ignored(self):
+        for sw in ("abc", float("inf"), Decimal("NaN")):
+            r = O.o3(100, 10, 1000, wc_swing=sw, **AGE)
+            self.assertEqual(r["status"], M.PASS)
+            self.assertNotIn("wc_swing", r["flags"])
+
+    def test_explanation_shows_small_numbers(self):
+        r = O.o1(10, 0.001, **AGE)
+        self.assertIn("0.001", r["explanation"])
+        self.assertNotIn("$0.00 ", r["explanation"])
+
+
+class ExplanationTest(unittest.TestCase):
+    def test_o8_exit_pe_is_a_multiple_not_dollars(self):
+        r = O.o8(10, 2, 15, 0, forecast_reviewed=True, **AGE)
+        self.assertIn("15.0x exit P/E", r["explanation"])
+        self.assertNotIn("$15.00x", r["explanation"])
+
+    def test_o6_unknown_analyst_count_says_unknown(self):
+        r = O.o6(5.1, 4, n_analysts=None, forecast_reviewed=True, forecast_drivers=DRIVERS)
+        self.assertEqual(r["reason_code"], "CONSENSUS_THIN")
+        self.assertNotIn("None", r["explanation"])
+
+
 class StructureTest(unittest.TestCase):
     def test_evaluators(self):
         self.assertEqual(sorted(O.EVALUATORS), K.ids("opportunity"))
@@ -414,7 +564,7 @@ class StructureTest(unittest.TestCase):
 
     def test_records_well_formed(self):
         recs = [O.o1(10, 1, **AGE), O.o2(900, 100, quarters(20), **AGE), O.o3(100, 10, 1000, **AGE), O.o4(2),
-                O.o5(100 * M_, "2026-01-01", as_of="2026-06-01"), O.o6(5, 4, n_analysts=3, forecast_reviewed=True),
+                O.o5(100 * M_, "2026-01-01", as_of="2026-06-01"), O.o6(5, 4, n_analysts=3, forecast_reviewed=True, forecast_drivers=DRIVERS),
                 O.o7(75, 100, forecast_reviewed=True, **AGE), O.o8(10, 2, 15, 0, forecast_reviewed=True, **AGE)]
         self.assertEqual([r["id"] for r in recs], K.ids("opportunity"))
         for r in recs:

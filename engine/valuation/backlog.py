@@ -13,7 +13,8 @@ Two steps:
 Evidence classes stay separate: backlog figures are "verified" (read from a filing), ratios and growth are "calculated",
 guidance is "management_projection". Every unknown is None; nothing is estimated in its place.
 Licensing: market cap and anything computed from it follow engine.ingestion.market_data.licensing (tagged "licensed",
-dropped from the tracked file, kept in private/ with --private). Prices typed into quotes.csv are not licensed.
+dropped from the tracked file, kept in private/ with --private). Quote-site or typed market caps belong in
+private/research/market_data/quotes.csv (read first, marked licensed); a public research/market_data/quotes.csv is not licensed.
 
 Usage:
   python -m engine.valuation.backlog import <workflow-output.json> [more.json ...]
@@ -155,6 +156,25 @@ def headline(measures):
 
 def _div(a, b): return a / b if a is not None and b else None
 
+_FLOW_MEASURES = ("bookings", "orders", "new_orders", "net_orders", "order_intake")
+
+def book_to_bill_check(rec, tol=0.01):
+    """(entries, problems): the book_to_bill entries of rec that may be a headline, and a sentence for each one dropped.
+    Book-to-bill is bookings over revenue. An entry whose value equals (within tol) value / prior_value of a bookings or
+    orders measure in the same record is bookings over the prior year's bookings (a growth ratio), not a book-to-bill."""
+    ratios = [(m, m["value"] / m["prior_value"]) for m in rec.get("measures") or []
+              if m.get("measure") in _FLOW_MEASURES and isinstance(m.get("value"), (int, float)) and isinstance(m.get("prior_value"), (int, float))
+              and not isinstance(m.get("value"), bool) and m["prior_value"] > 0]
+    keep, problems = [], []
+    for b in rec.get("book_to_bill") or []:
+        v = b.get("value")
+        hit = next((m for m, r in ratios if isinstance(v, (int, float)) and abs(v - r) <= tol), None)
+        if hit:
+            problems.append(f"book-to-bill {v} (period {b.get('period')}) equals {hit['measure']} / prior-year {hit['measure']} "
+                            f"({hit['value']:,.0f} / {hit['prior_value']:,.0f}), a growth ratio and not bookings over revenue; dropped")
+        else: keep.append(b)
+    return keep, problems
+
 def headline_growth(hm, crit=CRITERIA):
     """Growth of the headline measure over about a year from its own prior figure: value / prior_value - 1. None when the
     headline has no prior figure about 330 to 400 days earlier, or a prior of zero or less."""
@@ -192,8 +212,10 @@ def analyse(rec, supplier, fu, quote, today, provider_licensed=True):
     c["backlog_to_revenue"] = _div(hm["value"], rev) if usd and total else None
     share = hm.get("next12m_share") if hm else None
     c["next12m_coverage"] = _div(hm["value"] * share, rev) if usd and total and share is not None else None
-    btb = next((b for b in rec.get("book_to_bill") or [] if b.get("value") is not None), None)
+    btbs, btb_problems = book_to_bill_check(rec)
+    btb = next((b for b in btbs if b.get("value") is not None), None)
     c["book_to_bill"] = btb and dict(value=btb["value"], period=btb.get("period"), url=btb.get("url"))
+    if btb_problems: c["check_problems"] = btb_problems
     for k in ("revenue_ttm", "revenue_ttm_end", "revenue_growth_ttm", "gross_margin_ttm", "fcf_ttm"): c[k] = fu.get(k)
     c["shares_yoy"], c["shares_basis"], c["split"] = share_change(fu)
     c["public_float"], c["public_float_date"] = fu.get("public_float"), fu.get("public_float_date")
@@ -351,6 +373,7 @@ def render(d, missing, skipped):
         elif c.get("withheld"): s.append("- Market cap: withheld (price data private)")
         else: s.append("- Market cap: not available (no quote)")
         s.append(f"- Flags: {', '.join(c['flags']) or 'none'}")
+        s += [f"- Check problem: {x}" for x in c.get("check_problems") or []]
         s += [f"- {r}" for r in c["screen_reasons"]]
         s += ["", c["summary"] or "", ""]
         return s
@@ -362,7 +385,7 @@ def render(d, missing, skipped):
     L += ["## What is missing", "",
           f"- {len(missing)} confirmed suppliers have no backlog record yet" + (": " + ", ".join(m["name"] or m["cik"] for m in missing[:60]) + (" and more" if len(missing) > 60 else "") if missing else "") + ".",
           f"- {len(skipped)} records are for companies that are not confirmed suppliers in our maps, so they are left out" + (": " + ", ".join(s["name"] or s["cik"] for s in skipped[:30]) if skipped else "") + ".",
-          "- Market cap is shown only where research/market_data/quotes.csv (or the chosen provider) has a quote; licensed prices are never written to tracked files.",
+          "- Market cap is shown only where a quote exists (a licensed provider, or a typed quote in private/research/market_data/quotes.csv); licensed and quote-site prices are never written to tracked files.",
           "- Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.", "",
           "## Not investment advice", "",
           "This page is research output. It does not recommend buying or selling anything. Backlog can be cancelled, rescheduled or inflated by "

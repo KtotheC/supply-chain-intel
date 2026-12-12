@@ -26,7 +26,7 @@ Rules
     period is unknown when its newest end date is more than about 15 months before
     the share count date or today: revenue may have started since.
 
-Usage: python -m engine.valuation.contracts datacenter
+Usage: python -m engine.valuation.contracts datacenter [--private]
 """
 import json, os, re, sys, datetime
 from engine import config
@@ -265,7 +265,26 @@ def summarize(contracts, investments, fundamentals=None, market_cap=None, shares
         aggregates_note="backlog, RPO and ACV are listed under aggregates and are not added to the contracts")
     return out
 
-def build(sector):
+def read_quotes():
+    """{ticker: (market_cap, licensed)} from quotes.csv. private/research/market_data/quotes.csv is read first
+    (quote-site figures: licensed, never written to a tracked file); research/market_data/quotes.csv, if there is
+    one, fills the tickers the private file lacks (not licensed)."""
+    from engine.ingestion.market_data import quotes_paths, _is_private, CSVProvider
+    out = {}
+    for qp in quotes_paths():
+        if not os.path.exists(qp): continue
+        lic = _is_private(qp)
+        got = CSVProvider(path=qp).quotes(_tickers(qp))      # one rule for both readers: upper-cased tickers, the latest-dated row wins
+        for t, q in got.items():
+            if t not in out and q.get("market_cap"): out[t] = (float(q["market_cap"]), lic)
+    return out
+
+def _tickers(path):
+    import csv
+    with open(path, newline="") as fh:
+        return [(r.get("ticker") or "").strip() for r in csv.DictReader(fh) if (r.get("ticker") or "").strip()]
+
+def build(sector, private=False):
     rv = load_reviewed()
     disc = LIC.read_json(os.path.join(config.data_dir(sector), "discovered.json"))["companies"]
     prof = {c["cik"]: c for c in disc}
@@ -274,12 +293,7 @@ def build(sector):
     auto = json.load(open(auto_p)) if os.path.exists(auto_p) else {}
     contracts = [dict(c) for c in rv["contracts"]]
     unmatched = attach_mentions(contracts, auto, cik_of)
-    quotes = {}
-    qp = os.path.join(config.ROOT, "research", "market_data", "quotes.csv")
-    if os.path.exists(qp):
-        import csv
-        for r in csv.DictReader(open(qp)):
-            quotes[r["ticker"]] = float(r["market_cap"]) if r.get("market_cap") else None
+    quotes = read_quotes()
     companies = {}
     tickers = sorted({c["ticker"] for c in contracts} | {i["ticker"] for i in rv["customer_investments"]})
     for t in tickers:
@@ -292,19 +306,25 @@ def build(sector):
             cs.append(dict(id=f"{t}-RPO", ticker=t, cik=cik, counterparty="all customers", kind="rpo", aggregate=True,
                            as_of=fu.get("rpo_date"), total_value_usd=fu["rpo"], status="active", attributable=True,
                            value_basis="remaining performance obligations (XBRL)"))
-        companies[t] = dict(ticker=t, cik=cik, name=p.get("name"),
-                            **summarize(cs, iv, fu, quotes.get(t), fu.get("shares")))
+        cap, cap_lic = quotes.get(t, (None, False))
+        companies[t] = dict(ticker=t, cik=cik, name=p.get("name"), **summarize(cs, iv, fu, cap, fu.get("shares")))
+        if cap_lic:   # computed from a quote-site market cap: not for tracked files (licensing.public_view drops them)
+            for r in companies[t]["customer_investments"]:
+                if r.get("dilution_at_current_price") is not None: LIC.tag(r, ["dilution_at_current_price"])
+            if companies[t]["totals"].get("customer_investment_dilution") is not None:
+                LIC.tag(companies[t]["totals"], ["customer_investment_dilution"])
     out = dict(generated=datetime.date.today().isoformat(), rules=rv.get("rules"), companies=companies,
                unreviewed_mentions=sorted(unmatched, key=lambda m: -(m.get("value_usd") or 0)))
-    json.dump(out, open(os.path.join(config.data_dir(sector), "contracts.json"), "w"), indent=1)
-    write_md(sector, out)
+    LIC.write_json(os.path.join(config.data_dir(sector), "contracts.json"), out, private=private)
+    write_md(sector, LIC.public_view(out))
+    if private: write_md(sector, out, private=True)
     return out
 
 def money(v):
     if v is None: return "unknown"
     return f"${v/1e9:.2f}B" if abs(v) >= 1e9 else f"${v/1e6:.1f}M"
 
-def write_md(sector, out):
+def write_md(sector, out, private=False):
     L = ["# Normalized contracts", "", f"Generated {out['generated']} by `engine/valuation/contracts.py` from `research/contracts/contracts.json` "
          "and the automatic 8-K/10-K mentions. Research output, not investment advice.", ""]
     L += [f"- {r}" for r in out.get("rules") or []] + [""]
@@ -335,13 +355,13 @@ def write_md(sector, out):
                             if k == "aggregates" and any(x.get("included_in") == r["id"] for x in c["contracts"]) else ""))
         for r in c["customer_investments"]:
             if r.get("warrant_shares"):
-                L.append(f"- Customer warrant: {r['investor']} {r['instrument']}, {r['warrant_shares']:,} shares at ${r['strike_usd']} on {r['date']}; vesting: {r['vesting']}"
+                L.append(f"- Customer warrant: {r['investor']} {r['instrument']}, {r['warrant_shares']:,} shares at ${r['strike_usd']} on {r['date']}; vesting: {str(r['vesting']).rstrip('. ')}"
                          + (f"; purchase cap {money(r['purchase_cap_usd'])} (the most the customer may buy, not a commitment)" if r.get("purchase_cap_usd") else "")
-                         + (f"; up to {r['dilution_at_current_price']*100:.1f}% more shares" if r["dilution_at_current_price"] else "") + ". Not revenue.")
+                         + (f"; up to {r['dilution_at_current_price']*100:.1f}% more shares" if r.get("dilution_at_current_price") else "") + ". Not revenue.")
                 continue
             L.append(f"- Customer investment: {r['investor']} {r['instrument']} {money(r['principal_usd'])} on {r['date']}"
                      + (f" (repeat investor)" if r["repeat"] else "") + f"; purpose: {r['purpose']}. Not revenue; adds debt {money(r['debt_usd'])}, liability {money(r['liability_usd'])}"
-                     + (f", potential dilution about {r['dilution_at_current_price']*100:.1f}% at today's price" if r["dilution_at_current_price"] else "")
+                     + (f", potential dilution about {r['dilution_at_current_price']*100:.1f}% at today's price" if r.get("dilution_at_current_price") else "")
                      + (f"; the {r['issued_shares']:,.0f} shares issued are already in the reported share count" if r.get("issued_shares_in_share_count") else "") + ".")
         L.append("")
     L += ["## Unreviewed automatic mentions", "", "Contract values found in filings that match no reviewed record. Not summed anywhere.", "",
@@ -349,9 +369,12 @@ def write_md(sector, out):
     for m in out["unreviewed_mentions"][:80]:
         L.append(f"| {cell(m.get('ticker') or m['cik'])} | {cell(m['kind'])} | {money(m.get('value_usd'))} | {cell(m.get('counterparty'))} | {cell(m.get('date'))} | {cell(m.get('passage'), 140)} |")
     p = os.path.join(config.ROOT, "research", "contracts", "contracts.md")
-    open(p, "w").write("\n".join(L) + "\n")
+    text = "\n".join(L) + "\n"
+    if private: LIC.write_text(LIC.private_twin(p), text)
+    else: LIC.write_text(p, LIC.redact_text(text))   # the tracked copy is redacted as before
 
 if __name__ == "__main__":
-    o = build(sys.argv[1] if len(sys.argv) > 1 else "datacenter")
+    args = [a for a in sys.argv[1:] if a != "--private"]
+    o = build(args[0] if args else "datacenter", private="--private" in sys.argv)
     for t, c in o["companies"].items():
         print(t, {k: (round(v / 1e6, 1) if isinstance(v, float) and abs(v) > 1e4 else v) for k, v in c["totals"].items() if k != "aggregates_note"})

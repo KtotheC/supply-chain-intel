@@ -10,6 +10,7 @@ makes certain without the price, price problems, then the threshold.
 O2 takes the quarterly history as its positional `history`; the record's history field lists the observations
 actually used, so O2 has no separate provenance-history keyword."""
 import datetime
+from fractions import Fraction
 from . import compare as C, config as K, model as M
 
 
@@ -19,11 +20,27 @@ class _Na(Exception):
         self.code, self.msg = code, msg
 
 
+_BIG, _TINY = Fraction(10) ** 100, Fraction(1, 10 ** 100)
+
+
 def _ex(v):
+    """A number as a Fraction (None stays None). Unparsable, non-finite or absurdly large or small values (compare
+    refuses beyond 10^+-60; Fractions beyond 1e100 or below 1e-100 are refused here) raise _Na(IMPLAUSIBLE_INPUT)."""
     try:
-        return C.exact(v)
+        f = C.exact(v)
     except (ValueError, ArithmeticError):
         raise _Na("IMPLAUSIBLE_INPUT", f"{v!r} is not a usable number") from None
+    if f is not None and f != 0 and not _TINY <= abs(f) <= _BIG:
+        raise _Na("IMPLAUSIBLE_INPUT", f"{v!r} is outside the plausible range") from None
+    return f
+
+
+def _swing(v):
+    """A working-capital swing as an exact number, or None when missing or unusable (it only sets a flag)."""
+    try:
+        return _ex(v)
+    except _Na:
+        return None
 
 
 def _m(x):
@@ -33,7 +50,9 @@ def _m(x):
         return f"{s}${a / 1e9:.2f}B"
     if a >= 1e6:
         return f"{s}${a / 1e6:.1f}M"
-    return f"{s}${a:,.2f}" if a < 1000 else f"{s}${a:,.0f}"
+    if a >= 1000:
+        return f"{s}${a:,.0f}"
+    return f"{s}${a:,.2f}" if a == 0 or a >= 0.1 else f"{s}${a:.3g}"
 
 
 def _pct(x):
@@ -42,6 +61,12 @@ def _pct(x):
 
 def _na(pid, e, **kw):
     return M.na(pid, e.code, e.msg, **kw)
+
+
+def _implausible(pid, kw, why="a value is out of range, not finite or too large or small to represent"):
+    """IMPLAUSIBLE_INPUT for a ValueError/ArithmeticError escaping from compare (never-raise contract)."""
+    return M.na(pid, "IMPLAUSIBLE_INPUT", why,
+                **{k: v for k, v in kw.items() if k in ("as_of", "inputs", "history")})
 
 
 def _price(pid, price, age, conflict):
@@ -57,9 +82,21 @@ def _price_msg(code, age):
 
 
 def _date(d):
-    if d is None or isinstance(d, datetime.date):
+    """A date (datetimes are cut to the day); None stays None; an unparsable value raises ValueError."""
+    if d is None:
+        return None
+    if isinstance(d, datetime.datetime):
+        return d.date()
+    if isinstance(d, datetime.date):
         return d
-    return datetime.date.fromisoformat(str(d)[:10])
+    return datetime.date.fromisoformat(str(d).strip()[:10])
+
+
+def _date_or_none(d):
+    try:
+        return _date(d)
+    except (ValueError, TypeError):
+        return None
 
 
 # ---------------------------------------------------------------- O1
@@ -86,6 +123,8 @@ def o1(price, ntm_eps, *, n_analysts=None, price_age_days=None, price_conflict=F
                         f"{float(K.threshold('O1')):g}x", **kw)
     except _Na as e:
         return _na("O1", e, **kw)
+    except (ValueError, ArithmeticError):
+        return _implausible("O1", kw)
 
 
 # ---------------------------------------------------------------- O2
@@ -103,17 +142,21 @@ def o2(current_ev, current_ebitda, history, *, structural_break_unsized=False, c
         if ebitda is None:
             return M.na("O2", "TAG_MISSING", "current EBITDA is missing", **kw)
         items = list(history[-nq:]) if isinstance(history, (list, tuple)) else []
-        since = _date(comparable_since)
+        try:
+            since = _date(comparable_since)
+        except (ValueError, TypeError):
+            return M.na("O2", "STRUCTURAL_BREAK_UNSIZED", f"comparable_since {comparable_since!r} is not a "
+                        "date, so the comparable window is not dated", **kw)
         if since is not None:
-            items = [h for h in items
-                     if not (isinstance(h, dict) and h.get("date") is not None and _date(h["date"]) < since)]
+            # an item with no (readable) date cannot be shown to be after the break, so it is dropped
+            items = [h for h in items if isinstance(h, dict) and (_date_or_none(h.get("date")) or datetime.date.min) >= since]
         obs, mults = [], []
         for h in items:
             if not isinstance(h, dict):
                 continue
             try:
-                hev, heb = C.exact(h.get("ev")), C.exact(h.get("ebitda"))
-            except (ValueError, ArithmeticError):
+                hev, heb = _ex(h.get("ev")), _ex(h.get("ebitda"))
+            except _Na:
                 continue
             if hev is None or heb is None or heb <= 0:
                 continue
@@ -144,6 +187,8 @@ def o2(current_ev, current_ebitda, history, *, structural_break_unsized=False, c
                         extra=extra, **kw)
     except _Na as e:
         return _na("O2", e, **kw)
+    except (ValueError, ArithmeticError):
+        return _implausible("O2", kw)
 
 
 # ---------------------------------------------------------------- O3
@@ -163,7 +208,7 @@ def o3(ttm_ocf, ttm_capex, market_cap, *, wc_swing=None, price_age_days=None, pr
         if mc is not None and mc <= 0:
             return M.na("O3", "IMPLAUSIBLE_INPUT", f"market cap {_m(mc)} is not positive", **kw)
         fcf = ocf - capex
-        flags = ["wc_swing"] if M.wc_swing_flag(wc_swing, ocf) else []
+        flags = ["wc_swing"] if M.wc_swing_flag(_swing(wc_swing), ocf) else []
         note = "; working-capital swing is large against operating cash flow, so TTM FCF may be distorted" \
             if flags else ""
         kw["flags"] = flags
@@ -178,6 +223,8 @@ def o3(ttm_ocf, ttm_capex, market_cap, *, wc_swing=None, price_age_days=None, pr
                         f"{_pct(K.threshold('O3'))}{note}", **kw)
     except _Na as e:
         return _na("O3", e, **{k: v for k, v in kw.items() if k in ("as_of", "inputs", "history")})
+    except (ValueError, ArithmeticError):
+        return _implausible("O3", kw)
 
 
 # ---------------------------------------------------------------- O4
@@ -188,10 +235,10 @@ def o4(n_firms, *, provider=True, as_of=None, inputs=None, history=None):
         return M.na("O4", "NO_ANALYST_PROVIDER", "no analyst-coverage provider, so coverage is unknown", **kw)
     try:
         n = _ex(n_firms)
-    except _Na:
+    except (_Na, ValueError, ArithmeticError):
         n = None
     if n is None or n < 0 or n.denominator != 1:
-        return M.na("O4", "NO_ANALYST_PROVIDER", f"coverage count {n_firms!r} is unusable", **kw)
+        return M.na("O4", "IMPLAUSIBLE_INPUT", f"coverage count {str(n_firms)[:40]!r} is not a non-negative whole number", **kw)
     return M.decide("O4", n, f"{int(n)} active analyst firms vs limit {int(K.threshold('O4'))}"
                     + (" (confirmed zero)" if n == 0 else ""), **kw)
 
@@ -199,6 +246,7 @@ def o4(n_firms, *, provider=True, as_of=None, inputs=None, history=None):
 # ---------------------------------------------------------------- O5
 def o5(float_usd, float_date, *, as_of, currency="USD", affiliate_data_complete=True, inputs=None, history=None):
     """Public float from the 10-K cover within [$20M, $500M] (inclusive); older than 456 days is NA."""
+    as_of = _date_or_none(as_of)
     kw = dict(as_of=as_of, inputs=inputs, history=history)
     try:
         fl = _ex(float_usd)
@@ -211,10 +259,10 @@ def o5(float_usd, float_date, *, as_of, currency="USD", affiliate_data_complete=
                         "is unreliable", **kw)
         if fl < 0:
             return M.na("O5", "IMPLAUSIBLE_INPUT", f"float {_m(fl)} is negative", **kw)
-        fd, ao = _date(float_date), _date(as_of)
+        fd, ao = _date_or_none(float_date), as_of
         if fd is None or ao is None:
-            return M.na("O5", "FLOAT_STALE", "float date or evaluation date unknown, so its age cannot be "
-                        "checked", **kw)
+            return M.na("O5", "FLOAT_STALE", "float date or evaluation date unknown or unreadable, so its age "
+                        "cannot be checked", **kw)
         age = (ao - fd).days
         if age < 0:
             return M.na("O5", "IMPLAUSIBLE_INPUT", f"float date {fd} is after the evaluation date {ao}", **kw)
@@ -228,33 +276,36 @@ def o5(float_usd, float_date, *, as_of, currency="USD", affiliate_data_complete=
                         f"{_m(rng['le'])}", **kw)
     except _Na as e:
         return _na("O5", e, **kw)
+    except (ValueError, ArithmeticError):
+        return _implausible("O5", kw)
 
 
 # ---------------------------------------------------------------- O6
 def o6(internal_eps, consensus_eps, *, n_analysts, forecast_reviewed, periods_match=True, basis_match=True,
        forecast_drivers=None, as_of=None, inputs=None, history=None):
-    """Internal EPS / consensus EPS - 1 >= 15%. forecast_drivers, when given, must cover the required list."""
+    """Internal EPS / consensus EPS - 1 >= 15%. forecast_drivers must cover the required list; None means not shown."""
     kw = dict(as_of=as_of, inputs=inputs, history=history)
     try:
-        ie = _ex(internal_eps)
-        if ie is None:
+        if internal_eps is None:
             return M.na("O6", "NO_FORECAST", "no internal forecast EPS", **kw)
-        if forecast_drivers is not None:
-            if isinstance(forecast_drivers, dict):
-                have = {k for k, v in forecast_drivers.items() if v is not None and v is not False}
-            else:
-                have = set(forecast_drivers)
-            missing = [d for d in K.pillar("O6")["required_forecast_drivers"] if d not in have]
-            if missing:
-                return M.na("O6", "NO_FORECAST", "forecast does not model: " + ", ".join(missing), **kw)
+        if forecast_drivers is None:      # the drivers were not shown: the forecast cannot be checked for completeness
+            return M.na("O6", "NO_FORECAST", "the forecast drivers were not shown", **kw)
+        if isinstance(forecast_drivers, dict):
+            have = {k for k, v in forecast_drivers.items() if v is not None and v is not False}
+        else:
+            have = set(forecast_drivers)
+        missing = [d for d in K.pillar("O6")["required_forecast_drivers"] if d not in have]
+        if missing:
+            return M.na("O6", "NO_FORECAST", "forecast does not model: " + ", ".join(missing), **kw)
         if not forecast_reviewed:
             return M.na("O6", "FORECAST_UNREVIEWED", "internal forecast has not been reviewed", **kw)
+        ie = _ex(internal_eps)
         ce = _ex(consensus_eps)
         if ce is None:
             return M.na("O6", "NO_CONSENSUS", "no consensus EPS", **kw)
         if n_analysts is None or _ex(n_analysts) < K.limit("o6_min_analysts"):
-            return M.na("O6", "CONSENSUS_THIN", f"{n_analysts} analysts, need {K.limit('o6_min_analysts')}",
-                        **kw)
+            return M.na("O6", "CONSENSUS_THIN", f"{'unknown number of' if n_analysts is None else n_analysts} "
+                        f"analysts, need {K.limit('o6_min_analysts')}", **kw)
         if not periods_match or not basis_match:
             return M.na("O6", "CONSENSUS_MISMATCH", "consensus fiscal period or accounting basis differs from "
                         "the internal forecast", **kw)
@@ -266,6 +317,8 @@ def o6(internal_eps, consensus_eps, *, n_analysts, forecast_reviewed, periods_ma
                         review_status="reviewed", extra={"n_analysts": n_analysts}, **kw)
     except _Na as e:
         return _na("O6", e, **kw)
+    except (ValueError, ArithmeticError):
+        return _implausible("O6", kw)
 
 
 # ---------------------------------------------------------------- O7
@@ -274,19 +327,19 @@ def o7(price, intrinsic_value, *, forecast_reviewed, price_age_days=None, price_
     """Margin of safety = 1 - price / base-case intrinsic value >= 25%. IV <= 0 fails without the price."""
     kw = dict(as_of=as_of, inputs=inputs, history=history, extra={"bear": bear, "bull": bull})
     try:
-        iv = _ex(intrinsic_value)
-        if iv is None:
+        if intrinsic_value is None:
             return M.na("O7", "NO_FORECAST", "no intrinsic value (no forecast)", **kw)
         if not forecast_reviewed:
             return M.na("O7", "FORECAST_UNREVIEWED", "forecast behind the intrinsic value is not reviewed", **kw)
         if not dcf_ok:
             return M.na("O7", "DCF_INPUT_MISSING", "a DCF input is missing", **kw)
         kw["review_status"] = "reviewed"
+        iv = _ex(intrinsic_value)
         if iv <= 0:
             return M.result("O7", M.FAIL, explanation=f"intrinsic value {_m(iv)} is not positive", **kw)
         p = _ex(price)
         if p is not None and p <= 0:
-            p = None
+            return M.na("O7", "IMPLAUSIBLE_INPUT", f"price {_m(p)} is not positive", **kw)
         code = _price("O7", p, price_age_days, price_conflict)
         if code:
             return M.na("O7", code, _price_msg(code, price_age_days), **kw)
@@ -295,6 +348,8 @@ def o7(price, intrinsic_value, *, forecast_reviewed, price_age_days=None, price_
                         f"{_pct(mos)} vs limit {_pct(K.threshold('O7'))}", **kw)
     except _Na as e:
         return _na("O7", e, **kw)
+    except (ValueError, ArithmeticError):
+        return _implausible("O7", kw)
 
 
 # ---------------------------------------------------------------- O8
@@ -336,7 +391,7 @@ def _o8_core(price0, price5_fn, dividends, *, forecast_reviewed, price_age_days,
         extra.update(price_5=C.display(p5), dividends_total=C.display(total))
         years = K.valuation("horizon_years")
         end = p5 + total
-        basis = (f"year-five price {_m(p5)}" + (f" ({_m(exit_pe)}x exit P/E)" if exit_pe is not None else "")
+        basis = (f"year-five price {_m(p5)}" + (f" ({float(exit_pe):.1f}x exit P/E)" if exit_pe is not None else "")
                  + f" + dividends {_m(total)}")
         if end == 0:
             kw["extra"] = extra
@@ -351,11 +406,14 @@ def _o8_core(price0, price5_fn, dividends, *, forecast_reviewed, price_age_days,
         extra["growth_factor"] = C.text(factor)
         kw["extra"] = extra
         cagr = C.cagr_display(p0, end, years)
-        return M.result("O8", M.PASS if ok else M.FAIL, value=cagr, explanation=
+        shown = "not displayable" if cagr is None else f"{cagr * 100:.1f}%"
+        return M.result("O8", M.PASS if ok else M.FAIL, value=cagr, display_only=True, explanation=
                         f"{basis} vs price today {_m(p0)}: {float(factor):.2f}x in {int(years)} years = "
-                        f"{cagr * 100:.1f}% a year vs limit {_pct(thr)}", **kw)
+                        f"{shown} a year vs limit {_pct(thr)}", **kw)
     except _Na as e:
         return _na("O8", e, **kw)
+    except (ValueError, ArithmeticError):
+        return _implausible("O8", kw)
 
 
 def o8(price0, eps5, median_exit_pe, dividends, *, forecast_reviewed, price_age_days=None,

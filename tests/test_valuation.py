@@ -8,11 +8,11 @@ def fact(start, end, val, filed, form="10-Q", fp="Q3"):
 
 class TestReverse(unittest.TestCase):
     def test_review_example(self):
-        # Broadwind example from the Dec 2026 review: 5x at 20x P/E and 10% margin, no dilution
-        r = required(57.57e6, 5, 20, 0.10)
-        self.assertAlmostEqual(r["future_market_cap"] / 1e6, 287.85, places=1)
-        self.assertAlmostEqual(r["net_profit"] / 1e6, 14.39, places=1)
-        self.assertAlmostEqual(r["revenue"] / 1e6, 143.9, places=0)
+        # a synthetic $50M company: 5x at 20x P/E and 10% margin, no dilution
+        r = required(50e6, 5, 20, 0.10)
+        self.assertAlmostEqual(r["future_market_cap"] / 1e6, 250.0, places=1)
+        self.assertAlmostEqual(r["net_profit"] / 1e6, 12.5, places=1)
+        self.assertAlmostEqual(r["revenue"] / 1e6, 125.0, places=0)
 
     def test_dilution(self):
         self.assertAlmostEqual(required(100e6, 2, 10, 0.1, dilution=0.5)["net_profit"], 30e6)

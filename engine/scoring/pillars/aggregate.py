@@ -98,11 +98,15 @@ def _gates(by, evidence_score, relationship_verified, open_conflicts):
         gates.append(dict(rule="relationship_verified", kind="evidence", ok=ok,
                           detail="supplier relationship verified" if ok else "supplier relationship not verified"))
     floor = er["evidence_score_ge"]
-    ok = evidence_score is not None and C.check(evidence_score, "ge", floor)
+    try:
+        ok = evidence_score is not None and C.check(evidence_score, "ge", floor)
+    except (ValueError, ArithmeticError):   # NaN, infinity or text: no usable score, so the gate fails
+        ok, evidence_score = False, None
     gates.append(dict(rule=f"evidence_score_ge_{floor}", kind="evidence", ok=ok,
                       detail=f"evidence score {evidence_score if evidence_score is not None else 'unknown'}; need {floor}"))
     if er["no_open_conflicts"]:
-        oc = list(open_conflicts or ())
+        oc = [open_conflicts] if isinstance(open_conflicts, str) and open_conflicts else \
+            [] if isinstance(open_conflicts, str) else list(open_conflicts or ())
         gates.append(dict(rule="no_open_conflicts", kind="evidence", ok=not oc,
                           detail="no open conflicts" if not oc else f"{len(oc)} open conflict(s)"))
     return gates

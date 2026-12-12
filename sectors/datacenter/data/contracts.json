@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-12",
  "rules": [
   "Each record is one unique contract; mentions in later filings are attached to it, never added again.",
   "Aggregates (backlog, RPO, ACV) are never added to individual contracts or to each other.",
@@ -521,7 +521,6 @@
      "purchase_cap_usd": null,
      "investor_is_customer": true,
      "linked_contract": "BLZE-COREWEAVE-2026",
-     "dilution_at_current_price": 0.06637462025316455,
      "repeat": false,
      "evidence": [
       {
@@ -530,7 +529,8 @@
        "date": "2026-06-23",
        "says": "issued to CoreWeave (1) a Common Stock Purchase Warrant to purchase up to 3,053,314 shares ... and (2) ... up to 1,141,562 shares ... exercise price per share of $7.60"
       }
-     ]
+     ],
+     "withheld": "price data private"
     }
    ],
    "totals": {
@@ -552,9 +552,9 @@
     "incremental_vs_ttm": null,
     "customer_investment_debt_usd": null,
     "customer_deposit_liability_usd": null,
-    "customer_investment_dilution": 0.06637462025316455,
     "customer_investment_dilution_unknown": 0,
-    "aggregates_note": "backlog, RPO and ACV are listed under aggregates and are not added to the contracts"
+    "aggregates_note": "backlog, RPO and ACV are listed under aggregates and are not added to the contracts",
+    "withheld": "price data private"
    }
   },
   "BWEN": {

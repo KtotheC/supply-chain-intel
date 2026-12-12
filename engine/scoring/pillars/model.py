@@ -6,7 +6,7 @@ review_status, estimate_flag, flags[], known_from, as_of, licensed, config_versi
 
 Rules enforced here: an NA always carries a reason code from the config; pass and fail never carry one;
 withheld carries LICENCE_WITHHELD; evidence classes and source kinds come from the fixed lists."""
-import datetime
+import copy, datetime
 from . import compare as C, config as K
 
 PASS, FAIL, NA, WITHHELD = "pass", "fail", "na", "withheld"
@@ -21,9 +21,11 @@ def _date(d):
 
 def result(pid, status, *, value=None, reason_code=None, explanation="", inputs=None, history=None,
            evidence_class=None, source_kind=None, review_status=None, estimate_flag=False, flags=None,
-           known_from=None, as_of=None, extra=None):
+           known_from=None, as_of=None, extra=None, display_only=False):
     """A checked pillar record. `value` is the measured quantity (a ratio, multiple, difference or count) in
-    exact form; it is stored both as a display float and as an exact string."""
+    exact form; it is stored both as a display float and as an exact string. display_only=True marks a value
+    that is itself a rounded display figure (a CAGR, which is irrational in general): value_exact is then None
+    and the exact quantity the decision used belongs in extra (for example extra["growth_factor"])."""
     p = K.pillar(pid)
     if status not in STATUSES:
         raise ValueError(f"{pid}: unknown status {status!r}")
@@ -41,9 +43,10 @@ def result(pid, status, *, value=None, reason_code=None, explanation="", inputs=
     if sk not in K.cfg()["source_kinds"]:
         raise ValueError(f"{pid}: unknown source kind {sk!r}")
     v = None if value is None else C.exact(value)
+    shown = C.display(v)
     return dict(
         id=pid, category=p["category"], name=p["name"], label=p.get("label"), status=status,
-        value=C.display(v), value_exact=C.text(v),
+        value=shown, value_exact=None if display_only or (v is not None and shown is None) else C.text(v),
         threshold=p.get("threshold"), op=p.get("op"), unit=p.get("unit"),
         reason_code=reason_code if status in (NA, WITHHELD) else None,
         fetch_hint=K.fetch_hint(reason_code) if status in (NA, WITHHELD) else None,
@@ -86,17 +89,20 @@ def wc_swing_flag(swing, ocf):
     (absolute values: a swing distorts FCF in either direction). Unknown inputs give False."""
     if swing is None or ocf is None:
         return False
-    o = abs(C.exact(ocf))
+    try:
+        s, o = C.exact(swing), abs(C.exact(ocf))
+    except (TypeError, ValueError, ArithmeticError):
+        return False
     if o == 0:
-        return C.exact(swing) != 0
-    return abs(C.exact(swing)) > K.limit("wc_swing_flag_pct_of_ocf") * o
+        return s != 0
+    return abs(s) > K.limit("wc_swing_flag_pct_of_ocf") * o
 
 
 def withhold(rec):
     """The public copy of a licensed pillar result: status withheld, no value, no inputs that carry it."""
     if not rec.get("licensed"):
-        return dict(rec)
-    out = dict(rec)
+        return copy.deepcopy(rec)      # a public card must never share lists or dicts with the private record
+    out = copy.deepcopy(rec)
     out.update(status=WITHHELD, value=None, value_exact=None, reason_code="LICENCE_WITHHELD",
                fetch_hint=K.fetch_hint("LICENCE_WITHHELD"), explanation="price or consensus data: shown on the private page only",
                inputs=[], history=[], extra={})

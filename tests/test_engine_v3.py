@@ -71,8 +71,8 @@ class TestContracts(unittest.TestCase):
                dict(id="S", investor="Micron", instrument="shares (settlement)", investor_is_customer=False, date="2026-10-05",
                     treatment=dict(dilutive=True, issued_shares=1e6))]
         # issued after the share count date, so not yet in it (see tests/test_fix_contracts.py for the other cases)
-        out = K.summarize([], inv, dict(shares_date="2026-09-30"), market_cap=541e6, shares=63.2e6)
-        self.assertAlmostEqual(out["totals"]["customer_investment_dilution"], (4194876 + 1e6) / 63.2e6)
+        out = K.summarize([], inv, dict(shares_date="2026-09-30"), market_cap=500e6, shares=60e6)
+        self.assertAlmostEqual(out["totals"]["customer_investment_dilution"], (4194876 + 1e6) / 60e6)
         self.assertIsNone(out["totals"]["committed_annual_usd"])          # a warrant is never revenue
         self.assertIsNone(out["totals"]["customer_investment_debt_usd"])
         # a settlement share purchase is not customer confirmation of supply

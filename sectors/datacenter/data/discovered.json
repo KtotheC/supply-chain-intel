@@ -14008,11 +14008,11 @@
     "debt": 21200000,
     "balance_sheet_date": "2026-09-30",
     "price": null,
-    "price_date": "2026-12-01",
-    "market_cap": 2500000000.0,
-    "enterprise_value": 1967262000.0,
+    "price_date": null,
+    "market_cap": null,
+    "enterprise_value": null,
     "adv_usd_30d": null,
-    "market_source": "csv:research/market_data/quotes.csv (user-supplied (approximate))"
+    "market_source": null
    },
    "fundamentals": {
     "revenue_ttm": 170964000,
@@ -14312,11 +14312,11 @@
     "debt": 2879000,
     "balance_sheet_date": "2026-09-30",
     "price": null,
-    "price_date": "2026-12-03",
-    "market_cap": 840000000.0,
-    "enterprise_value": 667227000.0,
+    "price_date": null,
+    "market_cap": null,
+    "enterprise_value": null,
     "adv_usd_30d": null,
-    "market_source": "csv:research/market_data/quotes.csv (user-supplied (approximate))"
+    "market_source": null
    },
    "fundamentals": {
     "revenue_ttm": 674182000,
@@ -58849,11 +58849,11 @@
     "debt": null,
     "balance_sheet_date": "2026-09-30",
     "price": null,
-    "price_date": "2026-12-02",
-    "market_cap": 80600000.0,
-    "enterprise_value": 75266564.0,
+    "price_date": null,
+    "market_cap": null,
+    "enterprise_value": null,
     "adv_usd_30d": null,
-    "market_source": "csv:research/market_data/quotes.csv (user-supplied (stockanalysis.com))"
+    "market_source": null
    },
    "fundamentals": {
     "revenue_ttm": 25273723,
@@ -62470,11 +62470,11 @@
     "debt": 3108000,
     "balance_sheet_date": "2026-09-30",
     "price": null,
-    "price_date": "2026-12-02",
-    "market_cap": 57570000.0,
-    "enterprise_value": 44519000.0,
+    "price_date": null,
+    "market_cap": null,
+    "enterprise_value": null,
     "adv_usd_30d": null,
-    "market_source": "csv:research/market_data/quotes.csv (user-supplied (stockanalysis.com))"
+    "market_source": null
    },
    "fundamentals": {
     "revenue_ttm": null,
@@ -80433,11 +80433,11 @@
     "debt": 194485000,
     "balance_sheet_date": "2026-09-30",
     "price": null,
-    "price_date": "2026-12-02",
-    "market_cap": 541000000.0,
-    "enterprise_value": 505244000.0,
+    "price_date": null,
+    "market_cap": null,
+    "enterprise_value": null,
     "adv_usd_30d": null,
-    "market_source": "csv:research/market_data/quotes.csv (user-supplied (stockanalysis.com))"
+    "market_source": null
    },
    "fundamentals": {
     "revenue_ttm": 165795000,

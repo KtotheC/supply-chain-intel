@@ -11,7 +11,8 @@ public_view(obj) is the one function that decides what a tracked file may hold: 
 key (or swaps in its "<key>_public" text), removes the tag, and leaves "withheld": "price data private".
 Every writer of tracked files (research/**, sectors/*/site/*.json, sectors/*/data/**) writes
 public_view(x); with --private the full x is also written under private/ (engine.config.PRIVATE_DIR, ignored
-by git). Prices a person typed into research/market_data/quotes.csv are not licensed and are never tagged.
+by git). Quote-site figures a person typed are kept in private/research/market_data/quotes.csv (the CSV provider reads
+that file first and marks its rows licensed); a public research/market_data/quotes.csv, if one is ever added, is not licensed.
 Missing values stay missing: nothing here replaces a dropped number with an estimate.
 """
 import copy, json, os, shutil
@@ -21,8 +22,19 @@ NOTE = "price data private"
 # keys of a valuation point that are computed from a licensed price (or from a provider split factor)
 PRICE_DERIVED = ("price", "market_cap", "fd_market_cap", "fd_shares", "ev", "ev_revenue", "ev_ebitda", "fcf_yield", "adv_usd_30d",
                  "conversion_shares", "converted_debt", "ev_revenue_pct", "ev_ebitda_pct", "fcf_yield_pct", "market_cap_pct",
-                 "ev_revenue_pct_full", "ev_ebitda_pct_full", "fcf_yield_pct_full", "market_cap_pct_full", "crosscheck", "series")
+                 "ev_revenue_pct_full", "ev_ebitda_pct_full", "fcf_yield_pct_full", "market_cap_pct_full", "crosscheck", "series",
+                 "pe_5y_total", "p_fcf_5y_total", "fcf_yield_ttm", "ev_fcf", "margin_of_safety", "expected_return",
+                 "float_usd_at_price", "backlog_to_consensus", "p_beat_vs_consensus")
+# a key that starts with one of these is price-derived too: implied_* (implied growth, implied margin, ...), intrinsic_value_*
+PRICE_DERIVED_PREFIXES = ("implied_", "intrinsic_value_")
 SPLIT_DERIVED = ("shares", "diluted_shares")   # put on one share basis with the provider's split factors
+
+def is_price_derived(key):
+    return isinstance(key, str) and (key in PRICE_DERIVED or key.startswith(PRICE_DERIVED_PREFIXES))
+
+def price_keys(rec):
+    """The keys of rec that are computed from a price (PRICE_DERIVED names and the two prefixes), for tag(rec, price_keys(rec))."""
+    return [k for k in rec if is_price_derived(k)]
 
 def tag(rec, keys):
     """Mark the keys of rec that exist as licensed; returns rec."""
@@ -408,14 +420,24 @@ def _weak_price(seg):
             out.append(seg[last:a]); out.append(WITHHELD); last = b
     return "".join(out) + seg[last:] if out else seg
 
-def _primary(src):
-    """A source the public copy may show a market cap from: an SEC filing, or a quote the user typed into
-    research/market_data/quotes.csv (source "csv:...", not licensed)."""
-    return isinstance(src, str) and (bool(SEC_URL.match(src)) or src.startswith("csv:"))
+PUBLIC_CSV = "csv:research/market_data/quotes.csv"
+
+def _public_source(src):
+    """A source the public copy may show a market cap from: an SEC filing, or a quote typed into the PUBLIC
+    research/market_data/quotes.csv (source "csv:research/market_data/quotes.csv (...)"). A source naming private/
+    (the quote-site rows, which are not redistributable), a price-history file (licensed), any other csv path, or a
+    path that climbs out with ".." is not public."""
+    if not isinstance(src, str): return False
+    if SEC_URL.match(src): return True
+    if not src.startswith(PUBLIC_CSV): return False
+    rest = src[len(PUBLIC_CSV):]
+    return rest == "" or rest.startswith(" ")      # "quotes.csv" or "quotes.csv (note)", not "quotes.csv/../x" or "quotes.csvx"
+
+_primary = _public_source   # old name
 
 def _quote_from_filing(d):
     if d.get("accession") or d.get("acc"): return True
-    return any(_primary(d.get(k)) for k in ("url", "source_url", "doc_url", "filing_url", "source") if isinstance(d.get(k), str))
+    return any(_public_source(d.get(k)) for k in ("url", "source_url", "doc_url", "filing_url", "source") if isinstance(d.get(k), str))
 
 def scrub(obj):
     """A public copy of obj: market caps not sourced from an SEC filing are withheld (with what is computed from them),
@@ -488,28 +510,28 @@ def _scrub(o, filing=False, mkt=False, nums=False):
             else: out[k] = redact_text(v)
             continue
         if k in ("market_cap_usd", "enterprise_value_usd") and isinstance(v, dict) and not nums:
-            if v.get("value") is not None and not _primary(v.get("source")):
+            if v.get("value") is not None and not _public_source(v.get("source")):
                 out[k] = dict(value=None, note=CAP_WITHHELD, **{x: v[x] for x in ("class",) if x in v and k == "market_cap_usd"}); hit = True
             else: out[k], _ = _scrub(v, filing, km, nums)
             continue
         if k == "market_cap" and isinstance(v, dict) and not nums:
             vals = [x for x in ("value_usd", "value_local", "value") if v.get(x) is not None]
             src = v.get("source")
-            if vals and not _primary(src.get("url") if isinstance(src, dict) else src):
+            if vals and not _public_source(src.get("url") if isinstance(src, dict) else src):
                 m, _ = _scrub(v, filing, True)
                 out[k] = dict(m, **{x: None for x in vals}, note=CAP_WITHHELD); hit = True
             else: out[k], _ = _scrub(v, filing, km, nums)
             continue
         out[k], w = _scrub(v, filing, km, nums); hit = hit or (w and not nums)
     if "market_cap_usd" in o and not isinstance(o["market_cap_usd"], dict) and o["market_cap_usd"] is not None \
-            and not _primary(o.get("market_cap_source")):
+            and not _public_source(o.get("market_cap_source")):
         out["market_cap_usd"] = None; hit = True
         for k in ("market_cap_date", "market_cap_method", "market_cap_checked"):
             if k in out: out[k] = None
         out["market_cap_source"] = CAP_WITHHELD
     # a company's market record (cap, EV, P/E, price) whose market cap is not from an SEC filing
-    if any(k in o for k in ("market_cap_usd", "market_cap", "mcap") + _CAP_SRC) and not _primary(_src_of(o)) \
-            or isinstance(o.get("enterprise_value_usd"), (int, float)) and not isinstance(o.get("enterprise_value_usd"), bool) and not _primary(_src_of(o)):
+    if any(k in o for k in ("market_cap_usd", "market_cap", "mcap") + _CAP_SRC) and not _public_source(_src_of(o)) \
+            or isinstance(o.get("enterprise_value_usd"), (int, float)) and not isinstance(o.get("enterprise_value_usd"), bool) and not _public_source(_src_of(o)):
         for k in MKT_NUM:
             if isinstance(out.get(k), (int, float)) and not isinstance(out.get(k), bool): out[k] = None; hit = True
     if hit:     # values worked out from a withheld market cap go with it

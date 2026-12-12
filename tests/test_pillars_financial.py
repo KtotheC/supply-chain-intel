@@ -598,5 +598,147 @@ class RecordTests(unittest.TestCase):
             self.assertEqual(codes, set(K.pillar(pid)["na_codes"]) - {"FY_GAP"}, pid)
 
 
+
+# ---------------------------------------------------------------------------------------------- adversarial review
+import itertools
+import time
+
+_NASTY = [None, 0, -1, 1, 0.0, 1e-300, 5e-324, 1e300, 1e308, -1e308, 10 ** 400, -10 ** 400, "0", "-3.5", "1e5", "abc",
+          "", "nan", "1e999999999", "1e-999999999", Decimal("1e500"), Decimal("-0.0000001"), Fraction(1, 3),
+          Fraction(1, 10 ** 500), float("nan"), float("inf"), float("-inf"), Decimal("NaN"), Decimal("sNaN"), 2.5, 100,
+          1000000]
+_SMALL = [None, 0, -1, 1, 1e300, 10 ** 400, "abc", "1e999999999", float("nan"), Fraction(1, 10 ** 500), 2.5, Decimal("NaN")]
+
+
+class FuzzNeverRaises(unittest.TestCase):
+    """Every function, nasty inputs (None, 0, negative, tiny, huge, NaN, inf, text, Decimal, Fraction): always a valid
+    record, every NA code inside the pillar's na_codes, never an exception or a hang."""
+
+    def check(self, pid, calls):
+        t0 = time.time()
+        for fn, a, k in calls:
+            try:
+                r = fn(*a, **k)
+            except Exception as e:                      # pragma: no cover - the failure message is the point
+                self.fail(f"{pid} raised {type(e).__name__}: {str(e)[:80]} for {str(a)[:100]} {str(k)[:100]}")
+            self.assertEqual(r["id"], pid)
+            self.assertIn(r["status"], (M.PASS, M.FAIL, M.NA))
+            if r["status"] == M.NA:
+                self.assertIn(r["reason_code"], K.pillar(pid)["na_codes"], (r["explanation"], str(a)[:80]))
+            else:
+                self.assertIsNone(r["reason_code"])
+        self.assertLess(time.time() - t0, 60)
+
+    def test_f1(self):
+        self.check("F1", ((F.f1, (mc, [v] * 5 if j else [v, 1, 2, 3, 4]), dict(price_age_days=age, price_conflict=cf))
+                          for mc, v, age, cf, j in itertools.product(_NASTY, _NASTY, (None, 0, 8), (False, True), (0, 1))))
+
+    def test_f2(self):
+        keys = ["operating_income", "pretax_income", "income_tax", "equity", "debt", "cash_and_investments"]
+
+        def calls():
+            for k, v in itertools.product(keys, _NASTY):
+                row = dict(operating_income=10, pretax_income=10, income_tax=2, equity=50, debt=5, cash_and_investments=3)
+                row[k] = v
+                yield F.f2, ([dict(row) for _ in range(5)],), {}
+                yield F.f2, ([dict(row, **{k: 1}) for _ in range(4)] + [row],), {}
+        self.check("F2", calls())
+
+    def test_f3_f6(self):
+        for pid, fn in (("F3", F.f3), ("F6", F.f6)):
+            self.check(pid, ((fn, ([b, 1, 1, 1, 1, e],), {}) for b, e in itertools.product(_NASTY, _NASTY)))
+
+    def test_f4(self):
+        self.check("F4", ((F.f4, ([dict(ocf=a, capex=b, diluted_shares=c), {}, {}, {}, {}, dict(ocf=d, capex=0, diluted_shares=c)],),
+                           dict(wc_swing=a)) for a, b, c, d in itertools.product(_SMALL, repeat=4)))
+
+    def test_f5(self):
+        self.check("F5", ((F.f5, ([dict(eps_diluted=a, net_income=b, diluted_shares=c)] + [{}] * 4
+                                  + [dict(eps_diluted=d, net_income=b, diluted_shares=c)],), {})
+                          for a, b, c, d in itertools.product(_SMALL, repeat=4)))
+
+    def test_f7(self):
+        self.check("F7", ((F.f7, (debt, [dict(ocf=o, capex=c)] * 5), dict(total_debt=debt, wc_swing=sw))
+                          for debt, o, c, sw in itertools.product(_SMALL, _SMALL, _SMALL, (None, 5, "x", 1e308))))
+
+    def test_f8(self):
+        self.check("F8", ((F.f8, (mc, [dict(ocf=o, capex=c)] * 5), dict(price_age_days=0, wc_swing=sw))
+                          for mc, o, c, sw in itertools.product(_SMALL, _SMALL, _SMALL, (None, 5, "x"))))
+
+
+class ReviewDefects(unittest.TestCase):
+    def test_garbage_wc_swing_is_na_not_exception(self):
+        r = F.f4([dict(ocf=100, capex=10, diluted_shares=10)] * 6, wc_swing="abc")
+        self.assertEqual((r["status"], r["reason_code"]), (M.NA, "IMPLAUSIBLE_INPUT"))
+
+    def test_overflow_is_na_not_exception(self):
+        for fn in (F.f3, F.f6):
+            r = fn([1, 1, 1, 1, 1, 10 ** 400])
+            self.assertEqual((r["status"], r["reason_code"]), (M.NA, "IMPLAUSIBLE_INPUT"))
+        # in range inputs whose ratio cannot be displayed
+        r = F.f1(Fraction(10 ** 50), [Fraction(1, 10 ** 500)] * 5, price_age_days=0)
+        self.assertEqual((r["status"], r["reason_code"]), (M.NA, "IMPLAUSIBLE_INPUT"))
+
+    def test_exponent_bomb_returns_quickly(self):
+        t = time.time()
+        r = F.f1("1e999999999", [1] * 5, price_age_days=0)
+        self.assertLess(time.time() - t, 2)
+        self.assertEqual(r["reason_code"], "IMPLAUSIBLE_INPUT")
+
+    def test_f5_missing_value_reported_before_inconsistency(self):
+        rows = [dict(eps_diluted=9, net_income=10, diluted_shares=10)] + [{}] * 4 + \
+               [dict(eps_diluted=1, net_income=None, diluted_shares=10)]
+        self.assertEqual(F.f5(rows)["reason_code"], "TAG_MISSING")
+
+    def test_explanations_never_round_onto_the_threshold(self):
+        self.assertNotIn("22.5x < 22.5x", F.f1(2249, [100] * 5, price_age_days=0)["explanation"])
+        self.assertIn("22.49x < 22.5x", F.f1(2249, [100] * 5, price_age_days=0)["explanation"])
+        self.assertIn("19.996x < 20x", F.f8(1999.6, fcf_rows(ocf=100, capex=0), price_age_days=0)["explanation"])
+        self.assertIn("CAGR 1.999% < 2.0%", F.f3([100] * 5 + [110.4])["explanation"])
+        self.assertIn("CAGR 2.0% >= 2.0%", F.f3([100] * 5 + [110.40808032])["explanation"])      # exactly 2%
+        self.assertIn("CAGR 5.0% <= 5.0%", F.f6([100] * 5 + [127.62815625])["explanation"])      # exactly 5%
+        self.assertIn("coverage 3.999x < 4x", F.f7(3999, fcf_rows(ocf=1000, capex=0))["explanation"])
+
 if __name__ == "__main__":
     unittest.main()
+
+
+class Round2Decisions(unittest.TestCase):
+    """CAGR display-only records, IMPLAUSIBLE_INPUT for out-of-range numbers, FY_GAP, and pinned decisions."""
+
+    def test_cagr_records_are_display_only(self):
+        for r, factor in ((F.f3([100, 1, 1, 1, 1, 150]), "1.5"), (F.f6([100, 0, 0, 0, 0, 200]), "2")):
+            self.assertIsNone(r["value_exact"])
+            self.assertIsNotNone(r["value"])
+            self.assertEqual(r["extra"]["growth_factor"], factor)       # the exact end/begin factor stays exact
+
+    def test_out_of_range_numbers_are_implausible(self):
+        big = 10 ** 70
+        cases = [F.f1(big, [1] * 5, price_age_days=0), F.f1("1e90", [1] * 5, price_age_days=0),
+                 F.f3([1, 1, 1, 1, 1, big]), F.f3(["x"] + [1] * 5), F.f6([big, 0, 0, 0, 0, 1]),
+                 F.f6([Fraction(1, 10 ** 90), 0, 0, 0, 0, 1]), F.f7(big, fcf_rows()), F.f8("1e999", fcf_rows(), price_age_days=0),
+                 F.f2(ic_rows(oi="1e90"))]
+        for r in cases:
+            self.assertEqual((r["status"], r["reason_code"]), (M.NA, "IMPLAUSIBLE_INPUT"), r["id"])
+
+    def test_fy_gap_is_configured_but_never_emitted(self):
+        for pid in ("F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8"):
+            self.assertIn("FY_GAP", K.pillar(pid)["na_codes"], pid)
+        recs = [F.f1(1, [1] * 4), F.f2([]), F.f3([1] * 5), F.f4([]), F.f5([]), F.f6([1] * 3), F.f7(1, []), F.f8(1, [])]
+        for r in recs:
+            self.assertEqual(r["reason_code"], "FY_HISTORY_SHORT")
+
+    def test_f2_tag_missing_reported_before_debt_unknown(self):
+        rows = ic_rows(debt=None)
+        rows[2] = dict(rows[2], equity=None)                 # one year lacks equity, every year lacks debt
+        r = F.f2(rows)
+        self.assertEqual((r["status"], r["reason_code"]), (M.NA, "TAG_MISSING"))
+        self.assertEqual(F.f2(ic_rows(debt=None))["reason_code"], "DEBT_UNKNOWN")
+
+    def test_nonpositive_average_fail_carries_no_value(self):
+        for r in (F.f1(None, [-1] * 5), F.f1(100, [0] * 5, price_age_days=99),
+                  F.f7(10, fcf_rows(ocf=1, capex=5)), F.f7(None, fcf_rows(ocf=0, capex=0)),
+                  F.f8(None, fcf_rows(ocf=1, capex=5)), F.f8(100, fcf_rows(ocf=0, capex=0), price_conflict=True)):
+            self.assertEqual(r["status"], M.FAIL, r["id"])
+            self.assertIsNone(r["value"], r["id"])
+            self.assertIsNone(r["value_exact"], r["id"])

@@ -69,7 +69,7 @@
    "backlog_to_revenue": 0.6089137535758485,
    "next12m_coverage": 0.6089137535758485,
    "book_to_bill": {
-    "value": 2.217,
+    "value": 1.407,
     "period": "FY2026",
     "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
@@ -7643,10 +7643,6 @@
    "public_float": 32310000,
    "public_float_date": "2025-06-30",
    "backlog_to_float": null,
-   "market_cap": 57570000.0,
-   "market_cap_date": "2026-12-02",
-   "market_cap_source": "csv:research/market_data/quotes.csv (user-supplied (stockanalysis.com))",
-   "backlog_to_market_cap": null,
    "capacity_signals": [
     {
      "kind": "lead_time",
@@ -7716,7 +7712,8 @@
     "Only a segment backlog (total (continuing plus discontinued operations)) is disclosed, not a company total.",
     "The public float is more than 15 months old, so no backlog-to-float ratio is shown.",
     "A few customers make up much of the business."
-   ]
+   ],
+   "withheld": "price data private"
   },
   {
    "cik": "1051627",
@@ -7807,10 +7804,6 @@
    "public_float": 83786290,
    "public_float_date": "2025-06-30",
    "backlog_to_float": null,
-   "market_cap": 2500000000.0,
-   "market_cap_date": "2026-12-01",
-   "market_cap_source": "csv:research/market_data/quotes.csv (user-supplied (approximate))",
-   "backlog_to_market_cap": null,
    "capacity_signals": [
     {
      "kind": "capacity_expansion",
@@ -7893,7 +7886,8 @@
     "The public float is more than 15 months old, so no backlog-to-float ratio is shown.",
     "Shares outstanding rose 41% in a year (dilution).",
     "Orders may be rescheduled or cancelled."
-   ]
+   ],
+   "withheld": "price data private"
   },
   {
    "cik": "1730168",
@@ -11646,10 +11640,6 @@
    "public_float": 487000000,
    "public_float_date": "2025-12-31",
    "backlog_to_float": null,
-   "market_cap": 840000000.0,
-   "market_cap_date": "2026-12-03",
-   "market_cap_source": "csv:research/market_data/quotes.csv (user-supplied (approximate))",
-   "backlog_to_market_cap": null,
    "capacity_signals": [
     {
      "kind": "supply_constraint",
@@ -11677,7 +11667,8 @@
    "screen": "fail",
    "screen_reasons": [
     "The company does not disclose a usable backlog figure."
-   ]
+   ],
+   "withheld": "price data private"
   },
   {
    "cik": "1047127",

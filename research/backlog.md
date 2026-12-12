@@ -971,7 +971,7 @@ Parts: Load gearboxes and high-speed precision reduction gearing [gas-turbines, 
 - Growth: 2% (calculated; headline backlog, total (continuing plus discontinued operations): 2025-09-30 to 2026-09-30 (value / prior value - 1)); trend growing; check corrected
 - Backlog / trailing revenue: n/a; next-12-month cover: n/a; revenue TTM n/a to n/a, growth n/a, gross margin n/a, free cash flow n/a, shares 2% y/y (cover-page share counts)
 - Public float 32.3M as of 2025-06-30 (SEC cover page, not market cap); backlog / float n/a
-- Market cap [withheld] on 2026-12-02 (csv:research/market_data/quotes.csv (user-supplied (stockanalysis.com))); backlog / market cap n/a
+- Market cap: withheld (price data private)
 - Flags: customer_concentration, growth_basis_mismatch, stale_float
 - Backlog grew 2% over the year, below the 15% bar.
 - Only a segment backlog is disclosed, so no ratio to company revenue was computed.
@@ -989,7 +989,7 @@ Parts: Indium phosphide [optical, filing]; High-purity gallium [optical, filing]
 - Growth: n/a (calculated; No RPO was disclosed in the Sep-2025 10-Q. It said most contracts are short term, and contract liabilities were $506 thousand at 2025-09-30, so a year-over-year growth rate cannot be calculated. The only pair is sequential, 98.5 to 293.5 million between 2026-06-30 and 2026-09-30, which is about +198%. The scope wording differs slightly between the two filings.); trend growing; check ok
 - Backlog / trailing revenue: n/a; next-12-month cover: n/a; revenue TTM 171.0M to 2026-09-30, growth 89%, gross margin 44%, free cash flow 79.4M, shares 41% y/y (cover-page share counts)
 - Public float 83.8M as of 2025-06-30 (SEC cover page, not market cap); backlog / float n/a
-- Market cap [withheld] on 2026-12-01 (csv:research/market_data/quotes.csv (user-supplied (approximate))); backlog / market cap n/a
+- Market cap: withheld (price data private)
 - Flags: cancellable, dilution, stale_float
 - No like-for-like growth figure exists.
 - Only a segment backlog is disclosed, so no ratio to company revenue was computed.
@@ -1316,7 +1316,7 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 
 - 0 confirmed suppliers have no backlog record yet.
 - 1 records are for companies that are not confirmed suppliers in our maps, so they are left out: Capstone Energy Plus (Tecogen group).
-- Market cap is shown only where research/market_data/quotes.csv (or the chosen provider) has a quote; licensed prices are never written to tracked files.
+- Market cap is shown only where a quote exists (a licensed provider, or a typed quote in private/research/market_data/quotes.csv); licensed and quote-site prices are never written to tracked files.
 - Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.
 
 ## Not investment advice

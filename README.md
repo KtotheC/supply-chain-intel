@@ -23,7 +23,7 @@ hypotheses; the engine does discovery, extraction, classification, verification 
 | 8 | Historical backtesting | not started; research records are the first test cases |
 | 9 | Dashboard | static datacenter page is the prototype |
 
-What comes next, in build order, is specified in [docs/ROADMAP-SPEC.md](docs/ROADMAP-SPEC.md): the ten roadmap items (prices, reverse DCF, cross-industry discovery, point-in-time backtest, daily SEC monitoring, capacity, earnings surprise, insiders, paper portfolio, new industries) and the 24-pillar scoring model v1.0.
+What comes next, in build order, is specified in [docs/ROADMAP-SPEC.md](docs/ROADMAP-SPEC.md): the ten roadmap items (prices, reverse DCF, cross-industry discovery, point-in-time backtest, daily SEC monitoring, capacity, earnings surprise, insiders, paper portfolio, new industries) and the 24-pillar scoring model v1.0. Every metric the pillars use is defined in [docs/GLOSSARY.md](docs/GLOSSARY.md).
 
 ## Pipeline (datacenter)
 
@@ -173,7 +173,7 @@ longer mentions is `stale`.
 `enterprise_value` (market cap + debt - cash) and `adv_usd_30d` (liquidity) are stored side by side
 with their own dates (`engine/valuation/metrics.py`). Without a price, market cap, EV and liquidity
 stay empty; the float is never used in their place. Prices come from a provider in
-`engine/ingestion/market_data`: a dated CSV at `research/market_data/quotes.csv`, or Tiingo daily prices
+`engine/ingestion/market_data`: a dated CSV (`private/research/market_data/quotes.csv` first, for quote-site or typed market caps; a public `research/market_data/quotes.csv` only for figures that may be redistributed), or Tiingo daily prices
 (read-only; the key is sent in an `Authorization: Token` header, which the cloud proxy can inject so the key
 never enters the repo or the session). With price history, `engine.valuation.history` computes market cap,
 fully diluted market cap, EV (fully diluted market cap + debt + noncontrolling interests - cash and
@@ -201,8 +201,9 @@ multiples sit in their own five-year range.
   computed from a provider price is tagged licensed; `engine.ingestion.market_data.licensing.public_view` is
   the one function that decides what tracked files may hold (licensed values are dropped and marked "price
   data private"). `--private` on `engine.valuation.history` and `engine.scoring.score` writes the full version
-  under `private/` (git-ignored), including a private copy of the page. Prices a person types into
-  `quotes.csv` are not licensed.
+  under `private/` (git-ignored), including a private copy of the page. Market caps read off quote sites or typed by a person
+  belong in `private/research/market_data/quotes.csv` (read first; its rows are marked licensed); only rows of a public
+  `research/market_data/quotes.csv` are not licensed.
 - **Tiingo** (`engine/ingestion/market_data/tiingo.py`): daily prices with split factors, daily fundamentals
   (market cap and EV, a cross-check only, flagged over [withheld]), as-reported statements and metadata. Statuses:
   ok, no_key, not_entitled, unknown_ticker, rate_limited, blocked. Raw replies are cached under `private/`. To

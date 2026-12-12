@@ -431,10 +431,10 @@ class TestUnsizedContractsLeaveValuationOpen(unittest.TestCase):
                     customer_investments=[])
 
     def test_axti_multiple_is_an_upper_bound(self):
-        p, why = S.valuation(ctx(f=self.AXTI_F, m=dict(market_cap=2500e6), contracts=self.k()))
+        p, why = S.valuation(ctx(f=self.AXTI_F, m=dict(market_cap=2000e6), contracts=self.k()))
         self.assertIsNone(p)                                   # was 0/30 at 79x and 'priced in'
         self.assertIn("lower bound (not sized: Lumentum Operations LLC, Coherent Corp.)", why)
-        self.assertIn("70x", why)
+        self.assertIn("56x", why)
 
     def test_points_that_cannot_change_are_kept(self):
         p, why = S.valuation(ctx(f=self.AXTI_F, m=dict(market_cap=200e6), contracts=self.k()))
@@ -447,7 +447,7 @@ class TestUnsizedContractsLeaveValuationOpen(unittest.TestCase):
         k = dict(totals=dict(incremental_annual_usd=None, incremental_unknown=1), aggregates=[], excluded=[], customer_investments=[],
                  contracts=[dict(id="BLZE-COREWEAVE", counterparty="CoreWeave, Inc.", incremental_annual_usd=None)])
         f = dict(OPCO, gross_margin_ttm=0.6, net_income_ttm=-19e6, **pretax(-18.9e6))
-        p, why = S.valuation(ctx(f=f, m=dict(market_cap=541e6), contracts=k))
+        p, why = S.valuation(ctx(f=f, m=dict(market_cap=500e6), contracts=k))
         self.assertIsNone(p)                                   # was 0 'earnings not positive'
         self.assertIn("CoreWeave", why)
 

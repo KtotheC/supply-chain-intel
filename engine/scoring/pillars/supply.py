@@ -1,11 +1,21 @@
 """Supply-chain pillars S1-S8 (v1.0): pure functions, no I/O. Every decision is exact (Fractions via compare.py).
 
 Backlog values are in dollars. Every function returns a model.py record and never raises on missing or bad
-data (missing -> NA with a code). It raises only on programmer error (a bool where a number belongs, an unknown S5
-state, an impossible S7 range, an S6 count that is negative). Decision precedence (brief): relationship gate (S5-S8),
+data (missing -> NA with a code). It raises only on programmer error (a bool where a number belongs, a string where an S6 count belongs, an
+unknown S5 state). A nonsense S7 range or S6 count is NA, not an exception. Decision precedence (brief): relationship gate (S5-S8),
 point-in-time gate (S5-S7), missing or implausible inputs, then the threshold. The chain id is recorded in
 extra["chain"] when given. Research output, not investment advice."""
+import functools
+from decimal import Decimal
+from fractions import Fraction
 from . import compare as C, config as K, model as M
+
+_MAX = 10 ** 60          # no dollar, share or ratio input is plausibly larger; also keeps float display finite
+_MAX_EXP = 400           # a decimal string with a bigger exponent is rejected before it is expanded (exponent bomb)
+
+
+class UnknownState(ValueError):
+    """Programmer error (an S5 state outside S5_STATES): raised, never turned into NA."""
 
 
 class _Bad(Exception):
@@ -16,9 +26,36 @@ def _num(v):
     if v is None:
         return None
     try:
-        return C.exact(v)
+        if isinstance(v, (str, Decimal)):
+            d = v if isinstance(v, Decimal) else Decimal(v.strip().replace(",", "").replace("_", ""))
+            if d.is_finite() and d != 0 and abs(d.adjusted()) > _MAX_EXP:
+                raise ValueError("exponent out of range")
+        f = C.exact(v)
+        if abs(f) > _MAX or (f != 0 and abs(f) < 1 / _MAX):
+            raise ValueError("magnitude out of range")
+        return f
     except (ValueError, ArithmeticError):
-        raise _Bad(repr(v)) from None
+        raise _Bad(repr(v)[:40]) from None
+
+
+_OVERFLOW_CODE = {"S6": "COMPETITOR_LIST_INCOMPLETE", "S7": "QUALIFICATION_UNKNOWN", "S5": "NO_CAPACITY_INFO"}
+
+
+def _safe(fn):
+    """A value too large or small to display is NA, never an OverflowError."""
+    @functools.wraps(fn)
+    def wrapper(*a, **k):
+        try:
+            return fn(*a, **k)
+        except UnknownState:
+            raise
+        except (ValueError, ArithmeticError):   # out of range, unparsable or non-finite numbers from compare
+            pid = fn.__name__.upper()
+            code = "IMPLAUSIBLE_INPUT" if "IMPLAUSIBLE_INPUT" in K.pillar(pid)["na_codes"] else _OVERFLOW_CODE[pid]
+            ex = {"chain": k["chain"]} if k.get("chain") is not None else {}
+            return M.na(pid, code, f"{pid}: a value is too large or too small to represent", as_of=k.get("as_of"),
+                        inputs=k.get("inputs"), history=k.get("history"), extra=ex)
+    return wrapper
 
 
 def _usd(x):
@@ -33,12 +70,25 @@ def _usd(x):
     return ("-$" if x < 0 else "$") + s
 
 
-def _pct(x):
-    return f"{float(C.exact(x)) * 100:.1f}%"
+def _dp(x, refs=(), places=1, scale=1, maxp=8):
+    """x * scale rounded to `places` decimals, with more places added until the rounded text does not land on a
+    reference value (a threshold or band edge) that x itself is not equal to."""
+    v = C.exact(x) * scale
+    rs = [C.exact(r) * scale for r in refs]
+    q = round(v, places)
+    d = places
+    while d < maxp and not all(v == r or q != r for r in rs):
+        d += 1
+        q = round(v, d)
+    return f"{float(q):.{d}f}"
 
 
-def _x(x):
-    return f"{float(C.exact(x)):.2f}x"
+def _pct(x, refs=()):
+    return _dp(x, refs, 1, 100) + "%"
+
+
+def _x(x, refs=()):
+    return _dp(x, refs, 2) + "x"
 
 
 def _mk(pid, as_of, inputs, history, chain, extra=None):
@@ -69,6 +119,7 @@ def _implausible(pid, kw, why):
 
 
 # ---------------------------------------------------------------------------------------------- S1
+@_safe
 def s1(backlog, prior_backlog, *, days_apart, disclosed=True, scope_match=True, organic_growth=None,
        acquisition=False, currency_mismatch=False, as_of=None, inputs=None, history=None, chain=None):
     kw = _mk("S1", as_of, inputs, history, chain)
@@ -103,10 +154,11 @@ def s1(backlog, prior_backlog, *, days_apart, disclosed=True, scope_match=True, 
             basis += " (flagged inorganic: an acquisition is known)"
     kw["extra"].update(extra)
     return M.decide("S1", g, f"Backlog {_usd(b)} vs {_usd(p)} a year earlier ({days_apart} days): {basis} "
-                    f"{_pct(g)} vs > 20%", flags=flags, **kw)
+                    f"{_pct(g, [K.threshold('S1')])} vs > 20%", flags=flags, **kw)
 
 
 # ---------------------------------------------------------------------------------------------- S2
+@_safe
 def s2(backlog, ttm_revenue, *, disclosed=True, company_total=True, as_of=None, inputs=None, history=None,
        chain=None):
     kw = _mk("S2", as_of, inputs, history, chain)
@@ -124,20 +176,21 @@ def s2(backlog, ttm_revenue, *, disclosed=True, company_total=True, as_of=None, 
     if b < 0 or r <= 0:
         return _implausible("S2", kw, f"S2: backlog {_usd(b)} and TTM revenue {_usd(r)} cannot give a coverage ratio")
     v = b / r
-    return M.decide("S2", v, f"Backlog {_usd(b)} / TTM revenue {_usd(r)} = {_x(v)} vs > 0.75x", **kw)
+    return M.decide("S2", v, f"Backlog {_usd(b)} / TTM revenue {_usd(r)} = {_x(v, [K.threshold('S2')])} vs > 0.75x", **kw)
 
 
 # ---------------------------------------------------------------------------------------------- S3
+@_safe
 def s3(*, stated=None, ttm_revenue=None, backlog=None, backlog_year_ago=None, acquisition_effect=0,
        scope_changed=False, disclosed=True, as_of=None, inputs=None, history=None, chain=None):
     kw = _mk("S3", as_of, inputs, history, chain)
     try:
         if stated is not None:
             s = _num(stated)
-            if s <= 0:
-                return _implausible("S3", kw, f"S3: a stated book-to-bill of {stated} is not plausible")
+            if s < 0:
+                return _implausible("S3", kw, f"S3: a stated book-to-bill of {str(stated)[:20]} is not plausible")
             kw["extra"]["derived"] = False
-            return M.decide("S3", s, f"Book-to-bill stated by the company: {_x(s)} vs > 1.10x",
+            return M.decide("S3", s, f"Book-to-bill stated by the company: {_x(s, [K.threshold('S3')])} vs > 1.10x",
                             evidence_class="verified", **kw)
         if not disclosed:
             return _na("S3", "NO_BACKLOG_DISCLOSURE", "S3: no backlog is disclosed and no book-to-bill is stated", kw)
@@ -162,11 +215,12 @@ def s3(*, stated=None, ttm_revenue=None, backlog=None, backlog_year_ago=None, ac
     v = orders / r
     kw["extra"].update(derived=True, derived_orders=C.text(orders))
     return M.decide("S3", v, f"Derived (estimate): orders {_usd(orders)} = TTM revenue {_usd(r)} + backlog change "
-                    f"{_usd(b - p)}; book-to-bill {_x(v)} vs > 1.10x", evidence_class="calculated",
+                    f"{_usd(b - p)}; book-to-bill {_x(v, [K.threshold('S3')])} vs > 1.10x", evidence_class="calculated",
                     estimate_flag=True, **kw)
 
 
 # ---------------------------------------------------------------------------------------------- S4
+@_safe
 def s4(backlog, shares, prior_backlog, prior_shares, *, disclosed=True, scope_match=True, split_resolved=True,
        as_of=None, inputs=None, history=None, chain=None):
     kw = _mk("S4", as_of, inputs, history, chain)
@@ -206,10 +260,11 @@ _S5_WORDS = {"commissioned_within_12m": "new capacity commissioned within 12 mon
              "flat_or_declining": "capacity confirmed flat or declining with no qualifying expansion"}
 
 
+@_safe
 def s5(state, *, relationship_verified, known_from=None, evidence_class=None, as_of=None, inputs=None,
        history=None, chain=None):
     if state is not None and state not in S5_STATES:
-        raise ValueError(f"S5: unknown capacity state {state!r}")
+        raise UnknownState(f"S5: unknown capacity state {state!r}")
     kw = _mk("S5", as_of, inputs, history, chain)
     g = _gates("S5", kw, relationship_verified, known_from)
     if g:
@@ -219,8 +274,11 @@ def s5(state, *, relationship_verified, known_from=None, evidence_class=None, as
     if state == "considering":
         return _na("S5", "CAPACITY_ONLY_CONSIDERED", "S5: expansion is only being considered", kw, known_from=known_from)
     kw["extra"]["state"] = state
-    ec = evidence_class or ("management_projection" if state in ("funded_within_24m", "under_construction_within_24m")
-                            else None)
+    if state in ("funded_within_24m", "under_construction_within_24m"):
+        # a plan is a management projection; a reviewer may downgrade it to hypothesis but never upgrade it
+        ec = "hypothesis" if evidence_class == "hypothesis" else "management_projection"
+    else:
+        ec = evidence_class
     status = M.FAIL if state == "flat_or_declining" else M.PASS
     why = f"S5 {status.upper()}: {_S5_WORDS[state]}"
     if ec == "management_projection":
@@ -231,6 +289,7 @@ def s5(state, *, relationship_verified, known_from=None, evidence_class=None, as
 
 
 # ---------------------------------------------------------------------------------------------- S6
+@_safe
 def s6(verified_alternatives, *, list_complete, relationship_verified, known_from=None, as_of=None, inputs=None,
        history=None, chain=None):
     kw = _mk("S6", as_of, inputs, history, chain)
@@ -239,15 +298,23 @@ def s6(verified_alternatives, *, list_complete, relationship_verified, known_fro
         return g
     if verified_alternatives is None:
         return _na("S6", "COMPETITOR_LIST_INCOMPLETE", "S6: no list of qualified alternatives", kw, known_from=known_from)
-    if isinstance(verified_alternatives, bool):
-        raise TypeError("S6: a bool is not a count")
-    if isinstance(verified_alternatives, int):
-        n = verified_alternatives
-        if n < 0:
-            raise ValueError("S6: negative count of alternatives")
+    if isinstance(verified_alternatives, bool) or isinstance(verified_alternatives, dict):
+        raise TypeError("S6: a list of names or an integer count is required")
+    if isinstance(verified_alternatives, (str, bytes)):
+        return _implausible("S6", kw, "S6: free text such as '3-5' is not a count of alternatives")
+    if isinstance(verified_alternatives, (int, float, Decimal, Fraction)):
+        try:
+            f = _num(verified_alternatives)
+        except _Bad:
+            return _implausible("S6", kw, "S6: the count of alternatives is not a usable number")
+        if f < 0 or f.denominator != 1:
+            return _implausible("S6", kw, f"S6: a count of {float(f):g} alternatives is not a non-negative whole number")
+        n = int(f)
     else:
-        n = len(verified_alternatives)
-        kw["extra"]["alternatives"] = list(verified_alternatives)
+        names = list(verified_alternatives)
+        # the same maker listed twice (any case or spacing) is one alternative, so six verified means six distinct
+        n = len({x.strip().casefold() if isinstance(x, str) else repr(x) for x in names})
+        kw["extra"]["alternatives"] = sorted(names, key=str) if isinstance(verified_alternatives, (set, frozenset)) else names
     kw["extra"]["list_complete"] = bool(list_complete)
     thr = K.threshold("S6")
     if n > thr:      # six or more verified fail even when the list is incomplete
@@ -262,6 +329,7 @@ def s6(verified_alternatives, *, list_complete, relationship_verified, known_fro
 
 
 # ---------------------------------------------------------------------------------------------- S7
+@_safe
 def s7(months_low, months_high, *, relationship_verified, known_from=None, as_of=None, inputs=None, history=None,
        chain=None):
     kw = _mk("S7", as_of, inputs, history, chain)
@@ -271,9 +339,12 @@ def s7(months_low, months_high, *, relationship_verified, known_from=None, as_of
     try:
         lo, hi = _num(months_low), _num(months_high)
     except _Bad:
-        raise ValueError("S7: months are not usable numbers") from None
+        return _na("S7", "IMPLAUSIBLE_INPUT", "S7: the replacement-time months are not usable numbers", kw,
+                   known_from=known_from)
     if lo is not None and lo < 0 or hi is not None and hi < 0 or (lo is not None and hi is not None and lo > hi):
-        raise ValueError(f"S7: impossible range [{months_low}, {months_high}]")
+        return _na("S7", "IMPLAUSIBLE_INPUT", f"S7: the range [{float(lo) if lo is not None else '?'}, "
+                   f"{float(hi) if hi is not None else '?'}] months is impossible (negative or low above high)",
+                   kw, known_from=known_from)
     kw["extra"].update(months_low=C.display(lo), months_high=C.display(hi))
     thr = K.threshold("S7")
     if lo is not None and lo > thr:
@@ -289,6 +360,7 @@ def s7(months_low, months_high, *, relationship_verified, known_from=None, as_of
 
 
 # ---------------------------------------------------------------------------------------------- S8
+@_safe
 def s8(relevant_backlog=None, total_backlog=None, *, share=None, proxy=False, chain=None, relationship_verified,
        as_of=None, inputs=None, history=None):
     kw = _mk("S8", as_of, inputs, history, chain, {"proxy": bool(proxy)})
@@ -317,7 +389,8 @@ def s8(relevant_backlog=None, total_backlog=None, *, share=None, proxy=False, ch
             break
     kw["extra"]["exposure_band"] = band["label"]
     ec, flag = (("hypothesis", True) if proxy else (None, False))
-    why = f"Bottleneck exposure {_pct(sh)} ({src}): {band['label']} band"
+    edges = [C.exact(b[k]) for b in K.pillar("S8")["bands"] for k in ("ge", "lt") if k in b]
+    why = f"Bottleneck exposure {_pct(sh, edges)} ({src}): {band['label']} band"
     if proxy:
         why += "; revenue-mix proxy used because product-level backlog is undisclosed (estimate, hypothesis)"
     return M.result("S8", band["status"], value=sh, explanation=why, evidence_class=ec, estimate_flag=flag,

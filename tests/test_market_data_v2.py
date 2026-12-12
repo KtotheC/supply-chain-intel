@@ -731,6 +731,69 @@ class TestRefreshWithRealHistory(unittest.TestCase):
         self.go("2026-12-04", LicensedProvider())                                                       # everything valued: refreshed
         self.assertEqual(self.state()[0]["share_price"]["last_refresh"], "2026-12-04")
 
+# ---------------------------------------------------------------------------------------------------- price-derived key names
+NEW_PRICE_KEYS = ("pe_5y_total", "p_fcf_5y_total", "fcf_yield_ttm", "ev_fcf", "margin_of_safety", "expected_return",
+                  "float_usd_at_price", "backlog_to_consensus", "p_beat_vs_consensus")
+PREFIXED_KEYS = ("implied_growth", "implied_margin", "implied_pe", "intrinsic_value_base", "intrinsic_value_bear", "intrinsic_value_bull")
+
+class TestPriceDerivedKeys(unittest.TestCase):
+    SENTINEL = 31415926.5
+
+    def test_every_new_key_is_listed_and_the_prefixes_are_supported(self):
+        for k in NEW_PRICE_KEYS: self.assertIn(k, licensing.PRICE_DERIVED); self.assertTrue(licensing.is_price_derived(k), k)
+        self.assertEqual(set(licensing.PRICE_DERIVED_PREFIXES), {"implied_", "intrinsic_value_"})
+        for k in PREFIXED_KEYS: self.assertTrue(licensing.is_price_derived(k), k)
+        for k in ("revenue_ttm", "txn_price_per_share", "dollars_calc", "implied", "intrinsic_value", "shares"): self.assertFalse(licensing.is_price_derived(k), k)
+        self.assertFalse(licensing.is_price_derived(None))
+
+    def test_a_record_holding_each_key_with_a_sentinel_has_none_in_the_public_view(self):
+        rec = {k: self.SENTINEL for k in NEW_PRICE_KEYS + PREFIXED_KEYS}
+        rec.update(revenue_ttm=1234.0, ticker="TTT")
+        licensing.tag(rec, licensing.price_keys(rec))
+        self.assertEqual(set(rec["licensed"]), set(NEW_PRICE_KEYS + PREFIXED_KEYS))
+        pub = licensing.public_view(rec)
+        for k in NEW_PRICE_KEYS + PREFIXED_KEYS: self.assertNotIn(k, pub)
+        self.assertNotIn(str(self.SENTINEL), json.dumps(pub))
+        self.assertEqual((pub["revenue_ttm"], pub["ticker"], pub["withheld"]), (1234.0, "TTT", "price data private"))
+        # nested in a list of records, as the writers hold them
+        nested = licensing.public_view(dict(rows=[rec]))
+        self.assertNotIn(str(self.SENTINEL), json.dumps(nested))
+
+    def test_filing_figures_that_look_like_prices_stay_public(self):
+        form4 = dict(txn_price_per_share=12.34, dollars_calc=1234000.0, filer="X")
+        self.assertEqual(licensing.price_keys(form4), []); self.assertEqual(licensing.scrub(form4), form4)
+
+# ---------------------------------------------------------------------------------------------------- a private quote reaches the scores only as a withheld value
+class TestPrivateQuoteInScores(unittest.TestCase):
+    CAP = 123450123.0
+
+    def run_scores(self, private):
+        tmp = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, tmp)
+        make_sector(tmp)
+        os.makedirs(os.path.join(tmp, "private", "research", "market_data"))
+        with open(os.path.join(tmp, "private", "research", "market_data", "quotes.csv"), "w") as fh:
+            fh.write(f"ticker,price,date,adv_usd_30d,market_cap,source\nTTT,,2026-03-02,,{self.CAP},user-supplied (quote site)\n")
+        with mock.patch.object(config, "ROOT", tmp), mock.patch("sys.stderr"): S.main("t", ["TTT"], private=private)
+        return tmp
+
+    def test_public_files_hold_no_cap_and_the_private_twins_do(self):
+        tmp = self.run_scores(private=True)
+        tracked = tree_text(tmp)
+        for name, text in tracked.items(): self.assertNotIn("123450123", text, name); self.assertNotIn("123,450", text, name)
+        pub = json.loads(tracked["sectors/t/site/scores.json"])["companies"][0]
+        self.assertIsNone(pub["market_cap"]); self.assertEqual(pub["withheld"], "price data private"); self.assertIsNone(pub["parts"]["valuation"]["points"])
+        self.assertNotIn("private/research/market_data", json.dumps(tracked))             # the private path is not named either
+        full = tree_text(os.path.join(tmp, "private"), skip=())
+        pri = json.loads(full["sectors/t/site/scores.json"])["companies"][0]
+        self.assertEqual(pri["market_cap"], self.CAP); self.assertTrue(pri["market_source"].startswith("csv:private/research/market_data/quotes.csv"))
+        self.assertIn("123", full["research/scores/t.md"])
+
+    def test_without_the_private_flag_tracked_files_are_still_clean_and_no_twin_is_written(self):
+        tmp = self.run_scores(private=False)
+        for name, text in tree_text(tmp).items(): self.assertNotIn("123450123", text, name)
+        self.assertFalse(os.path.exists(os.path.join(tmp, "private", "research", "scores")))
+
+
 class TestGitignore(unittest.TestCase):
     def test_private_is_ignored_and_configured(self):
         with open(os.path.join(config.ROOT, ".gitignore")) as fh: self.assertIn("private/", fh.read().split())

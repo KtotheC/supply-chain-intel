@@ -145,6 +145,24 @@ class TestImport(unittest.TestCase):
         self.assertEqual(by["100"]["name"], "New"); self.assertEqual(by["200"]["name"], "Other"); self.assertEqual(d["runs"], ["a.json", "b.json"])
         self.assertEqual(len(d["companies"]), 2)
 
+class TestBookToBillGuard(unittest.TestCase):
+    BK = dict(measure="bookings", scope="total, fiscal year", value=1664692e3, prior_value=750781e3, as_of="2026-10-03", prior_as_of="2025-10-04", currency="USD")
+    def test_growth_ratio_is_dropped_and_reported(self):
+        r = rec(measures=[meas(), self.BK], book_to_bill=[dict(value=2.217, period="FY2026", url="u")])
+        c = run(r)
+        self.assertIsNone(c["book_to_bill"])
+        self.assertEqual(len(c["check_problems"]), 1); self.assertIn("2.217", c["check_problems"][0])
+    def test_real_book_to_bill_is_kept(self):
+        r = rec(measures=[meas(), self.BK], book_to_bill=[dict(value=1.407, period="FY2026", url="u")])
+        c = run(r)
+        self.assertEqual(c["book_to_bill"]["value"], 1.407); self.assertNotIn("check_problems", c)
+    def test_tolerance_and_other_measures(self):
+        keep, bad = B.book_to_bill_check(rec(measures=[self.BK], book_to_bill=[dict(value=2.225, period="x"), dict(value=2.2, period="y")]))
+        self.assertEqual([b["value"] for b in keep], [2.2]); self.assertEqual(len(bad), 1)
+        # a backlog's own growth ratio is not a bookings ratio
+        keep, bad = B.book_to_bill_check(rec(measures=[meas(prior_value=5e8, prior_as_of="2025-09-30")], book_to_bill=[dict(value=2.0, period="x")]))
+        self.assertEqual(len(keep), 1); self.assertEqual(bad, [])
+
 class TestBuildAndLicensing(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp()
@@ -157,7 +175,7 @@ class TestBuildAndLicensing(unittest.TestCase):
         return json.dumps(dict(facts={"dei": {"EntityPublicFloat": {"units": {"USD": [row]}}}})).encode()
     def provider(self, licensed, qlic):
         prov = mock.Mock(licensed=licensed)
-        prov.quotes.return_value = {"ACM": dict(ticker="ACM", price=None, market_cap=2e9, date="2026-12-02", source="csv:q", licensed=qlic)}
+        prov.quotes.return_value = {"ACM": dict(ticker="ACM", price=None, market_cap=2e9, date="2026-12-02", source="csv:research/market_data/quotes.csv (typed)", licensed=qlic)}
         return prov
     def build(self, licensed, qlic, private=False):
         with mock.patch.object(B, "get_provider", return_value=self.provider(licensed, qlic)):

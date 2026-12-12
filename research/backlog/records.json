@@ -1644,11 +1644,14 @@
    ],
    "book_to_bill": [
     {
-     "value": 2.217,
+     "value": 1.407,
      "period": "FY2026",
      "scope": "total",
      "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
-     "quote": "Fiscal (in thousands) 2026 2025 Bookings $ 1,664,692 $ 750,781"
+     "quote": "Fiscal (in thousands) 2026 2025 Bookings $ 1,664,692 $ 750,781",
+     "basis": "calculated from the 10-K bookings table and revenue: FY2026 bookings 1,664,692 thousand / FY2026 revenue 1,182,936 thousand (SEC companyfacts us-gaap:Revenues, 2025-10-05 to 2026-10-03, accession 0000056978-26-000040)",
+     "class": "calculated",
+     "note": "The earlier value 2.217 was FY2026 bookings over FY2025 bookings (1,664,692 / 750,781), not bookings over revenue."
     }
    ],
    "part_segment": "Confirmed parts (thermo-compression and hybrid bonders, die attach, module and active-alignment equipment) are mostly in the Advanced Solutions segment. Wire-bond equipment, wedge bonding and APS (spares and tools) make up the rest. The filing says AI and data-center demand drove higher volume in Advanced Solutions. Backlog is not split by segment, so it covers the whole company.",
