@@ -401,6 +401,50 @@ export function getDeepDives(): { generated: string; note: string; companies: De
   return { generated: str(raw.generated), note: str(raw.note), companies: out };
 }
 
+/* ---------- are we late on the move? (private only) ---------- */
+export type MNumber = { value: number | null; status: string; note: string; date: string };
+export type Momentum = {
+  ticker: string; name: string; call: string; confidence: string; first_call: string; check_call: string; one_line: string;
+  price: MNumber; price_date_text: string; high_52w: MNumber; pct_from_high: MNumber; change_1y: MNumber; change_1y_basis: string; change_3y: number | null;
+  since: MNumber & { event: string; price_before: number | null };
+  vs_history: { label: string; text: string };
+  valuation_now: string; valuation_history: string; consensus: string; backlog_vs_consensus: string; market_awareness: string; reasoning: string; data_problems: string;
+  check: { status: string; reason: string; corrections: { field: string; old: string; new: string; why: string; source: string }[] };
+  resolved: { field: string; value: string; sources: string; effect: string }[];
+  sources: { url: string | null; date: string; says: string }[];
+};
+export type MomentumFile = { generated: string; as_of: string; question: string; overall: string; method: string; counts: Record<string, number>; calls: Record<string, string>; inconsistencies: { tickers: string; issue: string; fix: string }[]; companies: Momentum[] };
+const mnum = (v: unknown): MNumber => { const o = isObj(v) ? v : {}; return { value: num(o.value), status: str(o.status) || "not_rechecked", note: str(o.note), date: str(o.date) }; };
+/** The private "are we late on the move?" file (engine/valuation/momentum.py). Read only from private/: there is no public copy,
+ *  because every price in it comes from a quote site. null when it is not on this machine. */
+export function getMomentum(): MomentumFile | null {
+  const raw = readOne(path.join(ROOT, "private", "research", "backlog", "momentum.json"));
+  if (!isObj(raw)) return null;
+  const companies: Momentum[] = [];
+  for (const c of arr<Record<string, unknown>>(raw.companies)) {
+    if (!isObj(c) || !str(c.ticker)) continue;
+    const s = isObj(c.since) ? c.since : {}, h = isObj(c.vs_history) ? c.vs_history : {}, k = isObj(c.check) ? c.check : {};
+    companies.push({
+      ticker: str(c.ticker), name: str(c.name) || str(c.ticker), call: str(c.call) || "unclear", confidence: str(c.confidence) || "low",
+      first_call: str(c.first_call), check_call: str(c.check_call), one_line: str(c.one_line),
+      price: mnum(c.price), price_date_text: str(c.price_date_text), high_52w: mnum(c.high_52w), pct_from_high: mnum(c.pct_from_high),
+      change_1y: mnum(c.change_1y), change_1y_basis: str(c.change_1y_basis), change_3y: num(c.change_3y),
+      since: { ...mnum(s), event: str(s.event), price_before: num(s.price_before) },
+      vs_history: { label: str(h.label), text: str(h.text) },
+      valuation_now: str(c.valuation_now), valuation_history: str(c.valuation_history), consensus: str(c.consensus), backlog_vs_consensus: str(c.backlog_vs_consensus),
+      market_awareness: str(c.market_awareness), reasoning: str(c.reasoning), data_problems: str(c.data_problems),
+      check: { status: str(k.status), reason: str(k.reason), corrections: arr<Record<string, unknown>>(k.corrections).filter(isObj).map((x) => ({ field: str(x.field), old: str(x.old), new: str(x.new), why: str(x.why), source: str(x.source) })) },
+      resolved: arr<Record<string, unknown>>(c.resolved).filter(isObj).map((x) => ({ field: str(x.field), value: str(x.value), sources: str(x.sources), effect: str(x.effect) })),
+      sources: arr<Record<string, unknown>>(c.sources).filter(isObj).map((x) => ({ url: safeUrl(x.url), date: str(x.date), says: str(x.says) })),
+    });
+  }
+  const counts: Record<string, number> = {};
+  for (const c of companies) counts[c.call] = (counts[c.call] || 0) + 1;
+  return { generated: str(raw.generated), as_of: str(raw.as_of), question: str(raw.question), overall: str(raw.overall), method: str(raw.method), counts,
+    calls: isObj(raw.calls) ? Object.fromEntries(Object.entries(raw.calls).filter(([, v]) => typeof v === "string")) as Record<string, string> : {},
+    inconsistencies: arr<Record<string, unknown>>(raw.inconsistencies).filter(isObj).map((x) => ({ tickers: str(x.tickers), issue: str(x.issue), fix: str(x.fix) })), companies };
+}
+
 /* ---------- helpers ---------- */
 export function safeUrl(u: unknown): string | null {
   return typeof u === "string" && /^https?:\/\//i.test(u) ? u : null;

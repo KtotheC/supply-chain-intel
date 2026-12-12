@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { getDeepDives, getChains, money, DDQuote, DDCorrection } from "@/lib/data";
+import { getDeepDives, getChains, getMomentum, money, DDQuote, DDCorrection } from "@/lib/data";
+import { MomentumDetail } from "@/components/Momentum";
 import { Badge, Callout, Card, Ext, L, PageHeader, Section, StatGrid, StatTile } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
@@ -53,6 +54,7 @@ export default async function DeepDivePage({ params }: { params: Promise<{ ticke
   const cn = (id: string) => chains.find((x) => x.chain === id)?.short || id;
   const b = c.backlog, f = c.fundamentals, r = c.relevance, rv = c.review, v = c.valuation;
   const st = STATUS[rv.status] || STATUS.not_reviewed, rel = REL[r.relevance] || REL.unclear;
+  const mo = getMomentum(), m = mo?.companies.find((x) => x.ticker === c.ticker) ?? null;
 
   return (
     <div>
@@ -62,6 +64,7 @@ export default async function DeepDivePage({ params }: { params: Promise<{ ticke
           <Badge title={st.help}>{st.t}</Badge><Badge title={rel.help}>Part relevance: {rel.t}</Badge>
           {c.screen && <Badge>Screen: {c.screen === "fail" ? "not passing" : c.screen}</Badge>}
           {v && <Badge title="After the independent review. Private copy only: built from third-party prices.">{VIEW[v.final_view] || "Cannot tell"}</Badge>}
+          {m && <a href="#late-on-the-move" className="no-underline"><Badge title="Has the price already moved to reflect the backlog? Private copy only.">Late on the move? {({ early: "Early", mid: "Mid", late: "Late", priced_in: "Priced in", unclear: "Unclear" } as Record<string, string>)[m.call] || m.call}</Badge></a>}
         </div>
       </PageHeader>
 
@@ -141,6 +144,8 @@ export default async function DeepDivePage({ params }: { params: Promise<{ ticke
           </Card>
         ) : <Card><p className="text-base text-ink-2">Not in this copy. The valuation snapshot exists only in the private copy, because it uses share prices from third-party sites.</p></Card>}
       </Section>
+
+      <MomentumDetail c={m} asOf={mo?.as_of || mo?.generated || ""} />
 
       {c.open_questions.length > 0 && <Section title="Open questions"><Card><ul className="list-disc space-y-1 pl-5 text-base text-ink-2 marker:text-muted">{c.open_questions.map((q, i) => <li key={i}>{q}</li>)}</ul></Card></Section>}
       <p className="mt-8 text-sm text-muted">Deep dive dated {c.date || "n/a"}.</p>

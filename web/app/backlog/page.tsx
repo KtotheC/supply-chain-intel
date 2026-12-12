@@ -1,4 +1,5 @@
-import { getBacklog, getChains, getDeepDives, chainColor, money, BacklogCompany, BacklogQuote } from "@/lib/data";
+import { getBacklog, getChains, getDeepDives, getMomentum, chainColor, money, BacklogCompany, BacklogQuote } from "@/lib/data";
+import { MomentumSection } from "@/components/Momentum";
 import DataTable, { Col, Row } from "@/components/DataTable";
 import { Badge, Callout, Card, Empty, Ext, PageHeader, PillTabs, Section, StatGrid, StatTile } from "@/components/ui";
 
@@ -69,6 +70,7 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
 
   const { chains } = getChains();
   const dives = getDeepDives().companies;
+  const momentum = getMomentum();
   const diveOf = (c: BacklogCompany) => dives.find((d) => c.tickers.includes(d.ticker));
   const cn = (id: string) => chains.find((c) => c.chain === id)?.short || id;
   const chainIds = [...new Set(data.companies.flatMap((c) => c.parts.map((p) => p.chain)))];
@@ -143,6 +145,8 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
             </Card>))}
         </div>
       </Section>}
+
+      <MomentumSection data={momentum} linkable={new Set(dives.map((d) => d.ticker))} />
 
       <Section title="How to read this" className="mt-10">
         <Card>
