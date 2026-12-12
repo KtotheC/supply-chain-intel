@@ -129,6 +129,25 @@ class TestReport(Temp):
         self.assertIn("| maker | keep | toy | 10 | 9 |", t); self.assertIn("2026-12-01", t)
         self.assertEqual(json.loads(Q.report(True))["audit"]["rows"][0]["n"], 10)
 
+class TestTriageCheck(Temp):
+    def test_section_only_when_recorded(self):
+        self.write(self.chain())
+        self.assertNotIn("Second check of SEC filing verdicts", open(Q.report()).read())
+        os.makedirs(os.path.join(config.ROOT, "research", "quality"))
+        json.dump(dict(date="2026-12-12", note="Re-read every positive verdict.", rows=[
+            dict(chain="toy", checked=10, upheld=7, relabelled=1, removed=2, removed_as=dict(mention=2)),
+            dict(chain="other", checked=5, upheld=5, relabelled=0, removed=0, removed_as={})]), open(Q.triage_check_path(), "w"))
+        t = open(Q.report()).read()
+        self.assertIn("## Second check of SEC filing verdicts", t); self.assertIn("Checked 2026-12-12. Re-read every positive verdict.", t)
+        self.assertIn("| toy | 10 | 7 | 1 | 2 | 70% (", t); self.assertIn("| **All** | 15 | 12 | 1 | 2 | 80% (", t)
+        self.assertIn("now read: 2 only mentions it.", t)
+        self.assertEqual(json.loads(Q.report(True))["triage_check"]["rows"][0]["checked"], 10)
+    def test_bad_file_ignored(self):
+        os.makedirs(os.path.join(config.ROOT, "research", "quality"))
+        open(Q.triage_check_path(), "w").write("{not json")
+        self.assertIsNone(Q.load_triage_check())
+        json.dump(dict(rows="x"), open(Q.triage_check_path(), "w")); self.assertIsNone(Q.load_triage_check())
+
 class TestWilson(unittest.TestCase):
     def test_values(self):
         lo, hi = Q.wilson(9, 10); self.assertAlmostEqual(lo, 0.5958, places=3); self.assertAlmostEqual(hi, 0.9821, places=3)

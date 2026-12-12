@@ -234,6 +234,16 @@ def load_audit():
     except (OSError, ValueError): return None
     return d if isinstance(d, dict) else None
 
+def triage_check_path(): return os.path.join(config.ROOT, "research", "quality", "triage-check.json")
+
+def load_triage_check():
+    """Second check of the positive SEC filing verdicts (maker / supplies_input), per chain; None when not recorded."""
+    p = triage_check_path()
+    if not os.path.exists(p): return None
+    try: d = LIC.read_json(p)
+    except (OSError, ValueError): return None
+    return d if isinstance(d, dict) and isinstance(d.get("rows"), list) else None
+
 def audit_rows_for(audit, chain):
     """Rows measured across all chains (chain "all") first, then this chain's own rows."""
     rows = [r for r in (audit or {}).get("rows") or [] if isinstance(r, dict)]
@@ -245,7 +255,7 @@ def compute():
     rows = []
     for c in cs:
         rows.append(dict(chain=c["chain"], sector=c["sector"], title=c.get("title"), **metrics(c, c["sector"], filing_index(c["sector"], c["chain"]), known)))
-    return dict(chains=rows, audit=load_audit())
+    return dict(chains=rows, audit=load_audit(), triage_check=load_triage_check())
 
 def _pct(x): return "n/a" if x is None else f"{100 * x:.0f}%"
 
@@ -316,11 +326,36 @@ def render(d):
                      + (f"{_pct((r.get('correct') or 0) / n)} ({_pct(lo)} to {_pct(hi)})" if n else "n/a") + " |")
         L += ["", "In plain words:", ""]
         for r in a["rows"]: L.append(f"- {'All chains' if r.get('chain') in (None, '', 'all') else r['chain']}: {_plain(r)}")
+    L += _render_triage_check(d.get("triage_check"))
     L += ["", "## How to read this", "",
           "Unconfirmed is not the same as wrong. It means nobody has yet shown, from a source we trust, that the company makes the part. "
           "Many unconfirmed makers are real; they just have not been checked. A conflict is a warning to look again, not a verdict. "
           "The audit table, when present, is the only place that measures how often the entries are actually right.", ""]
     return "\n".join(L)
+
+_AS = ("buyer", "mention", "unrelated", "unclear")
+
+def _render_triage_check(t):
+    """Section for research/quality.md: how many positive SEC filing verdicts held up when re-read."""
+    if not t or not t.get("rows"): return []
+    L = ["", "## Second check of SEC filing verdicts", "",
+         f"Checked {t.get('date') or 'on an unknown date'}. {t.get('note') or ''}".strip(), "",
+         "| Chain | Checked | Upheld as labelled | Maker and input supplier swapped | No longer a confirmation | Upheld share (95% interval) |",
+         "|---|---|---|---|---|---|"]
+    tot = dict(checked=0, upheld=0, relabelled=0, removed=0); gone = dict.fromkeys(_AS, 0)
+    for r in t["rows"]:
+        n, k = r.get("checked") or 0, r.get("upheld") or 0; lo, hi = wilson(k, n)
+        L.append(f"| {r.get('chain')} | {n} | {k} | {r.get('relabelled') or 0} | {r.get('removed') or 0} | "
+                 + (f"{_pct(k / n)} ({_pct(lo)} to {_pct(hi)})" if n else "n/a") + " |")
+        for key in tot: tot[key] += r.get(key) or 0
+        for key in _AS: gone[key] += (r.get("removed_as") or {}).get(key) or 0
+    if len(t["rows"]) > 1:
+        n, k = tot["checked"], tot["upheld"]; lo, hi = wilson(k, n)
+        L.append(f"| **All** | {n} | {k} | {tot['relabelled']} | {tot['removed']} | " + (f"{_pct(k / n)} ({_pct(lo)} to {_pct(hi)})" if n else "n/a") + " |")
+    if tot["removed"]:
+        L += ["", "The verdicts that no longer count as a confirmation now read: "
+              + ", ".join(f"{gone[k]} {dict(buyer='buys it', mention='only mentions it', unrelated='unrelated', unclear='unclear')[k]}" for k in _AS if gone[k]) + "."]
+    return L
 
 def report(as_json=False):
     d = compute()
