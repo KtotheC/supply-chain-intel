@@ -48,8 +48,19 @@ function mergeFull(pub: Json, priv: Json): Json {
   }
   return out;
 }
+/** Parsed files, kept between requests while the file is unchanged (same modification time and size). The big chain file takes
+ *  far longer to parse than to use, and tables now ask the server for each page, sort and search. Readers build new objects from
+ *  what they read and never change it, so one parsed copy can be shared. */
+const parsed = new Map<string, { mtime: number; size: number; value: Json }>();
 function readOne(file: string): Json | undefined {
-  try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { return undefined; }
+  try {
+    const st = fs.statSync(file);
+    const hit = parsed.get(file);
+    if (hit && hit.mtime === st.mtimeMs && hit.size === st.size) return hit.value;
+    const value = JSON.parse(fs.readFileSync(file, "utf8"));
+    parsed.set(file, { mtime: st.mtimeMs, size: st.size, value });
+    return value;
+  } catch { parsed.delete(file); return undefined; }
 }
 /** Read JSON; when a git-ignored private/ twin exists (full licensed values) it is merged in the way the Python engine does. */
 export function readJson<T>(rel: string, fallback: T): T {

@@ -1,5 +1,6 @@
 import { getChains, getScores, getPartsDatasets, money, confidenceLabel, confidenceRank } from "@/lib/data";
-import DataTable, { Col, Row } from "@/components/DataTable";
+import DataTable from "@/components/DataTable";
+import { flatQuery, tableView, type Col, type Row } from "@/lib/table";
 import { Empty, PageHeader } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
@@ -9,7 +10,8 @@ const norm = (s: string) => s.toLowerCase().replace(/\b(inc|corp|corporation|plc
 
 const CONF = ["filing", "company", "unconfirmed"] as const;
 
-export default function Companies() {
+export default async function Companies({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const query = flatQuery(await searchParams);
   const { chains } = getChains(); const { companies: scored } = getScores(); const sets = getPartsDatasets();
   const cn = (id: string) => chains.find((c) => c.chain === id)?.short || id;
   const byTicker = new Map<string, M>(), byName = new Map<string, M>(); const all = new Set<M>();
@@ -52,6 +54,6 @@ export default function Companies() {
     { key: "evidence", label: "Evidence", num: true, hint: "How well the claims are sourced" }, { key: "situation", label: "Situation" }, { key: "src", label: "Seen in" }];
   return (
     <div><PageHeader title="All companies" lede="Every company the engine has met: scored companies, makers named in the chains, and suppliers found in SEC filings, merged by ticker (otherwise by name)." />
-      {rows.length ? <DataTable cols={cols} rows={rows} searchKeys={["name", "tickers", "chains", "parts", "situation"]} defaultSort="business" /> : <Empty>No company data found yet.</Empty>}</div>
+      {rows.length ? <DataTable view={tableView(rows, cols, query, { id: "companies", name: "companies", path: "/companies", searchKeys: ["name", "tickers", "chains", "parts", "situation"], defaultSort: "business" })} /> : <Empty>No company data found yet.</Empty>}</div>
   );
 }

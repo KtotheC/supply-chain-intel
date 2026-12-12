@@ -1,11 +1,13 @@
 import { getCandidates, money, fx } from "@/lib/data";
-import DataTable, { Col, Row } from "@/components/DataTable";
+import DataTable from "@/components/DataTable";
+import { flatQuery, tableView, type Col, type Row } from "@/lib/table";
 import { Empty, PageHeader } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 const rank: Record<string, number> = { strong: 3, moderate: 2, weak: 1 };
 
-export default function Candidates() {
+export default async function Candidates({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const query = flatQuery(await searchParams);
   const { updated, candidates } = getCandidates();
   const rows: Row[] = candidates.map((c) => {
     const s = c.computed?.strength?.label as string | undefined;
@@ -21,6 +23,6 @@ export default function Candidates() {
     { key: "verdict", label: "Review" }, { key: "sit", label: "Situation" }];
   return (
     <div><PageHeader title="Evaluated candidates" lede={`Companies the engine has studied closely (updated ${updated || "date unknown"}). A lower "P/E needed for 3x" means the 3x case is easier to believe, but it is only as good as the market cap beside it: most caps here are unverified hypotheses.`} />
-      {rows.length ? <DataTable cols={cols} rows={rows} searchKeys={["name", "ticker", "sit"]} defaultSort="strength" /> : <Empty>No candidates found in research/discovery/candidates.json.</Empty>}</div>
+      {rows.length ? <DataTable view={tableView(rows, cols, query, { id: "candidates", name: "candidates", path: "/candidates", searchKeys: ["name", "ticker", "sit"], defaultSort: "strength" })} /> : <Empty>No candidates found in research/discovery/candidates.json.</Empty>}</div>
   );
 }

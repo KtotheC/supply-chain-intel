@@ -191,3 +191,16 @@ export function Table({ head, children }: { head: { label: string; num?: boolean
 export function Td({ children, num, first, className = "" }: { children?: React.ReactNode; num?: boolean; first?: boolean; className?: string }) {
   return <td className={`border-b border-line bg-surface px-3.5 py-3 align-top ${num ? "text-right tabular-nums whitespace-nowrap" : ""} ${first ? "sticky left-0 z-10 min-w-[9rem] max-w-[10rem] font-medium text-ink sm:max-w-[16rem]" : ""} ${className}`}>{children}</td>;
 }
+
+/** Previous / Next links and the page number. Plain links: they work without JavaScript and can be shared. */
+export function Pager({ label, page, pages, prev, next }: { label: string; page: number; pages: number; prev?: string; next?: string }) {
+  if (pages <= 1) return null;
+  const btn = "tap inline-flex items-center rounded-lg border border-line-strong bg-surface px-4 py-2 text-[0.9375rem] font-medium text-ink hover:border-accent";
+  const off = "inline-flex items-center rounded-lg border border-line px-4 py-2 text-[0.9375rem] font-medium text-muted opacity-60";
+  return (
+    <nav aria-label={label} className="mt-3 flex flex-wrap items-center gap-3">
+      {prev ? <Link prefetch={false} className={btn} href={prev} rel="prev">&larr; Previous</Link> : <span className={off} aria-disabled="true">&larr; Previous</span>}
+      <span className="text-[0.9375rem] tabular-nums text-ink-2">Page {page} of {pages}</span>
+      {next ? <Link prefetch={false} className={btn} href={next} rel="next">Next &rarr;</Link> : <span className={off} aria-disabled="true">Next &rarr;</span>}
+    </nav>);
+}

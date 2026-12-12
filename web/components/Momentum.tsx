@@ -1,5 +1,6 @@
 import { Momentum, MomentumFile, MNumber } from "@/lib/data";
-import DataTable, { Col, Row } from "@/components/DataTable";
+import DataTable from "@/components/DataTable";
+import { tableView, type Col, type Query, type Row } from "@/lib/table";
 import { Badge, Callout, Card, Ext, Section, StatGrid, StatTile } from "@/components/ui";
 
 /* "Are we late on the move?": has the share price already moved to reflect the backlog growth? Private copy only. */
@@ -24,7 +25,7 @@ const day = (s: string) => (/^\d{4}-\d{2}-\d{2}/.test(s) ? s.slice(0, 10) : s);
 export const priceText = (c: Momentum) => (c.price.value == null ? "n/a" : c.price.value.toLocaleString("en-US", { maximumFractionDigits: 2 }));
 
 /** The section on the backlog page: counts, the overall answer and one row per company. Renders nothing without the private file. */
-export function MomentumSection({ data, linkable }: { data: MomentumFile | null; linkable: Set<string> }) {
+export function MomentumSection({ data, linkable, query }: { data: MomentumFile | null; linkable: Set<string>; query: Query }) {
   if (!data || !data.companies.length) return null;
   const rows: Row[] = data.companies.map((c) => ({ id: c.ticker, cells: {
     name: { v: c.name, t: c.name, sub: c.ticker, href: linkable.has(c.ticker) ? `/backlog/${encodeURIComponent(c.ticker)}` : undefined },
@@ -53,7 +54,7 @@ export function MomentumSection({ data, linkable }: { data: MomentumFile | null;
         {CALL_ORDER.filter((k) => data.counts[k]).map((k) => <StatTile key={k} label={CALL_TEXT[k]} value={data.counts[k]} note={CALL_HELP[k]} />)}
       </StatGrid>
       {data.overall && <Card className="mt-4"><p className="prose-measure text-lg leading-relaxed">{data.overall}</p></Card>}
-      <div className="mt-4"><DataTable cols={cols} rows={rows} searchKeys={["name"]} defaultSort="call" empty="No companies." /></div>
+      <div className="mt-4"><DataTable view={tableView(rows, cols, query, { id: "late-on-the-move-table", name: "the price-move calls", path: "/backlog", prefix: "m_", searchKeys: ["name"], defaultSort: "call", empty: "No companies." })} /></div>
       {data.method && <Card className="mt-4"><p className="prose-measure text-base text-ink-2"><span className="font-medium text-ink">How it was checked. </span>{data.method}</p></Card>}
       <div className="mt-4"><Callout>Most prices are a few days old and many have one source; hover a number to see which. Research output, not investment advice.</Callout></div>
     </Section>);

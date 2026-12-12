@@ -1,7 +1,8 @@
 import { getBacklog, getChains, getDeepDives, getMomentum, chainColor, money, BacklogCompany, BacklogQuote } from "@/lib/data";
 import { MomentumSection } from "@/components/Momentum";
-import DataTable, { Col, Row } from "@/components/DataTable";
-import { Badge, Callout, Card, Empty, Ext, PageHeader, PillTabs, Section, StatGrid, StatTile } from "@/components/ui";
+import DataTable from "@/components/DataTable";
+import { flatQuery, hrefWith, tableView, type Col, type Row } from "@/lib/table";
+import { Badge, Callout, Card, Empty, Ext, PageHeader, Pager, PillTabs, Section, StatGrid, StatTile } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -60,8 +61,11 @@ function Quotes({ items, cls, label }: { items: BacklogQuote[]; cls: string; lab
     </div>);
 }
 
-export default async function BacklogPage({ searchParams }: { searchParams: Promise<{ chain?: string; screen?: string }> }) {
-  const sp = await searchParams;
+const EVIDENCE_PAGE = 10;
+
+export default async function BacklogPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const query = flatQuery(await searchParams);
+  const sp = { chain: query.chain, screen: query.screen };
   const data = getBacklog();
   const lede = "Listed companies that confirmed filings say supply parts in our maps, and whose order backlog is growing. A starting list for finding companies that may be undervalued, not a recommendation.";
   if (!data) return (
@@ -115,7 +119,12 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
   ];
   const tab = (label: string, o: { chain?: string; screen?: string }, active: boolean, color?: string) => ({ label, href: href(o), active, color });
 
-  const detail = list.filter((c) => c.screen !== "fail").sort((a, b) => rank[b.screen] - rank[a.screen] || (b.yoy_growth ?? -1) - (a.yoy_growth ?? -1));
+  const detailAll = list.filter((c) => c.screen !== "fail").sort((a, b) => rank[b.screen] - rank[a.screen] || (b.yoy_growth ?? -1) - (a.yoy_growth ?? -1));
+  // The evidence cards are long (every quote), so they come ten at a time.
+  const evPages = Math.max(1, Math.ceil(detailAll.length / EVIDENCE_PAGE));
+  const evPage = Math.min(evPages, Math.max(1, Math.floor(Number(query.ev) || 1)));
+  const detail = detailAll.slice((evPage - 1) * EVIDENCE_PAGE, evPage * EVIDENCE_PAGE);
+  const evHref = (n: number) => hrefWith("/backlog", query, { ev: n > 1 ? String(n) : null }, "evidence");
   return (
     <div>
       <PageHeader title="Growing backlogs" lede={lede} />
@@ -146,7 +155,7 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
         </div>
       </Section>}
 
-      <MomentumSection data={momentum} linkable={new Set(dives.map((d) => d.ticker))} />
+      <MomentumSection data={momentum} linkable={new Set(dives.map((d) => d.ticker))} query={query} />
 
       <Section title="How to read this" className="mt-10">
         <Card>
@@ -165,10 +174,10 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
           <PillTabs label="Filter by chain" items={[tab("All chains", { screen }, !chain), ...chainIds.map((id) => tab(cn(id), { chain: id, screen }, chain === id, chainColor(chains, id)))]} />
           <PillTabs label="Filter by screen result" items={[tab("All results", { chain }, !screen), ...(["pass", "watch", "fail"] as const).map((s) => tab(SCREEN_LABEL[s], { chain, screen: s }, screen === s))]} />
         </div>
-        {rows.length ? <DataTable cols={cols} rows={rows} searchKeys={["name", "parts"]} defaultSort="screen" empty="No companies match." /> : <Empty>No companies match these filters.</Empty>}
+        {rows.length ? <DataTable view={tableView(rows, cols, query, { id: "screen-table", name: "the screen", path: "/backlog", searchKeys: ["name", "parts"], defaultSort: "screen", empty: "No companies match." })} /> : <Empty>No companies match these filters.</Empty>}
       </Section>
 
-      {detail.length > 0 && <Section title="The evidence, company by company" lede="Only Pass and Watch companies. Quotes are copied from filings; guidance is management's own forecast, not a result.">
+      {detail.length > 0 && <Section id="evidence" title="The evidence, company by company" lede={`Only Pass and Watch companies${chain || screen ? " in the filters above" : ""}, ${detailAll.length} in all, ${EVIDENCE_PAGE} to a page. Quotes are copied from filings; guidance is management's own forecast, not a result.`}>
         <div className="space-y-4">
           {detail.map((c) => (
             <Card key={c.cik || c.name}>
@@ -188,6 +197,7 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
                 : <p className="mt-2 text-sm text-muted">The annual report gives no public float as of {c.public_float_date || "its float date"}, most likely because the shares were not yet listed then.</p>)}
             </Card>))}
         </div>
+        <Pager label="Pages of company evidence" page={evPage} pages={evPages} prev={evPage > 1 ? evHref(evPage - 1) : undefined} next={evPage < evPages ? evHref(evPage + 1) : undefined} />
       </Section>}
       <div className="mt-10"><Callout>Research output, not investment advice. Backlog can be cancelled, delayed or bought. Always read the filing sentence behind a number.</Callout></div>
     </div>
