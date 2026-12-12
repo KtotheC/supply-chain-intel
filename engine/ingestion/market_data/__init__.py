@@ -74,8 +74,9 @@ class CSVProvider(Provider):
     supplied by a person; `source` says where it came from. Extra columns are ignored.
     Without a path, private/research/market_data/quotes.csv is read first and research/market_data/quotes.csv
     (public, if there is one) fills the tickers it does not have. A row read from under private/ is not
-    redistributable and is returned licensed=True, so writers withhold it from tracked files; a row from a
-    public file is not licensed."""
+    redistributable and is returned licensed=True, so writers withhold it from tracked files. A row whose source
+    says user-supplied or names a quote site (licensing.QUOTE_SRC: stockanalysis, Yahoo Finance, "quote site", ...) is
+    licensed wherever the file lives, a public quotes.csv included; any other row of a public file is not licensed."""
     name = "csv"
     licensed = True        # history files come from a price source; public quotes.csv rows are typed by a person (below)
     def __init__(self, path=None):
@@ -85,12 +86,14 @@ class CSVProvider(Provider):
         want, out = {t.upper() for t in tickers}, {}
         for path in self.paths:
             if not os.path.exists(path): continue
-            lic, got = _is_private(path), {}
+            from engine.ingestion.market_data.licensing import QUOTE_SRC
+            priv, got = _is_private(path), {}
             with open(path, newline="") as f:
                 for r in csv.DictReader(f):
                     t = (r.get("ticker") or "").strip().upper()
                     if t not in want or t in out or not (r.get("price") or r.get("market_cap")): continue   # an earlier file wins
                     src = f"csv:{os.path.relpath(path, config.ROOT)}" + (f" ({r['source']})" if r.get("source") else "")
+                    lic = priv or bool(QUOTE_SRC.search(r.get("source") or ""))      # licensed by its label, not only by where it lives
                     q = dict(ticker=t, price=float(r["price"]) if r.get("price") else None, date=r.get("date") or None,
                              adv_usd_30d=float(r["adv_usd_30d"]) if r.get("adv_usd_30d") else None,
                              market_cap=float(r["market_cap"]) if r.get("market_cap") else None, source=src, licensed=lic)

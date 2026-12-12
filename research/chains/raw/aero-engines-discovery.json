@@ -8022,7 +8022,7 @@
      "product_revenue_share": "Unknown. The 10-K says aerospace and defense is a stated market, but no revenue split by product was found. Two customers were 27.6% and 13.7% of 2025 revenue (possibly aerospace, unconfirmed). Total backlog fell to about $6.6M at 2025-12-31 from $19.4M a year earlier, so CMC furnace revenue is lumpy and currently shrinking in backlog.",
      "capacity": "Unknown",
      "market_cap_usd": null,
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "market_cap_source": "Not a stated market capitalization. The 10-K gives only non-affiliate float value of [withheld] at 2025-06-30, so market cap stays null. Shares outstanding were 6,937,338 on 2026-03-27.",
      "mentions_ai": "no",
      "qualified_with": [
@@ -9477,7 +9477,7 @@
      "position": "Exclusive LEAP fan blade and case supplier; uses in-house 3D weaving expertise.",
      "market_cap_usd": null,
      "market_cap_source": "10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "product_revenue_share": "Sales to Safran (mainly LEAP fan blades and cases) about 15% of consolidated net revenue in 2025.",
      "mentions_ai": "unknown",
      "new_to_engine": false,

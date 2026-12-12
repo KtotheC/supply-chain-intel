@@ -4742,7 +4742,7 @@
      "makes": "Makes its own PAN precursor from acrylonitrile and spins it into carbon fibre for aerospace prepreg (in-house, not merchant).",
      "market_cap_usd": null,
      "market_cap_source": "10-K cover gives non-affiliate market value USD 4.49bn at 2025-06-30, which is not total market cap",
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "mentions_ai": "no",
      "new_to_engine": false,
      "product_revenue_share": "Carbon fibre and composites are essentially all of revenue",
@@ -8670,7 +8670,7 @@
      "confidence": "high",
      "market_cap_usd": null,
      "market_cap_source": "10-K cover states non-affiliate market value $18.8B at 2026-03-31 (not stated as market capitalization)",
-     "market_cap_date": "2026-03-31",
+     "market_cap_date": null,
      "mentions_ai": "unknown",
      "agreements": [
       {
@@ -8821,7 +8821,7 @@
      "makes": "Pressure sensors for aircraft engine control (Crane Aerospace & Electronics, incl. Crane Electronics)",
      "market_cap_usd": null,
      "market_cap_source": "10-K states non-affiliate market value $9.27B at 2025-06-30 at $189.89/share (not stated as market cap)",
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "mentions_ai": "unknown",
      "product_revenue_share": "Unknown; aerospace and electronics is a segment, engine pressure sensors a part",
      "confidence": "high",
@@ -22992,7 +22992,7 @@
       "date": "2026-02-11"
      },
      "agreements": [],
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "market_cap_source": "Non-affiliate float only; not used as market cap"
     },
     {

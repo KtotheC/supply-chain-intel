@@ -26,9 +26,12 @@ def main(sector, edges_f, rel_f, disc_f, out_f):
             disc=True, rev=money(c["revenue"]), revEnd=(c["revenue"] or {}).get("end"), ni=money(c["netIncome"]),
             flt=money(c["float"]), fltEnd=(c["float"] or {}).get("end"), exch=(c.get("exchanges") or [None])[0])
         m = c.get("metrics") or {}
-        # market cap, EV and liquidity need a price; they stay null rather than borrowing the float
-        nodes["cik:" + c["cik"]].update(mcap=m.get("market_cap"), ev=m.get("enterprise_value"), adv=m.get("adv_usd_30d"),
-            pxDate=m.get("price_date"), shares=m.get("shares"), cash=m.get("cash"), debt=m.get("debt"), bsDate=m.get("balance_sheet_date"))
+        # market cap, EV and liquidity need a price; they stay null rather than borrowing the float. pxDate dates them, so it
+        # is written only next to one of them; the public copy (licensing.scrub in write_split) nulls the date with the values
+        # it withholds, and the private twin keeps both
+        px = {k: m.get(x) for k, x in (("mcap", "market_cap"), ("ev", "enterprise_value"), ("adv", "adv_usd_30d"))}
+        nodes["cik:" + c["cik"]].update(**px, pxDate=m.get("price_date") if any(v is not None for v in px.values()) else None,
+            shares=m.get("shares"), cash=m.get("cash"), debt=m.get("debt"), bsDate=m.get("balance_sheet_date"))
     links = {}
     def link(s, c):
         return links.setdefault((s, c), dict(s=s, c=c, docs=0, verified=False, kinds=set(), pct=None, quotes=[]))

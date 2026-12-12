@@ -61,6 +61,13 @@ def save(sector, c):
     c["updated"] = TODAY
     LIC.write_split(chain_path(sector, c["chain"]), c, indent=1, ensure_ascii=False)
 
+def repo_path(path):
+    """path relative to the repo root (with forward slashes), or None for a file outside the repo, such as an agent's scratch
+    file: a run records where its input came from only when that is a repo path (a public file never names a local path)."""
+    rel = os.path.relpath(os.path.abspath(path), config.ROOT)
+    if os.path.isabs(rel) or rel == os.pardir or rel.startswith(os.pardir + os.sep): return None
+    return rel.replace(os.sep, "/")
+
 def chains(sector):
     d = chain_dir(sector)
     return [load(sector, f[:-5]) for f in sorted(os.listdir(d)) if f.endswith(".json")]
@@ -255,7 +262,7 @@ def import_research(sector, chain, path):
     elif r.get("reviews"):
         c["reviews"] = r["reviews"]
     if r.get("gaps"): c["gaps"] = r["gaps"]
-    c["runs"].append(dict(kind="research", date=TODAY, source=os.path.relpath(path, config.ROOT)))
+    c["runs"].append(dict(kind="research", date=TODAY, source=repo_path(path)))
     save(sector, c)
     return c
 
@@ -541,8 +548,8 @@ def import_discovery(sector, chain, path):
         if k and not (node(c, k) or {}).get("researched"):
             c["unexplored"] = [x for x in c["unexplored"] if x.get("id") != k] + [u]
     c["unexplored"] = [u for u in c["unexplored"] if not (node(c, u.get("id")) or {}).get("researched")]
-    if r.get("shortlist"): _merge_shortlist(c, r["shortlist"], os.path.relpath(path, config.ROOT))
-    src = os.path.relpath(path, config.ROOT)
+    if r.get("shortlist"): _merge_shortlist(c, r["shortlist"], repo_path(path))
+    src = repo_path(path)
     if not any(x.get("kind") == "discovery" and x.get("digest") == digest for x in c["runs"]):
         c["runs"].append(dict(kind="discovery", date=TODAY, source=src, digest=digest, new_chain=new, start=r.get("start"),
                               node_agents=r.get("node_agents"), nodes=len(done), warnings=W))
@@ -1278,7 +1285,7 @@ def apply_verified(sector, path):
                 m["verified_on"] = V.get("generated")
                 n += 1
                 break
-        c["runs"].append(dict(kind="verified", date=TODAY, source=os.path.relpath(path, config.ROOT), makers=n))
+        c["runs"].append(dict(kind="verified", date=TODAY, source=repo_path(path), makers=n))
         save(sector, c)
 
 def _hypotheses(c):

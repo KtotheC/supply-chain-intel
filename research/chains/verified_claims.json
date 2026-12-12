@@ -11,12 +11,12 @@
     "value_local": null,
     "currency": "USD",
     "fx": "None needed: the stock trades in USD on the NYSE.",
-    "date": "2026-11-27",
-    "method": "This is the market cap a third-party quote page reports for the Nov 27, 2026 close of [withheld]. It is not my own calculation. I could not open the page itself because fool.com, yahoo, stockanalysis and massive.com are blocked in this session, so the quote is the search-engine snippet for that page. Two checks support it: (a) a Benzinga Nov 2026 pre-market movers article (Monday Nov 30) says DPC 'fell [withheld] to [withheld] in pre-market trading after gaining [withheld] on Friday', which implies a Friday close of about [withheld]; (b) [withheld] x [withheld] shares (10-Q cover, as of Nov 2, 2026) = [withheld]. That share count is 25 days older than the price, so (b) is only a cross-check and does not meet the 10-day rule. A figure that does meet the rule: Benzinga showed [withheld], last updated Nov 10, 2026 (also a search snippet), x [withheld] shares as of Nov 2, 2026 (8 days apart) = [withheld]. Other November snapshots: YCharts [withheld] / [withheld] on Nov 13; Massive [withheld] / [withheld] on Nov 18. The share count was [withheld] at both Sep 27 and Nov 2, 2026. Treat this as a late-November snapshot, not a live quote.",
+    "date": null,
+    "method": "This is the market cap a third-party quote page reports for the [withheld] close of [withheld]. It is not my own calculation. I could not open the page itself because fool.com, yahoo, stockanalysis and massive.com are blocked in this session, so the quote is the search-engine snippet for that page. Two checks support it: (a) a Benzinga Nov 2026 pre-market movers article says DPC 'fell [withheld] to [withheld] in pre-market trading after gaining [withheld] on [withheld]', which implies a prior close of about [withheld]; (b) [withheld] x [withheld] shares (10-Q cover, as of Nov 2, 2026) = [withheld]. That share count is 25 days older than the price, so (b) is only a cross-check and does not meet the 10-day rule. A figure that does meet the rule: Benzinga showed [withheld], last updated [withheld] (also a search snippet), x [withheld] shares as of Nov 2, 2026 (10-Q cover) = [withheld]. Other November snapshots: YCharts [withheld] / [withheld]; Massive [withheld] / [withheld]. The share count was [withheld] at both [withheld] and [withheld]. Treat this as a late-November snapshot, not a live quote.",
     "source": {
      "url": "https://www.fool.com/quote/nyse/dpc/",
-     "quote": "Search-result summary of this page (not fetched directly): 'last close of [withheld] on 2026-11-27, with a market cap of about [withheld]'",
-     "date": "2026-11-27"
+     "quote": "Search-result summary of this page (not fetched directly): 'last close of [withheld], with a market cap of about [withheld]'",
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -104,9 +104,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] USD as of 2026-11-27 (source: fool.com quote page, [withheld] close)",
+      "item": "Market cap: [withheld] USD (source: fool.com quote page, [withheld] close)",
       "holds": false,
-      "note": "I could not re-open the cited source. The fool.com tunnel returned [withheld] and WebFetch got ENOTFOUND (blocked in this session), so the quote is still only an unfetched search snippet and cannot be confirmed. The arithmetic is right: [withheld] x [withheld] = [withheld]. The Benzinga cross-check is consistent: [withheld]/([withheld]) = [withheld]. The share count is real (10-Q cover: 'As of November 2, 2026, the registrant had [withheld] ordinary shares'). But that count is 25 days older than the price, which breaks the 10-day rule, as the agent says itself. The fallback [withheld] x [withheld] = [withheld] does meet the 10-day rule (Nov 10 vs Nov 2, 8 days apart), but its price is also an unverified snippet. The other snapshots (YCharts, Massive) imply about [withheld] shares, so they agree with each other, but none was fetched. USD needs no FX conversion: NYSE listing and USD reporting are consistent with the 10-Q. Under the evidence rules the value should be null/unverified until a quote page or exchange page can be fetched."
+      "note": "I could not re-open the cited source. The fool.com tunnel returned [withheld] and WebFetch got ENOTFOUND (blocked in this session), so the quote is still only an unfetched search snippet and cannot be confirmed. The arithmetic is right: [withheld] x [withheld] = [withheld]. The Benzinga cross-check is consistent: [withheld]/([withheld]) = [withheld]. The share count is real (10-Q cover: 'As of November 2, 2026, the registrant had [withheld] ordinary shares'). But that count is 25 days older than the price, which breaks the 10-day rule, as the agent says itself. The fallback [withheld] x [withheld] = [withheld] does meet the 10-day rule, but its price is also an unverified snippet. The other snapshots (YCharts, Massive) imply about [withheld] shares, so they agree with each other, but none was fetched. USD needs no FX conversion: NYSE listing and USD reporting are consistent with the 10-Q. Under the evidence rules the value should be null/unverified until a quote page or exchange page can be fetched."
      },
      {
       "item": "Claim: minimum 10-year contract with an IGT OEM from 2026-09-01 for DS/SX blade and vane castings (confirmed)",
@@ -164,13 +164,13 @@
     "value_usd": null,
     "value_local": null,
     "currency": "PLN",
-    "date": "2026-10-16",
-    "method": "Market cap as published by a third-party quote page (Strefa Inwestorow), not computed by me. It used a close of [withheld] on 2026-10-16. [withheld] / [withheld] = [withheld] shares, which matches the [withheld] share count BiznesRadar shows. This is the newest dated figure I found, but it is 49 days old as of 2026-12-04, so it is not current. Other aggregators give lower caps at similar prices: TradingView [withheld] at about [withheld] (undated), and Investing.com about [withheld] at [withheld] (2026-03-20). Those imply about [withheld] shares, possibly excluding treasury shares, so the share base needs checking against the company's register. I left the USD value null because I could not source a dated USD/PLN rate for 2026-10-16. I could not open the Strefa Inwestorow page directly; the figure comes from search-result text.",
+    "date": null,
+    "method": "Market cap as published by a third-party quote page (Strefa Inwestorow), not computed by me. It used a close of [withheld]. [withheld] / [withheld] = [withheld] shares, which matches the [withheld] share count BiznesRadar shows. This is the newest dated figure I found, but it is 49 days old as of 2026-12-04, so it is not current. Other aggregators give lower caps at similar prices: TradingView [withheld] at about [withheld] (undated), and Investing.com about [withheld] at [withheld]. Those imply about [withheld] shares, possibly excluding treasury shares, so the share base needs checking against the company's register. I left the USD value null because I could not source a dated USD/PLN rate for 2026-10-16. I could not open the Strefa Inwestorow page directly; the figure comes from search-result text.",
     "fx": "No USD conversion done: no sourced USD/PLN rate for 2026-10-16 was available.",
     "source": {
      "url": "https://strefainwestorow.pl/notowania/spolki/PLWRWCK00013",
      "quote": "Search-result excerpt (page not fetched): kurs [withheld] z [withheld].2026 i kapitalizacja [withheld] mln zl",
-     "date": "2026-10-16"
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -238,9 +238,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] on 2026-10-16 (Strefa Inwestorow), USD null",
+      "item": "Market cap: [withheld] (Strefa Inwestorow), USD null",
       "holds": false,
-      "note": "I could not check this. strefainwestorow.pl is blocked in this session (DNS fails in WebFetch, and curl gets a [withheld] from the proxy). The original agent never opened the page either, so the quote 'kurs [withheld] z [withheld].2026 i kapitalizacja [withheld] mln zl' is search-result text no one has checked against the page. The internal arithmetic is right: [withheld] / [withheld] = exactly [withheld], and 2026-10-16 to 2026-12-04 is 49 days. Leaving USD null with no FX rate is consistent and follows the rules. But this is a third-party, unprimary figure, 49 days old. The [withheld] share base is also disputed: TradingView implies about [withheld] shares ([withheld]/35.0) and Investing.com about [withheld] (241/33.20). The BiznesRadar [withheld] figure has no URL. Treat value_local as unverified until the share count is checked against the company's register or a dated GPW/exchange page."
+      "note": "I could not check this. strefainwestorow.pl is blocked in this session (DNS fails in WebFetch, and curl gets a [withheld] from the proxy). The original agent never opened the page either, so the quote 'kurs [withheld] z [withheld].2026 i kapitalizacja [withheld] mln zl' is search-result text no one has checked against the page. The internal arithmetic is right: [withheld] / [withheld] = exactly [withheld]. Leaving USD null with no FX rate is consistent and follows the rules. But this is a third-party, unprimary figure, 49 days old. The [withheld] share base is also disputed: TradingView implies about [withheld] shares ([withheld]/35.0) and Investing.com about [withheld] (241/33.20). The BiznesRadar [withheld] figure has no URL. Treat value_local as unverified until the share count is checked against the company's register or a dated GPW/exchange page."
      },
      {
       "item": "Claim 1 (partly): 9M 2026 revenue PLN 549.4m (-3.5%), Q3 backlog PLN 823.6m, net profit figures; Q1 backlog PLN 713.8m",
@@ -278,13 +278,13 @@
     "value_usd": null,
     "value_local": null,
     "currency": "INR",
-    "date": "2026-11-18",
-    "method": "Market cap as quoted by a data provider (Tickertape, [withheld] at [withheld] on 18 Nov 2026). I did not calculate price x shares. It is 16 days old and I could not check it on NSE or BSE: fetching pages directly was blocked in this session (tradebrains.in and www.angelone.in are outside the allowed network domains), so every figure here comes from web-search result text, not pages I loaded. Providers disagree: Screener, close [withheld] Nov 2026, [withheld] and market cap [withheld]; Investing.com, 7 Nov 2026, [withheld] and about [withheld]. Those two imply about [withheld] shares, while Tickertape's figure implies about [withheld]. I could not resolve the share-count gap, so treat the market cap as roughly [withheld] to [withheld] crore until NSE confirms it. Screener's main page also shows an undated [withheld] at [withheld] which I ignored. 52-week range reported: [withheld] to [withheld].",
+    "date": null,
+    "method": "Market cap as quoted by a data provider (Tickertape, [withheld] at [withheld]). I did not calculate price x shares. It is 16 days old and I could not check it on NSE or BSE: fetching pages directly was blocked in this session (tradebrains.in and www.angelone.in are outside the allowed network domains), so every figure here comes from web-search result text, not pages I loaded. Providers disagree: Screener, close [withheld] Nov 2026, [withheld] and market cap [withheld]; Investing.com, [withheld] and about [withheld]. Those two imply about [withheld] shares, while Tickertape's figure implies about [withheld]. I could not resolve the share-count gap, so treat the market cap as roughly [withheld] to [withheld] crore until NSE confirms it. Screener's main page also shows an undated [withheld] at [withheld] which I ignored. 52-week range reported: [withheld] to [withheld].",
     "fx": "No USD conversion. I found no dated USD/INR rate for Nov 2026 within the search budget, so value_usd is null. For a rough sense of size only: the Sep-2025 MHI filing implies about [withheld]/USD ([withheld] = [withheld]), which would put the cap near [withheld]. That rate is 14 months old, so do not use this as a figure.",
     "source": {
      "url": "https://www.tickertape.in/stocks/azad-engineering-AZA",
-     "quote": "The share price of AZAD as on 18th November 2026 is [withheld]. (market cap about [withheld], per search-result summary)",
-     "date": "2026-11-18"
+     "quote": "The share price of AZAD as is [withheld]. (market cap about [withheld], per search-result summary)",
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -362,9 +362,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] ([withheld]) at 2026-11-18, Tickertape, value_usd null",
+      "item": "Market cap: [withheld] ([withheld]), Tickertape, value_usd null",
       "holds": false,
-      "note": "Not verified. I could not reopen www.tickertape.in because the host is outside this session's allowed network domains (getaddrinfo ENOTFOUND). It has to be allowed before anyone can check it. What I could check: the unit conversion is right ([withheld] = [withheld]), and the date matches the quoted price date of 18 Nov 2026, which is 16 days before today. Problems: (1) The market-cap part of the quote is the agent's own paraphrase ('per search-result summary'), not page text, so the figure has no exact quote. Only the price sentence is presented as a real quote. (2) The figure does not fit the other providers. [withheld]2e9 / [withheld] implies [withheld] shares. Screener ([withheld] / [withheld]) implies [withheld] and Investing.com ([withheld] / [withheld]) implies [withheld]. With about [withheld] shares and [withheld], the cap would be about [withheld], so Tickertape looks about [withheld] high. (3) It is not checked against NSE or BSE. FX: value_usd null is correct because there is no sourced Nov-2026 rate. The illustrative rate is arithmetically right ([withheld] / [withheld] = [withheld]/USD, so about [withheld]), but it is 14 months old and was rightly not used. Keep the market cap unverified."
+      "note": "Not verified. I could not reopen www.tickertape.in because the host is outside this session's allowed network domains (getaddrinfo ENOTFOUND). It has to be allowed before anyone can check it. What I could check: the unit conversion is right ([withheld] = [withheld]), and the date matches the quoted price date. Problems: (1) The market-cap part of the quote is the agent's own paraphrase ('per search-result summary'), not page text, so the figure has no exact quote. Only the price sentence is presented as a real quote. (2) The figure does not fit the other providers. [withheld]2e9 / [withheld] implies [withheld] shares. Screener ([withheld] / [withheld]) implies [withheld] and Investing.com ([withheld] / [withheld]) implies [withheld]. With about [withheld] shares and [withheld], the cap would be about [withheld], so Tickertape looks about [withheld] high. (3) It is not checked against NSE or BSE. FX: value_usd null is correct because there is no sourced Nov-2026 rate. The illustrative rate is arithmetically right ([withheld] / [withheld] = [withheld]/USD, so about [withheld]), but it is 14 months old and was rightly not used. Keep the market cap unverified."
      },
      {
       "item": "Claim 1 (partly): 8-year single-source MHI LTCPA for hot-section nozzle vane segments; USD156.36M belongs to earlier airfoil contracts",
@@ -398,7 +398,7 @@
     "value_local": null,
     "currency": "EUR",
     "date": "2026-11-24",
-    "method": "UNVERIFIED, left null. I found a dated price but no share count dated within 10 days of it, so I did not compute price x shares. Investing.com, as shown in a search excerpt, gave a price of [withheld] as of 24 Nov 2026, with a 52-week range of [withheld]. The share counts I found disagree and none is dated near that price: [withheld] (stale stockanalysis page), [withheld] (Morningstar / Simply Wall St), [withheld] (Fool / Fox Business), [withheld] (Google Finance, about 3 Sep 2026). The market caps sites report also disagree and are mostly undated: [withheld] (Yahoo AMG.AS), [withheld] (Simply Wall St), [withheld] (Investing.com), [withheld] (Google Finance, about 3 Sep 2026), [withheld] (stockanalysis, 1 Apr 2026). [withheld] / [withheld] implies about [withheld] shares, which does not fit the share counts above. So the snapshots come from different dates. The Euronext and company pages could not be fetched because of this session's network limits. No FX conversion applied.",
+    "method": "UNVERIFIED, left null. I found a dated price but no share count dated within 10 days of it, so I did not compute price x shares. Investing.com, as shown in a search excerpt, gave a price of [withheld] as of 24 Nov 2026, with a 52-week range of [withheld]. The share counts I found disagree and none is dated near that price: [withheld] (stale stockanalysis page), [withheld] (Morningstar / Simply Wall St), [withheld] (Fool / Fox Business), [withheld] (Google Finance, about 3 Sep 2026). The market caps sites report also disagree and are mostly undated: [withheld] (Yahoo AMG.AS), [withheld] (Simply Wall St), [withheld] (Investing.com), [withheld] (Google Finance), [withheld] (stockanalysis). [withheld] / [withheld] implies about [withheld] shares, which does not fit the share counts above. So the snapshots come from different dates. The Euronext and company pages could not be fetched because of this session's network limits. No FX conversion applied.",
     "fx": "None applied, since no market cap was confirmed",
     "source": {
      "url": "https://www.investing.com/equities/amg",
@@ -516,13 +516,13 @@
     "value_usd": null,
     "value_local": null,
     "currency": "USD",
-    "date": "2026-11-13",
+    "date": null,
     "fx": "No conversion. The shares are priced in USD (rate [withheld]).",
-    "method": "Calculated as price x shares. Price: [withheld] close on Fri Nov 13, 2026. A StockAnalysis snapshot timestamped Nov 16, 2026 shows this as the 'previous close'. Shares: [withheld] outstanding as of Nov 4, 2026, from the cover of the Q3 2026 10-Q (primary source). The two dates are 9 days apart, inside the 10-day limit. Caveat: the price is from a secondary source. I saw it only in a search-result snippet because stockanalysis.com could not be fetched from this session, so the price quote is NOT checked against the live page. Treat it as moderately reliable. Cross-checks, none of them used for the headline number: (a) the same snapshot shows a Nov 16 close of [withheld], which gives about [withheld], but that date is 12 days from the share count, so I did not use it; (b) an Investing.com transcript article gives a pre-earnings close of [withheld] (about Nov 6), which gives about [withheld]; (c) an undated Investing.com page showed about [withheld] and about [withheld]. The stock is volatile (52-week range about [withheld] to [withheld]), so the value on Dec 4, 2026 may differ a lot. For context, Q3 2026 weighted average basic and diluted shares were [withheld].",
+    "method": "Calculated as price x shares. Price: [withheld] close on [withheld]. A StockAnalysis snapshot timestamped Nov 16, 2026 shows this as the 'previous close'. Shares: [withheld] outstanding as of Nov 4, 2026, from the cover of the Q3 2026 10-Q (primary source). The two dates are inside the 10-day limit. Caveat: the price is from a secondary source. I saw it only in a search-result snippet because stockanalysis.com could not be fetched from this session, so the price quote is NOT checked against the live page. Treat it as moderately reliable. Cross-checks, none of them used for the headline number: (a) the same snapshot shows a [withheld] close of [withheld], which gives about [withheld], but that date is 12 days from the share count, so I did not use it; (b) an Investing.com transcript article gives a pre-earnings close of [withheld], which gives about [withheld]; (c) an undated Investing.com page showed about [withheld] and about [withheld]. The stock is volatile (52-week range about [withheld] to [withheld]), so the value may differ a lot. For context, Q3 2026 weighted average basic and diluted shares were [withheld].",
     "source": {
      "url": "https://stockanalysis.com/stocks/ceco/",
-     "date": "2026-11-16",
-     "quote": "close of [withheld] on Nov 16, 2026, 4:00 PM EST, with a previous close of [withheld] (search-snippet text, not verified on the page; shares from https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm: '[withheld] shares of common stock, par value [withheld] per share, as of November 4, 2026.')"
+     "date": null,
+     "quote": "close of [withheld], 4:00 PM EST, with a previous close of [withheld] (search-snippet text, not verified on the page; shares from https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm: '[withheld] shares of common stock, par value [withheld] per share, as of November 4, 2026.')"
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -600,9 +600,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] as of 2026-11-13 ([withheld] x [withheld] shares; no FX conversion)",
+      "item": "Market cap: [withheld] ([withheld] x [withheld] shares; no FX conversion)",
       "holds": false,
-      "note": "Partly checked. The share count holds: the cover of the Q3 2026 10-Q (filed 2026-11-09, period 2026-09-30) says verbatim '[withheld] shares of common stock, par value [withheld] per share, as of November 4, 2026.' The arithmetic holds: [withheld] [withheld] = [withheld], which rounds to the stated figure. Nov 4 to Nov 13 is 9 days, inside the 10-day rule. USD with no FX conversion is correct. The price fails: I could not re-open https://stockanalysis.com/stocks/ceco/ (the proxy refused it with a [withheld], and WebFetch could not resolve the host). The cited 'quote' is search-snippet text, not text from a page, and the other agent says it never checked it. A headline figure that rests on an unchecked secondary price does not meet the evidence rules. Mark it unverified, or set value_usd to null until a dated close is confirmed from an exchange or other primary source. It is also 21 days old as of 2026-12-04."
+      "note": "Partly checked. The share count holds: the cover of the Q3 2026 10-Q (filed 2026-11-09, period 2026-09-30) says verbatim '[withheld] shares of common stock, par value [withheld] per share, as of November 4, 2026' (the cover's share-count date). The arithmetic holds: [withheld] [withheld] = [withheld], which rounds to the stated figure. Nov 4 to Nov 13 is 9 days, inside the 10-day rule. USD with no FX conversion is correct. The price fails: I could not re-open https://stockanalysis.com/stocks/ceco/ (the proxy refused it with a [withheld], and WebFetch could not resolve the host). The cited 'quote' is search-snippet text, not text from a page, and the other agent says it never checked it. A headline figure that rests on an unchecked secondary price does not meet the evidence rules. Mark it unverified, or set value_usd to null until a dated close is confirmed from an exchange or other primary source. It is also 21 days old as of 2026-12-04."
      },
      {
       "item": "Claim: backlog $2,193.5M at 2026-09-30 and Q3 2026 orders $777.6M (confirmed)",
@@ -646,12 +646,12 @@
     "value_local": null,
     "currency": "USD",
     "fx": "No conversion needed: NYSE listing priced in USD.",
-    "date": "2026-12-03",
-    "method": "Figure reported by a third party (Stocknear), not computed by me: Dec 3, 2026 close of [withheld] per share, about [withheld]. I checked the arithmetic against the SEC share count: [withheld] x [withheld] shares = [withheld], so Stocknear is using the share count from the 10-Q cover, dated Oct 26, 2026. That count is 38 days older than the price, which is outside the 10-day rule; I am passing on the reported figure, not making my own price x shares calculation. Buybacks were about [withheld] shares in Q3 2026, so the share count should have moved by less than [withheld]. Cross-checks: ATI's IR stock page showed [withheld] at the Dec 1, 2026 close (about [withheld] on the same share count), and Yahoo Finance showed [withheld] (snapshot date unclear). Caveat: stocknear.com, ir.atimaterials.com and Yahoo could not be fetched from this session (network allowlist), so the quote below is search-engine snippet text, not text read from the page. Only the share count comes from a primary source (SEC).",
+    "date": null,
+    "method": "Figure reported by a third party (Stocknear), not computed by me: [withheld] close of [withheld] per share, about [withheld]. I checked the arithmetic against the SEC share count: [withheld] x [withheld] shares = [withheld], so Stocknear is using the share count from the 10-Q cover, dated Oct 26, 2026. That count is 38 days older than the price, which is outside the 10-day rule; I am passing on the reported figure, not making my own price x shares calculation. Buybacks were about [withheld] shares in Q3 2026, so the share count should have moved by less than [withheld]. Cross-checks: ATI's IR stock page showed [withheld] at the [withheld] close (about [withheld] on the same share count), and Yahoo Finance showed [withheld] (snapshot date unclear). Caveat: stocknear.com, ir.atimaterials.com and Yahoo could not be fetched from this session (network allowlist), so the quote below is search-engine snippet text, not text read from the page. Only the share count comes from a primary source (SEC).",
     "source": {
      "url": "https://stocknear.com/stocks/ATI/statistics/market-cap",
-     "quote": "Search snippet: close of [withheld] on Dec 3, 2026 ... market cap ... [withheld] (Dec 3 close). Share count, primary source (10-Q cover, https://www.sec.gov/Archives/edgar/data/1018963/000162828026068145/ati-20260927.htm): \"At October 26, 2026, the registrant had outstanding [withheld] shares of its Common Stock.\"",
-     "date": "2026-12-03"
+     "quote": "Search snippet: close of [withheld] ... market cap ... [withheld] ([withheld] close). Share count, primary source (10-Q cover, https://www.sec.gov/Archives/edgar/data/1018963/000162828026068145/ati-20260927.htm): \"At October 26, 2026, the registrant had outstanding [withheld] shares of its Common Stock.\"",
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -719,9 +719,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "market_cap: [withheld] USD as of 2026-12-03 (Stocknear, [withheld] close x [withheld] shares)",
+      "item": "market_cap: [withheld] USD (Stocknear, [withheld] close x [withheld] shares)",
       "holds": false,
-      "note": "The share count holds. The 10-Q cover (filed 2026-10-29) says verbatim: \"At October 26, 2026, the registrant had outstanding [withheld] shares of its Common Stock.\" The arithmetic also holds: [withheld] [withheld] = [withheld], and [withheld] the same count = [withheld]. USD with no FX conversion is correct for an NYSE listing. The Q3 buyback was [withheld] shares per the 10-Q repurchase table, which is roughly the stated [withheld]. What fails is the price and the [withheld] figure: I could not open the Stocknear page (stocknear.com is blocked by this session's network settings), and the cited quote is search-snippet text, not text from the page. Neither the [withheld] Dec 3 close nor the [withheld] Dec 1 close comes from a source anyone has read. The figure is also just the Dec 3 price times a share count dated Oct 26, a 38-day gap, so passing it on as a third-party number gets around the 10-day rule. Under the evidence rules value_usd should be null (unverified) until a dated price from a page that can be read is paired with a share count dated within 10 days of it."
+      "note": "The share count holds. The 10-Q cover (filed 2026-10-29) says verbatim: \"At October 26, 2026, the registrant had outstanding [withheld] shares of its Common Stock.\" The arithmetic also holds: [withheld] [withheld] = [withheld], and [withheld] the same count = [withheld]. USD with no FX conversion is correct for an NYSE listing. The Q3 buyback was [withheld] shares per the 10-Q repurchase table, which is roughly the stated [withheld]. What fails is the price and the [withheld] figure: I could not open the Stocknear page (stocknear.com is blocked by this session's network settings), and the cited quote is search-snippet text, not text from the page. Neither of the two closes ([withheld], [withheld]) comes from a source anyone has read. The figure is also just the Dec 3 price times a share count dated Oct 26, a 38-day gap, so passing it on as a third-party number gets around the 10-day rule. Under the evidence rules value_usd should be null (unverified) until a dated price from a page that can be read is paired with a share count dated within 10 days of it."
      },
      {
       "item": "Claim: share of revenue from specialty energy / gas turbines in 2025-2026 (verdict: partly)",
@@ -877,13 +877,13 @@
     "value_local": null,
     "currency": "CNY",
     "value_usd": null,
-    "date": "2026-12-03",
-    "fx": "[withheld] per USD: PBOC central parity for 2026-12-01 as published by Xinhua ('[withheld]美元 [withheld]人民币'), https://www.news.cn/20261201/c9907006711a479597417934ef836ce4/c.html. I could not find the 2026-12-03 parity, so the rate is 2 days older than the price.",
-    "method": "This is a total market cap reported by a media data feed at the 2026-12-03 close: [withheld] ([withheld]). I did not compute it myself. Cross-check: the 2026-12-03 close of [withheld] (Securities Times Data Bao via 10jqka, http://stock.10jqka.com.cn/20261203/c682522496.shtml: '今日收盘价为[withheld]，上涨[withheld]，日换手率为[withheld]，成交额为[withheld]') implies about [withheld] shares. A separate 2026-12-01 intraday snapshot ([withheld] at [withheld]) implies the same count. The count also matches an undated 10jqka F10 figure ('总股本： [withheld]股'). It fits the conversion of the [withheld] 应流转债 convertible bond at [withheld] per share after the redemption trigger in Aug 2026: [withheld] shares at 2026-06-30 plus about [withheld] new shares. Older snapshots (about [withheld] on 2026-07-31 on 10jqka; [withheld] on 2026-09-12 on Investing.com) are out of date. Limitation: direct page fetches were blocked in this session. push2.eastmoney.com, cn.tradingview.com and etnet.com.hk failed DNS, and the shell proxy returned [withheld]. So every quote here comes from search-engine excerpts, not pages I opened, and I could not check the exchange's own quote page.",
+    "date": null,
+    "fx": "[withheld] per USD: PBOC central parity for [withheld] as published by Xinhua ('[withheld]美元 [withheld]人民币'), https://www.news.cn/20261201/c9907006711a479597417934ef836ce4/c.html. I could not find the 2026-12-03 parity, so the rate is 2 days older than the price.",
+    "method": "This is a total market cap reported by a media data feed at the [withheld] close: [withheld] ([withheld]). I did not compute it myself. Cross-check: the [withheld] close of [withheld] (Securities Times Data Bao via 10jqka, http://stock.10jqka.com.cn/20261203/c682522496.shtml: '今日收盘价为[withheld]，上涨[withheld]，日换手率为[withheld]，成交额为[withheld]') implies about [withheld] shares. A separate [withheld] intraday snapshot ([withheld] at [withheld]) implies the same count. The count also matches an undated 10jqka F10 figure ('总股本： [withheld]股'). It fits the conversion of the [withheld] 应流转债 convertible bond at [withheld] per share after the redemption trigger in Aug 2026: [withheld] shares at 2026-06-30 plus about [withheld] new shares. Older snapshots (about [withheld] on 10jqka; [withheld] on Investing.com) are out of date. Limitation: direct page fetches were blocked in this session. push2.eastmoney.com, cn.tradingview.com and etnet.com.hk failed DNS, and the shell proxy returned [withheld]. So every quote here comes from search-engine excerpts, not pages I opened, and I could not check the exchange's own quote page.",
     "source": {
      "url": "https://www.sohu.com/a/1109848057_122014422",
      "quote": "12月3日，应流股份涨[withheld]，成交额[withheld]，换手率[withheld]，总市值[withheld]。",
-     "date": "2026-12-03"
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -951,7 +951,7 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] ([withheld]) at the 2026-12-03 close, source Sohu https://www.sohu.com/a/1109848057_122014422",
+      "item": "Market cap: [withheld] ([withheld]) at the [withheld] close, source Sohu https://www.sohu.com/a/1109848057_122014422",
       "holds": false,
       "note": "Not verified. I could not reopen the source because www.sohu.com did not resolve (DNS ENOTFOUND, host not on this session's network allowlist), so I could not confirm the quote '12月3日，应流股份涨[withheld]，成交额[withheld]，换手率[withheld]，总市值[withheld]' or the date. The supporting close price source (stock.10jqka.com.cn/20261203/c682522496.shtml) also failed DNS. The first agent says it only had search-engine excerpts too, so no one has read either page directly. The source is a media data feed (Sohu), not the SSE quote page or a company filing. Leave value_local null until a page or exchange quote can be opened."
      },
@@ -989,13 +989,13 @@
     "value_usd": null,
     "value_local": null,
     "currency": "USD",
-    "date": "2026-11-02",
+    "date": null,
     "fx": "None needed: the stock trades on Nasdaq in USD.",
-    "method": "Price x shares, dated 2 days apart (within the 10-day rule). Price: Nasdaq close of [withheld] on Mon 2026-11-02, from a secondary source. Shares: [withheld] common shares outstanding as of 2026-11-04, from the 10-Q cover page (primary, filed 2026-11-12; quote: 'As of November 4, 2026, [withheld] shares, [withheld] par value, of the registrant's common stock were outstanding.'). Product: [withheld], about [withheld]. This excludes the [withheld] non-convertible Series A preferred shares (immaterial). Caveats: (1) The price is not from a primary source. It comes from a search-result page title. A second secondary source (vlsi.kr, 'Why AXT (AXTI) Stock Fell [withheld] on November 2') agrees with the same day's [withheld] move. Exchange and quote pages could not be fetched: stockanalysis.com and www.vlsi.kr failed DNS in this session and would have to be allowed in the session's network settings, and Yahoo, Google and Nasdaq were unreachable. (2) The figure is a month old and the stock is very volatile. Secondary sources report [withheld] on Nov 5 (Benzinga), a close of [withheld] on Nov 20 (Massive) and [withheld] on Nov 27 (StockInvest/Stocktitan). At those prices the market cap would be roughly [withheld], but I did not compute a value from them because the share count is dated more than 10 days earlier. Treat [withheld] as a 2026-11-02 snapshot, not a current figure.",
+    "method": "Price x shares, dated within the 10-day rule. Price: Nasdaq close of [withheld], from a secondary source. Shares: [withheld] common shares outstanding as of 2026-11-04, from the 10-Q cover page (primary, filed 2026-11-12; quote: 'As of November 4, 2026, [withheld] shares, [withheld] par value, of the registrant's common stock were outstanding.'). Product: [withheld], about [withheld]. This excludes the [withheld] non-convertible Series A preferred shares (immaterial). Caveats: (1) The price is not from a primary source. It comes from a search-result page title. A second secondary source (vlsi.kr, 'Why AXT (AXTI) Stock Fell [withheld]') agrees with the same day's [withheld] move. Exchange and quote pages could not be fetched: stockanalysis.com and www.vlsi.kr failed DNS in this session and would have to be allowed in the session's network settings, and Yahoo, Google and Nasdaq were unreachable. (2) The figure is a month old and the stock is very volatile. Secondary sources report [withheld] (Benzinga), a close of [withheld] (Massive) and [withheld] (StockInvest/Stocktitan). At those prices the market cap would be roughly [withheld], but I did not compute a value from them because the share count is dated more than 10 days earlier. Treat [withheld] as a [withheld] snapshot, not a current figure.",
     "source": {
      "url": "https://www.heygotrade.com/en/us-stock/axti/",
-     "quote": "AXT Inc. (AXTI) Stock Price: Nov 2 Close [withheld]",
-     "date": "2026-11-02"
+     "quote": "AXT Inc. (AXTI) Stock Price: [withheld] Close [withheld]",
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -1080,9 +1080,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] USD as of 2026-11-02 (price [withheld] x [withheld] shares)",
+      "item": "Market cap: [withheld] USD (price [withheld] x [withheld] shares)",
       "holds": false,
-      "note": "I could not re-open the price source. www.heygotrade.com was refused by this session's egress proxy ([withheld] over curl, DNS failure over WebFetch), so the 'Nov 2 Close [withheld]' quote is unconfirmed. That host would have to be allowed in the session's network settings. The quote was also secondary and came from a search-result title. Everything else is consistent: the 10-Q cover (accession [withheld]-036542, filed 2026-11-12) says verbatim 'As of November 4, 2026, [withheld] shares, [withheld] par value, of the registrant's common stock were outstanding.' [withheld] [withheld] = [withheld]. The price and share dates are 2 days apart. No FX is needed (Nasdaq, USD). The [withheld] Series A preferred shares are non-voting and non-convertible, as the 10-Q confirms. Under the evidence rules the market cap should be marked unverified (null) until a primary or fetchable price source confirms the [withheld] close. Either way it is a month-old snapshot. Side check: TTM revenue of [withheld] reproduces exactly from the SEC XBRL companyconcept API ([withheld] + [withheld])."
+      "note": "I could not re-open the price source. www.heygotrade.com was refused by this session's egress proxy ([withheld] over curl, DNS failure over WebFetch), so the quoted close is unconfirmed. That host would have to be allowed in the session's network settings. The quote was also secondary and came from a search-result title. Everything else is consistent: the 10-Q cover (accession [withheld]-036542, filed 2026-11-12) says verbatim 'As of November 4, 2026, [withheld] shares, [withheld] par value, of the registrant's common stock were outstanding.' [withheld] [withheld] = [withheld]. The price and share dates are within 10 days of each other. No FX is needed (Nasdaq, USD). The [withheld] Series A preferred shares are non-voting and non-convertible, as the 10-Q confirms. Under the evidence rules the market cap should be marked unverified (null) until a primary or fetchable price source confirms the [withheld] close. Either way it is a month-old snapshot. Side check: TTM revenue of [withheld] reproduces exactly from the SEC XBRL companyconcept API ([withheld] + [withheld])."
      },
      {
       "item": "Claim (confirmed): Lumentum capacity reservation agreement terms",
@@ -1135,13 +1135,13 @@
     "value_usd": null,
     "value_local": null,
     "currency": "TWD",
-    "date": "2026-11-11",
-    "fx": "[withheld] per USD, Taipei FX market close on 2026-11-11 (LTN report; another report the same day gives [withheld], a difference under [withheld]). Calculation: [withheld] / [withheld] = about [withheld].",
-    "method": "This market cap was reported directly by StockAnalysis, a data aggregator, not by the exchange. It is dated 2026-11-11 at a share price of [withheld], which implies about [withheld] shares, the same count Morningstar lists. I did not compute it. CAVEAT: it is 23 days old and probably overstates the current value. Search snippets I could not verify show the stock later at about [withheld] (2026-11-27, intraday, [withheld]) and closing at [withheld] (2026-12-01, limit-up). The record close was [withheld] in late August 2026. I did not turn these later prices into a market cap because no share count dated within 10 days of them was available. I could not reach the TPEx or Taipei Exchange quote pages, because direct page fetches were blocked by this session's network policy.",
+    "date": null,
+    "fx": "[withheld] per USD, Taipei FX market close (LTN report; another report the same day gives [withheld], a difference under [withheld]). Calculation: [withheld] / [withheld] = about [withheld].",
+    "method": "This market cap was reported directly by StockAnalysis, a data aggregator, not by the exchange. It is at a share price of [withheld], which implies about [withheld] shares, the same count Morningstar lists. I did not compute it. CAVEAT: it is 23 days old and probably overstates the current value. Search snippets I could not verify show the stock later at about [withheld] (intraday, [withheld]) and closing at [withheld] (limit-up). The record close was [withheld] in late August 2026. I did not turn these later prices into a market cap because no share count dated within 10 days of them was available. I could not reach the TPEx or Taipei Exchange quote pages, because direct page fetches were blocked by this session's network policy.",
     "source": {
      "url": "https://stockanalysis.com/quote/tpex/3081/market-cap/",
-     "quote": "LandMark Optoelectronics has a market cap or net worth of [withheld] as of November 11, 2026.",
-     "date": "2026-11-11"
+     "quote": "LandMark Optoelectronics has a market cap or net worth of [withheld].",
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -1209,9 +1209,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] ([withheld] at [withheld]/USD) as of 2026-11-11, source stockanalysis.com",
+      "item": "Market cap: [withheld] ([withheld] at [withheld]/USD), source stockanalysis.com",
       "holds": false,
-      "note": "UNVERIFIED, not disproven. I could not re-open https://stockanalysis.com/quote/tpex/3081/market-cap/ because the host does not resolve in this session (blocked by network policy), so I could not check the quote 'market cap or net worth of [withheld] as of November 11, 2026'. What I could check: the arithmetic is right. [withheld] / [withheld] = [withheld]. [withheld] / [withheld] = [withheld] shares. Problems: (1) The FX rate [withheld] has no source URL ('LTN report' is not named or linked), which breaks the rule that every figure needs a dated URL. (2) The source is an aggregator, not TPEx. (3) The figure is 23 days old. The agent's own unverified snippets put the price at [withheld] in late Nov/early Dec, [withheld] below [withheld], so the value is probably stale. It should not be used as the current market cap. value_usd and value_local should stay unverified, or null, until a TPEx price and share count dated within 10 days of each other are fetched."
+      "note": "UNVERIFIED, not disproven. I could not re-open https://stockanalysis.com/quote/tpex/3081/market-cap/ because the host does not resolve in this session (blocked by network policy), so I could not check the quote 'market cap or net worth of [withheld]'. What I could check: the arithmetic is right. [withheld] / [withheld] = [withheld]. [withheld] / [withheld] = [withheld] shares. Problems: (1) The FX rate [withheld] has no source URL ('LTN report' is not named or linked), which breaks the rule that every figure needs a dated URL. (2) The source is an aggregator, not TPEx. (3) The figure is 23 days old. The agent's own unverified snippets put the price at [withheld] in late Nov/early Dec, [withheld] below [withheld], so the value is probably stale. It should not be used as the current market cap. value_usd and value_local should stay unverified, or null, until a TPEx price and share count dated within 10 days of each other are fetched."
      },
      {
       "item": "Claim 1 (partly): 4-year 2027-2030 long-term agreement with a large US data-center customer; terms undisclosed",
@@ -1240,13 +1240,13 @@
     "value_local": null,
     "currency": "GBP",
     "value_usd": null,
-    "date": "2026-11-09",
-    "method": "Price x shares, with both inputs dated within 10 days of each other (shares as at [withheld] Oct 2026, price at [withheld] Nov 2026 close, 9 days apart). Price: [withheld] close on 9 Nov 2026, from a secondary aggregator (globalbankingandfinance.com), because the exchange's own pages (londonstockexchange.com, iqep.com) could not be reached from this session. Shares: [withheld] ordinary shares with voting rights as at [withheld] Oct 2026, from IQE's Total Voting Rights RNS amended 4 Nov 2026 ([withheld] issued less [withheld] held in treasury). I matched that RNS to the Halifax URL using search results and did not open the page. [withheld] [withheld] = [withheld]. The price has since fallen: Morningstar shows GBX [withheld] as of 27 Nov 2026, which with the same share count gives about [withheld]. I did not use that as the headline because the share count is dated 27 days earlier. A director bought shares at [withheld] on 23 Nov 2026 (search excerpt, not verified). For comparison, MACOM's 10-K values its stake at [withheld] on 2 Oct 2026, which works out to roughly [withheld] a share, so the stock has fallen sharply since early October. The USD figure uses a stale FX rate (see fx). Treat it as indicative, and re-convert at a rate dated near 9 Nov 2026.",
-    "fx": "GBP/[withheld] ([withheld] = [withheld]), Federal Reserve H.10 noon buying rate for 30 June 2026, taken from Energys Group 20-F filed 2026-11-16 (SEC). This is the most recent GBP rate I could verify on SEC; it is about 4 months older than the price date. For reference, MACOM's 28 May 2026 deal translation ([withheld] = [withheld]) implies [withheld].",
+    "date": null,
+    "method": "Price x shares, with both inputs dated within 10 days of each other (shares as at [withheld] Oct 2026, price at [withheld] Nov 2026 close). Price: [withheld] close, from a secondary aggregator (globalbankingandfinance.com), because the exchange's own pages (londonstockexchange.com, iqep.com) could not be reached from this session. Shares: [withheld] ordinary shares with voting rights as at [withheld] Oct 2026, from IQE's Total Voting Rights RNS amended 4 Nov 2026 ([withheld] issued less [withheld] held in treasury). I matched that RNS to the Halifax URL using search results and did not open the page. [withheld] [withheld] = [withheld]. The price has since fallen: Morningstar shows GBX [withheld], which with the same share count gives about [withheld]. I did not use that as the headline because the share count is dated more than 10 days earlier. A director bought shares at [withheld] (search excerpt, not verified). For comparison, MACOM's 10-K values its stake at [withheld] on 2 Oct 2026, which works out to roughly [withheld] a share, so the stock has fallen sharply since early October. The USD figure uses a stale FX rate (see fx). Treat it as indicative, and re-convert at a rate dated near 9 Nov 2026.",
+    "fx": "GBP/[withheld] ([withheld] = [withheld]), Federal Reserve H.10 noon buying rate for 30 June 2026, taken from Energys Group 20-F filed 2026-11-16 (SEC). This is the most recent GBP rate I could verify on SEC; it is about 4 months older than the price date. For reference, MACOM's [withheld] deal translation ([withheld] = [withheld]) implies [withheld].",
     "source": {
      "url": "https://www.globalbankingandfinance.com/markets/iqe-l/company/",
      "quote": "IQE IQE.L · GBp ... [withheld] [withheld] Close of [withheld] Nov 2026",
-     "date": "2026-11-09"
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -1313,7 +1313,7 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] ([withheld]) at 2026-11-09, [withheld] x [withheld] shares",
+      "item": "Market cap: [withheld] ([withheld]), [withheld] x [withheld] shares",
       "holds": false,
       "note": "Cannot be confirmed from its sources. The cited price page (globalbankingandfinance.com/markets/iqe-l/company/) is blocked from this session: the proxy refused it with a [withheld] and the hostname did not resolve. So the quote '[withheld] ... Close of [withheld] Nov 2026' was not re-checked. That page is also a secondary aggregator, not a primary source. The share count comes from a Total Voting Rights RNS that the original agent says it never opened, and no URL was given for it. The FX source (Energys Group 20-F) also has no URL, so it could not be re-opened. What does check out: [withheld] [withheld] = [withheld]; [withheld] = [withheld]; the USD figure equals GBP/0.7542 ([withheld]), consistent with the stated [withheld] (using [withheld] exactly gives [withheld], an immaterial gap); the 9-day gap between share date and price date is within the 10-day rule; and [withheld] x shares = [withheld]. But the FX rate is from 30 Jun 2026, more than 4 months before the price date, so the USD value is only indicative. The MACOM 10-K does back the 'about [withheld] on 2 Oct' cross-check: cost [withheld] plus a [withheld] gain equals the [withheld] fair value, and [withheld] x [withheld]/40.4 is about [withheld] at constant FX (the [withheld] price itself is not in the 10-K). The value should stay unverified until londonstockexchange.com or iqep.com (TVR RNS) can be reached."
      },
@@ -1359,7 +1359,7 @@
     "value_local": null,
     "currency": "JPY",
     "date": "unverified (latest confirmed price is 2026-11-13)",
-    "method": "No current (late Nov / Dec 2026) market cap could be confirmed, so the value is null. What was found: (a) Yahoo Finance Japan's price history gives a 2026-11-13 close of [withheld]. That is the latest price found and is three weeks old. (b) Search summaries cited a 2026-10-02 figure of [withheld] and a [withheld] market cap at [withheld]:30, but it could not be tied to one specific source URL, so it is not used. (c) Monex cited [withheld] at [withheld] on 2026-06-26, which is stale. No primary-source dated share count was obtained. The JX Advanced Metals placement implies about [withheld] shares before the deal ([withheld] new shares = [withheld] dilution) and about [withheld] after, with the shares acquired on 2026-11-25 (planned date). At the [withheld] close that would be roughly [withheld], but this is an estimate that breaks the 10-day price/share-date rule, so it is not reported as a value. No USD conversion was done, so no FX rate was used. Primary pages could not be fetched because these hosts did not resolve in this session's network: finance-frontend-pc-dist.west.edge.storage-yahoo.jp (TDnet PDF mirror), www.logi-today.com, minkabu.jp. They must be allowed in the network settings before the TDnet filings and quote pages can be read directly. The 8-search budget is used up.",
+    "method": "No current (late Nov / Dec 2026) market cap could be confirmed, so the value is null. What was found: (a) Yahoo Finance Japan's price history gives a 2026-11-13 close of [withheld]. That is the latest price found and is three weeks old. (b) Search summaries cited a [withheld] figure of [withheld] and a [withheld] market cap at [withheld]:30, but it could not be tied to one specific source URL, so it is not used. (c) Monex cited [withheld] at [withheld] on 2026-06-26, which is stale. No primary-source dated share count was obtained. The JX Advanced Metals placement implies about [withheld] shares before the deal ([withheld] new shares = [withheld] dilution) and about [withheld] after, with the shares acquired on 2026-11-25 (planned date). At the [withheld] close that would be roughly [withheld], but this is an estimate that breaks the 10-day price/share-date rule, so it is not reported as a value. No USD conversion was done, so no FX rate was used. Primary pages could not be fetched because these hosts did not resolve in this session's network: finance-frontend-pc-dist.west.edge.storage-yahoo.jp (TDnet PDF mirror), www.logi-today.com, minkabu.jp. They must be allowed in the network settings before the TDnet filings and quote pages can be read directly. The 8-search budget is used up.",
     "source": {
      "url": "https://finance.yahoo.co.jp/quote/6521.T/history",
      "quote": "2026/11/13 | [withheld] | [withheld] | [withheld] | [withheld] | [withheld]",
@@ -1430,7 +1430,7 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap (value null, JPY, date 'unverified (latest confirmed price is 2026-11-13)', source https://finance.yahoo.co.jp/quote/6521.T/history, quote '2026/11/13 | [withheld] | [withheld] | [withheld] | [withheld] | [withheld]')",
+      "item": "Market cap (value null, JPY, date 'unverified (latest confirmed price is [withheld])', source https://finance.yahoo.co.jp/quote/6521.T/history, quote '2026/11/13 | [withheld] | [withheld] | [withheld] | [withheld] | [withheld]')",
       "holds": true,
       "note": "The null value holds under the evidence rules. The quote itself is not re-checked. I could not re-open the source because finance.yahoo.co.jp did not resolve in this session's network, so I cannot confirm the 2026-11-13 close of [withheld] is on the page. 'Latest confirmed price' overstates it. The other agent never says it fetched this page, and its other quotes came from search snippets. Checks I could do without the page: the quoted row is self-consistent (open [withheld] and close [withheld] both sit between low [withheld] and high [withheld]). The rough estimate is also consistent: [withheld] / [withheld] ≈ [withheld] shares before the deal and ≈ [withheld] after, and [withheld] / [withheld] ≈ [withheld], matching JX's stake. At [withheld] that gives about [withheld] to [withheld], which matches the 'roughly [withheld]' wording. The agent rightly did not report that figure. No dated share count was obtained, and the share date (2026-11-25) is 12 days after the price date, which breaks the 10-day rule. No USD conversion was done and no FX rate was stated, which is correct for a null value. To re-check, finance.yahoo.co.jp must be allowed in the session's network settings."
      },
@@ -1450,13 +1450,13 @@
     "value_local": null,
     "currency": "EUR",
     "value_usd": null,
-    "date": "2026-12-01",
-    "method": "Market cap as reported by a data vendor (Yahoo Finance, SOI.PA): [withheld] intraday, with the page's trailing returns dated 12/1/2026 and a last price of [withheld]. I did not compute price x shares myself. Saxo backs it up: a quote dated 02-Dec-2026 at [withheld] with a previous close of [withheld]. Investing.com also shows about [withheld]. The implied share count is about [withheld] ([withheld] / [withheld]). Investing.com's 25-Nov-2026 snapshot ([withheld], [withheld]) gives the same count, but I did not confirm it from a primary filing, so shares_outstanding is null. USD conversion uses the ECB reference rate of about [withheld] per EUR on 30-Nov-2026. A search summary read that rate off the ECB USD graph page and flagged the table as hard to read, so treat the rate as approximate. Caveats: this is a secondary vendor figure, not a Euronext page. The session's network blocked direct fetches of soitec.com and finance.technews.tw, so I did not fetch any pages directly, and all quotes are excerpts returned by web search. The stock is very volatile: Investing.com shows a 52-week range of [withheld].",
-    "fx": "[withheld] = [withheld] (ECB euro reference rate, 30 Nov 2026, approximate; ECB page https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)",
+    "date": null,
+    "method": "Market cap as reported by a data vendor (Yahoo Finance, SOI.PA): [withheld] intraday, with the page's trailing returns dated 12/1/2026 and a last price of [withheld]. I did not compute price x shares myself. Saxo backs it up: a quote at [withheld] with a previous close of [withheld]. Investing.com also shows about [withheld]. The implied share count is about [withheld] ([withheld] / [withheld]). Investing.com's [withheld] snapshot ([withheld], [withheld]) gives the same count, but I did not confirm it from a primary filing, so shares_outstanding is null. USD conversion uses the ECB reference rate of about [withheld] per EUR. A search summary read that rate off the ECB USD graph page and flagged the table as hard to read, so treat the rate as approximate. Caveats: this is a secondary vendor figure, not a Euronext page. The session's network blocked direct fetches of soitec.com and finance.technews.tw, so I did not fetch any pages directly, and all quotes are excerpts returned by web search. The stock is very volatile: Investing.com shows a 52-week range of [withheld].",
+    "fx": "[withheld] = [withheld] (ECB euro reference rate, approximate; ECB page https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)",
     "source": {
      "url": "https://finance.yahoo.com/quote/SOI.PA/",
      "quote": "[withheld] +[withheld] ([withheld]) ... Market Cap (intraday) [withheld]",
-     "date": "2026-12-01"
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -1524,9 +1524,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] (Yahoo Finance SOI.PA, 2026-12-01), [withheld] at [withheld]/EUR (ECB, 30-Nov-2026)",
+      "item": "Market cap: [withheld] (Yahoo Finance SOI.PA), [withheld] at [withheld]/EUR (ECB)",
       "holds": false,
-      "note": "Not verified. Neither source page opened: finance.yahoo.com and www.ecb.europa.eu both failed DNS resolution because they are outside this session's allowed network. The quote 'Market Cap (intraday) [withheld]' and the [withheld] rate could not be checked. The arithmetic holds together: [withheld] x [withheld] = [withheld]; +[withheld] on a [withheld] prior close = [withheld]; [withheld] / [withheld] = [withheld] shares, which matches the 25-Nov snapshot ([withheld] / [withheld] = [withheld]). Problems even if the source quotes are real: (1) the FX date (30-Nov) does not match the market cap date (1-Dec), so the 1-Dec ECB fix should be used; (2) the rate was read by a search summary off a graph page and is labelled approximate; (3) the figure is a vendor's 'intraday' value, not taken from a primary source (Euronext or a Soitec share-count filing); (4) the original agent never fetched any page itself. Keep value_local as unverified-secondary and value_usd as approximate until the Yahoo/Euronext page and the ECB 1-Dec rate can be opened."
+      "note": "Not verified. Neither source page opened: finance.yahoo.com and www.ecb.europa.eu both failed DNS resolution because they are outside this session's allowed network. The quote 'Market Cap (intraday) [withheld]' and the [withheld] rate could not be checked. The arithmetic holds together: [withheld] x [withheld] = [withheld]; +[withheld] on a [withheld] prior close = [withheld]; [withheld] / [withheld] = [withheld] shares, which matches an earlier snapshot ([withheld] / [withheld] = [withheld]). Problems even if the source quotes are real: (1) the FX date does not match the market cap date, so the ECB fix of the cap's own day should be used; (2) the rate was read by a search summary off a graph page and is labelled approximate; (3) the figure is a vendor's 'intraday' value, not taken from a primary source (Euronext or a Soitec share-count filing); (4) the original agent never fetched any page itself. Keep value_local as unverified-secondary and value_usd as approximate until the Yahoo/Euronext page and the ECB 1-Dec rate can be opened."
      },
      {
       "item": "Claim 1 (partly): Photonics-SOI FY26 slightly above $100m; FY27 guidance [withheld] FY26 (2-Sep-2026 trading update)",
@@ -1569,13 +1569,13 @@
     "value_local": null,
     "currency": "EUR",
     "value_usd": null,
-    "date": "2026-12-02",
-    "method": "Market cap as published on the Boerse Stuttgart exchange page, dated 2026-12-02: [withheld] on [withheld] shares, with the page price at about [withheld]. Cross-check on the same date: Xetra close of [withheld] (ad-hoc-news.de, 2026-12-02) x [withheld] shares = [withheld]. The price and the market-cap figure share one date. The share count comes from the same exchange page, which gives no separate as-of date for it. A buyback announcement says [withheld] shares equal [withheld] of share capital, which puts issued capital at about [withheld] shares; that matches [withheld] outstanding after treasury shares. Other quote pages from [withheld] Nov 2026 gave [withheld]-3.60bn on inconsistent share counts, so I did not use them. value_usd is left null because I could not find a dated EUR/USD rate for 2026-12-02: the ECB search returned no fixing for that date. Limits: these figures come from search-result extracts, not direct page fetches. aixtron.com and semiconductor-today.com do not resolve in this session's network, and fetching was stopped after those two failures.",
+    "date": null,
+    "method": "Market cap as published on the Boerse Stuttgart exchange page: [withheld] on [withheld] shares, with the page price at about [withheld]. Cross-check on the same date: Xetra close of [withheld] (ad-hoc-news.de) x [withheld] shares = [withheld]. The price and the market-cap figure share one date. The share count comes from the same exchange page, which gives no separate as-of date for it. A buyback announcement says [withheld] shares equal [withheld] of share capital, which puts issued capital at about [withheld] shares; that matches [withheld] outstanding after treasury shares. Other quote pages from [withheld] Nov 2026 gave [withheld]-3.60bn on inconsistent share counts, so I did not use them. value_usd is left null because I could not find a dated EUR/USD rate for 2026-12-02: the ECB search returned no fixing for that date. Limits: these figures come from search-result extracts, not direct page fetches. aixtron.com and semiconductor-today.com do not resolve in this session's network, and fetching was stopped after those two failures.",
     "fx": "Not applied. No dated EUR/USD rate within 10 days of 2026-12-02 could be confirmed. ECB pages found covered only earlier dates (the October 2026 range of about [withheld] is too old to use).",
     "source": {
      "url": "https://www.boerse-stuttgart.de/de-de/produkte/aktien/stuttgart/a0wmpj-aixtron-se/",
      "quote": "Kurszeit [withheld].2026 / 21:58:05 Uhr; Anzahl der Aktien [withheld] Mio. [Marktkapitalisierung [withheld] Mrd. Euro, via search-result extract]",
-     "date": "2026-12-02"
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -1643,7 +1643,7 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] on 2026-12-02 (Boerse Stuttgart page), value_usd null",
+      "item": "Market cap: [withheld] (Boerse Stuttgart page), value_usd null",
       "holds": false,
       "note": "Unverified. www.boerse-stuttgart.de does not resolve in this session, so I could not re-open the page. The figure is also not in the exact quote: 'Marktkapitalisierung [withheld] Mrd. Euro' is a bracketed note ('via search-result extract'), not page text. The record says only the price is dated (Kurszeit [withheld].2026 21:58:05); the share count ([withheld]) has no as-of date, so the price x shares cross-check does not meet the rule that both inputs be dated within 10 days. The numbers do not fully agree: [withheld] / [withheld] = [withheld], but the stated page price of [withheld] x [withheld] = [withheld] (rounds to [withheld]). That suggests the cap and the price may come from different timestamps. Xetra [withheld] x [withheld] = [withheld], which is correct arithmetic. The buyback arithmetic ([withheld] / [withheld] = about [withheld]) is correct, but the treasury-share match to [withheld] is an inference with no source. Leaving value_usd null with no FX applied is correct under the rules. Treat the EUR value as unverified until the exchange page can be fetched."
      },
@@ -1673,13 +1673,13 @@
     "value_local": null,
     "currency": "CNY",
     "value_usd": null,
-    "date": "2026-12-02",
-    "method": "This is a total market cap reported in a secondary news brief (Sohu market recap). It was not computed as price x shares, and it was not checked against SZSE or cninfo data because only SEC hosts can be fetched in this session. The brief gives only '12月2日' (December 2) with no year. The year is taken as 2026 for three reasons: the stock set a then-record cap of [withheld] on 2026-02-27, so [withheld] cannot be a 2025 value; another brief gives [withheld] on Nov 4 (2026); and Lixinger showed [withheld], with [withheld] per share and [withheld] total shares, in late Oct 2026. The brief is also internally consistent: turnover of [withheld] at [withheld] turnover rate implies about [withheld], and [withheld] / [withheld] shares is about [withheld], close to the [withheld] average holding cost the same brief cites. Treat this as a secondary-source figure. Confirm the close on an exchange or terminal before relying on it.",
-    "fx": "USD/[withheld], the CFETS central parity on 2026-12-01 ([withheld] = [withheld]), as reported by Xinhua: https://www.news.cn/20261201/c9907006711a479597417934ef836ce4/c.html. [withheld] / [withheld] = about [withheld].",
+    "date": null,
+    "method": "This is a total market cap reported in a secondary news brief (Sohu market recap). It was not computed as price x shares, and it was not checked against SZSE or cninfo data because only SEC hosts can be fetched in this session. The brief gives only '12月2日' (December 2) with no year. The year is taken as 2026 for three reasons: the stock set a then-record cap of [withheld], so [withheld] cannot be a 2025 value; another brief gives [withheld] (2026); and Lixinger showed [withheld], with [withheld] per share and [withheld] total shares, in late Oct 2026. The brief is also internally consistent: turnover of [withheld] at [withheld] turnover rate implies about [withheld], and [withheld] / [withheld] shares is about [withheld], close to the [withheld] average holding cost the same brief cites. Treat this as a secondary-source figure. Confirm the close on an exchange or terminal before relying on it.",
+    "fx": "USD/[withheld], the CFETS central parity ([withheld] = [withheld]), as reported by Xinhua: https://www.news.cn/20261201/c9907006711a479597417934ef836ce4/c.html. [withheld] / [withheld] = about [withheld].",
     "source": {
      "url": "https://www.sohu.com/a/1109376962_122014422",
      "quote": "12月2日，云南锗业涨[withheld]，成交额[withheld]，换手率[withheld]，总市值[withheld]",
-     "date": "2026-12-02"
+     "date": null
     },
     "note": "withheld: not from a filing (full value in private/)"
    },
@@ -1737,9 +1737,9 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap: [withheld] total market cap on 2026-12-02 (Sohu brief https://www.sohu.com/a/1109376962_122014422)",
+      "item": "Market cap: [withheld] total market cap (Sohu brief https://www.sohu.com/a/1109376962_122014422)",
       "holds": false,
-      "note": "Not verified, but nothing contradicts it either. I could not re-open the source: www.sohu.com does not resolve in this session through WebFetch or curl, so the quote is unchecked. The year 2026 is the other agent's inference, since the quote reads only '12月2日'. The supporting points (record cap of [withheld] on 2026-02-27, [withheld] on Nov 4, Lixinger's [withheld]) were also not re-checked. Treat value_local and value_usd as unverified secondary figures until SZSE, cninfo or a terminal confirms the 2026-12-02 close. To check it, www.sohu.com would need to be allowed in the session's network settings."
+      "note": "Not verified, but nothing contradicts it either. I could not re-open the source: www.sohu.com does not resolve in this session through WebFetch or curl, so the quote is unchecked. The year 2026 is the other agent's inference, since the quote reads only '12月2日'. The supporting points (a record cap of [withheld], [withheld] on another day, Lixinger's [withheld]) were also not re-checked. Treat value_local and value_usd as unverified secondary figures until SZSE, cninfo or a terminal confirms the 2026-12-02 close. To check it, www.sohu.com would need to be allowed in the session's network settings."
      },
      {
       "item": "FX rate: USD/CNY 6.7069, CFETS central parity on 2026-12-01, per Xinhua (https://www.news.cn/20261201/c9907006711a479597417934ef836ce4/c.html)",
@@ -1747,9 +1747,9 @@
       "note": "Not verified: www.news.cn does not resolve in this session, so I could not check the rate or its date. The rate is dated 2026-12-01 but the market cap is dated 2026-12-02. The one-day gap is acceptable, but the 2026-12-02 parity would match better. The USD figure stays unverified until the rate is confirmed."
      },
      {
-      "item": "USD conversion arithmetic: RMB 49.343bn / 6.7069 = USD 7.357bn",
+      "item": "USD conversion arithmetic: [withheld] / 6.7069 = [withheld]",
       "holds": true,
-      "note": "The arithmetic is right: 49.343 / 6.7069 = 7.3570, i.e. USD 7.357bn. The currency (CNY), rate, rate date and source URL are all stated, as the rules require. The USD value is only as good as the two unverified inputs above."
+      "note": "The arithmetic is right: [withheld] / 6.7069 = [withheld], i.e. [withheld]. The currency (CNY), rate, rate date and source URL are all stated, as the rules require. The USD value is only as good as the two unverified inputs above."
      },
      {
       "item": "Market cap internal-consistency checks (turnover / turnover rate; cap / shares compared with average holding cost; Lixinger share count)",
@@ -1793,7 +1793,7 @@
     "value_local": null,
     "currency": "TWD",
     "date": "2026-11-13 (latest dated close found; no market cap computed)",
-    "method": "Not computed. No closing price dated in the last 10 days, and no dated share count, could be retrieved. TPEx (curl got [withheld] from the proxy), stockanalysis.com and wantrich.chinatimes.com could not be reached from this session. The search budget ran out before a December 2026 quote turned up. Latest dated close found: [withheld] on 2026-11-13 (Yahoo Stock and Goodinfo snippets). The latest market cap that a source states directly with a date is [withheld] at a [withheld] close on 2026-08-18 (Pocket.tw). That figure is stale: the price has fallen about [withheld] since. Three third-party price/market-cap pairs (Pocket 2026-08-18: [withheld] and [withheld]; Win Invest 2026-06-25: [withheld] and [withheld]; Anue/cnyes, undated: [withheld] and [withheld]) each imply about [withheld] shares. That is above StockAnalysis's [withheld] shares as of 2026-02-11, which suggests the share count rose during 2026. [withheld] x [withheld] would be about [withheld]. That is indicative only and NOT reported, because the share count is not dated within 10 days of the price. No USD conversion was done (no sourced FX rate). Re-check with a TPEx close and a MOPS share count dated the same week.",
+    "method": "Not computed. No closing price dated in the last 10 days, and no dated share count, could be retrieved. TPEx (curl got [withheld] from the proxy), stockanalysis.com and wantrich.chinatimes.com could not be reached from this session. The search budget ran out before a December 2026 quote turned up. Latest dated close found: [withheld] on 2026-11-13 (Yahoo Stock and Goodinfo snippets). The latest market cap that a source states directly with a date is [withheld] at a [withheld] close (Pocket.tw). That figure is stale: the price has fallen about [withheld] since. Three third-party price/market-cap pairs (Pocket [withheld]: [withheld] and [withheld]; Win Invest [withheld]: [withheld] and [withheld]; Anue/cnyes, undated: [withheld] and [withheld]) each imply about [withheld] shares. That is above StockAnalysis's [withheld] shares as of 2026-02-11, which suggests the share count rose during 2026. [withheld] x [withheld] would be about [withheld]. That is indicative only and NOT reported, because the share count is not dated within 10 days of the price. No USD conversion was done (no sourced FX rate). Re-check with a TPEx close and a MOPS share count dated the same week.",
     "fx": "none applied",
     "source": {
      "url": "https://www.pocket.tw/school/articles/6819/",
@@ -1944,7 +1944,7 @@
    "recheck": {
     "checks": [
      {
-      "item": "market_cap: [withheld] USD as of 2026-11-16 (price x shares)",
+      "item": "market_cap: [withheld] USD (price x shares)",
       "holds": true,
       "note": "I re-opened the 424B5 (accession [withheld]-129051, filed 2026-11-17 per the EDGAR index). Both quoted phrases appear word for word: 'On November 16, 2026, the last reported sale price of our common stock on The Nasdaq Global Market was [withheld] per share' and 'based on [withheld] shares outstanding as of November 16, 2026'. Price and share count are both dated Nov 16, so they are 0 days apart. [withheld] [withheld] = [withheld], which rounds to [withheld]. Everything is in USD, so no FX conversion is needed. The 10-Q cover gives [withheld] shares as of Nov 2, 2026, which matches. Caveats: the figure is 18 days old as of 2026-12-04, and the new [withheld] ATM that started Nov 17 may have raised the share count since. The [withheld] price for Nov 20 is unverified and was correctly left out. Treat this as a dated figure, not a current market cap."
      },
@@ -1990,7 +1990,7 @@
     "value_local": null,
     "currency": "USD",
     "date": "2026-12-01 (best available lead; not verified)",
-    "method": "UNVERIFIED, so the value is left null. I found no primary, dated price and share count within 10 days of each other. The quote pages (stockanalysis.com) and the company IR site (towersemi.com) cannot be reached from this session's network, so they need to be allowed before a re-check. The secondary figures from search snippets disagree. (a) A quote page gives a Nov 30, 2026 close of [withheld] and a market cap of [withheld]; I could not identify which URL this came from. (b) A MarketBeat-syndicated article dated Dec 1, 2026 says the stock 'shot up [withheld] during trading on Tuesday' and gives a 'market capitalization of [withheld]'. That is an intraday figure from a low-quality source. (c) Fox Business gives a Nov 6, 2026 close of [withheld] and a [withheld] market cap on about [withheld] shares, which does not add up: [withheld] [withheld] is about [withheld]. The likely range is about [withheld] to [withheld], but it is unconfirmed. For reference, the only primary share data is the Q3 2026 weighted-average share count in the Nov 2, 2026 6-K: [withheld] basic and [withheld] diluted. That is not a point-in-time shares-outstanding figure.",
+    "method": "UNVERIFIED, so the value is left null. I found no primary, dated price and share count within 10 days of each other. The quote pages (stockanalysis.com) and the company IR site (towersemi.com) cannot be reached from this session's network, so they need to be allowed before a re-check. The secondary figures from search snippets disagree. (a) A quote page gives a [withheld] close of [withheld] and a market cap of [withheld]; I could not identify which URL this came from. (b) A MarketBeat-syndicated article says the stock 'shot up [withheld] during trading on Tuesday' and gives a 'market capitalization of [withheld]'. That is an intraday figure from a low-quality source. (c) Fox Business gives a [withheld] close of [withheld] and a [withheld] market cap on about [withheld] shares, which does not add up: [withheld] [withheld] is about [withheld]. The likely range is about [withheld] to [withheld], but it is unconfirmed. For reference, the only primary share data is the Q3 2026 weighted-average share count in the Nov 2, 2026 6-K: [withheld] basic and [withheld] diluted. That is not a point-in-time shares-outstanding figure.",
     "fx": "n/a: NASDAQ listing quoted in USD, no conversion needed",
     "source": {
      "url": "https://www.thelincolnianonline.com/2026/12/01/tower-semiconductor-nasdaqtsem-stock-price-up-11-3-still-a-buy.html",
@@ -2052,7 +2052,7 @@
    "recheck": {
     "checks": [
      {
-      "item": "Market cap (left null and marked UNVERIFIED; lead from thelincolnianonline.com, 'market capitalization of [withheld]', 2026-12-01; FX n/a)",
+      "item": "Market cap (left null and marked UNVERIFIED; lead from thelincolnianonline.com, 'market capitalization of [withheld]'; FX n/a)",
       "holds": true,
       "note": "The null/unverified verdict is correct, but I could not re-check the cited quote. thelincolnianonline.com is blocked by this session's network proxy ([withheld], no rule allows the host), so the [withheld] figure is unconfirmed. The date is plausible: Dec 1, 2026 is a Tuesday, matching 'on Tuesday'. FX n/a is right because TSEM trades in USD on NASDAQ. The Fox Business arithmetic is right: [withheld] [withheld] = [withheld], not [withheld]. The primary share data checks out: the Nov 2, 2026 6-K gives Q3 2026 weighted-average shares of [withheld] basic and [withheld] diluted. As the note says, these are not point-in-time shares outstanding. No figure meets the 10-day price x shares rule, so null is the right value."
      },

@@ -3525,7 +3525,7 @@
       },
       {
        "url": "https://disfold.com/company/koppers-holdings-inc/",
-       "says": "Market cap [withheld] USD as of Aug 5 2026",
+       "says": "Market cap [withheld] USD",
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026-08-05"
@@ -5371,7 +5371,7 @@
      },
      "agreements": [],
      "market_cap_source": "disfold.com aggregator (not accepted)",
-     "market_cap_date": "2026-08-05"
+     "market_cap_date": null
     },
     {
      "node_id": "vacuum-melting-casting-furnaces",
@@ -6130,7 +6130,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found in any source read",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "open_questions": [
      "Market capitalization unknown. It is a small-cap WSE name and probably inside the target size range, but that is not confirmed.",
      "Turbine DS/SX share of the PLN 713.8M backlog and the order values are undisclosed.",
@@ -6159,7 +6159,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "open_questions": [
      "Not an SEC filer, so no filing was read.",
      "DS/SX furnace share of Engineering revenue.",
@@ -6189,7 +6189,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "open_questions": [
      "Core revenue and capacity.",
      "Whether Morgan has an offer pending or any change in status.",
@@ -6213,7 +6213,7 @@
     "primary_sources": [],
     "market_cap_usd": null,
     "market_cap_source": "not found",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "open_questions": [
      "Does PVA TePla build DS/SX or Bridgman furnaces for turbine casters at all?",
      "Market cap and turbine share of orders."
@@ -6239,7 +6239,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "open_questions": [
      "Share of sales going to casting and vacuum furnaces.",
      "Market cap not found.",

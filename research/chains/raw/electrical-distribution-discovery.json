@@ -2496,7 +2496,7 @@
      "product_revenue_share": "unknown, but bushings are its main business",
      "market_cap_usd": null,
      "market_cap_source": "ICICIdirect: [withheld] crore as of 2026-11-20 (web snippet, not opened). I did not convert to USD, so the field is left null.",
-     "market_cap_date": "2026-11-20",
+     "market_cap_date": null,
      "new_to_engine": true,
      "mentions_ai": "unknown",
      "confidence": "medium",
@@ -2510,7 +2510,7 @@
       },
       {
        "url": "https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price",
-       "says": "Market cap [withheld] Cr as of Nov 20, 2026",
+       "says": "Market cap [withheld] Cr",
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026-11-20"
@@ -4731,7 +4731,7 @@
      "product_revenue_share": "Unknown. 2025 total revenue RMB 1.572bn (+18.2%), net profit RMB 148m; electrical contact segment revenue not found in search. Only optical-module bases (RMB 73.8m, +208%) disclosed as a growth segment.",
      "market_cap_usd": null,
      "market_cap_source": "Hualong Securities broker report (via Eastmoney): total market cap about [withheld] at [withheld]/share (May 2026). Not converted to USD: no FX source used; this is a snippet, not a primary figure.",
-     "market_cap_date": "2026-05",
+     "market_cap_date": null,
      "mentions_ai": "yes",
      "new_to_engine": true,
      "sec_filer": false,
@@ -5133,7 +5133,7 @@
      "product_revenue_share": "Metallized ceramics 'emerging business' above 10% of 2025 revenue of RMB 1.261bn (search summary of annual report); exact figure not confirmed",
      "market_cap_usd": null,
      "market_cap_source": "Dongwu Securities report: total market cap [withheld] at close [withheld], [withheld] shares (broker PDF, not opened). No FX rate sourced, so USD left null",
-     "market_cap_date": "2026-09-11",
+     "market_cap_date": null,
      "new_to_engine": true,
      "mentions_ai": "unknown",
      "sec_filer": false,
@@ -6505,7 +6505,7 @@
      "listing": "BSE:544310 only (ISIN INE00GK01023; not on NSE per search results)",
      "market_cap_usd": null,
      "market_cap_source": "ICICIdirect: [withheld] Cr as of 2026-11-20. Rupeezy: [withheld] Cr as of 2026-11-23. Both are aggregator pages; the two figures differ by about [withheld]. No INR/USD rate was available, so no USD figure is given.",
-     "market_cap_date": "2026-11-20",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://www.tndindia.com/trial-production-at-yash-highvoltage-transformer-bushing-factory-expected-in-h1fy27/amp/",
       "says": "New facility will make RIP/RIS cores currently imported; trial production expected H1 FY27",
@@ -6727,8 +6727,8 @@
      },
      "verdict": "keep",
      "market_cap_usd": null,
-     "market_cap_source": "Guosen Securities broker report 2026-11-11: close [withheld], total market cap [withheld]. Broker-stated, not current; no sourced FX so USD left null.",
-     "market_cap_date": "2026-11-11",
+     "market_cap_source": "Guosen Securities broker report [withheld]: close [withheld], total market cap [withheld]. Broker-stated, not current; no sourced FX so USD left null.",
+     "market_cap_date": null,
      "corrections": "Original claim of direct exports RMB 367m is wrong or unsupported. Third-party analysis cited by search gives overseas revenue RMB 479m in 2025 (19.73% of revenue); that is hypothesis class. 17.9% global share is a broker figure (hypothesis). Not a pure tap changer play: it also has CNC equipment and a loss-making power engineering segment. Shandong/Jiangsu label is wrong.",
      "class_corrections": [
       "Broker global share 17.9%: hypothesis, not verified",
@@ -6771,9 +6771,9 @@
      },
      "verdict": "keep_flagged",
      "market_cap_usd": null,
-     "market_cap_source": "Dongwu Securities 2026-10-22: close [withheld], total market cap about [withheld], [withheld] shares ([withheld] on 2026-09-11 at [withheld]). Broker-stated; no sourced FX so USD null.",
-     "market_cap_date": "2026-10-22",
-     "corrections": "Market cap in the earlier entry ([withheld]) was the 2026-09-11 value, now stale. 'Largest in China', 1.53M units and full-chain claims, and 126/252 kV status are broker/company-report snippets: hypothesis. The 'RMB 1.47 (100M units)' overseas revenue ambiguity cannot be resolved without opening the report. Sold-off sharply in May 2026 (exchange abnormal-volatility notice).",
+     "market_cap_source": "Dongwu Securities [withheld]: close [withheld], total market cap about [withheld], [withheld] shares ([withheld] at [withheld]). Broker-stated; no sourced FX so USD null.",
+     "market_cap_date": null,
+     "corrections": "Market cap in the earlier entry ([withheld]) was the [withheld] value, now stale. 'Largest in China', 1.53M units and full-chain claims, and 126/252 kV status are broker/company-report snippets: hypothesis. The 'RMB 1.47 (100M units)' overseas revenue ambiguity cannot be resolved without opening the report. Sold-off sharply in May 2026 (exchange abnormal-volatility notice).",
      "class_corrections": [
       "Output 1.53M units, domestic #1: hypothesis",
       "126/252 kV development status: hypothesis (management claim via broker)",
@@ -6795,8 +6795,8 @@
      },
      "verdict": "keep_flagged",
      "market_cap_usd": null,
-     "market_cap_source": "Monex/aggregator snippet: market cap [withheld] on 2026-10-09 at [withheld]; other snippets conflict ([withheld] on 2026-07-28). Aggregator, no sourced FX, USD null.",
-     "market_cap_date": "2026-10-09",
+     "market_cap_source": "Monex/aggregator snippet: market cap [withheld] at [withheld]; other snippets conflict ([withheld]). Aggregator, no sourced FX, USD null.",
+     "market_cap_date": null,
      "corrections": "Listing TSE:6508 consistent with aggregator pages. Search found nothing on vacuum interrupter output scale. Market cap rose about [withheld] from July to October 2026, so any figure is stale.",
      "class_corrections": [
       "Interrupter manufacture: hypothesis (trade press)"
@@ -6817,8 +6817,8 @@
      },
      "verdict": "keep_flagged",
      "market_cap_usd": null,
-     "market_cap_source": "Huaxin Securities 2026-08-28: price [withheld], market cap [withheld], [withheld] shares; press 2026-08-18 said above [withheld]. Broker/press; no sourced FX so USD null.",
-     "market_cap_date": "2026-08-28",
+     "market_cap_source": "Huaxin Securities [withheld]: price [withheld], market cap [withheld], [withheld] shares; press [withheld] said above [withheld]. Broker/press; no sourced FX so USD null.",
+     "market_cap_date": null,
      "corrections": "Listing correct. It is a mixed company: market cap is driven by aluminum nitride ceramics and AI-chip packaging themes, interrupters are a minor line, so it is not a clean oltc/interrupter exposure. Vendor-list evidence from market-report sites is worthless; replaced by press on the placement project.",
      "class_corrections": [
       "Vendor list mention: hypothesis",
@@ -6881,7 +6881,7 @@
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "market_cap_source": "Same company as the Shaanxi Baoguang entry above: [withheld] on 2026-10-22 (Dongwu, broker).",
-     "market_cap_date": "2026-10-22",
+     "market_cap_date": null,
      "corrections": "Duplicate of Shaanxi Baoguang Vacuum Electric Device (SSE:600379); 'Zhejiang' is a wrong prefix. In-house CuCr is only an engine note; not confirmed.",
      "class_corrections": [
       "Full chain / in-house CuCr: hypothesis"
@@ -6903,7 +6903,7 @@
      "verdict": "drop",
      "market_cap_usd": null,
      "market_cap_source": "see vac-interrupter entry: [withheld] on 2026-08-28 (broker)",
-     "market_cap_date": "2026-08-28",
+     "market_cap_date": null,
      "corrections": "No evidence it makes CuCr contacts; dropped from this node (kept under vac-interrupter). Project size figures differ between sources (RMB 355m phase 1 vs RMB 559m total in 2026 press).",
      "class_corrections": [
       "Capacity plan: management_projection"
@@ -6963,7 +6963,7 @@
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "market_cap_source": "[withheld] on 2026-10-09 (aggregator snippet)",
-     "market_cap_date": "2026-10-09",
+     "market_cap_date": null,
      "corrections": "Duplicate of the Meidensha vac-interrupter entry. CuCr claim from a competitor sales page is hypothesis only. TSE:6508 is no longer 'unverified'.",
      "class_corrections": [
       "Ultra-high-purity CuCr leadership: hypothesis"
@@ -6985,7 +6985,7 @@
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "market_cap_source": "Dongwu 2026-10-22: [withheld] (close [withheld])",
-     "market_cap_date": "2026-10-22",
+     "market_cap_date": null,
      "corrections": "Earlier cap RMB 4,807.73m was 2026-09-11 and is stale. Another listed claim, '50+ years of metallization experience', is a broker line: hypothesis.",
      "class_corrections": [
       "In-house envelope process chain: hypothesis (broker)"
@@ -7007,7 +7007,7 @@
      "verdict": "drop",
      "market_cap_usd": null,
      "market_cap_source": "[withheld] on 2026-08-28 (Huaxin Securities)",
-     "market_cap_date": "2026-08-28",
+     "market_cap_date": null,
      "corrections": "Do not infer interrupter envelopes from its AlN/HTCC ceramics. Dropped from this node; kept under vac-interrupter as flagged.",
      "class_corrections": [
       "'126 kV passed type tests and in grid service': hypothesis (news)"
@@ -7029,7 +7029,7 @@
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "market_cap_source": "BlinkX aggregator: [withheld] crore on 2026-07-31 (price [withheld]); Screener shows [withheld] crore without a date. Aggregators; no sourced FX, so USD null.",
-     "market_cap_date": "2026-07-31",
+     "market_cap_date": null,
      "corrections": "'World no. 2' is a self-description (management claim, not verified). Product line was not confirmed by any search result I could read.",
      "class_corrections": [
       "World no. 2 supplier: management claim, hypothesis"
@@ -7314,7 +7314,7 @@
     "new_to_engine": true,
     "market_cap_usd": null,
     "market_cap_source": "An aggregator (Screener) figure exists, dated 2026-11-20 and marked hypothesis; the stock rose strongly from about [withheld] Cr in 2026-03. I did not convert it or confirm it as stated market cap, so null.",
-    "market_cap_date": "2026-11-20",
+    "market_cap_date": null,
     "why": "Bushings are its main business (aggregator description: high-voltage and high-current transformer bushings). It plans about 6,000 more RIP/RIS bushings per year (trade press, management_projection, unverified). Earnings would rise if Indian and export transformer makers need non-GE/non-Hitachi bushing supply. It currently buys cores, so it is a customer of the core node rather than a maker.",
     "constraint_evidence": "GE Vernova T&D India imports 765 kV bushings with lead times of more than 15-18 months; a Trench CEO interview mentions two-year lead times (snippet only). Both hypothesis. Qualified HV makers are few, mostly Hitachi Energy and Trench.",
     "evidence_strength": "weak",
@@ -7474,7 +7474,7 @@
     "new_to_engine": true,
     "market_cap_usd": null,
     "market_cap_source": "none found",
-    "market_cap_date": "2026-07-31",
+    "market_cap_date": null,
     "why": "It claims a world number-two merchant position in metallized ceramics (self-description, not verified). Vacuum interrupter envelopes (95% Al2O3, Mo-Mn metallization) could grow with vacuum and SF6-free switchgear and vacuum OLTCs. The product line was not confirmed by any readable result, and ceramics is only part of a diversified abrasives, ceramics and electro-minerals group.",
     "constraint_evidence": "A weak-authority report says high-purity alumina adds about 35% to material cost and vacuum sealing limits supplier capacity (hypothesis). Customer approval cycles take years (hypothesis).",
     "evidence_strength": "weak",

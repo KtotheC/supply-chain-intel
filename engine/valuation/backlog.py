@@ -393,10 +393,12 @@ def render(d, missing, skipped):
     return "\n".join(L)
 
 def run_build(private=False, provider="csv", today=None, **kw):
+    """Write the site file and the report: the tracked copies get the public view (licensed values withheld), the
+    private/ twins the full data (the report's twin shows the market cap and backlog / market cap where a quote exists)."""
     d, missing, skipped = build(provider=get_provider(provider), today=today, **kw)
     tw = licensing.write_json(site_path(), d, private=private)
-    pub = licensing.scrub(licensing.public_view(d))
-    licensing.write_text_split(report_path(), render(licensing.public_view(d), missing, skipped), render(pub, missing, skipped))
+    pub = licensing.public_copy(d)            # the same public copy write_json wrote
+    licensing.write_text_split(report_path(), render(d, missing, skipped), render(pub, missing, skipped))
     return d, missing, skipped, tw
 
 def main(argv=None):

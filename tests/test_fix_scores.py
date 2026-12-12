@@ -237,7 +237,7 @@ class TestSituations(unittest.TestCase):
         self.assertEqual(self.sit(mk(30, 100), mk(55, 100), 70, 30), "pass")        # cheap but weak investment case
 
     def test_priced_in_reads_valuation_not_the_investment_total(self):
-        # AXTI: business 86%, valuation 0/30 at 79x; balance sheet and margin lift investment to 41%
+        # synthetic: business 86% and valuation 0/30, while balance sheet and margin lift investment to 41%
         self.assertEqual(self.sit(mk(86, 100), mk(41, 100), 89, 0), "exceptional business, priced in")
         # an overpriced company with a strong balance sheet and margin is not a candidate
         self.assertEqual(self.sit(mk(86, 100), mk(60, 100), 89, 0), "exceptional business, priced in")
@@ -432,7 +432,7 @@ class TestUnsizedContractsLeaveValuationOpen(unittest.TestCase):
 
     def test_axti_multiple_is_an_upper_bound(self):
         p, why = S.valuation(ctx(f=self.AXTI_F, m=dict(market_cap=2000e6), contracts=self.k()))
-        self.assertIsNone(p)                                   # was 0/30 at 79x and 'priced in'
+        self.assertIsNone(p)                                   # unsized contracts leave the points open (the multiple is an upper bound)
         self.assertIn("lower bound (not sized: Lumentum Operations LLC, Coherent Corp.)", why)
         self.assertIn("56x", why)
 

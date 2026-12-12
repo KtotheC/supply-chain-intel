@@ -49,9 +49,12 @@ reason names every structural break and any possible one whose size is unknown. 
 comparable history, or fewer than four quarters, the percentile part is unknown and not scored: the criterion is
 the earnings multiple alone, and the reason says why. Without a price history there is no percentile part.
 
-Licensing: points derived from licensed provider prices stay (a coarse score is not the data) but the reason text
-with the prices and multiples is withheld from tracked files ("price data private"); --private writes the full
-files under private/ (research/scores/, private/sectors/<sector>/site/ with the page files for a private dashboard).
+Licensing: a valuation computed from a licensed price or market cap (a multiple of positive earnings, or the history
+percentile blended in) is unassessed in tracked files: its points, its reason with the prices and multiples, and the
+tallies and verdict that hold them are withheld ("price data private"). A valuation decided without the price (earnings
+unknown or not positive: 0 points, or unknown, whatever the price) keeps its points in tracked files, and its reason
+without the market cap. --private writes the full files under private/ (research/scores/, private/sectors/<sector>/site/
+with the page files for a private dashboard).
 
 Rules: points are whole numbers from fixed steps. A criterion with no input is unknown, not zero
 and not half marks: each score reports points earned, points assessed, and the range it could
@@ -376,14 +379,23 @@ def unsized_contracts(k):
     names = list(dict.fromkeys(str(x) for x in names)) or ([f"{n} contract(s)"] if n else ["a contract value given as a minimum"] if lower else [])
     return names, lower
 
+# the rule a valuation decided without the price states in its reason (and the scores page in its method note)
+NO_EARNINGS_RULE = "valuation 0 when recurring earnings are not positive, whatever the price"
+
 def _valuation_core(ctx):
+    """(points, why). Also sets ctx["_valuation_uses_price"]: True only when the result depends on the market cap or
+    price (a multiple of positive earnings), and ctx["_valuation_public_why"]: the reason without the price and the
+    multiples, when the result does not depend on them (earnings unknown or not positive decide it whatever the price)."""
     m = ctx["m"]
+    ctx["_valuation_uses_price"], ctx["_valuation_public_why"] = False, None
     mc = m.get("fd_market_cap") or m.get("market_cap")
     if not mc: return None, "no current market cap (market data not refreshed)"
     basis = "fully diluted market cap" if m.get("fd_market_cap") else "market cap"
     e, note = future_earnings(ctx)
     ctx["_earnings_note"] = note
-    if e is None: return None, note
+    if e is None:
+        ctx["_valuation_public_why"] = note
+        return None, note
     hist = ""
     v = ctx.get("v") or {}
     if v.get("ev_ebitda") is not None or v.get("ev_revenue") is not None:
@@ -391,11 +403,14 @@ def _valuation_core(ctx):
                 f"EV/EBITDA {v['ev_ebitda']:.1f}" if v.get("ev_ebitda") is not None else ""]
         hist = "; " + ", ".join(b for b in bits if b)
     if e <= 0:
+        # no positive earnings: 0 points whatever the price, so the result is not price data (the reason without the cap is public)
         with_k = " even with contracts" if ((ctx["contracts"] or {}).get("totals") or {}).get("incremental_annual_usd") else ""
-        pts, why = 0, f"{basis} ${mc/1e6:.0f}M ({m.get('price_date')}); earnings not positive{with_k} ({note}){hist}"
+        pub = f"earnings not positive{with_k} ({note}); {NO_EARNINGS_RULE}"
+        pts, why = 0, f"{basis} ${mc/1e6:.0f}M ({m.get('price_date')}); {pub}{hist}"
     else:
         pe = mc / e
         pts, why = steps(-pe, [(-10, 30), (-15, 24), (-20, 18), (-30, 10), (-50, 4)]), f"{pe:.0f}x future earnings proxy on {basis} ${mc/1e6:.0f}M ({m.get('price_date')}); {note}{hist}"
+        pub = None; ctx["_valuation_uses_price"] = True
     names, lower = unsized_contracts(ctx["contracts"])
     if lower:
         # contracts not sized add gross profit at the TTM margin: with a positive margin earnings can only be
@@ -405,8 +420,13 @@ def _valuation_core(ctx):
         if gm is None or (gm > 0 and pts < 30) or (gm < 0 and pts > 0):
             effect = ("its margin is unknown" if gm is None else "with a gross loss earnings could be lower" if gm < 0 else
                       "the multiple is an upper bound" if e > 0 else "earnings with all contracts could be positive")
-            return None, why + f"; but contracted incremental revenue is only a lower bound (not sized: {who}), so {effect} and sizing them could change the points"
-        why += f"; contracts not sized ({who}) cannot change the points"
+            tail = f"; but contracted incremental revenue is only a lower bound (not sized: {who}), so {effect} and sizing them could change the points"
+            if pub is not None: ctx["_valuation_public_why"] = pub + tail
+            return None, why + tail
+        tail = f"; contracts not sized ({who}) cannot change the points"
+        why += tail
+        if pub is not None: pub += tail
+    ctx["_valuation_public_why"] = pub
     return pts, why
 
 PCT_STEPS = [(-20, 30), (-40, 24), (-60, 18), (-80, 10), (-95, 4)]   # cheapest fifth of its own history = 30
@@ -443,14 +463,21 @@ def history_part(ctx):
     return mean, "; ".join(notes), "; ".join(pub)
 
 def valuation(ctx):
+    """(points, why). ctx["_valuation_uses_price"] says whether the points depend on the price (a multiple of positive
+    earnings, or the history percentile blended in); ctx["_public_why"]["valuation"] is the reason for tracked files
+    when the price is licensed: without the prices and multiples, and with the price-free reason when the result
+    does not depend on the price."""
     pts, why = _valuation_core(ctx)
     if not (ctx["m"].get("fd_market_cap") or ctx["m"].get("market_cap")): return pts, why
     mean, text, pub = history_part(ctx)
     if pts is not None and mean is not None:
         pts = int(round((1 - PCT_WEIGHT) * pts + PCT_WEIGHT * steps(-mean, PCT_STEPS)))
+        ctx["_valuation_uses_price"] = True         # the percentile of EV/revenue and EV/EBITDA comes from the price
     if text: why += "; " + text
     # the same reason without the prices and multiples, for tracked files when the price is licensed
-    ctx["_public_why"] = dict(valuation="valuation from price data (private)" + (f"; {ctx['_earnings_note']}" if ctx.get("_earnings_note") else "")
+    free = None if ctx.get("_valuation_uses_price") else ctx.get("_valuation_public_why")
+    ctx["_public_why"] = dict(valuation=(free if free is not None else "valuation from price data (private)"
+                                         + (f"; {ctx['_earnings_note']}" if ctx.get("_earnings_note") else ""))
                               + (f"; {pub}" if pub else ""))
     return pts, why
 
@@ -702,27 +729,41 @@ def main(sector, tickers=None, private=False):
             if facts: f.update(earnings_inputs(facts))
         ctx = dict(f=f, m=m, v=v, j=J.get(t, {}), rels=by_subj.get("cik:" + cik, []),
                    contracts=K.get(t), makers=CM.get(cik, []), today=today)
+        # the market cap is withheld from tracked files for any reason: licensed (a quote-site row, a provider price) or a
+        # label that is not an SEC filing or the public typed quotes.csv row (a quote-site URL, a user-supplied note, none).
+        # Then so is everything built from it: the valuation reason (and its points when they depend on the price).
+        cap_private = bool(m.get("fd_market_cap") or m.get("market_cap")) and (
+            bool(m.get("market_cap_licensed")) or not licensing._public_source(m.get("market_source")))
         parts = {}
         for group, crit in SCORES.items():
             for k, mx in crit:
                 p, why = FUNCS[k](ctx)
                 if p is not None: p = int(max(0, min(mx, p)))
                 parts[k] = dict(points=p, max=mx, why=why, group=group)
-                if k == "valuation" and ctx["m"].get("market_cap_licensed"):
-                    # computed from a licensed price: tracked files get an unassessed valuation (no points, no price verdict)
-                    licensing.tag(parts[k], ["points", "why"]); parts[k]["points_public"] = None
-                    parts[k]["why_public"] = (ctx.get("_public_why") or {}).get("valuation") or "valuation from price data (private)"
+                if k == "valuation" and cap_private:
+                    pub_why = (ctx.get("_public_why") or {}).get("valuation") or "valuation from price data (private)"
+                    if ctx.get("_valuation_uses_price"):
+                        # computed from a licensed price: tracked files get an unassessed valuation (no points, no price verdict)
+                        licensing.tag(parts[k], ["points", "why"]); parts[k]["points_public"] = None
+                        parts[k]["why_public"] = pub_why
+                    elif pub_why != why:
+                        # decided without the price (earnings unknown or not positive): the points are public, the reason
+                        # loses only the market cap and any multiple
+                        licensing.tag(parts[k], ["why"]); parts[k]["why_public"] = pub_why
         s = {g: tally(parts, g) for g in SCORES}
         row = dict(ticker=t, cik=cik, name=c.get("name"), scores=s, situation=situation(s, parts), parts=parts,
                          market_cap=ctx["m"].get("market_cap"), market_cap_date=ctx["m"].get("price_date"), market_source=ctx["m"].get("market_source"),
                          public_float=ctx["m"].get("public_float"), public_float_date=ctx["m"].get("public_float_date"),
                          fundamentals=ctx["f"], judged_by=ctx["j"].get("by"), theme=ctx["j"].get("theme"), user_rank=ctx["j"].get("user_rank"),
                          chains=sorted({m["chain"] for m in ctx["makers"]}))
-        if ctx["m"].get("market_cap_licensed"):   # a quote-site cap (private quotes.csv) or a provider price
-            pp = {k: dict(p, points=None) if k == "valuation" else p for k, p in parts.items()}
-            s_pub = {g: tally(pp, g) for g in SCORES}
-            row.update(scores_public=s_pub, situation_public=situation(s_pub, pp))
-            licensing.tag(row, ["market_cap", "market_cap_date", "market_source", "scores", "situation"])
+        if cap_private:   # a quote-site cap (private quotes.csv), a provider price, or a cap whose label is not a filing
+            keys = ["market_cap", "market_cap_date", "market_source"]
+            if "points" in (parts["valuation"].get("licensed") or []):   # the tallies and verdict hold price-derived points
+                pp = {k: dict(p, points=None) if k == "valuation" else p for k, p in parts.items()}
+                s_pub = {g: tally(pp, g) for g in SCORES}
+                row.update(scores_public=s_pub, situation_public=situation(s_pub, pp))
+                keys += ["scores", "situation"]
+            licensing.tag(row, keys)
         rows.append(row)
     rows.sort(key=lambda r: (-(r["scores"]["business"]["earned"] + r["scores"]["investment"]["earned"]), -r["scores"]["evidence"]["earned"]))
     write(sector, rows, K, private)
@@ -735,7 +776,7 @@ def md_text(sector, rows):
     """The scores page for rows as given: pass public_view(rows) for the tracked file."""
     out = [f"# Three scores: {sector}\n\nGenerated by `engine.scoring.score`. Each score is points earned / points assessed, "
            "with the range it could still reach in brackets when some criteria are unknown. Unknown is never counted as zero or half. "
-           "A research priority, not a recommendation.\n\n"
+           "A research priority, not a recommendation. Rule: " + NO_EARNINGS_RULE + ".\n\n"
            "| Ticker | Business | Investment | Evidence | Situation | Unknown | Market cap |\n|---|---|---|---|---|---|---|\n"]
     for r in rows:
         s = r["scores"]

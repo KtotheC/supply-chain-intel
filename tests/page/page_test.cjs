@@ -41,6 +41,32 @@ async function openPage(browser, base, routes) {
   return { page, errors };
 }
 
+// The reverse-valuation calculator's multiples for a company, worked out the way index.html works them out (rv(): calc),
+// from the company's page data (market_cap, f.revenue_ttm, f.revenue_q) and the inputs the calculator shows (#rv-m, #rv-pe,
+// #rv-mg, #rv-dl); the money labels come from the page's own fmt. { ttm, q4 } are strings such as 'N.N×' (null when the
+// page shows none), ttmBase and q4Base the revenue labels.
+function calcStrings(c, inp, fmtv) {
+  const f = c.f || {}, cap = c.market_cap;
+  const ttm = f.revenue_restated ? null : f.revenue_ttm > 0 ? f.revenue_ttm : null, q4 = f.revenue_q > 0 ? f.revenue_q * 4 : null;
+  const m = inp.m, pe = inp.pe, mgp = inp.mg, dlp = inp.dl;
+  const mg = mgp / 100, fut = cap * m * (1 + dlp / 100), ni = fut / pe, rev = ni / mg;
+  return { ttm: ttm ? (rev / ttm).toFixed(1) + '×' : null, q4: q4 ? (rev / q4).toFixed(1) + '×' : null,
+           ttmBase: ttm ? fmtv(ttm) : null, q4Base: q4 ? fmtv(q4) : null };
+}
+// the page's own money formatter (its fmt sits inside a block, out of reach of page.evaluate), read from the page source
+function pageFmt() {
+  const m = fs.readFileSync(path.join(SITE, 'index.html'), 'utf8').match(/^const fmt=(v=>[^\n]*?);?[ \t]*$/m);
+  if (!m) throw new Error('fmt not found in index.html');
+  return new Function('return (' + m[1] + ')')();
+}
+async function calcExpected(page, c) {
+  const inp = await page.evaluate(() => Object.fromEntries(['m', 'pe', 'mg', 'dl'].map(i => [i, parseFloat(document.querySelector('#rv-' + i).value)])));
+  return calcStrings(c, inp, pageFmt());
+}
+const reEsc = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// "<label> <multiple> <base>", with any white space between the parts, as the calculator's output reads
+const multipleRx = (label, multiple, base) => new RegExp(reEsc(label) + '\\s*' + reEsc(multiple) + '\\s*' + reEsc(base));
+
 const rowText = (page, t) => page.evaluate(t => { const b = document.querySelector(`#prio [data-rv="${t}"]`); return b ? b.closest('tr').innerText : null; }, t);
 const cellHTML = (page, t, i) => page.evaluate(([t, i]) => { const b = document.querySelector(`#prio [data-rv="${t}"]`); return b ? b.closest('tr').cells[i].innerText : null; }, [t, i]);
 async function openRv(page, t) {
@@ -130,21 +156,25 @@ async function openRv(page, t) {
         await page.click('[data-p="all"]');
         await openRv(page, 'AXTI');
         const out = await page.evaluate(() => document.querySelector('#rv-out').innerText);
-        check('F5 AXTI multiple vs trailing 12 months labelled as such', /Versus trailing 12-month revenue\s*36\.6×\s*trailing 12 months \$171M/.test(out), out);
-        check('F5 AXTI multiple vs latest quarter x4 shown', /Versus latest quarter × 4\s*21\.3×\s*run rate \$294M/.test(out), out);
-        check('F5 no "current run rate" label', !/current run rate/.test(out), out);
+        // the expected multiples are worked out here, from the page data and the calculator's inputs as the page holds them:
+        // this file holds no multiple and no other figure worked out from a market cap (on failure the figures are masked)
+        const exp = await calcExpected(page, byT.AXTI);
+        const masked = s => String(s).replace(/\d[\d.,]*/g, '#');
+        check('F5 AXTI multiple vs trailing 12 months labelled as such', exp.ttm !== null && multipleRx('Versus trailing 12-month revenue', exp.ttm, 'trailing 12 months ' + exp.ttmBase).test(out), masked(out));
+        check('F5 AXTI multiple vs latest quarter x4 shown', exp.q4 !== null && multipleRx('Versus latest quarter × 4', exp.q4, 'run rate ' + exp.q4Base).test(out), masked(out));
+        check('F5 no "current run rate" label', !/current run rate/.test(out), masked(out));
         await page.fill('#rv-mg', '');
         const out2 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
-        check('F5 cleared margin: no Infinity, asks for a valid input', !/Infinity/.test(out2) && /Enter a valid net margin/.test(out2), out2);
+        check('F5 cleared margin: no Infinity, asks for a valid input', !/Infinity/.test(out2) && /Enter a valid net margin/.test(out2), masked(out2));
         await page.fill('#rv-mg', '0');
         const out3 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
-        check('F5 zero margin: no Infinity', !/Infinity/.test(out3) && /–/.test(out3), out3);
+        check('F5 zero margin: no Infinity', !/Infinity/.test(out3) && /–/.test(out3), masked(out3));
         await page.fill('#rv-mg', '10'); await page.fill('#rv-dl', '');
         const out4 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
-        check('F5 cleared dilution is not 0', /Enter a valid dilution/.test(out4), out4);
+        check('F5 cleared dilution is not 0', /Enter a valid dilution/.test(out4), masked(out4));
         await page.fill('#rv-dl', '0');
         const out5 = await page.evaluate(() => document.querySelector('#rv-out').innerText);
-        check('F5 valid inputs compute again', /Required revenue\s*\$/.test(out5) && !/Infinity|NaN/.test(out5), out5);
+        check('F5 valid inputs compute again', /Required revenue\s*\$/.test(out5) && !/Infinity|NaN/.test(out5), masked(out5));
       }
       // restated revenue: TTM not used, quarter x4 used
       const rest = scores.companies.find(c => c.market_cap && c.f.revenue_ttm == null && c.f.revenue_q > 0);
@@ -199,7 +229,7 @@ async function openRv(page, t) {
         // second pass, F5: calculator revenue bases
         Object.assign(mk('ZZE', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: { revenue_ttm: 100e6, revenue_restated: true, revenue_q: 30e6, revenue_q_end: '2026-09-30' } }),
         Object.assign(mk('ZZF', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: { revenue_ttm: 0, revenue_q: 0 } }),
-        Object.assign(mk('ZZG', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: { revenue_ttm: 50e6, revenue_q: null } }),
+        Object.assign(mk('ZZG', [], [], {}), { contracts: null, market_cap: 1.2e9, market_cap_date: '2026-12-01', f: { revenue_ttm: 50e6, revenue_q: null } }),
         Object.assign(mk('ZZH', [], [], {}), { contracts: null, market_cap: 1e9, market_cap_date: '2026-12-01', f: {} }),
       ] };
       const { page, errors } = await openPage(browser, base, { 'scores.json': sc });
@@ -230,10 +260,22 @@ async function openRv(page, t) {
       const calcOut = async t => { await openRv(page, t); return page.evaluate(() => document.querySelector('#rv-out').innerText); };
       let out = await calcOut('ZZE');
       check('F5 restated revenue: TTM not used, quarter x4 is', /Versus trailing 12-month revenue\s*–\s*not used: revenue restated/.test(out) && /Versus latest quarter × 4\s*[\d.]+×\s*run rate \$120M/.test(out), out);
+      // the calculator's default inputs and the page's money formatter, pinned on synthetic figures (the market-cap checks above
+      // work their expected strings out from these, so a change to either fails here): at a 5x return, a 20x P/E, a 10%
+      // margin and no dilution, a $1B cap needs $120M of quarterly revenue x 4 times 20.8, and a $1.2B cap (ZZG, below)
+      // needs $6.0B of cap, $300M of profit and $3.0B of revenue, 60.0 times its $50M of trailing revenue
+      const inp = await page.evaluate(() => Object.fromEntries(['m', 'pe', 'mg', 'dl'].map(i => [i, document.querySelector('#rv-' + i).value])));
+      check('F5 calculator default inputs: 5x return, 20x P/E, 10% margin, 0% dilution', JSON.stringify(inp) === JSON.stringify({ m: '5', pe: '20', mg: '10', dl: '0' }), JSON.stringify(inp));
+      check('F5 quarter x4 multiple at the defaults', /Versus latest quarter × 4\s*20\.8×\s*run rate \$120M/.test(out), out);
+      const pf = pageFmt();
+      check('F5 page money formatter', pf(7e9) === '$7.0B' && pf(120e6) === '$120M' && pf(5.5e6) === '$5.5M' && pf(50e3) === '$50K' && pf(-3e6) === '−$3.0M' && pf(null) === '–',
+            [pf(7e9), pf(120e6), pf(5.5e6), pf(50e3), pf(-3e6), pf(null)].join(' '));
       out = await calcOut('ZZF');
       check('F5 known zero revenue reads as no revenue, not unknown', /Versus trailing 12-month revenue\s*–\s*no trailing revenue/.test(out) && /Versus latest quarter × 4\s*–\s*no revenue in the latest quarter/.test(out) && !/Infinity|NaN/.test(out), out);
       out = await calcOut('ZZG');
       check('F5 TTM used when not restated; missing quarter unknown', /Versus trailing 12-month revenue\s*[\d.]+×\s*trailing 12 months \$50M/.test(out) && /Versus latest quarter × 4\s*–\s*unknown/.test(out), out);
+      check('F5 trailing multiple at the defaults', /Versus trailing 12-month revenue\s*60\.0×\s*trailing 12 months \$50M/.test(out), out);
+      check('F5 required cap, profit and revenue at the defaults', /Required market cap\s*\$6\.0B/.test(out) && /Required net profit\s*\$300M/.test(out) && /Required revenue\s*\$3\.0B/.test(out), out);
       out = await calcOut('ZZH');
       check('F5 missing revenue reads unknown', /Versus trailing 12-month revenue\s*–\s*unknown/.test(out) && /Versus latest quarter × 4\s*–\s*unknown/.test(out), out);
       check('engine fields: no page errors', errors.length === 0, errors.join('\n'));

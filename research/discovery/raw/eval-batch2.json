@@ -14,7 +14,7 @@
     "vacuum-heat-treat-braze",
     "vacuum-melting-casting-furnaces"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/amg.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "AMG Critical Materials N.V. (ALD Vacuum Technologies)",
@@ -241,7 +241,7 @@
     "goes",
     "goes-process-licences"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/cleveland-cliffs.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "Cleveland-Cliffs Inc.",
@@ -368,7 +368,7 @@
     ],
     "calculated": [
      "Market cap ~[withheld] = [withheld] shares x [withheld] - shares from the 10-Q (2026-10-20), price from a Fox Business snippet (2026-11-06)",
-     "EV ~[withheld] = [withheld] + [withheld] - arithmetic on the above (2026-09-30)",
+     "EV ~[withheld] = [withheld] + [withheld] - arithmetic on the above",
      "GOES-relevant revenue share is not calculable because GOES revenue is not disclosed in the text I read"
     ],
     "management_projections": [
@@ -378,8 +378,8 @@
     "hypotheses": [
      "Cliffs is the only US GOES maker (Butler Works) - press and DOE fact sheets, https://www.energy.gov/sites/default/files/2024-08/IDP%20Little%20Cliffs%20Project%20Fact%20Sheet20240822.pdf (2024-08, snippet only)",
      "$75M DOE grant toward ~$200M Butler project - https://gmk.center/en/news/cleveland-cliffs-is-investing-200-million-in-the-expansion-of-the-butler-works-plant-in-the-us/ (snippet only)",
-     "Close [withheld] and [withheld] market cap (does not reconcile), average analyst rating HOLD, average target [withheld], 52-week range ~[withheld] - https://www.foxbusiness.com/quote?stockTicker=CLF (2026-11-06, snippet)",
-     "Earlier 2026 market caps [withheld] (2026-07-20) and [withheld] (2026-09-09) - Google Finance and Yahoo snippets",
+     "Close [withheld] and [withheld] market cap (does not reconcile), average analyst rating HOLD, average target [withheld], 52-week range ~[withheld] - https://www.foxbusiness.com/quote?stockTicker=CLF (snippet)",
+     "Earlier 2026 market caps [withheld] and [withheld] - Google Finance and Yahoo snippets",
      "All 2030 scenario numbers, the incremental GOES revenue and profit, and the exit P/E are inferences"
     ]
    },
@@ -416,7 +416,7 @@
     "Core exposure unquantified: GOES revenue/tonnage never retrieved, so 'relevant revenue share' is null. The hypothesis 'low-single-digit % of revenue' conflicts with the incremental math, which assumes GOES revenue of $0.5-1B (about 3-6% of $15.76B 9M revenue, 2.4-4.8% of ~$21B annualized). The evaluation is internally inconsistent on its own key number.",
     "Sole-US-GOES-producer status, Butler capacity, DOE grant, $200M vs $170M capex, 2028 vs 2029 timing and the Weirton transformer plant all rest on press snippets that were not opened. I re-read the 10-Q: it only lists 'GOES, NOES' in its offering and defines GOES in the glossary. Nothing in the filing text on sole-source status, capacity, or a Weirton transformer plant. The 10-Q does say Weirton tinplate was idled, which shows the Weirton site is not a settled GOES asset.",
     "Constraint is only partly verified: the 'Transformers are in short supply' quote is a tariff-policy statement quoted in the 10-Q. It shows a transformer shortage, not a shortage of qualified GOES makers, lead times or GOES pricing. Qualified maker count and customer qualification (transformer OEMs) are unsourced; the global-peer list is from memory. There are no customer commitments, so the commitments field is empty, not zero-risk.",
-    "Market cap is a 4-week-old unopened aggregator price (2026-11-06, [withheld]) against a 2026-12-04 review date. The arithmetic does reconcile: [withheld] x 11.27 = [withheld]. But the same snippet's [withheld] market cap does not reconcile with it. If [withheld] / [withheld] = [withheld], the price in the snippet may be stale or mismatched. Per the rules, treat the price as hypothesis and the market cap as weak.",
+    "Market cap is a 4-week-old unopened aggregator price ([withheld]) against a [withheld] review date. The arithmetic does reconcile: [withheld] x 11.27 = [withheld]. But the same snippet's [withheld] market cap does not reconcile with it. If [withheld] / [withheld] = [withheld], the price in the snippet may be stale or mismatched. Per the rules, treat the price as hypothesis and the market cap as weak.",
     "EV is understated and not a like-for-like figure. 10-Q equity shows non-controlling interest of [withheld] at 2025-12-31, plus pension/OPEB and leases, none of which were added. Cash $77M is point-in-time. EV/earnings is meaningless with negative earnings.",
     "Scenarios are arithmetically consistent: 18,000M x -1% = -180M; 21,000M x 1.5% = 315M; 24,000M x 4% = 960M; ~$21B annualized = 15.76B/0.75. But the base case swings from a 9M net loss of $198M to +$315M net income with no sourced driver. The bull 4% margin is unsupported, and the 2030 incremental GOES figure ($200M revenue / $50M operating profit) is excluded from or double-mixed with the net-income lines without a bridge. Weirton +30-40% tonnage is not clearly included in the $125-250M, which is built only from Butler +25%. The exit P/E of 8/12/16 is unsourced and the scenario output never gets converted to a price or return.",
     "Dilution is only lightly handled: share counts of 575-600M against 570.6M now are assertions. With $77M cash, $2.1B of 2028-29 maturities and a loss-making core, a bear case with only +5% shares looks light. The 10-K warrant and equity-shelf check was not done.",
@@ -478,7 +478,7 @@
    "node_ids": [
     "mocvd-precursors"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/jiangsu-nata.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "Jiangsu Nata Opto-electronic Material",
@@ -611,7 +611,7 @@
      "SZSE-hosted notice that the 2025 annual report was filed - https://szse.io/releases/300346-jiangsu-nata-opto-electronic-material-co-ltd/1225087490-notice-of-disclosure-for-the-2025-annual-report (2026-04-09; verifier opened the notice only, the report itself was not read)"
     ],
     "calculated": [
-     "Market cap about [withheld] = [withheld] shares x [withheld] (2026-11-25), about [withheld] at [withheld] - aggregator inputs, so marked hypothesis in the market block - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html",
+     "Market cap about [withheld] = [withheld] shares x [withheld], about [withheld] at [withheld] - aggregator inputs, so marked hypothesis in the market block - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html",
      "Precursor share about 27.6% = 714/2590; specialty gas about 59.3% = 1536/2590 - broker figures via search - https://finance.eastmoney.com/a/202604093699748590.html",
      "Net margin about [withheld] = 320/2590; trailing P/E about [withheld] = [withheld]/0.32bn"
     ],
@@ -621,12 +621,12 @@
      "Q4 2025 net profit CNY 18.97m, +253% - same source",
      "Segment revenue: precursors CNY 714m, gases CNY 1,536m; photoresist over CNY 20m; six ArF resists validated - https://wap.stockstar.com/detail/RB2026041000019864 (2026-04-10)",
      "TMIn 5 t/yr total, about 2 t/yr high-purity - https://www.stcn.com/article/detail/4066202.html (2026-08-07); https://wap.stockstar.com/detail/RB2026072500006368 (2026-07-25)",
-     "Peak price [withheld] on 2026-06-11 at about [withheld] market cap - https://www.stcn.com/article/detail/3955290.html (2026-06)",
+     "Peak price [withheld] at about [withheld] market cap - https://www.stcn.com/article/detail/3955290.html (2026-06)",
      "Close [withheld] on 2026-11-04 ([withheld]), [withheld] on 2026-11-25 ([withheld]) - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html",
      "Chairman proposed a buyback for cancellation 2026-11-06 - Sina/Stockstar pages (2026-11)",
      "Refined indium hit CNY 4,950/kg in March 2026, ten-year high - https://finance.sina.com.cn/stock/zqgd/2026-04-22/doc-inhvinun9551327.shtml",
      "InP price rise lifted concept stocks on 2026-08-07 (Nata not named among limit-up names) - https://news.10jqka.com.cn/20260807/c678753462.shtml",
-     "Margin financing balance [withheld], about [withheld] of float cap, below [withheld]0th percentile of the past year (2026-11-13) - https://finance.sina.cn/2026-11-16/detail-iniywstm2573972.d.html",
+     "Margin financing balance [withheld], about [withheld] of float cap, below [withheld]0th percentile of the past year - https://finance.sina.cn/2026-11-16/detail-iniywstm2573972.d.html",
      "No SEC filings name Nata as a supplier (product_search returned 0 hits)"
     ]
    },
@@ -709,7 +709,7 @@
    "node_ids": [
     "microchannel-coils"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/modine.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "Modine Manufacturing",
@@ -862,7 +862,7 @@
      "Stock rose about [withheld] intraday on the deal; about [withheld] forward earnings afterward - https://www.nasdaq.com/articles/why-modine-manufacturing-stock-rocketing-higher-today (search snippet)",
      "Q2 FY2027 net sales $994.4M (+35%), Data Centers +95%, Data Centers gross margin 19.7% (down 470 bp), adjusted EPS $1.35 vs consensus $1.55 - Q2 release summaries (search snippets)",
      "Backlog record of about $20B and Data Centers FY sales above $1.1B - https://www.nasdaq.com/articles/why-modines-4-billion-ai-cooling-deal-could-be-turning-point (snippet)",
-     "Share price: [withheld] close on 2026-08-31, market cap about [withheld] pre-spin - https://www.coinglass.com/stocks/MOD; [withheld] undated - earningswhispers; both unverified",
+     "Share price: [withheld] close, market cap about [withheld] pre-spin - https://www.coinglass.com/stocks/MOD; [withheld] undated - earningswhispers; both unverified",
      "Zacks Rank #5 (Strong Sell) on estimate revisions - https://www.zacks.com/stock/news/3024402/ (snippet)",
      "FY2026 net income not retrieved from the 10-K (null); H1 FY2027 net earnings attributable to Modine $103.9M include the spun business (10-Q Note 10), so they are not a clean continuing figure"
     ]
@@ -870,7 +870,7 @@
    "assessment": {
     "situation": "exceptional but probably priced in",
     "summary": "Modine is a real, listed, fast-growing data center cooling supplier with a confirmed (verified) March 2026 capacity agreement, and press reports of more than $4B and $165M upfront. But the node tag is wrong: it is a chiller and air-side cooling maker, microchannel coil manufacture is not confirmed, and the constraint is not a sole-source bottleneck (many competitors). Margins are falling (Data Centers gross margin 19.7%, adjusted EPS missed consensus), cash flow is negative, and debt rose to $724M. Valuation is rich on forward earnings if the stock is near its post-deal level. Not a hidden supplier.",
-    "overlooked": "No, the market already connects Modine to AI cooling. Evidence (hypothesis, press): about [withheld] one-day jump on the [withheld] deal, [withheld] forward earnings after it, coverage on Nasdaq/Motley Fool, Zacks, Yahoo, Oppenheimer commentary, an [withheld] close on 2026-08-31 (about [withheld] market cap, pre-spin), and a Zacks Rank #5 after the Q2 miss. A current price and market cap could not be verified, so check a live quote before any conclusion."
+    "overlooked": "No, the market already connects Modine to AI cooling. Evidence (hypothesis, press): about [withheld] one-day jump on the [withheld] deal, [withheld] forward earnings after it, coverage on Nasdaq/Motley Fool, Zacks, Yahoo, Oppenheimer commentary, an [withheld] close (about [withheld] market cap, pre-spin), and a Zacks Rank #5 after the Q2 miss. A current price and market cap could not be verified, so check a live quote before any conclusion."
    },
    "falsifiers": [
     "Customer cuts or defers volumes under the capacity agreement, or the agreement proves non-binding or non-take-or-pay",
@@ -957,7 +957,7 @@
    "node_ids": [
     "faraday-rotator-garnet"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/oxide-corp.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "Oxide Corporation (\u682a\u5f0f\u4f1a\u793e\u30aa\u30ad\u30b5\u30a4\u30c9)",
@@ -1116,7 +1116,7 @@
      "Semiconductor segment about 66% of revenue - https://minkabu.jp/news/4674214 (2026-11)",
      "FY2/2026 revenue JPY 10,040M, operating profit JPY 542M; Q1 FY2/2027 revenue JPY 2,192M (+22.6%), operating profit JPY 199M; 1H revenue +19%, net income about [withheld] - https://s.minkabu.jp/stock/6521/settlement_summary (search summary, 2026-12)",
      "Close 2026-11-13 [withheld] - https://finance.yahoo.co.jp/quote/6521.T/history (snippet)",
-     "Market cap about [withheld] at [withheld] on 2026-06-26 (Monex) - stale, implies the price fell about [withheld] to [withheld] by mid-Nov ([withheld] to [withheld])"
+     "Market cap about [withheld] at [withheld] (Monex) - stale, implies the price fell about [withheld] to [withheld] by mid-Nov ([withheld] to [withheld])"
     ]
    },
    "assessment": {
@@ -1180,7 +1180,7 @@
    "node_ids": [
     "mocvd-reactors"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/riber.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "Riber",
@@ -1445,7 +1445,7 @@
    "node_ids": [
     "cucr-contact"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/sirui.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "Shaanxi Sirui Advanced Materials (\u65af\u745e\u65b0\u6750)",
@@ -1564,7 +1564,7 @@
     "calculated": [
      "Contacts share of FY2025 revenue 23.3% = 366/1572 - inputs from broker figures, so see hypotheses - https://pdf.dfcfw.com/pdf/H3_AP202604291821779387_1.pdf (2026-04)",
      "9M 2026 net margin 8.5% = 147/1727 - inputs from news summary - https://news.10jqka.com.cn/20261127/c682303418.shtml (2026-11-27)",
-     "Nov-2026 implied market cap about [withheld] = [withheld] [withheld] broker NI estimate - https://data.eastmoney.com/report/info/AP202611011831293966.html (2026-11-01)"
+     "Nov-2026 implied market cap about [withheld] = [withheld] [withheld] broker NI estimate - https://data.eastmoney.com/report/info/AP202611011831293966.html"
     ],
     "management_projections": [],
     "hypotheses": [
@@ -1572,7 +1572,7 @@
      "Contacts segment FY2025 revenue RMB 366m (+9.5%), GM 29.45%; copper alloys RMB 699m (+18.24%, GM 22.24%) - https://pdf.dfcfw.com/pdf/H3_AP202604291821779387_1.pdf (2026-04)",
      "9M 2026 revenue RMB 1.727bn (+47.09%), NI RMB 147m (+36.45%); Q3 revenue RMB 641m (+59.57%) - https://news.10jqka.com.cn/20261127/c682303418.shtml (2026-11-27)",
      "Broker NI forecasts 2026-28E [withheld]/261/315m, rating Buy-equivalent (\u589e\u6301), [withheld] [withheld]6E PE - https://data.eastmoney.com/report/info/AP202611011831293966.html (2026-11-01)",
-     "Market cap [withheld], price [withheld], 52-week range [withheld], [withheld] shares at 2026-05-06 - https://data.eastmoney.com/report/info/AP202605081822070784.html (2026-05-06)",
+     "Market cap [withheld], price [withheld], 52-week range [withheld], [withheld] shares at 2026-05-06 - https://data.eastmoney.com/report/info/AP202605081822070784.html",
      "Contacts are CuCr and CuW for MV to UHV switchgear; growth tied to grid capex - https://news.10jqka.com.cn/20260924/c680273547.shtml (2026-09-24)",
      "CuCr share >60% China, about 50% global - Nov 2024 broker report (from discovery file, unverified)",
      "SEC product search for CuCr/vacuum interrupter suppliers returned 0 hits; no US customer filing names Sirui (searched 2026-12-04)"
@@ -1623,7 +1623,7 @@
     {
      "field": "market.market_cap_usd (and shares)",
      "was": "[withheld] at 2026-05-06, price [withheld], [withheld] shares",
-     "should_be": "Newer datapoint: [withheld] total market cap at close [withheld] on 2026-09-08 (Guosen report via search summary, hypothesis) = about [withheld] at [withheld], implying about [withheld] shares. The Nov implied [withheld] (about [withheld]) is still unreconciled. Current price is not established. Keep the class as hypothesis and source the FX rate.",
+     "should_be": "Newer datapoint: [withheld] total market cap at close [withheld] (Guosen report via search summary, hypothesis) = about [withheld] at [withheld], implying about [withheld] shares. The Nov implied [withheld] (about [withheld]) is still unreconciled. Current price is not established. Keep the class as hypothesis and source the FX rate.",
      "source": "https://pdf.dfcfw.com/pdf/H3_AP202609081829124037_1.pdf (search summary, not opened)"
     },
     {
@@ -1667,7 +1667,7 @@
     "hv-bushings",
     "ri-paper-resin-cores"
    ],
-   "context_file": "/tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/wave2/yash-highvoltage.json"
+   "context_file": null
   },
   "evaluation": {
    "name": "Yash Highvoltage Ltd",
@@ -1821,7 +1821,7 @@
      "RIP 72.5-245 kV type testing in FY27, initial commercialisation India - https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price (2026-11)"
     ],
     "hypotheses": [
-     "Market cap [withheld] Cr (2026-11-20) - https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price",
+     "Market cap [withheld] Cr - https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price",
      "Market cap [withheld] Cr, price [withheld], 52-week range [withheld] - https://www.screener.in/company/544310/consolidated/ (2026-11)",
      "FY26 revenue about INR 235.1 Cr (+57%), PAT INR 37.4 Cr (+75%), EPS 13.08, margin 15.9% (conflicting outlier reports exist) - https://www.pv-magazine-india.com/press-releases/yash-highvoltage-reports-highest-ever-half-year-and-full-year-financial-performance/ (2026)",
      "H1 FY27 revenue INR 194.5 Cr (+95%), EBITDA 54.7 Cr, PAT 36.2 Cr (+165%) - https://powerpeakdigest.com/yash-highvoltage-h1-fy27-results-us-expansion/ (2026-11)",

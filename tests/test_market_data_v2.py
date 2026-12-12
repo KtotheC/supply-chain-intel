@@ -491,11 +491,14 @@ class LicensedProvider:
     def history(self, t, start): return [dict(date=r["date"], close=SENT_PRICE, volume=SENT_VOL) for r in daily("2024-06-01", "2026-03-10", 1)]
     def fundamentals_daily(self, t, start): return [dict(date="2026-03-10", marketCap=SENT_TIINGO_MCAP, enterpriseVal=SENT_TIINGO_EV)]
 
-def make_sector(tmp, typed_market_cap=None):
+def make_sector(tmp, typed_market_cap=None, label="csv:research/market_data/quotes.csv (typed)"):
+    """A throwaway sector; typed_market_cap is a cap from the public quotes.csv, labelled as CSVProvider labels a typed row
+    (label=None: a cap with no label at all)."""
     data = os.path.join(tmp, "sectors", "t", "data"); site = os.path.join(tmp, "sectors", "t", "site")
     os.makedirs(data); os.makedirs(site); os.makedirs(os.path.join(tmp, "research", "scores"))
     fund = dict(OPCO, net_income_ttm=10e6, **pretax(12.66e6), shares_date="2026-03-01")
-    co = dict(cik="0000000001", name="Sentinel Co", tickers=["TTT"], fundamentals=fund, metrics=dict(market_cap=typed_market_cap, price_date="2026-03-01") if typed_market_cap else {})
+    m = dict(market_cap=typed_market_cap, price_date="2026-03-01", **({"market_source": label} if label else {}))
+    co = dict(cik="0000000001", name="Sentinel Co", tickers=["TTT"], fundamentals=fund, metrics=m if typed_market_cap else {})
     dump(dict(companies=[co]), os.path.join(data, "discovered.json")); dump(dict(relationships=[]), os.path.join(data, "relationships.json"))
     with open(os.path.join(site, "index.html"), "w") as fh: fh.write("<html></html>")
     dump(dict(old=True), os.path.join(site, "scores.json"))
@@ -556,6 +559,19 @@ class TestLicensedValuesStayOutOfTrackedFiles(unittest.TestCase):
         with mock.patch.object(config, "ROOT", tmp), mock.patch("sys.stderr"): S.main("t", ["TTT"])
         row_ = json.loads(tree_text(tmp)["sectors/t/site/scores.json"])["companies"][0]
         self.assertEqual(row_["market_cap"], 123450000.0); self.assertNotIn("withheld", row_)
+
+    def test_a_cap_with_no_public_label_is_withheld_with_its_valuation(self):
+        # no label at all is not a public source (scrub withholds such a cap), so the scores withhold it and its multiple too
+        for label in (None, "user-supplied (stockanalysis.com)"):
+            tmp = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, tmp)
+            make_sector(tmp, typed_market_cap=123450000.0, label=label)
+            with mock.patch.object(config, "ROOT", tmp), mock.patch("sys.stderr"): S.main("t", ["TTT"])
+            tree = tree_text(tmp)
+            row_ = json.loads(tree["sectors/t/site/scores.json"])["companies"][0]
+            self.assertIsNone(row_.get("market_cap"), label); self.assertEqual(row_["withheld"], "price data private", label)
+            self.assertIsNone(row_["parts"]["valuation"]["points"], label)
+            for name in ("sectors/t/site/scores.json", "research/scores/t.json", "research/scores/t.md"):
+                self.assertNotIn("123450000", tree[name], (label, name)); self.assertNotIn("$123M", tree[name], (label, name))
 
     def test_provider_statuses_are_recorded_and_the_run_continues(self):
         class P(LicensedProvider):

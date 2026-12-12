@@ -20,6 +20,9 @@ Rules
   - Customer investments (notes, loans, equity, warrants, deposits, prepayments)
     are not revenue. A note is debt and potential dilution; a deposit or prepayment
     is a liability that ships out as product.
+  - A dilution figure is kept out of tracked files only when it was computed from a licensed market cap (a
+    convertible note at today's price); warrant or issued shares over the filed share count are filing figures
+    and stay public.
   - What matters is future incremental cash flow: revenue not yet in the reported
     trailing twelve months, times its margin, less the capital needed to deliver
     it. Each of those that is not disclosed stays unknown. The latest reported
@@ -176,23 +179,32 @@ def dilution(t, market_cap=None, shares=None, date=None, shares_date=None):
     Issued shares: issued on or before the share count date they are already outstanding, and in the
       share count and its YoY change, so they add nothing more; issued after it they add issued / shares;
       when either date is unknown the dilution is unknown (None)."""
-    if not t.get("dilutive"): return None
+    return dilution_basis(t, market_cap, shares, date, shares_date)[0]
+
+def dilution_basis(t, market_cap=None, shares=None, date=None, shares_date=None):
+    """(dilution(...), used_market_cap). used_market_cap is True only when the figure was computed from the market cap
+    (a convertible note sized at today's price, including one held at its conversion cap because the price put it
+    there); a warrant or issued shares over the filed share count is a filing figure (False)."""
+    if not t.get("dilutive"): return None, False
     n = t.get("warrant_shares") or 0
     if t.get("issued_shares"):
         counted = in_share_count(date, shares_date)
-        if counted is None: return None
+        if counted is None: return None, False
         if not counted: n += t["issued_shares"]
-        elif not n and not t.get("conversion_amount_usd"): return 0.0
-    if n and shares: return n / shares
+        elif not n and not t.get("conversion_amount_usd"): return 0.0, False
+    if n and shares: return n / shares, False
     if t.get("conversion_amount_usd") and market_cap:
         d = t["conversion_amount_usd"] / (market_cap * (t.get("conversion_price_max_vs_market") or 1))
         cap = t.get("conversion_cap_vs_shares")
-        return min(d, cap) if cap else d
-    return None
+        return (min(d, cap) if cap else d), True
+    return None, False
 
-def summarize(contracts, investments, fundamentals=None, market_cap=None, shares=None, as_of=None):
+def summarize(contracts, investments, fundamentals=None, market_cap=None, shares=None, as_of=None, market_cap_licensed=False):
     """Per-company view. Nothing here adds aggregates to contracts. as_of is the date the
-    view is for (today by default); it decides whether the latest reported period is current."""
+    view is for (today by default); it decides whether the latest reported period is current.
+    market_cap_licensed: the market cap is a licensed (quote-site or provider) figure, so a dilution computed from it
+    is tagged licensed (licensing.public_view drops it), and so is the total it enters; a dilution that did not use
+    the market cap (warrant or issued shares over the filed share count) stays public."""
     f = fundamentals or {}
     ttm = f.get("revenue_ttm")              # TTM only; year-to-date revenue is never used in its place
     ttm_end = f.get("revenue_ttm_end") if ttm is not None else None
@@ -229,12 +241,13 @@ def summarize(contracts, investments, fundamentals=None, market_cap=None, shares
         if i is None: inc_unknown += 1
         else: inc += i; inc_qual = inc_qual or q in LOWER_BOUND
     debt = liab = 0.0
-    dil, dil_unknown = [], 0
+    dil, dil_unknown, dil_licensed = [], 0, False
     for ci in investments:
         t = ci.get("treatment", {})
         debt += t.get("debt_usd") or 0; liab += t.get("liability_usd") or 0
-        d = dilution(t, market_cap, shares, ci.get("date"), f.get("shares_date"))
-        dil.append(d)
+        d, used_cap = dilution_basis(t, market_cap, shares, ci.get("date"), f.get("shares_date"))
+        lic = bool(market_cap_licensed and used_cap and d is not None)
+        dil.append(d); dil_licensed = dil_licensed or lic
         dil_unknown += bool(t.get("dilutive") and d is None)
         out["customer_investments"].append(dict(id=ci["id"], investor=ci["investor"], instrument=ci["instrument"], principal_usd=ci.get("principal_usd"),
                                                 date=ci.get("date"), purpose=ci.get("stated_purpose"), debt_usd=t.get("debt_usd"), liability_usd=t.get("liability_usd"),
@@ -244,6 +257,7 @@ def summarize(contracts, investments, fundamentals=None, market_cap=None, shares
                                                 purchase_cap_usd=t.get("purchase_cap_usd"), investor_is_customer=ci.get("investor_is_customer"),
                                                 linked_contract=ci.get("linked_contract"),
                                                 dilution_at_current_price=d, repeat=bool(ci.get("prior")), evidence=ci.get("evidence", [])[:1]))
+        if lic: LIC.tag(out["customer_investments"][-1], ["dilution_at_current_price"])
     gp = None
     margins = [c.get("est_gross_margin") for c in contracts if c.get("est_gross_margin") is not None]
     out["totals"] = dict(
@@ -263,20 +277,23 @@ def summarize(contracts, investments, fundamentals=None, market_cap=None, shares
         customer_investment_dilution=sum(d for d in dil if d is not None) if any(d is not None for d in dil) else None,
         customer_investment_dilution_unknown=dil_unknown,
         aggregates_note="backlog, RPO and ACV are listed under aggregates and are not added to the contracts")
+    if dil_licensed and out["totals"]["customer_investment_dilution"] is not None:
+        LIC.tag(out["totals"], ["customer_investment_dilution"])     # a sum that holds a licensed figure is licensed
     return out
 
 def read_quotes():
     """{ticker: (market_cap, licensed)} from quotes.csv. private/research/market_data/quotes.csv is read first
     (quote-site figures: licensed, never written to a tracked file); research/market_data/quotes.csv, if there is
-    one, fills the tickers the private file lacks (not licensed)."""
-    from engine.ingestion.market_data import quotes_paths, _is_private, CSVProvider
+    one, fills the tickers the private file lacks. A row is licensed by its label as well as by where it lives (the
+    provider's rule): one whose source says user-supplied or names a quote site is licensed even in the public file,
+    so what is computed from it (a note's dilution at today's price) goes only to the private twin."""
+    from engine.ingestion.market_data import quotes_paths, CSVProvider
     out = {}
     for qp in quotes_paths():
         if not os.path.exists(qp): continue
-        lic = _is_private(qp)
         got = CSVProvider(path=qp).quotes(_tickers(qp))      # one rule for both readers: upper-cased tickers, the latest-dated row wins
         for t, q in got.items():
-            if t not in out and q.get("market_cap"): out[t] = (float(q["market_cap"]), lic)
+            if t not in out and q.get("market_cap"): out[t] = (float(q["market_cap"]), bool(q.get("licensed")))
     return out
 
 def _tickers(path):
@@ -307,12 +324,9 @@ def build(sector, private=False):
                            as_of=fu.get("rpo_date"), total_value_usd=fu["rpo"], status="active", attributable=True,
                            value_basis="remaining performance obligations (XBRL)"))
         cap, cap_lic = quotes.get(t, (None, False))
-        companies[t] = dict(ticker=t, cik=cik, name=p.get("name"), **summarize(cs, iv, fu, cap, fu.get("shares")))
-        if cap_lic:   # computed from a quote-site market cap: not for tracked files (licensing.public_view drops them)
-            for r in companies[t]["customer_investments"]:
-                if r.get("dilution_at_current_price") is not None: LIC.tag(r, ["dilution_at_current_price"])
-            if companies[t]["totals"].get("customer_investment_dilution") is not None:
-                LIC.tag(companies[t]["totals"], ["customer_investment_dilution"])
+        # a dilution computed from a quote-site market cap is not for tracked files (summarize tags it; licensing.public_view
+        # drops it); one that did not use the cap (warrant shares / filed share count) stays public
+        companies[t] = dict(ticker=t, cik=cik, name=p.get("name"), **summarize(cs, iv, fu, cap, fu.get("shares"), market_cap_licensed=cap_lic))
     out = dict(generated=datetime.date.today().isoformat(), rules=rv.get("rules"), companies=companies,
                unreviewed_mentions=sorted(unmatched, key=lambda m: -(m.get("value_usd") or 0)))
     LIC.write_json(os.path.join(config.data_dir(sector), "contracts.json"), out, private=private)

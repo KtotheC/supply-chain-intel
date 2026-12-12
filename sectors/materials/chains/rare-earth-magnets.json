@@ -38522,7 +38522,7 @@
    "new_to_engine": false,
    "market_cap_usd": null,
    "market_cap_source": "Engine's gas-turbine chain notes [withheld] around 2026-11-07 (not re-verified here; hypothesis). At backlog [withheld] this is a backlog of about [withheld] that market cap, but leverage and covenant breaches are flagged; a screening lead, not a conclusion.",
-   "market_cap_date": "2026-11-07",
+   "market_cap_date": null,
    "node_id": "rare-earth-metal-vacuum-reduction-furnaces",
    "found_by": [
     "research"
@@ -38842,7 +38842,7 @@
    "mentions_ai": "yes",
    "market_cap_usd": null,
    "market_cap_source": "Google Finance snapshot around [withheld] at [withheld] on 2026-08-28 (stale, in AUD, not converted; not used)",
-   "market_cap_date": "2026-08-28",
+   "market_cap_date": null,
    "product_revenue_share": "SLS A$757m of group A$8,007.5m FY26 sales (about 9.5%, calculated from press figures); magnet recovery is a small unquantified part of SLS.",
    "capacity": "Order book/backlog: none stated in sources found. SLS demand growth reported, no backlog figure.",
    "position": "Listed ITAD operator with the clearest listed link to hard-drive magnet pre-sorting; revenue mostly data-centre decommissioning and metals, so rare-earth exposure is minor.",

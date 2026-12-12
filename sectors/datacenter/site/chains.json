@@ -27800,7 +27800,7 @@
      "listing": "SZSE:002428",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-11-10",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -28150,7 +28150,7 @@
      "confidence": "unconfirmed",
      "confidence_basis": "a lead from research that no verifier has checked yet",
      "confidence_url": "https://ycharts.com/companies/DWMNF/market_cap",
-     "confidence_quote": "Market cap [withheld] on 2026-05-29 (snippet)",
+     "confidence_quote": "Market cap [withheld] (snippet)",
      "conflict": null,
      "spot_check": null,
      "node_id": "indium-and-inp-polycrystal",
@@ -28223,7 +28223,7 @@
      "listing": "TSE:4092",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-09-15",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -28685,7 +28685,7 @@
      "listing": "Xetra/Frankfurt (also Vienna):TPE",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-11-14",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep",
@@ -38064,7 +38064,7 @@
     {
      "id": "H1-inp-substrate-axt",
      "rank": 1,
-     "statement": "Global EML plus CW-DFB InP laser capacity is expected to reach about 50.7M units per month in 2026, roughly double 2025, i.e. about +25M units/month (TrendForce, Jun 2026; the increment is my calculation). Each 800G module needs 4 (4x200G) to 8 (DR8) InP lasers and each 1.6T DR8 needs 8 (Mitsubishi Electric), all grown on InP substrates. Only 3 manufacturers supply InP substrates at scale, Sumitomo Electric, AXT and JX, with about 90% combined (Reuters via miningweekly; AXT 10-Q names Sumitomo and JX as its InP competitors). One of them, AXT (NASDAQ:AXTI), has a market cap of about [withheld] (2026-12-01, upstream research record, not re-verified). It is reportedly ahead of plan to double InP capacity in 2026, but its exports are gated by Chinese MOFCOM permits, with a backlog of orders awaiting permits (10-Q). In July 2026 it signed a capacity reservation agreement running to CY2031 with Lumentum ($43.5M initial deposit, SEC exhibit 10.1), plus a $22.3M 6-inch InP prepayment from Coherent (8-K).",
+     "statement": "Global EML plus CW-DFB InP laser capacity is expected to reach about 50.7M units per month in 2026, roughly double 2025, i.e. about +25M units/month (TrendForce, Jun 2026; the increment is my calculation). Each 800G module needs 4 (4x200G) to 8 (DR8) InP lasers and each 1.6T DR8 needs 8 (Mitsubishi Electric), all grown on InP substrates. Only 3 manufacturers supply InP substrates at scale, Sumitomo Electric, AXT and JX, with about 90% combined (Reuters via miningweekly; AXT 10-Q names Sumitomo and JX as its InP competitors). One of them, AXT (NASDAQ:AXTI), has a market cap of about [withheld] (upstream research record, not re-verified). It is reportedly ahead of plan to double InP capacity in 2026, but its exports are gated by Chinese MOFCOM permits, with a backlog of orders awaiting permits (10-Q). In July 2026 it signed a capacity reservation agreement running to CY2031 with Lumentum ($43.5M initial deposit, SEC exhibit 10.1), plus a $22.3M 6-inch InP prepayment from Coherent (8-K).",
      "chain_path": [
       "L0 AI data center buildout",
       "pluggable-transceivers",
@@ -38145,7 +38145,7 @@
       "revised_confidence": "medium",
       "corrections": [
        {
-        "claim": "AXT market cap about [withheld] as of 2026-12-01",
+        "claim": "AXT market cap about [withheld]",
         "correction": "No source states this; set market_cap_usd to null. The SEC data point is the April 2026 offering at $64.25/share. With [withheld] shares outstanding on 2026-11-04, that implies about [withheld] (my arithmetic, not a stated market cap). The current figure is unknown.",
         "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | 'offering of 8,560,311 shares of our common stock at a public offering price of [withheld] per share'; 'As of November 4, 2026, 65,722,351 shares ... were outstanding'"
        },
@@ -38314,7 +38314,7 @@
        "Competitors are adding capacity: Yuanjie's RMB1.744B CW order; Shijia's 100mW batch shipments plus a RMB2.8B raise for CW chips; GCS at 70mW in mass production with 100mW in 3Q27; Furukawa raising DFB output more than 5x; AAOI with $928.8M of purchase commitments for capacity expansion; MACOM entering in 2028. Chinese makers also get domestic InP substrate without export permits: AXT's China revenue rose 206.5% y/y in Q3 2026.",
        "LandMark's ability to ship more depends on its inputs. In its Q3 2026 10-Q, AXT says 'Revenue in Taiwan decreased $1.7 million, primarily due to the impact of China export restrictions on our InP wafer substrates.' Taiwan InP users do face Chinese permit friction. Whether LandMark's reported 5-year substrate deal is with a China-based supplier is unknown, and the repo itself marks the Digitimes attribution 'verify'. Aixtron MOCVD tools have about a 14-month wait, so a 2027 expansion depends on tools already on order. Back-end capacity belongs to LuxNet, a separate listed company that is also ramping EML, not to LandMark.",
        "The agreement is unverified. The 4-year 2027-2030 LTA comes from a single Taiwanese investment-content site (uanalyze). No MOPS material-information filing, no customer name, no volume or take-or-pay terms, and no binding status were found. Treat it as a rumor.",
-       "Market cap is still missing, and the evidence points to a stock that is already priced. The only figure found is a share price of [withheld] on 2026-09-16 (wantrich.chinatimes), with no stated market cap. Against Q3 2026 EPS of [withheld] (uanalyze), that is about [withheld] annualized quarterly EPS. Share count is not sourced (my unverified recollection is [withheld] shares, which would put the cap in the high single-digit billions of US dollars). The 'small company at a bottleneck that the market has not priced' premise is likely wrong, but this cannot be confirmed.",
+       "Market cap is still missing, and the evidence points to a stock that is already priced. The only figure found is a share price of [withheld] (wantrich.chinatimes), with no stated market cap. Against Q3 2026 EPS of [withheld] (uanalyze), that is about [withheld] annualized quarterly EPS. Share count is not sourced (my unverified recollection is [withheld] shares, which would put the cap in the high single-digit billions of US dollars). The 'small company at a bottleneck that the market has not priced' premise is likely wrong, but this cannot be confirmed.",
        "Materiality is not the problem: LandMark is a near pure-play InP company with Q3 2026 revenue of [withheld], [withheld] y/y (uanalyze). The weak points are the market structure, the valuation and the unverified agreement."
       ],
       "revised_confidence": "low",
@@ -38395,7 +38395,7 @@
     {
      "id": "H3-mocvd-aixtron",
      "rank": 3,
-     "statement": "Global InP laser capacity (EML plus CW-DFB) is expected to reach about 50.7M units per month in 2026, roughly double 2025 (TrendForce). Aixtron's Q3 2026 order intake was EUR274.9M (+122% y/y), about 68% optoelectronics, or ~EUR187M by my calculation (semiconductor-today). Each InP laser or PD wafer needs MOCVD epitaxy, plus extra regrowth runs for EML butt-joints (node brief; wafers per tool per month unknown). Only 2 vendors are qualified for As/P MOCVD in volume optical-communications epi: Aixtron (~70%) and Veeco (~20%) (Chinese trade press via cnyes). One of them, Aixtron (XETRA:AIXA), has a market cap of about [withheld] (around 2026-10-29, upstream record). It has an equipment backlog of [withheld], about one year of its ~[withheld] FY2026 revenue guidance, and a tool lead time of about 14 months. Recent orders are multi-system G10-AsP orders from Lumentum (May 2026) and repeat orders from Nokia for 2027 delivery (press, values undisclosed), not multiyear agreements.",
+     "statement": "Global InP laser capacity (EML plus CW-DFB) is expected to reach about 50.7M units per month in 2026, roughly double 2025 (TrendForce). Aixtron's Q3 2026 order intake was EUR274.9M (+122% y/y), about 68% optoelectronics, or ~EUR187M by my calculation (semiconductor-today). Each InP laser or PD wafer needs MOCVD epitaxy, plus extra regrowth runs for EML butt-joints (node brief; wafers per tool per month unknown). Only 2 vendors are qualified for As/P MOCVD in volume optical-communications epi: Aixtron (~70%) and Veeco (~20%) (Chinese trade press via cnyes). One of them, Aixtron (XETRA:AIXA), has a market cap of about [withheld] (upstream record). It has an equipment backlog of [withheld], about one year of its ~[withheld] FY2026 revenue guidance, and a tool lead time of about 14 months. Recent orders are multi-system G10-AsP orders from Lumentum (May 2026) and repeat orders from Nokia for 2027 delivery (press, values undisclosed), not multiyear agreements.",
      "chain_path": [
       "L0 AI data center buildout",
       "pluggable-transceivers",
@@ -38468,7 +38468,7 @@
       "revised_confidence": "low",
       "corrections": [
        {
-        "claim": "Aixtron market cap about [withheld] (around 2026-10-29, upstream record)",
+        "claim": "Aixtron market cap about [withheld] (upstream record)",
         "correction": "No source states a dated market cap, and no such record exists in the repo (quotes.csv, chain files and site data checked). Set market_cap_usd to null; the [withheld] sales multiple is unsupported.",
         "source": "repo grep of research/market_data/quotes.csv and sectors/datacenter/chains/optical.json (no Aixtron market cap)"
        },
@@ -38650,7 +38650,7 @@
       "ticker": "6521",
       "exchange": "TSE Growth",
       "market_cap_usd": null,
-      "market_cap_date": "unknown (web search budget exhausted)",
+      "market_cap_date": null,
       "capacity": "JPY1.455B capex for rotator capacity at the No.6 plant (Hokuto, Yamanashi), starting 2H of FY ending Feb 2027; another JPY0.841B added in Oct 2026. Competing new supply: Granopt plans to triple output by end FY2027 versus FY2025, after cutting production from Jan 2026 because Chinese rare-earth approvals for SGGG substrates were delayed. Restarting a furnace takes about 6 months.",
       "agreements": "None found for Oxide. Isolator-maker prepayments to rotator makers are reported, counterparties unnamed (ifeng)."
      },
@@ -38805,7 +38805,7 @@
       "ticker": "6951",
       "exchange": "TSE",
       "market_cap_usd": null,
-      "market_cap_date": "unknown",
+      "market_cap_date": null,
       "capacity": "Unknown. JEOL says EB lithography is also used in DFB laser production, with demand rising worldwide (JSAP 2026 material).",
       "agreements": "None found."
      },
@@ -38828,7 +38828,7 @@
     }
    ],
    "start_company": {
-    "answer": "AXT (NASDAQ:AXTI). Web search was unavailable this run because the shared budget was used up. The figures below come from AXT's SEC filings (Q3 2026 10-Q filed 2026-11-12, the Lumentum agreement exhibit, the Coherent 8-K) and from the upstream research record. (1) Share of merchant InP substrate supply: AXT does not disclose it and no source splits it out. Reuters (June 2026, via miningweekly) puts AXT plus Sumitomo Electric at about 80% of InP substrate production and JX at about 10%. AXT's 10-Q confirms 'Sumitomo and JX also compete with us in the InP market'. AXT's InP revenue was about $54.3M in Q3 2026 (semiconductor-today), about $217M annualized by my calculation. Sumitomo's InP revenue and wafer output are not disclosed anywhere I found, so AXT's individual share is unknown. (2) Chinese export licensing: since Feb 4, 2025 all three Tongmei substrate families need MOFCOM permits. The 10-Q says 'InP export permits represent the most significant challenge we currently face' and that AXT has 'a backlog of orders for which we have not yet received permits', with no way to predict when an application will be reviewed. Licensing visibly shapes where product goes. Q3 2026 revenue by ship-to region: China $40.3M (55%); Europe $14.8M (20%, +333% y/y, 'primarily due to additional export approvals'); Asia-Pacific excluding China, Taiwan and Japan $9.7M (13%); Taiwan $7.4M (10%, down 19% 'primarily due to the impact of China export restrictions on our InP'); Japan $0.5M (1%, down 71% for the same reason); North America $0.7M (1%). So more than half of revenue stays inside China, where no permit is needed, and approvals have mostly gone to European and some Asian destinations. The ~4x y/y InP growth is flattered by a weak Q3 2025, when shipments were still recovering from the Feb-Jun 2025 halt. (3) Capacity and expansion: the upstream record says AXT is ahead of plan to double InP capacity in 2026, with an InP backlog above $100M (Q3 trade press; not re-read this run). Wafers per year are not disclosed. The 10-Q confirms the funding and steps: net proceeds of $600.1M (April 2026) and $93.9M (Dec 2025) 'to financially support ... Tongmei in its efforts to increase its manufacturing capacity to produce indium phosphide substrates for export worldwide'; ~69,452 m2 of land in Tongzhou, Beijing bought for ~$17.2M for future capacity expansion; higher R&D 'in particular for 6-inch InP substrates'; and an Oct 2026 agreement with New Investors to put ~$285-545M into Tongmei. Those investors can require redemption if Tongmei has no qualifying IPO within three years. Tongmei withdrew its STAR Market listing on Jul 8, 2026 and is pursuing Hong Kong. (4) Qualified customers. Confirmed: Lumentum, under a Capacity Reservation Agreement dated Jul 26, 2026. It runs CY26-CY31 with an initial deposit of $43.5M (exhibit 10.1). Table A sets Lumentum's minimum order quantity and equals 100% of the capacity AXT reserves for Lumentum, with quantities redacted. It covers an InP wafer AXT 'is currently developing' (size redacted). Confirmed: Coherent, under a Master Development and Supply Agreement for 6-inch InP with a $22,288,500 prepayment and an initial 3-year term (8-K). Unverified: Casela, about $25.4M per trade press only. Across these agreements, contractual advance payments total ~$179.5M, of which ~$92.4M had been received by Sep 30, 2026; the advances may be refundable. The top five customers were 35% of Q3 revenue, with one customer at 12%. Both large Western agreements cover wafers still in development, so they are bets on AXT's next-generation ramp rather than proof of current volume qualification at those customers. (5) Does ~[withheld] already price in the shortage? The [withheld] figure is the upstream record's market cap at 2026-12-01; I did not re-verify it. Q3 2026 results: revenue $73.4M (+162.6%), gross margin 56.0% (22.3% a year earlier), operating income $28.4M, net income attributable to AXT $25.7M ($0.39 diluted on 65.9M shares). Cash, restricted cash and investments were $826M and short-term loans $66.8M. My estimates: annualized Q3 net income of ~[withheld] gives [withheld] P/E; EV of ~[withheld] gives [withheld] annualized operating income. Scenario estimate: if the doubled InP capacity is filled and permitted in 2027 at Q3 economics, InP revenue is ~[withheld], total revenue ~[withheld] and operating income ~[withheld], so EV/EBIT is [withheld]. Several things cut what reaches AXT shareholders: Chinese tax, the existing 7.28% redeemable minority in Tongmei, the new Tongmei investors, and any most-favored pricing given to Lumentum (that term is in the upstream record but I did not confirm it). My read is that $2.5B prices roughly the current run-rate plus moderate growth. It does not price a fully permitted capacity doubling. The gap is mostly a bet on MOFCOM behavior and on the 6-inch ramp, not on whether the shortage exists. It is not obviously mispriced. (6) Other InP substrate makers and capacity being added. Sumitomo Electric (TSE:5802): ~[withheld] to raise InP capacity to [withheld] FY2024 by FY2028, with no impact from Chinese controls (technews.tw). JX Advanced Metals (TSE:5016): up to [withheld] through FY2030, InP capacity up to [withheld] FY2025, mostly after 2028 (TrendForce). Yunnan Germanium (002428.SZ), through Yunnan Xinyao: 4-inch, expansion at full output in 2H27. Its reported AOI supply deal of 180k 4-inch wafers/yr for 2027-2031 rests on an eastmoney snippet. AAOI's 10-Q confirms an unnamed annual contract of up to ~$194.4M with up to $40M of prepayments, cancellable if approvals are not obtained. Freiberger (private): 4-inch commercial, 6-inch in R&D. Wuhan Tianyuan/Zhongxun: pre-revenue. An unnamed Chinese project plans 300 growth furnaces for 250k wafers/yr (huxiu). AXT's 10-Q also lists Vital and CCTC as substrate competitors (InP-specific output unconfirmed). None of these makers disclose absolute capacity in wafers, so total capacity being added globally is unknown.",
+    "answer": "AXT (NASDAQ:AXTI). Web search was unavailable this run because the shared budget was used up. The figures below come from AXT's SEC filings (Q3 2026 10-Q filed 2026-11-12, the Lumentum agreement exhibit, the Coherent 8-K) and from the upstream research record. (1) Share of merchant InP substrate supply: AXT does not disclose it and no source splits it out. Reuters (June 2026, via miningweekly) puts AXT plus Sumitomo Electric at about 80% of InP substrate production and JX at about 10%. AXT's 10-Q confirms 'Sumitomo and JX also compete with us in the InP market'. AXT's InP revenue was about $54.3M in Q3 2026 (semiconductor-today), about $217M annualized by my calculation. Sumitomo's InP revenue and wafer output are not disclosed anywhere I found, so AXT's individual share is unknown. (2) Chinese export licensing: since Feb 4, 2025 all three Tongmei substrate families need MOFCOM permits. The 10-Q says 'InP export permits represent the most significant challenge we currently face' and that AXT has 'a backlog of orders for which we have not yet received permits', with no way to predict when an application will be reviewed. Licensing visibly shapes where product goes. Q3 2026 revenue by ship-to region: China $40.3M (55%); Europe $14.8M (20%, +333% y/y, 'primarily due to additional export approvals'); Asia-Pacific excluding China, Taiwan and Japan $9.7M (13%); Taiwan $7.4M (10%, down 19% 'primarily due to the impact of China export restrictions on our InP'); Japan $0.5M (1%, down 71% for the same reason); North America $0.7M (1%). So more than half of revenue stays inside China, where no permit is needed, and approvals have mostly gone to European and some Asian destinations. The ~4x y/y InP growth is flattered by a weak Q3 2025, when shipments were still recovering from the Feb-Jun 2025 halt. (3) Capacity and expansion: the upstream record says AXT is ahead of plan to double InP capacity in 2026, with an InP backlog above $100M (Q3 trade press; not re-read this run). Wafers per year are not disclosed. The 10-Q confirms the funding and steps: net proceeds of $600.1M (April 2026) and $93.9M (Dec 2025) 'to financially support ... Tongmei in its efforts to increase its manufacturing capacity to produce indium phosphide substrates for export worldwide'; ~69,452 m2 of land in Tongzhou, Beijing bought for ~$17.2M for future capacity expansion; higher R&D 'in particular for 6-inch InP substrates'; and an Oct 2026 agreement with New Investors to put ~$285-545M into Tongmei. Those investors can require redemption if Tongmei has no qualifying IPO within three years. Tongmei withdrew its STAR Market listing on Jul 8, 2026 and is pursuing Hong Kong. (4) Qualified customers. Confirmed: Lumentum, under a Capacity Reservation Agreement dated Jul 26, 2026. It runs CY26-CY31 with an initial deposit of $43.5M (exhibit 10.1). Table A sets Lumentum's minimum order quantity and equals 100% of the capacity AXT reserves for Lumentum, with quantities redacted. It covers an InP wafer AXT 'is currently developing' (size redacted). Confirmed: Coherent, under a Master Development and Supply Agreement for 6-inch InP with a $22,288,500 prepayment and an initial 3-year term (8-K). Unverified: Casela, about $25.4M per trade press only. Across these agreements, contractual advance payments total ~$179.5M, of which ~$92.4M had been received by Sep 30, 2026; the advances may be refundable. The top five customers were 35% of Q3 revenue, with one customer at 12%. Both large Western agreements cover wafers still in development, so they are bets on AXT's next-generation ramp rather than proof of current volume qualification at those customers. (5) Does ~[withheld] already price in the shortage? The [withheld] figure is the upstream record's market cap; I did not re-verify it. Q3 2026 results: revenue $73.4M (+162.6%), gross margin 56.0% (22.3% a year earlier), operating income $28.4M, net income attributable to AXT $25.7M ($0.39 diluted on 65.9M shares). Cash, restricted cash and investments were $826M and short-term loans $66.8M. My estimates: annualized Q3 net income of ~[withheld] gives [withheld] P/E; EV of ~[withheld] gives [withheld] annualized operating income. Scenario estimate: if the doubled InP capacity is filled and permitted in 2027 at Q3 economics, InP revenue is ~[withheld], total revenue ~[withheld] and operating income ~[withheld], so EV/EBIT is [withheld]. Several things cut what reaches AXT shareholders: Chinese tax, the existing 7.28% redeemable minority in Tongmei, the new Tongmei investors, and any most-favored pricing given to Lumentum (that term is in the upstream record but I did not confirm it). My read is that [withheld] prices roughly the current run-rate plus moderate growth. It does not price a fully permitted capacity doubling. The gap is mostly a bet on MOFCOM behavior and on the 6-inch ramp, not on whether the shortage exists. It is not obviously mispriced. (6) Other InP substrate makers and capacity being added. Sumitomo Electric (TSE:5802): ~[withheld] to raise InP capacity to [withheld] FY2024 by FY2028, with no impact from Chinese controls (technews.tw). JX Advanced Metals (TSE:5016): up to [withheld] through FY2030, InP capacity up to [withheld] FY2025, mostly after 2028 (TrendForce). Yunnan Germanium (002428.SZ), through Yunnan Xinyao: 4-inch, expansion at full output in 2H27. Its reported AOI supply deal of 180k 4-inch wafers/yr for 2027-2031 rests on an eastmoney snippet. AAOI's 10-Q confirms an unnamed annual contract of up to ~$194.4M with up to $40M of prepayments, cancellable if approvals are not obtained. Freiberger (private): 4-inch commercial, 6-inch in R&D. Wuhan Tianyuan/Zhongxun: pre-revenue. An unnamed Chinese project plans 300 growth furnaces for 250k wafers/yr (huxiu). AXT's 10-Q also lists Vital and CCTC as substrate competitors (InP-specific output unconfirmed). None of these makers disclose absolute capacity in wafers, so total capacity being added globally is unknown.",
     "sources": [
      "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
      "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/ex_1017241.htm",
@@ -43937,7 +43937,7 @@
       "Doncasters / DPC Holdings (NYSE:DPC) - confirmed IGT; IPO June 2026",
       "Consolidated Precision Products (private; GE Aerospace acquiring, close est. 2H27)",
       "Chromalloy (private, Veritas)",
-      "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld] on 2026-09-09",
+      "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld]",
       "PTC Industries / Aerolloy (NSE:PTCIL) - VIM superalloy investment castings incl. IGT applications",
       "Wanze (SZ:000534), Tunan (SZ:300855), Gaona (SZ:300034) - China, GT exposure unverified",
       "HD Hyundai Marine Engine (KRX:071970) - casting development MOU with Doosan",
@@ -44868,7 +44868,7 @@
       "Kobe Steel (TYO:5406)",
       "Doosan Enerbility (KRX:034020)",
       "Bohler / Buderus Edelstahl (voestalpine, VIE:VOE)",
-      "Crawford United / Komtek Forge (OTC:CRAWA) - IGT forgings, smaller parts; mkt cap [withheld] (2026-02-05)",
+      "Crawford United / Komtek Forge (OTC:CRAWA) - IGT forgings, smaller parts; mkt cap [withheld]",
       "SIFCO Industries (NYSE American:SIF) - IGT and steam turbine forgings",
       "PTC Industries (NSE:PTCIL) - 4,500/5,100 t open-die press commissioned 2026"
      ],
@@ -47745,7 +47745,7 @@
      "substitution": "Hard: process recipes are qualified to specific furnace designs.",
      "known_makers": [
       "ALD Vacuum Technologies (AMG Critical Materials, AMS:AMG) - confirmed strong turbine blade coating and induction furnace orders",
-      "Retech Systems (SECO/WARWICK, WSE:SWG) - confirmed two VIM EQ/DS casting systems for a power generation turbine customer; SWG mkt cap [withheld] (~2026-11-07)",
+      "Retech Systems (SECO/WARWICK, WSE:SWG) - confirmed two VIM EQ/DS casting systems for a power generation turbine customer; SWG mkt cap [withheld]",
       "Consarc (Inductotherm, private)",
       "Centorr Vacuum Industries (private) - multiple VIM orders 1H26",
       "PVA TePla (ETR:TPE) - vacuum systems, turbine link unconfirmed; mkt cap [withheld] (May 2026)",
@@ -68884,7 +68884,7 @@
      "listing": "XETRA:TPE",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-05",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -84419,7 +84419,7 @@
     {
      "id": "gt-h1-dpc-igt-airfoil-castings",
      "rank": 1,
-     "statement": "Global heavy-duty gas turbine production is expected to increase. GE Vernova shipped 54 heavy-duty units in 2025 (10-K) and plans 70-80 a year from 2026 (oilprice). Siemens Energy is lifting medium-GT capacity from ~50 to ~80 units a year. GE Vernova, Siemens Energy and MHI together are adding ~28 GW a year of capacity by 2030 (Guosen). Each heavy-duty unit requires several hundred DS/SX/EQ cast blades and vanes, plus roughly another set at each hot-gas-path interval (estimate, no source). Only about 5-7 merchant foundries are qualified for large IGT airfoils, and Howmet alone holds more than 50% of IGT blades (Howmet CEO). One of them, DPC Holdings / Doncasters (NYSE:DPC), has a market cap of ~[withheld] (2026-11-06). It is adding capacity: Bochum large-core hall by end-2026, automated shell line mid-2027, and an Auburn, AL superalloy plant under construction. It signed a minimum 10-year contract with an IGT OEM from 2026-09-01 for some of the 'largest and most complex DS/SX IGT blade and vane castings in the world'. The customer pays ~80% of the Bochum capex, and the deal is expected to add more than $100M of revenue at full run rate by 2030/31. DPC also received $98.0M of capacity reservation fees in 9M 2026 (RPO $199.1M).",
+     "statement": "Global heavy-duty gas turbine production is expected to increase. GE Vernova shipped 54 heavy-duty units in 2025 (10-K) and plans 70-80 a year from 2026 (oilprice). Siemens Energy is lifting medium-GT capacity from ~50 to ~80 units a year. GE Vernova, Siemens Energy and MHI together are adding ~28 GW a year of capacity by 2030 (Guosen). Each heavy-duty unit requires several hundred DS/SX/EQ cast blades and vanes, plus roughly another set at each hot-gas-path interval (estimate, no source). Only about 5-7 merchant foundries are qualified for large IGT airfoils, and Howmet alone holds more than 50% of IGT blades (Howmet CEO). One of them, DPC Holdings / Doncasters (NYSE:DPC), has a market cap of ~[withheld]. It is adding capacity: Bochum large-core hall by end-2026, automated shell line mid-2027, and an Auburn, AL superalloy plant under construction. It signed a minimum 10-year contract with an IGT OEM from 2026-09-01 for some of the 'largest and most complex DS/SX IGT blade and vane castings in the world'. The customer pays ~80% of the Bochum capex, and the deal is expected to add more than $100M of revenue at full run rate by 2030/31. DPC also received $98.0M of capacity reservation fees in 9M 2026 (RPO $199.1M).",
      "chain_path": [
       "L0",
       "gt-heavy-duty",
@@ -84510,7 +84510,7 @@
       ],
       "corrections": [
        {
-        "claim": "DPC Holdings has a market cap of ~[withheld] (2026-11-06)",
+        "claim": "DPC Holdings has a market cap of ~[withheld]",
         "correction": "Unverified; set market_cap_usd to null. Shares outstanding were [withheld] at 2026-11-02. [withheld] would mean about [withheld] a share, below the [withheld] IPO price (derived, not sourced). No dated market cap source was found because the web search budget was exhausted.",
         "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'As of November 2, 2026, the registrant had 149,393,016 ordinary shares, no par value, outstanding.'"
        },
@@ -84592,7 +84592,7 @@
     {
      "id": "gt-h2-secowarwick-casting-heat-treat-furnaces",
      "rank": 2,
-     "statement": "Global IGT casting capacity is expected to increase. Howmet is adding a ~$70M Wichita Falls foundry plus capacity in Japan, Europe and Virginia. DPC is expanding Bochum and building Auburn. GE Aerospace is buying CPP, and SpaceX and Boom are building captive foundries. The number of new furnace lines is not disclosed (unknown). Each new casting line requires several VIM/DS/SX casting furnaces, and every casting passes through several vacuum heat-treat cycles (estimate). Howmet says capacity committed now arrives about 2 years later because of equipment lead times. Only about 4-6 builders are qualified for VIM/DS/SX casting furnaces (ALD/AMG, Retech/SECO-WARWICK, Consarc, INTECO, Centorr), and about 8-10 for large vacuum heat-treat furnaces. One of them, SECO/WARWICK (WSE:SWG), has a market cap of [withheld] (~[withheld], converted) as of ~2026-11-07. It discloses no capacity constraint. Its recent orders are repeat purchase orders, not multiyear agreements: a 10th Vector vacuum furnace for a gas-turbine-component partner (2026-08-26), and two custom VIM EQ/DS casting systems at its US subsidiary Retech for a power-generation turbine customer.",
+     "statement": "Global IGT casting capacity is expected to increase. Howmet is adding a ~$70M Wichita Falls foundry plus capacity in Japan, Europe and Virginia. DPC is expanding Bochum and building Auburn. GE Aerospace is buying CPP, and SpaceX and Boom are building captive foundries. The number of new furnace lines is not disclosed (unknown). Each new casting line requires several VIM/DS/SX casting furnaces, and every casting passes through several vacuum heat-treat cycles (estimate). Howmet says capacity committed now arrives about 2 years later because of equipment lead times. Only about 4-6 builders are qualified for VIM/DS/SX casting furnaces (ALD/AMG, Retech/SECO-WARWICK, Consarc, INTECO, Centorr), and about 8-10 for large vacuum heat-treat furnaces. One of them, SECO/WARWICK (WSE:SWG), has a market cap of [withheld] (~[withheld], converted). It discloses no capacity constraint. Its recent orders are repeat purchase orders, not multiyear agreements: a 10th Vector vacuum furnace for a gas-turbine-component partner (2026-08-26), and two custom VIM EQ/DS casting systems at its US subsidiary Retech for a power-generation turbine customer.",
      "chain_path": [
       "L0",
       "gt-heavy-duty",
@@ -84711,7 +84711,7 @@
         "source": "trade_press | https://themachinemaker.com/news/retech-secures-order-for-two-custom-vim-casting-systems-for-turbine-manufacturing/ (as cited in hypothesis; date not stated)"
        },
        {
-        "claim": "Market cap ~[withheld] as of 2026-11-07",
+        "claim": "Market cap ~[withheld]",
         "correction": "The stated figure is [withheld] from a stockanalysis.com web snippet dated about 2026-11-07, almost 4 weeks old. The USD figure is a conversion, not a stated market cap. I could not refresh it because the web-search budget was exhausted, so the current value is unverified.",
         "source": "web_snippet | https://stockanalysis.com/quote/wse/SWG/market-cap/"
        }
@@ -84929,7 +84929,7 @@
       "ticker": "AZAD",
       "exchange": "NSE/BSE",
       "market_cap_usd": null,
-      "market_cap_date": "not found this run",
+      "market_cap_date": null,
       "capacity": "unknown",
       "agreements": "MHI: 8-year LTCPA (Mar 2026, USD156.36M), from a blog only and unverified. GE Vernova International: Rs960 crore long-term supply agreement for rotating and stationary airfoils (upstox news; date unknown; unverified). Siemens Energy: EUR90.1M over 6 years (Jan 2025; news; unverified). BHEL: Rs52.68 crore rate contract (Oct 2026; news; a rate contract may not commit volume)."
      },
@@ -85062,7 +85062,7 @@
     {
      "id": "gt-h6-amg-ald-ebpvd-and-vim",
      "rank": 6,
-     "statement": "Global hot-section airfoil output is expected to rise with GE Vernova heavy-duty production going from 54 to 70-80 units a year, plus aero-engine build rates. The number of coaters needed is unknown. Each XXL EB-PVD coater handles up to 200,000 blades a year (vendor figure). Only 2 Western builders make production EB-PVD coaters (ALD/AMG and VON ARDENNE), and about 4-6 make VIM/DS/SX furnaces. One of them, AMG Critical Materials (Euronext Amsterdam:AMG, owner of ALD), has a market cap of ~[withheld] (dated 2026-07-21; year inferred from snippet). AMG Engineering is selecting a US expansion site. Q3 2026 orders were $85M, 'driven largely by strong orders of turbine blade coating and induction furnaces', but book-to-bill was 0.80x and backlog fell to $366M from $391M. No multiyear agreement was found.",
+     "statement": "Global hot-section airfoil output is expected to rise with GE Vernova heavy-duty production going from 54 to 70-80 units a year, plus aero-engine build rates. The number of coaters needed is unknown. Each XXL EB-PVD coater handles up to 200,000 blades a year (vendor figure). Only 2 Western builders make production EB-PVD coaters (ALD/AMG and VON ARDENNE), and about 4-6 make VIM/DS/SX furnaces. One of them, AMG Critical Materials (Euronext Amsterdam:AMG, owner of ALD), has a market cap of ~[withheld] (year inferred from snippet). AMG Engineering is selecting a US expansion site. Q3 2026 orders were $85M, 'driven largely by strong orders of turbine blade coating and induction furnaces', but book-to-bill was 0.80x and backlog fell to $366M from $391M. No multiyear agreement was found.",
      "chain_path": [
       "L0",
       "gt-heavy-duty",
@@ -85175,7 +85175,7 @@
       "ticker": "USAR",
       "exchange": "NASDAQ",
       "market_cap_usd": null,
-      "market_cap_date": "not found this run",
+      "market_cap_date": null,
       "capacity": "Serra Verde Phase 1 output is fully committed under offtake. Tonnage and yttrium grade were not quoted this run.",
       "agreements": "15-year, 100% take-or-pay offtake of Serra Verde Phase 1 heavy MREC to US SIIE, LLC, with guaranteed price floors (sales began Nov 2026; 10-Q). A separate MREC offtake (2026-04-20, Ex.10.5) prices yttrium off the yttrium oxide index less separation costs."
      },
@@ -85215,7 +85215,7 @@
     {
      "id": "gt-h8-broadwind-kitting-gearing",
      "rank": 8,
-     "statement": "Global gas turbine package output is expected to increase: GE Vernova sold 86 gas turbine units in 9M 2026 vs 60 (+43%) and ordered 262 vs 114 (10-Q). Each package needs one kit of bought-in instrumentation & controls, valve assemblies, sensors, fuel-system components, junction boxes and wiring. Each mid-size or aeroderivative genset with a speed mismatch needs one load gearbox (10-K FY25; estimate). Qualified suppliers are many, not few: Broadwind names 'electrical supply distributors ... Gexpro and other small independent companies' in kitting, and four named gear houses plus OEM in-house capacity in gearing. One of them, Broadwind (NASDAQ:BWEN), has a market cap of [withheld] (2026-12-02). It has spare capacity 'subject to labor availability' and expanded its Sanford, NC lease in 2026. Its only multi-year arrangement is a 2-year gearing agreement with an unnamed midsize-GT OEM (>$6M minimum first-year commitment; release copy). IS sales are purchase orders. The evidence does not support a bottleneck hypothesis here.",
+     "statement": "Global gas turbine package output is expected to increase: GE Vernova sold 86 gas turbine units in 9M 2026 vs 60 (+43%) and ordered 262 vs 114 (10-Q). Each package needs one kit of bought-in instrumentation & controls, valve assemblies, sensors, fuel-system components, junction boxes and wiring. Each mid-size or aeroderivative genset with a speed mismatch needs one load gearbox (10-K FY25; estimate). Qualified suppliers are many, not few: Broadwind names 'electrical supply distributors ... Gexpro and other small independent companies' in kitting, and four named gear houses plus OEM in-house capacity in gearing. One of them, Broadwind (NASDAQ:BWEN), has a market cap of [withheld]. It has spare capacity 'subject to labor availability' and expanded its Sanford, NC lease in 2026. Its only multi-year arrangement is a 2-year gearing agreement with an unnamed midsize-GT OEM (>$6M minimum first-year commitment; release copy). IS sales are purchase orders. The evidence does not support a bottleneck hypothesis here.",
      "chain_path": [
       "L0",
       "gt-heavy-duty",
@@ -85277,7 +85277,7 @@
     }
    ],
    "start_company": {
-    "answer": "Broadwind, Inc. (NASDAQ:BWEN). Market cap [withheld] on 2026-12-02 (stockanalysis.com figure stored in the repo's research/market_data/quotes.csv). The company left wind towers when it sold the Abilene plant on 2026-04-30. Its continuing business is two segments plus PRS (pressure reducing systems, kept in Corporate and Other), and from 2026-10-30 also MCM, a transmission and distribution parts maker.\n\n1) INDUSTRIAL SOLUTIONS (IS). This is the former Red Wolf Company in Sanford, NC, bought in 2017 as 'a kitter and assembler of industrial components primarily supporting the global gas turbine market' (10-K FY25).\n- What it does: 'supply chain solutions, light fabrication, inventory management, kitting and assembly services, primarily serving the combined cycle natural gas turbine market'. It 'leverages a global supply chain to provide instrumentation & controls, valve assemblies, sensor devices, fuel system components, electrical junction boxes & wiring, and electromechanical devices' and 'provides packaging solutions and fabricates panels and sub-assemblies' (10-K FY25).\n- So it supplies bought-in balance-of-package and accessory content: I&C, valves, fuel-system parts, wiring and panels. It does not make hot-section, rotor or casing parts.\n- Customers 'supply end-users with natural gas turbines and after-market replacement and efficiency upgrade packages' (10-K FY25). Q3'26 revenue rose on 'higher shipments to new and aftermarket gas turbine customers' (10-Q Q3'26).\n- Q3'26 results: revenue $10.4M (+32%); orders a record $19.6M (+42%, 'new gas turbine projects'); backlog $56.7M (+58%); segment EBITDA $1.4M, a 13.1% margin (EX-99.2 deck).\n- Footprint: a 105k sq ft leased site at YE2025 with 64 IS employees. A 2026 lease amendment 'increased the amount of square footage leased' (10-Q Q3'26).\n\nWhich OEM, turbine models and sites: none is named in any filing. GE Vernova was the only customer above 10% of revenue in 2025 ($100.6M, about 64% of $158.1M, derived), and that revenue was 'reported within the Heavy Fabrications segment and Industrial Solutions segment' (10-K FY25). So GE Vernova is a confirmed IS customer, but how its revenue splits between towers and IS is not disclosed. That the work is GE heavy-duty 7HA/9HA/7F packages for GE Vernova's Greenville, SC plant is my inference only, unverified. Turbine models and customer sites are unknown.\n\n2) GEARING (Brad Foote). Machining is in Cicero, IL (leased 301k sq ft, falling to about 197k from Dec 2026). Heat treat and gearbox repair are at Neville Island, PA (owned, 52k sq ft).\n- Products: 'gearing, gearboxes and precision machined components' plus gearbox repair and heat treat.\n- Markets: 'power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense' (10-K FY25).\n- Gas turbine content: precision-machined gearing for midsized natural gas turbines, sold to one unnamed 'leading OEM of natural gas turbines'. Orders were >[withheld] in Q1'25, then a [withheld] follow-on in July 2025 described as the minimum first-year commitment of a 2-year agreement (investing.com copy of the release), then [withheld] in Mar 2026 for delivery in Q4'[withheld]. The FY24 10-K calls this power generation market 'also known as aeroderivatives'. Who the OEM is (Solar/Caterpillar, Baker Hughes, Siemens Energy or GE Vernova) is unknown.\n- Q3'26 results: revenue $9.6M (+36%); orders $9.8M (-38%, 'absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period'); backlog $37.8M (+64%); segment EBITDA $0.7M. It was the first operating profit since Q2'24.\n- Named competitors: Overton Chicago Gear, Cincinnati Gearing Systems, Milwaukee Gear, Horsburgh & Scott, plus OEMs' in-house gear shops and foreign makers (10-K FY25).\n\n3) WHERE THE PROFIT POOL IS, AND WHERE BROADWIND SITS.\n- OEMs: GE Vernova Power segment EBITDA rose 99% in Q3'26 'due to favorable pricing and higher volume'. Its Power equipment RPO was $54.4B at 2026-09-30, up from $24.7B at YE2025 (GEV 10-Q).\n- Hot-section castings: Howmet gas turbine revenue was $349M vs $241M (+45%), and it holds >50% of IGT blades. DPC grew Engine Products-Europe revenue 47% partly on 'value-based pricing', and OEMs fund about 80% of its capacity and pay reservation fees.\n- Forgings: 2-3 year wheel lead times (MD&A).\n- Coatings: the yttria shortage.\n- Services and aftermarket: the largest and most durable pool. Siemens Energy Gas Services backlog is EUR74bn; GEV Power services RPO is $76.4B.\n- Broadwind sits at the two lowest-barrier nodes in this tree: package kitting of purchased components (node rated low) and load or reduction gearing for mid-size units (rated medium, several qualified gear houses). Its aftermarket exposure is upgrade-package kitting, not hot-gas-path parts.\n\n4) MOAT AND PRICING POWER.\n- IS has no proprietary manufacturing. It resells and assembles purchased I&C, valve and wiring content and 'compete[s] with electrical supply distributors. Our key competitors include Gexpro and other small independent companies' (10-K FY25).\n- Sales are 'generally based on individual POs'. Customers 'may change production quantities or delay production with little advance notice'. Concentration 'may enable our customers to demand pricing and other terms unfavorable to us', and customers may 'become more vertically integrated' (10-K FY25).\n- Gearing has real process skill (gears over 1 m, heat treat, grinding) and holds a qualification with one midsize-GT OEM. That is a modest barrier, and the competitor set is named.\n- No pricing-power evidence:\n  - IS segment EBITDA margin was 10.8% in FY25 and 13.1% in Q3'26 (repo record).\n  - Company adjusted EBITDA was 2.0% of revenue in Q3'26, with a loss from continuing operations in every 2026 quarter.\n  - Capacity is 'available ... subject to labor availability', so it is not scarce.\n- CEO remarks (Q3'26 release, Eric Blashford): power generation was '>70% of our third-quarter order book', up 18% y/y, and 'continued investment in natural gas-fired power generation drove order growth, as Industrial Solutions segment orders and backlog increased to record levels'.\n- The earnings call transcript itself was not read: the web search budget was exhausted.\n\nVerdict: Broadwind is a volume beneficiary of gas turbine demand. It does not hold a bottleneck.",
+    "answer": "Broadwind, Inc. (NASDAQ:BWEN). Market cap [withheld] (a licensed quote, kept in private/research/market_data/quotes.csv). The company left wind towers when it sold the Abilene plant on 2026-04-30. Its continuing business is two segments plus PRS (pressure reducing systems, kept in Corporate and Other), and from 2026-10-30 also MCM, a transmission and distribution parts maker.\n\n1) INDUSTRIAL SOLUTIONS (IS). This is the former Red Wolf Company in Sanford, NC, bought in 2017 as 'a kitter and assembler of industrial components primarily supporting the global gas turbine market' (10-K FY25).\n- What it does: 'supply chain solutions, light fabrication, inventory management, kitting and assembly services, primarily serving the combined cycle natural gas turbine market'. It 'leverages a global supply chain to provide instrumentation & controls, valve assemblies, sensor devices, fuel system components, electrical junction boxes & wiring, and electromechanical devices' and 'provides packaging solutions and fabricates panels and sub-assemblies' (10-K FY25).\n- So it supplies bought-in balance-of-package and accessory content: I&C, valves, fuel-system parts, wiring and panels. It does not make hot-section, rotor or casing parts.\n- Customers 'supply end-users with natural gas turbines and after-market replacement and efficiency upgrade packages' (10-K FY25). Q3'26 revenue rose on 'higher shipments to new and aftermarket gas turbine customers' (10-Q Q3'26).\n- Q3'26 results: revenue $10.4M (+32%); orders a record $19.6M (+42%, 'new gas turbine projects'); backlog $56.7M (+58%); segment EBITDA $1.4M, a 13.1% margin (EX-99.2 deck).\n- Footprint: a 105k sq ft leased site at YE2025 with 64 IS employees. A 2026 lease amendment 'increased the amount of square footage leased' (10-Q Q3'26).\n\nWhich OEM, turbine models and sites: none is named in any filing. GE Vernova was the only customer above 10% of revenue in 2025 ($100.6M, about 64% of $158.1M, derived), and that revenue was 'reported within the Heavy Fabrications segment and Industrial Solutions segment' (10-K FY25). So GE Vernova is a confirmed IS customer, but how its revenue splits between towers and IS is not disclosed. That the work is GE heavy-duty 7HA/9HA/7F packages for GE Vernova's Greenville, SC plant is my inference only, unverified. Turbine models and customer sites are unknown.\n\n2) GEARING (Brad Foote). Machining is in Cicero, IL (leased 301k sq ft, falling to about 197k from Dec 2026). Heat treat and gearbox repair are at Neville Island, PA (owned, 52k sq ft).\n- Products: 'gearing, gearboxes and precision machined components' plus gearbox repair and heat treat.\n- Markets: 'power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense' (10-K FY25).\n- Gas turbine content: precision-machined gearing for midsized natural gas turbines, sold to one unnamed 'leading OEM of natural gas turbines'. Orders were >[withheld] in Q1'25, then a [withheld] follow-on in July 2025 described as the minimum first-year commitment of a 2-year agreement (investing.com copy of the release), then [withheld] in Mar 2026 for delivery in Q4'[withheld]. The FY24 10-K calls this power generation market 'also known as aeroderivatives'. Who the OEM is (Solar/Caterpillar, Baker Hughes, Siemens Energy or GE Vernova) is unknown.\n- Q3'26 results: revenue $9.6M (+36%); orders $9.8M (-38%, 'absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period'); backlog $37.8M (+64%); segment EBITDA $0.7M. It was the first operating profit since Q2'24.\n- Named competitors: Overton Chicago Gear, Cincinnati Gearing Systems, Milwaukee Gear, Horsburgh & Scott, plus OEMs' in-house gear shops and foreign makers (10-K FY25).\n\n3) WHERE THE PROFIT POOL IS, AND WHERE BROADWIND SITS.\n- OEMs: GE Vernova Power segment EBITDA rose 99% in Q3'26 'due to favorable pricing and higher volume'. Its Power equipment RPO was $54.4B at 2026-09-30, up from $24.7B at YE2025 (GEV 10-Q).\n- Hot-section castings: Howmet gas turbine revenue was $349M vs $241M (+45%), and it holds >50% of IGT blades. DPC grew Engine Products-Europe revenue 47% partly on 'value-based pricing', and OEMs fund about 80% of its capacity and pay reservation fees.\n- Forgings: 2-3 year wheel lead times (MD&A).\n- Coatings: the yttria shortage.\n- Services and aftermarket: the largest and most durable pool. Siemens Energy Gas Services backlog is EUR74bn; GEV Power services RPO is $76.4B.\n- Broadwind sits at the two lowest-barrier nodes in this tree: package kitting of purchased components (node rated low) and load or reduction gearing for mid-size units (rated medium, several qualified gear houses). Its aftermarket exposure is upgrade-package kitting, not hot-gas-path parts.\n\n4) MOAT AND PRICING POWER.\n- IS has no proprietary manufacturing. It resells and assembles purchased I&C, valve and wiring content and 'compete[s] with electrical supply distributors. Our key competitors include Gexpro and other small independent companies' (10-K FY25).\n- Sales are 'generally based on individual POs'. Customers 'may change production quantities or delay production with little advance notice'. Concentration 'may enable our customers to demand pricing and other terms unfavorable to us', and customers may 'become more vertically integrated' (10-K FY25).\n- Gearing has real process skill (gears over 1 m, heat treat, grinding) and holds a qualification with one midsize-GT OEM. That is a modest barrier, and the competitor set is named.\n- No pricing-power evidence:\n  - IS segment EBITDA margin was 10.8% in FY25 and 13.1% in Q3'26 (repo record).\n  - Company adjusted EBITDA was 2.0% of revenue in Q3'26, with a loss from continuing operations in every 2026 quarter.\n  - Capacity is 'available ... subject to labor availability', so it is not scarce.\n- CEO remarks (Q3'26 release, Eric Blashford): power generation was '>70% of our third-quarter order book', up 18% y/y, and 'continued investment in natural gas-fired power generation drove order growth, as Industrial Solutions segment orders and backlog increased to record levels'.\n- The earnings call transcript itself was not read: the web search budget was exhausted.\n\nVerdict: Broadwind is a volume beneficiary of gas turbine demand. It does not hold a bottleneck.",
     "sources": [
      "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926007742/bwen20251231_10k.htm | 10-K FY2025: IS description, Red Wolf, Gexpro competitor, GE Vernova >10% across Heavy Fabrications and IS, gearing competitors, PO-based sales",
      "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm | 10-Q Q3 2026: segment orders/revenue, -38% Gearing orders, 'new and aftermarket gas turbine customers', Abilene sale",
@@ -85286,7 +85286,7 @@
      "sec_filing | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm | GE Vernova 10-Q Q3 2026: Power EBITDA +99%, equipment RPO $54.4B",
      "company_release | https://finviz.com/news/111411/broadwind-announces-6-million-follow-on-order-for-precision-machined-gearing-products | $6.0M gearing order for midsized natural gas turbines (Mar 2026)",
      "company_release | https://ng.investing.com/news/company-news/broadwind-secures-6-million-followon-order-for-gas-turbine-components-93CH-2019803 | >$6M follow-on order, minimum first-year commitment of a two-year agreement (Jul 2025)",
-     "web_snippet | /home/user/supply-chain-intel/research/hypotheses/broadwind.md and research/market_data/quotes.csv | repo research record (segment margins, Sanford lease, MCM) and market cap [withheld] at 2026-12-02"
+     "web_snippet | research/hypotheses/broadwind.md and private/research/market_data/quotes.csv | repo research record (segment margins, Sanford lease, MCM) and market cap [withheld]"
     ]
    },
    "fully_priced": [
@@ -85300,7 +85300,7 @@
     },
     {
      "name": "Anhui Yingliu (SSE:603308)",
-     "why": "Market cap ~[withheld] (~[withheld]) at 2026-09-09 against reported aero-engine and gas turbine orders of just over [withheld] in 2025. Its sole-source Siemens Energy F/H blade status is real but rests on news only. The valuation looks to already discount years of growth."
+     "why": "Market cap ~[withheld] (~[withheld]) against reported aero-engine and gas turbine orders of just over [withheld] in 2025. Its sole-source Siemens Energy F/H blade status is real but rests on news only. The valuation looks to already discount years of growth."
     },
     {
      "name": "Woodward (NASDAQ:WWD)",
@@ -103197,7 +103197,7 @@
      "listing": "BSE:544310",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-11-20",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -104205,7 +104205,7 @@
      "listing": "SSE STAR:688102",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-05",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -104331,7 +104331,7 @@
      "listing": "SSE:600379",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-09-11",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -173309,7 +173309,7 @@
      "listing": "NYSE:COHR",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2025-12-31",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep",
@@ -217433,7 +217433,7 @@
      "listing": "Nasdaq:CVV",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep",
@@ -217833,7 +217833,7 @@
      "listing": "NYSE:AIN",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "not_checked",
@@ -220521,7 +220521,7 @@
      "listing": "NYSE:HXL",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep",
@@ -222222,7 +222222,7 @@
      "listing": "NASDAQ:WWD",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-03-31",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "not_checked",
@@ -222369,7 +222369,7 @@
      "listing": "NYSE:CR",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2025-06-30",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -262264,7 +262264,7 @@
      "listing": "Warsaw Stock Exchange:SWG",
      "status": "public",
      "market_cap_usd": null,
-     "market_cap_date": "2026-11-07",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "keep_flagged",
@@ -262432,7 +262432,7 @@
      "listing": "ASX:SGM",
      "status": "subsidiary",
      "market_cap_usd": null,
-     "market_cap_date": "2026-08-28",
+     "market_cap_date": null,
      "market_cap_checked": null,
      "verified": 0,
      "verdict": "not_checked",
@@ -269119,7 +269119,7 @@
     "faraday-rotator-garnet"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-11-09",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "https://www.release.tdnet.info/inbs/140120261109568806.pdf",
    "strength": "moderate",
@@ -269143,7 +269143,7 @@
     "oltc"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-11-11",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
    "strength": "moderate",
@@ -269418,7 +269418,7 @@
     "microchannel-coils"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-11-13",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "Investing.com aggregator: [withheld] at [withheld] (via verifier lead); no primary market cap stated; no sourced EUR/USD rate, so USD left null",
    "strength": "weak",
@@ -269444,7 +269444,7 @@
     "pbn-crucibles"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-11-13",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "https://www.edisongroup.com/equity/morgan-advanced-materials/BMC-399/",
    "strength": "weak",
@@ -269469,7 +269469,7 @@
     "mocvd-precursors"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-10-31",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "https://www.release.tdnet.info/inbs/140120261106566768.pdf",
    "strength": "weak",
@@ -269493,7 +269493,7 @@
     "high-purity-red-phosphorus-arsenic"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-11-18",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "https://scouter.monex.co.jp/report/zaimu/4022",
    "strength": "weak",
@@ -269518,7 +269518,7 @@
     "vacuum-melting-casting-furnaces"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-10-16",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "Third-party quote pages only: Strefa Inwestorow [withheld] at [withheld] (2026-10-16); stockanalysis.com [withheld] (2026-11-07); TradingView about [withheld]. No USD/PLN rate sourced, so USD left null.",
    "strength": "weak",
@@ -269544,7 +269544,7 @@
     "mocvd-reactors"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2025-10-01",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "Search result citing LSEG: Veeco about [withheld] at merger announcement (stale, over a year old; not usable as current)",
    "strength": "weak",
@@ -269569,7 +269569,7 @@
     "ri-paper-resin-cores"
    ],
    "market_cap_usd": null,
-   "market_cap_date": "2026-11-20",
+   "market_cap_date": null,
    "market_cap_class": "hypothesis",
    "market_cap_source": "https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price",
    "strength": "weak",

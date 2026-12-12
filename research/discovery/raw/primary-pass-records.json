@@ -435,7 +435,7 @@
     "Throughput from Q3 FY27, revenue ramp from Q4 FY27 - Q2 FY27 summaries, https://www.kotakneo.com/financial-results/azad-engineering-share-price-q2fy2026-27-results/ (2026-11)"
    ],
    "hypotheses": [
-    "Market cap [withheld] at [withheld] - https://www.tickertape.in/stocks/azad-engineering-AZA (2026-11-18); providers differ",
+    "Market cap [withheld] at [withheld] - https://www.tickertape.in/stocks/azad-engineering-AZA; providers differ",
     "FY26 consolidated revenue Rs602.98 crore, EBITDA Rs225.31 crore - https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086 (2026-05)",
     "Q2 FY27 revenue about Rs187.8-190.9 crore up about 31%, PAT about Rs30.8-30.9 crore down about 5-6% - https://www.kotakneo.com/financial-results/azad-engineering-share-price-q2fy2026-27-results/ (2026-11)",
     "GE Vernova Rs960 crore/USD112M six-year - https://business-standard.com/markets/capital-market-news/azad-engg-jumps-on-bagging-rs-960-cr-multi-yr-contract-125011600473_1.html (2025-01-16)",
@@ -942,14 +942,14 @@
    "management_projections": [],
    "hypotheses": [
     "TMIn 5 t/yr total, about 2 t/yr high-purity - https://www.stcn.com/article/detail/4066202.html (2026-08-07); https://wap.stockstar.com/detail/RB2026072500006368 (2026-07-25)",
-    "Peak price [withheld] on 2026-06-11 at about [withheld] market cap - https://www.stcn.com/article/detail/3955290.html (2026-06)",
+    "Peak price [withheld] at about [withheld] market cap - https://www.stcn.com/article/detail/3955290.html (2026-06)",
     "Close [withheld] on 2026-11-04 ([withheld]), [withheld] on 2026-11-25 ([withheld]) - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html",
     "Chairman proposed a buyback for cancellation 2026-11-06 - Sina/Stockstar pages (2026-11)",
     "Refined indium hit CNY 4,950/kg in March 2026, ten-year high - https://finance.sina.com.cn/stock/zqgd/2026-04-22/doc-inhvinun9551327.shtml",
     "InP price rise lifted concept stocks on 2026-08-07 (Nata not named among limit-up names) - https://news.10jqka.com.cn/20260807/c678753462.shtml",
-    "Margin financing balance [withheld], about [withheld] of float cap, below [withheld]0th percentile of the past year (2026-11-13) - https://finance.sina.cn/2026-11-16/detail-iniywstm2573972.d.html",
+    "Margin financing balance [withheld], about [withheld] of float cap, below [withheld]0th percentile of the past year - https://finance.sina.cn/2026-11-16/detail-iniywstm2573972.d.html",
     "No SEC filings name Nata as a supplier (product_search returned 0 hits)",
-    "Market cap input (close [withheld] on 2026-11-25) is aggregator-sourced - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html (not opened)",
+    "Market cap input (close [withheld]) is aggregator-sourced - https://finance.sina.cn/2026-11-26/detail-inkaaaxi3667245.d.html (not opened)",
     "Subsidiary-based upper bound on MO sources: Nata Semiconductor Materials subsidiary revenue CNY 507.8m in annual report subsidiary table vs line CNY 713.8m leaves about CNY 206m for other items incl. MO; attribution not confirmed, treat as loose bound",
     "Pre-announced net profit CNY [withheld] (Feb 2026 article): not in the annual report; annual report shows [withheld]. Treated as noise (hypothesis, not found in any filing I opened)"
    ]
@@ -1934,7 +1934,7 @@
    "market_cap_usd": {
     "value": null,
     "class": "hypothesis",
-    "basis": "No sourced USD FX rate, so no USD conversion. [withheld] (market cap stated by Guosen on 2026-11-11 at a close of [withheld]) is a broker-stated figure, not a primary source. Cross-check: [withheld] shares x [withheld] = [withheld]. A later broker (Huaxin) gave about [withheld] at [withheld] on 2026-11-06. Stale by about 3 weeks.",
+    "basis": "No sourced USD FX rate, so no USD conversion. [withheld] (market cap stated by Guosen at a close of [withheld]) is a broker-stated figure, not a primary source. Cross-check: [withheld] shares x [withheld] = [withheld]. A later broker (Huaxin) gave about [withheld] at [withheld] on 2026-11-06. Stale by about 3 weeks.",
     "date": "2026-11-11",
     "source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf"
    },
@@ -2063,7 +2063,7 @@
    ],
    "hypotheses": [
     "Global #2 in tap changers with 17.9% share, top-3 about 82.5%, oil-versus-vacuum mix, lead times of 65-90 weeks versus 10-16 weeks: broker or third-party only, not in the annual report or Q3 report as read",
-    "Market cap about [withheld] at close [withheld] on 2026-11-11 (Guosen), 52-week high [withheld]; forward P/E [withheld]/[withheld]/[withheld]; broker net income forecasts [withheld]/1,[withheld]/1,[withheld] for 2026-28 - https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
+    "Market cap about [withheld] at close [withheld] (Guosen), 52-week high [withheld]; forward P/E [withheld]/[withheld]/[withheld]; broker net income forecasts [withheld]/1,[withheld]/1,[withheld] for 2026-28 - https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
     "Data-center and grid-upgrade narrative from brokers - https://m.gelonghui.com/news/5354621",
     "H-share issue size and dilution (pending, undisclosed)"
    ]

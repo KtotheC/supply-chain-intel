@@ -31858,8 +31858,8 @@
    "country": "China",
    "makes": "Germanium and InP substrates; reportedly integrated into InP raw material supply and says it has contracted 2027 InP raw material. Polycrystal synthesis in-house is not confirmed.",
    "market_cap_usd": null,
-   "market_cap_source": "Chinese media: total market cap about [withheld] at close 2026-11-10 (price [withheld]). Not converted: no FX rate source read.",
-   "market_cap_date": "2026-11-10",
+   "market_cap_source": "Chinese media: total market cap about [withheld] at close [withheld] (price [withheld]). Not converted: no FX rate source read.",
+   "market_cap_date": null,
    "product_revenue_share": "unknown",
    "mentions_ai": "unknown",
    "new_to_engine": false,
@@ -32204,7 +32204,7 @@
     },
     {
      "url": "https://japanir.jp/en/?p=30577",
-     "says": "Market cap about [withheld] ([withheld]) as of 2026-03-05",
+     "says": "Market cap about [withheld] ([withheld])",
      "class": "hypothesis",
      "source_type": "web_snippet",
      "date": "2026-03"
@@ -32630,7 +32630,7 @@
    "evidence": [
     {
      "url": "https://ycharts.com/companies/DWMNF/market_cap",
-     "says": "Market cap [withheld] on 2026-05-29 (snippet)",
+     "says": "Market cap [withheld] (snippet)",
      "class": "hypothesis",
      "source_type": "web_snippet",
      "date": "2026-05-29"
@@ -32768,7 +32768,7 @@
    "makes": "6N (99.9999%) high-purity red phosphorus, from Fukushima plants, for InP optical compound semiconductors and semiconductor dopants",
    "market_cap_usd": null,
    "market_cap_source": "Monex states [withheld] at 2026-08-04; kabuyoho [withheld] at 2026-09-15 (search snippets, not opened; no FX rate source so USD not computed)",
-   "market_cap_date": "2026-09-15",
+   "market_cap_date": null,
    "product_revenue_share": "unknown; FY2025 revenue JPY 40.18bn per EDINET DB snippet, red phosphorus share not found",
    "position": "Only non-Chinese maker identified with a stated 6N red phosphorus expansion, +60% by FY2027",
    "capacity": "+60% by FY2027; base unknown",
@@ -32786,7 +32786,7 @@
     },
     {
      "url": "https://scouter.monex.co.jp/report/zaimu/4092",
-     "says": "Market cap [withheld] as of 2026-08-04",
+     "says": "Market cap [withheld]",
      "class": "hypothesis",
      "source_type": "web_snippet",
      "date": "2026-08-04"
@@ -33436,7 +33436,7 @@
    "class_corrections": [
     "The 2018 release and the Newswitch 3x capacity plan are correctly hypothesis; the 3x capacity plan is a management_projection from press.",
     "The Toyo Tanso product claim needs a primary source (securities report or toyotanso.co.jp page) for keep to be fully verified. The industry reputation as the leading isostatic graphite maker is strong, hence keep, but the proof stays hypothesis.",
-    "The submitted market_cap_usd of 688.8M is not supported by any stated source or date: set to null. JPY155.8bn at roughly 150-155 JPY/USD would be about USD 1.0bn, but I have no verified FX rate, so I did not set a value."
+    "The submitted market_cap_usd of [withheld] is not supported by any stated source or date: set to null. [withheld] at roughly [withheld]/USD would be about [withheld], but I have no verified FX rate, so I did not set a value."
    ]
   },
   {
@@ -33701,7 +33701,7 @@
    "product_revenue_share": "unknown; company-wide metrology/semiconductor/industrial mix, graphite/CVD share not found",
    "market_cap_usd": null,
    "market_cap_source": "Edison Research page via search snippet: [withheld] at [withheld] on 14 Nov 2026 (EUR; not converted, FX not sourced; stated by snippet, class hypothesis)",
-   "market_cap_date": "2026-11-14",
+   "market_cap_date": null,
    "mentions_ai": "unknown",
    "new_to_engine": true,
    "sec_filer": false,
@@ -53803,7 +53803,7 @@
  ],
  "hypotheses": {
   "start_company": {
-   "answer": "AXT (NASDAQ:AXTI). Web search was unavailable this run because the shared budget was used up. The figures below come from AXT's SEC filings (Q3 2026 10-Q filed 2026-11-12, the Lumentum agreement exhibit, the Coherent 8-K) and from the upstream research record. (1) Share of merchant InP substrate supply: AXT does not disclose it and no source splits it out. Reuters (June 2026, via miningweekly) puts AXT plus Sumitomo Electric at about 80% of InP substrate production and JX at about 10%. AXT's 10-Q confirms 'Sumitomo and JX also compete with us in the InP market'. AXT's InP revenue was about $54.3M in Q3 2026 (semiconductor-today), about $217M annualized by my calculation. Sumitomo's InP revenue and wafer output are not disclosed anywhere I found, so AXT's individual share is unknown. (2) Chinese export licensing: since Feb 4, 2025 all three Tongmei substrate families need MOFCOM permits. The 10-Q says 'InP export permits represent the most significant challenge we currently face' and that AXT has 'a backlog of orders for which we have not yet received permits', with no way to predict when an application will be reviewed. Licensing visibly shapes where product goes. Q3 2026 revenue by ship-to region: China $40.3M (55%); Europe $14.8M (20%, +333% y/y, 'primarily due to additional export approvals'); Asia-Pacific excluding China, Taiwan and Japan $9.7M (13%); Taiwan $7.4M (10%, down 19% 'primarily due to the impact of China export restrictions on our InP'); Japan $0.5M (1%, down 71% for the same reason); North America $0.7M (1%). So more than half of revenue stays inside China, where no permit is needed, and approvals have mostly gone to European and some Asian destinations. The ~4x y/y InP growth is flattered by a weak Q3 2025, when shipments were still recovering from the Feb-Jun 2025 halt. (3) Capacity and expansion: the upstream record says AXT is ahead of plan to double InP capacity in 2026, with an InP backlog above $100M (Q3 trade press; not re-read this run). Wafers per year are not disclosed. The 10-Q confirms the funding and steps: net proceeds of $600.1M (April 2026) and $93.9M (Dec 2025) 'to financially support ... Tongmei in its efforts to increase its manufacturing capacity to produce indium phosphide substrates for export worldwide'; ~69,452 m2 of land in Tongzhou, Beijing bought for ~$17.2M for future capacity expansion; higher R&D 'in particular for 6-inch InP substrates'; and an Oct 2026 agreement with New Investors to put ~$285-545M into Tongmei. Those investors can require redemption if Tongmei has no qualifying IPO within three years. Tongmei withdrew its STAR Market listing on Jul 8, 2026 and is pursuing Hong Kong. (4) Qualified customers. Confirmed: Lumentum, under a Capacity Reservation Agreement dated Jul 26, 2026. It runs CY26-CY31 with an initial deposit of $43.5M (exhibit 10.1). Table A sets Lumentum's minimum order quantity and equals 100% of the capacity AXT reserves for Lumentum, with quantities redacted. It covers an InP wafer AXT 'is currently developing' (size redacted). Confirmed: Coherent, under a Master Development and Supply Agreement for 6-inch InP with a $22,288,500 prepayment and an initial 3-year term (8-K). Unverified: Casela, about $25.4M per trade press only. Across these agreements, contractual advance payments total ~$179.5M, of which ~$92.4M had been received by Sep 30, 2026; the advances may be refundable. The top five customers were 35% of Q3 revenue, with one customer at 12%. Both large Western agreements cover wafers still in development, so they are bets on AXT's next-generation ramp rather than proof of current volume qualification at those customers. (5) Does ~[withheld] already price in the shortage? The [withheld] figure is the upstream record's market cap at 2026-12-01; I did not re-verify it. Q3 2026 results: revenue $73.4M (+162.6%), gross margin 56.0% (22.3% a year earlier), operating income $28.4M, net income attributable to AXT $25.7M ($0.39 diluted on 65.9M shares). Cash, restricted cash and investments were $826M and short-term loans $66.8M. My estimates: annualized Q3 net income of ~[withheld] gives [withheld] P/E; EV of ~[withheld] gives [withheld] annualized operating income. Scenario estimate: if the doubled InP capacity is filled and permitted in 2027 at Q3 economics, InP revenue is ~[withheld], total revenue ~[withheld] and operating income ~[withheld], so EV/EBIT is [withheld]. Several things cut what reaches AXT shareholders: Chinese tax, the existing 7.28% redeemable minority in Tongmei, the new Tongmei investors, and any most-favored pricing given to Lumentum (that term is in the upstream record but I did not confirm it). My read is that $2.5B prices roughly the current run-rate plus moderate growth. It does not price a fully permitted capacity doubling. The gap is mostly a bet on MOFCOM behavior and on the 6-inch ramp, not on whether the shortage exists. It is not obviously mispriced. (6) Other InP substrate makers and capacity being added. Sumitomo Electric (TSE:5802): ~[withheld] to raise InP capacity to [withheld] FY2024 by FY2028, with no impact from Chinese controls (technews.tw). JX Advanced Metals (TSE:5016): up to [withheld] through FY2030, InP capacity up to [withheld] FY2025, mostly after 2028 (TrendForce). Yunnan Germanium (002428.SZ), through Yunnan Xinyao: 4-inch, expansion at full output in 2H27. Its reported AOI supply deal of 180k 4-inch wafers/yr for 2027-2031 rests on an eastmoney snippet. AAOI's 10-Q confirms an unnamed annual contract of up to ~$194.4M with up to $40M of prepayments, cancellable if approvals are not obtained. Freiberger (private): 4-inch commercial, 6-inch in R&D. Wuhan Tianyuan/Zhongxun: pre-revenue. An unnamed Chinese project plans 300 growth furnaces for 250k wafers/yr (huxiu). AXT's 10-Q also lists Vital and CCTC as substrate competitors (InP-specific output unconfirmed). None of these makers disclose absolute capacity in wafers, so total capacity being added globally is unknown.",
+   "answer": "AXT (NASDAQ:AXTI). Web search was unavailable this run because the shared budget was used up. The figures below come from AXT's SEC filings (Q3 2026 10-Q filed 2026-11-12, the Lumentum agreement exhibit, the Coherent 8-K) and from the upstream research record. (1) Share of merchant InP substrate supply: AXT does not disclose it and no source splits it out. Reuters (June 2026, via miningweekly) puts AXT plus Sumitomo Electric at about 80% of InP substrate production and JX at about 10%. AXT's 10-Q confirms 'Sumitomo and JX also compete with us in the InP market'. AXT's InP revenue was about $54.3M in Q3 2026 (semiconductor-today), about $217M annualized by my calculation. Sumitomo's InP revenue and wafer output are not disclosed anywhere I found, so AXT's individual share is unknown. (2) Chinese export licensing: since Feb 4, 2025 all three Tongmei substrate families need MOFCOM permits. The 10-Q says 'InP export permits represent the most significant challenge we currently face' and that AXT has 'a backlog of orders for which we have not yet received permits', with no way to predict when an application will be reviewed. Licensing visibly shapes where product goes. Q3 2026 revenue by ship-to region: China $40.3M (55%); Europe $14.8M (20%, +333% y/y, 'primarily due to additional export approvals'); Asia-Pacific excluding China, Taiwan and Japan $9.7M (13%); Taiwan $7.4M (10%, down 19% 'primarily due to the impact of China export restrictions on our InP'); Japan $0.5M (1%, down 71% for the same reason); North America $0.7M (1%). So more than half of revenue stays inside China, where no permit is needed, and approvals have mostly gone to European and some Asian destinations. The ~4x y/y InP growth is flattered by a weak Q3 2025, when shipments were still recovering from the Feb-Jun 2025 halt. (3) Capacity and expansion: the upstream record says AXT is ahead of plan to double InP capacity in 2026, with an InP backlog above $100M (Q3 trade press; not re-read this run). Wafers per year are not disclosed. The 10-Q confirms the funding and steps: net proceeds of $600.1M (April 2026) and $93.9M (Dec 2025) 'to financially support ... Tongmei in its efforts to increase its manufacturing capacity to produce indium phosphide substrates for export worldwide'; ~69,452 m2 of land in Tongzhou, Beijing bought for ~$17.2M for future capacity expansion; higher R&D 'in particular for 6-inch InP substrates'; and an Oct 2026 agreement with New Investors to put ~$285-545M into Tongmei. Those investors can require redemption if Tongmei has no qualifying IPO within three years. Tongmei withdrew its STAR Market listing on Jul 8, 2026 and is pursuing Hong Kong. (4) Qualified customers. Confirmed: Lumentum, under a Capacity Reservation Agreement dated Jul 26, 2026. It runs CY26-CY31 with an initial deposit of $43.5M (exhibit 10.1). Table A sets Lumentum's minimum order quantity and equals 100% of the capacity AXT reserves for Lumentum, with quantities redacted. It covers an InP wafer AXT 'is currently developing' (size redacted). Confirmed: Coherent, under a Master Development and Supply Agreement for 6-inch InP with a $22,288,500 prepayment and an initial 3-year term (8-K). Unverified: Casela, about $25.4M per trade press only. Across these agreements, contractual advance payments total ~$179.5M, of which ~$92.4M had been received by Sep 30, 2026; the advances may be refundable. The top five customers were 35% of Q3 revenue, with one customer at 12%. Both large Western agreements cover wafers still in development, so they are bets on AXT's next-generation ramp rather than proof of current volume qualification at those customers. (5) Does ~[withheld] already price in the shortage? The [withheld] figure is the upstream record's market cap; I did not re-verify it. Q3 2026 results: revenue $73.4M (+162.6%), gross margin 56.0% (22.3% a year earlier), operating income $28.4M, net income attributable to AXT $25.7M ($0.39 diluted on 65.9M shares). Cash, restricted cash and investments were $826M and short-term loans $66.8M. My estimates: annualized Q3 net income of ~[withheld] gives [withheld] P/E; EV of ~[withheld] gives [withheld] annualized operating income. Scenario estimate: if the doubled InP capacity is filled and permitted in 2027 at Q3 economics, InP revenue is ~[withheld], total revenue ~[withheld] and operating income ~[withheld], so EV/EBIT is [withheld]. Several things cut what reaches AXT shareholders: Chinese tax, the existing 7.28% redeemable minority in Tongmei, the new Tongmei investors, and any most-favored pricing given to Lumentum (that term is in the upstream record but I did not confirm it). My read is that [withheld] prices roughly the current run-rate plus moderate growth. It does not price a fully permitted capacity doubling. The gap is mostly a bet on MOFCOM behavior and on the 6-inch ramp, not on whether the shortage exists. It is not obviously mispriced. (6) Other InP substrate makers and capacity being added. Sumitomo Electric (TSE:5802): ~[withheld] to raise InP capacity to [withheld] FY2024 by FY2028, with no impact from Chinese controls (technews.tw). JX Advanced Metals (TSE:5016): up to [withheld] through FY2030, InP capacity up to [withheld] FY2025, mostly after 2028 (TrendForce). Yunnan Germanium (002428.SZ), through Yunnan Xinyao: 4-inch, expansion at full output in 2H27. Its reported AOI supply deal of 180k 4-inch wafers/yr for 2027-2031 rests on an eastmoney snippet. AAOI's 10-Q confirms an unnamed annual contract of up to ~$194.4M with up to $40M of prepayments, cancellable if approvals are not obtained. Freiberger (private): 4-inch commercial, 6-inch in R&D. Wuhan Tianyuan/Zhongxun: pre-revenue. An unnamed Chinese project plans 300 growth furnaces for 250k wafers/yr (huxiu). AXT's 10-Q also lists Vital and CCTC as substrate competitors (InP-specific output unconfirmed). None of these makers disclose absolute capacity in wafers, so total capacity being added globally is unknown.",
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
     "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/ex_1017241.htm",
@@ -53824,7 +53824,7 @@
    {
     "id": "H1-inp-substrate-axt",
     "rank": 1,
-    "statement": "Global EML plus CW-DFB InP laser capacity is expected to reach about 50.7M units per month in 2026, roughly double 2025, i.e. about +25M units/month (TrendForce, Jun 2026; the increment is my calculation). Each 800G module needs 4 (4x200G) to 8 (DR8) InP lasers and each 1.6T DR8 needs 8 (Mitsubishi Electric), all grown on InP substrates. Only 3 manufacturers supply InP substrates at scale, Sumitomo Electric, AXT and JX, with about 90% combined (Reuters via miningweekly; AXT 10-Q names Sumitomo and JX as its InP competitors). One of them, AXT (NASDAQ:AXTI), has a market cap of about [withheld] (2026-12-01, upstream research record, not re-verified). It is reportedly ahead of plan to double InP capacity in 2026, but its exports are gated by Chinese MOFCOM permits, with a backlog of orders awaiting permits (10-Q). In July 2026 it signed a capacity reservation agreement running to CY2031 with Lumentum ($43.5M initial deposit, SEC exhibit 10.1), plus a $22.3M 6-inch InP prepayment from Coherent (8-K).",
+    "statement": "Global EML plus CW-DFB InP laser capacity is expected to reach about 50.7M units per month in 2026, roughly double 2025, i.e. about +25M units/month (TrendForce, Jun 2026; the increment is my calculation). Each 800G module needs 4 (4x200G) to 8 (DR8) InP lasers and each 1.6T DR8 needs 8 (Mitsubishi Electric), all grown on InP substrates. Only 3 manufacturers supply InP substrates at scale, Sumitomo Electric, AXT and JX, with about 90% combined (Reuters via miningweekly; AXT 10-Q names Sumitomo and JX as its InP competitors). One of them, AXT (NASDAQ:AXTI), has a market cap of about [withheld] (upstream research record, not re-verified). It is reportedly ahead of plan to double InP capacity in 2026, but its exports are gated by Chinese MOFCOM permits, with a backlog of orders awaiting permits (10-Q). In July 2026 it signed a capacity reservation agreement running to CY2031 with Lumentum ($43.5M initial deposit, SEC exhibit 10.1), plus a $22.3M 6-inch InP prepayment from Coherent (8-K).",
     "chain_path": [
      "L0 AI data center buildout",
      "pluggable-transceivers",
@@ -53924,7 +53924,7 @@
      "ticker": "3081",
      "exchange": "TPEx",
      "market_cap_usd": null,
-     "market_cap_date": "unknown (web search budget exhausted this run)",
+     "market_cap_date": null,
      "capacity": "Orders exceed capacity; capacity expanding again in 2027 (uanalyze). LuxNet, its CW back-end partner, is taking monthly CW capacity from 1.5M to 3-4M units in Q4 2026. LandMark itself depends on InP substrates through a reported 5-year substrate supply deal with an unnamed supplier (digitimes).",
      "agreements": "Reported 4-year LTA (2027-2030) with an unnamed large US data-center customer; binding status and value unknown (trade press only, unverified). Reported 5-year InP substrate supply deal with an unnamed supplier (digitimes, attribution uncertain)."
     },
@@ -53954,7 +53954,7 @@
    {
     "id": "H3-mocvd-aixtron",
     "rank": 3,
-    "statement": "Global InP laser capacity (EML plus CW-DFB) is expected to reach about 50.7M units per month in 2026, roughly double 2025 (TrendForce). Aixtron's Q3 2026 order intake was EUR274.9M (+122% y/y), about 68% optoelectronics, or ~EUR187M by my calculation (semiconductor-today). Each InP laser or PD wafer needs MOCVD epitaxy, plus extra regrowth runs for EML butt-joints (node brief; wafers per tool per month unknown). Only 2 vendors are qualified for As/P MOCVD in volume optical-communications epi: Aixtron (~70%) and Veeco (~20%) (Chinese trade press via cnyes). One of them, Aixtron (XETRA:AIXA), has a market cap of about [withheld] (around 2026-10-29, upstream record). It has an equipment backlog of [withheld], about one year of its ~[withheld] FY2026 revenue guidance, and a tool lead time of about 14 months. Recent orders are multi-system G10-AsP orders from Lumentum (May 2026) and repeat orders from Nokia for 2027 delivery (press, values undisclosed), not multiyear agreements.",
+    "statement": "Global InP laser capacity (EML plus CW-DFB) is expected to reach about 50.7M units per month in 2026, roughly double 2025 (TrendForce). Aixtron's Q3 2026 order intake was EUR274.9M (+122% y/y), about 68% optoelectronics, or ~EUR187M by my calculation (semiconductor-today). Each InP laser or PD wafer needs MOCVD epitaxy, plus extra regrowth runs for EML butt-joints (node brief; wafers per tool per month unknown). Only 2 vendors are qualified for As/P MOCVD in volume optical-communications epi: Aixtron (~70%) and Veeco (~20%) (Chinese trade press via cnyes). One of them, Aixtron (XETRA:AIXA), has a market cap of about [withheld] (upstream record). It has an equipment backlog of [withheld], about one year of its ~[withheld] FY2026 revenue guidance, and a tool lead time of about 14 months. Recent orders are multi-system G10-AsP orders from Lumentum (May 2026) and repeat orders from Nokia for 2027 delivery (press, values undisclosed), not multiyear agreements.",
     "chain_path": [
      "L0 AI data center buildout",
      "pluggable-transceivers",
@@ -54040,7 +54040,7 @@
      "ticker": "IQE",
      "exchange": "LSE AIM",
      "market_cap_usd": null,
-     "market_cap_date": "unknown. My estimate of the placing-implied equity value is about [withheld] ([withheld] / [withheld]); this is not a market cap.",
+     "market_cap_date": null,
      "capacity": "Cardiff and Newport epi capacity, utilization unknown. Photonics revenue was GBP57.1M in FY2025 (optics.org).",
      "agreements": "Confirmed (MACOM 10-K): MACOM completed on 2026-05-28 a GBP30.0M ($40.4M) investment for ~12% of new shares plus a GBP15.0M ($20.2M) five-year zero-coupon convertible loan note, long-term supply agreements and two board seats. Unverified: multi-year InP epiwafer supply agreement with Tower Semiconductor (optics.org; not in Tower's 20-F)."
     },
@@ -54098,7 +54098,7 @@
      "ticker": "6521",
      "exchange": "TSE Growth",
      "market_cap_usd": null,
-     "market_cap_date": "unknown (web search budget exhausted)",
+     "market_cap_date": null,
      "capacity": "JPY1.455B capex for rotator capacity at the No.6 plant (Hokuto, Yamanashi), starting 2H of FY ending Feb 2027; another JPY0.841B added in Oct 2026. Competing new supply: Granopt plans to triple output by end FY2027 versus FY2025, after cutting production from Jan 2026 because Chinese rare-earth approvals for SGGG substrates were delayed. Restarting a furnace takes about 6 months.",
      "agreements": "None found for Oxide. Isolator-maker prepayments to rotator makers are reported, counterparties unnamed (ifeng)."
     },
@@ -54152,7 +54152,7 @@
      "ticker": "SOI",
      "exchange": "Euronext Paris",
      "market_cap_usd": null,
-     "market_cap_date": "unknown (web search budget exhausted)",
+     "market_cap_date": null,
      "capacity": "Bernin (France) and Singapore qualified; no new plant needed until about 2029 (task brief). Supply is not short.",
      "agreements": "Multi-year capacity reservations with deposits from unnamed photonics-SOI customers (The Star, 2026-08-31; unverified counterparties and values)."
     },
@@ -54211,7 +54211,7 @@
      "ticker": "6951",
      "exchange": "TSE",
      "market_cap_usd": null,
-     "market_cap_date": "unknown",
+     "market_cap_date": null,
      "capacity": "Unknown. JEOL says EB lithography is also used in DFB laser production, with demand rising worldwide (JSAP 2026 material).",
      "agreements": "None found."
     },
@@ -54242,7 +54242,7 @@
       "ticker": "AXTI",
       "exchange": "NASDAQ",
       "market_cap_usd": null,
-      "note": "Cap as of 2026-12-01 (upstream record). Q3 2026 revenue $73.4M, GM 56%; permit-gated; Lumentum (to 2031) and Coherent (6-inch) agreements confirmed in SEC filings",
+      "note": "Cap (upstream record). Q3 2026 revenue $73.4M, GM 56%; permit-gated; Lumentum (to 2031) and Coherent (6-inch) agreements confirmed in SEC filings",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -54330,7 +54330,7 @@
       "ticker": "688498",
       "exchange": "SSE STAR",
       "market_cap_usd": null,
-      "note": "Cap as of 2026-11-13. RMB1.744B order from customer B; Q3 revenue RMB684M",
+      "note": "RMB1.744B order from customer B; Q3 revenue RMB684M",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -54392,7 +54392,7 @@
       "ticker": "688048",
       "exchange": "SSE STAR",
       "market_cap_usd": null,
-      "note": "Cap as of 2026-11-13; 200G EML mass production planned for Q4 2026",
+      "note": "Cap; 200G EML mass production planned for Q4 2026",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -54412,7 +54412,7 @@
       "ticker": "AIXA",
       "exchange": "XETRA",
       "market_cap_usd": null,
-      "note": "Cap as of about 2026-10-29; ~70% of InP MOCVD; backlog EUR549.4M",
+      "note": "Cap; ~70% of InP MOCVD; backlog EUR549.4M",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -54496,7 +54496,7 @@
       "ticker": "AEHR",
       "exchange": "NASDAQ",
       "market_cap_usd": null,
-      "note": "Cap as of 2026-11-18. Quarterly revenue $33.0M (10-Q quarter ended 2026-09-25); SiPh wafer-level burn-in leader",
+      "note": "Quarterly revenue $33.0M (10-Q quarter ended 2026-09-25); SiPh wafer-level burn-in leader",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -54523,7 +54523,7 @@
       "ticker": "300757",
       "exchange": "SZSE/HKEX",
       "market_cap_usd": null,
-      "note": "Cap as of 2026-09-30; backlog above RMB2.1B",
+      "note": "Cap; backlog above RMB2.1B",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -54715,7 +54715,7 @@
    "revised_confidence": "medium",
    "corrections": [
     {
-     "claim": "AXT market cap about [withheld] as of 2026-12-01",
+     "claim": "AXT market cap about [withheld]",
      "correction": "No source states this; set market_cap_usd to null. The SEC data point is the April 2026 offering at $64.25/share. With [withheld] shares outstanding on 2026-11-04, that implies about [withheld] (my arithmetic, not a stated market cap). The current figure is unknown.",
      "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm | 'offering of 8,560,311 shares of our common stock at a public offering price of [withheld] per share'; 'As of November 4, 2026, 65,722,351 shares ... were outstanding'"
     },
@@ -54786,7 +54786,7 @@
     "Competitors are adding capacity: Yuanjie's RMB1.744B CW order; Shijia's 100mW batch shipments plus a RMB2.8B raise for CW chips; GCS at 70mW in mass production with 100mW in 3Q27; Furukawa raising DFB output more than 5x; AAOI with $928.8M of purchase commitments for capacity expansion; MACOM entering in 2028. Chinese makers also get domestic InP substrate without export permits: AXT's China revenue rose 206.5% y/y in Q3 2026.",
     "LandMark's ability to ship more depends on its inputs. In its Q3 2026 10-Q, AXT says 'Revenue in Taiwan decreased $1.7 million, primarily due to the impact of China export restrictions on our InP wafer substrates.' Taiwan InP users do face Chinese permit friction. Whether LandMark's reported 5-year substrate deal is with a China-based supplier is unknown, and the repo itself marks the Digitimes attribution 'verify'. Aixtron MOCVD tools have about a 14-month wait, so a 2027 expansion depends on tools already on order. Back-end capacity belongs to LuxNet, a separate listed company that is also ramping EML, not to LandMark.",
     "The agreement is unverified. The 4-year 2027-2030 LTA comes from a single Taiwanese investment-content site (uanalyze). No MOPS material-information filing, no customer name, no volume or take-or-pay terms, and no binding status were found. Treat it as a rumor.",
-    "Market cap is still missing, and the evidence points to a stock that is already priced. The only figure found is a share price of [withheld] on 2026-09-16 (wantrich.chinatimes), with no stated market cap. Against Q3 2026 EPS of [withheld] (uanalyze), that is about [withheld] annualized quarterly EPS. Share count is not sourced (my unverified recollection is [withheld] shares, which would put the cap in the high single-digit billions of US dollars). The 'small company at a bottleneck that the market has not priced' premise is likely wrong, but this cannot be confirmed.",
+    "Market cap is still missing, and the evidence points to a stock that is already priced. The only figure found is a share price of [withheld] (wantrich.chinatimes), with no stated market cap. Against Q3 2026 EPS of [withheld] (uanalyze), that is about [withheld] annualized quarterly EPS. Share count is not sourced (my unverified recollection is [withheld] shares, which would put the cap in the high single-digit billions of US dollars). The 'small company at a bottleneck that the market has not priced' premise is likely wrong, but this cannot be confirmed.",
     "Materiality is not the problem: LandMark is a near pure-play InP company with Q3 2026 revenue of [withheld], [withheld] y/y (uanalyze). The weak points are the market structure, the valuation and the unverified agreement."
    ],
    "revised_confidence": "low",
@@ -54863,7 +54863,7 @@
    "revised_confidence": "low",
    "corrections": [
     {
-     "claim": "Aixtron market cap about [withheld] (around 2026-10-29, upstream record)",
+     "claim": "Aixtron market cap about [withheld] (upstream record)",
      "correction": "No source states a dated market cap, and no such record exists in the repo (quotes.csv, chain files and site data checked). Set market_cap_usd to null; the [withheld] sales multiple is unsupported.",
      "source": "repo grep of research/market_data/quotes.csv and sectors/datacenter/chains/optical.json (no Aixtron market cap)"
     },
@@ -54916,7 +54916,7 @@
   {
    "kind": "research",
    "date": "2026-12-04",
-   "source": "../../../tmp/claude-0/-home-user/54e98783-b328-5eff-ab92-93caea27531a/scratchpad/optical_map.json"
+   "source": null
   },
   {
    "kind": "research",
@@ -54953,7 +54953,7 @@
     "mocvd-reactors.Aixtron SE: class correction 'Backlog EUR549.4M and Q3 orders EUR274.9M came from trade pr' names no claim; kept as text only",
     "mocvd-reactors.Aixtron SE: class correction 'TrendForce Lumentum item stays hypothesis. The primary sourc' names no claim; kept as text only",
     "mocvd-reactors.Veeco Instruments: class correction 'The merger closing date is a management expectation (managem' names no claim; kept as text only",
-    "semiconductor-grade-isostatic-graphite.Toyo Tanso Co., Ltd.: class correction 'The submitted market_cap_usd of 688.8M is not supported by a' names no claim; kept as text only",
+    "semiconductor-grade-isostatic-graphite.Toyo Tanso Co., Ltd.: class correction 'The submitted market_cap_usd of [withheld] is not supported by a' names no claim; kept as text only",
     "sic-coated-graphite-susceptors.Toyo Tanso Co., Ltd.: class correction 'Market cap [withheld] removed, unsourced.' names no claim; kept as text only",
     "sic-coated-graphite-susceptors.Toyo Tanso Co., Ltd.: class correction 'Stated world-leading share is a company claim relayed by an ' names no claim; kept as text only",
     "mocvd-precursors.JX Advanced Metals: class correction 'Patent row: a patent with unconfirmed assignee does not show' names no claim; kept as text only",
@@ -55139,7 +55139,7 @@
     "evidence_strength": "moderate",
     "market_cap_usd": null,
     "market_cap_source": "Edison Group page: [withheld] at close [withheld] on 2026-11-14 (hypothesis, secondary). Not converted to USD because no FX rate was sourced.",
-    "market_cap_date": "2026-11-14",
+    "market_cap_date": null,
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
      "https://www.edisongroup.com/research/q3-in-line-with-prelims-positive-order-outlook/BM-2415/",
@@ -55224,7 +55224,7 @@
     "evidence_strength": "weak",
     "market_cap_usd": null,
     "market_cap_source": "not found",
-    "market_cap_date": "2026-11-10",
+    "market_cap_date": null,
     "primary_sources": [],
     "open_questions": [
      "Obtain the Shenzhen investor-relations record itself",
@@ -55750,7 +55750,7 @@
    "Inputs: indium (+80% year to date per SMM, unverified, and USGS series differ: $383-408/kg) and China's export controls on InP and indium compounds are the likeliest cause of price pressure. The precursor market is small in dollars ($47-82M TMIn), so it matters through purity and supply security rather than revenue size.",
    "Not a bottleneck on the evidence found: SiC-coated graphite susceptors and isostatic graphite (SiC-power demand weak at Toyo Tanso and SGL), and pBN crucibles (AXT raw materials only 13% of revenue, no price or allocation evidence).",
    "Red phosphorus is the most under-covered node: a duopoly per press (Nippon Chemical and Rasa Industries) with a 60% expansion announced by Nippon Chemical, yet no English-language or filing coverage.",
-   "Gaps: web budget was 2 of 3 searches used; SEC searches for trimethylindium and InP sole-source returned no foreign makers, so no new private makers were discovered. Market caps are mostly unknown; only PVA TePla has one (secondary, [withheld] on 2026-11-14).",
+   "Gaps: web budget was 2 of 3 searches used; SEC searches for trimethylindium and InP sole-source returned no foreign makers, so no new private makers were discovered. Market caps are mostly unknown; only PVA TePla has one (secondary, [withheld]).",
    "Most-constrained parts are the lasers and their inputs (EML, CW DFB, InP substrates and epi, 6N phosphorus), then SiPh foundry and photonics-SOI. These are the parts with reservation, prepayment or equity-style supply deals.",
    "Not constrained: no shortage or price evidence found for laser submounts and ceramic packages, photodetectors, VCSELs, GaAs substrates, hydride gases, MOCVD quartzware and abatement, ICP-MS analytics, graphite hot zones, or high-pressure vessels. The map's tightness claims for submounts are unconfirmed.",
    "Fibre itself is the other severe shortage (spot price 2.8-5x 2025, BIF more than 5x, utilization 92%, tight through at least 2028), but the leading beneficiaries are Corning, Chinese integrated makers and Japanese makers, all large.",

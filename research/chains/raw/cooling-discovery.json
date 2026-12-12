@@ -6074,7 +6074,7 @@
      "listing": "NYSE:MOD (listing consistent with SEC filings; not re-checked for delisting, none seen)",
      "market_cap_usd": null,
      "market_cap_source": "10-K cover states $7.39bn aggregate market value of non-affiliate shares at $142.16 on 2025-09-30. That is float-based and stale, so not used as market cap.",
-     "market_cap_date": "2025-09-30",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm",
       "says": "Heat Transfer Solutions provides heat exchanger coils, anti-corrosion coating products...; heat exchanger coils, primarily of round tube plate fin construction, are sold to HVAC&R and data center cooling markets. The 10-K quote search for 'micro' returned nothing, so brazed aluminium microchannel coil manufacture is not confirmed by a primary source. The only microchannel link is a trade-press note (ACHR News) on a Jacksonville TX e-coat line for aluminium microchannel coils.",
@@ -6130,8 +6130,8 @@
      "product": "unverified",
      "listing": "SZSE:002050; also HKEX:02050 (H-share, per search results). Listing is plausible, not verified from a primary source.",
      "market_cap_usd": null,
-     "market_cap_source": "Guosen Securities broker note (pdf.dfcfw.com) gives total market cap about [withheld] at close [withheld] on 2026-09-02 (earlier [withheld] in early April 2026). It is a broker figure that I did not open, so it is hypothesis. No FX rate was found, so USD is left null.",
-     "market_cap_date": "2026-09-02",
+     "market_cap_source": "Guosen Securities broker note (pdf.dfcfw.com) gives total market cap about [withheld] at close [withheld] (earlier [withheld] in early April 2026). It is a broker figure that I did not open, so it is hypothesis. No FX rate was found, so USD is left null.",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://stock.10jqka.com.cn/20261030/c681299469.shtml",
       "says": "Search summary of an Oct 2026 results briefing (reported by an AI-flagged site): primary-side microchannel heat exchangers supplied in volume to global HVAC and cooling equipment makers. Secondary-side brazed plate heat exchangers are in the supply chain of top CDU makers. A snippet only, not opened. The Aug 2025 trade-press claim is also unopened.",
@@ -6173,7 +6173,7 @@
      "listing": "Borsa Italiana (Euronext Milan): LUVE. Confirmed by several aggregator listings; not a primary source.",
      "market_cap_usd": null,
      "market_cap_source": "Investing.com aggregator shows [withheld] at [withheld] on 2026-11-13. Other aggregators range from [withheld] (Feb) to [withheld] (Apr). No FX rate found. Aggregator figures are hypothesis, so USD is null.",
-     "market_cap_date": "2026-11-13",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://lu-ve.com/news/luve-global-data-center-cooling-technology-made-in-usa/",
       "says": "Company page title (snippet): data center cooling technology made in USA. Dry coolers are plausible but microchannel coils are not confirmed. My search found nothing on a Jacksonville plant or on microchannel.",
@@ -6788,7 +6788,7 @@
     "new_to_engine": true,
     "market_cap_usd": null,
     "market_cap_source": "aggregator pages reported about [withheld] in mid-Nov 2026 versus [withheld] earlier in 2026; not a stated market cap from a primary source, so left null",
-    "market_cap_date": "2026-11-13",
+    "market_cap_date": null,
     "why": "Constraint: dry coolers and condensers for data center heat rejection. Position: a heat exchanger and dry cooler maker, but microchannel share was not found. Earnings lever: data center dry cooler demand. Verifier note: the stock has already re-rated by roughly [withheld], so discovery value is partly gone. Not an SEC filer, so no primary evidence was read.",
     "constraint_evidence": "None found. Qualitative demand signals only (Kaltra +250% y/y data center coil sales, Modine coil growth).",
     "evidence_strength": "weak",

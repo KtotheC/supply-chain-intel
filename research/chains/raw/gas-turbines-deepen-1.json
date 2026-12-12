@@ -33213,7 +33213,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found in any source read",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "new_to_engine": false,
     "open_questions": [
      "Energy segment share of net sales and growth",
@@ -33239,7 +33239,7 @@
     "primary_sources": [],
     "market_cap_usd": null,
     "market_cap_source": "figure of [withheld] in pass input has no source or date, so rejected",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "new_to_engine": true,
     "open_questions": [
      "Gas turbine share of revenue",
@@ -33265,7 +33265,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found in any source read",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "new_to_engine": false,
     "open_questions": [
      "Yttrium oxide purity and tonnes per year",
@@ -33292,7 +33292,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found in any source read",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "new_to_engine": false,
     "open_questions": [
      "Customer concentration (a single OEM likely)",
@@ -33318,7 +33318,7 @@
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found in any source read",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "new_to_engine": true,
     "open_questions": [
      "Market cap and lockup status",
@@ -33342,7 +33342,7 @@
     "primary_sources": [],
     "market_cap_usd": null,
     "market_cap_source": "not found in any source read",
-    "market_cap_date": "unknown",
+    "market_cap_date": null,
     "new_to_engine": true,
     "open_questions": [
      "Share of revenue from curamik",

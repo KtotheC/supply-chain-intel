@@ -96,6 +96,78 @@ class TestPrivateQuoteValuesAreNotTracked(unittest.TestCase):
         self.assertEqual(sorted(set(leaks)), [], "a private quote-site market cap sits in a tracked file")
 
 
+class PriceDates(unittest.TestCase):
+    """A price date (the site's pxDate, a metrics price_date) sits in a public file only next to a market number that
+    stays there: when the cap is withheld or absent, the date goes too. The private twin keeps both."""
+    SEC = "https://www.sec.gov/Archives/edgar/data/1/0001.htm"
+    NODE = dict(id="cik:1", ticker="AAA", mcap=3141592653.0, ev=2718281828.0, adv=None, pxDate="2026-12-01", shares=6.5e7, cash=5.5e8)
+
+    def test_a_withheld_cap_takes_its_date(self):
+        p = L.scrub(self.NODE)                                          # a site node has no source: not a filing
+        self.assertIsNone(p["mcap"]); self.assertIsNone(p["ev"]); self.assertIsNone(p["pxDate"])
+        self.assertEqual(p["shares"], 6.5e7); self.assertEqual(p["cash"], 5.5e8)     # filing figures stay
+        m = L.scrub(dict(metrics=dict(price=None, price_date="2026-12-01", market_cap=3141592653.0, enterprise_value=2718281828.0,
+                                      adv_usd_30d=None, market_source="csv:private/research/market_data/quotes.csv (user-supplied (x))")))
+        self.assertIsNone(m["metrics"]["market_cap"]); self.assertIsNone(m["metrics"]["price_date"])
+        self.assertEqual(self.NODE["pxDate"], "2026-12-01")                             # the input is not changed
+
+    def test_an_absent_cap_takes_its_date(self):
+        p = L.scrub(dict(self.NODE, mcap=None, ev=None, adv=None))
+        self.assertIsNone(p["pxDate"])
+        m = L.scrub(dict(price=None, price_date="2026-12-01", market_cap=None, enterprise_value=None, adv_usd_30d=None, market_source=self.SEC))
+        self.assertIsNone(m["price_date"])                                              # even from a filing: no value, no date
+        w = L.scrub(L.public_view(dict(price_date="2026-12-01", price=12.5, market_cap=3141592653.0, licensed=["price", "market_cap"])))
+        self.assertNotIn("market_cap", w); self.assertIsNone(w["price_date"])           # dropped as licensed: the date goes as well
+
+    def test_a_public_value_keeps_its_date(self):
+        for src in (dict(pxSource=self.SEC), dict(pxSource="csv:research/market_data/quotes.csv (typed)")):
+            n = dict(self.NODE, **src)
+            self.assertEqual(L.scrub(n), n)
+        n = dict(self.NODE, mcap=None, ev=None, adv=2.4e6)                              # liquidity the public copy keeps, with its date
+        self.assertEqual(L.scrub(n), n)
+        self.assertEqual(L.scrub(dict(date="2026-12-01", revenue=1.2e8)), dict(date="2026-12-01", revenue=1.2e8))   # other dates stay
+
+    def test_build_graph_writes_a_date_only_next_to_a_public_value(self):
+        from engine.orchestration import build_graph as BG
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(config, "ROOT", t), \
+                mock.patch.object(config, "load_sector", return_value=mock.Mock(TIERS={"chips": ["Chips", 3]})):
+            d = os.path.join(t, "sectors", "s", "data"); os.makedirs(d); os.makedirs(os.path.join(t, "sectors", "s", "site"))
+            def co(cik, tk, metrics):
+                return dict(cik=cik, name="Co " + tk, tickers=[tk], sicDesc="semiconductors", revenue=dict(val=1.2e8, end="2026-09-30"),
+                            netIncome=dict(val=1e7), float=dict(val=9.1e7, end="2025-06-30"), exchanges=["Nasdaq"], metrics=metrics)
+            priv = "csv:private/research/market_data/quotes.csv (user-supplied (x))"
+            disc = dict(companies=[co("1", "AAA", dict(market_cap=3141592653.0, enterprise_value=2718281828.0, adv_usd_30d=None, price_date="2026-12-01",
+                                                      market_source=priv, shares=6.5e7, cash=5.5e8, debt=2.1e7, balance_sheet_date="2026-09-30")),
+                                   co("2", "BBB", dict(market_cap=None, enterprise_value=None, adv_usd_30d=None, price_date="2026-12-02", market_source=None,
+                                                      shares=1e7, cash=1e6, debt=None, balance_sheet_date="2026-09-30"))])
+            L.write_split(os.path.join(d, "discovered.json"), disc, indent=1)
+            ev = dict(passage="We buy wafers from them.", confidence="high", form="10-K", filing_date="2026-02-01", accession="0001",
+                      url=self.SEC)
+            rel = dict(relationships=[dict(subject=f"cik:{c}", object="U", type="supplies", confidence="high", corroborated=False, evidence=[ev])
+                                      for c in ("1", "2")])
+            edges = dict(generated="2026-12-03", window=["2024-01-01", "2026-12-03"], nodes=[dict(id="U", name="User", ticker="UUU", cik="9", tier="chips")], edges=[])
+            for f, o in (("sec_edges.json", edges), ("relationships.json", rel)):
+                with open(os.path.join(d, f), "w") as fh: json.dump(o, fh)
+            out = os.path.join(t, "sectors", "s", "site", "chain.json")
+            with mock.patch("sys.stderr"):
+                BG.main("s", os.path.join(d, "sec_edges.json"), os.path.join(d, "relationships.json"), os.path.join(d, "discovered.json"), out)
+            pub = {n["id"]: n for n in json.load(open(out))["nodes"]}
+            full = {n["id"]: n for n in json.load(open(L.private_twin(out, create=False)))["nodes"]}
+        self.assertIsNone(pub["cik:1"]["mcap"]); self.assertIsNone(pub["cik:1"]["ev"]); self.assertIsNone(pub["cik:1"]["pxDate"])
+        self.assertEqual(full["cik:1"]["mcap"], 3141592653.0); self.assertEqual(full["cik:1"]["pxDate"], "2026-12-01")   # the twin keeps both
+        self.assertIsNone(full["cik:2"]["pxDate"]); self.assertIsNone(pub["cik:2"]["pxDate"])      # a date with no value is not written at all
+        self.assertEqual(pub["cik:1"]["shares"], 6.5e7)
+
+    def test_tracked_site_chains_have_no_date_without_a_value(self):
+        files = [f for f in tracked() + ["sectors/datacenter/site/chain.json"] if f.endswith("/site/chain.json")]
+        self.assertIn("sectors/datacenter/site/chain.json", files)
+        bad = []
+        for f in sorted(set(files)):
+            with open(os.path.join(config.ROOT, f)) as fh: nodes = json.load(fh)["nodes"]
+            bad += [(f, n["id"]) for n in nodes if n.get("pxDate") is not None and all(n.get(k) is None for k in ("mcap", "ev", "adv"))]
+        self.assertEqual(bad, [], "a site node dates a market cap it does not show")
+
+
 class Scrub(unittest.TestCase):
     def test_market_cap_kept_only_from_a_filing(self):
         sec = "https://www.sec.gov/Archives/edgar/data/1/0001.htm"
@@ -121,8 +193,10 @@ class Scrub(unittest.TestCase):
                           assessment=dict(summary="Arithmetic: RMB 4.123bn / 57.9m = 72x FY2025"),
                           review=dict(problems=["Checks: 4.123bn/7.1 is right.", "Do not use 72x yet.", "Datapoints disagree ($4.2bn vs $2.7bn).", "Orders of $120.5M grew."])))
         self.assertEqual(ev["review"]["problems"], ["Checks: [withheld]/7.1 is right.", "Do not use [withheld] yet.", "Datapoints disagree ([withheld] vs [withheld]).", "Orders of $120.5M grew."])
-        typed = dict(name="X", market_cap=2e9, enterprise_value=1.9e9, market_source="csv:research/market_data/quotes.csv (user-supplied)")
-        self.assertEqual(L.scrub(typed), typed)                                        # a quote the user typed stays public
+        typed = dict(name="X", market_cap=2e9, enterprise_value=1.9e9, market_source="csv:research/market_data/quotes.csv (typed)")
+        self.assertEqual(L.scrub(typed), typed)                                        # a row of the public quotes.csv marked typed stays public
+        user = L.scrub(dict(typed, market_source="csv:research/market_data/quotes.csv (user-supplied)"))
+        self.assertIsNone(user["market_cap"]); self.assertIsNone(user["enterprise_value"])   # a user-supplied (quote-site) row does not
         scenario = dict(pe=15, equity_value_usd=1.0e9, per_share_usd=9.2)               # an exit multiple, not a market record
         self.assertEqual(L.scrub(scenario), scenario)
         vc = dict(market_cap=dict(value_usd=4.06e9, value_local=4.06e9, currency="USD", source=dict(url="https://finance.yahoo.com/q"),
@@ -162,14 +236,15 @@ class Scrub(unittest.TestCase):
 
     def test_free_text(self):
         cases = {
-            "AXT has a market cap of about $1.4B (2026-12-01).": "AXT has a market cap of about [withheld] (2026-12-01).",
+            # the day of a withheld market value goes with it (date_cut tests below)
+            "Acme has a market cap of about $1.4B (2031-03-14).": "Acme has a market cap of about [withheld].",
             # a market sentence withholds the figures of the next one, but not across a blank line
             "Its market cap is $4.2B.\nThat was $3.1B a year ago.": "Its market cap is [withheld].\nThat was [withheld] a year ago.",
             "Its market cap is $4.2B.\n\nBacklog rose to $5.5B, up 21%.": "Its market cap is [withheld].\n\nBacklog rose to $5.5B, up 21%.",
             "It sits on a trailing PE of 30x.": "It sits on a trailing PE of [withheld].",
             "Market cap: 104.20M shares x EUR27.15 x 1.15 = $3.25B (hypothesis).": "Market cap: [withheld] shares x [withheld] x [withheld] = [withheld] (hypothesis).",
             # every figure of a sentence about market values goes, whatever its form
-            "Yingliu (SHA:603308) - confirmed; mkt cap ~RMB21.4bn on 2026-09-09": "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld] on 2026-09-09",
+            "Yingliu (SHA:603308) - confirmed; mkt cap ~RMB21.4bn on 2026-09-09": "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld]",
             "Seco/Warwick market cap 180.55M PLN": "Seco/Warwick market cap [withheld]",
             "Challenger, No. 3 merchant (estimate). Mid-cap ~$3.3B.": "Challenger, No. 3 merchant (estimate). Mid-cap ~[withheld].",
             "About 38x forward earnings, and the stock jumped 14% on the deal.": "About [withheld] forward earnings, and the stock jumped [withheld] on the deal.",
@@ -179,9 +254,9 @@ class Scrub(unittest.TestCase):
             "analysts disagree (Choice Reduce Rs1,750, ICICI Buy Rs2,950)": "analysts disagree (Choice Reduce [withheld] ICICI Buy [withheld])",
             # a price per share worked out from a market cap, a ticker followed by its cap, pence prices, a dated amount alone
             "The cover lists 149,393,016 shares, so $3.3B would mean about $22.09 a share.": "The cover lists [withheld] shares, so [withheld] would mean about [withheld] a share.",
-            "- SECO/WARWICK (WSE:SWG; PLN180.55M ~2026-11-07). Its unit has an order.": "- SECO/WARWICK (WSE:SWG; [withheld] ~2026-11-07). Its unit has an order.",
+            "- SECO/WARWICK (WSE:SWG; PLN180.55M ~2026-11-07). Its unit has an order.": "- SECO/WARWICK (WSE:SWG; [withheld]). Its unit has an order.",
             "Price 34.20p on 9 Nov; peak 63.4p on 6 Oct": "Price [withheld] on 9 Nov; peak [withheld] on 6 Oct",
-            "PLN 180.55M as of ~2026-11-07 (converted). Two systems on order.": "[withheld] as of ~2026-11-07 (converted). Two systems on order.",
+            "PLN 180.55M as of ~2026-11-07 (converted). Two systems on order.": "[withheld] (converted). Two systems on order.",
             "Snippets put the price at NT$1,210-1,450, below NT$1,980.": "Snippets put the price at [withheld], below [withheld].",
             # price moves as nouns, a figure before "cap" or "target", other forms of a multiple, aggregator snippets
             "What caused the 9% drop on 2026-12-04?": "What caused the [withheld] drop on 2026-12-04?",
@@ -275,8 +350,108 @@ class Scrub(unittest.TestCase):
             self.assertEqual(L.read_json(p), pub)                                      # a later tracked file wins over a stale private copy
             self.assertEqual(json.loads(L.read_bytes(p)), pub)
             L.write_text_split(os.path.join(t, "r.md"), "Market cap $1.2B on 1 Dec.\n")
-            self.assertEqual(open(os.path.join(t, "r.md")).read(), "Market cap [withheld] on 1 Dec.\n")
+            self.assertEqual(open(os.path.join(t, "r.md")).read(), "Market cap [withheld].\n")                # the day goes with the cap
             self.assertEqual(open(L.private_twin(os.path.join(t, "r.md"), create=False)).read(), "Market cap $1.2B on 1 Dec.\n")
+
+
+class DateCut(unittest.TestCase):
+    """The day of a withheld market value goes with it (the day a quote was read, with the public share count, gives the
+    cap back); a filing's date, a month, a date inside a link and a sentence without a withheld value keep theirs. The
+    private copy keeps the full text. Fixtures are synthetic (Acme, Beta, Gamma; dates in 2031)."""
+    SEC = "https://www.sec.gov/Archives/edgar/data/1/0001.htm"
+    QUOTE = "https://quotes.example.com/acme"
+
+    def test_free_text(self):
+        cases = {
+            "Acme has a market cap of about $1.4B (2031-03-14, upstream record, not re-verified).":
+                "Acme has a market cap of about [withheld] (upstream record, not re-verified).",
+            "Market cap $1.2B on 2031-03-14 (quote-site figure).": "Market cap [withheld] (quote-site figure).",
+            "The $1.2B figure is the upstream record's market cap at 2031-03-14; I did not re-verify it.":
+                "The [withheld] figure is the upstream record's market cap; I did not re-verify it.",
+            "The only sourced caps are Acme $1.2B (2031-03-14), Beta ~$300M (~2031-03-10, year inferred) and Gamma $90M (2031-03-01).":
+                "The only sourced caps are Acme [withheld], Beta ~[withheld] (year inferred) and Gamma [withheld].",
+            "- Gamma (WSE:GMA; PLN90.5M ~2031-03-07). Its unit has an order.": "- Gamma (WSE:GMA; [withheld]). Its unit has an order.",
+            "Market cap $1.2B as of Mar 14, 2031, per a quote page.": "Market cap [withheld], per a quote page.",
+            "Acme's market cap was $1.2B at the 14 Mar 2031 close.": "Acme's market cap was [withheld] at the [withheld] close.",
+            "Market cap $1.2B on 14 Mar.\nNext line 2031-03-14.": "Market cap [withheld].\nNext line 2031-03-14.",
+            "| Co | Market cap | Note |\n|---|---|---|\n| Acme | $1.2B (user, 2031-03-14) | x |":
+                "| Co | Market cap | Note |\n|---|---|---|\n| Acme | [withheld] (user) | x |",
+        }
+        for a, b in cases.items(): self.assertEqual(L.redact_text(a), b)
+
+    def test_dates_that_do_not_date_a_withheld_value_stay(self):
+        cases = {
+            # a filing's date: a 10-Q cover's share count, a 10-K's public float
+            "The 10-Q cover lists 50,000,000 shares outstanding on 2031-02-03, so a market cap of $1.2B would mean $24 a share.":
+                "The 10-Q cover lists [withheld] shares outstanding on 2031-02-03, so a market cap of [withheld] would mean [withheld] a share.",
+            "The 10-K's $310M (2030-06-28) is public float, not market cap.": "The 10-K's $310M (2030-06-28) is public float, not market cap.",
+            "Market cap $1.2B in March 2031.": "Market cap [withheld] in March 2031.",                    # a month
+            "Revenue was $5M on 2031-03-14.": "Revenue was $5M on 2031-03-14.",                          # no market value
+            "Market cap $1.2B. Revenue grew 9% on 2031-03-14.": "Market cap [withheld]. Revenue grew 9% on 2031-03-14.",
+            "Market cap $1.2B, see https://quotes.example.com/2031-03-14/acme": "Market cap [withheld], see https://quotes.example.com/2031-03-14/acme",
+            "EV ~$1.9B = market cap $1.2B + net debt at 2031-03-31 of $0.7B.":                          # a balance-sheet date
+                "EV ~[withheld] = market cap [withheld] + net debt at 2031-03-31 of [withheld].",
+            "Beta was acquired on 2031-03-14 for an EV of $40M.": "Beta was acquired on 2031-03-14 for an EV of [withheld].",   # an event
+        }
+        for a, b in cases.items(): self.assertEqual(L.redact_text(a), b)
+        self.assertEqual(L.redact_text("Market cap [withheld] (2031-03-14)."), "Market cap [withheld].")   # idempotent on cut text
+        self.assertEqual(L.redact_text("Market cap [withheld]."), "Market cap [withheld].")
+
+    def test_the_note_of_a_record_whose_cap_is_withheld_loses_the_cap_date(self):
+        r = L.scrub(dict(name="Acme", ticker="ACME", market_cap_usd=1.2e9, market_cap_source=self.QUOTE, note="As of 2031-03-14. Gearing for one OEM."))
+        self.assertEqual((r["market_cap_usd"], r["note"]), (None, "Gearing for one OEM."))
+        r = L.scrub(dict(name="Acme", market_cap_usd=1.2e9, market_cap_source=self.QUOTE,
+                         note="Cap as of 2031-03-14 (upstream record). Q3 revenue $73M, filed 2031-03-01."))
+        self.assertEqual(r["note"], "Cap (upstream record). Q3 revenue $73M, filed 2031-03-01.")      # the filing date stays
+        r = L.scrub(dict(name="Acme", market_cap=dict(value_usd=1.2e9, source=self.QUOTE), why="Market cap as of 2031-03-14. Orders rose."))
+        self.assertEqual(r["why"], "Orders rose.")
+        # a withheld cap's own record: its date goes, and so does the day of every withheld figure in it (not the filing's)
+        r = L.scrub(dict(name="Acme", market_cap=dict(value_usd=1.2e9, currency="USD", date="2031-03-14",
+                                                      method="Price: close of $24.00 on 2031-03-14 from a quote page. Shares: 50,000,000 outstanding as of 2031-02-03 (10-Q cover).",
+                                                      source=dict(url=self.QUOTE, quote="Acme Stock Price: Mar 14 Close $24.00"))))
+        self.assertEqual(r["market_cap"], dict(value_usd=None, currency="USD", date=None, note=L.CAP_WITHHELD,
+                                               method="Price: close of [withheld] from a quote page. Shares: [withheld] outstanding as of 2031-02-03 (10-Q cover).",
+                                               source=dict(url=self.QUOTE, quote="Acme Stock Price: [withheld] Close [withheld]")))
+        self.assertEqual(L.scrub(r), r)                                                                # the tracked copy is stable
+        f = dict(name="Acme", market_cap_usd=1.2e9, market_cap_source=self.SEC, note="As of 2031-03-14. Gearing.")
+        self.assertEqual(L.scrub(f), f)                                                                # a cap from a filing keeps its date
+        f = dict(name="Acme", market_cap_usd=None, note="As of 2031-03-14. Gearing.")
+        self.assertEqual(L.scrub(f), f)                                                                # nothing withheld here
+
+    def test_the_private_copy_keeps_the_date(self):
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(config, "ROOT", t):
+            p = os.path.join(t, "research", "x.json"); os.makedirs(os.path.dirname(p))
+            full = dict(updated="2031-03-15", makers=[dict(name="Acme", market_cap_usd=1.2e9, market_cap_source=self.QUOTE,
+                                                           note="As of 2031-03-14. Gearing.", why="Market cap $1.2B on 2031-03-14 (quote page).")])
+            L.write_split(p, full)
+            pub = json.load(open(p))["makers"][0]
+            self.assertEqual((pub["note"], pub["why"]), ("Gearing.", "Market cap [withheld] (quote page)."))
+            self.assertEqual(L.read_json(p), full)
+            self.assertNotIn("2031-03-14", open(p).read())
+
+
+class TestNoLocalPaths(unittest.TestCase):
+    """No tracked file names an agent's scratch path (a temporary folder or the agent's home folder): a public file
+    records a repo path or nothing. The pattern is built from parts so that this file does not hold the paths themselves."""
+    SCRATCH = __import__("re").compile(r"/?tmp/" + "claude" + r"-\d|/root/\." + "claude" + r"\b")
+
+    def test_no_tracked_file_names_a_scratch_path(self):
+        import tests.test_quotes_private as Q
+        bad = [rel for rel, text, _ in Q.repo_text() if self.SCRATCH.search(text)]
+        self.assertEqual(bad, [], "a tracked file names an agent scratch path; record a repo path or null")
+
+    def test_the_pattern(self):
+        for s in ('"context_file": "' + "/tmp/" + "claude-0/x/scratchpad/a.json" + '"', "../../../tmp/" + "claude-0/x/map.json", "/root/." + "claude/projects/x"):
+            self.assertTrue(self.SCRATCH.search(s), s)
+        for s in ("research/chains/raw/optical.json", "/tmp/quotes.csv", "claude-0", "/root/x"):
+            self.assertFalse(self.SCRATCH.search(s), s)
+
+    def test_a_run_records_a_repo_path_or_nothing(self):
+        from engine.discovery import recursive as R
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(config, "ROOT", t):
+            self.assertEqual(R.repo_path(os.path.join(t, "research", "chains", "raw", "optical.json")), "research/chains/raw/optical.json")
+            self.assertIsNone(R.repo_path(os.path.join(os.path.dirname(t), "elsewhere", "map.json")))
+            self.assertIsNone(R.repo_path("/" + "tmp/" + "claude-0/x/scratchpad/map.json"))
 
 
 if __name__ == "__main__":

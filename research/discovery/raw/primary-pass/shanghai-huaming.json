@@ -11,7 +11,7 @@
   "market_cap_usd": {
    "value": null,
    "class": "hypothesis",
-   "basis": "No sourced USD FX rate, so no USD conversion. [withheld] (market cap stated by Guosen on 2026-11-11 at a close of [withheld]) is a broker-stated figure, not a primary source. Cross-check: [withheld] shares x [withheld] = [withheld]. A later broker (Huaxin) gave about [withheld] at [withheld] on 2026-11-06. Stale by about 3 weeks.",
+   "basis": "No sourced USD FX rate, so no USD conversion. [withheld] (market cap stated by Guosen at a close of [withheld]) is a broker-stated figure, not a primary source. Cross-check: [withheld] shares x [withheld] = [withheld]. A later broker (Huaxin) gave about [withheld] at [withheld] on 2026-11-06. Stale by about 3 weeks.",
    "date": "2026-11-11",
    "source": "https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf"
   },
@@ -139,7 +139,7 @@
   ],
   "hypotheses": [
    "Global #2 in tap changers with 17.9% share, top-3 about 82.5%, oil-versus-vacuum mix, lead times of 65-90 weeks versus 10-16 weeks: broker or third-party only, not in the annual report or Q3 report as read",
-   "Market cap about [withheld] at close [withheld] on 2026-11-11 (Guosen), 52-week high [withheld]; forward P/E [withheld]/[withheld]/[withheld]; broker net income forecasts [withheld]/1,[withheld]/1,[withheld] for 2026-28 - https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
+   "Market cap about [withheld] at close [withheld] (Guosen), 52-week high [withheld]; forward P/E [withheld]/[withheld]/[withheld]; broker net income forecasts [withheld]/1,[withheld]/1,[withheld] for 2026-28 - https://pdf.dfcfw.com/pdf/H3_AP202611111831634838_1.pdf",
    "Data-center and grid-upgrade narrative from brokers - https://m.gelonghui.com/news/5354621",
    "H-share issue size and dilution (pending, undisclosed)"
   ]

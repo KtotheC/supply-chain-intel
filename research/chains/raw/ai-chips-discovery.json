@@ -13658,7 +13658,7 @@
      "product": "unverified",
      "listing": "Tokyo Stock Exchange:6920 (correct; also OTC ADR LSRCY). Not an SEC filer.",
      "market_cap_usd": null,
-     "market_cap_source": "Aggregator pages only (Macrotrends ~[withheld] for ADR on 2026-12-03; CompaniesMarketCap ~[withheld] Aug 2026). Not a filing or exchange statement; left null.",
+     "market_cap_source": "Aggregator pages only (Macrotrends ~[withheld] for ADR; CompaniesMarketCap ~[withheld] Aug 2026). Not a filing or exchange statement; left null.",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
       "says": "KLA 10-K (FY ending 2026-06-30) names Lasertec as a competitor in its product markets, and describes reticle inspection (patterned EUV reticle, blank) as its own line.",

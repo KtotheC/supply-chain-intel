@@ -32363,7 +32363,7 @@
     "new_to_engine": true,
     "market_cap_usd": null,
     "market_cap_source": "aggregator pages reported about [withheld] in mid-Nov 2026 versus [withheld] earlier in 2026; not a stated market cap from a primary source, so left null",
-    "market_cap_date": "2026-11-13",
+    "market_cap_date": null,
     "why": "Constraint: dry coolers and condensers for data center heat rejection. Position: a heat exchanger and dry cooler maker, but microchannel share was not found. Earnings lever: data center dry cooler demand. Verifier note: the stock has already re-rated by roughly [withheld], so discovery value is partly gone. Not an SEC filer, so no primary evidence was read.",
     "constraint_evidence": "None found. Qualitative demand signals only (Kaltra +250% y/y data center coil sales, Modine coil growth).",
     "evidence_strength": "weak",

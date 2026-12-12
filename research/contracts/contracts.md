@@ -49,7 +49,7 @@ Committed annual value of active individual contracts: **at least $47.9M**; incr
 | BLZE-COREWEAVE-2026 | CoreWeave, Inc. | active | $335.1M | ? y | $47.9M | unknown | unknown | unknown | multi-exabyte storage capacity must be deployed |
 
 - Aggregates (not added): BLZE-RPO all customers: $400.0M (active, as of 2026-09-30); includes BLZE-COREWEAVE-2026
-- Customer warrant: CoreWeave, Inc. common stock purchase warrants, 4,194,876 shares at $7.6 on 2026-06-16; vesting: Initial 3,053,314 shares: 5% a quarter over five years while the MSA is in effect. Additional 1,141,562 shares: tranches on contracted storage capacity. Unvested shares vest on a change of control. Not revenue.
+- Customer warrant: CoreWeave, Inc. common stock purchase warrants, 4,194,876 shares at $7.6 on 2026-06-16; vesting: Initial 3,053,314 shares: 5% a quarter over five years while the MSA is in effect. Additional 1,141,562 shares: tranches on contracted storage capacity. Unvested shares vest on a change of control; up to 6.6% more shares. Not revenue.
 
 ## BWEN BROADWIND, INC.
 

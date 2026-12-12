@@ -631,7 +631,7 @@
      "Doncasters / DPC Holdings (NYSE:DPC) - confirmed IGT; IPO June 2026",
      "Consolidated Precision Products (private; GE Aerospace acquiring, close est. 2H27)",
      "Chromalloy (private, Veritas)",
-     "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld] on 2026-09-09",
+     "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld]",
      "PTC Industries / Aerolloy (NSE:PTCIL) - VIM superalloy investment castings incl. IGT applications",
      "Wanze (SZ:000534), Tunan (SZ:300855), Gaona (SZ:300034) - China, GT exposure unverified",
      "HD Hyundai Marine Engine (KRX:071970) - casting development MOU with Doosan",
@@ -652,7 +652,7 @@
      "news | https://www.areadevelopment.com/newsItems/9-29-2026/howmet-aerospace-wichita-falls-texas.shtml | ~$70M Wichita Falls superalloy foundry expansion for gas turbine blades, airfoils, vanes",
      "news | https://www.asiae.co.kr/en/article/2025042413382816541 | Doosan-HD Hyundai Marine Engine MOU for gas turbine precision casting and blade material prototypes",
      "trade_press | https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/ | Aerolloy VIM facility for superalloy ingots and investment castings incl. industrial gas turbine applications",
-     "news | https://stock.10jqka.com.cn/20260909/c679742777.shtml | Yingliu closed [withheld], total market cap ~[withheld] (2026-09-09)"
+     "news | https://stock.10jqka.com.cn/20260909/c679742777.shtml | Yingliu closed [withheld], total market cap ~[withheld]"
     ]
    },
    {
@@ -715,7 +715,7 @@
      "Kobe Steel (TYO:5406)",
      "Doosan Enerbility (KRX:034020)",
      "Bohler / Buderus Edelstahl (voestalpine, VIE:VOE)",
-     "Crawford United / Komtek Forge (OTC:CRAWA) - IGT forgings, smaller parts; mkt cap [withheld] (2026-02-05)",
+     "Crawford United / Komtek Forge (OTC:CRAWA) - IGT forgings, smaller parts; mkt cap [withheld]",
      "SIFCO Industries (NYSE American:SIF) - IGT and steam turbine forgings",
      "PTC Industries (NSE:PTCIL) - 4,500/5,100 t open-die press commissioned 2026"
     ],
@@ -1054,7 +1054,7 @@
     "substitution": "Hard: process recipes are qualified to specific furnace designs.",
     "known_makers": [
      "ALD Vacuum Technologies (AMG Critical Materials, AMS:AMG) - confirmed strong turbine blade coating and induction furnace orders",
-     "Retech Systems (SECO/WARWICK, WSE:SWG) - confirmed two VIM EQ/DS casting systems for a power generation turbine customer; SWG mkt cap [withheld] (~2026-11-07)",
+     "Retech Systems (SECO/WARWICK, WSE:SWG) - confirmed two VIM EQ/DS casting systems for a power generation turbine customer; SWG mkt cap [withheld]",
      "Consarc (Inductotherm, private)",
      "Centorr Vacuum Industries (private) - multiple VIM orders 1H26",
      "PVA TePla (ETR:TPE) - vacuum systems, turbine link unconfirmed; mkt cap [withheld] (May 2026)",
@@ -1074,7 +1074,7 @@
      "exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results | AMG Engineering backlog $370M at 2026-03-31; 2025 intake $317M on 'exceptionally strong orders of turbine blade coating and induction furnaces'",
      "company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | Howmet: commitments made Aug 2026 produce capacity ~Aug 2028 because of equipment lead times",
      "trade_press | https://www.metal-am.com/?p=117489 | Centorr 1H26 revenue $18M; orders for multiple VIM furnaces",
-     "web_snippet | https://stockanalysis.com/quote/wse/SWG/market-cap/ | Seco/Warwick market cap [withheld] (page dated ~Nov 7, 2026)"
+     "web_snippet | https://stockanalysis.com/quote/wse/SWG/market-cap/ | Seco/Warwick market cap [withheld] (page)"
     ]
    },
    {
@@ -1557,7 +1557,7 @@
     ]
    }
   ],
-  "notes": "Chain summary (as of 2026-12-04). Demand: gas turbine orders reached ~103 GW in 2025 (+72%) against ~60-70 GW/yr of build capacity. In Q3 2026 GE Vernova held 122 GW of backlog plus reservations and shipped 5 GW. Siemens Energy booked a record 42 GW in FY26. MHI took 8 GW in 1H FY26. Hyperscalers are also buying from Doosan (12 x 380 MW). Net bookings growth slowed in Q3 2026, and part of the queue is slot reservations, not firm orders. The binding constraints sit at L3/L4: (1) SX/DS hot-section castings and ceramic cores. Howmet (>50% IGT blade share) says 2031 is sold out; GE Aerospace is buying CPP for $11.75bn; SpaceX and Boom are building captive foundries. (2) Large Alloy 706/718 wheel forgings and remelt ingot, with 2-3 year wheel lead times. (3) Yttria for TBCs: China export controls, coaters pausing production, ex-China price ~125x the China price, Lynas not producing until 2028. (4) Rhenium and hafnium, by-products with inelastic supply. (5) Furnace equipment: vacuum casting/VIM and EB-PVD builders, roughly 2-year lead time on new capacity.\n\nStart company Broadwind (BWEN; market cap ~[withheld] per task brief, not re-verified). It sits at L2: kitting and light fabrication for combined-cycle GT packages (GE Vernova >10% of revenue, top 5 customers 80%), plus Brad Foote precision gearing for midsized natural gas turbines for an unnamed leading OEM. The OEM is plausibly Solar Turbines or Siemens Energy; this is unconfirmed. Q3'26 revenue was $22.3M. Kitting is low-barrier, so BWEN does not hold a bottleneck; the real chokepoints are 2-3 levels upstream.\n\nSmaller listed names at constrained nodes:\n- SECO/WARWICK (WSE:SWG; [withheld] ~2026-11-07). Its Retech unit has an order for two VIM EQ/DS casting systems for a power-gen turbine customer, and it is supplying a 10th Vector furnace for gas turbine components.\n- AMG Critical Materials (ALD). EB-PVD and induction furnace orders; engineering backlog $370M. Market cap not found.\n- Azad Engineering (NSE:AZAD). MHI single-source nozzle vane LTA, GE Vernova and Siemens Energy LTAs. Market cap not found; share price [withheld] ~2026-10-13.\n- Yingliu (603308; [withheld] 2026-09-09). Sole China supplier of Siemens Energy F/H-class blades.\n- PTC Industries/Aerolloy (NSE:PTCIL). VIM superalloy and IGT castings. Market cap not found.\n- Hangyu (688239). Ring backlog +48.7%, driven by gas turbine LTAs.\n- Doncasters/DPC (NYSE:DPC). IPO 2026-06-25; IGT revenue +43%; Bloomberg put market value at ~[withheld] at debut, current figure not found.\n- SIFCO (SIF) and Crawford United/Komtek (CRAWA; [withheld] 2026-02-05). IGT forgings at small scale.\n- BHI (083650) and SNT Energy (100840). HRSGs.\n- Morgan Advanced Materials (MGAM). Ceramic cores, aero-led.\n- Yttria ex-China aspirants: ReElement (private), USA Rare Earth, Realloys.\n\nConflicts and unknowns:\n- GE Vernova year-end target: 130 GW per Q3 coverage vs earlier >=110-125 GW guidance.\n- Siemens Energy data center share: EUR15bn of backlog vs an unconfirmed '<10%' remark.\n- MHI doubling timeline: '2 years' (2025 Bloomberg) vs FY2030 (2026 reports).\n- No 2026 data found on generator, casing, bearing or NDT lead times. The generator node has no sources.\n- Merchant ceramic core capacity and Cannon-Muskegon capacity are not quantified.\n- Bodycote/Veritas deal status not verified beyond the headline.\n- Haynes ownership (Acerinox) was not re-verified this run.\n- Japanese and Korean small caps (Tocalo, Daiichi Kigenso, HD Hyundai Marine Engine) have unverified gas turbine revenue exposure.\n\nScratch notes: /tmp/chainwork-gas-turbines/notes.md."
+  "notes": "Chain summary (as of 2026-12-04). Demand: gas turbine orders reached ~103 GW in 2025 (+72%) against ~60-70 GW/yr of build capacity. In Q3 2026 GE Vernova held 122 GW of backlog plus reservations and shipped 5 GW. Siemens Energy booked a record 42 GW in FY26. MHI took 8 GW in 1H FY26. Hyperscalers are also buying from Doosan (12 x 380 MW). Net bookings growth slowed in Q3 2026, and part of the queue is slot reservations, not firm orders. The binding constraints sit at L3/L4: (1) SX/DS hot-section castings and ceramic cores. Howmet (>50% IGT blade share) says 2031 is sold out; GE Aerospace is buying CPP for $11.75bn; SpaceX and Boom are building captive foundries. (2) Large Alloy 706/718 wheel forgings and remelt ingot, with 2-3 year wheel lead times. (3) Yttria for TBCs: China export controls, coaters pausing production, ex-China price ~125x the China price, Lynas not producing until 2028. (4) Rhenium and hafnium, by-products with inelastic supply. (5) Furnace equipment: vacuum casting/VIM and EB-PVD builders, roughly 2-year lead time on new capacity.\n\nStart company Broadwind (BWEN; market cap ~[withheld] per task brief, not re-verified). It sits at L2: kitting and light fabrication for combined-cycle GT packages (GE Vernova >10% of revenue, top 5 customers 80%), plus Brad Foote precision gearing for midsized natural gas turbines for an unnamed leading OEM. The OEM is plausibly Solar Turbines or Siemens Energy; this is unconfirmed. Q3'26 revenue was $22.3M. Kitting is low-barrier, so BWEN does not hold a bottleneck; the real chokepoints are 2-3 levels upstream.\n\nSmaller listed names at constrained nodes:\n- SECO/WARWICK (WSE:SWG; [withheld]). Its Retech unit has an order for two VIM EQ/DS casting systems for a power-gen turbine customer, and it is supplying a 10th Vector furnace for gas turbine components.\n- AMG Critical Materials (ALD). EB-PVD and induction furnace orders; engineering backlog $370M. Market cap not found.\n- Azad Engineering (NSE:AZAD). MHI single-source nozzle vane LTA, GE Vernova and Siemens Energy LTAs. Market cap not found; share price [withheld].\n- Yingliu (603308; [withheld]). Sole China supplier of Siemens Energy F/H-class blades.\n- PTC Industries/Aerolloy (NSE:PTCIL). VIM superalloy and IGT castings. Market cap not found.\n- Hangyu (688239). Ring backlog +48.7%, driven by gas turbine LTAs.\n- Doncasters/DPC (NYSE:DPC). IPO 2026-06-25; IGT revenue +43%; Bloomberg put market value at ~[withheld] at debut, current figure not found.\n- SIFCO (SIF) and Crawford United/Komtek (CRAWA; [withheld]). IGT forgings at small scale.\n- BHI (083650) and SNT Energy (100840). HRSGs.\n- Morgan Advanced Materials (MGAM). Ceramic cores, aero-led.\n- Yttria ex-China aspirants: ReElement (private), USA Rare Earth, Realloys.\n\nConflicts and unknowns:\n- GE Vernova year-end target: 130 GW per Q3 coverage vs earlier >=110-125 GW guidance.\n- Siemens Energy data center share: EUR15bn of backlog vs an unconfirmed '<10%' remark.\n- MHI doubling timeline: '2 years' (2025 Bloomberg) vs FY2030 (2026 reports).\n- No 2026 data found on generator, casing, bearing or NDT lead times. The generator node has no sources.\n- Merchant ceramic core capacity and Cannon-Muskegon capacity are not quantified.\n- Bodycote/Veritas deal status not verified beyond the headline.\n- Haynes ownership (Acerinox) was not re-verified this run.\n- Japanese and Korean small caps (Tocalo, Daiichi Kigenso, HD Hyundai Marine Engine) have unverified gas turbine revenue exposure.\n\nScratch notes: /tmp/chainwork-gas-turbines/notes.md."
  },
  "nodes": {
   "hot-section-airfoils": {
@@ -1728,7 +1728,7 @@
       },
       {
        "url": "https://simplywall.st/stock/NYSE/DPC?blueprint=4845133",
-       "says": "Market cap [withheld] (page updated ~Nov 6 2026)",
+       "says": "Market cap [withheld] (page updated [withheld])",
        "source_type": "web_snippet"
       }
      ],
@@ -5048,7 +5048,7 @@
      "makes": "Industrial vacuum systems including vacuum brazing and heat-treatment furnaces. The company is mostly exposed to semiconductors.",
      "position": "Niche in this node",
      "market_cap_usd": null,
-     "market_cap_date": "2026-05",
+     "market_cap_date": null,
      "market_cap_source": "Edison Investment Research gave [withheld] in May 2026 (per parallel agent notes). Left null because the figure is stale and in EUR.",
      "mentions_ai": "unknown",
      "confidence": "low",
@@ -6516,7 +6516,7 @@
    "sec_filer": true,
    "country": "US",
    "makes": "Closed-die forgings for aerospace and industrial gas turbines (smaller parts, not large wheels) at Komtek Forge, Worcester MA. CAD Enterprises machines nickel superalloy components.",
-   "position": "Niche. Brief cites market cap [withheld] (2026-02-05); not re-verified.",
+   "position": "Niche. Brief cites market cap [withheld]; not re-verified.",
    "qualified_with": [],
    "agreements": [],
    "market_cap_usd": null,
@@ -6764,7 +6764,7 @@
     "date": "2026-11-17",
     "says": "An explorer and developer of the La Cobaltera and El Cofre projects with no production. The 10-Q also mentions an EXIM non-binding letter of interest for up to $375M (approved 2026-08-04)."
    },
-   "listing_check": "OTCQB: COBA, per the 10-Q. The quoted close was [withheld] on 2026-09-30, which is a share price, not a market cap.",
+   "listing_check": "OTCQB: COBA, per the 10-Q. The quoted close was [withheld], which is a share price, not a market cap.",
    "agreement_checks": [
     {
      "counterparty": "US Strategic Metals",
@@ -7002,7 +7002,7 @@
  ],
  "hypotheses": {
   "start_company": {
-   "answer": "Broadwind, Inc. (NASDAQ:BWEN). Market cap [withheld] on 2026-12-02 (stockanalysis.com figure stored in the repo's research/market_data/quotes.csv). The company left wind towers when it sold the Abilene plant on 2026-04-30. Its continuing business is two segments plus PRS (pressure reducing systems, kept in Corporate and Other), and from 2026-10-30 also MCM, a transmission and distribution parts maker.\n\n1) INDUSTRIAL SOLUTIONS (IS). This is the former Red Wolf Company in Sanford, NC, bought in 2017 as 'a kitter and assembler of industrial components primarily supporting the global gas turbine market' (10-K FY25).\n- What it does: 'supply chain solutions, light fabrication, inventory management, kitting and assembly services, primarily serving the combined cycle natural gas turbine market'. It 'leverages a global supply chain to provide instrumentation & controls, valve assemblies, sensor devices, fuel system components, electrical junction boxes & wiring, and electromechanical devices' and 'provides packaging solutions and fabricates panels and sub-assemblies' (10-K FY25).\n- So it supplies bought-in balance-of-package and accessory content: I&C, valves, fuel-system parts, wiring and panels. It does not make hot-section, rotor or casing parts.\n- Customers 'supply end-users with natural gas turbines and after-market replacement and efficiency upgrade packages' (10-K FY25). Q3'26 revenue rose on 'higher shipments to new and aftermarket gas turbine customers' (10-Q Q3'26).\n- Q3'26 results: revenue $10.4M (+32%); orders a record $19.6M (+42%, 'new gas turbine projects'); backlog $56.7M (+58%); segment EBITDA $1.4M, a 13.1% margin (EX-99.2 deck).\n- Footprint: a 105k sq ft leased site at YE2025 with 64 IS employees. A 2026 lease amendment 'increased the amount of square footage leased' (10-Q Q3'26).\n\nWhich OEM, turbine models and sites: none is named in any filing. GE Vernova was the only customer above 10% of revenue in 2025 ($100.6M, about 64% of $158.1M, derived), and that revenue was 'reported within the Heavy Fabrications segment and Industrial Solutions segment' (10-K FY25). So GE Vernova is a confirmed IS customer, but how its revenue splits between towers and IS is not disclosed. That the work is GE heavy-duty 7HA/9HA/7F packages for GE Vernova's Greenville, SC plant is my inference only, unverified. Turbine models and customer sites are unknown.\n\n2) GEARING (Brad Foote). Machining is in Cicero, IL (leased 301k sq ft, falling to about 197k from Dec 2026). Heat treat and gearbox repair are at Neville Island, PA (owned, 52k sq ft).\n- Products: 'gearing, gearboxes and precision machined components' plus gearbox repair and heat treat.\n- Markets: 'power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense' (10-K FY25).\n- Gas turbine content: precision-machined gearing for midsized natural gas turbines, sold to one unnamed 'leading OEM of natural gas turbines'. Orders were >[withheld] in Q1'25, then a [withheld] follow-on in July 2025 described as the minimum first-year commitment of a 2-year agreement (investing.com copy of the release), then [withheld] in Mar 2026 for delivery in Q4'[withheld]. The FY24 10-K calls this power generation market 'also known as aeroderivatives'. Who the OEM is (Solar/Caterpillar, Baker Hughes, Siemens Energy or GE Vernova) is unknown.\n- Q3'26 results: revenue $9.6M (+36%); orders $9.8M (-38%, 'absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period'); backlog $37.8M (+64%); segment EBITDA $0.7M. It was the first operating profit since Q2'24.\n- Named competitors: Overton Chicago Gear, Cincinnati Gearing Systems, Milwaukee Gear, Horsburgh & Scott, plus OEMs' in-house gear shops and foreign makers (10-K FY25).\n\n3) WHERE THE PROFIT POOL IS, AND WHERE BROADWIND SITS.\n- OEMs: GE Vernova Power segment EBITDA rose 99% in Q3'26 'due to favorable pricing and higher volume'. Its Power equipment RPO was $54.4B at 2026-09-30, up from $24.7B at YE2025 (GEV 10-Q).\n- Hot-section castings: Howmet gas turbine revenue was $349M vs $241M (+45%), and it holds >50% of IGT blades. DPC grew Engine Products-Europe revenue 47% partly on 'value-based pricing', and OEMs fund about 80% of its capacity and pay reservation fees.\n- Forgings: 2-3 year wheel lead times (MD&A).\n- Coatings: the yttria shortage.\n- Services and aftermarket: the largest and most durable pool. Siemens Energy Gas Services backlog is EUR74bn; GEV Power services RPO is $76.4B.\n- Broadwind sits at the two lowest-barrier nodes in this tree: package kitting of purchased components (node rated low) and load or reduction gearing for mid-size units (rated medium, several qualified gear houses). Its aftermarket exposure is upgrade-package kitting, not hot-gas-path parts.\n\n4) MOAT AND PRICING POWER.\n- IS has no proprietary manufacturing. It resells and assembles purchased I&C, valve and wiring content and 'compete[s] with electrical supply distributors. Our key competitors include Gexpro and other small independent companies' (10-K FY25).\n- Sales are 'generally based on individual POs'. Customers 'may change production quantities or delay production with little advance notice'. Concentration 'may enable our customers to demand pricing and other terms unfavorable to us', and customers may 'become more vertically integrated' (10-K FY25).\n- Gearing has real process skill (gears over 1 m, heat treat, grinding) and holds a qualification with one midsize-GT OEM. That is a modest barrier, and the competitor set is named.\n- No pricing-power evidence:\n  - IS segment EBITDA margin was 10.8% in FY25 and 13.1% in Q3'26 (repo record).\n  - Company adjusted EBITDA was 2.0% of revenue in Q3'26, with a loss from continuing operations in every 2026 quarter.\n  - Capacity is 'available ... subject to labor availability', so it is not scarce.\n- CEO remarks (Q3'26 release, Eric Blashford): power generation was '>70% of our third-quarter order book', up 18% y/y, and 'continued investment in natural gas-fired power generation drove order growth, as Industrial Solutions segment orders and backlog increased to record levels'.\n- The earnings call transcript itself was not read: the web search budget was exhausted.\n\nVerdict: Broadwind is a volume beneficiary of gas turbine demand. It does not hold a bottleneck.",
+   "answer": "Broadwind, Inc. (NASDAQ:BWEN). Market cap [withheld] (a licensed quote, kept in private/research/market_data/quotes.csv). The company left wind towers when it sold the Abilene plant on 2026-04-30. Its continuing business is two segments plus PRS (pressure reducing systems, kept in Corporate and Other), and from 2026-10-30 also MCM, a transmission and distribution parts maker.\n\n1) INDUSTRIAL SOLUTIONS (IS). This is the former Red Wolf Company in Sanford, NC, bought in 2017 as 'a kitter and assembler of industrial components primarily supporting the global gas turbine market' (10-K FY25).\n- What it does: 'supply chain solutions, light fabrication, inventory management, kitting and assembly services, primarily serving the combined cycle natural gas turbine market'. It 'leverages a global supply chain to provide instrumentation & controls, valve assemblies, sensor devices, fuel system components, electrical junction boxes & wiring, and electromechanical devices' and 'provides packaging solutions and fabricates panels and sub-assemblies' (10-K FY25).\n- So it supplies bought-in balance-of-package and accessory content: I&C, valves, fuel-system parts, wiring and panels. It does not make hot-section, rotor or casing parts.\n- Customers 'supply end-users with natural gas turbines and after-market replacement and efficiency upgrade packages' (10-K FY25). Q3'26 revenue rose on 'higher shipments to new and aftermarket gas turbine customers' (10-Q Q3'26).\n- Q3'26 results: revenue $10.4M (+32%); orders a record $19.6M (+42%, 'new gas turbine projects'); backlog $56.7M (+58%); segment EBITDA $1.4M, a 13.1% margin (EX-99.2 deck).\n- Footprint: a 105k sq ft leased site at YE2025 with 64 IS employees. A 2026 lease amendment 'increased the amount of square footage leased' (10-Q Q3'26).\n\nWhich OEM, turbine models and sites: none is named in any filing. GE Vernova was the only customer above 10% of revenue in 2025 ($100.6M, about 64% of $158.1M, derived), and that revenue was 'reported within the Heavy Fabrications segment and Industrial Solutions segment' (10-K FY25). So GE Vernova is a confirmed IS customer, but how its revenue splits between towers and IS is not disclosed. That the work is GE heavy-duty 7HA/9HA/7F packages for GE Vernova's Greenville, SC plant is my inference only, unverified. Turbine models and customer sites are unknown.\n\n2) GEARING (Brad Foote). Machining is in Cicero, IL (leased 301k sq ft, falling to about 197k from Dec 2026). Heat treat and gearbox repair are at Neville Island, PA (owned, 52k sq ft).\n- Products: 'gearing, gearboxes and precision machined components' plus gearbox repair and heat treat.\n- Markets: 'power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense' (10-K FY25).\n- Gas turbine content: precision-machined gearing for midsized natural gas turbines, sold to one unnamed 'leading OEM of natural gas turbines'. Orders were >[withheld] in Q1'25, then a [withheld] follow-on in July 2025 described as the minimum first-year commitment of a 2-year agreement (investing.com copy of the release), then [withheld] in Mar 2026 for delivery in Q4'[withheld]. The FY24 10-K calls this power generation market 'also known as aeroderivatives'. Who the OEM is (Solar/Caterpillar, Baker Hughes, Siemens Energy or GE Vernova) is unknown.\n- Q3'26 results: revenue $9.6M (+36%); orders $9.8M (-38%, 'absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period'); backlog $37.8M (+64%); segment EBITDA $0.7M. It was the first operating profit since Q2'24.\n- Named competitors: Overton Chicago Gear, Cincinnati Gearing Systems, Milwaukee Gear, Horsburgh & Scott, plus OEMs' in-house gear shops and foreign makers (10-K FY25).\n\n3) WHERE THE PROFIT POOL IS, AND WHERE BROADWIND SITS.\n- OEMs: GE Vernova Power segment EBITDA rose 99% in Q3'26 'due to favorable pricing and higher volume'. Its Power equipment RPO was $54.4B at 2026-09-30, up from $24.7B at YE2025 (GEV 10-Q).\n- Hot-section castings: Howmet gas turbine revenue was $349M vs $241M (+45%), and it holds >50% of IGT blades. DPC grew Engine Products-Europe revenue 47% partly on 'value-based pricing', and OEMs fund about 80% of its capacity and pay reservation fees.\n- Forgings: 2-3 year wheel lead times (MD&A).\n- Coatings: the yttria shortage.\n- Services and aftermarket: the largest and most durable pool. Siemens Energy Gas Services backlog is EUR74bn; GEV Power services RPO is $76.4B.\n- Broadwind sits at the two lowest-barrier nodes in this tree: package kitting of purchased components (node rated low) and load or reduction gearing for mid-size units (rated medium, several qualified gear houses). Its aftermarket exposure is upgrade-package kitting, not hot-gas-path parts.\n\n4) MOAT AND PRICING POWER.\n- IS has no proprietary manufacturing. It resells and assembles purchased I&C, valve and wiring content and 'compete[s] with electrical supply distributors. Our key competitors include Gexpro and other small independent companies' (10-K FY25).\n- Sales are 'generally based on individual POs'. Customers 'may change production quantities or delay production with little advance notice'. Concentration 'may enable our customers to demand pricing and other terms unfavorable to us', and customers may 'become more vertically integrated' (10-K FY25).\n- Gearing has real process skill (gears over 1 m, heat treat, grinding) and holds a qualification with one midsize-GT OEM. That is a modest barrier, and the competitor set is named.\n- No pricing-power evidence:\n  - IS segment EBITDA margin was 10.8% in FY25 and 13.1% in Q3'26 (repo record).\n  - Company adjusted EBITDA was 2.0% of revenue in Q3'26, with a loss from continuing operations in every 2026 quarter.\n  - Capacity is 'available ... subject to labor availability', so it is not scarce.\n- CEO remarks (Q3'26 release, Eric Blashford): power generation was '>70% of our third-quarter order book', up 18% y/y, and 'continued investment in natural gas-fired power generation drove order growth, as Industrial Solutions segment orders and backlog increased to record levels'.\n- The earnings call transcript itself was not read: the web search budget was exhausted.\n\nVerdict: Broadwind is a volume beneficiary of gas turbine demand. It does not hold a bottleneck.",
    "sources": [
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926007742/bwen20251231_10k.htm | 10-K FY2025: IS description, Red Wolf, Gexpro competitor, GE Vernova >10% across Heavy Fabrications and IS, gearing competitors, PO-based sales",
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm | 10-Q Q3 2026: segment orders/revenue, -38% Gearing orders, 'new and aftermarket gas turbine customers', Abilene sale",
@@ -7011,14 +7011,14 @@
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm | GE Vernova 10-Q Q3 2026: Power EBITDA +99%, equipment RPO $54.4B",
     "company_release | https://finviz.com/news/111411/broadwind-announces-6-million-follow-on-order-for-precision-machined-gearing-products | $6.0M gearing order for midsized natural gas turbines (Mar 2026)",
     "company_release | https://ng.investing.com/news/company-news/broadwind-secures-6-million-followon-order-for-gas-turbine-components-93CH-2019803 | >$6M follow-on order, minimum first-year commitment of a two-year agreement (Jul 2025)",
-    "web_snippet | /home/user/supply-chain-intel/research/hypotheses/broadwind.md and research/market_data/quotes.csv | repo research record (segment margins, Sanford lease, MCM) and market cap [withheld] at 2026-12-02"
+    "web_snippet | research/hypotheses/broadwind.md and private/research/market_data/quotes.csv | repo research record (segment margins, Sanford lease, MCM) and market cap [withheld]"
    ]
   },
   "hypotheses": [
    {
     "id": "gt-h1-dpc-igt-airfoil-castings",
     "rank": 1,
-    "statement": "Global heavy-duty gas turbine production is expected to increase. GE Vernova shipped 54 heavy-duty units in 2025 (10-K) and plans 70-80 a year from 2026 (oilprice). Siemens Energy is lifting medium-GT capacity from ~50 to ~80 units a year. GE Vernova, Siemens Energy and MHI together are adding ~28 GW a year of capacity by 2030 (Guosen). Each heavy-duty unit requires several hundred DS/SX/EQ cast blades and vanes, plus roughly another set at each hot-gas-path interval (estimate, no source). Only about 5-7 merchant foundries are qualified for large IGT airfoils, and Howmet alone holds more than 50% of IGT blades (Howmet CEO). One of them, DPC Holdings / Doncasters (NYSE:DPC), has a market cap of ~[withheld] (2026-11-06). It is adding capacity: Bochum large-core hall by end-2026, automated shell line mid-2027, and an Auburn, AL superalloy plant under construction. It signed a minimum 10-year contract with an IGT OEM from 2026-09-01 for some of the 'largest and most complex DS/SX IGT blade and vane castings in the world'. The customer pays ~80% of the Bochum capex, and the deal is expected to add more than $100M of revenue at full run rate by 2030/31. DPC also received $98.0M of capacity reservation fees in 9M 2026 (RPO $199.1M).",
+    "statement": "Global heavy-duty gas turbine production is expected to increase. GE Vernova shipped 54 heavy-duty units in 2025 (10-K) and plans 70-80 a year from 2026 (oilprice). Siemens Energy is lifting medium-GT capacity from ~50 to ~80 units a year. GE Vernova, Siemens Energy and MHI together are adding ~28 GW a year of capacity by 2030 (Guosen). Each heavy-duty unit requires several hundred DS/SX/EQ cast blades and vanes, plus roughly another set at each hot-gas-path interval (estimate, no source). Only about 5-7 merchant foundries are qualified for large IGT airfoils, and Howmet alone holds more than 50% of IGT blades (Howmet CEO). One of them, DPC Holdings / Doncasters (NYSE:DPC), has a market cap of ~[withheld]. It is adding capacity: Bochum large-core hall by end-2026, automated shell line mid-2027, and an Auburn, AL superalloy plant under construction. It signed a minimum 10-year contract with an IGT OEM from 2026-09-01 for some of the 'largest and most complex DS/SX IGT blade and vane castings in the world'. The customer pays ~80% of the Bochum capex, and the deal is expected to add more than $100M of revenue at full run rate by 2030/31. DPC also received $98.0M of capacity reservation fees in 9M 2026 (RPO $199.1M).",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7081,7 +7081,7 @@
    {
     "id": "gt-h2-secowarwick-casting-heat-treat-furnaces",
     "rank": 2,
-    "statement": "Global IGT casting capacity is expected to increase. Howmet is adding a ~$70M Wichita Falls foundry plus capacity in Japan, Europe and Virginia. DPC is expanding Bochum and building Auburn. GE Aerospace is buying CPP, and SpaceX and Boom are building captive foundries. The number of new furnace lines is not disclosed (unknown). Each new casting line requires several VIM/DS/SX casting furnaces, and every casting passes through several vacuum heat-treat cycles (estimate). Howmet says capacity committed now arrives about 2 years later because of equipment lead times. Only about 4-6 builders are qualified for VIM/DS/SX casting furnaces (ALD/AMG, Retech/SECO-WARWICK, Consarc, INTECO, Centorr), and about 8-10 for large vacuum heat-treat furnaces. One of them, SECO/WARWICK (WSE:SWG), has a market cap of [withheld] (~[withheld], converted) as of ~2026-11-07. It discloses no capacity constraint. Its recent orders are repeat purchase orders, not multiyear agreements: a 10th Vector vacuum furnace for a gas-turbine-component partner (2026-08-26), and two custom VIM EQ/DS casting systems at its US subsidiary Retech for a power-generation turbine customer.",
+    "statement": "Global IGT casting capacity is expected to increase. Howmet is adding a ~$70M Wichita Falls foundry plus capacity in Japan, Europe and Virginia. DPC is expanding Bochum and building Auburn. GE Aerospace is buying CPP, and SpaceX and Boom are building captive foundries. The number of new furnace lines is not disclosed (unknown). Each new casting line requires several VIM/DS/SX casting furnaces, and every casting passes through several vacuum heat-treat cycles (estimate). Howmet says capacity committed now arrives about 2 years later because of equipment lead times. Only about 4-6 builders are qualified for VIM/DS/SX casting furnaces (ALD/AMG, Retech/SECO-WARWICK, Consarc, INTECO, Centorr), and about 8-10 for large vacuum heat-treat furnaces. One of them, SECO/WARWICK (WSE:SWG), has a market cap of [withheld] (~[withheld], converted). It discloses no capacity constraint. Its recent orders are repeat purchase orders, not multiyear agreements: a 10th Vector vacuum furnace for a gas-turbine-component partner (2026-08-26), and two custom VIM EQ/DS casting systems at its US subsidiary Retech for a power-generation turbine customer.",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7179,7 +7179,7 @@
      "ticker": "CECO",
      "exchange": "NASDAQ",
      "market_cap_usd": null,
-     "market_cap_date": "not found this run",
+     "market_cap_date": null,
      "capacity": "Not disclosed. The 10-Q says projects ran 'without experiencing material delays', so no capacity constraint is reported.",
      "agreements": "Purchase orders and backlog, not multiyear agreements. The ~[withheld] Q1 2026 order (largest single order in company history, natural gas power generation; customer unnamed) is seen only in an aggregator copy of the release (unverified). 'Our customers may have the right to cancel' (10-Q)."
     },
@@ -7240,7 +7240,7 @@
      "ticker": "AZAD",
      "exchange": "NSE/BSE",
      "market_cap_usd": null,
-     "market_cap_date": "not found this run",
+     "market_cap_date": null,
      "capacity": "unknown",
      "agreements": "MHI: 8-year LTCPA (Mar 2026, USD156.36M), from a blog only and unverified. GE Vernova International: Rs960 crore long-term supply agreement for rotating and stationary airfoils (upstox news; date unknown; unverified). Siemens Energy: EUR90.1M over 6 years (Jan 2025; news; unverified). BHEL: Rs52.68 crore rate contract (Oct 2026; news; a rate contract may not commit volume)."
     },
@@ -7299,7 +7299,7 @@
      "ticker": "ATI",
      "exchange": "NYSE",
      "market_cap_usd": null,
-     "market_cap_date": "not found this run",
+     "market_cap_date": null,
      "capacity": "Melting at Monroe and Bakers NC, Richland WA and Lockport NY (VIM, VAR, ESR). Adding a fifth VIM furnace at Monroe. Industry-wide, new VIM/VAR capacity arrives late 2027-2030 (Argus).",
      "agreements": "None specific to IGT found. ATI's 10-K says specialty energy 'includes nuclear power generation and gas turbines' and that 'energy requirements to support data center growth will continue to drive demand'."
     },
@@ -7325,7 +7325,7 @@
    {
     "id": "gt-h6-amg-ald-ebpvd-and-vim",
     "rank": 6,
-    "statement": "Global hot-section airfoil output is expected to rise with GE Vernova heavy-duty production going from 54 to 70-80 units a year, plus aero-engine build rates. The number of coaters needed is unknown. Each XXL EB-PVD coater handles up to 200,000 blades a year (vendor figure). Only 2 Western builders make production EB-PVD coaters (ALD/AMG and VON ARDENNE), and about 4-6 make VIM/DS/SX furnaces. One of them, AMG Critical Materials (Euronext Amsterdam:AMG, owner of ALD), has a market cap of ~[withheld] (dated 2026-07-21; year inferred from snippet). AMG Engineering is selecting a US expansion site. Q3 2026 orders were $85M, 'driven largely by strong orders of turbine blade coating and induction furnaces', but book-to-bill was 0.80x and backlog fell to $366M from $391M. No multiyear agreement was found.",
+    "statement": "Global hot-section airfoil output is expected to rise with GE Vernova heavy-duty production going from 54 to 70-80 units a year, plus aero-engine build rates. The number of coaters needed is unknown. Each XXL EB-PVD coater handles up to 200,000 blades a year (vendor figure). Only 2 Western builders make production EB-PVD coaters (ALD/AMG and VON ARDENNE), and about 4-6 make VIM/DS/SX furnaces. One of them, AMG Critical Materials (Euronext Amsterdam:AMG, owner of ALD), has a market cap of ~[withheld] (year inferred from snippet). AMG Engineering is selecting a US expansion site. Q3 2026 orders were $85M, 'driven largely by strong orders of turbine blade coating and induction furnaces', but book-to-bill was 0.80x and backlog fell to $366M from $391M. No multiyear agreement was found.",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7417,7 +7417,7 @@
      "ticker": "USAR",
      "exchange": "NASDAQ",
      "market_cap_usd": null,
-     "market_cap_date": "not found this run",
+     "market_cap_date": null,
      "capacity": "Serra Verde Phase 1 output is fully committed under offtake. Tonnage and yttrium grade were not quoted this run.",
      "agreements": "15-year, 100% take-or-pay offtake of Serra Verde Phase 1 heavy MREC to US SIIE, LLC, with guaranteed price floors (sales began Nov 2026; 10-Q). A separate MREC offtake (2026-04-20, Ex.10.5) prices yttrium off the yttrium oxide index less separation costs."
     },
@@ -7443,7 +7443,7 @@
    {
     "id": "gt-h8-broadwind-kitting-gearing",
     "rank": 8,
-    "statement": "Global gas turbine package output is expected to increase: GE Vernova sold 86 gas turbine units in 9M 2026 vs 60 (+43%) and ordered 262 vs 114 (10-Q). Each package needs one kit of bought-in instrumentation & controls, valve assemblies, sensors, fuel-system components, junction boxes and wiring. Each mid-size or aeroderivative genset with a speed mismatch needs one load gearbox (10-K FY25; estimate). Qualified suppliers are many, not few: Broadwind names 'electrical supply distributors ... Gexpro and other small independent companies' in kitting, and four named gear houses plus OEM in-house capacity in gearing. One of them, Broadwind (NASDAQ:BWEN), has a market cap of [withheld] (2026-12-02). It has spare capacity 'subject to labor availability' and expanded its Sanford, NC lease in 2026. Its only multi-year arrangement is a 2-year gearing agreement with an unnamed midsize-GT OEM (>$6M minimum first-year commitment; release copy). IS sales are purchase orders. The evidence does not support a bottleneck hypothesis here.",
+    "statement": "Global gas turbine package output is expected to increase: GE Vernova sold 86 gas turbine units in 9M 2026 vs 60 (+43%) and ordered 262 vs 114 (10-Q). Each package needs one kit of bought-in instrumentation & controls, valve assemblies, sensors, fuel-system components, junction boxes and wiring. Each mid-size or aeroderivative genset with a speed mismatch needs one load gearbox (10-K FY25; estimate). Qualified suppliers are many, not few: Broadwind names 'electrical supply distributors ... Gexpro and other small independent companies' in kitting, and four named gear houses plus OEM in-house capacity in gearing. One of them, Broadwind (NASDAQ:BWEN), has a market cap of [withheld]. It has spare capacity 'subject to labor availability' and expanded its Sanford, NC lease in 2026. Its only multi-year arrangement is a 2-year gearing agreement with an unnamed midsize-GT OEM (>$6M minimum first-year commitment; release copy). IS sales are purchase orders. The evidence does not support a bottleneck hypothesis here.",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7512,7 +7512,7 @@
       "ticker": "DPC",
       "exchange": "NYSE",
       "market_cap_usd": null,
-      "note": "Market cap as of 2026-11-06. IGT revenue [withheld] in Q3'26 (+43%). 10-year IGT OEM contract with the customer funding ~80% of capex. [withheld] of reservation fees in 9M'26. 10-Q confirmed.",
+      "note": "IGT revenue [withheld] in Q3'26 (+43%). 10-year IGT OEM contract with the customer funding ~80% of capex. [withheld] of reservation fees in 9M'26. 10-Q confirmed.",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -7576,7 +7576,7 @@
       "ticker": "603308",
       "exchange": "SSE",
       "market_cap_usd": null,
-      "note": "Market cap as of 2026-09-09. Siemens Energy F/H-class blades (news).",
+      "note": "Siemens Energy F/H-class blades (news).",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      }
     ]
@@ -7675,7 +7675,7 @@
       "ticker": "SWG",
       "exchange": "WSE",
       "market_cap_usd": null,
-      "note": "[withheld] as of ~2026-11-07 (converted). Retech has two VIM EQ/DS casting systems on order for a power-gen turbine customer.",
+      "note": "[withheld] (converted). Retech has two VIM EQ/DS casting systems on order for a power-gen turbine customer.",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -7813,7 +7813,7 @@
       "ticker": "BWEN",
       "exchange": "NASDAQ",
       "market_cap_usd": null,
-      "note": "As of 2026-12-02. Gearing for midsized GTs for one unnamed OEM. Q3'26 Gearing orders -38%, backlog $37.8M.",
+      "note": "Gearing for midsized GTs for one unnamed OEM. Q3'26 Gearing orders -38%, backlog $37.8M.",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      }
     ]
@@ -7981,7 +7981,7 @@
    },
    {
     "name": "Anhui Yingliu (SSE:603308)",
-    "why": "Market cap ~[withheld] (~[withheld]) at 2026-09-09 against reported aero-engine and gas turbine orders of just over [withheld] in 2025. Its sole-source Siemens Energy F/H blade status is real but rests on news only. The valuation looks to already discount years of growth."
+    "why": "Market cap ~[withheld] (~[withheld]) against reported aero-engine and gas turbine orders of just over [withheld] in 2025. Its sole-source Siemens Energy F/H blade status is real but rests on news only. The valuation looks to already discount years of growth."
    },
    {
     "name": "Woodward (NASDAQ:WWD)",
@@ -8023,7 +8023,7 @@
    }
   ],
   "evidence_gaps": [
-   "The web search budget was exhausted before this step. Market caps are missing for HWM, ATI, CRS, CECO, WWD, Azad, PTC Industries, Hangyu, JSW, Morgan Advanced Materials, USAR, Almonty, SIFCO, Oerlikon and Sulzer. The only sourced caps are DPC [withheld] (2026-11-06), Yingliu ~[withheld] (2026-09-09), SECO/WARWICK [withheld] (~2026-11-07), AMG [withheld] (2026-07-21, year inferred) and Broadwind [withheld] (2026-12-02).",
+   "The web search budget was exhausted before this step. Market caps are missing for HWM, ATI, CRS, CECO, WWD, Azad, PTC Industries, Hangyu, JSW, Morgan Advanced Materials, USAR, Almonty, SIFCO, Oerlikon and Sulzer. The only sourced caps are DPC [withheld], Yingliu ~[withheld], SECO/WARWICK [withheld], AMG [withheld] (year inferred) and Broadwind [withheld].",
    "Airfoils per heavy-duty unit (blades and vanes by stage for 7HA/9HA/SGT-8000H/M501J) are estimates. No primary count was found, which weakens every hot-section content figure.",
    "Production vs plan conflict: GE Vernova shipped 47 heavy-duty units in 9M'26 (vs 44), about a 63/yr run-rate, while the oilprice article cites a 70-80/yr plan from 2026. The binding constraint behind flat shipments (castings, forgings or assembly) is not proven.",
    "The DPC 10-year IGT OEM counterparty is unnamed. The split of the $199.1M RPO and $98.0M reservation fees between aero and IGT is not disclosed. The >$200M project size and take-or-pay wording come only from release and slide summaries.",
@@ -8069,7 +8069,7 @@
    ],
    "corrections": [
     {
-     "claim": "DPC Holdings has a market cap of ~[withheld] (2026-11-06)",
+     "claim": "DPC Holdings has a market cap of ~[withheld]",
      "correction": "Unverified; set market_cap_usd to null. Shares outstanding were [withheld] at 2026-11-02. [withheld] would mean about [withheld] a share, below the [withheld] IPO price (derived, not sourced). No dated market cap source was found because the web search budget was exhausted.",
      "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'As of November 2, 2026, the registrant had 149,393,016 ordinary shares, no par value, outstanding.'"
     },
@@ -8169,7 +8169,7 @@
      "source": "trade_press | https://themachinemaker.com/news/retech-secures-order-for-two-custom-vim-casting-systems-for-turbine-manufacturing/ (as cited in hypothesis; date not stated)"
     },
     {
-     "claim": "Market cap ~[withheld] as of 2026-11-07",
+     "claim": "Market cap ~[withheld]",
      "correction": "The stated figure is [withheld] from a stockanalysis.com web snippet dated about 2026-11-07, almost 4 weeks old. The USD figure is a conversion, not a stated market cap. I could not refresh it because the web-search budget was exhausted, so the current value is unverified.",
      "source": "web_snippet | https://stockanalysis.com/quote/wse/SWG/market-cap/"
     }

@@ -12,7 +12,10 @@ key (or swaps in its "<key>_public" text), removes the tag, and leaves "withheld
 Every writer of tracked files (research/**, sectors/*/site/*.json, sectors/*/data/**) writes
 public_view(x); with --private the full x is also written under private/ (engine.config.PRIVATE_DIR, ignored
 by git). Quote-site figures a person typed are kept in private/research/market_data/quotes.csv (the CSV provider reads
-that file first and marks its rows licensed); a public research/market_data/quotes.csv, if one is ever added, is not licensed.
+that file first and marks its rows licensed); a public research/market_data/quotes.csv, if one is ever added, is not licensed,
+and only its rows marked typed (label "csv:research/market_data/quotes.csv (typed)") count as a public market-cap source.
+A label that mentions user-supplied quotes or a quote website is never public. A price date (pxDate, price_date) stays in
+a public copy only next to a market number that stays.
 Missing values stay missing: nothing here replaces a dropped number with an estimate.
 """
 import copy, json, os, shutil
@@ -43,11 +46,15 @@ def tag(rec, keys):
     return rec
 
 def public_view(obj):
-    """A copy of obj with every licensed value dropped (see the module docstring)."""
+    """A copy of obj with every licensed value dropped (see the module docstring). A record whose market label names
+    quote rows a person typed or a quote website (any csv label but the public typed one, or any label QUOTE_SRC
+    matches: user-supplied, a quote-site URL or name such as stockanalysis.com, Yahoo Finance, LSEG) loses its market
+    numbers, their date and the label even when no writer tagged them licensed, so a writer that uses public_view
+    without scrub (score.write, contracts.write_md) never prints them."""
     if isinstance(obj, list): return [public_view(x) for x in obj]
     if not isinstance(obj, dict): return copy.deepcopy(obj)
     lic = obj.get("licensed")
-    if not isinstance(lic, list): return {k: public_view(v) for k, v in obj.items()}
+    if not isinstance(lic, list): return _drop_quote(obj, {k: public_view(v) for k, v in obj.items()})
     out = {}
     for k, v in obj.items():
         if k == "licensed" or k.endswith("_public") and k[:-7] in lic: continue
@@ -56,6 +63,39 @@ def public_view(obj):
             continue
         out[k] = public_view(v)
     out["withheld"] = NOTE
+    return _drop_quote(obj, out)
+
+# the market numbers of a record and their dates, nulled (keys kept) when its label names typed quote rows or a quote site
+_QUOTE_NUMS = ("market_cap", "market_cap_usd", "market_cap_local", "fd_market_cap", "mcap", "enterprise_value", "enterprise_value_usd", "ev",
+               "ev_usd", "price", "close", "adv", "adv_usd_30d")
+_QUOTE_DATES = ("pxDate", "price_date", "market_cap_date", "mcap_date", "ev_date", "enterprise_value_date", "fd_market_cap_date")
+
+def _quote_label(src):
+    """A market label naming quote rows a person typed or a quote website: a csv label other than the public typed one
+    (the private quotes.csv, the old public path with a user-supplied note, ...) or any label QUOTE_SRC matches (the same
+    test _public_source applies: user-supplied, 'quote site', a quote-site URL or name such as stockanalysis.com,
+    Yahoo Finance, LSEG). A dict label is read by its url."""
+    if isinstance(src, dict): src = src.get("url")
+    return isinstance(src, str) and not _public_source(src) and (src.startswith("csv:") or bool(QUOTE_SRC.search(src)))
+
+def _quote_labels(obj):
+    """The market labels of a record: its label keys, the source of a cap held as a dict, and its plain source when it
+    holds a market number."""
+    out = [obj.get(k) for k in _CAP_SRC]
+    for k in ("market_cap", "market_cap_usd", "enterprise_value_usd"):
+        if isinstance(obj.get(k), dict): out.append(obj[k].get("source"))
+    if any(k in obj for k in _QUOTE_NUMS): out.append(obj.get("source"))
+    return out
+
+def _drop_quote(obj, out):
+    if not any(_quote_label(s) for s in _quote_labels(obj)): return out
+    for k in _QUOTE_NUMS + _QUOTE_DATES + _CAP_SRC:
+        if k not in out: continue
+        v = out[k]
+        if k == "market_cap_source": out[k] = CAP_WITHHELD                     # as scrub labels a withheld market_cap_usd
+        elif k in _CAP_SRC: out[k] = None                                      # a label, a url dict included
+        elif isinstance(v, dict): out[k] = dict(v, **{x: None for x in ("value", "value_usd", "value_local") if x in v})
+        elif not isinstance(v, list): out[k] = None
     return out
 
 def has_licensed(obj):
@@ -87,11 +127,16 @@ def write_text(path, text):
     with open(tmp, "w") as fh: fh.write(text)
     os.replace(tmp, path)
 
+def public_copy(obj):
+    """What a tracked file holds for obj: scrub(public_view(obj)), with the caps the full obj withholds (licensed ones
+    public_view drops before scrub sees them) and the licensed quotes.csv caps cut from text that names their company."""
+    return scrub(public_view(obj), caps=withheld_caps(obj) + quote_caps())
+
 def write_json(path, obj, private=False, **kw):
-    """Write scrub(public_view(obj)) to path (a tracked file), and the full obj to its twin under private/ when
+    """Write public_copy(obj) to path (a tracked file), and the full obj to its twin under private/ when
     private is true. Returns the private path or None."""
     kw = kw or dict(indent=1)
-    write_text(path, json.dumps(scrub(public_view(obj)), **kw))
+    write_text(path, json.dumps(public_copy(obj), **kw))
     if not private and not os.path.exists(private_twin(path, create=False)): return None     # an existing twin is kept in step
     tw = private_twin(path)
     write_text(tw, json.dumps(obj, **kw))
@@ -204,6 +249,11 @@ _REV_ROW = re.compile(r"^\s*\d+(?:\.\d+)?\s*[x×]\s*$")
 # a table cell "$1.03B (0.3x)": a value with its multiple of today's market cap in brackets
 _CELL_MULT = re.compile(r"((?:US\$|\$|€|£|¥)\s?\d[\d,.]*\s?(?:[KMB]|bn|mn)?\s*)\(\s*~?\d+(?:\.\d+)?\s*[x×]\s*\)")
 
+def _market_cell(c):
+    """A cell of a market-value column without its figures, and without the day it dates a withheld one (cut_dates)."""
+    c = _redact_all(c)
+    return cut_dates(c) if WITHHELD in c else c
+
 def _redact_tables(s):
     if "|" in s and _CELL_MULT.search(s):
         s = "\n".join(_CELL_MULT.sub(lambda m: m.group(1) + "(" + WITHHELD + ")", l) if l.lstrip().startswith("|") else l for l in s.split("\n"))
@@ -224,7 +274,7 @@ def _redact_tables(s):
             while j < len(lines) and lines[j].lstrip().startswith("|"):
                 if cols:
                     cells = _cells(lines[j])
-                    new = [_redact_all(c) if k in cols else c for k, c in enumerate(cells)]
+                    new = [_market_cell(c) if k in cols else c for k, c in enumerate(cells)]
                     if new != cells:
                         lead = lines[j][:len(lines[j]) - len(lines[j].lstrip())]
                         lines[j] = lead + "|" + "|".join(new) + ("|" if lines[j].rstrip().endswith("|") else ""); changed = True
@@ -239,7 +289,7 @@ def _redact_tables(s):
 # money, plain amounts, percentages and multiples (years, dates and small counts stay). The sentence after one that
 # names a market cap also loses its money figures ("Market cap not verified. The $3.3B figure ...").
 _EVF = r"(?-i:\bEV\b)(?=\s*(?:of|at|about|around|roughly|is|was|~|=|:)?\s*~?(?:US\$|A\$|\$|€|£|¥|[A-Z]{3}\s?~?\d|\d[\d.,]*\s*(?:bn|b|m|mn|billion|million)\b))"
-CAPWORDS = re.compile(r"market[\s_-]*cap(?:itali[sz]ation)?s?\b|mkt\.?\s*caps?\b|(?:\b|_)m-?caps?\b|\bfloat\s+cap\b|\bput\s+(?:the|its)\s+cap\b|"
+CAPWORDS = re.compile(r"market[\s_-]*cap(?:itali[sz]ation)?s?\b|\bmarket_cap_(?:usd|local)\s+(?:of|was|is|=|:)\s+~?(?:US\$|\$|[A-Z]{3}\s?)?\d|mkt\.?\s*caps?\b|(?:\b|_)m-?caps?\b|\bfloat\s+cap\b|\bput\s+(?:the|its)\s+cap\b|"
                       r"\d(?:[\d,]*\d)?(?:\.\d+)?\s?(?:[MBK]|bn|mn|m|million|billion)\+?\s+(?:market\s+)?cap\b|"
                       r"\d(?:[\d,]*\d)?(?:\.\d+)?\s?(?:[MBK]|bn|mn|m|million|billion)\s+(?-i:EV)\b|(?-i:\bEV\s*=)|\b(?:small|mid|large|micro|mega|nano|unknown)[- ]?caps?\b|\(cap\b|\bcap\s+(?:about|around|near|~)|\bcurrent\s+cap\b|"
                       r"\b(?:on|at)\s+an?\s+\S+\s+cap\b|market\s+value\s+of\s+(?:the\s+|its\s+)?(?:common\s+)?(?:stock|shares|equity|the\s+company)|"
@@ -276,7 +326,8 @@ MKT_SENT = re.compile(
     r"investing\.com|yahoo|stockanalysis|macrotrends|zacks|morningstar|tickeron|finviz|trefis|google\s+finance|marketscreener|simply\s*wall|"
     r"companiesmarketcap|macroaxis|tradingview|stocknear|screener(?:\.in)?\b|tickertape|tijori|goodinfo|kabutan|kabuyoho|traders\.co\.jp|"
     r"\bmonex\b|uanalyze|marketbeat|aj\s*bell|stockopedia|tipranks|public\.com|\bsyfe\b|strefa\s+inwestor|gurufocus|cmc\s+markets|247wallst|"
-    r"rupeezy|icicidirect|\bLSEG\b|refinitiv|factset|capital\s*iq|收盘|股价|涨幅|跌幅|目标价|市盈率|"
+    r"rupeezy|icicidirect|\bLSEG\b|refinitiv|factset|capital\s*iq|motley\s*fool\s+(?:quote\s+)?page|fool\.com(?:\.au)?/quote|heygotrade|"
+    r"收盘|股价|涨幅|跌幅|目标价|市盈率|"
     # "so $3.3B would mean about $22 a share": a price per share worked out from a market cap
     r"\b(?:would|which|that|this)\s+(?:mean|means|imply|implies)\b(?:[^.;]|\.(?=\d)){0,80}?\b(?:a|per)\s+share\b|"
     # a price in pence ("34.20p on 9 Nov"), a quoted price ("put the price at NT$1,240")
@@ -404,7 +455,7 @@ def redact_text(s):
         carry = nxt
         changed = changed or new != seg
         out.append(new)
-    return "".join(out) if changed else s
+    return cut_cap_dates("".join(out) if changed else s)
 
 def _weak_price(seg):
     """Money figures within 40 characters of a bare "price" when a listed security is named nearby (not a price per
@@ -420,18 +471,171 @@ def _weak_price(seg):
             out.append(seg[last:a]); out.append(WITHHELD); last = b
     return "".join(out) + seg[last:] if out else seg
 
+# ---------------------------------------------------------------- the date of a withheld market value goes with it
+# The day a quote was read, with the public share count, gives the market cap back from any price history. So a sentence
+# that holds a withheld market value ([withheld] with market-cap words, a "(TICKER; [withheld] ...)" cap, or a dated amount
+# alone) loses its day-precise dates as well, and so does a market-value table cell. A date tied to a filing (a 10-Q
+# cover's share count, a 10-K's public float) stays, and so do months and years. A record whose market cap is withheld
+# also loses the date its note gives the cap ("As of 2031-03-14.", "Cap as of ..."). The private copy keeps the full text.
+_MON = (r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|"
+        r"Nov(?:ember)?|Dec(?:ember)?)(?![A-Za-z])")
+# 2031-03-14, ~2031-03-14, 14 Mar, 14-Mar-2031, 14 Mar 2031, Mar 14, Mar. 14, 2031 (the full stop after "14 Mar." ends a sentence)
+DAY_DATE = re.compile(r"~?(?:(?<![\d-])(?:19|20)\d\d-[01]\d-[0-3]\d(?!\d)"
+                      r"|(?<![\w.,])[0-3]?\d(?:st|nd|rd|th)?[ -]" + _MON + r"(?:\.?[ -](?:19|20)\d\d(?!\d))?"
+                      r"|(?<!\w)" + _MON + r"\.? [0-3]?\d(?:st|nd|rd|th)?(?![\d,.]\d|\d)(?:,? (?:19|20)\d\d(?!\d))?)")
+# a date tied to a filing: a filing form, its cover, a share count outstanding or a public float just before it (or just after)
+FILING_REF = re.compile(r"\b(?:10-?K|10-?Q|20-?F|40-?F|6-?K|8-?K|S-1|F-1|424B\d?|DEF\s?14A)\b|\bcover(?:\s+page)?\b|\bfil(?:ing|ed)\b|"
+                        r"\boutstanding\b|non-?affiliate|public\s+float|\bfloat\s+value\b|annual\s+report|prospectus|\bXBRL\b|"
+                        r"\bcircular\b|\bRNS\b|\bIPO\b|(?:interim|half-year|quarterly)\s+report|\bSEC\b|\bEDGAR\b", re.I)
+_SEC_LINK = re.compile(r"sec\.gov/\S+", re.I)
+# the day a share count is given for ("[withheld] shares at 2031-03-14"): a filing's cover date, not a quote's; the day of an
+# event ("acquired 2031-03-14 for an EV of [withheld]")
+_SHARES_AT = re.compile(r"\bshares\s+(?:outstanding\s+)?(?:at|as\s+of|on)\s+~?$", re.I)
+# the day of a balance-sheet figure ("net debt at 2031-03-14", "a 14 Mar net debt"): a period end, not a quote's day
+_BALANCE_AT = re.compile(r"\b(?:net\s+debt|debt|net\s+cash|cash|leases|borrowings|balance\s+sheet)\s+(?:at|as\s+of|on)\s+~?$", re.I)
+_BALANCE_AFTER = re.compile(r"\s+(?:net\s+debt|debt|net\s+cash|cash|leases|borrowings|balance\s+sheet)\b", re.I)
+_EVENT_AT = re.compile(r"\b(?:acquired|bought|sold|signed|announced|completed|formed|founded|merged|awarded|granted|launched|"
+                       r"commissioned)\s+(?:on\s+)?~?$", re.I)
+# market-value words in a sentence whose figures are already withheld: CAPWORDS, a field name ("market_cap_usd"), "(cap",
+# a leading "Cap", "EV ~[withheld]", "sourced caps", "enterprise value", "market value"
+_HELD_WORDS = re.compile(r"market[\s_-]*cap|mkt\.?\s*caps?\b|(?<![A-Za-z])m-?caps?\b|\b(?:sourced|unsourced|quoted|implied|current|float|"
+                         r"stated|reported|total)\s+caps?\b|^\W*caps?\b|\(caps?\b|\bcap\s+(?:as\s+of|about|around|~)|enterprise[\s_-]*values?|"
+                         r"\bmarket\s+value|(?-i:(?<![A-Za-z])EV(?![A-Za-z]))(?=\s*(?:/\s*\w+|of|at|about|around|roughly|is|was|~|=|:)?\s*~?"
+                         r"(?:\[withheld\]|US\$|\$|€|£|¥|\d))|\b(?:small|mid|large|micro|nano|mega)[- ]?caps?\b", re.I)
+_TICK_W = re.compile(r"\((?:[A-Z]{2,6}:\s?[A-Z0-9.]{1,10}|\d{4,6}(?:\.[A-Z]{2})?|[A-Z]{1,5}(?:\.[A-Z]{1,2})?)\s*;\s*~?\[withheld\][^()]{0,40}\)")
+_DATED_AMOUNT = re.compile(r"^\W*~?\[withheld\]\s+as\s+of\s+", re.I)
+_CUT_SPLIT = re.compile(r"((?<=[.!?])\s+|\n)")     # sentences (a ";" does not end one here: "(dated 2031-03-14; year inferred)")
+_W = r"(?:(?:as\s+of|dated|on|at|about|around|approximately|likely|c\.|ca\.)\s+)*~?"
+_L_PAREN = re.compile(r"\(\s*" + _W + r"$", re.I)
+_L_SEP = re.compile(r"\s*[,;]\s*" + _W + r"$", re.I)
+_L_PREP = re.compile(r"[ \t]+(?:as\s+of|dated|on|at|from|around|since)\s+(?:(?:about|around|approximately)\s+)?~?$", re.I)
+_L_START = re.compile(r"^\W*(?:as\s+of|dated|on)\s+(?:(?:about|around|approximately)\s+)?~?$", re.I)
+_L_VALUE = re.compile(r"\[withheld\][ \t]+$")
+_R_CLOSE, _R_SEP = re.compile(r"\s*\)"), re.compile(r"\s*[,;]\s*")
+_EMPTY = re.compile(r"^\W*(?:(?:market\s+)?caps?|as\s+of)?\W*$", re.I)
+
+def filing_date(s, a, b):
+    """Whether the date s[a:b] is tied to a filing: a filing reference within 60 characters before it or 40 after it, an SEC
+    link within 150 before it (a quote from the filing), a share count's date, an event's day or a balance-sheet date."""
+    return bool(FILING_REF.search(s, max(0, a - 60), a) or FILING_REF.search(s, b, min(len(s), b + 40))
+                or _SEC_LINK.search(s, max(0, a - 150), a)
+                or _SHARES_AT.search(s, max(0, a - 40), a) or _EVENT_AT.search(s, max(0, a - 30), a)
+                or _BALANCE_AT.search(s, max(0, a - 40), a) or _BALANCE_AFTER.match(s, b))
+
+def _drop_date(s, a, b):
+    """s without the date s[a:b] and the words that only frame it: "(2031-03-14)" goes with its brackets, "(2031-03-14,
+    upstream record)" keeps "(upstream record)", "(user, 2031-03-14)" keeps "(user)", " on 2031-03-14" and " as of ~2031-03-14"
+    go whole. A date that none of these frame becomes [withheld]."""
+    L, R = s[:a], s[b:]
+    m = _L_PAREN.search(L)
+    if m:
+        r = _R_CLOSE.match(R)
+        if r: return L[:m.start()].rstrip(" \t") + R[r.end():]
+        r = _R_SEP.match(R)
+        if r: return L[:m.start()] + "(" + R[r.end():]
+    m = _L_SEP.search(L)
+    if m and (_R_CLOSE.match(R) or _R_SEP.match(R)): return L[:m.start()] + R
+    m = _L_PREP.search(L)
+    if m: return (L[:m.start()].rstrip(",;") if re.match(r"\s*[:;,.)]", R) else L[:m.start()]) + R
+    m = _L_START.search(L)
+    if m: return L[:m.start()] + R.lstrip(" ,")
+    if _L_VALUE.search(L): return L.rstrip(" \t") + R       # "[withheld] 2031-03-14)": the date of the value just before it
+    return L + WITHHELD + R
+
+def cut_dates(s, keep_filing=True):
+    """s with its day-precise dates dropped (_drop_date), except those tied to a filing when keep_filing, and those in a
+    link (a source's address stays whole)."""
+    links = [(u.start(), u.end()) for u in URL.finditer(s)] if "/" in s else []
+    for m in reversed(list(DAY_DATE.finditer(s))):
+        if any(a <= m.start() < b for a, b in links): continue
+        if not (keep_filing and filing_date(s, m.start(), m.end())): s = _drop_date(s, m.start(), m.end())
+    return s
+
+def _withheld_value_text(seg):
+    return WITHHELD in seg and bool(CAPWORDS.search(seg) or _HELD_WORDS.search(seg) or _DATED_AMOUNT.match(seg))
+
+def _drop_segment(parts, i):
+    """Drop sentence i of parts (sentences and their separators) with the separator after it (or before it, at the end)."""
+    if i + 1 < len(parts): parts[i + 1] = ""
+    elif i > 0 and "\n" not in parts[i - 1]: parts[i - 1] = ""
+    return ""
+
+def cut_cap_dates(s):
+    """s with the day-precise dates of each sentence that holds a withheld market value dropped (see above): a sentence with
+    [withheld] and market-cap words, a dated amount alone ("[withheld] as of <day>"), and a "(TICKER; [withheld] <day>)"
+    cap. A sentence left with nothing but "Market cap." goes. s itself when nothing matches."""
+    if not isinstance(s, str) or WITHHELD not in s or not DAY_DATE.search(s): return s
+    if "(" in s: s = _TICK_W.sub(lambda m: cut_dates(m.group(0)), s)
+    parts = _CUT_SPLIT.split(s)
+    for i in range(0, len(parts), 2):
+        seg = parts[i]
+        if _withheld_value_text(seg) and DAY_DATE.search(seg):
+            new = cut_dates(seg)
+            if new != seg and _EMPTY.match(new): new = _drop_segment(parts, i)
+            parts[i] = new
+    return "".join(parts)
+
+# in a record whose market cap is withheld, a note sentence that gives the cap's date: "As of 2031-03-14.", "Cap as of
+# 2031-03-14 (upstream record).", "Market cap as of 2031-03-14."
+_NOTE_DATE = re.compile(r"^\W*(?:as\s+of|dated)\s|\bcaps?\b", re.I)
+
+_NOTE_KEEP = ("name", "ticker", "exchange", "url", "date", "class", "currency", "market_cap_source", "label")
+
+def cut_note_dates(s, held=False):
+    """The note of a record whose market cap is withheld, without the dates its sentences give that cap (_NOTE_DATE); with
+    held (a string of the withheld cap's own record: its method, basis or quote), also the dates of every sentence with a
+    withheld figure ("Price: close of [withheld] on <day>")."""
+    if not isinstance(s, str) or not DAY_DATE.search(s): return s
+    parts = _CUT_SPLIT.split(s)
+    for i in range(0, len(parts), 2):
+        seg = parts[i]
+        if (_NOTE_DATE.search(seg) or held and WITHHELD in seg) and DAY_DATE.search(seg):
+            new = cut_dates(seg)
+            if new != seg and _EMPTY.match(new): new = _drop_segment(parts, i)
+            parts[i] = new
+    return "".join(parts)
+
+# a weekday or a count of days from a dated filing gives the day of a quote as well as a date does ("close on Mon
+# [withheld]", "price and shares dated 2 days apart", "the share count is dated 12 days earlier"); a bound ("within 10 days",
+# "more than 10 days earlier") does not
+REL_DAY = re.compile(r"(?-i:\b(?:Mon|Tue|Tues|Wed|Thu|Thur|Thurs|Fri)(?:day)?\b|\b(?:Satur|Sun)day\b)"
+                     r"|(?<!than )(?<!within )(?<!over )(?<!under )(?<!least )(?<!most )\b\d+\s+(?:trading\s+|calendar\s+|business\s+)?days?\s+"
+                     r"(?:apart|before|after|earlier|later|prior)\b", re.I)
+
+def _cut_held(o, top=True):
+    """A withheld cap's own record ({"value_usd": None, ..., "note": CAP_WITHHELD}) with cut_note_dates(held) on its strings,
+    nested ones included ("source": {"quote": ...}), except names and links, and their weekdays and day counts (REL_DAY)
+    withheld; its own "date" (the day of the cap) goes, and so does the "date" of a source nested in it."""
+    if isinstance(o, dict):
+        o = {k: (v if k in _NOTE_KEEP else _cut_held(v, False)) for k, v in o.items()}
+        if isinstance(o.get("date"), str) and DAY_DATE.search(o["date"]): o["date"] = None
+        return o
+    if isinstance(o, list): return [_cut_held(v, False) for v in o]
+    o = cut_note_dates(o, True)
+    return REL_DAY.sub(WITHHELD, o) if isinstance(o, str) else o
+
 PUBLIC_CSV = "csv:research/market_data/quotes.csv"
+# the label CSVProvider writes for a row of the PUBLIC quotes.csv whose source column is "typed": a figure a person typed
+# that may be redistributed. The only csv label that is a public source.
+PUBLIC_TYPED = PUBLIC_CSV + " (typed)"
+# a label that names quotes a person read off a quote website, or the website itself: never public, whatever path it names
+QUOTE_SRC = re.compile(r"user[\s_-]*supplied|quote[\s_-]*(?:site|page|website)|stock\s*quote|stockanalysis|yahoo|finviz|google\s*finance|"
+                       r"google\.com/finance|marketwatch|investing\.com|macrotrends|zacks|morningstar|seeking\s*alpha|tradingview|"
+                       r"marketscreener|companiesmarketcap|macroaxis|stocknear|marketbeat|tipranks|gurufocus|barchart|benzinga|"
+                       r"nasdaq\.com|stockopedia|simply\s*wall|koyfin|tickertape|screener\.in|\bft\.com|wsj\.com|cnbc|bloomberg|reuters|"
+                       r"\bLSEG\b|refinitiv|factset|capital\s*iq|s&p\s*global\s*market|tickeron|trefis|tijori|goodinfo|kabutan|kabuyoho|"
+                       r"traders\.co\.jp|\bmonex\b|uanalyze|aj\s*bell|public\.com|\bsyfe\b|strefa\s+inwestor|cmc\s+markets|247wallst|"
+                       r"rupeezy|icicidirect|motley\s*fool\s+(?:quote\s+)?page|fool\.com(?:\.au)?/quote|heygotrade|aggregator", re.I)
 
 def _public_source(src):
-    """A source the public copy may show a market cap from: an SEC filing, or a quote typed into the PUBLIC
-    research/market_data/quotes.csv (source "csv:research/market_data/quotes.csv (...)"). A source naming private/
-    (the quote-site rows, which are not redistributable), a price-history file (licensed), any other csv path, or a
-    path that climbs out with ".." is not public."""
-    if not isinstance(src, str): return False
-    if SEC_URL.match(src): return True
-    if not src.startswith(PUBLIC_CSV): return False
-    rest = src[len(PUBLIC_CSV):]
-    return rest == "" or rest.startswith(" ")      # "quotes.csv" or "quotes.csv (note)", not "quotes.csv/../x" or "quotes.csvx"
+    """A source the public copy may show a market cap from: an SEC filing, or a row of the PUBLIC
+    research/market_data/quotes.csv marked typed (exactly "csv:research/market_data/quotes.csv (typed)"). Not public:
+    a label that mentions user-supplied quotes or a quote website (stockanalysis, yahoo, finviz, google finance,
+    marketwatch, ...), a source naming private/ (the quote-site rows, which are not redistributable), a price-history
+    file (licensed), the public csv without the typed marker or with any other note, any other csv path, or a path
+    that climbs out with ".."."""
+    if not isinstance(src, str) or QUOTE_SRC.search(src): return False
+    return bool(SEC_URL.match(src)) or src == PUBLIC_TYPED
 
 _primary = _public_source   # old name
 
@@ -439,11 +643,162 @@ def _quote_from_filing(d):
     if d.get("accession") or d.get("acc"): return True
     return any(_public_source(d.get(k)) for k in ("url", "source_url", "doc_url", "filing_url", "source") if isinstance(d.get(k), str))
 
-def scrub(obj):
+def scrub(obj, caps=None):
     """A public copy of obj: market caps not sourced from an SEC filing are withheld (with what is computed from them),
-    and money figures next to market phrases are cut from free text. Text quoted from an SEC filing is kept."""
+    and money figures next to market phrases are cut from free text. Text quoted from an SEC filing is kept.
+    A string that names a company whose market cap is withheld here also loses every figure within 1% of that cap,
+    wherever it sits in the string (a sentence such as "my read is that <figure> prices roughly ..." has no market words
+    near the figure).
+    The withheld caps are those of obj itself (withheld_caps(obj)) plus caps, a list of (value, names) a writer knows
+    from the full copy (licensed values public_view already dropped) or from the private quotes.csv."""
     out, _ = _scrub(obj)
+    return cut_withheld_caps(out, withheld_caps(obj) + list(caps or ()))
+
+# ------------------------------------------------ figures that equal a withheld cap, in text that names the company
+# the keys of a record that hold its market cap (its label sits in the record's label keys, or in the dict's own source)
+_CAP_NUM_KEYS = ("market_cap", "market_cap_usd", "market_cap_local", "fd_market_cap", "mcap")
+_ID_KEYS = ("ticker", "tickers", "listing", "symbol", "name", "company")
+# legal-form words dropped from a company name to get the stem a text uses ("AXT Inc. (Beijing Tongmei)" -> "AXT")
+_LEGAL = re.compile(r"[\s,]+(?:inc|incorporated|corp|corporation|co|company|ltd|limited|plc|llc|lp|n\.?v|s\.?a|s\.?p\.?a|ag|se|asa|ab|oyj|"
+                    r"gmbh|kgaa|k\.?k|co\.,?\s*ltd|holdings?|group)\.?\s*$", re.I)
+_CAPFIG = re.compile(r"(?<![\w.])(?:(?:US\$|A\$|C\$|HK\$|NT\$|S\$|\$|€|£|¥)\s?|(?:USD|EUR|GBP|JPY|CNY|RMB)\s?)?~?"
+                     r"(\d(?:[\d,]*\d)?(?:\.\d+)?)(?:\s?(bn|b|billion|mn|mm|m|million|k|thousand|tn|trillion)(?![A-Za-z]))?"
+                     r"(?:\s?(?:USD|dollars))?(?![\d.]\d)", re.I)
+_SCALE = {"k": 1e3, "thousand": 1e3, "m": 1e6, "mn": 1e6, "mm": 1e6, "million": 1e6, "b": 1e9, "bn": 1e9, "billion": 1e9,
+          "t": 1e12, "tn": 1e12, "trillion": 1e12}
+
+def _num(v):
+    return v if isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0 else None
+
+def _ids(o):
+    """(tickers, name stems) a record names itself by."""
+    tk, nm = set(), set()
+    for k in ("ticker", "tickers", "symbol", "listing"):
+        v = o.get(k)
+        for x in (v if isinstance(v, list) else [v]):
+            if isinstance(x, str):
+                x = x.split(":")[-1].strip()                     # "NASDAQ:AXTI" -> "AXTI"
+                if re.fullmatch(r"[A-Z][A-Z0-9.]{1,9}", x): tk.add(x)
+    for k in ("name", "company"):
+        v = o.get(k)
+        if isinstance(v, str):
+            s = re.split(r"\s+(?:/|via|-)\s+|\s*\(", v)[0].strip(" ,.;")
+            prev = None
+            while prev != s: prev, s = s, _LEGAL.sub("", s).strip(" ,.;")
+            if len(s) >= 3: nm.add(s)
+    return tk, nm
+
+def withheld_caps(obj, ids=None):
+    """[(value, tickers, name stems)] for each market cap in obj that a public copy withholds: one tagged licensed,
+    or one whose label is not an SEC filing or the public typed quotes.csv row. The names are the record's own, else
+    those of the nearest record above it that has some."""
+    out = []
+    if isinstance(obj, list):
+        for x in obj: out += withheld_caps(x, ids)
+        return out
+    if not isinstance(obj, dict): return out
+    own = _ids(obj)
+    ids = own if (own[0] or own[1]) else ids
+    lic = obj.get("licensed") if isinstance(obj.get("licensed"), list) else []
+    for k in _CAP_NUM_KEYS:
+        v = obj.get(k)
+        if isinstance(v, dict):
+            src = v.get("source")
+            vals = [_num(v.get(x)) for x in ("value", "value_usd", "value_local")]
+            src = src.get("url") if isinstance(src, dict) else src
+        else:
+            vals, src = [_num(v)], (obj.get("market_cap_source") if k == "market_cap_usd" and obj.get("market_cap_source") else _src_of(obj))
+        for n in vals:
+            if n and ids and (k in lic or not _public_source(src)): out.append((float(n), ids[0], ids[1]))
+    for k, v in obj.items():
+        if isinstance(v, (dict, list)): out += withheld_caps(v, ids)
     return out
+
+def _names_rx(tk, nm):
+    parts = [r"(?<![A-Za-z0-9])" + re.escape(t) + r"(?![A-Za-z0-9])" for t in tk]
+    word = lambda w: "(?:&|and)" if w.lower() in ("&", "and") else re.escape(w)
+    parts += [r"(?i:(?<![A-Za-z0-9])" + r"\s+".join(word(w) for w in n.split()) + r"(?![A-Za-z0-9]))" for n in nm]
+    return re.compile("|".join(parts)) if parts else None
+
+# a filing figure that happens to sit within 1% of the cap ("backlog about $<figure>", "the $<figure> backlog") stays when its string
+# has no valuation language: the same figure is public in the filing, so a [withheld] in its place would tell a reader of
+# this (public) code that the cap is within 1% of it
+_VALUE_WORDS = re.compile(r"market[\s_-]*cap|mkt\.?\s*cap|\bvalued\b|\bvaluations?\b|\bprices?\b|\bpriced\b|\bworth\b|(?-i:\bEV\b)|"
+                          r"enterprise\s+value|\bP\s*/\s*E\b|\bmultiples?\b", re.I)
+_METRIC = (r"backlog|order\s*book|orders|bookings|RPO|remaining\s+performance\s+obligations?|revenues?|sales|contracts?|contracted|"
+           r"agreements?|deal|award(?:ed)?|purchases?|acquisitions?|acquired|sale|sold|divest\w*|proceeds|offering|raised|debt|loans?|"
+           r"notes|cash|capex|capital\s+expenditures?|investments?|grants?|float|non-?affiliate|prepayments?|deposits?|guidance|forecast|TAM")
+_METRIC_BEFORE = re.compile(r"\b(?:" + _METRIC + r")\b(?:\s+(?:is|was|of|at|about|around|approximately|roughly|near|nearly|totals?|totaled|"
+                            r"rose\s+to|grew\s+to|reached|stood\s+at|on|by|from|to|for|worth\s+of))*[\s:,(~]*$", re.I)
+_METRIC_AFTER = re.compile(r"^\s*(?:of\s+|in\s+)?(?:" + _METRIC + r")\b", re.I)
+
+def _filing_figure(s, a, b):
+    """Whether the figure s[a:b] is labelled as a filing metric right next to it (the caller has checked that the string
+    holds no valuation language)."""
+    return bool(_METRIC_BEFORE.search(s[max(0, a - 40):a]) or _METRIC_AFTER.match(s[b:b + 30]))
+
+def cut_withheld_caps(o, caps):
+    """o with every figure within 1% of a withheld cap replaced by [withheld], in each string whose company has that cap:
+    the string names the company (its ticker, or its name without the legal form), or sits inside the company's own
+    record (the nearest record above it with a ticker or name is that company's). Kept: text quoted from an SEC filing
+    (as in scrub), and a figure labelled as a filing metric (backlog, RPO, a contract, a sale ...) in a string with no
+    valuation language (see _VALUE_WORDS)."""
+    if not caps: return o
+    groups = {}
+    for v, tk, nm in caps:
+        if tk or nm: groups.setdefault((frozenset(tk), frozenset(n.lower() for n in nm)), set()).add(v)
+    if not groups: return o
+    rows = sorted(((v, tk, nm, _names_rx(tk, nm)) for (tk, nm), vs in groups.items() for v in vs), key=lambda x: x[0])
+    vals = [r[0] for r in rows]
+    def cut(s, own):
+        if not re.search(r"\d", s): return s
+        spans, urls = [], [u.span() for u in URL.finditer(s)]
+        for m in _CAPFIG.finditer(s):
+            if any(a <= m.start() < b for a, b in urls): continue          # a number in a link (a CIK, an accession) is not a figure
+            g = m.group(1).replace(",", "")
+            n = float(g)
+            if m.group(2): xs = [n * _SCALE[m.group(2).lower()]]
+            else:   # a bare decimal with four or more significant digits may also be the cap in millions or billions ("49.343 / 6.7")
+                xs = [n] + ([n * 1e6, n * 1e9] if "." in g and len(g.replace(".", "").strip("0")) >= 4 else [])
+            hit = False
+            for x in xs:
+                if x <= 0: continue
+                lo, hi = bisect.bisect_left(vals, x / 1.0101), bisect.bisect_right(vals, x / 0.99)
+                for v, tk, nm, rx in rows[lo:hi]:
+                    if abs(x - v) <= 0.01 * v and ((own and (tk & own[0] or nm & own[1])) or (rx and rx.search(s))):
+                        hit = True; break
+                if hit: break
+            if hit: spans.append(m.span())
+        if spans and not (_VALUE_WORDS.search(s) or _market_sentence(s)):
+            spans = [(a, b) for a, b in spans if not _filing_figure(s, a, b)]
+        if not spans: return s
+        out, last = [], 0
+        for a, b in spans: out += [s[last:a], WITHHELD]; last = b
+        return "".join(out) + s[last:]
+    def walk(x, own=None, filing=False):
+        if isinstance(x, str): return cut(x, own)
+        if isinstance(x, list): return [walk(y, own, filing) for y in x]
+        if not isinstance(x, dict): return x
+        tk, nm = _ids(x)
+        if tk or nm: own = (tk, {n.lower() for n in nm})
+        filing = filing or _quote_from_filing(x)
+        return {k: (v if filing and k in FILING_TEXT and isinstance(v, str) else walk(v, own, filing)) for k, v in x.items()}
+    return walk(o)
+
+def quote_caps():
+    """[(market cap, {ticker}, set())] for each licensed row of the quotes.csv files (the private one: quote-site caps),
+    for writers that withhold them in text whose record does not carry the cap. [] when there is none."""
+    try:
+        from engine.ingestion.market_data import CSVProvider, quotes_paths
+        import csv as _csv
+        tickers = []
+        for p in quotes_paths():
+            if os.path.exists(p):
+                with open(p, newline="") as fh: tickers += [(r.get("ticker") or "").strip() for r in _csv.DictReader(fh)]
+        q = CSVProvider().quotes([t for t in tickers if t]) if tickers else {}
+    except (OSError, ValueError, ImportError):
+        return []
+    return [(float(x["market_cap"]), {t}, set()) for t, x in q.items() if x.get("licensed") and _num(x.get("market_cap"))]
 
 # In a company evaluation (a record with a market block and a review or assessment, or an evaluation and its review), a figure withheld in one place is
 # withheld wherever else it appears in the record ("4.123bn/7.1 = 581m" after "RMB 4.123bn / 57.9m = 72x FY2025").
@@ -482,6 +837,15 @@ MKT_KEY = re.compile(r"market_cap|mcap|enterprise_value|share_price|stock_price|
 MKT_NUM = ("market_cap", "mcap", "enterprise_value", "enterprise_value_usd", "ev", "ev_usd", "price", "close", "pe", "pe_ttm", "pe_forward",
            "backlog_to_market_cap", "dilution_at_current_price")
 _CAP_SRC = ("market_cap_source", "market_source", "pxSource", "price_source")
+# the date of a market figure (the site's pxDate, a metrics price_date, a research record's market_cap_date, ...) and the
+# market numbers it dates
+PX_DATES = ("pxDate", "price_date") + tuple(k for k in _QUOTE_DATES if k not in ("pxDate", "price_date"))
+PX_VALUES = ("mcap", "ev", "adv", "market_cap", "market_cap_usd", "market_cap_local", "fd_market_cap", "enterprise_value", "enterprise_value_usd",
+             "ev_usd", "adv_usd_30d", "price", "close")
+
+def _has_number(v):
+    if isinstance(v, dict): return any(_has_number(v.get(x)) for x in ("value", "value_usd", "value_local"))
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
 
 def _src_of(o):
     for k in _CAP_SRC:
@@ -493,7 +857,7 @@ def _scrub(o, filing=False, mkt=False, nums=False):
     if isinstance(o, list):
         r = [_scrub(x, filing, mkt, nums) for x in o]
         return [x for x, _ in r], any(w for _, w in r)
-    if isinstance(o, str): return (_redact_all(o) if mkt and not (NONAFF.search(o) and not MKT_SENT.search(URL.sub(" ", o))) else redact_text(o)), False
+    if isinstance(o, str): return (cut_cap_dates(_redact_all(o)) if mkt and not (NONAFF.search(o) and not MKT_SENT.search(URL.sub(" ", o))) else redact_text(o)), False
     if nums and isinstance(o, (int, float)) and not isinstance(o, bool): return None, True
     if not isinstance(o, dict): return copy.deepcopy(o), False
     filing = filing or _quote_from_filing(o)
@@ -506,7 +870,7 @@ def _scrub(o, filing=False, mkt=False, nums=False):
         if isinstance(v, str):
             if filing and k in FILING_TEXT: out[k] = v
             elif km and k not in FIELD_KEYS and k not in ("class", "currency", "date", "url", "ticker", "name"):
-                out[k] = redact_text(v) if NONAFF.search(v) and not MKT_SENT.search(URL.sub(" ", v)) else _redact_all(v)
+                out[k] = redact_text(v) if NONAFF.search(v) and not MKT_SENT.search(URL.sub(" ", v)) else cut_cap_dates(_redact_all(v))
             else: out[k] = redact_text(v)
             continue
         if k in ("market_cap_usd", "enterprise_value_usd") and isinstance(v, dict) and not nums:
@@ -519,7 +883,7 @@ def _scrub(o, filing=False, mkt=False, nums=False):
             src = v.get("source")
             if vals and not _public_source(src.get("url") if isinstance(src, dict) else src):
                 m, _ = _scrub(v, filing, True)
-                out[k] = dict(m, **{x: None for x in vals}, note=CAP_WITHHELD); hit = True
+                out[k] = _cut_held(dict(m, **{x: None for x in vals}, note=CAP_WITHHELD)); hit = True
             else: out[k], _ = _scrub(v, filing, km, nums)
             continue
         out[k], w = _scrub(v, filing, km, nums); hit = hit or (w and not nums)
@@ -529,6 +893,12 @@ def _scrub(o, filing=False, mkt=False, nums=False):
         for k in ("market_cap_date", "market_cap_method", "market_cap_checked"):
             if k in out: out[k] = None
         out["market_cap_source"] = CAP_WITHHELD
+    # a record whose market cap is withheld: its notes lose the date they give that cap ("As of 2031-03-14.")
+    if out.get("market_cap_source") == CAP_WITHHELD or any(isinstance(out.get(k), dict) and out[k].get("note") == CAP_WITHHELD
+                                                             for k in ("market_cap", "market_cap_usd")):
+        for k, v in out.items():
+            if isinstance(v, str) and k not in _NOTE_KEEP: out[k] = cut_note_dates(v)
+    if out.get("note") == CAP_WITHHELD and any(k in out for k in ("value_usd", "value_local", "value")): out = _cut_held(out)
     # a company's market record (cap, EV, P/E, price) whose market cap is not from an SEC filing
     if any(k in o for k in ("market_cap_usd", "market_cap", "mcap") + _CAP_SRC) and not _public_source(_src_of(o)) \
             or isinstance(o.get("enterprise_value_usd"), (int, float)) and not isinstance(o.get("enterprise_value_usd"), bool) and not _public_source(_src_of(o)):
@@ -543,6 +913,12 @@ def _scrub(o, filing=False, mkt=False, nums=False):
         comp = out.get("computed")
         if isinstance(comp, dict):
             out["computed"] = {k: (None if k in DERIVED else v) for k, v in comp.items()}
+    # the date of a price or market cap goes with it: a pxDate, price_date or market_cap_date stays only next to a market
+    # number the public copy keeps (a date next to a cap from an SEC filing or a typed public row stays with it)
+    if any(isinstance(out.get(k), str) and out[k].strip() for k in PX_DATES) and (any(k in o for k in PX_VALUES) or o.get("withheld") == NOTE) \
+            and not any(_has_number(out.get(k)) for k in PX_VALUES):
+        for k in PX_DATES:
+            if isinstance(out.get(k), str) and out[k].strip(): out[k] = None      # an empty string dates nothing
     if ("market" in o and ("review" in o or "assessment" in o)) or ("evaluation" in o and "review" in o):
         cut = _cut_tokens(o, out)
         if cut: out = _cut_everywhere(out, cut)
@@ -574,11 +950,11 @@ def read_bytes(path):
     return open(path, "rb").read()
 
 def write_split(path, obj, **kw):
-    """Write the full obj to the private/ twin and scrub(public_view(obj)) to the tracked path. Returns the twin path."""
+    """Write the full obj to the private/ twin and public_copy(obj) to the tracked path. Returns the twin path."""
     kw = kw or dict(indent=1, ensure_ascii=False)
     tw = private_twin(path)
     write_text(tw, json.dumps(obj, **kw))
-    write_text(path, json.dumps(scrub(public_view(obj)), **kw))
+    write_text(path, json.dumps(public_copy(obj), **kw))
     return tw
 
 def write_text_split(path, full, public=None):

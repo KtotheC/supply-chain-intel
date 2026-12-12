@@ -26,7 +26,7 @@ Research output, not investment advice. Details, sources and skeptic reviews are
 | Chain | Node | Candidate | Market cap | What is confirmed | Skeptic |
 |---|---|---|---|---|---|
 | Gas turbines | DS/SX hot-section castings | DPC Holdings (Doncasters), NYSE:DPC | ~[withheld] (Nov 2026, not re-opened) | Minimum 10-year contract with an unnamed IGT OEM from 2026-09-01; customer funds ~80% of a >$200M Bochum expansion; $98.0M capacity reservation fees in 9M 2026; RPO $199.1M through 2036; IGT 46.8% of Q3 revenue, +43% (10-Q) | survived, medium |
-| Optical | InP substrates | AXT, NASDAQ:AXTI | [withheld] (user, 2026-12-01) | Lumentum capacity reservation to 2031 with $43.5M deposit; Coherent $22.3M prepayment; capacity doubling in 2026 surpassed; backlog awaiting Chinese export permits (10-Q, 8-K) | survived, medium |
+| Optical | InP substrates | AXT, NASDAQ:AXTI | [withheld] (user) | Lumentum capacity reservation to 2031 with $43.5M deposit; Coherent $22.3M prepayment; capacity doubling in 2026 surpassed; backlog awaiting Chinese export permits (10-Q, 8-K) | survived, medium |
 
 Neither is a small cap. DPC fits the target form of the hypothesis best: few qualified makers,
 customer-funded capacity, a multi-year minimum contract. But at about [withheld] it is not overlooked.

@@ -1980,8 +1980,8 @@
      "country": "China",
      "makes": "Germanium and InP substrates; reportedly integrated into InP raw material supply and says it has contracted 2027 InP raw material. Polycrystal synthesis in-house is not confirmed.",
      "market_cap_usd": null,
-     "market_cap_source": "Chinese media: total market cap about [withheld] at close 2026-11-10 (price [withheld]). Not converted: no FX rate source read.",
-     "market_cap_date": "2026-11-10",
+     "market_cap_source": "Chinese media: total market cap about [withheld] at close [withheld] (price [withheld]). Not converted: no FX rate source read.",
+     "market_cap_date": null,
      "product_revenue_share": "unknown",
      "mentions_ai": "unknown",
      "new_to_engine": false,
@@ -2397,7 +2397,7 @@
       },
       {
        "url": "https://japanir.jp/en/?p=30577",
-       "says": "Market cap about [withheld] ([withheld]) as of 2026-03-05",
+       "says": "Market cap about [withheld] ([withheld])",
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026-03"
@@ -2987,7 +2987,7 @@
      "evidence": [
       {
        "url": "https://ycharts.com/companies/DWMNF/market_cap",
-       "says": "Market cap [withheld] on 2026-05-29 (snippet)",
+       "says": "Market cap [withheld] (snippet)",
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026-05-29"
@@ -3346,7 +3346,7 @@
      "makes": "6N (99.9999%) high-purity red phosphorus, from Fukushima plants, for InP optical compound semiconductors and semiconductor dopants",
      "market_cap_usd": null,
      "market_cap_source": "Monex states [withheld] at 2026-08-04; kabuyoho [withheld] at 2026-09-15 (search snippets, not opened; no FX rate source so USD not computed)",
-     "market_cap_date": "2026-09-15",
+     "market_cap_date": null,
      "product_revenue_share": "unknown; FY2025 revenue JPY 40.18bn per EDINET DB snippet, red phosphorus share not found",
      "position": "Only non-Chinese maker identified with a stated 6N red phosphorus expansion, +60% by FY2027",
      "capacity": "+60% by FY2027; base unknown",
@@ -3364,7 +3364,7 @@
       },
       {
        "url": "https://scouter.monex.co.jp/report/zaimu/4092",
-       "says": "Market cap [withheld] as of 2026-08-04",
+       "says": "Market cap [withheld]",
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026-08-04"
@@ -4696,7 +4696,7 @@
      "product_revenue_share": "unknown; company-wide metrology/semiconductor/industrial mix, graphite/CVD share not found",
      "market_cap_usd": null,
      "market_cap_source": "Edison Research page via search snippet: [withheld] at [withheld] on 14 Nov 2026 (EUR; not converted, FX not sourced; stated by snippet, class hypothesis)",
-     "market_cap_date": "2026-11-14",
+     "market_cap_date": null,
      "mentions_ai": "unknown",
      "new_to_engine": true,
      "sec_filer": false,
@@ -5278,7 +5278,7 @@
      "listing": "XETRA:TPE (German listing, no SEC filings, not independently re-checked)",
      "market_cap_usd": null,
      "market_cap_source": "https://www.edisongroup.com/equity/pva-tepla/ : [withheld] at [withheld] close on 14/11/2026 (Edison, secondary, from search summary). No FX rate found, so USD left null. Older figure: [withheld] on 05/08/2026.",
-     "market_cap_date": "2026-11-14",
+     "market_cap_date": null,
      "corrections": "Product pages and brochure were never opened. InP synthesis systems rest on an Edison snippet (order book Q1 2026). Share price fell sharply Aug to Nov 2026 (52-week range [withheld]), so any older cap is stale.",
      "product_evidence": {
       "url": "https://www.pvatepla.com/products-technologies/crystal-growth/vertical-gradient-freeze/",
@@ -5486,7 +5486,7 @@
      "listing": "XETRA:TPE",
      "market_cap_usd": null,
      "market_cap_source": "https://www.edisongroup.com/equity/pva-tepla/ [withheld] on 14/11/2026 (secondary)",
-     "market_cap_date": "2026-11-14",
+     "market_cap_date": null,
      "corrections": "Brochure URL was a snippet, not read. Class downgraded.",
      "product_evidence": {
       "url": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/brochures/PVA_KronosVGF.pdf",
@@ -5626,7 +5626,7 @@
      "listing": "XETRA:TPE (the .DE suffix is a data-vendor form, not a different listing)",
      "market_cap_usd": null,
      "market_cap_source": "https://www.edisongroup.com/equity/pva-tepla/ [withheld] on 14/11/2026 (secondary; no FX found)",
-     "market_cap_date": "2026-11-14",
+     "market_cap_date": null,
      "corrections": "Duplicate of the PVA TePla entries above. InP synthesis systems are supported only by an Edison snippet.",
      "product_evidence": {
       "url": "https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
@@ -5849,7 +5849,7 @@
       "source_type": "news"
      },
      "class_corrections": [
-      "The submitted market_cap_usd of 688.8M is not supported by any stated source or date: set to null. JPY155.8bn at roughly 150-155 JPY/USD would be about USD 1.0bn, but I have no verified FX rate, so I did not set a value.",
+      "The submitted market_cap_usd of [withheld] is not supported by any stated source or date: set to null. [withheld] at roughly [withheld]/USD would be about [withheld], but I have no verified FX rate, so I did not set a value.",
       "The 2018 release and the Newswitch 3x capacity plan are correctly hypothesis; the 3x capacity plan is a management_projection from press.",
       "The Toyo Tanso product claim needs a primary source (securities report or toyotanso.co.jp page) for keep to be fully verified. The industry reputation as the leading isostatic graphite maker is strong, hence keep, but the proof stays hypothesis."
      ]
@@ -6075,7 +6075,7 @@
      "listing": "TSE:4092 (plausible, not independently checked)",
      "market_cap_usd": null,
      "market_cap_source": "Search summary: traders.co.jp [withheld] (2026-08-28); monex [withheld] ([withheld]), [withheld] ([withheld]). Aggregators, mutually inconsistent, no FX; not used.",
-     "market_cap_date": "2026-08",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html",
       "says": "Company announced 2026-08-10 a ~60% capacity increase of high-purity red phosphorus at Fukushima No.2, completion FY2027, citing AI optical/InP demand. Trade press, company release not opened.",
@@ -6097,7 +6097,7 @@
      "listing": "Bundled entry is invalid. Separate: Nippon Sanso Holdings TSE:4091 (Matheson parent); Linde plc; Air Liquide Euronext Paris.",
      "market_cap_usd": null,
      "market_cap_source": "Search snippet (kabuyoho.jp): Nippon Sanso ~[withheld] at 2026-10-30; no FX applied, aggregator, not used.",
-     "market_cap_date": "2026-10-30",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://www.giiresearch.com/report/ires1950278-trimethylindium-market-by-production-process-form.html",
       "says": "Industry report names Air Liquide as a leading TMIn competitor; not opened. Search found no Nippon Sanso page on phosphine or arsine.",
@@ -6136,7 +6136,7 @@
      "listing": "TSE:4092 (duplicate of the entry above)",
      "market_cap_usd": null,
      "market_cap_source": "[withheld] at 2026-08-04 from a monex snippet conflicts with other aggregator figures ([withheld] on [withheld], [withheld] on [withheld]). Not a stated primary figure; no FX.",
-     "market_cap_date": "2026-08",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html",
       "says": "Trade press report of the 2026-08-10 high-purity red phosphorus expansion. The 6N purity claim is not seen in any source I opened.",
@@ -6467,7 +6467,7 @@
      "listing": "TSE:5714 (not checked)",
      "market_cap_usd": null,
      "market_cap_source": "ycharts snippet [withheld] at 2026-05-29: aggregator, over 6 months old, so not used",
-     "market_cap_date": "2026-05-29",
+     "market_cap_date": null,
      "product_evidence": {
       "url": "https://ycharts.com/companies/DWMNF/market_cap",
       "says": "Snippet shows a market cap only; no indium production evidence.",
@@ -6501,7 +6501,7 @@
     "evidence_strength": "moderate",
     "market_cap_usd": null,
     "market_cap_source": "Edison Group page: [withheld] at close [withheld] on 2026-11-14 (hypothesis, secondary). Not converted to USD because no FX rate was sourced.",
-    "market_cap_date": "2026-11-14",
+    "market_cap_date": null,
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
      "https://www.edisongroup.com/research/q3-in-line-with-prelims-positive-order-outlook/BM-2415/",
@@ -6583,7 +6583,7 @@
     "evidence_strength": "weak",
     "market_cap_usd": null,
     "market_cap_source": "not found",
-    "market_cap_date": "2026-11-10",
+    "market_cap_date": null,
     "primary_sources": [],
     "open_questions": [
      "Obtain the Shenzhen investor-relations record itself",
@@ -6773,7 +6773,7 @@
    "Inputs: indium (+80% year to date per SMM, unverified, and USGS series differ: $383-408/kg) and China's export controls on InP and indium compounds are the likeliest cause of price pressure. The precursor market is small in dollars ($47-82M TMIn), so it matters through purity and supply security rather than revenue size.",
    "Not a bottleneck on the evidence found: SiC-coated graphite susceptors and isostatic graphite (SiC-power demand weak at Toyo Tanso and SGL), and pBN crucibles (AXT raw materials only 13% of revenue, no price or allocation evidence).",
    "Red phosphorus is the most under-covered node: a duopoly per press (Nippon Chemical and Rasa Industries) with a 60% expansion announced by Nippon Chemical, yet no English-language or filing coverage.",
-   "Gaps: web budget was 2 of 3 searches used; SEC searches for trimethylindium and InP sole-source returned no foreign makers, so no new private makers were discovered. Market caps are mostly unknown; only PVA TePla has one (secondary, [withheld] on 2026-11-14)."
+   "Gaps: web budget was 2 of 3 searches used; SEC searches for trimethylindium and InP sole-source returned no foreign makers, so no new private makers were discovered. Market caps are mostly unknown; only PVA TePla has one (secondary, [withheld])."
   ],
   "private_watch": [
    {

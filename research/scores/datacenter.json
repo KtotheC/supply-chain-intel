@@ -309,7 +309,7 @@
     "valuation": {
      "points": null,
      "max": 30,
-     "why": "valuation from price data (private); recurring earnings $-18.8M (pre-tax income from continuing operations $-18.9M, smaller one-off items $-46K taken out; TTM net income $-19.0M)",
+     "why": "earnings not positive (recurring earnings $-18.8M (pre-tax income from continuing operations $-18.9M, smaller one-off items $-46K taken out; TTM net income $-19.0M)); valuation 0 when recurring earnings are not positive, whatever the price; but contracted incremental revenue is only a lower bound (not sized: CoreWeave, Inc.), so earnings with all contracts could be positive and sizing them could change the points",
      "group": "investment",
      "withheld": "price data private"
     },
@@ -1109,13 +1109,11 @@
     },
     "investment": {
      "earned": 42,
-     "assessed": 70,
-     "unknown": [
-      "valuation"
-     ],
+     "assessed": 100,
+     "unknown": [],
      "low": 42,
-     "high": 72,
-     "pct": 60
+     "high": 42,
+     "pct": 42
     },
     "evidence": {
      "earned": 58,
@@ -1159,9 +1157,9 @@
      "group": "business"
     },
     "valuation": {
-     "points": null,
+     "points": 0,
      "max": 30,
-     "why": "valuation from price data (private); TTM net income $-46.3M (a reported loss; no pre-tax breakdown on file)",
+     "why": "earnings not positive (TTM net income $-46.3M (a reported loss; no pre-tax breakdown on file)); valuation 0 when recurring earnings are not positive, whatever the price",
      "group": "investment",
      "withheld": "price data private"
     },
@@ -2497,14 +2495,13 @@
     },
     "investment": {
      "earned": 28,
-     "assessed": 50,
+     "assessed": 80,
      "unknown": [
-      "valuation",
       "balance_sheet"
      ],
      "low": 28,
-     "high": 78,
-     "pct": 56
+     "high": 48,
+     "pct": 35
     },
     "evidence": {
      "earned": 55,
@@ -2548,9 +2545,9 @@
      "group": "business"
     },
     "valuation": {
-     "points": null,
+     "points": 0,
      "max": 30,
-     "why": "valuation from price data (private); recurring earnings $-9.8M (pre-tax income from continuing operations $-9.8M, smaller one-off items $+6K taken out; TTM net income $-9.9M)",
+     "why": "earnings not positive (recurring earnings $-9.8M (pre-tax income from continuing operations $-9.8M, smaller one-off items $+6K taken out; TTM net income $-9.9M)); valuation 0 when recurring earnings are not positive, whatever the price",
      "group": "investment",
      "withheld": "price data private"
     },
@@ -5626,15 +5623,14 @@
     },
     "investment": {
      "earned": 16,
-     "assessed": 25,
+     "assessed": 55,
      "unknown": [
-      "valuation",
       "incremental_profitability",
       "balance_sheet"
      ],
      "low": 16,
-     "high": 91,
-     "pct": 64
+     "high": 61,
+     "pct": 29
     },
     "evidence": {
      "earned": 81,
@@ -5678,9 +5674,9 @@
      "group": "business"
     },
     "valuation": {
-     "points": null,
+     "points": 0,
      "max": 30,
-     "why": "valuation from price data (private); TTM net income $-4.4M (a reported loss; no pre-tax breakdown on file)",
+     "why": "earnings not positive (TTM net income $-4.4M (a reported loss; no pre-tax breakdown on file)); valuation 0 when recurring earnings are not positive, whatever the price",
      "group": "investment",
      "withheld": "price data private"
     },

@@ -5708,7 +5708,7 @@
      "mentions_ai": "yes",
      "market_cap_usd": null,
      "market_cap_source": "10-K cover: non-affiliate market value about $34.5 billion at 2025-12-31 (non-affiliate float, not total market cap)",
-     "market_cap_date": "2025-12-31",
+     "market_cap_date": null,
      "product_revenue_share": "Not stated; laser optics sit inside the Materials segment, a small part of revenue (10-K lists 'Engineered materials, laser optics' as one product line)",
      "confidence": "high",
      "evidence": [
@@ -5741,7 +5741,7 @@
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "market_cap_source": "10-K cover: non-affiliate market value about $580.1 million at 2025-12-31 (float only)",
-     "market_cap_date": "2025-12-31",
+     "market_cap_date": null,
      "product_revenue_share": "Not stated; infrared optics are a large share of revenue (hypothesis)",
      "confidence": "medium",
      "evidence": [
