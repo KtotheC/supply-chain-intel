@@ -6214,7 +6214,7 @@
    "parents": [
     "siph-pics"
    ],
-   "name": "[note kept private]",
+   "name": "Photonics-SOI wafers (200/300mm)",
    "what": "Silicon-on-insulator wafers with buried-oxide and top-Si thickness tuned for waveguides, the starting substrate for SiPh PICs.",
    "content_per_parent": "[note kept private]",
    "constraint": "[note kept private]",
@@ -33489,7 +33489,7 @@
   },
   {
    "name": "Google (in-house OCS)",
-   "status": "private",
+   "status": "public",
    "parent": "Alphabet (Nasdaq:GOOGL)",
    "makes": "In-house MEMS OCS for own data centers; not sold",
    "confidence": "medium",
@@ -33507,7 +33507,10 @@
    ],
    "verdict": "not_checked",
    "cik": "0001652044",
-   "cik_basis": "same issuer as another row: it names the company of the row 'Google (Alphabet)' (optical/ocs-mems-mirror-arrays), which carries CIK 1652044"
+   "cik_basis": "same issuer as another row: it names the company of the row 'Google (Alphabet)' (optical/ocs-mems-mirror-arrays), which carries CIK 1652044",
+   "corrections": [
+    "[note kept private]"
+   ]
   },
   {
    "name": "Calient Technologies",
@@ -39733,7 +39736,7 @@
   {
    "name": "Fujikin Incorporated",
    "status": "public",
-   "ticker": "6405",
+   "ticker": "6405 (unverified)",
    "exchange": "TSE",
    "country": "Japan",
    "makes": "Ultra-high-purity valves, fittings and gas delivery components.",
@@ -39763,7 +39766,10 @@
     "date": "2026-02-23"
    },
    "listing_check": "TSE:6405 listing status needs re-check (possible take-private/parent change)",
-   "corrections": "Ultra Clean 10-K names Fujikin Incorporated as competitor (confirmed by SEC search). Current listing not verified."
+   "corrections": [
+    "Ultra Clean 10-K names Fujikin Incorporated as competitor (confirmed by SEC search). Current listing not verified.",
+    "[note kept private]"
+   ]
   },
   {
    "name": "Swagelok Company",
@@ -42583,7 +42589,7 @@
   {
    "name": "Fujikin",
    "status": "public",
-   "ticker": "6405",
+   "ticker": "6405 (unverified)",
    "exchange": "TSE",
    "country": "Japan",
    "makes": "UHP valves, MFCs, gas panels",
@@ -42612,7 +42618,10 @@
     "date": "2026-12"
    },
    "listing_check": "TSE:6405 listing status unverified (check whether it is still independently listed)",
-   "corrections": "The engine's known list has no ticker for Fujikin. Verify the listing before use."
+   "corrections": [
+    "The engine's known list has no ticker for Fujikin. Verify the listing before use.",
+    "[note kept private]"
+   ]
   },
   {
    "name": "Lintec",
@@ -47184,7 +47193,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.002 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001835632-26-000034",
@@ -47266,7 +47275,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value of $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-069615",
@@ -47332,7 +47341,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001730168-26-000080",
@@ -47398,7 +47407,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-K",
       "accession": "0001493594-26-000044",

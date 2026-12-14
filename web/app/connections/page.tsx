@@ -76,7 +76,7 @@ export default async function Connections({ searchParams }: { searchParams: Prom
   const coRows: Row[] = multi.flatMap((c, i) => {
     const ms = c.members || [];
     const row = (id: string, nm: string, listing: string | undefined, ch: typeof c.chains, sub?: string): Row => ({ id, cells: {
-      name: { v: nm, sub }, listing: { v: pairListingText(listing), t: pairListingText(listing) || "n/a" },
+      name: { v: nm || listing || "Unnamed company", sub }, listing: { v: pairListingText(listing), t: pairListingText(listing) || "n/a" },
       chains: { v: ch.map((x) => name(x.chain)).join(", ") }, n: { v: ch.length } } });
     return [row(String(i), c.name, c.listing, c.chains, ms.length ? `includes ${ms.map((m) => m.name).join(", ")}` : undefined),
       ...ms.map((m, j) => row(`${i}.${j}`, m.name, m.listing, m.chains, `in the ${c.name} group; its own SEC registrant, CIK ${m.cik}`))];

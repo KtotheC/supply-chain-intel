@@ -52,11 +52,11 @@ def classify(title):
     if re.match(r"units?\b", t) and re.search(r"\b(each|consisting|one share|one ordinary|warrant|right)\b", t): return "unit"
     if re.search(r"\b(preferred|preference)", t): return "preferred"             # "PreferredStock" as some covers write it
     if re.search(r"\b(notes?|debentures?|bonds?|debt securities|exchange[- ]traded notes?|etns?|guarantees?)\b", t): return "debt"
-    if re.search(r"\bamerican depositary\b|\bads\b|\badss\b|\badrs?\b", t): return "ads"
+    if re.search(r"\bamerican deposit[ao]ry\b|\bads\b|\badss\b|\badrs?\b", t): return "ads"     # "Depository" too (Ecopetrol's 20-F)
     # R5: "Depositary Shares" alone names no underlying class: a domestic filer's are depositary shares of a preferred series
     # (Duke Energy DUK-PA, Alta Equipment ALTG-PA, Cadiz CDZIP, whose 10-Q covers title them so). A depositary share is an
     # ADS only when the title names an equity class it represents ("Depositary Shares, each representing one ordinary share")
-    if re.search(r"\bdepositary (shares|receipts)\b", t):
+    if re.search(r"\bdeposit[ao]ry (shares|receipts)\b", t):
         return "ads" if re.search(r"\b(ordinary|common) (shares?|stock)\b|\bclass [a-z] shares?\b", t) else "unknown"
     if re.search(r"\blimited partner|\bpartnership units?\b|\bpartnership interests?\b|\bcommon units?\b|\blp units?\b|^units? representing\b", t):
         return "lp_units"
@@ -167,6 +167,20 @@ def cover(cik, accession, get):
     except Exception:
         return None
     return p and dict(accession=accession, url=url, **p)
+
+# a 20-F cover-page footnote on a share class registered "not for trading, but only in connection with the listing of
+# American Depositary Shares" (or "traded in the form of American Depositary Receipts"): the symbol the cover gives that class
+# trades as the ADS (TSMC's "Common Shares*", TSM on NYSE; ASE Technology's ASX)
+ADS_FOOTNOTE = re.compile(r"not\s+for\s+trading,?\s+but\s+only\s+in\s+connection\s+with\s+the\s+(?:registration|listing)\b"
+                          r".{0,200}?\bAmerican\s+Deposit[ao]ry\s+(?:Shares|Receipts)"
+                          r"|\btraded\s+in\s+the\s+form\s+of\s+American\s+Deposit[ao]ry\s+(?:Shares|Receipts)", re.I | re.S)   # ASE's "Traded in the form of ADRs"
+
+def ads_footnote(b):
+    """The cover-page footnote text that says the registered share class trades only as American Depositary Shares, or None.
+    b: the start of the annual report's main document (http.fetch_head)."""
+    t = _txt(b.decode("utf-8", "replace") if isinstance(b, (bytes, bytearray)) else str(b or ""))
+    m = ADS_FOOTNOTE.search(t)
+    return m.group(0) if m else None
 
 # ---------------------------------------------------------------- cover-page share counts, per class
 SHARES_EL = "EntityCommonStockSharesOutstanding"

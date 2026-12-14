@@ -294,8 +294,8 @@
      "triage_what": "",
      "triage_evidence": null,
      "former_tickers": [],
-     "equity_ticker": "AES",
-     "equity_reason": null
+     "equity_ticker": null,
+     "equity_reason": "EQUITY_DELISTED"
     },
     {
      "cik": "0001634997",
@@ -7330,8 +7330,8 @@
      "doc_url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000051/dsgr-20260930.htm",
      "quote": null,
      "former_tickers": [],
-     "equity_ticker": "DSGR",
-     "equity_reason": null
+     "equity_ticker": null,
+     "equity_reason": "EQUITY_DELISTED"
     },
     {
      "cik": "0001090727",
@@ -27337,8 +27337,10 @@
      "triage_evidence": null,
      "former_tickers": [],
      "listing_status": null,
-     "listings": [],
-     "parent_listing": "SZSE:000831",
+     "listings": [
+      "SZSE:000831"
+     ],
+     "parent_listing": null,
      "reporting_status": null,
      "equity_ticker": null,
      "equity_reason": null
@@ -63211,7 +63213,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/887225/000119312526190113/R1.htm",
     "ticker": "KEP",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -63229,7 +63231,7 @@
      "ticker": "KEP",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-190113",
@@ -70925,7 +70927,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1469395/000129281426002185/R1.htm",
     "ticker": "PAM",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -70943,7 +70945,7 @@
      "ticker": "PAM",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001292814-26-002185",
@@ -75400,14 +75402,13 @@
    },
    "former_tickers": [],
    "listing_status": {
-    "status": "exchange_listed",
+    "status": "delisted",
     "scope": "equity class",
-    "date": "2026-11-03",
-    "form": "10-Q",
-    "accession": "0000874761-26-000156",
-    "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/R1.htm",
-    "ticker": "AES",
-    "exchange": "NYSE",
+    "date": "2026-12-02",
+    "form": "25-NSE",
+    "accession": "0000876661-26-000979",
+    "url": "https://www.sec.gov/Archives/edgar/data/874761/000087666126000979/xslF25X02/primary_doc.xml",
+    "former_ticker": "AES",
     "security_type": "common"
    },
    "listings": [],
@@ -75419,18 +75420,18 @@
     "accession": "0000874761-26-000156",
     "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm"
    },
-   "equity_ticker": "AES",
-   "equity_reason": null,
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED",
    "securities": [
     {
      "ticker": "AES",
      "exchange": "NYSE",
-     "listing": "exchange_listed",
+     "listing": "delisted",
      "security_type": "common",
      "source": {
-      "form": "10-Q",
-      "accession": "0000874761-26-000156",
-      "date": "2026-11-03"
+      "form": "25-NSE",
+      "accession": "0000876661-26-000979",
+      "date": "2026-12-02"
      }
     },
     {
@@ -78446,8 +78447,10 @@
    },
    "former_tickers": [],
    "listing_status": null,
-   "listings": [],
-   "parent_listing": "SZSE:000831",
+   "listings": [
+    "SZSE:000831"
+   ],
+   "parent_listing": null,
    "reporting_status": null,
    "equity_ticker": null,
    "equity_reason": null,
@@ -90782,7 +90785,7 @@
   "rejected": 542
  },
  "sec_coverage": {
-  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)",
+  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)",
   "absent": [
    "AMG Critical Materials",
    "ASMPT",
@@ -90803,6 +90806,7 @@
    "China First Heavy Industries",
    "China High Speed Transmission Equipment Group",
    "China Northern Rare Earth (Group) High-Tech",
+   "China Rare Earth Resources and Technology",
    "China Resources Microelectronics",
    "China Tungsten and Hightech Materials Co.",
    "Chongyi Zhangyuan Tungsten (China Tungsten High-Tech)",
@@ -90985,20 +90989,20 @@
    "Zhejiang Huayou Cobalt"
   ],
   "unmatched": {
-   "Glencore": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)",
-   "Hua Hong Semiconductor": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Hua Hong Semiconductor Limited/ADR (CIK 1700662); not verified as this company)",
-   "IHI": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists IHI Corporation/ADR (CIK 1567526); not verified as this company)",
-   "IHI Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists IHI Corporation/ADR (CIK 1567526); not verified as this company)",
-   "IHI Corporation (in-house)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists IHI Corporation/ADR (CIK 1567526); not verified as this company)",
-   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
-   "Maruwa": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)",
-   "RENK Group AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists RENK Group AG/ADR (CIK 2093907); not verified as this company)",
-   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
-   "Siemens Energy": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
-   "Siemens Energy AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
-   "Solvay": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
-   "Syensqo": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
-   "VAT Group AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists VAT Group AG/ADR (CIK 1729514); not verified as this company)"
+   "Glencore": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Glencore plc/ADR (CIK 1524684); not verified as this company)",
+   "Hua Hong Semiconductor": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Hua Hong Semiconductor Limited/ADR (CIK 1700662); not verified as this company)",
+   "IHI": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists IHI Corporation/ADR (CIK 1567526); not verified as this company)",
+   "IHI Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists IHI Corporation/ADR (CIK 1567526); not verified as this company)",
+   "IHI Corporation (in-house)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists IHI Corporation/ADR (CIK 1567526); not verified as this company)",
+   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
+   "Maruwa": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)",
+   "RENK Group AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists RENK Group AG/ADR (CIK 2093907); not verified as this company)",
+   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
+   "Siemens Energy": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
+   "Siemens Energy AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
+   "Solvay": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
+   "Syensqo": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
+   "VAT Group AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists VAT Group AG/ADR (CIK 1729514); not verified as this company)"
   }
  },
  "rejected_companies": [
@@ -92598,7 +92602,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -92616,7 +92620,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-135585",
@@ -100116,7 +100120,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/R1.htm",
     "ticker": "HIMX",
     "exchange": "Nasdaq",
-    "security_type": "ordinary"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -100134,7 +100138,7 @@
      "ticker": "HIMX",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-035507",
@@ -112209,14 +112213,13 @@
   },
   "703604": {
    "listing_status": {
-    "status": "exchange_listed",
+    "status": "delisted",
     "scope": "equity class",
-    "date": "2026-11-05",
-    "form": "10-Q",
-    "accession": "0000703604-26-000051",
-    "url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000051/R1.htm",
-    "ticker": "DSGR",
-    "exchange": "Nasdaq",
+    "date": "2026-12-01",
+    "form": "25-NSE",
+    "accession": "0001354457-26-001120",
+    "url": "https://www.sec.gov/Archives/edgar/data/703604/000135445726001120/xslF25X02/primary_doc.xml",
+    "former_ticker": "DSGR",
     "security_type": "common"
    },
    "reporting_status": {
@@ -112235,13 +112238,13 @@
    "securities": [
     {
      "ticker": "DSGR",
-     "exchange": "Nasdaq",
-     "listing": "exchange_listed",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
      "security_type": "common",
      "source": {
-      "form": "10-Q",
-      "accession": "0000703604-26-000051",
-      "date": "2026-11-05"
+      "form": "25-NSE",
+      "accession": "0001354457-26-001120",
+      "date": "2026-12-01"
      }
     }
    ]
@@ -112898,6 +112901,32 @@
     }
    ]
   },
+  "874761": {
+   "securities": [
+    {
+     "ticker": "AES",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "10-Q",
+      "accession": "0000874761-26-000156",
+      "date": "2026-11-03"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "unknown",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-24-000102",
+      "date": "2024-02-15"
+     }
+    }
+   ]
+  },
   "876427": {
    "listing_status": {
     "status": "exchange_listed",
@@ -112927,6 +112956,21 @@
       "form": "10-Q",
       "accession": "0000876427-26-000012",
       "date": "2026-10-29"
+     }
+    }
+   ]
+  },
+  "887225": {
+   "securities": [
+    {
+     "ticker": "KEP",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-190113",
+      "date": "2026-04-29"
      }
     }
    ]
@@ -114182,6 +114226,21 @@
     }
    ]
   },
+  "1122411": {
+   "securities": [
+    {
+     "ticker": "ASX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-135585",
+      "date": "2026-04-01"
+     }
+    }
+   ]
+  },
   "1123134": {
    "listing_status": {
     "status": "exchange_listed",
@@ -115185,6 +115244,21 @@
    },
    "securities": []
   },
+  "1342338": {
+   "securities": [
+    {
+     "ticker": "HIMX",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "ordinary",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-035507",
+      "date": "2026-03-27"
+     }
+    }
+   ]
+  },
   "1350653": {
    "listing_status": {
     "status": "exchange_listed",
@@ -115510,7 +115584,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1395213/000129281426002270/R1.htm",
     "ticker": "EDN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -115524,7 +115598,7 @@
      "ticker": "EDN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001292814-26-002270",
@@ -115950,6 +116024,28 @@
       "accession": "0001628280-26-070158",
       "date": "2026-11-04"
      }
+    }
+   ]
+  },
+  "1469395": {
+   "securities": [
+    {
+     "ticker": "PAM",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001292814-26-002185",
+      "date": "2026-04-09"
+     }
+    },
+    {
+     "ticker": "PPENF",
+     "exchange": "OTC",
+     "listing": "otc",
+     "security_type": "unknown",
+     "source": null
     }
    ]
   },

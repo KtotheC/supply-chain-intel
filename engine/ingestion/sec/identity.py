@@ -19,7 +19,12 @@ facts about it are kept apart and never merged into one status:
                                       otc              SEC's ticker file places it on OTC: quoted, not an exchange listing
                                       delisted         a Form 25 or 25-NSE removed that class (its descriptionClassSecurity
                                                        names it), or an 8-K item 3.01 was followed by removal from the
-                                                       ticker file
+                                                       ticker file. While the ticker file still lists the symbol, a Form 25
+                                                       for an equity class stands only when the filings show the file is
+                                                       behind (ticker_file_lags: an 8-K with items 2.01 and 3.01 within 3
+                                                       days, a later Form 15, or the submissions JSON already on OTC, which
+                                                       makes the symbol otc); a successor issuer notice or a later 8-A12B
+                                                       keeps the class listed (class_continues)
                                       pending          a proposed symbol: no exchange and no periodic report on file
                                       none             none of these (the ticker file gives no exchange)
                                     A Form 15 never sets a listing status.
@@ -33,7 +38,11 @@ facts about it are kept apart and never merged into one status:
                                       counter) and a CIK with a single SEC ticker map to each other; and the only equity class
                                       on a cover page, given with no trading symbol while every other class with a symbol is
                                       not equity, maps to the only SEC ticker of the CIK no cover class names, when both are
-                                      on the same exchange (AstraZeneca's ordinary shares and AZN on NYSE).
+                                      on the same exchange (AstraZeneca's ordinary shares and AZN on NYSE). A 20-F's
+                                      US-listed common or ordinary class whose cover-page footnote says it is registered only
+                                      for the listing of American Depositary Shares, or is traded in the form of ADRs, is
+                                      typed ads (_ads_typed: TSMC's TSM, ASE's ASX); a symbol a cover gives both a share class
+                                      and the ADS representing it is the ADS (type_tickers: Ecopetrol's EC).
   listing_status     issuer level, for the site: the listing status of the EQUITY class only (scope "equity class"):
                      exchange_listed or otc (with the equity ticker), delisted (the equity class's Form 25 or 8-K 3.01),
                      pending, none, or unresolved (SEC lists securities for the CIK, but none is verified as its equity).
@@ -370,6 +379,36 @@ def transfer_of(f, fl):
     lo, hi = (d - datetime.timedelta(days=TRANSFER_DAYS)).isoformat(), (d + datetime.timedelta(days=TRANSFER_DAYS)).isoformat()
     return next((g for g in fl if (g["form"] == "8-A12B" or str(g["form"]).startswith("CERT")) and lo <= g["date"] <= hi), None)
 
+CLOSING_8K_DAYS = 3           # an 8-K with items 2.01 and 3.01 this close to a Form 25: the deal that delisted the class closed
+
+def class_continues(f, fl):
+    """The filing that shows the class a Form 25 f removed still trades, or None: an 8-A12B or exchange certification filed
+    after f (listed again), or a successor issuer notice (8-K12B, 8-K12G3) within TRANSFER_DAYS of f (a holding-company
+    reorganization: Infinity Natural Resources' December 2026 8-K12B, where the Class A shares kept trading on NYSE as INR
+    under the new holding company and NYSE filed a 25-NSE for the old company's shares)."""
+    d = _day(f["date"])
+    lo, hi = (d - datetime.timedelta(days=TRANSFER_DAYS)).isoformat(), (d + datetime.timedelta(days=TRANSFER_DAYS)).isoformat()
+    return next((g for g in fl if (g["form"] in ("8-A12B", "8-A12G") or str(g["form"]).startswith("CERT")) and g["date"] > f["date"]), None) \
+        or next((g for g in fl if _base_form(g) in SUCCESSOR_FORMS and lo <= g["date"] <= hi), None)
+
+def ticker_file_lags(f, fl, venue, sub_venue):
+    """Why SEC's ticker file, which still lists on venue (a national exchange) the symbol of the equity class a Form 25 f
+    removed, is behind the filings, or None (the ticker file stands: the row is not exchange-listed, or class_continues).
+    The Form 25 stands when the CIK's submissions JSON already gives the symbol an OTC venue (Smart Powerr's CREG after
+    its 2026 Nasdaq 25-NSE); when an 8-K with items 2.01 and 3.01 was filed within CLOSING_8K_DAYS of it (an acquisition
+    closed and the shares were delisted: AES, Bio-Techne and Personalis in December 2026); or when a Form 15 followed it."""
+    if not national_exchange(venue) or class_continues(f, fl): return None
+    if otc_venue(sub_venue):
+        return f"SEC submissions list the symbol on {sub_venue}; the ticker file still lists it on {venue}"
+    d = _day(f["date"])
+    lo, hi = (d - datetime.timedelta(days=CLOSING_8K_DAYS)).isoformat(), (d + datetime.timedelta(days=CLOSING_8K_DAYS)).isoformat()
+    k8 = next((g for g in fl if _base_form(g) == "8-K" and lo <= g["date"] <= hi
+               and {"2.01", "3.01"} <= set(str(g.get("items") or "").split(","))), None)
+    if k8: return f"8-K {k8['accession']} ({k8['date']}, items 2.01 and 3.01) closed the deal; the ticker file still lists the symbol"
+    f15 = next((g for g in fl if _base_form(g).startswith("15") and g["date"] > f["date"]), None)
+    if f15: return f"Form {f15['form']} {f15['accession']} ({f15['date']}) followed it; the ticker file still lists the symbol"
+    return None
+
 SUCCESSOR_15_DAYS = 45        # a successor issuer notice this close before a Form 15 (or after it) makes it the predecessor's
 
 def _base_form(f): return str(f["form"]).split("/")[0]
@@ -515,7 +554,11 @@ def type_tickers(tickers, cv, exchanges=None):
     by = {}
     for cl in classes:
         for s in cl.get("symbols") or []:
-            by.setdefault(s, cl); by.setdefault(CV.symbol_key(s), cl)
+            for k in (s, CV.symbol_key(s)):
+                # a symbol a cover gives both a share class and the ADS that represents it (Ecopetrol's 20-F: "common shares"
+                # and "American Depository Shares ..., each representing 20 common shares", both EC on NYSE) trades as the ADS
+                if k not in by or (cl.get("security_type") == "ads" and by[k].get("security_type") in ("common", "ordinary")):
+                    by[k] = cl
     out = {}
     for t in tickers:
         st = CV.sec_symbol(t)
@@ -807,7 +850,35 @@ class Identity:
             if ca and ca["classes"]: cv = dict(ca, form=an["form"], date=an["date"], knowable_at=an["knowable_at"])
         if cv is None and latest and not fl and isinstance(self._covers, dict) and self._covers.get(c):
             cv = dict(_norm_cover(self._covers[c]), form=None, date=None, knowable_at=None)
-        return cv
+        return self._ads_typed(c, fl, cv)
+
+    def _ads_typed(self, c, fl, cv):
+        """cv with a 20-F's US-listed common or ordinary class typed "ads" when the main document's cover page says that class
+        is registered "not for trading, but only in connection with the listing of American Depositary Shares" (cover.
+        ads_footnote): the symbol the cover gives it trades as the ADS (TSMC's 20-F lists only "Common Shares*" with TSM on
+        NYSE). Read only for a 20-F whose cover types no ADS line, from the first megabyte and a half of the document
+        (http.fetch_head); a document that cannot be read leaves cv as it is."""
+        if not cv or not self._read_docs or str(cv.get("form") or "").split("/")[0] != "20-F": return cv
+        cls = cv.get("classes") or []
+        if any(cl.get("security_type") == "ads" for cl in cls): return cv
+        hit = [i for i, cl in enumerate(cls) if cl.get("security_type") in ("common", "ordinary") and cl.get("symbols")
+               and us_exchange(str(cl.get("exchange") or ""))]
+        f = next((f for f in fl if f.get("accession") == cv.get("accession")), None)
+        if not hit or not f or not f.get("doc"): return cv
+        url = CV.filing_base(c, f["accession"]) + f["doc"]
+        k = ("ads", c, f["accession"])
+        if k not in self._cover_cache:
+            try:
+                from engine.ingestion.sec import http as H
+                head = self._fetch(url)[:H.HEAD_BYTES] if self._fetch is not None else H.fetch_head(url)
+                self._cover_cache[k] = CV.ads_footnote(head)
+            except Exception:
+                self._cover_cache[k] = None
+        note = self._cover_cache[k]
+        if not note: return cv
+        cls = [dict(cl, security_type="ads", ads_basis=f"cover-page footnote of {f['form']} {f['accession']}: {note}") if i in hit else cl
+               for i, cl in enumerate(cls)]
+        return dict(cv, classes=cls)
 
     def form25_of(self, cik, accession, doc=None):
         """{title, security_type, url} of the class a Form 25 removes (engine.ingestion.sec.cover.form25_class), or None."""
@@ -847,8 +918,11 @@ class Identity:
         """Classes a Form 25 or 25-NSE removed: ([{ticker (the symbol the cover page gives the class, if any), exchange,
         listing "delisted", security_type, title, listing_source (the Form 25), type_source}], unread). Read: the newest
         MAX_FORM25 filed since FORM25_YEARS before the cover page used (one year for a CIK with no SEC ticker left, which then
-        also counts the newest Form 25s when there is no cover page). A class whose symbol SEC still lists for the CIK is not
-        delisted (it moved venue, or was listed again). unread: the Form 25 filings whose class could not be read."""
+        also counts the newest Form 25s when there is no cover page). current: {symbol: (ticker-file venue, submissions venue)}
+        of the CIK's SEC ticker rows. A class whose symbol SEC still lists for the CIK is not delisted (it moved venue, was
+        listed again, or passed to a successor issuer) unless ticker_file_lags says the ticker file is behind the filings: then
+        the entry carries ticker_file_lags (the reason), and record() drops or corrects the stale row. unread: the Form 25
+        filings whose class could not be read."""
         out, unread = [], []
         cd = _day((cv or {}).get("date"))
         floor = (cd - datetime.timedelta(days=365 if no_rows else 365 * FORM25_YEARS)).isoformat() if cd else None
@@ -860,10 +934,14 @@ class Identity:
                 unread.append(f); continue
             cl = _match_class(k, (cv or {}).get("classes") or [])
             sym = (cl.get("symbols") or [None])[0] if cl else None
-            if sym and sym in current: continue
+            lag = None
+            if sym and sym in current:
+                lag = ticker_file_lags(f, fl, *current[sym]) if k["security_type"] in EQUITY_TYPES else None
+                if not lag: continue
             e = dict(ticker=sym, exchange=cl.get("exchange") if cl else None, listing="delisted", security_type=k["security_type"],
                      title=k.get("title"), listing_source=_ev(f), class_source=k.get("url"),
                      type_source=_src(cv, "class named by the Form 25 and the cover page") if cl else None)
+            if lag: e["ticker_file_lags"] = lag
             if not any((x["ticker"], x["security_type"], x["title"]) == (e["ticker"], e["security_type"], e["title"]) for x in out):
                 out.append(e)
         return out, unread
@@ -899,7 +977,18 @@ class Identity:
             secs.append(dict(ticker=t, exchange=None, listing="pending", security_type=cl["security_type"] if cl else "unknown",
                              title=cl["title"] if cl else None, listing_source=TICKERS_SOURCE + " (no exchange; no periodic report on file)",
                              type_source=_src(cv, basis) if cl else None))
-        gone_secs, unread = self._delisted_classes(c, fl, cv, set(idn["tickers"]), not idn["tickers"] and not idn["proposed"])
+        venues = {x["ticker"]: (x["exchange"] if x["listing"] == "exchange_listed" else None, subex.get(x["ticker"])) for x in secs}
+        gone_secs, unread = self._delisted_classes(c, fl, cv, {t: venues.get(t, (None, None)) for t in idn["tickers"]},
+                                                   not idn["tickers"] and not idn["proposed"])
+        for g in gone_secs:       # the ticker file still lists a symbol whose class the filings show delisted (ticker_file_lags)
+            if not g.get("ticker_file_lags"): continue
+            for x in [x for x in secs if x["ticker"] == g["ticker"] and x["listing"] == "exchange_listed"]:
+                sv = subex.get(x["ticker"])
+                if otc_venue(sv):
+                    x.update(listing="otc", exchange=sv, listing_source=f"SEC submissions ({g['ticker_file_lags']})")
+                    named[x["ticker"]] = sv
+                else:
+                    secs.remove(x); named[x["ticker"]] = None
         secs += gone_secs
         listed_now = any(x["listing"] == "exchange_listed" for x in secs)
         eq_now = any(x["listing"] in ("exchange_listed", "otc") and x["security_type"] in EQUITY_TYPES for x in secs)
@@ -1080,7 +1169,7 @@ class Identity:
         """The identity of cik as it could be known at as_of (a date, or an ISO date-time): {cik, as_of, reporting_status,
         listing_status (equity class), equity_ticker, equity_reason, evidence, cover}, from filings whose acceptanceDateTime
         is on or before as_of only. The equity class and ticker come from the cover page of the latest periodic report
-        knowable then; a Form 25 for that class knowable then makes it delisted. SEC's ticker file is used only when it was
+        knowable then; a Form 25 for that class knowable then makes it delisted (not when class_continues). SEC's ticker file is used only when it was
         read on or before as_of; otherwise a ticker the filings do not give is "ticker not known at date". None when the CIK
         has no filing on or before as_of (absent at that date)."""
         c, d, cut = _cik(cik), _day(as_of), _cut(as_of)
@@ -1097,7 +1186,7 @@ class Identity:
                     **_BLANK, note=None)
         after = (cv or {}).get("date") or ""
         gone = None
-        for f in [f for f in fl if f["form"] in DELIST_FORMS and not transfer_of(f, fl)][:MAX_FORM25]:
+        for f in [f for f in fl if f["form"] in DELIST_FORMS and not transfer_of(f, fl) and not class_continues(f, fl)][:MAX_FORM25]:
             if f["date"] < after: break
             k = self.form25_of(c, f["accession"], f.get("doc"))
             if (k and k["security_type"] in EQUITY_TYPES) or (not k and not cv):

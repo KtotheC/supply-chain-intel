@@ -25769,7 +25769,7 @@
    "name": "DuPont (Rohm and Haas Electronic Materials)",
    "status": "public",
    "exchange": "NYSE",
-   "ticker": "DD",
+   "ticker": "Q",
    "country": "US",
    "sec_filer": true,
    "makes": "Photoresists, anti-reflective coatings, CMP",
@@ -25789,7 +25789,7 @@
     "research"
    ],
    "verdict": "keep",
-   "cik": "0001666700",
+   "cik": "0002058873",
    "product_check": "confirmed",
    "product_evidence": {
     "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
@@ -25800,7 +25800,10 @@
     "class_before": "verified"
    },
    "listing_check": "WRONG as submitted: DuPont completed the separation of its electronics business into Qnity Electronics, Inc. on 2025-11-01; Qnity trades on NYSE as Q (regular-way trading began 2025-11-03). Photoresists now belong to Qnity, not DuPont NYSE:DD.",
-   "corrections": "Rename the maker to Qnity Electronics, Inc. (NYSE:Q, CIK 0002058873); remove DuPont NYSE:DD as the listed parent. Qnity reported Q3 2026 net sales of USD 1.6bn (8-K 2026-11-04).",
+   "corrections": [
+    "Rename the maker to Qnity Electronics, Inc. (NYSE:Q, CIK 0002058873); remove DuPont NYSE:DD as the listed parent. Qnity reported Q3 2026 net sales of USD 1.6bn (8-K 2026-11-04).",
+    "[note kept private]"
+   ],
    "class_corrections": [
     "SkyWater's 'Rohm and Haas EM LLC (a subsidiary of DuPont)' is stale pre-separation wording; parent is now Qnity (DuPont 8-K 2026-11-03 confirms the separation). The submitted 'verified' row is right on product but wrong on parent."
    ]
@@ -31860,7 +31863,7 @@
   {
    "name": "DuPont / Qnity Electronics (CMP pads and slurries)",
    "status": "public",
-   "ticker": "DD",
+   "ticker": "Q",
    "exchange": "NYSE",
    "country": "US",
    "makes": "CMP pads (IC1000/Dow legacy) and slurries; the electronics business was to be spun out as Qnity (ticker to be checked)",
@@ -31881,7 +31884,7 @@
     "research"
    ],
    "verdict": "keep_flagged",
-   "cik": "0001666700",
+   "cik": "0002058873",
    "sec_filer": true,
    "product_check": "unverified",
    "product_evidence": {
@@ -31892,7 +31895,10 @@
     "date": "2026-11-03"
    },
    "listing_check": "NYSE:Q (Qnity Electronics, Inc.; ticker from own knowledge, verify)",
-   "corrections": "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing.",
+   "corrections": [
+    "Listing wrong: the CMP pad and slurry business now sits in Qnity Electronics (CIK 2058873, 8-K 2026-11-04 reports Q3 sales of $1.6B), not DuPont (DD). Ticker Q is from my knowledge, unverified. CMP pads in Qnity not read in filing.",
+    "[note kept private]"
+   ],
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "partly",
@@ -53394,7 +53400,7 @@
    "name": "DuPont (electronics unit, Qnity)",
    "status": "public",
    "exchange": "NYSE",
-   "ticker": "DD",
+   "ticker": "Q",
    "sec_filer": true,
    "new_to_engine": false,
    "makes": "Circuposit SAP8000 electroless copper, Circuposit 7800 desmear",
@@ -53413,10 +53419,13 @@
     "research"
    ],
    "verdict": "keep_flagged",
-   "cik": "0001666700",
+   "cik": "0002058873",
    "product_check": "unverified",
    "listing_check": "Wrong ticker: electronics business was spun off as Qnity Electronics (NYSE: Q, from my knowledge, spin completed Nov 2025). NYSE:DD is no longer the parent of Circuposit chemistry.",
-   "corrections": "Fix listing to Qnity; confirm via Qnity Form 10 / 10-K before keeping.",
+   "corrections": [
+    "Fix listing to Qnity; confirm via Qnity Form 10 / 10-K before keeping.",
+    "[note kept private]"
+   ],
    "class_corrections": [
     "hypothesis"
    ]
@@ -53768,7 +53777,7 @@
   {
    "name": "DuPont (Qnity electronic materials)",
    "status": "public",
-   "ticker": "DD",
+   "ticker": "Q",
    "exchange": "NYSE",
    "makes": "KrF/ArF photoresists, CMP, ancillary (spun into Qnity)",
    "country": "US",
@@ -53786,11 +53795,14 @@
     "research"
    ],
    "verdict": "keep_flagged",
-   "cik": "0001666700",
+   "cik": "0002058873",
    "sec_filer": true,
    "product_check": "unverified",
    "listing_check": "Listing is wrong: electronics business is now Qnity Electronics (NYSE: Q per my knowledge), not NYSE:DD.",
-   "corrections": "Fix ticker and confirm with Qnity filings.",
+   "corrections": [
+    "Fix ticker and confirm with Qnity filings.",
+    "[note kept private]"
+   ],
    "class_corrections": [
     "hypothesis"
    ]
@@ -54380,9 +54392,9 @@
   },
   {
    "name": "Fujikin Inc.",
-   "status": "subsidiary",
+   "status": "public",
    "parent": "TSE:6245 Ohmi-based: Fujikin was acquired by Ohmi group, later part of Dai-ichi? (listing unverified)",
-   "ticker": "6405",
+   "ticker": "6405 (unverified)",
    "exchange": "TSE",
    "country": "Japan",
    "makes": "Ultra-high-purity valves, mass/pressure flow controllers, gas integrated units.",
@@ -54403,7 +54415,10 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "TSE:6405 plausible; the 'parent' field is garbled and should be removed. Fujikin is itself listed; not a subsidiary.",
-   "corrections": "Evidence is a market-report snippet. Fujikin is a known UHP valve and MFC maker (hypothesis).",
+   "corrections": [
+    "Evidence is a market-report snippet. Fujikin is a known UHP valve and MFC maker (hypothesis).",
+    "[note kept private]"
+   ],
    "class_corrections": [
     "hypothesis"
    ]
@@ -57689,7 +57704,7 @@
   },
   {
    "name": "Gallant Precision Machining (均豪精密)",
-   "label": "[note kept private]",
+   "label": "Gallant Micro Machining / Gallant (均豪精密 5443; 均華精密 6640)",
    "split_from": "[note kept private]",
    "why": "[note kept private]",
    "status": "public",
@@ -57708,7 +57723,7 @@
   },
   {
    "name": "Gallant Micro Machining (均華精密)",
-   "label": "[note kept private]",
+   "label": "Gallant Micro Machining / Gallant (均豪精密 5443; 均華精密 6640)",
    "split_from": "[note kept private]",
    "why": "[note kept private]",
    "status": "public",
@@ -57789,7 +57804,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001047127-26-000052",

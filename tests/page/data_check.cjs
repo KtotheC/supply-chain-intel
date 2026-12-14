@@ -10,18 +10,20 @@ const ROOT = path.resolve(__dirname, '..', '..');
 function transpile(ts, file) {
   return ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, esModuleInterop: true } }).outputText;
 }
-function loadData() {
+function loadData(root) {
   let ts;
   try { ts = require(path.join(ROOT, 'web', 'node_modules', 'typescript')); } catch (e) { return null; }
   const companies = { exports: {} };
   new Function('module', 'exports', 'require', transpile(ts, path.join(ROOT, 'web', 'lib', 'companies.ts')))(companies, companies.exports, require);
   const data = { exports: {} };
-  const req = m => (m === './companies' || m === '@/lib/companies' ? companies.exports : require(m));
+  const withheld = { exports: {} };
+  new Function('module', 'exports', 'require', transpile(ts, path.join(ROOT, 'web', 'lib', 'withheld.ts')))(withheld, withheld.exports, require);
+  const req = m => (m === './companies' || m === '@/lib/companies' ? companies.exports : m === './withheld' ? withheld.exports : require(m));
   const old = process.env.SCI_ROOT;
-  process.env.SCI_ROOT = ROOT;
+  process.env.SCI_ROOT = root || ROOT;
   try { new Function('module', 'exports', 'require', transpile(ts, path.join(ROOT, 'web', 'lib', 'data.ts')))(data, data.exports, req); }
   finally { if (old === undefined) delete process.env.SCI_ROOT; else process.env.SCI_ROOT = old; }
-  return data.exports;
+  return Object.assign({ withheld: withheld.exports }, data.exports);
 }
 const read = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return undefined; } };
 
@@ -79,4 +81,30 @@ module.exports = function dataChecks(site, check) {
     const pubCC = ((read(path.join(ROOT, 'sectors/datacenter/site/chains.json')) || {}).candidates || []);
     check('F4 the chains view lists as many candidates as the tracked chains.json', chainsC.length >= pubCC.length && pubCC.length > 0, `${chainsC.length} vs ${pubCC.length}`);
   }
+
+  // withheld text: the public files hold the exact string "[note kept private]" where text is withheld; the web layer reads it as
+  // absent, so no reader hands it to a page (web/lib/withheld.ts). A copy of the public files only (no private/ twin) is read.
+  const W = D.withheld, STUB = '[note kept private]';
+  check('W isWithheld: the exact stub, trimmed, only', W.isWithheld(STUB) && W.isWithheld(`  ${STUB}\n`) && !W.isWithheld(`${STUB}.`) && !W.isWithheld('x') && !W.isWithheld(null) && W.shown(STUB) === undefined && W.shown('x') === 'x');
+  check('W humanizeId: sic-substrates -> Sic substrates', W.humanizeId('sic-substrates') === 'Sic substrates');
+  const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'sci-pub-'));
+  try {
+    for (const d of ['sectors', 'research']) if (fs.existsSync(path.join(ROOT, d))) fs.cpSync(path.join(ROOT, d), path.join(tmp, d), { recursive: true });
+    const P = loadData(tmp);
+    const holdsStub = o => JSON.stringify(o).includes(STUB);
+    const pubChains = read(path.join(tmp, 'sectors/datacenter/site/chains.json'));
+    if (pubChains && holdsStub(pubChains)) {
+      for (const [name, fn] of [['getChains', () => P.getChains()], ['getBacklog', () => P.getBacklog()], ['getScores', () => P.getScores()], ['getCandidates', () => P.getCandidates()], ['getDeepDives', () => P.getDeepDives()], ['getPartsDatasets', () => P.getPartsDatasets()]]) {
+        let v; try { v = fn(); } catch (e) { v = { error: String(e) }; }
+        check(`W ${name}() on the public files holds no "${STUB}"`, !holdsStub(v) && !(v && v.error), String(JSON.stringify(v)).slice(0, 200));
+      }
+      const ch = P.getChains();
+      const names = ch.chains.flatMap(c => c.nodes.flatMap(n => [n.name, ...n.children.map(k => k.name), ...n.links.map(l => l.name)]));
+      check('W every part name, child name and link name is non-empty text', names.every(x => typeof x === 'string' && x.trim()));
+      const sic = ch.chains.flatMap(c => c.nodes).flatMap(n => n.children).find(k => k.id === 'sic-substrates');
+      check('W a withheld child name falls back to the node\'s own name, else the readable id', !sic || (sic.name && sic.name !== STUB), sic && sic.name);
+      check('W no researched fact is left without text', ch.chains.every(c => c.nodes.every(n => n.attrs.every(a => a.items.length > 0 && a.items.every(i => i.text && i.text.trim())))));
+      check('W chains with a withheld walkthrough have none', ch.chains.every(c => c.walkthrough.every(p => p.trim() && p !== STUB)));
+    } else console.log('note W: the public chains.json holds no withheld text, nothing to check');
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 };

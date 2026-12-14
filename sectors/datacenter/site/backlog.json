@@ -18,13 +18,13 @@
  "counts": {
   "pass": 12,
   "watch": null,
-  "fail": null
+  "fail": 113
  },
  "records_date": "2026-12-11",
  "identity_source": {
   "file": "SEC company_tickers_exchange.json",
   "url": "https://www.sec.gov/files/company_tickers_exchange.json",
-  "read_on": "2026-12-12",
+  "read_on": "2026-12-14",
   "statuses": "each status cites the SEC filing that shows it (submissions, cover pages, Form 25)"
  },
  "companies": [
@@ -130,7 +130,7 @@
    "latest_filing": {
     "form": "10-K",
     "filed": "2026-11-19",
-    "accession": "[note kept private]"
+    "accession": "0000056978-26-000040"
    },
    "shares_yoy": 0.009924908809655575,
    "shares_basis": "cover-page shares outstanding 52,363,000 (2025-11-17) to 52,882,698 (2026-11-13)",
@@ -272,7 +272,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $.10 per",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-032567",
@@ -314,7 +314,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-13",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-032567"
    },
    "shares_yoy": 0.10677337982961066,
    "shares_basis": "cover-page shares outstanding 19,905,823 (2025-10-07) to 22,031,235 (2026-10-05)",
@@ -432,7 +432,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-K",
       "accession": "0000080420-26-000143",
@@ -616,7 +616,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.10 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000103730-26-000080",
@@ -664,7 +664,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0000103730-26-000080"
    },
    "shares_yoy": 0.13125076080441844,
    "shares_basis": "[note kept private]",
@@ -786,7 +786,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000319201-26-000034",
@@ -834,7 +834,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0000319201-26-000034"
    },
    "shares_yoy": -0.008342149296407309,
    "shares_basis": "cover-page shares outstanding 131,392,338 (2025-10-27) to 1,302,962,435 (2026-10-26), adjusted for a 10-for-1 stock split on 2026-06-11",
@@ -960,7 +960,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A Common Stock, par value $0.01",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-036178",
@@ -1002,7 +1002,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-10",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-036178"
    },
    "shares_yoy": 0.5428741334103977,
    "shares_basis": "cover-page shares outstanding 45,426,924 (2025-11-10) to 70,088,026 (2026-11-06)",
@@ -1203,7 +1203,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-122681"
    },
    "shares_yoy": 0.003611356026444801,
    "shares_basis": "cover-page shares outstanding 16,943,497 (2025-11-05) to 17,004,686 (2026-11-04)",
@@ -1331,7 +1331,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $.004 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000824142-26-000088",
@@ -1391,7 +1391,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0000824142-26-000088"
    },
    "shares_yoy": 0.010148668586339227,
    "shares_basis": "cover-page shares outstanding 81,634,058 (2025-11-04) to 82,462,535 (2026-11-05)",
@@ -1541,7 +1541,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-K",
       "accession": "0001104659-26-132741",
@@ -1587,7 +1587,7 @@
    "latest_filing": {
     "form": "10-K",
     "filed": "2026-11-30",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-132741"
    },
    "shares_yoy": 0.1998833480840938,
    "shares_basis": "cover-page shares outstanding 25,846,125 (2025-11-14) to 31,012,335 (2026-11-15)",
@@ -1784,7 +1784,7 @@
    "latest_filing": {
     "form": "10-K",
     "filed": "2026-12-09",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-078033"
    },
    "shares_yoy": 0.012705533548180492,
    "shares_basis": "cover-page shares outstanding 6,173,688 (2025-12-05) to 6,252,128 (2026-12-01)",
@@ -1911,7 +1911,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001094285-26-000059",
@@ -1953,7 +1953,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-23",
-    "accession": "[note kept private]"
+    "accession": "0001094285-26-000059"
    },
    "shares_yoy": -0.01947924971204551,
    "shares_basis": "cover-page shares outstanding 46,950,987 (2025-10-15) to 46,036,417 (2026-10-14)",
@@ -2059,7 +2059,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.10",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068145",
@@ -2161,7 +2161,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068145"
    },
    "shares_yoy": -0.00030150814204832344,
    "shares_basis": "cover-page shares outstanding 135,863,661 (2025-10-10) to 135,822,697 (2026-10-26)",
@@ -2343,7 +2343,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001104657-26-000053"
    },
    "shares_yoy": 0.006163005653714526,
    "shares_basis": "cover-page shares outstanding 20,732,741 (2025-09-26) to 20,860,517 (2026-10-02)",
@@ -2492,7 +2492,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001375365-26-000027",
@@ -2679,7 +2679,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock par value of $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001654954-26-009601",
@@ -2743,7 +2743,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0001654954-26-009601"
    },
    "shares_yoy": 0.09291962198970283,
    "shares_basis": "cover-page shares outstanding 30,006,590 (2025-10-01) to 32,794,791 (2026-11-02)",
@@ -2896,7 +2896,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A common stock, par value $0.0001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-073820",
@@ -2942,7 +2942,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-13",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-073820"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -3087,7 +3087,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-072286",
@@ -3165,7 +3165,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-072286"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -3288,7 +3288,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A Common Stock, par value $0.00001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0002080126-26-000046",
@@ -3346,7 +3346,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-12",
-    "accession": "[note kept private]"
+    "accession": "0002080126-26-000046"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -3495,7 +3495,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, nominal value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068596",
@@ -3537,7 +3537,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-30",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068596"
    },
    "shares_yoy": 0.0014781275728643628,
    "shares_basis": "cover-page shares outstanding 161,359,550 (2025-09-30) to 161,598,060 (2026-09-30)",
@@ -3689,7 +3689,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock ($1.00 par value)",
      "source": {
       "form": "10-Q",
       "accession": "0000018230-26-000057",
@@ -3743,7 +3743,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0000018230-26-000057"
    },
    "shares_yoy": -0.022192040184589534,
    "shares_basis": "cover-page shares outstanding 467,979,596 (2025-09-30) to 457,594,174 (2026-09-30)",
@@ -3918,7 +3918,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A common stock, $0.0001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-067893",
@@ -3978,7 +3978,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-067893"
    },
    "shares_yoy": 0.007119631769678225,
    "shares_basis": "cover-page shares outstanding 382,338,313 (2025-10-20) to 385,060,421 (2026-10-26)",
@@ -4113,7 +4113,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-K",
       "accession": "0000720500-26-000015",
@@ -4177,7 +4177,7 @@
    "latest_filing": {
     "form": "10-K",
     "filed": "2026-12-09",
-    "accession": "[note kept private]"
+    "accession": "0000720500-26-000015"
    },
    "shares_yoy": 0.21949909858027516,
    "shares_basis": "cover-page shares outstanding 14,356,797 (2025-12-03) to 17,508,101 (2026-12-04)",
@@ -4326,7 +4326,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, Par Value $1.00 per Share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068122",
@@ -4372,7 +4372,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068122"
    },
    "shares_yoy": -0.012824387900650991,
    "shares_basis": "cover-page shares outstanding 221,739,004 (2025-10-24) to 218,895,337 (2026-10-23)",
@@ -4525,7 +4525,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001213900-26-114396",
@@ -4579,7 +4579,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-30",
-    "accession": "[note kept private]"
+    "accession": "0001213900-26-114396"
    },
    "shares_yoy": 0.0015958778470150925,
    "shares_basis": "cover-page shares outstanding 31,611,442 (2025-10-24) to 31,661,890 (2026-10-23)",
@@ -4748,7 +4748,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-034936",
@@ -4790,7 +4790,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-034936"
    },
    "shares_yoy": 0.07232795408410198,
    "shares_basis": "cover-page shares outstanding 45,186,789 (2025-10-31) to 48,455,057 (2026-10-30)",
@@ -4933,7 +4933,7 @@
      "exchange": "TXSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-453470",
@@ -4975,7 +4975,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-453470"
    },
    "shares_yoy": 0.6449361972721832,
    "shares_basis": "cover-page shares outstanding 35,641,031 (2025-10-17) to 58,627,222 (2026-11-04)",
@@ -5129,7 +5129,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001996810-26-000163",
@@ -5368,7 +5368,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, Par Value $0.01",
      "source": {
       "form": "10-K",
       "accession": "0000833444-26-000108",
@@ -5712,7 +5712,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-08-10",
-    "accession": "[note kept private]"
+    "accession": "0001345126-26-000061"
    },
    "shares_yoy": 0.0,
    "shares_basis": "cover-page shares outstanding 75,235,966 (2025-08-01) to 75,235,966 (2026-08-06)",
@@ -5827,7 +5827,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001455 per share",
      "source": {
       "form": "10-K",
       "accession": "0001193125-26-468267",
@@ -6060,7 +6060,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.10 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-034772",
@@ -6106,7 +6106,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-034772"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -6249,7 +6249,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, Par Value $1.50 Per Share",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-034212",
@@ -6291,7 +6291,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-30",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-034212"
    },
    "shares_yoy": -0.001096723701966118,
    "shares_basis": "cover-page shares outstanding 12,116,999 (2025-10-28) to 12,103,710 (2026-10-27)",
@@ -6515,7 +6515,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-122721"
    },
    "shares_yoy": 0.016250103261981508,
    "shares_basis": "cover-page shares outstanding 60,162,510 (2025-10-30) to 61,140,157 (2026-10-29)",
@@ -6660,7 +6660,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock ($1 par value)",
      "source": {
       "form": "10-Q",
       "accession": "0000101829-26-000031",
@@ -6702,7 +6702,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-20",
-    "accession": "[note kept private]"
+    "accession": "0000101829-26-000031"
    },
    "shares_yoy": 0.006465384401667329,
    "shares_basis": "cover-page shares outstanding 1,340,771,942 (2025-09-30) to 1,349,440,548 (2026-09-30)",
@@ -6847,7 +6847,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $2.50 par value",
      "source": {
       "form": "10-Q",
       "accession": "0000026172-26-000037",
@@ -6889,7 +6889,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0000026172-26-000037"
    },
    "shares_yoy": -0.006942835517275259,
    "shares_basis": "cover-page shares outstanding 138,036,253 (2025-09-30) to 137,077,890 (2026-09-30)",
@@ -7047,7 +7047,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary shares ($0.01 par value)",
      "source": {
       "form": "10-Q",
       "accession": "0001551182-26-000040",
@@ -7099,7 +7099,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0001551182-26-000040"
    },
    "shares_yoy": 0.0002574665293511025,
    "shares_basis": "cover-page shares outstanding 388,400,000 (2025-09-30) to 388,500,000 (2026-09-30)",
@@ -7317,7 +7317,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-119901"
    },
    "shares_yoy": -0.028166977835015206,
    "shares_basis": "cover-page shares outstanding 4,578,979 (2025-10-30) to 4,450,003 (2026-10-28)",
@@ -7418,7 +7418,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $1.00",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068180",
@@ -7466,7 +7466,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068180"
    },
    "shares_yoy": 0.0041021487845340765,
    "shares_basis": "cover-page shares outstanding 57,596,887 (2025-10-28) to 57,833,158 (2026-10-27)",
@@ -7601,7 +7601,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A Common Stock, par value $0.0001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001701605-26-000035",
@@ -7655,7 +7655,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0001701605-26-000035"
    },
    "shares_yoy": 0.006389093909966226,
    "shares_basis": "cover-page shares outstanding 986,773,882 (2025-10-16) to 993,078,473 (2026-10-26)",
@@ -7900,7 +7900,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0001037868-26-000196"
    },
    "shares_yoy": -0.0038482193564136624,
    "shares_basis": "cover-page shares outstanding 230,203,873 (2025-10-27) to 229,317,998 (2026-10-29)",
@@ -8029,7 +8029,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $5.00 par value",
      "source": {
       "form": "10-Q",
       "accession": "0000029644-26-000132",
@@ -8071,7 +8071,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-12-02",
-    "accession": "[note kept private]"
+    "accession": "0000029644-26-000132"
    },
    "shares_yoy": 0.0036805201453375957,
    "shares_basis": "cover-page shares outstanding 115,336,687 (2025-11-24) to 115,761,186 (2026-11-20)",
@@ -8192,7 +8192,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Shares, $2 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000080035-26-000036",
@@ -8234,7 +8234,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0000080035-26-000036"
    },
    "shares_yoy": -0.0043207991397570256,
    "shares_basis": "cover-page shares outstanding 4,901,871 (2025-10-17) to 4,880,691 (2026-10-16)",
@@ -8358,7 +8358,7 @@
      "exchange": "NYSE American",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001036262-26-000067",
@@ -8418,7 +8418,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0001036262-26-000067"
    },
    "shares_yoy": 0.028256169596936997,
    "shares_basis": "cover-page shares outstanding 12,483,433 (2025-10-31) to 12,836,167 (2026-10-31)",
@@ -8533,7 +8533,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $1.25 Par Value",
      "source": {
       "form": "10-Q",
       "accession": "0000030625-26-000026",
@@ -8579,7 +8579,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0000030625-26-000026"
    },
    "shares_yoy": -0.0024341718995122275,
    "shares_basis": "cover-page shares outstanding 127,115,509 (2025-10-22) to 126,806,088 (2026-10-20)",
@@ -8735,7 +8735,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000040545-26-000064",
@@ -8807,7 +8807,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-20",
-    "accession": "[note kept private]"
+    "accession": "0000040545-26-000064"
    },
    "shares_yoy": -0.020346707391878494,
    "shares_basis": "cover-page shares outstanding 1,054,813,911 (2025-09-30) to 1,033,351,921 (2026-09-30)",
@@ -8956,7 +8956,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $1.00 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-033843",
@@ -8998,7 +8998,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-033843"
    },
    "shares_yoy": 0.013994353754042121,
    "shares_basis": "cover-page shares outstanding 46,692,617 (2025-10-21) to 47,346,050 (2026-10-20)",
@@ -9166,7 +9166,7 @@
    "latest_filing": {
     "form": "20-F",
     "filed": "2026-03-18",
-    "accession": "[note kept private]"
+    "accession": "0001178913-26-001363"
    },
    "shares_yoy": 0.18671957535576067,
    "shares_basis": "cover-page shares outstanding 10,940,358 (2024-12-31) to 12,983,137 (2025-12-31)",
@@ -9326,7 +9326,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock - par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-067729",
@@ -9374,7 +9374,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-067729"
    },
    "shares_yoy": -0.005827800268971006,
    "shares_basis": "cover-page shares outstanding 53,144,752 (2025-10-23) to 52,835,035 (2026-10-22)",
@@ -9497,7 +9497,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock of $0.50 par value per share",
      "source": {
       "form": "10-K",
       "accession": "0000032604-26-000054",
@@ -9563,7 +9563,7 @@
    "latest_filing": {
     "form": "10-K",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0000032604-26-000054"
    },
    "shares_yoy": -0.023495906016375967,
    "shares_basis": "cover-page shares outstanding 561,800,000 (2025-10-31) to 548,600,000 (2026-10-31)",
@@ -9683,7 +9683,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $1 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-454378",
@@ -9737,7 +9737,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-10",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-454378"
    },
    "shares_yoy": 0.016348895025082966,
    "shares_basis": "cover-page shares outstanding 20,326,389 (2025-11-07) to 20,658,703 (2026-11-05)",
@@ -9948,7 +9948,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0000098362-26-000059"
    },
    "shares_yoy": -0.014575413533225778,
    "shares_basis": "cover-page shares outstanding 69,655,588 (2025-09-30) to 68,640,329 (2026-10-31)",
@@ -10156,7 +10156,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-453802"
    },
    "shares_yoy": 0.057211152006381605,
    "shares_basis": "cover-page shares outstanding 35,775,123 (2025-10-27) to 37,821,859 (2026-11-02)",
@@ -10280,7 +10280,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $1.00 per share",
      "source": {
       "form": "10-K",
       "accession": "0000002969-26-000050",
@@ -10636,7 +10636,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-069211",
@@ -10684,7 +10684,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-069211"
    },
    "shares_yoy": 0.005074782838039971,
    "shares_basis": "cover-page shares outstanding 21,065,729 (2025-10-24) to 21,172,633 (2026-10-23)",
@@ -10852,7 +10852,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-036491",
@@ -11032,7 +11032,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-036542",
@@ -11263,7 +11263,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001730168-26-000080",
@@ -11473,7 +11473,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, nominal value NIS 0.01 per share",
      "source": {
       "form": "20-F",
       "accession": "0001178913-26-001561",
@@ -11637,7 +11637,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock ($0.01 par value)",
      "source": {
       "form": "10-Q",
       "accession": "0001783180-26-000037",
@@ -11806,7 +11806,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A common stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-458698",
@@ -11848,7 +11848,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-12",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-458698"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -11983,7 +11983,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000046619-26-000020",
@@ -11995,7 +11995,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A Common Stock, $.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000046619-26-000020",
@@ -12037,7 +12037,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-08-27",
-    "accession": "[note kept private]"
+    "accession": "0000046619-26-000020"
    },
    "shares_yoy": 0.003957603094643325,
    "shares_basis": "cover-page shares outstanding 139,206,481 (2025-08-25) to 139,757,405 (2026-08-25) (undimensioned cover count stale (latest 2015-12-15, 0000046619-15-000078); latest: 10-Q 0000046619-26-000020 cover page (sum of the classes Heico Common Stock, Common Class A); a year earlier: 10-Q 0000046619-25-000062 cover page (sum of the classes Heico Common Stock, Common Class A); the classes are equal in economic rights: added, as 10-K 0000046619-25-000082 states: \"SHAREHOLDERS\u2019 EQUITY Common Stock and Class A Common Stock The Company has two classes of common stock that are virtually identical in all economic respects except voting rights.\")",
@@ -12179,7 +12179,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common shares, nominal value \u20ac0.04 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-067448",
@@ -12221,7 +12221,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-27",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-067448"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -12356,7 +12356,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 Par Value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068577",
@@ -12416,7 +12416,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-30",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068577"
    },
    "shares_yoy": -0.02806966645359965,
    "shares_basis": "cover-page shares outstanding 395,110,395 (2025-10-24) to 384,019,778 (2026-10-23)",
@@ -12574,7 +12574,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.10 per share",
      "source": {
       "form": "10-K",
       "accession": "0000723125-26-000023",
@@ -12806,7 +12806,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-09-09",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-029950"
    },
    "shares_yoy": -0.003203898249061754,
    "shares_basis": "cover-page shares outstanding 8,870,444 (2025-09-03) to 8,842,024 (2026-09-02)",
@@ -12910,7 +12910,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, par value \u20ac0.01 per share",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-062643",
@@ -12964,7 +12964,7 @@
    "latest_filing": {
     "form": "20-F",
     "filed": "2026-05-15",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-062643"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -13102,7 +13102,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common shares, nominal value \u20ac1.04 per share",
      "source": {
       "form": "20-F",
       "accession": "0000932787-26-000009",
@@ -13252,7 +13252,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0002064953-26-000100",
@@ -13300,7 +13300,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0002064953-26-000100"
    },
    "shares_yoy": -0.00955363387163466,
    "shares_basis": "cover-page shares outstanding 158,727,456 (2025-11-07) to 157,211,032 (2026-10-28)",
@@ -13491,7 +13491,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0000082811-26-000238"
    },
    "shares_yoy": 0.0031262241644118838,
    "shares_basis": "cover-page shares outstanding 66,389,673 (2025-10-27) to 66,597,222 (2026-10-29)",
@@ -13679,7 +13679,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-05-11",
-    "accession": "[note kept private]"
+    "accession": "0000892553-26-000040"
    },
    "shares_yoy": 0.04747833705370019,
    "shares_basis": "cover-page shares outstanding 45,699,347 (2025-04-28) to 47,869,076 (2026-05-07)",
@@ -13826,7 +13826,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0000886346-26-000064",
@@ -13868,7 +13868,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-10",
-    "accession": "[note kept private]"
+    "accession": "0000886346-26-000064"
    },
    "shares_yoy": 0.0026848053617996026,
    "shares_basis": "cover-page shares outstanding 11,778,135 (2025-10-24) to 11,809,757 (2026-10-30)",
@@ -14048,7 +14048,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-22",
-    "accession": "[note kept private]"
+    "accession": "0000029905-26-000033"
    },
    "shares_yoy": -0.030225582084935754,
    "shares_basis": "cover-page shares outstanding 137,153,223 (2025-10-17) to 133,007,687 (2026-10-16)",
@@ -14158,7 +14158,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-073034",
@@ -14200,7 +14200,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-12",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-073034"
    },
    "shares_yoy": -0.03582869118986398,
    "shares_basis": "cover-page shares outstanding 36,909,135 (2025-10-31) to 35,586,729 (2026-11-06)",
@@ -14323,7 +14323,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.0001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001111928-26-000182",
@@ -14381,7 +14381,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0001111928-26-000182"
    },
    "shares_yoy": 0.009107744259211126,
    "shares_basis": "cover-page shares outstanding 42,124,481 (2025-11-03) to 42,508,140 (2026-11-02)",
@@ -14521,7 +14521,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.10 par value",
      "source": {
       "form": "10-Q",
       "accession": "0000038725-26-000069",
@@ -14563,7 +14563,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0000038725-26-000069"
    },
    "shares_yoy": -0.007637072349481744,
    "shares_basis": "cover-page shares outstanding 44,510,381 (2025-10-24) to 44,170,452 (2026-10-22)",
@@ -14676,7 +14676,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock ($1.00 par value)",
      "source": {
       "form": "10-K",
       "accession": "0001024478-26-000048",
@@ -14724,7 +14724,7 @@
    "latest_filing": {
     "form": "10-K",
     "filed": "2026-11-12",
-    "accession": "[note kept private]"
+    "accession": "0001024478-26-000048"
    },
    "shares_yoy": -0.022399698051813077,
    "shares_basis": "cover-page shares outstanding 112,273,567 (2025-10-31) to 109,758,673 (2026-10-31)",
@@ -14849,7 +14849,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.0001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001124796-26-000043",
@@ -14891,7 +14891,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0001124796-26-000043"
    },
    "shares_yoy": 0.14665645991818188,
    "shares_basis": "cover-page shares outstanding 50,786,007 (2025-11-05) to 58,234,103 (2026-11-04)",
@@ -14998,7 +14998,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $1.00 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000074303-26-000093",
@@ -15052,7 +15052,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-30",
-    "accession": "[note kept private]"
+    "accession": "0000074303-26-000093"
    },
    "shares_yoy": -0.0010147340384827341,
    "shares_basis": "cover-page shares outstanding 114,121,529 (2025-09-30) to 114,005,726 (2026-09-30)",
@@ -15193,7 +15193,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-09-04",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-105453"
    },
    "shares_yoy": 0.011546614736108074,
    "shares_basis": "cover-page shares outstanding 6,402,396 (2025-08-31) to 6,476,322 (2026-08-31)",
@@ -15332,7 +15332,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A Common Stock, $0.001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068150",
@@ -15380,7 +15380,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068150"
    },
    "shares_yoy": -0.010452961672473893,
    "shares_basis": "cover-page shares outstanding 28,700,000 (2025-10-15) to 28,400,000 (2026-10-15)",
@@ -15505,7 +15505,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 Par Value",
      "source": {
       "form": "10-Q",
       "accession": "0001534701-26-000037",
@@ -15547,7 +15547,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0001534701-26-000037"
    },
    "shares_yoy": -0.03188905193568459,
    "shares_basis": "cover-page shares outstanding 402,921,135 (2025-09-30) to 390,072,362 (2026-09-30)",
@@ -15637,7 +15637,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001104659-26-123333",
@@ -15679,7 +15679,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-123333"
    },
    "shares_yoy": -0.0037232654216490246,
    "shares_basis": "cover-page shares outstanding 30,999,133 (2025-11-03) to 30,883,715 (2026-11-02)",
@@ -15798,7 +15798,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001039399-26-000043",
@@ -15840,7 +15840,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0001039399-26-000043"
    },
    "shares_yoy": 0.011429968797722179,
    "shares_basis": "cover-page shares outstanding 77,517,097 (2025-10-29) to 78,403,115 (2026-10-28)",
@@ -15959,7 +15959,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001005229-26-000069",
@@ -16005,7 +16005,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0001005229-26-000069"
    },
    "shares_yoy": 0.006902854300857353,
    "shares_basis": "cover-page shares outstanding 28,728,261 (2025-10-28) to 28,926,568 (2026-10-30)",
@@ -16145,7 +16145,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock ($0.01 par value)",
      "source": {
       "form": "10-Q",
       "accession": "0001627223-26-000035",
@@ -16412,7 +16412,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0001493152-26-050264"
    },
    "shares_yoy": 0.0021787896164204845,
    "shares_basis": "cover-page shares outstanding 6,937,338 (2025-11-10) to 6,952,453 (2026-11-05)",
@@ -16553,7 +16553,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, Par Value $.01 Per Share",
      "source": {
       "form": "10-Q",
       "accession": "0000066740-26-000311",
@@ -16599,7 +16599,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-20",
-    "accession": "[note kept private]"
+    "accession": "0000066740-26-000311"
    },
    "shares_yoy": -0.02728687974065558,
    "shares_basis": "cover-page shares outstanding 531,225,048 (2025-09-30) to 516,729,574 (2026-09-30)",
@@ -16674,7 +16674,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A Common Stock, $0.0001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-071670",
@@ -16732,7 +16732,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-071670"
    },
    "shares_yoy": 0.07914592923709707,
    "shares_basis": "cover-page shares outstanding 64,876,451 (2025-11-03) to 70,011,158 (2026-11-02) (undimensioned cover count stale (latest 2019-03-08, 0001654954-19-002737); latest: 10-Q 0001628280-26-071670 cover page (sum of the classes Class A Common Stock, Class B Common Stock); a year earlier: 10-Q 0001628280-25-050152 cover page (sum of the classes Class A Common Stock, Class B Common Stock); Class B converts one-for-one into Class A: the classes are added, as 10-Q 0001628280-26-071670 states: \"Each share of Class A common stock is entitled to one vote, and each share of Class B common stock is entitled to twenty votes and is convertible at any time into one share of Class A common stock.\")",
@@ -16829,7 +16829,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0000927003-26-000039",
@@ -16863,7 +16863,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-02",
-    "accession": "[note kept private]"
+    "accession": "0000927003-26-000039"
    },
    "shares_yoy": 0.07249878256975295,
    "shares_basis": "cover-page shares outstanding 37,745,489 (2025-10-31) to 40,481,991 (2026-10-28)",
@@ -16960,7 +16960,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001090872-26-000064",
@@ -17020,7 +17020,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-09-01",
-    "accession": "[note kept private]"
+    "accession": "0001090872-26-000064"
    },
    "shares_yoy": -0.005543459022726571,
    "shares_basis": "cover-page shares outstanding 283,500,427 (2025-08-21) to 281,928,854 (2026-08-26)",
@@ -17124,7 +17124,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Shares, $0.002 par value per share",
      "source": {
       "form": "10-K",
       "accession": "0001628280-26-059261",
@@ -17164,7 +17164,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-071659"
    },
    "shares_yoy": 0.008414431106949172,
    "shares_basis": "cover-page shares outstanding 30,061,450 (2025-10-31) to 30,314,400 (2026-10-30)",
@@ -17250,7 +17250,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001047127-26-000052",
@@ -17302,7 +17302,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-27",
-    "accession": "[note kept private]"
+    "accession": "0001047127-26-000052"
    },
    "shares_yoy": 0.002495017697415669,
    "shares_basis": "cover-page shares outstanding 247,193,437 (2025-10-21) to 247,810,189 (2026-10-20)",
@@ -17424,7 +17424,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-058235",
@@ -17490,7 +17490,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-08-20",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-058235"
    },
    "shares_yoy": -0.003822271946357203,
    "shares_basis": "cover-page shares outstanding 796,642,427 (2025-07-27) to 793,597,443 (2026-07-26)",
@@ -17610,7 +17610,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, Par value $0.001",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-035282",
@@ -17751,7 +17751,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common",
+    "security_type": "ads",
     "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
    },
    "reporting_status": {
@@ -17767,7 +17767,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "title": "Common Shares",
      "source": {
       "form": "20-F",
@@ -17949,7 +17949,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-13",
-    "accession": "[note kept private]"
+    "accession": "0000008947-26-000187"
    },
    "shares_yoy": -0.004468264750383977,
    "shares_basis": "cover-page shares outstanding 30,057,082 (2025-10-01) to 29,922,779 (2026-09-30)",
@@ -18026,7 +18026,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A common stock, par value $0.0001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001855474-26-000006",
@@ -18240,7 +18240,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "COMMON STOCK, $.01 Par Value",
      "source": {
       "form": "10-Q",
       "accession": "0000915913-26-000129",
@@ -18286,7 +18286,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0000915913-26-000129"
    },
    "shares_yoy": 0.0026534879148705226,
    "shares_basis": "cover-page shares outstanding 117,697,540 (2025-10-29) to 118,009,849 (2026-10-28)",
@@ -18361,7 +18361,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-437885",
@@ -18395,7 +18395,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-437885"
    },
    "shares_yoy": 0.019330259732749377,
    "shares_basis": "[note kept private]",
@@ -18504,7 +18504,7 @@
    "latest_filing": {
     "form": "40-F",
     "filed": "2026-03-19",
-    "accession": "[note kept private]"
+    "accession": "0001493152-26-011503"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -18586,7 +18586,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-067751",
@@ -18620,7 +18620,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-067751"
    },
    "shares_yoy": -0.0061586953475297745,
    "shares_basis": "cover-page shares outstanding 681,814,859 (2025-10-24) to 677,615,769 (2026-10-23)",
@@ -18797,7 +18797,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-452412"
    },
    "shares_yoy": -0.015211148424167042,
    "shares_basis": "cover-page shares outstanding in Class B equivalents 2,157,335,139 (2025-10-20) to 2,124,519,594 (2026-10-28) (undimensioned cover count stale (latest 2011-04-29, 0001157523-11-002891); latest: 10-Q 0001193125-26-452412 cover page (classes Common Class A, Common Class B); a year earlier: 10-Q 0001193125-25-261548 cover page (classes Common Class A, Common Class B); each Class A share counted as 1,500 Class B shares (its stated conversion ratio): shares outstanding in Class B equivalents, as 10-Q 0001193125-26-452412 states: \"Each share of Class A common stock is convertible, at the option of the holder, into 1,500 shares of Class B common stock.\")",
@@ -18880,7 +18880,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000908255-26-000062",
@@ -18914,7 +18914,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0000908255-26-000062"
    },
    "shares_yoy": -0.0613012050576186,
    "shares_basis": "cover-page shares outstanding 213,928,111 (2025-10-24) to 200,814,060 (2026-10-23)",
@@ -18997,7 +18997,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $5 Par Value",
      "source": {
       "form": "10-Q",
       "accession": "0000017843-26-000045",
@@ -19031,7 +19031,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-22",
-    "accession": "[note kept private]"
+    "accession": "0000017843-26-000045"
    },
    "shares_yoy": -0.00558200673632947,
    "shares_basis": "cover-page shares outstanding 49,818,822 (2025-10-20) to 49,540,733 (2026-10-16)",
@@ -19160,7 +19160,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-26",
-    "accession": "[note kept private]"
+    "accession": "0001030894-26-000050"
    },
    "shares_yoy": 0.09627531566665182,
    "shares_basis": "cover-page shares outstanding 115,036,621 (2025-10-22) to 126,111,808 (2026-10-21)",
@@ -19243,7 +19243,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common shares, par value $0.125 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000764065-26-000115",
@@ -19289,7 +19289,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-20",
-    "accession": "[note kept private]"
+    "accession": "0000764065-26-000115"
    },
    "shares_yoy": 0.15337851742314923,
    "shares_basis": "cover-page shares outstanding 494,707,468 (2025-10-22) to 570,584,966 (2026-10-20)",
@@ -19652,7 +19652,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0001563411-26-000200"
    },
    "shares_yoy": -0.023694723128356743,
    "shares_basis": "cover-page shares outstanding 137,801,779 (2025-09-30) to 134,536,604 (2026-09-30)",
@@ -19727,7 +19727,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.50 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000024741-26-000279",
@@ -19911,7 +19911,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2025-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001437749-25-032860"
    },
    "shares_yoy": 0.0035418472530341916,
    "shares_basis": "[note kept private]",
@@ -20009,7 +20009,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0002013745-26-000036",
@@ -20043,7 +20043,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0002013745-26-000036"
    },
    "shares_yoy": 0.015424234603830245,
    "shares_basis": "cover-page shares outstanding 86,754,321 (2025-11-07) to 88,092,440 (2026-11-06)",
@@ -20165,7 +20165,7 @@
    "latest_filing": {
     "form": "40-F",
     "filed": "2026-03-23",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-033394"
    },
    "shares_yoy": -0.048682867618575654,
    "shares_basis": "cover-page shares outstanding 210,031,280 (2024-12-31) to 199,806,355 (2025-12-31)",
@@ -20252,7 +20252,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-071033",
@@ -20286,7 +20286,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-071033"
    },
    "shares_yoy": 0.060544319565403626,
    "shares_basis": "cover-page shares outstanding 93,341,969 (2025-11-04) to 98,993,295 (2026-11-02)",
@@ -20361,7 +20361,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary shares, par value $0.00005 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-076748",
@@ -20611,7 +20611,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-12",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-125870"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",
@@ -20732,7 +20732,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001062231-26-000154",
@@ -20766,7 +20766,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0001062231-26-000154"
    },
    "shares_yoy": 1.0020213836102103,
    "shares_basis": "cover-page shares outstanding 118,696,421 (2025-11-04) to 237,632,773 (2026-11-03)",
@@ -20826,119 +20826,6 @@
    "eligibility": []
   },
   {
-   "cik": "1666700",
-   "name": "DuPont (Nomex aramid paper; substitute, not cellulose)",
-   "tickers": [
-    "DD"
-   ],
-   "listings": [
-    "NYSE:DD"
-   ],
-   "parent_listing": null,
-   "ticker_conflicts": [],
-   "listing_status": {
-    "status": "exchange_listed",
-    "scope": "equity class",
-    "date": "2026-11-03",
-    "form": "10-Q",
-    "accession": "0001666700-26-000060",
-    "knowable_at": "2026-11-03T19:27:46.000Z",
-    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/R1.htm",
-    "ticker": "DD",
-    "exchange": "NYSE",
-    "security_type": "common",
-    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
-   },
-   "reporting_status": {
-    "status": "reporting",
-    "date": "2026-11-03",
-    "form": "10-Q",
-    "accession": "0001666700-26-000060",
-    "knowable_at": "2026-11-03T19:27:46.000Z",
-    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/dd-20260930.htm"
-   },
-   "securities": [
-    {
-     "ticker": "DD",
-     "exchange": "NYSE",
-     "listing": "exchange_listed",
-     "security_type": "common",
-     "title": "[note kept private]",
-     "source": {
-      "form": "10-Q",
-      "accession": "0001666700-26-000060",
-      "date": "2026-11-03"
-     }
-    }
-   ],
-   "equity_ticker": "DD",
-   "equity_reason": null,
-   "parts": [
-    {
-     "chain": "ai-chips",
-     "node_id": "euv-photoresist-chemicals",
-     "part": "EUV and ArF photoresists and high-purity process chemicals",
-     "level": "company"
-    }
-   ],
-   "backlog": null,
-   "trend": "not_disclosed",
-   "yoy_growth": null,
-   "yoy_basis": "No backlog or RPO figure in the latest 10-Q (Sept 30, 2026) or the FY2025 10-K; searches returned no matches.",
-   "yoy_stated": null,
-   "backlog_to_revenue": null,
-   "next12m_coverage": null,
-   "book_to_bill": null,
-   "revenue_ttm": null,
-   "revenue_ttm_end": null,
-   "revenue_growth_ttm": null,
-   "gross_margin_ttm": null,
-   "fcf_ttm": null,
-   "latest_filing": {
-    "form": "10-Q",
-    "filed": "2026-11-03",
-    "accession": "[note kept private]"
-   },
-   "shares_yoy": -0.05007529987849835,
-   "shares_basis": "cover-page shares outstanding 418,975,324 (2025-11-04) to 132,532,338 (2026-10-30), adjusted for a 1-for-3 reverse stock split on 2026-06-24",
-   "split": {
-    "ratio": 0.333,
-    "date": "2026-06-24",
-    "how": "tagged"
-   },
-   "shares_from": 418975324,
-   "shares_from_date": "2025-11-04",
-   "shares_from_accn": "0001666700-25-000061",
-   "shares_to": 132532338,
-   "shares_to_date": "2026-10-30",
-   "shares_to_accn": "0001666700-26-000060",
-   "shares_count_basis": null,
-   "shares_yoy_weighted_diluted": -0.03500000000000003,
-   "shares_weighted_diluted_basis": "weighted average diluted shares, 2026-07-01 to 2026-09-30 against 2025-07-01 to 2025-09-30, as reported in 0001666700-26-000060",
-   "public_float": 12000000000,
-   "public_float_date": "2025-06-30",
-   "backlog_to_float": null,
-   "market_cap": null,
-   "market_cap_date": null,
-   "market_cap_source": null,
-   "backlog_to_market_cap": null,
-   "capacity_signals": [],
-   "risks": [],
-   "flags": [
-    "stale_float"
-   ],
-   "check_status": "ok",
-   "check_note": "Searching the 10-Q for the quarter ended 2026-09-30 for backlog, remaining performance obligation and order book returned no matches. No backlog is disclosed. The note that the electronics business was spun off as Qnity is consistent with the filings, so the part mapping is stale. I did not independently verify the spin-off date in the filing text. Research Qnity separately.",
-   "summary": "DuPont does not disclose backlog or RPO. The electronics business that made the photoresists was spun off as Qnity on November 1, 2025, so the mapping to DuPont is stale and should point to Qnity.",
-   "measures": [],
-   "guidance": [],
-   "screen": "fail",
-   "screen_reasons": [
-    "The company does not disclose a usable backlog figure."
-   ],
-   "eligibility": []
-  },
-  {
    "cik": "31462",
    "name": "ECOLAB INC.",
    "tickers": [
@@ -20976,7 +20863,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $1.00 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068208",
@@ -21034,7 +20921,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068208"
    },
    "shares_yoy": -0.009772314928163328,
    "shares_basis": "cover-page shares outstanding 283,235,653 (2025-09-30) to 280,467,785 (2026-09-30)",
@@ -21217,7 +21104,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001385849-26-000037"
    },
    "shares_yoy": 0.11606728951696121,
    "shares_basis": "cover-page shares outstanding 237,286,768 (2025-10-31) to 264,828,000 (2026-10-30)",
@@ -21330,7 +21217,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001101302-26-000162",
@@ -21394,7 +21281,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "[note kept private]"
+    "accession": "0001101302-26-000162"
    },
    "shares_yoy": 0.0079155672823219,
    "shares_basis": "cover-page shares outstanding 151,600,000 (2025-10-27) to 152,800,000 (2026-10-26)",
@@ -21484,7 +21371,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001590714-26-000073",
@@ -21530,7 +21417,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-22",
-    "accession": "[note kept private]"
+    "accession": "0001590714-26-000073"
    },
    "shares_yoy": 0.00249208353024466,
    "shares_basis": "cover-page shares outstanding 241,999,914 (2025-10-16) to 242,602,998 (2026-10-15)",
@@ -21605,7 +21492,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.0001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001213900-26-120641",
@@ -21645,7 +21532,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-16",
-    "accession": "[note kept private]"
+    "accession": "0001213900-26-120641"
    },
    "shares_yoy": null,
    "shares_basis": "SPLIT_UNRESOLVED: unexplained cover-page share count change +21976.6% in a year (no split on file explains it; needs a filing check); weighted average share count change +37.1%",
@@ -21862,7 +21749,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001408710-26-000041",
@@ -22003,7 +21890,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.10 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000831259-26-000051",
@@ -22037,7 +21924,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0000831259-26-000051"
    },
    "shares_yoy": -0.0006926699371402334,
    "shares_basis": "cover-page shares outstanding 1,435,930,660 (2025-10-31) to 1,434,936,034 (2026-10-31)",
@@ -22127,7 +22014,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-034665",
@@ -22307,7 +22194,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary shares, par value US$0.02 per share",
      "source": {
       "form": "20-F",
       "accession": "0001709048-26-000022",
@@ -22487,7 +22374,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000931148-26-000087",
@@ -22527,7 +22414,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-23",
-    "accession": "[note kept private]"
+    "accession": "0000931148-26-000087"
    },
    "shares_yoy": 0.041725732384563896,
    "shares_basis": "cover-page shares outstanding 25,820,110 (2025-10-17) to 26,897,473 (2026-10-16)",
@@ -22622,7 +22509,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Shares, $0.01 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068578",
@@ -22656,7 +22543,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-30",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068578"
    },
    "shares_yoy": -0.02765599421754017,
    "shares_basis": "cover-page shares outstanding 258,280,391 (2025-10-27) to 251,137,390 (2026-10-28)",
@@ -22739,7 +22626,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-427907",
@@ -22797,7 +22684,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-21",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-427907"
    },
    "shares_yoy": -0.049041066378580744,
    "shares_basis": "cover-page shares outstanding 79,605,875 (2025-10-20) to 75,701,918 (2026-10-19)",
@@ -22863,7 +22750,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/R1.htm",
     "ticker": "HIMX",
     "exchange": "Nasdaq",
-    "security_type": "ordinary",
+    "security_type": "ads",
     "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
    },
    "reporting_status": {
@@ -22879,8 +22766,8 @@
      "ticker": "HIMX",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
-     "title": "[note kept private]",
+     "security_type": "ads",
+     "title": "Ordinary Shares, par value $0.3 per ordinary share",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-035507",
@@ -23009,7 +22896,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $1.00 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000004281-26-000036",
@@ -23212,7 +23099,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001437749-26-034594",
@@ -23276,7 +23163,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-05-01",
-    "accession": "[note kept private]"
+    "accession": "0001437749-26-014346"
    },
    "shares_yoy": 0.009228911306885301,
    "shares_basis": "cover-page shares outstanding 173,745,629 (2025-04-23) to 175,349,112 (2026-04-22)",
@@ -23351,7 +23238,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, par value $0.0001",
      "source": {
       "form": "10-Q",
       "accession": "0001652535-26-000078",
@@ -23397,7 +23284,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-03",
-    "accession": "[note kept private]"
+    "accession": "0001652535-26-000078"
    },
    "shares_yoy": 0.0928354337777686,
    "shares_basis": "cover-page shares outstanding 34,384,231 (2025-10-28) to 37,576,306 (2026-10-27)",
@@ -23487,7 +23374,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, par value NIS 1.00 per share",
      "source": {
       "form": "20-F",
       "accession": "0001178913-26-000817",
@@ -23597,7 +23484,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000832101-26-000029",
@@ -23637,7 +23524,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0000832101-26-000029"
    },
    "shares_yoy": -0.018659258835297066,
    "shares_basis": "cover-page shares outstanding 74,849,436 (2025-10-24) to 73,452,801 (2026-10-23)",
@@ -23719,7 +23606,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, $0.001 par value",
      "source": {
       "form": "10-Q",
       "accession": "0000050863-26-000191",
@@ -23848,7 +23735,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-429090",
@@ -23882,7 +23769,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-22",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-429090"
    },
    "shares_yoy": 0.008862689128364298,
    "shares_basis": "cover-page shares outstanding 16,206,255 (2025-10-20) to 16,349,886 (2026-10-19)",
@@ -23998,7 +23885,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-06",
-    "accession": "[note kept private]"
+    "accession": "0001315257-26-000058"
    },
    "shares_yoy": -0.04168023270812793,
    "shares_basis": "cover-page shares outstanding 19,613,926 (2025-10-31) to 18,796,413 (2026-10-30)",
@@ -24086,7 +23973,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, Par Value $0.001 Per Share",
      "source": {
       "form": "10-Q",
       "accession": "0000707549-26-000054",
@@ -24132,7 +24019,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-22",
-    "accession": "[note kept private]"
+    "accession": "0000707549-26-000054"
    },
    "shares_yoy": -0.005460856826668192,
    "shares_basis": "cover-page shares outstanding 1,256,030,000 (2025-10-22) to 1,249,171,000 (2026-10-20)",
@@ -24249,7 +24136,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Class A Common Stock, $0.0001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-072216",
@@ -24283,7 +24170,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-072216"
    },
    "shares_yoy": 0.22236701765218325,
    "shares_basis": "cover-page shares outstanding 324,168,457 (2025-10-30) to 396,252,830 (2026-11-03)",
@@ -24386,7 +24273,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value of $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-069615",
@@ -24590,7 +24477,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, \u20ac0.04 Par Value",
      "source": {
       "form": "10-Q",
       "accession": "0001489393-26-000070",
@@ -24624,7 +24511,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-30",
-    "accession": "[note kept private]"
+    "accession": "0001489393-26-000070"
    },
    "shares_yoy": 0.00425488361302695,
    "shares_basis": "cover-page shares outstanding 321,872,964 (2025-10-29) to 323,242,496 (2026-10-28)",
@@ -24706,7 +24593,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-K",
       "accession": "0001493594-26-000044",
@@ -24746,7 +24633,7 @@
    "latest_filing": {
     "form": "10-K",
     "filed": "2026-11-12",
-    "accession": "[note kept private]"
+    "accession": "0001493594-26-000044"
    },
    "shares_yoy": 0.024749903840736165,
    "shares_basis": "cover-page shares outstanding 74,932,978 (2025-11-11) to 76,787,562 (2026-11-10)",
@@ -24894,7 +24781,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-449631"
    },
    "shares_yoy": 0.0067143744493221025,
    "shares_basis": "cover-page shares outstanding 67,169,474 (2025-10-28) to 67,620,475 (2026-10-27)",
@@ -24984,7 +24871,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.625 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001104659-26-122523",
@@ -25042,7 +24929,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-122523"
    },
    "shares_yoy": 0.010415288028346792,
    "shares_basis": "cover-page shares outstanding 52,648,568 (2025-10-24) to 53,196,918 (2026-10-30)",
@@ -25169,7 +25056,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value of $0.0001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001801368-26-000057",
@@ -25362,7 +25249,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 Par Value",
      "source": {
       "form": "10-Q",
       "accession": "0000089439-26-000041",
@@ -25396,7 +25283,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-21",
-    "accession": "[note kept private]"
+    "accession": "0000089439-26-000041"
    },
    "shares_yoy": -0.018253979099197237,
    "shares_basis": "cover-page shares outstanding 111,013,631 (2025-10-17) to 217,974,381 (2026-10-16), adjusted for a 2-for-1 stock split on 2025-12-27",
@@ -25475,7 +25362,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.002 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001835632-26-000034",
@@ -25612,7 +25499,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068961",
@@ -25646,7 +25533,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-02",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-068961"
    },
    "shares_yoy": 0.01010902286419113,
    "shares_basis": "cover-page shares outstanding 31,548,153 (2025-11-03) to 31,867,074 (2026-10-30)",
@@ -25729,7 +25616,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01",
      "source": {
       "form": "10-Q",
       "accession": "0000918541-26-000120",
@@ -25763,7 +25650,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0000918541-26-000120"
    },
    "shares_yoy": 0.6429396764682445,
    "shares_basis": "balance-sheet shares outstanding (us-gaap) 50,196,000 (2025-09-30) to 82,469,000 (2026-09-30) (no cover-page share count could be read for the latest report (10-Q 0000918541-26-000120) and the undimensioned cover count is stale (2026-07-28): us-gaap CommonStockSharesOutstanding at the balance-sheet date, 10-Q 0000918541-26-000120 (us-gaap CommonStockSharesOutstanding, balance-sheet count) against 10-Q 0000918541-25-000148 (us-gaap CommonStockSharesOutstanding, balance-sheet count))",
@@ -25977,7 +25864,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-453859",
@@ -26017,7 +25904,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0001193125-26-453859"
    },
    "shares_yoy": 0.0014928232062729752,
    "shares_basis": "cover-page shares outstanding 49,011,162 (2025-10-15) to 49,084,327 (2026-10-30)",
@@ -26114,7 +26001,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, Par Value $1.00 Per Share",
      "source": {
       "form": "10-Q",
       "accession": "0000076282-26-000035",
@@ -26178,7 +26065,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0000076282-26-000035"
    },
    "shares_yoy": 0.004534855684870331,
    "shares_basis": "cover-page shares outstanding 14,404,207 (2025-10-31) to 14,469,528 (2026-10-30)",
@@ -26261,7 +26148,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "COMMON STOCK $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001140361-26-036138",
@@ -26295,7 +26182,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-09-10",
-    "accession": "[note kept private]"
+    "accession": "0001140361-26-036138"
    },
    "shares_yoy": -0.00012639687143167766,
    "shares_basis": "cover-page shares outstanding 59,004,625 (2025-09-04) to 58,997,167 (2026-09-03)",
@@ -26625,7 +26512,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-071065",
@@ -26667,7 +26554,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-071065"
    },
    "shares_yoy": 0.0010641931553978523,
    "shares_basis": "cover-page shares outstanding 23,040,930 (2025-10-30) to 23,065,450 (2026-10-29)",
@@ -26771,7 +26658,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $.0001",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-072119",
@@ -26805,7 +26692,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-09",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-072119"
    },
    "shares_yoy": 0.012530843289727756,
    "shares_basis": "cover-page shares outstanding 224,123,304 (2025-11-13) to 226,931,758 (2026-11-06)",
@@ -26894,7 +26781,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-073547",
@@ -26946,7 +26833,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-13",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-073547"
    },
    "shares_yoy": 15.819195271569228,
    "shares_basis": "cover-page shares outstanding 4,142,093 (2025-10-15) to 69,666,671 (2026-11-08) (the latest count (filing 0001185185-26-005698 (dei:EntityCommonStockSharesOutstanding, no class given), 2026-11-30) has no count a year before it; latest: 10-Q 0001628280-26-073547 (dei:EntityCommonStockSharesOutstanding, no class given); a year earlier: 10-Q 0001437749-25-031175 cover page (one count (no class given)))",
@@ -27077,7 +26964,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0000084748-26-000057"
    },
    "shares_yoy": -0.010512330646519574,
    "shares_basis": "cover-page shares outstanding 17,984,499 (2025-10-24) to 17,795,440 (2026-10-23)",
@@ -27323,7 +27210,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001104659-26-122417"
    },
    "shares_yoy": 0.009082070296511091,
    "shares_basis": "cover-page shares outstanding 371,807,186 (2025-10-29) to 375,183,965 (2026-11-02)",
@@ -27573,7 +27460,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ads",
-     "title": "[note kept private]",
+     "title": "American Depositary Shares representing two ordinary shareswith a nominal value of \u20ac0.07 each",
      "source": {
       "form": "20-F",
       "accession": "0001628280-26-017024",
@@ -27690,7 +27577,7 @@
    "latest_filing": {
     "form": "20-F",
     "filed": "2026-03-12",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-017024"
    },
    "shares_yoy": -0.06481293627233164,
    "shares_basis": "cover-page shares outstanding 6,084,228,376 (2024-12-31) to 5,689,891,670 (2025-12-31)",
@@ -27807,7 +27694,7 @@
    "latest_filing": {
     "form": "20-F",
     "filed": "2026-04-24",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-026991"
    },
    "shares_yoy": 0.0,
    "shares_basis": "cover-page shares outstanding 2,830,567,264 (2024-12-31) to 2,830,567,264 (2025-12-31)",
@@ -27980,7 +27867,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/R1.htm",
     "ticker": "TSM",
     "exchange": "NYSE",
-    "security_type": "common",
+    "security_type": "ads",
     "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
    },
    "reporting_status": {
@@ -27996,7 +27883,7 @@
      "ticker": "TSM",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "title": "Common Shares",
      "source": {
       "form": "20-F",
@@ -28192,7 +28079,7 @@
    "latest_filing": {
     "form": "40-F",
     "filed": "2026-02-19",
-    "accession": "[note kept private]"
+    "accession": "0000886986-26-000004"
    },
    "shares_yoy": null,
    "shares_basis": "TAG_MISSING: no cover-page share count (dei:EntityCommonStockSharesOutstanding)",
@@ -28265,7 +28152,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, par value New Israeli Shekels 15.00 per share",
      "source": {
       "form": "20-F",
       "accession": "0001178913-26-002318",
@@ -28320,7 +28207,7 @@
    "latest_filing": {
     "form": "20-F",
     "filed": "2026-04-30",
-    "accession": "[note kept private]"
+    "accession": "0001178913-26-002318"
    },
    "shares_yoy": 0.008817895917357266,
    "shares_basis": "cover-page shares outstanding 111,550,761 (2024-12-31) to 112,534,404 (2025-12-31)",
@@ -28461,7 +28348,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-22",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-066775"
    },
    "shares_yoy": 0.18850657462700227,
    "shares_basis": "cover-page shares outstanding 3,325,819,167 (2025-10-16) to 3,952,757,946 (2026-10-15)",
@@ -28574,7 +28461,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001530804-26-000018",
@@ -28632,7 +28519,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0001530804-26-000018"
    },
    "shares_yoy": 0.007267846612760032,
    "shares_basis": "cover-page shares outstanding 158,552,328 (2025-10-20) to 159,704,662 (2026-10-20)",
@@ -28707,7 +28594,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Class A Ordinary Shares, par value $0.0001 per share",
      "source": {
       "form": "20-F",
       "accession": "0001096906-26-000600",
@@ -28998,7 +28885,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2024-10-30",
-    "accession": "[note kept private]"
+    "accession": "0001437749-24-032576"
    },
    "shares_yoy": 0.024407792703651898,
    "shares_basis": "cover-page shares outstanding 9,088,245 (2023-10-30) to 9,310,069 (2024-10-21)",
@@ -29138,7 +29025,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.0001",
      "source": {
       "form": "10-Q",
       "accession": "0001970622-26-000072",
@@ -29256,7 +29143,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-12",
-    "accession": "[note kept private]"
+    "accession": "0001970622-26-000072"
    },
    "shares_yoy": 1.8296441635852791,
    "shares_basis": "cover-page shares outstanding 132,638,561 (2025-10-31) to 375,319,930 (2026-11-06) (undimensioned cover count stale (latest 2025-10-31, 0001970622-25-000074); latest: 10-Q 0001970622-26-000072 cover page (the class Common Stock; left out: Series A Cumulative Convertible Preferred Stock Subject To Possible Redemption (preferred)); a year earlier: 10-Q 0001970622-25-000074 cover page (one count (no class given)))",
@@ -29353,7 +29240,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-067880",
@@ -29393,7 +29280,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "[note kept private]"
+    "accession": "0001628280-26-067880"
    },
    "shares_yoy": 0.05669169610528879,
    "shares_basis": "cover-page shares outstanding 45,387,088 (2025-10-23) to 47,960,159 (2026-10-21)",
@@ -29523,7 +29410,7 @@
    "latest_filing": {
     "form": "20-F",
     "filed": "2026-03-27",
-    "accession": "[note kept private]"
+    "accession": "0001292814-26-001844"
    },
    "shares_yoy": 0.027418399590114717,
    "shares_basis": "cover-page shares outstanding 3,169,813,275 (2011-12-31) to 3,256,724,482 (2012-12-31)",
@@ -29598,7 +29485,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001262823-26-000080",
@@ -29652,7 +29539,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-04",
-    "accession": "[note kept private]"
+    "accession": "0001262823-26-000080"
    },
    "shares_yoy": -0.0030113456261564586,
    "shares_basis": "cover-page shares outstanding 128,273,220 (2025-10-24) to 127,886,945 (2026-10-28)",
@@ -29742,7 +29629,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.00125 par value",
      "source": {
       "form": "10-Q",
       "accession": "0000895419-26-000081",
@@ -29782,7 +29669,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-11-05",
-    "accession": "[note kept private]"
+    "accession": "0000895419-26-000081"
    },
    "shares_yoy": 1.0694019406277802,
    "shares_basis": "cover-page shares outstanding 25,892,446 (2025-10-31) to 53,581,878 (2026-10-30)",
@@ -29918,7 +29805,7 @@
    "latest_filing": {
     "form": "10-Q",
     "filed": "2026-10-13",
-    "accession": "[note kept private]"
+    "accession": "0001968487-26-000036"
    },
    "shares_yoy": 0.0075576214115944396,
    "shares_basis": "cover-page shares outstanding 50,833,057 (2025-10-07) to 51,217,234 (2026-10-09)",
@@ -30025,7 +29912,7 @@
    "latest_filing": {
     "form": "20-F",
     "filed": "2025-11-18",
-    "accession": "[note kept private]"
+    "accession": "0001213900-25-111691"
    },
    "shares_yoy": null,
    "shares_basis": "[note kept private]",

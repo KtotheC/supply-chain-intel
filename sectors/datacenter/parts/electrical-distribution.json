@@ -28509,8 +28509,8 @@
      "doc_url": "https://www.sec.gov/Archives/edgar/data/703604/000070360425000072/dsgr-20250930.htm",
      "quote": null,
      "former_tickers": [],
-     "equity_ticker": "DSGR",
-     "equity_reason": null
+     "equity_ticker": null,
+     "equity_reason": "EQUITY_DELISTED"
     },
     {
      "cik": "0001271833",
@@ -46864,7 +46864,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/887225/000119312526190113/R1.htm",
     "ticker": "KEP",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -46882,7 +46882,7 @@
      "ticker": "KEP",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-190113",
@@ -58971,7 +58971,7 @@
   "rejected": 365
  },
  "sec_coverage": {
-  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)",
+  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)",
   "absent": [
    "Advanced Technology & Materials Co. (AT&M, Antai Technology)",
    "Air Liquide",
@@ -59115,15 +59115,15 @@
    "Zhejiang Hongyuan (Hongyuan Co., 宏远股份)"
   ],
   "unmatched": {
-   "ABB": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)",
-   "ABB Ltd": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)",
-   "Maruwa Co": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)",
-   "Nagase & Co (Nagase ChemteX, Denacol)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company)",
-   "Shimadzu": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
-   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
-   "Siemens AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
-   "Siemens Energy": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
-   "Sumitomo Electric Industries": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)"
+   "ABB": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)",
+   "ABB Ltd": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)",
+   "Maruwa Co": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)",
+   "Nagase & Co (Nagase ChemteX, Denacol)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company)",
+   "Shimadzu": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
+   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
+   "Siemens AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
+   "Siemens Energy": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
+   "Sumitomo Electric Industries": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)"
   }
  },
  "rejected_companies": [
@@ -60109,7 +60109,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -60127,7 +60127,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-135585",
@@ -77657,14 +77657,13 @@
   },
   "703604": {
    "listing_status": {
-    "status": "exchange_listed",
+    "status": "delisted",
     "scope": "equity class",
-    "date": "2026-11-05",
-    "form": "10-Q",
-    "accession": "0000703604-26-000051",
-    "url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000051/R1.htm",
-    "ticker": "DSGR",
-    "exchange": "Nasdaq",
+    "date": "2026-12-01",
+    "form": "25-NSE",
+    "accession": "0001354457-26-001120",
+    "url": "https://www.sec.gov/Archives/edgar/data/703604/000135445726001120/xslF25X02/primary_doc.xml",
+    "former_ticker": "DSGR",
     "security_type": "common"
    },
    "reporting_status": {
@@ -77683,13 +77682,13 @@
    "securities": [
     {
      "ticker": "DSGR",
-     "exchange": "Nasdaq",
-     "listing": "exchange_listed",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
      "security_type": "common",
      "source": {
-      "form": "10-Q",
-      "accession": "0000703604-26-000051",
-      "date": "2026-11-05"
+      "form": "25-NSE",
+      "accession": "0001354457-26-001120",
+      "date": "2026-12-01"
      }
     }
    ]
@@ -78376,6 +78375,21 @@
       "form": "10-Q",
       "accession": "0000883241-26-000025",
       "date": "2026-08-26"
+     }
+    }
+   ]
+  },
+  "887225": {
+   "securities": [
+    {
+     "ticker": "KEP",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-190113",
+      "date": "2026-04-29"
      }
     }
    ]
@@ -79262,6 +79276,21 @@
       "form": "10-Q",
       "accession": "0001108426-26-000070",
       "date": "2026-10-30"
+     }
+    }
+   ]
+  },
+  "1122411": {
+   "securities": [
+    {
+     "ticker": "ASX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-135585",
+      "date": "2026-04-01"
      }
     }
    ]
@@ -80228,7 +80257,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1395213/000129281426002270/R1.htm",
     "ticker": "EDN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -80242,7 +80271,7 @@
      "ticker": "EDN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001292814-26-002270",
@@ -81686,7 +81715,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1598599/000159859926000005/R1.htm",
     "ticker": "IPHA",
     "exchange": "Nasdaq",
-    "security_type": "ordinary"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -81700,7 +81729,7 @@
      "ticker": "IPHA",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001598599-26-000005",
@@ -85614,7 +85643,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2093856/000106299326005611/R1.htm",
     "ticker": "APXC",
     "exchange": "Nasdaq",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -85628,7 +85657,7 @@
      "ticker": "APXC",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "40-F",
       "accession": "0001062993-26-005611",

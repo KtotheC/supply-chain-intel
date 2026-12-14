@@ -25544,7 +25544,7 @@
    "name": "Haynes International / VDM Metals (owned by Acerinox)",
    "status": "subsidiary",
    "exchange": "BME",
-   "ticker": "ANA",
+   "ticker": "ACX",
    "parent": "Acerinox S.A. (BME:ANA; index lists ACX)",
    "country": "US/Germany",
    "makes": "Wrought nickel and cobalt superalloys (Haynes 282, 230, 188) plus VDM high-temperature alloys; VIM + ESR/VAR melting.",
@@ -25578,7 +25578,10 @@
     "date": "2026-02-20"
    },
    "listing_check": "BME:ANA (parent Acerinox; the index ticker ACX is wrong or ambiguous; Haynes is no longer separately listed)",
-   "corrections": "The original evidence URL was a Carpenter deck with no Haynes content. The ATI 10-K (a competitor) confirms both makers are nickel-alloy competitors. A Ero Copper 6-K (2026-05-20) says Haynes was acquired by Acerinox in November 2024. The product is confirmed, but only through a competitor's 10-K, and Haynes 282 and 230 are mostly wrought sheet and plate, not VIM cast stock for single-crystal blades. This is not a supplier to the SX blade casting step. Evidence class on the earlier entry should be corrected from sec_filing-verified to hypothesis for the ownership claim, though the Ero 6-K now supports it."
+   "corrections": [
+    "The original evidence URL was a Carpenter deck with no Haynes content. The ATI 10-K (a competitor) confirms both makers are nickel-alloy competitors. A Ero Copper 6-K (2026-05-20) says Haynes was acquired by Acerinox in November 2024. The product is confirmed, but only through a competitor's 10-K, and Haynes 282 and 230 are mostly wrought sheet and plate, not VIM cast stock for single-crystal blades. This is not a supplier to the SX blade casting step. Evidence class on the earlier entry should be corrected from sec_filing-verified to hypothesis for the ownership claim, though the Ero 6-K now supports it.",
+    "[note kept private]"
+   ]
   },
   {
    "name": "Universal Stainless & Alloy Products",
@@ -27744,7 +27747,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.00001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-453527",
@@ -28094,9 +28097,9 @@
   },
   {
    "name": "Toho Titanium Co., Ltd.",
-   "status": "subsidiary",
+   "status": "public",
    "parent": "JX Advanced Metals (TSE:5016); share exchange 1 June 2026, delisted 28 May 2026",
-   "exchange": "TSE (delisted)",
+   "exchange": "TSE",
    "ticker": "5727",
    "country": "Japan",
    "makes": "Aerospace-grade titanium sponge (Wakamatsu, Chigasaki), TiCl4, nickel powder; 50% partner in ATTM Saudi JV",
@@ -28137,7 +28140,10 @@
     "date": "2026-11-05"
    },
    "listing_check": "Delisted 2026-05-28; subsidiary of JX Advanced Metals TSE:5016 (correct as the entry states, but listing field 'TSE (delisted):5727' should be reported with parent JX TSE:5016)",
-   "corrections": "Parent/delisting detail is consistent with my web search (share exchange effective 2026-06-01). Aerospace-grade and Wakamatsu/Chigasaki claims have no primary source read; ATTM 50% JV stake is supported by Tronox 10-Q only as 'a joint venture between AMIC and Toho'. The 50% figure is not confirmed (Tronox says 65% held by ATTM owners AMIC/Toho entity structure).",
+   "corrections": [
+    "Parent/delisting detail is consistent with my web search (share exchange effective 2026-06-01). Aerospace-grade and Wakamatsu/Chigasaki claims have no primary source read; ATTM 50% JV stake is supported by Tronox 10-Q only as 'a joint venture between AMIC and Toho'. The 50% figure is not confirmed (Tronox says 65% held by ATTM owners AMIC/Toho entity structure).",
+    "[note kept private]"
+   ],
    "class_corrections": [
     "metalnomist trade press stays hypothesis"
    ],
@@ -29640,7 +29646,7 @@
   },
   {
    "name": "China Rare Earth Resources and Technology (subsidiary of China Rare Earth Group)",
-   "status": "subsidiary",
+   "status": "public",
    "exchange": "SZSE",
    "ticker": "000831",
    "parent": "China Rare Earth Group (state-owned)",
@@ -29664,7 +29670,10 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "SZSE:000831 - not re-checked",
-   "corrections": "Aggregator list only. Plausible: a southern ionic-clay separator, so yttrium is likely. No primary or SEC source.",
+   "corrections": [
+    "Aggregator list only. Plausible: a southern ionic-clay separator, so yttrium is likely. No primary or SEC source.",
+    "[note kept private]"
+   ],
    "confirmation": null
   },
   {
@@ -31180,7 +31189,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.001 per share",
      "source": {
       "form": "20-F",
       "accession": "0001493152-26-007592",
@@ -41753,7 +41762,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.00001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001193125-26-453527",
@@ -42397,7 +42406,7 @@
    "parent": "Acerinox (BME:ANA)",
    "makes": "Nickel alloy melter with internal revert loops; no disclosure found.",
    "exchange": "BME",
-   "ticker": "ANA",
+   "ticker": "ACX",
    "confidence": "low",
    "new_to_engine": false,
    "market_cap_usd": null,
@@ -42424,7 +42433,10 @@
     "date": "2026-02-20"
    },
    "listing_check": "Subsidiary; parent Acerinox BME:ANA",
-   "corrections": "Haynes was acquired by Acerinox in 2024 (from my knowledge) and is no longer separately listed. The parent listing BME:ANA is right.",
+   "corrections": [
+    "Haynes was acquired by Acerinox in 2024 (from my knowledge) and is no longer separately listed. The parent listing BME:ANA is right.",
+    "[note kept private]"
+   ],
    "class_corrections": [
     "The evidence cited is the wrong company's filing."
    ]
@@ -45979,7 +45991,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary Shares, par value $0.0001",
      "source": {
       "form": "10-Q",
       "accession": "0001652535-26-000078",
@@ -47340,7 +47352,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000040545-26-000064",

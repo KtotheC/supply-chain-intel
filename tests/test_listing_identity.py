@@ -1061,3 +1061,93 @@ class TestTickerLabels(unittest.TestCase):
         self.assertEqual(P.tk(row), "CODI, CODI-PB (preferred)")
         c = dict(row, listings=["NYSE:CODI"], parent_listing=None, reporting_status=None, listing_status=None, equity_reason=None)
         self.assertEqual(B.id_text(c), "CODI, CODI-PB (preferred)")
+
+
+class TestTickerFileLag(unittest.TestCase):
+    """A Form 25 for an equity class stands even while SEC's ticker file still lists its symbol on the exchange, when the
+    filings show the ticker file is behind: an 8-K with items 2.01 and 3.01 closed the deal, a Form 15 followed, or the
+    submissions JSON already puts the symbol on OTC (AES, Bio-Techne and Personalis in December 2026; Smart Powerr's CREG).
+    It does not when the class passed to a successor issuer (Infinity Natural Resources' 8-K12B) or was registered again."""
+    COVER = "0000000005-26-000010"
+
+    def ident(self, filings, sub_ex="NYSE", tf_ex="NYSE", title="Common Stock"):
+        sub = subs(*filings, ("10-Q", "2026-11-03", self.COVER, ""), tickers=["XCO"], exchanges=[sub_ex])
+        return ID.Identity(rows=[[5, "X CORP", "XCO", tf_ex]], today=TODAY, submissions={"5": sub},
+                           covers={self.COVER: [("Common Stock", "XCO", "NYSE")]}, form25={"0000876661-26-000979": dict(title=title)},
+                           form15={})
+
+    F25 = ("25-NSE", "2026-12-02", "0000876661-26-000979", "")
+
+    def test_closing_8k_delists(self):
+        r = self.ident([("8-K", "2026-12-02", "0000000005-26-000020", "2.01,3.01,3.03,5.01"), self.F25]).record(5)
+        self.assertEqual((r["listing_status"]["status"], r["equity_ticker"], r["equity_reason"]), ("delisted", None, "EQUITY_DELISTED"))
+        self.assertEqual([(x["ticker"], x["listing"]) for x in r["securities"]], [("XCO", "delisted")])
+        self.assertIn("items 2.01 and 3.01", r["securities"][0]["ticker_file_lags"])
+        self.assertEqual(r["exchanges"], [None])
+
+    def test_form15_after_delists(self):
+        r = self.ident([("15-12G", "2026-12-11", "0000000005-26-000030", ""), self.F25]).record(5)
+        self.assertEqual(r["listing_status"]["status"], "delisted")
+
+    def test_otc_in_submissions_makes_it_otc(self):
+        r = self.ident([self.F25], sub_ex="OTC", tf_ex="Nasdaq").record(5)
+        self.assertEqual((r["listing_status"]["status"], r["equity_ticker"], r["exchanges"]), ("otc", "XCO", ["OTC"]))
+        self.assertEqual(sorted((x["listing"], x["exchange"]) for x in r["securities"]), [("delisted", "NYSE"), ("otc", "OTC")])
+
+    def test_successor_issuer_keeps_the_listing(self):
+        r = self.ident([self.F25, ("8-K12B", "2026-12-01", "0000000005-26-000021", "1.01,2.01,3.01,3.03,5.01")]).record(5)
+        self.assertEqual((r["listing_status"]["status"], r["equity_ticker"]), ("exchange_listed", "XCO"))
+        self.assertEqual(self.ident([self.F25, ("8-K12B", "2026-12-01", "0000000005-26-000021", "2.01,3.01")])
+                         .status_at(5, "2026-12-10")["listing_status"]["status"], "exchange_listed")
+
+    def test_registered_again_or_no_evidence_keeps_the_listing(self):
+        r = self.ident([("8-A12B", "2026-12-09", "0000000005-26-000040", ""), self.F25,
+                        ("8-K", "2026-12-02", "0000000005-26-000020", "2.01,3.01")]).record(5)
+        self.assertEqual(r["equity_ticker"], "XCO")
+        self.assertEqual(self.ident([self.F25, ("8-K", "2026-12-02", "0000000005-26-000020", "3.01,3.03,5.03")]).record(5)["equity_ticker"], "XCO")
+
+    def test_non_equity_form25_never_overrides(self):
+        r = self.ident([("8-K", "2026-12-02", "0000000005-26-000020", "2.01,3.01"), self.F25], title="4.350% Senior Notes due 2029").record(5)
+        self.assertEqual(r["equity_ticker"], "XCO")
+
+
+class TestAdsFootnote(unittest.TestCase):
+    """A 20-F that lists only "Common Shares*" with the US symbol, its footnote saying the shares are registered "not for
+    trading, but only in connection with the listing ... of American Depositary Shares" (TSMC's 2025 20-F, TSM on NYSE):
+    the US line is the ADS. Without the footnote, or for a 10-K, the class stays common."""
+    ACC = "0001628280-26-025362"
+    FOOT = (b"<html><body><p>Common Shares, par value NT$10.00 each* TSM New York Stock Exchange</p>"
+            b"<p>* Not for trading, but only in connection with the listing on the New York Stock Exchange, Inc. of American "
+            b"Depositary Shares (&#8220;ADS&#8221;) representing such Common Shares.</p></body></html>")
+
+    def ident(self, doc, form="20-F"):
+        sub = subs((form, "2026-04-16", self.ACC, "", "tsm-20251231.htm"), tickers=["TSM"], exchanges=["NYSE"])
+        return ID.Identity(rows=[[1046179, "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD", "TSM", "NYSE"]], today=TODAY,
+                           submissions={"1046179": sub}, covers={self.ACC: [("Common Shares", "TSM", "NYSE")]},
+                           form25={}, form15={}, fetch=lambda u: doc)
+
+    def test_footnote_types_the_us_line_ads(self):
+        r = self.ident(self.FOOT).record(1046179)
+        self.assertEqual((r["equity_ticker"], r["securities"][0]["security_type"]), ("TSM", "ads"))
+        self.assertEqual(r["listing_status"]["security_type"], "ads")
+
+    def test_no_footnote_or_not_a_20f_stays_common(self):
+        self.assertEqual(self.ident(b"<p>Common Shares TSM New York Stock Exchange</p>").record(1046179)["securities"][0]["security_type"], "common")
+        self.assertEqual(self.ident(self.FOOT, form="10-K").record(1046179)["securities"][0]["security_type"], "common")
+
+    def test_reader(self):
+        self.assertIsNone(CV.ads_footnote(b"<p>American Depositary Shares, each representing two ordinary shares</p>"))
+        self.assertIn("American Depositary Shares", CV.ads_footnote(self.FOOT))
+
+
+class TestAdsSpellingsAndSharedSymbol(unittest.TestCase):
+    def test_depository_spelling_and_adr_footnote(self):
+        self.assertEqual(CV.classify("American Depository Shares (as evidenced by American Depository Receipts), each representing "
+                                     "20 common shares par value COP 609 per share"), "ads")
+        self.assertTrue(CV.ads_footnote(b"<p>Common Shares, par value NT$10.00 each* ASX</p><p>* Traded in the form of American "
+                                        b"Depositary Receipts evidencing American Depositary Shares</p>"))
+
+    def test_symbol_on_shares_and_ads_trades_as_the_ads(self):
+        cv = dict(classes=[dict(title="common shares", symbols=["EC"], exchange="NYSE", security_type="common"),
+                           dict(title="American Depository Shares", symbols=["EC"], exchange="NYSE", security_type="ads")])
+        self.assertEqual(ID.type_tickers(["EC"], cv)["EC"][0]["security_type"], "ads")

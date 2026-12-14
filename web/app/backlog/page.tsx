@@ -157,7 +157,7 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
         <p className="prose-measure"><b>Why a growing one matters.</b> If orders pile up faster than sales, revenue is likely to rise later, and the share price may not yet reflect it. That is a reason to look, not a reason to buy.</p>
         <p className="prose-measure">This is a screen of confirmed suppliers of the parts in our maps. It is research output, not investment advice, and every figure is dated and extracted from a filing (a second pass checks some of them; see the second-check line for each company).</p>
         {data.note && <p className="prose-measure text-base text-ink-2">{data.note}</p>}
-        <p className="text-base text-muted">Screen built {data.generated || "on an unknown date"}.</p>
+        {data.generated && <p className="text-base text-muted">Screen built {data.generated}.</p>}
       </Card>
 
       <StatGrid>

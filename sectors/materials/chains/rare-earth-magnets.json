@@ -27122,7 +27122,7 @@
   },
   {
    "name": "Mkango Rare Earths (Maginito) / Crown PropTech SPAC",
-   "status": "public",
+   "status": "private",
    "exchange": null,
    "ticker": "MKAR",
    "cik": "0002052373",
@@ -27158,7 +27158,10 @@
     "date": "2026-11-24"
    },
    "listing_check": "[note kept private]",
-   "corrections": "The company's own investor deck says the Pulawy separation plant is 'in early stages of development and has not been constructed'. It makes nothing today. Songwe Hill is also only at development stage.",
+   "corrections": [
+    "The company's own investor deck says the Pulawy separation plant is 'in early stages of development and has not been constructed'. It makes nothing today. Songwe Hill is also only at development stage.",
+    "[note kept private]"
+   ],
    "class_corrections": [
     "[note kept private]"
    ],
@@ -29011,7 +29014,7 @@
   },
   {
    "name": "Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions)",
-   "status": "public",
+   "status": "private",
    "exchange": null,
    "ticker": "MKAR",
    "cik": "0002052373",
@@ -29072,7 +29075,10 @@
     }
    ],
    "equity_ticker": null,
-   "equity_reason": "EQUITY_PENDING"
+   "equity_reason": "EQUITY_PENDING",
+   "corrections": [
+    "[note kept private]"
+   ]
   },
   {
    "name": "REEcycle Holdings, Inc. (via Hall Chadwick Acquisition Corp, Nasdaq:HCAC)",
@@ -30700,7 +30706,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.001 per share",
      "source": {
       "form": "20-F",
       "accession": "0001493152-26-007592",
@@ -39722,7 +39728,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001062231-26-000154",
@@ -47060,7 +47066,7 @@
   },
   {
    "name": "Elmet Group (in-house lines)",
-   "status": "private",
+   "status": "public",
    "makes": "In-house W/Mo powder, sintering, swaging and rolling; equipment not sold.",
    "evidence": [
     {
@@ -47078,7 +47084,10 @@
    ],
    "verdict": "not_checked",
    "cik": "0002101698",
-   "cik_basis": "same issuer as another row: it names the company of the row 'Elmet Group Co. (CMC division, isothermal forging dies)' (aero-engines/forging-presses), which carries CIK 2101698"
+   "cik_basis": "same issuer as another row: it names the company of the row 'Elmet Group Co. (CMC division, isothermal forging dies)' (aero-engines/forging-presses), which carries CIK 2101698",
+   "corrections": [
+    "[note kept private]"
+   ]
   },
   {
    "name": "Chinese W/Mo furnace builders (names unconfirmed; e.g. Hunan and Luoyang specialists)",
@@ -50234,7 +50243,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $1.00 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0000074303-26-000093",
@@ -50371,7 +50380,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.01 par value",
      "source": {
       "form": "10-Q",
       "accession": "0001262823-26-000080",
@@ -50460,7 +50469,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001751788-26-000160",
@@ -50602,7 +50611,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $1 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000773840-26-000143",
@@ -50681,7 +50690,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock ($1 par value)",
      "source": {
       "form": "10-Q",
       "accession": "0000101829-26-000031",

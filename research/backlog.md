@@ -1246,7 +1246,7 @@ Parts: Deposition precursors and sputter targets [ai-chips, filing]; Low-GWP ref
 
 Solstice's remaining performance obligations rose from about $2.8B at year-end 2025 to $3.3B at September 2026. Roughly 71% will convert after more than a year, and the backlog is mostly nuclear conversion service contracts rather than the semiconductor targets or refrigerants we track. It is a growing but long-dated, services-heavy figure.
 
-## [note kept private]
+## Fail (113)
 
 - Regal Rexnord (RRX): Backlog trend is mixed, not growing.
 - CHART INDUSTRIES INC (no US ticker; parent listing Nasdaq:BKR): Not reporting: reporting terminated 2026-07-29 (15-12G 0001193125-26-322203). Equity delisted 2026-07-16 (25-NSE 0000876661-26-000623); former ticker GTLS; not an investable listing.
@@ -1296,7 +1296,6 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 - Credo Technology (DustPhotonics acquisition) (CRDO): The company does not disclose a usable backlog figure.
 - DPC Holdings (Doncasters) (DPC): The company does not disclose a usable backlog figure.
 - Dauch Corp (formerly American Axle and Manufacturing) (DCH): The company does not disclose a usable backlog figure.
-- DuPont (Nomex aramid paper; substitute, not cellulose) (DD): The company does not disclose a usable backlog figure.
 - ECOLAB INC. (ECL): The company does not disclose a usable backlog figure.
 - ENERGY FUELS INC (UUUU): Backlog trend is shrinking, not growing.
 - ENTEGRIS INC (ENTG): The company does not disclose a usable backlog figure.
@@ -1365,8 +1364,8 @@ Solstice's remaining performance obligations rose from about $2.8B at year-end 2
 
 ## What is missing
 
-- 2 confirmed suppliers have no backlog record yet: Daikin Industries (Daikin Applied, McQuay, Airedale-rival; Smardt), Shin-Etsu Chemical (Shin-Etsu Handotai).
-- 1 records are for companies that are not confirmed suppliers in our maps, so they are left out: Capstone Energy Plus (Tecogen group).
+- 3 confirmed suppliers have no backlog record yet: Daikin Industries (Daikin Applied, McQuay, Airedale-rival; Smardt), DuPont (Rohm and Haas Electronic Materials), Shin-Etsu Chemical (Shin-Etsu Handotai).
+- 2 records are for companies that are not confirmed suppliers in our maps, so they are left out: Capstone Energy Plus (Tecogen group), DuPont (Nomex aramid paper; substitute, not cellulose).
 - [note kept private]
 - Companies filing in IFRS or in another currency have no ratios; backlog dates older than nine months are flagged stale.
 

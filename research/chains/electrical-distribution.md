@@ -495,142 +495,142 @@
 | Calumet, Inc. | Nasdaq:CLMT | unknown (-) | insulating-fluid | keep | Naphthenic lubricating oils including transformer oil base (Shreveport, Princeton, Cotton Valley, Louisiana, per 10-K pr | https://www.sec.gov/Archives/edgar/data/2013745/000201374526000007/clmt-20251231x10k.htm |
 | Huntsman Corporation (Advanced Materials, Araldite) | NYSE:HUN | unknown (-) | bushing-epoxy-system | keep | Araldite epoxy casting and impregnation systems; states it is a leading supplier of insulating materials for switchgear, | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
 | Cleveland-Cliffs Inc. | NYSE:CLF | unknown (-) | goes-inhibitor-slabs | keep | Melts, casts and hot-rolls GOES slabs/hot band at Butler Works, PA (sole US GOES maker) | https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm |
-| Morgan Advanced Materials | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mo-mn-metallization-paste | keep | Mo-Mn metallising of ceramics, captive | https://www.morgantechnicalceramics.com/products/metallised-ceramic-components/metallising-processes/ |
+| Morgan Advanced Materials | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mo-mn-metallization-paste | keep | Mo-Mn metallising of ceramics, captive | https://www.morgantechnicalceramics.com/products/metallised-ceramic-components/metallising-processes/ |
 | IPG Photonics | Nasdaq:IPGP | unknown (-) | high-power-fiber-laser | keep | Yb fibre lasers 0.5 to 120 kW, fibre amplifiers, diode lasers and laser systems | https://www.sec.gov/Archives/edgar/data/1111928/000111192826000182/ipgp-20260930.htm |
 | nLIGHT | Nasdaq:LASR | unknown (-) | high-power-fiber-laser | keep | High-power semiconductor lasers and fibre lasers sold to system builders | https://www.sec.gov/Archives/edgar/data/1124796/000112479626000012/lasr-20251231.htm |
-| Wuhan Raycus Fiber Laser Technologies | SZSE:300747 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-power-fiber-laser | keep | Pulsed and CW fibre lasers up to tens of kW; domestic Chinese leader | https://www.sec.gov/Archives/edgar/data/1124796/000112479626000012/lasr-20251231.htm |
+| Wuhan Raycus Fiber Laser Technologies | SZSE:300747 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | high-power-fiber-laser | keep | Pulsed and CW fibre lasers up to tens of kW; domestic Chinese leader | https://www.sec.gov/Archives/edgar/data/1124796/000112479626000012/lasr-20251231.htm |
 | Huntsman Corporation (Advanced Materials, Araldite) | NYSE:HUN | unknown (-) | epoxy-ris-resin | keep | Basic and advanced epoxy resins and formulations, including bushing insulating materials; the existing map names Huntsma | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
 | ESCO Technologies (Morgan Schaffer, Doble) | NYSE:ESE | unknown (-) | gas-monitoring | keep | DGA analyzers, oil testing and data management (Morgan Schaffer); transformer test and monitoring via Doble (Utility Sol | https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm |
-| Nippon Steel Corporation | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes | keep_flagged | Hi-B and domain-refined GOES; owner of US Steel, which plans a GOES line at Big River | https://newswitch.jp/p/47464 |
-| JFE Steel (JFE Holdings) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes | keep_flagged | GOES in Japan; with JSW in India, targeting 350 kt/yr | https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html |
-| JSW Steel (JSW Electrical Steel JV with JFE) | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | goes | keep_flagged | GOES at Vijayanagar and Nashik, jointly with JFE Steel | https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html |
-| Baoshan Iron & Steel (Baosteel, China Baowu) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes | keep_flagged | Hi-B GOES; listed by Zhiyan as a main listed GOES maker | https://www.chyxx.com/industry/1264540.html |
-| Shougang Co., Ltd (Shougang Zhixin / Qian'an) | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes | keep_flagged | Hi-B and laser-refined GOES (Qian'an); named in the Zhiyan list | https://www.chyxx.com/industry/1264540.html |
-| Hunan Valin Steel (Hunan Hualing) | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes | keep_flagged | [note kept private] |  |
-| Stalprodukt S.A. | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes | keep_flagged | Named in the node hint as a GOES maker; not confirmed by any source I read | https://www.parkiet.com/spolka/stalprodukt |
+| Nippon Steel Corporation | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes | keep_flagged | Hi-B and domain-refined GOES; owner of US Steel, which plans a GOES line at Big River | https://newswitch.jp/p/47464 |
+| JFE Steel (JFE Holdings) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes | keep_flagged | GOES in Japan; with JSW in India, targeting 350 kt/yr | https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html |
+| JSW Steel (JSW Electrical Steel JV with JFE) | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | goes | keep_flagged | GOES at Vijayanagar and Nashik, jointly with JFE Steel | https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html |
+| Baoshan Iron & Steel (Baosteel, China Baowu) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes | keep_flagged | Hi-B GOES; listed by Zhiyan as a main listed GOES maker | https://www.chyxx.com/industry/1264540.html |
+| Shougang Co., Ltd (Shougang Zhixin / Qian'an) | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes | keep_flagged | Hi-B and laser-refined GOES (Qian'an); named in the Zhiyan list | https://www.chyxx.com/industry/1264540.html |
+| Hunan Valin Steel (Hunan Hualing) | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes | keep_flagged | [note kept private] |  |
+| Stalprodukt S.A. | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes | keep_flagged | Named in the node hint as a GOES maker; not confirmed by any source I read | https://www.parkiet.com/spolka/stalprodukt |
 | Standex International (Grid Technologies) | NYSE:SXI | unknown (-) | hv-bushings | keep_flagged | Instrument transformers, current sensors and bushings (small grid-tech segment) | https://www.sec.gov/Archives/edgar/data/310354/000143774926027789/sxi20260630_10k.htm |
-| CG Power and Industrial Solutions | listing not verified; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | hv-bushings | keep_flagged | RIP bushings (claims ~650% capacity increase in 12 months) | https://www.tndindia.com/cg-is-well-positioned-to-make-the-most-of-the-strong-demand-environment/ |
-| Shandong/Jiangsu Huaming Power Equipment (华明装备) | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | oltc | not_checked | On-load tap changers (core business, incl. vacuum OLTCs), de-energized tap changers, transformer accessories |  |
-| Hyosung Heavy Industries (tap changers) | listing not verified (research names KRX); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | oltc | keep_flagged | OLTCs (mentioned as capturing regional procurement share) | https://hyosunghico.s3.us-east-2.amazonaws.com/Transformer+Catalog.pdf |
-| Yash Highvoltage Ltd | BSE:544310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ri-paper-resin-cores | keep_flagged | RIP/RIS and other HV transformer bushings. It is a core consumer rather than a core maker today; it plans in-house RIP/R | https://www.tndindia.com/trial-production-at-yash-highvoltage-transformer-bushing-factory-expected-in-h1fy27/amp/ |
-| CG Power and Industrial Solutions | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | ri-paper-resin-cores | keep_flagged | RIP bushings, with capacity reportedly up about 650% in 12 months. Whether it makes its own cores is unknown. | https://www.tndindia.com/cg-is-well-positioned-to-make-the-most-of-the-strong-demand-environment/ |
-| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ri-paper-resin-cores | keep_flagged | 420 kV RIP bushings (Greek national grid project press release); core supply chain unknown. | https://www.thailand-business-news.com/pr-news/sieyuan-electrics-420-kv-rip-bushings-successfully-applied-in-a-core-project-of-the-greek-national-grid |
+| CG Power and Industrial Solutions | listing not verified; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | hv-bushings | keep_flagged | RIP bushings (claims ~650% capacity increase in 12 months) | https://www.tndindia.com/cg-is-well-positioned-to-make-the-most-of-the-strong-demand-environment/ |
+| Shandong/Jiangsu Huaming Power Equipment (华明装备) | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | oltc | not_checked | On-load tap changers (core business, incl. vacuum OLTCs), de-energized tap changers, transformer accessories |  |
+| Hyosung Heavy Industries (tap changers) | listing not verified (research names KRX); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | oltc | keep_flagged | OLTCs (mentioned as capturing regional procurement share) | https://hyosunghico.s3.us-east-2.amazonaws.com/Transformer+Catalog.pdf |
+| Yash Highvoltage Ltd | BSE:544310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ri-paper-resin-cores | keep_flagged | RIP/RIS and other HV transformer bushings. It is a core consumer rather than a core maker today; it plans in-house RIP/R | https://www.tndindia.com/trial-production-at-yash-highvoltage-transformer-bushing-factory-expected-in-h1fy27/amp/ |
+| CG Power and Industrial Solutions | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | ri-paper-resin-cores | keep_flagged | RIP bushings, with capacity reportedly up about 650% in 12 months. Whether it makes its own cores is unknown. | https://www.tndindia.com/cg-is-well-positioned-to-make-the-most-of-the-strong-demand-environment/ |
+| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ri-paper-resin-cores | keep_flagged | 420 kV RIP bushings (Greek national grid project press release); core supply chain unknown. | https://www.thailand-business-news.com/pr-news/sieyuan-electrics-420-kv-rip-bushings-successfully-applied-in-a-core-project-of-the-greek-national-grid |
 | Hubbell Inc | NYSE:HUBB | unknown (-) | ri-paper-resin-cores | keep_flagged | [note kept private] | https://www.sec.gov/Archives/edgar/data/48898/000162828026007500/hubb-20251231.htm |
 | GE Vernova | NYSE:GEV | unknown (-) | ri-paper-resin-cores | keep_flagged | RIP/RIS dry bushings up to 245 kV (Sesto San Giovanni) | https://transformer-technology.com/ge-vernova-expands-manufacturing-facility-in-sesto-san-giovanni-italy/ |
-| Andritz (Andritz Metals) | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-annealing-furnaces | keep_flagged | Annealing/coating lines and a new furnace concept for electrical steel, mainly NGO | https://eurometal.net/andritz-sets-focus-on-electrical-steel-technology/ |
-| Danieli | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-annealing-furnaces | not_checked | Electrical steel processing equipment (not confirmed for GOES in this research) | https://news.metal.com/newscontent/103855608-SMM-SteelUtva-Silosi-AD-Kovin-selects-Danieli-for-new-ERW-tube-line |
-| Chugai Ro | TSE:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-annealing-furnaces | not_checked | Industrial furnaces incl. annealing lines; GOES capability unconfirmed | https://www.steelorbis.com/steel-news/latest-news/japans-chugai-ro-delivers-electric-bright-annealing-line-to-romanias-otelinox-1474287.htm |
+| Andritz (Andritz Metals) | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-annealing-furnaces | keep_flagged | Annealing/coating lines and a new furnace concept for electrical steel, mainly NGO | https://eurometal.net/andritz-sets-focus-on-electrical-steel-technology/ |
+| Danieli | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-annealing-furnaces | not_checked | Electrical steel processing equipment (not confirmed for GOES in this research) | https://news.metal.com/newscontent/103855608-SMM-SteelUtva-Silosi-AD-Kovin-selects-Danieli-for-new-ERW-tube-line |
+| Chugai Ro | TSE:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-annealing-furnaces | not_checked | Industrial furnaces incl. annealing lines; GOES capability unconfirmed | https://www.steelorbis.com/steel-news/latest-news/japans-chugai-ro-delivers-electric-bright-annealing-line-to-romanias-otelinox-1474287.htm |
 | Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) | Nasdaq:PKOH | unknown (-) | goes-annealing-furnaces | not_checked | Induction heating/melting equipment; no evidence found of GOES annealing furnaces | https://www.sec.gov/cgi-bin/browse-edgar?company=park-ohio |
 | Nippon Steel, JFE Steel, POSCO, Baosteel (in-house scribing lines) | public | unknown (-) | goes-laser-scribing | not_checked | Large steelmakers are believed to run scribing lines in-house. I did not confirm this from a source. They are named as l | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7442260 |
 | IPG Photonics, Coherent, TRUMPF, Han's Laser (generic industrial laser suppliers) | public | unknown (-) | goes-laser-scribing | not_checked | Possible suppliers of high-power fibre or solid-state laser sources and scanners. No source shows any supplying scribing | https://www.coherent.com/zh/machines-systems/laser-marking-engraving/powerline-series |
-| Tateho Chemical Industries Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | goes-mgo-coating | keep_flagged | Electrical-steel-grade MgO for annealing separators, made from bittern (seawater magnesium). Its recruitment page says i | https://jsite.mhlw.go.jp/hyogo-roudoukyoku/content/contents/002504228.pdf |
-| Konoshima Chemical Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | goes-mgo-coating | keep_flagged | Likely MgO for annealing separators, listed from my training knowledge and not confirmed by any source here. It is one o | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11097955 |
+| Tateho Chemical Industries Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | goes-mgo-coating | keep_flagged | Electrical-steel-grade MgO for annealing separators, made from bittern (seawater magnesium). Its recruitment page says i | https://jsite.mhlw.go.jp/hyogo-roudoukyoku/content/contents/002504228.pdf |
+| Konoshima Chemical Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | goes-mgo-coating | keep_flagged | Likely MgO for annealing separators, listed from my training knowledge and not confirmed by any source here. It is one o | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11097955 |
 | Martin Marietta Materials (Magnesia Specialties; Premier Magnesia) | NYSE:MLM | unknown (-) | goes-mgo-coating | not_checked | Magnesia and magnesium hydroxide products in the US. No evidence found of electrical-steel-grade MgO. Listed only as a p | https://www.sec.gov/Archives/edgar/data/1076378/000119312526177605/d120395d20f.htm |
-| Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] |  |
-| Meidensha Corporation | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vac-interrupter | keep_flagged | Vacuum interrupters and vacuum circuit breakers (including 'green' SF6-free HV VCBs). Sells interrupters externally from | https://www.areadevelopment.com/newsItems/10-21-2025/meiden-america-switchgear-gray-court-south-carolina.shtml |
-| Chengdu Xuguang Electronics (旭光电子) | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vac-interrupter | keep_flagged | Vacuum interrupters and ceramic parts (named in market-report vendor lists). Ticker and listing come from my own knowled | https://www.marketresearchfuture.com/reports/vacuum-interrupter-market/companies |
+| Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] |  |
+| Meidensha Corporation | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vac-interrupter | keep_flagged | Vacuum interrupters and vacuum circuit breakers (including 'green' SF6-free HV VCBs). Sells interrupters externally from | https://www.areadevelopment.com/newsItems/10-21-2025/meiden-america-switchgear-gray-court-south-carolina.shtml |
+| Chengdu Xuguang Electronics (旭光电子) | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vac-interrupter | keep_flagged | Vacuum interrupters and ceramic parts (named in market-report vendor lists). Ticker and listing come from my own knowled | https://www.marketresearchfuture.com/reports/vacuum-interrupter-market/companies |
 | Eaton Corporation plc | NYSE:ETN | unknown (-) | vac-interrupter | keep_flagged | [note kept private] | https://www.marketsandmarkets.com/ResearchInsight/vacuum-interrupter-market.asp |
-| Siemens AG | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] | https://www.marketsandmarkets.com/ResearchInsight/vacuum-interrupter-market.asp |
-| ABB Ltd | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] | https://www.abb.com/global/en/areas/electrification/medium-voltage/grid-components/core-components/vacuum-interrupters-poles |
-| Mitsubishi Electric Corporation | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] | https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html |
-| JFE Holdings (JFE Steel) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-process-licences | keep_flagged | Hi-B, domain-refined GOES and the know-how shared into the JSW JFE JV | https://aist.org/jsw-steel-and-jfe-sign-agreement-for-electrical-steel-technology |
-| Nippon Steel Corp | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-process-licences | keep_flagged | Highest-grade low-loss domain-refined GOES; planned GOES line at US Steel Big River | https://newswitch.jp/p/47464 |
+| Siemens AG | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] | https://www.marketsandmarkets.com/ResearchInsight/vacuum-interrupter-market.asp |
+| ABB Ltd | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] | https://www.abb.com/global/en/areas/electrification/medium-voltage/grid-components/core-components/vacuum-interrupters-poles |
+| Mitsubishi Electric Corporation | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vac-interrupter | keep_flagged | [note kept private] | https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html |
+| JFE Holdings (JFE Steel) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-process-licences | keep_flagged | Hi-B, domain-refined GOES and the know-how shared into the JSW JFE JV | https://aist.org/jsw-steel-and-jfe-sign-agreement-for-electrical-steel-technology |
+| Nippon Steel Corp | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-process-licences | keep_flagged | Highest-grade low-loss domain-refined GOES; planned GOES line at US Steel Big River | https://newswitch.jp/p/47464 |
 | POSCO Holdings (POSCO) | NYSE:PKX / KRX:005490 | unknown (-) | goes-process-licences | keep_flagged | Hi-B GOES (Pohang) | https://www.sec.gov/Archives/edgar/data/889132/000119312526480734/d166728dex991.htm |
-| JSW Steel (50% of JSW JFE Electrical Steel) | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | goes-process-licences | keep_flagged | GOES via 50:50 JV using JFE technology, Vijayanagar and Nashik | https://aist.org/jsw-steel-establishes-electrical-steel-jv |
-| Baoshan Iron & Steel (Baosteel) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-process-licences | keep_flagged | Hi-B GOES, ~500 kt of China's 620 kt in 2023 (snippet) | https://www.chyxx.com/industry/1264540.html |
-| Hualing Steel (Valin) | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-process-licences | keep_flagged | [note kept private] |  |
-| Jiuquan Iron & Steel (Jiugang) | SSE:600307 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-process-licences | keep_flagged | Trial-produced high-induction GOES (Nov 2026) | https://www.stdaily.com/web/gdxw/2026-11/19/content_615849.html |
-| Aperam | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-process-licences | keep_flagged | Electrical steel (GOES in Brazil, unconfirmed) | https://www.aperam.com/about-us/plants/timoteo/ |
-| Shaanxi Sirui Advanced Materials (斯瑞新材) | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cucr-contact | keep_flagged | CuCr and CuW medium/high-voltage contact products (contact discs) plus high-strength high-conductivity copper alloys, op | https://fxbaogao.com/detail/5383694 |
-| Zhejiang Baoguang (宝光股份, Baoguang Co.) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cucr-contact | keep_flagged | Vacuum interrupters and vacuum switchgear, reportedly with in-house CuCr (full chain control per engine notes) |  |
-| Modison Metals Limited | listing not verified (research names BSE / NSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | cucr-contact | not_checked | Copper chromium discs for MV/HV; powder metallurgy or melt-alloyed in house | https://m.indiamart.com/modison-metals/medium-high-voltage.html |
-| Meidensha (Japan) | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cucr-contact | keep_flagged | Vacuum interrupters with in-house CuCr; claim of ultra-high-purity CuCr from a vendor sales page only | https://xbrele.com/?p=2802 |
-| Shaanxi Baoguang Vacuum Electric Device (宝光股份) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | metallized-alumina-envelope | keep_flagged | Metallized alumina ceramic envelopes for vacuum interrupters (0.38-252 kV) alongside its own vacuum interrupters; powder |  |
-| Carborundum Universal Ltd (CUMI) - Murugappa Group | NSE:CARBORUNIV (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | metallized-alumina-envelope | keep_flagged | High-purity alumina metallized ceramic cylinders for vacuum interrupters (Mo-Mn plus Ni plating); self-described world n | https://www.cumi-murugappa.com/ceramics/ic/products/metallised-cylinders-for-vaccum-interrupters/ |
+| JSW Steel (50% of JSW JFE Electrical Steel) | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | goes-process-licences | keep_flagged | GOES via 50:50 JV using JFE technology, Vijayanagar and Nashik | https://aist.org/jsw-steel-establishes-electrical-steel-jv |
+| Baoshan Iron & Steel (Baosteel) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-process-licences | keep_flagged | Hi-B GOES, ~500 kt of China's 620 kt in 2023 (snippet) | https://www.chyxx.com/industry/1264540.html |
+| Hualing Steel (Valin) | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-process-licences | keep_flagged | [note kept private] |  |
+| Jiuquan Iron & Steel (Jiugang) | SSE:600307 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-process-licences | keep_flagged | Trial-produced high-induction GOES (Nov 2026) | https://www.stdaily.com/web/gdxw/2026-11/19/content_615849.html |
+| Aperam | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-process-licences | keep_flagged | Electrical steel (GOES in Brazil, unconfirmed) | https://www.aperam.com/about-us/plants/timoteo/ |
+| Shaanxi Sirui Advanced Materials (斯瑞新材) | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cucr-contact | keep_flagged | CuCr and CuW medium/high-voltage contact products (contact discs) plus high-strength high-conductivity copper alloys, op | https://fxbaogao.com/detail/5383694 |
+| Zhejiang Baoguang (宝光股份, Baoguang Co.) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cucr-contact | keep_flagged | Vacuum interrupters and vacuum switchgear, reportedly with in-house CuCr (full chain control per engine notes) |  |
+| Modison Metals Limited | listing not verified (research names BSE / NSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | cucr-contact | not_checked | Copper chromium discs for MV/HV; powder metallurgy or melt-alloyed in house | https://m.indiamart.com/modison-metals/medium-high-voltage.html |
+| Meidensha (Japan) | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cucr-contact | keep_flagged | Vacuum interrupters with in-house CuCr; claim of ultra-high-purity CuCr from a vendor sales page only | https://xbrele.com/?p=2802 |
+| Shaanxi Baoguang Vacuum Electric Device (宝光股份) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | metallized-alumina-envelope | keep_flagged | Metallized alumina ceramic envelopes for vacuum interrupters (0.38-252 kV) alongside its own vacuum interrupters; powder |  |
+| Carborundum Universal Ltd (CUMI) - Murugappa Group | NSE:CARBORUNIV (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | metallized-alumina-envelope | keep_flagged | High-purity alumina metallized ceramic cylinders for vacuum interrupters (Mo-Mn plus Ni plating); self-described world n | https://www.cumi-murugappa.com/ceramics/ic/products/metallised-cylinders-for-vaccum-interrupters/ |
 | Kyocera Corp | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown (-) | metallized-alumina-envelope | keep_flagged | Ceramic insulator tubes (metallized) for vacuum interrupters, MV switchgear about 6-80 kV, with dedicated mass-productio | https://global.kyocera.com/prdct/fc/product/category/metalize/metalize009.html |
-| Tateho Chemical Industries Co., Ltd. | listing not verified (research names Tokyo); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | mgo-annealing-separator | keep_flagged | Silicon-steel-grade MgO for annealing separators (patent filing for MgO for annealing separators and GOES, JP6472767B2 p | https://marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Silicon-Steel-Grade-Magnesium-41809196 |
+| Tateho Chemical Industries Co., Ltd. | listing not verified (research names Tokyo); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | mgo-annealing-separator | keep_flagged | Silicon-steel-grade MgO for annealing separators (patent filing for MgO for annealing separators and GOES, JP6472767B2 p | https://marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Silicon-Steel-Grade-Magnesium-41809196 |
 | ICL Group Ltd. | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown (-) | mgo-annealing-separator | not_checked | Magnesia products within specialty minerals (ICL-IP listed in a silicon-steel MgO maker report); steel-grade MgO not con | https://www.sec.gov/Archives/edgar/data/941221/000117891326000817/zk2634483.htm |
 | Martin Marietta Materials (Magnesia Specialties, ex-Premier Magnesia) | NYSE:MLM | unknown (-) | mgo-annealing-separator | not_checked | Magnesia-based products; no GOES separator link found. | https://www.sec.gov/Archives/edgar/data/1076378/000119312526177605/d120395d20f.htm |
-| Shaanxi Sirui Advanced Materials (斯瑞新材) | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cr-powder | keep_flagged | High-performance metal chromium powder (used internally for CuCr contacts, also sold for superalloy and targets), plus C |  |
-| Sumitomo Chemical | TSE:4005 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-alumina-powder | keep_flagged | AKP-series high-purity fine alumina powders (4N+), also calcined alumina | https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239 |
-| Nippon Light Metal Holdings | TSE:5703 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-alumina-powder | keep_flagged | Calcined and low-soda alumina powders and alumina chemicals | https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239 |
+| Shaanxi Sirui Advanced Materials (斯瑞新材) | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cr-powder | keep_flagged | High-performance metal chromium powder (used internally for CuCr contacts, also sold for superalloy and targets), plus C |  |
+| Sumitomo Chemical | TSE:4005 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | high-purity-alumina-powder | keep_flagged | AKP-series high-purity fine alumina powders (4N+), also calcined alumina | https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239 |
+| Nippon Light Metal Holdings | TSE:5703 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | high-purity-alumina-powder | keep_flagged | Calcined and low-soda alumina powders and alumina chemicals | https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239 |
 | Sasol Limited (Advanced Materials, Germany) | NYSE:SSL; also listed on JSE (symbol there not recorded) | unknown (-) | high-purity-alumina-powder | not_checked | High-purity alumina from its aluminium-alkoxide (Ziegler) route, plus boehmite/alumina hydrates; Sasol mentions high-pur | https://www.sec.gov/Archives/edgar/data/314590/000110465926104048/ssl-20260630x20f.htm |
-| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-brazing-furnaces | keep_flagged | Vector-series vacuum furnaces including vacuum brazing (VAB chamber furnaces); group includes Retech. | https://www.directindustry.com/prod/seco-warwick/product-16223-2658404.html |
-| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-brazing-furnaces | keep_flagged | High-end vacuum brazing and sintering furnaces (named by Chinese industry portal). | https://www.chyxx.com/industry/1261677.html |
-| Han's Laser Technology | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-domain-refinement-lasers | keep_flagged | General industrial laser systems; whether it sells GOES scribing machines is unconfirmed. |  |
-| Oerlikon (Oerlikon Barmag / Nonwoven) | SIX:OERL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | pet-spunbond-lines | not_checked | Spunbond and meltblown equipment and components; Barmag spinning systems. Current status of nonwoven business not verifi | https://www.oerlikon.com/barmag/en/about-us/news/focus-on-the-entire-process-chain-in-nonwovens-manufacturing |
-| Andritz | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | pet-spunbond-lines | keep_flagged | Nonwoven lines, mainly spunlace, needlepunch and hygiene; spunbond capability not confirmed | https://www.andritz.com/newsroom-en/nonwoven-and-textile |
+| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vacuum-brazing-furnaces | keep_flagged | Vector-series vacuum furnaces including vacuum brazing (VAB chamber furnaces); group includes Retech. | https://www.directindustry.com/prod/seco-warwick/product-16223-2658404.html |
+| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vacuum-brazing-furnaces | keep_flagged | High-end vacuum brazing and sintering furnaces (named by Chinese industry portal). | https://www.chyxx.com/industry/1261677.html |
+| Han's Laser Technology | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-domain-refinement-lasers | keep_flagged | General industrial laser systems; whether it sells GOES scribing machines is unconfirmed. |  |
+| Oerlikon (Oerlikon Barmag / Nonwoven) | SIX:OERL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | pet-spunbond-lines | not_checked | Spunbond and meltblown equipment and components; Barmag spinning systems. Current status of nonwoven business not verifi | https://www.oerlikon.com/barmag/en/about-us/news/focus-on-the-entire-process-chain-in-nonwovens-manufacturing |
+| Andritz | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | pet-spunbond-lines | keep_flagged | Nonwoven lines, mainly spunlace, needlepunch and hygiene; spunbond capability not confirmed | https://www.andritz.com/newsroom-en/nonwoven-and-textile |
 | Nordson (fiber/melt blown and spunbond dies, hypothesis) | Nasdaq:NDSN | unknown (-) | pet-spunbond-lines | keep_flagged | Components (dies, spin beams, filament systems) rather than whole lines; from own knowledge, not verified | https://www.nordson.com |
-| Tsukishima Kikai Co. | TSE:6332 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mgo-calcining-kilns | keep_flagged | Process plants and equipment including rotary kilns, dryers and calcination equipment (from knowledge; not confirmed for | https://www.tsk-g.co.jp/ |
-| Kurimoto, Ltd. | TSE:5602 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mgo-calcining-kilns | keep_flagged | Industrial machinery including rotary kilns and powder-processing equipment (from knowledge) | https://www.kurimoto.co.jp/ |
-| Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mgo-calcining-kilns | not_checked | Jet mills, air classifiers and powder-processing systems (Alpine jet mills, ATP classifiers). Hosokawa Alpine is a subsi | https://www.hosokawa.co.jp/ |
-| FLSmidth & Co. | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown (-) | mgo-calcining-kilns | keep_flagged | [note kept private] | https://www.flsmidth.com/ |
-| Metso Corporation | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mgo-calcining-kilns | keep_flagged | [note kept private] | https://www.metso.com/ |
-| CITIC Heavy Industries Co. | SSE:601608 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mgo-calcining-kilns | keep_flagged | Large rotary kilns and mineral-processing equipment (from knowledge, not verified) | https://www.citichmc.com/ |
+| Tsukishima Kikai Co. | TSE:6332 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mgo-calcining-kilns | keep_flagged | Process plants and equipment including rotary kilns, dryers and calcination equipment (from knowledge; not confirmed for | https://www.tsk-g.co.jp/ |
+| Kurimoto, Ltd. | TSE:5602 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mgo-calcining-kilns | keep_flagged | Industrial machinery including rotary kilns and powder-processing equipment (from knowledge) | https://www.kurimoto.co.jp/ |
+| Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mgo-calcining-kilns | not_checked | Jet mills, air classifiers and powder-processing systems (Alpine jet mills, ATP classifiers). Hosokawa Alpine is a subsi | https://www.hosokawa.co.jp/ |
+| FLSmidth & Co. | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown (-) | mgo-calcining-kilns | keep_flagged | [note kept private] | https://www.flsmidth.com/ |
+| Metso Corporation | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mgo-calcining-kilns | keep_flagged | [note kept private] | https://www.metso.com/ |
+| CITIC Heavy Industries Co. | SSE:601608 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mgo-calcining-kilns | keep_flagged | Large rotary kilns and mineral-processing equipment (from knowledge, not verified) | https://www.citichmc.com/ |
 | Eaton Corporation plc (Cooper Power Systems) | NYSE:ETN | unknown (-) | dist-xfmr | not_checked | Pad-mount and substation liquid-filled and dry-type transformers, unit substations | https://www.eaton.com |
 | Hubbell Inc (Systems Control) | NYSE:HUBB | unknown (-) | dist-xfmr | not_checked | Distribution/power transformers via Systems Control and utility products | https://www.hubbell.com |
 | GE Vernova / Prolec GE | NYSE:GEV | unknown (-) | dist-xfmr | not_checked | Power and distribution transformers via Prolec GE (acquired SPX Transformer Solutions; GE Vernova buying remaining Prole | https://www.sec.gov/Archives/edgar/data/88205/000008820525000007/spxc-20241231.htm |
-| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | dist-xfmr | keep_flagged | Power and distribution transformers (Weiz, Charlotte, Richland MS) | https://www.siemens-energy.com |
-| Schneider Electric | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | Dry-type and liquid-filled distribution transformers (Square D, Trihal cast resin) | https://www.se.com |
-| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | dist-xfmr | not_checked | Dry-type distribution transformers (sold liquid-filled business to Hitachi); data center electrification | https://www.sec.gov/Archives/edgar/data/746598/000074659825000045/brc-20250731.htm |
-| Hammond Power Solutions | TSX:HPS.A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | Dry-type transformers (Guelph, Mexico), liquid-filled via Hammond/ Southwest; data center focus | https://www.hammondpowersolutions.com |
+| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | dist-xfmr | keep_flagged | Power and distribution transformers (Weiz, Charlotte, Richland MS) | https://www.siemens-energy.com |
+| Schneider Electric | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | Dry-type and liquid-filled distribution transformers (Square D, Trihal cast resin) | https://www.se.com |
+| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | dist-xfmr | not_checked | Dry-type distribution transformers (sold liquid-filled business to Hitachi); data center electrification | https://www.sec.gov/Archives/edgar/data/746598/000074659825000045/brc-20250731.htm |
+| Hammond Power Solutions | TSX:HPS.A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | Dry-type transformers (Guelph, Mexico), liquid-filled via Hammond/ Southwest; data center focus | https://www.hammondpowersolutions.com |
 | Sanmina Corporation | Nasdaq:SANM | unknown (-) | dist-xfmr | keep_flagged | Energy products incl. medium voltage distribution transformers, instrument transformers, switchgear (small share of reve | https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm |
-| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | not_checked | Power and distribution transformers; Memphis plant; North America sales over 1 trillion won | https://biz.newdaily.co.kr/site/data/html/2026/02/13/2026021300166.html |
-| LS Electric | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | Transformers and switchgear; Utah switchgear plant | https://news.mtn.co.kr/news-detail/2026072816332515766 |
-| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | Power and distribution transformers; Alabama plant | https://ceoscoredaily.com/page/view/2025111916511077265 |
-| WEG S.A. | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | Distribution and power transformers (Brazil, Mexico, US via Transformers Business) | https://www.weg.net |
-| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | lpt | not_checked | Large power transformers and GSUs; Charlotte NC plant from 2027 | https://www.sec.gov/Archives/edgar/data/1144879/000149315225028791/ex10-1.htm |
+| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | not_checked | Power and distribution transformers; Memphis plant; North America sales over 1 trillion won | https://biz.newdaily.co.kr/site/data/html/2026/02/13/2026021300166.html |
+| LS Electric | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | Transformers and switchgear; Utah switchgear plant | https://news.mtn.co.kr/news-detail/2026072816332515766 |
+| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | Power and distribution transformers; Alabama plant | https://ceoscoredaily.com/page/view/2025111916511077265 |
+| WEG S.A. | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | Distribution and power transformers (Brazil, Mexico, US via Transformers Business) | https://www.weg.net |
+| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | lpt | not_checked | Large power transformers and GSUs; Charlotte NC plant from 2027 | https://www.sec.gov/Archives/edgar/data/1144879/000149315225028791/ex10-1.htm |
 | GE Vernova (Prolec GE) | NYSE:GEV | unknown (-) | lpt | not_checked | Transformers across most ratings via Prolec GE, seven plants, five in the US | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm |
-| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Extra-high-voltage power transformers incl. 765 kV; Changwon, Memphis TN | https://www.koreatimes.co.kr/business/companies/20261016/hyosung-heavy-industries-doubles-export-capacity-with-changwon-factory |
-| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | [note kept private] |  |
-| LS Electric | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | HV power transformers; large-LPT share smaller than Hyosung/HD (hypothesis) | https://www.koreatimes.co.kr/business/companies/20260507/hyosung-hd-hyundai-ls-benefit-from-ai-supercycle |
-| Iljin Electric | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Mid-size power transformers, exports to US | https://www.koreatimes.co.kr/business/companies/20260507/hyosung-hd-hyundai-ls-benefit-from-ai-supercycle |
-| Mitsubishi Electric | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | not_checked | Large power transformers (Japan; US via MEPPI) | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| Meidensha | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Power transformers up to 500 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| Fuji Electric | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Power transformers to about 275 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| TBEA Co. | SSE:600089 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | UHV and EHV transformers up to 1000 kV | https://www.sec.gov/Archives/edgar/data/1611005/000117891326001842/zk2634883.htm |
-| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | not_checked | Transformers and reactors up to 500 kV, switchgear | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| China XD Electric | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | UHV transformers, switchgear | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| Baoding Tianwei Baobian Electric | SSE:600550 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Power transformers up to 500 kV | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| WEG | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Power transformers up to about 400 kV, expanding in US/Mexico | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| CG Power and Industrial Solutions | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | not_checked | Power transformers up to 400-765 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| Transformers and Rectifiers (India) | NSE:TARIL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Power transformers up to 400 kV | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
-| Elsewedy Electric | EGX:ELSE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | lpt | keep_flagged | Power transformers up to about 500 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Extra-high-voltage power transformers incl. 765 kV; Changwon, Memphis TN | https://www.koreatimes.co.kr/business/companies/20261016/hyosung-heavy-industries-doubles-export-capacity-with-changwon-factory |
+| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | [note kept private] |  |
+| LS Electric | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | HV power transformers; large-LPT share smaller than Hyosung/HD (hypothesis) | https://www.koreatimes.co.kr/business/companies/20260507/hyosung-hd-hyundai-ls-benefit-from-ai-supercycle |
+| Iljin Electric | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Mid-size power transformers, exports to US | https://www.koreatimes.co.kr/business/companies/20260507/hyosung-hd-hyundai-ls-benefit-from-ai-supercycle |
+| Mitsubishi Electric | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | not_checked | Large power transformers (Japan; US via MEPPI) | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| Meidensha | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Power transformers up to 500 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| Fuji Electric | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Power transformers to about 275 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| TBEA Co. | SSE:600089 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | UHV and EHV transformers up to 1000 kV | https://www.sec.gov/Archives/edgar/data/1611005/000117891326001842/zk2634883.htm |
+| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | not_checked | Transformers and reactors up to 500 kV, switchgear | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| China XD Electric | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | UHV transformers, switchgear | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| Baoding Tianwei Baobian Electric | SSE:600550 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Power transformers up to 500 kV | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| WEG | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Power transformers up to about 400 kV, expanding in US/Mexico | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| CG Power and Industrial Solutions | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | not_checked | Power transformers up to 400-765 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| Transformers and Rectifiers (India) | NSE:TARIL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Power transformers up to 400 kV | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
+| Elsewedy Electric | EGX:ELSE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | lpt | keep_flagged | Power transformers up to about 500 kV class | https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/ |
 | Eaton | NYSE:ETN | unknown (-) | mv-switchgear | not_checked | MV and LV switchgear, vacuum interrupters and breakers; buying COL Group | https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm |
 | Riot Platforms (ESS Metron) | Nasdaq:RIOT | unknown (-) | mv-switchgear | keep_flagged | ESS Metron makes low and medium voltage switchgear and PDUs, mainly captive | https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm |
 | Regal Rexnord (Thomson Power Systems) | NYSE:RRX | unknown (-) | mv-switchgear | not_checked | Paralleling and transfer switchgear (low and medium voltage) | https://www.sec.gov/Archives/edgar/data/82811/000008281126000238/rbc-20260930.htm |
-| Schneider Electric | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | keep_flagged | MV switchgear (SM6, RM6, Premset, SF6-free), LV switchboards | https://blog.se.com/datacenter/2026/07/02/why-supply-chains-are-changing-under-rising-demand-and-complexity/ |
-| Siemens AG | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | mv-switchgear | keep_flagged | MV switchgear (NXAIR, 8DJH, Blue GIS), Virginia plant with Jabil | https://pv-magazine-usa.com/2026/05/28/siemens-and-jabil-to-expand-electrical-equipment-manufacturing-in-virginia/ |
-| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | mv-switchgear | not_checked | MV switchgear (UniGear, ZX, SafeGear), vacuum breakers | https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm |
+| Schneider Electric | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | keep_flagged | MV switchgear (SM6, RM6, Premset, SF6-free), LV switchboards | https://blog.se.com/datacenter/2026/07/02/why-supply-chains-are-changing-under-rising-demand-and-complexity/ |
+| Siemens AG | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | mv-switchgear | keep_flagged | MV switchgear (NXAIR, 8DJH, Blue GIS), Virginia plant with Jabil | https://pv-magazine-usa.com/2026/05/28/siemens-and-jabil-to-expand-electrical-equipment-manufacturing-in-virginia/ |
+| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | mv-switchgear | not_checked | MV switchgear (UniGear, ZX, SafeGear), vacuum breakers | https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm |
 | GE Vernova (incl. Prolec GE) | NYSE:GEV | unknown (-) | mv-switchgear | not_checked | Switchgear in Power Transmission and substation solutions | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
-| Mitsubishi Electric | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | not_checked | MV switchgear and vacuum interrupters | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
-| Meidensha | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | not_checked | MV switchgear and vacuum interrupters | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
-| Fuji Electric | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | not_checked | MV switchgear, power distribution | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
-| LS Electric | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | keep_flagged | MV/LV switchgear, e-houses, busway | https://news.mtn.co.kr/news-detail/2026072816332515766 |
-| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | keep_flagged | MV/HV switchgear and transformers | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
-| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | keep_flagged | MV/HV switchgear, GIS and transformers | https://www.sec.gov/Archives/edgar/data/887225/000119312526000000/placeholder |
-| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | not_checked | MV/HV switchgear, GIS |  |
-| Zhejiang Chint Electrics | SSE:601877 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | keep_flagged | LV and MV switchgear and breakers |  |
-| Beijing Creative Distribution Automation (Kelin) | SZSE:002350 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | keep_flagged | MV switchgear and ring main units |  |
-| CG Power and Industrial Solutions | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | not_checked | MV switchgear |  |
-| Larsen & Toubro (Electrical and Automation) | NSE:LT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mv-switchgear | not_checked | MV and LV switchgear |  |
+| Mitsubishi Electric | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | not_checked | MV switchgear and vacuum interrupters | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
+| Meidensha | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | not_checked | MV switchgear and vacuum interrupters | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
+| Fuji Electric | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | not_checked | MV switchgear, power distribution | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
+| LS Electric | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | keep_flagged | MV/LV switchgear, e-houses, busway | https://news.mtn.co.kr/news-detail/2026072816332515766 |
+| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | keep_flagged | MV/HV switchgear and transformers | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev3q2026form10-q.pdf |
+| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | keep_flagged | MV/HV switchgear, GIS and transformers | https://www.sec.gov/Archives/edgar/data/887225/000119312526000000/placeholder |
+| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | not_checked | MV/HV switchgear, GIS |  |
+| Zhejiang Chint Electrics | SSE:601877 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | keep_flagged | LV and MV switchgear and breakers |  |
+| Beijing Creative Distribution Automation (Kelin) | SZSE:002350 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | keep_flagged | MV switchgear and ring main units |  |
+| CG Power and Industrial Solutions | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | not_checked | MV switchgear |  |
+| Larsen & Toubro (Electrical and Automation) | NSE:LT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mv-switchgear | not_checked | MV and LV switchgear |  |
 | Worthington Steel, Inc. (incl. Tempel) | NYSE:WS | unknown (-) | core | not_checked | Precision electrical steel laminations and transformer cores (Tempel), plus amorphous cores via the Canada expansion | https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm |
-| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | core | not_checked | Captive core cutting and stacking, automated in its Ulsan plant | https://www.inews24.com/view/2004734 |
-| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | core | not_checked | Captive core processing (inferred, not verified) |  |
-| Ilijin Electric | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | core | keep_flagged | Transformers using GOES cores, with captive core work (inferred) | https://bullstory.io/blog/변압기-관련주-완전정리-대장주부터-숨은-수혜주까지-2026년-최신 |
-| Apar Industries | APARINDS (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | winding-wire | keep_flagged | CTC and transformer winding wire (conductors segment), with enamelled wire | https://powerpeakdigest.com/tag/ctc-expansion/ |
-| Zhejiang Hongyuan (Hongyuan Co., 宏远股份) | Beijing Stock Exchange:920018 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | winding-wire | not_checked | Transformer magnet wire, CTC (transposed conductor), paper-insulated wire |  |
-| Jinbei Electric (金杯电工) | Shenzhen:002533 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | winding-wire | not_checked | Flat magnet wire for transformers and EV motors, cables |  |
-| Furukawa Electric (owner of Essex Furukawa Magnet Wire) | TSE:5801 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | winding-wire | not_checked | Magnet wire (Furukawa Magnet Wire, Essex Furukawa) incl. rectangular wire for transformers | https://www.furukawa.co.jp/ |
-| Sumitomo Electric Industries | TSE:5802 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) | unknown (-) | winding-wire | not_checked | Enamelled and magnet wire (Sumitomo Electric Wintec) | https://sumitomoelectric.com/ |
+| HD Hyundai Electric | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | core | not_checked | Captive core cutting and stacking, automated in its Ulsan plant | https://www.inews24.com/view/2004734 |
+| Hyosung Heavy Industries | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | core | not_checked | Captive core processing (inferred, not verified) |  |
+| Ilijin Electric | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | core | keep_flagged | Transformers using GOES cores, with captive core work (inferred) | https://bullstory.io/blog/변압기-관련주-완전정리-대장주부터-숨은-수혜주까지-2026년-최신 |
+| Apar Industries | APARINDS (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | winding-wire | keep_flagged | CTC and transformer winding wire (conductors segment), with enamelled wire | https://powerpeakdigest.com/tag/ctc-expansion/ |
+| Zhejiang Hongyuan (Hongyuan Co., 宏远股份) | Beijing Stock Exchange:920018 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | winding-wire | not_checked | Transformer magnet wire, CTC (transposed conductor), paper-insulated wire |  |
+| Jinbei Electric (金杯电工) | Shenzhen:002533 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | winding-wire | not_checked | Flat magnet wire for transformers and EV motors, cables |  |
+| Furukawa Electric (owner of Essex Furukawa Magnet Wire) | TSE:5801 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | winding-wire | not_checked | Magnet wire (Furukawa Magnet Wire, Essex Furukawa) incl. rectangular wire for transformers | https://www.furukawa.co.jp/ |
+| Sumitomo Electric Industries | TSE:5802 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) | unknown (-) | winding-wire | not_checked | Enamelled and magnet wire (Sumitomo Electric Wintec) | https://sumitomoelectric.com/ |
 | Prysmian (Essex/Encore) | Borsa Italiana:PRY (not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line) | unknown (-) | winding-wire | not_checked | Magnet wire and building wire (Encore); mainly cable | https://www.prysmian.com/ |
-| WEG S.A. | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | winding-wire | not_checked | Enamelled wire for own transformers and motors (captive; my knowledge) | https://www.weg.net/ |
-| Ram Ratna Wires | RAMRAT (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | winding-wire | not_checked | Winding wires (my knowledge, unverified) | https://www.ramratna.com/ |
-| Precision Wires India | PRECWIRE (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | winding-wire | not_checked | Winding wires and CTC (my knowledge, unverified) | https://www.precisionwires.com/ |
+| WEG S.A. | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | winding-wire | not_checked | Enamelled wire for own transformers and motors (captive; my knowledge) | https://www.weg.net/ |
+| Ram Ratna Wires | RAMRAT (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | winding-wire | not_checked | Winding wires (my knowledge, unverified) | https://www.ramratna.com/ |
+| Precision Wires India | PRECWIRE (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | winding-wire | not_checked | Winding wires and CTC (my knowledge, unverified) | https://www.precisionwires.com/ |
 | Vertiv Holdings | NYSE:VRT | unknown (-) | busway-ups-pdu | not_checked | UPS, busbar and SmartRun overhead busway, PDUs, switchgear, rack PDUs, prefab power modules | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
 | Eaton Corp plc | NYSE:ETN | unknown (-) | busway-ups-pdu | not_checked | UPS (incl. Tripp Lite), PDUs, busway (50% stake in Jiangsu YiNeng busway in China), switchgear | https://www.sec.gov/Archives/edgar/data/1551182/000155118224000006/etn-20231231.htm |
-| Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | busway-ups-pdu | not_checked | UPS, busway, PDUs, switchgear | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
-| Legrand (Starline busway, Raritan PDUs, UPS) | Euronext Paris:LR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | busway-ups-pdu | not_checked | Starline track busway, rack PDUs, UPS | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
+| Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | busway-ups-pdu | not_checked | UPS, busway, PDUs, switchgear | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
+| Legrand (Starline busway, Raritan PDUs, UPS) | Euronext Paris:LR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | busway-ups-pdu | not_checked | Starline track busway, rack PDUs, UPS | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
 | nVent Electric | NYSE:NVT | unknown (-) | busway-ups-pdu | keep_flagged | Data center power distribution, racks, enclosures | https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm |
 | Forgent Power Solutions | NYSE:FPS | unknown (-) | busway-ups-pdu | not_checked | PDUs, remote power panels, switchgear, switchboards, ATS, transformers, power skids | https://www.sec.gov/Archives/edgar/data/2080126/000208012626000046/fps-20260930.htm |
 | Accelevation Holdings | Nasdaq:ACCV | unknown (-) | busway-ups-pdu | not_checked | Custom PDUs and remote power panels via acquisition | https://www.sec.gov/Archives/edgar/data/2141406/000162828026073820/accv-20260930.htm |
@@ -640,150 +640,150 @@
 | AirJoule Technologies (BitSink) | Nasdaq:AIRJ | unknown (-) | busway-ups-pdu | not_checked | UL-listed switchboards, PDUs inside modular AI blocks | https://www.sec.gov/Archives/edgar/data/1855474/000185547426000006/airj-20260930.htm |
 | Riot Platforms (ESS Metron, captive) | Nasdaq:RIOT | unknown (-) | busway-ups-pdu | keep_flagged | LV/MV switchgear and PDUs, mostly for own use | https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm |
 | AMETEK (Electronic Instruments power: UPS systems) | NYSE:AME | unknown (-) | busway-ups-pdu | not_checked | Uninterruptible power systems (industrial) | https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm |
-| Nippon Kodoshi Corporation | TSE:3891 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | insulation-board | keep_flagged | Cellulose specialty and electrical insulating papers; transformer role unverified (own knowledge) | https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/the-transformer-supercycle-why-demand-is-outrunning-supply |
+| Nippon Kodoshi Corporation | TSE:3891 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | insulation-board | keep_flagged | Cellulose specialty and electrical insulating papers; transformer role unverified (own knowledge) | https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/the-transformer-supercycle-why-demand-is-outrunning-supply |
 | DuPont (Nomex aramid paper; substitute, not cellulose) | NYSE:DD | unknown (-) | insulation-board | keep_flagged | Nomex aramid insulation paper | https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/dd-20260930.htm |
-| Atlanta Electricals Ltd | ATLANTA (listings unpaired: NSE / BSE) (unverified); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | tank-cooling | keep_flagged | Transformer tanks and radiators (robotic facility) alongside power and distribution transformers; may be mainly captive | https://www.tndindia.com/?p=37880 |
-| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | tank-cooling | keep_flagged | Transformers; tanks presumed in-house | https://www.sec.gov/Archives/edgar/data/1120370/000143774926016321/bwen20260331_10q.htm |
-| Qingdao Yunlu Advanced Materials Technology Co. | Shanghai STAR:688190 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | amorphous | keep_flagged | Amorphous and nanocrystalline ribbon, strips and cores (identified from the map and the engine's known list; Yunlu's own | https://www.pv-magazine-india.com/press-releases/proterial-to-establish-a-production-site-for-amorphous-metal-material-metglas-in-india |
-| Advanced Technology & Materials Co. (AT&M, Antai Technology) | Shenzhen:000969 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | amorphous | keep_flagged | Amorphous and nanocrystalline ribbon and strip; AT&M's ownership is by China Iron & Steel Research Institute (CISRI) and | https://www.pv-magazine-india.com/press-releases/proterial-to-establish-a-production-site-for-amorphous-metal-material-metglas-in-india |
-| NGK Insulators | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-housings | keep_flagged | Porcelain bushing housings and HV insulators | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
+| Atlanta Electricals Ltd | ATLANTA (listings unpaired: NSE / BSE) (unverified); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | tank-cooling | keep_flagged | Transformer tanks and radiators (robotic facility) alongside power and distribution transformers; may be mainly captive | https://www.tndindia.com/?p=37880 |
+| Sieyuan Electric | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | tank-cooling | keep_flagged | Transformers; tanks presumed in-house | https://www.sec.gov/Archives/edgar/data/1120370/000143774926016321/bwen20260331_10q.htm |
+| Qingdao Yunlu Advanced Materials Technology Co. | Shanghai STAR:688190 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | amorphous | keep_flagged | Amorphous and nanocrystalline ribbon, strips and cores (identified from the map and the engine's known list; Yunlu's own | https://www.pv-magazine-india.com/press-releases/proterial-to-establish-a-production-site-for-amorphous-metal-material-metglas-in-india |
+| Advanced Technology & Materials Co. (AT&M, Antai Technology) | Shenzhen:000969 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | amorphous | keep_flagged | Amorphous and nanocrystalline ribbon and strip; AT&M's ownership is by China Iron & Steel Research Institute (CISRI) and | https://www.pv-magazine-india.com/press-releases/proterial-to-establish-a-production-site-for-amorphous-metal-material-metglas-in-india |
+| NGK Insulators | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-housings | keep_flagged | Porcelain bushing housings and HV insulators | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
 | Hubbell Inc | NYSE:HUBB | unknown (-) | bushing-housings | keep_flagged | Porcelain and polymer insulators (Ohio Brass, Lapp lines) | https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm |
-| Jiangsu Shemar Electric | SSE:603530 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-housings | keep_flagged | Composite hollow insulators and bushing housings | https://www.wboc.com/online_features/press_releases/five-reputable-composite-insulator-enterprises-in-china-2026-upgrading-power-grid-insulation-safety-performance/article_cd878231-6290-517e-9f2a-afff469d8d7b.html |
-| Dalian Insulator Group | SZSE:002606 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-housings | keep_flagged | Porcelain and composite insulators and hollow housings | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
-| China XD Electric | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-housings | keep_flagged | UHV bushings and porcelain housings (Xi'an) | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
-| Pinggao Electric | SSE:600312 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-housings | keep_flagged | UHV bushings, porcelain housings | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
-| Bharat Heavy Electricals | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-housings | keep_flagged | Porcelain insulators (insulator plant, prior knowledge) | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
-| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | bushing-housings | keep_flagged | Bushings for own transformers (captive) | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
-| Nissin Electric Co., Ltd. (UHV test products) | TSE:6641 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-test-labs | keep_flagged | High-voltage test products (impulse and AC test equipment); also shown in the engine's aero-engines chain. | https://nissin.jp/e/product/uhv_test/ |
+| Jiangsu Shemar Electric | SSE:603530 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-housings | keep_flagged | Composite hollow insulators and bushing housings | https://www.wboc.com/online_features/press_releases/five-reputable-composite-insulator-enterprises-in-china-2026-upgrading-power-grid-insulation-safety-performance/article_cd878231-6290-517e-9f2a-afff469d8d7b.html |
+| Dalian Insulator Group | SZSE:002606 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-housings | keep_flagged | Porcelain and composite insulators and hollow housings | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
+| China XD Electric | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-housings | keep_flagged | UHV bushings and porcelain housings (Xi'an) | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
+| Pinggao Electric | SSE:600312 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-housings | keep_flagged | UHV bushings, porcelain housings | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
+| Bharat Heavy Electricals | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-housings | keep_flagged | Porcelain insulators (insulator plant, prior knowledge) | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
+| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | bushing-housings | keep_flagged | Bushings for own transformers (captive) | https://www.mordorintelligence.com/industry-reports/industrial-insulator-market |
+| Nissin Electric Co., Ltd. (UHV test products) | TSE:6641 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-test-labs | keep_flagged | High-voltage test products (impulse and AC test equipment); also shown in the engine's aero-engines chain. | https://nissin.jp/e/product/uhv_test/ |
 | Freeport-McMoRan | NYSE:FCX | unknown (-) | copper-bar | keep_flagged | Continuous cast copper rod from its own cathode (Freeport Copper Products). | https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm |
 | Southern Copper | NYSE:SCCO | unknown (-) | copper-bar | keep_flagged | Refined copper rod from a copper rod plant in Mexico; also lists copper busbar in an exhibit. | https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm |
 | Steel Dynamics | Nasdaq:STLD | unknown (-) | copper-bar | keep_flagged | Operates a copper rod manufacturing facility (per management bio in 10-K; scale unknown). | https://www.sec.gov/Archives/edgar/data/1022671/000110465926021395/stld-20251231x10k.htm |
 | Prysmian (incl. Encore Wire) | Borsa Italiana:PRY (not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line) | unknown (-) | copper-bar | keep_flagged | Copper rod in-house for wire and cable (Encore rod mill in Texas, from knowledge). | https://cablecommunity.com/?p=25091 |
 | Mueller Industries | NYSE:MLI | unknown (-) | copper-bar | keep_flagged | Copper and brass bar, rod and shapes (from knowledge; not verified in this pass). | https://www.sec.gov |
-| KGHM Polska Miedz | WSE:KGH (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | copper-bar | keep_flagged | Copper wire rod (Cu-OFE and ETP) from own cathode (knowledge). | https://www.sec.gov |
-| Aurubis | Xetra:NDA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | copper-bar | keep_flagged | Copper wire rod and shapes (busbar profiles), per IEA note on rod fabrication. | https://www.iea.org/commentaries/copper-prices-have-hit-record-highs-but-smelters-face-mounting-strategic-pressures |
-| Shaanxi Baoguang Vacuum Electric Device (Baoguang) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cu-cr-contact | keep_flagged | Vacuum interrupters with in-house CuCr and ceramic chain (map says it claims full-chain control) | https://sectors/datacenter/chains/electrical-distribution.json |
-| Shaanxi Sirui Advanced Materials | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cu-cr-contact | keep_flagged | Copper-chromium contact material (listing unverified) | https://sectors/datacenter/chains/electrical-distribution.json |
-| Chengdu Xuguang Electronics | listing not verified (research names SSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | cu-cr-contact | keep_flagged | Vacuum interrupters with in-house ceramic parts | https://sectors/datacenter/chains/electrical-distribution.json |
-| Meidensha | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cu-cr-contact | keep_flagged | Vacuum interrupters (in-house contacts, likely) | https://sectors/datacenter/chains/electrical-distribution.json |
+| KGHM Polska Miedz | WSE:KGH (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | copper-bar | keep_flagged | Copper wire rod (Cu-OFE and ETP) from own cathode (knowledge). | https://www.sec.gov |
+| Aurubis | Xetra:NDA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | copper-bar | keep_flagged | Copper wire rod and shapes (busbar profiles), per IEA note on rod fabrication. | https://www.iea.org/commentaries/copper-prices-have-hit-record-highs-but-smelters-face-mounting-strategic-pressures |
+| Shaanxi Baoguang Vacuum Electric Device (Baoguang) | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cu-cr-contact | keep_flagged | Vacuum interrupters with in-house CuCr and ceramic chain (map says it claims full-chain control) | https://sectors/datacenter/chains/electrical-distribution.json |
+| Shaanxi Sirui Advanced Materials | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cu-cr-contact | keep_flagged | Copper-chromium contact material (listing unverified) | https://sectors/datacenter/chains/electrical-distribution.json |
+| Chengdu Xuguang Electronics | listing not verified (research names SSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | cu-cr-contact | keep_flagged | Vacuum interrupters with in-house ceramic parts | https://sectors/datacenter/chains/electrical-distribution.json |
+| Meidensha | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cu-cr-contact | keep_flagged | Vacuum interrupters (in-house contacts, likely) | https://sectors/datacenter/chains/electrical-distribution.json |
 | Kyocera | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown (-) | cu-cr-contact | keep_flagged | Metallized alumina ceramic envelopes (unverified) | https://sectors/datacenter/chains/electrical-distribution.json |
 | Martin Midstream Partners | Nasdaq:MMLP | unknown (-) | insulating-fluid | keep_flagged | Naphthenic lubricants from Smackover, Arkansas refinery, 7,700 bpd (Cross Oil); transformer-grade share not stated | https://www.sec.gov/Archives/edgar/data/1176334/000117633426000012/mmlp-20251231.htm |
 | Shell, Idemitsu, ENEOS, Sinopec, PetroChina Kunlun, Apar Industries, Gandhar Oil, Savita Oil | public | unknown (-) | insulating-fluid | keep_flagged | [note kept private] | https://nynas.com |
-| Shanghai Huaming Power Equipment (Huaming) | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | oltc-precision-machining | keep_flagged | OLTCs including components in-house (contacts, insulating cylinders, drives) | https://directindustry.com/prod/huaming-power-equipment-co-ltd/product-236850-2390053.html |
+| Shanghai Huaming Power Equipment (Huaming) | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | oltc-precision-machining | keep_flagged | OLTCs including components in-house (contacts, insulating cylinders, drives) | https://directindustry.com/prod/huaming-power-equipment-co-ltd/product-236850-2390053.html |
 | Enpro Inc. (Technetics Group) | NYSE:NPO | unknown (-) | vi-bellows | keep_flagged | Edge-welded metal bellows (BELFAB) for semiconductor, space, aerospace and defense | https://www.sec.gov/Archives/edgar/data/1164863/000162828026009798/npo-20251231.htm |
-| Senior plc (Senior Flexonics) | LSE:SNR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vi-bellows | keep_flagged | Flexible metal bellows and expansion joints (flexonics); interrupter supply unverified | https://www.sec.gov/Archives/edgar/data/1164863/000162828026009798/npo-20251231.htm |
-| Nippon Pillar Packing | TSE:6490 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vi-bellows | keep_flagged | Metal bellows and expansion joints (my own knowledge, unverified) | https://mono.ipros.com/en/cg3/Welded bellows |
-| SECO/WARWICK S.A. | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vi-brazing-furnace | keep_flagged | Vector UHV, a horizontal single-chamber vacuum furnace dedicated to brazing vacuum interrupters and circuit breakers. | https://www.secowarwick.com/en/brazing-vacuum-interrupters/ |
-| PVA TePla AG | Frankfurt:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vi-brazing-furnace | keep_flagged | VI.Braze vacuum brazing furnace for vacuum interrupter production, and contract vacuum brazing services with 14 furnaces | https://www.pvatepla.com/products-technologies/brazing/vibraze/ |
+| Senior plc (Senior Flexonics) | LSE:SNR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vi-bellows | keep_flagged | Flexible metal bellows and expansion joints (flexonics); interrupter supply unverified | https://www.sec.gov/Archives/edgar/data/1164863/000162828026009798/npo-20251231.htm |
+| Nippon Pillar Packing | TSE:6490 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vi-bellows | keep_flagged | Metal bellows and expansion joints (my own knowledge, unverified) | https://mono.ipros.com/en/cg3/Welded bellows |
+| SECO/WARWICK S.A. | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vi-brazing-furnace | keep_flagged | Vector UHV, a horizontal single-chamber vacuum furnace dedicated to brazing vacuum interrupters and circuit breakers. | https://www.secowarwick.com/en/brazing-vacuum-interrupters/ |
+| PVA TePla AG | Frankfurt:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | vi-brazing-furnace | keep_flagged | VI.Braze vacuum brazing furnace for vacuum interrupter production, and contract vacuum brazing services with 14 furnaces | https://www.pvatepla.com/products-technologies/brazing/vibraze/ |
 | Olin Corporation (Epoxy) | NYSE:OLN | unknown (-) | bushing-epoxy-system | keep_flagged | Liquid and solid epoxy resins and formulated products; general epoxy supplier, not shown to supply bushing grades. | https://www.sec.gov/Archives/edgar/data/74303/000007430326000093/oln-20260930.htm |
 | Westlake Corporation (incl. Hexion epoxy) | NYSE:WLK | unknown (-) | bushing-epoxy-system | keep_flagged | Epoxy resins in bulk; not shown to supply bushing grades. | https://www.sec.gov/Archives/edgar/data/1262823/000126282326000080/wlk-20260930.htm |
-| Nan Ya Plastics | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bushing-epoxy-system | keep_flagged | Commodity and specialty epoxy resins (map record from another chain); no bushing link found. | https://www.sec.gov/Archives/edgar/data/74303/000007430326000093/oln-20260930.htm |
-| Kobe Steel (Kobelco isostatic presses) | TSE:5406 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | Hot and cold isostatic presses, including equipment for ceramics | https://www.kobelco.co.jp/english/products/machinery/ip/hip/ |
-| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | High-pressure and vacuum sintering furnaces | https://www.pvatepla.com/products-technologies/sintering/high-pressure-sintering/ |
-| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | Vacuum furnaces; ceramic sintering furnaces not verified | https://www.pvatepla.com/products-technologies/sintering/high-pressure-sintering/ |
-| Shimadzu | TSE:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | Hot press furnaces for fine ceramics (small lab and production scale) | https://www.shimadzu.com/industry/products/furnace/vhp.html |
-| PVA TePla AG | Xetra:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Vacuum sintering and brazing furnaces; its VI.Braze is marketed for vacuum interrupter production | https://www.pvatepla.com/products-technologies/sintering/vacuum-sintering/ |
-| ULVAC, Inc. | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | FSC series vacuum sintering furnaces and other vacuum furnaces | https://www.ulvac.co.jp/en/products/vacuum_furnace/_fsc_series/index.html |
-| Shimadzu Corporation | Tokyo Stock Exchange:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Vacuum sintering and heat treatment furnaces (PHS and VESTA series per search snippet) | https://www.shimadzu.com/industry/products/furnace/index.html |
-| SECO/WARWICK S.A. (incl. Retech) | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Vacuum furnaces including vacuum melting (Retech) and sintering | https://www.pvatepla.com/products-technologies/sintering/ |
-| Chugai Ro Co., Ltd. | Tokyo Stock Exchange:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Industrial furnaces including vacuum furnaces (prior knowledge; not verified for CuCr) | https://www.jtekt.co.jp/e/products/equipment/industrial-heat-treatment-equipment/industrial-heat-treatment-equipment02.html |
-| Danieli & C. | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-cold-rolling-mills | keep_flagged | Cold rolling tandem mills (6-high) for non-oriented silicon steel; also reversing mills (hypothesis) | https://www.aist.org/arcelormittal-jinxi-taps-danieli-for-tandem-mill-project |
-| Andritz AG | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-cold-rolling-mills | keep_flagged | Reversing cold rolling mill and S6-high cold mill for electrical steel, plus annealing coating lines | https://www.andritz.com/newsroom-en/metals/2025-07-10-arcelormittal-group |
-| Nippon Steel Corporation | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab and hot band (Hi-B GOES) | https://www.nipponsteel.com |
-| JFE Holdings (JFE Steel) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab and hot band; JV JSW JFE Electrical Steel India | https://www.jfe-steel.co.jp |
+| Nan Ya Plastics | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | bushing-epoxy-system | keep_flagged | Commodity and specialty epoxy resins (map record from another chain); no bushing link found. | https://www.sec.gov/Archives/edgar/data/74303/000007430326000093/oln-20260930.htm |
+| Kobe Steel (Kobelco isostatic presses) | TSE:5406 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | Hot and cold isostatic presses, including equipment for ceramics | https://www.kobelco.co.jp/english/products/machinery/ip/hip/ |
+| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | High-pressure and vacuum sintering furnaces | https://www.pvatepla.com/products-technologies/sintering/high-pressure-sintering/ |
+| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | Vacuum furnaces; ceramic sintering furnaces not verified | https://www.pvatepla.com/products-technologies/sintering/high-pressure-sintering/ |
+| Shimadzu | TSE:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown (-) | ceramic-forming-sintering-equipment | keep_flagged | Hot press furnaces for fine ceramics (small lab and production scale) | https://www.shimadzu.com/industry/products/furnace/vhp.html |
+| PVA TePla AG | Xetra:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Vacuum sintering and brazing furnaces; its VI.Braze is marketed for vacuum interrupter production | https://www.pvatepla.com/products-technologies/sintering/vacuum-sintering/ |
+| ULVAC, Inc. | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | FSC series vacuum sintering furnaces and other vacuum furnaces | https://www.ulvac.co.jp/en/products/vacuum_furnace/_fsc_series/index.html |
+| Shimadzu Corporation | Tokyo Stock Exchange:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Vacuum sintering and heat treatment furnaces (PHS and VESTA series per search snippet) | https://www.shimadzu.com/industry/products/furnace/index.html |
+| SECO/WARWICK S.A. (incl. Retech) | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Vacuum furnaces including vacuum melting (Retech) and sintering | https://www.pvatepla.com/products-technologies/sintering/ |
+| Chugai Ro Co., Ltd. | Tokyo Stock Exchange:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | cucr-sintering-furnaces | keep_flagged | Industrial furnaces including vacuum furnaces (prior knowledge; not verified for CuCr) | https://www.jtekt.co.jp/e/products/equipment/industrial-heat-treatment-equipment/industrial-heat-treatment-equipment02.html |
+| Danieli & C. | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-cold-rolling-mills | keep_flagged | Cold rolling tandem mills (6-high) for non-oriented silicon steel; also reversing mills (hypothesis) | https://www.aist.org/arcelormittal-jinxi-taps-danieli-for-tandem-mill-project |
+| Andritz AG | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-cold-rolling-mills | keep_flagged | Reversing cold rolling mill and S6-high cold mill for electrical steel, plus annealing coating lines | https://www.andritz.com/newsroom-en/metals/2025-07-10-arcelormittal-group |
+| Nippon Steel Corporation | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab and hot band (Hi-B GOES) | https://www.nipponsteel.com |
+| JFE Holdings (JFE Steel) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab and hot band; JV JSW JFE Electrical Steel India | https://www.jfe-steel.co.jp |
 | POSCO Holdings | KRX:005490 / NYSE:PKX | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab and hot band at Pohang | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000889132 |
-| Baoshan Iron & Steel (Baosteel, China Baowu) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab and hot band, Shanghai | https://www.baosteel.com |
-| Shougang Co., Ltd (Qian'an) | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab/hot band | https://www.shougang.com.cn |
-| Hunan Valin Steel (Hualing) | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | GOES chain, slab captive (unverified) | https://www.valinsteel.com |
-| NLMK (VIZ-Stal, Lipetsk) | MOEX:NLMK (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | GOES slab and hot band in house at Lipetsk | https://nlmk.com |
-| Aperam (Timoteo, Brazil) | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | GOES slab/hot band at Timoteo (hypothesis) | https://www.aperam.com |
+| Baoshan Iron & Steel (Baosteel, China Baowu) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab and hot band, Shanghai | https://www.baosteel.com |
+| Shougang Co., Ltd (Qian'an) | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | In-house GOES slab/hot band | https://www.shougang.com.cn |
+| Hunan Valin Steel (Hualing) | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | GOES chain, slab captive (unverified) | https://www.valinsteel.com |
+| NLMK (VIZ-Stal, Lipetsk) | MOEX:NLMK (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | GOES slab and hot band in house at Lipetsk | https://nlmk.com |
+| Aperam (Timoteo, Brazil) | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-inhibitor-slabs | keep_flagged | GOES slab/hot band at Timoteo (hypothesis) | https://www.aperam.com |
 | Elmet Group Co. | Nasdaq:ELMT | unknown (-) | mo-mn-metallization-paste | keep_flagged | Molybdenum powder products (and tungsten) in its CMC division; sells to medical and defense markets, not shown to sell t | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
-| Jinduicheng Molybdenum Group | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Molybdenum oxide, powder and products (Mo powder by knowledge) | https://www.sec.gov/ |
-| Xiamen Tungsten | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Tungsten and molybdenum powders and products (Mo by knowledge) | https://www.sec.gov/ |
-| Noritake Co | TSE:5331 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Thick-film metallizing and electronic pastes; Mo-Mn paste not confirmed | https://www.sec.gov/ |
+| Jinduicheng Molybdenum Group | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Molybdenum oxide, powder and products (Mo powder by knowledge) | https://www.sec.gov/ |
+| Xiamen Tungsten | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Tungsten and molybdenum powders and products (Mo by knowledge) | https://www.sec.gov/ |
+| Noritake Co | TSE:5331 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Thick-film metallizing and electronic pastes; Mo-Mn paste not confirmed | https://www.sec.gov/ |
 | Kyocera Corp | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Mo-Mn metallization made in-house for its own alumina ceramic parts (captive) | https://www.sec.gov/ |
-| Maruwa Co | TSE:5344 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Metallized ceramics, captive paste (unverified) | https://www.sec.gov/ |
-| Chengdu Xuguang Electronics | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Captive Mo-Mn metallization for ceramic parts (inferred) | https://www.sec.gov/ |
-| CG Power and Industrial Solutions (in-house line) | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | vacuum-impregnation-curing-equipment | keep_flagged | Operates its own automated winding, resin processing and curing line for RIP bushings (captive, not sold as equipment) | https://www.grenelpowers.ascentbw.com/assets/pdfs/rip_bushing_CG_catalogue.pdf |
-| Valmet Oyj | Nasdaq Helsinki:VALMT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | crepe-paper-machines | keep_flagged | Paper and tissue machines including Yankee dryers; no evidence it supplies electrotechnical-grade lines specifically | https://www.valmet.com/tissue/machine-sections/yankeedryer/ |
-| Andritz AG | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | crepe-paper-machines | keep_flagged | Tissue machines and PrimeDry Steel Yankee dryers | https://www.andritz.com/resource/blob/348816/16815155dd13f662911309720b1492d9/primedry-steelyankee-pulp-and-paper-en-data.pdf |
+| Maruwa Co | TSE:5344 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Metallized ceramics, captive paste (unverified) | https://www.sec.gov/ |
+| Chengdu Xuguang Electronics | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | mo-mn-metallization-paste | keep_flagged | Captive Mo-Mn metallization for ceramic parts (inferred) | https://www.sec.gov/ |
+| CG Power and Industrial Solutions (in-house line) | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | vacuum-impregnation-curing-equipment | keep_flagged | Operates its own automated winding, resin processing and curing line for RIP bushings (captive, not sold as equipment) | https://www.grenelpowers.ascentbw.com/assets/pdfs/rip_bushing_CG_catalogue.pdf |
+| Valmet Oyj | Nasdaq Helsinki:VALMT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | crepe-paper-machines | keep_flagged | Paper and tissue machines including Yankee dryers; no evidence it supplies electrotechnical-grade lines specifically | https://www.valmet.com/tissue/machine-sections/yankeedryer/ |
+| Andritz AG | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | crepe-paper-machines | keep_flagged | Tissue machines and PrimeDry Steel Yankee dryers | https://www.andritz.com/resource/blob/348816/16815155dd13f662911309720b1492d9/primedry-steelyankee-pulp-and-paper-en-data.pdf |
 | Kadant Inc | NYSE:KAI | unknown (-) | crepe-paper-machines | keep_flagged | Doctoring, cleaning and filtration systems for paper machine rolls (creping doctors are a related product; creping not n | https://www.sec.gov/Archives/edgar/data/886346/000088634626000018/kai-20260103.htm |
-| Nissan Chemical Corporation | TSE:4021 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-mgo-additives | keep_flagged | Colloidal silica (Snowtex), the sol used in tension-insulation coatings. Use in GOES coating is not confirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
-| Fuso Chemical Co. | TSE:4368 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-mgo-additives | keep_flagged | Colloidal silica. GOES use unconfirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
+| Nissan Chemical Corporation | TSE:4021 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-mgo-additives | keep_flagged | Colloidal silica (Snowtex), the sol used in tension-insulation coatings. Use in GOES coating is not confirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
+| Fuso Chemical Co. | TSE:4368 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-mgo-additives | keep_flagged | Colloidal silica. GOES use unconfirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
 | Ecolab (Nalco Water / Colloidal Technologies Group) | NYSE:ECL | unknown (-) | goes-mgo-additives | keep_flagged | Colloidal silica sols. GOES use unconfirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
-| Nippon Chemical Industrial Co., Ltd. | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-mgo-additives | keep_flagged | Specialty inorganic chemicals including phosphates (possible phosphate coating feed). GOES use not confirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
+| Nippon Chemical Industrial Co., Ltd. | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-mgo-additives | keep_flagged | Specialty inorganic chemicals including phosphates (possible phosphate coating feed). GOES use not confirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
 | Tronox Holdings plc | NYSE:TROX | unknown (-) | goes-mgo-additives | keep_flagged | TiO2 pigment, a candidate source of TiO2 additive. Whether GOES-grade anatase is sold is unconfirmed. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
 | Chemours | NYSE:CC | unknown (-) | goes-mgo-additives | keep_flagged | TiO2 (Ti-Pure), a candidate for the additive. GOES use unconfirmed. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
-| Ishihara Sangyo Kaisha | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-mgo-additives | keep_flagged | Fine TiO2 (anatase and rutile) grades. Candidate for additive TiO2. GOES supply unconfirmed. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
-| Sakai Chemical Industry Co. | TSE:4078 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-mgo-additives | keep_flagged | Fine TiO2 and strontium and barium compounds. Candidate for Sr and Ti additives, unconfirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
-| Titan Kogyo K.K. | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-mgo-additives | keep_flagged | Titanium dioxide and related fine powders. GOES use unconfirmed. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
+| Ishihara Sangyo Kaisha | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-mgo-additives | keep_flagged | Fine TiO2 (anatase and rutile) grades. Candidate for additive TiO2. GOES supply unconfirmed. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
+| Sakai Chemical Industry Co. | TSE:4078 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-mgo-additives | keep_flagged | Fine TiO2 and strontium and barium compounds. Candidate for Sr and Ti additives, unconfirmed. | https://patents.google.com/patent/JPS62156227A/enExample |
+| Titan Kogyo K.K. | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-mgo-additives | keep_flagged | Titanium dioxide and related fine powders. GOES use unconfirmed. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
 | Kronos Worldwide | NYSE:KRO | unknown (-) | goes-mgo-additives | keep_flagged | TiO2 pigment. Candidate only. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
 | Shin-Etsu Chemical | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown (-) | goes-mgo-additives | keep_flagged | Rare-earth oxides and compounds, a candidate source of rare-earth additives. | https://patents.google.com/patent/JP2021123767A/en |
-| Neo Performance Materials | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-mgo-additives | keep_flagged | Rare-earth separated oxides and compounds. Candidate. | https://patents.google.com/patent/JP2021123767A/en |
+| Neo Performance Materials | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-mgo-additives | keep_flagged | Rare-earth separated oxides and compounds. Candidate. | https://patents.google.com/patent/JP2021123767A/en |
 | Rio Tinto (US Borax) | NYSE:RIO; also listed on LSE, ASX (symbol there not recorded) | unknown (-) | goes-mgo-additives | keep_flagged | Boric acid and borates, a candidate for B-compound additive. | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12104216 |
 | ICL Group | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown (-) | goes-mgo-additives | not_checked | Phosphate chemicals. Candidate for coating phosphates. | https://patents.google.com/patent/JPS62156227A/enExample |
-| Tateho Chemical Industries Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | goes-mgo-kilns | not_checked | High-purity MgO powders, including GOES annealing-separator grades. Whether it builds its own calcining and milling line | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5685920 |
-| Konoshima Chemical Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | goes-mgo-kilns | not_checked | Magnesia and MgO powders. The engine lists it as a GOES MgO maker (ticker unverified). Whether it builds its own lines i | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5685920 |
+| Tateho Chemical Industries Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | goes-mgo-kilns | not_checked | High-purity MgO powders, including GOES annealing-separator grades. Whether it builds its own calcining and milling line | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5685920 |
+| Konoshima Chemical Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | goes-mgo-kilns | not_checked | Magnesia and MgO powders. The engine lists it as a GOES MgO maker (ticker unverified). Whether it builds its own lines i | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5685920 |
 | Coherent Corp. | NYSE:COHR | unknown (-) | high-power-fiber-laser | keep_flagged | [note kept private] | https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm |
 | MKS Instruments (Spectra-Physics) | Nasdaq:MKSI | unknown (-) | high-power-fiber-laser | keep_flagged | Continuous-wave and pulsed lasers based on diode, DPSS and fibre technologies (mostly lower power / ultrafast, not kW sc | https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm |
-| Han's Laser Technology Industry Group | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-power-fiber-laser | keep_flagged | Laser equipment and own fibre lasers (mostly integrated systems) | https://www.sec.gov/Archives/edgar/data/1814215/000095017025061247/buru-20241231.htm |
+| Han's Laser Technology Industry Group | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | high-power-fiber-laser | keep_flagged | Laser equipment and own fibre lasers (mostly integrated systems) | https://www.sec.gov/Archives/edgar/data/1814215/000095017025061247/buru-20241231.htm |
 | Minerals Technologies Inc (Minteq refractories) | NYSE:MTX | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Monolithic and pre-cast refractory products for steel; GOES furnace use not confirmed | https://www.sec.gov/Archives/edgar/data/891014/000089101425000018/form10k.htm |
-| RHI Magnesita N.V. | LSE:RHIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractory bricks and monolithics (magnesia, alumina) incl. for industrial furnaces | https://www.sec.gov/ |
-| Shinagawa Refractories | TSE:5351 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Alumina/silica-alumina refractories for steel and industrial furnaces | https://www.sec.gov/ |
-| Krosaki Harima Corp. | TSE:5352 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractories for steel and furnaces | https://www.sec.gov/ |
-| Vesuvius plc | LSE:VSVS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractory and flow-control products (steelmaking; annealing-furnace relevance unverified) | https://www.sec.gov/ |
-| Morgan Advanced Materials | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Ceramic fibre insulation and thermal ceramics for high-temperature furnaces | https://www.sec.gov/ |
-| Taiyo Nippon Sanso (Nippon Sanso Holdings) | TSE:4091 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Industrial hydrogen and nitrogen gases | https://www.sec.gov/ |
-| SECO/WARWICK S.A. | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Furnaces including for electrical steels (builder of the furnace system) | https://www.secowarwick.com/en/tech-spotlights/furnaces-electrical-steels/ |
-| Puyang Refractories Group | SZSE:002225 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractories, magnesia (listing and furnace relevance from knowledge only) | https://www.sec.gov/ |
-| Andritz AG (Andritz Metals) | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | turnkey-line-vendors | keep_flagged | Annealing and coating lines for electrical steel (NOES shown at AM/NS Calvert; GOES DCL not confirmed) | https://www.aist.org/andritz-selected-to-supply-new-u-s-electrical-steel-facility |
+| RHI Magnesita N.V. | LSE:RHIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractory bricks and monolithics (magnesia, alumina) incl. for industrial furnaces | https://www.sec.gov/ |
+| Shinagawa Refractories | TSE:5351 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Alumina/silica-alumina refractories for steel and industrial furnaces | https://www.sec.gov/ |
+| Krosaki Harima Corp. | TSE:5352 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractories for steel and furnaces | https://www.sec.gov/ |
+| Vesuvius plc | LSE:VSVS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractory and flow-control products (steelmaking; annealing-furnace relevance unverified) | https://www.sec.gov/ |
+| Morgan Advanced Materials | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Ceramic fibre insulation and thermal ceramics for high-temperature furnaces | https://www.sec.gov/ |
+| Taiyo Nippon Sanso (Nippon Sanso Holdings) | TSE:4091 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Industrial hydrogen and nitrogen gases | https://www.sec.gov/ |
+| SECO/WARWICK S.A. | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Furnaces including for electrical steels (builder of the furnace system) | https://www.secowarwick.com/en/tech-spotlights/furnaces-electrical-steels/ |
+| Puyang Refractories Group | SZSE:002225 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Refractories, magnesia (listing and furnace relevance from knowledge only) | https://www.sec.gov/ |
+| Andritz AG (Andritz Metals) | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | turnkey-line-vendors | keep_flagged | Annealing and coating lines for electrical steel (NOES shown at AM/NS Calvert; GOES DCL not confirmed) | https://www.aist.org/andritz-selected-to-supply-new-u-s-electrical-steel-facility |
 | Olin Corporation (Epoxy segment) | NYSE:OLN | unknown (-) | epoxy-ris-resin | keep_flagged | Liquid and solid epoxy resins and precursors (epichlorohydrin, BPA). Base resin, not necessarily a bushing-specific form | https://www.sec.gov/Archives/edgar/data/74303/000007430326000027/oln-20251231.htm |
 | Westlake Corporation (Westlake Epoxy, includes former Hexion epoxy) | NYSE:WLK | unknown (-) | epoxy-ris-resin | keep_flagged | Liquid and solid epoxy resins; closed its Pernis (Netherlands) epoxy units in 2025. | https://www.sec.gov/Archives/edgar/data/1262823/000126282326000016/wlk-20251231.htm |
-| Nan Ya Plastics | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins (large Asian producer). Bushing grades not confirmed. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
-| Kukdo Chemical | KRX:007690 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins and hardeners (large Korean producer). Bushing grades not confirmed. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
-| DIC Corporation | TSE:4631 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins (Epiclon). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
-| Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) | TSE:4188 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | epoxy-ris-resin | not_checked | Epoxy resins (jER). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
-| Nagase & Co (Nagase ChemteX, Denacol) | TSE:8012 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company)) | unknown (-) | epoxy-ris-resin | keep_flagged | Specialty epoxy resins (Denacol) through Nagase ChemteX. Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
-| Daicel Corporation (Celloxide cycloaliphatic epoxy) | TSE:4202 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | epoxy-ris-resin | keep_flagged | Cycloaliphatic epoxy resins (Celloxide). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
-| Atul Ltd | NSE:ATUL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins and hardeners (India). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
+| Nan Ya Plastics | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins (large Asian producer). Bushing grades not confirmed. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
+| Kukdo Chemical | KRX:007690 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins and hardeners (large Korean producer). Bushing grades not confirmed. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
+| DIC Corporation | TSE:4631 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins (Epiclon). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
+| Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) | TSE:4188 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | epoxy-ris-resin | not_checked | Epoxy resins (jER). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
+| Nagase & Co (Nagase ChemteX, Denacol) | TSE:8012 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company)) | unknown (-) | epoxy-ris-resin | keep_flagged | Specialty epoxy resins (Denacol) through Nagase ChemteX. Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
+| Daicel Corporation (Celloxide cycloaliphatic epoxy) | TSE:4202 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | epoxy-ris-resin | keep_flagged | Cycloaliphatic epoxy resins (Celloxide). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
+| Atul Ltd | NSE:ATUL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resins and hardeners (India). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
 | Kingboard Holdings / Kingboard Chemical | HKEX:0148 | unknown (-) | epoxy-ris-resin | keep_flagged | Epoxy resin (captive, for laminates). Hypothesis. | https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm |
-| Nippon Steel Corporation | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-insulation-coating | not_checked | In-house tension insulation coating applied to its Hi-B/domain-refined GOES (inference from being a GOES maker; the coat | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7850792 |
-| JFE Steel (JFE Holdings) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-insulation-coating | not_checked | In-house tension insulation coating for its GOES, including the JSW JFE India JV (hypothesis). | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11981821 |
+| Nippon Steel Corporation | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-insulation-coating | not_checked | In-house tension insulation coating applied to its Hi-B/domain-refined GOES (inference from being a GOES maker; the coat | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7850792 |
+| JFE Steel (JFE Holdings) | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-insulation-coating | not_checked | In-house tension insulation coating for its GOES, including the JSW JFE India JV (hypothesis). | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11981821 |
 | POSCO Holdings (POSCO) | KRX:005490 / NYSE:PKX | unknown (-) | goes-insulation-coating | not_checked | In-house tension insulation coating for its GOES (hypothesis from being a GOES maker). | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12065713 |
 | Cleveland-Cliffs Inc. | NYSE:CLF | unknown (-) | goes-insulation-coating | not_checked | The only US GOES producer; applies insulation coating in its own lines (hypothesis; coating not named in filings I read) | https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm |
-| Baoshan Iron & Steel (Baosteel) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | goes-insulation-coating | not_checked | In-house insulation coating on its GOES (about 500 kt of China's 620 kt per the map record snippet). | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8409370 |
+| Baoshan Iron & Steel (Baosteel) | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | goes-insulation-coating | not_checked | In-house insulation coating on its GOES (about 500 kt of China's 620 kt per the map record snippet). | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8409370 |
 | Tronox Holdings plc | NYSE:TROX | unknown (-) | separator-additives | not_checked | TiO2 pigment (commodity titanium dioxide; additive-grade supply to separator makers not confirmed) | https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm |
 | Chemours Co | NYSE:CC | unknown (-) | separator-additives | not_checked | TiO2 (Ti-Pure), a commodity grade; supply to GOES separator not confirmed | https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm |
-| Ishihara Sangyo Kaisha | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | separator-additives | keep_flagged | TiO2 including specialty grades (hypothesis; not confirmed for this use) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
-| Titan Kogyo | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | separator-additives | keep_flagged | Fine TiO2 and titanium-based inorganic powders (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
-| Tayca Corp | TSE:4027 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | separator-additives | keep_flagged | Fine TiO2 and other fine inorganic powders (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
-| LB Group (Lomon Billions) | SZSE:002601 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | separator-additives | keep_flagged | TiO2 (largest Chinese producer; commodity grades) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
+| Ishihara Sangyo Kaisha | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | separator-additives | keep_flagged | TiO2 including specialty grades (hypothesis; not confirmed for this use) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
+| Titan Kogyo | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | separator-additives | keep_flagged | Fine TiO2 and titanium-based inorganic powders (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
+| Tayca Corp | TSE:4027 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | separator-additives | keep_flagged | Fine TiO2 and other fine inorganic powders (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
+| LB Group (Lomon Billions) | SZSE:002601 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | separator-additives | keep_flagged | TiO2 (largest Chinese producer; commodity grades) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11926888 |
 | Rio Tinto plc (borates) | NYSE:RIO; also listed on LSE (symbol there not recorded) | unknown (-) | separator-additives | not_checked | Boric acid and borates (Rio Tinto Borates) |  |
 | SQM (Sociedad Quimica y Minera) | NYSE:SQM | unknown (-) | separator-additives | not_checked | Boric acid (produced at Salar de Atacama, though a minor line) | https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm |
 | United States Antimony Corp | NYSE:UAMY | unknown (-) | separator-additives | keep_flagged | Antimony trioxide and antimony trisulfide (not confirmed as separator additive; antimony sulfate for steel not confirmed | https://www.sec.gov/Archives/edgar/data/101538/000110465925110313/uamy-20250930xex10d1.htm |
-| Hunan Gold Corp | SZSE:002155 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | separator-additives | keep_flagged | Antimony products (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10023932 |
-| Nippon Chemical Industrial Co | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | separator-additives | not_checked | Specialty inorganic chemicals, possibly including strontium or other metal compounds (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10023932 |
+| Hunan Gold Corp | SZSE:002155 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | separator-additives | keep_flagged | Antimony products (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10023932 |
+| Nippon Chemical Industrial Co | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | separator-additives | not_checked | Specialty inorganic chemicals, possibly including strontium or other metal compounds (hypothesis) | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10023932 |
 | GE Vernova (Kelman DGA 900 range) | NYSE:GEV | unknown (-) | gas-monitoring | keep_flagged | Kelman DGA900/DGA900PLUS, MULTITRANS, TAPTRANS online multi-gas monitors | https://www.gevernova.com/electrification/sites/default/files/resources/products/brochures/Kelman_DGA900PLUS-brochure-EN-33152-202606-LTR-R010.pdf |
-| Vaisala | Nasdaq Helsinki:VAIAS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | gas-monitoring | keep_flagged | Optimus OPT100 online multi-gas DGA monitor, hydrogen and moisture sensors | https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm |
-| NGK Insulators (NGK Corporation) | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ceramic-porcelain | keep_flagged | Porcelain suspension, post and hollow insulators and bushing porcelain; world's largest HV porcelain maker (hypothesis) | https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm |
+| Vaisala | Nasdaq Helsinki:VAIAS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | gas-monitoring | keep_flagged | Optimus OPT100 online multi-gas DGA monitor, hydrogen and moisture sensors | https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm |
+| NGK Insulators (NGK Corporation) | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ceramic-porcelain | keep_flagged | Porcelain suspension, post and hollow insulators and bushing porcelain; world's largest HV porcelain maker (hypothesis) | https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm |
 | Kyocera Corp | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown (-) | ceramic-porcelain | keep_flagged | Metallized alumina ceramic components; likely interrupter envelopes (hypothesis, from knowledge) | https://www.kyocera.com |
 | Hubbell Inc | NYSE:HUBB | unknown (-) | ceramic-porcelain | keep_flagged | Porcelain and polymer insulators and bushing-related hardware via Hubbell Power Systems (from knowledge) | https://www.sec.gov/Archives/edgar/data/48898/000162828026007500/hubb-20251231.htm |
 | Preformed Line Products | Nasdaq:PLPC | unknown (-) | ceramic-porcelain | keep_flagged | Polymer (composite) insulators and string hardware for utilities | https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm |
-| Pfisterer Holding SE | listing not verified (research names XETRA); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | ceramic-porcelain | keep_flagged | Composite insulators and cable accessories (from knowledge; listed in Frankfurt 2025, ticker unconfirmed) | https://www.pfisterer.com |
-| Morgan Advanced Materials (Wesgo/Technical Ceramics) | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ceramic-porcelain | keep_flagged | Metallized alumina ceramic and ceramic-to-metal parts, possibly interrupter envelopes (hypothesis) | https://www.morganadvancedmaterials.com |
-| Grasim Industries (Aditya Birla Insulators) | NSE:GRASIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ceramic-porcelain | keep_flagged | Porcelain and disc insulators (from knowledge) | https://www.adityabirla.com |
+| Pfisterer Holding SE | listing not verified (research names XETRA); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown (-) | ceramic-porcelain | keep_flagged | Composite insulators and cable accessories (from knowledge; listed in Frankfurt 2025, ticker unconfirmed) | https://www.pfisterer.com |
+| Morgan Advanced Materials (Wesgo/Technical Ceramics) | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ceramic-porcelain | keep_flagged | Metallized alumina ceramic and ceramic-to-metal parts, possibly interrupter envelopes (hypothesis) | https://www.morganadvancedmaterials.com |
+| Grasim Industries (Aditya Birla Insulators) | NSE:GRASIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | ceramic-porcelain | keep_flagged | Porcelain and disc insulators (from knowledge) | https://www.adityabirla.com |
 | GE Vernova | NYSE:GEV | unknown (-) | sf6-free | keep_flagged | SF6-free GIS using g3 (fluoronitrile/CO2/O2) gas mixture; finished switchgear, not the additive chemical | https://www.sec.gov/Archives/edgar/data/40545/000004054524000113/ge-20240331.htm |
-| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | sf6-free | keep_flagged | Blue GIS (clean air, vacuum interrupter) HV switchgear; Siemens AG also dry-air MV | https://assets.new.siemens.com/siemens/assets/api/uuid:2e6249da-d4c7-4360-9678-54965f4690f4/switchinggearsfornetzero-f-gas-free.pdf |
-| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | sf6-free | keep_flagged | SF6-free MV switchgear using dry air (UniSec Air, SafeRing Air) | https://www.abb.com/global/en/areas/electrification/medium-voltage/switchgear/sf6-free |
-| Stalprodukt S.A. | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | core | not_checked | Transformer laminations and cut cores made from purchased electrical steel | https://www.parkiet.com/spolka/stalprodukt |
-| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | oltc | keep_flagged | Vacuum interrupters; Mitsubishi lists interrupters for OLTC | https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html |
-| Mitsubishi Electric | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | oltc | keep_flagged | Vacuum interrupters; Mitsubishi lists interrupters for OLTC | https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html |
-| Shaanxi Baoguang | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-alumina-powder | not_checked | Prepare ceramic body powder in-house for their own envelopes (captive, per map) | https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239 |
-| Iljin Electric | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | [note kept private] | https://news.mtn.co.kr/news-detail/2026070311081899237 |
-| Jeryong Electric | KRX:033100 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | [note kept private] | https://news.mtn.co.kr/news-detail/2026070311081899237 |
-| Kwangmyung Electric | KRX:017040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dist-xfmr | keep_flagged | [note kept private] | https://news.mtn.co.kr/news-detail/2026070311081899237 |
+| Siemens Energy | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown (-) | sf6-free | keep_flagged | Blue GIS (clean air, vacuum interrupter) HV switchgear; Siemens AG also dry-air MV | https://assets.new.siemens.com/siemens/assets/api/uuid:2e6249da-d4c7-4360-9678-54965f4690f4/switchinggearsfornetzero-f-gas-free.pdf |
+| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | sf6-free | keep_flagged | SF6-free MV switchgear using dry air (UniSec Air, SafeRing Air) | https://www.abb.com/global/en/areas/electrification/medium-voltage/switchgear/sf6-free |
+| Stalprodukt S.A. | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | core | not_checked | Transformer laminations and cut cores made from purchased electrical steel | https://www.parkiet.com/spolka/stalprodukt |
+| ABB | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown (-) | oltc | keep_flagged | Vacuum interrupters; Mitsubishi lists interrupters for OLTC | https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html |
+| Mitsubishi Electric | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | oltc | keep_flagged | Vacuum interrupters; Mitsubishi lists interrupters for OLTC | https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html |
+| Shaanxi Baoguang | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | high-purity-alumina-powder | not_checked | Prepare ceramic body powder in-house for their own envelopes (captive, per map) | https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239 |
+| Iljin Electric | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | [note kept private] | https://news.mtn.co.kr/news-detail/2026070311081899237 |
+| Jeryong Electric | KRX:033100 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | [note kept private] | https://news.mtn.co.kr/news-detail/2026070311081899237 |
+| Kwangmyung Electric | KRX:017040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | dist-xfmr | keep_flagged | [note kept private] | https://news.mtn.co.kr/news-detail/2026070311081899237 |
 | Linde plc | Nasdaq:LIN | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Industrial hydrogen and nitrogen gases and on-site supply |  |
-| Air Liquide | Euronext Paris:AI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Industrial hydrogen and nitrogen gases and on-site supply |  |
+| Air Liquide | Euronext Paris:AI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Industrial hydrogen and nitrogen gases and on-site supply |  |
 | Air Products and Chemicals | NYSE:APD | unknown (-) | hydrogen-atmosphere-and-refractories | keep_flagged | Industrial hydrogen and nitrogen gases and on-site supply |  |
 
 ## Makers by node
@@ -800,8 +800,8 @@
 |---|---|---|---|---|---|---|
 | Vertiv Holdings |  | NYSE:VRT | unknown | not_checked | Global leader in white-space power; combined order backlog $15.0B at Dec 2025 |  |
 | Eaton Corp plc |  | NYSE:ETN | unknown | not_checked | [note kept private] |  |
-| Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) |  | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | [note kept private] |  |
-| Legrand (Starline busway, Raritan PDUs, UPS) |  | Euronext Paris:LR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | [note kept private] |  |
+| Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) |  | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | [note kept private] |  |
+| Legrand (Starline busway, Raritan PDUs, UPS) |  | Euronext Paris:LR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | [note kept private] |  |
 | nVent Electric |  | NYSE:NVT | unknown | keep_flagged |  |  |
 | Forgent Power Solutions |  | NYSE:FPS | unknown | not_checked |  |  |
 | Accelevation Holdings |  | Nasdaq:ACCV | unknown | not_checked |  |  |
@@ -829,21 +829,21 @@
 | Hubbell Inc (Systems Control) | US | NYSE:HUBB | unknown | not_checked |  |  |
 | GE Vernova / Prolec GE | US/Mexico | NYSE:GEV | unknown | not_checked |  |  |
 | Hitachi Energy | Switzerland/US/global | subsidiary | unknown | not_checked |  |  |
-| Siemens Energy | Germany | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
-| Schneider Electric | France | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| ABB | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | not_checked |  |  |
-| Hammond Power Solutions | Canada | TSX:HPS.A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Siemens Energy | Germany | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
+| Schneider Electric | France | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| ABB | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | not_checked |  |  |
+| Hammond Power Solutions | Canada | TSX:HPS.A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | American Superconductor (AMSC) | US/Brazil | Nasdaq:AMSC | unknown | keep |  |  |
 | Sanmina Corporation | US | Nasdaq:SANM | unknown | keep_flagged |  |  |
-| Hyosung Heavy Industries | South Korea | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| LS Electric | South Korea | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| HD Hyundai Electric | South Korea | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| WEG S.A. | Brazil | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Hyosung Heavy Industries | South Korea | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| LS Electric | South Korea | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| HD Hyundai Electric | South Korea | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| WEG S.A. | Brazil | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Virginia Transformer Corp | US | private | unknown | not_checked |  |  |
 | Candidates for later verification (not confirmed) |  | unknown | unknown | not_checked |  |  |
-| Iljin Electric | South Korea | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Jeryong Electric | South Korea | KRX:033100 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Kwangmyung Electric | South Korea | KRX:017040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Iljin Electric | South Korea | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Jeryong Electric | South Korea | KRX:033100 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Kwangmyung Electric | South Korea | KRX:017040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Pioneer Power Solutions | US | Nasdaq:PPSI | unknown | drop |  |  |
 
 ### L1 Large power transformers and generator step-up units (>=100 MVA, 115-765 kV) (`lpt`)
@@ -857,29 +857,29 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Hitachi Energy |  | subsidiary | unknown | not_checked | Global leader |  |
-| Siemens Energy |  | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | not_checked |  |  |
+| Siemens Energy |  | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | not_checked |  |  |
 | GE Vernova (Prolec GE) |  | NYSE:GEV | unknown | not_checked |  |  |
-| Hyosung Heavy Industries | South Korea | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| HD Hyundai Electric | South Korea | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| LS Electric | South Korea | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Iljin Electric | South Korea | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Mitsubishi Electric | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Hyosung Heavy Industries | South Korea | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| HD Hyundai Electric | South Korea | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| LS Electric | South Korea | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Iljin Electric | South Korea | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Mitsubishi Electric | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | Toshiba (private) |  | private | unknown | not_checked |  |  |
-| Meidensha | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Fuji Electric | Japan | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| TBEA Co. | China | SSE:600089 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| China XD Electric | China | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Baoding Tianwei Baobian Electric | China | SSE:600550 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| WEG | Brazil | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| CG Power and Industrial Solutions | India | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Meidensha | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Fuji Electric | Japan | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| TBEA Co. | China | SSE:600089 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| China XD Electric | China | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Baoding Tianwei Baobian Electric | China | SSE:600550 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| WEG | Brazil | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| CG Power and Industrial Solutions | India | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | Hitachi Energy India | India | parent NSE:POWERINDIA | unknown | keep_flagged |  |  |
-| Bharat Heavy Electricals | India | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Transformers and Rectifiers (India) | India | NSE:TARIL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Elsewedy Electric | Egypt | EGX:ELSE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Bharat Heavy Electricals | India | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Transformers and Rectifiers (India) | India | NSE:TARIL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Elsewedy Electric | Egypt | EGX:ELSE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Virginia Transformer |  | private | unknown | not_checked |  |  |
 | SGB-SMIT, Efacec, Tamini (Terna), Pennsylvania Transformer, JSHP |  | private | unknown | not_checked |  |  |
-| Hammond Power Solutions | Canada | TSX:HPS.A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Hammond Power Solutions | Canada | TSX:HPS.A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L1 Medium-voltage switchgear, switchboards, e-houses and power control rooms (`mv-switchgear`)
 
@@ -899,22 +899,22 @@
 | AZZ Inc | US | NYSE:AZZ | unknown | keep |  |  |
 | Riot Platforms (ESS Metron) | US | Nasdaq:RIOT | unknown | keep_flagged |  |  |
 | Regal Rexnord (Thomson Power Systems) | US | NYSE:RRX | unknown | not_checked |  |  |
-| Schneider Electric | France | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Siemens AG | Germany | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
-| ABB | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | not_checked |  |  |
+| Schneider Electric | France | Euronext Paris:SU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Siemens AG | Germany | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
+| ABB | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | not_checked |  |  |
 | Hitachi Energy (Hitachi Ltd) | Switzerland/Japan | parent TSE:6501 | unknown | not_checked |  |  |
 | GE Vernova (incl. Prolec GE) | US | NYSE:GEV | unknown | not_checked |  |  |
-| Mitsubishi Electric | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Meidensha | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Fuji Electric | Japan | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| LS Electric | South Korea | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| HD Hyundai Electric | South Korea | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Hyosung Heavy Industries | South Korea | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Zhejiang Chint Electrics | China | SSE:601877 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Beijing Creative Distribution Automation (Kelin) | China | SZSE:002350 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| CG Power and Industrial Solutions | India | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Larsen & Toubro (Electrical and Automation) | India | NSE:LT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Mitsubishi Electric | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Meidensha | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Fuji Electric | Japan | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| LS Electric | South Korea | KRX:010120 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| HD Hyundai Electric | South Korea | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Hyosung Heavy Industries | South Korea | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Zhejiang Chint Electrics | China | SSE:601877 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Beijing Creative Distribution Automation (Kelin) | China | SZSE:002350 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| CG Power and Industrial Solutions | India | NSE:CGPOWER (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Larsen & Toubro (Electrical and Automation) | India | NSE:LT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | COL Group (to be acquired by Eaton) | Italy | private | unknown | not_checked |  |  |
 | Mission Critical Group; Toshiba; Ormazabal (Velatia); Lucy Electric; Alfanar; Terasaki; Tavrida |  | private | unknown | not_checked |  |  |
 
@@ -930,17 +930,17 @@
 |---|---|---|---|---|---|---|
 | Worthington Steel, Inc. (incl. Tempel) | US | NYSE:WS | unknown | not_checked | Largest independent processor found in SEC filings |  |
 | Prolec GE (GE Vernova) |  | subsidiary | unknown | not_checked |  |  |
-| HD Hyundai Electric | KR | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Hyosung Heavy Industries | KR | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Ilijin Electric | KR | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| HD Hyundai Electric | KR | KRX:267260 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Hyosung Heavy Industries | KR | KRX:298040 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Ilijin Electric | KR | KRX:103590 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Mangal Electrical Industries | IN | private | unknown | not_checked |  |  |
 | Virginia Transformer | US | private | unknown | not_checked |  |  |
 | PTTX | TR | unknown | unknown | not_checked |  |  |
 | Zhongneng Xingong Power Technology (Wuhan) | CN | unknown | unknown | not_checked |  |  |
-| Stalprodukt S.A. | Poland | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Stalprodukt S.A. | Poland | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | Cleveland-Cliffs Inc. | US | NYSE:CLF | unknown | drop |  |  |
 | Forgent Power Solutions | US | NYSE:FPS | unknown | drop |  |  |
-| Jeryong Electric | KR | KRX:033100 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Jeryong Electric | KR | KRX:033100 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L2 Transformer monitoring, DGA sensors, protection relays (`gas-monitoring`)
 
@@ -952,12 +952,12 @@
 |---|---|---|---|---|---|---|
 | ESCO Technologies (Morgan Schaffer, Doble) |  | NYSE:ESE | unknown | keep |  |  |
 | GE Vernova (Kelman DGA 900 range) |  | NYSE:GEV | unknown | keep_flagged |  |  |
-| Vaisala | Finland | Nasdaq Helsinki:VAIAS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Vaisala | Finland | Nasdaq Helsinki:VAIAS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Megger Group | UK | private | unknown | not_checked |  |  |
 | Qualitrol (Fortive; possibly now Ralliant) |  | subsidiary | unknown | not_checked |  |  |
 | Hitachi Energy (Hitachi Ltd) |  | subsidiary | unknown | keep_flagged |  |  |
 | Schweitzer Engineering Laboratories (SEL), Camlin, Beckwith, Basler, Siemens, ABB, Eaton, Littelfuse (relays) |  | unknown | unknown | not_checked |  |  |
-| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L2 High-voltage transformer bushings (oil-impregnated paper, resin-impregnated paper and synthetic) and their insulating materials (`hv-bushings`)
 
@@ -973,11 +973,11 @@
 | Trench Group (incl. HSP US, Hochspannungsgeraete Porz) | Germany | private | unknown | not_checked | One of the two top global bushing suppliers; Charlotte plant opened July 2026 |  |
 | Standex International (Grid Technologies) | USA | NYSE:SXI | unknown | keep_flagged |  |  |
 | Huntsman Corp (epoxy for bushings) | USA | NYSE:HUN | unknown | keep |  |  |
-| CG Power and Industrial Solutions | India | listing not verified; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
+| CG Power and Industrial Solutions | India | listing not verified; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
 | Yash Highvoltage | India | unknown | unknown | not_checked |  |  |
 | TARIL (Transformers and Rectifiers India) | India | unknown | unknown | not_checked |  |  |
 | BHEL | India | state_owned | unknown | not_checked |  |  |
-| Siemens Energy | Germany | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | drop |  |  |
+| Siemens Energy | Germany | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | drop |  |  |
 | GE Vernova |  | NYSE:GEV | unknown | drop |  |  |
 
 ### L2 Transformer board, pressboard and insulation paper (cellulose) (`insulation-board`)
@@ -995,7 +995,7 @@
 | Delfort Group (Pucaro legacy brand, unverified) | Austria | private | unknown | not_checked |  |  |
 | Cottrell Paper Company | United States | private | unknown | not_checked |  |  |
 | Ahlstrom (electrotechnical papers) | Finland | private | unknown | not_checked |  |  |
-| Nippon Kodoshi Corporation | Japan | TSE:3891 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nippon Kodoshi Corporation | Japan | TSE:3891 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | DuPont (Nomex aramid paper; substitute, not cellulose) | United States | NYSE:DD | unknown | keep_flagged |  |  |
 | Chinese pressboard makers (names unresolved) | China | unknown | unknown | not_checked |  |  |
 
@@ -1009,14 +1009,14 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Shandong/Jiangsu Huaming Power Equipment (华明装备) | China | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | [note kept private] |  |
+| Shandong/Jiangsu Huaming Power Equipment (华明装备) | China | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | [note kept private] |  |
 | Maschinenfabrik Reinhausen GmbH (MR) | Germany | private | unknown | not_checked | Global leader |  |
 | Hitachi Energy (ABB Power Grids heritage; owned by Hitachi) | Switzerland/Sweden | subsidiary | unknown | not_checked | [note kept private] |  |
 | Elprom Heavy Industries | Unknown (listed by report snippets) | unknown | unknown | not_checked |  |  |
-| Hyosung Heavy Industries (tap changers) | South Korea | listing not verified (research names KRX); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
+| Hyosung Heavy Industries (tap changers) | South Korea | listing not verified (research names KRX); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
 | Suzhou Silver Technology | China | unknown | unknown | not_checked |  |  |
-| ABB | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | keep_flagged |  |  |
-| Mitsubishi Electric | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| ABB | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | keep_flagged |  |  |
+| Mitsubishi Electric | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 
 ### L2 Tanks, radiators and heavy steel fabrication (transformer tanks, covers, conservators) (`tank-cooling`)
 
@@ -1028,10 +1028,10 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Atlanta Electricals Ltd | India | ATLANTA (listings unpaired: NSE / BSE) (unverified); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged | Mid-size Indian transformer maker; tank/radiator largely captive; listing and ti |  |
+| Atlanta Electricals Ltd | India | ATLANTA (listings unpaired: NSE / BSE) (unverified); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged | Mid-size Indian transformer maker; tank/radiator largely captive; listing and ti |  |
 | Hi-Tech Radiators | India | unknown | unknown | not_checked | Independent radiator specialist; ownership and listing not found |  |
 | Ares Group | Turkey | private | unknown | not_checked |  |  |
-| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Captive OEM fabrication |  |
+| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Captive OEM fabrication |  |
 | Hitachi Energy / Siemens Energy / GE Vernova-Prolec / Hyosung Heavy / HD Hyundai Electric / LS Electric |  | subsidiary | unknown | keep_flagged |  |  |
 | Broadwind, Inc. | US | Nasdaq:BWEN | unknown | drop | Plausible heavy-fab capacity, not a confirmed transformer-tank supplier |  |
 | TechPrecision Corp (Ranor) | US | Nasdaq:TPCS | unknown | drop | Plausible adjacent heavy fabricator only |  |
@@ -1047,17 +1047,17 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | [note kept private] |  |
-| Meidensha Corporation | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Chengdu Xuguang Electronics (旭光电子) | China | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | [note kept private] |  |
+| Meidensha Corporation | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Chengdu Xuguang Electronics (旭光电子) | China | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Eaton Corporation plc | US/Ireland | NYSE:ETN | unknown | keep_flagged |  |  |
-| Siemens AG | Germany | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
-| ABB Ltd | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | keep_flagged |  |  |
-| Mitsubishi Electric Corporation | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Siemens AG | Germany | XETRA:SIE (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
+| ABB Ltd | Switzerland | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | keep_flagged |  |  |
+| Mitsubishi Electric Corporation | Japan | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Maschinenfabrik Reinhausen (MR) | Germany | private | unknown | not_checked |  |  |
 | Toshiba (private since 2023) | Japan | private | unknown | not_checked |  |  |
 | Wuhan Feite | China | unknown | unknown | not_checked |  |  |
-| Henan Pinggao Electric | China | SSE:600312 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Henan Pinggao Electric | China | SSE:600312 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L2 Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC) (`winding-wire`)
 
@@ -1069,19 +1069,19 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Apar Industries | India | APARINDS (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged | Specialist CTC exporter, one of the largest outside China |  |
-| Zhejiang Hongyuan (Hongyuan Co., 宏远股份) | China | Beijing Stock Exchange:920018 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | Named a national single-champion in magnet wire for transformers; UHV supplier |  |
-| Jinbei Electric (金杯电工) | China | Shenzhen:002533 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | Described by brokers as the leader in transformer flat magnet wire in China |  |
-| Furukawa Electric (owner of Essex Furukawa Magnet Wire) | Japan/US | TSE:5801 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | Major global magnet wire group |  |
-| Sumitomo Electric Industries | Japan | TSE:5802 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) | unknown | not_checked |  |  |
+| Apar Industries | India | APARINDS (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged | Specialist CTC exporter, one of the largest outside China |  |
+| Zhejiang Hongyuan (Hongyuan Co., 宏远股份) | China | Beijing Stock Exchange:920018 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | Named a national single-champion in magnet wire for transformers; UHV supplier |  |
+| Jinbei Electric (金杯电工) | China | Shenzhen:002533 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | Described by brokers as the leader in transformer flat magnet wire in China |  |
+| Furukawa Electric (owner of Essex Furukawa Magnet Wire) | Japan/US | TSE:5801 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | Major global magnet wire group |  |
+| Sumitomo Electric Industries | Japan | TSE:5802 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) | unknown | not_checked |  |  |
 | Prysmian (Essex/Encore) | Italy | Borsa Italiana:PRY (not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line) | unknown | not_checked |  |  |
-| WEG S.A. | Brazil | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| WEG S.A. | Brazil | B3:WEGE3 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | Proterial (formerly Hitachi Metals) | Japan | private | unknown | not_checked |  |  |
 | Southwire | US | private | unknown | not_checked |  |  |
 | Elektrisola | Germany/Switzerland | private | unknown | not_checked |  |  |
 | von Roll / Isovolta | Switzerland/Austria | private | unknown | not_checked |  |  |
-| Ram Ratna Wires | India | RAMRAT (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | not_checked |  |  |
-| Precision Wires India | India | PRECWIRE (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | not_checked |  |  |
+| Ram Ratna Wires | India | RAMRAT (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | not_checked |  |  |
+| Precision Wires India | India | PRECWIRE (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | not_checked |  |  |
 
 ### L3 Amorphous metal ribbon (iron-based, e.g. Metglas) (`amorphous`)
 
@@ -1092,8 +1092,8 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Proterial, Ltd. (Metglas Inc., Conway SC) | Japan | private | unknown | not_checked | Dominant ex-China producer |  |
-| Qingdao Yunlu Advanced Materials Technology Co. | China | Shanghai STAR:688190 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Advanced Technology & Materials Co. (AT&M, Antai Technology) | China | Shenzhen:000969 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Qingdao Yunlu Advanced Materials Technology Co. | China | Shanghai STAR:688190 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Advanced Technology & Materials Co. (AT&M, Antai Technology) | China | Shenzhen:000969 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | LiquidMetal Technologies Inc. (Hangzhou JV) | US | OTC:LQMT | unknown | drop |  |  |
 
 ### L3 Porcelain and silicone-composite housings for bushings (`bushing-housings`)
@@ -1105,15 +1105,15 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| NGK Insulators | Japan | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| NGK Insulators | Japan | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Hubbell Inc | US | NYSE:HUBB | unknown | keep_flagged |  |  |
-| Jiangsu Shemar Electric | China | SSE:603530 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Dalian Insulator Group | China | SZSE:002606 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| China XD Electric | China | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Pinggao Electric | China | SSE:600312 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Bharat Heavy Electricals | India | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Jiangsu Shemar Electric | China | SSE:603530 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Dalian Insulator Group | China | SZSE:002606 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| China XD Electric | China | SSE:601179 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Pinggao Electric | China | SSE:600312 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Bharat Heavy Electricals | India | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Hitachi Energy |  | subsidiary | unknown | keep_flagged |  |  |
-| Siemens Energy | Germany | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
+| Siemens Energy | Germany | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
 | PPC Insulators | Austria/Germany | private | unknown | not_checked |  |  |
 | Lapp Insulators | Germany/US | private | unknown | not_checked |  |  |
 | Seves Group (Sediver) | Italy | private | unknown | not_checked |  |  |
@@ -1130,7 +1130,7 @@
 |---|---|---|---|---|---|---|
 | Hubbell Incorporated (Hipotronics / Haefely Hipotronics brand) |  | NYSE:HUBB | unknown | keep |  |  |
 | Haefely Test AG |  | subsidiary | unknown | keep_flagged |  |  |
-| Nissin Electric Co., Ltd. (UHV test products) |  | TSE:6641 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nissin Electric Co., Ltd. (UHV test products) |  | TSE:6641 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Huazheng Electric (Wuhan) |  | unknown | unknown | not_checked |  |  |
 
 ### L3 High-voltage porcelain, alumina ceramic and silicone-rubber housings (`ceramic-porcelain`)
@@ -1141,19 +1141,19 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| NGK Insulators (NGK Corporation) | Japan | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Global leader in porcelain insulators |  |
+| NGK Insulators (NGK Corporation) | Japan | TSE:5333 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Global leader in porcelain insulators |  |
 | Kyocera Corp | Japan | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown | keep_flagged |  |  |
 | Hubbell Inc | US | NYSE:HUBB | unknown | keep_flagged |  |  |
 | Preformed Line Products | US | Nasdaq:PLPC | unknown | keep_flagged |  |  |
-| Pfisterer Holding SE | Germany | listing not verified (research names XETRA); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
-| Morgan Advanced Materials (Wesgo/Technical Ceramics) | UK | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Grasim Industries (Aditya Birla Insulators) | India | NSE:GRASIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Bharat Heavy Electricals (BHEL) | India | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Pfisterer Holding SE | Germany | listing not verified (research names XETRA); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
+| Morgan Advanced Materials (Wesgo/Technical Ceramics) | UK | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Grasim Industries (Aditya Birla Insulators) | India | NSE:GRASIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Bharat Heavy Electricals (BHEL) | India | NSE:BHEL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | CoorsTek |  | private | unknown | not_checked |  |  |
 | Seves Group (Sediver, Lapp-related) | Italy | private | unknown | not_checked |  |  |
 | CeramTec | Germany | private | unknown | not_checked |  |  |
 | Chinese porcelain makers (Pingxiang/Luxi Jiangxi, Dalian Insulator Group) | China | unknown | unknown | not_checked |  |  |
-| Meidensha Corporation | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Meidensha Corporation | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L3 Copper and aluminum conductor (bar, rod, busbar stock) (`copper-bar`)
 
@@ -1169,11 +1169,11 @@
 | Steel Dynamics |  | Nasdaq:STLD | unknown | keep_flagged |  |  |
 | Prysmian (incl. Encore Wire) |  | Borsa Italiana:PRY (not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line) | unknown | keep_flagged |  |  |
 | Mueller Industries |  | NYSE:MLI | unknown | keep_flagged |  |  |
-| KGHM Polska Miedz |  | WSE:KGH (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Aurubis | Germany | Xetra:NDA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| KGHM Polska Miedz |  | WSE:KGH (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Aurubis | Germany | Xetra:NDA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Wieland-Werke | Germany | private | unknown | not_checked |  |  |
 | Southwire | US | private | unknown | not_checked |  |  |
-| Norsk Hydro |  | Oslo:NHY (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Norsk Hydro |  | Oslo:NHY (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L3 Copper-chromium contact material and ceramic envelopes for interrupters (`cu-cr-contact`)
 
@@ -1184,10 +1184,10 @@
 |---|---|---|---|---|---|---|
 | Plansee Group (Plansee Shanghai) | Austria | private | unknown | not_checked |  |  |
 | Luvata (copper components for vacuum interrupters) | Finland/UK | parent TSE:5711 | unknown | keep_flagged |  |  |
-| Shaanxi Baoguang Vacuum Electric Device (Baoguang) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Shaanxi Sirui Advanced Materials | China | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Chengdu Xuguang Electronics | China | listing not verified (research names SSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
-| Meidensha | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Shaanxi Baoguang Vacuum Electric Device (Baoguang) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Shaanxi Sirui Advanced Materials | China | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Chengdu Xuguang Electronics | China | listing not verified (research names SSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
+| Meidensha | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Kyocera | Japan | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown | keep_flagged |  |  |
 | CeramTec | Germany | private | unknown | not_checked |  |  |
 | Doduco (Germany) | Germany | unknown | unknown | not_checked |  |  |
@@ -1201,15 +1201,15 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Shaanxi Sirui Advanced Materials (斯瑞新材) | China | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | [note kept private] |  |
-| Zhejiang Baoguang (宝光股份, Baoguang Co.) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Integrated interrupter maker; self-supplies contacts |  |
+| Shaanxi Sirui Advanced Materials (斯瑞新材) | China | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | [note kept private] |  |
+| Zhejiang Baoguang (宝光股份, Baoguang Co.) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Integrated interrupter maker; self-supplies contacts |  |
 | Plansee Group (Plansee SE) | Austria | private | unknown | not_checked |  |  |
 | Doduco (Germany) | Germany | private | unknown | not_checked |  |  |
-| Modison Metals Limited | India | listing not verified (research names BSE / NSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | not_checked |  |  |
-| Meidensha (Japan) | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Xuguang Electronics (旭光电子) | China | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop | Interrupter maker, CuCr buyer or self-producer |  |
-| Jiangyin Electrical Alloy (江阴电工合金) |  | listing not verified (research names Shenzhen); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | drop |  |  |
-| ABB (in-house) | Switzerland | listing not verified (research names SIX: ABBN); SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company) | unknown | drop |  |  |
+| Modison Metals Limited | India | listing not verified (research names BSE / NSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | not_checked |  |  |
+| Meidensha (Japan) | Japan | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Xuguang Electronics (旭光电子) | China | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop | Interrupter maker, CuCr buyer or self-producer |  |
+| Jiangyin Electrical Alloy (江阴电工合金) |  | listing not verified (research names Shenzhen); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | drop |  |  |
+| ABB (in-house) | Switzerland | listing not verified (research names SIX: ABBN); SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company) | unknown | drop |  |  |
 
 ### L3 Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades (`goes`)
 
@@ -1222,18 +1222,18 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Cleveland-Cliffs Inc. | US | NYSE:CLF | unknown | keep | Sole US GOES source; vertically integrated into transformers via the Weirton pla |  |
-| Nippon Steel Corporation | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Technology leader in premium low-loss GOES (secondary reports) |  |
-| JFE Steel (JFE Holdings) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Large Hi-B maker, expanding in India |  |
-| JSW Steel (JSW Electrical Steel JV with JFE) | India | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged | Largest Indian GOES maker; third-party description says JFE and JSW expand to 35 |  |
+| Nippon Steel Corporation | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Technology leader in premium low-loss GOES (secondary reports) |  |
+| JFE Steel (JFE Holdings) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Large Hi-B maker, expanding in India |  |
+| JSW Steel (JSW Electrical Steel JV with JFE) | India | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged | Largest Indian GOES maker; third-party description says JFE and JSW expand to 35 |  |
 | POSCO Holdings (POSCO, POSCO-Poggenamp Electrical Steel India JV) | South Korea | NYSE:PKX / KRX:005490 | unknown | keep | Major Hi-B maker |  |
-| Baoshan Iron & Steel (Baosteel, China Baowu) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Largest Chinese maker |  |
-| Shougang Co., Ltd (Shougang Zhixin / Qian'an) | China | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Chinese Hi-B maker; GOES share of revenue unknown |  |
-| Hunan Valin Steel (Hunan Hualing) | China | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | New entrant (retail post, low reliability) |  |
+| Baoshan Iron & Steel (Baosteel, China Baowu) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Largest Chinese maker |  |
+| Shougang Co., Ltd (Shougang Zhixin / Qian'an) | China | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Chinese Hi-B maker; GOES share of revenue unknown |  |
+| Hunan Valin Steel (Hunan Hualing) | China | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | New entrant (retail post, low reliability) |  |
 | thyssenkrupp Electrical Steel (Gelsenkirchen, Isbergues) | Germany/France | parent XETRA:TKA | unknown | keep_flagged | European leader, curtailing output because of Asian imports |  |
-| Stalprodukt S.A. | Poland | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | unverified |  |
+| Stalprodukt S.A. | Poland | WSE:STP (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | unverified |  |
 | NLMK / VIZ-Stal; Aperam South America (Timoteo); Acciai Speciali Terni; Tata Steel; Jiugang; Baotou Weifeng; Puyang |  | unknown | unknown | not_checked | Not researched |  |
 | Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) | US | Nasdaq:PKOH | unknown | drop | Possible expansion-equipment supplier (hypothesis); already in engine known list |  |
-| Ansteel (Angang Steel) and Taiyuan Iron & Steel (TISCO) | China | 000898 / 000825 (listings unpaired: SZSE / SSE / HKEX); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | drop | Secondary Chinese makers |  |
+| Ansteel (Angang Steel) and Taiyuan Iron & Steel (TISCO) | China | 000898 / 000825 (listings unpaired: SZSE / SSE / HKEX); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | drop | Secondary Chinese makers |  |
 | Worthington Steel, Inc. | US | NYSE:WS | unknown | drop | Core lamination processor; downstream of GOES |  |
 | Forgent Power Solutions, Inc. | US | NYSE:FPS | unknown | drop | Demand-side buyer |  |
 
@@ -1265,14 +1265,14 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Shaanxi Baoguang Vacuum Electric Device (宝光股份) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | [note kept private] |  |
-| Carborundum Universal Ltd (CUMI) - Murugappa Group | India | NSE:CARBORUNIV (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Shaanxi Baoguang Vacuum Electric Device (宝光股份) | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | [note kept private] |  |
+| Carborundum Universal Ltd (CUMI) - Murugappa Group | India | NSE:CARBORUNIV (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Kyocera Corp | Japan | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown | keep_flagged |  |  |
 | CeramTec GmbH | Germany | private | unknown | not_checked |  |  |
 | Xiamen Innovacera Advanced Materials | China | private | unknown | not_checked |  |  |
 | CoorsTek | US | private | unknown | not_checked |  |  |
-| Chengdu Xuguang Electronics (旭光电子) | China | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
-| Maruwa Co (5344) | Japan | TSE:5344 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) | unknown | drop |  |  |
+| Chengdu Xuguang Electronics (旭光电子) | China | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
+| Maruwa Co (5344) | Japan | TSE:5344 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) | unknown | drop |  |  |
 
 ### L3 Precision contact, insulating-cylinder and drive components (insulation laminates, silver-plated contacts) (`oltc-precision-machining`)
 
@@ -1285,7 +1285,7 @@
 |---|---|---|---|---|---|---|
 | Maschinenfabrik Reinhausen (MR) | Germany | private | unknown | not_checked |  |  |
 | Hitachi Energy | Switzerland/Japan | parent TSE:6501 | unknown | keep_flagged |  |  |
-| Shanghai Huaming Power Equipment (Huaming) | China | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Shanghai Huaming Power Equipment (Huaming) | China | SZSE:002270 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Hyosung HICO | South Korea | parent KRX:298040 | unknown | keep_flagged |  |  |
 | Weidmann Electrical Technology | Switzerland | private | unknown | not_checked |  |  |
 | Doduco (Doduco Solutions) | Germany | private | unknown | not_checked |  |  |
@@ -1315,9 +1315,9 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Huntsman Corporation (Advanced Materials, Araldite) | US | NYSE:HUN | unknown | keep | Resin supplier. I could not confirm that it supplies RIP/RIS impregnation resin  |  |
-| Yash Highvoltage Ltd | India | BSE:544310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Bushing maker moving into cores. This is an indirect play on the core material. |  |
-| CG Power and Industrial Solutions | India | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
-| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Yash Highvoltage Ltd | India | BSE:544310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Bushing maker moving into cores. This is an indirect play on the core material. |  |
+| CG Power and Industrial Solutions | India | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
+| Sieyuan Electric | China | SZSE:002028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Hubbell Inc | US | NYSE:HUBB | unknown | keep_flagged |  |  |
 | Hitachi Energy (ABB heritage) |  | parent TSE:6501 | unknown | keep |  |  |
 | Pfiffner Group (Moser Glaser) |  | private | unknown | not_checked |  |  |
@@ -1333,10 +1333,10 @@
 |---|---|---|---|---|---|---|
 | GE Vernova |  | NYSE:GEV | unknown | keep_flagged |  |  |
 | Hitachi Energy (AirPlus) |  | subsidiary | unknown | keep_flagged |  |  |
-| Siemens Energy |  | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
-| ABB |  | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | keep_flagged |  |  |
+| Siemens Energy |  | XETRA:ENR (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) | unknown | keep_flagged |  |  |
+| ABB |  | SIX:ABBN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)) | unknown | keep_flagged |  |  |
 | 3M (Novec 4710/5110 originator, exiting PFAS) |  | NYSE:MMM | unknown | drop |  |  |
-| Solvay/Syensqo |  | Euronext Brussels:SYENS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Solvay/Syensqo |  | Euronext Brussels:SYENS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 | Chemours |  | NYSE:CC | unknown | drop |  |  |
 
 ### L3 Stainless steel welded or hydroformed metal bellows (`vi-bellows`)
@@ -1349,13 +1349,13 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Enpro Inc. (Technetics Group) |  | NYSE:NPO | unknown | keep_flagged | Large specialist bellows maker; interrupter supply unconfirmed |  |
-| Senior plc (Senior Flexonics) |  | LSE:SNR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Named on map; unverified |  |
+| Senior plc (Senior Flexonics) |  | LSE:SNR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged | Named on map; unverified |  |
 | Witzenmann GmbH |  | private | unknown | not_checked | Named on map; unverified |  |
 | MW Components (Servometer, Ameriflex, BellowsTech) |  | private | unknown | not_checked | Specialist vacuum bellows maker |  |
 | Metal-Flex Welded Bellows Inc |  | private | unknown | not_checked |  |  |
 | MS Bellows |  | private | unknown | not_checked |  |  |
 | Sigmanetics |  | private | unknown | not_checked |  |  |
-| Nippon Pillar Packing |  | TSE:6490 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nippon Pillar Packing |  | TSE:6490 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | CECO Environmental Corp (Flexible Solutions / FSP) |  | TXSE:CECO | unknown | drop | Large industrial expansion-joint type; unlikely to supply interrupters |  |
 | Eagle Industry (EKK), NOK group |  | subsidiary | unknown | drop |  |  |
 
@@ -1366,8 +1366,8 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| SECO/WARWICK S.A. |  | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| PVA TePla AG |  | Frankfurt:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. |  | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| PVA TePla AG |  | Frankfurt:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | ALD Vacuum Technologies GmbH |  | parent Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
 | TAV Vacuum Furnaces |  | private | unknown | not_checked |  |  |
 | Ipsen |  | private | unknown | not_checked |  |  |
@@ -1385,7 +1385,7 @@
 | Huntsman Corporation (Advanced Materials, Araldite) |  | NYSE:HUN | unknown | keep |  |  |
 | Olin Corporation (Epoxy) |  | NYSE:OLN | unknown | keep_flagged |  |  |
 | Westlake Corporation (incl. Hexion epoxy) |  | NYSE:WLK | unknown | keep_flagged |  |  |
-| Nan Ya Plastics |  | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nan Ya Plastics |  | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Nippon Steel Chemical & Material |  | subsidiary | unknown | keep_flagged |  |  |
 | Elantas (Altana AG) |  | subsidiary | unknown | drop |  |  |
 
@@ -1398,13 +1398,13 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Kobe Steel (Kobelco isostatic presses) | Japan | TSE:5406 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Kobe Steel (Kobelco isostatic presses) | Japan | TSE:5406 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Quintus Technologies | Sweden | private | unknown | not_checked |  |  |
 | American Isostatic Presses | US | private | unknown | not_checked |  |  |
 | Schunk Technical Ceramics | Germany | private | unknown | not_checked |  |  |
-| Shimadzu | Japan | TSE:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown | keep_flagged |  |  |
+| Shimadzu | Japan | TSE:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown | keep_flagged |  |  |
 | Shanghai Chenhua Science Technology | China | private | unknown | not_checked |  |  |
 | Fuji Dempa Kogyo | Japan | unknown | unknown | not_checked |  |  |
 | Nabertherm | Germany | private | unknown | not_checked |  |  |
@@ -1452,10 +1452,10 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Shaanxi Sirui Advanced Materials (斯瑞新材) | China | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Shaanxi Sirui Advanced Materials (斯瑞新材) | China | SSE STAR:688102 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Plansee Group (Plansee SE) | Austria | private | unknown | not_checked |  |  |
 | Delachaux (Cometal) | France | private | unknown | not_checked |  |  |
-| AMG Critical Materials (AMG Chrome / Delachaux are named on sister chains) | Netherlands/UK | Euronext Amsterdam:AMG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| AMG Critical Materials (AMG Chrome / Delachaux are named on sister chains) | Netherlands/UK | Euronext Amsterdam:AMG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L4 Vacuum sintering/infiltration furnaces and vacuum arc melting furnaces (`cucr-sintering-furnaces`)
 
@@ -1466,13 +1466,13 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| PVA TePla AG |  | Xetra:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| ULVAC, Inc. |  | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Shimadzu Corporation |  | Tokyo Stock Exchange:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown | keep_flagged |  |  |
+| PVA TePla AG |  | Xetra:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| ULVAC, Inc. |  | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Shimadzu Corporation |  | Tokyo Stock Exchange:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown | keep_flagged |  |  |
 | ALD Vacuum Technologies GmbH |  | parent Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
 | Centorr Vacuum Industries |  | private | unknown | keep_flagged |  |  |
-| SECO/WARWICK S.A. (incl. Retech) |  | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Chugai Ro Co., Ltd. |  | Tokyo Stock Exchange:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. (incl. Retech) |  | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Chugai Ro Co., Ltd. |  | Tokyo Stock Exchange:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | JTEKT Thermo Systems (JTEKT Corp) |  | parent TSE:6473 | unknown | keep_flagged |  |  |
 | Consarc (Inductotherm Group) |  | private | unknown | not_checked |  |  |
 | Ipsen International |  | private | unknown | not_checked |  |  |
@@ -1492,10 +1492,10 @@
 | Tenova (Techint Group) | Italy | private | unknown | not_checked |  |  |
 | John Cockerill (India Limited) | Belgium | private | unknown | not_checked |  |  |
 | Primetals Technologies | UK/Japan/Austria | parent TSE:7011 | unknown | not_checked |  |  |
-| Andritz (Andritz Metals) | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Danieli | Italy | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Andritz (Andritz Metals) | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Danieli | Italy | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | SMS group | Germany | private | unknown | not_checked |  |  |
-| Chugai Ro | Japan | TSE:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Chugai Ro | Japan | TSE:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) | USA | Nasdaq:PKOH | unknown | not_checked |  |  |
 
 ### L4 Reversing cold rolling mills (Sendzimir 20-high, SMS, Primetals) for thin silicon steel (`goes-cold-rolling-mills`)
@@ -1510,8 +1510,8 @@
 | Primetals Technologies | UK / Japan / Austria | parent TSE:7011 | unknown | keep_flagged |  |  |
 | SMS group GmbH | Germany | private | unknown | not_checked |  |  |
 | Fives Group (DMS 20Hi EcoMill) | France | private | unknown | not_checked |  |  |
-| Danieli & C. | Italy | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Andritz AG | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Danieli & C. | Italy | Borsa Italiana:DAN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Andritz AG | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Sendzimir (Sendzimir Inc., licensor of the 20-high design) | US | unknown | unknown | not_checked |  |  |
 | Chinese mill makers (CERI, Taiyuan Heavy Industry SSE:600169, China First Heavy / Erzhong, others) | China | unknown | unknown | not_checked |  |  |
 | Kobe Steel / IHI / Nippon Steel Engineering | Japan | TSE:5406 / TSE:7013 / TSE:5401 | unknown | drop |  |  |
@@ -1525,9 +1525,9 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Han's Laser Technology |  | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Nippon Steel |  | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
-| Baoshan Iron & Steel (Baosteel) |  | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Han's Laser Technology |  | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Nippon Steel |  | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
+| Baoshan Iron & Steel (Baosteel) |  | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 
 ### L4 Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands (`goes-inhibitor-slabs`)
 
@@ -1539,18 +1539,18 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Cleveland-Cliffs Inc. | US | NYSE:CLF | unknown | keep |  |  |
-| Nippon Steel Corporation | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| JFE Holdings (JFE Steel) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nippon Steel Corporation | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| JFE Holdings (JFE Steel) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | POSCO Holdings | South Korea | KRX:005490 / NYSE:PKX | unknown | keep_flagged |  |  |
-| Baoshan Iron & Steel (Baosteel, China Baowu) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Shougang Co., Ltd (Qian'an) | China | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Hunan Valin Steel (Hualing) | China | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Baoshan Iron & Steel (Baosteel, China Baowu) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Shougang Co., Ltd (Qian'an) | China | SZSE:000959 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Hunan Valin Steel (Hualing) | China | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | thyssenkrupp Electrical Steel | Germany/France | parent XETRA:TKA | unknown | keep_flagged |  |  |
 | JSW JFE Electrical Steel (India JV) | India | parent NSE:JSWSTEEL | unknown | keep_flagged |  |  |
-| NLMK (VIZ-Stal, Lipetsk) | Russia | MOEX:NLMK (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Aperam (Timoteo, Brazil) | Brazil | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| NLMK (VIZ-Stal, Lipetsk) | Russia | MOEX:NLMK (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Aperam (Timoteo, Brazil) | Brazil | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Baotou Steel Weifeng; Acciai Speciali Terni; Wuhan iron and steel (WISCO) | China/Italy | unknown | unknown | not_checked |  |  |
-| Jiuquan Iron & Steel (Jiugang) | China | SSE:600307 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Jiuquan Iron & Steel (Jiugang) | China | SSE:600307 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 | Tata Steel / Cogent Power | India/UK | NSE:TATASTEEL | unknown | drop |  |  |
 
 ### L4 Laser domain-refinement (scribing) systems for Hi-B GOES (`goes-laser-scribing`)
@@ -1576,8 +1576,8 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Tateho Chemical Industries Co., Ltd. | Japan | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged | One of the Japanese specialty MgO makers. Share unknown. |  |
-| Konoshima Chemical Co., Ltd. | Japan | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
+| Tateho Chemical Industries Co., Ltd. | Japan | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged | One of the Japanese specialty MgO makers. Share unknown. |  |
+| Konoshima Chemical Co., Ltd. | Japan | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
 | Shanxi Yinsheng Technology | China | private | unknown | not_checked |  |  |
 | Martin Marietta Materials (Magnesia Specialties; Premier Magnesia) | US | NYSE:MLM | unknown | not_checked |  |  |
 | Ube Material Industries, Ltd. | Japan | subsidiary | unknown | drop |  |  |
@@ -1591,14 +1591,14 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Sumitomo Chemical | Japan | TSE:4005 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Nippon Light Metal Holdings | Japan | TSE:5703 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Sumitomo Chemical | Japan | TSE:4005 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Nippon Light Metal Holdings | Japan | TSE:5703 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Taimei Chemicals | Japan | private | unknown | not_checked |  |  |
 | Sasol Limited (Advanced Materials, Germany) | South Africa | NYSE:SSL; also listed on JSE (symbol there not recorded) | unknown | not_checked |  |  |
 | Baikowski (Polaris Capital) | France | private | unknown | not_checked |  |  |
 | Almatis | Germany/US | private | unknown | not_checked |  |  |
 | Sumitomo/other: Tokuyama, Tosoh, Resonac, Hindalco, Nabaltec, Alteo, Sinocera, Chalco (not verified) |  | unknown | unknown | not_checked |  |  |
-| Shaanxi Baoguang | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Shaanxi Baoguang | China | SSE:600379 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | Chengdu Xuguang | China | unknown | unknown | not_checked |  |  |
 
 ### L4 Molybdenum powder and Mo-Mn metallizing paste, Ni plating chemicals (`mo-mn-metallization-paste`)
@@ -1613,13 +1613,13 @@
 | Plansee Group (Global Tungsten & Powders, US) |  | private | unknown | not_checked |  |  |
 | Elmet Group Co. |  | Nasdaq:ELMT | unknown | keep_flagged |  |  |
 | A.L.M.T. Corp. |  | parent TSE:5802 | unknown | keep_flagged |  |  |
-| Jinduicheng Molybdenum Group |  | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Xiamen Tungsten |  | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Noritake Co |  | TSE:5331 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Jinduicheng Molybdenum Group |  | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Xiamen Tungsten |  | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Noritake Co |  | TSE:5331 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Kyocera Corp |  | TSE:6971 (no current SEC reports (latest periodic report 20-F 2018-06-27, 0001193125-18-204611); US ADR delisted 2018-06-15, Form 25 0001193125-18-193509) | unknown | keep_flagged |  |  |
-| Maruwa Co |  | TSE:5344 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) | unknown | keep_flagged |  |  |
-| Chengdu Xuguang Electronics |  | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Morgan Advanced Materials |  | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep |  |  |
+| Maruwa Co |  | TSE:5344 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) | unknown | keep_flagged |  |  |
+| Chengdu Xuguang Electronics |  | SSE:600353 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Morgan Advanced Materials |  | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep |  |  |
 | Xiamen Innovacera Advanced Materials |  | private | unknown | not_checked |  |  |
 | Shenzhen Great Precision Ceramic |  | private | unknown | not_checked |  |  |
 | Sryeo Electronic Paste |  | private | unknown | not_checked |  |  |
@@ -1647,15 +1647,15 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | ALD Vacuum Technologies (AMG Critical Materials) |  | subsidiary | unknown | keep_flagged |  |  |
-| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Ipsen |  | private | unknown | not_checked |  |  |
 | Shenyang Hengjin Vacuum Technology | China | unknown | unknown | not_checked |  |  |
 | Shanghai Gehang Vacuum | China | unknown | unknown | not_checked |  |  |
 | TAV Vacuum Furnaces | Italy | private | unknown | not_checked |  |  |
 | Centorr Vacuum Industries |  | private | unknown | keep_flagged |  |  |
-| ULVAC Inc | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| ULVAC Inc | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 | Amtech Systems (BTU International) | US | Nasdaq:ASYS | unknown | drop |  |  |
 | CVD Equipment Corp | US | Nasdaq:CVV | unknown | drop |  |  |
 
@@ -1667,7 +1667,7 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Tuboly-Astronic |  | unknown | unknown | not_checked |  |  |
-| CG Power and Industrial Solutions (in-house line) |  | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
+| CG Power and Industrial Solutions (in-house line) |  | CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
 | Mosizolyator (Moscow insulator maker) |  | private | unknown | not_checked |  |  |
 | YIBO Machinery (China) |  | private | unknown | not_checked |  |  |
 
@@ -1680,9 +1680,9 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Valmet Oyj | Finland | Nasdaq Helsinki:VALMT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Valmet Oyj | Finland | Nasdaq Helsinki:VALMT (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Voith GmbH (including Toscotec and BTG) | Germany | private | unknown | not_checked |  |  |
-| Andritz AG | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Andritz AG | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Kadant Inc | US | NYSE:KAI | unknown | keep_flagged |  |  |
 | Albany International | US | NYSE:AIN | unknown | drop |  |  |
 
@@ -1694,18 +1694,18 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Nissan Chemical Corporation | Japan | TSE:4021 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Fuso Chemical Co. | Japan | TSE:4368 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nissan Chemical Corporation | Japan | TSE:4021 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Fuso Chemical Co. | Japan | TSE:4368 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Ecolab (Nalco Water / Colloidal Technologies Group) | US | NYSE:ECL | unknown | keep_flagged |  |  |
-| Nippon Chemical Industrial Co., Ltd. | Japan | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nippon Chemical Industrial Co., Ltd. | Japan | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Tronox Holdings plc | US/UK | NYSE:TROX | unknown | keep_flagged |  |  |
 | Chemours | US | NYSE:CC | unknown | keep_flagged |  |  |
-| Ishihara Sangyo Kaisha | Japan | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Sakai Chemical Industry Co. | Japan | TSE:4078 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Titan Kogyo K.K. | Japan | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ishihara Sangyo Kaisha | Japan | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Sakai Chemical Industry Co. | Japan | TSE:4078 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Titan Kogyo K.K. | Japan | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Kronos Worldwide | US | NYSE:KRO | unknown | keep_flagged |  |  |
 | Shin-Etsu Chemical | Japan | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown | keep_flagged |  |  |
-| Neo Performance Materials | Canada/Estonia | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Neo Performance Materials | Canada/Estonia | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Rio Tinto (US Borax) | UK/Australia | NYSE:RIO; also listed on LSE, ASX (symbol there not recorded) | unknown | keep_flagged |  |  |
 | ICL Group | Israel | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown | not_checked |  |  |
 | Innophos (American Securities) |  | private | unknown | not_checked |  |  |
@@ -1718,8 +1718,8 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Tateho Chemical Industries Co., Ltd. |  | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | not_checked |  |  |
-| Konoshima Chemical Co., Ltd. |  | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | not_checked |  |  |
+| Tateho Chemical Industries Co., Ltd. |  | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | not_checked |  |  |
+| Konoshima Chemical Co., Ltd. |  | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | not_checked |  |  |
 
 ### L5 GOES process know-how (inhibitor control, domain refinement, MgO coating chemistry) (`goes-process-licences`)
 
@@ -1730,16 +1730,16 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| JFE Holdings (JFE Steel) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Nippon Steel Corp | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| JFE Holdings (JFE Steel) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Nippon Steel Corp | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | POSCO Holdings (POSCO) | South Korea | NYSE:PKX / KRX:005490 | unknown | keep_flagged |  |  |
-| JSW Steel (50% of JSW JFE Electrical Steel) | India | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
+| JSW Steel (50% of JSW JFE Electrical Steel) | India | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
 | Cleveland-Cliffs Inc | United States | NYSE:CLF | unknown | keep |  |  |
-| Baoshan Iron & Steel (Baosteel) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Hualing Steel (Valin) | China | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Jiuquan Iron & Steel (Jiugang) | China | SSE:600307 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Baoshan Iron & Steel (Baosteel) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Hualing Steel (Valin) | China | SZSE:000932 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Jiuquan Iron & Steel (Jiugang) | China | SSE:600307 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | thyssenkrupp Electrical Steel |  | parent XETRA:TKA | unknown | keep_flagged |  |  |
-| Aperam | Luxembourg/Brazil | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Aperam | Luxembourg/Brazil | Euronext Amsterdam:APAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 
 ### L5 High-power fibre and solid-state laser sources (kW-class Yb fibre) and scanner optics (`high-power-fiber-laser`)
 
@@ -1754,8 +1754,8 @@
 | nLIGHT | US | Nasdaq:LASR | unknown | keep |  |  |
 | Coherent Corp. | US | NYSE:COHR | unknown | keep_flagged |  |  |
 | MKS Instruments (Spectra-Physics) | US | Nasdaq:MKSI | unknown | keep_flagged |  |  |
-| Wuhan Raycus Fiber Laser Technologies | China | SZSE:300747 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep |  |  |
-| Han's Laser Technology Industry Group | China | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Wuhan Raycus Fiber Laser Technologies | China | SZSE:300747 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep |  |  |
+| Han's Laser Technology Industry Group | China | SZSE:002008 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | TRUMPF | Germany | private | unknown | not_checked |  |  |
 | Maxphotonics | China | private | unknown | not_checked |  |  |
 | Laserline, Lumentum, JPT, Lumibird, Jenoptik, Novanta (scanners) |  | unknown | unknown | not_checked |  |  |
@@ -1772,20 +1772,20 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Minerals Technologies Inc (Minteq refractories) |  | NYSE:MTX | unknown | keep_flagged | steel-industry refractory supplier; annealing-furnace grade unconfirmed |  |
-| RHI Magnesita N.V. |  | LSE:RHIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Shinagawa Refractories |  | TSE:5351 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Krosaki Harima Corp. |  | TSE:5352 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Vesuvius plc |  | LSE:VSVS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Morgan Advanced Materials |  | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Taiyo Nippon Sanso (Nippon Sanso Holdings) |  | TSE:4091 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| SECO/WARWICK S.A. |  | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| RHI Magnesita N.V. |  | LSE:RHIM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Shinagawa Refractories |  | TSE:5351 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Krosaki Harima Corp. |  | TSE:5352 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Vesuvius plc |  | LSE:VSVS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Morgan Advanced Materials |  | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Taiyo Nippon Sanso (Nippon Sanso Holdings) |  | TSE:4091 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. |  | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Tenova LOI Thermprocess (Techint Group, private) |  | private | unknown | not_checked |  |  |
 | Ebner Industrieofenbau (Austria, private) |  | private | unknown | not_checked |  |  |
-| Puyang Refractories Group |  | SZSE:002225 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Puyang Refractories Group |  | SZSE:002225 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Linde plc |  | Nasdaq:LIN | unknown | keep_flagged |  |  |
-| Air Liquide | France | Euronext Paris:AI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Air Liquide | France | Euronext Paris:AI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Air Products and Chemicals | US | NYSE:APD | unknown | keep_flagged |  |  |
-| Sandvik AB (Kanthal heating elements) |  | Nasdaq Stockholm:SAND (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Sandvik AB (Kanthal heating elements) |  | Nasdaq Stockholm:SAND (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | drop |  |  |
 | John Cockerill India |  | subsidiary | unknown | drop |  |  |
 
 ### L5 Polyester nonwoven web for RIS cores (`rip-synthetic-nonwoven-web`)
@@ -1808,7 +1808,7 @@
 | Tenova (LOI Thermprocess, Tenova Technologies Tianjin) | Italy/Germany | private | unknown | not_checked |  |  |
 | SMS group | Germany | private | unknown | not_checked |  |  |
 | Primetals Technologies | UK/Austria/Japan | parent TSE:7011 | unknown | keep_flagged |  |  |
-| Andritz AG (Andritz Metals) | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Andritz AG (Andritz Metals) | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 
 ### L6 Filled epoxy resin and anhydride hardener for vacuum impregnation (`epoxy-ris-resin`)
 
@@ -1822,14 +1822,14 @@
 | Huntsman Corporation (Advanced Materials, Araldite) | US | NYSE:HUN | unknown | keep | Large producer of formulated epoxy systems. I did not confirm that it supplies H |  |
 | Olin Corporation (Epoxy segment) | US | NYSE:OLN | unknown | keep_flagged | Largest integrated base-resin producer. Epoxy was 20% of 2025 sales. |  |
 | Westlake Corporation (Westlake Epoxy, includes former Hexion epoxy) | US | NYSE:WLK | unknown | keep_flagged | Large producer, shrinking in Europe. |  |
-| Nan Ya Plastics | Taiwan | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Kukdo Chemical | South Korea | KRX:007690 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nan Ya Plastics | Taiwan | TWSE:1303 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Kukdo Chemical | South Korea | KRX:007690 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Nippon Steel Chemical & Material (Epotohto) |  | parent TSE:5401 | unknown | keep_flagged |  |  |
-| DIC Corporation | Japan | TSE:4631 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) | Japan | TSE:4188 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Nagase & Co (Nagase ChemteX, Denacol) | Japan | TSE:8012 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company)) | unknown | keep_flagged |  |  |
-| Daicel Corporation (Celloxide cycloaliphatic epoxy) | Japan | TSE:4202 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Atul Ltd | India | NSE:ATUL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| DIC Corporation | Japan | TSE:4631 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) | Japan | TSE:4188 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Nagase & Co (Nagase ChemteX, Denacol) | Japan | TSE:8012 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company)) | unknown | keep_flagged |  |  |
+| Daicel Corporation (Celloxide cycloaliphatic epoxy) | Japan | TSE:4202 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Atul Ltd | India | NSE:ATUL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Kingboard Holdings / Kingboard Chemical | China/Hong Kong | HKEX:0148 | unknown | keep_flagged |  |  |
 | Hexion Inc. |  | private | unknown | not_checked |  |  |
 | Polynt, Lonza, New Japan Chemical, Dixie Chemical (anhydride hardener makers) |  | private | unknown | not_checked |  |  |
@@ -1843,11 +1843,11 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Nippon Steel Corporation | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | In-house; leading GOES maker |  |
-| JFE Steel (JFE Holdings) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | In-house |  |
+| Nippon Steel Corporation | Japan | TSE:5401 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | In-house; leading GOES maker |  |
+| JFE Steel (JFE Holdings) | Japan | TSE:5411 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | In-house |  |
 | POSCO Holdings (POSCO) | South Korea | KRX:005490 / NYSE:PKX | unknown | not_checked | In-house |  |
 | Cleveland-Cliffs Inc. | United States | NYSE:CLF | unknown | not_checked | In-house |  |
-| Baoshan Iron & Steel (Baosteel) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | In-house |  |
+| Baoshan Iron & Steel (Baosteel) | China | SSE:600019 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked | In-house |  |
 | Other GOES mills (Hualing/Valin 000932, Jiugang 600307, Shougang, thyssenkrupp Electrical Steel, Aperam Imphy, Tata/Cogent, JSW JFE) |  | unknown | unknown | not_checked |  |  |
 | Third-party surface-treatment chemical houses (Henkel Bonderite, Chemetall/BASF-origin, Nihon Parkerizing TSE:4095, Nippon Paint Surf Chemicals) as possible coating-liquid suppliers |  | unknown | unknown | not_checked |  |  |
 
@@ -1860,12 +1860,12 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Tateho Chemical Industries Co., Ltd. | Japan | listing not verified (research names Tokyo); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
+| Tateho Chemical Industries Co., Ltd. | Japan | listing not verified (research names Tokyo); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | keep_flagged |  |  |
 | Shanxi Yinsheng Technology | China | private | unknown | not_checked |  |  |
 | ICL Group Ltd. | Israel | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown | not_checked |  |  |
 | Martin Marietta Materials (Magnesia Specialties, ex-Premier Magnesia) | United States | NYSE:MLM | unknown | not_checked |  |  |
 | Hebei Mgshen Technology (Hebei Magnesia God) | China | unknown | unknown | not_checked |  |  |
-| Konoshima Chemical Co., Ltd. | Japan | listing not verified; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | drop |  |  |
+| Konoshima Chemical Co., Ltd. | Japan | listing not verified; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | unknown | drop |  |  |
 | Ube Material Industries, Ltd. | Japan | subsidiary | unknown | drop |  |  |
 
 ### L6 Spunbond nonwoven production lines (wide-width) (`pet-spunbond-lines`)
@@ -1878,8 +1878,8 @@
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Reifenhauser Group (Reicofil) | Germany | private | unknown | not_checked | Market leader (self-described) |  |
-| Oerlikon (Oerlikon Barmag / Nonwoven) | Switzerland | SIX:OERL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| Andritz | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Oerlikon (Oerlikon Barmag / Nonwoven) | Switzerland | SIX:OERL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| Andritz | Austria | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Nordson (fiber/melt blown and spunbond dies, hypothesis) | US | Nasdaq:NDSN | unknown | keep_flagged |  |  |
 | Hills, Inc. | US | private | unknown | not_checked |  |  |
 | A.T.E. Enterprises | India | private | unknown | not_checked |  |  |
@@ -1897,13 +1897,13 @@
 
 | Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Tsukishima Kikai Co. | Japan | TSE:6332 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Kurimoto, Ltd. | Japan | TSE:5602 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) | Japan | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
-| FLSmidth & Co. | Denmark | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown | keep_flagged |  |  |
-| Metso Corporation | Finland | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Tsukishima Kikai Co. | Japan | TSE:6332 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Kurimoto, Ltd. | Japan | TSE:5602 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) | Japan | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
+| FLSmidth & Co. | Denmark | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown | keep_flagged |  |  |
+| Metso Corporation | Finland | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | thyssenkrupp Polysius (thyssenkrupp Industrial Solutions) | Germany | subsidiary | unknown | keep_flagged |  |  |
-| CITIC Heavy Industries Co. | China | SSE:601608 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| CITIC Heavy Industries Co. | China | SSE:601608 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Nara Machinery Co. | Japan | private | unknown | not_checked |  |  |
 | Nisshin Engineering | Japan | private | unknown | not_checked |  |  |
 | Nippon Pneumatic Mfg. (NPK) | Japan | private | unknown | not_checked |  |  |
@@ -1921,16 +1921,16 @@
 |---|---|---|---|---|---|---|
 | Tronox Holdings plc |  | NYSE:TROX | unknown | not_checked | One of the largest global TiO2 producers |  |
 | Chemours Co |  | NYSE:CC | unknown | not_checked |  |  |
-| Ishihara Sangyo Kaisha | Japan | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Titan Kogyo | Japan | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Tayca Corp | Japan | TSE:4027 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| LB Group (Lomon Billions) | China | SZSE:002601 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ishihara Sangyo Kaisha | Japan | TSE:4028 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Titan Kogyo | Japan | TSE:4098 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Tayca Corp | Japan | TSE:4027 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| LB Group (Lomon Billions) | China | SZSE:002601 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
 | Rio Tinto plc (borates) |  | NYSE:RIO; also listed on LSE (symbol there not recorded) | unknown | not_checked |  |  |
 | SQM (Sociedad Quimica y Minera) |  | NYSE:SQM | unknown | not_checked |  |  |
 | Eti Maden | Turkey | state_owned | unknown | not_checked |  |  |
 | United States Antimony Corp |  | NYSE:UAMY | unknown | keep_flagged |  |  |
-| Hunan Gold Corp | China | SZSE:002155 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
-| Nippon Chemical Industrial Co | Japan | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Hunan Gold Corp | China | SZSE:002155 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | keep_flagged |  |  |
+| Nippon Chemical Industrial Co | Japan | TSE:4092 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) | unknown | not_checked |  |  |
 | ICL Group Ltd |  | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown | drop |  |  |
 
 ## Researched nodes: ten attributes

@@ -23309,6 +23309,203 @@
    "chains": []
   },
   {
+   "ticker": "Q",
+   "cik": "0002058873",
+   "name": "Qnity Electronics, Inc.",
+   "scores": {
+    "business": {
+     "earned": null,
+     "assessed": null,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": null,
+     "high": null,
+     "pct": null
+    },
+    "investment": {
+     "earned": null,
+     "assessed": null,
+     "unknown": [
+      "valuation",
+      "incremental_profitability",
+      "capacity"
+     ],
+     "low": null,
+     "high": null,
+     "pct": null
+    },
+    "evidence": {
+     "earned": null,
+     "assessed": null,
+     "unknown": [],
+     "low": null,
+     "high": null,
+     "pct": null
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": null,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": null,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": null,
+     "max": null,
+     "why": "revenue +21% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": null,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": null,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": null,
+     "max": null,
+     "why": "gross margin unknown",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": null,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": null,
+     "max": null,
+     "why": "shares -0.2% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": null,
+     "max": null,
+     "why": "product confirmed in a filing or primary source by chain research",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": null,
+     "max": null,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "evidence"
+    }
+   },
+   "equity_ticker": "Q",
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0002058873-26-000043",
+    "knowable_at": "2026-11-04T17:12:23.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000043/q-20260930.htm"
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": null,
+   "public_float_date": "2025-11-03",
+   "fundamentals": {
+    "revenue_ttm": 5490000000,
+    "revenue_ttm_end": "2026-09-30",
+    "revenue_ttm_prior": 4665000000,
+    "revenue_growth_ttm": 0.17684887459807075,
+    "revenue_ytd": 4300000000,
+    "revenue_ytd_end": "2026-09-30",
+    "revenue_ytd_yoy": 0.20650953984287312,
+    "revenue_restated": false,
+    "revenue_q": 1556000000,
+    "revenue_q_end": "2026-09-30",
+    "revenue_q_yoy": 0.21943573667711602,
+    "gross_margin_ttm": null,
+    "net_income_ttm": 729000000,
+    "ocf_ttm": 1138000000,
+    "capex_ttm": 361000000,
+    "fcf_ttm": 777000000,
+    "runway_years": null,
+    "shares": 209043355,
+    "shares_date": "2026-11-02",
+    "shares_yoy": -0.002004356908641425,
+    "pretax_income_ttm": 853000000,
+    "pretax_income_ttm_end": "2026-09-30",
+    "operating_income_ttm": null,
+    "operating_income_ttm_end": null,
+    "one_off_gains_ttm": 5000000,
+    "one_off_items": [
+     {
+      "what": "disposal of assets or a business",
+      "tag": "GainLossOnDispositionOfAssets1",
+      "val": 5000000
+     }
+    ],
+    "shares_to": 209043355,
+    "shares_to_date": "2026-11-02",
+    "shares_to_accn": "0002058873-26-000043",
+    "shares_from": 209463194,
+    "shares_from_date": "2025-11-14",
+    "shares_from_accn": "0002058873-25-000023",
+    "shares_yoy_raw": -0.002004356908641425,
+    "split": null,
+    "split_unresolved": null,
+    "shares_count_basis": null
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "ai-chips"
+   ]
+  },
+  {
    "ticker": "CSTM",
    "cik": "0001563411",
    "name": "CONSTELLIUM SE",
@@ -25682,203 +25879,6 @@
     "shares_from_date": "2024-12-31",
     "shares_from_accn": "0001410578-25-000968",
     "shares_yoy_raw": 0.013695640699891376,
-    "split": null,
-    "split_unresolved": null,
-    "shares_count_basis": null
-   },
-   "judged_by": null,
-   "theme": null,
-   "user_rank": null,
-   "chains": [
-    "ai-chips"
-   ]
-  },
-  {
-   "ticker": "Q",
-   "cik": "0002058873",
-   "name": "Qnity Electronics, Inc.",
-   "scores": {
-    "business": {
-     "earned": null,
-     "assessed": null,
-     "unknown": [
-      "bottleneck",
-      "substitution",
-      "commitments",
-      "pricing_power"
-     ],
-     "low": null,
-     "high": null,
-     "pct": null
-    },
-    "investment": {
-     "earned": null,
-     "assessed": null,
-     "unknown": [
-      "valuation",
-      "incremental_profitability",
-      "capacity"
-     ],
-     "low": null,
-     "high": null,
-     "pct": null
-    },
-    "evidence": {
-     "earned": null,
-     "assessed": null,
-     "unknown": [],
-     "low": null,
-     "high": null,
-     "pct": null
-    }
-   },
-   "situation": "insufficient data",
-   "parts": {
-    "bottleneck": {
-     "points": null,
-     "max": null,
-     "why": "no chain node with a known maker count",
-     "group": "business"
-    },
-    "substitution": {
-     "points": null,
-     "max": null,
-     "why": "no substitution judgment yet",
-     "group": "business"
-    },
-    "demand_growth": {
-     "points": null,
-     "max": null,
-     "why": "revenue +21% YoY (quarter and year to date)",
-     "group": "business"
-    },
-    "commitments": {
-     "points": null,
-     "max": null,
-     "why": "no contracts, backlog or filed commitment found",
-     "group": "business"
-    },
-    "pricing_power": {
-     "points": null,
-     "max": null,
-     "why": "no pricing power judgment yet",
-     "group": "business"
-    },
-    "valuation": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "investment"
-    },
-    "incremental_profitability": {
-     "points": null,
-     "max": null,
-     "why": "gross margin unknown",
-     "group": "investment"
-    },
-    "balance_sheet": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "investment"
-    },
-    "capacity": {
-     "points": null,
-     "max": null,
-     "why": "no capacity judgment yet",
-     "group": "investment"
-    },
-    "dilution": {
-     "points": null,
-     "max": null,
-     "why": "shares -0.2% YoY",
-     "group": "investment"
-    },
-    "primary_source": {
-     "points": null,
-     "max": null,
-     "why": "no primary-source evidence on file",
-     "group": "evidence"
-    },
-    "customer_confirmation": {
-     "points": null,
-     "max": null,
-     "why": "no confirmation from a customer",
-     "group": "evidence"
-    },
-    "financial_completeness": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "evidence"
-    },
-    "specificity": {
-     "points": null,
-     "max": null,
-     "why": "no product or chain position recorded",
-     "group": "evidence"
-    },
-    "freshness": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "evidence"
-    }
-   },
-   "equity_ticker": "Q",
-   "reporting_status": {
-    "status": "reporting",
-    "date": "2026-11-04",
-    "form": "10-Q",
-    "accession": "0002058873-26-000043",
-    "knowable_at": "2026-11-04T17:12:23.000Z",
-    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000043/q-20260930.htm"
-   },
-   "market_cap": null,
-   "market_cap_date": null,
-   "market_source": null,
-   "public_float": null,
-   "public_float_date": "2025-11-03",
-   "fundamentals": {
-    "revenue_ttm": 5490000000,
-    "revenue_ttm_end": "2026-09-30",
-    "revenue_ttm_prior": 4665000000,
-    "revenue_growth_ttm": 0.17684887459807075,
-    "revenue_ytd": 4300000000,
-    "revenue_ytd_end": "2026-09-30",
-    "revenue_ytd_yoy": 0.20650953984287312,
-    "revenue_restated": false,
-    "revenue_q": 1556000000,
-    "revenue_q_end": "2026-09-30",
-    "revenue_q_yoy": 0.21943573667711602,
-    "gross_margin_ttm": null,
-    "net_income_ttm": 729000000,
-    "ocf_ttm": 1138000000,
-    "capex_ttm": 361000000,
-    "fcf_ttm": 777000000,
-    "runway_years": null,
-    "shares": 209043355,
-    "shares_date": "2026-11-02",
-    "shares_yoy": -0.002004356908641425,
-    "pretax_income_ttm": 853000000,
-    "pretax_income_ttm_end": "2026-09-30",
-    "operating_income_ttm": null,
-    "operating_income_ttm_end": null,
-    "one_off_gains_ttm": 5000000,
-    "one_off_items": [
-     {
-      "what": "disposal of assets or a business",
-      "tag": "GainLossOnDispositionOfAssets1",
-      "val": 5000000
-     }
-    ],
-    "shares_to": 209043355,
-    "shares_to_date": "2026-11-02",
-    "shares_to_accn": "0002058873-26-000043",
-    "shares_from": 209463194,
-    "shares_from_date": "2025-11-14",
-    "shares_from_accn": "0002058873-25-000023",
-    "shares_yoy_raw": -0.002004356908641425,
     "split": null,
     "split_unresolved": null,
     "shares_count_basis": null
@@ -43275,203 +43275,6 @@
    "chains": []
   },
   {
-   "ticker": "DD",
-   "cik": "0001666700",
-   "name": "DuPont de Nemours, Inc.",
-   "scores": {
-    "business": {
-     "earned": null,
-     "assessed": null,
-     "unknown": [
-      "bottleneck",
-      "substitution",
-      "commitments",
-      "pricing_power"
-     ],
-     "low": null,
-     "high": null,
-     "pct": null
-    },
-    "investment": {
-     "earned": null,
-     "assessed": null,
-     "unknown": [
-      "valuation",
-      "incremental_profitability",
-      "balance_sheet",
-      "capacity"
-     ],
-     "low": null,
-     "high": null,
-     "pct": null
-    },
-    "evidence": {
-     "earned": null,
-     "assessed": null,
-     "unknown": [],
-     "low": null,
-     "high": null,
-     "pct": null
-    }
-   },
-   "situation": "insufficient data",
-   "parts": {
-    "bottleneck": {
-     "points": null,
-     "max": null,
-     "why": "no chain node with a known maker count",
-     "group": "business"
-    },
-    "substitution": {
-     "points": null,
-     "max": null,
-     "why": "no substitution judgment yet",
-     "group": "business"
-    },
-    "demand_growth": {
-     "points": null,
-     "max": null,
-     "why": "revenue +4% YoY (quarter and year to date)",
-     "group": "business"
-    },
-    "commitments": {
-     "points": null,
-     "max": null,
-     "why": "no contracts, backlog or filed commitment found",
-     "group": "business"
-    },
-    "pricing_power": {
-     "points": null,
-     "max": null,
-     "why": "no pricing power judgment yet",
-     "group": "business"
-    },
-    "valuation": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "investment"
-    },
-    "incremental_profitability": {
-     "points": null,
-     "max": null,
-     "why": "gross margin unknown",
-     "group": "investment"
-    },
-    "balance_sheet": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "investment"
-    },
-    "capacity": {
-     "points": null,
-     "max": null,
-     "why": "no capacity judgment yet",
-     "group": "investment"
-    },
-    "dilution": {
-     "points": null,
-     "max": null,
-     "why": "shares -5.0% YoY",
-     "group": "investment"
-    },
-    "primary_source": {
-     "points": null,
-     "max": null,
-     "why": "product confirmed in a filing or primary source by chain research",
-     "group": "evidence"
-    },
-    "customer_confirmation": {
-     "points": null,
-     "max": null,
-     "why": "no confirmation from a customer",
-     "group": "evidence"
-    },
-    "financial_completeness": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "evidence"
-    },
-    "specificity": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "evidence"
-    },
-    "freshness": {
-     "points": null,
-     "max": null,
-     "why": "[note kept private]",
-     "group": "evidence"
-    }
-   },
-   "equity_ticker": "DD",
-   "reporting_status": {
-    "status": "reporting",
-    "date": "2026-11-03",
-    "form": "10-Q",
-    "accession": "0001666700-26-000060",
-    "knowable_at": "2026-11-03T19:27:46.000Z",
-    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/dd-20260930.htm"
-   },
-   "market_cap": null,
-   "market_cap_date": null,
-   "market_source": null,
-   "public_float": null,
-   "public_float_date": "2025-06-30",
-   "fundamentals": {
-    "revenue_ttm": null,
-    "revenue_ttm_end": null,
-    "revenue_ttm_prior": 3612000000,
-    "revenue_growth_ttm": null,
-    "revenue_ytd": 5368000000,
-    "revenue_ytd_end": "2026-09-30",
-    "revenue_ytd_yoy": 0.041117145073700456,
-    "revenue_restated": true,
-    "revenue_q": 1868000000,
-    "revenue_q_end": "2026-09-30",
-    "revenue_q_yoy": 0.04066852367688023,
-    "gross_margin_ttm": null,
-    "net_income_ttm": 1168000000,
-    "ocf_ttm": null,
-    "capex_ttm": null,
-    "fcf_ttm": null,
-    "runway_years": null,
-    "shares": 132532338,
-    "shares_date": "2026-10-30",
-    "shares_yoy": -0.05007529987849835,
-    "pretax_income_ttm": null,
-    "pretax_income_ttm_end": null,
-    "operating_income_ttm": null,
-    "operating_income_ttm_end": null,
-    "one_off_gains_ttm": null,
-    "one_off_items": [],
-    "shares_to": 132532338,
-    "shares_to_date": "2026-10-30",
-    "shares_to_accn": "0001666700-26-000060",
-    "shares_from": 418975324,
-    "shares_from_date": "2025-11-04",
-    "shares_from_accn": "0001666700-25-000061",
-    "shares_yoy_raw": -0.6836750748595399,
-    "split": {
-     "ratio": 0.333,
-     "date": "2026-06-24",
-     "how": "tagged"
-    },
-    "split_unresolved": null,
-    "shares_count_basis": null
-   },
-   "judged_by": null,
-   "theme": null,
-   "user_rank": null,
-   "chains": [
-    "ai-chips",
-    "electrical-distribution"
-   ]
-  },
-  {
    "ticker": "PSNY",
    "cik": "0001884082",
    "name": "Polestar Automotive Holding UK PLC",
@@ -43839,6 +43642,202 @@
    "theme": null,
    "user_rank": null,
    "chains": []
+  },
+  {
+   "ticker": "DD",
+   "cik": "0001666700",
+   "name": "DuPont de Nemours, Inc.",
+   "scores": {
+    "business": {
+     "earned": null,
+     "assessed": null,
+     "unknown": [
+      "bottleneck",
+      "substitution",
+      "commitments",
+      "pricing_power"
+     ],
+     "low": null,
+     "high": null,
+     "pct": null
+    },
+    "investment": {
+     "earned": null,
+     "assessed": null,
+     "unknown": [
+      "valuation",
+      "incremental_profitability",
+      "balance_sheet",
+      "capacity"
+     ],
+     "low": null,
+     "high": null,
+     "pct": null
+    },
+    "evidence": {
+     "earned": null,
+     "assessed": null,
+     "unknown": [],
+     "low": null,
+     "high": null,
+     "pct": null
+    }
+   },
+   "situation": "insufficient data",
+   "parts": {
+    "bottleneck": {
+     "points": null,
+     "max": null,
+     "why": "no chain node with a known maker count",
+     "group": "business"
+    },
+    "substitution": {
+     "points": null,
+     "max": null,
+     "why": "no substitution judgment yet",
+     "group": "business"
+    },
+    "demand_growth": {
+     "points": null,
+     "max": null,
+     "why": "revenue +4% YoY (quarter and year to date)",
+     "group": "business"
+    },
+    "commitments": {
+     "points": null,
+     "max": null,
+     "why": "no contracts, backlog or filed commitment found",
+     "group": "business"
+    },
+    "pricing_power": {
+     "points": null,
+     "max": null,
+     "why": "no pricing power judgment yet",
+     "group": "business"
+    },
+    "valuation": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "investment"
+    },
+    "incremental_profitability": {
+     "points": null,
+     "max": null,
+     "why": "gross margin unknown",
+     "group": "investment"
+    },
+    "balance_sheet": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "investment"
+    },
+    "capacity": {
+     "points": null,
+     "max": null,
+     "why": "no capacity judgment yet",
+     "group": "investment"
+    },
+    "dilution": {
+     "points": null,
+     "max": null,
+     "why": "shares -5.0% YoY",
+     "group": "investment"
+    },
+    "primary_source": {
+     "points": null,
+     "max": null,
+     "why": "no primary-source evidence on file",
+     "group": "evidence"
+    },
+    "customer_confirmation": {
+     "points": null,
+     "max": null,
+     "why": "no confirmation from a customer",
+     "group": "evidence"
+    },
+    "financial_completeness": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "evidence"
+    },
+    "specificity": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "evidence"
+    },
+    "freshness": {
+     "points": null,
+     "max": null,
+     "why": "[note kept private]",
+     "group": "evidence"
+    }
+   },
+   "equity_ticker": "DD",
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-03",
+    "form": "10-Q",
+    "accession": "0001666700-26-000060",
+    "knowable_at": "2026-11-03T19:27:46.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/dd-20260930.htm"
+   },
+   "market_cap": null,
+   "market_cap_date": null,
+   "market_source": null,
+   "public_float": null,
+   "public_float_date": "2025-06-30",
+   "fundamentals": {
+    "revenue_ttm": null,
+    "revenue_ttm_end": null,
+    "revenue_ttm_prior": 3612000000,
+    "revenue_growth_ttm": null,
+    "revenue_ytd": 5368000000,
+    "revenue_ytd_end": "2026-09-30",
+    "revenue_ytd_yoy": 0.041117145073700456,
+    "revenue_restated": true,
+    "revenue_q": 1868000000,
+    "revenue_q_end": "2026-09-30",
+    "revenue_q_yoy": 0.04066852367688023,
+    "gross_margin_ttm": null,
+    "net_income_ttm": 1168000000,
+    "ocf_ttm": null,
+    "capex_ttm": null,
+    "fcf_ttm": null,
+    "runway_years": null,
+    "shares": 132532338,
+    "shares_date": "2026-10-30",
+    "shares_yoy": -0.05007529987849835,
+    "pretax_income_ttm": null,
+    "pretax_income_ttm_end": null,
+    "operating_income_ttm": null,
+    "operating_income_ttm_end": null,
+    "one_off_gains_ttm": null,
+    "one_off_items": [],
+    "shares_to": 132532338,
+    "shares_to_date": "2026-10-30",
+    "shares_to_accn": "0001666700-26-000060",
+    "shares_from": 418975324,
+    "shares_from_date": "2025-11-04",
+    "shares_from_accn": "0001666700-25-000061",
+    "shares_yoy_raw": -0.6836750748595399,
+    "split": {
+     "ratio": 0.333,
+     "date": "2026-06-24",
+     "how": "tagged"
+    },
+    "split_unresolved": null,
+    "shares_count_basis": null
+   },
+   "judged_by": null,
+   "theme": null,
+   "user_rank": null,
+   "chains": [
+    "electrical-distribution"
+   ]
   },
   {
    "ticker": "ICL",

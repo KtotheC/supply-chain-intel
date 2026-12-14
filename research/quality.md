@@ -19,7 +19,7 @@ How well is each claim backed? Every "company X makes part Y" entry is scored by
 | cooling | [note kept private] | 66 | 7 | [note kept private] | [note kept private] | 6 | 257 | 9 |
 | electrical-distribution | [note kept private] | 43 | 8 | 456 | 42 | 8 | [note kept private] | 1 |
 | gas-turbines | [note kept private] | 69 | 18 | [note kept private] | 68 | 15 | 495 | 6 |
-| optical | [note kept private] | 75 | 14 | [note kept private] | 75 | 12 | [note kept private] | 5 |
+| optical | [note kept private] | 75 | 14 | [note kept private] | 75 | 12 | 424 | 5 |
 | rare-earth-magnets | [note kept private] | 61 | 13 | [note kept private] | 61 | 13 | [note kept private] | 12 |
 | **All** | [note kept private] | [note kept private] | 95 | [note kept private] | [note kept private] | 87 | [note kept private] | 44 |
 

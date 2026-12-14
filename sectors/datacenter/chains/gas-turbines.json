@@ -30995,7 +30995,7 @@
   },
   {
    "name": "China Rare Earth Resources and Technology",
-   "status": "subsidiary",
+   "status": "public",
    "exchange": "SZSE",
    "ticker": "000831",
    "country": "China",
@@ -31025,7 +31025,10 @@
     "source_type": "trade_press"
    },
    "listing_check": "SZSE:000831",
-   "corrections": "Evidence is a title only; names not confirmed.",
+   "corrections": [
+    "Evidence is a title only; names not confirmed.",
+    "[note kept private]"
+   ],
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "cannot_tell",
@@ -36183,7 +36186,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001104659-26-128474",
@@ -38291,7 +38294,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001104659-26-128474",
@@ -49248,7 +49251,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001104659-26-128474",
@@ -50217,7 +50220,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001996810-26-000163",
@@ -50297,7 +50300,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common stock, par value $0.01 per share",
      "source": {
       "form": "10-Q",
       "accession": "0000040545-26-000064",
@@ -50643,7 +50646,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $0.001 per share",
      "source": {
       "form": "10-Q",
       "accession": "0001104659-26-128474",
@@ -50724,7 +50727,7 @@
      "exchange": "NYSE American",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, $0.001 par value per share",
      "source": {
       "form": "10-Q",
       "accession": "0001537435-26-000097",

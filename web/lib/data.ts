@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { scrubWithheld, isWithheld, humanizeId } from "./withheld";
 import { expandPartsIdentity, securityListings, securityTypes, separateRelated } from "./companies";
 
 /* Typed, forgiving data access. Every reader returns an empty value when a file or field is missing. */
@@ -78,13 +79,17 @@ function readOne(file: string): Json | undefined {
   } catch { parsed.delete(file); return undefined; }
 }
 /** Read JSON; when a git-ignored private/ twin exists (full licensed values) it is merged in the way the Python engine does. */
+const scrubbed = new Map<string, { pub: Json; priv: Json; value: Json }>();
 export function readJson<T>(rel: string, fallback: T): T {
   const pub = readOne(at(rel));
   const priv = readOne(at("private", rel));
   if (pub === undefined && priv === undefined) return fallback;
-  if (priv === undefined) return pub as T;
-  if (pub === undefined) return priv as T;
-  return mergeFull(pub, priv) as T;
+  const hit = scrubbed.get(rel);
+  if (hit && hit.pub === pub && hit.priv === priv) return hit.value as T;
+  // withheld-text stubs read as absent everywhere (see lib/withheld.ts); the merge is done first, on the raw files
+  const value = scrubWithheld(priv === undefined ? pub : pub === undefined ? priv : mergeFull(pub, priv));
+  scrubbed.set(rel, { pub, priv, value });
+  return value as T;
 }
 
 function listSectors(): string[] {
@@ -254,7 +259,8 @@ export function getChains(): ChainsData {
           terminal: isTerminal(n.terminal), explain: n.explain ?? null, constraint: n.constraint ?? null, substitution: n.substitution ?? null,
           known_makers: arr<string>(n.known_makers), qualified_count: n.qualified_count ?? null,
           makers: typeof n.makers === "number" ? n.makers : arr(n.makers).length, makers_confirmed: Number(n.makers_confirmed) || 0, researched: !!n.researched,
-          attrs: arr<any>(n.attrs).map((a) => ({ n: Number(a.n) || 0, label: str(a.label), items: arr<Item>(a.items) })),
+          attrs: arr<any>(n.attrs).map((a) => ({ n: Number(a.n) || 0, label: str(a.label), items: arr<Item>(a.items).filter((it) => it && typeof it.text === "string" && it.text.trim()) }))
+            .filter((a) => a.items.length > 0),
           children: arr<ChildRef>(n.children), unexplored: n.unexplored, links: arr<NodeLink>(n.links),
         })),
       });
@@ -264,6 +270,19 @@ export function getChains(): ChainsData {
       const k = raw.connections;
       connections = { links: arr(k.links).concat(connections.links), pairs: arr(k.pairs).concat(connections.pairs), companies: arr(k.companies).concat(connections.companies) } as Connections;
     }
+  }
+  // a part name that was withheld: the same node's name in the chain data, else the id made readable
+  const nameOf = new Map<string, string>();
+  for (const c of chains) for (const n of c.nodes) if (n.name && !isWithheld(n.name)) nameOf.set(`${c.chain}/${n.id}`, n.name);
+  const partName = (chain: string, id: string, own?: string) => (own && !isWithheld(own) ? own : nameOf.get(`${chain}/${id}`) || humanizeId(id));
+  for (const c of chains) for (const n of c.nodes) {
+    n.name = partName(c.chain, n.id, n.name);
+    n.children = n.children.map((k) => ({ ...k, name: partName(c.chain, k.id, k.name) }));
+    n.links = n.links.map((l) => ({ ...l, name: partName(l.chain, l.node_id, l.name) }));
+  }
+  for (const l of connections.links) {
+    l.a = { ...l.a, name: partName(l.a.chain, l.a.node_id, l.a.name) };
+    l.b = { ...l.b, name: partName(l.b.chain, l.b.node_id, l.b.name) };
   }
   // fall back to per-node links when the aggregate block is missing
   if (!connections.links.length) {

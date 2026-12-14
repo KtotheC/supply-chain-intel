@@ -105,7 +105,7 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
                 <Td num>{m.market_cap_usd != null ? <>{money(m.market_cap_usd)}<div className="text-sm text-muted">{m.market_cap_date}</div></> : <Muted>n/a</Muted>}</Td>
                 <Td className="min-w-[14rem]">{x ? <>{x.hits} sentences{x.quote && <div className="mt-1 border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></>
                   : fq ? <>{<div className="border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{fq.confidence_quote!.slice(0, 160)}&rdquo;</div>}<Ext href={fq.confidence_url}>filing</Ext></> : <Muted>nothing found</Muted>}</Td>
-                <Td className={`min-w-[14rem] ${weak ? "" : "text-ink-2"}`}>{m.makes}</Td><Td><Ext href={m.url} /></Td></tr>); })}
+                <Td className={`min-w-[14rem] ${weak ? "" : "text-ink-2"}`}>{m.makes || <Muted>&mdash;</Muted>}</Td><Td><Ext href={m.url} /></Td></tr>); })}
           </Table></>
         ) : <Empty>No makers recorded for this step.{n.known_makers.length > 0 && <> Names mentioned so far: {n.known_makers.join("; ")}.</>}</Empty>}
       </Section>

@@ -53,43 +53,43 @@ The traction motor is the electric motor that turns the wheels of an electric or
   Checked: PM traction motors
   > Enabled by in-house research and development capabilities, our dual-motor configuration offers a variety of electric motors, including 150-300kW induction motor and 160-210 kW permanent magnet motor.
   https://www.sec.gov/Archives/edgar/data/1736541/000110465924044923/nio-20231231x20f.htm
-- Aisin Corporation (TSE:7259; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aisin Corporation (TSE:7259; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Electric drive units and hybrid motors (from knowledge)
-- BYD Company (FinDreams Powertrain) (SZSE:002594, HKEX:1211; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists BYD CO LTD (CIK 1445162); not verified as this company)) [research]
+- BYD Company (FinDreams Powertrain) (SZSE:002594, HKEX:1211; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists BYD CO LTD (CIK 1445162); not verified as this company)) [research]
   > Largest China drive-motor maker, 25.6% of China passenger installs in 2025 (captive)
 - BorgWarner Inc. (BWA) [research]
   > eMotors, generators and integrated drive modules (inverter, eMotor, gear reducer)
 - Dauch Corp (formerly American Axle and Manufacturing) (DCH; formerly AXL (type unknown)) [research]
   > Electric drive units and e-axles (3-in-1 for Xpeng awarded)
-- Denso Corporation (TSE:6902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Denso Corporation (TSE:6902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Hybrid and EV motors, inverters (from knowledge)
-- Hyundai Mobis (KRX:012330; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hyundai Mobis (KRX:012330; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Drive motors and integrated e-axle for Hyundai/Kia (E-GMP)
-- Hyundai Wia (KRX:011210; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hyundai Wia (KRX:011210; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Traction motors and e-axle (from knowledge)
-- Jing-Jin Electric Technologies (SSE STAR:688280; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Jing-Jin Electric Technologies (SSE STAR:688280; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > EV drive motors and controllers (from knowledge, listing unconfirmed)
 - Lucid Group (LCID) [research]
   > In-house integrated drive units (captive)
 - Magna International (Magna Powertrain eDrive) (MGA) [research]
   > E-drive systems and e-motors (could not read the quote; SEC search hit on 'e-motor' in the 40-F exhibit)
-- Meidensha Corporation (TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Meidensha Corporation (TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > EV motors and dynamometers (from knowledge, unconfirmed)
-- Nidec Corporation (TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nidec Corporation (TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > E-Axle traction motor and inverter units (Trac-Motor)
 - Robert Bosch GmbH; ZF Friedrichshafen (no ticker) [research]
   > Bosch and ZF eAxle motors (private, from knowledge and the market-research listing)
-- Schaeffler AG (incl. Vitesco) (XETRA:SHA; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)) [research]
+- Schaeffler AG (incl. Vitesco) (XETRA:SHA; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)) [research]
   > E-axles and e-motors (from knowledge)
-- Shenzhen Inovance Technology (Inovance Automotive) (SZSE:300124; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shenzhen Inovance Technology (Inovance Automotive) (SZSE:300124; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Independent EV drive motors and controllers, about 7-8% of China installs in 2026 periods
-- Sona BLW Precision Forgings (Sona Comstar) (NSE:SONACOMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sona BLW Precision Forgings (Sona Comstar) (NSE:SONACOMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Traction motors and motor controllers for electric two-, three-wheelers and light commercial vehicles, using light rare earth or magnet-free ferrite-assisted designs; also driveline gears
 - Tesla, Inc. (TSLA) [research]
   > In-house drive units at its Gigafactories (captive, not sold)
-- Valeo SE (Euronext Paris:FR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Valeo SE (Euronext Paris:FR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Electric motors and e-powertrain (from knowledge)
-- Zhongshan Broad-Ocean Motor (SZSE:002249; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Zhongshan Broad-Ocean Motor (SZSE:002249; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > EV drive motors (from knowledge, unconfirmed)
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); RARE ELEMENT RESOURCES LTD (REEMF)
@@ -120,27 +120,27 @@ The generator is the part at the top of a wind turbine that turns the spinning r
 - REGAL REXNORD CORP (RRX) 3 hits, 10-K filed 2026-02-20 [buys it]
   > Many of the products we produce contain key materials such as steel, copper, aluminum, electronics and rare earth magnets.
   https://www.sec.gov/Archives/edgar/data/82811/000008281126000054/rbc-20251231.htm
-- Dongfang Electric (SSE:600875, HKEX:1072; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Dongfang Electric (SSE:600875, HKEX:1072; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Chinese state-linked turbine and generator makers; PM wind generators unverified in this pass
 - Envision Energy (no ticker) [research]
   > PM generators, direct/semi-direct-drive (hypothesis)
 - GE Vernova (wind segment) (GEV) [research]
   > Onshore (geared) and offshore Haliade-X (direct-drive PM) turbines; sec filing states wind segment includes onshore and offshore turbines
-- Goldwind (Xinjiang Goldwind Science & Technology) (SZSE:002202, HKEX:2208; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Goldwind (Xinjiang Goldwind Science & Technology) (SZSE:002202, HKEX:2208; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Direct-drive PM turbines with in-house PMSG generators (company known as the direct-drive leader)
-- Harbin Electric (HKEX:1133; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Harbin Electric (HKEX:1133; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Chinese state-linked turbine and generator makers; PM wind generators unverified in this pass
-- Mingyang Smart Energy (SSE:601615; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mingyang Smart Energy (SSE:601615; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Medium-speed PM turbines, offshore semi-direct-drive generators (in-house)
-- Sany Renewable Energy (SSE STAR:688349; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sany Renewable Energy (SSE STAR:688349; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Wind turbines; generator in-house vs bought unconfirmed
-- Shanghai Electric Wind Power (Dianqi Fengdian) (SSE STAR:688660; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shanghai Electric Wind Power (Dianqi Fengdian) (SSE STAR:688660; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Turbines; Siemens-licensed history, PM generators unconfirmed
 - Siemens Gamesa Renewable Energy (parent XETRA:ENR) [research]
   > Direct-drive PM generators for offshore (SG 14-222 etc.), made in Denmark (Brande/Aalborg) (my knowledge)
-- Vestas Wind Systems (Nasdaq Copenhagen:VWS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company)) [research]
+- Vestas Wind Systems (Nasdaq Copenhagen:VWS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company)) [research]
   > Medium-speed turbines (offshore V236 uses PM generator, from knowledge); generator production in-house/at suppliers unconfirmed
-- Windey Energy (Zhejiang Windey / Yunda) (SZSE:300772; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Windey Energy (Zhejiang Windey / Yunda) (SZSE:300772; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > PM wind turbines incl. in-house generators (hypothesis); known maker of PM semi-direct-drive
 - XEMC (no ticker) [research]
   > Chinese state-linked turbine and generator makers; PM wind generators unverified in this pass
@@ -193,37 +193,37 @@ A servo motor is the muscle of a robot arm, machine tool or factory machine: it 
 - NIO Inc. (NIO, NIOIF (type unknown)) 1 hits, 20-F filed 2024-04-09 [only mentions it]
   > Enabled by in-house research and development capabilities, our dual-motor configuration offers a variety of electric motors, including 150-300kW induction motor and 160-210 kW permanent magnet motor.
   https://www.sec.gov/Archives/edgar/data/1736541/000110465924044923/nio-20231231x20f.htm
-- Delta Electronics (TWSE:2308; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Delta Electronics (TWSE:2308; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ASDA servo motors and drives
-- Estun Automation (SZSE:002747; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Estun Automation (SZSE:002747; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Servo motors, drives and industrial robots
 - Fanuc (FANUF (type unknown), TSE:6954; not registered for SEC periodic reports (F-6EF 0001104659-26-117241 2026-10-20); no verified US equity line) [research]
   > Servo motors (alpha/beta i series) for CNC and robots
-- Harmonic Drive Systems (TSE:6324; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Harmonic Drive Systems (TSE:6324; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Strain-wave reducers and integrated actuators (motor + reducer + encoder) for robots; not a bare servo motor maker. Included as actuator-module maker; confirm.
-- Hiwin Technologies (TWSE:2049; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hiwin Technologies (TWSE:2049; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Servo and linear/torque motors, linear guides
 - MinebeaMitsumi (MINBY (type unknown), MNBEF (type unknown), TSE:6479; no current SEC reports (SEC reporting terminated 2017-12-28, 15F-15D 0000947871-17-001035); no verified US equity line) [research]
   > Precision and actuator motors
-- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MELSERVO AC servo motors
-- Nidec Corporation (TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nidec Corporation (TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Servo/robot motors among broad motor lines
-- Omron (servo motors) (TSE:6645; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Omron (servo motors) (TSE:6645; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Servo motors and drives (OEM-sourced in part)
-- Panasonic Holdings (Industry/Motor) (TSE:6752; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Panasonic Holdings (Industry/Motor) (TSE:6752; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MINAS servo motors
-- Sanyo Denki (TSE:6516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sanyo Denki (TSE:6516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > SANMOTION servo motors
-- Shenzhen Inovance Technology (SZSE:300124; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shenzhen Inovance Technology (SZSE:300124; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Servo motors and drives, largest Chinese servo supplier
-- Shenzhen Leadshine Technology (SZSE:002979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shenzhen Leadshine Technology (SZSE:002979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Stepper and servo motors and drives
 - Siemens, Bosch Rexroth, Rockwell, Schneider, ABB, Parker Hannifin, Moog (no ticker) [research]
   > Servo motors in premium or niche ranges (Parker NYSE:PH and Moog NYSE:MOG.A are in the engine; others not checked)
 - Unitree, UBTech (HK:9880), Tesla Optimus (no ticker) [research]
   > Humanoid joint actuators, mostly designed in-house; Tesla 10-K/10-Q confirm Optimus is in development with preparations for large-scale production, not that it sells actuators
-- Yaskawa Electric (TSE:6506; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yaskawa Electric (TSE:6506; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > AC servo motors (Sigma series), robot motors
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); RARE ELEMENT RESOURCES LTD (REEMF)
@@ -268,15 +268,15 @@ Every hard disk drive contains two small motors that rely on strong neodymium-ir
 - Broadcom Inc. (AVGO) 4 hits, 10-K filed 2025-12-18 [only mentions it]
   > Our solutions enable secure movement of digital data to and from host machines, such as servers, personal computers and storage systems, to the underlying storage devices, such as hard disk drives (“HDD”) and solid-state drives (“SSD”).
   https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm
-- Nidec Corporation (TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nidec Corporation (TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Spindle motors for hard disk drives (historically dominant world supplier; current share not confirmed)
-- Ningbo Yunsheng (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ningbo Yunsheng (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB magnets, a large Chinese producer; HDD voice-coil business unconfirmed
 - Proterial, Ltd. (ex-Hitachi Metals) (no ticker) [research]
   > Sintered NdFeB magnets; named by a trade-press snippet as a key non-Chinese NdFeB supplier; HDD supply not confirmed
 - Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > Sintered NdFeB magnets (map lists it; HDD supply unconfirmed)
-- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB magnets (historically HDD VCM magnets); HDD supply today unconfirmed
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); RARE ELEMENT RESOURCES LTD (REEMF); Sandisk Corp (SNDK)
@@ -352,7 +352,7 @@ These are the small electric motors and actuators that move things in weapons an
   > Precision motors and aircraft bearings; defense actuator output not confirmed
 - Moog Inc. (MOG-A, MOG-B) [research]
   > Aerospace and defense actuators, servo-controls and motion systems (missile and flight-control actuation); product line from my knowledge, not quoted this pass
-- Nabtesco Corp (TSE:6268; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nabtesco Corp (TSE:6268; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Aircraft flight-control actuators (Aerospace and Defense within TRS segment); from my knowledge, only the backlog is in the snippet
 - Parker-Hannifin Corp (PH) [research]
   > Electromechanical actuators, hydraulic actuators and valves, electric power (Aerospace Systems)
@@ -360,7 +360,7 @@ These are the small electric motors and actuators that move things in weapons an
   > [note kept private]
 - Regal Rexnord Corp (Kollmorgen frameless and servo motors) (RRX) [research]
   > Servo motors and motion products; filing says its products contain rare earth magnets. Defense and gimbal use (Kollmorgen) is from my knowledge, not confirmed this pass.
-- Safran (Euronext Paris:SAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Safran (Euronext Paris:SAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
 - Servotronics Inc (parent NYSE:TDG; reporting: terminated 2025-07-11 (15-12G 0001193125-25-157860); equity: delisted 2025-07-01 (25-NSE 0001143313-25-000040); former ticker SVT) [research]
   > Servo-control valves and torque motors (SEC cue 'we design and manufacture'); current listing status unconfirmed and no recent filing found in the 1-year search
@@ -403,19 +403,19 @@ A sintered neodymium-iron-boron (NdFeB) magnet is the strongest commercial perma
   Checked: rare earth metals/alloys, planned NdFeB magnets
   > Strategic Collaborations In July 2026, REalloys entered into a non-binding letter of intent with JS Link to evaluate a potential strategic collaboration focused on the development of an integrated North American rare earth permanent magnet platform.
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm
-- Anhui Earth-Panda Advanced Magnetic Material Co. (listing not verified (research names SZSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Anhui Earth-Panda Advanced Magnetic Material Co. (listing not verified (research names SZSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB
-- Beijing Zhong Ke San Huan High-Tech Co. (SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Beijing Zhong Ke San Huan High-Tech Co. (SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB magnets (Sanhuan), major Chinese supplier
-- Chengdu Galaxy Magnets Co. (SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Chengdu Galaxy Magnets Co. (SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB and ferrite magnets
 - Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded) (EMAT) [research]
   > Sintered magnets from NdPr alloy (KMMI), bonded (NS World), oxides and metals (KCM)
-- JL Mag Rare-Earth Co., Ltd. (SZSE:300748, HKEX:6680; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- JL Mag Rare-Earth Co., Ltd. (SZSE:300748, HKEX:6680; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB magnet blanks and finished parts for EV, wind, industrial, robot and consumer; largest independent magnet maker
-- Neo Performance Materials Inc. (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials Inc. (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB at Narva; separated oxides at Silmet
-- Ningbo Yunsheng Co., Ltd. (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ningbo Yunsheng Co., Ltd. (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB magnets with in-house alloy
 - Northern Zhaobao Magnetic (China Northern Rare Earth JV) (no ticker) [research]
   > Sintered NdFeB, trial batch Oct 2025
@@ -427,13 +427,13 @@ A sintered neodymium-iron-boron (NdFeB) magnet is the strongest commercial perma
   > Sintered NdFeB magnets (rare earth division), automotive and industrial, with Dy/Tb diffusion
 - Star Group Industrial (no ticker) [research]
   > Sintered NdFeB, Korean maker (my knowledge)
-- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB for HDD voice coil, auto and industrial
 - Vacuumschmelze (VAC), incl. eVAC Sumter SC (no ticker) [research]
   > Sintered NdFeB and SmCo; Hanau plant is one of two operating REPM plants in Europe; eVAC South Carolina plant for GM
 - Vulcan Elements (no ticker) [research]
   > Sintered NdFeB, US plant planned with government financing (my knowledge, Nov 2025)
-- Yantai Zhenghai Magnetic Material Co. (SZSE:300224; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yantai Zhenghai Magnetic Material Co. (SZSE:300224; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB, major supplier to auto and wind
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown))
@@ -454,7 +454,7 @@ Bonded NdFeB magnets are made by quickly freezing a neodymium-iron-boron melt in
   > Hot-deformed NdFeB magnets (with Honda) and bonded magnets. Not confirmed this pass; taken from the map record.
 - Evolution Metals & Technologies Corp. (Korean operating companies) (EMAT) [research]
   > Bonded NdFeB magnets (since 2007) and sintered magnets (since 2025) in Pohang, Korea; alloy and powder at Gunsan
-- Neo Performance Materials (Magnequench) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials (Magnequench) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Melt-spun NdFeB powder (MQP) and bonded magnets; the largest powder source. Confirmed only by the Q3 2026 news snippet (record bonded volumes); the plant list was not verified.
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); Evolution Metals LLC (reporting: terminated 2026-01-06 (15-15D 0001213900-26-001487); equity: not listed (no ticker in SEC company_tickers_exchange.json))
@@ -476,7 +476,7 @@ Samarium-cobalt (SmCo) magnets are permanent magnets made from an alloy of samar
   > RECOMA sintered SmCo (including RECOMA 35E, 35 MGOe class) and Alnico magnets and assemblies; a joint venture makes RECOMA SmCo blocks for select markets.
 - Chinese SmCo makers (Zhong Ke San Huan SZSE:000970, Ningbo Yunsheng SSE:600366, Yantai Zhenghai SZSE:300224, Chengdu Galaxy SZSE:300127, Hunan Hengchuang and others) (no ticker) [research]
   > Sintered SmCo magnets; China holds most of world SmCo volume (own knowledge).
-- Daido Steel (Daido Electronics) (TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Daido Steel (Daido Electronics) (TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Hot-deformed NdFeB and some SmCo (own knowledge).
 - Electron Energy Corporation (EEC) (no ticker) [research]
   > Sintered SmCo magnets (SmCo5 and Sm2Co17), including high-temperature grades, and assemblies for defense and aerospace.
@@ -486,7 +486,7 @@ Samarium-cobalt (SmCo) magnets are permanent magnets made from an alloy of samar
   > Sintered NdFeB and SmCo magnets (own knowledge).
 - Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > Rare-earth magnets including SmCo as well as NdFeB (own knowledge).
-- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > SmCo and NdFeB magnets (own knowledge).
 - Vacuumschmelze (VAC), owned by Ara Partners, being acquired by Energy Fuels (private (being acquired by Energy Fuels, NYSE American:UUUU)) [research]
   > VACOMAX SmCo and VACODYM NdFeB sintered magnets and assemblies; Ulvila (Finland) makes both SmCo and NdFeB; also soft magnetic alloys. Shenyang China plant.
@@ -504,19 +504,19 @@ A sintered neodymium magnet leaves the furnace as a rough, brittle block with a 
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
 - Arnold Magnetic Technologies (Compass Diversified) (no ticker) [research]
   > Machined and finished SmCo magnets and assemblies (map record; not re-verified).
-- Beijing Zhong Ke San Huan High-Tech (SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Beijing Zhong Ke San Huan High-Tech (SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB and SmCo magnets finished in-house.
-- Chengdu Galaxy Magnets (SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Chengdu Galaxy Magnets (SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > SmCo and NdFeB magnets, in-house finishing presumed.
-- JL Mag Rare-Earth Co., Ltd. (SZSE:300748, HKEX:6680; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- JL Mag Rare-Earth Co., Ltd. (SZSE:300748, HKEX:6680; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB magnets finished in-house, including grain-boundary diffusion, coating and machining; described by third parties as the leader in GBD magnets.
-- Ningbo Yunsheng Co. (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ningbo Yunsheng Co. (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB and SmCo magnets, finished in-house (map record and engine known list).
 - Proterial (ex-Hitachi Metals) (no ticker) [research]
   > NdFeB magnets with GBD, finished in-house (map record).
 - Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > [note kept private]
-- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- TDK Corporation (TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
 - USA Rare Earth, Inc. (USAR) [research]
   > Finishing line at Stillwater OK (per map record); GBD still in development, so GBD is not confirmed as producing.
@@ -542,7 +542,7 @@ A neodymium-iron-boron magnet starts as metal, not oxide. Separated neodymium-pr
 - REALLOYS INC. (ALOY) 2 hits, also in our research, 10-Q filed 2026-11-13 [buys it]
   > The upgrades include expanded solvent extraction, precipitation and calcination circuits, and four new NdPr metallization units, and are intended to increase throughput of NdPr, dysprosium, and terbium oxides to support the Company’s future supply of processed rare earth materials.
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm
-- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > NdPr metal and NdFeB magnetic alloy; about 100,000 t/yr alloy capacity going to 150,000
 - Other Chinese makers: Shenghe Resources, China Rare Earth Resources, Xiamen Tungsten, Ganzhou smelters, magnet makers with in-house alloy (JL Mag, Zhong Ke San Huan, Ningbo Yunsheng) (no ticker) [research]
   > NdPr metal and alloy, much of it captive
@@ -592,25 +592,25 @@ Dysprosium (Dy) and terbium (Tb) are two 'heavy' rare earth elements. A plain ne
 - FURY GOLD MINES LTD (FURY) 1 hits, 20-F filed 2025-04-01 [only mentions it]
   > QPM also holds a 68% interest in the Kippawa rare earths project and a 100% interest in the Zeus heavy rare earths project, both of which are located in the Témiscamingue region of Québec, Canada.
   https://www.sec.gov/Archives/edgar/data/1514597/000143774925010348/fury20241231c_20f.htm
-- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated rare earth oxides and metals, mostly light (Baotou); some heavy via purchases
-- China Rare Earth Resources and Technology (China Rare Earth Group) (SZSE:000831; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Rare Earth Resources and Technology (China Rare Earth Group) (SZSE:000831; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Heavy rare earth separation from southern ionic clays (Jiangxi, Guangdong, Fujian) and imported Myanmar feed
-- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Eneabba rare earth refinery (Western Australia) planned to separate Dy and Tb from monazite and xenotime
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated Dy oxide (first May 2025) and Tb oxide at Lynas Malaysia (Kuantan); heavy feed from Mt Weld and third-party concentrates
 - Myanmar Kachin ionic clay miners (Kachin Independence Army-controlled and local operators) (no ticker) [research]
   > Ionic clay mixed rare earth carbonate/oxide shipped to southern China; the world's largest heavy rare earth feed source
-- Neo Performance Materials (Silmet, Estonia) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials (Silmet, Estonia) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated rare earth oxides including heavy at Silmet (my knowledge)
 - Rare Earths Americas, Inc. (REA) [research]
   > Alpha Project ionic clay deposit (Bahia): inferred 202 Mt at 1,520 ppm TREO; no production
-- Shenghe Resources Holding (SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shenghe Resources Holding (SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Rare earth separation and trading; stakes in ex-China deposits (my knowledge)
 - Solvay (La Rochelle) and Carester (Caremag, Lacq) (no ticker) [research]
   > Solvay: Europe separation at La Rochelle; Carester: planned heavy rare earth separation and recycling at Lacq, France (private, Japanese funding); Carester is also referenced in USAR filings (my knowledge)
-- Xiamen Tungsten (Jinlong Rare Earth) (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Xiamen Tungsten (Jinlong Rare Earth) (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated Dy/Tb and rare earth oxides, metals and alloys (my knowledge)
 
 ## Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides)
@@ -628,7 +628,7 @@ Rare-earth ore is mined as a mixture of 15 or so chemically near-identical eleme
 - REALLOYS INC. (ALOY) 5 hits, 10-Q filed 2026-11-13 [only mentions it]
   > Imran has led SRC’s Rare Earth Element Division, playing a key leadership role in developing SRC’s Rare Earth Processing Facility in Saskatoon, Saskatchewan, including advancing rare earth separation, metallization, and processing technologies from development through commercialization.
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm
-- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
 - China Rare Earth Group (no ticker) [research]
   > [note kept private]
@@ -636,17 +636,17 @@ Rare-earth ore is mined as a mixture of 15 or so chemically near-identical eleme
   > [note kept private]
 - IREL (India) and Vietnam / Japan separators (Shin-Etsu Chemical, Santoku) (no ticker) [research]
   > IREL: light rare earth separation in India; Shin-Etsu and Santoku: Japanese separation and metal for domestic magnet makers (hypothesis from background knowledge)
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated NdPr oxide (about 2,082 t in Sep-2026 quarter), Dy and Tb oxide (23 t combined Sep-2026 quarter), SEG-plus and other oxides; first ex-China commercial heavy rare earth separation (Dy May 2025, Tb June 2025)
-- Neo Performance Materials (Silmet, Estonia) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials (Silmet, Estonia) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated light and heavy rare earth oxides from Silmet, Sillamae; takes MREC from Energy Fuels and others
-- Shenghe Resources (SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shenghe Resources (SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
-- Solvay (Syensqo rare earth unit) (Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) [research]
+- Solvay (Syensqo rare earth unit) (Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) [research]
   > Operating rare earth separation and refining at La Rochelle
 - Solvay rare earths, La Rochelle (no ticker) [research]
   > Separated rare earth oxides and formulations at La Rochelle; supplies catalysts and magnets feed (hypothesis)
-- Xiamen Tungsten (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Xiamen Tungsten (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
 
 Buyers (they say they purchase it): BIOHARVEST SCIENCES INC. (BHST); AMERICAN BATTERY TECHNOLOGY Co (ABAT); NEWMONT Corp /DE/ (NEM, NEMCL (type unknown)); Wheaton Precious Metals Corp. (WPM); Cannabist Co Holdings Inc. (reporting: current (10-Q 2025-11-10, 0001776738-25-000052); annual report overdue (no 10-K for the fiscal year ended 2025-12-31 on file; due by 2026-04-15); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001140361-26-020027 (2026-05-08; item 2.01), 8-K 0001140361-26-003933 (2026-02-06; item 2.01), 8-K 0001193125-24-204898 (2024-08-22; item 2.01); formerly CBSTF (type unknown)); EMX Royalty Corp (reporting: terminated 2025-12-08 (15-12G 0001104659-25-119328); equity: delisted 2025-11-13 (25-NSE 0001143313-25-000088); former ticker EMX); Evolution Metals & Technologies Corp. (EMAT); RARE ELEMENT RESOURCES LTD (REEMF)
@@ -658,15 +658,15 @@ Samarium is one of the 17 rare-earth elements. In a samarium-cobalt (SmCo) magne
 - MP Materials Corp. / DE (MP) 16 hits, 10-Q filed 2026-11-06 [only mentions it]
   > As part of our partnership with the United States Department of War (the “DoW”), we have committed to further extend our HREE refining capabilities to include the separation of samarium oxide and to recommission the chlor-alkali facilities at Mountain Pass.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
-- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated rare-earth oxides including samarium oxide and rare-earth metals from Bayan Obo bastnasite/monazite; state-controlled dominant Chinese supplier.
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > First commercial non-Chinese samarium oxide (March 2026) at Kuantan, Malaysia, alongside Dy and Tb.
-- Neo Performance Materials (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Rare-earth separation at Silmet (Estonia), metals and magnet powders; listed as known maker in engine, Sm output not verified.
 - ReElement Technologies (no ticker) [research]
   > High-purity samarium oxide (over 99.9 percent) from recycled material and ore via chromatographic separation.
-- Shenghe Resources Holding (SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shenghe Resources Holding (SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Rare-earth concentrates and oxides including medium/heavy; owns stakes outside China (e.g. Peak Rare Earths, Vital Metals, Ionic Rare Earths).
 - USA Rare Earth (incl. Less Common Metals Ltd, UK) (USAR) [research]
   > Less Common Metals produces rare-earth metals and alloys including samarium metal; Sm metal feed is limited per 10-Q. Rare-earth metals and alloys (LCM, uses samarium metal) and NdFeB magnets (Stillwater, ramping); no SmCo magnet production shown
@@ -710,15 +710,15 @@ Rare earths are 17 related metals that occur in small amounts inside particular 
 - Idaho Strategic Resources, Inc. (IDR) 1 hits, 10-K filed 2024-03-25 [only mentions it]
   > REE and thorium mineralization at Lemhi Pass is found primarily in the REE mineral monazite.
   https://www.sec.gov/Archives/edgar/data/1030192/000165495424003564/njmc_10k.htm
-- Arafura Rare Earths (ASX:ARU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Arafura Rare Earths (ASX:ARU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Nolans (NT) apatite-hosted rare earth project; FID May 2026; first production mid-2029.
-- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Northern Rare Earth (Group) High-Tech (SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Bayan Obo bastnasite/monazite concentrate (mixed light rare earth) and downstream; world's largest light rare earth mine operator, with concentrate supplied by Baotou Steel.
 - China Rare Earth Group / China Rare Earth Resources and Technology (SZSE:000831) [research]
   > Southern ionic clay (heavy rare earth) mining quotas and processing, Jiangxi, Guangdong, Fujian, Guangxi; main source of Dy and Tb.
-- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Monazite-bearing mineral sands concentrate stockpile feeding the Eneabba refinery.
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Mount Weld (Western Australia) monazite-type high-grade concentrate; processed in Kuantan Malaysia and Kalgoorlie; first heavy Dy/Tb output 2026.
 - Mkango Rare Earths (via Crown PropTech SPAC, pending) (reporting: not registered for periodic reporting (425 0001213900-26-128671 2026-12-11); equity: MKAR (proposed; no exchange or periodic report on file)) [research]
   > Songwe Hill (Malawi) rare earth project; proposed US listing via Crown PropTech Acquisitions merger.
@@ -741,19 +741,19 @@ Samarium-cobalt (SmCo) magnets are mostly cobalt by weight: SmCo5 is about 66% c
 - Chilean Cobalt Corp. (COBA) 2 hits, 10-K filed 2024-04-01 [only mentions it]
   > Ore is extracted, processed and converted into either cobalt metal or a cobalt chemical compound and delivered to chemical manufacturers.
   https://www.sec.gov/Archives/edgar/data/1727255/000168316824001989/chilean_i10k-123123.htm
-- CMOC Group (HKEX:3993; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- CMOC Group (HKEX:3993; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Largest DRC cobalt miner and refiner (known to engine)
-- Glencore (LSE:GLEN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) [research]
+- Glencore (LSE:GLEN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) [research]
   > Cobalt metal; holds DLA stockpile cobalt contract up to $900M
 - Jervois Global (no ticker) [research]
   > Idaho cobalt project and Finnish refinery (status in 2026 not verified)
-- Sherritt International (TSX:S; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sherritt International (TSX:S; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refined cobalt metal in Fort Saskatchewan from Cuban mixed sulfides (hypothesis)
-- Sumitomo Metal Mining (TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sumitomo Metal Mining (TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Cobalt refining (known to engine)
-- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Cobalt refining and recycling (known to engine)
-- Zhejiang Huayou Cobalt (SSE:603799; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Zhejiang Huayou Cobalt (SSE:603799; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refined cobalt (known to engine)
 
 Buyers (they say they purchase it): TMC the metals Co Inc. (TMC)
@@ -775,17 +775,17 @@ A sintered neodymium magnet is made on a chain of machines, each doing one step.
   > Vacuum induction melting, strip casting-type and heat-treatment/sintering furnaces; AMG also makes rare earth alloys
 - Chinese magnet-equipment makers (strip casters, HD vessels, jet mills, field presses, sintering furnaces; names not verified) (no ticker) [research]
   > Full NdFeB production lines sold to Chinese magnet makers and most ex-China start-ups
-- Chugai Ro Co. (TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Chugai Ro Co. (TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Industrial and vacuum furnaces (magnet use unconfirmed)
 - Fuji Dempa Kogyo (no ticker) [research]
   > Vacuum and heat-treatment furnaces (magnet use unconfirmed)
-- Hosokawa Micron Corp (Hosokawa Alpine jet mills) (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hosokawa Micron Corp (Hosokawa Alpine jet mills) (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Jet mills and classifiers for fine powders including magnet powder (hypothesis)
 - Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK) (no ticker) [research]
   > Vacuum furnaces and jet mills (Netzsch); magnet use unconfirmed
-- SECO/WARWICK S.A. (Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum heat-treatment and sintering furnaces (magnet use unconfirmed)
-- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces and vacuum sintering furnaces (magnet sintering is a known application; not confirmed by a source I read)
 
 ## Solvent extraction equipment, extractants and acids for rare earth separation
@@ -802,7 +802,7 @@ Rare earths come out of the ground as a mixed concentrate, and the 15-plus eleme
   > Design and technology of Chinese SX separation lines (dominant world know-how); export restricted
 - Hatch (no ticker) [research]
   > Engineering for Aclara's Louisiana heavy rare earth facility (role unconfirmed; tagged on Mining Weekly page)
-- Neo Performance Materials (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Operates SX in Estonia; to provide technical support and design input for Rainbow Rare Earths' Phalaborwa SX circuit
 - Orbital Engineering (no ticker) [research]
   > Led the engineering consortium that estimated Ucore's Louisiana plant capital
@@ -829,7 +829,7 @@ Rare-earth metal is made by dissolving neodymium-praseodymium oxide in a bath of
   > Own-design electrolysis cells and metallization units; USAR says LCM operates molten-salt electrolysis cells, metallothermic furnaces, VIM and strip casting in-house
 - Shenyang Guangtai Vacuum Technology (no ticker) [research]
   > Vacuum metallurgy and magnet furnaces (strip casters, sintering); applying to list on Beijing Stock Exchange
-- ULVAC, Inc. (ULVAC Korea) (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (ULVAC Korea) (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum induction melting furnaces and continuous vacuum sintering furnaces; strip casters for magnet lines
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
@@ -843,15 +843,15 @@ This node is the second source and do-without side of the rare-earth magnet chai
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
 - Carester SAS (Caremag) (no ticker) [research]
   > Magnet recycling and heavy rare earth separation at Lacq; 800 t NdPr, 500 t Dy, 100 t Tb oxide per year ramped
-- CoTec Holdings Corp. (TSX-V:CTH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- CoTec Holdings Corp. (TSX-V:CTH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Equity interest in magnet recycling (HPMS) businesses, which consume scrap
 - Cyclic Materials (no ticker) [research]
   > Chemical recovery of mixed rare earth oxides from end-of-life magnets
-- Daido Steel (Daido Electronics) (TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Daido Steel (Daido Electronics) (TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Heavy-rare-earth-free hot-deformed NdFeB magnets for hybrid traction motors
 - Heraeus Remloy (owned by Mkango's German subsidiary) (no ticker) [research]
   > Recycled NdFeB alloy powder for bonded and hot-deformed magnets (from end-of-life magnets, by melting)
-- Ionic Rare Earths (ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ionic Rare Earths (ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Recycled and refined rare earth oxides from magnet scrap (demo scale)
 - Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions) (reporting: not registered for periodic reporting (425 0001213900-26-128671 2026-12-11); equity: MKAR (proposed; no exchange or periodic report on file)) [research]
   > HyProMag hydrogen magnet-to-magnet recycling in UK, Germany and Texas; Songwe Hill project
@@ -903,7 +903,7 @@ Separating one rare earth from another is done by solvent extraction. A mixed ra
   > Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce.
 - OxyChem (no ticker) [research]
   > Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce.
-- Syensqo (Cyanex phosphinic and phosphonic extractants) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
+- Syensqo (Cyanex phosphinic and phosphonic extractants) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
   > Cyanex 572 and 801, and other Cyanex organophosphorus extractants used in Western rare-earth SX circuits. The ownership and plant of the Cyanex line (ex-Cytec) is not verified.
 - Westlake (WLK) [research]
   > Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce.
@@ -934,13 +934,13 @@ Dysprosium and terbium are the two 'heavy' rare earths that are added to the str
 - IPERIONX Ltd (IPX) 1 hits, 20-F filed 2024-10-30 [only mentions it]
   > Energy Fuels’ evaluation indicates that the earth minerals are suitable as a high-quality feedstock to produce a high purity mixed rare earth carbonate at Energy Fuels’ White Mesa Mill in Utah.
   https://www.sec.gov/Archives/edgar/data/1898601/000114036124044628/ef20031102_ex15-1.htm
-- Aclara Resources Inc. (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aclara Resources Inc. (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Planned ionic clay heavy REE concentrate (Carina, Goias) and Louisiana separation (Project Dynamo); pre-production
 - China Rare Earth Group / China Northern Rare Earth (southern ionic clay and Myanmar-sourced feed) (no ticker) [research]
   > Dominant ionic clay mining and heavy REE separation in Jiangxi, Guangdong, Fujian, plus processing of Myanmar Kachin feed
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated Dy and Tb oxide from Mt Weld concentrate at Gebeng; small volumes (8 t Dy+Tb in one quarter); heavy plant phasing in; agreed to buy Meteoric (Caldeira ionic clay, Brazil)
-- Meteoric Resources (Caldeira, Brazil) (ASX:MEI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Meteoric Resources (Caldeira, Brazil) (ASX:MEI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Caldeira ionic clay project, Pocos de Caldas; agreed to be acquired by Lynas (press)
 - Ramaco Resources (Brook Mine, Wyoming) (METC, METCB, METCI (debt), METCZ (debt)) [research]
   > Prospective coal-hosted REE with monazite and xenotime (Brook Mine)
@@ -961,15 +961,15 @@ A rare-earth magnet is made by melting neodymium, iron and boron under vacuum, c
   > VIM-SC vacuum induction melting and strip-casting furnaces
 - Ipsen International (no ticker) [research]
   > Vacuum heat-treatment furnaces
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum and high-temperature furnaces (general)
-- SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces, including Retech melting systems
 - Shenyang Guangtai Vacuum Technology (no ticker) [research]
   > Vacuum equipment for rare earth permanent magnets
 - TAV Vacuum Furnaces (no ticker) [research]
   > Vacuum furnaces
-- ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Complete magnet lines: vacuum melting and strip-casting, hydrogen decrepitation, jet mill, vacuum sintering furnaces
 
 ## Strip casters, hydrogen decrepitation and field presses
@@ -979,17 +979,17 @@ These are the first machines in a sintered NdFeB magnet plant. A strip caster me
 - MP Materials Corp. / DE (MP) 3 hits, 10-K filed 2026-02-26 [buys it]
   > In the fourth quarter of 2024, the Company commissioned machinery and equipment used in the manufacturing of NdPr metal, including electrolysis cells, and placed into service certain other machinery and equipment necessary for the production of other magnetic precursor products, such as strip casters.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
-- Hosokawa Micron Corp (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hosokawa Micron Corp (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Jet mills and powder processing (Hosokawa Alpine in Germany); believed to supply NdFeB jet mills.
 - NETZSCH (Netzsch-Feinmahltechnik) (no ticker) [research]
   > Inert-gas jet mills and classifiers for NdFeB alloy powder (jet mill only).
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum and high-temperature furnaces; magnet role unverified.
-- SECO/WARWICK S.A. (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; magnet role unverified.
 - Suzhou Torin Drive (no ticker) [research]
   > Equipment maker named as a partner in Northern Rare Earth's October 2024 JV for a 3,000 tpa magnet line (press report).
-- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; believed to supply magnet sintering and melting furnaces (not verified for this node).
 
 ## Magnet swarf and end-of-life magnet scrap (feed)
@@ -1003,7 +1003,7 @@ Magnet scrap is the used or leftover material that recyclers turn back into new 
   > The largest actual scrap processors, holding 86% of Chinese recycling capacity per Argus. One magnet maker's 51%-owned recycling subsidiary has approval for 5,000 t/yr of rare-earth compound and recovered 3,681 t of raw material in 2025 (company not named in the snippet)
 - Cyclic Materials (no ticker) [research]
   > Chemical (long-loop) recovery of rare-earth oxide from magnet-bearing scrap; commercial plant at Mesa, Arizona, September 2026
-- Ionic Rare Earths (ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ionic Rare Earths (ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Magnet recycling and refining (Belfast demo). Ticker and exchange are from my knowledge, not verified
 - MP Materials Corp. (MP) [research]
   > Processes post-industrial and end-of-life magnet scrap into NdPr and heavy rare-earth oxide at Mountain Pass, and makes recycled-content magnets at Independence, Fort Worth, for Apple
@@ -1038,13 +1038,13 @@ A rare-earth metal electrolysis cell is a steel-shelled pot in which neodymium a
   > Tungsten products; supplier to Chinese cell users (not confirmed).
 - Elmet Group Co. (ELMT) [research]
   > Tungsten and molybdenum powder, wire, rod and components; says it is the only US-owned vertically integrated tungsten and molybdenum maker. Rare-earth cell parts not specifically confirmed.
-- Jinduicheng Molybdenum Group (SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Jinduicheng Molybdenum Group (SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Molybdenum products including metal and plate; cell-crucible supply unconfirmed.
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity graphite parts; candidate for anodes and linings outside China.
 - Plansee Group (Plansee SE; includes Global Tungsten & Powders, Towanda PA) (no ticker) [research]
   > Molybdenum and tungsten sintered and worked parts, crucibles and electrodes; GTP makes tungsten powder in the US.
-- Xiamen Tungsten Co. (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Xiamen Tungsten Co. (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Tungsten and molybdenum powders and products; also a rare-earth maker, so it is both supplier and user.
 
 Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Transcode Therapeutics, Inc. (RNAZ); MSC INDUSTRIAL DIRECT CO INC (MSM); Blue Hat Interactive Entertainment Technology (BHATF; reporting: reports not current (latest periodic report 20-F 2025-04-30, 0001731122-25-000634; more than 15 months old); equity: OTC:BHATF (ordinary; cover page 20-F 0001731122-25-000634)); Blue Moon Metals Inc. (BMM); PATTERSON UTI ENERGY INC (PTEN); RARE ELEMENT RESOURCES LTD (REEMF); Sleep Number Corp (reporting: terminated 2026-08-03 (15-12G 0000950103-26-011604); equity: delisted 2026-07-14 (25-NSE 0001354457-26-000682); former ticker SNBR)
@@ -1062,11 +1062,11 @@ Before a magnet is made, neodymium, praseodymium, iron and boron are melted toge
   > Strip casting furnaces for Chinese alloy and magnet makers. Names could not be confirmed. ULVAC also manufactures in China.
 - Consarc Engineering (Inductotherm Group) (no ticker) [research]
   > VIM-SC strip casting furnaces for NdFeB alloy and general VIM/VAR furnaces.
-- SECO/WARWICK S.A. (Retech division) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (Retech division) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; Retech has supplied strip casting equipment for rare-earth magnetic materials.
 - TAV Vacuum Furnaces (no ticker) [research]
   > Vacuum furnaces (sintering, heat treatment); named as a niche competitor in rare-earth equipment.
-- ULVAC, Inc. (Tokyo:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (Tokyo:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Magcaster/FMI continuous vacuum melting and strip casting furnaces for NdFeB alloy, plus vacuum sintering furnaces. Built in China, with a Japan site starting September 2026.
 
 ## Organophosphorus feedstocks for extractants (phosphorus oxychloride, 2-ethylhexanol, alkyl phosphonic and phosphinic intermediates)
@@ -1083,7 +1083,7 @@ Rare-earth separation plants dissolve mixed rare earths in acid and pass the liq
   > Phosphorus-based specialty chemicals; listed among PCl3 producers by market reports; extractant precursors not shown
 - LANXESS (LNXSY (type unknown), LNXSF (type unknown), XETRA:LXS; not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line) [research]
   > Phosphorus chemicals including PCl3 and POCl3 (German export figures show Germany as top PCl3 and POCl3 exporter; attribution to Lanxess from market-report listing only)
-- Syensqo (Cyanex extractants; former Cytec/Solvay) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
+- Syensqo (Cyanex extractants; former Cytec/Solvay) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
   > Finished Cyanex phosphinic/phosphonic extractants (272, 572, 801); own sourcing of phosphine and precursors not verified
 
 ## SX process design, pilot testing and commissioning engineers
@@ -1096,21 +1096,21 @@ Separating rare earths is hard because the 15 or so elements are chemically almo
 - Texas Mineral Resources Corp. (reporting: terminated 2026-08-20 (15-12G 0001213900-26-092138); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001213900-26-089281 (2026-08-14; item 2.01), RW 0001078782-20-000009 (2020-01-09; a registration statement withdrawn), 8-K 0000912282-13-000181 (2013-03-12; item 2.01); formerly TMRC (type unknown)) 1 hits, 10-K filed 2024-11-29 [only mentions it]
   > This tract was purchased for siting the demonstration plant when it is relocated from its present location at Wheatridge, Colorado.
   https://www.sec.gov/Archives/edgar/data/1445942/000183988224042431/tmrc-10k_083124.htm
-- Aclara Resources (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aclara Resources (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > In-house SX flowsheet and demo plant at Virginia Tech; Project Dynamo
 - Hatch Ltd (no ticker) [research]
   > Engineering, test work, pilot plant design and process optimization for rare earth flowsheets (retained by Ramaco; reportedly Aclara Carina in Brazil)
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Operating know-how from Kalgoorlie and Gebeng; heavy RE separation expanding, first samarium oxide reported
 - MP Materials (MP) [research]
   > Operating separation know-how at Mountain Pass
-- Neo Performance Materials (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Owns separation technology and runs Silmet separation plant
 - Orbital Engineering (no ticker) [research]
   > Engineering of Ucore's Louisiana Strategic Metals Complex (Machine A and production lines)
 - Saskatchewan Research Council (SRC) (no ticker) [research]
   > Rare earth process development, pilot SX and metallization at its Saskatoon Rare Earth Processing Facility; contract partner of REalloys and Ucore-linked projects
-- Solvay (Syensqo rare earth unit) (Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) [research]
+- Solvay (Syensqo rare earth unit) (Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) [research]
   > La Rochelle separation plant know-how (press)
 - [note kept private]
   > Its own RapidSX solvent-extraction process and the Louisiana separation plant design; also technology developer
@@ -1149,19 +1149,19 @@ Mines that supply heavy rare earths (ionic clays, xenotime, some monazite) deliv
 - IPERIONX Ltd (IPX) 2 hits, 20-F filed 2026-09-29 [only mentions it]
   > Table 16-2 Titan's forecast Phase 2 (operating years 5 through 14, approximately 2032 through 2041) HREC production of approximately 5,287 tonnes per annum contains approximately 48 tonnes per annum of dysprosium oxide (Dy₂O₃) and approximately 11 tonnes per annum of terbium oxide (Tb₄O₇), based on the TREO distribution in Table 16- 2.
   https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/finalprojecttitantrsipx1.htm
-- Aclara Resources (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aclara Resources (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Planned Louisiana heavy rare earth separation plant for ionic clay MREC. Pilot plant in Virginia.
 - Carester SAS (Caremag) (no ticker) [research]
   > Caremag recycling and separation plant for Dy and Tb oxides from recycled magnets and imported feed. Design 600 t/yr Dy+Tb (unverified).
 - Energy Fuels Inc. (UUUU) [research]
   > Commercial NdPr separation at White Mesa Mill, Utah. Dy and Tb oxide at pilot scale (about 30 kg high-purity Dy oxide). Large heavy expansion approved Q3 2026.
-- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Eneabba refinery under construction (monazite and xenotime to separated oxides including heavy). Not yet producing.
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Separated Dy and Tb oxide at the Malaysia plant (first output May and June 2025). Also samarium (from March 2026) and NdPr.
-- Neo Performance Materials (Silmet) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials (Silmet) (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Small separation line producing separated Dy and Tb oxides from MREC, plus other light and heavy separated oxides.
-- Solvay (La Rochelle) (Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) [research]
+- Solvay (La Rochelle) (Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) [research]
   > Rare earth separation at La Rochelle, mainly Ce, La and light and mixed products. Heavy rare earth output not verified.
 - [note kept private]
   > Planned RapidSX heavy and light rare earth separation in Louisiana. Not checked in this pass.
@@ -1174,15 +1174,15 @@ Samarium-cobalt (SmCo) magnets are roughly 50-60% cobalt by weight, alloyed with
 
 - Electra Battery Materials (ELBM) [research]
   > Not yet producing; will make cobalt sulfate (battery grade), not alloy metal, from Q4 2027.
-- Glencore (Nikkelverk Norway; Kokkola Finland) (LSE:GLEN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) [research]
+- Glencore (Nikkelverk Norway; Kokkola Finland) (LSE:GLEN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) [research]
   > Refined cobalt metal; also main hydroxide feed to Electra through 2031. Not verified from a primary source.
 - Jervois Global (no ticker) [research]
   > Formerly cobalt chemicals at Kokkola and Idaho mine; current status not verified.
-- Sherritt International (TSX:S; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sherritt International (TSX:S; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refined cobalt metal (briquettes/rounds) from Moa nickel-cobalt mixed sulfides refined at Fort Saskatchewan. Not verified this run.
-- Sumitomo Metal Mining (TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sumitomo Metal Mining (TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Electrolytic cobalt from nickel refining (Niihama); also 12.8% owner of Vale Base Metals. Not verified this run.
-- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Cobalt refining/specialty cobalt products (mainly battery and chemical; metal status not verified).
 - Vale Base Metals (Vale S.A.) (VALE) [research]
   > Refined cobalt metal as cobalt rounds at Port Colborne (Ontario) and Long Harbour (Newfoundland), as nickel by-product; Vale Base Metals owns 87.2%, Sumitomo Metal Mining the rest.
@@ -1216,7 +1216,7 @@ Making a sintered neodymium magnet needs a fixed line of machines: a strip caste
 - ENERGY FUELS INC (UUUU) 1 hits, 10-Q filed 2026-11-04 [buys it]
   > It has twelve furnaces installed and one strip caster, with installed alloy nameplate production capacity of approximately 1,300 tpa of neodymium-iron-boron (“ NdFeB ”) alloy.
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm
-- Hosokawa Micron (Hosokawa Alpine jet mills) (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hosokawa Micron (Hosokawa Alpine jet mills) (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Jet mills (Alpine) and classifiers; Hosokawa Micron has a rare-earth magnet powder application page.
 - Netzsch (Netzsch Grinding and Dispersing) (no ticker) [research]
   > Jet mills and ultrafine classifiers for NdFeB alloy under inert gas.
@@ -1261,19 +1261,19 @@ A sintered neodymium magnet is made by melting the alloy in a vacuum, pouring it
   > Vacuum induction melting and strip casting furnaces; named as a competitor to ULVAC in the trade article.
 - Consarc (Inductotherm) (no ticker) [research]
   > Vacuum induction melting and strip casting furnaces (named in trade article).
-- Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Jet mills, classifiers and powder processing for NdFeB (Alpine).
 - Ipsen (no ticker) [research]
   > Vacuum sintering and heat treatment furnaces; magnet use not verified.
 - NETZSCH Group (Netzsch-Feinmahltechnik) (no ticker) [research]
   > Fine grinding and jet-mill/classifier systems; magnet use not verified.
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; magnet use not verified.
-- SECO/WARWICK S.A. (Retech division) (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (Retech division) (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; Retech reportedly supplies strip casting equipment for a US rare-earth magnet project.
 - Shenyang Guangtai Vacuum Technology (no ticker) [research]
   > Complete rare earth magnet equipment lines; 1,000+ sets supplied globally per trade press (the Chinese benchmark, not an ex-China builder).
-- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Complete sintered NdFeB production lines: vacuum induction melting, strip casting, hydrogen decrepitation, jet milling, vacuum sintering furnaces; sold in Korea via ULVAC Korea.
 
 Buyers (they say they purchase it): AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); QuantumScape Corp (QS); AMBARELLA INC (AMBA); LOCKHEED MARTIN CORP (LMT); STANLEY BLACK & DECKER, INC. (SWK); Chilean Cobalt Corp. (COBA); Evolution Metals & Technologies Corp. (EMAT); ACUITY INC. (DE) (AYI)
@@ -1284,19 +1284,19 @@ A strip caster is the machine that turns molten neodymium-iron-boron (NdFeB) all
 
 - ALD Vacuum Technologies (AMG Critical Materials) (parent Euronext Amsterdam:AMG) [research]
   > Vacuum induction melting and strip casting furnaces
-- Atlas Copco (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Atlas Copco (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry, oil-sealed and Roots pump trains used on melting and casting furnaces
 - Consarc Corporation (Inductotherm Group) (no ticker) [research]
   > Vacuum induction strip-casting furnaces (VIM-SC) including full vessel, pumping and wheel
-- Ebara Corporation (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ebara Corporation (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry vacuum pumps (also via Osaka Vacuum)
 - Pfeiffer Vacuum Technology (Busch Group) (no ticker) [research]
   > Roots blowers, dry and rotary-vane pumps for furnaces
-- SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum induction melting furnaces (possible strip casters)
 - Shenyang Guangtai Vacuum Technology (no ticker) [research]
   > Vacuum furnaces and equipment, said to be used for rare-earth permanent magnets; strip-caster capacity not stated
-- ULVAC, Inc. (rare-earth magnet vacuum melting/strip casting furnaces; ULVAC Korea, ULVAC China subsidiaries) (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (rare-earth magnet vacuum melting/strip casting furnaces; ULVAC Korea, ULVAC China subsidiaries) (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Complete strip-casting/vacuum melting furnaces (vessel, pumping, wheel) plus vacuum sintering, hydrogen decrepitation and jet-mill equipment for NdFeB magnet makers; also makes its own vacuum pumps.
 
 ## Rare earth fluorides and LiF-NdF3 electrolyte salts, graphite anodes, W/Mo cathodes
@@ -1345,7 +1345,7 @@ Rare-earth magnets need small amounts of dysprosium (Dy) and terbium (Tb), the '
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm
 - China Rare Earth Group and China Northern Rare Earth (SSE:600111), China Rare Earth Resources and Technology (SZSE:000831), Shenghe Resources (SSE:600392) (no ticker) [research]
   > Southern ionic clay and imported Myanmar and Laos clay feed, the incumbent heavy REE feedstock. Public tickers are in the engine already. I read no filing for them in this pass, so this rests on the engine's map record and my own knowledge.
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Mt Weld monazite-type concentrate feeding its own Malaysian separation, including heavy rare earths. Per the chain map, about 23 t of Dy plus Tb in the Sep 2026 quarter, which is a separation figure. No filing was read for feed volumes in this pass.
 - MP Materials (MP) [research]
   > Mixed heavy rare earth product (Sm, Eu, Gd and others) as a by-product stream from Mountain Pass bastnasite; $31.6M sale in 2026. Not a clay or xenotime maker. Its own Dy and Tb content was not confirmed here.
@@ -1374,7 +1374,7 @@ Monazite, one of the main rare-earth ores, contains naturally radioactive thoriu
 - IPERIONX Ltd (IPX) 2 hits, 20-F filed 2026-09-29 [only mentions it]
   > 10.6 Deleterious Elements Deleterious elements such as iron, magnesium, uranium, thorium, chromium, and vanadium are present at low levels and can negatively impact the marketability of heavy mineral sands products, especially uranium and thorium.
   https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/finalprojecttitantrsipx1.htm
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Operates separation at Gebeng, Malaysia, which processes monazite-type feed and must hold Malaysian radioactive residue licences. Residue handling itself not confirmed in this pass.
 
 Buyers (they say they purchase it): COGENT COMMUNICATIONS HOLDINGS, INC. (CCOI); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); IAMGOLD CORP (IAG); ANFIELD ENERGY INC. (AEC); Chilwa Minerals Ltd (CHWM); NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown)); THUNDER MOUNTAIN GOLD INC (THMG); Tactical Resources Corp. (TREO)
@@ -1392,11 +1392,11 @@ Monazite, the rare-earth mineral found in beach-sand deposits, naturally contain
   > Holds the Utah radioactive materials licence at White Mesa Mill and processes monazite-derived REE feed, including thorium- and uranium-bearing streams. It treats the uranium and radioactive elements and sends the cleaned solution to separation. Thorium handling rate and volumes not found.
 - IREL (India) Ltd (no ticker) [research]
   > Long-standing state processor of monazite sand with thorium handling under Indian atomic energy rules (from my knowledge).
-- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Iluka Resources (ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Monazite-bearing mineral-sands stockpile and the Eneabba refinery project (under construction, not producing). Could not confirm licence status in this pass.
-- Kenmare Resources plc (KMR (listings unpaired: LSE / EURONEXT DUBLIN); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Kenmare Resources plc (KMR (listings unpaired: LSE / EURONEXT DUBLIN); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Mineral sands miner with monazite in its streams, from engine records. Could not confirm thorium licensing or a monazite product today.
-- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lynas Rare Earths (ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Understood to hold the Malaysian licence for cracking and leaching of thorium-bearing concentrate at its Kuantan/LAMP plant, but I could not confirm this today from a source read in this pass.
 - Tronox Holdings plc (TROX) [research]
   > Co-produces and supplies monazite concentrate from titanium mineral sands mining; says it removes uranium and thorium before sale. It is a feed supplier, not a thorium-licensed rare-earth processor.
@@ -1408,27 +1408,27 @@ A vacuum furnace is a sealed steel chamber that is pumped nearly empty of air an
 - MP Materials Corp. / DE (MP) 2 hits, 10-K filed 2026-02-26 [only mentions it]
   > The multiple electric heating elements are designed to maximize temperature control and stability throughout the rotary kiln so that the targeted LOI (loss on ignition) is achieved in the concentrate prior to leaching.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm
-- AMG Critical Materials (ALD Vacuum Technologies) (Euronext Amsterdam:AMG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- AMG Critical Materials (ALD Vacuum Technologies) (Euronext Amsterdam:AMG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces (ALD); hot-zone content unverified.
 - Elmet Group Co. (Elmet Technologies) (ELMT) [research]
   > Molybdenum and tungsten components (including TZM, HCT and lanthanated molybdenum), with its filing naming heat treatment furnaces and vacuum processing among end uses. Whether it sells finished heating elements or heat shields for magnet sintering furnaces is not stated in the passages I read.
-- Ibiden Co., Ltd. (Tokyo Stock Exchange:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
+- Ibiden Co., Ltd. (Tokyo Stock Exchange:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > Isostatic graphite (engine record); magnet use not verified.
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite parts and rigid/soft graphite felt insulation (Calcarb); unverified for magnet furnaces.
 - Plansee Group (no ticker) [research]
   > Molybdenum and TZM sheet, rod and furnace components (hot-zone metal parts); from engine records and own knowledge.
-- SECO/WARWICK S.A. (Retech) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (Retech) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; hot-zone content unverified.
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite and carbon-fibre felt furnace insulation and graphite parts; unverified for magnet furnaces.
 - Schunk Carbon Technology / Schunk Xycarb (no ticker) [research]
   > Graphite and graphite felt parts; unverified.
-- Tokai Carbon Co., Ltd. (Tokyo Stock Exchange:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (Tokyo Stock Exchange:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and fine carbon products; hot-zone parts per engine records, unverified for magnet furnaces.
-- Toyo Tanso Co., Ltd. (Tokyo Stock Exchange:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (Tokyo Stock Exchange:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and graphite furnace parts (heaters, insulation) per the engine's aero-engine chain record; magnet-furnace use not confirmed by me.
-- ULVAC, Inc. (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum sintering furnaces and vacuum pumps, per the data-center-cooling chain's magnet-furnaces node; hot-zone supply in-house is likely but unconfirmed. Backlog not checked (search budget exhausted).
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); LUXFER HOLDINGS PLC (reporting: terminated 2026-11-30 (15-12G 0002077096-26-000369); equity: delisted 2026-11-19 (25-NSE 0000876661-26-000936); former ticker LXFR); NATIONAL GRID PLC (NGG, NGGTF (type unknown), NEWEN (type unknown), NMKBP (type unknown), NMKCP (type unknown), NMPWP (type unknown)); NightFood Holdings, Inc. (NGTF)
@@ -1442,7 +1442,7 @@ A jet mill grinds the brittle neodymium-iron-boron alloy into a very fine powder
   https://www.sec.gov/Archives/edgar/data/1588084/000147793226003132/tanh_20f.htm
 - Chinese magnet-equipment makers (names unverified) (no ticker) [research]
   > Jet mills for sintered NdFeB lines; the engine notes names are unverified. Not listed or identified here.
-- Hosokawa Micron Corp (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hosokawa Micron Corp (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > NdFeB jet mills (AFG-R fluidized-bed counter jet mill) Alpine-brand jet mills and classifiers (e.g. fluidized-bed opposed jet mills); the Alpine AFG fluidized-bed jet mill was used in lithium carbonate test work in an SEC exhibit. Use for oxygen-free NdFeB service not confirmed in any filing I read.
 - Netzsch (Netzsch-Feinmahltechnik) (no ticker) [research]
   > Jet mills and classifier mills per map record; not confirmed in this pass.
@@ -1464,13 +1464,13 @@ These are ceramic bowls and linings that hold molten metal inside melting furnac
 
 - Almath Crucibles (no ticker) [research]
   > Alumina, magnesia and zirconia crucibles for induction and vacuum melting
-- Krosaki Harima Corp. (TSE:5352; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Krosaki Harima Corp. (TSE:5352; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refractories; fine-ceramic crucibles unconfirmed
-- Morgan Advanced Materials (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Morgan Advanced Materials (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Advanced ceramic and carbon crucibles including VIM-grade; rare-earth magnet use unconfirmed
-- Nippon Crucible Co. (TSE:5355; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Crucible Co. (TSE:5355; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite and ceramic crucibles; rare-earth use unconfirmed
-- Vesuvius plc (LSE:VSVS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Vesuvius plc (LSE:VSVS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refractory and crucible products for foundry and steel; rare-earth melting use unconfirmed
 
 ## Neodymium fluoride, lithium fluoride and HF-derived salt electrolyte
@@ -1493,11 +1493,11 @@ These are the electrical boxes that feed the furnaces used to make rare-earth me
   https://www.sec.gov/Archives/edgar/data/880807/000143774926018542/amsc20260331_10k.htm
 - Consarc / Inductotherm Group (incl. Pillar, Inductoheat) (no ticker) [research]
   > VIM furnaces with integrated induction supplies; Inductotherm builds its own power supplies (hypothesis).
-- Daihen Corp (TSE:6622; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Daihen Corp (TSE:6622; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Power supplies and high-frequency power sources (hypothesis for furnace use).
-- Fuji Electric (TSE:6504; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fuji Electric (TSE:6504; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Industrial rectifiers and power electronics (hypothesis; electrolysis rectifier use not confirmed).
-- Neturen Co., Ltd. (TSE:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neturen Co., Ltd. (TSE:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Induction heating equipment and power supplies (hypothesis; unconfirmed for rare-earth melting).
 - Park-Ohio Holdings (Ajax TOCCO Magnethermic, Ajax Tocco de Mexico) (PKOH) [research]
   > Induction heating and melting systems with their power supplies (Ajax TOCCO Magnethermic), mainly forging and melting, not confirmed for rare earth.
@@ -1512,11 +1512,11 @@ A mixer-settler is a pair of connected tanks. In the first tank (the mixer) a ra
   > Presumed to build the hundreds-stage banks for Chinese separators. No named company, listing or document found in this pass.
 - De Dietrich Process Systems (no ticker) [research]
   > Glass-lined and turnkey multistage liquid-liquid extraction and mixer-settler plant, DN50 to DN1000 pilot to industrial scale, per its site. Ownership not verified (possible Pfaudler group, hypothesis).
-- Metso (VSF X solvent extraction plant) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Metso (VSF X solvent extraction plant) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > VSF X solvent extraction plant units (mixer-settlers) for hydrometallurgy. Metso is listed as known maker in the engine; the product page is a search snippet only. Rare-earth reference not confirmed.
 - Small Indian fabricators (e.g. Plastochem Fabrication India Pvt Ltd, Mumbai) (no ticker) [research]
   > Stainless/mild-steel mixer-settler units per IndiaMART listings. Not confirmed for rare earths or for FRP/PP.
-- Technip Energies (Krebs mixer-settlers) (Euronext Paris:TE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Technip Energies (Krebs mixer-settlers) (Euronext Paris:TE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Krebs mixer-settlers for solvent extraction; the vendor flysheet says they are used in SX plants globally for 40 years, with applications including rare earths. This pass did not confirm a rare-earth plant reference.
 
 Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown))
@@ -1543,13 +1543,13 @@ After rare earths are separated into individual elements in liquid form, they mu
 - DENISON MINES CORP. (DNN) 3 hits, 40-F filed 2026-03-30 [buys it]
   > ● Four batch testing campaigns in 2021 and 2022, by SRC, of the following circuits: Iron and radium precipitation (using NaOH and lime), yellowcake (“ YC ”) precipitation, YC drying/calcining, and two stages of effluent treatment ● Five zero valent iron (“ ZVI ”) tests in 2022, by SRC, using fixed bed columns, for selenium removal as option for third stage of the effluent treatment ● Tests conducted in 2022 of third-party proprietary ion exchange and electroreduction (“ IX/ER ”) technology, as an option for selenium removal for third stage of the effluent treatment. In 2024 and 2025, metallurg...
   https://www.sec.gov/Archives/edgar/data/1063259/000110465926036912/dnn-20251231xex99d1.htm
-- Alfa Laval (Nasdaq Stockholm:ALFA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Alfa Laval (Nasdaq Stockholm:ALFA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Industrial decanter centrifuges for solid-liquid separation; rare-earth use unconfirmed
-- Andritz (Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Andritz (Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Filter presses, centrifuges and thermal processing equipment; rare-earth use unconfirmed
 - FLSmidth (FLS, Nasdaq Copenhagen:FLS) [research]
   > Kilns, calciners and filtration equipment for minerals; rare-earth use unconfirmed
-- Metso (Outotec) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Metso (Outotec) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Rotary kilns, thermal processing and Larox filter presses for mineral and chemical plants; not confirmed for rare-earth oxalate service
 
 Buyers (they say they purchase it): CEMENTOS PACASMAYO SAA (CPAC); LITHIUM AMERICAS CORP. (LAC); PERPETUA RESOURCES CORP. (PPTA); Sibanye Stillwater Ltd (SBSW, SBYSF (type unknown)); ENTERGY CORP /DE/ (ETR); Heliogen, Inc. (reporting: terminated 2025-08-12 (15-12G 0001213900-25-074796); equity: delisted 2025-08-11 (8-K 0001213900-25-073828); former ticker HLGN; formerly HLGNW (warrant; delisted)); TMC the metals Co Inc. (TMC)
@@ -1567,7 +1567,7 @@ Rare-earth elements come out of the ground mixed together and must be pulled apa
   > Rare-earth SX plant design and mixer-settler banks, believed to dominate. Not confirmed with a source.
 - Hatch Ltd (no ticker) [research]
   > Process engineering for rare-earth SX plants (named in the map as engineer for rare-earth SX; no filing read confirming).
-- Metso Corporation (Metso Outotec) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Metso Corporation (Metso Outotec) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Hydrometallurgy and SX plant engineering and equipment (Outotec heritage). Rare-earth mixer-settler supply specifically NOT confirmed.
 
 Buyers (they say they purchase it): ARGAN INC (AGX); CCO HOLDINGS LLC (reporting: current (10-Q 2026-11-06, 0001271833-26-000018); equity: delisted 2009-03-31 (8-K 0001091667-09-000055)); CHARTER COMMUNICATIONS, INC. /MO/ (CHTR, CHTRP (preferred)); RARE ELEMENT RESOURCES LTD (REEMF); ioneer Ltd (IONR, GSCCF (type unknown)); ADURO CLEAN TECHNOLOGIES INC. (ADUR); BARRICK MINING CORP (B); CEMTREX INC (CETX, CETXP (type unknown))
@@ -1614,7 +1614,7 @@ This is the standard heavy equipment used to dig ionic-clay rare-earth deposits 
   https://www.sec.gov/Archives/edgar/data/1013131/000110465926053101/tmb-20251231x20f.htm
 - FLSmidth & Co (FLS, Nasdaq Copenhagen:FLS) [research]
   > Thickeners, filters, grinding and processing plant (hypothesis, from my knowledge). No filing quote opened.
-- Metso Corporation (Metso Outotec) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Metso Corporation (Metso Outotec) (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Crushers, grinding mills, thickeners, filters, hydrometallurgy and precipitation plants. Metso:Outotec is named for process guarantees in SEC technical reports.
 
 Buyers (they say they purchase it): AGNICO EAGLE MINES LTD (AEM, AEMRF (type unknown)); ALAMOS GOLD INC (AGI); Wheaton Precious Metals Corp. (WPM); Equinox Gold Corp. (EQX); First Mining Gold Corp. (FFMGF); EMX Royalty Corp (reporting: terminated 2025-12-08 (15-12G 0001104659-25-119328); equity: delisted 2025-11-13 (25-NSE 0001143313-25-000088); former ticker EMX); Star Gold Corp. (SRGZ); ioneer Ltd (IONR, GSCCF (type unknown))
@@ -1623,7 +1623,7 @@ Buyers (they say they purchase it): AGNICO EAGLE MINES LTD (AEM, AEMRF (type unk
 
 Samarium metal cannot be made by the usual molten-salt electrolysis used for neodymium, because samarium oxide is too stable and the metal is volatile. It is made by heating samarium oxide with a reducing metal (lanthanum or misch metal) in a sealed vessel under high vacuum, so the samarium boils off as a vapour and condenses as pure metal on a cooler surface (reduction-distillation). That needs a vacuum furnace with an induction or resistance heater and a vessel that does not react with hot rare-earth metal, typically tantalum (sometimes molybdenum or tungsten) crucibles and condensers. The metal feeds the samarium-cobalt alloy melt, whose magnets go into defense and high-temperature motors. There is no dedicated Western listed maker of this furnace that I could confirm. Rare-earth metal makers (mostly in China) usually build or order custom furnaces from domestic vacuum-metallurgy builders, and tantalum sheet and fabricated crucibles come from a small group of tantalum processors. It is hard mainly because the furnace is custom, the tantalum is expensive and scarce, and the process knowledge sits inside the few metal producers. Evidence found here is thin: the web-search budget was exhausted and SEC full-text search returned no filer that sells such furnaces. Everything below is mostly hypothesis.
 
-- AMG Critical Materials (ALD Vacuum Technologies) (Euronext Amsterdam:AMG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- AMG Critical Materials (ALD Vacuum Technologies) (Euronext Amsterdam:AMG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum induction and melting furnaces (ALD); not confirmed to supply Sm distillation furnaces.
 - Chinese vacuum-metallurgy furnace builders (names not verified) (no ticker) [research]
   > Presumed custom rare-earth metal reduction/distillation furnaces for domestic metal producers. Unconfirmed; no source read.
@@ -1645,11 +1645,11 @@ A vacuum induction melting (VIM) furnace melts metals inside a sealed steel vess
   > Custom vacuum induction melting and casting furnaces. Rare-earth strip-caster and SmCo-specific supply was not confirmed in this pass.
 - Consarc Corporation (Inductotherm Group) (no ticker) [research]
   > Vacuum induction melting furnaces. Rare-earth strip-caster supply was not confirmed.
-- SECO/WARWICK (incl. Retech) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK (incl. Retech) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces and Retech melting systems. Magnet-alloy VIM supply is not confirmed. No backlog figure was found in this pass.
 - Shenyang and Xi'an vacuum metallurgy furnace builders (e.g. Shenyang Guangtai) (no ticker) [research]
   > Strip casters and VIM furnaces for Chinese magnet plants. Names and listings are not verified.
-- ULVAC, Inc. (and ULVAC Korea) (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (and ULVAC Korea) (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Complete vacuum furnace lines for magnet making. ULVAC Korea has supplied equipment to Evolution Metals. SmCo VIM specifically was not confirmed.
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
@@ -1676,17 +1676,17 @@ A hot zone is the heated core of a vacuum furnace: a box-like chamber made of he
 - Enpro Inc. (NPO) 6 hits, 10-K filed 2026-02-19 [buys it]
   > Our Sealing Technologies segment uses PTFE, aramid fibers, specialty elastomers, elastomeric compounds, graphite and carbon, common, exotic and precious metals, cold-rolled steel, leather, aluminum die castings, powdered metal components, electronic assemblies, various fibers, resins, chemicals and powders.
   https://www.sec.gov/Archives/edgar/data/1164863/000162828026009798/npo-20251231.htm
-- Mersen SA (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen SA (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite parts and graphite felt insulation for furnaces (hypothesis; its Entegris competitor mention is for other graphite products). Backlog or order-book figures were not checked.
 - Plansee Group (no ticker) [research]
   > Molybdenum and tungsten heating elements and heat shields for vacuum furnaces (hypothesis; knowledge only).
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and extruded graphite and furnace graphite parts (hypothesis).
 - Schunk Carbon Technology (no ticker) [research]
   > Graphite furnace components (hypothesis).
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and graphite products (hypothesis); furnace hot-zone supply not confirmed.
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite blocks and machined graphite parts including furnace heaters and insulation (hypothesis from knowledge; not confirmed in a source this pass).
 
 Buyers (they say they purchase it): BIOGEN INC. (BIIB); FORD MOTOR CO (F, F-PB (debt), F-PC (debt), F-PD (debt)); Greenwave Technology Solutions, Inc. (GWAV); Lucent, Inc. (LUCN (type unknown); reporting: terminated 2025-06-20 (15-12G 0001139020-25-000178); equity security unresolved); QuantumScape Corp (QS); Wheaton Precious Metals Corp. (WPM); AMERICAN BATTERY TECHNOLOGY Co (ABAT); Ace Green Recycling, Inc. (AGXIW (type unknown); reporting: terminated 2026-12-09 (15-15D 0001753926-26-002362); equity security unresolved)
@@ -1706,15 +1706,15 @@ A vacuum pump removes air from a sealed chamber. Rare-earth metals such as neody
 - IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [only mentions it]
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
-- Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry and oil-sealed rough pumps, turbomolecular and other high-vacuum pumps, Roots boosters; Edwards and Leybold brands
 - Busch Group (incl. Pfeiffer Vacuum Technology) (no ticker) [research]
   > Dry screw, claw and vane pumps; Pfeiffer turbomolecular pumps. Busch bought Pfeiffer in 2023-24 (my knowledge, not verified here).
-- Ebara Corporation (incl. Osaka Vacuum) (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ebara Corporation (incl. Osaka Vacuum) (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry vacuum pumps (semiconductor-focused), turbomolecular pumps via Osaka Vacuum
-- Shimadzu Corporation (TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) [research]
+- Shimadzu Corporation (TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) [research]
   > Turbomolecular pumps
-- ULVAC Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry, oil-sealed and cryogenic vacuum pumps, plus furnaces that use them
 
 Buyers (they say they purchase it): 908 Devices Inc. (MASS)
@@ -1725,11 +1725,11 @@ Making a rare-earth magnet starts by melting neodymium, iron and boron (or samar
 
 - ALD Vacuum Technologies (AMG Critical Materials) (no ticker) [research]
   > Vacuum induction melting and strip-casting furnaces, which integrate induction supplies. Whether it makes the power supply in-house or buys it was not confirmed.
-- Electrotherm (India) Ltd (NSE:ELECTHERM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Electrotherm (India) Ltd (NSE:ELECTHERM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Induction furnaces for foundries and steel in India, my knowledge. It is not confirmed as a maker for rare-earth melting. Not verified.
 - Inductotherm Group (incl. Consarc, ABP Induction, Inductoheat) (no ticker) [research]
   > Largest induction melting and heating group, with medium-frequency power supplies and vacuum melting furnaces. Named as a known maker in the engine's map record, which is the only evidence (my knowledge, not verified from a primary source).
-- Neturen Co., Ltd. (Tokyo Stock Exchange:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neturen Co., Ltd. (Tokyo Stock Exchange:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Induction heating equipment, Japan. It is in the engine's list, but I could not confirm that it makes magnet-melting power supplies. My knowledge, not verified.
 - Park-Ohio Holdings Corp (Ajax TOCCO Magnethermic) (PKOH) [research]
   > Induction heating and melting systems and power supplies, transformers and inverters. Ajax TOCCO is a subsidiary listed in the 10-K exhibit 21.1.
@@ -1761,11 +1761,11 @@ A rare-earth magnet starts as a molten alloy of neodymium, iron and boron. The a
 - UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (reporting: terminated 2025-02-03 (15-12G 0001193125-25-018936); equity: delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP) 1 hits, 10-K filed 2024-03-29 [buys it]
   > We produce a wide variety of specialty steel grades using several manufacturing processes including vacuum induction melting (“VIM”), vacuum-arc remelting (“VAR”), electro-slag remelting (“ESR”) and argon oxygen decarburization (“AOD”).
   https://www.sec.gov/Archives/edgar/data/931584/000143774924010032/usap20231231c_10k.htm
-- Atlas Copco (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Atlas Copco (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry and Roots vacuum pumps (Edwards, Leybold) used on furnaces
 - Busch Group (incl. Pfeiffer Vacuum Technology) (no ticker) [research]
   > Vacuum pumps (Busch Roots/screw; Pfeiffer)
-- Ebara Corporation (Tokyo Stock Exchange:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ebara Corporation (Tokyo Stock Exchange:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry vacuum pumps (mainly semiconductor)
 - Inductotherm Group (incl. Consarc) (no ticker) [research]
   > Induction melting power supplies and VIM furnaces
@@ -1773,7 +1773,7 @@ A rare-earth magnet starts as a molten alloy of neodymium, iron and boron. The a
   > Vacuum pumps and compressors (Gardner Denver and Nash lines), general industrial; use in rare-earth furnaces not confirmed
 - Park-Ohio Holdings (Ajax Tocco Magnethermic) (PKOH) [research]
   > Induction heating and melting equipment and power supplies (Ajax Tocco, Ajax Magnethermic)
-- ULVAC Inc. (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC Inc. (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum pumps and VIM/vacuum sintering furnaces (the furnace builder, with pumps in-house); ULVAC Korea contracted to supply EMAT furnaces
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
@@ -1819,7 +1819,7 @@ Long-loop recycling means magnet scrap is chemically taken back to pure rare-ear
   > Caremag magnet recycling and heavy-REE separation plant at Lacq. NOT producing as of 2026-07-23 source (under construction, commissioning late 2026). Listed to keep planned separate from producing.
 - Cyclic Materials (no ticker) [research]
   > Recycling of rare-earth magnets to oxides (hydromet); from engine map and my knowledge, not verified in this pass.
-- Ionic Rare Earths (ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ionic Rare Earths (ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Magnet recycling (Belfast, via Ionic Technologies); output and status not verified in this pass.
 - MP Materials Corp. (MP) [research]
   > Operates primary rare-earth separation at Mountain Pass; states its operations incorporate magnet recycling capabilities, with a dedicated scaled recycling line still to be built for Apple. Whether recycled scrap is processed through the hydromet circuit at commercial volume today is not confirmed.
@@ -1840,13 +1840,13 @@ Tungsten is a very hard, heat-resistant metal. In a rare-earth metal electrolysi
   https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm
 - A.L.M.T. Corp. (parent TYO:5802) [research]
   > Tungsten and molybdenum powder and products (Japan); unverified here
-- China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) (SZSE:000657, SZSE:002378; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) (SZSE:000657, SZSE:002378; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > APT and powder; unverified
 - Global Tungsten & Powders (Plansee Group) (no ticker) [research]
   > APT-derived tungsten powders (Towanda PA); engine record, not verified in this pass
-- Masan High-Tech Materials (H.C. Starck Solutions) (HOSE:MSR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Masan High-Tech Materials (H.C. Starck Solutions) (HOSE:MSR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
-- Xiamen Tungsten Co. (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Xiamen Tungsten Co. (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > APT, tungsten powder, carbide; engine record, not verified here
 
 Buyers (they say they purchase it): PATTERSON UTI ENERGY INC (PTEN)
@@ -1857,19 +1857,19 @@ Rare-earth metal (neodymium-praseodymium) is made by dissolving oxide in molten 
 
 - Entegris, Inc. (POCO Graphite) (ENTG) [research]
   > POCO fine-grain graphite, aimed at semiconductor and EDM
-- Fangda Carbon New Material Co., Ltd. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material Co., Ltd. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite electrodes and isostatic/specialty graphite; most likely local supplier type for Chinese rare-earth cells
-- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
+- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > Fine-grain isostatic graphite (a minor business within a larger electronics/ceramics group)
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and extruded graphite grades and machined graphite
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and extruded specialty graphite
 - Schunk Carbon Technology (no ticker) [research]
   > Fine-grain and specialty graphite
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and fine-grain graphite (plus electrodes, carbon black)
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic fine-grain graphite blocks and machined parts (largest Japanese isostatic maker by common industry account)
 
 Buyers (they say they purchase it): Black Stone Minerals, L.P. (BSM); CEMENTOS PACASMAYO SAA (CPAC); Kimbell Royalty Partners, LP (KRP); ALBEMARLE CORP (ALB, ALB-PA (preferred)); Angel Studios, Inc. (ANGX); BHP Group Ltd (BHP, BHPLF (type unknown)); Horizon Quantum Holdings Ltd. (HQ, HQWWW (warrant))
@@ -1899,11 +1899,11 @@ Molybdenum is a hard, high-melting metal. To make a molybdenum crucible you star
   Checked: molybdenum oxide
   > , copper and molybdenum concentrate, copper anode, copper cathode, copper rod, molybdenum oxide, and high-purity molybdenum chemicals and other metallurgical products).
   https://www.sec.gov/Archives/edgar/data/831259/000083125924000011/fcx-20231231.htm
-- CMOC Group (HKEX:3993, SSE:603993; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- CMOC Group (HKEX:3993, SSE:603993; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Molybdenum oxide from its mining operations; unconfirmed this pass.
-- Jinduicheng Molybdenum Group (SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Jinduicheng Molybdenum Group (SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > China's large primary moly producer (mine, oxide, powder); on the map as a known maker. Not confirmed from a source in this pass.
-- Molymet (Molibdenos y Metales) (Santiago:MOLYMET; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Molymet (Molibdenos y Metales) (Santiago:MOLYMET; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > World's largest independent moly roaster (technical oxide, ammonium molybdate); from knowledge, not confirmed this pass.
 - Plansee Group (no ticker) [research]
   > Mo powder, sintered Mo plate, crucibles (known maker on the map; not confirmed this pass). Owns Global Tungsten & Powders.
@@ -1928,15 +1928,15 @@ Magnet alloy (neodymium, iron, boron) is melted in a vacuum induction furnace an
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 - Chinese isostatic graphite makers (e.g. Fangda Carbon 600516.SS, others) (no ticker) [research]
   > Isostatic graphite; likely supplies Chinese magnet makers (hypothesis, unverified)
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite furnace hot zones and felt (Calcarb); not confirmed for magnets
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and carbon-carbon furnace parts; not confirmed for magnets
 - Schunk Carbon Technology / Xycarb (no ticker) [research]
   > Graphite and hot zones (hypothesis)
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fine-grain graphite for industrial furnaces/semiconductor; not confirmed for magnet furnaces
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and machined graphite furnace parts (heaters, crucibles) - not confirmed for rare-earth magnet furnaces
 
 Buyers (they say they purchase it): NightFood Holdings, Inc. (NGTF)
@@ -1966,19 +1966,19 @@ Yellow phosphorus is the pure element, made by heating phosphate rock with sand 
 - Lavoro Ltd (reporting: terminated 2026-03-06 (15-12G 0001554855-26-000204); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 25 0001554855-26-000107 (2026-02-24; a class removed from an exchange), 8-A12B 0001104659-23-026549 (2023-02-28; a class registered for an exchange listing); formerly LVRO (type unknown), LVROW (warrant; delisted)) 3 hits, 20-F filed 2025-12-30 [buys it]
   > Moreover, our private label products use some basic raw materials, most of them mineral commodities, such as yellow phosphorus, acetic acid, CCMP (2-chloro-5-chloromethylpyridine), DMPAT (Dimethyl thiophosphoramidate), and manganese.
   https://www.sec.gov/Archives/edgar/data/1945711/000155485525002351/lvro-20250630.htm
-- Hubei Xingfa Chemicals Group (SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hubei Xingfa Chemicals Group (SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Integrated mine to yellow phosphorus, phosphorus chemicals, glyphosate; believed to make PCl3/POCl3 (not confirmed by a source I read).
 - Italmatch Chemicals (no ticker) [research]
   > Phosphorus specialty chemicals; chloride production unconfirmed (map listing)
 - LANXESS (LNXSY (type unknown), LNXSF (type unknown), XETRA:LXS; not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line) [research]
   > Previously listed by the map as a PCl3/POCl3 maker (Germany); not confirmed in this pass.
-- Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) (SZSE:002895; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) (SZSE:002895; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Phosphate chemicals; yellow phosphorus unconfirmed
 - Taixing Shenlong Chemical and Fu Tong Chemical (China) (no ticker) [research]
   > Named as key PCl3 manufacturers in a market report snippet; ownership not checked
-- Yunnan Yuntianhua Co (SSE:600096; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yunnan Yuntianhua Co (SSE:600096; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Phosphate chemicals and yellow phosphorus (believed; unconfirmed); named as beneficiary in a research report.
-- Zhejiang Xin'an Chemical Industrial Group (SSE:600596; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Zhejiang Xin'an Chemical Industrial Group (SSE:600596; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Described as a PCl3 and POCl3 producer in a market-report search result; ticker is from my knowledge (hypothesis).
 
 Buyers (they say they purchase it): Onex Direct Lending BDC Fund (reporting: current (10-Q 2026-11-02, 0001193125-26-443642); equity: not listed (no ticker in SEC company_tickers_exchange.json))
@@ -1996,7 +1996,7 @@ Phosphine (PH3) is a toxic, flammable gas made from phosphorus. Reacted with ole
 - COHERENT CORP. (COHR) 2 hits, 10-K filed 2024-08-16 [buys it]
   > We have in place emergency response plans with respect to our generation and use of the hazardous gases, which include hydrogen selenide, hydrogen sulfide, arsine, phosphine, and silane.
   https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm
-- Syensqo (Cyanex extractants, ex-Cytec/Solvay) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
+- Syensqo (Cyanex extractants, ex-Cytec/Solvay) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
   > Cyanex phosphinic-acid extractants, which requires phosphine/olefin intermediates. Whether it makes the intermediate in-house is not confirmed.
 
 Buyers (they say they purchase it): ECOPETROL S.A. (EC)
@@ -2008,7 +2008,7 @@ A pilot or demonstration SX plant is a small, continuously running copy of a rar
 - CHEMICAL & MINING CO OF CHILE INC (SQM) 6 hits, 20-F filed 2026-04-22 [only mentions it]
   > Treatability tests are performed at a pilot plant.
   https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm
-- Aclara Resources (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aclara Resources (TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Own demonstration/pilot SX plant and in-house flowsheet for its Project Dynamo
 - Energy Fuels Inc. (UUUU) [research]
   > Pilot-scale Tb and Dy oxide and Gd oxide runs at its White Mesa Mill, alongside commercial-scale NdPr
@@ -2016,11 +2016,11 @@ A pilot or demonstration SX plant is a small, continuously running copy of a rar
   > Engineers and designs pilot and demonstration SX plants; service, not owner-operator
 - Momentum Technologies (no ticker) [research]
   > Dallas-area demonstration plant retrofitted for rare earths; commissioning expected Feb 2026, not confirmed operating
-- Neo Performance Materials Inc. (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neo Performance Materials Inc. (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > New SX line at Silmet, Estonia producing Tb and Dy oxides (commercial plant, not a pilot; listed for context)
 - Orbital Engineering, Inc. (no ticker) [research]
   > Engineering of Ucore Louisiana SMC and SX plants
-- Rainbow Rare Earths Ltd (LSE:RBW; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Rainbow Rare Earths Ltd (LSE:RBW; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Phalaborwa pilot plant, South Africa (final phase launched Jan 2026); SX testwork off-site
 - Rare Element Resources Ltd (REEMF) [research]
   > DoE-consortium Demonstration Plant for Bear Lodge ore (Wyoming); operating status in 2026 not confirmed
@@ -2041,11 +2041,11 @@ Samarium cannot be made like neodymium, which is electrolysed in molten salt. Sa
   > Vacuum induction melting, distillation (Kroll titanium) and vacuum furnaces; rare-earth distillation furnace unconfirmed.
 - Consarc Corporation (Inductotherm Group) (no ticker) [research]
   > Vacuum induction melting and rare-earth furnaces (per engine map; unconfirmed this pass).
-- SECO/WARWICK S.A. (incl. Retech Systems) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (incl. Retech Systems) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces and Retech melting/casting systems; rare-earth Sm distillation furnace unconfirmed.
 - Shenyang Guangtai Vacuum Technology and other Chinese builders (no ticker) [research]
   > Rare-earth strip-casting and vacuum furnaces for Chinese metal and magnet makers (hypothesis).
-- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum induction melting, strip-casting and continuous vacuum sintering furnaces for rare earth metal and magnet production; capability for Sm distillation furnaces not confirmed.
 
 Buyers (they say they purchase it): ADURO CLEAN TECHNOLOGIES INC. (ADUR); Delixy Holdings Ltd (DLXY)
@@ -2059,7 +2059,7 @@ Tantalum is a dense, very heat-resistant grey metal that is almost immune to che
   https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm
 - Global Advanced Metals (GAM) (no ticker) [research]
   > Tantalum powder, ingot and mill products. Whether it makes crucible-grade sheet is not confirmed here.
-- Ningxia Orient Tantalum Industry (SZSE:000962; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ningxia Orient Tantalum Industry (SZSE:000962; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Tantalum and niobium products including sheet. Not confirmed from a primary source here.
 - Taniobis GmbH (JX Advanced Metals) (parent TSE:5016) [research]
   > Tantalum powder and metal products (formerly H.C. Starck Tantalum and Niobium). Sheet or crucible output not confirmed.
@@ -2079,7 +2079,7 @@ Rare earth elements are chemically near-identical, so they are separated by shak
   > PC-88A, Japanese trade name of the P507-type extractant. Not confirmed in this pass.
 - Luoyang Zhongda Chemical (no ticker) [research]
   > P507 extractant, named as a source in a research paper found by search.
-- Syensqo (Cyanex extractants, ex Cytec/Solvay) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
+- Syensqo (Cyanex extractants, ex Cytec/Solvay) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
   > Cyanex phosphinic/phosphonic extractants (272, 572, 801) used in REE and cobalt SX. Not confirmed as a current product line in this pass.
 
 Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown)); SOUTHERN COPPER CORP/ (SCCO)
@@ -2141,17 +2141,17 @@ Samarium-cobalt (SmCo) magnets are the heat-tolerant, corrosion-resistant perman
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026036966/aloy-20260331.htm
 - Arnold Magnetic Technologies (RECOMA SmCo) (parent NYSE:CODI) [research]
   > SmCo permanent magnets (RECOMA) and Alnico. The 10-K confirms it makes SmCo magnets today; it does not state that Arnold melts its own alloy, and it lists samarium and cobalt among purchased raw materials.
-- Beijing Zhong Ke San Huan High-Tech (SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Beijing Zhong Ke San Huan High-Tech (SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Sintered NdFeB and SmCo magnets; likely in-house alloy (hypothesis; not confirmed this pass).
-- Chengdu Galaxy Magnets (SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Chengdu Galaxy Magnets (SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Magnets incl. SmCo (map record); unconfirmed.
 - Electron Energy Corporation (no ticker) [research]
   > SmCo magnets, with in-house alloy melting believed (not confirmed in this pass).
-- Ningbo Yunsheng (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ningbo Yunsheng (SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Magnets including SmCo; alloy melting unconfirmed.
 - Vacuumschmelze (VAC) (no ticker) [research]
   > SmCo and NdFeB magnets and alloys (known maker per the map). Not confirmed with a source in this pass.
-- Yantai Zhenghai Magnetic Material (SZSE:300224; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yantai Zhenghai Magnetic Material (SZSE:300224; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Magnets including SmCo; unconfirmed.
 
 ## Solvent extraction, electrowinning and hydrogen reduction plant equipment
@@ -2202,7 +2202,7 @@ Cobalt for samarium-cobalt magnets must be refined to about 99.8% metal. A refin
   https://www.sec.gov/Archives/edgar/data/1322422/000106299326001648/exhibit99-1.htm
 - Hatch (no ticker) [research]
   > Engineering firm that designed the Electra refinery process. It does not make equipment, so it is not a maker.
-- Metso (Metso Outotec) (Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Metso (Metso Outotec) (Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Designed and manufactures the solvent extraction plant for Electra's cobalt refinery (contract awarded Oct 2021).
 
 Buyers (they say they purchase it): BIOHARVEST SCIENCES INC. (BHST); AMERICAN BATTERY TECHNOLOGY Co (ABAT); NEWMONT Corp /DE/ (NEM, NEMCL (type unknown)); Wheaton Precious Metals Corp. (WPM); Cannabist Co Holdings Inc. (reporting: current (10-Q 2025-11-10, 0001776738-25-000052); annual report overdue (no 10-K for the fiscal year ended 2025-12-31 on file; due by 2026-04-15); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001140361-26-020027 (2026-05-08; item 2.01), 8-K 0001140361-26-003933 (2026-02-06; item 2.01), 8-K 0001193125-24-204898 (2024-08-22; item 2.01); formerly CBSTF (type unknown)); EMX Royalty Corp (reporting: terminated 2025-12-08 (15-12G 0001104659-25-119328); equity: delisted 2025-11-13 (25-NSE 0001143313-25-000088); former ticker EMX); ALBEMARLE CORP (ALB, ALB-PA (preferred)); ANFIELD ENERGY INC. (AEC)
@@ -2256,7 +2256,7 @@ This is the collection side of magnet recycling: finding electric-vehicle tracti
   > Pre-processing/dismantling spoke sites in South Carolina and Nevada named as feed points for HyProMag USA
 - MP Materials Corp. (MP) [research]
   > Magnet recycling capability at Mountain Pass, planned scaled line for post-industrial and end-of-life magnets (Apple deal). It is not a take-back logistics provider.
-- Mkango Resources Ltd (HyProMag) (MKA (listings unpaired: AIM / TSXV); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mkango Resources Ltd (HyProMag) (MKA (listings unpaired: AIM / TSXV); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Hydrogen-based recycling of end-of-life and scrap magnets via HyProMag UK (Tyseley), HyProMag GmbH (Pforzheim) and HyProMag USA (Texas, not built). Takes feed from collectors; does not do the collection itself.
 
 Buyers (they say they purchase it): AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); ASIA PACIFIC WIRE & CABLE CORP LTD (APWC)
@@ -2299,11 +2299,11 @@ A sintered neodymium magnet plant is a line of sealed machines: a vacuum melting
 
 - NETZSCH (Netzsch-Feinmahltechnik) (no ticker) [research]
   > Jet mills and fine grinding systems; NdFeB use not confirmed here
-- SECO/WARWICK S.A. (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; reported strip-casting system for rare earth magnets in the US (not confirmed by a primary document)
 - ULVAC Korea, Ltd. (no ticker) [research]
   > Vacuum induction melting and continuous vacuum sintering furnaces for magnets (counterparty in EMAT contracts, with performance guarantee insurance)
-- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Full magnet line equipment: continuous vacuum melting furnaces, strip casting, hydrogen decrepitation, jet milling, continuous vacuum sintering furnaces
 
 Buyers (they say they purchase it): Via Renewables, Inc. (reporting: terminated 2026-07-01 (15-12G 0001606268-26-000040); equity: delisted 2024-06-13 (8-K 0001140361-24-030015); formerly VIASP (preferred; delisted))
@@ -2317,7 +2317,7 @@ A strip caster, the first machine in a sintered magnet plant, melts neodymium, p
   https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm
 - Inductotherm Group (Inductotherm, Inductoheat, Pillar, Radyne, Consarc) (no ticker) [research]
   > Induction melting and heating power supplies and furnaces; Consarc builds vacuum induction furnaces. Rare-earth casting use is a map hypothesis, not confirmed by a source I read.
-- Neturen Co., Ltd. (Tokyo:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neturen Co., Ltd. (Tokyo:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Induction heating equipment (Japanese induction specialist); supply for rare-earth casters not confirmed.
 - Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) (PKOH) [research]
   > Induction heating and melting systems, power supplies, transformers and inverters (Ajax Tocco Magnethermic, Engineered Products segment). Whether it has supplied any rare-earth magnet caster is not confirmed.
@@ -2338,21 +2338,21 @@ A vacuum sintering furnace for neodymium magnets heats pressed powder blocks to 
   > Molybdenum and tungsten products (engine map; listing unconfirmed).
 - Entegris, Inc. (POCO Graphite) (ENTG) [research]
   > POCO fine-grain graphite and machined parts.
-- Fangda Carbon New Material Co. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material Co. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite (engine map; unconfirmed for furnace parts).
-- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
+- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > Isotropic graphite (engine map; unconfirmed).
-- Mersen S.A. (includes Calcarb felt) (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (includes Calcarb felt) (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite furnace parts and Calcarb insulation (from engine map; unconfirmed).
 - Plansee Group (incl. Global Tungsten & Powders) (no ticker) [research]
   > Molybdenum and TZM sheet, heating elements and hot-zone parts (knowledge, unconfirmed this pass).
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite, graphite felt and C/C composites for furnaces.
 - Schunk Carbon Technology (no ticker) [research]
   > Graphite felt and graphite parts (unconfirmed).
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and fine carbon parts for furnaces (from engine map; not confirmed for magnet hot zones).
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and machined graphite parts, including furnace parts and heaters (confirmed for graphite generally; magnet-furnace share not confirmed).
 
 Buyers (they say they purchase it): NightFood Holdings, Inc. (NGTF)
@@ -2361,11 +2361,11 @@ Buyers (they say they purchase it): NightFood Holdings, Inc. (NGTF)
 
 Magnet-making furnaces cannot work in air: molten neodymium alloy and fine magnet powder burn or oxidise instantly. So strip-casting, melting and sintering furnaces are pumped down to a high vacuum, then back-filled with argon or nitrogen; jet mills and hydrogen-decrepitation vessels run in closed inert-gas loops. Pumps (dry screw/claw and Roots blower trains for rough vacuum, diffusion or turbomolecular pumps for high vacuum) plus valves, filters and gas-purification equipment do this. They are built by precision machining and casting of rotors and housings, and assembled and tested as pump trains. The market is general industrial vacuum, dominated by Atlas Copco (Edwards, Leybold), Busch/Pfeiffer, Ulvac, Ebara and Ingersoll Rand; nothing is magnet-specific. It is hard mainly because of hydrogen safety and dust handling, but these are catalogue products, so it is not evidently a scarce part. Not confirmed as constrained for magnets. Evidence for this pass is thin: SEC searches found only Ingersoll Rand as a filer making vacuum pumps, and the shared web-search budget was exhausted before any non-SEC source could be read.
 
-- Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry and oil-sealed vacuum pumps, Roots blowers, diffusion pumps
 - Busch Group (incl. Pfeiffer Vacuum) (no ticker) [research]
   > Rotary vane, claw, screw, Roots pumps and turbo pumps
-- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry and oil-sealed vacuum pumps and vacuum furnaces; named on the map as maker
 
 Buyers (they say they purchase it): Charlotte's Web Holdings, Inc. (CWBHF); MARTEN TRANSPORT LTD (MRTN); Vital Farms, Inc. (VITL); WERNER ENTERPRISES INC (WERN); HUNT J B TRANSPORT SERVICES INC (JBHT); Xeris Biopharma Holdings, Inc. (XERS); EDISON INTERNATIONAL (EIX); Pacira BioSciences, Inc. (reporting: terminated 2026-11-27 (15-12G 0001140361-26-045895); equity: delisted 2026-11-17 (25-NSE 0001354457-26-001084); former ticker PCRX)
@@ -2376,7 +2376,7 @@ A magnet plant melts rare-earth alloys with induction heating, a coil that heats
 
 - Inductotherm Group / Consarc (no ticker) [research]
   > Vacuum and induction melting furnaces and power supplies (listed on the map as a maker, not verified here)
-- Neturen Co., Ltd. (TSE:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Neturen Co., Ltd. (TSE:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Induction heating equipment and power supplies (from my knowledge, not verified in this pass)
 - Park-Ohio Holdings (Ajax Tocco Magnethermic) (PKOH) [research]
   > Induction heating and melting equipment and power supplies (Ajax Tocco, Ajax Magnethermic). Supply to magnet-making lines is not confirmed.
@@ -2403,13 +2403,13 @@ A rare-earth magnet plant does its most delicate steps inside sealed, airless st
   > High-temperature vacuum furnaces. Magnet use unconfirmed; the engine already lists it in the rare-earth-magnets chain.
 - Ipsen International (no ticker) [research]
   > Vacuum furnaces, mainly for heat treatment. Magnet use unconfirmed.
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Industrial vacuum furnaces, plus crystal growing and plasma systems. Magnet use unconfirmed.
-- SECO/WARWICK S.A. (incl. Retech) (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (incl. Retech) (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum melting and strip-casting furnaces (Retech) and vacuum heat-treatment and sintering furnaces.
 - Shenyang Guangtai Vacuum Technology (no ticker) [research]
   > Strip casters and sintering furnaces for China's NdFeB industry, per trade press cited in the map record.
-- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces and full magnet lines (melting, strip casting, hydrogen decrepitation, jet milling, sintering), per the map record.
 
 ## Qualified rare-earth strip-casting furnace builders (delivery slots)
@@ -2418,11 +2418,11 @@ A strip caster is a vacuum furnace that melts a neodymium-iron-boron alloy by in
 
 - Consarc (Inductotherm Group) (no ticker) [research]
   > Vacuum induction melting furnaces; no evidence found of a rare-earth strip caster delivery. Unconfirmed.
-- SECO/WARWICK S.A. (Retech unit) (Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (Retech unit) (Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; a strip casting system for rare-earth magnets in the US is named as a major contract in an investor presentation summary. I could not confirm a delivered, producing rare-earth strip caster.
 - Shenyang Guangtai Vacuum Technology (no ticker) [research]
   > Chinese vacuum induction melting and strip casting furnaces (from map record; not verified this pass).
-- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Magcaster/FMI vacuum melting and strip-casting furnaces for rare-earth magnet alloy, plus continuous sintering and other magnet process furnaces; units built in Japan (new line from Sept 2026 planned), China and via ULVAC Korea.
 
 Buyers (they say they purchase it): ARGAN INC (AGX); Cadeler A/S (reporting: current (20-F 2026-03-24, 0001978867-26-000022); equity security unresolved: equity class delisted 2026-11-05 (25-NSE 0000876661-26-000891); former ticker CDLR; candidate successor CIK 2063345, CDLR (candidate, not verified: successor issuer: 8-K12B 0001104659-26-122941 (2026-11-05); no cover page types CDLR as its equity)); Wisekey International Holding S.A. (WQEY, WSKEF (type unknown))
@@ -2433,7 +2433,7 @@ A chill wheel is a heavy, precisely machined copper-alloy wheel that spins insid
 
 - ALD Vacuum Technologies (AMG Critical Materials) (no ticker) [research]
   > Builds vacuum furnaces and strip casters. Whether it makes its own copper chill wheels is NOT confirmed.
-- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Builds vacuum furnaces and strip casters. Whether it makes its own chill wheels is NOT confirmed.
 
 Buyers (they say they purchase it): Block, Inc. (XYZ, BSQKZ (type unknown)); J.Jill, Inc. (JILL); Alphabet Inc. (GOOGL, GOOG, GOOGM (preferred), GOOGN (type unknown)); Haleon plc (HLN, HLNCF (type unknown)); Sunrise Communications AG (SNNRF (type unknown); reporting: terminated 2026-12-01 (15-12G 0000947871-26-001076); equity: US ADS delisted 2025-08-06 (25 0000947871-25-000722); home-exchange listing not checked); BUENAVENTURA MINING CO INC (BVN); OPGEN INC (CFOR)
@@ -2446,15 +2446,15 @@ A vacuum pump train is a set of pumps connected in series that removes air from 
   Checked: industrial vacuum pumps (rotary vane, screw, claw, liquid ring and others) and blowers
   > Our vacuum pumps and compressors are used in many power generation, mining, oil and gas refining and processing, chemical processing and general industrial applications including flare gas and vapor recovery, geothermal gas removal, vacuum deaeration, water extraction in mining and paper and chlorine compression in petrochemical operations. Our engineered loading systems and fluid transfer equipment ensure the safe handling and transfer of crude oil, liquefied natural gas, compressed natural gas, chemicals, and bulk materials. Our power tools and lifting equipment portfolio includes electric a...
   https://www.sec.gov/Archives/edgar/data/1699150/000162828025006391/iri-20241231.htm
-- Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry, oil-sealed and Roots vacuum pumps (Edwards, Leybold brands)
 - Busch Group (incl. Pfeiffer Vacuum Technology) (no ticker) [research]
   > Dry screw, claw, rotary vane and Roots pumps; Pfeiffer acquired and delisted
-- Ebara Corporation (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ebara Corporation (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry vacuum pumps (semiconductor), Roots-type; magnet-furnace use not confirmed
 - Kashiyama Industries (no ticker) [research]
   > Dry vacuum pumps
-- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry, oil rotary and Roots pumps; also builds vacuum furnaces for magnets
 
 Buyers (they say they purchase it): 908 Devices Inc. (MASS); Alcoa Corp (AA); CUTERA INC (reporting: terminated 2025-03-31 (15-12G 0001628280-25-015611); equity: delisted 2025-07-16 (25-NSE 0001354457-25-000682); former ticker CUTR); NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown))
@@ -3557,12 +3557,12 @@ Gating equipment for new alloy plants
 | ENERGY FUELS INC | UUUU | 31 | 6 | 165 | $65.9M | n/a | no |
 | USA Rare Earth, Inc. | USAR | 26 | 5 | 53 | $1.6M | n/a | no |
 | REALLOYS INC. | ALOY | 18 | 2 | 48 | $2.4M | n/a | no |
-| ULVAC, Inc. | TSE:6728, Tokyo:6728, Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 18 | 0 | 0 | n/a | n/a | no |
+| ULVAC, Inc. | TSE:6728, Tokyo:6728, Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 18 | 0 | 0 | n/a | n/a | no |
 | Compass Diversified Holdings | CODI, CODI-PB (preferred), CODI-PA (preferred), CODI-PC (preferred) | 12 | 8 | 208 | $1.9B | n/a | no |
-| SECO/WARWICK S.A. | Warsaw:SWG, Warsaw Stock Exchange:SWG, WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 11 | 0 | 0 | n/a | n/a | no |
-| Lynas Rare Earths | ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 10 | 0 | 0 | n/a | n/a | no |
+| SECO/WARWICK S.A. | Warsaw:SWG, Warsaw Stock Exchange:SWG, WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 11 | 0 | 0 | n/a | n/a | no |
+| Lynas Rare Earths | ASX:LYC; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 10 | 0 | 0 | n/a | n/a | no |
 | IPERIONX Ltd | IPX | 9 | 0 | 42 | n/a | n/a | no |
-| Neo Performance Materials Inc. | TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 9 | 0 | 0 | n/a | n/a | no |
+| Neo Performance Materials Inc. | TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 9 | 0 | 0 | n/a | n/a | no |
 | Shenyang Guangtai Vacuum Technology | - | 8 | 0 | 0 | n/a | n/a | no |
 | Tronox Holdings plc | TROX | 7 | 1 | 90 | $2.9B | n/a | no |
 | Consarc (Inductotherm Group) | - | 7 | 0 | 0 | n/a | n/a | no |
@@ -3582,18 +3582,18 @@ Gating equipment for new alloy plants
 | ENTEGRIS INC | ENTG | 5 | 0 | 18 | $3.2B | n/a | no |
 | ALLIENT INC | ALNT | 5 | 1 | 24 | $554.5M | n/a | no |
 | ALD Vacuum Technologies GmbH (owned by AMG Critical Materials) | parent Euronext Amsterdam:AMG | 5 | 0 | 0 | n/a | n/a | no |
-| China Northern Rare Earth (Group) High-Tech | SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| China Northern Rare Earth (Group) High-Tech | SSE:600111; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 5 | 0 | 0 | n/a | n/a | no |
 | DENISON MINES CORP. | DNN | 5 | 0 | 13 | n/a | n/a | yes |
 | Electra Battery Materials Corp | ELBM | 5 | 0 | 12 | n/a | n/a | no |
 | Hatch | - | 5 | 0 | 0 | n/a | n/a | no |
-| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
-| Mersen S.A. | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
-| Metso (VSF X solvent extraction plant) | Nasdaq Helsinki:METSO, Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 5 | 0 | 0 | n/a | n/a | no |
+| Mersen S.A. | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 5 | 0 | 0 | n/a | n/a | no |
+| Metso (VSF X solvent extraction plant) | Nasdaq Helsinki:METSO, Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 5 | 0 | 0 | n/a | n/a | no |
 | NETZSCH (Netzsch-Feinmahltechnik) | - | 5 | 0 | 0 | n/a | n/a | no |
-| SGL Carbon SE | XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| SGL Carbon SE | XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 5 | 0 | 0 | n/a | n/a | no |
 | Sibanye Stillwater Ltd | SBSW, SBYSF (type unknown) | 5 | 0 | 14 | n/a | n/a | yes |
-| Tokai Carbon Co., Ltd. | Tokyo Stock Exchange:5301, TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
-| Toyo Tanso Co., Ltd. | Tokyo Stock Exchange:5310, TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| Tokai Carbon Co., Ltd. | Tokyo Stock Exchange:5301, TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 5 | 0 | 0 | n/a | n/a | no |
+| Toyo Tanso Co., Ltd. | Tokyo Stock Exchange:5310, TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 5 | 0 | 0 | n/a | n/a | no |
 | Honeywell | HON | 4 | 0 | 22 | $37.4B | n/a | no |
 | AGILENT TECHNOLOGIES, INC. | A | 4 | 4 | 39 | $6.9B | n/a | no |
 | AMKOR TECHNOLOGY, INC. | AMKR | 4 | 2 | 24 | $6.7B | n/a | yes |
@@ -3604,24 +3604,24 @@ Gating equipment for new alloy plants
 | POWER INTEGRATIONS INC | POWI | 4 | 1 | 26 | $443.5M | n/a | yes |
 | inTEST Corp (Ambrell) | INTT | 4 | 0 | 0 | $113.8M | n/a | no |
 | AMTECH SYSTEMS INC | ASYS | 4 | 3 | 44 | $85.7M | n/a | yes |
-| Aclara Resources Inc. | TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| Aclara Resources Inc. | TSX:ARA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
 | Arnold Magnetic Technologies | parent NYSE:CODI | 4 | 0 | 0 | n/a | n/a | no |
 | Busch Group (incl. Pfeiffer Vacuum Technology) | - | 4 | 0 | 0 | n/a | n/a | no |
 | CAMECO CORP | CCJ | 4 | 0 | 23 | n/a | n/a | yes |
 | Carester SAS (Caremag) | - | 4 | 0 | 0 | n/a | n/a | no |
-| Ebara Corporation | TSE:6361, Tokyo Stock Exchange:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
-| Iluka Resources | ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| Ebara Corporation | TSE:6361, Tokyo Stock Exchange:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
+| Iluka Resources | ASX:ILU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
 | Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions) | reporting: not registered for periodic reporting (425 0001213900-26-128671 2026-12-11); equity: MKAR (proposed; no exchange or periodic report on file) | 4 | 0 | 0 | n/a | n/a | no |
-| Neturen Co., Ltd. | TSE:5976, Tokyo Stock Exchange:5976, Tokyo:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
-| Ningbo Yunsheng | SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| Neturen Co., Ltd. | TSE:5976, Tokyo Stock Exchange:5976, Tokyo:5976; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
+| Ningbo Yunsheng | SSE:600366; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
 | Noveon Magnetics | - | 4 | 0 | 0 | n/a | n/a | no |
-| PVA TePla AG | XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| PVA TePla AG | XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
 | Proterial, Ltd. (ex-Hitachi Metals) | - | 4 | 0 | 0 | n/a | n/a | no |
 | Shin-Etsu Chemical | SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line | 4 | 0 | 0 | n/a | n/a | no |
-| Syensqo (Cyanex phosphinic and phosphonic extractants) | Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company) | 4 | 0 | 0 | n/a | n/a | no |
-| TDK Corporation | TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| Syensqo (Cyanex phosphinic and phosphonic extractants) | Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company) | 4 | 0 | 0 | n/a | n/a | no |
+| TDK Corporation | TSE:6762; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
 | Ucore Rare Metals | [note kept private] | 4 | 0 | 0 | n/a | n/a | no |
-| Xiamen Tungsten (Jinlong Rare Earth) | SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| Xiamen Tungsten (Jinlong Rare Earth) | SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
 | BHP Group Ltd | BHP, BHPLF (type unknown) | 3 | 1 | 18 | $51.3B | n/a | yes |
 | STMicroelectronics N.V. | STM, STMEF (type unknown) | 3 | 3 | 18 | $11.8B | n/a | yes |
 | Chemours Co | CC | 3 | 1 | 14 | $5.8B | n/a | no |
@@ -3641,22 +3641,22 @@ Gating equipment for new alloy plants
 | AMERICAN BATTERY MATERIALS, INC. | BLTH | 3 | 0 | 9 | $80,233 | n/a | yes |
 | M2i Global, Inc. | MTWO | 3 | 0 | 4 | $3,400 | n/a | yes |
 | Ads-Tec Energy Public Ltd Co | ADSE, ADSEW (warrant) | 3 | 0 | 12 | n/a | n/a | yes |
-| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Beijing Zhong Ke San Huan High-Tech Co. | SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Chengdu Galaxy Magnets Co. | SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Beijing Zhong Ke San Huan High-Tech Co. | SZSE:000970; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Chengdu Galaxy Magnets Co. | SZSE:300127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
 | Daihachi Chemical Industry (PC88A) | - | 3 | 0 | 0 | n/a | n/a | no |
 | Electron Energy Corporation | - | 3 | 0 | 0 | n/a | n/a | no |
 | Ero Copper Corp. | ERO | 3 | 0 | 8 | n/a | n/a | yes |
 | HyProMag (JV of Mkango Rare Earths, CoTec Holdings, Maginito; Univ. of Birmingham technology) | - | 3 | 0 | 0 | n/a | n/a | no |
-| Ibiden Co., Ltd. | Tokyo Stock Exchange:4062, TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company) | 3 | 0 | 0 | n/a | n/a | no |
+| Ibiden Co., Ltd. | Tokyo Stock Exchange:4062, TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company) | 3 | 0 | 0 | n/a | n/a | no |
 | Inductotherm Group (incl. Consarc, ABP Induction, Inductoheat) | - | 3 | 0 | 0 | n/a | n/a | no |
-| Ionic Rare Earths | ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Nidec Corporation | TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Ionic Rare Earths | ASX:IXR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Nidec Corporation | TSE:6594; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
 | Orbital Engineering | - | 3 | 0 | 0 | n/a | n/a | no |
 | Saskatchewan Research Council (Rare Earth Processing Facility, Saskatoon) | - | 3 | 0 | 0 | n/a | n/a | no |
 | Schunk Carbon Technology | - | 3 | 0 | 0 | n/a | n/a | no |
-| Shenghe Resources Holding | SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Solvay (Syensqo rare earth unit) | Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company) | 3 | 0 | 0 | n/a | n/a | no |
+| Shenghe Resources Holding | SSE:600392; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Solvay (Syensqo rare earth unit) | Euronext Brussels:SOLB; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company) | 3 | 0 | 0 | n/a | n/a | no |
 | Stardust Power Inc. | SDST, SDSTW (type unknown) | 3 | 0 | 12 | n/a | n/a | yes |
 | ULVAC Korea (subsidiary of ULVAC, Inc.) | parent TSE:6728 | 3 | 0 | 0 | n/a | n/a | no |
 | ArcelorMittal | MT, AMSYF (type unknown), ARCXF (type unknown) | 2 | 2 | 12 | $68.7B | n/a | yes |
@@ -3686,47 +3686,47 @@ Gating equipment for new alloy plants
 | ESGL Holdings Ltd | OIO, OIOWW (warrant) | 2 | 1 | 6 | $6.1M | n/a | yes |
 | ATLAS CRITICAL MINERALS Corp | ATCX | 2 | 0 | 2 | $92,491 | n/a | yes |
 | 5E Advanced Materials, Inc. | FEAM, FEAV (type unknown) | 2 | 0 | 18 | n/a | n/a | yes |
-| AMG Critical Materials (ALD Vacuum Technologies) | Euronext Amsterdam:AMG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| AMG Critical Materials (ALD Vacuum Technologies) | Euronext Amsterdam:AMG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | ASML HOLDING NV | ASML, ASMLF (type unknown) | 2 | 0 | 4 | n/a | n/a | yes |
 | Almonty Industries Inc. | ALM | 2 | 0 | 2 | n/a | n/a | yes |
 | American Resources Corp | AREC | 2 | 0 | 3 | $0 | n/a | no |
 | AngloGold Ashanti PLC | AU | 2 | 0 | 8 | n/a | n/a | yes |
-| Atlas Copco (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| CMOC Group | HKEX:3993, SSE:603993; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Atlas Copco (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A, Nasdaq Stockholm:ATCO-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| CMOC Group | HKEX:3993, SSE:603993; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Centorr Vacuum Industries | - | 2 | 0 | 0 | n/a | n/a | no |
 | Chilean Cobalt Corp. | COBA | 2 | 0 | 4 | $0 | n/a | yes |
 | Chinese magnet-equipment makers (strip casters, HD vessels, jet mills, field presses, sintering furnaces; names not verified) | - | 2 | 0 | 0 | n/a | n/a | no |
-| Daido Steel (Daido Electronics) | TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Daido Steel (Daido Electronics) | TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | ERI (Electronic Recyclers International) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded) | EMAT | 2 | 0 | 0 | n/a | n/a | no |
 | FLSmidth | FLS, Nasdaq Copenhagen:FLS | 2 | 0 | 0 | $0 | n/a | no |
-| Fangda Carbon New Material Co., Ltd. | SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Glencore | LSE:GLEN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
+| Fangda Carbon New Material Co., Ltd. | SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Glencore | LSE:GLEN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Glencore plc/ADR (CIK 1524684); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
 | Heraeus Remloy (owned by Mkango's German subsidiary) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Inductotherm Group / Consarc | - | 2 | 0 | 0 | n/a | n/a | no |
 | Ipsen International | - | 2 | 0 | 0 | n/a | n/a | no |
 | Italmatch Chemicals | - | 2 | 0 | 0 | n/a | n/a | no |
-| JL Mag Rare-Earth Co., Ltd. | SZSE:300748, HKEX:6680; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| JL Mag Rare-Earth Co., Ltd. | SZSE:300748, HKEX:6680; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Jervois Global | - | 2 | 0 | 0 | n/a | n/a | no |
-| Jinduicheng Molybdenum Group | SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Jinduicheng Molybdenum Group | SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | LANXESS | LNXSY (type unknown), LNXSF (type unknown), XETRA:LXS; not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line | 2 | 0 | 0 | n/a | n/a | no |
 | Less Common Metals Ltd | parent Nasdaq:USAR | 2 | 0 | 0 | n/a | n/a | no |
 | MinebeaMitsumi | MINBY (type unknown), MNBEF (type unknown), TSE:6479; no current SEC reports (SEC reporting terminated 2017-12-28, 15F-15D 0000947871-17-001035); no verified US equity line | 2 | 0 | 0 | n/a | n/a | no |
 | Nouveau Monde Graphite Inc. | NMG | 2 | 0 | 3 | n/a | n/a | yes |
 | POSCO HOLDINGS INC. | PKX | 2 | 2 | 6 | n/a | n/a | yes |
 | SCANDIUM INTERNATIONAL MINING CORP. | SCYYF; reporting: terminated 2024-12-04 (15-12G 0001437749-24-036644); equity: OTC:SCYYF (common; cover page 10-K 0001437749-24-010242) | 2 | 0 | 6 | n/a | n/a | yes |
-| Shenzhen Inovance Technology (Inovance Automotive) | SZSE:300124; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Sherritt International | TSX:S; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Shenzhen Inovance Technology (Inovance Automotive) | SZSE:300124; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Sherritt International | TSX:S; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Snow Lake Resources Ltd. | FNUC | 2 | 0 | 6 | n/a | n/a | yes |
-| Sumitomo Metal Mining | TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Metal Mining | TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Suzhou Torin Drive | - | 2 | 0 | 0 | n/a | n/a | no |
 | TASEKO MINES LTD | TGB (type unknown); reporting: current (40-F 2026-03-31, 0001062993-26-001708); equity security unresolved | 2 | 0 | 12 | n/a | n/a | yes |
 | TAV Vacuum Furnaces | - | 2 | 0 | 0 | n/a | n/a | no |
 | Texas Mineral Resources Corp. | reporting: terminated 2026-08-20 (15-12G 0001213900-26-092138); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001213900-26-089281 (2026-08-14; item 2.01), RW 0001078782-20-000009 (2020-01-09; a registration statement withdrawn), 8-K 0000912282-13-000181 (2013-03-12; item 2.01); formerly TMRC (type unknown) | 2 | 0 | 2 | n/a | n/a | yes |
-| Umicore | Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Umicore | Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Vulcan Elements | - | 2 | 0 | 0 | n/a | n/a | no |
 | WESTWATER RESOURCES, INC. | WWR | 2 | 0 | 2 | $0 | n/a | yes |
-| Yantai Zhenghai Magnetic Material Co. | SZSE:300224; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Yantai Zhenghai Magnetic Material Co. | SZSE:300224; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Zentek Ltd. | ZTEKF | 2 | 0 | 6 | n/a | n/a | yes |
 | TotalEnergies SE | TTE | 1 | 0 | 2 | $149.1B | n/a | yes |
 | Tesla, Inc. | TSLA | 1 | 0 | 0 | $94.8B | n/a | no |
@@ -3809,15 +3809,15 @@ Gating equipment for new alloy plants
 | EvoAir Holdings Inc. | EVOH | 1 | 0 | 8 | $319,052 | n/a | yes |
 | A.L.M.T. Corp. | parent TYO:5802 | 1 | 0 | 0 | n/a | n/a | no |
 | Aichi Steel, Minebea Mitsumi, Chinese bonded makers (for example Zhong Ke San Huan, Ningbo Yunsheng) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Aisin Corporation | TSE:7259; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Alfa Laval | Nasdaq Stockholm:ALFA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Aisin Corporation | TSE:7259; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Alfa Laval | Nasdaq Stockholm:ALFA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Almath Crucibles | - | 1 | 0 | 0 | n/a | n/a | no |
-| Andritz | Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Anhui Earth-Panda Advanced Magnetic Material Co. | listing not verified (research names SZSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Arafura Rare Earths | ASX:ARU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Andritz | Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Anhui Earth-Panda Advanced Magnetic Material Co. | listing not verified (research names SZSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Arafura Rare Earths | ASX:ARU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Aura Minerals Inc. | AUGO (type unknown); reporting: current (20-F 2026-04-01, 0001171843-26-002127); equity security unresolved | 1 | 0 | 8 | n/a | n/a | yes |
 | Australian Government (Critical Minerals Strategic Reserve, A$1.2B; Export Finance Australia) | - | 1 | 0 | 0 | n/a | n/a | no |
-| BYD Company (FinDreams Powertrain) | SZSE:002594, HKEX:1211; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists BYD CO LTD (CIK 1445162); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| BYD Company (FinDreams Powertrain) | SZSE:002594, HKEX:1211; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists BYD CO LTD (CIK 1445162); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Baotou Research Institute of Rare Earths and GRINM (China) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Bunting Magnetics | - | 1 | 0 | 0 | n/a | n/a | no |
 | COMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO-SABESP | SBS | 1 | 0 | 6 | n/a | n/a | yes |
@@ -3828,8 +3828,8 @@ Gating equipment for new alloy plants
 | China Rare Earth Group / China Northern Rare Earth (southern ionic clay and Myanmar-sourced feed) | - | 1 | 0 | 0 | n/a | n/a | no |
 | China Rare Earth Group / China Rare Earth Resources and Technology | SZSE:000831 | 1 | 0 | 0 | n/a | n/a | no |
 | China Rare Earth Group and China Northern Rare Earth (SSE:600111), China Rare Earth Resources and Technology (SZSE:000831), Shenghe Resources (SSE:600392) | - | 1 | 0 | 0 | n/a | n/a | no |
-| China Rare Earth Resources and Technology (China Rare Earth Group) | SZSE:000831; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) | SZSE:000657, SZSE:002378; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| China Rare Earth Resources and Technology (China Rare Earth Group) | SZSE:000831; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) | SZSE:000657, SZSE:002378; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | China Tungsten and Hightech Materials / Chongyi Zhangyuan Tungsten | SZSE:002378 | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese P507, P204 and N235 extractant producers (names unverified) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese SX engineering firms and institutes (Baotou Research Institute of Rare Earths, GRINM, turnkey vendors; names unverified) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3845,41 +3845,41 @@ Gating equipment for new alloy plants
 | Chinese rare-earth metal makers (for example China Northern Rare Earth, Shenghe Resources, Ganzhou and Baotou metal smelters) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese recyclers (Jiangxi, Jiangsu, Shandong) and magnet makers' recycling subsidiaries | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese vacuum-metallurgy furnace builders (names not verified) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Chugai Ro Co. | TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| CoTec Holdings Corp. | TSX-V:CTH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Chugai Ro Co. | TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| CoTec Holdings Corp. | TSX-V:CTH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Consarc / Inductotherm Group (incl. Pillar, Inductoheat) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Consarc Engineering (Inductotherm Group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Cyclic Materials; HyProMag (Mkango-linked); AMP Robotics | - | 1 | 0 | 0 | n/a | n/a | no |
 | DPC Holdings PLC | DPC | 1 | 0 | 2 | n/a | n/a | yes |
 | Daido Steel / Daido Electronics | TSE:5471 | 1 | 0 | 0 | n/a | n/a | no |
-| Daihen Corp | TSE:6622; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Daihen Corp | TSE:6622; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Danfoss Turbocor (Danfoss A/S) | - | 1 | 0 | 0 | n/a | n/a | no |
 | De Dietrich Process Systems | - | 1 | 0 | 0 | n/a | n/a | no |
-| Delta Electronics | TWSE:2308; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Denso Corporation | TSE:6902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Dongfang Electric | SSE:600875, HKEX:1072; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Delta Electronics | TWSE:2308; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Denso Corporation | TSE:6902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Dongfang Electric | SSE:600875, HKEX:1072; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Dow | DOW | 1 | 0 | 0 | n/a | n/a | no |
-| Electrotherm (India) Ltd | NSE:ELECTHERM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Electrotherm (India) Ltd | NSE:ELECTHERM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Elevra Lithium Ltd | ELVR, SYAXF (type unknown) | 1 | 0 | 5 | n/a | n/a | yes |
 | Envision Energy | - | 1 | 0 | 0 | n/a | n/a | no |
 | Eriez Manufacturing | - | 1 | 0 | 0 | n/a | n/a | no |
-| Estun Automation | SZSE:002747; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Estun Automation | SZSE:002747; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | FURY GOLD MINES LTD | FURY | 1 | 0 | 1 | n/a | n/a | yes |
 | Fanuc | FANUF (type unknown), TSE:6954; not registered for SEC periodic reports (F-6EF 0001104659-26-117241 2026-10-20); no verified US equity line | 1 | 0 | 0 | n/a | n/a | no |
 | Foremost Lithium Resource & Technology Ltd. | FMST, FMSTW (type unknown) | 1 | 0 | 3 | n/a | n/a | yes |
 | Fuji Dempa Kogyo | - | 1 | 0 | 0 | n/a | n/a | no |
-| Fuji Electric | TSE:6504; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Fuji Electric | TSE:6504; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Global Advanced Metals (GAM) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Global Tungsten & Powders (Plansee Group) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Goldwind (Xinjiang Goldwind Science & Technology) | SZSE:002202, HKEX:2208; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Goldwind (Xinjiang Goldwind Science & Technology) | SZSE:002202, HKEX:2208; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Guangsheng and other Chinese separators | - | 1 | 0 | 0 | n/a | n/a | no |
-| Harbin Electric | HKEX:1133; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Harmonic Drive Systems | TSE:6324; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Harbin Electric | HKEX:1133; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Harmonic Drive Systems | TSE:6324; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Hitachi High-Tech (Hitachi analytical XRF; also Hitachi magnet-extraction machines) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Hiwin Technologies | TWSE:2049; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Hubei Xingfa Chemicals Group | SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Hyundai Mobis | KRX:012330; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Hyundai Wia | KRX:011210; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Hiwin Technologies | TWSE:2049; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Hubei Xingfa Chemicals Group | SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Hyundai Mobis | KRX:012330; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Hyundai Wia | KRX:011210; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | INNIO N.V. | INIO | 1 | 0 | 4 | n/a | n/a | yes |
 | IREL (India) Ltd | - | 1 | 0 | 0 | n/a | n/a | no |
 | IREL (India) and Vietnam / Japan separators (Shin-Etsu Chemical, Santoku) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3890,32 +3890,32 @@ Gating equipment for new alloy plants
 | Ipsen; Netzsch; Nabertherm; Centorr Vacuum (AMETEK) | - | 1 | 0 | 0 | n/a | n/a | no |
 | JOGMEC (Japan) and Canadian export credit / Canada Growth Fund | - | 1 | 0 | 0 | n/a | n/a | no |
 | Japanese niche metal makers (for example Santoku, Shin-Etsu Chemical, Daido Steel group) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Jing-Jin Electric Technologies | SSE STAR:688280; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Jing-Jin Electric Technologies | SSE STAR:688280; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Kashiyama Industries | - | 1 | 0 | 0 | n/a | n/a | no |
-| Kenmare Resources plc | KMR (listings unpaired: LSE / EURONEXT DUBLIN); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Krosaki Harima Corp. | TSE:5352; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Kenmare Resources plc | KMR (listings unpaired: LSE / EURONEXT DUBLIN); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Krosaki Harima Corp. | TSE:5352; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Lavoro Ltd | reporting: terminated 2026-03-06 (15-12G 0001554855-26-000204); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 25 0001554855-26-000107 (2026-02-24; a class removed from an exchange), 8-A12B 0001104659-23-026549 (2023-02-28; a class registered for an exchange listing); formerly LVRO (type unknown), LVROW (warrant; delisted) | 1 | 0 | 3 | n/a | n/a | yes |
 | Luoyang Zhongda Chemical | - | 1 | 0 | 0 | n/a | n/a | no |
 | MATERIALISE NV | MTLS | 1 | 0 | 6 | n/a | n/a | yes |
 | Mag Magna Corp | MGNC | 1 | 0 | 1 | $0 | n/a | yes |
-| Masan High-Tech Materials (H.C. Starck Solutions) | HOSE:MSR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Meidensha Corporation | TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Mersen SA | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Meteoric Resources (Caldeira, Brazil) | ASX:MEI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Mingyang Smart Energy | SSE:601615; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Mitsubishi Electric | TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Masan High-Tech Materials (H.C. Starck Solutions) | HOSE:MSR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Meidensha Corporation | TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Mersen SA | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Meteoric Resources (Caldeira, Brazil) | ASX:MEI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Mingyang Smart Energy | SSE:601615; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Mitsubishi Electric | TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Mkango Magnetic Materials (HyProMag, Maginito, Remloy) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Mkango Resources Ltd (HyProMag) | MKA (listings unpaired: AIM / TSXV); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Molymet (Molibdenos y Metales) | Santiago:MOLYMET; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Mkango Resources Ltd (HyProMag) | MKA (listings unpaired: AIM / TSXV); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Molymet (Molibdenos y Metales) | Santiago:MOLYMET; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Momentum Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
-| Morgan Advanced Materials | LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Morgan Advanced Materials | LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Mulberry Industries (US) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Myanmar Kachin ionic clay miners (Kachin Independence Army-controlled and local operators) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Myanmar ionic clay producers (Kachin, informal) | - | 1 | 0 | 0 | n/a | n/a | no |
 | NATIONAL STEEL CO | SID | 1 | 0 | 8 | n/a | n/a | yes |
-| Nabtesco Corp | TSE:6268; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Ningxia Orient Tantalum Industry | SZSE:000962; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Nippon Crucible Co. | TSE:5355; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Nabtesco Corp | TSE:6268; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Ningxia Orient Tantalum Industry | SZSE:000962; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Nippon Crucible Co. | TSE:5355; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Nippon Pneumatic Mfg. (NPK) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Niron Magnetics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Nisshin Engineering Inc | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3923,37 +3923,37 @@ Gating equipment for new alloy plants
 | Noveon, Heraeus Remloy, Vacuumschmelze, JL Mag and other Chinese magnet makers | - | 1 | 0 | 0 | n/a | n/a | no |
 | Nuburu, Inc. | BURU, BURUW (type unknown) | 1 | 0 | 8 | $0 | n/a | yes |
 | Olin | OLN | 1 | 0 | 0 | n/a | n/a | no |
-| Omron (servo motors) | TSE:6645; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Omron (servo motors) | TSE:6645; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Other Chinese makers: Shenghe Resources, China Rare Earth Resources, Xiamen Tungsten, Ganzhou smelters, magnet makers with in-house alloy (JL Mag, Zhong Ke San Huan, Ningbo Yunsheng) | - | 1 | 0 | 0 | n/a | n/a | no |
 | OxyChem | - | 1 | 0 | 0 | n/a | n/a | no |
-| Panasonic Holdings (Industry/Motor) | TSE:6752; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Panasonic Holdings (Industry/Motor) | TSE:6752; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Pfeiffer Vacuum Technology (Busch Group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | REEcycle Holdings, Inc. (via Hall Chadwick Acquisition Corp, Nasdaq:HCAC) | private (listing of a related company: Nasdaq:HCAC (SPAC; type unknown)) | 1 | 0 | 0 | n/a | n/a | no |
 | RTX (Collins Aerospace) | RTX | 1 | 0 | 0 | n/a | n/a | no |
-| Rainbow Rare Earths Ltd | LSE:RBW; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Rainbow Rare Earths Ltd | LSE:RBW; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Rare Earths Americas, Inc. | REA | 1 | 0 | 0 | n/a | n/a | no |
 | Rare Element Resources Ltd | REEMF | 1 | 0 | 0 | $0 | n/a | no |
 | ReElement Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
 | Robert Bosch GmbH; ZF Friedrichshafen | - | 1 | 0 | 0 | n/a | n/a | no |
-| SECO/WARWICK (incl. Retech) | Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| SECO/WARWICK (incl. Retech) | Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | SMS group (SMS elotherm) | - | 1 | 0 | 0 | n/a | n/a | no |
 | SRE Vietnam (subsidiary of Tokai Trading Co., Ltd.) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Safran | Euronext Paris:SAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Sany Renewable Energy | SSE STAR:688349; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Sanyo Denki | TSE:6516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Schaeffler AG (incl. Vitesco) | XETRA:SHA; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Safran | Euronext Paris:SAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Sany Renewable Energy | SSE STAR:688349; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Sanyo Denki | TSE:6516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Schaeffler AG (incl. Vitesco) | XETRA:SHA; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Schunk Carbon Technology / Schunk Xycarb | - | 1 | 0 | 0 | n/a | n/a | no |
 | Schunk Carbon Technology / Xycarb | - | 1 | 0 | 0 | n/a | n/a | no |
 | Serra Verde Group (Pela Ema, Goias, Brazil) | parent Nasdaq:USAR | 1 | 0 | 0 | n/a | n/a | no |
 | Sesotec / Redwave / Pellenc ST | - | 1 | 0 | 0 | n/a | n/a | no |
-| Shanghai Electric Wind Power (Dianqi Fengdian) | SSE STAR:688660; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Shanghai Electric Wind Power (Dianqi Fengdian) | SSE STAR:688660; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Shenyang Guangtai Vacuum Technology and other Chinese builders | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shenyang Weitai Technology | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shenyang and Xi'an vacuum metallurgy furnace builders (e.g. Shenyang Guangtai) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Shenzhen Leadshine Technology | SZSE:002979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Shimadzu Corporation | TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Shenzhen Leadshine Technology | SZSE:002979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Shimadzu Corporation | TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Shin-Etsu Chemical, Proterial, Santoku, Neo Performance Materials | - | 1 | 0 | 0 | n/a | n/a | no |
-| Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) | SZSE:002895; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) | SZSE:002895; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Sichuan Wonaixi New Materials (Leshan Wonaixi Electronic Materials) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Siemens Gamesa Renewable Energy | parent XETRA:ENR | 1 | 0 | 0 | n/a | n/a | no |
 | Siemens, Bosch Rexroth, Rockwell, Schneider, ABB, Parker Hannifin, Moog | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3961,14 +3961,14 @@ Gating equipment for new alloy plants
 | Small Indian fabricators (e.g. Plastochem Fabrication India Pvt Ltd, Mumbai) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Solvay (La Rochelle) and Carester (Caremag, Lacq) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Solvay rare earths, La Rochelle | - | 1 | 0 | 0 | n/a | n/a | no |
-| Sona BLW Precision Forgings (Sona Comstar) | NSE:SONACOMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Sona BLW Precision Forgings (Sona Comstar) | NSE:SONACOMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Star Group Industrial | - | 1 | 0 | 0 | n/a | n/a | no |
 | Steinert GmbH | - | 1 | 0 | 0 | n/a | n/a | no |
 | TECK RESOURCES LTD | TECK, TCKRF (type unknown) | 1 | 1 | 9 | n/a | n/a | yes |
 | TRUMPF Huettinger (TruHeat MF) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Taixing Shenlong Chemical and Fu Tong Chemical (China) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Taniobis GmbH (JX Advanced Metals) | parent TSE:5016 | 1 | 0 | 0 | n/a | n/a | no |
-| Technip Energies (Krebs mixer-settlers) | Euronext Paris:TE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Technip Energies (Krebs mixer-settlers) | Euronext Paris:TE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | US Department of Commerce (CHIPS program) | - | 1 | 0 | 0 | n/a | n/a | no |
 | US Department of War (formerly Defense) | - | 1 | 0 | 0 | n/a | n/a | no |
 | US Office of Strategic Capital (DoW) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -3978,17 +3978,17 @@ Gating equipment for new alloy plants
 | Unverified leads: Iluka Resources (ASX:ILU, Eneabba), Northern Minerals (ASX:NTU, Browns Range xenotime), Arafura, Mkango, Lindian, Pensana, REalloys (ALOY), Texas Mineral Resources (TMRC), USAR Round Top | - | 1 | 0 | 0 | n/a | n/a | no |
 | Vacuumschmelze (VAC) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Vacuumschmelze (VAC), incl. eVAC Sumter SC | - | 1 | 0 | 0 | n/a | n/a | no |
-| Valeo SE | Euronext Paris:FR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Vestas Wind Systems | Nasdaq Copenhagen:VWS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
-| Vesuvius plc | LSE:VSVS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Valeo SE | Euronext Paris:FR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Vestas Wind Systems | Nasdaq Copenhagen:VWS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Vesuvius plc | LSE:VSVS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Westlake | WLK | 1 | 0 | 0 | n/a | n/a | no |
-| Windey Energy (Zhejiang Windey / Yunda) | SZSE:300772; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Windey Energy (Zhejiang Windey / Yunda) | SZSE:300772; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | XEMC | - | 1 | 0 | 0 | n/a | n/a | no |
-| Yaskawa Electric | TSE:6506; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Yunnan Yuntianhua Co | SSE:600096; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Zhejiang Huayou Cobalt | SSE:603799; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Zhejiang Xin'an Chemical Industrial Group | SSE:600596; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Zhongshan Broad-Ocean Motor | SZSE:002249; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Yaskawa Electric | TSE:6506; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Yunnan Yuntianhua Co | SSE:600096; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Zhejiang Huayou Cobalt | SSE:603799; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Zhejiang Xin'an Chemical Industrial Group | SSE:600596; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Zhongshan Broad-Ocean Motor | SZSE:002249; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | ebm-papst; Ziehl-Abegg; Greenheck; Rosenberg; Grundfos; Wilo | - | 1 | 0 | 0 | n/a | n/a | no |
 
 ## Judged unrelated

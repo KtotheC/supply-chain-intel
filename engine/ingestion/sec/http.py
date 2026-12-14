@@ -114,6 +114,41 @@ def fetch(url, min_interval=0.13, max_age=_DEFAULT):
              "to use cached SEC data whatever its age." if os.path.exists(fn) else "")
     raise RuntimeError(("failed " + url) + ("\n" + SETUP if "://www.sec.gov/" in url else "") + stale)
 
+HEAD_BYTES = 1_500_000
+
+def fetch_head(url, n=HEAD_BYTES, min_interval=0.13):
+    """The first n bytes of url (a filed document), cached on disk apart from the whole document (a 20-F can run to 10 MB;
+    its cover-page footnotes sit in the first megabyte or so). A cached whole copy is used when there is one. The request
+    stops reading after n bytes (SEC answers byte ranges with the whole file). Under SEC_CACHE_ONLY=1 an uncached head
+    raises LookupError rather than going to the network."""
+    whole = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".gz")
+    if os.path.exists(whole):
+        b = _cache_read(whole)
+        if b is not None: return b[:n]
+    fn = os.path.join(CACHE, hashlib.sha1(f"{url}#head={n}".encode()).hexdigest() + ".gz")
+    if os.path.exists(fn):
+        b = _cache_read(fn)
+        if b is not None: return b
+    if _cache_only(): raise LookupError("not cached: head of " + url)
+    for i in range(5):
+        _wait_turn(min_interval)
+        try:
+            h = {k: v for k, v in headers(url).items() if k != "Accept-Encoding"}
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=90) as r:
+                b = r.read(n)
+            if b"Request Rate Threshold Exceeded" in b[:3000] or b"Undeclared Automated Tool" in b[:3000]:
+                raise IOError("SEC rate limit page")
+            tmp = f"{fn}.{os.getpid()}.{threading.get_ident()}.tmp"
+            with gzip.open(tmp, "wb") as f: f.write(b)
+            os.replace(tmp, fn)
+            return b
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return b""
+            time.sleep(3 * (i + 1))
+        except Exception:
+            time.sleep(3 * (i + 1))
+    raise RuntimeError("failed (head) " + url + ("\n" + SETUP if "://www.sec.gov/" in url else ""))
+
 def check():
     """One uncached request to www.sec.gov; True if it serves content, not the block page."""
     req = urllib.request.Request("https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=10&output=atom", headers=headers("https://www.sec.gov/"))

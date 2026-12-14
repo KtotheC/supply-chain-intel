@@ -64947,7 +64947,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1013131/000110465926053101/R1.htm",
     "ticker": "BVN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -64965,7 +64965,7 @@
      "ticker": "BVN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053101",
@@ -74481,7 +74481,7 @@
   "rejected": 563
  },
  "sec_coverage": {
-  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)",
+  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)",
   "absent": [
    "AMG Critical Materials (ALD Vacuum Technologies)",
    "Aclara Resources",
@@ -74614,19 +74614,19 @@
    "Zhongshan Broad-Ocean Motor"
   ],
   "unmatched": {
-   "BYD Company (FinDreams Powertrain)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists BYD CO LTD (CIK 1445162); not verified as this company)",
-   "Glencore": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)",
-   "Glencore (Nikkelverk Norway; Kokkola Finland)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)",
-   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
-   "Schaeffler AG (incl. Vitesco)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)",
-   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
-   "Solvay (La Rochelle)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
-   "Solvay (Syensqo rare earth unit)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
-   "Syensqo (Cyanex extractants, ex Cytec/Solvay)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
-   "Syensqo (Cyanex extractants, ex-Cytec/Solvay)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
-   "Syensqo (Cyanex extractants; former Cytec/Solvay)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
-   "Syensqo (Cyanex phosphinic and phosphonic extractants)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
-   "Vestas Wind Systems": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company)"
+   "BYD Company (FinDreams Powertrain)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists BYD CO LTD (CIK 1445162); not verified as this company)",
+   "Glencore": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Glencore plc/ADR (CIK 1524684); not verified as this company)",
+   "Glencore (Nikkelverk Norway; Kokkola Finland)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Glencore plc/ADR (CIK 1524684); not verified as this company)",
+   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
+   "Schaeffler AG (incl. Vitesco)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)",
+   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
+   "Solvay (La Rochelle)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
+   "Solvay (Syensqo rare earth unit)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
+   "Syensqo (Cyanex extractants, ex Cytec/Solvay)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
+   "Syensqo (Cyanex extractants, ex-Cytec/Solvay)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
+   "Syensqo (Cyanex extractants; former Cytec/Solvay)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
+   "Syensqo (Cyanex phosphinic and phosphonic extractants)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
+   "Vestas Wind Systems": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company)"
   }
  },
  "rejected_companies": [
@@ -75817,7 +75817,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -75835,7 +75835,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-135585",
@@ -82005,7 +82005,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/R1.htm",
     "ticker": "EC",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -82023,7 +82023,7 @@
      "ticker": "EC",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053172",
@@ -82235,7 +82235,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1157557/000155485526000648/R1.htm",
     "ticker": "CIG-C",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -82264,7 +82264,7 @@
      "ticker": "CIG-C",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001554855-26-000648",
@@ -97781,6 +97781,21 @@
     }
    ]
   },
+  "1013131": {
+   "securities": [
+    {
+     "ticker": "BVN",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-053101",
+      "date": "2026-04-30"
+     }
+    }
+   ]
+  },
   "1015650": {
    "listing_status": {
     "status": "exchange_listed",
@@ -98488,6 +98503,21 @@
     }
    ]
   },
+  "1122411": {
+   "securities": [
+    {
+     "ticker": "ASX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-135585",
+      "date": "2026-04-01"
+     }
+    }
+   ]
+  },
   "1123134": {
    "listing_status": {
     "status": "exchange_listed",
@@ -98667,6 +98697,32 @@
       "form": "10-Q",
       "accession": "0001144879-26-000059",
       "date": "2026-10-07"
+     }
+    }
+   ]
+  },
+  "1157557": {
+   "securities": [
+    {
+     "ticker": "CIG",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "preferred",
+     "source": {
+      "form": "20-F",
+      "accession": "0001554855-26-000648",
+      "date": "2026-04-17"
+     }
+    },
+    {
+     "ticker": "CIG-C",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001554855-26-000648",
+      "date": "2026-04-17"
      }
     }
    ]
@@ -99825,7 +99881,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1395213/000129281426002270/R1.htm",
     "ticker": "EDN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -99839,7 +99895,7 @@
      "ticker": "EDN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001292814-26-002270",
@@ -100424,6 +100480,43 @@
       "form": "20-F",
       "accession": "0001104659-26-112415",
       "date": "2026-09-30"
+     }
+    }
+   ]
+  },
+  "1444406": {
+   "securities": [
+    {
+     "ticker": "EC",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-053172",
+      "date": "2026-04-30"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-25-000032",
+      "date": "2025-01-16"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-23-000632",
+      "date": "2023-08-07"
      }
     }
    ]
@@ -106357,7 +106450,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2093856/000106299326005611/R1.htm",
     "ticker": "APXC",
     "exchange": "Nasdaq",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -106371,7 +106464,7 @@
      "ticker": "APXC",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "40-F",
       "accession": "0001062993-26-005611",

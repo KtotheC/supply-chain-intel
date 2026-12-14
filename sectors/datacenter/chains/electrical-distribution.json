@@ -31418,7 +31418,7 @@
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
      "security_type": "ordinary",
-     "title": "[note kept private]",
+     "title": "Ordinary shares (€0.001 nominal value per share)",
      "source": {
       "form": "10-Q",
       "accession": "0001628280-26-068079",
@@ -31517,7 +31517,7 @@
      "exchange": "NYSE",
      "listing": "exchange_listed",
      "security_type": "common",
-     "title": "[note kept private]",
+     "title": "Common Stock, par value $1.00 per share",
      "source": {
       "form": "10-K",
       "accession": "0000002969-26-000050",

@@ -7570,10 +7570,10 @@
      "equity_reason": null
     },
     {
-     "cik": "0001666700",
+     "cik": "0002058873",
      "name": "DuPont (Rohm and Haas Electronic Materials)",
      "tickers": [
-      "DD"
+      "Q"
      ],
      "exchange": "NYSE",
      "source": "research",
@@ -7588,12 +7588,12 @@
      "triage_what": null,
      "triage_evidence": null,
      "former_tickers": [],
+     "equity_ticker": "Q",
+     "equity_reason": null,
      "listings": [
-      "NYSE:DD"
+      "NYSE:Q"
      ],
-     "parent_listing": null,
-     "equity_ticker": "DD",
-     "equity_reason": null
+     "parent_listing": null
     },
     {
      "cik": null,
@@ -9739,7 +9739,20 @@
      },
      "former_tickers": [],
      "equity_ticker": "Q",
-     "equity_reason": null
+     "equity_reason": null,
+     "securities": [
+      {
+       "ticker": "Q",
+       "exchange": "NYSE",
+       "listing": "exchange_listed",
+       "security_type": "common",
+       "source": {
+        "form": "10-Q",
+        "accession": "0002058873-26-000043",
+        "date": "2026-11-04"
+       }
+      }
+     ]
     },
     {
      "cik": "0001666700",
@@ -20827,7 +20840,20 @@
      },
      "former_tickers": [],
      "equity_ticker": "Q",
-     "equity_reason": null
+     "equity_reason": null,
+     "securities": [
+      {
+       "ticker": "Q",
+       "exchange": "NYSE",
+       "listing": "exchange_listed",
+       "security_type": "common",
+       "source": {
+        "form": "10-Q",
+        "accession": "0002058873-26-000043",
+        "date": "2026-11-04"
+       }
+      }
+     ]
     }
    ],
    "buyers": []
@@ -26686,8 +26712,8 @@
      "doc_url": "https://www.sec.gov/Archives/edgar/data/703604/000070360425000072/dsgr-20250930.htm",
      "quote": null,
      "former_tickers": [],
-     "equity_ticker": "DSGR",
-     "equity_reason": null
+     "equity_ticker": null,
+     "equity_reason": "EQUITY_DELISTED"
     },
     {
      "cik": "0001271833",
@@ -38639,7 +38665,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -38657,7 +38683,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-135585",
@@ -40980,7 +41006,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/R1.htm",
     "ticker": "TSM",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [
     "TWSE:2330",
@@ -41002,7 +41028,7 @@
      "ticker": "TSM",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001628280-26-025362",
@@ -41919,81 +41945,6 @@
    ]
   },
   {
-   "key": "0001666700",
-   "cik": "0001666700",
-   "name": "DuPont (Rohm and Haas Electronic Materials)",
-   "tickers": [
-    "DD"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "cmp-consumables",
-    "euv-photoresist-chemicals",
-    "photoactive-compounds-pac-pag",
-    "substrate-copper-foil-chemicals"
-   ],
-   "hits": 6,
-   "sic": "2821",
-   "sic_desc": "Plastic Materials, Synth Resins & Nonvulcan Elastomers",
-   "revenue_usd": 6849000000,
-   "net_income_usd": -779000000,
-   "public_float_usd": 12000000000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": false,
-   "confirmed_parts": [
-    "cmp-consumables"
-   ],
-   "triage_counts": {
-    "buyer": 2,
-    "maker": 1,
-    "unchecked": 1
-   },
-   "former_tickers": [],
-   "listing_status": {
-    "status": "exchange_listed",
-    "scope": "equity class",
-    "date": "2026-11-03",
-    "form": "10-Q",
-    "accession": "0001666700-26-000060",
-    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/R1.htm",
-    "ticker": "DD",
-    "exchange": "NYSE",
-    "security_type": "common"
-   },
-   "listings": [
-    "NYSE:DD"
-   ],
-   "parent_listing": null,
-   "reporting_status": {
-    "status": "reporting",
-    "date": "2026-11-03",
-    "form": "10-Q",
-    "accession": "0001666700-26-000060",
-    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/dd-20260930.htm"
-   },
-   "equity_ticker": "DD",
-   "equity_reason": null,
-   "securities": [
-    {
-     "ticker": "DD",
-     "exchange": "NYSE",
-     "listing": "exchange_listed",
-     "security_type": "common",
-     "source": {
-      "form": "10-Q",
-      "accession": "0001666700-26-000060",
-      "date": "2026-11-03"
-     }
-    }
-   ]
-  },
-  {
    "key": "0001590714",
    "cik": "0001590714",
    "name": "Element Solutions Inc",
@@ -42793,6 +42744,151 @@
       "form": "10-Q",
       "accession": "0000050863-26-000191",
       "date": "2026-10-30"
+     }
+    }
+   ]
+  },
+  {
+   "key": "0001666700",
+   "cik": "0001666700",
+   "name": "DuPont (Rohm and Haas Electronic Materials)",
+   "tickers": [
+    "DD"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "cmp-consumables",
+    "photoactive-compounds-pac-pag",
+    "substrate-copper-foil-chemicals"
+   ],
+   "hits": 6,
+   "sic": "2821",
+   "sic_desc": "Plastic Materials, Synth Resins & Nonvulcan Elastomers",
+   "revenue_usd": 6849000000,
+   "net_income_usd": -779000000,
+   "public_float_usd": 12000000000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": false,
+   "confirmed_parts": [
+    "cmp-consumables"
+   ],
+   "triage_counts": {
+    "buyer": 2,
+    "maker": 1
+   },
+   "former_tickers": [],
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-03",
+    "form": "10-Q",
+    "accession": "0001666700-26-000060",
+    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/R1.htm",
+    "ticker": "DD",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "listings": [],
+   "parent_listing": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-03",
+    "form": "10-Q",
+    "accession": "0001666700-26-000060",
+    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000060/dd-20260930.htm"
+   },
+   "equity_ticker": "DD",
+   "equity_reason": null,
+   "securities": [
+    {
+     "ticker": "DD",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001666700-26-000060",
+      "date": "2026-11-03"
+     }
+    }
+   ]
+  },
+  {
+   "key": "0002058873",
+   "cik": "0002058873",
+   "name": "Qnity Electronics, Inc.",
+   "tickers": [
+    "Q"
+   ],
+   "exchange": "NYSE",
+   "source": "edgar",
+   "parts": [
+    "cmp-consumables",
+    "cmp-polishing-tools",
+    "euv-photoresist-chemicals"
+   ],
+   "hits": 4,
+   "sic": "3674",
+   "sic_desc": "Semiconductors & Related Devices",
+   "revenue_usd": 4754000000,
+   "net_income_usd": null,
+   "public_float_usd": 20000000000,
+   "market_cap_usd": null,
+   "ev_usd": null,
+   "ev_revenue": null,
+   "pe": null,
+   "fiscal_end": "2025-12-31",
+   "in_universe": false,
+   "new_to_engine": false,
+   "confirmed_parts": [
+    "cmp-consumables"
+   ],
+   "triage_counts": {
+    "maker": 1,
+    "mention": 1,
+    "unchecked": null
+   },
+   "former_tickers": [],
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0002058873-26-000043",
+    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000043/R1.htm",
+    "ticker": "Q",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "listings": [
+    "NYSE:Q"
+   ],
+   "parent_listing": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0002058873-26-000043",
+    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000043/q-20260930.htm"
+   },
+   "equity_ticker": "Q",
+   "equity_reason": null,
+   "securities": [
+    {
+     "ticker": "Q",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "10-Q",
+      "accession": "0002058873-26-000043",
+      "date": "2026-11-04"
      }
     }
    ]
@@ -44904,76 +45000,6 @@
       "form": "25-NSE",
       "accession": "0001354457-26-000327",
       "date": "2026-04-06"
-     }
-    }
-   ]
-  },
-  {
-   "key": "0002058873",
-   "cik": "0002058873",
-   "name": "Qnity Electronics, Inc.",
-   "tickers": [
-    "Q"
-   ],
-   "exchange": "NYSE",
-   "source": "edgar",
-   "parts": [
-    "cmp-consumables",
-    "cmp-polishing-tools"
-   ],
-   "hits": 4,
-   "sic": "3674",
-   "sic_desc": "Semiconductors & Related Devices",
-   "revenue_usd": 4754000000,
-   "net_income_usd": null,
-   "public_float_usd": 20000000000,
-   "market_cap_usd": null,
-   "ev_usd": null,
-   "ev_revenue": null,
-   "pe": null,
-   "fiscal_end": "2025-12-31",
-   "in_universe": false,
-   "new_to_engine": false,
-   "confirmed_parts": [
-    "cmp-consumables"
-   ],
-   "triage_counts": {
-    "maker": 1,
-    "mention": 1
-   },
-   "former_tickers": [],
-   "listing_status": {
-    "status": "exchange_listed",
-    "scope": "equity class",
-    "date": "2026-11-04",
-    "form": "10-Q",
-    "accession": "0002058873-26-000043",
-    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000043/R1.htm",
-    "ticker": "Q",
-    "exchange": "NYSE",
-    "security_type": "common"
-   },
-   "listings": [],
-   "parent_listing": null,
-   "reporting_status": {
-    "status": "reporting",
-    "date": "2026-11-04",
-    "form": "10-Q",
-    "accession": "0002058873-26-000043",
-    "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000043/q-20260930.htm"
-   },
-   "equity_ticker": "Q",
-   "equity_reason": null,
-   "securities": [
-    {
-     "ticker": "Q",
-     "exchange": "NYSE",
-     "listing": "exchange_listed",
-     "security_type": "common",
-     "source": {
-      "form": "10-Q",
-      "accession": "0002058873-26-000043",
-      "date": "2026-11-04"
      }
     }
    ]
@@ -48438,7 +48464,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/R1.htm",
     "ticker": "SQNS",
     "exchange": "NYSE",
-    "security_type": "ordinary"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -48456,7 +48482,7 @@
      "ticker": "SQNS",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001383395-26-000082",
@@ -51121,7 +51147,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/R1.htm",
     "ticker": "HIMX",
     "exchange": "Nasdaq",
-    "security_type": "ordinary"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -51139,7 +51165,7 @@
      "ticker": "HIMX",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-035507",
@@ -56693,7 +56719,7 @@
   "rejected": 520
  },
  "sec_coverage": {
-  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)",
+  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)",
   "absent": [
    "AGC Inc.",
    "AMEC (Advanced Micro-Fabrication Equipment)",
@@ -56747,14 +56773,14 @@
    "Wacker Chemie"
   ],
   "unmatched": {
-   "Disco Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Disco Corporation/ADR (CIK 1671750); not verified as this company)",
-   "FST": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FST Corp. (CIK 2014254); not verified as this company)",
-   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
-   "JEOL Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JEOL LTD/ADR (CIK 2089509); not verified as this company)",
-   "Lasertec": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company)",
-   "Lasertec Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company)",
-   "Sumitomo Bakelite": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Sumitomo Bakelite Co Limited/ADR (CIK 2087852); not verified as this company)",
-   "Tokyo Ohka Kogyo (TOK)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Tokyo Ohka Kogyo Co., Ltd./ADR (CIK 2066601); not verified as this company)"
+   "Disco Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Disco Corporation/ADR (CIK 1671750); not verified as this company)",
+   "FST": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists FST Corp. (CIK 2014254); not verified as this company)",
+   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
+   "JEOL Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JEOL LTD/ADR (CIK 2089509); not verified as this company)",
+   "Lasertec": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company)",
+   "Lasertec Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company)",
+   "Sumitomo Bakelite": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Sumitomo Bakelite Co Limited/ADR (CIK 2087852); not verified as this company)",
+   "Tokyo Ohka Kogyo (TOK)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Tokyo Ohka Kogyo Co., Ltd./ADR (CIK 2066601); not verified as this company)"
   }
  },
  "rejected_companies": [
@@ -60140,7 +60166,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1013131/000110465926053101/R1.htm",
     "ticker": "BVN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -60158,7 +60184,7 @@
      "ticker": "BVN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053101",
@@ -63922,7 +63948,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/R1.htm",
     "ticker": "EC",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -63940,7 +63966,7 @@
      "ticker": "EC",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053172",
@@ -71118,7 +71144,7 @@
     "accession": "0001354457-25-000561",
     "url": "https://www.sec.gov/Archives/edgar/data/1850453/000135445725000561/xslF25X02/primary_doc.xml",
     "former_ticker": "MYNA",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -71142,7 +71168,7 @@
      "ticker": "MYNA",
      "exchange": "NASDAQ",
      "listing": "delisted",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "25-NSE",
       "accession": "0001354457-25-000561",
@@ -79205,14 +79231,13 @@
   },
   "703604": {
    "listing_status": {
-    "status": "exchange_listed",
+    "status": "delisted",
     "scope": "equity class",
-    "date": "2026-11-05",
-    "form": "10-Q",
-    "accession": "0000703604-26-000051",
-    "url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000051/R1.htm",
-    "ticker": "DSGR",
-    "exchange": "Nasdaq",
+    "date": "2026-12-01",
+    "form": "25-NSE",
+    "accession": "0001354457-26-001120",
+    "url": "https://www.sec.gov/Archives/edgar/data/703604/000135445726001120/xslF25X02/primary_doc.xml",
+    "former_ticker": "DSGR",
     "security_type": "common"
    },
    "reporting_status": {
@@ -79231,13 +79256,13 @@
    "securities": [
     {
      "ticker": "DSGR",
-     "exchange": "Nasdaq",
-     "listing": "exchange_listed",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
      "security_type": "common",
      "source": {
-      "form": "10-Q",
-      "accession": "0000703604-26-000051",
-      "date": "2026-11-05"
+      "form": "25-NSE",
+      "accession": "0001354457-26-001120",
+      "date": "2026-12-01"
      }
     }
    ]
@@ -80723,6 +80748,21 @@
     }
    ]
   },
+  "1013131": {
+   "securities": [
+    {
+     "ticker": "BVN",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-053101",
+      "date": "2026-04-30"
+     }
+    }
+   ]
+  },
   "1014763": {
    "listing_status": {
     "status": "exchange_listed",
@@ -80921,6 +80961,28 @@
       "accession": "0001628280-26-071895",
       "date": "2026-11-09"
      }
+    }
+   ]
+  },
+  "1046179": {
+   "securities": [
+    {
+     "ticker": "TSM",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001628280-26-025362",
+      "date": "2026-04-16"
+     }
+    },
+    {
+     "ticker": "TSMWF",
+     "exchange": "OTC",
+     "listing": "otc",
+     "security_type": "unknown",
+     "source": null
     }
    ]
   },
@@ -81345,6 +81407,21 @@
       "form": "10-Q",
       "accession": "0001437749-26-034934",
       "date": "2026-11-04"
+     }
+    }
+   ]
+  },
+  "1122411": {
+   "securities": [
+    {
+     "ticker": "ASX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-135585",
+      "date": "2026-04-01"
      }
     }
    ]
@@ -82297,6 +82374,21 @@
     }
    ]
   },
+  "1342338": {
+   "securities": [
+    {
+     "ticker": "HIMX",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "ordinary",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-035507",
+      "date": "2026-03-27"
+     }
+    }
+   ]
+  },
   "1345099": {
    "listing_status": {
     "status": "exchange_listed",
@@ -82704,6 +82796,21 @@
       "form": "10-Q",
       "accession": "0001378950-26-000086",
       "date": "2026-10-30"
+     }
+    }
+   ]
+  },
+  "1383395": {
+   "securities": [
+    {
+     "ticker": "SQNS",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "ordinary",
+     "source": {
+      "form": "20-F",
+      "accession": "0001383395-26-000082",
+      "date": "2026-05-11"
      }
     }
    ]
@@ -83154,6 +83261,43 @@
       "form": "20-F",
       "accession": "0001104659-26-112415",
       "date": "2026-09-30"
+     }
+    }
+   ]
+  },
+  "1444406": {
+   "securities": [
+    {
+     "ticker": "EC",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-053172",
+      "date": "2026-04-30"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-25-000032",
+      "date": "2025-01-16"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-23-000632",
+      "date": "2023-08-07"
      }
     }
    ]
@@ -86762,6 +86906,21 @@
     }
    ]
   },
+  "1850453": {
+   "securities": [
+    {
+     "ticker": "MYNA",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
+     "security_type": "common",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001354457-25-000561",
+      "date": "2025-06-23"
+     }
+    }
+   ]
+  },
   "1851194": {
    "listing_status": {
     "status": "delisted",
@@ -88261,6 +88420,21 @@
      "listing": "exchange_listed",
      "security_type": "unknown",
      "source": null
+    }
+   ]
+  },
+  "2058873": {
+   "securities": [
+    {
+     "ticker": "DD",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001666700-26-000060",
+      "date": "2026-11-03"
+     }
     }
    ]
   },

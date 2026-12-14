@@ -134,12 +134,14 @@ def main():
     from engine.valuation.backlog import SITE_SECTOR
     ident = SC.cached_identity()
     cov = coverage(ident)
-    p = os.path.join(config.ROOT, "research", "identity", "conflicts.md")
-    LIC.write_text_split(p, report_text(ident) + coverage_text(cov))
-    print(p)
+    # coverage.json first: the report's public text is frozen against the identity values of the current public JSON,
+    # and its coverage notes are this file's values (written after the report, they were checked against the old copy)
     q = os.path.join(config.sector_dir(SITE_SECTOR), "site", "coverage.json")
     LIC.write_split(q, cov, indent=1, ensure_ascii=False)
     print(q)
+    p = os.path.join(config.ROOT, "research", "identity", "conflicts.md")
+    LIC.write_text_split(p, report_text(ident) + coverage_text(cov))
+    print(p)
 
 if __name__ == "__main__":
     main()

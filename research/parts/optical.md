@@ -28,11 +28,11 @@ A pluggable transceiver is a small metal module that plugs into the front of a s
   Checked: electro-optic polymer material for modulators in transceivers
   > Optical Transceivers and Co-Packaged Optics Architectures Most data center optical interconnects today are implemented using pluggable optical transceivers.
   https://www.sec.gov/Archives/edgar/data/1325964/000107997326000348/lwlg_10k-123125.htm
-- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Datacom and telecom transceivers
-- Eoptolink (SZSE ChiNext:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Eoptolink (SZSE ChiNext:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 800G/1.6T pluggables, LPO
-- HGTech (Huagong Zhengyuan, Wuhan) (SZSE:000988; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- HGTech (Huagong Zhengyuan, Wuhan) (SZSE:000988; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Datacom transceivers; named a top-3 Chinese supplier
 - Hisense Broadband (no ticker) [research]
   > Datacom transceivers
@@ -40,7 +40,7 @@ A pluggable transceiver is a small metal module that plugs into the front of a s
   > Cloud (data center) transceivers, plus laser chips and laser assemblies
 - Source Photonics (no ticker) [research]
   > Datacom transceivers
-- Zhongji Innolight (SZSE ChiNext:300308; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company)) [research]
+- Zhongji Innolight (SZSE ChiNext:300308; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company)) [research]
   > 800G/1.6T DSP and LPO pluggables, largest by share
 
 ## Co-packaged / near-packaged optics engines and external laser source (ELS) modules
@@ -86,7 +86,7 @@ Today an AI switch sends data to a pluggable optical module at the front panel t
   > Bailly/Davisson CPO switch with in-house SiPh engines
 - Celestica (CLS) [research]
   > Designs and builds CPO Ethernet switch systems (hyperscaler program award)
-- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ELS / laser source; reported sample shipments
 - GlobalFoundries (GFS) [research]
   > SiPh and SiGe capacity for CPO/NPO (Marvell agreement)
@@ -96,11 +96,11 @@ Today an AI switch sends data to a pluggable optical module at the front panel t
   > Designs Quantum-X and Spectrum-X Photonics CPO switches; engines made with TSMC COUPE
 - POET Technologies Inc. (POET) [research]
   > Optical Interposer-based optical engines for 800G/1.6T pluggables and CPO/NPO/LPO formats, plus LightBar O-band and C-band external light source modules
-- Shenzhen Mingpu Magnetoelectric (铭普光磁) (SZSE:002902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Shenzhen Mingpu Magnetoelectric (铭普光磁) (SZSE:002902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ELS samples delivered
-- Sumitomo Electric (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > High-power CW lasers (one of top-3 laser suppliers per Fact.MR via SemiEngineering); CPO ELS supply not verified
-- Suzhou TFC Optical Communication (T&S) (SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Suzhou TFC Optical Communication (T&S) (SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > FAU and ELS external laser source for CPO; CPO products in delivery
 - TSMC (COUPE) (TSM, TSMWF (type unknown), TWSE:2330) [research]
   > SiPh PIC fab and COUPE EIC-on-PIC stacking for Nvidia engines
@@ -121,13 +121,13 @@ An optical circuit switch is a box with many fiber ports (for example 300 in, 30
   Checked: optical circuit switches
   > ....high-definition multimedia interface (HDMI); high-electron-mobility transistor (HEMT); indium phosphide (InP); infrared (IR); integrated circuit (IC); intellectual property (IP); kilowatt (kW); light-emitting diode (LED); machine learning (ML); millimeter (mm); nanometer (nm); near-infrared (NIR); optical circuit switches (OCS); optically pumped semiconductor laser (OPSL); organic light-emitting diode (OLED); original equipment manufacturer (OEM); photonic integrated circuits (PICs); polymerase chain reaction (PCR); printed circuit board (PCB); radio frequency (RF); research and development (...
   https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
-- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 320x320 OCS shown at OFC 2026 (per market report)
 - Calient Technologies (no ticker) [research]
   > 3D MEMS optical circuit switches
 - DiCon Fiberoptics (no ticker) [research]
   > MEMS optical switches
-- Eoptolink (Zhongji-class transceiver maker) (SZSE:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Eoptolink (Zhongji-class transceiver maker) (SZSE:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > NX200 and NX300 OCS products shown at OFC 2026; OCP OCS project member
 - Google (in-house OCS) (GOOGL, GOOG, GOOGM (preferred), GOOGN (type unknown)) [research]
   > In-house MEMS OCS for own data centers; not sold
@@ -151,19 +151,19 @@ Every GPU rack, leaf switch, spine switch and optical circuit switch in an AI da
   > Fibre and copper cable, enterprise connectivity
 - Corning Incorporated (GLW) [research]
   > Optical fibre, cable, MPO/MMC connectivity with PRIZM TMT ferrule (licensed)
-- FOCI Fiber Optic Communications (TPEx:3363; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- FOCI Fiber Optic Communications (TPEx:3363; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MT ferrule assemblies, FAU
-- FiberHome Telecommunication Technologies (SSE:600498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- FiberHome Telecommunication Technologies (SSE:600498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fibre and cable
-- Fujikura Ltd. (TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)) [research]
+- Fujikura Ltd. (TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)) [research]
   > Fibre, high-count ribbon cable, MPO and fusion splicers
-- Furukawa Electric (incl. OFS) (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Furukawa Electric (incl. OFS) (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fibre, rollable ribbon cable; OFS in US
 - Hakusan Mfg (no ticker) [research]
   > MT/TMT ferrules, second source
-- Hengtong Optic-Electric (SSE:600487; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hengtong Optic-Electric (SSE:600487; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Preforms, fibre, cable, MPO
-- Hexatronic Group (Nasdaq Stockholm:HTRO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hexatronic Group (Nasdaq Stockholm:HTRO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fibre cable, microduct and data center connectivity (knowledge only)
 - Optical Cable Corporation (OCC) [research]
   > Fiber optic and copper data communication cabling and connectivity for enterprise, data center and harsh-environment markets
@@ -173,17 +173,17 @@ Every GPU rack, leaf switch, spine switch and optical circuit switch in an AI da
   > Ferrules and connectors
 - Senko Advanced Components (no ticker) [research]
   > MPO, SN-MT, MMC-class connectors
-- Sterlite Technologies (NSE:STLTECH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sterlite Technologies (NSE:STLTECH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Optical fibre and cable
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > Fibre, ribbon cable, MT connectors
-- Suzhou TFC Optical Communication (Tianfu) (SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Suzhou TFC Optical Communication (Tianfu) (SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MT ferrule assemblies, FAU, passive components
 - US Conec (no ticker) [research]
   > MT and TMT ferrules, MPO/MMC components; originator of PRIZM TMT
-- Yangtze Optical Fibre and Cable (YOFC) (SSE:601869, HKEX:6869; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yangtze Optical Fibre and Cable (YOFC) (SSE:601869, HKEX:6869; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Preforms, fibre, cable
-- Zhongtian Technology (ZTT) (SSE:600522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Zhongtian Technology (ZTT) (SSE:600522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fibre, cable
 
 ## InP electro-absorption modulated lasers (EML), 100G/200G per lane
@@ -204,25 +204,25 @@ An EML is the tiny light source inside most single-mode optical transceivers, th
   Checked: MOCVD epitaxy, etch and facet-coating tools for InP laser fabrication
   > At the same time, hyperscalers continue to advance optical networking architectures, including evolution of EML pluggables, Silicon Photonics pluggables, as well as the longer-term solutions of near-package and co-packaged optics.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926091158/veco-20260630x10q.htm
-- Accelink Technologies (光迅科技) (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Accelink Technologies (光迅科技) (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > In-house EML chips (small-batch trial production)
 - Broadcom (AVGO) [research]
   > InP EMLs and side-emitting lasers from its internal fab
 - [note kept private]
   > 200G EML chips (sampling and customer validation); also building an 8-inch SiPh line
-- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Historic 10G/25G EML and DFB lasers; 200G status unknown
 - Hisense Broadband (Hisense Visual Technology) (parent SSE:600060) [research]
   > Reported in-house laser chip work; unchecked
 - Lumentum Holdings (LITE) [research]
   > InP EML chips (100G/200G per lane) made in-house in its InP fabs, including Sagamihara, Japan; also lasers for CPO
-- LuxNet Corporation (華星光通) (TPEx:4979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- LuxNet Corporation (華星光通) (TPEx:4979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > EML laser line (volume production started Q3 2026); also back-end processing of LandMark CW lasers
-- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 100G/200G EML chips at its High Frequency & Optical Device Works (Itami) and an affiliate plant
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > InP lasers. Strong in CW-DFB; its EML volume is not confirmed in this pass EML chips and TOSA
-- Yuanjie Semiconductor Technology (源杰科技) (SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yuanjie Semiconductor Technology (源杰科技) (SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > InP laser chips: 100G EML (validated), 200G EML (in customer validation), and high-power CW DFB (its main data-center product)
 
 Buyers (they say they purchase it): New Gold Inc. /FI (reporting: terminated 2026-03-30 (15-12G 0000800166-26-000016); equity: delisted 2026-03-20 (25-NSE 0001143313-26-000018); former ticker NGD); PROPERTYGURU GROUP LTD (reporting: terminated 2024-12-23 (15-12G 0001140361-24-050181); equity: delisted 2024-12-13 (25-NSE 0000876661-24-001164); former ticker PGRU)
@@ -239,7 +239,7 @@ A continuous-wave (CW) DFB laser is a tiny indium phosphide (InP) semiconductor 
   Checked: MOCVD InP epitaxy tools for high-power CW laser wafers
   > First, the exponential growth of optical connectivity bandwidth requirement due to agentic AI, leading to a corresponding growth in high-power InP Continuous Wave laser demand and thus InP epitaxy.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926091158/veco-20260630x10q.htm
-- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Optical chips incl. lasers; CW unverified
 - Applied Optoelectronics (AAOI) [research]
   > In-house InP laser chips (MBE/MOCVD) incl. CW lasers; showed a 400 mW CW ELSFP
@@ -247,29 +247,29 @@ A continuous-wave (CW) DFB laser is a tiny indium phosphide (InP) semiconductor 
   > High-power CW DFB lasers from its internal InP fab
 - [note kept private]
   > High-power laser chips; CW DFB involvement unverified (hypothesis)
-- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > DFB laser diode chips, including 100 mW, for ELSFP external laser sources for CPO; 8- and 16-channel ELS modules
-- GCS Holdings (環宇-KY) (TPEx:4991; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- GCS Holdings (環宇-KY) (TPEx:4991; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 70 mW CW DFB lasers (in volume production, small shipments) and 200G photodiodes; 100 mW CW in development InP/GaAs foundry; CW DFB per map record
-- Henan Shijia Photons Technology (仕佳光子) (SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Henan Shijia Photons Technology (仕佳光子) (SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 70-100 mW CW DFB laser chips (small batch to batch shipments); also AWG chips, MPO/MMC and FAU-related passives DFB/CW laser chips (hypothesis, own knowledge; not verified)
 - HieFo Corporation (no ticker) [research]
   > High-efficiency 70 mW O-band CW lasers for SiPh transceivers (launched 2025); spun out of Emcore's chip business
-- LandMark Optoelectronics (聯亞光電) (TPEx:3081; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- LandMark Optoelectronics (聯亞光電) (TPEx:3081; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > InP epitaxial wafers and CW DFB laser front end for SiPh/CPO light sources. Orders exceed capacity. CW-DFB laser chips and InP epiwafers
 - Lumentum Holdings (LITE) [research]
   > High-power CW laser sources and laser arrays for CPO external laser sources (ELSFP)
-- LuxNet Corporation (華星光通) (TPEx:4979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- LuxNet Corporation (華星光通) (TPEx:4979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > CW laser back end (chip processing, testing, burn-in) for LandMark epi
 - MACOM Technology Solutions (MTSI) [research]
   > 75 mW and 100 mW CW lasers for 1.6T SiPh (qualifying); InP/GaAs fabs in North Carolina and France
-- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > EML leader; CW unverified
-- Sivers Semiconductors (Sivers Photonics, Glasgow) (Nasdaq Stockholm:SIVE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SIVERS SEMICONDUCTORS AB/ADR (CIK 2157475); not verified as this company)) [research]
+- Sivers Semiconductors (Sivers Photonics, Glasgow) (Nasdaq Stockholm:SIVE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SIVERS SEMICONDUCTORS AB/ADR (CIK 2157475); not verified as this company)) [research]
   > InP DFB laser arrays (CW) for CPO external light sources; high-power ELS development
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > CW DFB laser dies on its own InP substrates (vertically integrated)
-- Yuanjie Semiconductor Technology (源杰科技) (SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yuanjie Semiconductor Technology (源杰科技) (SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-power CW DFB laser chips for SiPh modules (main growth driver) CW DFB laser chips (map record, source not re-opened)
 
 Buyers (they say they purchase it): CUTERA INC (reporting: terminated 2025-03-31 (15-12G 0001628280-25-015611); equity: delisted 2025-07-16 (25-NSE 0001354457-25-000682); former ticker CUTR)
@@ -317,11 +317,11 @@ A VCSEL is a tiny laser that shines light straight up out of the surface of a ch
 - VEECO INSTRUMENTS INC (VECO) 1 hits, 10-Q filed 2026-11-04 [only mentions it]
   > The industry is evaluating microLED and micro-vertical-cavity surface-emitting laser technologies as potential alternatives for certain short-distance scale-up and scale-in interconnect applications.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Furukawa Electric (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > VCSELs (sensing and datacom) per own knowledge
 - PicoJool (no ticker) [research]
   > 200G-per-lane VCSEL chips for datacenter links, fabbed at WIN; ramp early 2027
-- Sanan Optoelectronics (SSE:600703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sanan Optoelectronics (SSE:600703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > GaAs VCSEL/RF foundry, datacom VCSEL unverified
 - TRUMPF Photonic Components (no ticker) [research]
   > GaAs VCSEL and arrays (Ulm, Germany; ex Philips Photonics); datacom share unverified
@@ -329,9 +329,9 @@ A VCSEL is a tiny laser that shines light straight up out of the surface of a ch
   > Foundry mention: its own VCSEL process alongside InP lasers and silicon photonics
 - Vertilite (Changzhou) (no ticker) [research]
   > VCSEL chips and arrays; datacom share unverified
-- WIN Semiconductors (TPEx:3105; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- WIN Semiconductors (TPEx:3105; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Pure-play GaAs foundry; fabricates PicoJool 200G VCSELs on 6-inch GaAs; likely others
-- ams OSRAM (SIX:AMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ams OSRAM (SIX:AMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > VCSELs (ex Vixar, Princeton Optronics), mainly sensing; datacom unverified
 
 Buyers (they say they purchase it): Hesai Group (HSAI, HSIGF (type unknown))
@@ -344,7 +344,7 @@ A photodetector is the eye of an optical link. Light pulses from a fibre hit a t
   Checked: InGaAs-type NIR/SWIR photodetectors and arrays, incl. for datacom
   > Our technology and product development activities have focused on photodetectors, photodetector arrays, lasers, optical amplifiers, and other technologies.
   https://www.sec.gov/Archives/edgar/data/1828805/000121390026100584/ea0305364-10k_aeluma.htm
-- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > In-house photodetector chips for its modules (hypothesis)
 - Applied Optoelectronics (AAOI) [research]
   > Light engines combining lasers and photodiodes for own transceivers (captive, not merchant)
@@ -354,29 +354,29 @@ A photodetector is the eye of an optical link. Light pulses from a fibre hit a t
   > 200G-class InP PD chips (samples)
 - Coherent (COHR) [research]
   > InP photodiodes, incl. 200G PDs
-- GCS Holdings (環宇-KY) (TPEx:4991; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- GCS Holdings (環宇-KY) (TPEx:4991; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > InP PIN PDs (100G shipping, 200G entering volume) and CW lasers
-- Hamamatsu Photonics (TSE:6965; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hamamatsu Photonics (TSE:6965; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > InGaAs PIN photodiodes and APDs (industrial, telecom monitor; datacom 200G unverified)
-- IntelliEPI (英特磊) (TPEx:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- IntelliEPI (英特磊) (TPEx:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MBE epiwafers for InP PIN PDs (200G)
 - Lumentum (LITE) [research]
   > Photodiodes and high-speed laser transmitters (200G PD released)
 - MACOM Technology Solutions (MTSI) [research]
   > Photodetectors (with TIAs, drivers and lasers) for single-mode, multimode and SiPh transceivers up to 1.6T
-- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 200Gbps PIN-PD for 800G/1.6T
 - OSI Systems (OSI Optoelectronics) (OSIS) [research]
   > InGaAs photodiodes (telecom/industrial); datacom 200G unverified
 - Quantum Computing Inc. (LSI photonic foundry) (QUBT) [research]
   > Chip-scale avalanche photodiodes and other photonic chips (thin-film LN foundry); small scale
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > InP optical devices incl. photodiodes for telecom (own knowledge, unchecked)
 - Tower Semiconductor (TSEM) [research]
   > SiPh foundry chips that include photodiodes (Ge-on-Si) for pluggable transceivers; 1.6T platform ramping, CPO in development
-- Visual Photonics Epitaxy (全新) (TWSE:2455; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Visual Photonics Epitaxy (全新) (TWSE:2455; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Compound-semiconductor epiwafers incl. PD epi (upgrading to 200G)
-- WIN Semiconductors (穩懋) (TPEx:3105; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- WIN Semiconductors (穩懋) (TPEx:3105; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 200G PD chips (InP/compound foundry and products)
 
 ## Silicon photonics PICs and foundry capacity
@@ -449,9 +449,9 @@ A silicon photonics PIC is a chip that steers and switches light the way an elec
   > Designs SiPho PICs (Marvell via Inphi); November 2026 announced Marvell-Lumentum combination covering SiPho, InP, SiGe
 - Marvell Technology (MRVL) [research]
   > Designs SiPho PICs (Marvell via Inphi); November 2026 announced Marvell-Lumentum combination covering SiPho, InP, SiGe
-- SMIC (pre-development) (HKEX:0981, SSE STAR:688981; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SMIC (pre-development) (HKEX:0981, SSE STAR:688981; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Reportedly only R&D and small-batch SiPh tape-outs
-- Samsung Electronics (Foundry) (KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Samsung Electronics (Foundry) (KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Silicon photonics foundry service (newly launched)
 - SkyWater Technology (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT) [research]
   > US specialty foundry that cited silicon photonics among advanced technologies; whether it runs volume SiPh wafers was not confirmed
@@ -459,7 +459,7 @@ A silicon photonics PIC is a chip that steers and switches light the way an elec
   > COUPE SiPh (PIC plus EIC stacking) for CPO and pluggables Silicon photonics engine die and COUPE packaging (SoIC stacking of photonic die with electronic die) for CPO
 - United Microelectronics (UMC) (UMC, TWSE:2303) [research]
   > 12-inch silicon photonics wafers (Singapore Fab 12i) for SILITH; own 12-inch platform in 2027 based on licensed imec iSiPP300
-- X-FAB Silicon Foundries (Euronext Paris:XFAB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- X-FAB Silicon Foundries (Euronext Paris:XFAB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Open-platform silicon photonics (and SiN with Ligentec); data-center design wins including an actuator for optical circuit switches
 
 Buyers (they say they purchase it): Infleqtion, Inc. (INFQ, INFQ-WT (type unknown)); Aurora Innovation, Inc. (AUR); JUNIPER NETWORKS INC (reporting: terminated 2025-07-14 (15-12G 0001140361-25-025744); equity: delisted 2025-07-02 (25-NSE 0000876661-25-000489); former ticker JNPR)
@@ -474,7 +474,7 @@ Every pluggable optical module has a small chip, the DSP (digital signal process
   https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm
 - Broadcom (AVGO) [research]
   > Taurus BCM83640 3nm 1.6T PAM4 optical DSP
-- Eoptolink (SZSE:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Eoptolink (SZSE:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Module makers (buyers of DSPs), not DSP makers; listed to avoid misclassification. Any in-house DSP is unverified.
 - MACOM Technology Solutions (MTSI) [research]
   > Named competitor of Marvell; 100G/lane driver/TIA and PHY chips; optical DSP not confirmed
@@ -482,13 +482,13 @@ Every pluggable optical module has a small chip, the DSP (digital signal process
   > PAM and coherent-lite optical DSPs (Ara 3nm 1.6T), drivers, TIAs, SiPh, LPO chipsets
 - MaxLinear, Inc. (MXL) [research]
   > Keystone PAM4 DSP (800G/1.6T class); Rushmore 1.6T-capable optical products in development
-- MediaTek Inc. (TWSE:2454; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- MediaTek Inc. (TWSE:2454; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Named competitor in Marvell 10-K; optical DSP product not confirmed
-- Montage Technology (澜起科技) (SSE STAR:688008; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Montage Technology Co., Ltd./ADR (CIK 2123346); not verified as this company)) [research]
+- Montage Technology (澜起科技) (SSE STAR:688008; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Montage Technology Co., Ltd./ADR (CIK 2123346); not verified as this company)) [research]
   > Named as a competitor in Marvell's 10-K; optical DSP/retimer product status not confirmed by sources read. Known for memory interface chips; my knowledge only.
 - Semtech Corporation (SMTC) [research]
   > 100G/lane driver/TIA chips per Chinese press (one of three producers with Marvell and MACOM); not a confirmed 200G DSP maker
-- Zhongji Innolight (SZSE:300308; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company)) [research]
+- Zhongji Innolight (SZSE:300308; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company)) [research]
   > Module makers (buyers of DSPs), not DSP makers; listed to avoid misclassification. Any in-house DSP is unverified.
 
 ## TIAs and laser/modulator drivers
@@ -523,7 +523,7 @@ An optical isolator is a one-way valve for light. Lasers in optical transceivers
 
 - Coherent (COHR) [research]
   > Optical isolators (passive optics) for datacom transceivers; Faraday rotator materials (in-house growth of specialty materials; rotator specifically not quoted)
-- Fujian Castech Crystals (Fuzhou Fujing) (SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fujian Castech Crystals (Fuzhou Fujing) (SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Crystals and magneto-optic products incl. Faraday rotators/isolator cores
 - GRANOPT (no ticker) [research]
   > Faraday rotators (bismuth-substituted garnet) and isolator components
@@ -548,13 +548,13 @@ Inside every optical transceiver and co-packaged optics engine, light leaves a l
   https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/himx-20251231x20f.htm
 - Coherent Corp. (COHR) [research]
   > Makes micro-optics in-house for its transceivers (not verified here)
-- Focuslight Technologies (炬光科技) (SSE STAR:688167; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Focuslight Technologies (炬光科技) (SSE STAR:688167; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Reported by one article as the only domestic mass producer of silicon lenses (wafer-level micro-optics, from its Swiss/German LIMO and Suzhou fabs)
-- Lante Optics (蓝特光学) (SSE STAR:688127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lante Optics (蓝特光学) (SSE STAR:688127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Glass-molded aspheric lenses and lens arrays for optical modules
 - LightPath Technologies (LPTH) [research]
   > Precision molded glass aspheric optics; fiber collimators now a very small part of activity
-- Union Optech (宇瞳光学) (SZSE ChiNext:300790; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Union Optech (宇瞳光学) (SZSE ChiNext:300790; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Glass-molded aspheric lenses for 800G modules (sampling)
 
 ## Fiber array units (FAU), CPO fiber attach and shuffles, MT ferrule assemblies
@@ -563,27 +563,27 @@ A fiber array unit is a tiny glass block with precisely etched grooves that hold
 
 - Xanadu Quantum Technologies Ltd (XNDU) 2 hits, 20-F filed 2026-04-09 [buys it]
   https://www.sec.gov/Archives/edgar/data/2097163/000121390026042080/ea0285152-20f_xanadu.htm
-- Advanced Fiber Resources (光库科技), via subsidiary Agix (SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Advanced Fiber Resources (光库科技), via subsidiary Agix (SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fiber array units for transceivers
 - Asia Optical (玉晶光 as titled in source; entity unclear) (no ticker) [research]
   > Reported FA/FAU positioning, unconfirmed
-- Browave (波若威) (TPEx:3163; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Browave (波若威) (TPEx:3163; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > FAU and fiber shuffle box lines for CPO; reported on Nvidia Vera Rubin platform
 - Corning (GLW) [research]
   > Optical fiber and connectivity (FAU/CPO fiber-routing role per the task list; product-level FAU evidence not retrieved in this pass)
-- FOCI Fiber Optic Communications (上詮) (TPEx:3363; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- FOCI Fiber Optic Communications (上詮) (TPEx:3363; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Silicon photonics connectors and fiber attach for CPO (partner of Himax and TSMC-ecosystem CPO)
-- Fujikura (5803.T) (TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)) [research]
+- Fujikura (5803.T) (TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)) [research]
   > Fiber connectivity, CPO-related development per blog; FAU not confirmed
-- Furukawa Electric (5801.T) (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Furukawa Electric (5801.T) (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Compact 12-core CPO connector (per blog); FAU not confirmed
 - Hakusan, Senko, Sanwa Technologies (no ticker) [research]
   > MT/TMT ferrules and connectors (map record)
-- Henan Shijia Photons (仕佳光子) (SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Henan Shijia Photons (仕佳光子) (SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > AWG chips, MPO/MMC and FAU arrays (investor commentary); funding MPO/MMC capacity
 - Hengdong Light (珩东光) (no ticker) [research]
   > Fiber array units
-- Suzhou TFC Optical Communication (天孚通信) (SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Suzhou TFC Optical Communication (天孚通信) (SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > FAUs for CPO, ELS modules, 1.6T optical engines, passive couplers
 - US Conec (no ticker) [research]
   > MT/TMT ferrules and MTP/MMC connectors
@@ -598,9 +598,9 @@ A micro thermoelectric cooler (TEC) is a solid-state heat pump, a few millimetre
   Checked: thermoelectric coolers and Bi2Te3 thermoelectric materials and devices, for datacom transceiver components
   > Datacom transceivers and components for datacom transceivers 800G/1.6T transceivers, CPO, VCSELs, EMLs, silicon photonics, ICs, isolators, and thermoelectric coolers; 400G/lane components supporting 3.2T and 6.4T.
   https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
-- Ferrotec Holdings (TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ferrotec Holdings (TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Micro thermoelectric modules for optical transceivers (1.6T)
-- Guangdong Fuxin Technology (SSE STAR:688662; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Guangdong Fuxin Technology (SSE STAR:688662; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Thermoelectric modules (unverified, from map record)
 - KELK (no ticker) [research]
   > Thermoelectric coolers for TOSA packages and lasers
@@ -615,7 +615,7 @@ A micro thermoelectric cooler (TEC) is a solid-state heat pump, a few millimetre
 
 An optical circuit switch (OCS) moves a beam of light from one fiber to another without converting it to electricity. Inside are two tiny silicon chips, each holding hundreds of microscopic mirrors that tilt a few degrees under electrical control. Each fiber ends in a small lens (a collimator) that turns its light into a narrow beam in free space, and the mirror pair aims each beam at the chosen output fiber. The mirrors are made with semiconductor-style MEMS processes (etching and bonding silicon wafers). They are then assembled, aligned to micron precision and sealed, and a monitor beam tracks each mirror. The only confirmed volume producers are in-house: Lumentum, which sells R64 and R300 switches, and Google, with its own Palomar design. No merchant supplier of mirror arrays to third parties has been identified. It is hard because mirror yield, long-term stability, alignment and hermetic packaging are all tuned inside the switch maker.
 
-- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Accelink Technologies (SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 320x320 OCS shown at OFC 2026 per map record; switching engine technology not confirmed as MEMS.
 - DiCon Fiberoptics (no ticker) [research]
   > MEMS-based optical switches and fiber collimators historically. Role in AI OCS arrays unverified.
@@ -641,7 +641,7 @@ A modulator is the part of an optical link that imprints data onto laser light b
 - Lightwave Logic, Inc. (LWLG) 1 hits, 10-K filed 2026-03-20 [only mentions it]
   > Thin-Film Lithium Niobate (TFLN) Thin-film lithium niobate technologies leverage the electro-optic properties of crystalline materials to achieve high-speed modulation.
   https://www.sec.gov/Archives/edgar/data/1325964/000107997326000348/lwlg_10k-123125.htm
-- Advanced Fiber Resources (Agiltron/Agix, 光库科技) (SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Advanced Fiber Resources (Agiltron/Agix, 光库科技) (SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > LN modulators (bulk; thin-film development reported, unverified)
 - EMCORE Corp (reporting: terminated 2025-03-11 (15-12G 0001104659-25-022547); equity: delisted 2025-02-28 (25-NSE 0001354457-25-000150); former ticker EMKR) [research]
   > Lithium niobate wafer fabrication and LN-based devices (bulk LN, not thin-film evidenced)
@@ -649,7 +649,7 @@ A modulator is the part of an optical link that imprints data onto laser light b
   > LN-based coherent modulators (telecom); thin-film status unverified
 - HyperLight Corporation (no ticker) [research]
   > TFLN modulators and chiplet platform, 110 GHz fiber-pigtailed modulators, 1.6T-DR8 reference design
-- Sumitomo Osaka Cement (TSE:5232; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sumitomo Osaka Cement (TSE:5232; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > LN optical modulators (bulk/telecom; thin-film variants reported, unverified)
 - UMC / Wavetek (foundry partner) (TWSE:2303) [research]
   > Foundry manufacturing of HyperLight TFLN chiplets on 6-inch (Wavetek) and 8-inch (UMC)
@@ -672,9 +672,9 @@ An indium phosphide substrate is a thin, polished disc of a single crystal that 
   https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm
 - Freiberger Compound Materials (no ticker) [research]
   > InP substrates (4-inch commercial; about 6-inch crystal grown in an EU project), plus GaAs
-- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
+- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
   > InP substrates (semi-insulating and n-type)
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > VB-grown InP substrates (Itami), semi-insulating and n-type, including 6-inch
 - Vital Materials (先导) (no ticker) [research]
   > Compound semiconductor substrates (named by AXT as a substrate competitor; InP-specific output not confirmed here)
@@ -682,9 +682,9 @@ An indium phosphide substrate is a thin, polished disc of a single crystal that 
   > InP and GaAs substrates historically grown in Milton Keynes; current InP output and scale not verified.
 - Wuhan Tianyuan / Zhongxun Semiconductor (no ticker) [research]
   > InP substrates (pre-revenue)
-- Yunnan Germanium (Yunnan Xinyao Semiconductor Materials) (Shenzhen Stock Exchange:002428, SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yunnan Germanium (Yunnan Xinyao Semiconductor Materials) (Shenzhen Stock Exchange:002428, SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > InP substrates through subsidiary Yunnan Xinyao (Lincang Xinyuan Germanium group); 6-inch epi process developed with Jiufengshan Lab.
-- Yunnan Lincang Xinyuan Germanium (Yunnan Germanium), via Yunnan Xinyao (SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yunnan Lincang Xinyuan Germanium (Yunnan Germanium), via Yunnan Xinyao (SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 4-inch InP substrates (Yunnan Xinyao subsidiary)
 
 ## InP epitaxial wafers (MOCVD-grown InGaAsP/InGaAlAs laser and PD structures)
@@ -701,29 +701,29 @@ An InP epitaxial wafer is a thin slice of indium phosphide crystal on which a st
   > Captive InP epi
 - Coherent Corp. (COHR) [research]
   > In-house InP epi in Sherman TX and Jarfalla Sweden fabs, moving to 6-inch
-- IQE plc (LSE AIM:IQE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists IQE PLC/ADR (CIK 1550405); not verified as this company)) [research]
+- IQE plc (LSE AIM:IQE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists IQE PLC/ADR (CIK 1550405); not verified as this company)) [research]
   > InP epiwafers for lasers and PDs, and InP epi for SiPh hybrid integration (Cardiff, Newport)
 - Intel (300mm InP-on-Si photonics) (INTC) [research]
   > Captive III-V on 300mm SiPh
-- IntelliEPI (英特磊) (TPEx:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- IntelliEPI (英特磊) (TPEx:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MBE-grown InP epiwafers (PD, laser, HBT)
-- LandMark Optoelectronics (聯亞光電) (TPEx:3081; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- LandMark Optoelectronics (聯亞光電) (TPEx:3081; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > InP epiwafers for CW DFB lasers, PDs and laser front end InP epi, largely captive for own CW DFB lasers, also merchant
 - Lumentum Holdings (LITE) [research]
   > Captive InP epi for EML/CW lasers
-- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Captive InP epi for EML and PIN-PD
-- Sanan Optoelectronics (SSE:600703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sanan Optoelectronics (SSE:600703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > In-house InP epitaxy for 6-inch InP optical chips; epi capacity toward ~6,000 wafers/month
-- Sumitomo Chemical (TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sumitomo Chemical (TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 4-inch InP epiwafers (Ibaraki)
-- Sumitomo Electric (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > Captive InP epi for lasers and PDs
-- Visual Photonics Epitaxy (VPEC) (TWSE:2455; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Visual Photonics Epitaxy (VPEC) (TWSE:2455; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Merchant III-V epi (GaAs, InP)
 - Wuhan Tianyuan (acquired InP epi entrant) (no ticker) [research]
   > Entered InP epi via CNY 7.5M acquisition (per TrendForce headline; details not read)
-- Yuanjie Semiconductor (SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yuanjie Semiconductor (SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > In-house InP epi for EML/CW DFB
 
 ## High-purity indium (6N-7N) and InP polycrystalline feedstock
@@ -737,17 +737,17 @@ Refined indium purified to 6N+ and synthesized with red phosphorus into InP poly
   > InP starting material (polycrystal feedstock), plus high-purity Ga, pBN crucibles and B2O3
 - Chinese refiners (Feinan Resources, Yunnan Chihong Zinc and Germanium, Zhuzhou Smelter and others) (no ticker) [research]
   > China makes about 760 t of the roughly 1,000+ t world refinery output (USGS 2025 estimate, about 1,100 t capacity). Feinan is named in the chain map as a 4N7 maker.
-- DOWA Holdings (Dowa Metals & Mining) (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- DOWA Holdings (Dowa Metals & Mining) (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Listed in the chain map as a high-purity indium maker, but I found no document that confirms indium production or capacity. Treat as unverified.
 - Indium Corporation (no ticker) [research]
   > High-purity indium in 6N and 6N5 grades
-- Korea Zinc Co., Ltd. (KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Korea Zinc Co., Ltd. (KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refined indium recovered at Onsan (Ulsan) from its zinc circuit. Press says 97 t in 2025. Index Mundi lists capacity of 200 t (undated), and USGS gives 310 t for all of South Korea.
 - Nyrstar (Auby, France; Port Pirie, Australia) (no ticker) [research]
   > Indium recovered at the Auby zinc smelter (Index Mundi lists 70 t, undated). Port Pirie was not confirmed.
 - Teck Resources Ltd (Trail Operations) (TECK, TCKRF (type unknown), TSX:TECK.B) [research]
   > Primary refined indium, a by-product of zinc refining at Trail BC, sold into the US. Purity is not stated; not shown to be 6N-7N grade.
-- Young Poong Corp. (Seokpo smelter) (KRX:000670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Young Poong Corp. (Seokpo smelter) (KRX:000670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
 
 Buyers (they say they purchase it): FTAI Infrastructure Inc. (FIP); ADURO CLEAN TECHNOLOGIES INC. (ADUR); Aqua Metals, Inc. (AQMS); NuCana plc (NCNA); Ocuphire Pharma, Inc. (IRD); AMERICAN BATTERY TECHNOLOGY Co (ABAT); BioNexus Gene Lab Corp (BGLC); Birchtech Corp. (BCHT)
@@ -765,11 +765,11 @@ A gallium arsenide (GaAs) substrate is a thin, polished, near-perfect crystal di
   https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm
 - Coherent Corp. (COHR) [research]
   > GaAs substrates grown in-house (captive, for its VCSELs); not a merchant seller as far as found
-- DOWA Holdings (DOWA Electronics Materials) (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- DOWA Holdings (DOWA Electronics Materials) (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > GaAs wafers (from my knowledge, unverified)
 - Freiberger Compound Materials (no ticker) [research]
   > GaAs substrates (VGF/LEC), Germany
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > GaAs substrates (merchant and in-house)
 - Vital Materials (Guangdong Vital / 先导稀材) (no ticker) [research]
   > GaAs substrates 2- to 8-inch
@@ -784,13 +784,13 @@ Gallium is a soft silvery metal that melts near hand temperature. It is not mine
   Checked: 7N high purity gallium
   > Revenue Revenue Recognition We manufacture and sell high-performance compound semiconductor substrates including indium phosphide, gallium arsenide and germanium wafers, and our consolidated subsidiaries sell certain raw materials, including high purity gallium ( 7N Ga), pyrolytic boron nitride (pBN) crucibles and boron oxide (B 2 O 3 ).
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- 5N Plus (TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- 5N Plus (TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refined high-purity gallium. Ramaco names Canada (5N Plus) as a principal producer; the exact grade (6N/7N) is not stated in this source.
 - Atlantic Alumina (ATALCO) (no ticker) [research]
   > Planned primary gallium recovery from alumina refining
 - Chinese refiners (Zhuzhou Smelter, Feinan Resources, Yunnan Chihong Zinc & Germanium, Chalco, Vital Materials, Emei Semiconductor and others) (no ticker) [research]
   > Majority of world crude and 6N-7N gallium; individual listings (e.g., Chalco 601600.SS, Yunnan Chihong 600497.SS, Zhuzhou Smelter 600961.SS) not verified
-- DOWA Holdings (DOWA Electronics Materials) (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- DOWA Holdings (DOWA Electronics Materials) (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity gallium refining and recycling (prior knowledge; Japan is named as a refined producer country)
 - Indium Corporation (no ticker) [research]
   > High-purity gallium metal and gallium compounds; Rio Tinto's partner on the Quebec pilot
@@ -800,7 +800,7 @@ Gallium is a soft silvery metal that melts near hand temperature. It is not mine
   > Pilot gallium recovery from alumina in Quebec, with Indium Corp refining
 - Russian and Korean refiners (unnamed) (no ticker) [research]
   > Primary gallium; USGS lists Russia 6 t, Korea as producer
-- Sumitomo Chemical (TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sumitomo Chemical (TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity gallium refining and recycling for GaAs/GaN (prior knowledge, unverified this run)
 
 ## Metalorganic precursors (TMIn, TMGa, TEGa, TMAl, DEZn)
@@ -816,7 +816,7 @@ Ultra-high-purity organometallics for MOCVD growth of InP-based laser and PD str
 - COHERENT CORP. (COHR) 2 hits, 10-K filed 2024-08-16 [buys it]
   > We have in place emergency response plans with respect to our generation and use of the hazardous gases, which include hydrogen selenide, hydrogen sulfide, arsine, phosphine, and silane.
   https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm
-- Air Liquide (Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Air Liquide (Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Gallium precursors (TMGa/TEGa), per the Ramaco TRS
 - Air Liquide / Linde / Matheson (Taiyo Nippon Sanso, Nippon Sanso Holdings 4091.T) (no ticker) [research]
   > Electronic-grade phosphine and arsine and some MO sources (Air Liquide named as a leading TMIn competitor in a market report)
@@ -824,13 +824,13 @@ Ultra-high-purity organometallics for MOCVD growth of InP-based laser and PD str
   > Aluminum, magnesium and zinc alkyls 'used in ... electronics' (possible TMAl/DEZn feedstock). MOCVD/electronic grade is not confirmed.
 - Dockweiler Chemicals (no ticker) [research]
   > Ultrapure MOVPE sources (prior knowledge, unverified)
-- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
+- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
   > Trimethylindium and triethylindium, plus InP substrates and indium
-- Jiangsu Nata Opto-electronic Material (SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Jiangsu Nata Opto-electronic Material (SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MO sources (TMIn, TMGa, TEGa, TMAl), plus electronic specialty gases and photoresists TMIn (5 t/yr nameplate, ~2 t/yr high-purity), other MO sources (TMGa, TMAl etc.), 7N phosphine and arsenic hydride via Feiyuan Gas subsidiary
 - Merck KGaA / EMD Electronics (XETRA:MRK) [research]
   > Metalorganic precursors (TMGa, TEGa) for MOCVD, named as a principal western precursor producer
-- Nippon Chemical Industrial (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Chemical Industrial (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity red phosphorus (feed for InP polycrystal and phosphine/dopant uses); not phosphine itself
 - Nouryon (no ticker) [research]
   > TMIn SSG: a solid trimethylindium source for compound semiconductor MOCVD. Also other high-purity metal organics. High-purity metalorganics incl. TMIn SSG, TMGa, TMAl, DEZn
@@ -843,19 +843,19 @@ Buyers (they say they purchase it): ECOPETROL S.A. (EC)
 
 Phosphine and arsine are toxic gases made of phosphorus or arsenic bonded to hydrogen. In InP laser and photodetector epitaxy, they are the phosphorus and arsenic sources for the thin crystal layers that become a transceiver's laser. They are fed into a reactor (MOCVD) with metal-organic compounds of indium and gallium, and they decompose on a hot wafer to build the crystal. They are made by reacting phosphides or arsenides with acid or water, or via phosphorus-hydrogen routes, and then purified to parts-per-billion by distillation and adsorption. They are filled into specially valved cylinders under strict toxic-gas safety rules. Large industrial-gas groups (Merck/EMD, Linde, Air Liquide, Nippon Sanso/Matheson) and Chinese specialists such as Jiangsu Nata (Nanda Optoelectronic) supply them. They are hard mainly because of purity, toxicity, transport licensing and the long customer qualification, not because of scarce raw materials. Demand is a small volume in tonnes but critical to every InP, GaAs and VCSEL laser wafer.
 
-- Air Liquide (Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Air Liquide (Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Electronic specialty gases incl. hydrides (unverified)
 - Entegris (SDS sub-atmospheric cylinders for arsine, phosphine, GeF4, BF3) (ENTG) [research]
   > Delivery systems (SDS adsorbent cylinders) that safely store and deliver arsine and phosphine; filler/delivery rather than primary synthesis (hypothesis).
-- Jiangsu Nata Opto-electronic Material (Nanda Optoelectronic) (SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Jiangsu Nata Opto-electronic Material (Nanda Optoelectronic) (SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Electronic phosphine and arsine; map record says ~140 t phosphine.
 - Linde plc (LIN) [research]
   > Electronic specialty gases incl. hydrides (unverified)
 - Merck KGaA / EMD Electronics (XETRA:MRK) [research]
   > Hydride gases for MOCVD (per map record, not verified by me)
-- Nippon Chemical Industrial (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Chemical Industrial (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Phosphorus chemicals; phosphine maker per map record (unverified)
-- Nippon Sanso Holdings (Taiyo Nippon Sanso / Matheson) (TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Sanso Holdings (Taiyo Nippon Sanso / Matheson) (TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Specialty and electronic gases incl. hydrides
 - Other candidates not verified: Hua Te Gas (688268), CSSC Special Gases/Peric (688146), Jinhong Gas (688106), Sumitomo Seika, Resonac, SK Specialty, Air Products (no ticker) [research]
   > Possible electronic hydride/dopant gas makers; no evidence that they make MOCVD-grade PH3/AsH3.
@@ -872,7 +872,7 @@ CVD-deposited pBN crucibles that hold InP or GaAs melts in VGF/VB/LEC growth, pl
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
 - CG Material (no ticker) [research]
   > PBN VGF crucibles for GaAs, InP and GaP, >=99.99% purity
-- Denka (TSE:4061; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Denka (TSE:4061; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > pBN products (task seed marks unverified)
 - Guojing New Material, Thermic Edge, CVT, Stanford Advanced Materials, CG Material (no ticker) [research]
   > Named as PBN suppliers in a vendor report (Stanford Advanced Materials is likely a reseller). Ownership, listing and location not established.
@@ -880,7 +880,7 @@ CVD-deposited pBN crucibles that hold InP or GaAs melts in VGF/VB/LEC growth, pl
   > Kennametal's site has a PBN components page under its Sintec Ceramics boron nitride and ceramic components line.
 - Momentive Technologies (no ticker) [research]
   > pBN crucibles and coatings (prior knowledge; task seed marks it unverified)
-- Morgan Advanced Materials (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Morgan Advanced Materials (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Listed among major PBN producers in a vendor report. Unverified.
 - Shin-Etsu Chemical (Shin-Etsu MicroSi) (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > PBN crucibles, boats and parts made by high-temperature CVD PBN products listed among major manufacturers in a vendor report; engine context lists Shin-Etsu MicroSi. Not confirmed from a primary source in this run.
@@ -900,13 +900,13 @@ CVD-deposited pBN crucibles that hold InP or GaAs melts in VGF/VB/LEC growth, pl
 - Atomera Inc (ATOM) 1 hits, 10-K filed 2024-02-15 [only mentions it]
   > Work with our foundry partners and fabless licensee shows potential for additive improvements on specialized SOI wafers used to manufacture radio frequency, or RF, devices, which are also referred to as RFSOI wafers.
   https://www.sec.gov/Archives/edgar/data/1420520/000168316824001031/atomera_i10k-123123.htm
-- GlobalWafers (TPEx:6488; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- GlobalWafers (TPEx:6488; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Silicon wafers (SOI capability). Photonics-SOI qualification unverified.
-- National Silicon Industry Group (NSIG / Shanghai Silicon Industry, 沪硅产业), incl. subsidiary Xin Ao Xin Yi (Sino Wafer) and Okmetic (Shanghai STAR Market:688126; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- National Silicon Industry Group (NSIG / Shanghai Silicon Industry, 沪硅产业), incl. subsidiary Xin Ao Xin Yi (Sino Wafer) and Okmetic (Shanghai STAR Market:688126; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
 - Okmetic Oy (no ticker) [research]
   > Bonded SOI and cavity SOI for MEMS and some photonics (hypothesis)
-- SUMCO Corporation (Tokyo Stock Exchange:3436; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SUMCO Corporation (Tokyo Stock Exchange:3436; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Silicon wafers; has made SOI wafers historically, photonics SOI unconfirmed (hypothesis)
 - Shin-Etsu Chemical (Shin-Etsu Handotai) (SHECF (type unknown), Tokyo Stock Exchange:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > SOI wafers (bonded and Smart Cut under licence historically); photonics-grade volume unconfirmed
@@ -921,11 +921,11 @@ A Faraday rotator is a small, thin crystal chip that twists the polarization of 
 
 - Coherent Corp. (COHR) [research]
   > Magneto-optic garnet rotators and isolators, mostly for its own transceivers and isolators
-- Fujian Castech Crystals (福晶科技) (SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fujian Castech Crystals (福晶科技) (SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Faraday rotators (about 1% of revenue)
 - Granopt (no ticker) [research]
   > Bi-substituted rare-earth iron garnet LPE Faraday rotators on SGGG
-- Oxide Corporation (TSE Growth:6521; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Oxide Corporation (TSE Growth:6521; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Faraday rotator crystals (garnet) at its No.6 plant, Hokuto, Yamanashi
 - Senyi Quantum (森意量子) (no ticker) [research]
   > Faraday rotator garnet Faraday rotators (map record)
@@ -940,13 +940,13 @@ Optical fiber is a hair-thin strand of ultra-pure glass that carries light signa
   Checked: single-mode optical fiber, including bend-insensitive ClearCurve
   > Our carrier network product portfolio encompasses an array of optical fiber products, including Vascade® optical fibers for use in submarine networks; LEAF® optical fiber for long-haul, regional and metropolitan networks; SMF-28e® ULL and TXF® fiber for more scalable long-haul and regional networks; SMF-28e+™ single-mode optical fiber providing additional transmission wavelengths in metropolitan and access networks and ClearCurve® ultra-bendable single-mode fiber for use in multiple-dwelling units and fiber-to-the-home applications.
   https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm
-- FiberHome Telecommunication Technologies (SSE:600498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- FiberHome Telecommunication Technologies (SSE:600498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fiber preform, optical fiber and cable Preforms and fiber (Wuhan); preform project with 2-year build
-- Fujikura (TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)) [research]
+- Fujikura (TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)) [research]
   > Optical fiber and fiber cable (incl. high-density data center cable); preform in-house (not separately verified here)
-- Furukawa Electric (incl. OFS) (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Furukawa Electric (incl. OFS) (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Optical fiber, preform and high-density data center fiber cable (OFS in the US)
-- Hengtong Optic-Electric (SSE:600487; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hengtong Optic-Electric (SSE:600487; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fiber preform, optical fiber and cable
 - Heraeus Covantics (Heraeus Group) (no ticker) [research]
   > Large synthetic fused silica cylinders for fiber cladding, and silica tubes for core rod and preform production (upstream preform material)
@@ -956,17 +956,17 @@ Optical fiber is a hair-thin strand of ultra-pure glass that carries light signa
   > Preforms and fiber (France, Netherlands, Italy, Brazil); YOFC shareholder
 - Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > Synthetic quartz and preform materials for optical fiber (merchant preform role not verified in this pass)
-- Sterlite Technologies (STL) (STLTECH (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sterlite Technologies (STL) (STLTECH (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Preforms and fiber (Aurangabad) and cable
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > Optical fiber (incl. ultra-low-loss and bend-insensitive) and cable; preform in-house (not separately verified here)
-- Tongding Interconnection Information (SZSE:002491; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tongding Interconnection Information (SZSE:002491; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fiber and cable; preform integration unknown
-- Yangtze Optical Fibre and Cable (YOFC) (SSE:601869, HKEX:6869; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yangtze Optical Fibre and Cable (YOFC) (SSE:601869, HKEX:6869; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fiber preform (rod), single-mode, bend-insensitive and specialty (polarization-maintaining) fiber and cable Preforms (PCVD, VAD, OVD) and fiber, all grades; reported about 5,600 t/yr preform capacity and 14.6% global fiber share in 2025.
 - Zhejiang Futong Optical Fibre Technology (no ticker) [research]
   > Fiber and preforms (Futong group)
-- Zhongtian Technology (ZTT) (SSE:600522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Zhongtian Technology (ZTT) (SSE:600522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fiber preform, optical fiber and cable
 
 ## Germanium tetrachloride (GeCl4), fiber-optic grade
@@ -976,7 +976,7 @@ Germanium tetrachloride is a clear, fuming liquid made by reacting germanium (a 
 - AXT INC (AXTI) 15 hits, 10-Q filed 2026-11-12 [only mentions it]
   > Our raw material companies produce materials, including raw gallium (4N Ga), high purity gallium (6N and 7N Ga), starting material for InP, arsenic, germanium, germanium dioxide, pyrolytic boron nitride (pBN) crucibles, quartz tubing and boron oxide (B 2 O 3 ).
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- 5N Plus (TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- 5N Plus (TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refined germanium, GeO2 and germanium compounds; GeCl4 possible (hypothesis)
 - Nanjing Germanium Co. and other Chinese private makers (Sichuan Western Minmetals, Emei Semiconductor) (no ticker) [research]
   > Germanium and GeCl4 (hypothesis)
@@ -984,15 +984,15 @@ Germanium tetrachloride is a clear, fuming liquid made by reacting germanium (a 
   > Germanium refining (Ramaco). GeCl4 is unverified.
 - Ramaco Resources (Brook Mine, prospective) (METC, METCB, METCI (debt), METCZ (debt)) [research]
   > Planned germanium oxide (and gallium and rare-earth oxides) from coal-hosted critical minerals; not producing
-- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Germanium refining from imported concentrates (Belgium). The Ramaco TRS says an Oklahoma facility makes GeCl4 for US fiber makers but does not name the owner; attributing it to Umicore's Quapaw site is my own inference from prior knowledge. Germanium tetrachloride for fiber optics, from imported and
 - Vital Materials (Guangdong Vital / Xiandao) (no ticker) [research]
   > Germanium and germanium compounds incl. GeCl4 (hypothesis)
-- Yunnan Chihong Zinc & Germanium (SSE:600497; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yunnan Chihong Zinc & Germanium (SSE:600497; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Germanium products (refined germanium). GeCl4 output is unverified.
-- Yunnan Lincang Xinyuan Germanium Industry (Yunnan Germanium) (SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yunnan Lincang Xinyuan Germanium Industry (Yunnan Germanium) (SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Germanium products. Ramaco names it a major Chinese producer. Its fiber-grade GeCl4 line is from prior knowledge and unverified.
-- Zhuzhou Smelter Group (Hunan; Zhuzhou Keneng New Material) (SSE:600961; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Zhuzhou Smelter Group (Hunan; Zhuzhou Keneng New Material) (SSE:600961; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Germanium metal, GeO2, GeCl4 from lead-zinc smelting residues (my knowledge, not verified)
 
 ## MOCVD reactors for InP/GaAs photonics (As/P-capable)
@@ -1003,11 +1003,11 @@ Planetary or close-coupled-showerhead (Aixtron G10-AsP) and TurboDisc (Veeco Lum
   Checked: Lumina/Lumina+ As/P MOCVD batch reactors
   > ​ Additional Compound Semiconductor market opportunities include MOCVD systems used to manufacture specialized devices for space-based solar applications, microLED displays and other photonics applications.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- Aixtron (Xetra:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aixtron (Xetra:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > G10-AsP planetary MOCVD reactors for InP/GaAs laser and photodetector epitaxy
 - CVD Equipment Corp (CVV) [research]
   > ET-3000 MOCVD for compound semiconductor R&D; not a production InP supplier
-- Riber (Euronext Growth Paris:RIB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Riber (Euronext Growth Paris:RIB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MBE production systems (MBE 6000) used for InP photonic chips, a substitute for MOCVD in some structures
 
 ## VGF/VB crystal growth furnaces for InP and GaAs
@@ -1017,11 +1017,11 @@ High-pressure (up to ~40 bar for InP) vertical gradient freeze furnaces with mul
 - AXT INC (AXTI) 6 hits, also in our research, 10-K filed 2026-03-17 [buys it]
   > Tongmei uses its proprietary vertical gradient freeze (VGF) technology for growing single crystal Indium Phosphide (InP), Gallium Arsenide (GaAs) and Germanium (Ge) ingots.
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm
-- Kobe Steel (Kobelco) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Kobe Steel (Kobelco) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vertical Bridgman crystal growth furnaces (task seed marks it sourced; URL not provided)
-- PVA TePla (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Kronos VGF crystal-growth systems for InP and GaAs single crystals; 4-6 inch crucibles; up to 40 bar Merchant VGF crystal growth systems for GaAs and InP (standard up to ~10 bar; InP special version up to 40 bar) and InP synthesis systems; also SiC and silicon crystal growers.
-- Sumitomo Electric Industries (in-house) (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (in-house) (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > Captive VB/VGF growth for InP and GaAs substrates (task seed marks unverified)
 
 ## DFB grating lithography: e-beam lithography and displacement Talbot lithography
@@ -1047,13 +1047,13 @@ DFB lasers, and the laser section of EMLs, choose their colour (wavelength) with
   > High-resolution e-beam lithography systems (sub-5nm patterning)
 - Eulitha (no ticker) [research]
   > Automated displacement Talbot lithography (DTL) tools that print DFB gratings on InP wafers
-- JEOL (TSE:6951; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JEOL LTD/ADR (CIK 2089509); not verified as this company)) [research]
+- JEOL (TSE:6951; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JEOL LTD/ADR (CIK 2089509); not verified as this company)) [research]
   > Electron-beam lithography systems (JBX-8100FS series) used for DFB laser grating writing
 - Raith (no ticker) [research]
   > E-beam lithography and nanofabrication systems
 - Raith GmbH (no ticker) [research]
   > E-beam lithography systems (EBPG, VOYAGER)
-- Ushio (TSE:6925; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ushio (TSE:6925; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Interference (holographic) exposure system for DFB gratings: 266nm DPSS source, pitch-compensation optics (0.01nm fringe measurement) and digital-holographic CPM phase-shift structure
 - Vistec Electron Beam (no ticker) [research]
   > Variable-shaped-beam e-beam lithography systems (SB25x) for photonics and advanced semiconductors
@@ -1071,17 +1071,17 @@ Etch tools carve the microscopic structures into the indium phosphide (InP) wafe
 - AMTECH SYSTEMS INC (ASYS) 5 hits, 10-K filed 2026-12-09 [only mentions it]
   > PATENTS The following table shows our material patents and the expiration date of each patent: Product Countries Expiration Date or Pending Approval Ultrafast gas bearing-based reactive ion etching Europe 2030 Lapping machine adjustable mechanism Various 2027 RFID-containing carriers used for silicon wafer quality United States 2030 Polishing machine wafer holder Various 2037 Devices, Systems and Methods for Flux Removal from Furnace Process Gas Various 2038 To our knowledge, there are currently no pending lawsuits against us regarding infringement of any existing patents or other intellectual...
   https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
-- Advanced Micro-Fabrication Equipment (AMEC) (SSE STAR:688012; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Advanced Micro-Fabrication Equipment (AMEC) (SSE STAR:688012; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ICP etch tools including compound-semiconductor/LED-class ICP; InP use unconfirmed
 - KLA (SPTS Technologies) (parent Nasdaq:KLAC) [research]
   > Plasma etch and deposition for specialty and compound semiconductors. InP laser etch specifically is unverified.
-- Naura Technology Group (SZSE:002371; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Naura Technology Group (SZSE:002371; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Silicon and compound-semiconductor ICP etch tools; plausible supplier to Chinese InP laser makers such as Yuanjie
-- Oxford Instruments (Plasma Technology) (LSE:OXIG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Oxford Instruments (Plasma Technology) (LSE:OXIG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Front-end plasma etch and deposition solutions for InP lasers and photodiodes
 - Plasma-Therm (no ticker) [research]
   > ICP/RIE etch for compound semiconductors, LED and photonics (from knowledge)
-- Samco Inc (TSE Prime:6387; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Samco Inc (TSE Prime:6387; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ICP/RIE plasma etch (and deposition) systems for compound semiconductors, including InP laser and PD structures
 - ULVAC / SENTECH / Evatec / Trion / Corial (no ticker) [research]
   > Smaller RIE/ICP vendors (ULVAC 6728.T public in Japan; SENTECH, Corial private in Germany/France; Evatec private Switzerland; Trion US). From knowledge only, not checked.
@@ -1100,13 +1100,13 @@ A semiconductor laser is a tiny chip whose two cleaved end faces (facets) act as
   > In-house QD laser facet coating, adopting Spector IBD
 - Lumentum Holdings (LITE) [research]
   > Performs facet coating in-house for its InP EML and CW lasers (hypothesis, not confirmed in filings read)
-- Optorun (TSE:6235; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Optorun (TSE:6235; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Optical thin-film (IAD e-beam and sputter) coaters; laser facet use is unverified
-- Oxford Instruments (IonFab IBD) (LSE:OXIG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Oxford Instruments (IonFab IBD) (LSE:OXIG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Ion beam deposition and etch tools; use for facet coating is unverified this run Ion beam deposition tools alternative (equipment)
 - Shincron (no ticker) [research]
   > Optical thin-film coaters; laser facet use is unverified
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > In-house facet coating for its laser diodes (inferred)
 
 ## Laser burn-in, reliability and wafer-level burn-in systems
@@ -1118,11 +1118,11 @@ Every laser that goes into an optical transceiver must prove it will not fade or
   https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm
 - [note kept private]
   > [note kept private]
-- Chroma ATE (TWSE:2360; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Chroma ATE (TWSE:2360; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Laser diode burn-in and lifetime test systems (58604/58605 modules with up to 256/768 SMU channels, ACC/APC modes); CPO and photonics test
 - Cohu (COHU) [research]
   > Burn-in and test handlers; laser-specific burn-in not confirmed
-- Lianxun Instruments (联讯仪器) (SSE STAR:688808; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Lianxun Instruments (联讯仪器) (SSE STAR:688808; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Chip-on-carrier (CoC) optical-chip burn-in (aging) test systems, optical-chip KGD sorting systems, SiPh wafer test systems, and 800G/1.6T module test instruments
 - MKS Instruments (Newport / ILX Lightwave) (MKSI) [research]
   > Laser diode life-test/burn-in (LTS-9300) and LIV test systems (LRS-9434)
@@ -1140,23 +1140,23 @@ These are the machines that assemble optical modules. Inside a transceiver or co
 - Nuburu, Inc. (BURU, BURUW (type unknown)) 8 hits, 10-K/A filed 2024-11-08 [buys it]
   > Proprietary active alignment The Nuburu design approach requires extremely precise alignment.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
-- ASMPT (HKEX:0522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ASMPT (HKEX:0522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Advanced-packaging and die-attach bonders; named in the CPO alignment market report
 - Aerotech (no ticker) [research]
   > Motion controllers and stages for PICAlign multichannel alignment
-- Allring Tech (萬潤) (TPEx:6187; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Allring Tech (萬潤) (TPEx:6187; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Silicon photonics coupling equipment (extension of its dispensing and assembly tools)
 - Besi, Toray Engineering, Shibaura Mechatronics, Finetech, Physik Instrumente, MKS (Newport) (no ticker) [research]
   > Adjacent bonders and motion systems; photonics-specific active alignment not confirmed
-- Bozhon Precision (博众精工) (SSE STAR:688097; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Bozhon Precision (博众精工) (SSE STAR:688097; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Optical module coupling equipment (entering)
-- Colibri Technologies (科瑞技术) (SZSE:002957; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Colibri Technologies (科瑞技术) (SZSE:002957; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Optical module coupling equipment (entering)
 - FitTech (no ticker) [research]
   > CPO optical coupling equipment
-- GMT Global (高明鐵) (listing not verified (research names TPEx); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- GMT Global (高明鐵) (listing not verified (research names TPEx); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Six-axis precision stages for fiber-coupling alignment in CPO processes
-- Hiwin Mikrosystem (大銀微系統) (TWSE:4576; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hiwin Mikrosystem (大銀微系統) (TWSE:4576; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Precision positioning platforms for CPO/SiPh inspection equipment (a component of test/alignment tools)
 - Kulicke & Soffa (KLIC) [research]
   > APTURA fluxless thermo-compression bonding for heterogeneous integration, including CPO
@@ -1166,21 +1166,21 @@ These are the machines that assemble optical modules. Inside a transceiver or co
   > Optical module coupling equipment
 - Liechi Intelligent (猎奇智能) (no ticker) [research]
   > Optical module coupling equipment
-- Mycronic (MRSI Systems) (Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mycronic (MRSI Systems) (Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MRSI high-precision die bonders for lasers, PDs and photonic components
-- Mycronic AB (MRSI Systems) (Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mycronic AB (MRSI Systems) (Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MRSI high-accuracy die bonders and photonics/optoelectronics assembly platforms
 - Palomar Technologies (no ticker) [research]
   > Precision die bonders and wedge/ball bonders for optoelectronic packages
-- RoboTechnik (ficonTEC) (SZSE ChiNext:300757; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- RoboTechnik (ficonTEC) (SZSE ChiNext:300757; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ficonTEC automated active alignment/fiber-coupling, assembly and test equipment for SiPh/CPO modules (wafer-level to die-level), and OCS assembly lines
 - SENKO Advanced Components (no ticker) [research]
   > PICAlign alignment architecture (connector/FAU side)
-- Santec Holdings (TSE:6777; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Santec Holdings (TSE:6777; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Optical power meters, tunable lasers and light sources inside PICAlign alignment systems (with Aerotech, SENKO); not a standalone bonder
 - Suruga Seiki (no ticker) [research]
   > CPO optical coupling alignment platforms: fine-motion stage structure, fast light-search algorithms and optical-power feedback measurement
-- TOYO Automation (東佑達) (listing not verified (research names TPEx / TWSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- TOYO Automation (東佑達) (listing not verified (research names TPEx / TWSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Linear motion modules and CPO optical coupling alignment platforms (with Suruga Seiki)
 - TOYO Automation, GMT Global, Allring Tech, FitTech (no ticker) [research]
   > Regional photonics alignment and bonding tools named on the map
@@ -1202,15 +1202,15 @@ Before a silicon photonics chip (a chip that carries light on tiny waveguides) i
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
 - [note kept private]
   > ATE and test cells for SiPh/CPO (task seed marks it sourced; detail not re-verified)
-- Chroma ATE (TWSE:2360; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Chroma ATE (TWSE:2360; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > CPO and silicon photonics test equipment (investing in CPO test)
 - FormFactor (FORM) [research]
   > Wafer probers and probe cards plus optical probing (Keystone Photonics) for SiPh, CPO and NPO wafer-level and known-good-die test
 - Keysight Technologies (KEYS) [research]
   > PIC wafer-test instrument solution integrated with FormFactor Velox
-- MPI Corporation (TPEx:6223; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- MPI Corporation (TPEx:6223; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Probe cards and probe systems, including photonics probing (task seed marks unverified)
-- Robo Technik (ficonTEC) (SZSE ChiNext:300757; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Robo Technik (ficonTEC) (SZSE ChiNext:300757; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > WLT-D2 double-sided wafer test system via ficonTEC subsidiary
 - Teradyne (Quantifi Photonics) (TER) [research]
   > Photonic integrated circuit (PIC) test solutions and silicon photonics test within its Product Test segment
@@ -1235,7 +1235,7 @@ Co-packaged optics (CPO) moves the light-to-electricity conversion off a pluggab
   > EMIB-class packaging and in-house silicon photonics; CPO packaging unverified in this pass
 - JCET Group / Tongfu Microelectronics / Hana Micron / Nepes (candidates) (no ticker) [research]
   > Candidate OSATs (SSE:600584, SZSE:002156, KOSDAQ, KOSDAQ) in fan-out/advanced packaging; CPO capability not verified
-- Powertech Technology Inc. (PTI) (TWSE:6239; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Powertech Technology Inc. (PTI) (TWSE:6239; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Reported expansion into CPO and FOPLP packaging; capability level unconfirmed
 - TSMC (TSM, TSMWF (type unknown), TWSE:2330) [research]
   > COUPE compact universal photonic engine (SiPh PIC + EIC stacked with SoIC-X) and COUPE on Substrate; CoWoS for ASIC integration
@@ -1279,13 +1279,13 @@ A laser chip the size of a grain of sand makes heat and must be held precisely. 
 - Akoustis Technologies, Inc. (reporting: reports not current (latest periodic report 10-Q 2024-11-14, 0001213900-24-097800; more than 15 months old); equity: delisted 2025-06-06 (25-NSE 0001354457-25-000512); former ticker AKTS) 2 hits, 10-K filed 2024-10-08 [buys it]
   > However, certain materials, e.g., high temperature co-fired ceramic (“HTCC”) ceramic packages, bonded wafers and automotive grade TCXO/VCTCXO IC’s are single-sourced as there is no alternative supplier or the alternative supplier does not guarantee automotive grade materials.
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
-- Focuslight Technologies (SSE STAR:688167; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Focuslight Technologies (SSE STAR:688167; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Laser diode packaging and submounts (unverified)
 - [note kept private]
   > AlN and alumina laser submounts with optional AuSn, ceramic and HTCC packages for optical devices
-- Maruwa (TSE:5344; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) [research]
+- Maruwa (TSE:5344; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) [research]
   > AlN ceramic substrates and packages (unverified for laser submounts)
-- Niterra (NTK Ceratec) (TSE:5334; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Niterra (NTK Ceratec) (TSE:5334; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > HTCC ceramic packages (unverified for optical use)
 - Remtec (no ticker) [research]
   > AlN thin-film submounts
@@ -1293,11 +1293,11 @@ A laser chip the size of a grain of sand makes heat and must be held precisely. 
   > Hermetic glass-to-metal feedthroughs and TO headers
 - SemiGen (no ticker) [research]
   > Laser diode submounts with Au/Sn pads
-- Sinopack (Zhongci Electronics, CETC 13th institute) (SZSE:003031; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sinopack (Zhongci Electronics, CETC 13th institute) (SZSE:003031; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > HTCC ceramic housings for optical devices (unverified)
 - Tecnisco (no ticker) [research]
   > Ceramic/AlN submount processing (unverified)
-- Tong Hsing Electronic (同欣電子) (TPEx:6271; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tong Hsing Electronic (同欣電子) (TPEx:6271; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > AlN thin-film submounts with PVD AuSn; ceramic substrates
 - Vishay Intertechnology (Specialty Thin Film) (VSH) [research]
   > Thin-film metallized submounts with pre-deposited AuSn
@@ -1316,11 +1316,11 @@ Stoichiometric polycrystalline InP charge (typically synthesised from 6N-7N indi
   > InP polycrystal, 3 t to 20 t/yr target.
 - Indium Corporation (private, US) (no ticker) [research]
   > High-purity indium metal (per engine context).
-- PVA TePla AG (synthesis and VGF systems) (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (synthesis and VGF systems) (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Kronos VGF InP crystal growth systems (4 and 6 inch); InP synthesis systems per engine context, not independently confirmed.
 - Shaanxi Indium Jie (no ticker) [research]
   > Independent merchant 6N InP polycrystal, reported 50 t/yr plus 200 t/yr phase 2.
-- Yunnan Germanium Co (Yunnan Xinyao Semiconductor sub) (SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Yunnan Germanium Co (Yunnan Xinyao Semiconductor sub) (SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Germanium and InP substrates; reportedly integrated into InP raw material supply and says it has contracted 2027 InP raw material. Polycrystal synthesis in-house is not confirmed.
 
 ## SiC-coated high-purity isostatic graphite susceptors and satellite discs for MOCVD/MBE
@@ -1331,17 +1331,17 @@ Wafer carriers (susceptors, satellite discs, planetary-reactor ceiling/cover par
   > Poco graphite and SiC-coated graphite components for semiconductor (unverified in this run)
 - Ibiden / Netzsch Graphite / GrafTech (no ticker) [research]
   > Named as isostatic graphite competitors only; susceptor activity not confirmed
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic extruded graphite and high-purity graphite tooling for semiconductor, compound semiconductor and PV; coated parts not confirmed
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > SIGRAFINE isostatic graphite and graphite susceptors with SiC coating for LED/MOCVD and Si/SiC epitaxy; coats parts above 1 m diameter
 - Schunk Xycarb Technology (no ticker) [research]
   > CVD SiC-coated graphite MOCVD susceptors (named in market-report list)
 - Semicera (no ticker) [research]
   > SiC, TaC and PyC coated graphite susceptors; claims >10,000 units in 2025
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Ultra-high-purity isostatic graphite and SiC/TaC-coated semiconductor components (claim from secondary sources)
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and in-house SiC/TaC-coated graphite (PERMA KOTE brand) susceptors for semiconductor epitaxy; stated world-leading SiC-susceptor share
 - Xiangshang Carbon / Henergy / Guojing New Material (no ticker) [research]
   > MOCVD susceptors (names from a market-report list only)
@@ -1356,7 +1356,7 @@ Wafer carriers (susceptors, satellite discs, planetary-reactor ceiling/cover par
   > 7N high-purity arsenic; says tens of tonnes supplied to China market since 2015
 - Furukawa Denshi (Furukawa group; exact parent not confirmed) (no ticker) [research]
   > 6N/7N/7N5 high-purity metallic arsenic; claims nearly all Japanese domestic supply
-- Nippon Chemical Industrial Co., Ltd. (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Chemical Industrial Co., Ltd. (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 6N (99.9999%) high-purity red phosphorus, from Fukushima plants, for InP optical compound semiconductors and semiconductor dopants
 - PPM Pure Metals (arsenic; Germany) (no ticker) [research]
   > High-purity arsenic and other III-V elements per market report listings
@@ -1379,17 +1379,17 @@ Buyers (they say they purchase it): NISOURCE INC. (NI); National Energy Services
 
 Refined indium metal at 99.9999% (6N) to 99.99999% (7N) purity, as ingot, shot or bar, further purified (zone refining, vacuum distillation, electro-refining) from 4N-5N refinery output. Main mass input to InP polycrystal synthesis (with 6N-7N red phosphorus) and to MOCVD precursors (TMI/TEI). Lower grades go to ITO, solders, CIGS and InSb.
 
-- 5N Plus (TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- 5N Plus (TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity indium and compounds; Teck feedstock agreements for indium and germanium (dates inconsistent in search results)
-- DOWA Holdings (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- DOWA Holdings (TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity indium (named as known maker in the engine context; not verified in this run)
 - Indium Corporation (no ticker) [research]
   > Refined indium and high-purity indium for semiconductor and solder use (grade for InP not confirmed)
-- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
+- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
   > High-purity indium and InP materials (engine context; not verified here)
-- Korea Zinc (KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Korea Zinc (KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Refined indium up to 99.999% (5N) at Onsan; described as the world's largest refined indium producer
-- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity indium and germanium products (engine context)
 - Vital Materials (no ticker) [research]
   > High-purity metals including indium (engine context)
@@ -1398,35 +1398,35 @@ Refined indium metal at 99.9999% (6N) to 99.99999% (7N) purity, as ingot, shot o
 
 High-pressure (tens of bar) in-situ or injection InP synthesis systems that react 6N-7N indium with red or white phosphorus in a pressure vessel to produce stoichiometric polycrystalline InP charge for VGF/VB/LEC growth. Specific pressure, charge size and grade specifications were not found in any primary source.
 
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > [note kept private]
 
 ## High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified)
 
 Isotropic graphite blocks, CIP-molded from fine coke/pitch powder (grain about 5-20 um), baked, graphitized and halogen-purified to very low ash (semiconductor grade is low-ppm; some Chinese makers claim 6N). Supplied as blocks/discs, then machined and SiC CVD-coated into MOCVD/MBE susceptors and satellite discs.
 
-- Dongfang Tanso (Dongfang Carbon) (Beijing Stock Exchange:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Dongfang Tanso (Dongfang Carbon) (Beijing Stock Exchange:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic ultrafine graphite, 10,000 t/yr line, semiconductor and PV uses
 - Entegris (POCO) (ENTG) [research]
   > POCO premium graphite for EDM, glass, other uses; semiconductor use implied
-- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Ultra-high-purity isostatic graphite; claims 6N batch supply to SiC/Si semiconductor makers, substituting imports
-- Mersen (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and extruded graphite, US plant Columbia TN, semiconductor focus
-- SGL Carbon SE (Xetra:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (Xetra:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite (Bonn), SiC-coated semiconductor components
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Ultra-high-purity isostatic graphite for semiconductor use (per market reports)
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isotropic graphite (world's largest claimed), SiC-coated semiconductor parts
 
 ## CVD SiC coating furnaces and graphite purification/graphitization furnaces
 
 (a) Hot-wall vacuum CVD furnaces for depositing dense beta-SiC (typically MTS/H2 chemistry, about 1100-1400 C) on isostatic graphite susceptors, satellite discs and rings, with large batch chambers. (b) Graphite purification furnaces (halogen/Cl2 or vacuum, 2,200-2,400 C) and graphitization furnaces (Acheson or direct-resistance, up to about 3,000 C+) to get ash below ppm levels.
 
-- Chugai Ro Co., Ltd. (TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Chugai Ro Co., Ltd. (TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Industrial furnaces including carbonizing, graphitizing and purification furnaces for carbon materials, 3,000 C+ ultra-high-temperature furnaces
-- PVA TePla AG (Xetra:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (Xetra:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite purification furnaces (Carbon.Pure, 2,200-2,400 C), CVD systems for SiC coating/HTCVD, high-temperature vacuum furnaces
 - Ruideer / Sinter HIP Furnace (listing site) (no ticker) [research]
   > SiC CVD coating furnace for graphite susceptors and etching rings, 5-6 month lead time claimed
@@ -1441,17 +1441,17 @@ Spent ITO (In2O3:SnO2, typically 90:10 wt%) sputtering-target remnants, target-m
 
 - Indium Corporation (no ticker) [research]
   > ITO/IGZO target reclaim and recycle service returning indium; also high-purity indium products
-- Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan) (SZSE:000711; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan) (SZSE:000711; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Zinc-residue indium recovery (crude indium via Guizhou Hongtai); ITO target line in restart; planned indium recycling
-- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
+- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
   > Indium recovery from ITO scrap (US patent family 'Method for collection of valuable metal from ITO scrap', assignee not confirmed from snippet); ITO targets; TMIn/InP
-- Korea Zinc (KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Korea Zinc (KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > 99.99%+ indium ingot from zinc by-product at Onsan (primary, not scrap)
-- Mitsui Mining & Smelting (TSE:5706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsui Mining & Smelting (TSE:5706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ITO targets and indium recycling (named in node seed; not verified)
 - Samsung Corning Advanced Glass (no ticker) [research]
   > Seed list; ITO scrap role unverified
-- Sumitomo Metal Mining (TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Sumitomo Metal Mining (TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Indium refining and ITO target feed (seed list; not verified)
 
 ## High-purity graphite hot zones, heaters and insulation
@@ -1469,31 +1469,31 @@ A crystal growth furnace for indium phosphide or gallium arsenide wafers is esse
   https://www.sec.gov/Archives/edgar/data/839470/000110465926032111/wwr-20251231x10k.htm
 - Calcarb / Americarb / Bay Carbon (no ticker) [research]
   > Rigid carbon-fibre insulation, graphite felt and machined hot zones for vacuum furnaces.
-- Dongfang Tanso (Dongfang Carbon) (Beijing Stock Exchange:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Dongfang Tanso (Dongfang Carbon) (Beijing Stock Exchange:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Ultrafine isostatic graphite and machined parts; 10,000 t/yr line claimed.
 - Entegris, Inc. (POCO Graphite) (ENTG) [research]
   > POCO fine-grain graphite and machined/coated parts for semiconductor equipment and furnaces.
-- Fangda Carbon New Material Co., Ltd. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material Co., Ltd. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic/special graphite and carbon materials.
-- Hunan Boyun New Materials (SZSE:002297; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hunan Boyun New Materials (SZSE:002297; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Carbon-carbon thermal-field parts (heaters, crucibles, insulation) mostly for photovoltaic silicon puller furnaces; InP/GaAs use not established (knowledge-based).
-- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
+- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > Isotropic graphite (carbon products unit); hot-zone use unverified.
-- Kureha Corporation (TSE:4023; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Kureha Corporation (TSE:4023; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Carbon-fibre felt and rigid insulation boards for high-temperature furnaces (knowledge-based).
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and extruded graphite, machined hot-zone parts, graphite felt and C/C insulation for high-temperature furnaces.
-- Morgan Advanced Materials plc (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Morgan Advanced Materials plc (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Carbon and graphite components, furnace parts and insulation (knowledge-based).
-- Nippon Carbon Co., Ltd. (TSE:5302; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Carbon Co., Ltd. (TSE:5302; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite/carbon products; hot-zone relevance unverified.
-- SGL Carbon SE (Xetra:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (Xetra:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite (Bonn, Yangquan), graphite felt and C/C hot-zone parts, SiC-coated graphite.
 - Schunk Carbon Technology / Schunk Xycarb (no ticker) [research]
   > Graphite parts, felt and C/C for furnaces and semiconductor equipment.
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fine isotropic graphite and machined graphite parts for semiconductor and furnace use.
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isotropic graphite blocks and machined graphite parts for semiconductor and crystal-growth furnaces, SiC-coated graphite, carbon felt/C-C.
 
 Buyers (they say they purchase it): ATLAS CRITICAL MINERALS Corp (ATCX); Graphene & Solar Technologies Ltd (GSTX)
@@ -1551,11 +1551,11 @@ This is the sealed steel 'pressure cooker' and the control electronics inside an
   https://www.sec.gov/Archives/edgar/data/1984124/000121390026057512/ea0285589-20f_ludatech.htm
 - Cyberstar (no ticker) [research]
   > High-pressure crystal growth furnaces (own knowledge, unchecked)
-- Kobe Steel (Kobelco) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Kobe Steel (Kobelco) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vertical Bridgman crystal growth furnaces (per map record, unverified)
 - Linton Crystal Technologies (no ticker) [research]
   > VGF/VB crystal growth furnaces for GaAs/InP (from own knowledge, not checked)
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Kronos VGF crystal growth systems with 40 bar high-pressure chamber and multi-zone heater control for InP/GaAs, vessel and controls integrated
 
 Buyers (they say they purchase it): ARGAN INC (AGX); CEMTREX INC (CETX, CETXP (type unknown)); Quality Industrial Corp. (QIND); Samsara Luggage, Inc. (reporting: reports not current (latest periodic report 10-Q 2024-11-19, 0001213900-24-100212; more than 15 months old); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001213900-24-017245 (2024-02-27; item 2.01), 8-K 0001213900-19-022829 (2019-11-12; item 2.01), RW 0001477932-13-001001 (2013-03-04; a registration statement withdrawn); formerly SAML (type unknown)); NextDecade Corp. (NEXT); ioneer Ltd (IONR, GSCCF (type unknown)); BIOHARVEST SCIENCES INC. (BHST); CSI Compressco LP (reporting: terminated 2024-04-11 (15-12G 0001193125-24-093244); equity: delisted 2024-04-01 (25-NSE 0001354457-24-000216))
@@ -1574,9 +1574,9 @@ An MOCVD reactor grows the thin crystal layers inside laser and photodiode chips
   > Thermal MFCs
 - CVD Equipment Corp (CVV) [research]
   > In-house chemical and gas delivery systems for own MOCVD/CVD tools
-- Fujikin (TSE:6405; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fujikin (TSE:6405; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > UHP valves, MFCs, gas panels
-- Horiba (STEC) (TSE:6856; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)) [research]
+- Horiba (STEC) (TSE:6856; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)) [research]
   > Mass flow controllers; vendor report cites ~61% share
 - MKS Inc (incl. Brooks) (MKSI) [research]
   > Mass flow controllers, valves, pressure controllers
@@ -1593,15 +1593,15 @@ Inside an MOCVD reactor, which grows the thin crystal layers of laser and photod
   Checked: quartz components for its process equipment (partly in-house)
   > Quartzware – The majority of our process equipment solutions, utilize quartz components which we partially manufacturer internally.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
-- Aixtron SE (in-house showerheads and quartz parts) (XETRA:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aixtron SE (in-house showerheads and quartz parts) (XETRA:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Proprietary showerheads (Close Coupled Showerhead) and chamber parts for its own MOCVD reactors
-- Ferrotec Holdings (Ferrotec Quartz) (TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ferrotec Holdings (Ferrotec Quartz) (TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fused quartz and ceramic chamber parts for semiconductor equipment (hypothesis; MOCVD share unknown)
 - Heraeus Covantics / Heraeus Quarzglas (no ticker) [research]
   > Fused quartz tubes and components
-- Hubei Feilihua Quartz Glass (SZSE:300395; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hubei Feilihua Quartz Glass (SZSE:300395; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fused quartz materials and parts (hypothesis)
-- Jiangsu Pacific Quartz (SSE:603688; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Jiangsu Pacific Quartz (SSE:603688; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Quartz sand and fused quartz products (hypothesis re MOCVD parts)
 - Momentive Technologies (Quartz) (no ticker) [research]
   > Fused quartz and coated parts for MOCVD (TaC capacity expanded 2014)
@@ -1609,11 +1609,11 @@ Inside an MOCVD reactor, which grows the thin crystal layers of laser and photod
   > CVD-SiC showerheads and SiC-coated graphite MOCVD parts
 - Shin-Etsu Chemical (Shin-Etsu Quartz) (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > Synthetic and fused quartz (hypothesis)
-- Tosoh Corp (Tosoh Quartz) (TSE:4042; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tosoh Corp (Tosoh Quartz) (TSE:4042; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fused quartz glass products and ingots for semiconductor use (hypothesis)
 - Tuguan Semiconductor (no ticker) [research]
   > Multi-hole quartz gas injectors and showerheads, quartz baffles and liners for CVD reactors
-- WONIK QnC (KOSDAQ:074600; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- WONIK QnC (KOSDAQ:074600; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Quartz and ceramic parts for semiconductor equipment (hypothesis)
 - Xiamen Innovacera (no ticker) [research]
   > Ceramic reactor parts (map record)
@@ -1634,7 +1634,7 @@ Pyrolytic boron nitride is a white, ceramic-like material made by depositing bor
   > PBN components per map record
 - Momentive Technologies (Boralectric PBN) (no ticker) [research]
   > Pyrolytic boron nitride components and crucibles (own knowledge)
-- Riber (Euronext Growth Paris:RIB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Riber (Euronext Growth Paris:RIB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > MBE systems and effusion cells (in-house; crucible supply source unknown)
 - Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > Believed to make pBN crucibles and parts (own knowledge)
@@ -1645,7 +1645,7 @@ Pyrolytic boron nitride is a white, ceramic-like material made by depositing bor
 
 MOCVD reactors grow the ultra-thin crystal layers (epitaxy) that become lasers, photodiodes and VCSELs in optical transceivers. The wafer sits inside a hot, sealed reactor, so the grower cannot look at it directly. In-situ metrology is a set of optical instruments mounted on viewing ports on the reactor lid that watch the wafer while it grows. They measure (a) reflectance, which shows layer thickness and growth rate as light interference fringes; (b) wafer curvature, measured by laser spots bounced off the wafer, which shows strain and bowing; and (c) true wafer-surface temperature, by pyrometry, which matters because the susceptor temperature differs from the wafer's. Together they let engineers adjust a run in real time, catch drift, and qualify new epi recipes in far fewer test runs. They are made from lasers, LEDs, photodetectors, spectrometers, precision optics and control software, calibrated against reference wafers. The market is tiny and specialised. LayTec (Berlin, private) is the best-known independent vendor, with OEM integration into Aixtron reactors and use on Veeco reactors. k-Space Associates (US, private) is the other well-known supplier. Reactor makers also develop some sensors in-house. It is hard mainly because of know-how: calibrating thin-film optics on rotating wafers in hot, reactive gas, and the long process-qualification history with reactor makers. The part is small in dollars and is not a volume bottleneck.
 
-- Aixtron SE (in-house pyrometry and reflectance option, with LayTec OEM) (Xetra:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Aixtron SE (in-house pyrometry and reflectance option, with LayTec OEM) (Xetra:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Integrates LayTec tools as an option on its reactors and may build its own temperature sensing. Not verified as an independent maker.
 - LayTec AG (no ticker) [research]
   > EpiTT, EpiCurve and Pyro families: in-situ reflectance, curvature and emissivity-corrected pyrometry for MOCVD and MBE. It also offers a VCSEL-specific EpiTT.
@@ -1665,11 +1665,11 @@ When an MOCVD reactor grows the thin crystal layers for laser and photodetector 
   > Semiconductor exhaust abatement and scrubbers; named by the engine's earlier pass as part of Atlas Copco
 - DAS Environmental Expert (no ticker) [research]
   > Point-of-use gas scrubbers for semiconductor fabs
-- Ebara Corporation (Tokyo Stock Exchange:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ebara Corporation (Tokyo Stock Exchange:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry vacuum pumps and point-of-use abatement (burn-wet, dry) sold as a matched pair
 - Edwards Vacuum (parent Nasdaq Stockholm:ATCO-A) [research]
   > Dry pumps, boosters and point-of-use abatement for semiconductor and compound-semiconductor tools
-- GST (Global Standard Technology) (KOSDAQ:083450; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- GST (Global Standard Technology) (KOSDAQ:083450; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Point-of-use abatement systems (scrubbers) and temperature controllers
 - Japan Pionics (Taiyo Nippon Sanso) (parent Tokyo:4091) [research]
   > Dry-bed hazardous-gas purifiers and abatement for arsine/phosphine (my knowledge, unverified)
@@ -1679,7 +1679,7 @@ When an MOCVD reactor grows the thin crystal layers for laser and photodetector 
   > Dry vacuum pumps for semiconductor, strong in Japan
 - Leybold (parent Nasdaq Stockholm:ATCO-A) [research]
   > Dry and oil-sealed pumps for process and coating tools; less of a leader in hydride abatement (hypothesis)
-- ULVAC, Inc. (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry pumps, cryo pumps, vacuum systems
 
 Buyers (they say they purchase it): TXNM ENERGY INC (TXNM); OGE ENERGY CORP. (OGE); Viking Therapeutics, Inc. (VKTX); Waste Connections, Inc. (WCN); Crexendo, Inc. (CXDO); Ventyx Biosciences, Inc. (reporting: terminated 2026-03-16 (15-12G 0001193125-26-107754); equity: delisted 2026-03-04 (25-NSE 0001354457-26-000227); former ticker VTYX); CarParts.com, Inc. (PRTS); Instil Bio, Inc. (TIL)
@@ -1692,11 +1692,11 @@ This is the first link in making the chemicals that grow laser and photodetector
   > Aluminum alkyls (PCS organometallic co-catalysts incl. aluminum, magnesium, zinc alkyls, also used in electronics)
 - Anhui Botai Electronic Materials (no ticker) [research]
   > Semiconductor-grade TMA, TMGa and other MO sources (named in a market report snippet; listing status not checked)
-- Jiangsu Nata Opto-electronic Material (SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Jiangsu Nata Opto-electronic Material (SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Electronic-grade TMA, TMGa, TMIn and other MO sources (reportedly integrated from alkyl), TMIn about 5 t/yr
 - Lanxess (Chemtura legacy aluminium alkyls) (LNXSY (type unknown), LNXSF (type unknown), XETRA:LXS; not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line) [research]
   > Aluminium alkyls including TMA, 6N grades per market reports
-- Merck KGaA (EMD Electronics / SAFC) (XETRA:MRK; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Merck KGaA (EMD Electronics / SAFC) (XETRA:MRK; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity MO precursors, in-house alkyl purification (unverified)
 - Mitsui Chemicals (Nippon Aluminum Alkyls JV, Albemarle sold its stake) (MITUF (type unknown), TSE:4183; not registered for SEC periodic reports (F-6 POS 0001104659-26-002351 2026-01-09); no verified US equity line) [research]
   > Aluminium alkyls via Nippon Aluminum Alkyls JV with Albemarle (stake sold by Albemarle in 2025)
@@ -1715,15 +1715,15 @@ Chemicals such as trimethylindium or arsine used to grow laser and photodetector
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
 - Donaldson Company (DCI) [research]
   > Industrial gas purification filtration, drying and purification products (general, not clearly semiconductor-grade).
-- Fujikin Incorporated (TSE:6405; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fujikin Incorporated (TSE:6405; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Ultra-high-purity valves, fittings and gas delivery components.
-- Nippon Sanso Holdings (Japan Pionics) (TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Sanso Holdings (Japan Pionics) (TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Point-of-use gas purifiers (Japan Pionics) and cylinders.
 - Pall Corporation (Danaher) (no ticker) [research]
   > Gas filtration and purification for semiconductor.
 - Parker Hannifin (PH) [research]
   > Ultra-high-purity valves and fittings (Parker Veriflo, Autoclave); named by Ultra Clean as a gas delivery component competitor.
-- SAES Getters (SAES Pure Gas) (Borsa Italiana:SG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SAES Getters (SAES Pure Gas) (Borsa Italiana:SG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Point-of-use gas purifiers (own knowledge, unverified).
 - Swagelok Company (no ticker) [research]
   > VCR metal-gasket face-seal fittings and UHP valves; the original VCR brand.
@@ -1776,13 +1776,13 @@ Before a bottle of MOCVD precursor (for example trimethylgallium or trimethylind
   > Mass spectrometry (mostly life-science; SCIEX ICP-MS in lower share)
 - Hitachi High-Tech (no ticker) [research]
   > ICP-MS and GC instruments (hypothesis)
-- Horiba Ltd (TSE:6856; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)) [research]
+- Horiba Ltd (TSE:6856; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)) [research]
   > Gas and ICP-OES analyzers (Jobin Yvon); relevance to ppb gas certification not confirmed
 - Nu Instruments (AMETEK/Spectro) (no ticker) [research]
   > Sector-field/MC-ICP-MS
 - Process Insights / Michell (Process Sensing Technologies) (no ticker) [research]
   > Michell Pura hygrometer and QMA401 trace moisture analyzer
-- Shimadzu Corporation (TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) [research]
+- Shimadzu Corporation (TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) [research]
   > ICP-MS, GC, GC-MS
 - Thermo Fisher Scientific (TMO) [research]
   > ICP-MS (iCAP RQ/TQ, Element sector-field), GC-MS; also promotes UHP gas analysis for semiconductors
@@ -1806,23 +1806,23 @@ Pyrolytic boron nitride crucibles hold molten indium phosphide or gallium arseni
   https://www.sec.gov/Archives/edgar/data/839470/000110465926032111/wwr-20251231x10k.htm
 - Bay Carbon / Americarb / Calcarb (no ticker) [research]
   > Hot zones and felt
-- Dongfang Tanso (Dongfang Carbon) (BSE:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Dongfang Tanso (Dongfang Carbon) (BSE:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite
 - Entegris (POCO Graphite) (ENTG) [research]
   > Ultra-fine isotropic graphite and coated parts
-- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite (secondary line behind electrode and anode materials)
-- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
+- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > Isotropic graphite (from its ceramics/carbon business)
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and furnace hot-zone parts
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite, purified grades and coated parts
 - Schunk Carbon Technology (no ticker) [research]
   > Graphite parts, furnace components
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fine-grain isotropic graphite
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isotropic graphite (IG series), purified grades, SiC/TaC-coated parts
 
 Buyers (they say they purchase it): ATLAS CRITICAL MINERALS Corp (ATCX); Graphene & Solar Technologies Ltd (GSTX)
@@ -1833,11 +1833,11 @@ Buyers (they say they purchase it): ATLAS CRITICAL MINERALS Corp (ATCX); Graphen
 
 - Caijian Technology (no ticker) [research]
   > 7N red phosphorus, reportedly 30 t mass production
-- Hubei Xingfa Chemicals (SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hubei Xingfa Chemicals (SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Yellow phosphorus; reportedly developing 6N/7N red phosphorus
-- Nippon Chemical Industrial Co., Ltd. (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nippon Chemical Industrial Co., Ltd. (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity red phosphorus (reported global leader, 6N-7N)
-- RASA Industries (TSE:4022; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- RASA Industries (TSE:4022; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > High-purity red phosphorus (reported second Japanese source)
 - Sichuan Western Minmetals (and other Chinese refiners) (no ticker) [research]
   > Lists 6N red phosphorus on trade site
@@ -1870,9 +1870,9 @@ Isostatic graphite is the ultra-fine, uniform carbon block that is machined into
 - SCI Engineered Materials, Inc. (SCIA) 14 hits, 10-Q filed 2026-07-30 [buys it]
   > New initiatives are being pursued that utilize our vacuum hot presses, cold isostatic press, and kilns for increased production and development projects, including specialty diffusion bonding processes.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926088472/scia-20260630x10q.htm
-- Kobe Steel (Kobelco) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Kobe Steel (Kobelco) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Cold and hot isostatic presses (CIP/HIP) for ceramics, graphite and powder metals
-- Nikkiso Co. (TSE:6376; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Nikkiso Co. (TSE:6376; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic press systems (CIP/HIP) via its industrial division
 - Quintus Technologies (no ticker) [research]
   > Large cold and hot isostatic presses (Sweden; absorbed Avure)
@@ -1922,9 +1922,9 @@ When indium metal is purified to 99.9999% (6N) or better, it is melted, distille
   > High-purity fused-quartz ware (from existing map record)
 - Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > pBN products (per existing map record, unverified here); also quartz and silicon materials
-- Tokai Carbon (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite (existing map record)
-- Toyo Tanso (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite for boats and crucibles (from existing map record)
 - Xiamen Innovacera Advanced Materials (no ticker) [research]
   > PBN VGF, LEC and MBE crucibles (supplier listing); fit for indium melts is a plausible inference
@@ -1950,21 +1950,21 @@ This is the graphite inside a high-temperature vacuum furnace that deposits pyro
   > Graphite hot zones and felt insulation (from engine records)
 - Chengdu Carbon (no ticker) [research]
   > Isostatic graphite capacity reported expanding; listing not verified
-- Dongfang Tanso (Dongfang Carbon) (Beijing Stock Exchange:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Dongfang Tanso (Dongfang Carbon) (Beijing Stock Exchange:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and specialty graphite products
 - Entegris, Inc. (POCO Graphite) (ENTG) [research]
   > Ultra-fine-grain isostatic graphite and coated parts (POCO)
-- Fangda Carbon New Material Co. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material Co. (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite electrodes and specialty graphite; isostatic development
-- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
+- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > Isostatic graphite and processed graphite parts
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite, hot zones and felt insulation; Columbia, Tennessee plant
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and furnace insulation components
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic fine-grain graphite and SiC-coated graphite
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and purified, coated graphite parts for semiconductor and furnace hot zones
 
 ## Custom high-temperature graphite vacuum furnace builders and CVD/CVI turnkey suppliers
@@ -1981,9 +1981,9 @@ A pBN crucible is a thin, very pure ceramic cup that holds molten indium phosphi
   > CVD, CVI and PVT systems (custom). Filing states CVI systems for CMC jet-engine parts. No pBN mention found.
 - Centorr Vacuum Industries (AMETEK) (no ticker) [research]
   > High-temperature graphite vacuum furnaces; pBN use unverified
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum and crystal-growth furnaces (VGF, InP synthesis); pBN CVD furnaces unverified
-- SECO/WARWICK S.A. (GPW Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK S.A. (GPW Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; CVD not verified
 
 ## Zone-refining, vacuum-distillation and electro-refining equipment for 6N-7N metal
@@ -1992,11 +1992,11 @@ Refiners bring indium to about 99.99 to 99.999 percent pure (4N-5N) with chemica
 
 - Indium Corporation (no ticker) [research]
   > Own high-purity indium 6N, 6N5 and 7N; process equipment in-house, not sold
-- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Crystal-growing and high-temperature vacuum furnaces; zone-melting units for silicon; indium use not confirmed
 - Runjing Lab (Made-in-China supplier) (no ticker) [research]
   > Indium alloy vacuum melting system with cold crucible, described as melting and distillation
-- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC, Inc. (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > General vacuum furnaces and vacuum melting/distillation systems; not confirmed for indium purification
 
 ## High-pressure vessels, forgings and refractory or quartz liners for synthesis
@@ -2005,7 +2005,7 @@ Indium phosphide (InP) charge is made by heating indium with phosphorus vapour. 
 
 - Heraeus Conamic / Covantics (no ticker) [research]
   > Fused quartz and silica liners/ampoules (hypothesis)
-- PVA TePla AG (Xetra:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- PVA TePla AG (Xetra:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > InP crystal growth (Kronos VGF, up to 40 bar special version) and synthesis furnaces including their pressure chambers; integrator, not a forging maker
 
 Buyers (they say they purchase it): ioneer Ltd (IONR, GSCCF (type unknown)); CSI Compressco LP (reporting: terminated 2024-04-11 (15-12G 0001193125-24-093244); equity: delisted 2024-04-01 (25-NSE 0001354457-24-000216))
@@ -2020,29 +2020,29 @@ Growing an indium phosphide or gallium arsenide crystal means melting the raw el
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
 - Entegris (POCO Graphite) (ENTG) [research]
   > Isostatic graphite, machined/purified parts, SiC-coated graphite for semiconductor
-- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite and specialty graphite (hypothesis)
-- Hankook Carbon (KOSPI:017960; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Hankook Carbon (KOSPI:017960; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Graphite and SiC-coated semiconductor parts, carbon felt (hypothesis)
-- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
+- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > Isostatic graphite and SiC-coated graphite
 - Kennametal (Henze Boron Nitride Products) (KMT) [research]
   > Boron nitride (mainly hot-pressed hBN, possibly pBN); ownership of Henze unverified
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite, graphite hot zones, carbon felt insulation, SiC-coated graphite
 - Momentive Technologies (Boralloy PBN) (no ticker) [research]
   > Boralloy pBN crucibles and shapes; leading Western pBN maker
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite, SiC-coated graphite, graphite felt
 - Schunk Carbon Technology / Bay Carbon / Americarb / Calcarb / ZYP Coatings / Stanford Advanced Materials (no ticker) [research]
   > Graphite parts, felt insulation, pBN coatings/parts (private makers, recollection)
 - Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > pBN (pyrolytic boron nitride) ware and crucibles (hypothesis from memory)
-- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > pBN crucibles used for its own and sold InP/GaAs growth (hypothesis)
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Fine/isostatic graphite and SiC-coated parts for semiconductor; also electrodes
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isotropic (isostatic) graphite, purified and SiC-coated parts, hot-zone and crucible parts; leading world producer
 
 ## Fine calcined coke filler and coal-tar/petroleum pitch binder
@@ -2077,21 +2077,21 @@ Isostatic graphite, the material behind the wafer-holding susceptors in machines
   https://www.sec.gov/Archives/edgar/data/1649752/000155837024004147/nmg-20231231xex99d1.htm
 - Baosteel Chemical / Shanxi and Shandong Chinese coke and pitch makers (no ticker) [research]
   > Coal tar pitch, pitch coke (many Chinese producers, tickers not verified)
-- China Steel Chemical Corp (TWSE:1723; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- China Steel Chemical Corp (TWSE:1723; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Coal tar pitch and carbon materials (Taiwan)
-- ENEOS Holdings (TSE:5020; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ENEOS Holdings (TSE:5020; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Petroleum needle/specialty coke
 - Epsilon Carbon (Epsilon Advanced Materials) (no ticker) [research]
   > Calcined petroleum coke and carbon materials (India)
-- Himadri Speciality Chemical (NSE:HSCL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Himadri Speciality Chemical (NSE:HSCL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Coal tar pitch and carbon black feedstock (India)
 - JFE Chemical (JFE Holdings) (no ticker) [research]
   > Coal tar pitch and coke (Japan)
-- Mitsubishi Chemical Group (TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsubishi Chemical Group (TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Coal tar derivatives, needle coke and pitch (Japan)
 - Nippon Steel Chemical & Material (Nippon Steel) (no ticker) [research]
   > Coal tar pitch and needle coke (Japan)
-- POSCO Future M (KRX:003670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- POSCO Future M (KRX:003670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Needle coke and pitch (Pohang)
 - Phillips 66 (PSX) [research]
   > Petroleum needle coke and specialty cokes
@@ -2118,7 +2118,7 @@ Graphite blocks used as MOCVD susceptors (the wafer carriers that grow the laser
   > Horizontal graphitization furnaces per market report producer list
 - Linn High Therm GmbH (no ticker) [research]
   > High-temperature furnaces; listed in market report for graphitization furnaces
-- SECO/WARWICK (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SECO/WARWICK (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Vacuum furnaces; listed on directindustry as graphitization furnace
 
 ## Large cold isostatic presses (CIP)
@@ -2127,7 +2127,7 @@ A cold isostatic press (CIP) is a thick-walled steel pressure vessel filled with
 
 - Chinasun (Chinese CIP maker) (no ticker) [research]
   > Medium-sized CIP and HIP equipment, not shown at large-block scale
-- Kobe Steel (Kobelco Machinery, isostatic pressing) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Kobe Steel (Kobelco Machinery, isostatic pressing) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic presses; large CIP capability not verified in this pass
 - Quintus Technologies (incl. Avure lineage) (no ticker) [research]
   > Large CIP systems with work zones up to about 2.5 x 4.5 m; supplied a 2.4 x 4.5 m press to Henan Lingchuang
@@ -2147,17 +2147,17 @@ A hot zone is the heated core of a high-temperature vacuum furnace. It is built 
   https://www.sec.gov/Archives/edgar/data/839470/000110465926032111/wwr-20251231x10k.htm
 - Entegris, Inc. (POCO Graphite) (ENTG) [research]
   > POCO fine-grain graphite and parts
-- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Fangda Carbon New Material (SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite (per map)
-- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mersen S.A. (Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic and extruded graphite, insulation felt
-- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- SGL Carbon SE (XETRA:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite, rigid and soft felt, hot-zone parts
 - Schunk Carbon Technology / Schunk Xycarb (no ticker) [research]
   > Graphite parts and felt (per map)
-- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tokai Carbon Co., Ltd. (TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite for semiconductor use
-- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Toyo Tanso Co., Ltd. (TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Isostatic graphite, machined hot-zone parts, carbon felt
 
 Buyers (they say they purchase it): ATLAS CRITICAL MINERALS Corp (ATCX); Graphene & Solar Technologies Ltd (GSTX)
@@ -2181,19 +2181,19 @@ A CVD silicon-carbide coating furnace and a graphite purification furnace run un
 - ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
-- Atlas Copco AB (Edwards Vacuum, Leybold, CSK/CS Clean Solutions) (Nasdaq Stockholm:ATCO-A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Atlas Copco AB (Edwards Vacuum, Leybold, CSK/CS Clean Solutions) (Nasdaq Stockholm:ATCO-A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry pumps, boosters and abatement for semiconductor and CVD service
 - Beijing Zhongke Keyi (no ticker) [research]
   > Vacuum instruments and pumps; listing unconfirmed
 - Busch Group (incl. Pfeiffer Vacuum Technology) (no ticker) [research]
   > Dry and claw pumps; Busch Vacuum Solutions; Pfeiffer pumps
-- Ebara Corporation (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Ebara Corporation (TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry pumps and dry abatement systems
-- GST (Global Standard Technology) (KOSDAQ:083450; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- GST (Global Standard Technology) (KOSDAQ:083450; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Semiconductor exhaust scrubbers (abatement)
 - Kashiyama Industries (no ticker) [research]
   > Dry pumps for semiconductor
-- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- ULVAC Inc (TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > Dry and rotary vacuum pumps, vacuum systems (my knowledge)
 
 Buyers (they say they purchase it): 908 Devices Inc. (MASS)
@@ -2205,23 +2205,23 @@ ITO (indium tin oxide) is a clear, electrically conductive ceramic. Display make
 - MATERION Corp (MTRN) 3 hits, 10-K filed 2026-02-12 [unclear]
   > On October 20, 2024, the Company entered into an agreement to sell the assets of the large area target manufacturing operations at the Company’s Albuquerque facility (“Target assets”) as a part of its portfolio management strategy.
   https://www.sec.gov/Archives/edgar/data/1104657/000110465726000011/mtrn-20251231.htm
-- Asia Material (Rongbai/Asia Materials) (SZSE:300706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Asia Material (Rongbai/Asia Materials) (SZSE:300706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ITO targets per map record; not verified.
 - Corning (Samsung Corning Advanced Glass JV) (GLW) [research]
   > ITO targets via the Samsung Corning Advanced Glass line named in the map record. Parent link is from my knowledge.
-- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
+- JX Advanced Metals (TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)) [research]
   > ITO sputtering targets (JX Nippon Mining & Metals listed in market-report maker list).
-- Longhua Technology Group (SZSE:300263; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Longhua Technology Group (SZSE:300263; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ITO targets per map record; not verified.
-- Mitsui Mining & Smelting (TSE:5706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Mitsui Mining & Smelting (TSE:5706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ITO targets; named as scrap recycler/maker in the existing map record.
-- Oulai New Materials (STAR:688530; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Oulai New Materials (STAR:688530; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ITO targets per map record; not verified.
 - SCI Engineered Materials, Inc. (SCIA) [research]
   > ITO sputtering targets (99% density, rotatable up to 3 m). Generates ITO offcuts and scrap, small scale.
-- Tosoh Corp (Tosoh SMD) (TSE:4042; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Tosoh Corp (Tosoh SMD) (TSE:4042; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ITO sputtering targets.
-- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+- Umicore (Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)) [research]
   > ITO sputtering targets (Thin Film Products, Balzers).
 
 Buyers (they say they purchase it): NORTHWEST BIOTHERAPEUTICS INC (NWBO); Coherus BioSciences, Inc. (CHRS)
@@ -2829,7 +2829,7 @@ Standard industrial environmental chambers; not flagged as scarce.
   Checked: thermal chambers
   > Thermal Chambers : Our thermal chamber products are available in a variety of sizes, from small bench-top units to chambers with internal volumes of twenty-seven cubic feet and greater and with temperature ranges as wide as from -190 ° to +500 ° Celsius.
   https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm
-- Mynaric AG (reporting: terminated 2025-09-09 (15-12G 0001193125-25-199004); equity: delisted 2025-06-23 (25-NSE 0001354457-25-000561); former ticker MYNA; formerly MOYFF (type unknown)) 2 hits, 20-F filed 2024-05-17 [buys it]
+- Mynaric AG (reporting: terminated 2025-09-09 (15-12G 0001193125-25-199004); equity: US ADS delisted 2025-06-23 (25-NSE 0001354457-25-000561); former ticker MYNA; home-exchange listing not checked; formerly MOYFF (type unknown)) 2 hits, 20-F filed 2024-05-17 [buys it]
   > Multiple thermal chambers are used to simulate varying temperatures typically encountered by our products when in operation and we utilize a thermal vacuum chamber to test the combined effects of varying temperatures with different pressures.
   https://www.sec.gov/Archives/edgar/data/1850453/000095017024061880/myna-20231231.htm
 - OMS Energy Technologies Inc. (OMSE) 2 hits, 20-F filed 2026-06-25 [buys it]
@@ -3837,20 +3837,20 @@ No suppliers found.
 | ASE Technology Holding Co., Ltd. | ASX | 11 | 5 | 66 | $20.6B | n/a | no |
 | Broadcom | AVGO | 10 | 1 | 18 | $63.9B | n/a | no |
 | Shin-Etsu Chemical | SHECF (type unknown), TSE:4063, Tokyo Stock Exchange:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line | 10 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Electric Industries | TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company) | 10 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Electric Industries | TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company) | 10 | 0 | 0 | n/a | n/a | no |
 | Tower Semiconductor | TSEM | 9 | 2 | 26 | $1.6B | n/a | no |
 | FORMFACTOR INC | FORM | 8 | 5 | 44 | $785.0M | n/a | no |
 | AEHR TEST SYSTEMS | AEHR | 8 | 6 | 41 | $50.0M | n/a | no |
-| PVA TePla | XETRA:TPE, Xetra:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 8 | 0 | 0 | n/a | n/a | no |
-| Tokai Carbon Co., Ltd. | TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 8 | 0 | 0 | n/a | n/a | no |
-| Toyo Tanso Co., Ltd. | TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 8 | 0 | 0 | n/a | n/a | no |
+| PVA TePla | XETRA:TPE, Xetra:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 8 | 0 | 0 | n/a | n/a | no |
+| Tokai Carbon Co., Ltd. | TSE:5301; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 8 | 0 | 0 | n/a | n/a | no |
+| Toyo Tanso Co., Ltd. | TSE:5310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 8 | 0 | 0 | n/a | n/a | no |
 | Marvell Technology, Inc. | MRVL | 7 | 2 | 12 | $8.2B | n/a | no |
 | AMKOR TECHNOLOGY, INC. | AMKR | 7 | 4 | 57 | $6.7B | n/a | no |
 | APPLIED OPTOELECTRONICS, INC. | AAOI | 7 | 2 | 24 | $455.7M | n/a | no |
 | CVD Equipment Corp | CVV | 7 | 1 | 24 | $25.8M | n/a | no |
-| Furukawa Electric | TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 7 | 0 | 0 | n/a | n/a | no |
+| Furukawa Electric | TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 7 | 0 | 0 | n/a | n/a | no |
 | Indium Corporation | - | 7 | 0 | 0 | n/a | n/a | no |
-| SGL Carbon SE | XETRA:SGL, Xetra:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 7 | 0 | 0 | n/a | n/a | no |
+| SGL Carbon SE | XETRA:SGL, Xetra:SGL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 7 | 0 | 0 | n/a | n/a | no |
 | Xanadu Quantum Technologies Ltd | XNDU | 7 | 0 | 14 | n/a | n/a | yes |
 | Corning Incorporated | GLW | 6 | 2 | 18 | $15.6B | n/a | no |
 | STMicroelectronics N.V. | STM, STMEF (type unknown) | 6 | 2 | 30 | $11.8B | n/a | no |
@@ -3860,15 +3860,15 @@ No suppliers found.
 | Aeluma, Inc. | ALMU | 6 | 1 | 14 | $4.5M | n/a | yes |
 | Lightwave Logic, Inc. | LWLG | 6 | 4 | 17 | $236,855 | n/a | yes |
 | ASML HOLDING NV | ASML, ASMLF (type unknown) | 6 | 1 | 22 | n/a | n/a | no |
-| Accelink Technologies | SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 6 | 0 | 0 | n/a | n/a | no |
-| Fangda Carbon New Material | SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 6 | 0 | 0 | n/a | n/a | no |
-| Mersen S.A. | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 6 | 0 | 0 | n/a | n/a | no |
+| Accelink Technologies | SZSE:002281; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 6 | 0 | 0 | n/a | n/a | no |
+| Fangda Carbon New Material | SSE:600516; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 6 | 0 | 0 | n/a | n/a | no |
+| Mersen S.A. | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 6 | 0 | 0 | n/a | n/a | no |
 | Momentive Technologies | - | 6 | 0 | 0 | n/a | n/a | no |
 | MICRON TECHNOLOGY INC | MU | 5 | 0 | 42 | $133.2B | n/a | no |
 | Intel | INTC | 5 | 0 | 12 | $52.9B | n/a | no |
 | UMC | UMC, TWSE:2303 | 5 | 1 | 10 | $7.1B | n/a | no |
 | Credo Technology Group Holding Ltd | CRDO | 5 | 2 | 9 | $1.3B | n/a | no |
-| JX Advanced Metals | TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company) | 5 | 0 | 0 | n/a | n/a | no |
+| JX Advanced Metals | TSE:5016; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company) | 5 | 0 | 0 | n/a | n/a | no |
 | TSMC (COUPE) | TSM, TSMWF (type unknown), TWSE:2330 | 4 | 1 | 6 | $88.3B | n/a | no |
 | Fabrinet | FN | 4 | 2 | 51 | $4.6B | n/a | no |
 | Kennametal (Sintec Ceramics, PBN components) | KMT | 4 | 0 | 12 | $2.4B | n/a | no |
@@ -3880,12 +3880,12 @@ No suppliers found.
 | INTEST CORP | INTT | 4 | 2 | 22 | $113.8M | n/a | yes |
 | AMTECH SYSTEMS INC | ASYS | 4 | 2 | 43 | $85.7M | n/a | yes |
 | LIGHTPATH TECHNOLOGIES INC | LPTH | 4 | 1 | 14 | $71.7M | n/a | no |
-| DOWA Holdings (Dowa Metals & Mining) | TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
-| Dongfang Tanso (Dongfang Carbon) | Beijing Stock Exchange:832175, BSE:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
-| Ibiden Co., Ltd. | TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company) | 4 | 0 | 0 | n/a | n/a | no |
-| Kobe Steel (Kobelco) | TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
-| Mitsubishi Electric | TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
-| Nippon Chemical Industrial | TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| DOWA Holdings (Dowa Metals & Mining) | TSE:5714; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
+| Dongfang Tanso (Dongfang Carbon) | Beijing Stock Exchange:832175, BSE:832175; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
+| Ibiden Co., Ltd. | TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company) | 4 | 0 | 0 | n/a | n/a | no |
+| Kobe Steel (Kobelco) | TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
+| Mitsubishi Electric | TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
+| Nippon Chemical Industrial | TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 4 | 0 | 0 | n/a | n/a | no |
 | Nouveau Monde Graphite Inc. | NMG | 4 | 0 | 4 | n/a | n/a | yes |
 | Vital Materials (先导) | - | 4 | 0 | 0 | n/a | n/a | no |
 | JABIL INC | JBL | 3 | 0 | 12 | $36.0B | n/a | no |
@@ -3902,16 +3902,16 @@ No suppliers found.
 | SCI Engineered Materials, Inc. | SCIA | 3 | 0 | 23 | $19.6M | n/a | no |
 | POET TECHNOLOGIES INC. | POET | 3 | 1 | 4 | $1.1M | n/a | no |
 | Quantum Computing Inc. (LSI photonic foundry) | QUBT | 3 | 0 | 4 | $682,000 | n/a | no |
-| 5N Plus | TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| 5N Plus | TSX:VNP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
 | Advantest | [note kept private] | 3 | 0 | 0 | n/a | n/a | no |
-| Aixtron | Xetra:AIXA, XETRA:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Eoptolink | SZSE ChiNext:300502, SZSE:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Fujikura Ltd. | TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company) | 3 | 0 | 0 | n/a | n/a | no |
-| Jiangsu Nata Opto-electronic Material | SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Korea Zinc Co., Ltd. | KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Suzhou TFC Optical Communication (T&S) | SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| ULVAC, Inc. | Tokyo Stock Exchange:6728, TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
-| Umicore | Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Aixtron | Xetra:AIXA, XETRA:AIXA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Eoptolink | SZSE ChiNext:300502, SZSE:300502; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Fujikura Ltd. | TSE:5803; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company) | 3 | 0 | 0 | n/a | n/a | no |
+| Jiangsu Nata Opto-electronic Material | SZSE ChiNext:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Korea Zinc Co., Ltd. | KRX:010130; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Suzhou TFC Optical Communication (T&S) | SZSE ChiNext:300394; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| ULVAC, Inc. | Tokyo Stock Exchange:6728, TSE:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
+| Umicore | Euronext Brussels:UMI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 3 | 0 | 0 | n/a | n/a | no |
 | WESTWATER RESOURCES, INC. | WWR | 3 | 0 | 3 | $0 | n/a | yes |
 | Xiamen Innovacera Advanced Materials | - | 3 | 0 | 0 | n/a | n/a | no |
 | Zentek Ltd. | ZTEKF | 3 | 0 | 12 | n/a | n/a | yes |
@@ -3955,65 +3955,65 @@ No suppliers found.
 | META MATERIALS INC. | reporting: reports not current (latest periodic report 10-Q 2024-05-13, 0000950170-24-058713; more than 15 months old); equity: delisted 2024-09-20 (25-NSE 0001354457-24-000709); former ticker MMAT; formerly MMATQ (type unknown) | 2 | 0 | 2 | $8.0M | n/a | yes |
 | Atomera Inc | ATOM | 2 | 1 | 4 | $65,000 | n/a | yes |
 | Acme furnace (marketplace listing: 'BN coating boron nitride deposition furnace') | - | 2 | 0 | 0 | n/a | n/a | no |
-| Air Liquide | Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Air Liquide | Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Bay Carbon / Americarb / Calcarb | - | 2 | 0 | 0 | n/a | n/a | no |
 | Busch Group (incl. Pfeiffer Vacuum Technology) | - | 2 | 0 | 0 | n/a | n/a | no |
 | CG Material | - | 2 | 0 | 0 | n/a | n/a | no |
 | Centorr Vacuum Industries (AMETEK) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Chinese refiners (Feinan Resources, Yunnan Chihong Zinc and Germanium, Zhuzhou Smelter and others) | - | 2 | 0 | 0 | n/a | n/a | no |
-| Chroma ATE | TWSE:2360; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Chroma ATE | TWSE:2360; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | DENISON MINES CORP. | DNN | 2 | 0 | 7 | n/a | n/a | yes |
 | DiCon Fiberoptics | - | 2 | 0 | 0 | n/a | n/a | no |
-| Ebara Corporation | Tokyo Stock Exchange:6361, TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| FOCI Fiber Optic Communications | TPEx:3363; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Ferrotec Holdings | TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| FiberHome Telecommunication Technologies | SSE:600498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Focuslight Technologies (炬光科技) | SSE STAR:688167; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Ebara Corporation | Tokyo Stock Exchange:6361, TSE:6361; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| FOCI Fiber Optic Communications | TPEx:3363; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Ferrotec Holdings | TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| FiberHome Telecommunication Technologies | SSE:600498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Focuslight Technologies (炬光科技) | SSE STAR:688167; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Freiberger Compound Materials | - | 2 | 0 | 0 | n/a | n/a | no |
-| Fujian Castech Crystals (Fuzhou Fujing) | SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Fujikin | TSE:6405; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| GCS Holdings (環宇-KY) | TPEx:4991; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Fujian Castech Crystals (Fuzhou Fujing) | SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Fujikin | TSE:6405; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| GCS Holdings (環宇-KY) | TPEx:4991; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | GRANOPT | - | 2 | 0 | 0 | n/a | n/a | no |
-| GST (Global Standard Technology) | KOSDAQ:083450; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| GST (Global Standard Technology) | KOSDAQ:083450; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Graphene & Solar Technologies Ltd | GSTX | 2 | 2 | 2 | $0 | n/a | yes |
-| Hengtong Optic-Electric | SSE:600487; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Hengtong Optic-Electric | SSE:600487; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Heraeus (Heraeus Conamic) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Hisense Broadband | parent SSE:600060 | 2 | 0 | 0 | n/a | n/a | no |
-| Horiba (STEC) | TSE:6856; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
-| IntelliEPI (英特磊) | TPEx:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Horiba (STEC) | TSE:6856; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
+| IntelliEPI (英特磊) | TPEx:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Kashiyama Industries | - | 2 | 0 | 0 | n/a | n/a | no |
-| LandMark Optoelectronics (聯亞光電) | TPEx:3081; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| LuxNet Corporation (華星光通) | TPEx:4979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| LandMark Optoelectronics (聯亞光電) | TPEx:3081; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| LuxNet Corporation (華星光通) | TPEx:4979; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Merck KGaA / EMD Electronics | XETRA:MRK | 2 | 0 | 0 | n/a | n/a | no |
-| Mitsui Mining & Smelting | TSE:5706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Morgan Advanced Materials | LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Nippon Sanso Holdings (Taiyo Nippon Sanso / Matheson) | TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Mitsui Mining & Smelting | TSE:5706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Morgan Advanced Materials | LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Nippon Sanso Holdings (Taiyo Nippon Sanso / Matheson) | TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Nouryon | - | 2 | 0 | 0 | n/a | n/a | no |
 | Nuburu, Inc. | BURU, BURUW (type unknown) | 2 | 0 | 23 | $0 | n/a | yes |
-| Oxford Instruments (Plasma Technology) | LSE:OXIG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Oxford Instruments (Plasma Technology) | LSE:OXIG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | PPM Pure Metals | - | 2 | 0 | 0 | n/a | n/a | no |
 | Polatis (HUBER+SUHNER) | parent SIX:HUBN | 2 | 0 | 0 | n/a | n/a | no |
 | Prysmian S.p.A. | PRYMF (type unknown), Borsa Italiana:PRY; not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line | 2 | 0 | 0 | n/a | n/a | no |
 | Quintus Technologies | - | 2 | 0 | 0 | n/a | n/a | no |
-| Riber | Euronext Growth Paris:RIB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| RoboTechnik (ficonTEC) | SZSE ChiNext:300757; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Sanan Optoelectronics | SSE:600703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Riber | Euronext Growth Paris:RIB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| RoboTechnik (ficonTEC) | SZSE ChiNext:300757; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Sanan Optoelectronics | SSE:600703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Schunk Carbon Technology / Schunk Xycarb | - | 2 | 0 | 0 | n/a | n/a | no |
 | Semicorex | - | 2 | 0 | 0 | n/a | n/a | no |
 | Senko Advanced Components | - | 2 | 0 | 0 | n/a | n/a | no |
-| Sterlite Technologies | NSE:STLTECH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Chemical | TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Electric | TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
-| Tosoh Corp (Tosoh Quartz) | TSE:4042; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Sterlite Technologies | NSE:STLTECH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Chemical | TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Electric | TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
+| Tosoh Corp (Tosoh Quartz) | TSE:4042; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | US Conec | - | 2 | 0 | 0 | n/a | n/a | no |
-| Visual Photonics Epitaxy (全新) | TWSE:2455; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| WIN Semiconductors | TPEx:3105; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Visual Photonics Epitaxy (全新) | TWSE:2455; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| WIN Semiconductors | TPEx:3105; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | Xiamen Innovacera | - | 2 | 0 | 0 | n/a | n/a | no |
-| Yangtze Optical Fibre and Cable (YOFC) | SSE:601869, HKEX:6869; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Yuanjie Semiconductor Technology (源杰科技) | SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Yunnan Germanium (Yunnan Xinyao Semiconductor Materials) | Shenzhen Stock Exchange:002428, SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
-| Zhongji Innolight | SZSE ChiNext:300308, SZSE:300308; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
-| Zhongtian Technology (ZTT) | SSE:600522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Yangtze Optical Fibre and Cable (YOFC) | SSE:601869, HKEX:6869; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Yuanjie Semiconductor Technology (源杰科技) | SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Yunnan Germanium (Yunnan Xinyao Semiconductor Materials) | Shenzhen Stock Exchange:002428, SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
+| Zhongji Innolight | SZSE ChiNext:300308, SZSE:300308; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
+| Zhongtian Technology (ZTT) | SSE:600522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 2 | 0 | 0 | n/a | n/a | no |
 | NVIDIA | NVDA | 1 | 0 | 0 | $215.9B | n/a | no |
 | MEXICAN PETROLEUM | reporting: current (20-F 2026-04-30, 0000932782-26-000006); equity: not listed (no ticker in SEC company_tickers_exchange.json) | 1 | 0 | 5 | $82.5B | n/a | yes |
 | Rio Tinto with Indium Corporation (Quebec gallium pilot) | RIO, RTPPF (type unknown) | 1 | 0 | 0 | $57.6B | n/a | no |
@@ -4141,20 +4141,20 @@ No suppliers found.
 | Atlas Lithium Corp | ATLX | 1 | 0 | 2 | $92,491 | n/a | yes |
 | Fabric.AI, Inc. | FABC | 1 | 0 | 4 | $63,777 | n/a | yes |
 | ALD Vacuum Technologies (AMG Critical Materials) | - | 1 | 0 | 0 | n/a | n/a | no |
-| ASMPT | HKEX:0522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| ASMPT | HKEX:0522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | AVS, Incorporated | - | 1 | 0 | 0 | n/a | n/a | no |
 | AXT Inc. raw-material subsidiaries | - | 1 | 0 | 0 | n/a | n/a | no |
-| Advanced Fiber Resources (Agiltron/Agix, 光库科技) | SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Advanced Fiber Resources (光库科技), via subsidiary Agix | SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Advanced Micro-Fabrication Equipment (AMEC) | SSE STAR:688012; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Advanced Fiber Resources (Agiltron/Agix, 光库科技) | SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Advanced Fiber Resources (光库科技), via subsidiary Agix | SZSE ChiNext:300620; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Advanced Micro-Fabrication Equipment (AMEC) | SSE STAR:688012; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Aerotech | - | 1 | 0 | 0 | n/a | n/a | no |
 | Air Liquide / Linde / Matheson (Taiyo Nippon Sanso, Nippon Sanso Holdings 4091.T) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Allring Tech (萬潤) | TPEx:6187; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Allring Tech (萬潤) | TPEx:6187; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Anhui Botai Electronic Materials | - | 1 | 0 | 0 | n/a | n/a | no |
-| Asia Material (Rongbai/Asia Materials) | SZSE:300706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Asia Material (Rongbai/Asia Materials) | SZSE:300706; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Asia Optical (玉晶光 as titled in source; entity unclear) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Atlantic Alumina (ATALCO) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Atlas Copco AB (Edwards Vacuum, Leybold, CSK/CS Clean Solutions) | Nasdaq Stockholm:ATCO-A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Atlas Copco AB (Edwards Vacuum, Leybold, CSK/CS Clean Solutions) | Nasdaq Stockholm:ATCO-A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Aura Minerals Inc. | AUGO (type unknown); reporting: current (20-F 2026-04-01, 0001171843-26-002127); equity security unresolved | 1 | 0 | 4 | n/a | n/a | yes |
 | Austin Gold Corp. | AUST | 1 | 0 | 2 | n/a | n/a | yes |
 | Ayar Labs / Lightmatter / Celestial AI / Ranovus / Nubis (Ciena acquired) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4165,28 +4165,28 @@ No suppliers found.
 | Beijing Zhongke Keyi | - | 1 | 0 | 0 | n/a | n/a | no |
 | Besi, Toray Engineering, Shibaura Mechatronics, Finetech, Physik Instrumente, MKS (Newport) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Bhabha Atomic Research Centre (BARC), India | - | 1 | 0 | 0 | n/a | n/a | no |
-| Bozhon Precision (博众精工) | SSE STAR:688097; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Bozhon Precision (博众精工) | SSE STAR:688097; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Bronkhorst | - | 1 | 0 | 0 | n/a | n/a | no |
-| Browave (波若威) | TPEx:3163; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Browave (波若威) | TPEx:3163; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | CS Clean Solutions (CSK, incl. Centrotherm Clean Solutions) | parent Nasdaq Stockholm:ATCO-A | 1 | 0 | 0 | n/a | n/a | no |
 | Caijian Technology | - | 1 | 0 | 0 | n/a | n/a | no |
 | Calcarb / Americarb / Bay Carbon | - | 1 | 0 | 0 | n/a | n/a | no |
 | Calient Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chengdu Carbon | - | 1 | 0 | 0 | n/a | n/a | no |
-| China Steel Chemical Corp | TWSE:1723; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| China Steel Chemical Corp | TWSE:1723; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Chinasun (Chinese CIP maker) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese 200G PD start-ups: Xifeng Optoelectronics (希烽光电), Xinshengjie (信盛捷), Xilian Optical Chip (熹联光芯) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese furnace builders (Jiangsu, Hunan, Henan; e.g. Advanced Corporation for Materials & Equipments) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese made-in-china.com vacuum furnace vendors (for example Runjing Lab) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Chugai Ro Co., Ltd. | TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Colibri Technologies (科瑞技术) | SZSE:002957; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Chugai Ro Co., Ltd. | TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Colibri Technologies (科瑞技术) | SZSE:002957; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Crestec | - | 1 | 0 | 0 | n/a | n/a | no |
 | Cyberstar | - | 1 | 0 | 0 | n/a | n/a | no |
 | DAS Environmental Expert | - | 1 | 0 | 0 | n/a | n/a | no |
-| Denka | TSE:4061; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Denka | TSE:4061; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Dockweiler Chemicals | - | 1 | 0 | 0 | n/a | n/a | no |
 | Donghai Dongfang High-purity Electronic Material | - | 1 | 0 | 0 | n/a | n/a | no |
-| ENEOS Holdings | TSE:5020; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| ENEOS Holdings | TSE:5020; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Edwards Vacuum | parent Nasdaq Stockholm:ATCO-A | 1 | 0 | 0 | n/a | n/a | no |
 | Elionix | - | 1 | 0 | 0 | n/a | n/a | no |
 | Epsilon Carbon (Epsilon Advanced Materials) | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4200,100 +4200,100 @@ No suppliers found.
 | Foxconn Interconnect Technology / Hon Hai, Luxshare, Sercomm, Flex, Plexus, Kimball Electronics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Fujitsu Optical Components / 1Finity | parent TSE:6702 | 1 | 0 | 0 | n/a | n/a | no |
 | Furukawa Denshi (Furukawa group; exact parent not confirmed) | - | 1 | 0 | 0 | n/a | n/a | no |
-| GMT Global (高明鐵) | listing not verified (research names TPEx); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| GlobalWafers | TPEx:6488; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| GMT Global (高明鐵) | listing not verified (research names TPEx); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| GlobalWafers | TPEx:6488; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Guangchuanglian (光创联, Everbright/HGTECH-related; owner not confirmed) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Guangdong Fuxin Technology | SSE STAR:688662; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Guangdong Fuxin Technology | SSE STAR:688662; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Guangzhou Yuexin (CanSemi) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Guojing New Material, Thermic Edge, CVT, Stanford Advanced Materials, CG Material | - | 1 | 0 | 0 | n/a | n/a | no |
-| HGTech (Huagong Zhengyuan, Wuhan) | SZSE:000988; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| HGTech (Huagong Zhengyuan, Wuhan) | SZSE:000988; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Hakusan Mfg | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hakusan, Senko, Sanwa Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
-| Hamamatsu Photonics | TSE:6965; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Hankook Carbon | KOSPI:017960; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Henan Shijia Photons (仕佳光子) | SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Henan Shijia Photons Technology (仕佳光子) | SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Hamamatsu Photonics | TSE:6965; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Hankook Carbon | KOSPI:017960; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Henan Shijia Photons (仕佳光子) | SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Henan Shijia Photons Technology (仕佳光子) | SSE STAR:688313; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Henan Xinyu Guangke | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hengdong Light (珩东光) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Henze Boron Nitride, CreaTec Fischer, Dr. Eberl MBE-Komponenten, SVT Associates, Sumitomo Electric (in-house) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Heraeus Conamic / Covantics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Heraeus Covantics (Heraeus Group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Heraeus Covantics / Heraeus Quarzglas | - | 1 | 0 | 0 | n/a | n/a | no |
-| Hexatronic Group | Nasdaq Stockholm:HTRO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Hexatronic Group | Nasdaq Stockholm:HTRO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | HieFo Corporation | - | 1 | 0 | 0 | n/a | n/a | no |
-| Himadri Speciality Chemical | NSE:HSCL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Himadri Speciality Chemical | NSE:HSCL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Hitachi High-Tech | - | 1 | 0 | 0 | n/a | n/a | no |
-| Hiwin Mikrosystem (大銀微系統) | TWSE:4576; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Hubei Feilihua Quartz Glass | SZSE:300395; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Hubei Xingfa Chemicals | SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Hunan Boyun New Materials | SZSE:002297; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Hiwin Mikrosystem (大銀微系統) | TWSE:4576; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Hubei Feilihua Quartz Glass | SZSE:300395; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Hubei Xingfa Chemicals | SSE:600141; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Hunan Boyun New Materials | SZSE:002297; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | HyperLight Corporation | - | 1 | 0 | 0 | n/a | n/a | no |
 | IHI Machinery and Furnace | - | 1 | 0 | 0 | n/a | n/a | no |
 | INNOVACERA | - | 1 | 0 | 0 | n/a | n/a | no |
 | IPERIONX Ltd | IPX | 1 | 0 | 4 | n/a | n/a | yes |
-| IQE plc | LSE AIM:IQE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists IQE PLC/ADR (CIK 1550405); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| IQE plc | LSE AIM:IQE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists IQE PLC/ADR (CIK 1550405); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Ibiden / Netzsch Graphite / GrafTech | - | 1 | 0 | 0 | n/a | n/a | no |
-| Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan) | SZSE:000711; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Indium Target New Materials (Harbin) Co., Ltd. (formerly ST Jinglan) | SZSE:000711; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Innolume GmbH | - | 1 | 0 | 0 | n/a | n/a | no |
 | JCET Group / Tongfu Microelectronics / Hana Micron / Nepes (candidates) | - | 1 | 0 | 0 | n/a | n/a | no |
-| JEOL | TSE:6951; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JEOL LTD/ADR (CIK 2089509); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| JEOL | TSE:6951; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JEOL LTD/ADR (CIK 2089509); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | JFE Chemical (JFE Holdings) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Japan Pionics (Taiyo Nippon Sanso) | parent Tokyo:4091 | 1 | 0 | 0 | n/a | n/a | no |
-| Jiangsu Pacific Quartz | SSE:603688; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Jiangsu Pacific Quartz | SSE:603688; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | KELK | - | 1 | 0 | 0 | n/a | n/a | no |
 | KLA (SPTS Technologies) | parent Nasdaq:KLAC | 1 | 0 | 0 | n/a | n/a | no |
 | Kanken Techno | - | 1 | 0 | 0 | n/a | n/a | no |
-| Kureha Corporation | TSE:4023; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Kureha Corporation | TSE:4023; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Kyocera | [note kept private] | 1 | 0 | 0 | n/a | n/a | no |
 | Laile Optoelectronics (来勒光电) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Lante Optics (蓝特光学) | SSE STAR:688127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Lante Optics (蓝特光学) | SSE STAR:688127; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Lanxess (Chemtura legacy aluminium alkyls) | LNXSY (type unknown), LNXSF (type unknown), XETRA:LXS; not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line | 1 | 0 | 0 | n/a | n/a | no |
 | LayTec AG | - | 1 | 0 | 0 | n/a | n/a | no |
 | Leishen Technology (镭神技术) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Leybold | parent Nasdaq Stockholm:ATCO-A | 1 | 0 | 0 | n/a | n/a | no |
-| Lianxun Instruments (联讯仪器) | SSE STAR:688808; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Lianxun Instruments (联讯仪器) | SSE STAR:688808; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Liechi Intelligent (猎奇智能) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Linn High Therm GmbH | - | 1 | 0 | 0 | n/a | n/a | no |
 | Linton Crystal Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
-| Longhua Technology Group | SZSE:300263; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| MPI Corporation | TPEx:6223; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Maruwa | TSE:5344; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
-| MediaTek Inc. | TWSE:2454; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Merck KGaA (EMD Electronics / SAFC) | XETRA:MRK; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Mersen | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Mitsubishi Chemical Group | TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Longhua Technology Group | SZSE:300263; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| MPI Corporation | TPEx:6223; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Maruwa | TSE:5344; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| MediaTek Inc. | TWSE:2454; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Merck KGaA (EMD Electronics / SAFC) | XETRA:MRK; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Mersen | Euronext Paris:MRN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Mitsubishi Chemical Group | TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Mitsui Chemicals (Nippon Aluminum Alkyls JV, Albemarle sold its stake) | MITUF (type unknown), TSE:4183; not registered for SEC periodic reports (F-6 POS 0001104659-26-002351 2026-01-09); no verified US equity line | 1 | 0 | 0 | n/a | n/a | no |
-| Montage Technology (澜起科技) | SSE STAR:688008; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Montage Technology Co., Ltd./ADR (CIK 2123346); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
-| Mycronic (MRSI Systems) | Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Mycronic AB (MRSI Systems) | Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Mynaric AG | reporting: terminated 2025-09-09 (15-12G 0001193125-25-199004); equity: delisted 2025-06-23 (25-NSE 0001354457-25-000561); former ticker MYNA; formerly MOYFF (type unknown) | 1 | 0 | 2 | n/a | n/a | yes |
+| Montage Technology (澜起科技) | SSE STAR:688008; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Montage Technology Co., Ltd./ADR (CIK 2123346); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Mycronic (MRSI Systems) | Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Mycronic AB (MRSI Systems) | Nasdaq Stockholm:MYCR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Mynaric AG | reporting: terminated 2025-09-09 (15-12G 0001193125-25-199004); equity: US ADS delisted 2025-06-23 (25-NSE 0001354457-25-000561); former ticker MYNA; home-exchange listing not checked; formerly MOYFF (type unknown) | 1 | 0 | 2 | n/a | n/a | yes |
 | Nanjing Germanium Co. and other Chinese private makers (Sichuan Western Minmetals, Emei Semiconductor) | - | 1 | 0 | 0 | n/a | n/a | no |
-| National Silicon Industry Group (NSIG / Shanghai Silicon Industry, 沪硅产业), incl. subsidiary Xin Ao Xin Yi (Sino Wafer) and Okmetic | Shanghai STAR Market:688126; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Naura Technology Group | SZSE:002371; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| National Silicon Industry Group (NSIG / Shanghai Silicon Industry, 沪硅产业), incl. subsidiary Xin Ao Xin Yi (Sino Wafer) and Okmetic | Shanghai STAR Market:688126; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Naura Technology Group | SZSE:002371; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Nautilus Biotechnology, Inc. | NAUT | 1 | 0 | 12 | n/a | n/a | yes |
 | Nichia Corporation | - | 1 | 0 | 0 | n/a | n/a | no |
-| Nikkiso Co. | TSE:6376; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Nippon Carbon Co., Ltd. | TSE:5302; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Nikkiso Co. | TSE:6376; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Nippon Carbon Co., Ltd. | TSE:5302; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Nippon Steel Chemical & Material (Nippon Steel) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Niterra (NTK Ceratec) | TSE:5334; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Niterra (NTK Ceratec) | TSE:5334; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Nu Instruments (AMETEK/Spectro) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Nutrien Ltd. | NTR | 1 | 0 | 6 | n/a | n/a | yes |
 | Nyrstar (Auby, France; Port Pirie, Australia) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Okmetic Oy | - | 1 | 0 | 0 | n/a | n/a | no |
 | Omnitron Sensors | - | 1 | 0 | 0 | n/a | n/a | no |
-| Optorun | TSE:6235; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Optorun | TSE:6235; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Other candidates not verified: Hua Te Gas (688268), CSSC Special Gases/Peric (688146), Jinhong Gas (688106), Sumitomo Seika, Resonac, SK Specialty, Air Products | - | 1 | 0 | 0 | n/a | n/a | no |
-| Oulai New Materials | STAR:688530; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Oxide Corporation | TSE Growth:6521; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| POSCO Future M | KRX:003670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Oulai New Materials | STAR:688530; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Oxide Corporation | TSE Growth:6521; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| POSCO Future M | KRX:003670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Pall Corporation (Danaher) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Palomar Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
 | Phononic | - | 1 | 0 | 0 | n/a | n/a | no |
 | PicoJool | - | 1 | 0 | 0 | n/a | n/a | no |
 | Plasma-Therm | - | 1 | 0 | 0 | n/a | n/a | no |
-| Powertech Technology Inc. (PTI) | TWSE:6239; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Powertech Technology Inc. (PTI) | TWSE:6239; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Process Insights / Michell (Process Sensing Technologies) | - | 1 | 0 | 0 | n/a | n/a | no |
-| RASA Industries | TSE:4022; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| RASA Industries | TSE:4022; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Rain Carbon Inc. (Rain Industries) | parent NSE:RAIN | 1 | 0 | 0 | n/a | n/a | no |
 | Raith | - | 1 | 0 | 0 | n/a | n/a | no |
 | Raith GmbH | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4302,15 +4302,15 @@ No suppliers found.
 | Runjing Lab (Made-in-China supplier) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Russian and Korean refiners (unnamed) | - | 1 | 0 | 0 | n/a | n/a | no |
 | SA Materials (vendor) | - | 1 | 0 | 0 | n/a | n/a | no |
-| SAES Getters (SAES Pure Gas) | Borsa Italiana:SG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| SECO/WARWICK | WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| SECO/WARWICK S.A. | GPW Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| SMIC (pre-development) | HKEX:0981, SSE STAR:688981; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| SUMCO Corporation | Tokyo Stock Exchange:3436; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Samco Inc | TSE Prime:6387; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| SAES Getters (SAES Pure Gas) | Borsa Italiana:SG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| SECO/WARWICK | WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| SECO/WARWICK S.A. | GPW Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| SMIC (pre-development) | HKEX:0981, SSE STAR:688981; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| SUMCO Corporation | Tokyo Stock Exchange:3436; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Samco Inc | TSE Prime:6387; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Samsung Corning Advanced Glass | - | 1 | 0 | 0 | n/a | n/a | no |
-| Samsung Electronics (Foundry) | KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Santec Holdings | TSE:6777; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Samsung Electronics (Foundry) | KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Santec Holdings | TSE:6777; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Sanwa Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
 | Schott | - | 1 | 0 | 0 | n/a | n/a | no |
 | Schunk Carbon Technology | - | 1 | 0 | 0 | n/a | n/a | no |
@@ -4322,58 +4322,58 @@ No suppliers found.
 | Senyi Quantum (森意量子) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shaanxi Indium Jie | - | 1 | 0 | 0 | n/a | n/a | no |
 | Sheetak Inc. | - | 1 | 0 | 0 | n/a | n/a | no |
-| Shenzhen Mingpu Magnetoelectric (铭普光磁) | SZSE:002902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Shimadzu Corporation | TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Shenzhen Mingpu Magnetoelectric (铭普光磁) | SZSE:002902; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Shimadzu Corporation | TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Shin-Etsu Handotai (Shin-Etsu Chemical) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shincron | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shinko Yogyo (Kakino) / Thermonic ENG / Centorr Vacuum Industries / Ipsen | - | 1 | 0 | 0 | n/a | n/a | no |
 | Sibanye Stillwater Ltd | SBSW, SBYSF (type unknown) | 1 | 0 | 2 | n/a | n/a | yes |
 | Sichuan Western Minmetals (and other Chinese refiners) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Sichuan Western Minmetals / Emei Semiconductor Material / Shandong Humon / Haichen Optoelectronic / Jiangxi Deyi | - | 1 | 0 | 0 | n/a | n/a | no |
-| Sinopack (Zhongci Electronics, CETC 13th institute) | SZSE:003031; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Sivers Semiconductors (Sivers Photonics, Glasgow) | Nasdaq Stockholm:SIVE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SIVERS SEMICONDUCTORS AB/ADR (CIK 2157475); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Sinopack (Zhongci Electronics, CETC 13th institute) | SZSE:003031; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Sivers Semiconductors (Sivers Photonics, Glasgow) | Nasdaq Stockholm:SIVE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SIVERS SEMICONDUCTORS AB/ADR (CIK 2157475); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Soitec | SLOIF (type unknown), Euronext Paris:SOI; not registered for SEC periodic reports (F-6EF 0001193805-26-000768 2026-06-05); no verified US equity line | 1 | 0 | 0 | n/a | n/a | no |
 | Source Photonics | - | 1 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Metal Mining | TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Osaka Cement | TSE:5232; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Metal Mining | TSE:5713; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Osaka Cement | TSE:5232; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Suruga Seiki | - | 1 | 0 | 0 | n/a | n/a | no |
 | Swagelok Company | - | 1 | 0 | 0 | n/a | n/a | no |
-| TOYO Automation (東佑達) | listing not verified (research names TPEx / TWSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| TOYO Automation (東佑達) | listing not verified (research names TPEx / TWSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | TOYO Automation, GMT Global, Allring Tech, FitTech | - | 1 | 0 | 0 | n/a | n/a | no |
 | TRUMPF Photonic Components | - | 1 | 0 | 0 | n/a | n/a | no |
 | Tark Thermal Solutions (formerly Laird Thermal Systems) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Teck Resources Ltd (Trail Operations) | TECK, TCKRF (type unknown), TSX:TECK.B | 1 | 0 | 0 | n/a | n/a | no |
 | Tecnisco | - | 1 | 0 | 0 | n/a | n/a | no |
 | Tiger Optics | - | 1 | 0 | 0 | n/a | n/a | no |
-| Tong Hsing Electronic (同欣電子) | TPEx:6271; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Tongding Interconnection Information | SZSE:002491; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Tong Hsing Electronic (同欣電子) | TPEx:6271; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Tongding Interconnection Information | SZSE:002491; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Tosoh Finechem | parent TSE:4042 | 1 | 0 | 0 | n/a | n/a | no |
 | Tuguan Semiconductor | - | 1 | 0 | 0 | n/a | n/a | no |
 | ULVAC / SENTECH / Evatec / Trion / Corial | - | 1 | 0 | 0 | n/a | n/a | no |
 | UMC / Wavetek (foundry partner) | TWSE:2303 | 1 | 0 | 0 | n/a | n/a | no |
 | UP Chemical (subsidiary of Jiangsu Yoke Technology) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Union Optech (宇瞳光学) | SZSE ChiNext:300790; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Ushio | TSE:6925; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Union Optech (宇瞳光学) | SZSE ChiNext:300790; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Ushio | TSE:6925; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Vertilite (Changzhou) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Vistec Electron Beam | - | 1 | 0 | 0 | n/a | n/a | no |
-| WONIK QnC | KOSDAQ:074600; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| WONIK QnC | KOSDAQ:074600; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Wafer Technology Ltd (IQE subsidiary) | parent LSE:IQE | 1 | 0 | 0 | n/a | n/a | no |
 | Weidun / Guangdong Xiandao (as named in article) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Weijian Intelligent (微见智能) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Wuhan Tianyuan (acquired InP epi entrant) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Wuhan Tianyuan / Zhongxun Semiconductor | - | 1 | 0 | 0 | n/a | n/a | no |
-| X-FAB Silicon Foundries | Euronext Paris:XFAB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| X-FAB Silicon Foundries | Euronext Paris:XFAB; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Xiamen Powerway Advanced Material | - | 1 | 0 | 0 | n/a | n/a | no |
 | Xiangshang Carbon / Henergy / Guojing New Material | - | 1 | 0 | 0 | n/a | n/a | no |
 | Yelo | - | 1 | 0 | 0 | n/a | n/a | no |
-| Young Poong Corp. (Seokpo smelter) | KRX:000670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Yuanjie Semiconductor | SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Yunnan Chihong Zinc & Germanium | SSE:600497; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Yunnan Lincang Xinyuan Germanium (Yunnan Germanium), via Yunnan Xinyao | SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| Yunnan Lincang Xinyuan Germanium Industry (Yunnan Germanium) | SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Young Poong Corp. (Seokpo smelter) | KRX:000670; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Yuanjie Semiconductor | SSE STAR:688498; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Yunnan Chihong Zinc & Germanium | SSE:600497; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Yunnan Lincang Xinyuan Germanium (Yunnan Germanium), via Yunnan Xinyao | SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| Yunnan Lincang Xinyuan Germanium Industry (Yunnan Germanium) | SZSE:002428; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | Zhejiang Futong Optical Fibre Technology | - | 1 | 0 | 0 | n/a | n/a | no |
-| Zhuzhou Smelter Group (Hunan; Zhuzhou Keneng New Material) | SSE:600961; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
-| ams OSRAM | SIX:AMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Zhuzhou Smelter Group (Hunan; Zhuzhou Keneng New Material) | SSE:600961; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
+| ams OSRAM | SIX:AMS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14) | 1 | 0 | 0 | n/a | n/a | no |
 | k-Space Associates | - | 1 | 0 | 0 | n/a | n/a | no |
 
 ## Judged unrelated

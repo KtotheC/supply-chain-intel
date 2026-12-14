@@ -18657,7 +18657,8 @@
      "parent_listing": null,
      "reporting_status": null,
      "equity_ticker": null,
-     "equity_reason": null
+     "equity_reason": null,
+     "tickers_unverified": true
     },
     {
      "cik": null,
@@ -20619,7 +20620,8 @@
      "parent_listing": null,
      "reporting_status": null,
      "equity_ticker": null,
-     "equity_reason": null
+     "equity_reason": null,
+     "tickers_unverified": true
     },
     {
      "cik": null,
@@ -43692,7 +43694,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -43710,7 +43712,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-135585",
@@ -46706,7 +46708,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/R1.htm",
     "ticker": "TSM",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [
     "TWSE:2330",
@@ -46728,7 +46730,7 @@
      "ticker": "TSM",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001628280-26-025362",
@@ -46791,7 +46793,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1342338/000110465926035507/R1.htm",
     "ticker": "HIMX",
     "exchange": "Nasdaq",
-    "security_type": "ordinary"
+    "security_type": "ads"
    },
    "listings": [
     "Nasdaq:HIMX"
@@ -46811,7 +46813,7 @@
      "ticker": "HIMX",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-035507",
@@ -52382,7 +52384,8 @@
    "reporting_status": null,
    "equity_ticker": null,
    "equity_reason": null,
-   "securities": null
+   "securities": null,
+   "tickers_unverified": true
   },
   {
    "key": "name:gcs",
@@ -61341,7 +61344,7 @@
     "accession": "0001354457-25-000561",
     "url": "https://www.sec.gov/Archives/edgar/data/1850453/000135445725000561/xslF25X02/primary_doc.xml",
     "former_ticker": "MYNA",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -61365,7 +61368,7 @@
      "ticker": "MYNA",
      "exchange": "NASDAQ",
      "listing": "delisted",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "25-NSE",
       "accession": "0001354457-25-000561",
@@ -72333,7 +72336,7 @@
   "rejected": 342
  },
  "sec_coverage": {
-  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)",
+  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)",
   "absent": [
    "5N Plus",
    "ASMPT",
@@ -72503,23 +72506,23 @@
    "ams OSRAM"
   ],
   "unmatched": {
-   "Fujikura": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)",
-   "Fujikura (5803.T)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)",
-   "Fujikura Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)",
-   "Horiba (STEC)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)",
-   "Horiba Ltd": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)",
-   "IQE plc": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists IQE PLC/ADR (CIK 1550405); not verified as this company)",
-   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
-   "JEOL": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JEOL LTD/ADR (CIK 2089509); not verified as this company)",
-   "JX Advanced Metals": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)",
-   "Maruwa": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)",
-   "Montage Technology (澜起科技)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Montage Technology Co., Ltd./ADR (CIK 2123346); not verified as this company)",
-   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
-   "Sivers Semiconductors (Sivers Photonics, Glasgow)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SIVERS SEMICONDUCTORS AB/ADR (CIK 2157475); not verified as this company)",
-   "Sumitomo Electric": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)",
-   "Sumitomo Electric Industries": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)",
-   "Sumitomo Electric Industries (in-house)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)",
-   "Zhongji Innolight": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company)"
+   "Fujikura": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)",
+   "Fujikura (5803.T)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)",
+   "Fujikura Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Fujikura Ltd/ADR (CIK 2043424); not verified as this company)",
+   "Horiba (STEC)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)",
+   "Horiba Ltd": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Horiba, Ltd./ADR (CIK 2088827); not verified as this company)",
+   "IQE plc": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists IQE PLC/ADR (CIK 1550405); not verified as this company)",
+   "Ibiden Co., Ltd.": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)",
+   "JEOL": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JEOL LTD/ADR (CIK 2089509); not verified as this company)",
+   "JX Advanced Metals": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists JX Advanced Metals Corporation/ADR (CIK 2065485); not verified as this company)",
+   "Maruwa": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)",
+   "Montage Technology (澜起科技)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Montage Technology Co., Ltd./ADR (CIK 2123346); not verified as this company)",
+   "Shimadzu Corporation": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)",
+   "Sivers Semiconductors (Sivers Photonics, Glasgow)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SIVERS SEMICONDUCTORS AB/ADR (CIK 2157475); not verified as this company)",
+   "Sumitomo Electric": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)",
+   "Sumitomo Electric Industries": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)",
+   "Sumitomo Electric Industries (in-house)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)",
+   "Zhongji Innolight": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Zhongji Innolight Co., Ltd./ADR (CIK 2150915); not verified as this company)"
   }
  },
  "rejected_companies": [
@@ -77118,7 +77121,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/R1.htm",
     "ticker": "EC",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -77136,7 +77139,7 @@
      "ticker": "EC",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053172",
@@ -84117,7 +84120,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/R1.htm",
     "ticker": "SQNS",
     "exchange": "NYSE",
-    "security_type": "ordinary"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -84135,7 +84138,7 @@
      "ticker": "SQNS",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001383395-26-000082",
@@ -88587,7 +88590,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1013131/000110465926053101/R1.htm",
     "ticker": "BVN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -88601,7 +88604,7 @@
      "ticker": "BVN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053101",
@@ -88769,6 +88772,28 @@
       "accession": "0000876661-25-000489",
       "date": "2025-07-02"
      }
+    }
+   ]
+  },
+  "1046179": {
+   "securities": [
+    {
+     "ticker": "TSM",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001628280-26-025362",
+      "date": "2026-04-16"
+     }
+    },
+    {
+     "ticker": "TSMWF",
+     "exchange": "OTC",
+     "listing": "otc",
+     "security_type": "unknown",
+     "source": null
     }
    ]
   },
@@ -89190,6 +89215,21 @@
       "form": "10-Q",
       "accession": "0001213900-26-119663",
       "date": "2026-11-13"
+     }
+    }
+   ]
+  },
+  "1122411": {
+   "securities": [
+    {
+     "ticker": "ASX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-135585",
+      "date": "2026-04-01"
      }
     }
    ]
@@ -89971,6 +90011,21 @@
     }
    ]
   },
+  "1342338": {
+   "securities": [
+    {
+     "ticker": "HIMX",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "ordinary",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-035507",
+      "date": "2026-03-27"
+     }
+    }
+   ]
+  },
   "1347242": {
    "listing_status": {
     "status": "delisted",
@@ -90180,6 +90235,21 @@
     }
    ]
   },
+  "1383395": {
+   "securities": [
+    {
+     "ticker": "SQNS",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "ordinary",
+     "source": {
+      "form": "20-F",
+      "accession": "0001383395-26-000082",
+      "date": "2026-05-11"
+     }
+    }
+   ]
+  },
   "1392326": {
    "listing_status": {
     "status": "exchange_listed",
@@ -90256,7 +90326,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1395213/000129281426002270/R1.htm",
     "ticker": "EDN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -90270,7 +90340,7 @@
      "ticker": "EDN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001292814-26-002270",
@@ -90820,6 +90890,43 @@
       "form": "25-NSE",
       "accession": "0000876661-25-000257",
       "date": "2025-04-03"
+     }
+    }
+   ]
+  },
+  "1444406": {
+   "securities": [
+    {
+     "ticker": "EC",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-053172",
+      "date": "2026-04-30"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-25-000032",
+      "date": "2025-01-16"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-23-000632",
+      "date": "2023-08-07"
      }
     }
    ]
@@ -93297,6 +93404,21 @@
       "form": "10-Q",
       "accession": "0001628280-26-071319",
       "date": "2026-11-06"
+     }
+    }
+   ]
+  },
+  "1850453": {
+   "securities": [
+    {
+     "ticker": "MYNA",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
+     "security_type": "common",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001354457-25-000561",
+      "date": "2025-06-23"
      }
     }
    ]

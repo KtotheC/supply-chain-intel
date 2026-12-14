@@ -20324,8 +20324,8 @@
      "doc_url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000008/dsgr-20251231.htm",
      "quote": null,
      "former_tickers": [],
-     "equity_ticker": "DSGR",
-     "equity_reason": null
+     "equity_ticker": null,
+     "equity_reason": "EQUITY_DELISTED"
     }
    ],
    "rejected": [
@@ -33583,7 +33583,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -33601,7 +33601,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-135585",
@@ -55026,7 +55026,7 @@
   "rejected": 230
  },
  "sec_coverage": {
-  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)",
+  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)",
   "absent": [
    "AB SKF (S2M magnetic bearing unit)",
    "Advanced Technology & Materials Co. (AT&M / Antai Technology)",
@@ -55162,21 +55162,21 @@
    "voestalpine High Performance Metals (Böhler / Uddeholm)"
   ],
   "unmatched": {
-   "ABB": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)",
-   "Belimo Holding AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists BELIMO Holding AG/ADR (CIK 2109234); not verified as this company)",
-   "Blue Star": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Blue Star Foods Corp. (CIK 1730773); not verified as this company)",
-   "Chalco (Aluminum Corp of China)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ALUMINUM CORP OF CHINA LTD (CIK 1161611); not verified as this company)",
-   "Hydro (Norsk Hydro ASA)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists HYDRO POWER TECHNOLOGIES, INC. (CIK 1365359); lists Hydro One Ltd (CIK 1712356); not verified as this company)",
-   "Hydro (Norsk Hydro) precision tubes": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists HYDRO POWER TECHNOLOGIES, INC. (CIK 1365359); lists Hydro One Ltd (CIK 1712356); not verified as this company)",
-   "INFICON Holding AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Inficon Holding AG/ADR (CIK 2035057); not verified as this company)",
-   "Metlen Energy & Metals": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Metlen Energy & Metals PLC/ADR (CIK 2090231); not verified as this company)",
-   "Midea Group (Midea Building Technologies, Clivet)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Midea Group Co., Ltd./ADR (CIK 2039784); not verified as this company)",
-   "Siemens AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
-   "Solvay": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
-   "Solvay (Nocolok brand flux)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
-   "Solvay (Nocolok brand)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
-   "Syensqo": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
-   "Zhejiang Sanhua Intelligent Controls": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Zhejiang Sanhua Intelligent Controls Co., Ltd./ADR (CIK 2076398); not verified as this company)"
+   "ABB": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ABB LTD (CIK 1091587); not verified as this company)",
+   "Belimo Holding AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists BELIMO Holding AG/ADR (CIK 2109234); not verified as this company)",
+   "Blue Star": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Blue Star Foods Corp. (CIK 1730773); not verified as this company)",
+   "Chalco (Aluminum Corp of China)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists ALUMINUM CORP OF CHINA LTD (CIK 1161611); not verified as this company)",
+   "Hydro (Norsk Hydro ASA)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists HYDRO POWER TECHNOLOGIES, INC. (CIK 1365359); lists Hydro One Ltd (CIK 1712356); not verified as this company)",
+   "Hydro (Norsk Hydro) precision tubes": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists HYDRO POWER TECHNOLOGIES, INC. (CIK 1365359); lists Hydro One Ltd (CIK 1712356); not verified as this company)",
+   "INFICON Holding AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Inficon Holding AG/ADR (CIK 2035057); not verified as this company)",
+   "Metlen Energy & Metals": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Metlen Energy & Metals PLC/ADR (CIK 2090231); not verified as this company)",
+   "Midea Group (Midea Building Technologies, Clivet)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Midea Group Co., Ltd./ADR (CIK 2039784); not verified as this company)",
+   "Siemens AG": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)",
+   "Solvay": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
+   "Solvay (Nocolok brand flux)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
+   "Solvay (Nocolok brand)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)",
+   "Syensqo": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
+   "Zhejiang Sanhua Intelligent Controls": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Zhejiang Sanhua Intelligent Controls Co., Ltd./ADR (CIK 2076398); not verified as this company)"
   }
  },
  "rejected_companies": [
@@ -67455,14 +67455,13 @@
   },
   "703604": {
    "listing_status": {
-    "status": "exchange_listed",
+    "status": "delisted",
     "scope": "equity class",
-    "date": "2026-11-05",
-    "form": "10-Q",
-    "accession": "0000703604-26-000051",
-    "url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000051/R1.htm",
-    "ticker": "DSGR",
-    "exchange": "Nasdaq",
+    "date": "2026-12-01",
+    "form": "25-NSE",
+    "accession": "0001354457-26-001120",
+    "url": "https://www.sec.gov/Archives/edgar/data/703604/000135445726001120/xslF25X02/primary_doc.xml",
+    "former_ticker": "DSGR",
     "security_type": "common"
    },
    "reporting_status": {
@@ -67481,13 +67480,13 @@
    "securities": [
     {
      "ticker": "DSGR",
-     "exchange": "Nasdaq",
-     "listing": "exchange_listed",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
      "security_type": "common",
      "source": {
-      "form": "10-Q",
-      "accession": "0000703604-26-000051",
-      "date": "2026-11-05"
+      "form": "25-NSE",
+      "accession": "0001354457-26-001120",
+      "date": "2026-12-01"
      }
     }
    ]
@@ -68068,7 +68067,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1013131/000110465926053101/R1.htm",
     "ticker": "BVN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -68082,7 +68081,7 @@
      "ticker": "BVN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053101",
@@ -68318,6 +68317,21 @@
       "form": "10-Q",
       "accession": "0001628280-26-070205",
       "date": "2026-11-04"
+     }
+    }
+   ]
+  },
+  "1122411": {
+   "securities": [
+    {
+     "ticker": "ASX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-135585",
+      "date": "2026-04-01"
      }
     }
    ]
@@ -69861,7 +69875,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1598599/000159859926000005/R1.htm",
     "ticker": "IPHA",
     "exchange": "Nasdaq",
-    "security_type": "ordinary"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -69875,7 +69889,7 @@
      "ticker": "IPHA",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "ordinary",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001598599-26-000005",
@@ -72363,7 +72377,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2093856/000106299326005611/R1.htm",
     "ticker": "APXC",
     "exchange": "Nasdaq",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "reporting_status": {
     "status": "reporting",
@@ -72377,7 +72391,7 @@
      "ticker": "APXC",
      "exchange": "Nasdaq",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "40-F",
       "accession": "0001062993-26-005611",

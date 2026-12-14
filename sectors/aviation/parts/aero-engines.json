@@ -4853,7 +4853,7 @@
      "former_tickers": [],
      "listing_status": null,
      "listings": [],
-     "parent_listing": "BME:ANA",
+     "parent_listing": "BME:ACX",
      "reporting_status": null,
      "equity_ticker": null,
      "equity_reason": null
@@ -9163,8 +9163,10 @@
      "triage_evidence": null,
      "former_tickers": [],
      "listing_status": null,
-     "listings": [],
-     "parent_listing": "TSE:5727",
+     "listings": [
+      "TSE:5727"
+     ],
+     "parent_listing": null,
      "reporting_status": null,
      "equity_ticker": null,
      "equity_reason": null
@@ -22486,8 +22488,8 @@
      "doc_url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000008/dsgr-20251231.htm",
      "quote": null,
      "former_tickers": [],
-     "equity_ticker": "DSGR",
-     "equity_reason": null
+     "equity_ticker": null,
+     "equity_reason": "EQUITY_DELISTED"
     },
     {
      "cik": "0001369085",
@@ -29944,8 +29946,8 @@
      "doc_url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm",
      "quote": null,
      "former_tickers": [],
-     "equity_ticker": "AES",
-     "equity_reason": null
+     "equity_ticker": null,
+     "equity_reason": "EQUITY_DELISTED"
     }
    ],
    "rejected": [
@@ -38108,7 +38110,7 @@
    "listings": [
     "TSE:5727"
    ],
-   "parent_listing": "TSE:5727",
+   "parent_listing": null,
    "reporting_status": null,
    "equity_ticker": null,
    "equity_reason": null,
@@ -47908,7 +47910,7 @@
    "former_tickers": [],
    "listing_status": null,
    "listings": [],
-   "parent_listing": "BME:ANA",
+   "parent_listing": "BME:ACX",
    "reporting_status": null,
    "equity_ticker": null,
    "equity_reason": null,
@@ -50608,7 +50610,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R1.htm",
     "ticker": "ASX",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -50626,7 +50628,7 @@
      "ticker": "ASX",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001193125-26-135585",
@@ -52333,7 +52335,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1013131/000110465926053101/R1.htm",
     "ticker": "BVN",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -52351,7 +52353,7 @@
      "ticker": "BVN",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053101",
@@ -55850,7 +55852,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/R1.htm",
     "ticker": "EC",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -55868,7 +55870,7 @@
      "ticker": "EC",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001104659-26-053172",
@@ -67100,7 +67102,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/R1.htm",
     "ticker": "TSM",
     "exchange": "NYSE",
-    "security_type": "common"
+    "security_type": "ads"
    },
    "listings": [],
    "parent_listing": null,
@@ -67118,7 +67120,7 @@
      "ticker": "TSM",
      "exchange": "NYSE",
      "listing": "exchange_listed",
-     "security_type": "common",
+     "security_type": "ads",
      "source": {
       "form": "20-F",
       "accession": "0001628280-26-025362",
@@ -69774,7 +69776,7 @@
   }
  ],
  "sec_coverage": {
-  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)",
+  "absent_note": "not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-14)",
   "absent": [
    "AB SKF",
    "Anhui Yingliu Electromechanical",
@@ -69805,9 +69807,9 @@
    "ULVAC Inc."
   ],
   "unmatched": {
-   "Schaeffler AG (FAG aerospace bearings)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)",
-   "Syensqo (Cytec Solvay Group heritage)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
-   "Syensqo (ex-Solvay Cytec composite materials)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)"
+   "Schaeffler AG (FAG aerospace bearings)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)",
+   "Syensqo (Cytec Solvay Group heritage)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)",
+   "Syensqo (ex-Solvay Cytec composite materials)": "SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-14, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)"
   }
  },
  "identities": {
@@ -70552,14 +70554,13 @@
   },
   "703604": {
    "listing_status": {
-    "status": "exchange_listed",
+    "status": "delisted",
     "scope": "equity class",
-    "date": "2026-11-05",
-    "form": "10-Q",
-    "accession": "0000703604-26-000051",
-    "url": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000051/R1.htm",
-    "ticker": "DSGR",
-    "exchange": "Nasdaq",
+    "date": "2026-12-01",
+    "form": "25-NSE",
+    "accession": "0001354457-26-001120",
+    "url": "https://www.sec.gov/Archives/edgar/data/703604/000135445726001120/xslF25X02/primary_doc.xml",
+    "former_ticker": "DSGR",
     "security_type": "common"
    },
    "reporting_status": {
@@ -70578,13 +70579,13 @@
    "securities": [
     {
      "ticker": "DSGR",
-     "exchange": "Nasdaq",
-     "listing": "exchange_listed",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
      "security_type": "common",
      "source": {
-      "form": "10-Q",
-      "accession": "0000703604-26-000051",
-      "date": "2026-11-05"
+      "form": "25-NSE",
+      "accession": "0001354457-26-001120",
+      "date": "2026-12-01"
      }
     }
    ]
@@ -71308,14 +71309,13 @@
   },
   "874761": {
    "listing_status": {
-    "status": "exchange_listed",
+    "status": "delisted",
     "scope": "equity class",
-    "date": "2026-11-03",
-    "form": "10-Q",
-    "accession": "0000874761-26-000156",
-    "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/R1.htm",
-    "ticker": "AES",
-    "exchange": "NYSE",
+    "date": "2026-12-02",
+    "form": "25-NSE",
+    "accession": "0000876661-26-000979",
+    "url": "https://www.sec.gov/Archives/edgar/data/874761/000087666126000979/xslF25X02/primary_doc.xml",
+    "former_ticker": "AES",
     "security_type": "common"
    },
    "reporting_status": {
@@ -71329,12 +71329,12 @@
     {
      "ticker": "AES",
      "exchange": "NYSE",
-     "listing": "exchange_listed",
+     "listing": "delisted",
      "security_type": "common",
      "source": {
-      "form": "10-Q",
-      "accession": "0000874761-26-000156",
-      "date": "2026-11-03"
+      "form": "25-NSE",
+      "accession": "0000876661-26-000979",
+      "date": "2026-12-02"
      }
     },
     {
@@ -71658,6 +71658,21 @@
     }
    ]
   },
+  "1013131": {
+   "securities": [
+    {
+     "ticker": "BVN",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-053101",
+      "date": "2026-04-30"
+     }
+    }
+   ]
+  },
   "1013871": {
    "listing_status": {
     "status": "exchange_listed",
@@ -71889,6 +71904,28 @@
     },
     {
      "ticker": "RYAOF",
+     "exchange": "OTC",
+     "listing": "otc",
+     "security_type": "unknown",
+     "source": null
+    }
+   ]
+  },
+  "1046179": {
+   "securities": [
+    {
+     "ticker": "TSM",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001628280-26-025362",
+      "date": "2026-04-16"
+     }
+    },
+    {
+     "ticker": "TSMWF",
      "exchange": "OTC",
      "listing": "otc",
      "security_type": "unknown",
@@ -72456,6 +72493,21 @@
       "form": "10-Q",
       "accession": "0001493152-26-051474",
       "date": "2026-11-12"
+     }
+    }
+   ]
+  },
+  "1122411": {
+   "securities": [
+    {
+     "ticker": "ASX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001193125-26-135585",
+      "date": "2026-04-01"
      }
     }
    ]
@@ -73779,6 +73831,43 @@
       "form": "10-Q",
       "accession": "0001437402-26-000059",
       "date": "2026-11-03"
+     }
+    }
+   ]
+  },
+  "1444406": {
+   "securities": [
+    {
+     "ticker": "EC",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "source": {
+      "form": "20-F",
+      "accession": "0001104659-26-053172",
+      "date": "2026-04-30"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-25-000032",
+      "date": "2025-01-16"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-23-000632",
+      "date": "2023-08-07"
      }
     }
    ]
